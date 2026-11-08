@@ -389,14 +389,14 @@ def synthesize_catalog():
             "tripartite_status": audit_node.get("classification", "UNKNOWN"),
             "status_detail": node.get("status_detail", ""),
             "title": node.get("title", ""),
-            "current_coverage": adv2_c.get("current_coverage", {
-                "lean_theorems_count": 0,
-                "python_checks": node.get("python_checks", []),
-                "standalone_python_mechanization": False,
-                "meta_validation_only": True,
-                "incoming_edge_count": 0,
-                "outgoing_edge_count": 0,
-            }),
+            "current_coverage": {
+                "lean_theorems_count": len(node.get("artifacts", {}).get("lean_theorems", [])),
+                "python_checks": list(node.get("artifacts", {}).get("python_checks", [])),
+                "standalone_python_mechanization": bool(set(node.get("artifacts", {}).get("python_checks", [])) - {"scripts/check_primitive_difference.py", "scripts/check_admission_replay.py"}),
+                "meta_validation_only": bool(node.get("artifacts", {}).get("python_checks", [])) and not bool(set(node.get("artifacts", {}).get("python_checks", [])) - {"scripts/check_primitive_difference.py", "scripts/check_admission_replay.py"}),
+                "incoming_edge_count": adv2_c.get("current_coverage", {}).get("incoming_edge_count", 0),
+                "outgoing_edge_count": adv2_c.get("current_coverage", {}).get("outgoing_edge_count", 0),
+            },
             "adversary_1_findings": {
                 "role": "Formal Soundness and Mathematical Prose",
                 "soundness_critique": adv1_c.get("soundness", ""),

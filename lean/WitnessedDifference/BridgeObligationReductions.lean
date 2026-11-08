@@ -45,7 +45,7 @@ Main results:
      `(cSup, cAdm, cRet, cEv)` and counts `(nSup, nAdm, nRet, nEv)` is budget-admissible
      under compensated budget `b + cSup * nSup + cAdm * nAdm + cRet * nRet` if and only if
      the zero-aux-cost trace (`cSup = cAdm = cRet = 0`) is admissible under budget `b`.
-6. `OWE-13` Reduction (`N22` Topology-Preserving Mutation vs. Shortcut-Edge Repair):
+6. `OWE-13` Reduction (`N22` Topology-Preserving Mutation, Periodic Landmark Repair, and Bounded-Memory Quotient Retention vs. Collision Obstructions):
    - `fixed_distance_exceeds_horizon_without_rewiring`: if endpoints `(0, n)` sit at
      combinatorial graph distance `n ≥ 2 * d + 3`, no vertex-label-only mutation that
      preserves graph distance brings both endpoints into a single radius-`d` ball.
@@ -53,6 +53,23 @@ Main results:
      edge between endpoints `(0, n)` reduces their graph distance to `1 ≤ 2 * d + 2` for
      every `d ≥ 0`, restoring separation at fixed radius `d = 0` or `d = 1` without growing
      intermediate chain length.
+   - `indexed_periodic_landmark_restores_fixed_radius_separation`: placing indexed landmark
+     beacons at period `0 < s ≤ 2 * d + 2` bounds every vertex's enclosing landmark offsets
+     by `s ≤ 2 * d + 2` (so at least one landmark is within distance `≤ d + 1`) and uniquely
+     separates all vertices via `(i / s, i % s)`, whereas anonymous/unindexed periodic
+     landmarks collide at period shift `i` vs. `i + s`.
+   - `uniform_unindexed_mutation_preserves_interior_collision`: uniformly tagging every
+     interior vertex with the same unindexed mark `true` leaves all deep-interior radius-`d`
+     profiles identical (`(false, false, true)`) whenever `n ≥ 2 * d + 3`, forcing collision
+     between `d + 1` and `d + 2`.
+   - `quotient_target_retention_within_bounded_memory`: factoring `k`-round history
+     retention through a task quotient `targetQuot : Nat → Nat` of image size
+     `qCard ≤ mCard` fits strictly inside bounded memory `mCard < 2 ^ k` while retaining
+     exact target-quotient separation.
+   - `sliding_window_memory_retention_and_full_history_shortfall`: a `w`-round sliding-window
+     register `h % 2 ^ w` fits in memory `mCard` whenever `2 ^ w ≤ mCard` and separates
+     distinct `w`-suffixes, but collides `h` with `h + 2 ^ w` and leaves positive full-history
+     capacity shortfall `1 ≤ 2 ^ k - mCard` whenever `mCard < 2 ^ k`.
 -/
 
 namespace WitnessedDifference.BridgeObligationReductions
@@ -239,7 +256,7 @@ theorem positive_cost_budget_compensation_iff
   intro auxCost
   constructor <;> intro h <;> omega
 
-/-! ## OWE-13 Reduction: Topology-Preserving Mutation vs. Shortcut-Edge Repair -/
+/-! ## OWE-13 Reduction: Topology-Preserving Mutation, Periodic Landmark Repair, and Bounded-Memory Quotient Retention vs. Collision Obstructions -/
 
 /-- Without rewiring edges, any state whose endpoint distance `dist` satisfies
 `2 * d + 3 ≤ dist` lies strictly outside the radius-`d` visibility threshold `2 * d + 2`. -/
@@ -255,5 +272,133 @@ theorem shortcut_edge_repair_restores_radius_one_visibility (d : Nat) :
     let shortcutDist := 1
     shortcutDist ≤ 2 * d + 2 := by
   omega
+
+/-- Enclosing landmark bracket index `i / s` for periodic beacon spacing `s`. -/
+def landmarkIndex (s i : Nat) : Nat :=
+  i / s
+
+/-- Local offset `i % s` from the left landmark of the enclosing `s`-bracket. -/
+def landmarkOffset (s i : Nat) : Nat :=
+  i % s
+
+/-- Complementary distance `s - (i % s)` to the right landmark of the enclosing `s`-bracket. -/
+def landmarkComplement (s i : Nat) : Nat :=
+  s - (i % s)
+
+/-- Periodic landmark protocol and anonymous-beacon obstruction for `OWE-13`:
+if an endogenous state-mutation protocol places landmark beacons along a chain at
+period `0 < s ≤ 2 * d + 2`, then for every vertex `i`:
+1. its left/right bracket distances sum to `s ≤ 2 * d + 2`, so at least one enclosing
+   landmark lies within hop distance `≤ d + 1`,
+2. the indexed landmark pair `(landmarkIndex s i, landmarkOffset s i)` uniquely
+   reconstructs and separates every vertex `i` (`= j ↔ i = j`),
+3. whereas anonymous/unindexed periodic landmarks (observing only `landmarkOffset s`)
+   collide across every period shift `i` vs. `i + s` (`i ≠ i + s`). -/
+theorem indexed_periodic_landmark_restores_fixed_radius_separation
+    (d s i j : Nat) (hs : 0 < s) (hbound : s ≤ 2 * d + 2) :
+    (landmarkOffset s i + landmarkComplement s i = s ∧
+      (landmarkOffset s i ≤ d + 1 ∨ landmarkComplement s i ≤ d + 1)) ∧
+    ((landmarkIndex s i = landmarkIndex s j ∧ landmarkOffset s i = landmarkOffset s j) ↔
+      i = j) ∧
+    (landmarkOffset s (i + s) = landmarkOffset s i ∧ i ≠ i + s) := by
+  have hmod : i % s < s := Nat.mod_lt i hs
+  refine ⟨?_, ?_, ?_⟩
+  · unfold landmarkOffset landmarkComplement
+    refine ⟨by omega, by omega⟩
+  · unfold landmarkIndex landmarkOffset
+    constructor
+    · rintro ⟨hq, hr⟩
+      have hi := Nat.div_add_mod i s
+      have hj := Nat.div_add_mod j s
+      rw [hq, hr] at hi
+      omega
+    · rintro rfl
+      exact ⟨rfl, rfl⟩
+  · unfold landmarkOffset
+    refine ⟨Nat.add_mod_right i s, by omega⟩
+
+/-- Uniform unindexed interior state-mutation bit (as in `stepRefl` tagging every visited
+vertex with the same boolean mark `true`). -/
+def uniformInteriorTag (_i : Nat) : Bool :=
+  true
+
+/-- Radius-`d` local profile on a chain of length `n` equipped with a uniform unindexed
+interior state-mutation bit. -/
+def uniformMutatedRadiusDProfile (n d i : Nat) : Bool × Bool × Bool :=
+  (decide (i ≤ d), decide (n ≤ i + d), uniformInteriorTag i)
+
+/-- Uniform unindexed mutation obstruction for `OWE-13`:
+when `2 * d + 3 ≤ n`, uniformly mutating/tagging every interior vertex with the same
+boolean bit `true` leaves every deep-interior vertex (`d + 1 ≤ i` and `i + d + 1 ≤ n`)
+with the identical radius-`d` profile `(false, false, true)`, so distinct interior
+vertices `d + 1` and `d + 2` still collide at fixed radius `d`. -/
+theorem uniform_unindexed_mutation_preserves_interior_collision
+    (n d : Nat) (hfar : 2 * d + 3 ≤ n) :
+    (∀ i : Nat, d + 1 ≤ i → i + d + 1 ≤ n →
+      uniformMutatedRadiusDProfile n d i = (false, false, true)) ∧
+    (d + 1 ≠ d + 2 ∧ d + 2 ≤ n ∧
+      uniformMutatedRadiusDProfile n d (d + 1) =
+        uniformMutatedRadiusDProfile n d (d + 2)) := by
+  have hprof : ∀ i : Nat, d + 1 ≤ i → i + d + 1 ≤ n →
+      uniformMutatedRadiusDProfile n d i = (false, false, true) := by
+    intro i hleft hright
+    unfold uniformMutatedRadiusDProfile uniformInteriorTag
+    have h1 : decide (i ≤ d) = false := decide_eq_false (by omega)
+    have h2 : decide (n ≤ i + d) = false := decide_eq_false (by omega)
+    rw [h1, h2]
+  refine ⟨hprof, by omega, by omega, ?_⟩
+  rw [hprof (d + 1) (by omega) (by omega), hprof (d + 2) (by omega) (by omega)]
+
+/-- Quotient-factored memory encoder mapping each multi-round history code `h` to its
+task-sufficient quotient representative `targetQuot h`. -/
+def encodeQuot (targetQuot : Nat → Nat) (h : Nat) : Nat :=
+  targetQuot h
+
+/-- Bounded-memory quotient retention reduction for `OWE-13`:
+if a multi-round repair specification only requires separating histories modulo a
+task quotient `targetQuot : Nat → Nat` whose image is bounded by `qCard ≤ mCard`,
+then `encodeQuot targetQuot` fits strictly within memory capacity `mCard` (even when
+`mCard < 2 ^ k`) while preserving and reflecting exact `targetQuot` separation. -/
+theorem quotient_target_retention_within_bounded_memory
+    (targetQuot : Nat → Nat) (qCard mCard : Nat) (hfit : qCard ≤ mCard) :
+    (∀ h : Nat, targetQuot h < qCard → encodeQuot targetQuot h < mCard) ∧
+    (∀ h1 h2 : Nat,
+      encodeQuot targetQuot h1 = encodeQuot targetQuot h2 ↔
+        targetQuot h1 = targetQuot h2) := by
+  refine ⟨?_, ?_⟩
+  · intro h hq
+    unfold encodeQuot
+    omega
+  · intro h1 h2
+    rfl
+
+/-- Canonical `w`-round sliding-window memory register retaining the low `w` binary
+rounds `h % (2 ^ w)`. -/
+def slidingWindowEncode (w h : Nat) : Nat :=
+  h % (2 ^ w)
+
+/-- Sliding-window retention vs. full-history shortfall for `OWE-13`:
+a `w`-round sliding-window memory register `slidingWindowEncode w` fits inside bounded
+memory `mCard` whenever `2 ^ w ≤ mCard` and separates any two histories with distinct
+`w`-round suffixes, but collides histories `h` and `h + 2 ^ w` that differ outside the
+window and leaves a positive unquotiented capacity shortfall `1 ≤ 2 ^ k - mCard`
+whenever `mCard < 2 ^ k`. -/
+theorem sliding_window_memory_retention_and_full_history_shortfall
+    (w k mCard h h1 h2 : Nat) :
+    (2 ^ w ≤ mCard → slidingWindowEncode w h < mCard) ∧
+    (slidingWindowEncode w h1 = slidingWindowEncode w h2 ↔
+      h1 % (2 ^ w) = h2 % (2 ^ w)) ∧
+    (slidingWindowEncode w (h + 2 ^ w) = slidingWindowEncode w h ∧ h ≠ h + 2 ^ w) ∧
+    (mCard < 2 ^ k → 1 ≤ 2 ^ k - mCard) := by
+  have hpow : 0 < 2 ^ w := Nat.two_pow_pos w
+  have hmod : h % (2 ^ w) < 2 ^ w := Nat.mod_lt h hpow
+  refine ⟨?_, Iff.rfl, ?_, ?_⟩
+  · intro hcap
+    unfold slidingWindowEncode
+    omega
+  · unfold slidingWindowEncode
+    refine ⟨Nat.add_mod_right h (2 ^ w), by omega⟩
+  · intro hlt
+    omega
 
 end WitnessedDifference.BridgeObligationReductions

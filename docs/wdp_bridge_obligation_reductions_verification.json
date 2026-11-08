@@ -1,11 +1,11 @@
 {
   "verified": true,
   "source": "lean/WitnessedDifference/BridgeObligationReductions.lean",
-  "source_sha256": "f17cb2e018d3da37cda4e62dab77051458f259fd305a85977809b81421114199",
+  "source_sha256": "ee86a49dd62683fcf792844777d1a8561a9a2bebe2443f147a031536203ce0c5",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 18,
+  "theorems_checked": 22,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -43,6 +43,22 @@
       "Quot.sound"
     ],
     "shortcut_edge_repair_restores_radius_one_visibility": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indexed_periodic_landmark_restores_fixed_radius_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_unindexed_mutation_preserves_interior_collision": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_target_retention_within_bounded_memory": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sliding_window_memory_retention_and_full_history_shortfall": [
       "propext",
       "Quot.sound"
     ]

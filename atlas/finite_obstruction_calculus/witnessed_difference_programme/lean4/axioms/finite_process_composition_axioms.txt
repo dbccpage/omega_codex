@@ -1,0 +1,40 @@
+Lean 4.33.1 standalone FiniteProcessComposition selected declaration audit
+Source SHA-256: 07d6d56f89f727495763a0b6c2c66d323192ca4d3b149de1d438cf25e677df0e
+Declarations audited: 14
+Compilation exit code: 0
+Axiom union: Classical.choice, Quot.sound, propext
+
+'WitnessedDifference.FiniteProcessComposition.mdagger_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.mdagger_mmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.mmul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.frobenius_dagger' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.post_mass_eq_readout_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.post_mass_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.postFactor_compose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.unitary_mass_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.unitary_reversible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.x_gate_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.x_gate_transports_basis_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.x_gate_round_trip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WitnessedDifference.FiniteProcessComposition.nat_two_mul_sq_ne_sq' depends on axioms: [propext]
+'WitnessedDifference.FiniteProcessComposition.int_two_mul_sq_ne_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

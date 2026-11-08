@@ -14,7 +14,7 @@ plus unpriced vs priced container countermodels.
 
 from dataclasses import dataclass
 from itertools import permutations, product
-from typing import Callable, FrozenSet, List, Optional, Sequence, Tuple
+from typing import List, Optional, Sequence, Tuple
 
 
 @dataclass(frozen=True)
@@ -215,15 +215,15 @@ def main() -> None:
 
     print("[1] SUCCESSOR CENSUS ACROSS STATES AND UNFREEZING MECHANISMS (bound: |Delta|<=2, arity<=2)")
     states = [
-        ("Mark alone <> (no ops)", None),
-        ("R1 = (1,[],[],[],[])", R1),
-        ("R2L_bare = (2,[],[],[],[])", R2L_no_req),
-        ("R2L = (2,[],[],[],[(0,1)])", R2L),
-        ("R2F = (3,[],[],[],[(1,2)])", R2F),
-        ("U0_closed = (2,[1],[(0,[1])],[],[(0,1)])", U0_closed),
+        ("Mark alone <> (no ops)", None, 0, ("F1-frozen", "F2-frozen"), ("F1-frozen", "F2-frozen")),
+        ("R1 = (1,[],[],[],[])", R1, 0, ("F1-frozen", "F2-frozen"), ("F1-frozen", "F2-frozen")),
+        ("R2L_bare = (2,[],[],[],[])", R2L_no_req, 0, ("F1-frozen", "F2-frozen"), ("F1-frozen", "F2-frozen")),
+        ("R2L = (2,[],[],[],[(0,1)])", R2L, 6, ("F1-frozen", "not F2-frozen"), ("not F1-frozen", "not F2-frozen")),
+        ("R2F = (3,[],[],[],[(1,2)])", R2F, 10, ("F1-frozen", "not F2-frozen"), ("not F1-frozen", "not F2-frozen")),
+        ("U0_closed = (2,[1],[(0,[1])],[],[(0,1)])", U0_closed, 0, ("F1-frozen", "F2-frozen"), ("F1-frozen", "F2-frozen")),
     ]
 
-    for name, st in states:
+    for name, st, exp_val_count, exp_concrete_status, exp_iso_status in states:
         if st is None:
             print(f"  State: {name}")
             print("    valid_responses = 0 -> F1-frozen, F2-frozen")
@@ -246,6 +246,14 @@ def main() -> None:
         f1_mu2_concrete, f2_mu2_concrete = classify_f1_f2(mu2_min_states, quiescence_allowed=False, quotient_by_iso=False)
         f1_mu2_iso, f2_mu2_iso = classify_f1_f2(mu2_min_states, quiescence_allowed=False, quotient_by_iso=True)
 
+        assert len(val_states) == exp_val_count, f"{name}: val_states={len(val_states)} != {exp_val_count}"
+        assert (f1_mu2_concrete, f2_mu2_concrete) == exp_concrete_status, (
+            f"{name}: concrete status={(f1_mu2_concrete, f2_mu2_concrete)} != {exp_concrete_status}"
+        )
+        assert (f1_mu2_iso, f2_mu2_iso) == exp_iso_status, (
+            f"{name}: iso status={(f1_mu2_iso, f2_mu2_iso)} != {exp_iso_status}"
+        )
+
         print(f"  State: {name}")
         print(f"    raw_1step_admissions (arity<=2): {len(prim_1step_valid)} distinct states")
         print(f"    valid_separating_responses: {len(val_states)} states ({count_iso_classes(val_states)} Iso classes)")
@@ -262,6 +270,9 @@ def main() -> None:
     U1 = Regime(2, (1,), ((0, (0,)),), (), ((0, 1),))
     pi3_U0 = (1, 1, 1, 0)  # 1 witness, 1 retained bit, 1 unary op, 0 extra carrier ids
     pi3_U1 = (1, 1, 1, 0)
+    assert U0 != U1
+    assert pi3_U0 == pi3_U1
+    assert are_isomorphic(U0, U1) is True
     print(f"  U0 = {U0}, mu2 = (2, {len(contexts_of(U0))}), Pi_3 = {pi3_U0}")
     print(f"  U1 = {U1}, mu2 = (2, {len(contexts_of(U1))}), Pi_3 = {pi3_U1}")
     print(f"  U0 != U1: {U0 != U1}, Pi_3(U0) == Pi_3(U1): {pi3_U0 == pi3_U1}, are_isomorphic(U0, U1): {are_isomorphic(U0, U1)}")
@@ -273,6 +284,7 @@ def main() -> None:
     # Countermodel U1: 2-state deterministic transition system with no cost ledger
     u1_transitions = {0: [1], 1: [1]}
     u1_succ_0 = [s for s in u1_transitions[0] if s != 0]
+    assert u1_succ_0 == [1] and len(u1_succ_0) == 1
     print(f"  Countermodel U1 (unpriced 2-state deterministic transition 0 -> 1): "
           f"distinct_succ(0) = {u1_succ_0} (count={len(u1_succ_0)}) -> not F1-frozen, not F2-frozen")
 
@@ -291,6 +303,7 @@ def main() -> None:
         return [r2] if (r2 is not None and separable(r2, ti, tj)) else []
 
     u2_succ = unpriced_canonical_grammar_responses(R2L)
+    assert len(u2_succ) == 1 and u2_succ[0] == U0
     print(f"  Countermodel U2 (unpriced canonical-grammar Regime on R2L): "
           f"distinct_succ(R2L) = {u2_succ} (count={len(u2_succ)}) -> not F1-frozen, not F2-frozen")
     print()
@@ -300,6 +313,8 @@ def main() -> None:
     for budget in (0, 1):
         can_add_view_priced = budget > 0
         can_add_view_unpriced = True
+        assert can_add_view_priced is (budget == 1)
+        assert can_add_view_unpriced is True
         print(f"  World at budget={budget}: priced_addView_possible={can_add_view_priced} "
               f"({'not F2-frozen' if can_add_view_priced else 'F2-frozen'}), "
               f"unpriced_addView_possible={can_add_view_unpriced} (not F2-frozen)")
@@ -307,6 +322,7 @@ def main() -> None:
     b0 = 0
     nat_decrement = max(0, b0 - 1)
     int_decrement = b0 - 1
+    assert nat_decrement == 0 and int_decrement == -1 and nat_decrement != int_decrement
     print(f"  Ledger host container at budget=0 after gateBudget-off decrement: "
           f"Nat_host={nat_decrement} vs Int_host={int_decrement} (mismatch={nat_decrement != int_decrement})")
 

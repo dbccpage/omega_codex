@@ -15,7 +15,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from itertools import product
-from typing import Callable, FrozenSet, Optional, Tuple
+from typing import FrozenSet, Optional, Tuple
 
 
 # ---------------------------------------------------------------------------
@@ -28,6 +28,7 @@ def check_mark_alone_inertia() -> None:
     all_pairs = list(product(carrier, carrier))
     # All binary transition relations T subseteq {m0} x {m0}
     relations = [frozenset(), frozenset(all_pairs)]
+    assert len(relations) == 2, f"Expected 2 binary relations on {{m0}}, got {len(relations)}"
     for T in relations:
         successors = [y for (x, y) in T if x == "m0"]
         print(
@@ -45,6 +46,11 @@ def check_mark_alone_inertia() -> None:
     # Under the declared no-operation premise (T = empty):
     T_empty = frozenset()
     no_successor_when_T_empty = len([y for (x, y) in T_empty if x == "m0"]) == 0
+    assert forced_successor is False, "Successor must not be forced across unconstrained T on {m0}"
+    assert forced_no_successor_unconstrained is False, (
+        "No-successor must not be forced across unconstrained T on {m0}"
+    )
+    assert no_successor_when_T_empty is True, "Declared T=empty must have 0 successors"
     print(f"Successor forced across unconstrained T on {{m0}}? {forced_successor}")
     print(
         f"No-successor forced across unconstrained T on {{m0}}? "
@@ -115,16 +121,21 @@ def check_seven_operations() -> None:
     base = HostState()
     results = {op: apply_op(base, op, "<>") for op in ops}
     for op, st in results.items():
+        assert st != base, f"Operation {op} must change HostState from base"
         print(
             f"Op={op:9s} -> admitted={st.admitted}, supplied={st.supplied}, "
             f"designated={st.designated}, retained={st.retained_history}, "
             f"obs={set(st.observations)}, eq={st.equality_enabled}"
         )
     distinct_states = len(set(results.values()))
+    assert distinct_states == 7, f"Expected all 7 single-op outcomes pairwise distinct, got {distinct_states}"
     print(f"All 7 single-operation outcomes pairwise distinct? {distinct_states == 7} ({distinct_states}/7)")
     only_admit_changes_admitted = [
         op for op, st in results.items() if st.admitted != base.admitted
     ]
+    assert only_admit_changes_admitted == ["Admit"], (
+        f"Expected only ['Admit'] to change admitted carrier, got {only_admit_changes_admitted}"
+    )
     print(f"Operations that change admitted carrier: {only_admit_changes_admitted}")
     print()
 
@@ -179,38 +190,48 @@ def check_single_additions() -> None:
     r_F0 = Regime(data=1)
 
     candidates = [
-        ("G3: supply(0)", "supply", 0, ()),
-        ("G4: admitDatum", "admitDatum", 0, ()),
-        ("G5: admitForm(1)", "admitForm", 1, ()),
-        ("G6: admitInst(0,(0,))", "admitInst", 0, (0,)),
-        ("G7: admitRuleAll(0)", "admitRuleAll", 0, ()),
-        ("G8: impose(0,1)", "impose", 0, (0, 1)),
+        ("G3: supply(0)", "supply", 0, (), True, False, True, False),
+        ("G4: admitDatum", "admitDatum", 0, (), True, True, True, True),
+        ("G5: admitForm(1)", "admitForm", 1, (), True, True, True, True),
+        ("G6: admitInst(0,(0,))", "admitInst", 0, (0,), False, False, False, False),
+        ("G7: admitRuleAll(0)", "admitRuleAll", 0, (), False, False, False, False),
+        ("G8: impose(0,1)", "impose", 0, (0, 1), False, False, False, False),
     ]
-    for label, kind, arg, args in candidates:
+    for label, kind, arg, args, exp_val_L, exp_chg_L, exp_val_F, exp_chg_F in candidates:
         out_L = step_regime(r_L0, kind, arg, args)
         out_F = step_regime(r_F0, kind, arg, args)
+        val_L = out_L is not None
         chg_L = out_L is not None and out_L != r_L0
+        val_F = out_F is not None
         chg_F = out_F is not None and out_F != r_F0
+        assert (val_L, chg_L, val_F, chg_F) == (exp_val_L, exp_chg_L, exp_val_F, exp_chg_F), (
+            f"Mismatch on {label}: got {(val_L, chg_L, val_F, chg_F)}"
+        )
         print(
-            f"{label:22s} | from R_L0(d=0): valid={out_L is not None!s:5s}, "
-            f"state_changed={chg_L!s:5s} | from R_F0(d=1): valid={out_F is not None!s:5s}, "
+            f"{label:22s} | from R_L0(d=0): valid={val_L!s:5s}, "
+            f"state_changed={chg_L!s:5s} | from R_F0(d=1): valid={val_F!s:5s}, "
             f"state_changed={chg_F!s:5s}"
         )
 
     # Also check refusal / occurrence modes on 1 admitted token [0]
     s_tok1 = (0,)
     modes = {
-        "silent": (s_tok1, (), 0),
-        "metaMarker": (s_tok1, (), 0),
-        "fact (G9)": (s_tok1, (), 1),
-        "reifyUntagged (G10a)": ((0, 0), (), 0),
-        "reifyTagged (G10b)": ((0, 0), (1,), 0),
+        "silent": ((s_tok1, (), 0), False, 1),
+        "metaMarker": ((s_tok1, (), 0), False, 1),
+        "fact (G9)": ((s_tok1, (), 1), True, 1),
+        "reifyUntagged (G10a)": (((0, 0), (), 0), True, 2),
+        "reifyTagged (G10b)": (((0, 0), (1,), 0), True, 2),
     }
     base_rstate = (s_tok1, (), 0)
-    for mname, next_state in modes.items():
+    for mname, (next_state, exp_changed, exp_len) in modes.items():
+        changed = next_state != base_rstate
+        c_len = len(next_state[0])
+        assert (changed, c_len) == (exp_changed, exp_len), (
+            f"Refusal mode {mname} mismatch: got {(changed, c_len)}, expected {(exp_changed, exp_len)}"
+        )
         print(
             f"Refusal mode {mname:20s} on duplicate admitTok(0): "
-            f"state_changed={next_state != base_rstate}, carrier_len={len(next_state[0])}"
+            f"state_changed={changed}, carrier_len={c_len}"
         )
     print()
 
@@ -222,14 +243,14 @@ def check_single_additions() -> None:
 def check_carrier_swaps() -> None:
     print("=== 4. CARRIER SWAP COMPARISON ===")
     carriers = [
-        ("Unit", ((),), False),
-        ("Opaque1", ("m0",), False),
-        ("Opaque2", ("m0", "m1"), False),
-        ("Bool", (False, True), True),
-        ("Fin3", (0, 1, 2), True),
-        ("Nat_prefix4", (0, 1, 2, 3), True),
+        ("Unit", ((),), False, 1, 0, 0, False),
+        ("Opaque1", ("m0",), False, 1, 0, 0, False),
+        ("Opaque2", ("m0", "m1"), False, 15, 3, 1, False),
+        ("Bool", (False, True), True, 15, 3, 1, True),
+        ("Fin3", (0, 1, 2), True, 511, 63, 3, True),
+        ("Nat_prefix4", (0, 1, 2, 3), True, 65535, 4095, 6, True),
     ]
-    for name, elems, has_intrinsic_order in carriers:
+    for name, elems, has_intrinsic_order, exp_bare, exp_irrefl, exp_unord, exp_lt in carriers:
         n = len(elems)
         pairs = list(product(elems, elems))
         # Enumerate all binary relations R subseteq C x C (for n <= 3; for n=4 check counts analytically/directly)
@@ -260,6 +281,18 @@ def check_carrier_swaps() -> None:
         # without choosing an orientation? Only if has_intrinsic_order or n < 2.
         canonical_ordered_pair_without_choice = has_intrinsic_order if n >= 2 else False
         unordered_pairs_count = n * (n - 1) // 2
+
+        assert soundness_holds is True, f"Soundness failed on carrier {name}"
+        assert bare_count == exp_bare, f"Carrier {name}: bare_count={bare_count} != {exp_bare}"
+        assert irrefl_wit_count == exp_irrefl, (
+            f"Carrier {name}: irrefl_wit_count={irrefl_wit_count} != {exp_irrefl}"
+        )
+        assert unordered_pairs_count == exp_unord, (
+            f"Carrier {name}: unordered_pairs_count={unordered_pairs_count} != {exp_unord}"
+        )
+        assert canonical_ordered_pair_without_choice == exp_lt, (
+            f"Carrier {name}: canonical_lt={canonical_ordered_pair_without_choice} != {exp_lt}"
+        )
 
         print(
             f"Carrier={name:11s} (|C|={n}): "

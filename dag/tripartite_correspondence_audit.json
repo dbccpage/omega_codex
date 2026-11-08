@@ -26,9 +26,9 @@
       "prose_documented": 97,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 1240,
+    "lean_formalized_total_theorems": 1260,
     "lean_formalized_total_modules": 54,
-    "python_unique_check_scripts": 14,
+    "python_unique_check_scripts": 19,
     "rust_files_present": 0
   },
   "perfected_nodes": [
@@ -183,10 +183,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -270,10 +271,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -363,10 +365,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -454,10 +457,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -510,7 +514,7 @@
           "source_file": "lean/WitnessedDifference/BridgeObligationReductions.lean",
           "receipt_file": "docs/wdp_bridge_obligation_reductions_verification.json",
           "receipt_verified": true,
-          "theorems_count": 18,
+          "theorems_count": 22,
           "theorems": [
             "rank_le_two",
             "rank_eq_two",
@@ -529,7 +533,11 @@
             "multi_locus_view_bounded_iff_all_singleton_loci",
             "positive_cost_budget_compensation_iff",
             "fixed_distance_exceeds_horizon_without_rewiring",
-            "shortcut_edge_repair_restores_radius_one_visibility"
+            "shortcut_edge_repair_restores_radius_one_visibility",
+            "indexed_periodic_landmark_restores_fixed_radius_separation",
+            "uniform_unindexed_mutation_preserves_interior_collision",
+            "quotient_target_retention_within_bounded_memory",
+            "sliding_window_memory_retention_and_full_history_shortfall"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -543,10 +551,12 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 4,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py",
+            "tests/test_owe12_cost_replay.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -617,9 +627,10 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 1,
+          "scripts_count": 2,
           "scripts": [
-            "scripts/check_primitive_difference.py"
+            "scripts/check_primitive_difference.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -1833,9 +1844,10 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 1,
+          "scripts_count": 2,
           "scripts": [
-            "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+            "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
+            "tests/test_owe12_cost_replay.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3127,10 +3139,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
-            "tests/test_orbit_decomposed_l1_weights.py"
+            "tests/test_orbit_decomposed_l1_weights.py",
+            "tests/test_owe12_cost_replay.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3366,10 +3379,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3440,10 +3454,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3492,7 +3507,7 @@
           "source_file": "lean/AdmissionReplay.lean",
           "receipt_file": "docs/admission_replay_verification.json",
           "receipt_verified": true,
-          "theorems_count": 25,
+          "theorems_count": 41,
           "theorems": [
             "replay_eq_applyDelta",
             "accepted_iff_history",
@@ -3518,7 +3533,23 @@
             "malformed_refuses",
             "same_endpoint_different_occurrences",
             "accepted_idle_not_refusal",
-            "fresh_response_has_history"
+            "fresh_response_has_history",
+            "multi_ledger_scaled_budget_arithmetic",
+            "step_multi_ledger_wdp_world_admit_commutes_of_funded",
+            "step_multi_ledger_wdp_world_require_commutes_of_funded",
+            "step_multi_ledger_wdp_world_non_aux_events_commute",
+            "multi_ledger_resolves_interleaved_embezzlement_trace",
+            "multi_ledger_prevents_intra_auxiliary_cross_subsidization",
+            "multi_ledger_residual_boundaries_cEv_zero_and_underfunded",
+            "multi_locus_co_membership_collapses_pair",
+            "sepB_multi_locus_false_of_all_singletons_false",
+            "sepB_multi_locus_implies_exists_singleton_sepB",
+            "increaseB_false_of_constituent_singletons_present",
+            "multi_locus_mark_refinement_protocol_and_obstruction",
+            "proj_replenish_aux_pools_invariant",
+            "step_replenished_multi_ledger_commutes_all_events",
+            "replay_replenished_multi_ledger_commutes",
+            "unreplenished_aux_pools_monotone_and_exhaustion_boundary"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -3532,11 +3563,12 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "scripts/check_primitive_difference.py",
             "scripts/check_admission_replay.py",
-            "tests/test_admission_replay.py"
+            "tests/test_admission_replay.py",
+            "tests/test_owe12_cost_replay.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3638,10 +3670,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3725,10 +3758,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3810,10 +3844,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3888,10 +3923,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -3960,10 +3996,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4044,10 +4081,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4124,10 +4162,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4211,10 +4250,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4290,10 +4330,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4363,10 +4404,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4447,10 +4489,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4523,10 +4566,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4601,10 +4645,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_earlier_layers_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4684,10 +4729,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4797,10 +4843,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4897,10 +4944,12 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 4,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "scripts/trotter_characteristic_polynomials.py",
+            "tests/test_trotter_characteristic_polynomials.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -4983,10 +5032,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -5083,10 +5133,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -5546,9 +5597,10 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 1,
+          "scripts_count": 2,
           "scripts": [
-            "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+            "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
+            "tests/test_owe12_cost_replay.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6327,10 +6379,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6413,10 +6466,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6508,10 +6562,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6628,10 +6683,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6710,10 +6766,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6801,10 +6858,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6883,10 +6941,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -6968,10 +7027,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7054,10 +7114,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7148,10 +7209,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7231,10 +7293,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7309,10 +7372,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7388,10 +7452,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7467,10 +7532,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7544,10 +7610,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7629,10 +7696,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7709,10 +7777,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7795,10 +7864,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7876,10 +7946,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_admission_replay.py"
+            "scripts/check_admission_replay.py",
+            "tests/test_wdp_layer6_suites.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",

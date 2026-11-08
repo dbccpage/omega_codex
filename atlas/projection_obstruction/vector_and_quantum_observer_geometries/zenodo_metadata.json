@@ -1,0 +1,48 @@
+{
+  "title": "Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds (GS-003)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p><strong>Title.</strong> Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds (GS-003)</p><p><strong>Abstract.</strong> Scalar-valued edge defects are not comprehensive. The local defect carrier may be vector- or operator-valued, while the declared observer gauge maps its residual class to a scalar magnitude. In finite obstruction calculus, the residual class may be algebraically fixed relative to the declared repair quotient while its measured scalar magnitude depends on the observer gauge used to measure local defects. A three-edge cycle already shows the split: coordinate-channel sensing gives Φ=2 (scalar ℓ¹), while Euclidean vector-displacement sensing gives Φ=√2 (ℓ¹(E; ℓ²)). This note develops two non-scalar observer geometries — the Euclidean vector gauge and a quantum trace-distance gauge — as the worked realization of the branches Paper 001 §4.6 names but leaves undeveloped, with explicit dual-witness theory and a shared ΦΓR closure signature. All results are finite-dimensional and finite-graph.</p><p><strong>Version / DOI chain.</strong><br>- Concept DOI: <code>10.5281/zenodo.20651283</code><br>- Latest published (v0.1): <code>10.5281/zenodo.20651284</code><br>- This deposit: <strong>new version</strong> (suggested label v0.4, absorbing QM_081 and QM_082) — write back DOI after mint</p>",
+  "creators": [
+    {
+      "name": "Carroll, Jeremy H."
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "projection obstruction",
+    "gauge relativity",
+    "observer geometry",
+    "vector gauge",
+    "quantum trace distance",
+    "Schatten bounds",
+    "Banach quotient",
+    "dual witness",
+    "Lean 4"
+  ],
+  "publication_date": "2026-09-21",
+  "version": "0.4.0",
+  "language": "eng",
+  "notes": "Preprint candidate for GS-003 (Version 0.4). Absorbs the complete formal and mechanized contents of unpublished foundation notes QM_081 and QM_082. Sibling paper 080 v1.2 published at DOI 10.5281/zenodo.20550459. AuthorityEffect: None. Text is CC-BY-4.0; code and Lean 4 formalization are Apache-2.0.",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20651284",
+      "relation": "isNewVersionOf",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.20651283",
+      "relation": "isVersionOf",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "private-upstream",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

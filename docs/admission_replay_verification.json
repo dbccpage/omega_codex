@@ -1,14 +1,14 @@
 {
   "verified": true,
   "source": "lean/AdmissionReplay.lean",
-  "source_sha256": "a799df3d0db87b6799ad71d445a498b85d5998fcc5be1906016213093dba8997",
+  "source_sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
   "direct_imports": {
     "lean/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
     "lean/WitnessedDifference/GenesisConstruction.lean": "f1d9c3859de7ed4109600bb93ee59fa9cd3e1d1f2d9585183f8b4afa781a2904"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 25,
+  "theorems_checked": 41,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -90,6 +90,69 @@
       "propext"
     ],
     "fresh_response_has_history": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_ledger_scaled_budget_arithmetic": [
+      "propext"
+    ],
+    "step_multi_ledger_wdp_world_admit_commutes_of_funded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_multi_ledger_wdp_world_require_commutes_of_funded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_multi_ledger_wdp_world_non_aux_events_commute": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_ledger_resolves_interleaved_embezzlement_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_ledger_prevents_intra_auxiliary_cross_subsidization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_ledger_residual_boundaries_cEv_zero_and_underfunded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_locus_co_membership_collapses_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepB_multi_locus_false_of_all_singletons_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepB_multi_locus_implies_exists_singleton_sepB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "increaseB_false_of_constituent_singletons_present": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_locus_mark_refinement_protocol_and_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "proj_replenish_aux_pools_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_replenished_multi_ledger_commutes_all_events": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_replenished_multi_ledger_commutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unreplenished_aux_pools_monotone_and_exhaustion_boundary": [
       "propext",
       "Quot.sound"
     ]
