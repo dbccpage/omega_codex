@@ -18,7 +18,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Conditionally Perfected Nodes (Bridge-Dependent) | 3 | 3.1% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 23 | 23.7% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 45 | 46.4% |
-| Zero-Assertion Audit Check Scripts | 3 | N/A |
+| Zero-Assertion Audit Check Scripts | 0 | N/A |
 | Total Missing Unit Test Prescriptions | 485 | N/A |
 | Total Missing Integration Test Prescriptions | 388 | N/A |
 | Total Missing End-to-End Test Prescriptions | 388 | N/A |
@@ -27,7 +27,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ## 2. Systemic Vulnerabilities
 
-### VULN-01: Zero-Assertion and Superficial Check Scripts in Audit Suite
+### VULN-01: Zero-Assertion and Superficial Check Scripts in Audit Suite [RESOLVED]
 
 - **Severity**: `CRITICAL`
 - **Affected Files**: `audit/2026-11-05_minimal_chain/2_mark_checks.py, audit/2026-11-05_minimal_chain/4_frozen_checks.py, audit/2026-11-05_minimal_chain/5_forcing_checks.py, audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py, audit/2026-11-05_minimal_chain/3_regime_deletions.py`
@@ -2513,12 +2513,12 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - **Current Coverage**: 25 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_admission_replay.py']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...
+- Formal limitation: Verified across 41 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...
 - Prose vs code gap: Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases....
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, instances) against independent context oracle. Vulnerability: Oracle evaluates finite instances by exhaustive iteration; does not test non-terminating or concurrent trace interleavings.
+- *Soundness*: Verified across 41 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, instances) against independent context oracle. Vulnerability: Oracle evaluates finite instances by exhaustive iteration; does not test non-terminating or concurrent trace interleavings.
 - *Prose vs Code*: Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases.
 - *Boundaries & Assumptions*: Boundary conditions: Empty trace; trace with malformed form indices; trace exceeding data bounds. Unstated assumption: events are strictly serialized.
 

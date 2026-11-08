@@ -224,3 +224,16 @@ __marimo__/
 
 # Agent metadata
 .agents/
+
+# Track migrated atlas/ and education/ deposits completely (except build/cache directories)
+!atlas/**/
+!atlas/**
+!education/**/
+!education/**
+**/.lake/
+**/__pycache__/
+**/.pytest_cache/
+**/.hypothesis/
+**/.ruff_cache/
+**/.mypy_cache/
+**/target/

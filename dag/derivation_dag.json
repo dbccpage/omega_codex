@@ -3,9 +3,9 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 75 derived results (checked by 1240 constructive Lean 4.33.0 theorems across 54 modules with 100% theorem coverage and Python 3 standard-library check scripts), 12 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 75 derived results (checked by 1260 constructive Lean 4.33.0 theorems across 54 modules with 100% theorem coverage and Python 3 standard-library check scripts), 12 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 8 open bridge obligations (OWE-05 through OWE-10, OWE-12, OWE-13) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 97-node derivation DAG is explicitly typed as DERIVED (75), OWED (12), or IMAGINED (10), all 1240 theorems across 54 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 97-node derivation DAG is explicitly typed as DERIVED (75), OWED (12), or IMAGINED (10), all 1260 theorems across 54 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
@@ -93,7 +93,7 @@
       "module": "AdmissionReplay",
       "source": "lean/AdmissionReplay.lean",
       "receipt": "docs/admission_replay_verification.json",
-      "theorems_checked": 25
+      "theorems_checked": 41
     },
     {
       "module": "WitnessedDifference.FiniteDistinction",
@@ -231,7 +231,7 @@
       "module": "WitnessedDifference.BridgeObligationReductions",
       "source": "lean/WitnessedDifference/BridgeObligationReductions.lean",
       "receipt": "docs/wdp_bridge_obligation_reductions_verification.json",
-      "theorems_checked": 18
+      "theorems_checked": 22
     },
     {
       "module": "WitnessedDifference.GuardedScheduleTopology",
@@ -471,7 +471,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -523,7 +524,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -585,7 +587,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -645,7 +648,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -661,7 +665,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-07, OWE-08, OWE-09, OWE-12, and OWE-13",
-      "statement": "In lean/WitnessedDifference/BridgeObligationReductions.lean, ports the five-obligation status ledger (Status: Open, ControlOnly, Discharged; rank_le_two, rank_eq_two, endToEnd_five, control_only_not_discharged, endToEnd_iff_controls_and_no_control, not_endToEnd_of_not_discharged, bool_and_iff, pairDefect_preserves_and_reflects, pairDefect_forgets_orientation) and establishes formal minimal-premise reductions for the five open bridge obligations: (1) OWE-07 reduction showing that autonomous internal iteration at a fixed point produces constant observations and that on a 2-state carrier Bool every autonomous deterministic orbit repeats by step 2 (internal_fixed_point_cannot_acquire_witness, two_state_autonomous_orbit_exhausted_by_step_two); (2) OWE-08 reduction showing that 2-step irreflexivity (forall p, step(step p) != p) uniquely selects step4Sheet over step4Triv and that k = 3 disjoint 3-slot stick probes plus a = 1 anchor slot require carrier size n >= 10 (two_step_irreflexivity_uniquely_forces_sheet_flip, disjoint_three_slot_probes_plus_anchor_threshold); (3) OWE-09 reduction showing that calibrating two fundamental cycles with orbit-incidence vectors (1, 1) and (2, 1) uniquely fixes cross-orbit weights (w1, w2) = (c2 - c1, 2*c1 - c2) (two_orbit_cycle_calibration_uniquely_fixes_weights); (4) OWE-12 reduction decomposing multi-locus view boundedness into singleton loci and reconciling positive unit costs (cSup, cAdm, cRet, cEv) with event-only admissibility via budget compensation (multi_locus_view_bounded_iff_all_singleton_loci, positive_cost_budget_compensation_iff); and (5) OWE-13 reduction contrasting fixed-distance horizon collision at dist >= 2*d + 3 against direct shortcut-edge rewiring restoring distance 1 <= 2*d + 2 for all d >= 0 (fixed_distance_exceeds_horizon_without_rewiring, shortcut_edge_repair_restores_radius_one_visibility).",
+      "statement": "In lean/WitnessedDifference/BridgeObligationReductions.lean, ports the five-obligation status ledger (Status: Open, ControlOnly, Discharged; rank_le_two, rank_eq_two, endToEnd_five, control_only_not_discharged, endToEnd_iff_controls_and_no_control, not_endToEnd_of_not_discharged, bool_and_iff, pairDefect_preserves_and_reflects, pairDefect_forgets_orientation) and establishes formal minimal-premise reductions and obstruction boundaries for the five open bridge obligations: (1) OWE-07 reduction showing that autonomous internal iteration at a fixed point produces constant observations and that on a 2-state carrier Bool every autonomous deterministic orbit repeats by step 2 (internal_fixed_point_cannot_acquire_witness, two_state_autonomous_orbit_exhausted_by_step_two); (2) OWE-08 reduction showing that 2-step irreflexivity (forall p, step(step p) != p) uniquely selects step4Sheet over step4Triv and that k = 3 disjoint 3-slot stick probes plus a = 1 anchor slot require carrier size n >= 10 (two_step_irreflexivity_uniquely_forces_sheet_flip, disjoint_three_slot_probes_plus_anchor_threshold); (3) OWE-09 reduction showing that calibrating two fundamental cycles with orbit-incidence vectors (1, 1) and (2, 1) uniquely fixes cross-orbit weights (w1, w2) = (c2 - c1, 2*c1 - c2) (two_orbit_cycle_calibration_uniquely_fixes_weights); (4) OWE-12 reduction decomposing multi-locus view boundedness into singleton loci and reconciling positive unit costs (cSup, cAdm, cRet, cEv) with event-only admissibility via budget compensation (multi_locus_view_bounded_iff_all_singleton_loci, positive_cost_budget_compensation_iff); and (5) OWE-13 reductions and obstructions contrasting fixed-distance horizon collision at dist >= 2*d + 3 and uniform unindexed interior tagging collision at n >= 2*d + 3 against direct shortcut-edge rewiring (distance 1 <= 2*d + 2) and indexed periodic landmark beacons at spacing 0 < s <= 2*d + 2 (which bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s), whereas anonymous periodic beacons collide at i vs. i + s), paired with bounded-memory quotient target retention (qCard <= mCard < 2^k) and w-round sliding-window retention (h % 2^w) vs. positive unquotiented capacity shortfall 1 <= 2^k - mCard (fixed_distance_exceeds_horizon_without_rewiring, shortcut_edge_repair_restores_radius_one_visibility, indexed_periodic_landmark_restores_fixed_radius_separation, uniform_unindexed_mutation_preserves_interior_collision, quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall).",
       "research_map_refs": [
         "N17",
         "N19",
@@ -702,11 +706,17 @@
           "multi_locus_view_bounded_iff_all_singleton_loci",
           "positive_cost_budget_compensation_iff",
           "fixed_distance_exceeds_horizon_without_rewiring",
-          "shortcut_edge_repair_restores_radius_one_visibility"
+          "shortcut_edge_repair_restores_radius_one_visibility",
+          "indexed_periodic_landmark_restores_fixed_radius_separation",
+          "uniform_unindexed_mutation_preserves_interior_collision",
+          "quotient_target_retention_within_bounded_memory",
+          "sliding_window_memory_retention_and_full_history_shortfall"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -730,7 +740,8 @@
       "statement": "The dependent type theory of Lean 4.33.0 (types, functions, inductive types, equality, quotients, propext, and Quot.sound) is supplied by the formal host environment and is not derived from the initial mark '<>' or empty nothingness alone.",
       "artifacts": {
         "python_checks": [
-          "scripts/check_primitive_difference.py"
+          "scripts/check_primitive_difference.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -1459,7 +1470,8 @@
         ],
         "receipt_json": "docs/retention_and_refusal_verification.json",
         "python_checks": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/8_open.md",
@@ -2230,7 +2242,8 @@
         ],
         "python_checks": [
           "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
-          "tests/test_orbit_decomposed_l1_weights.py"
+          "tests/test_orbit_decomposed_l1_weights.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/8_open.md",
@@ -2374,7 +2387,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "research/route/2026-11-06-admission-replay-report.md",
@@ -2416,7 +2430,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "research/route/2026-11-06-admission-replay-report.md",
@@ -2433,7 +2448,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Omega Regime4-to-WitnessedDifference Admission Replay Adapter, Occurrence Pricing, and 365-Case Bounded Corpus",
-      "statement": "In lean/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and separation retention across composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), and concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in scripts/check_admission_replay.py.",
+      "statement": "In lean/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and separation retention across composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in scripts/check_admission_replay.py.",
       "research_map_refs": [
         "N16",
         "N18",
@@ -2476,12 +2491,29 @@
           "malformed_refuses",
           "same_endpoint_different_occurrences",
           "accepted_idle_not_refusal",
-          "fresh_response_has_history"
+          "fresh_response_has_history",
+          "multi_ledger_scaled_budget_arithmetic",
+          "step_multi_ledger_wdp_world_admit_commutes_of_funded",
+          "step_multi_ledger_wdp_world_require_commutes_of_funded",
+          "step_multi_ledger_wdp_world_non_aux_events_commute",
+          "multi_ledger_resolves_interleaved_embezzlement_trace",
+          "multi_ledger_prevents_intra_auxiliary_cross_subsidization",
+          "multi_ledger_residual_boundaries_cEv_zero_and_underfunded",
+          "multi_locus_co_membership_collapses_pair",
+          "sepB_multi_locus_false_of_all_singletons_false",
+          "sepB_multi_locus_implies_exists_singleton_sepB",
+          "increaseB_false_of_constituent_singletons_present",
+          "multi_locus_mark_refinement_protocol_and_obstruction",
+          "proj_replenish_aux_pools_invariant",
+          "step_replenished_multi_ledger_commutes_all_events",
+          "replay_replenished_multi_ledger_commutes",
+          "unreplenished_aux_pools_monotone_and_exhaustion_boundary"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_admission_replay.py"
+          "tests/test_admission_replay.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "doc_refs": [
           "research/route/2026-11-06-admission-replay-report.md",
@@ -2552,7 +2584,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2607,7 +2640,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2660,7 +2694,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2707,7 +2742,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2746,7 +2782,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2798,7 +2835,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2847,7 +2885,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2903,7 +2942,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2949,7 +2989,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -2989,7 +3030,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3044,7 +3086,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3088,7 +3131,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3134,7 +3178,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3186,7 +3231,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3267,7 +3313,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3336,7 +3383,9 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "scripts/trotter_characteristic_polynomials.py",
+          "tests/test_trotter_characteristic_polynomials.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3391,7 +3440,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3460,7 +3510,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3486,7 +3537,8 @@
         "doc_refs": [
           "docs/research_map.md",
           "audit/2026-11-05_minimal_chain/1_admission_ledger.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "pg_r_gap_diamond_to_root_admission"
@@ -3539,7 +3591,8 @@
         "doc_refs": [
           "docs/research_map.md",
           "audit/2026-11-05_minimal_chain/8_open.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "operational_witness_acquisition_invocation_admission"
@@ -3656,7 +3709,7 @@
         "OQ-08"
       ],
       "title": "Source-Level Bridge Between Prose WDP-CH01-D03 and Pinned Legacy Represented/Horizon (OQ-08)",
-      "statement": "In lean/InternalMetatheory.lean (DER-19 and DER-28) and lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), adapted 5-gate FullWDPWorld commutes with Represented.replay at c_adm = c_ret = 0, singleton-view embedHWorld commutes iff v notin hw.views, increaseB = true, and licensed = true, multi-locus view carrier boundedness decomposes into singleton loci (multi_locus_view_bounded_iff_all_singleton_loci), and positive auxiliary costs (cSup, cAdm, cRet) reduce to event-only admissibility under budget compensation (positive_cost_budget_compensation_iff). Full uncompensated multi-locus separation-increase equivalence with legacy Represented.World remains OWED.",
+      "statement": "In lean/InternalMetatheory.lean (DER-19 and DER-28), lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), and lean/AdmissionReplay.lean (DER-33), adapted 5-gate FullWDPWorld commutes with Represented.replay at c_adm = c_ret = 0, singleton-view embedHWorld commutes iff v notin hw.views, increaseB = true, and licensed = true, multi-locus view carrier boundedness decomposes into singleton loci (multi_locus_view_bounded_iff_all_singleton_loci), positive auxiliary costs (cSup, cAdm, cRet) reduce to event-only admissibility under budget compensation (positive_cost_budget_compensation_iff), the 4-Pool Multi-Ledger world transition model (step_multi_ledger_wdp_world) commutes step-for-step with step_represented_world under positive event cost (cEv > 0) and funded auxiliary pools, and the synchronized auxiliary pool replenishment protocol (step_replenished_multi_ledger_wdp_world, replay_replenished_multi_ledger_commutes) bridges arbitrary-length traces from zero initial auxiliary pools while multi-locus mark refinement bridges singleton-to-multi-locus views when internal pairs are unrequested (multi_locus_mark_refinement_protocol_and_obstruction). Conversely, unreplenished auxiliary pool monotonicity (unreplenished_aux_pools_monotone_and_exhaustion_boundary), constituent singleton dominance blocking post-singleton multi-locus augmentation (increaseB_false_of_constituent_singletons_present), internal co-membership collapse (multi_locus_co_membership_collapses_pair), and zero-event-cost (cEv = 0) degeneracy remain irreducible admissions keeping OWE-12 OWED.",
       "unpriced_inputs_or_admissions": [
         "wdp_ch01_d03_full_represented_world_bridge_admission"
       ],
@@ -3669,7 +3722,8 @@
         "receipt_json": null,
         "lean_theorems": [],
         "python_checks": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/8_open.md"
@@ -3683,7 +3737,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Endogenous Non-Supplied Multi-Round Rule Acquisition and Repair Persistence (N22)",
-      "statement": "OWED: While DER-23 and DER-26 establish the exact radius-d separation threshold n <= 2 * d + 2, adaptiveRadius separation on PState, and 2^k memory capacity scaling, and DER-56 (lean/WitnessedDifference/BridgeObligationReductions.lean) shows in Lean that topology-preserving mutations cannot separate endpoints at distance dist >= 2 * d + 3 within radius d whereas adding a direct shortcut edge restores distance 1 <= 2 * d + 2 for all d >= 0 (fixed_distance_exceeds_horizon_without_rewiring, shortcut_edge_repair_restores_radius_one_visibility), deriving endogenous shortcut-edge rewiring without presupposing external rule invocation remains open.",
+      "statement": "OWED: In lean/ProfilePreorderAndGenerator.lean (DER-23 and DER-26) and lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), the exact radius-d separation threshold is n <= 2 * d + 2, adaptiveRadius reading internal tag-store length retains separation across all rounds, direct shortcut-edge rewiring restores distance 1 <= 2 * d + 2 for all d >= 0 (shortcut_edge_repair_restores_radius_one_visibility), indexed periodic landmark beacons at spacing 0 < s <= 2 * d + 2 bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s) (indexed_periodic_landmark_restores_fixed_radius_separation), and factoring k-round history retention through a task quotient of size qCard <= mCard or a w-round sliding window (2^w <= mCard) retains target separation within bounded memory mCard < 2^k (quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall). Conversely, without rewiring or indexed landmarks, fixed-distance endpoints at dist >= 2 * d + 3 exceed the radius-d horizon (fixed_distance_exceeds_horizon_without_rewiring), uniform unindexed interior tagging leaves deep-interior profiles identical at d + 1 != d + 2 (uniform_unindexed_mutation_preserves_interior_collision), anonymous periodic beacons collide across period shifts i vs. i + s, and unquotiented full 2^k history separation under mCard < 2^k has positive capacity shortfall 1 <= 2^k - mCard, keeping endogenous non-supplied shortcut/landmark acquisition and unquotiented sub-2^k full-history retention OWED.",
       "research_map_refs": [
         "N22"
       ],
@@ -3723,7 +3777,8 @@
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "higher_simplicial_carrier_admission"
@@ -3747,7 +3802,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "causal_poset_window_admission"
@@ -3772,7 +3828,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "parseval_l2_pairing_admission"
@@ -3796,7 +3853,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "frame_additivity_admission"
@@ -3819,7 +3877,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "composite_tensor_pairing_admission"
@@ -3843,7 +3902,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "discrete_variational_stationarity_admission"
@@ -3867,7 +3927,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "gauge_group_fiber_admission"
@@ -3891,7 +3952,8 @@
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "simplicial_metric_edge_admission"
@@ -3917,7 +3979,8 @@
         "doc_refs": [
           "docs/research_map.md",
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "bath_partition_admission"
@@ -3943,7 +4006,8 @@
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md",
           "audit/2026-11-05_minimal_chain/12_post_seal_adversary_and_roadmap.md"
-        ]
+        ],
+        "python_checks": []
       },
       "unpriced_inputs_or_admissions": [
         "internal_syntax_encoding_admission"
@@ -4008,7 +4072,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4062,7 +4127,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4123,7 +4189,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4211,7 +4278,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4262,7 +4330,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4322,7 +4391,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4370,7 +4440,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4425,7 +4496,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4479,7 +4551,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4541,7 +4614,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4592,7 +4666,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4638,7 +4713,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4684,7 +4760,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4731,7 +4808,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4776,7 +4854,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4830,7 +4909,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4878,7 +4958,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4932,7 +5013,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -4983,7 +5065,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
         "doc_refs": [
           "docs/research_map.md",

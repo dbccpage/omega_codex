@@ -233,6 +233,55 @@ class TestGapCatalogValidationTests(unittest.TestCase):
         self.assertEqual(census["non_perfected_nodes"], calc_non_perf)
         self.assertEqual(calc_perfected + calc_cond + calc_non_perf, 97)
 
+        calc_meta_only = sum(1 for n in nodes.values() if n["current_coverage"]["meta_validation_only"])
+        self.assertEqual(census["nodes_missing_standalone_python_mechanization"], calc_meta_only)
+        self.assertEqual(census["nodes_missing_standalone_python_mechanization"], 0)
+
+        meta_only_scripts = {
+            "scripts/check_primitive_difference.py",
+            "scripts/check_admission_replay.py",
+        }
+        dag_by_id = {n["id"]: n for n in self.dag_data["nodes"]}
+        earlier_suite_nodes = set()
+        layer6_suite_nodes = set()
+        for nid, n in nodes.items():
+            py_checks = dag_by_id[nid].get("artifacts", {}).get("python_checks", [])
+            self.assertFalse(n["current_coverage"]["meta_validation_only"], f"{nid} still marked meta_validation_only")
+            if py_checks:
+                self.assertTrue(
+                    n["current_coverage"]["standalone_python_mechanization"],
+                    f"{nid} missing standalone python",
+                )
+                standalone_checks = set(py_checks) - meta_only_scripts
+                self.assertTrue(
+                    standalone_checks,
+                    f"{nid} binds only meta-validation scripts: {py_checks}",
+                )
+            if "tests/test_wdp_earlier_layers_suites.py" in py_checks:
+                earlier_suite_nodes.add(nid)
+            if "tests/test_wdp_layer6_suites.py" in py_checks:
+                layer6_suite_nodes.add(nid)
+            self.assertEqual(
+                n["current_coverage"]["python_checks"],
+                py_checks,
+            )
+
+        self.assertEqual(len(earlier_suite_nodes), 18)
+        self.assertEqual(len(layer6_suite_nodes), 26)
+        self.assertEqual(
+            earlier_suite_nodes & layer6_suite_nodes,
+            set(),
+            f"False provenance overlap between earlier-layers and layer-6 suites: {earlier_suite_nodes & layer6_suite_nodes}",
+        )
+
+        for vuln in self.catalog_data["systemic_vulnerabilities"]:
+            for rel_path in vuln["affected_files"]:
+                if "*" not in rel_path:
+                    self.assertTrue(
+                        (ROOT / rel_path).exists(),
+                        f"Vulnerability {vuln['id']} references non-existent file {rel_path}",
+                    )
+
         calc_unit = sum(len(n["missing_unit_tests"]) for n in nodes.values())
         calc_integ = sum(len(n["missing_integration_tests"]) for n in nodes.values())
         calc_e2e = sum(len(n["missing_end_to_end_tests"]) for n in nodes.values())

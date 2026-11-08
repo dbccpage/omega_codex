@@ -490,7 +490,7 @@ class CompilableMutationTests(unittest.TestCase):
                     actual = checker.check("WitnessedDifference.BridgeObligationReductions")
                     self.assertEqual(
                         actual["theorems_checked"],
-                        17 if label == "remove_bor" else 18,
+                        21 if label == "remove_bor" else 22,
                     )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_bor, "WitnessedDifference.BridgeObligationReductions")
@@ -527,6 +527,360 @@ class CompilableMutationTests(unittest.TestCase):
                     )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_giq, "WitnessedDifference.GaussianIntQuantumReadout")
+
+    def test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected(self):
+        tmp_ctx, root = self._make_temp_workspace()
+        with tmp_ctx:
+            # 1. WitnessedDifference.GuardedScheduleTopology (DER-57, 29 theorems)
+            expected_gst = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.GuardedScheduleTopology"]).read_text(encoding="utf-8")
+            )
+            orig_gst = (ROOT / "lean/WitnessedDifference/GuardedScheduleTopology.lean").read_text(encoding="utf-8")
+            target_gst = (
+                "/-- With `active` tasks already open, a block is legal in every refinement\n"
+                "exactly when `active + starts ≤ capacity`. The premise prevents truncated\n"
+                "subtraction from misrepresenting an already over-capacity source. -/\n"
+                "theorem block_capacity_iff (capacity active : Nat) (block : List Bool)\n"
+                "    (admitted : active ≤ capacity) :\n"
+                "    (∀ order, order.Perm block →\n"
+                "      ∃ result, run countStep (capacity - active) order = some result) ↔\n"
+                "        active + starts block ≤ capacity := by\n"
+                "  constructor\n"
+                "  · intro all\n"
+                "    have bound := (all_refinements_replay_iff (capacity - active) block).mp all\n"
+                "    clear all\n"
+                "    omega\n"
+                "  · intro bound\n"
+                "    apply (all_refinements_replay_iff (capacity - active) block).mpr\n"
+                "    omega\n"
+            )
+            self.assertIn(target_gst, orig_gst)
+            gst_variants = {
+                "remove_gst": orig_gst.replace(target_gst, "", 1),
+                "weaken_gst_to_true": orig_gst.replace(
+                    target_gst,
+                    "theorem block_capacity_iff : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in gst_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/GuardedScheduleTopology.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.GuardedScheduleTopology")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        28 if label == "remove_gst" else 29,
+                    )
+                    if label == "weaken_gst_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["block_capacity_iff"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_gst, "WitnessedDifference.GuardedScheduleTopology")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.GuardedScheduleTopology")
+            (root / "lean/WitnessedDifference/GuardedScheduleTopology.lean").write_bytes(orig_gst.encode("utf-8"))
+
+            # 2. WitnessedDifference.AdditiveTensorCompletion (DER-60, 54 theorems)
+            expected_atc = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.AdditiveTensorCompletion"]).read_text(encoding="utf-8")
+            )
+            orig_atc = (ROOT / "lean/WitnessedDifference/AdditiveTensorCompletion.lean").read_text(encoding="utf-8")
+            target_atc = (
+                "/-- Every biadditive map factors through the tensor carrier. -/\n"
+                "theorem tensorFactor_factors {X Y : Type u} {G : AbelianGroup.{u}}\n"
+                "    (B : BiadditiveMap X Y G) (a : Signed X) (b : Signed Y) :\n"
+                "    (tensorFactor B).toFun (tensor a b) = B.toFun a b := by\n"
+                "  let h : GroupHom (signedGroup X) G := {\n"
+                "    toFun := fun a => (tensorFactor B).toFun (tensor a b)\n"
+                "    map_zero := by rw [tensor_zero_left, (tensorFactor B).map_zero]\n"
+                "    map_add := by\n"
+                "      intro a a'\n"
+                "      rw [tensor_add_left, (tensorFactor B).map_add]\n"
+                "    map_neg := by\n"
+                "      intro a\n"
+                "      rw [tensor_neg_left, (tensorFactor B).map_neg]\n"
+                "  }\n"
+                "  have hh := signedHom_eq_lift G h\n"
+                "  have hk := signedHom_eq_lift G (B.leftHom b)\n"
+                "  have generators : ∀ x,\n"
+                "      h.toFun (signedUnit x) = (B.leftHom b).toFun (signedUnit x) := by\n"
+                "    intro x\n"
+                "    exact tensorFactor_right_generator B x b\n"
+                "  have equal : h = B.leftHom b := by\n"
+                "    calc\n"
+                "      h = signedLiftHom G (fun x => h.toFun (signedUnit x)) := hh\n"
+                "      _ = signedLiftHom G (fun x => (B.leftHom b).toFun (signedUnit x)) := by\n"
+                "        apply GroupHom.ext\n"
+                "        intro s\n"
+                "        apply congrArg (fun g => signedLift G g s)\n"
+                "        funext x\n"
+                "        exact generators x\n"
+                "      _ = B.leftHom b := hk.symm\n"
+                "  exact congrArg (fun k => k.toFun a) equal\n"
+            )
+            self.assertIn(target_atc, orig_atc)
+            atc_variants = {
+                "remove_atc": orig_atc.replace(target_atc, "", 1),
+                "weaken_atc_to_true": orig_atc.replace(
+                    target_atc,
+                    "theorem tensorFactor_factors : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in atc_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/AdditiveTensorCompletion.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.AdditiveTensorCompletion")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        53 if label == "remove_atc" else 54,
+                    )
+                    if label == "weaken_atc_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["tensorFactor_factors"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_atc, "WitnessedDifference.AdditiveTensorCompletion")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.AdditiveTensorCompletion")
+            (root / "lean/WitnessedDifference/AdditiveTensorCompletion.lean").write_bytes(orig_atc.encode("utf-8"))
+
+            # 3. WitnessedDifference.DaggerObserverPairing (DER-61, 16 theorems)
+            expected_dop = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.DaggerObserverPairing"]).read_text(encoding="utf-8")
+            )
+            orig_dop = (ROOT / "lean/WitnessedDifference/DaggerObserverPairing.lean").read_text(encoding="utf-8")
+            target_dop = (
+                "/-- The additive extension is itself involutive. -/\n"
+                "theorem signedDagger_involutive {X : Type u} (I : GeneratorDagger X)\n"
+                "    (a : Signed X) : signedDagger I (signedDagger I a) = a := by\n"
+                "  let twice := composeHom (signedDaggerHom I) (signedDaggerHom I)\n"
+                "  have h : twice = identityHom (signedGroup X) := by\n"
+                "    apply signedHom_ext_units\n"
+                "    intro x\n"
+                "    change signedDagger I (signedDagger I (signedUnit x)) = signedUnit x\n"
+                "    rw [signedDagger_unit, signedDagger_unit, I.involutive]\n"
+                "  exact congrArg (fun k => k.toFun a) h\n"
+            )
+            self.assertIn(target_dop, orig_dop)
+            dop_variants = {
+                "remove_dop": orig_dop.replace(target_dop, "", 1),
+                "weaken_dop_to_true": orig_dop.replace(
+                    target_dop,
+                    "theorem signedDagger_involutive : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in dop_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/DaggerObserverPairing.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.DaggerObserverPairing")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        15 if label == "remove_dop" else 16,
+                    )
+                    if label == "weaken_dop_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["signedDagger_involutive"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_dop, "WitnessedDifference.DaggerObserverPairing")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.DaggerObserverPairing")
+            (root / "lean/WitnessedDifference/DaggerObserverPairing.lean").write_bytes(orig_dop.encode("utf-8"))
+
+    def test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected(self):
+        tmp_ctx, root = self._make_temp_workspace()
+        with tmp_ctx:
+            # 1. WitnessedDifference.FoundationalBridges (DER-58, 18 theorems)
+            expected_fb = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.FoundationalBridges"]).read_text(encoding="utf-8")
+            )
+            orig_fb = (ROOT / "lean/WitnessedDifference/FoundationalBridges.lean").read_text(encoding="utf-8")
+            target_fb = (
+                "theorem binary_triangle_coboundary_zero {V : Type} (f : V -> Bool) (a b c : V) :\n"
+                "    bool_d1 (bool_d0 f) a b c = false := by\n"
+                "  simp only [bool_d1, bool_d0, bool_xor]\n"
+                "  cases f a <;> cases f b <;> cases f c <;> rfl\n"
+            )
+            self.assertIn(target_fb, orig_fb)
+            fb_variants = {
+                "remove_fb": orig_fb.replace(target_fb, "", 1),
+                "weaken_fb_to_true": orig_fb.replace(
+                    target_fb,
+                    "theorem binary_triangle_coboundary_zero : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in fb_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/FoundationalBridges.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.FoundationalBridges")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        17 if label == "remove_fb" else 18,
+                    )
+                    if label == "weaken_fb_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["binary_triangle_coboundary_zero"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_fb, "WitnessedDifference.FoundationalBridges")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.FoundationalBridges")
+            (root / "lean/WitnessedDifference/FoundationalBridges.lean").write_bytes(orig_fb.encode("utf-8"))
+
+            # 2. WitnessedDifference.RootGaugeNormalization (DER-38, 13 theorems)
+            expected_rgn = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.RootGaugeNormalization"]).read_text(encoding="utf-8")
+            )
+            orig_rgn = (ROOT / "lean/WitnessedDifference/RootGaugeNormalization.lean").read_text(encoding="utf-8")
+            target_rgn = (
+                "theorem normal_is_idempotent (root : V) (e : Table V) :\n"
+                "    normal root (normal root e) = normal root e := by\n"
+                "  have hp : ∀ x, potential root (normal root e) x = 0 := by\n"
+                "    intro x\n"
+                "    by_cases h : x=root\n"
+                "    · subst x; exact potential_at_root root _\n"
+                "    · simp only [potential,if_neg h]\n"
+                "      exact normal_column_at_nonroot root e x h\n"
+                "  funext x y\n"
+                "  simp only [normal,hp]\n"
+                "  omega\n"
+            )
+            self.assertIn(target_rgn, orig_rgn)
+            rgn_variants = {
+                "remove_rgn": orig_rgn.replace(target_rgn, "", 1),
+                "weaken_rgn_to_true": orig_rgn.replace(
+                    target_rgn,
+                    "theorem normal_is_idempotent : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in rgn_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/RootGaugeNormalization.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.RootGaugeNormalization")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        15 if label == "remove_rgn" else 16,
+                    )
+                    if label == "weaken_rgn_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["normal_is_idempotent"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_rgn, "WitnessedDifference.RootGaugeNormalization")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.RootGaugeNormalization")
+            (root / "lean/WitnessedDifference/RootGaugeNormalization.lean").write_bytes(orig_rgn.encode("utf-8"))
+
+            # 3. WitnessedDifference.SparseChainTransportBounds (DER-40, 27 theorems)
+            expected_sctb = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.SparseChainTransportBounds"]).read_text(encoding="utf-8")
+            )
+            orig_sctb = (ROOT / "lean/WitnessedDifference/SparseChainTransportBounds.lean").read_text(encoding="utf-8")
+            target_sctb = (
+                "theorem geometricSum_eq_powerSum (D r : Nat) : geometricSum D r = powerSum D r := by\n"
+                "  induction r with\n"
+                "  | zero => rfl\n"
+                "  | succ r ih =>\n"
+                "    change 1 + D * geometricSum D r = powerSum D r + D ^ r\n"
+                "    rw [← ih, Nat.add_comm 1]\n"
+                "    exact geometricSum_balance D r\n"
+            )
+            self.assertIn(target_sctb, orig_sctb)
+            sctb_variants = {
+                "remove_sctb": orig_sctb.replace(target_sctb, "", 1),
+                "weaken_sctb_omega": orig_sctb.replace(
+                    target_sctb,
+                    "theorem geometricSum_eq_powerSum : (0 : Nat) < 1 := by omega\n",
+                    1,
+                ),
+            }
+            for label, source in sctb_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/SparseChainTransportBounds.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.SparseChainTransportBounds")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        44 if label == "remove_sctb" else 45,
+                    )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_sctb, "WitnessedDifference.SparseChainTransportBounds")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.SparseChainTransportBounds")
+            (root / "lean/WitnessedDifference/SparseChainTransportBounds.lean").write_bytes(orig_sctb.encode("utf-8"))
+
+            # 4. WitnessedDifference.BalancePreservingEdits (DER-71, 10 theorems)
+            expected_bpe = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.BalancePreservingEdits"]).read_text(encoding="utf-8")
+            )
+            orig_bpe = (ROOT / "lean/WitnessedDifference/BalancePreservingEdits.lean").read_text(encoding="utf-8")
+            target_bpe = (
+                "theorem three_faces_do_not_force_fourth :\n"
+                "    cycle threeFaceCounter (0,1,3)=0 ∧ cycle threeFaceCounter (0,2,3)=0 ∧\n"
+                "    cycle threeFaceCounter (1,2,3)=0 ∧ cycle threeFaceCounter (0,1,2)=1 := by\n"
+                "  decide\n"
+            )
+            self.assertIn(target_bpe, orig_bpe)
+            bpe_variants = {
+                "remove_bpe": orig_bpe.replace(target_bpe, "", 1),
+                "weaken_bpe_omega": orig_bpe.replace(
+                    target_bpe,
+                    "theorem three_faces_do_not_force_fourth : (0 : Nat) < 1 := by omega\n",
+                    1,
+                ),
+            }
+            for label, source in bpe_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/BalancePreservingEdits.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.BalancePreservingEdits")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        9 if label == "remove_bpe" else 10,
+                    )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_bpe, "WitnessedDifference.BalancePreservingEdits")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.BalancePreservingEdits")
+            (root / "lean/WitnessedDifference/BalancePreservingEdits.lean").write_bytes(orig_bpe.encode("utf-8"))
+
+            # 5. WitnessedDifference.WdpBatch13 (DER-75, 13 theorems)
+            expected_wb13 = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.WdpBatch13"]).read_text(encoding="utf-8")
+            )
+            orig_wb13 = (ROOT / "lean/WitnessedDifference/WdpBatch13.lean").read_text(encoding="utf-8")
+            target_wb13 = (
+                "/-- Triangle inequality for `Int.natAbs`: `(x + y).natAbs ≤ x.natAbs + y.natAbs`. -/\n"
+                "theorem int_natAbs_add_le (x y : Int) : (x + y).natAbs ≤ x.natAbs + y.natAbs :=\n"
+                "  Int.natAbs_add_le x y\n"
+            )
+            self.assertIn(target_wb13, orig_wb13)
+            wb13_variants = {
+                "remove_wb13": orig_wb13.replace(target_wb13, "", 1),
+                "weaken_wb13_to_true": orig_wb13.replace(
+                    target_wb13,
+                    "theorem int_natAbs_add_le : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in wb13_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/WitnessedDifference/WdpBatch13.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.WdpBatch13")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        12 if label == "remove_wb13" else 13,
+                    )
+                    if label == "weaken_wb13_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["int_natAbs_add_le"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_wb13, "WitnessedDifference.WdpBatch13")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.WdpBatch13")
+            (root / "lean/WitnessedDifference/WdpBatch13.lean").write_bytes(orig_wb13.encode("utf-8"))
 
 
 if __name__ == "__main__":

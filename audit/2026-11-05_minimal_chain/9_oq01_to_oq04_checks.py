@@ -36,15 +36,6 @@ def enumerate_2step_responses(n_data, req_pair, max_arity=4):
     for k in range(1, max_arity + 1):
         # Item a = newForm(k); Item b = newInst(0, args) with args in {0..n_data-1}^k
         for args in itertools.product(range(n_data), repeat=k):
-            # Check if single instance (0, args) separates i_req and j_req via some 1+ hole context
-            # A context c has slots in (None, 0, ..., n_data-1)^k with at least one None.
-            # plug(c, d) == (0, args) iff every non-None slot s_m == args[m] and every None slot == d == args[m].
-            # Since args is a single tuple, (0, args) is hit by plug(c, d) for some context c with >=1 hole
-            # iff all holes in c are at positions where args[m] == d.
-            # Thus plug(c, i_req) == (0, args) != plug(c, j_req) is achievable iff args contains i_req or j_req!
-            # Wait: if c has holes ONLY at positions where args[m] == i_req (at least one such position),
-            # and fixed values matching args[m] elsewhere, then plug(c, i_req) == args, while plug(c, j_req) != args
-            # because i_req != j_req!
             separates = (i_req in args) or (j_req in args)
             if separates:
                 valid.append((k, args))
@@ -61,12 +52,16 @@ def check_oq04():
     ]
     for reading, n_data, req_pair in [("Reading L (R2L)", 2, (0, 1)), ("Reading F (R2F)", 3, (1, 2))]:
         responses = enumerate_2step_responses(n_data, req_pair, max_arity=4)
+        assert len(responses) > 0
         print(f"  {reading}: n={n_data}, req={req_pair}, total 2-item separating responses (arity<=4) = {len(responses)}")
         for w_name, w_fn in weight_families:
             strict_ok = all(w_fn(n_data, 1) < w_fn(n_data, k) for k in range(2, 10))
             min_w = min(w_fn(n_data, k) for k, _ in responses)
             minimizers = [(k, args) for k, args in responses if w_fn(n_data, k) == min_w]
             arities = sorted(set(k for k, _ in minimizers))
+            assert strict_ok is True
+            assert min_w == 1
+            assert arities == [1] and len(minimizers) == 2
             print(
                 f"    {w_name:<35} | strict_inc={strict_ok} | min_phi={min_w} | "
                 f"minimizers={len(minimizers)} (arities={arities}, all iso to U0: {arities == [1] and len(minimizers) == 2})"
@@ -172,6 +167,17 @@ def check_oq03():
     r_c3 = [r for r in range(4) if cond3_readout_inj(r)]
     ap_c4p = [ap for ap in range(16) if cond4_prime_diag_eq(ap)]
 
+    assert total == 1024
+    assert retaining == 16 and char4 == 16 and mismatches == 0
+    assert drift_free_sym == 4
+    assert u_c1_c2 == [1, 6, 9, 14] and u_c1_c2p == [6, 14]
+    assert r_c3 == [1, 2] and ap_c4p == [9]
+    assert retains_distinction(12, 2, 9) is False
+    assert retains_distinction(10, 2, 9) is False
+    assert retains_distinction(14, 0, 9) is False
+    assert retains_distinction(14, 2, 15) is False
+    assert retains_distinction(9, 2, 9) is True and cond2_prime_idle_id(9) is False
+
     print(f"  Total packets (|M|=|I|=|O|=2): {total}")
     print(f"  Operational retainsDistinction count: {retaining} / {total}")
     print(f"  Algebraic C1 && C2 && C3 && C4 count: {char4} / {total}")
@@ -209,13 +215,15 @@ def check_oq01():
             for rel in irrefl_rels:
                 if any((f[x], f[y]) in rel for x in x0_carrier for y in x0_carrier):
                     witnessed += 1
+        assert witnessed == 0, f"Pure maps from singleton carrier must have 0 irreflexive witnesses, got {witnessed}"
         print(f"  |X0|=1 -> |X1|={n_target}: pure maps={len(pure_fns)}, irrefl rels={len(irrefl_rels)}, pairs with R(f(x),f(y)) = {witnessed}")
 
     # Indexed maps step : Idx x X0 -> X1 on |X1|=2 with R = (!=)
-    for n_idx in [1, 2, 3]:
+    for n_idx, exp_sep in [(1, 0), (2, 2), (3, 6)]:
         idx_set = list(range(n_idx))
         maps = list(itertools.product([0, 1], repeat=n_idx))
         separating = [m for m in maps if any(m[i] != m[j] for i in idx_set for j in idx_set)]
+        assert len(separating) == exp_sep, f"Expected {exp_sep} separating maps at |Idx|={n_idx}, got {len(separating)}"
         print(f"  Indexed step : Idx(|Idx|={n_idx}) x X0(1) -> X1(2): total={len(maps)}, witnessing R(step(i,<>),step(j,<>)) = {len(separating)}")
     print()
 
@@ -233,12 +241,14 @@ def check_oq02():
         d1_d0 = e01 ^ e12 ^ e02
         if d1_d0 != 0:
             f2_all_zero = False
+    assert f2_all_zero is True
     print(f"  Unsigned triangle over F2: d1(d0(c)) == 0 for all 8 0-cochains: {f2_all_zero}")
 
     # 2. Unsigned Z coboundary on c = (1, 0, 0)
     v0, v1, v2 = 1, 0, 0
     e01, e12, e02 = v0 + v1, v1 + v2, v0 + v2
     d1_d0_unsigned_z = e01 + e12 + e02
+    assert (e01, e12, e02) == (1, 0, 1) and d1_d0_unsigned_z == 2
     print(f"  Unsigned triangle over Z on c=(1,0,0): d0(c)=({e01},{e12},{e02}), d1(d0(c)) = {d1_d0_unsigned_z} != 0")
 
     # 3. Signed Z coboundary: cyclic (+1,+1,-1) vs flipped (+1,+1,+1)
@@ -248,6 +258,7 @@ def check_oq02():
     )
     v0, v1, v2 = 0, 0, 1
     flip_val = (v1 - v0) + (v2 - v1) + (v2 - v0)
+    assert cyc_ok is True and flip_val == 2
     print(f"  Signed cyclic (+1,+1,-1) over Z: d1(d0(c)) == 0 on [-2..2]^3: {cyc_ok}")
     print(f"  Signed flipped (+1,+1,+1) over Z on c=(0,0,1): d1(d0(c)) = {flip_val} != 0")
 
@@ -256,6 +267,7 @@ def check_oq02():
         abs(1 - (v1 - v0)) + abs(1 - (v2 - v1)) + abs(1 - (v2 - v0))
         for v0, v1, v2 in itertools.product(range(-4, 5), repeat=3)
     )
+    assert (1 + 1 - 1) == 1 and min_l1 == 1
     print(f"  Vortex h=(1,1,1): d1_cyc(h) = {1 + 1 - 1} != 0 (not in im d0); J0 defect = 0; min L1 defect = {min_l1}")
 
 

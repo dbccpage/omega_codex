@@ -20,7 +20,7 @@ conditional derivability (outcome c) for the Supplied admissions in
 """
 
 from itertools import combinations, product
-from typing import Dict, List, Optional, Sequence, Set, Tuple
+from typing import List, Optional, Set, Tuple
 
 
 def check_relations_on_n2() -> None:
@@ -64,6 +64,13 @@ def check_relations_on_n2() -> None:
             profile_induced_not_irrefl += 1
         if not symm_f:
             profile_induced_not_symm += 1
+
+    assert total == 16
+    assert inhabited_not_irrefl == 12
+    assert irrefl_inhabited_not_symm == 2
+    assert symm_inhabited_not_irrefl == 6
+    assert profile_induced_not_irrefl == 0
+    assert profile_induced_not_symm == 0
 
     print("[1] BINARY RELATIONS ON A = {0, 1} (A24, A25, A26 vs A05/A17)")
     print(f"  total_relations = {total}")
@@ -165,6 +172,12 @@ def check_hole_filling_and_unordered_reqs_and_dedup() -> None:
                                 if sep_m_ij != sep_m_ji:
                                     asymmetric_sep_mismatches += 1
 
+    assert total_regimes == 8424
+    assert multihole_vs_singlehole_mismatches == 0
+    assert asymmetric_sep_mismatches == 0
+    assert reflexive_sep_mismatches == 0
+    assert duplicate_inst_profile_mismatches == 0
+
     print("[2] HOLE-FILLING (A16/H04), UNORDERED REQS (A12), AND DEDUPLICATION (A14) CENSUS")
     print(f"  total_wf_regimes_checked = {total_regimes}")
     print(f"  multihole_vs_singlehole_separability_mismatches = {multihole_vs_singlehole_mismatches} "
@@ -190,7 +203,7 @@ def check_mu2_cost_order() -> None:
     # with |Delta| in {1, 2, 3} and arities in {1, 2, 3} on n = 2 (R2L) and n = 3 (R2F).
     for label, n in [("R2L (n=2)", 2), ("R2F (n=3)", 3)]:
         vectors: Set[Tuple[int, int, int]] = set()
-        # Length 1: 0 separating deltas (proved by cost1_insufficient_general)
+        # Length 1: 0 separating deltas (established by cost1_insufficient_general)
         # Length 2: [newForm(a), newInst(0, args)] for a in {1, 2, 3}
         for a in (1, 2, 3):
             ctx_sz = a * (n ** (a - 1))
@@ -211,6 +224,12 @@ def check_mu2_cost_order() -> None:
             v for v in vectors
             if not any((u[0] <= v[0] and u[1] <= v[1] and (u[0], u[1]) != (v[0], v[1])) for u in vectors)
         ]
+        assert min_lex[:2] == (2, 1)
+        assert min_rev_lex[:2] == (2, 1)
+        assert min_sum[:2] == (2, 1)
+        assert (min_ctx_lex[0], min_ctx_lex[2]) == (2, 1)
+        assert (min_ctx_rev[0], min_ctx_rev[2]) == (2, 1)
+        assert [p[:2] for p in pareto_min] == [(2, 1)]
         print(f"[3] MU2 COST ORDER CHECK ON {label} (A19)")
         print(f"  lex_min (mu1, aritySum) = {min_lex[:2]}")
         print(f"  rev_lex_min (aritySum, mu1) = {min_rev_lex[:2]}")
@@ -264,6 +283,10 @@ def check_observer_memory_independence() -> None:
                 # Retained distinction iff approx(o_0, o_0) and approx(o_1, o_1) and not approx(o_0, o_1)
                 if approx(o_0, o_0) and approx(o_1, o_1) and not approx(o_0, o_1):
                     retaining_triples += 1
+
+    assert len(u_space) == 16 and len(r_space) == 4 and len(approx_space) == 16
+    assert total_triples == 1024
+    assert retaining_triples == 16
 
     print("[4] OBSERVER MEMORY LAYER & RETENTION PACKET INDEPENDENCE (A33 / A34, |M|=|I|=|O|=2)")
     print(f"  |U_space| = {len(u_space)}, |R_space| = {len(r_space)}, |Approx_space| = {len(approx_space)}")

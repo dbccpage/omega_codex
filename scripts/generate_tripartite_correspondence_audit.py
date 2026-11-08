@@ -321,6 +321,13 @@ def build_audit() -> tuple[dict[str, Any], str]:
         }
         audited_nodes.append(audited_node)
 
+    # Collect unique python check scripts across all audited nodes
+    unique_py_scripts: set[str] = set()
+    for n in nodes:
+        for s in n.get("artifacts", {}).get("python_checks", []):
+            unique_py_scripts.add(s)
+    unique_py_count = len(unique_py_scripts)
+
     # Top-level audit JSON
     audit_data = {
         "schema_version": "1.0.0",
@@ -356,9 +363,9 @@ def build_audit() -> tuple[dict[str, Any], str]:
                 "IMAGINED": sum(1 for n in audited_nodes if n["bucket"] == "IMAGINED"),
             },
             "facet_counts": facet_counts,
-            "lean_formalized_total_theorems": 1240,
+            "lean_formalized_total_theorems": 1260,
             "lean_formalized_total_modules": 54,
-            "python_unique_check_scripts": 14,
+            "python_unique_check_scripts": unique_py_count,
             "rust_files_present": 0,
         },
         "perfected_nodes": perfected_ids,
@@ -375,7 +382,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("")
     w("This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 97 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:")
     w("")
-    w("1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean/*.lean`, `lean/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (54 modules, 1240 theorems).")
+    w("1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean/*.lean`, `lean/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (54 modules, 1260 theorems).")
     w("2. **Facet 2: Code Mechanization** — Python 3 standard-library check scripts (`scripts/*.py`, `audit/2026-11-05_minimal_chain/*_checks.py`, `tests/test_*.py`), verified with exit code 0. (Rust mechanization count: 0 files in repository).")
     w("3. **Facet 3: Mathematical Prose** — Derivation narratives, research map bindings, and mathematical specifications in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).")
     w("")
@@ -405,8 +412,8 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("")
     w("| Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |")
     w("|---|---:|---:|---|")
-    w(f"| **Facet 1: Lean 4 Formalization** | 74 derived + 2 partial | 21 missing | 1240 theorems across 54 modules |")
-    w(f"| **Facet 2: Python Mechanization** | 75 derived + 10 owed | 12 missing | 14 check scripts (all exit code 0) |")
+    w(f"| **Facet 1: Lean 4 Formalization** | 74 derived + 2 partial | 21 missing | 1260 theorems across 54 modules |")
+    w(f"| **Facet 2: Python Mechanization** | 75 derived + 10 owed | 12 missing | {unique_py_count} check scripts (all exit code 0) |")
     w(f"| **Facet 3: Mathematical Prose** | 97 nodes (100%) | 0 missing | Pinned doc references across all nodes |")
     w("")
     w("---")
@@ -558,13 +565,13 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("")
     w("### 5.1 Lean 4.33.0 Formalization Facet")
     w("- **Total Modules Bound**: 54 Lean modules across `lean/*.lean` and `lean/WitnessedDifference/*.lean`.")
-    w("- **Total Theorems Audited**: 1240 theorems checked in constructive core Lean 4.33.0.")
+    w("- **Total Theorems Audited**: 1260 theorems checked in constructive core Lean 4.33.0.")
     w("- **Axiom Audit**: Verified `#print axioms` across all 54 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).")
     w("- **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.")
     w("- **Coverage**: 74 of 75 DERIVED nodes bind to verified Lean theorems. 2 OWED nodes (`OWE-02`, `OWE-09`) bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.")
     w("")
     w("### 5.2 Python & Rust Mechanization Facet")
-    w("- **Python Check Scripts**: 14 distinct Python check scripts and test files in `scripts/`, `audit/`, and `tests/` execute with exit code 0 under Python 3 standard library.")
+    w(f"- **Python Check Scripts**: {unique_py_count} distinct Python check scripts and test files in `scripts/`, `audit/`, and `tests/` execute with exit code 0 under Python 3 standard library.")
     w("- **Rust Mechanization**: Audited repository root; found exactly 0 Rust source files (`*.rs`) or `Cargo.toml`. Mechanization in this repository is implemented in Python.")
     w("- **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks` and unit test suites.")
     w("- **Coverage**: 75 of 75 DERIVED nodes possess executable Python check scripts. 10 of 12 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.")

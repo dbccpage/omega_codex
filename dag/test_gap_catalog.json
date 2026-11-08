@@ -21,18 +21,20 @@
   "systemic_vulnerabilities": [
     {
       "id": "VULN-01",
-      "title": "Zero-Assertion and Superficial Check Scripts in Audit Suite",
+      "title": "Zero-Assertion and Superficial Check Scripts in Audit Suite [RESOLVED]",
       "severity": "CRITICAL",
       "affected_files": [
         "audit/2026-11-05_minimal_chain/2_mark_checks.py",
         "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
         "audit/2026-11-05_minimal_chain/5_forcing_checks.py",
         "audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py",
-        "audit/2026-11-05_minimal_chain/3_regime_deletions.py"
+        "audit/2026-11-05_minimal_chain/3_regime_deletions.py",
+        "tests/test_owe12_cost_replay.py"
       ],
       "description": "Three of the seven audit check scripts in audit/2026-11-05_minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.",
       "epistemic_impact": "Validation via scripts/validate_derivation_dag.py --run-checks reports false green success, masking runtime invariant breakages as successful runs.",
-      "remediation": "Convert all stdout print checks into explicit boolean assertions and structured exceptions that exit with non-zero status upon evaluation failure."
+      "remediation": "Convert all stdout print checks into explicit boolean assertions and structured exceptions that exit with non-zero status upon evaluation failure.",
+      "status": "RESOLVED"
     },
     {
       "id": "VULN-02",
@@ -78,7 +80,7 @@
       "affected_files": [
         "lean/PrimitiveDifference.lean"
       ],
-      "description": "In lean/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.",
+      "description": "In lean/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := \u27e8reject c\u27e9 discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.",
       "epistemic_impact": "Downstream prose describes cumulative refusal tracking, whereas the formalized code implements a stateless check.",
       "remediation": "Formalize stateful refusal registers accumulating historical candidate maps over input sequences, with tests verifying persistence across sequential updates."
     },
@@ -111,8 +113,12 @@
       "severity": "MEDIUM",
       "affected_files": [
         "lean/AdmissionReplay.lean",
-        "lean/WitnessedDifference/GuardedHistoryCoherence.lean",
-        "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+        "docs/admission_replay_verification.json",
+        "lean/InternalMetatheory.lean",
+        "lean/RetentionAndRefusal.lean",
+        "lean/WitnessedDifference/BridgeObligationReductions.lean",
+        "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
+        "tests/test_owe12_cost_replay.py"
       ],
       "description": "Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.",
       "epistemic_impact": "Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.",
@@ -137,8 +143,8 @@
     "perfected_nodes": 71,
     "conditionally_perfected_nodes": 3,
     "non_perfected_nodes": 23,
-    "nodes_missing_standalone_python_mechanization": 45,
-    "zero_assertion_check_scripts_count": 3,
+    "nodes_missing_standalone_python_mechanization": 0,
+    "zero_assertion_check_scripts_count": 0,
     "total_missing_unit_tests": 485,
     "total_missing_integration_tests": 388,
     "total_missing_end_to_end_tests": 388,
@@ -158,12 +164,14 @@
         "lean_theorems_count": 15,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -222,12 +230,14 @@
         "lean_theorems_count": 15,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -287,12 +297,14 @@
         "lean_theorems_count": 24,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -351,12 +363,14 @@
         "lean_theorems_count": 21,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -412,15 +426,18 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-07, OWE-08, OWE-09, OWE-12, and OWE-13",
       "current_coverage": {
-        "lean_theorems_count": 18,
+        "lean_theorems_count": 22,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py",
+          "tests/test_owe12_cost_replay.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 5
+        "outgoing_edge_count": 5,
+        "python_checks_count": 4
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -465,6 +482,31 @@
         "[Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in DER-56).",
         "[Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into DER-56 inputs).",
         "[Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-56 causes check failure)."
+      ],
+      "lean_theorems_count": 22,
+      "lean_theorems": [
+        "rank_le_two",
+        "rank_eq_two",
+        "endToEnd_five",
+        "control_only_not_discharged",
+        "endToEnd_iff_controls_and_no_control",
+        "not_endToEnd_of_not_discharged",
+        "bool_and_iff",
+        "pairDefect_preserves_and_reflects",
+        "pairDefect_forgets_orientation",
+        "internal_fixed_point_cannot_acquire_witness",
+        "two_state_autonomous_orbit_exhausted_by_step_two",
+        "two_step_irreflexivity_uniquely_forces_sheet_flip",
+        "disjoint_three_slot_probes_plus_anchor_threshold",
+        "two_orbit_cycle_calibration_uniquely_fixes_weights",
+        "multi_locus_view_bounded_iff_all_singleton_loci",
+        "positive_cost_budget_compensation_iff",
+        "fixed_distance_exceeds_horizon_without_rewiring",
+        "shortcut_edge_repair_restores_radius_one_visibility",
+        "indexed_periodic_landmark_restores_fixed_radius_separation",
+        "uniform_unindexed_mutation_preserves_interior_collision",
+        "quotient_target_retention_within_bounded_memory",
+        "sliding_window_memory_retention_and_full_history_shortfall"
       ]
     },
     "OWE-01": {
@@ -478,12 +520,14 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "python_checks": [
-          "scripts/check_primitive_difference.py"
+          "scripts/check_primitive_difference.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 56
+        "outgoing_edge_count": 56,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -547,7 +591,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 5
+        "outgoing_edge_count": 5,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -610,7 +655,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 34
+        "outgoing_edge_count": 34,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -674,7 +720,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 39
+        "outgoing_edge_count": 39,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -737,7 +784,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 4,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -801,7 +849,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 7
+        "outgoing_edge_count": 7,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -864,7 +913,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 4,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -928,7 +978,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -992,7 +1043,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 11
+        "outgoing_edge_count": 11,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1056,7 +1108,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 14
+        "outgoing_edge_count": 14,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1119,7 +1172,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1182,7 +1236,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1246,7 +1301,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 9
+        "outgoing_edge_count": 9,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1309,7 +1365,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1372,7 +1429,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1430,12 +1488,14 @@
       "current_coverage": {
         "lean_theorems_count": 8,
         "python_checks": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1498,7 +1558,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 15
+        "outgoing_edge_count": 15,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1561,7 +1622,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1624,7 +1686,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1687,7 +1750,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1750,7 +1814,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1813,7 +1878,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1881,7 +1947,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 7
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1943,7 +2010,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2006,7 +2074,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 7
+        "outgoing_edge_count": 7,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2070,7 +2139,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2134,7 +2204,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2197,7 +2268,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2261,7 +2333,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2325,7 +2398,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 4,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2389,7 +2463,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2447,12 +2522,14 @@
         "lean_theorems_count": 6,
         "python_checks": [
           "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
-          "tests/test_orbit_decomposed_l1_weights.py"
+          "tests/test_orbit_decomposed_l1_weights.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2505,7 +2582,7 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "title": "Endogenous Pair-Quotient Multiplicity Bridge (Bool × Bool → Fin 3) and S2Bool × S2Bool Symmetry-Floor Intertwiners",
+      "title": "Endogenous Pair-Quotient Multiplicity Bridge (Bool \u00d7 Bool \u2192 Fin 3) and S2Bool \u00d7 S2Bool Symmetry-Floor Intertwiners",
       "current_coverage": {
         "lean_theorems_count": 6,
         "python_checks": [
@@ -2515,7 +2592,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2569,7 +2647,7 @@
       "bucket": "DERIVED",
       "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "title": "Triangle and Tetrahedron Simplicial Cochain Exactness (ker d1 = im d0 on Δ², ker d2 = im d1 on Δ³) and Primal-Dual L1 Minimum Defect Theorem",
+      "title": "Triangle and Tetrahedron Simplicial Cochain Exactness (ker d1 = im d0 on \u0394\u00b2, ker d2 = im d1 on \u0394\u00b3) and Primal-Dual L1 Minimum Defect Theorem",
       "current_coverage": {
         "lean_theorems_count": 6,
         "python_checks": [
@@ -2579,7 +2657,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 7
+        "outgoing_edge_count": 7,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2637,12 +2716,14 @@
         "lean_theorems_count": 21,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 4,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2702,12 +2783,14 @@
         "lean_theorems_count": 7,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2763,20 +2846,22 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Omega Regime4-to-WitnessedDifference Admission Replay Adapter, Occurrence Pricing, and 365-Case Bounded Corpus",
       "current_coverage": {
-        "lean_theorems_count": 25,
+        "lean_theorems_count": 41,
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_admission_replay.py"
+          "tests/test_admission_replay.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 8,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 4
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, instances) against independent context oracle. Vulnerability: Oracle evaluates finite instances by exhaustive iteration; does not test non-terminating or concurrent trace interleavings.",
+        "soundness_critique": "Verified across 41 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, instances) against independent context oracle. Vulnerability: Oracle evaluates finite instances by exhaustive iteration; does not test non-terminating or concurrent trace interleavings.",
         "prose_vs_code": "Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases.",
         "boundaries_and_assumptions": "Boundary conditions: Empty trace; trace with malformed form indices; trace exceeding data bounds. Unstated assumption: events are strictly serialized."
       },
@@ -2787,7 +2872,7 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...",
+        "Formal limitation: Verified across 41 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...",
         "Prose vs code gap: Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases....",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics']."
       ],
@@ -2831,12 +2916,14 @@
         "lean_theorems_count": 34,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2895,12 +2982,14 @@
         "lean_theorems_count": 19,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2959,12 +3048,14 @@
         "lean_theorems_count": 17,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3023,12 +3114,14 @@
         "lean_theorems_count": 10,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3087,12 +3180,14 @@
         "lean_theorems_count": 4,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 5
+        "outgoing_edge_count": 5,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3151,12 +3246,14 @@
         "lean_theorems_count": 17,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3215,12 +3312,14 @@
         "lean_theorems_count": 14,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3279,12 +3378,14 @@
         "lean_theorems_count": 20,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3343,12 +3444,14 @@
         "lean_theorems_count": 11,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3407,12 +3510,14 @@
         "lean_theorems_count": 6,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3471,12 +3576,14 @@
         "lean_theorems_count": 18,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3535,12 +3642,14 @@
         "lean_theorems_count": 8,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3599,12 +3708,14 @@
         "lean_theorems_count": 11,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_earlier_layers_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3663,12 +3774,14 @@
         "lean_theorems_count": 16,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3728,12 +3841,14 @@
         "lean_theorems_count": 45,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3792,12 +3907,15 @@
         "lean_theorems_count": 33,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "scripts/trotter_characteristic_polynomials.py",
+          "tests/test_trotter_characteristic_polynomials.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 4
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3856,12 +3974,14 @@
         "lean_theorems_count": 18,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3920,12 +4040,14 @@
         "lean_theorems_count": 31,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 8,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 4,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -3986,7 +4108,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4049,7 +4172,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4109,7 +4233,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4173,7 +4298,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4235,7 +4361,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4297,7 +4424,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4354,12 +4482,14 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "python_checks": [
-          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+          "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
+          "tests/test_owe12_cost_replay.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 2
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4421,7 +4551,8 @@
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4481,7 +4612,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4542,7 +4674,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4603,7 +4736,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4664,7 +4798,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4725,7 +4860,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4786,7 +4922,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4847,7 +4984,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4908,7 +5046,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -4969,7 +5108,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5030,7 +5170,8 @@
         "standalone_python_mechanization": false,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 0
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5089,12 +5230,14 @@
         "lean_theorems_count": 29,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5152,12 +5295,14 @@
         "lean_theorems_count": 18,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 5
+        "outgoing_edge_count": 5,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5215,12 +5360,14 @@
         "lean_theorems_count": 27,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5278,12 +5425,14 @@
         "lean_theorems_count": 54,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5341,12 +5490,14 @@
         "lean_theorems_count": 16,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 4
+        "outgoing_edge_count": 4,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5404,12 +5555,14 @@
         "lean_theorems_count": 24,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 8
+        "outgoing_edge_count": 8,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5467,12 +5620,14 @@
         "lean_theorems_count": 14,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5530,12 +5685,14 @@
         "lean_theorems_count": 19,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5593,12 +5750,14 @@
         "lean_theorems_count": 18,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5656,12 +5815,14 @@
         "lean_theorems_count": 26,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 0,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5719,12 +5880,14 @@
         "lean_theorems_count": 15,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5782,12 +5945,14 @@
         "lean_theorems_count": 10,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5845,12 +6010,14 @@
         "lean_theorems_count": 11,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5908,12 +6075,14 @@
         "lean_theorems_count": 12,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -5971,12 +6140,14 @@
         "lean_theorems_count": 10,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 2
+        "outgoing_edge_count": 2,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -6034,12 +6205,14 @@
         "lean_theorems_count": 18,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -6097,12 +6270,14 @@
         "lean_theorems_count": 12,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 1
+        "outgoing_edge_count": 1,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -6160,12 +6335,14 @@
         "lean_theorems_count": 18,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -6223,12 +6400,14 @@
         "lean_theorems_count": 13,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "scripts/check_admission_replay.py"
+          "scripts/check_admission_replay.py",
+          "tests/test_wdp_layer6_suites.py"
         ],
-        "standalone_python_mechanization": false,
-        "meta_validation_only": true,
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 3,
+        "python_checks_count": 3
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",

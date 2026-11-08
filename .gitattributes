@@ -10,3 +10,7 @@ lean-toolchain text eol=lf
 # Preserve recovered research evidence and verbatim pinned WDP source bytes.
 research/** -text -whitespace
 lean/WitnessedDifference/** -text
+
+# Preserve migrated atlas/ and education/ bytes across checkouts.
+atlas/** -text -whitespace
+education/** -text -whitespace
