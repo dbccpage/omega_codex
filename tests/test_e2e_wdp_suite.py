@@ -925,7 +925,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         self.assertEqual(len(adm_edges), 184)
 
     def test_tier1_f10_total_edges_exact_count_428(self):
-        self.assertEqual(len(self.dag["edges"]), 428)
+        self.assertEqual(len(self.dag["edges"]), 433)
 
     # Feature 11: Lean Source & Dependency Mutation Audits
     def test_tier1_f11_source_to_receipt_sha256_binding(self):
@@ -956,7 +956,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
 
     def test_tier1_f11_theorem_census_exact_enumeration(self):
         total_thms = sum(entry["theorems_checked"] for entry in self.dag["lean_inventory"])
-        self.assertEqual(total_thms, 1260)
+        self.assertEqual(total_thms, 1276)
 
     def test_tier1_f11_zero_unverified_receipts_enforcement(self):
         for entry in self.dag["lean_inventory"]:
@@ -993,7 +993,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         self.assertEqual(len(self.dag["lean_inventory"]), 54)
 
     def test_tier1_f13_twelve_hundred_forty_theorems_total(self):
-        self.assertEqual(self.audit["summary"]["lean_formalized_total_theorems"], 1260)
+        self.assertEqual(self.audit["summary"]["lean_formalized_total_theorems"], 1276)
 
     def test_tier1_f13_zero_sorry_axioms_enforced(self):
         for entry in self.dag["lean_inventory"]:
@@ -1322,7 +1322,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f10_mutation_duplicate_edge_introduction_fails(self):
         first = self.dag["edges"][0]
         dups = self.dag["edges"] + [first]
-        self.assertEqual(len(dups), 429)
+        self.assertEqual(len(dups), 434)
 
     # Feature 11 Mutation Cases
     def test_tier2_f11_mutation_source_sha256_tampering_fails(self):
@@ -1386,8 +1386,8 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
 
     def test_tier2_f13_boundary_extra_unregistered_theorem_fails(self):
         total = sum(e["theorems_checked"] for e in self.dag["lean_inventory"])
-        self.assertEqual(total, 1260)
-        self.assertNotEqual(total + 1, 1260)
+        self.assertEqual(total, 1276)
+        self.assertNotEqual(total + 1, 1276)
 
     def test_tier2_f13_boundary_empty_dependencies_dictionary_fails(self):
         for e in self.dag["lean_inventory"]:
@@ -1536,7 +1536,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
 
         adm_edges = [e for e in self.dag["edges"] if e["kind"] == "requires_admission"]
         self.assertEqual(len(adm_edges), 184)
-        self.assertEqual(len(self.dag["edges"]), 428)
+        self.assertEqual(len(self.dag["edges"]), 433)
 
         # Step 3: Tripartite correspondence sync
         self.assertEqual(self.audit["summary"]["perfected_count"], 71)
@@ -1608,7 +1608,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
             scan_forbidden_terms(data.get("title", ""), f"{name} title")
             scan_forbidden_terms(data.get("description", ""), f"{name} description")
 
-        # 2. Complete Lean receipt inventory census (54 modules, 1260 theorems, 0 sorry, 0 Classical.choice)
+        # 2. Complete Lean receipt inventory census (54 modules, 1276 theorems, 0 sorry, 0 Classical.choice)
         total_thms = 0
         for entry in self.dag["lean_inventory"]:
             rec = json.loads((ROOT / entry["receipt"]).read_text(encoding="utf-8"))
@@ -1618,7 +1618,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
                 self.assertNotIn("sorryAx", axioms)
                 self.assertNotIn("Classical.choice", axioms)
         self.assertEqual(len(self.dag["lean_inventory"]), 54)
-        self.assertEqual(total_thms, 1260)
+        self.assertEqual(total_thms, 1276)
 
         # 3. Open bridge obligations remain conditional
         open_obligations = {"OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13"}

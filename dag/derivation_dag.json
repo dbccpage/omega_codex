@@ -3,9 +3,9 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 75 derived results (checked by 1260 constructive Lean 4.33.0 theorems across 54 modules with 100% theorem coverage and Python 3 standard-library check scripts), 12 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 75 derived results (checked by 1276 constructive Lean 4.33.0 theorems across 54 modules with 100% theorem coverage and Python 3 standard-library check scripts), 12 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 8 open bridge obligations (OWE-05 through OWE-10, OWE-12, OWE-13) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 97-node derivation DAG is explicitly typed as DERIVED (75), OWED (12), or IMAGINED (10), all 1260 theorems across 54 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 97-node derivation DAG is explicitly typed as DERIVED (75), OWED (12), or IMAGINED (10), all 1276 theorems across 54 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
@@ -231,7 +231,7 @@
       "module": "WitnessedDifference.BridgeObligationReductions",
       "source": "lean/WitnessedDifference/BridgeObligationReductions.lean",
       "receipt": "docs/wdp_bridge_obligation_reductions_verification.json",
-      "theorems_checked": 22
+      "theorems_checked": 38
     },
     {
       "module": "WitnessedDifference.GuardedScheduleTopology",
@@ -660,18 +660,26 @@
     },
     {
       "id": "DER-56",
-      "code": "WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE07-TO-OWE13",
+      "code": "WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
-      "title": "Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-07, OWE-08, OWE-09, OWE-12, and OWE-13",
-      "statement": "In lean/WitnessedDifference/BridgeObligationReductions.lean, ports the five-obligation status ledger (Status: Open, ControlOnly, Discharged; rank_le_two, rank_eq_two, endToEnd_five, control_only_not_discharged, endToEnd_iff_controls_and_no_control, not_endToEnd_of_not_discharged, bool_and_iff, pairDefect_preserves_and_reflects, pairDefect_forgets_orientation) and establishes formal minimal-premise reductions and obstruction boundaries for the five open bridge obligations: (1) OWE-07 reduction showing that autonomous internal iteration at a fixed point produces constant observations and that on a 2-state carrier Bool every autonomous deterministic orbit repeats by step 2 (internal_fixed_point_cannot_acquire_witness, two_state_autonomous_orbit_exhausted_by_step_two); (2) OWE-08 reduction showing that 2-step irreflexivity (forall p, step(step p) != p) uniquely selects step4Sheet over step4Triv and that k = 3 disjoint 3-slot stick probes plus a = 1 anchor slot require carrier size n >= 10 (two_step_irreflexivity_uniquely_forces_sheet_flip, disjoint_three_slot_probes_plus_anchor_threshold); (3) OWE-09 reduction showing that calibrating two fundamental cycles with orbit-incidence vectors (1, 1) and (2, 1) uniquely fixes cross-orbit weights (w1, w2) = (c2 - c1, 2*c1 - c2) (two_orbit_cycle_calibration_uniquely_fixes_weights); (4) OWE-12 reduction decomposing multi-locus view boundedness into singleton loci and reconciling positive unit costs (cSup, cAdm, cRet, cEv) with event-only admissibility via budget compensation (multi_locus_view_bounded_iff_all_singleton_loci, positive_cost_budget_compensation_iff); and (5) OWE-13 reductions and obstructions contrasting fixed-distance horizon collision at dist >= 2*d + 3 and uniform unindexed interior tagging collision at n >= 2*d + 3 against direct shortcut-edge rewiring (distance 1 <= 2*d + 2) and indexed periodic landmark beacons at spacing 0 < s <= 2*d + 2 (which bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s), whereas anonymous periodic beacons collide at i vs. i + s), paired with bounded-memory quotient target retention (qCard <= mCard < 2^k) and w-round sliding-window retention (h % 2^w) vs. positive unquotiented capacity shortfall 1 <= 2^k - mCard (fixed_distance_exceeds_horizon_without_rewiring, shortcut_edge_repair_restores_radius_one_visibility, indexed_periodic_landmark_restores_fixed_radius_separation, uniform_unindexed_mutation_preserves_interior_collision, quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall).",
+      "title": "Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13",
+      "statement": "In lean/WitnessedDifference/BridgeObligationReductions.lean, ports the five-obligation status ledger (Status: Open, ControlOnly, Discharged; rank_le_two, rank_eq_two, endToEnd_five, control_only_not_discharged, endToEnd_iff_controls_and_no_control, not_endToEnd_of_not_discharged, bool_and_iff, pairDefect_preserves_and_reflects, pairDefect_forgets_orientation) and establishes formal minimal-premise reductions and obstruction boundaries for all eight Layer-6 open bridge obligations: (1) OWE-07 reductions and obstructions showing that autonomous internal iteration at a fixed point produces constant observations, that on a 2-state carrier Bool every autonomous deterministic orbit repeats by step 2, that on any non-empty homogeneous carrier List Nat (1 <= data.length) fresh-length slot allocation untaggedReflStep increments carrier cardinality and emits an irreflexive off-diagonal pair (data.length - 1, data.length) without any 2-constructor (tok vs. receipt) tag split whereas reusing the refused token index collapses to (t, t) under tag erasure and idempotent deduplication stays stuck at cardinality 1, that prefix-escaping witness acquisition acquiresFreshAt fails at step 2 under any period-2 involution whereas cyclic stepFin3 on Fin 3 autonomously acquires fresh witnesses at both steps 1 and 2 before closing at step 3, and that internal imbalance-guarded execution endogenousRun halts at equilibrium (guard s = false) and autonomously advances k steps to s + k under belowTargetGuard (s + k) whereas externalSchedRun stays stuck at s0 under an all-false external schedule (internal_fixed_point_cannot_acquire_witness, two_state_autonomous_orbit_exhausted_by_step_two, untagged_length_allocation_acquires_witness_vs_dedup_obstruction, endogenous_fresh_witness_iff_escapes_prefix, self_triggering_guard_invocation_vs_passive_idle_obstruction); (2) OWE-08 reductions and obstructions classifying all 16 base-intertwining lifts liftFromBits on Bool x Bool (showing 2-step irreflexivity holds iff fFT = !fFF and fTF = !fFF and fTT = fFF, anchor normalization fFF = false uniquely selects step4Sheet, and all 16 lifts produce identical visible base projections at every horizon n), and showing that k >= 3 disjoint probes of minimal 1-stick size s >= 3 plus a >= 1 anchor slot satisfies k*s + a <= 10 iff (k, s, a) = (3, 3, 1) whereas single-probe (n = 3) or stride-1 overlapping probes (n = 6) fit in n < 10 slots (two_step_irreflexivity_uniquely_forces_sheet_flip, base_intertwining_lift_characterization_and_uniqueness, base_projection_indistinguishable_across_all_16_lifts, disjoint_three_slot_probes_plus_anchor_threshold, disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10); (3) OWE-09 reductions and obstructions showing that fundamental-cycle calibration on incidences (1, 1) and (2, 1) uniquely fixes (w1, w2) = (c2 - c1, 2*c1 - c2) with strict positivity 0 < w1, w2 iff c1 < c2 < 2*c1 and uniform weights w1 = w2 = w0 iff cycle costs are length-proportional (c1 = 2*w0, c2 = 3*w0), whereas collinear cycle incidences (1, 2) and (2, 4) leave a 1-parameter shift (w1 + 2*t, w2 - t) free and non-transitive swapEdge23 invariance allows flipping the minimum-cost L1 repair orbit between w1 < w2 and w2 < w1 (two_orbit_cycle_calibration_uniquely_fixes_weights, two_orbit_positive_and_length_proportional_calibration_iff, collinear_cycle_incidences_underdetermine_orbit_weights, non_transitive_orbit_ratio_flips_l1_repair_minimizer); (4) OWE-12 reduction decomposing multi-locus view boundedness into singleton loci and reconciling positive unit costs (cSup, cAdm, cRet, cEv) with event-only admissibility via budget compensation (multi_locus_view_bounded_iff_all_singleton_loci, positive_cost_budget_compensation_iff); (5) OWE-13 reductions and obstructions contrasting fixed-distance horizon collision at dist >= 2*d + 3 and uniform unindexed interior tagging collision at n >= 2*d + 3 against direct shortcut-edge rewiring (distance 1 <= 2*d + 2) and indexed periodic landmark beacons at spacing 0 < s <= 2*d + 2 (which bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s), whereas anonymous periodic beacons collide at i vs. i + s), paired with bounded-memory quotient target retention (qCard <= mCard < 2^k) and w-round sliding-window retention (h % 2^w) vs. positive unquotiented capacity shortfall 1 <= 2^k - mCard (fixed_distance_exceeds_horizon_without_rewiring, shortcut_edge_repair_restores_radius_one_visibility, indexed_periodic_landmark_restores_fixed_radius_separation, uniform_unindexed_mutation_preserves_interior_collision, quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall); (6) OWE-05 and OWE-06 reductions and obstructions classifying all 16 binary relations on Bool (showing irreflexivity plus off-diagonal inhabitedness holds iff rFF = false, rTT = false, and rFT || rTF, with rTF = false uniquely selecting D2 and rFT = rTF uniquely selecting S2Bool, whereas on the 1-element carrier Unit no single or indexed multi-channel binary relation family R : I -> Unit -> Unit -> Bool is irreflexive and inhabited, every pure map Unit -> Bool collapses any irreflexive relation to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false), showing that no map Bool -> Fin 3 is surjective whereas on Bool x Bool collapsing the diagonal to 0 and separating both off-diagonal pairs leaves only (0, 1, 2, 0) and (0, 2, 1, 0) while also collapsing off-diagonal pairs blocks surjectivity onto Fin 3, and showing that on the 3-vertex triangle window coboundary exactness d1(d0 v) = 0 holds iff s01 = s12 and s02 = -s01 (uniquely (1, 1, -1) under s01 = 1) whereas the unsigned face sum (1, 1, 1) evaluates to 2*(v2 - v0) and fails exactness at (0, 0, 1) (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction, indexed_unit_relation_and_profile_irrefl_obstruction, pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction, triangle_cochain_window_sign_characterization_vs_unsigned_obstruction); and (7) OWE-10 reductions and obstructions showing that for any coarse modulus 0 < N, base residue a < N, and finer residue b < 2*N the projective fiber b % N = a splits into the two distinct lifts b = a or b = a + N with half-carrier branch selection (b < N vs. N <= b) uniquely fixing the lift while coarse projection modulo N collides a and a + N, that advancing from modulus N to 2*N separates a from a + N whereas any observable factoring through level-N truncation x % N assigns identical values to x and x + k*N for 0 < k, and that a non-degenerate k-simplex requires simplexMinVertices k = k + 1 vertices so V = 2 (Bool) admits no pairwise-distinct vertex triple and V = 3 (Fin 3) admits a vertex triple (0, 1, 2) but no pairwise-distinct 4-tuple (dyadic_projective_step_fiber_dichotomy_and_selection, projective_tower_truncation_cannot_separate_subgrid_shifts, simplicial_dimension_carrier_threshold_vs_two_point_obstruction).",
       "research_map_refs": [
+        "N00",
+        "N01",
+        "N02",
+        "N10",
+        "N12",
         "N17",
         "N19",
         "N20",
         "N21",
         "N22",
+        "N23",
+        "N25",
+        "N26",
         "N29",
         "OQ-07",
         "OQ-08",
@@ -700,9 +708,18 @@
           "pairDefect_forgets_orientation",
           "internal_fixed_point_cannot_acquire_witness",
           "two_state_autonomous_orbit_exhausted_by_step_two",
+          "untagged_length_allocation_acquires_witness_vs_dedup_obstruction",
+          "endogenous_fresh_witness_iff_escapes_prefix",
+          "self_triggering_guard_invocation_vs_passive_idle_obstruction",
           "two_step_irreflexivity_uniquely_forces_sheet_flip",
+          "base_intertwining_lift_characterization_and_uniqueness",
+          "base_projection_indistinguishable_across_all_16_lifts",
           "disjoint_three_slot_probes_plus_anchor_threshold",
+          "disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10",
           "two_orbit_cycle_calibration_uniquely_fixes_weights",
+          "two_orbit_positive_and_length_proportional_calibration_iff",
+          "collinear_cycle_incidences_underdetermine_orbit_weights",
+          "non_transitive_orbit_ratio_flips_l1_repair_minimizer",
           "multi_locus_view_bounded_iff_all_singleton_loci",
           "positive_cost_budget_compensation_iff",
           "fixed_distance_exceeds_horizon_without_rewiring",
@@ -710,7 +727,14 @@
           "indexed_periodic_landmark_restores_fixed_radius_separation",
           "uniform_unindexed_mutation_preserves_interior_collision",
           "quotient_target_retention_within_bounded_memory",
-          "sliding_window_memory_retention_and_full_history_shortfall"
+          "sliding_window_memory_retention_and_full_history_shortfall",
+          "bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction",
+          "indexed_unit_relation_and_profile_irrefl_obstruction",
+          "pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction",
+          "triangle_cochain_window_sign_characterization_vs_unsigned_obstruction",
+          "dyadic_projective_step_fiber_dichotomy_and_selection",
+          "projective_tower_truncation_cannot_separate_subgrid_shifts",
+          "simplicial_dimension_carrier_threshold_vs_two_point_obstruction"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -3532,7 +3556,7 @@
         "N01",
         "N02"
       ],
-      "statement": "In the historical pre-Genesis narrative, the transition from the initial mark '<>' (pre-structural diamond/void language) to an inhabited off-diagonal root witness is not forced by pure logic; it remains an explicit owed bridge (or must be replaced by explicit admission S1).",
+      "statement": "OWED: In lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the 1-element pre-bipartite carrier Unit (representing a single undifferentiated mark '<>'), no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission.",
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
@@ -3558,7 +3582,7 @@
         "N10",
         "N12"
       ],
-      "statement": "In lean/TorsorAndOperations.lean (DER-29), the 4-element pair space Bool x Bool under the diagonal S2Bool action diagSwap and coordinate exchange transposePair admits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff) that intertwine diagSwap and transposePair with swap3 and offer12 (pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3). Generating a 3-element carrier from a single unpointed Bool copy without forming pairs Bool x Bool or supplying an external index type remains an explicit unfreezing admission (M1).",
+      "statement": "OWED: In lean/TorsorAndOperations.lean (DER-29) and lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), the 4-element pair space Bool x Bool under the diagonal S2Bool action diagSwap and coordinate exchange transposePair admits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff, pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3), collapsing the diagonal to 0 while separating both off-diagonal pairs from 0 and from each other leaves only (0, 1, 2, 0) and (0, 2, 1, 0) with vFT = 1 uniquely selecting pairToFin3 (pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction), and on the 3-vertex triangle window coboundary exactness d1(d0 v) = 0 holds iff s01 = s12 and s02 = -s01 (uniquely (1, 1, -1) under s01 = 1) (triangle_cochain_window_sign_characterization_vs_unsigned_obstruction). Conversely, no map Bool -> Fin 3 from a single 2-element carrier Bool is surjective, also collapsing the off-diagonal pairs (vFT = vTF) blocks surjectivity onto Fin 3, and the unsigned face sum (1, 1, 1) evaluates to 2*(v2 - v0) failing exactness at (0, 0, 1), keeping pair-formation or external 3-element carrier indexing (M1) and oriented face-boundary sign assignment explicit owed admissions.",
       "artifacts": {
         "python_checks": [
           "audit/2026-11-05_minimal_chain/4_frozen_checks.py"
@@ -3586,7 +3610,7 @@
         "N21",
         "N22"
       ],
-      "statement": "OWED: While DER-23 checks deterministic trace growth and radius-d profile collisions under the externally supplied rules stepM and stepRefl, and DER-56 (lean/WitnessedDifference/BridgeObligationReductions.lean) shows that autonomous internal iteration at a fixed point cannot acquire a fresh witness (internal_fixed_point_cannot_acquire_witness) and that any autonomous deterministic transition on a 2-state carrier Bool exhausts its orbit by step 2 (two_state_autonomous_orbit_exhausted_by_step_two), deriving endogenous witness acquisition and invocation without an external caller, carrier expansion beyond 2 states, or the supplied MItem (tok vs. receipt) constructor split remains open.",
+      "statement": "OWED: In lean/ProfilePreorderAndGenerator.lean (DER-23) and lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), on any non-empty homogeneous carrier List Nat (1 <= data.length) fresh-length slot allocation untaggedReflStep increments carrier cardinality and emits an irreflexive off-diagonal pair (data.length - 1, data.length) without any 2-constructor (tok vs. receipt) tag split (untagged_length_allocation_acquires_witness_vs_dedup_obstruction), prefix-escaping witness acquisition acquiresFreshAt is realized autonomously at both steps 1 and 2 on Fin 3 via cyclic stepFin3 before closing its orbit at step 3 (endogenous_fresh_witness_iff_escapes_prefix), and internal imbalance-guarded execution endogenousRun halts at equilibrium (guard s = false) and autonomously advances k steps to s + k under belowTargetGuard (s + k) without an external schedule (self_triggering_guard_invocation_vs_passive_idle_obstruction). Conversely, autonomous iteration at a fixed point produces constant observations (internal_fixed_point_cannot_acquire_witness), any 2-state carrier Bool or period-2 involution repeats by step 2 (two_state_autonomous_orbit_exhausted_by_step_two), reusing the refused token index collapses to (t, t) under tag erasure while idempotent deduplication stays stuck at cardinality 1, and passive external scheduling under an all-false command tape stays stuck at s0, keeping fresh-slot allocation or >= 3-state carrier multiplicity and active internal imbalance-guard polling explicit owed admissions.",
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md",
@@ -3612,7 +3636,7 @@
         "N19",
         "N20"
       ],
-      "statement": "OWED: While DER-21 checks ProfileEquiv vs. MutualComp, DER-22 checks Stick10 and Fin 4 vs. step4Triv, DER-25 establishes the exact two-sheet holonomy characterization (period_four_iff_sheet_flip_holonomy) and minimal n = 3 1-stick threshold (n3_minimal_single_stick_reflection_witness), and DER-56 (lean/WitnessedDifference/BridgeObligationReductions.lean) reduces sheet-flip selection to 2-step irreflexivity (two_step_irreflexivity_uniquely_forces_sheet_flip) and n >= 10 carrier size to k = 3 disjoint 3-slot stick probes plus a = 1 anchor slot (disjoint_three_slot_probes_plus_anchor_threshold), deriving those two selection premises from reciprocal Bool symmetry alone without supplying them as axioms remains open.",
+      "statement": "OWED: In lean/ProfilePreorderAndGenerator.lean (DER-21, DER-22, DER-25) and lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), period-4 two-sheet holonomy is characterized across all 16 base-intertwining lifts liftFromBits on Bool x Bool by 2-step irreflexivity fFT = !fFF and fTF = !fFF and fTT = fFF with anchor normalization fFF = false uniquely selecting step4Sheet (two_step_irreflexivity_uniquely_forces_sheet_flip, base_intertwining_lift_characterization_and_uniqueness), and n = 10 carrier size is uniquely selected at the minimal parameters (k, s, a) = (3, 3, 1) under k >= 3 pairwise-disjoint reflection-asymmetric stick probes of minimal 1-stick residual size s >= 3 plus a >= 1 anchor slot (disjoint_three_slot_probes_plus_anchor_threshold, disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10). Conversely, all 16 base-intertwining lifts produce identical visible base projections at every horizon n (base_projection_indistinguishable_across_all_16_lifts) and dropping probe disjointness or multi-probe anchoring admits n = 3 (single probe) or n = 6 (stride-1 overlapping probes), keeping hidden-fiber 2-step irreflexivity and disjoint 3-probe allocation OWED.",
       "artifacts": {
         "python_checks": [
           "audit/2026-11-05_minimal_chain/3_regime_deletions.py",
@@ -3643,7 +3667,7 @@
         "OQ-07",
         "RT-11"
       ],
-      "statement": "OWED: While DER-14 and DER-27 establish orbit constancy and transitive uniformity of L1 cochain weights, and DER-56 (lean/WitnessedDifference/BridgeObligationReductions.lean) shows that calibrating two fundamental cycles with distinct orbit-incidence vectors (1, 1) and (2, 1) uniquely determines cross-orbit weights (w1, w2) = (c2 - c1, 2*c1 - c2) (two_orbit_cycle_calibration_uniquely_fixes_weights), selecting canonical cycle calibration targets (c1, c2) on non-edge-transitive quotient graphs without an external pricing admission remains open.",
+      "statement": "OWED: In lean/LocalGlobalObstruction.lean (DER-14 and DER-27) and lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), orbit constancy and transitive uniformity of L1 cochain weights are established, calibrating two fundamental cycles with incidences (1, 1) and (2, 1) uniquely fixes (w1, w2) = (c2 - c1, 2*c1 - c2) (two_orbit_cycle_calibration_uniquely_fixes_weights), strict positivity 0 < w1, w2 holds iff c1 < c2 < 2*c1, and cycle-length-proportional calibration (c1 = 2*w0, c2 = 3*w0) forces uniform orbit weights w1 = w2 = w0 (two_orbit_positive_and_length_proportional_calibration_iff). Conversely, collinear cycle incidences (1, 2) and (2, 4) leave a 1-parameter shift (w1 + 2*t, w2 - t) underdetermined (collinear_cycle_incidences_underdetermine_orbit_weights) and non-transitive swapEdge23 invariance on the 3-edge triangle preserves arbitrary positive (w1, w2) while flipping the minimum-cost L1 repair orbit between w1 < w2 and w2 < w1 (non_transitive_orbit_ratio_flips_l1_repair_minimizer), keeping cross-orbit cycle-cost calibration OWED.",
       "artifacts": {
         "lean_file": "lean/LocalGlobalObstruction.lean",
         "lean_module": "LocalGlobalObstruction",
@@ -3681,7 +3705,7 @@
         "N25",
         "N26"
       ],
-      "statement": "In lean/LocalGlobalObstruction.lean (DER-13 and DER-30) and lean/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55), triangle, tetrahedron, and 4-simplex pentachoron coboundaries satisfy d_{k+1} o d_k = 0, cocycles on Delta^2, Delta^3, and Delta^4 are coboundaries via explicit rooted primitives (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, pentachoron_3cocycle_exact_iff), and primal-dual L1 minimum defect is certified on both Delta^2 and hollow dDelta^3 ~= S^2 (triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality). Endogenous emergence of the simplicial incidence complex without pre-declaring the finite vertex carrier and continuum completeness remain OWED.",
+      "statement": "OWED: In lean/LocalGlobalObstruction.lean (DER-13 and DER-30), lean/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55), lean/WitnessedDifference/DyadicPresentation.lean (DER-67), and lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), triangle, tetrahedron, and 4-simplex pentachoron coboundaries satisfy d_{k+1} o d_k = 0, cocycles on Delta^2, Delta^3, and Delta^4 are coboundaries via explicit rooted primitives (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, pentachoron_3cocycle_exact_iff), primal-dual L1 minimum defect is certified on both Delta^2 and hollow dDelta^3 ~= S^2 (triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality), for any coarse modulus 0 < N, base residue a < N, and finer residue b < 2*N the projective fiber b % N = a splits into b = a or b = a + N with half-carrier branch selection (b < N vs. N <= b) uniquely fixing the lift (dyadic_projective_step_fiber_dichotomy_and_selection), advancing from modulus N to 2*N separates a from a + N (projective_tower_truncation_cannot_separate_subgrid_shifts), and a finite carrier of size V supports non-degenerate k-simplices up to dimension d iff d + 1 <= V (simplicial_dimension_carrier_threshold_vs_two_point_obstruction). Conversely, coarse projection modulo N collides a and a + N without the half-carrier branch bit, any observable factoring through finite truncation x % N assigns identical values to x and x + k*N for 0 < k, V = 2 (Bool) admits no pairwise-distinct vertex triple, and V = 3 (Fin 3) admits no pairwise-distinct 4-tuple, keeping multi-vertex carrier multiplicity beyond V = 2/3 and infinite projective/continuum completion explicit owed admissions.",
       "artifacts": {
         "python_checks": [
           "audit/2026-11-05_minimal_chain/5_forcing_checks.py"
@@ -6866,6 +6890,30 @@
       "note": "Singleton-view HWorld guard equivalence extends to multi-locus singleton decomposition and positive cost budget compensation."
     },
     {
+      "from": "DER-29",
+      "to": "DER-56",
+      "kind": "derives",
+      "note": "Surjective 3-class pair quotients pairToFin3 and pairToFin3Dual ground pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction."
+    },
+    {
+      "from": "DER-30",
+      "to": "DER-56",
+      "kind": "derives",
+      "note": "Simplicial triangle and tetrahedron cochain exactness grounds triangle_cochain_window_sign_characterization_vs_unsigned_obstruction and simplicial_dimension_carrier_threshold_vs_two_point_obstruction."
+    },
+    {
+      "from": "DER-56",
+      "to": "OWE-05",
+      "kind": "motivates_bridge",
+      "note": "Exhaustive 16-relation Bool classification vs. single and multi-channel Unit irreflexivity obstructions isolate the bipartite endpoint split S1 for OWE-05."
+    },
+    {
+      "from": "DER-56",
+      "to": "OWE-06",
+      "kind": "motivates_bridge",
+      "note": "Bool x Bool 3-class quotient uniqueness and signed triangle coboundary exactness vs. single-Bool and unsigned obstructions isolate M1 and face-sign orientation for OWE-06."
+    },
+    {
       "from": "DER-56",
       "to": "OWE-07",
       "kind": "motivates_bridge",
@@ -6882,6 +6930,12 @@
       "to": "OWE-09",
       "kind": "motivates_bridge",
       "note": "Two-orbit fundamental-cycle weight calibration isolates cycle-cost target selection as the remaining premise for OWE-09."
+    },
+    {
+      "from": "DER-56",
+      "to": "OWE-10",
+      "kind": "motivates_bridge",
+      "note": "Projective dyadic step fiber selection, sub-grid truncation indistinguishability, and simplicial vertex carrier thresholds isolate carrier multiplicity and infinite completion for OWE-10."
     },
     {
       "from": "DER-56",

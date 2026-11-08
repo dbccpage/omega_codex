@@ -327,6 +327,9 @@ def build_audit() -> tuple[dict[str, Any], str]:
         for s in n.get("artifacts", {}).get("python_checks", []):
             unique_py_scripts.add(s)
     unique_py_count = len(unique_py_scripts)
+    lean_inv_list = data.get("lean_inventory", [])
+    total_lean_modules = len(lean_inv_list)
+    total_lean_theorems = sum(int(entry.get("theorems_checked", 0)) for entry in lean_inv_list)
 
     # Top-level audit JSON
     audit_data = {
@@ -334,16 +337,16 @@ def build_audit() -> tuple[dict[str, Any], str]:
         "title": "Omega Codex Tri-Partite Correspondence Audit",
         "claim_hygiene_scope": {
             "supports": (
-                "A strict, deterministic audit of all 97 nodes in dag/derivation_dag.json across Lean 4 "
-                "formalization, Python mechanization, and mathematical prose, classifying exactly 71 nodes "
-                "as unconditionally perfected, 3 nodes as conditionally perfected, and 23 nodes as non-perfected."
+                f"A strict, deterministic audit of all {len(nodes)} nodes in dag/derivation_dag.json across Lean 4 "
+                f"formalization, Python mechanization, and mathematical prose, classifying {len(perfected_ids)} nodes "
+                f"as unconditionally perfected, {len(cond_perfected_ids)} nodes as conditionally perfected, and {len(non_perfected_ids)} nodes as non-perfected."
             ),
             "does_not_support": (
                 "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that "
                 "toy model verification substitutes for continuous or continuum physical proof."
             ),
             "narrowest_defensible_claim": (
-                "All 71 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), "
+                f"All {len(perfected_ids)} perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), "
                 "executable Python check scripts exiting with code 0, dedicated mathematical prose documentation, "
                 "and zero dependencies on open bridge obligations."
             ),
@@ -363,8 +366,8 @@ def build_audit() -> tuple[dict[str, Any], str]:
                 "IMAGINED": sum(1 for n in audited_nodes if n["bucket"] == "IMAGINED"),
             },
             "facet_counts": facet_counts,
-            "lean_formalized_total_theorems": 1260,
-            "lean_formalized_total_modules": 54,
+            "lean_formalized_total_theorems": total_lean_theorems,
+            "lean_formalized_total_modules": total_lean_modules,
             "python_unique_check_scripts": unique_py_count,
             "rust_files_present": 0,
         },
@@ -380,9 +383,9 @@ def build_audit() -> tuple[dict[str, Any], str]:
 
     w("# Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)")
     w("")
-    w("This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 97 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:")
+    w(f"This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all {len(nodes)} nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:")
     w("")
-    w("1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean/*.lean`, `lean/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (54 modules, 1260 theorems).")
+    w(f"1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean/*.lean`, `lean/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` ({total_lean_modules} modules, {total_lean_theorems} theorems).")
     w("2. **Facet 2: Code Mechanization** — Python 3 standard-library check scripts (`scripts/*.py`, `audit/2026-11-05_minimal_chain/*_checks.py`, `tests/test_*.py`), verified with exit code 0. (Rust mechanization count: 0 files in repository).")
     w("3. **Facet 3: Mathematical Prose** — Derivation narratives, research map bindings, and mathematical specifications in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).")
     w("")
@@ -403,18 +406,18 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w(f"| **Perfected Nodes** | **{len(perfected_ids)}** | {len(perfected_ids)/len(nodes)*100:.1f}% | All three facets verified, unconditionally derived, zero open bridge dependencies |")
     w(f"| **Conditionally Perfected** | **{len(cond_perfected_ids)}** | {len(cond_perfected_ids)/len(nodes)*100:.1f}% | All three facets verified for stepped models; conditional on open bridge obligations |")
     w(f"| **Non-Perfected Nodes** | **{len(non_perfected_ids)}** | {len(non_perfected_ids)/len(nodes)*100:.1f}% | Missing one or more facets, or host substrate admission / open obligation / prospective target |")
-    w(f"| — *DERIVED (Non-Perfected)* | 1 | 1.3% | `DER-20` (empirical genesis record baseline, Python stdlib check only) |")
-    w(f"| — *OWED (Substrate Admissions)* | 4 | 5.1% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |")
-    w(f"| — *OWED (Open Bridge Obligations)* | 8 | 10.3% | `OWE-05`, `OWE-06`, `OWE-07`, `OWE-08`, `OWE-09`, `OWE-10`, `OWE-12`, `OWE-13` |")
-    w(f"| — *IMAGINED (Planned Stages)* | 10 | 12.8% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |")
+    w(f"| — *DERIVED (Non-Perfected)* | 1 | {1/len(nodes)*100:.1f}% | `DER-20` (empirical genesis record baseline, Python stdlib check only) |")
+    w(f"| — *OWED (Substrate Admissions)* | 4 | {4/len(nodes)*100:.1f}% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |")
+    w(f"| — *OWED (Open Bridge Obligations)* | 8 | {8/len(nodes)*100:.1f}% | `OWE-05`, `OWE-06`, `OWE-07`, `OWE-08`, `OWE-09`, `OWE-10`, `OWE-12`, `OWE-13` |")
+    w(f"| — *IMAGINED (Planned Stages)* | 10 | {10/len(nodes)*100:.1f}% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |")
     w("")
     w("### Facet Verification Breakdown")
     w("")
     w("| Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |")
     w("|---|---:|---:|---|")
-    w(f"| **Facet 1: Lean 4 Formalization** | 74 derived + 2 partial | 21 missing | 1260 theorems across 54 modules |")
+    w(f"| **Facet 1: Lean 4 Formalization** | 74 derived + 2 partial | 21 missing | {total_lean_theorems} theorems across {total_lean_modules} modules |")
     w(f"| **Facet 2: Python Mechanization** | 75 derived + 10 owed | 12 missing | {unique_py_count} check scripts (all exit code 0) |")
-    w(f"| **Facet 3: Mathematical Prose** | 97 nodes (100%) | 0 missing | Pinned doc references across all nodes |")
+    w(f"| **Facet 3: Mathematical Prose** | {len(nodes)} nodes (100%) | 0 missing | Pinned doc references across all nodes |")
     w("")
     w("---")
     w("")
@@ -426,15 +429,15 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Do the Python check scripts execute cleanly with exit code 0?")
     w("3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?")
     w("")
-    w("- **`PERFECTED` (71 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python checks exit code 0, prose is complete, and zero open bridge obligations are required.")
-    w("- **`CONDITIONALLY_PERFECTED` (3 nodes: `DER-12`, `DER-22`, `DER-23`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`).")
-    w("- **`NON_PERFECTED` (23 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12`, `OWE-13`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).")
+    w(f"- **`PERFECTED` ({len(perfected_ids)} nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python checks exit code 0, prose is complete, and zero open bridge obligations are required.")
+    w(f"- **`CONDITIONALLY_PERFECTED` ({len(cond_perfected_ids)} nodes: `DER-12`, `DER-22`, `DER-23`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`).")
+    w(f"- **`NON_PERFECTED` ({len(non_perfected_ids)} nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12`, `OWE-13`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).")
     w("")
     w("---")
     w("")
-    w("## Section 1: Perfected Nodes (52 Nodes)")
+    w(f"## Section 1: Perfected Nodes ({len(perfected_ids)} Nodes)")
     w("")
-    w("The following 71 nodes possess complete, verified Lean 4 formalizations, executable Python mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:")
+    w(f"The following {len(perfected_ids)} nodes possess complete, verified Lean 4 formalizations, executable Python mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:")
     w("")
     w("| Node ID | Code | Layer | Lean 4 Module | Theorems | Python Check Script | Primary Prose Reference |")
     w("|---|---|---|---|---:|---|---|")
@@ -543,7 +546,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("")
     w("---")
     w("")
-    w("## Section 4: Comprehensive Master Table of All 78 DAG Nodes")
+    w(f"## Section 4: Comprehensive Master Table of All {len(nodes)} DAG Nodes")
     w("")
     w("| ID | Code | Bucket | Status Detail | Lean Module | Thms | Python Checks | Classification |")
     w("|---|---|---|---|---|---:|---|---|")
@@ -564,9 +567,9 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("## Section 5: Facet-by-Facet Deep Audit Findings")
     w("")
     w("### 5.1 Lean 4.33.0 Formalization Facet")
-    w("- **Total Modules Bound**: 54 Lean modules across `lean/*.lean` and `lean/WitnessedDifference/*.lean`.")
-    w("- **Total Theorems Audited**: 1260 theorems checked in constructive core Lean 4.33.0.")
-    w("- **Axiom Audit**: Verified `#print axioms` across all 54 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).")
+    w(f"- **Total Modules Bound**: {total_lean_modules} Lean modules across `lean/*.lean` and `lean/WitnessedDifference/*.lean`.")
+    w(f"- **Total Theorems Audited**: {total_lean_theorems} theorems checked in constructive core Lean 4.33.0.")
+    w(f"- **Axiom Audit**: Verified `#print axioms` across all {total_lean_modules} modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).")
     w("- **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.")
     w("- **Coverage**: 74 of 75 DERIVED nodes bind to verified Lean theorems. 2 OWED nodes (`OWE-02`, `OWE-09`) bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.")
     w("")
@@ -577,7 +580,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("- **Coverage**: 75 of 75 DERIVED nodes possess executable Python check scripts. 10 of 12 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.")
     w("")
     w("### 5.3 Mathematical Prose Facet")
-    w("- **Documentation Coverage**: 78 of 97 nodes (100%) bind to existing, verified Markdown documentation in `docs/*.md`, `research/*.md`, or `dag/README.md`.")
+    w(f"- **Documentation Coverage**: {len(nodes)} of {len(nodes)} nodes (100%) bind to existing, verified Markdown documentation in `docs/*.md`, `research/*.md`, or `dag/README.md`.")
     w("- **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.")
     w("")
     w("---")
