@@ -30,6 +30,8 @@ jobs:
     steps:
       - name: Check out the theorem source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
       - name: Build the dependency-free Lean module
         uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1
         with:
