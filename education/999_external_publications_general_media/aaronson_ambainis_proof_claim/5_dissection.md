@@ -2,7 +2,7 @@
 
 D. Turturean, *A proof of the Aaronson–Ambainis conjecture*, 6 November 2026, with a Lean 4 formalization (repository `physical-superintelligence/aaronson-ambainis`, commit `2a6ceaef`). The paper states that its proof was produced with AI models and that the author reviewed it and takes responsibility for it.
 
-**Verdict in one paragraph.** We went looking for the place where it fails. We did not find one. The Lean statement is the conjecture as Aaronson and Ambainis printed it, not a weaker cousin. The Lean source has no unfinished proof, no new axiom and no way around the kernel. We built it ourselves from source, and the main theorem rests only on the three standard axioms that every Mathlib proof uses. Every step of the argument that a computer can test on small cubes holds, and two of them hold with equality, so the tests are sharp enough to catch a false step. The argument does not run into any known obstruction; it replaces the one step of an earlier plan that was known to be false with a different, true statement. On this evidence the result holds. What remains open is ordinary: expert reading of the paper, which is under way, and better exponents.
+**Verdict in one paragraph.** We checked each place where a claim like this usually goes wrong, and found no problem. The Lean statement is the conjecture as Aaronson and Ambainis printed it, not a weaker variant. The Lean source has no unfinished proof, no new axiom and no way around the kernel. We built it ourselves from source, and the main theorem rests only on the three standard axioms that every Mathlib proof uses. Every step of the argument that a computer can test on small cubes holds, and two of them hold with equality, so the tests are sharp enough to catch a false step. The argument does not run into any known obstruction; it replaces the one step of an earlier plan that was known to be false with a different, true statement. On this evidence the result holds. What remains open is ordinary: expert reading of the paper, which is under way, and better exponents.
 
 Each claim below carries a tag saying what it rests on.
 
@@ -66,7 +66,7 @@ What a clean build and axiom list mean. They mean the Lean kernel accepted a pro
 
 ## 5. Known obstructions
 
-We looked for a reason the argument should fail.
+We asked whether any known result stands in the way of the argument.
 
 - **Is the bound too strong to be true?** No. The known lower examples need the exponent of the variance to be at least 2 (the average of $n$ bits: variance $1/n$, every influence $1/n^2$), and the bound must depend on $d$ (majority: variance 1, every influence below $1/\sqrt{n}$). The claimed $\mathrm{Var}^{5/2}/d^6$ respects both. (Witnessed: `lower_bound_examples`.)
 - **Does it lean on a false step?** The closest earlier plan, Lovett and Zhang (ITCS 2023), reduced the conjecture to an inequality about two sets with no influential variable (their Conjecture 37). The paper shows that inequality is false as stated, using the tribes function. We confirmed the tribes distance $1/w$ for width 2. The new proof does not use Conjecture 37. It uses the all-pairs inequality of link 3 instead, at every level at once. (Witnessed: `tribes_distance_one_over_w`. Supplied: that the tribes influences are small in Lovett–Zhang's sense.)
@@ -84,3 +84,5 @@ What would change our verdict: the build failing on a clean checkout; `#print ax
 ## 7. Bottom line
 
 The claim is strong and so is the evidence. The statement is right, the formal proof is complete, the argument avoids the known dead end, and every link we could test holds, two of them with equality. On the evidence, it stands.
+
+The author made this check easy. The repository states the theorem in a separate file that imports only Mathlib, ships an axiom report, and includes deliberately wrong solutions to show that its checker rejects them. Our work here only repeats those checks independently and adds small tests of each step. Any mistake in this write-up is ours, and we would be glad to hear of it.
