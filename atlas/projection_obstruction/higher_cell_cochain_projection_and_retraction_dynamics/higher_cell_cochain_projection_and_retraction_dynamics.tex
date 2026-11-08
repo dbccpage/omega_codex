@@ -81,6 +81,8 @@
 \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
 \setmonofont{lmmono10-regular.otf}[Scale=0.85]
 \setmathfont{latinmodern-math.otf}
+% Use the available backslash glyph for set difference on older TeX bundles.
+\AtBeginDocument{\renewcommand{\setminus}{\mathbin{\backslash}}}
 
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[margin=1in]{geometry}
@@ -1461,7 +1463,7 @@ For a declared bounded linear observation \(A\) with
 The observation codomain and norm must be fixed. If it is a finite normed cochain space and \(M\) is the declared linear subspace of repairable cochains, the quotient-distance function
 \(q(c)=\inf_{m\in M}\|c-m\|\) is 1-Lipschitz: the triangle inequality gives \(q(c)\le\|c-d\|+q(d)\) and the reversed bound. Consequently the same uncertainty radius controls the observed quotient mass. This does not identify the quantum residual with a coboundary; §5's observation map remains a required input. Nor does a positive product defect alone establish entanglement.
 
-The preceding estimate complements PO-033's correction-jump budget. A replacement of the approximate state by distance at most \(j_k\) consumes that amount in its trace-norm error ledger; the resulting product-defect uncertainty is at most \((k+1)j_k\). Exact admission of a rational Choi matrix and a numerical unitarity diagnostic have different meanings. Neither supplies a bound on an entire numerical trajectory without additional analysis.
+The preceding estimate complements the correction-jump budget derived in PO-000 §5.18. A replacement of the approximate state by distance at most \(j_\ell\) consumes that amount in its trace-norm error ledger; the resulting product-defect uncertainty is at most \((k+1)j_\ell\), where \(k\) still denotes the number of tensor factors. Exact admission of a rational Choi matrix and a numerical unitarity diagnostic have different meanings. Neither supplies a bound on an entire numerical trajectory without additional analysis.
 
 The analytic inequalities are written proofs, not new Lean declarations. \texttt{code/\allowbreak{}residual\_\allowbreak{}error\_\allowbreak{}budget.py} and its tests evaluate the resulting scalar intervals with exact fractions. The valid and near-miss records in \texttt{docs/\allowbreak{}residual\_\allowbreak{}error\_\allowbreak{}budget/\allowbreak{}} check supplied bounds only. The trace-norm facts used in the proof are standard; see \href{https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf}{Watrous, Chapters 1--2}.
 
@@ -1806,7 +1808,7 @@ These are stated as unfinished work.
   Distinguishes the closest product state from the product of marginals.
 \item
   Carroll, J. H. \emph{Projection Obstruction repository series}.
-  \href{https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/main/papers}{Repository collection}.
+  \href{https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/main/atlas/projection_obstruction}{Repository collection}.
   Related working papers motivate residual/cochain separation and
   projection-memory diagnostics. Their versions and deposition identities
   are not inferred from this package.
@@ -1814,14 +1816,14 @@ These are stated as unfinished work.
 
 \subsection{Supplemental formalization: uncertainty and correction (23 October 2026)}\label{supplemental-formalization-uncertainty-and-correction-23-october-2026}
 
-The standalone supplemental build \texttt{python tools/\allowbreak{}replay\_\allowbreak{}projection\_\allowbreak{}bounds.py}
+The standalone supplemental build \texttt{python tools/\allowbreak{}replay\_\allowbreak{}projection\_\allowbreak{}bounds.py -\allowbreak{}-\allowbreak{}mathlib PATH\_\allowbreak{}TO\_\allowbreak{}PREPARED\_\allowbreak{}MATHLIB}
 compiles \texttt{lean4/\allowbreak{}ProjectionBounds.lean} with Lean 4.35.0 and replays every named
 theorem in \texttt{lean4/\allowbreak{}ProjectionCensus.lean}. The 20-theorem result and exact source
 hashes are recorded in \texttt{lean4/\allowbreak{}projection\_\allowbreak{}axiom\_\allowbreak{}census.json}; the text axiom
 output is \texttt{lean4/\allowbreak{}projection\_\allowbreak{}axiom\_\allowbreak{}report.txt}. This supplements the existing
-census without replacing its historical scope. Dependencies, source pins and
-licenses are shipped in \texttt{lean4/\allowbreak{}projection\_\allowbreak{}vendor/\allowbreak{}}; no sibling paper or network
-fetch is needed. Only \texttt{propext}, \texttt{Quot.sound} and \texttt{Classical.choice} are allowed.
+census without replacing its historical scope. Dependencies are external and pinned in \texttt{lean4/\allowbreak{}projection\_\allowbreak{}dependencies.json}.
+Prepare the compiler and Mathlib cache as described in
+\texttt{docs/\allowbreak{}projection\_\allowbreak{}formalization.md}; the replay itself does not download dependencies. Only \texttt{propext}, \texttt{Quot.sound} and \texttt{Classical.choice} are allowed.
 
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
@@ -1856,10 +1858,5 @@ prove the density-matrix tensor/partial-trace estimates, or certify numerical
 integration in this supplement. Those statements remain written analytic
 premises. The new bounds do not turn a supplied error radius into an observed
 or statistically justified radius.
-
-Three compiled examples check the exact allowed budget, a strictly excessive
-budget, and a rate completely explained by uncertainty. The companion Python
-examples test exact arithmetic on supplied budgets; the fresh Lean replay
-checks the general implications above.
 
 \end{document}

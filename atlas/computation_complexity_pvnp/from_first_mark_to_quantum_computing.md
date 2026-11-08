@@ -26,7 +26,7 @@ Binary coding of marks also does not automatically preserve every operational
 or time-cost property of a rewriting implementation.
 
 Sources: [the detailed proofs](computation_proofs.md#1-rewriting-over-marks-and-turing-machines),
-[the machine research record](../../dag/research/genesis_to_universal_computation.md),
+[the machine research record](../../dag/derivations/29_computation/genesis_to_universal_computation.md),
 and [Mathlib's evaluator construction](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/TuringMachine/ToPartrec.html).
 
 ## 2. The extra step from computability to complexity
@@ -107,7 +107,7 @@ product. This embeds the classical reversible circuit in a supplied quantum
 model. It does not force that model: phases, linear superposition, tensor
 products and the probability rule are new premises. The graph connects this
 step to the conditional Hilbert and tensor results and to
-[quantum information](../../dag/derivations/13_finite_qm_information/QUANTUM_INFORMATION.md).
+[quantum information](../../dag/derivations/13_finite_qm_information/quantum_information.md).
 
 ## 6. Quantum circuits and BQP
 

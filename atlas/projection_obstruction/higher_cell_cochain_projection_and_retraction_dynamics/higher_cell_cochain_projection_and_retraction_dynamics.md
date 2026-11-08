@@ -1316,7 +1316,7 @@ $$
 The observation codomain and norm must be fixed. If it is a finite normed cochain space and $M$ is the declared linear subspace of repairable cochains, the quotient-distance function
 $q(c)=\inf_{m\in M}\|c-m\|$ is 1-Lipschitz: the triangle inequality gives $q(c)\le\|c-d\|+q(d)$ and the reversed bound. Consequently the same uncertainty radius controls the observed quotient mass. This does not identify the quantum residual with a coboundary; §5's observation map remains a required input. Nor does a positive product defect alone establish entanglement.
 
-The preceding estimate complements PO-033's correction-jump budget. A replacement of the approximate state by distance at most $j_k$ consumes that amount in its trace-norm error ledger; the resulting product-defect uncertainty is at most $(k+1)j_k$. Exact admission of a rational Choi matrix and a numerical unitarity diagnostic have different meanings. Neither supplies a bound on an entire numerical trajectory without additional analysis.
+The preceding estimate complements the correction-jump budget derived in PO-000 §5.18. A replacement of the approximate state by distance at most $j_\ell$ consumes that amount in its trace-norm error ledger; the resulting product-defect uncertainty is at most $(k+1)j_\ell$, where $k$ still denotes the number of tensor factors. Exact admission of a rational Choi matrix and a numerical unitarity diagnostic have different meanings. Neither supplies a bound on an entire numerical trajectory without additional analysis.
 
 The analytic inequalities are written proofs, not new Lean declarations. `code/residual_error_budget.py` and its tests evaluate the resulting scalar intervals with exact fractions. The valid and near-miss records in `docs/residual_error_budget/` check supplied bounds only. The trace-norm facts used in the proof are standard; see [Watrous, Chapters 1–2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf).
 
@@ -1634,7 +1634,7 @@ These are stated as unfinished work.
    [Primary manuscript](https://arxiv.org/abs/1307.3953).
    Distinguishes the closest product state from the product of marginals.
 5. Carroll, J. H. *Projection Obstruction repository series*.
-   [Repository collection](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/main/papers).
+   [Repository collection](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/main/atlas/projection_obstruction).
    Related working papers motivate residual/cochain separation and
    projection-memory diagnostics. Their versions and deposition identities
    are not inferred from this package.
@@ -1642,14 +1642,14 @@ These are stated as unfinished work.
 
 ## Supplemental formalization: uncertainty and correction (23 October 2026)
 
-The standalone supplemental build `python tools/replay_projection_bounds.py`
+The standalone supplemental build `python tools/replay_projection_bounds.py --mathlib PATH_TO_PREPARED_MATHLIB`
 compiles `lean4/ProjectionBounds.lean` with Lean 4.35.0 and replays every named
 theorem in `lean4/ProjectionCensus.lean`. The 20-theorem result and exact source
 hashes are recorded in `lean4/projection_axiom_census.json`; the text axiom
 output is `lean4/projection_axiom_report.txt`. This supplements the existing
-census without replacing its historical scope. Dependencies, source pins and
-licenses are shipped in `lean4/projection_vendor/`; no sibling paper or network
-fetch is needed. Only `propext`, `Quot.sound` and `Classical.choice` are allowed.
+census without replacing its historical scope. Dependencies are external and pinned in `lean4/projection_dependencies.json`.
+Prepare the compiler and Mathlib cache as described in
+`docs/projection_formalization.md`; the replay itself does not download dependencies. Only `propext`, `Quot.sound` and `Classical.choice` are allowed.
 
 | Bound | Lean result | Explicit premise retained |
 |---|---|---|
@@ -1669,8 +1669,3 @@ prove the density-matrix tensor/partial-trace estimates, or certify numerical
 integration in this supplement. Those statements remain written analytic
 premises. The new bounds do not turn a supplied error radius into an observed
 or statistically justified radius.
-
-Three compiled examples check the exact allowed budget, a strictly excessive
-budget, and a rate completely explained by uncertainty. The companion Python
-examples test exact arithmetic on supplied budgets; the fresh Lean replay
-checks the general implications above.

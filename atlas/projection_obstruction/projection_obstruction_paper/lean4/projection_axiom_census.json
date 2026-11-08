@@ -1,14 +1,48 @@
 {
-  "schema_version": 1,
-  "date": "2026-10-23",
+  "schema_version": 2,
   "toolchain": "leanprover/lean4:v4.35.0",
   "sources": {
     "lean4/ProjectionBounds.lean": "ff223ed9e8d9634331679157652d9e670889449a14e06f8150bb42577b686102",
     "lean4/ProjectionCensus.lean": "fc22af900d3e43a905cd75b1e264b7b49521b88edf2a35cec0895efe27b0a081",
-    "lean4/projection_vendor/lakefile.lean": "13e31b7e7443f1c0d8b65fa0e6fd4f6c53e8e755ddd07fcad34e02f0e89138de",
-    "lean4/projection_vendor/manifest.json": "1c491c2ed00d1bbb33503af463192fcb2f7c950d828b79ff94b28ac90ebae86c",
-    "lean4/projection_vendor/dependencies.tar.gz": "b8f03d2771f923a28b63a30ee82f72413fdf679ce249620a3fae2756ef78f894",
-    "lean4/projection_lakefile.lean": "1cfff26c0dc9994556fc0a04470c53438d0a8a305d42664ef0953ccadde712ed"
+    "lean4/projection_dependencies.json": "db07a49f4dd32d12b05fb798578812c8013404c2a7c222e68aead17bd8c2711a",
+    "tools/replay_projection_bounds.py": "49e7af59aae14a146124ad92cc3738885b29f797c1ffc7adebc45743720b7597"
+  },
+  "dependencies": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "packages": {
+      "mathlib": {
+        "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "url": "https://github.com/leanprover-community/mathlib4"
+      },
+      "plausible": {
+        "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+        "url": "https://github.com/leanprover-community/plausible"
+      },
+      "LeanSearchClient": {
+        "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+        "url": "https://github.com/leanprover-community/LeanSearchClient"
+      },
+      "importGraph": {
+        "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+        "url": "https://github.com/leanprover-community/import-graph"
+      },
+      "proofwidgets": {
+        "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+        "url": "https://github.com/leanprover-community/ProofWidgets4"
+      },
+      "aesop": {
+        "rev": "4a174c490d8707121c4a9290800489f105d85e07",
+        "url": "https://github.com/leanprover-community/aesop"
+      },
+      "Qq": {
+        "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+        "url": "https://github.com/leanprover-community/quote4"
+      },
+      "batteries": {
+        "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+        "url": "https://github.com/leanprover-community/batteries"
+      }
+    }
   },
   "declarations": {
     "ProjectionBounds.lowerRate_le": [
@@ -114,6 +148,8 @@
   },
   "count": 20,
   "fresh_compilation": true,
-  "custom_axioms": [],
-  "scope": "Real scalar and normed-carrier bounds. Continuous evolution, tensor step bounds and validated numerical enclosures remain explicit premises."
+  "scope": "Real scalar and normed-carrier implications. Continuous evolution, tensor step bounds and validated numerical enclosures remain premises.",
+  "report_sha256": "f5ebbf80109d048ed17eb03a646adc7966ec42f5bbd3ecfd5cb0478d2003e7c8",
+  "compiler_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "recorded_at_utc": "2026-11-05T23:29:43.079399+00:00"
 }

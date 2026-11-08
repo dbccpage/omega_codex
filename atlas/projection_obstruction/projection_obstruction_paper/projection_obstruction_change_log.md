@@ -1,9 +1,9 @@
 # Change Log — PO-000: Projection Obstruction Anchor
 
 **Paper:** `PO-000`
-**Canonical manuscript/release version:** `v6.9.18`
+**Canonical manuscript/release version:** `v6.9.20`
 **Python code version:** `6.9.6`
-**Legacy filename:** `projection_obstruction_paper_v5_6.md`
+**Legacy filename:** `000_projection_obstruction_v5_6.md`
 **Status:** Canonical repository changelog
 **Date:** 2026-10-14
 
@@ -134,7 +134,7 @@ mathematical result, full-profile certification, or external publication.
   No primitive-to-QM reconstruction or external deposit is claimed.
 - Decoupled the exploratory zero-container relational spacetime, emergent Lorentz causality,
   and Regge holonomy research program into dedicated standalone paper package
-  `035_zero_container_relational_spacetime_and_witness_holonomy`.
+  `zero_container_relational_spacetime_and_witness_holonomy`.
 - Restored `projection_obstruction.md` strictly to its core mathematical physics scope:
   short-time projection obstruction, boundary tangent-cone geometry, and Lieb-Robinson
   Duhamel prediction bounds.
@@ -1235,7 +1235,7 @@ claim status, or claim ID changed.
   the actual tree — v6.3, the real paper title and filenames, the real
   notebook names, `code/` + `code/tests/` layout (the advertised `src/po000/`
   and root `tests/` directories do not exist), current programme key
-  `002_projection_obstruction`, and dead links removed. `pyproject.toml`
+  `projection_obstruction`, and dead links removed. `pyproject.toml`
   version set to 6.3.0 and its pytest/packaging configuration pointed at
   directories that exist.
 
@@ -1331,7 +1331,7 @@ Author-invoked final artifact build (; no Zenodo mint).
 - **Structural release verify:**
   `verify_po000_release.py --no-python-gates` on the staging root — **pass**
   (required files, SHA256SUMS, independent certificate verifier). Full
-  Python gates (ruff/mypy/`-m poprojection_obstruction_paper.artifact_bundle`)
+  Python gates (ruff/mypy/`-m po000_projection_obstruction.artifact_bundle`)
   remain pre-existing package-layout debt, not a PDF/tex failure.
 - **Receipts:** `publication_hashes` now include pdf/tex/metadata when present
   (`code/replay.py`) so `verify_certificate.py` stays closed after build.
@@ -1418,7 +1418,7 @@ compliance §5a under which claim-ID ownership was discharged by an in-paper ind
 
 **Declined, with reasons.**
 
-- *"Rebuild the mathematical spine."* No `projection_obstruction_paper_math_spine.md`
+- *"Rebuild the mathematical spine."* No `000_projection_obstruction_math_spine.md`
   exists in this programme, and the release archive contains no spine file. The critique
   of that artifact is sound in itself — $n_\Pi=I-\Pi$ does collapse the three residuals
   this paper separates, and $[H_e,n_\Pi]$ is undefined for nonlinear $\Pi$ — but no such
@@ -1450,7 +1450,7 @@ compliance §5a under which claim-ID ownership was discharged by an in-paper ind
 
 ## v5.8 (2026-07-25) — Projection Obstruction Programme Normalization
 
-- Standardized primary paper identity as `PO-000 — Projection Obstruction Anchor: Product Projections and Exact Short-Time Defect Bounds` (canonical version: `v5.8`, legacy file: `projection_obstruction_paper_v5_6.md`).
+- Standardized primary paper identity as `PO-000 — Projection Obstruction Anchor: Product Projections and Exact Short-Time Defect Bounds` (canonical version: `v5.8`, legacy file: `000_projection_obstruction_v5_6.md`).
 - Consolidated in-body revision history into this companion change log.
 - Fenced Section 7.4 fiber-projection LGGR material as a companion observer theorem.
 - Registered open obligation S1 (Product-Retraction Nondegeneracy Theorem for nonconstant derivative hypothesis in Theorem 3.1).

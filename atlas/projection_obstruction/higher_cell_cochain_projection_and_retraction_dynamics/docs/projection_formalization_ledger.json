@@ -25,6 +25,6 @@
   ],
   "scope": "Real/normed inequalities under explicit analytic and physical premises",
   "census": "lean4/projection_axiom_census.json",
-  "replay": "python tools/replay_projection_bounds.py",
+  "replay": "python tools/replay_projection_bounds.py --mathlib PATH_TO_PREPARED_MATHLIB",
   "no_custom_axioms": true
 }

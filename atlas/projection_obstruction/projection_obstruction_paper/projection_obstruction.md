@@ -69,19 +69,19 @@ This paper connects to six main lines of research:
 
 ### 1.2 Research Series and Sibling Packages
 
-To keep the present paper focused on quantum lattice dynamics, local correlation bounds, and physical visibility gaps, specialized and background developments are coordinated with companion packages in the `002_projection_obstruction` series and `coda_atlas`:
+To keep the present paper focused on quantum lattice dynamics, local correlation bounds, and physical visibility gaps, specialized and background developments are coordinated with companion packages in the `projection_obstruction` series and `coda_atlas`:
 
 | Sibling Paper / Package | Formal Title & Version / Commit | Source | Key Anchors | Results used & Scope |
 |---|---|---|---|---|
-| **PO-001** | *From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects* (v2.0.0) | `002_projection_obstruction/001_from_covering_edge_descent...` | Theorem 2.1, §3 | Saturated-chain presheaves, degree-2 composition curvature cochains $K_{c,b,a}$, and operator cocycle coboundaries. |
-| **PO-006 (GS-003)** | *Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds* (v0.4.0) | `002_projection_obstruction/006_vector_and_quantum_observer_geometries` | §§2–4 | Non-scalar observer geometries, Schatten-norm operator bounds, dual witness certificates, and phase metrics. |
-| **PO-007 (GS-001)** | *M-Compatible Gauge Classification for Banach Presheaf Coboundaries: The $\ell^1$ Maximal-Symmetry Endpoint* (v4.7.0) | `002_projection_obstruction/007_m_compatible_gauge_classification` | Theorem 2.2, §3 | $M$-compatible gauge classification for Banach presheaves; maximal linear symmetry selecting weighted $\ell^1$. |
-| **PO-008 (GS-002)** | *SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local $\ell^2$ Selection and Outer $\ell^1$ Aggregation* (v2.0.0) | `002_projection_obstruction/008_so_k_invariant_gauge_classification` | Theorem 1.1, §§2–3 | $SO(k)$-invariant gauge rigidity on Euclidean stalks; local $\ell^2$ selection with outer $\ell^1$ aggregation. |
-| **PO-009 (GS-000)** | *Coordinate-Wise Additivity and Local $\ell^1$ Gauge Selection* (v6.1.1) | `002_projection_obstruction/009_coordinate_wise_additivity` | Theorems 1–3, §2 | Coordinate-wise additivity and local $\ell^1$ gauge selection on finite graph cochains. |
-| **PO-033** | *Certified Adaptive Quantum Dynamics from Projection Residuals* (v1.0.1) | `002_projection_obstruction/033_certified_adaptive_quantum_dynamics` | §3, §4, Claims PO033-C1–C6 | Conditional analytic bounds and uncertified adaptive cluster prototype (`HEURISTIC_UNCERTIFIED`); Lean scope is conditional finite-sum inequalities over an abstract carrier (`Nat`/`Int`). Validated continuous-time ODE integration and conservative quadrature remain open work. |
-| **PO-034** | *Higher-Cell Product Retractions, Simplicial Cochains, and Finite Retraction Dynamics* (v0.1.0) | `002_projection_obstruction/034_higher_cell_cochain_projection...` | §2, §3, Theorems 4.1–4.3 | Higher-cell product retractions, oblique projectors, simplicial cochain dynamics, and finite-dilation Taylor estimates. |
-| **PO-035** | *Zero-Container Relational Spacetime, Emergent Lorentz Causality, and Witness Holonomy* (v0.1.0) | `002_projection_obstruction/035_zero_container_relational_spacetime...` | §§2–7, Claims RC-01–RC-10 | Defect 4-current conservation ($\partial_\mu J^\mu=0$), discrete relational spacetime, and witness holonomy. |
-| **Finite QM** | *Finite Quantum Mechanics: Operational Jordan--Lie Foundations, Canonical Traces, and Central Purification* (v0.55.0) | `F004_papers/006_finite_qm` | §§13.5–13.8, Claim FQM-13.8 | Operational Jordan--Lie foundations, character cancellation on the sign cube, positive Bell cone extensions, and central-sector purification obstructions (former Appendix E). |
+| **PO-001** | *From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects* (v2.0.0) | `projection_obstruction/001_from_covering_edge_descent...` | Theorem 2.1, §3 | Saturated-chain presheaves, degree-2 composition curvature cochains $K_{c,b,a}$, and operator cocycle coboundaries. |
+| **PO-006 (GS-003)** | *Vector and Quantum Observer Geometries: Gauge Relativity and Trace Metric Bounds* (v0.4.0) | `projection_obstruction/vector_and_quantum_observer_geometries` | §§2–4 | Non-scalar observer geometries, Schatten-norm operator bounds, dual witness certificates, and phase metrics. |
+| **PO-007 (GS-001)** | *M-Compatible Gauge Classification for Banach Presheaf Coboundaries: The $\ell^1$ Maximal-Symmetry Endpoint* (v4.7.0) | `projection_obstruction/m_compatible_gauge_classification` | Theorem 2.2, §3 | $M$-compatible gauge classification for Banach presheaves; maximal linear symmetry selecting weighted $\ell^1$. |
+| **PO-008 (GS-002)** | *SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local $\ell^2$ Selection and Outer $\ell^1$ Aggregation* (v2.0.0) | `projection_obstruction/so_k_invariant_gauge_classification` | Theorem 1.1, §§2–3 | $SO(k)$-invariant gauge rigidity on Euclidean stalks; local $\ell^2$ selection with outer $\ell^1$ aggregation. |
+| **PO-009 (GS-000)** | *Coordinate-Wise Additivity and Local $\ell^1$ Gauge Selection* (v6.1.1) | `projection_obstruction/coordinate_wise_additivity` | Theorems 1–3, §2 | Coordinate-wise additivity and local $\ell^1$ gauge selection on finite graph cochains. |
+| **PO-033** | *Certified Adaptive Quantum Dynamics from Projection Residuals* (v1.0.1) | `projection_obstruction/certified_adaptive_quantum_dynamics` | §3, §4, Claims PO033-C1–C6 | Conditional analytic bounds and uncertified adaptive cluster prototype (`HEURISTIC_UNCERTIFIED`); Lean scope is conditional finite-sum inequalities over an abstract carrier (`Nat`/`Int`). Validated continuous-time ODE integration and conservative quadrature remain open work. |
+| **PO-034** | *Higher-Cell Product Retractions, Simplicial Cochains, and Finite Retraction Dynamics* (v0.1.0) | `projection_obstruction/034_higher_cell_cochain_projection...` | §2, §3, Theorems 4.1–4.3 | Higher-cell product retractions, oblique projectors, simplicial cochain dynamics, and finite-dilation Taylor estimates. |
+| **PO-035** | *Zero-Container Relational Spacetime, Emergent Lorentz Causality, and Witness Holonomy* (v0.1.0) | `projection_obstruction/035_zero_container_relational_spacetime...` | §§2–7, Claims RC-01–RC-10 | Defect 4-current conservation ($\partial_\mu J^\mu=0$), discrete relational spacetime, and witness holonomy. |
+| **Finite QM** | *Finite Quantum Mechanics: Operational Jordan--Lie Foundations, Canonical Traces, and Central Purification* (v0.55.0) | `papers/finite_quantum_mechanics` | §§13.5–13.8, Claim FQM-13.8 | Operational Jordan--Lie foundations, character cancellation on the sign cube, positive Bell cone extensions, and central-sector purification obstructions (former Appendix E). |
 | *Archived Monograph Material* | *Projection Obstruction for Factorized States* (pre-streamlining monograph) | Commits `90e6231546` / `d44f760555`; code: `code/retraction_geometry.py` | Former §§3.4–3.14, Appendix D | Banach graph charts, shear retractions, parameter-chart transitions, bounded-left-inverse failure lemmas, and conditional extension reductions (omitted from the 69-page edition). |
 
 Every theorem in §§5--7 of the present paper is self-contained under its declared Hilbert-space and interaction-graph premises.
@@ -396,7 +396,7 @@ section settles it.
 
 Theorem 4.2 does not assert that every useful diagnostic on a graph must be an $\ell^1$ sum, nor that the trace norm is uniquely selected by completely positive trace-preserving (CPTP) monotonicity alone. Rather, it shows that finite replica additivity (RE3) decomposes a global diagnostic into singleton contributions, and singleton calibration (RE5) identifies each singleton contribution with the chosen local gauge.
 
-*Related framework connections.* The complete transformation-monoid gauge classification, the $SO(k)$-invariance rigidity on Euclidean stalks, and the one-axiom-drop independence countermodels (including `l2_combination_not_additive` and `doubled_sum_not_calibrated` in `lean4/po000_l005_weighted_hierarchy.lean`) are established in companion packages **PO-007** (`007_m_compatible_gauge_classification`), **PO-008** (`008_so_k_invariant_gauge_classification`), and **PO-009** (`009_coordinate_wise_additivity`). Linear measurement dimension counting on repair subspaces is established in the finite obstruction calculus of **PO-001**.
+*Related framework connections.* The complete transformation-monoid gauge classification, the $SO(k)$-invariance rigidity on Euclidean stalks, and the one-axiom-drop independence countermodels (including `l2_combination_not_additive` and `doubled_sum_not_calibrated` in `lean4/po000_l005_weighted_hierarchy.lean`) are established in companion packages **PO-007** (`m_compatible_gauge_classification`), **PO-008** (`so_k_invariant_gauge_classification`), and **PO-009** (`coordinate_wise_additivity`). Linear measurement dimension counting on repair subspaces is established in the finite obstruction calculus of **PO-001**.
 
 ---
 
@@ -2204,7 +2204,7 @@ A numerical residual and an error enclosure have different roles. Suppose the hy
 $$
 D(t)\ge \nu t-Kt^2\qquad(0\le t\le T),
 $$
-where $K\ge0$, and suppose an independently validated computation gives
+where $\nu,K\ge0$, and suppose an independently validated computation gives
 $|\widehat\nu-\nu|\le\eta$ with $\widehat\nu,\eta\ge0$.
 Set $\nu_-:=\max(0,\widehat\nu-\eta)$. Then
 $$
@@ -2226,9 +2226,16 @@ h_{\rm safe}=\begin{cases}
 H,&r=0.
 \end{cases}
 $$
-If $e+j>\varepsilon$, the bound licenses no interval, including duration zero. Exhausting this sufficient budget does not prove that the actual error has crossed the target: cancellations may make the bound loose. PO-033 §3.5 gives the piecewise Duhamel proof and accounts for each jump. PO-034 §4.3 propagates state uncertainty through the product retraction and its declared observation map.
+If $e+j>\varepsilon$, the bound licenses no interval, including duration zero. Exhausting this sufficient budget does not prove that the actual error has crossed the target: cancellations may make the bound loose. PO-034 §4.3 propagates state uncertainty through the product retraction and its declared observation map.
 
-These distinctions matter for the accompanying RSI runtime experiment. A computed tiny negative Choi eigenvalue can be an eigensolver artifact, whereas a genuinely negative binary-rational Choi direction must still be refused. Likewise, an approximate Hamiltonian propagator may be useful as a numerical diagnostic while failing exact unitary admission. An accepted diagnostic, a state enclosure and a bound on the actual trajectory defect remain separate inputs. The extension uses the established a posteriori perspective of [Zoufal, Sutter and Woerner](https://arxiv.org/abs/2108.00022v2); the present jump and scalar-budget consequences are derived above and in PO-033.
+**Correction-jump derivation.** On each interval between finitely many correction times $t_\ell$, let the approximate density path $\widetilde\rho$ be absolutely continuous and define its actual defect $R=\dot{\widetilde\rho}-\mathcal L_t\widetilde\rho$. Assume the exact linear propagator $U(t,s)$ is trace-norm contractive on the Hermitian differences concerned, and that the defect has an integrable norm. A jump $J_\ell=\widetilde\rho(t_\ell^+)-\widetilde\rho(t_\ell^-)$ changes $\Delta=\rho-\widetilde\rho$ by $-J_\ell$. Applying variation of constants on each interval and composing the propagators gives
+$$
+\Delta(t)=U(t,0)\Delta(0)-\int_0^t U(t,s)R(s)\,ds
+-\sum_{0<t_\ell\le t}U(t,t_\ell)J_\ell.
+$$
+Here the final value is the post-correction value if $t$ is a jump time. Taking norms yields $\|\Delta(t)\|_1\le\|\Delta(0)\|_1+\int_0^t\|R(s)\|_1\,ds+\sum_\ell\|J_\ell\|_1$. Thus the scalar budget above follows from $\|\Delta(0)\|_1\le e$, a validated bound $\int_0^h\|R(s)\|_1\,ds\le rh+j_{\rm integration}$, and $\sum_\ell\|J_\ell\|_1\le j_{\rm jump}$ with $j=j_{\rm integration}+j_{\rm jump}$. These are assumptions on the actual numerical path, not on a sampled ideal tangent field. An initial-time correction is included in $e$ or as an explicitly counted jump. $\square$
+
+These distinctions also apply to channel diagnostics. A computed tiny negative Choi eigenvalue can be an eigensolver artifact, whereas a genuinely negative binary-rational Choi direction must still be refused. Likewise, an approximate Hamiltonian propagator may be useful as a numerical diagnostic while failing exact unitary admission. An accepted diagnostic, a state enclosure and a bound on the actual trajectory defect remain separate inputs. The extension uses the established a posteriori perspective of [Zoufal, Sutter and Woerner](https://arxiv.org/abs/2108.00022v2); the present jump and scalar-budget consequences are derived above.
 
 ## 6. Worked Examples
 
@@ -3287,16 +3294,16 @@ claims.
 
 Discrete protected history carriers, partition refinement quotients, joint future sufficiency, and positive Bell extensions are developed in companion packages:
 
-- **Finite QM** (`F004_papers/006_finite_qm`, §13.8) develops the operational quantum realization, character cancellation on the sign cube, and the separation between linear gluing, support gluing, and positive Bell cone extensions.
-- **PO-035** (`002_projection_obstruction/035_zero_container_relational_spacetime...`) establishes defect 4-current conservation and relational spacetime holonomy.
+- **Finite QM** (`papers/finite_quantum_mechanics`, §13.8) develops the operational quantum realization, character cancellation on the sign cube, and the separation between linear gluing, support gluing, and positive Bell cone extensions.
+- **PO-035** (`projection_obstruction/035_zero_container_relational_spacetime...`) establishes defect 4-current conservation and relational spacetime holonomy.
 
 ## Appendix A: Modular Architecture & Sibling Directory
 
 To maintain focus on quantum lattice dynamics, local correlation bounds, and observer visibility, foundational manifold chart constructions and companion developments are coordinated across the research series:
 
 1. **Decoupled Banach Chart Formulations:** The full hierarchy of Banach-manifold chart-derivative formulas, vertical shear retractions, parameter-chart transitions, and bounded left-inverse failure criteria (formerly Lemmas 3.4–3.14 and Examples 3.4–3.14) is omitted from this 69-page edition. These results are preserved in archived monograph revisions `90e6231546` / `d44f760555` and verified by symbolics in `code/retraction_geometry.py`.
-2. **Operational Quantum Foundations:** The operational Jordan--Lie reconstruction, positive cone characterizations, canonical trace witnesses, and central-sector purification obstructions (formerly Appendix E) are imported from companion package `Finite QM` (`F004_papers/006_finite_qm`, §13.8) and formalized in `lean4/Po000JordanLie.lean` and `lean4/Po000JordanTrace.lean`.
-3. **Coordinated Sibling Packages:** Sibling packages in the `002_projection_obstruction` series and `coda_atlas` are listed in the Authoritative Sibling Reference Table in §1.2.
+2. **Operational Quantum Foundations:** The operational Jordan--Lie reconstruction, positive cone characterizations, canonical trace witnesses, and central-sector purification obstructions (formerly Appendix E) are imported from companion package `Finite QM` (`papers/finite_quantum_mechanics`, §13.8) and formalized in `lean4/Po000JordanLie.lean` and `lean4/Po000JordanTrace.lean`.
+3. **Coordinated Sibling Packages:** Sibling packages in the `projection_obstruction` series and `coda_atlas` are listed in the Authoritative Sibling Reference Table in §1.2.
 
 ---
 
@@ -3442,14 +3449,14 @@ No external funding. No conflicts of interest.
 
 ## Supplemental formalization: uncertainty and correction (23 October 2026)
 
-The standalone supplemental build `python tools/replay_projection_bounds.py`
+The standalone supplemental build `python tools/replay_projection_bounds.py --mathlib PATH_TO_PREPARED_MATHLIB`
 compiles `lean4/ProjectionBounds.lean` with Lean 4.35.0 and replays every named
 theorem in `lean4/ProjectionCensus.lean`. The 20-theorem result and exact source
 hashes are recorded in `lean4/projection_axiom_census.json`; the text axiom
 output is `lean4/projection_axiom_report.txt`. This supplements the existing
-census without replacing its historical scope. Dependencies, source pins and
-licenses are shipped in `lean4/projection_vendor/`; no sibling paper or network
-fetch is needed. Only `propext`, `Quot.sound` and `Classical.choice` are allowed.
+census without replacing its historical scope. Dependencies are external and pinned in `lean4/projection_dependencies.json`.
+Prepare the compiler and Mathlib cache as described in
+`docs/projection_formalization.md`; the replay itself does not download dependencies. Only `propext`, `Quot.sound` and `Classical.choice` are allowed.
 
 | Bound | Lean result | Explicit premise retained |
 |---|---|---|
@@ -3469,8 +3476,3 @@ prove the density-matrix tensor/partial-trace estimates, or certify numerical
 integration in this supplement. Those statements remain written analytic
 premises. The new bounds do not turn a supplied error radius into an observed
 or statistically justified radius.
-
-Three compiled examples check the exact allowed budget, a strictly excessive
-budget, and a rate completely explained by uncertainty. The companion Python
-examples test exact arithmetic on supplied budgets; the fresh Lean replay
-checks the general implications above.

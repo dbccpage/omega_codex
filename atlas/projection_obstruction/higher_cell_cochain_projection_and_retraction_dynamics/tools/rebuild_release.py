@@ -220,7 +220,7 @@ def _write_archive_entries(
             raise ValueError(f"hash changed while building archive: {relative}")
         info = zipfile.ZipInfo(f"{package.name}/{relative}", date_time=zip_date)
         info.create_system = 3
-        info.compress_type = zipfile.ZIP_STORED if relative.endswith(".tar.gz") else zipfile.ZIP_DEFLATED
+        info.compress_type = zipfile.ZIP_DEFLATED
         info.external_attr = 0o100644 << 16
         archive.writestr(info, data, compresslevel=9)
 

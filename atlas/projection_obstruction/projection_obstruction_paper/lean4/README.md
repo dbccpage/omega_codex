@@ -63,10 +63,10 @@ The Pauli checks are examples, not classification certificates.
 
 ## Historical mirror and build reports
 
-**Package mirror:** `coda_atlas/F004_papers/002_projection_obstruction/projection_obstruction_paper/lean4/`
+**Package mirror:** `atlas/papers/projection_obstruction/projection_obstruction_paper/lean4/`
 
 An earlier revision of this line named
-`coda_university/.../published_papers/002_projection_obstruction/projection_obstruction_paper/lean4/`.
+`coda_university/.../published_papers/projection_obstruction/projection_obstruction_paper/lean4/`.
 **Withdrawn** 2026-09-03: no `published_papers` tree exists anywhere in the
 repository, so that pointer resolved to nothing. The path above is where the
 package actually is.

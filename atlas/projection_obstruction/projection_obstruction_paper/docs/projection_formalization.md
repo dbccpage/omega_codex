@@ -1,14 +1,39 @@
+## Replaying the supplemental bounds
+
+Install Lean 4.35.0 and prepare a Mathlib checkout at
+`56a005855ea17e0b0958f73ec801ae140b0a1679` with its compiled cache and
+pinned dependencies. Dependency revisions and upstream URLs are listed in
+`lean4/projection_dependencies.json`. The standard Mathlib setup uses
+`lake exe cache get`; see the [Lean project setup](https://leanprover-community.github.io/install/project.html).
+That preparation can require network access and disk space. Dependencies are
+not bundled in this paper package.
+
+From this package run:
+
+```text
+python tools/replay_projection_bounds.py --mathlib PATH_TO_PREPARED_MATHLIB
+python tools/replay_projection_bounds.py --verify-receipt
+```
+
+The first command compiles only the two supplemental source files in a temporary
+directory, rejects incomplete, duplicate or nonstandard axiom reports, and
+compares the result with the recorded receipt. It does not download or build
+dependencies. Set `PROJECTION_MATHLIB` to the same path for `verify_deposit.py`.
+The second command checks source/report bindings without invoking Lean and
+explicitly reports that it did not perform a fresh compilation. Cached imported
+Lean objects and the pinned compiler remain part of the replay trust boundary.
+
 
 ## Supplemental formalization: uncertainty and correction (23 October 2026)
 
-The standalone supplemental build `python tools/replay_projection_bounds.py`
+The standalone supplemental build `python tools/replay_projection_bounds.py --mathlib PATH_TO_PREPARED_MATHLIB`
 compiles `lean4/ProjectionBounds.lean` with Lean 4.35.0 and replays every named
 theorem in `lean4/ProjectionCensus.lean`. The 20-theorem result and exact source
 hashes are recorded in `lean4/projection_axiom_census.json`; the text axiom
 output is `lean4/projection_axiom_report.txt`. This supplements the existing
-census without replacing its historical scope. Dependencies, source pins and
-licenses are shipped in `lean4/projection_vendor/`; no sibling paper or network
-fetch is needed. Only `propext`, `Quot.sound` and `Classical.choice` are allowed.
+census without replacing its historical scope. Dependencies are external and pinned in `lean4/projection_dependencies.json`.
+Prepare the compiler and Mathlib cache as described in
+`docs/projection_formalization.md`; the replay itself does not download dependencies. Only `propext`, `Quot.sound` and `Classical.choice` are allowed.
 
 | Bound | Lean result | Explicit premise retained |
 |---|---|---|

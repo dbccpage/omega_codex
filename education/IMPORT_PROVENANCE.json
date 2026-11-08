@@ -194,7 +194,8 @@
         "path": "education/genesis_primitives/archive/genesis_pre_2026-10-09.md",
         "source_path": "education/001_oegen/archive/genesis_pre_2026-10-09.md",
         "source_sha256": "0d098004a566c40656af6035d6e66ff13f7e873b11966677df080686a1b29cf9",
-        "sha256": "f6f657fa8bcfdf93fe92ce1f055c70c4f914ebdc47b200560dd14b105990bab2"
+        "sha256": "f6f657fa8bcfdf93fe92ce1f055c70c4f914ebdc47b200560dd14b105990bab2",
+        "removed": "2026-11-06: the archive folder was removed (repository typing epic, story S11)"
       },
       {
         "path": "education/genesis_primitives/code/README.md",
@@ -2392,1468 +2393,1500 @@
         "source_sha256": "6ce964364e515d53fe2867967e9798dd9873dd3943042400fd4e1cdfbf8f5c8d",
         "sha256": "35564427b0c28f707ed4711e2171e1f4ec60df0ee75a4857b010713dfb4c5959"
       }
-    ]
+    ],
+    "removals_2026_11_06": {
+      "reason": "Removed by the repository typing epic (governance/types/repository_typing_epic.md, story S11): byte twins of files kept elsewhere (atlas packages, normal_forms/contracts), placeholder .gitkeep files and stub READMEs, and the archive folder of 4_genesis_primitives. Nothing was moved aside; git history keeps the bytes. The links to the removed files in the four READMEs and genesis.md named below were reworded in the same change.",
+      "files_removed": 51,
+      "files": [
+        "education/2_symmetric_group_presentations/papers/README.md",
+        "education/3_minimal_symbol_systems/domains/cosmology_astrophysics/lean4/cosmology_core.lean",
+        "education/3_minimal_symbol_systems/domains/physics/hypothesis_ledger.md",
+        "education/3_minimal_symbol_systems/lean4/MssnFiniteAlgebra.lean",
+        "education/3_minimal_symbol_systems/lean4/MssnObstructionDetector.lean",
+        "education/3_minimal_symbol_systems/lean4/MssnQuantumTransfer.lean",
+        "education/3_minimal_symbol_systems/lean4/MssnSimplicialGauge.lean",
+        "education/3_minimal_symbol_systems/lean4/MssnSmithNormalForm.lean",
+        "education/3_minimal_symbol_systems/lean4/MssnSyntax.lean",
+        "education/3_minimal_symbol_systems/lean4/README.md",
+        "education/3_minimal_symbol_systems/lean4/lake-manifest.json",
+        "education/3_minimal_symbol_systems/lean4/lakefile.lean",
+        "education/3_minimal_symbol_systems/lean4/lean-toolchain",
+        "education/3_minimal_symbol_systems/papers/README.md",
+        "education/4_genesis_primitives/archive/README.md",
+        "education/4_genesis_primitives/archive/genesis_pre_2026-10-09.md",
+        "education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/scripts/.gitkeep",
+        "education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/videos/.gitkeep",
+        "education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/scripts/.gitkeep",
+        "education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/videos/.gitkeep",
+        "education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/scripts/.gitkeep",
+        "education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/videos/.gitkeep",
+        "education/5_genesis_reading_notes/curriculum/scripts/.gitkeep",
+        "education/5_genesis_reading_notes/curriculum/videos/.gitkeep",
+        "education/5_genesis_reading_notes/normal_forms/nf.derivation.aonf.yaml",
+        "education/5_genesis_reading_notes/normal_forms/nf.derivation.rpnf.yaml",
+        "education/5_genesis_reading_notes/normal_forms/nf.evidence.ddanf.yaml",
+        "education/5_genesis_reading_notes/normal_forms/nf.evidence.provenance.yaml",
+        "education/8_witnessed_difference_programme/contracts/README.md",
+        "education/8_witnessed_difference_programme/curriculum/700_wdp_overview/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/710_wdp_finite_obstruction/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/720_wdp_levels/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/730_coda_foundations/scripts/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/730_coda_foundations/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/740_coda_terminal_factorization/scripts/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/740_coda_terminal_factorization/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/750_three_prime_algos_foundations/scripts/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/750_three_prime_algos_foundations/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/760_prime_ascent_and_halting_laws/scripts/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/760_prime_ascent_and_halting_laws/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/770_ddc_foundations/scripts/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/770_ddc_foundations/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/780_ddc_runtime_laws/scripts/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/780_ddc_runtime_laws/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/scripts/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/videos/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/videos/coda/.gitkeep",
+        "education/8_witnessed_difference_programme/curriculum/videos/prime/.gitkeep",
+        "education/8_witnessed_difference_programme/normal_forms/nf.evidence.certificate.yaml",
+        "education/8_witnessed_difference_programme/normal_forms/nf.evidence.loss_ledger.yaml",
+        "education/8_witnessed_difference_programme/papers/README.md"
+      ],
+      "edited_files": [
+        "education/2_symmetric_group_presentations/README.md",
+        "education/3_minimal_symbol_systems/README.md",
+        "education/4_genesis_primitives/README.md",
+        "education/4_genesis_primitives/genesis.md",
+        "education/README.md"
+      ]
+    }
   },
   "atlas_relocation_2026_11_05": {
-    "reason": "Retarget mutable repository references after atlas/papers contents moved to atlas. Historical imports and original source digests remain recorded.",
+    "reason": "Current-main references retargeted after the byte-preserving atlas/papers relocation; original import records retain their source meaning.",
     "files": [
       {
+        "path": "education/999_external_publications_general_media/threads_simulation_and_consciousness/03_critique/critique_wdp_po.md",
+        "after_sha256": "ee080044a788464d5397ad1b1606b4e018f45451f7e608f1dd27dac295f786ff",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/999_external_publications_general_media/threads_simulation_and_consciousness/06_reference/sources.md",
+        "after_sha256": "0fbe234997a6e491d9369b57adc9e8aaf99e89a4690459d6a16e4980aaed8a60",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/IMPORT_PROVENANCE.json",
+        "after_sha256": "434e111349ee247b97f1e33ac223ccfffa185b8a68ffc3a82e8ae3a0d49dc675",
+        "kind": "owned publication reference/source edit"
+      },
+      {
         "path": "education/genesis_primitives/genesis.md",
-        "before_sha256": "8675471429bd5d67511e2fdfbf275ee0cc1eafae79ce89a6064ef5ada50976af",
         "after_sha256": "20060ea5a48a92820a345ef068bf0f632fa60ae2dcfd452b6b4c5d5079c47889",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_primitives/reading_guide.md",
-        "before_sha256": "e323541a245186f66bfc0e1a1be813090c49d5954b4d84f8532c8f7452c8be71",
-        "after_sha256": "21ce83367e5fef5c510f78db4d61e7f1762866a275420f777ba91e8b111b00cf",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_primitives/source_crosswalk.md",
-        "before_sha256": "30b4c0fefea5279701578d10852bea8fa10284a8f74d7ed3de2e91210fc87c6a",
-        "after_sha256": "a58c8c844a68831b57535797c8a75b32936bb9a444b528d99c26c606eb4cb3a0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_primitives/wdp_integration.md",
-        "before_sha256": "52bc55156ca8032c49113e321b8e34fec562b6585156cf66603c52e2b18d71c8",
-        "after_sha256": "2a7318d006cc01ad86efee39f1905d9d611a6153586da0bf7289094b18c033f5",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/genesis_ongoing.md",
-        "before_sha256": "d91e5a3fdf50215962f90fe2ea83d6ba7d6e766e1bcadb3686c8248a7c0dd60d",
-        "after_sha256": "fd59e93919338b43ad2b9221cb1867229fc30d4f58c993394f28a5d5e5854708",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/README.md",
-        "before_sha256": "79916dd6eea8ea881d0c9907a6056d983a662148ea8ffcf6d9eeb016cb868bc8",
-        "after_sha256": "c431a2b778b84b0f4a5b9cf0c3106c69c1a07336ad225f1186e3be9798a6e1c8",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/curriculum.md",
-        "before_sha256": "a9dc6839247116750403050ae398e591b5e6f037168d63d58397bc5f1db7d6f1",
-        "after_sha256": "10a325b63e598e39bc75044b55a7ab0807ee27334843e1b2413da3c2a5abf63d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/reading_guide.md",
-        "before_sha256": "8b9f262bcdd9cd12ac043d7075305596075e5655642f79ac5836085f73edd41f",
-        "after_sha256": "2950a101a24154542fd53879cc9dc36e3fd8523ac2de8472b05b3fcb14d3b7b0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/README.md",
-        "before_sha256": "a9271232adb7aa7c5dfd54fb9dec7c1502f04ea29508e760e27e119f9d5f1a63",
-        "after_sha256": "24c1b913cf6cc5560fd74a99f88c9155af033443ca3c3e6e4eeb447a6bfeea08",
-        "kind": "document links"
-      },
-      {
-        "path": "education/pregenesis_empty_mark/02_trial_record.md",
-        "before_sha256": "e3333b63ca2caa055e0da722744b55ecac954a0b556a55daed59c9380674f6e5",
-        "after_sha256": "843cf1a3c9d49417ce522c5bcb59bd2414b5e6c5f4c79305ef8bbe30f41f2936",
-        "kind": "document links"
-      },
-      {
-        "path": "education/pregenesis_empty_mark/03_results_and_arguments.md",
-        "before_sha256": "60278a7f49d6c4bf1cd25cec0f0d7b179fe596a9b92ec458e74dfd1c4377695c",
-        "after_sha256": "0da866613adce00ce901eed0584b3f94c9c1da62ea7e7390de51375c61a1a252",
-        "kind": "document links"
-      },
-      {
-        "path": "education/pregenesis_empty_mark/04_named_failure_modes.md",
-        "before_sha256": "2b5f514fcfc3b5b3a21c69113a099acc5257f2426c1f31c23612b99bb132018b",
-        "after_sha256": "05202f4f71baca5f7ae2a7c4a3ba2fc4c2efc594eac451783afc400b4e565339",
-        "kind": "document links"
-      },
-      {
-        "path": "education/pregenesis_empty_mark/05_method_lessons.md",
-        "before_sha256": "5819dc0c2235f0be393453d135e2e63018483952c47809dd85edc7b9f6297546",
-        "after_sha256": "144ec7389ccf8c1b9dc5419fde86dbd498c01917d44524cf537bc78ccd4ea10b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/symmetric_group_presentations/reading_guide.md",
-        "before_sha256": "76c86676c9c79aa529caff3fdeade799bf9987cefe6b216e753783ffd9c0d736",
-        "after_sha256": "13d202e323084e34de7117189c356cb55b87c45b0f600ae819c18a7cbc1ed7b0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/symmetric_group_presentations/README.md",
-        "before_sha256": "7a6b803889e5af4252ae485b060f5c70399c6188a39ced3dfd30df493296fd69",
-        "after_sha256": "77f7d8a432a958d660d8789c870e0eedd428b9212e520efd5180b734ac815e05",
-        "kind": "document links"
-      },
-      {
-        "path": "education/symmetric_group_presentations/sn.md",
-        "before_sha256": "a8b1ec63ae10dfbdc9470cc6eb12075ab015d4447807783fe489283127efc458",
-        "after_sha256": "96c4221a058880dca0ce9d8c3b489d1ba028e238beb3d8beba6c991be8bf661d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/derivation_review.md",
-        "before_sha256": "308d731435c56844fb476926e595a8dcc0035ef41d626ea790aafff1d06ccb2c",
-        "after_sha256": "4cec5d91ba9f0ff11aafa6671876cdea8b46723b8dcdb41362f504c5431a4479",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/reading_guide.md",
-        "before_sha256": "e265ba5de5b0aab2ca6d8b761786f6db9f7ea3e2258107f2c30cc565e3a7661a",
-        "after_sha256": "2c2e9a02b9edfdda12fbc922a3d67df89994c42097956e19c787abb29147ec0e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/README.md",
-        "before_sha256": "7b2fbb7892ea5e6970ec26d32c616f3d2312c2692e543ea15645bb343f68d722",
-        "after_sha256": "6d999d02ea9dde01168f148fe287c98fae46f0f00a3831b2b54aec8c08bbb0a3",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/README.md",
-        "before_sha256": "e7020e8f8dd060ad279a977fb98b0239eb75cb7fbec678fb79424ac211ba094c",
-        "after_sha256": "faa272e4710d17ada9373370b03725928cc6ed8d4db3b68e7eb9b4108b2748b6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_00_admitted_cut.md",
-        "before_sha256": "ff84ef42dc0a4b9a8078648db89bb949ac8f075af17a52c3b673676e8c8873a4",
-        "after_sha256": "07dc0f89524e6ca98a1dfd6cf21054037fb259659cd54bdc8abdbf7c5fa03bfa",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_01_witness_function.md",
-        "before_sha256": "8473c16a5dfea8b70302af04cbb751cc1b5916b8558a56882010197a28c1a538",
-        "after_sha256": "d9bf24a0d1c3e2aa27603d91a97599b15247058e16fda4596b2d2249d12cb1c1",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_02_residuals_obstructions.md",
-        "before_sha256": "610b501fb1a068bcdc42b66e8380d12890908a43f5964792a25709e90db709e8",
-        "after_sha256": "73506ab0079b90b97dd3770c2e8b9209516db30bf62a8e708221502e41c6f7c9",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_03_discrete_complex_cochains.md",
-        "before_sha256": "f5fc71847ec6f21c8dc21ae8958fb94e312a6215fef430269838d2b5b01484be",
-        "after_sha256": "d9578b70b7bae2c22d2699262208b4838e5f5b6b978f0918487b827fbf280abb",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_04_boundary_separation_contraction.md",
-        "before_sha256": "677d13ecbf4b75e71df2b4b24b8cfc6e773f0d5cb8fea500ac6b0edf72cc1ec5",
-        "after_sha256": "21dc4baf25679e8095414b8a2b4b03bc2330247ea20c1c7615d8412325db66f3",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_05_retention_discrete_succession.md",
-        "before_sha256": "b2715515bf5bf5e1111ac8845f71702bfb5ea07d12d4a3aa9757ef4390b0e9e3",
-        "after_sha256": "5f3312ab746a13c94a81a54706af1fcbb6b9d11a1cebaf04d331fe0248113577",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_06_finite_event_valuations.md",
-        "before_sha256": "5bf14ff24b5dd77bf039f55cdd040d2625360aa9704a94061f9f5c2d31fa7ff3",
-        "after_sha256": "2ced44c441d62458cca9924aa51ed0a8c5ddc46512a5eb24a887d058c97e8e1e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_07_finite_probability_multiplicity.md",
-        "before_sha256": "a23e4514ff8106e425559ad590cf844a01461f50b407a438c027bc34ce83d4ee",
-        "after_sha256": "2a72dff3bbf60f00d6206157bf810c95f99dccdd8bb702f8575cb4ae37b1ae53",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_08_discrete_observer_layer.md",
-        "before_sha256": "b6ec3ab94e03c076cd19ff12e3da2f8fc0fb29b0b20b0847b1f2ecd5ed9610b8",
-        "after_sha256": "4c050b4d77950d3d9fb7564050be1cf28680886c876337444c18ec8cdf2f0a51",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_09_behavioral_quotients_finite_states.md",
-        "before_sha256": "90259223078badd4299eda65b9d26f7832774fe1bcb612b654701a3ad0d1a3bc",
-        "after_sha256": "5e085c1990a7123ad7cccb82e135cf9b84937410cda5e54b5568e33d29cd2bd7",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_100_terminal_claim_ledger.md",
-        "before_sha256": "7ef50d1442daa8c822f580885c3730b976e04254ed1e43ec1372b67c266e9b4e",
-        "after_sha256": "db5ac7f27718b426fba1b296ba839899fe466b71d6d6141f5879ef2983d82e58",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_10_observation_measurement_calibration.md",
-        "before_sha256": "0faa54af682d0b592f4dac3c936062cc25c9c7a68228c44ee2855df5e3228ca4",
-        "after_sha256": "86329d1a189455135b1917af1cc9470aead940d576ca4b18ee36194db0d57fdf",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_11_linear_sensing_projection.md",
-        "before_sha256": "dbbead08543ededbfa6b3fb8d77a6a6b08c16c24463fcd6f4d6f65fb1fb9a1c0",
-        "after_sha256": "4e6169685a36081f95efda2af2cbd4272be1c0e168f5cefaf697a61acf7716d6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_12_context_interference_state_spaces.md",
-        "before_sha256": "596c80cf6e86f3d788c90c00a270cb4bede688a012c6270c340f563e69f7b498",
-        "after_sha256": "265b18ad4857bf14a6653e6d97b9bf83c1896aa2ae53dbd58109a9f96215d5c7",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_13_self_reference_gaps_fixed_points.md",
-        "before_sha256": "917f69e97af4056d36e1e91220210c9d238d3916b16ff20d425c0ab905ece398",
-        "after_sha256": "9b498a4b4a4c1db9b0809328ee75c5232d1457cffa42daf5056177203970cf32",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_14_traceability_provenance_receipts.md",
-        "before_sha256": "642a8e7b3d6d9c881bbfa406bc23c2edae540ef01b07021d879160fb4e79c6a9",
-        "after_sha256": "6e22306b8428222ad23f2b781d75806a92bf9c7e3e96c382fd2d82c55ef7b79f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_15_simplicial_branch.md",
-        "before_sha256": "7022316e7f6ab02b7da579c9c1421aef2512a3ec9ee5e3bc73c009dac958a069",
-        "after_sha256": "a7cf5d8ea163b8359ecad22164baa61b882f50e2d0a1aa8294369eb83e0059a0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_16_discrete_deformation_dynamics.md",
-        "before_sha256": "8fa5d0e00797129fd82bf7de503133f937ba4e8be76eb4bed85c16c77db6fe30",
-        "after_sha256": "eeaa9a5160c868ab6901b562480b4faffa2013b236d98855b6c157ac46aacecd",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_17_semiring_coarse_graining.md",
-        "before_sha256": "213c27fd3d577181f50b5a2ecb922726e4c1c98621b21300b924599966ca3f0d",
-        "after_sha256": "76110941a0281295bef9b07c5e78664170efc24036bfe11608712cfe85fd3b2b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_18_exact_rational_bounds.md",
-        "before_sha256": "64a1ef2a3d113cc562c7ed0a872addf11421817cca7d31965235f52e352ffe01",
-        "after_sha256": "190a5150eb711f97346cc13cded1b47e4450aaeb91bcbf435901c37d1b688cb9",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_19_quantum_reconstruction_audit.md",
-        "before_sha256": "ec5b4d873b08b4253fda7db56dbd38ed6840b661fb8f73f67c67ee1a2b5a8931",
-        "after_sha256": "d82087837644bc21b1f53ee1ffae1ca088be26a578646918f2f9ad42c1f85fc8",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_20_finite_adequacy_continuum_limits.md",
-        "before_sha256": "5315036325f2dfb4a4c4299a68425145188a0bee963f83afc82aabff0ca855d1",
-        "after_sha256": "f3eac19ae7d839874a7c09884dd90b524bd0f92d2795ae5b76f1fd9ab89bce23",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_21_open_horizon_claim_ledger.md",
-        "before_sha256": "9f482c8589bd04ff420e56061edcebb17e9497ae8c4fda1fa3c79245af76b065",
-        "after_sha256": "010c1e5384669761c340a64ec0601ee2d0b529733417ccafbf576d0553078a39",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_22_genesis_to_wdp_bridges.md",
-        "before_sha256": "586954967c9890be672a62a43471312e9ae6474b574531c9052a3200b099044a",
-        "after_sha256": "10e3ec4c7701f6a0a8b0899abe9bbbcc4487fd6673a6ab4daa4e3b9ea3696d1a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/level_23_sovereign_difference_grounding.md",
-        "before_sha256": "0ce5a26dab6bf352235b44fa1f039b6d17fe88cf3797b21b3fed2dfe130061ab",
-        "after_sha256": "9c789fb6b4730e6564c3809df9cb506e8d4111980b2b79995115949582dc8528",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/README.md",
-        "before_sha256": "74edcadc0974534cd52edb48d81963fb0dceafba8d284d124d3ce6da4baedf6d",
-        "after_sha256": "e8b1c139aee6e2119ab35399f59dc3c6019b36a8caf569612e7b39ad2f517a4a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_00_witnessed_difference.md",
-        "before_sha256": "0b1e8f5cf406ed2a2164aa14ff11d9219246d7b509238e77458141b8653b9ee7",
-        "after_sha256": "9b7f7179b97d7ea9a612252e7b812d3a7ea4959bc371a0438a808b838cad3b0a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_01_observation_descent.md",
-        "before_sha256": "ca29e223e20392913afe05e72ee1a17f3769ebbf1e2622f66b1efce772a7ca26",
-        "after_sha256": "046dfee7b31f44c1ab389e978149471b229e52af7ef3674462d641762844f731",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_02_repair_exhaustion_extension.md",
-        "before_sha256": "f56832dd1e6e6a351c5f98df34a2c0f0703c26d93bc5e438c1f248c095995d91",
-        "after_sha256": "c03981b8242ff203116f1d69bdec20237a22da483bc569659544f9093776fbcb",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_03_foc_cochain_trichotomy.md",
-        "before_sha256": "171f721f02e1da49dd6c8d871244f2d872579c6562b922020d351716c084a8e0",
-        "after_sha256": "3762379f41de76cad6237a01132494e06ba40f42d589c7ac46c6d49a4a8af4c6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_04_certificate_primal_dual.md",
-        "before_sha256": "534bbf9e75c1fc02aaec8966169da7ed99dd2b0dc04c4eec1c99d29810c0d38e",
-        "after_sha256": "fe5d04722fa9fda233c9913e8ecedbf448dcd2b9292365f05505b7eaa9bbdb6f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_05_mur_transport_loss.md",
-        "before_sha256": "54674f2b46517510e924915be69962ffa1c64f5fd58cb2b73658d1e2a18ef8ca",
-        "after_sha256": "213f7c2eb90a8a8301e6dc64fb7f452f1e32b29588bd8b7704f9a2dba230f767",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_06_or_gluing_obstruction.md",
-        "before_sha256": "881650fb68ae279556c720dae012822465d48595f215fe91dda64b102c21689b",
-        "after_sha256": "26a55672d1e555febd57bf36fe43b9f47c4d467fa51741dac0c9127f4468ebd1",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_07_cs_q_finite_shadows.md",
-        "before_sha256": "049ceba86c7b3c816c408225a619f291e83130167bac7fd69654745903eaefaa",
-        "after_sha256": "a14193ed2bad1090dad0ebc7f74389f7beeb0fcc9d85316c60bdfe9639a8ca70",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_08_fda_gtla_authority.md",
-        "before_sha256": "567b2d632fdc9a4ece30d2ce1f6247120068cf630bd8cbeb58dbb57c8a55523b",
-        "after_sha256": "343ec0404c85ea831b6ce7b190a16b3ce491cd3e31149e8775344668f87274f6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/coda/level_09_typed_residuals_architecture.md",
-        "before_sha256": "2b7b8262cb22f3683874a268460213cdf87c572320b07650784c9cc3f904b4a7",
-        "after_sha256": "1062cbac4cb092bdd17167223e0a176a043ad23ba5cc0bb26d9b49328cfc7c19",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_01_e_exact_repair.md",
-        "before_sha256": "de2d1fe706dd904dce377a1ec6638a557847205f0a8ff4737b9b3aa83e2fa8cb",
-        "after_sha256": "1e1bb67b33d34a56f742e905b6554ef5d36bb202c496d0c2b7d69248025ae0e6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_02_r_residual_projection.md",
-        "before_sha256": "1bd50e5c14fb014e74897d9501171eb690e582b599a77e180dce6d4d06fc0e0d",
-        "after_sha256": "8f02200209c7220b782fbc42febe4fe0b753fb0808fce0b0e244fefda73c4fb7",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_03_c_context_exposure.md",
-        "before_sha256": "d5e8d094c2bfac75883e273d93d49af1ab8cc45eddf31624c79d158ca3e32dad",
-        "after_sha256": "2cb25caee8e74145372ee3cf8f8f61b463ad32fabe6f59c2b23e4613a6c8e3d7",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_04_i_integration.md",
-        "before_sha256": "a6dde6e95d1a87deea99303cf555a498168af495ef71507cbeaafef185db32e8",
-        "after_sha256": "4c7fe32c3aa34801f8ac531c81c5d5dfef92b163687c370e11657d5adf2c6439",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_05_lambda_structural_lift.md",
-        "before_sha256": "9639e0c4e880068f2868319821a1c1f35ac2b52c74bfcf1501dcea78059e0a29",
-        "after_sha256": "8dff1176f652422f60f248a242aab190dd1dea406c6e2bfc48d937aeefcdc631",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_06_d_descent.md",
-        "before_sha256": "a2f1d525e010523fd4cedf9f89c279ab7294c112577193f52a043f50652ede5c",
-        "after_sha256": "0760adc7de193ec131d0497cca45da9b923d90f5fdc69aa7b2cf1d9b5c0af42c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_07_m_typed_refusal.md",
-        "before_sha256": "994bd32c4d60fa40e9a17e76e1f1d198914cc5ac85822a55e62aa415864dabe4",
-        "after_sha256": "2c3cd4067f3d875f9d940745227908a164e45751b33af678263b74d24a4abcc7",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/level_08_t_terminalization.md",
-        "before_sha256": "20ec2613ab14cbb5a55454d3f27643128e4d8875d31d1dd7ce59ac9bb89ab974",
-        "after_sha256": "5ca2ef22432062d7d237511125501b9cea5126dfc393bb754ee8310c085c9f9f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/ddc/README.md",
-        "before_sha256": "bdea262a8344067412273bc8332e6a1d22d150dbec143dd62183583f59cdf76b",
-        "after_sha256": "81f4399c1684e1b2b97c199b9631d730ef82923de1e58eef5c70430ac3f4b073",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_00_prime_triad_architecture.md",
-        "before_sha256": "d67c07fbe9c532c7529c6356b885ada54b4d4a7acf299d1131d790b93939f58f",
-        "after_sha256": "4ba88cb125c45646a735f5081544f93965573bbc244eea0ed362beb5da431e4b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_01_prime_minus_one_candidate_proposal.md",
-        "before_sha256": "db6ac7862c85ec4e3e466c1b3bad1c23ba904120fb4a5adff6209c0aedc9e25f",
-        "after_sha256": "20277d7d30a98606db2ad4a3f648cc910e82faa4ec38234e1de859280b84a29c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_02_prime_000_seven_step_declaration.md",
-        "before_sha256": "812276e37ee28751dae47672c502a3e3a9f3e938dc418cd5e7147d9346fd2097",
-        "after_sha256": "50090c9b7a147ccb60b384ecff8f008532ca2f3b0df7d138bcc293a7d7a16c50",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_03_prime_000_twelve_step_fill_execution.md",
-        "before_sha256": "0591c0f04f96d8acca7b5f80234b440924813e61f18fbbc3adb825e5a81d7975",
-        "after_sha256": "40d4b12b3408ccebd41498d4c037224e6fbe7d0a8698c2a1ed8d47ced2934a1d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_04_prime_001_intake_transport_soundness.md",
-        "before_sha256": "fb0770c251ceffbbc9670e7cc6fa48b551a8d5022597bab0babc76e3f6212763",
-        "after_sha256": "7e1c687f893a1b2c5c5ea9e850339df77645fdc4f0dd9063e92d6f2c98c2dbaa",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_05_prime_002_continuation_and_can_continue.md",
-        "before_sha256": "f2c589797f86d45d9911180f601ce3e7c390258c68bb8bca7456d0211450a5f2",
-        "after_sha256": "b52036b3d6b88459a12a12ee9bc942dfc5936faf000e5ac3a5f88dc6de731783",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_06_prime_002_six_anti_cheat_halting_laws.md",
-        "before_sha256": "861a3502880c90ab8ebfcdb0389ac50e1e65735dccd111b422964d64cb296fa0",
-        "after_sha256": "456b35e29c5f24b14ed6557f2449ab5994c8cf008e155949e947e1c32055df7b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/level_07_coda_cn_ascent_and_recursive_reentry.md",
-        "before_sha256": "e789f075a63ff4a4fc0da961a1067d4a436475c835a42c0dbbd65278f3f93551",
-        "after_sha256": "f4506496181a9916982c6936219f30825ceb70619233eb76415f87a3f270f512",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/levels/prime/README.md",
-        "before_sha256": "32a0825e3fded5a568d543c33c74fa1d5453c3c1c12d33d1310ee10e854180d2",
-        "after_sha256": "2e09b307e3a01b025d0af7344d6e5a7fa90413a71ab3308bf60bd2ee1fe923c4",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/domains/coda/coda_nine_layer_stack_and_descent_foundations.md",
-        "before_sha256": "13935a2bdd3710debb7fcb8ee3d3f300f16923c8e55dd80370d0c1ff24595f7a",
-        "after_sha256": "78ac6b781dbdcc5dd0fe92779435c8daee11e4b5617114165cdbec43c0aa4890",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/domains/coda/README.md",
-        "before_sha256": "9ba3fbab0787748ddda90f82515581b2e90e1af8eaad4789a24347e06e7278e7",
-        "after_sha256": "98f3c19f1be13944cae60389535341c21485e0d8a2977e7c076df8ef45877df0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/domains/ddc/00_discrete_deformation_calculus_foundations.md",
-        "before_sha256": "89dfc2d5b9ce9dfbc0cb86006d6a4b4a4db671945de1341b139eb869813a7876",
-        "after_sha256": "9dc8176e98fe585215cf0293fc223f69ce36bc6a87ea8821d585b82c1ce5c385",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/domains/ddc/01_runtime_laws_and_tape_theorems.md",
-        "before_sha256": "605dff4d3c5efcda9f4ffd7b6b57d3ba4467dcab0ae4e69bb560a451e4dd4d2a",
-        "after_sha256": "bce03300169b79f6a3e97c2af3269c65cf7f05002c25fb08e0be338c11563d90",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/domains/ddc/README.md",
-        "before_sha256": "25f48e0519249f0dbeaff753b3d3305255b9fe36ecfe7ff8a4e7fed4fa9860b5",
-        "after_sha256": "f1c7030934c1fb1694a6134701ec70c8f7234aa708bb552a00a015bc321e4f82",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/domains/prime/README.md",
-        "before_sha256": "049ba412450383ba77e79f4674cb2dd6174fac2498073d1bc316d722cad426ce",
-        "after_sha256": "81ba8ae9368255680e51f73b92bd2cc5e6eaad35b7e09418259a947bcdaeb3f4",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/740_coda_terminal_factorization/concepts/lesson_740_01_terminal_factorization.md",
-        "before_sha256": "fff14a5e572085702e3cd1b015e2baddd3649f9e6c673b53efb29e55ae09199c",
-        "after_sha256": "0bbfd487d3ad78d05a2a554daa55f523d27a64d9a66324a6a7fbbcfc7645ae56",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_04_boundary_separation_contraction.md",
-        "before_sha256": "1041183c67c01c1577347f7dd6657a3e15ffe25f890495e7b1d977a8ea600002",
-        "after_sha256": "e07e92ba85a9550ec206d277d8a0304a7374d9de7838f77ec80830a6ec6e5905",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_05_retention_discrete_succession.md",
-        "before_sha256": "cde687aa12c92f58c2ac44788ab260764e37a1dccf6e565f3c8f273b4af5e610",
-        "after_sha256": "b3d360905bdce5f9b15b7358c79621e5c202a8ec268c81342dff48e19a56d522",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_06_finite_event_valuations.md",
-        "before_sha256": "ea56398ed873229cc5f2f0abaac675b033e80471d16fe6efb2848cee95453765",
-        "after_sha256": "23e1fca42d2f7558fb80c43c233d4bf55c144277c083f96cf5afa61d2d3037bc",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_07_finite_probability_multiplicity.md",
-        "before_sha256": "fed5491845b0fa2cf4c27bbbe78bc2047a691685da51e1bd22c45ccb02831fc3",
-        "after_sha256": "1f50e20ed1b9bc870b54a1d80f5cc611ab072043e38ffe73b0f6089d9feea5ee",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_08_discrete_observer_layer.md",
-        "before_sha256": "484f5ec908c44959b803063ba9d7ba242cc49385e3b9bf46f69de2581a80e32c",
-        "after_sha256": "703555e827340a8f182798d1da1f5d5b789a73db51fb70af950fe5354c8d615f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_09_behavioral_quotients_finite_states.md",
-        "before_sha256": "0d1dcb9502210cb3fe2b7b3687a9f39649c207ce24aff8027b9a43d2e142b014",
-        "after_sha256": "61da75634b01171f9366ecf7cdc811129f3e4ebd9202b176abba192437c4e5b6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_100_terminal_claim_ledger.md",
-        "before_sha256": "eedb34c023e8833ac64b505117a8852c0e5e79e2edb520b4a3b3220cdef720f9",
-        "after_sha256": "ecbe1f1430b438806c2df873a0b503a13a8a108b399f72d78a02986fc3c53074",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_10_observation_measurement_calibration.md",
-        "before_sha256": "393ecbd4053b2770cc5ddb662d9e420a6b4f087caf2c8e4f2d0a49f06a359f84",
-        "after_sha256": "539586c66793c67061f7fcb2ca9ef97265905db0a938052a5a62aecee5dbf85a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_11_linear_sensing_projection.md",
-        "before_sha256": "8b58391ba0f256e49ebbbe19c39cde61d5cc3d33110d100ea8bc910545ac6ac1",
-        "after_sha256": "b986585df58cbc591f76ea5bea79bec85131dde7dc999ed75799702838a94b1f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_12_context_interference_state_spaces.md",
-        "before_sha256": "523627f3d30b4a65b7287c48d38294cf408c82fa3ac3f3116b038ee7f04faac3",
-        "after_sha256": "a4523c4149012553fefb9730feccd6819eebd872fbb1a72153a5b18f53d3536d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_13_self_reference_gaps_fixed_points.md",
-        "before_sha256": "99281622928a4a59ef1d8ca053dca1d8a340bda4ea6aae93a414cc063c91e20e",
-        "after_sha256": "d4f01ad12e15e6ce4ce24413b3ab5398fa3da91955c0582bb1937bf9d76fb107",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_14_traceability_provenance_receipts.md",
-        "before_sha256": "f9e290ff0dd1c70d22cecef9ba1db0883f017c24386dbfee936f039b2547bb9b",
-        "after_sha256": "2fdbf2218bf09206331da4b5c85ee72d8d8b4e191d4548f7f135a89af3defd26",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_15_simplicial_branch.md",
-        "before_sha256": "41688610b5cb976eea1e32647aff74f68b30127ff9915e27248658419f059471",
-        "after_sha256": "0c317629d1b8fb303a8656a82f6aa83c439b3701d909e4b3ae2ff6f99ff9fefc",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_16_discrete_deformation_dynamics.md",
-        "before_sha256": "44a1b42126a0b92e4a05d6321276201c1f0e2f20bd1191fe142a28920d179193",
-        "after_sha256": "f806158b5b89e85c4d4c7adb9f4a0fec0960d928b00b305eb002c22f74de63bc",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_17_semiring_coarse_graining.md",
-        "before_sha256": "6902aaaf771791fda562bce7718add7b4d49ab744dbf7ced47cf1ba2db6f3854",
-        "after_sha256": "726d476032cda00da37ffa017ec859cfe42770010183669e3297415b5473ccf4",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_18_exact_rational_bounds.md",
-        "before_sha256": "cc20d78d1ec454713825cd465844cf6d0429f595cdcbac7c6703fff667ea064e",
-        "after_sha256": "f50a09cce6a9087590f126a07d0fe99ad244c9fbbcdb63f6790a2d439b9dba73",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_19_quantum_reconstruction_audit.md",
-        "before_sha256": "09d6d1af60d92d69c315f9c7ad6ff6f84145ea8bf6a82c76bf70a90e3e14cb81",
-        "after_sha256": "35c8402a75e306777c8b54332d2219dfbe3a713799abb95e8fa79899423cc83a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_20_finite_adequacy_continuum_limits.md",
-        "before_sha256": "c7afad3e3d55ee79000742330caff762990725551d23a385f4509941f46ed2b8",
-        "after_sha256": "319bcd91140d8b42750c608b7488be06042f06f632c7580153317bd8fcdcd6b0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_21_open_horizon_claim_ledger.md",
-        "before_sha256": "2cad34a91a46c71b8ec1747168ec8c117fbc2c331840095134e5212427bfa893",
-        "after_sha256": "81f8bdfe750107a39cb39d6ea281c926630e5ad21df97ac45c750b145d63dfa9",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_22_genesis_to_wdp_bridges.md",
-        "before_sha256": "346992804eac13848df8782e5aa161c74af1ddb0809c1df3635db9cfd16e011f",
-        "after_sha256": "bcae4dd44c15534a4de62ff6792e151bb63de8cbbc1fb89fb3379745b428057f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_24_balance_preserving_edits.md",
-        "before_sha256": "816eb4ebe86db8e73b0f0976180964f699d61a3a10ec62d485eb8406445f4a3f",
-        "after_sha256": "7de52aa29c5431cec3ab091afca8ee9dfc2353147280ace6bc91c4abaabcc09c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_01_foundational_bridges.md",
-        "before_sha256": "c87f92e0616f4108aeff0034282abcd09eb6d2e84fc1814753072cdd4e8e12f6",
-        "after_sha256": "3f81f1d7dfc37c52183f4c1ea949686f68f48169f474ddccd6d634c35b69d448",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_04_admission_and_transport.md",
-        "before_sha256": "2aebbc87366e48f691756757beb9ad27c2992ea46a01686f51a76f7bf865da26",
-        "after_sha256": "15340fa0b56420d397bb52b65281080e59fdd356ff138318ff27cc83431469e0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/witnessed_difference_programme/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md",
-        "before_sha256": "5ea3ddb7d6a1eb800d6a4b3f893845323dba64b135549e6a0bd0c71fe1ae92c1",
-        "after_sha256": "e8e4f6f4821bd4c1ceed6cef16f775134d3dda9f80fcd520875ae18238341043",
-        "kind": "document links"
-      },
-      {
-        "path": "education/symmetric_group_presentations/papers/README.md",
-        "before_sha256": "4a36e1e23fad344891c050cc2884a2c2fadb2345b81cc17d163de867d8a6e52e",
-        "after_sha256": "39c9ae0a0a4e05dc32d4e3ecc5798710dc2cda822e120e237f028c168fccd2f4",
-        "kind": "document links"
-      },
-      {
-        "path": "education/symmetric_group_presentations/domains/databases/s21_topological_query.md",
-        "before_sha256": "fc807806ec5e911056804554e138e5a2f66944808496f2012b58cfe03d342c9c",
-        "after_sha256": "3fd1f7fb56bd995b90c0ac9e94e9276419313d0e4c025f1766ed9761f1e57060",
-        "kind": "document links"
-      },
-      {
-        "path": "education/symmetric_group_presentations/domains/protocols/s24_session_types.md",
-        "before_sha256": "4ea8ccb7c4a28d11c508351e7c9f802cd314d7f1b4a2916288fec9b582e6e27f",
-        "after_sha256": "3677e86bb51e6dc2db7c6f963989505500bf84f5d4eef6c4e8d6f3fddc754fee",
-        "kind": "document links"
-      },
-      {
-        "path": "education/pregenesis_empty_mark/curriculum/README.md",
-        "before_sha256": "df957e2134142fd21c143a94a5e4e3303d859a4dece14f753bff190f4946fb91",
-        "after_sha256": "b1bbf87faa568a815c33a0f22a785a9eb5bcec7bab2f7f406fbb651ba7dbb6bd",
-        "kind": "document links"
-      },
-      {
-        "path": "education/pregenesis_empty_mark/sources/README.md",
-        "before_sha256": "5d8ad8c8cb20bb8aef076642966c308e8785315a379b038f5f231dad1686cf9f",
-        "after_sha256": "366c2a70c6b284d05161cf60ccbe3cbf0a9e21ffc5323a81bec0789a181fc612",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_00_ground.md",
-        "before_sha256": "985826bd52613c49b04ceb06b423969bffe5fa0e7fe1cf79bb5617e2f6bfd5e7",
-        "after_sha256": "500d865f0fc2bf68ba87ef63f34d931bc244efbe3d043d8d2ab049988b391edc",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_01_symbol_genesis.md",
-        "before_sha256": "52735294fdc66fa8e8dff467f473864a3c0574385d93d16006cb2cc7563ed34b",
-        "after_sha256": "aded933c7207b3fde21b0d195c7263496a71f1ec76b68b2792631232e52cc773",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_02_relational_pairings.md",
-        "before_sha256": "36da8f68cddf0b944f7ebb6aa6a09c43618ee708256b218efc492b5934768632",
-        "after_sha256": "cc7698d26bf3408b8b00759ef0a6dedf3ac4cd1da0272f2ac4a1685e1d5a3366",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_03_abstract_simplices.md",
-        "before_sha256": "f994b49f9e94e037bb98a9031ed6c4ab195434358a75a80e0f7baf113f307285",
-        "after_sha256": "54e01e01a7cccc90a46aba8b274f0b27c7a1ca8f27c45602ed15091286f81e1c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_04_simplex_graph_expansions.md",
-        "before_sha256": "7988d3ab0d75f42f219c46b76c84c13a95c9cf03a5eb4b9fcdfb1dd9a2870818",
-        "after_sha256": "63cdd90f214b4ce8a358550cd05776d368fcb83634fbae8d03cce9dfb4ee6227",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_05_regge_metric_simplices.md",
-        "before_sha256": "aaa947fd30665b6175b97cb9f308064d34dcbb78564244b3a86505e25edc52b5",
-        "after_sha256": "7d18123cd70db2dd45cb8a72c997d417998cbc812bbc620bee3c2c68c0b97b50",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_06_tower_extension_retraction.md",
-        "before_sha256": "a29b4d1e9747be41ad6a4ae6a71d990a54ad85fc3a6fbd44650abc82a70d32ae",
-        "after_sha256": "be562a07c651d3048f3b6e8c5c642caaf674326e26f0cacfff6652d2f04a1ea5",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_07_transfer_operators_orbits.md",
-        "before_sha256": "7352fa41741c686cf0d1a058507a15cf6df0bac83485771cd90fcff61052c19a",
-        "after_sha256": "145a7fd325a30400564c36ade428c3bdf3bd63395bbe37d968d6df2cbf1ab2db",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_08_monadic_adjunction_cochains.md",
-        "before_sha256": "235b5ecaf704284558a905eaec58fff0cbfd5d749a6ea34ba3b76397e5a2069f",
-        "after_sha256": "a4b827259c9b18bd6576602fd606adb3bb8210184b50183863561cfd05cbe989",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_09_dagger_monads_reversal.md",
-        "before_sha256": "374abeb90e887678985f4d2be36cf3080c80b43956223845f3d4517172be5a86",
-        "after_sha256": "a5f35c0c8939b86979d38f919ac0b5a57dfbfaac9d3f5a4996d61fa4290934d6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_100_open_horizon_and_release.md",
-        "before_sha256": "5d2f1e810a7475cf666179d8861e4e80c4da53bdaed8aa77bc1241383ce3d50e",
-        "after_sha256": "ab0105a595f1e2320cbc226ed07a4f54b37abbd49fc2cfd89fbb9002370cfa1a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_10_spectral_epistemic_quarantine.md",
-        "before_sha256": "b8ff6054b7579ec880538f1d23164c9ca19b4dc1a5ae82b6f877fc240b13cd30",
-        "after_sha256": "3878506454c2ff1783a47920f47d422b0ad2302e670e68d8f0a33e779f0bc768",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_11_polygraph_confluence_peaks.md",
-        "before_sha256": "be4bb4a20b4587a6192e8483dbed8045099e5dc65d70f20da2859537f0384a5b",
-        "after_sha256": "debe0d267e5707843664c666e5f49efcd901bf6df549c7a2aa92d73a821cedab",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_12_observer_stack_dda.md",
-        "before_sha256": "6cff7decd53e9d4c6dccbbd42f1897843c3110367c348cd7b1b5f82e1b6e6bf5",
-        "after_sha256": "c0a907f6a09b9518d48f26330dd554a2a3e405d60d9e8a54d6fb85e2b3d64c10",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_13_alternation_cycle_detection.md",
-        "before_sha256": "05abf2cb8b2454361cb214e39700a8d0e3601a532a7716bc354a1c2a80ed2af1",
-        "after_sha256": "157ef541dbc1fb79c3565e5c974b659dfb90c954fff1bafc54b75a0d91bf0322",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_14_bounded_quantifier_grammar.md",
-        "before_sha256": "b7fa7635a634ead89f5ad1b8a5d022c685e76f0bfcf07a2b30674e768befe35d",
-        "after_sha256": "593eabda32f4dd3e214bba244d0df4a5ecc5def22ae205d6e2a9604bc84fcea1",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_15_rbg_authority_separation.md",
-        "before_sha256": "a7fdcd585b6b86ee8900682936054907b056fc25e1fe51178c1eec02df8af717",
-        "after_sha256": "02d08bf8d2216aa65e424484711e706a311c9ce4eb35ffc48ff7f78ca1729b2d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_16_filtered_ind_objects.md",
-        "before_sha256": "b3dd820cfd05a080e83f912ee07a3b50562b49bb06e191872ddfb4e03568929b",
-        "after_sha256": "86047686859c88935015c9b1c45db5276d2e447cac33baed4d0a25d664918068",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_17_per_lift_dialects.md",
-        "before_sha256": "9405cb5e217ccf186f91427a88f505e2547351b438f81d6d5f55ffd6419ea96f",
-        "after_sha256": "a41e8203e384418717ac57ea7ba12ed3f77b801f6002b9f04ecd8cac20ec1ed1",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_18_discrete_hodge_decomposition.md",
-        "before_sha256": "973666610f14be127a927e1018d8f3c74ea759d0368f81b82524981df3cf1275",
-        "after_sha256": "7467c28dd3b09066c1722c716f8fe770700a8d648ebac76381aad5c6ffd13f82",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_19_zeta_spectral_shadow.md",
-        "before_sha256": "417fe3bb55c188203ebad212180f90c8955da2aa8d69fed5c39104724084f73e",
-        "after_sha256": "357c43f2b295f85fb7bab840ec46f658b1e7144423d6686598ab65b7d18d6d96",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_20_autopoietic_reflection.md",
-        "before_sha256": "7baa6c7fa1e38c8a2ee3eaf1fce165a00601f9aa53c89796697b0e3353eb292c",
-        "after_sha256": "8f37a488b66aaf4997c3db75346525ad982aaa3556261533575fb21c01492a8e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_21_discrete_4d_regge_curvature.md",
-        "before_sha256": "d4fa106748f37f5b2f6c2647d2ba9f1ed1ffe5f8c9f37dc9a672aa4f61262e57",
-        "after_sha256": "639946248112a120f05d1e60bf1b7c4a0d3422aa042b53a82a24d09e5293a243",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_22_fibred_dependent_contexts.md",
-        "before_sha256": "6d5c28a1242a337e962e48d4956f76b7c72ba746eda11ab8c2361e7199858d71",
-        "after_sha256": "4b9187dec6a697a383dfe3fa46813f4978f91d33a304da836abba6fe0fb74c0c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_23_sheaf_and_descent.md",
-        "before_sha256": "30a339942816e5c7a5f17e0f99eb448b4bcd2f95891a45744d3ff52ee3b58aec",
-        "after_sha256": "73808fc10c2f67860e4d46a7a45cdfda3e21f8f28691d490fa03e2dca8d01f8e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_24_topos_and_subobject.md",
-        "before_sha256": "72768e119eb2c432ac5d79c0db4887e5e014f68b505b307f36af915c05153bec",
-        "after_sha256": "055ca78982aa2a5e45a9837a70de64ab71628c3aec9259dc2e0678c5f5bf2b48",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_25_model_localization.md",
-        "before_sha256": "b76cc348fe24a91f85810e6554eae5533b0f9b312d08d5b87cdf8f450a76f449",
-        "after_sha256": "9b40c2bcec2997e3cce9cc881530d3612906f177a7dc0d19f355ea4490468a0b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_26_operad_and_multiarity.md",
-        "before_sha256": "7feb30dd598d5e13451f6a431cafdc0fd2d6430287e5e856a0954c5024a903a2",
-        "after_sha256": "e65a1d22d729e8741cce994bb3cf83d2114db6129dca214c5ed3faab44bb953a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_27_higher_coherence.md",
-        "before_sha256": "ed1fc3783470c6cfec46a379af94f8d716328a896f1472bd95c94e9a48d3624c",
-        "after_sha256": "1df64624749bde279c58029113d77547a7992d59adc25a185d2ed6ceb8ff088c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_28_homotopy_type_equivalence.md",
-        "before_sha256": "ecaf8e0b4abec4dc8f232f127f7b52cb3b6b3fa2028ae16b49e4332aa41f0ca6",
-        "after_sha256": "cee8b09779d2d70b365c7982a67a873527ce4bdf672e3fff47d94abd2628edf7",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_29_derived_obstruction.md",
-        "before_sha256": "59cc7e43d17e080f51c986d7676e3f92deee0fc2f7eedf342d66b947db269085",
-        "after_sha256": "7c8490a749155dd3d1e6af41462e1279bb059e57f4383a45f0fc971084418cb0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_30_spectral_sequence_pages.md",
-        "before_sha256": "6aae5092c415743b0d54bae1a729b9991597f5b1ee1bef29ee00ef4473bac0f9",
-        "after_sha256": "010b390f9eeae1f00b09915d165d742b9a7cae25e6b421f17352cd8ef9bee63e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_31_cohomology_operations.md",
-        "before_sha256": "ed3bfe1bc70cb5dd3c098fc23205542dc6e7ba10ffd47c0c7fab5d51f5caa5b6",
-        "after_sha256": "744fa0f85bac47a9e3f738419435918adf85ec63fca7b8dcb25a7d59b1181e3d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_32_coarse_graining.md",
-        "before_sha256": "fdb2b50f558115ef69279820758c45979b7b0e5f6154a65bbd03c12b4192dd3d",
-        "after_sha256": "3def56667fc2af4edff6e53b5ba2ec484371cb65d74f23583a4dd717fe976c21",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_33_renormalization_flow.md",
-        "before_sha256": "53a9e3c73cdcde545d62926603d83323daafd5f8bd4bfd74cbd33b0d22a98757",
-        "after_sha256": "c9fb8c94ee04f864909d8c8d2f03af280ea366379743145d8a2ac4faa4a93eb5",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_34_statistical_manifolds.md",
-        "before_sha256": "0167cbe8bf752bc7450ff161034d8ae0ff3f1bce6aa9391af7e3c5b5e31f3a01",
-        "after_sha256": "23a315f96b3100f583aabac44cd8294a97d65d130179c1c6443c246651e9fc4e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_35_finite_markov_kernels.md",
-        "before_sha256": "f06ef3867ca949eb8d7a3aa0a5d18214ead37776e4c63e8aa995a7e270099f87",
-        "after_sha256": "7f6cf10965a8997c02d4392b785cb0f41ad4f18c7171b8e6dad9430024876985",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_36_bayesian_updates.md",
-        "before_sha256": "415e170f62024a456591576e419df5010c2935490d97c82df41633799441cb5e",
-        "after_sha256": "c2227ac76708d9aba503d8084e52176ebc43e2ad94efc21dd455ad3c2ba68f39",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_37_causal_intervention.md",
-        "before_sha256": "7199ebff8bf351c88c1d85a9d187e86acc5dcbc88d0d3d2c26034c9d6faf0fac",
-        "after_sha256": "da185425b1c157baa3bc1440921ebbc2f3921bb8c86ec6872b9b1e934294f535",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_38_counterfactuals.md",
-        "before_sha256": "830cc1174d70d66200d5858302eac1cae95bbeb9b7e8c4abf97ad45d0572f0ef",
-        "after_sha256": "88f84aa6adee6dd6667c7811c6b20598683aacece0ee90ea342cf82623e16670",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_39_game_strategies.md",
-        "before_sha256": "625ba0534a685738e3014c5906dcf84bf5b2a3da8014023d660df142a879d25b",
-        "after_sha256": "af453cc4dac5f7676cfd4fdb94be71a80bf5676ae4abef38fcef7a85492acac2",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_40_equilibrium_evidence.md",
-        "before_sha256": "c780a82d83c002c97951d548d61088797e23375c602ae446e929d0616f2f838a",
-        "after_sha256": "adebd1e3f0144d39858594ac22d34f7885a31a88770b94508ef7a328c9cb8e2a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_41_linear_resources.md",
-        "before_sha256": "f99c88e7c431befde8773038ddb1d81bd8d0f342df9fb00fe47290b275933755",
-        "after_sha256": "5afe4491e338319578f9eb4e0bdd96d9012fc693fed7a11f35f719696235b892",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_42_session_protocols.md",
-        "before_sha256": "845527459474441335c22d10680a2fa67b7a85cfd2d63d5087f4c00f05c9f1f0",
-        "after_sha256": "2235d32d7c98c5fb29cf9a4d988b3b5d351642abe7d2591fdd72e638d7a27893",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_43_effect_and_capability.md",
-        "before_sha256": "4db234318f22fb5e278610f8208687c7aede90e5bc07887e16c9c7ea0d25a78c",
-        "after_sha256": "9bd87b407219f1377c2cd7b151c6a128452399e768cbecb8f374f2fbd108bcaf",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_44_refinement_contracts.md",
-        "before_sha256": "ca4e0c31961f0d8495ae2a79942a6d6005835cf8fa9ba148d210d410366e1027",
-        "after_sha256": "9bde04cbdf3c390daf326014187a719527cfc989b518dacffd88d2b65c091985",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_45_proof_kernel_boundary.md",
-        "before_sha256": "680f53b7681dcd92df0c28fb0cc6f5414030f09cbaa24de8fc4c50b8dc2ed054",
-        "after_sha256": "d240f998de9b7c37abbb16f70b915f2a677c57dabb8b34f8faef14f0b9a45533",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_46_self_host_and_termination.md",
-        "before_sha256": "e5b8a8fdc21eedcfdb288d750a2550ec361ec155aad16eb554aefd69a10e07cc",
-        "after_sha256": "ff2f4e842c52009c9e7eaf4afb4409fa1d3b887bb63e487d6478ba35fdf0377d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_47_exact_complex_scalars.md",
-        "before_sha256": "675ad641c8611f3cc40fa11f8427d07231dbcc7e76154668fd17cb01cd384670",
-        "after_sha256": "a73dd4cf2ff0653fed879a7d107f354977d459927c9e9f748babcae72581e8e2",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_48_finite_hilbert_states.md",
-        "before_sha256": "5c7a797c5c22f75a22740fc01414b183325c9ed30890b780c17b687862dc9e47",
-        "after_sha256": "453cff36f2246d0f94c7a1e92de7fdc7f03475dd5947cc19cb063f32eeccae88",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_49_spin_one_half_states.md",
-        "before_sha256": "440e9d9e52669012561d7cd865540e0e2e752aa089538d8a48880abaa1fd0540",
-        "after_sha256": "df60dc9400b82a3f4ca44a7f4587ef219c2e944931944a4deb92c9452a535015",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_50_pauli_observables.md",
-        "before_sha256": "7697523992d62253deca07dbca5189a5a40b51373dd544f9adea8f5a82c6f5af",
-        "after_sha256": "6ae98c56587ac21bc815c26dc94efcbba78096f5c5943881b00f677788f0951e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_51_born_instruments.md",
-        "before_sha256": "c9859256ac65519dc958ab940196cb96ced88c5b8e0736dbcb4a6d20682ae878",
-        "after_sha256": "1820afc3cba9a42e0bf6461c7be526e68c369a7b28466813546af71afbc758f8",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_52_sequential_instruments.md",
-        "before_sha256": "4d545a493acff48b1b945b142157b89ffc27464a84cd42cb24582c9496c87118",
-        "after_sha256": "53b38e3f6dfdea1171eba936d8f42c3693ea62c2b2da473dbdfe68224cc2da38",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_53_tensor_product_states.md",
-        "before_sha256": "f5ed3f708f599e7d2c1aa0fc625e7020c6736ae71eb321a17f6b88d9e8e1fd58",
-        "after_sha256": "2f1267208410f4d1709fec00cf7fea43628d9fc54caacbe80e9c0615a4a67507",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_54_entanglement_witness.md",
-        "before_sha256": "407af494dc0cafb01b100eff53020eae2ed9453ed15de227a897eb558a74c06f",
-        "after_sha256": "2b7e0a024607ec36ca867d42439d47ebffefc6597c19dfe16f6ffda34395d8c9",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_55_no_signaling_marginals.md",
-        "before_sha256": "0640c0f88e6ed707079140e9bc73955a895457c8bc0713627d9e48543217d540",
-        "after_sha256": "30db2eb0b7db285c31e8f5bd7910b37c60c1f1c89a0147b7b0ec29f105ceaedd",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_56_environment_tracing.md",
-        "before_sha256": "123077f2ad22f1fb6984402a81519f2acb4f434fbc797dd218b8c402d225360c",
-        "after_sha256": "cfd2ac62de1955223de4c9b1a4fd82ed00f84c9e964b20a263619e5b231f1d43",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_57_discrete_unitary_dynamics.md",
-        "before_sha256": "e7c515fd98567aa97443bec699ec95c4ad4746e7f46997a996703fa5e8f593d8",
-        "after_sha256": "fee69b5b77f2a3416dad3290d731350c5e59e9baa494a058723123ce4db8ee74",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_58_contextuality_scenarios.md",
-        "before_sha256": "8e0d53342502a8880b18eff8b10063ae40b79e7c2377e3c3198fd1b058d96754",
-        "after_sha256": "c231026152ca65079cf632df06ec6c43e0a288ef4f11981046ecf0a9ddfec79d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_59_bell_correlation_tests.md",
-        "before_sha256": "2381d5c081acf198621953ceae8185f2ec729e1e0d8cdf2dcda091c25b16f560",
-        "after_sha256": "44161adfd303d234b604aca7f265697de7ebff8308037530adebdfe29c63537f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_60_quantum_error_correction.md",
-        "before_sha256": "7be5a8f727c4157fd6bd49ebc988934306e66061b59450cf519ab2a54f9dc0ad",
-        "after_sha256": "9fbe4ba11e7f7b437ad3941f8c33563e9c9e2a3d7089ca95f4110bc9ae8e4b4e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_61_gauge_connections.md",
-        "before_sha256": "c9a524282e0a9410d516b9ce64793b55d388893b86be27983865f3f912b128d8",
-        "after_sha256": "2ea1ca3a16ca197dd4c70c8e427f43ef0668ad3e736c8922fc6a88bb593d5ddd",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_62_discrete_lattice_gauge.md",
-        "before_sha256": "81569749ec1c1ae19f376ccba881d274d679de0e328d96be0e86dd2a36d57115",
-        "after_sha256": "63115c6500f1eee30047c1f872ab57ec5ee36f3391c8fa56dac735ecd3a7da57",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_63_discrete_gravity.md",
-        "before_sha256": "4e952b67633bfece1b97751d23cd706407006bd0c37adaa33195453ea905cdb0",
-        "after_sha256": "d2ce1cbcffd2d2a553e64510fad95698a0c806291c5e7d4eb10f008b5609fc26",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_64_discrete_bianchi_tests.md",
-        "before_sha256": "7eb1fc5f63a8ee4f7744e76f6111adfbe6d1f8657b703995eb2616d5d1f19c5a",
-        "after_sha256": "bf7c535250b18fcb35cc02bbaf1e1047f8397cf7280a816f5fd73be333f64e21",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_65_quantum_gravity_interface.md",
-        "before_sha256": "ae9c26baa142d4c13460da3a665a2fac4c628447fe3ed6f2dab81a5cc2e6a431",
-        "after_sha256": "8a4b0857185f5b39e8f5caa4c914e88bf6231d7a71ff7e8e41147c189ef9ad0b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_66_signed_sum_models.md",
-        "before_sha256": "4329245eb3b1e0aac396b5463f33c5d6f97e9adb5a0f755960cc1f8480c9b0fd",
-        "after_sha256": "cf8e4b420f7e4bda5223950d12666f5600a4a074e25e03de6512f93158d62ce8",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_67_sign_problem_lower_bounds.md",
-        "before_sha256": "98f786a3402c9ce2cfa963431e0ba6ae71348542e9df767ee4abed379ac84ab7",
-        "after_sha256": "c7e6ffae0ea257bb92bc9e329e1f813e7eac425ff7e6b3c897a6e95ba266799d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_68_interval_arithmetic.md",
-        "before_sha256": "755495625d886b4b9d6f5afba342bbd9e1c4c5e4e12558b2df9b572b3f484317",
-        "after_sha256": "64817962bfd37e551317bb38f53e425264464bb77ff15a22523d497d252bd2be",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_69_algebraic_real_numbers.md",
-        "before_sha256": "a34fe502854f0ec0f9df156c4ab943dd218ff3ba254774c9d6fbc3c4bfb2cbf1",
-        "after_sha256": "039a9e6b66eabb637d87947b685b0fd919efb74b0ba161d661249c1dd17dcf13",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_70_finite_transfer_spectra.md",
-        "before_sha256": "44405ed7cf4175fdc5cca1e3729f70db66e4677ce4a028fc311d350ca5090925",
-        "after_sha256": "bf112542fe7619124a3fa47f9adfaa06bb4192a38f4ca9fe01143bfa34702bbf",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_71_analytic_limit_fences.md",
-        "before_sha256": "e4cc38ee8e7d55e8722fff5bd739bbfdb912bca8499995833d9bebb658630200",
-        "after_sha256": "ce25c556076c73ed89e79b70e503267b8c5668caa782ab07626f1cf575e681b6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_72_finite_element_cochains.md",
-        "before_sha256": "0226ca5f4630b731da0b18afa3e08aff19d2b6f27738487e803a86d5aba5bf33",
-        "after_sha256": "a8291f7faedf4adb2591131c7a2c6da08a91ac556eea5b4cc3ed49497155c989",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_73_continuum_approximation.md",
-        "before_sha256": "f737dab7538343463485096d653be92a4dbabada9cfa2b8ac39dd11815b8d955",
-        "after_sha256": "d85d58307b01389eec2b17d975b1cb823f1d8b0f2690521e15d277b5eed71ab0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_74_relational_query_mapping.md",
-        "before_sha256": "a5f20326331eb6f2a4a4de4d31336b133b9ac16fea3fd8a59928a50f0ec1385b",
-        "after_sha256": "e554dab81654b06f178d0d701d797c9c46fc2073477f9e0e39936c77f5b9ccd7",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_75_incremental_views.md",
-        "before_sha256": "80f370a210937ef2aca13781729f58bcbdc0d21bcffbe4f1fab17430595dc11f",
-        "after_sha256": "f0023daea9703b4a9dab3506bb9cdd02531fe9c47896eef3e70cffe1f6dd04b1",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_76_topological_database_cells.md",
-        "before_sha256": "b0dc25ec1b13ceb38e778b533a9dbdf884d9df9a2f3bc7880d4b7e2ee9bc054f",
-        "after_sha256": "534591303ff146576ba7e3fab4b7ff4882180b55a4529c871cd1da0ed83fc37b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_77_transactional_receipts.md",
-        "before_sha256": "2c32da4330ff42d52601d8693217098ada9e3c2c6592567095b76f7a2ccd5990",
-        "after_sha256": "d53bdfd283e60d4706c0108e6400c2c03bb14489f894e2b6e99588f47f53377a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_78_distributed_event_logs.md",
-        "before_sha256": "29e86e90145324fd5d6d418b868815b27e72acd6fba62051d1c96bdaf06e8dd5",
-        "after_sha256": "48d027a2f0c6e1ac9179ec098a1841e0f5064fca9e0bd8b358c7b78720036186",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_79_convergent_replicated_data.md",
-        "before_sha256": "14922ab461c2da02d467bdf266d8f9cf1fbc7224a4b26949ee32f8a0c5dc8af0",
-        "after_sha256": "f5e810a7a916c3054512ea98f4a78f5b111adb4ac37504c2b93964be1b466c46",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_80_scoped_authorization.md",
-        "before_sha256": "66e45533334283d720acc6d223e0a5af99bc2dd0e8d4276962275bf22893c637",
-        "after_sha256": "3c1f2c110477b100dcc799e1c84ecfd632332a7cfaa670f99d84ee2943421a9a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_81_privacy_boundaries.md",
-        "before_sha256": "e72b860ac6edabbb0dfb275d0efdea696f060b4385b43e2074677d8b7a551f90",
-        "after_sha256": "ac4f1d44dedc0ff884b71e1910ec2ef402beb8efbe080d20d3370741e7d2234f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_82_security_provenance.md",
-        "before_sha256": "f63648bbabccb51941f537d1c79b6efe11e98da2928c9637910bc8889d7caa5a",
-        "after_sha256": "98ba7dba472a8c2d0124b4612a65003a1ecc3ee463162cd0d095161c6ea1954e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_83_data_lineage.md",
-        "before_sha256": "f0750d8f348ef3951f02e82ae88d56ad8635d9caa831c1a61c3476f1c11e1782",
-        "after_sha256": "9923dcef1c69926c128a0ae14e45c0ed3574aec8a3a29c7e495e32049b63277c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_84_llm_tool_calls.md",
-        "before_sha256": "eab650038be1976ae833f405d02eb27e5c4f07c77db91fcfab72fd0c817b8515",
-        "after_sha256": "4124e42957adef8d9ae22a7077db70085f55a89ba09ab96d726dafaab0624dc0",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_85_agent_task_routing.md",
-        "before_sha256": "af8b3bff6ffaa885b64190bb82a408e58d1c0584a5531e7c521a512760d06d15",
-        "after_sha256": "ed430973f0538acb0a06d07eb4377eb501ab5b7f1ad4af08c6e5d443993dd689",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_86_multi_agent_traces.md",
-        "before_sha256": "69ba58ee41d00e8a069a26a9ec2b098937cdc46413de2694abeacf919f77731f",
-        "after_sha256": "71398865dbd740372f643aae8f6ff63bb22ea95321162f3ea522845c205b2e1c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_87_audit_challenge.md",
-        "before_sha256": "008b4a93afbffe26e5d944bbde62da99e6058d454ab4dc97c4c1d0e331a80f37",
-        "after_sha256": "c70e073ca6677dbe2307b1de9118aa3da4600c5be04bd9623f6577b0009a6a82",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_88_sandbox_boundaries.md",
-        "before_sha256": "8d4a9490bd5a7105f4e2ce13e32c508ff4befc97ec422bb560fb5d96d6dfd0ca",
-        "after_sha256": "f3ba933847354ea77c551b0959914b7e46f7ab8ada7dfb7025e33e8e5027ed7a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_89_error_accounting.md",
-        "before_sha256": "b1b2fbd714e99c5a3ea45ad64df7af9a6ecac42299430be8776b5d56f246bbae",
-        "after_sha256": "d4563f944e9797d6f54bee40804c62bcc6c3e863e13bfdc558bfa7d78fc43018",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_90_natural_language_fidelity.md",
-        "before_sha256": "f75cf76b78c33743f94c708ecbfe09dfc7decc38ded029c28fff0758db74440f",
-        "after_sha256": "b1e9487807dfbe9b639e292224fc83e6cd31a602af7fbd3ac075dd6db594f622",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_91_typed_translation.md",
-        "before_sha256": "d9866295b68c532622effad865cbb2b45c224f72747d40afffaa03576f6ccba8",
-        "after_sha256": "809f31e8be3fa38bf5ac36f333226441b2a8a015b567e88a3744570c1db2fa44",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_92_proof_extraction.md",
-        "before_sha256": "20845c56cf2a1e40f7b13f930dd6b28c928dba4540e21b8a1b79b0d5c36eb4b3",
-        "after_sha256": "6ceaa38310880c8a1f9950f2df4a61e4a44ba0fdcaf0a8c9f9f4904852f2b307",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_93_compiler_preservation.md",
-        "before_sha256": "89179f1e06cbeb3edafaf71c1a2d520f5c8266c758bb2a7b349363fa199c0397",
-        "after_sha256": "91d4e624ad84adebad12f367ad63ba7bb406bfced9dea7dde53a22113c3ac0c6",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_94_protocol_composition.md",
-        "before_sha256": "c52b4d4150ba757d807667940e14aecd1d2daf6e3cd5fb6f6b3e39800c06b913",
-        "after_sha256": "f9c0949338d73cc172581c3277067592415d474c5b4570ce245c618dedfd640c",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_95_performance_receipts.md",
-        "before_sha256": "2112ff2a954eb51bcc1e04cc67211de11be99c5357846f22b01d1a30b8b49cb7",
-        "after_sha256": "ee86674571408abc0aeb48e51e934992c86417be98cd96352b56295428a44f1f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_96_benchmark_trials.md",
-        "before_sha256": "6d875b608c8170d336fcfcf0e1761fb2280b2c379bf05c28e6cc9d8f66fec618",
-        "after_sha256": "4f52ae17734dbb2d4bc8ce987e15deb99fdf73f8d6ace9f21d15dc1650e0ad78",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_97_mutation_suites.md",
-        "before_sha256": "09687c997e230f1d0794b545753f85c03c782badf1221cc8c69845bb4dc4149e",
-        "after_sha256": "107eae4debd3c37ecfe96a287c44fa579701d8428b636626e8c15513444a0ba9",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_98_differential_checking.md",
-        "before_sha256": "3205221e765ba2f10a155634f486355aa9c2883f48cbb1645f4634103d19a556",
-        "after_sha256": "8efadff17adf733d051e685e6e1a9f59a7d67f07ec031363d12a83ddbb2ce7bc",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_99_property_tests.md",
-        "before_sha256": "b080001a64a8ae03ce7dd2e7933b1bfe5e7e13ed74d6fb5e0b5ace75b9ce0ec9",
-        "after_sha256": "0e1cab88f462db5282f49ddfa95204b0cb89eee995947c8877c64f381e371a0d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md",
-        "before_sha256": "57034f92ec7d24b09517c1c0d6c813aa0141074c8d5c770a9d6c99370d330d58",
-        "after_sha256": "c2ba7046da941b8de2a13a6961cc9a10019e9c53cd29f9a120806c0d2365ef21",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/levels/README.md",
-        "before_sha256": "f8a483aa6eeecfa24757d61a14832e987e94db9941cdbd2fe664ea7d058eb433",
-        "after_sha256": "ca81199941841091972d0b44cbb45bec5e2535294495708ffc33c1ecce68d050",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/papers/README.md",
-        "before_sha256": "4a36e1e23fad344891c050cc2884a2c2fadb2345b81cc17d163de867d8a6e52e",
-        "after_sha256": "39c9ae0a0a4e05dc32d4e3ecc5798710dc2cda822e120e237f028c168fccd2f4",
-        "kind": "document links"
-      },
-      {
-        "path": "education/minimal_symbol_systems/prompts/mssn_prompt.md",
-        "before_sha256": "70facc4402c51c9a4b5d6a3e8ad28d2807df2c02934bc5f900466a875fffac57",
-        "after_sha256": "1abd4131dfb0368d93b76309a6147189b6b38a205631a6442221f76134f7547a",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_00_primordial_seed.md",
-        "before_sha256": "812d0b78bd324b3f880fef8bd1d29247ee64127bc03c7e0bc729f90c7feed5b3",
-        "after_sha256": "06ecd9a1cad07ba52f234de0cc8dd5ad6ec4d79c255321db0a62f637c371ff44",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_01_relation_embedding.md",
-        "before_sha256": "d4f35b9568d09217a2d09df8bbd7991b89b3428818cf922a8d2def5336b6a76a",
-        "after_sha256": "74824ce1c3e64b4cb3d47bceb427250296b325b802001018a6f7446cc64d6cfb",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_02_loop_ban_mss002.md",
-        "before_sha256": "c73412ee66a3f82b59178c04a9740e601d301feb57928b66b3050a32c811a05b",
-        "after_sha256": "3e38880d2262884c20a4edcdf7f50c8829641025d1f1687b1d539877adea4460",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_03_discrete_cost_factor2.md",
-        "before_sha256": "76fc9124a9b9200445adc10ea92226984369d02640c94eca5e60896493215a98",
-        "after_sha256": "c32c41dff09ea1f39c84c4a1099975dbc3be31f65309ac757e1e069dbb0e8182",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_04_bifurcation_lattice.md",
-        "before_sha256": "a2732a881852971929a01ee7ab34ce05e7567e1972f400bc67d0b14105ed4320",
-        "after_sha256": "454b93e5e61d35d4f1953c330926b73ce0e55dd01b9327c7615639fcff5b20ae",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_05_monotone_mass_growth.md",
-        "before_sha256": "1dbb1382f19d0cceec17d527edad865dac85d71ced98cb063d6167f8c13b7c21",
-        "after_sha256": "a09734013677c859aa6a69ffa718bdd678ca8f75fb0ebb070991942bb16390c3",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_06_stage_embeddings.md",
-        "before_sha256": "14c47af3589b274264e13a2a22b37e593a02a0b11f739c6db9f74ca7acc412dc",
-        "after_sha256": "08432c888e71d6f7d7374233de9804a22c482f324d681aa9be92888787fe74c3",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_07_graph_reachability_closure.md",
-        "before_sha256": "1fb330b541dc0eebde341fd80120f74ed8cec3f9ef6441feb391c1bdffa895de",
-        "after_sha256": "6af7c4dae35657d2cd43d58c82463b909af1d3c870e92b588914edc313da325f",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_08_discrete_primal_dual.md",
-        "before_sha256": "e122f79fac00cbd67534eda89ab11b32f2969fed6496e64efa0cbc7f1b37e332",
-        "after_sha256": "5c9bd8632de3280342120d4662654268637f881d95a4d70540caabe08fbe535d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_09_involution_swap.md",
-        "before_sha256": "d821d48ba51632706da40e7fe9a2a3f72ff6baf742dcba6d8768214cddc24052",
-        "after_sha256": "dc9ab266a18310d6cc2a133feee4833f38c4df47ad60379ba98c0f72a739633e",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_10_five_structural_ceilings.md",
-        "before_sha256": "3ce106d314dc1301f8b4cac923fdfe684b7bc148b926be8a0841482cf58673a7",
-        "after_sha256": "8302b6b3587ff7905bf7c1b39227034648561f90db8bbc7704f3061e6a5b272b",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_11_positioned_confluence.md",
-        "before_sha256": "1df570e0656378484e28e6edaef5facaf56ffb51a4804bc50ace7a115a7dd15a",
-        "after_sha256": "3b9b90bfe758722e4f3f24ee636ed77fa30952d2d0d17a2963fc1581d7ddbb45",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_12_meta_layer_apparatus.md",
-        "before_sha256": "59e5b483a4a080b2dea0d811bfc1a40399447c90f59c5fb3be52eae0808ed1d0",
-        "after_sha256": "c52a2fd4faf1389dba8b75520a8f5894800e28ec49727f9fe819d9f950b62c50",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_13_cycle_classification.md",
-        "before_sha256": "27e4b458688d7f9f56632c5ae34010574eafb520fda77a625206e49498ab2188",
-        "after_sha256": "7160bee946c3126c0bd1649e838da7538a2c3736f07d802c02e6b8a0e51fa201",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_14_bounded_search_horizon.md",
-        "before_sha256": "a8f8d8b54b757d6dfc8ea44438763a2680219deaa46b76ea0d752ea2c38d2a18",
-        "after_sha256": "c363bf0db94ca2edf017864009ee43d2023feb6be84f10f9f0d99599ab9b05dd",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_15_admission_record_boundary.md",
-        "before_sha256": "ea026d24abefcd09db5d0585d6cf530d5a796dc8dcc0ef93ad77196151c24bca",
-        "after_sha256": "812488fd73a827b761a1009577d83a2e02070d378e3f6ed53c08e9aeda06ced8",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_16_derivation_lattice.md",
-        "before_sha256": "114cf8fbf999becfd8da3eb63f0f1eb10f749021c21d6ea98f541171605c72fc",
-        "after_sha256": "9806cca0f3a15b1a1e0725a48e40470f9366a7b00f9422dd4cacf41fad595e9d",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_17_packaging_isolation.md",
-        "before_sha256": "7e6cdd4e0090d647d9d0499d9b8a2d471c42a8eb4422b407f0861ad210d64beb",
-        "after_sha256": "b1dd7384c865b5d39c5aaaf4b1355af0994ffb480701a45406ab29f396bb4783",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_18_leftovers_unboundedness.md",
-        "before_sha256": "0334b41a932c19cd0bb5060a5d29526f63ed3f5a793342b8d2fb1c478a0bffc7",
-        "after_sha256": "ef126d5c0aa4351eda387980a1b61d5ba6df965986ecb00024e1818ed63ca6f5",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_19_round_r1_cancellation.md",
-        "before_sha256": "fa4ccfe20f7fb98378b92881ad3abdba8152802bf2a2266d9d89436a4f0eb335",
-        "after_sha256": "8f498b11097e46c482cb546672a2b69cc6a09c4b79d12081d1692bff32fcf567",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_20_round_r2_state_raising.md",
-        "before_sha256": "d1159708cbae6a768ffb08f5eb7291a4e989ef55389e5651ec9efd3420e5f9aa",
-        "after_sha256": "997fa6b0346174e228ae6395cfa70d1439efd739e7cee261a002e77f2f472cdd",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/level_21_round_r3_twin_fills.md",
-        "before_sha256": "d156b5de708bacaff494c25b9820d650954c013e69874fd739959014ca17dc03",
-        "after_sha256": "f52d55ba453e7d4503e3cfd1aa5773518c9992f0289dd8811075f2c036077a40",
-        "kind": "document links"
-      },
-      {
-        "path": "education/genesis_reading_notes/levels/README.md",
-        "before_sha256": "2d702e1126b1d9796d28e505c9793a1c7d70ec64e3eb4f3b544ede08764b2bfa",
-        "after_sha256": "2834d8e531f368741bbd4fabdf45d88603d5c95643175c871b51b80a9f20f002",
-        "kind": "document links"
+        "kind": "owned publication reference/source edit"
       },
       {
         "path": "education/genesis_primitives/normal_forms/shared_language_boundary.md",
-        "before_sha256": "b99d28512328d92346371db2bcea4e12a2eab5709f4934ac75f066e2912a5853",
         "after_sha256": "568e606e3eabc66133c5c3709bc15ef55bf492b9a8ca0db474dd3aafefa40f80",
-        "kind": "document links"
+        "kind": "owned publication reference/source edit"
       },
       {
-        "path": "education/999_external_publications_general_media/threads_simulation_and_consciousness/sources.md",
-        "before_sha256": "393b927e183d13796e7224e763ba8983134543cc08fab4b8bfb496a157408179",
-        "after_sha256": "0fbe234997a6e491d9369b57adc9e8aaf99e89a4690459d6a16e4980aaed8a60",
-        "kind": "document links"
+        "path": "education/genesis_primitives/reading_guide.md",
+        "after_sha256": "21ce83367e5fef5c510f78db4d61e7f1762866a275420f777ba91e8b111b00cf",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_primitives/source_crosswalk.md",
+        "after_sha256": "a58c8c844a68831b57535797c8a75b32936bb9a444b528d99c26c606eb4cb3a0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_primitives/wdp_integration.md",
+        "after_sha256": "2a7318d006cc01ad86efee39f1905d9d611a6153586da0bf7289094b18c033f5",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/README.md",
+        "after_sha256": "c431a2b778b84b0f4a5b9cf0c3106c69c1a07336ad225f1186e3be9798a6e1c8",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/genesis_ongoing.md",
+        "after_sha256": "fd59e93919338b43ad2b9221cb1867229fc30d4f58c993394f28a5d5e5854708",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/README.md",
+        "after_sha256": "2834d8e531f368741bbd4fabdf45d88603d5c95643175c871b51b80a9f20f002",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_00_primordial_seed.md",
+        "after_sha256": "06ecd9a1cad07ba52f234de0cc8dd5ad6ec4d79c255321db0a62f637c371ff44",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_01_relation_embedding.md",
+        "after_sha256": "74824ce1c3e64b4cb3d47bceb427250296b325b802001018a6f7446cc64d6cfb",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_02_loop_ban_mss002.md",
+        "after_sha256": "3e38880d2262884c20a4edcdf7f50c8829641025d1f1687b1d539877adea4460",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_03_discrete_cost_factor2.md",
+        "after_sha256": "c32c41dff09ea1f39c84c4a1099975dbc3be31f65309ac757e1e069dbb0e8182",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_04_bifurcation_lattice.md",
+        "after_sha256": "454b93e5e61d35d4f1953c330926b73ce0e55dd01b9327c7615639fcff5b20ae",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_05_monotone_mass_growth.md",
+        "after_sha256": "a09734013677c859aa6a69ffa718bdd678ca8f75fb0ebb070991942bb16390c3",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_06_stage_embeddings.md",
+        "after_sha256": "08432c888e71d6f7d7374233de9804a22c482f324d681aa9be92888787fe74c3",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_07_graph_reachability_closure.md",
+        "after_sha256": "6af7c4dae35657d2cd43d58c82463b909af1d3c870e92b588914edc313da325f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_08_discrete_primal_dual.md",
+        "after_sha256": "5c9bd8632de3280342120d4662654268637f881d95a4d70540caabe08fbe535d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_09_involution_swap.md",
+        "after_sha256": "dc9ab266a18310d6cc2a133feee4833f38c4df47ad60379ba98c0f72a739633e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_10_five_structural_ceilings.md",
+        "after_sha256": "8302b6b3587ff7905bf7c1b39227034648561f90db8bbc7704f3061e6a5b272b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_11_positioned_confluence.md",
+        "after_sha256": "3b9b90bfe758722e4f3f24ee636ed77fa30952d2d0d17a2963fc1581d7ddbb45",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_12_meta_layer_apparatus.md",
+        "after_sha256": "c52a2fd4faf1389dba8b75520a8f5894800e28ec49727f9fe819d9f950b62c50",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_13_cycle_classification.md",
+        "after_sha256": "7160bee946c3126c0bd1649e838da7538a2c3736f07d802c02e6b8a0e51fa201",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_14_bounded_search_horizon.md",
+        "after_sha256": "c363bf0db94ca2edf017864009ee43d2023feb6be84f10f9f0d99599ab9b05dd",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_15_admission_record_boundary.md",
+        "after_sha256": "812488fd73a827b761a1009577d83a2e02070d378e3f6ed53c08e9aeda06ced8",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_16_derivation_lattice.md",
+        "after_sha256": "9806cca0f3a15b1a1e0725a48e40470f9366a7b00f9422dd4cacf41fad595e9d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_17_packaging_isolation.md",
+        "after_sha256": "b1dd7384c865b5d39c5aaaf4b1355af0994ffb480701a45406ab29f396bb4783",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_18_leftovers_unboundedness.md",
+        "after_sha256": "ef126d5c0aa4351eda387980a1b61d5ba6df965986ecb00024e1818ed63ca6f5",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_19_round_r1_cancellation.md",
+        "after_sha256": "8f498b11097e46c482cb546672a2b69cc6a09c4b79d12081d1692bff32fcf567",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_20_round_r2_state_raising.md",
+        "after_sha256": "997fa6b0346174e228ae6395cfa70d1439efd739e7cee261a002e77f2f472cdd",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/genesis_reading_notes/levels/level_21_round_r3_twin_fills.md",
+        "after_sha256": "f52d55ba453e7d4503e3cfd1aa5773518c9992f0289dd8811075f2c036077a40",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/README.md",
+        "after_sha256": "8b61dc8f261ed9a030ce92fcd0cf98161ca6e874a0bd5d8334d5e57d7825b4c2",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/README.md",
+        "after_sha256": "24c1b913cf6cc5560fd74a99f88c9155af033443ca3c3e6e4eeb447a6bfeea08",
+        "kind": "owned publication reference/source edit"
       },
       {
         "path": "education/minimal_symbol_systems/code/check_mssn.py",
-        "before_sha256": "f978b22fa1f565697529a43f866fbeba5177806897544cae31d3bea4503d316b",
         "after_sha256": "5388c2f37b7512fac51fe75269bd154f2e42d574c1a282098794e87dff52273a",
-        "kind": "grammar source location"
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/curriculum.md",
+        "after_sha256": "10a325b63e598e39bc75044b55a7ab0807ee27334843e1b2413da3c2a5abf63d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/README.md",
+        "after_sha256": "ca81199941841091972d0b44cbb45bec5e2535294495708ffc33c1ecce68d050",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_00_ground.md",
+        "after_sha256": "500d865f0fc2bf68ba87ef63f34d931bc244efbe3d043d8d2ab049988b391edc",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_01_symbol_genesis.md",
+        "after_sha256": "aded933c7207b3fde21b0d195c7263496a71f1ec76b68b2792631232e52cc773",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_02_relational_pairings.md",
+        "after_sha256": "cc7698d26bf3408b8b00759ef0a6dedf3ac4cd1da0272f2ac4a1685e1d5a3366",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_03_abstract_simplices.md",
+        "after_sha256": "54e01e01a7cccc90a46aba8b274f0b27c7a1ca8f27c45602ed15091286f81e1c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_04_simplex_graph_expansions.md",
+        "after_sha256": "63cdd90f214b4ce8a358550cd05776d368fcb83634fbae8d03cce9dfb4ee6227",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_05_regge_metric_simplices.md",
+        "after_sha256": "7d18123cd70db2dd45cb8a72c997d417998cbc812bbc620bee3c2c68c0b97b50",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_06_tower_extension_retraction.md",
+        "after_sha256": "be562a07c651d3048f3b6e8c5c642caaf674326e26f0cacfff6652d2f04a1ea5",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_07_transfer_operators_orbits.md",
+        "after_sha256": "145a7fd325a30400564c36ade428c3bdf3bd63395bbe37d968d6df2cbf1ab2db",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_08_monadic_adjunction_cochains.md",
+        "after_sha256": "a4b827259c9b18bd6576602fd606adb3bb8210184b50183863561cfd05cbe989",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_09_dagger_monads_reversal.md",
+        "after_sha256": "a5f35c0c8939b86979d38f919ac0b5a57dfbfaac9d3f5a4996d61fa4290934d6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_100_open_horizon_and_release.md",
+        "after_sha256": "ab0105a595f1e2320cbc226ed07a4f54b37abbd49fc2cfd89fbb9002370cfa1a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_10_spectral_epistemic_quarantine.md",
+        "after_sha256": "3878506454c2ff1783a47920f47d422b0ad2302e670e68d8f0a33e779f0bc768",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_11_polygraph_confluence_peaks.md",
+        "after_sha256": "debe0d267e5707843664c666e5f49efcd901bf6df549c7a2aa92d73a821cedab",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_12_observer_stack_dda.md",
+        "after_sha256": "c0a907f6a09b9518d48f26330dd554a2a3e405d60d9e8a54d6fb85e2b3d64c10",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_13_alternation_cycle_detection.md",
+        "after_sha256": "157ef541dbc1fb79c3565e5c974b659dfb90c954fff1bafc54b75a0d91bf0322",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_14_bounded_quantifier_grammar.md",
+        "after_sha256": "593eabda32f4dd3e214bba244d0df4a5ecc5def22ae205d6e2a9604bc84fcea1",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_15_rbg_authority_separation.md",
+        "after_sha256": "02d08bf8d2216aa65e424484711e706a311c9ce4eb35ffc48ff7f78ca1729b2d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_16_filtered_ind_objects.md",
+        "after_sha256": "86047686859c88935015c9b1c45db5276d2e447cac33baed4d0a25d664918068",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_17_per_lift_dialects.md",
+        "after_sha256": "a41e8203e384418717ac57ea7ba12ed3f77b801f6002b9f04ecd8cac20ec1ed1",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_18_discrete_hodge_decomposition.md",
+        "after_sha256": "7467c28dd3b09066c1722c716f8fe770700a8d648ebac76381aad5c6ffd13f82",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_19_zeta_spectral_shadow.md",
+        "after_sha256": "357c43f2b295f85fb7bab840ec46f658b1e7144423d6686598ab65b7d18d6d96",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_20_autopoietic_reflection.md",
+        "after_sha256": "8f37a488b66aaf4997c3db75346525ad982aaa3556261533575fb21c01492a8e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_21_discrete_4d_regge_curvature.md",
+        "after_sha256": "639946248112a120f05d1e60bf1b7c4a0d3422aa042b53a82a24d09e5293a243",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_22_fibred_dependent_contexts.md",
+        "after_sha256": "4b9187dec6a697a383dfe3fa46813f4978f91d33a304da836abba6fe0fb74c0c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_23_sheaf_and_descent.md",
+        "after_sha256": "73808fc10c2f67860e4d46a7a45cdfda3e21f8f28691d490fa03e2dca8d01f8e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_24_topos_and_subobject.md",
+        "after_sha256": "055ca78982aa2a5e45a9837a70de64ab71628c3aec9259dc2e0678c5f5bf2b48",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_25_model_localization.md",
+        "after_sha256": "9b40c2bcec2997e3cce9cc881530d3612906f177a7dc0d19f355ea4490468a0b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_26_operad_and_multiarity.md",
+        "after_sha256": "e65a1d22d729e8741cce994bb3cf83d2114db6129dca214c5ed3faab44bb953a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_27_higher_coherence.md",
+        "after_sha256": "1df64624749bde279c58029113d77547a7992d59adc25a185d2ed6ceb8ff088c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_28_homotopy_type_equivalence.md",
+        "after_sha256": "cee8b09779d2d70b365c7982a67a873527ce4bdf672e3fff47d94abd2628edf7",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_29_derived_obstruction.md",
+        "after_sha256": "7c8490a749155dd3d1e6af41462e1279bb059e57f4383a45f0fc971084418cb0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_30_spectral_sequence_pages.md",
+        "after_sha256": "010b390f9eeae1f00b09915d165d742b9a7cae25e6b421f17352cd8ef9bee63e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_31_cohomology_operations.md",
+        "after_sha256": "744fa0f85bac47a9e3f738419435918adf85ec63fca7b8dcb25a7d59b1181e3d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_32_coarse_graining.md",
+        "after_sha256": "3def56667fc2af4edff6e53b5ba2ec484371cb65d74f23583a4dd717fe976c21",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_33_renormalization_flow.md",
+        "after_sha256": "c9fb8c94ee04f864909d8c8d2f03af280ea366379743145d8a2ac4faa4a93eb5",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_34_statistical_manifolds.md",
+        "after_sha256": "23a315f96b3100f583aabac44cd8294a97d65d130179c1c6443c246651e9fc4e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_35_finite_markov_kernels.md",
+        "after_sha256": "7f6cf10965a8997c02d4392b785cb0f41ad4f18c7171b8e6dad9430024876985",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_36_bayesian_updates.md",
+        "after_sha256": "c2227ac76708d9aba503d8084e52176ebc43e2ad94efc21dd455ad3c2ba68f39",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_37_causal_intervention.md",
+        "after_sha256": "da185425b1c157baa3bc1440921ebbc2f3921bb8c86ec6872b9b1e934294f535",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_38_counterfactuals.md",
+        "after_sha256": "88f84aa6adee6dd6667c7811c6b20598683aacece0ee90ea342cf82623e16670",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_39_game_strategies.md",
+        "after_sha256": "af453cc4dac5f7676cfd4fdb94be71a80bf5676ae4abef38fcef7a85492acac2",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_40_equilibrium_evidence.md",
+        "after_sha256": "adebd1e3f0144d39858594ac22d34f7885a31a88770b94508ef7a328c9cb8e2a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_41_linear_resources.md",
+        "after_sha256": "5afe4491e338319578f9eb4e0bdd96d9012fc693fed7a11f35f719696235b892",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_42_session_protocols.md",
+        "after_sha256": "2235d32d7c98c5fb29cf9a4d988b3b5d351642abe7d2591fdd72e638d7a27893",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_43_effect_and_capability.md",
+        "after_sha256": "9bd87b407219f1377c2cd7b151c6a128452399e768cbecb8f374f2fbd108bcaf",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_44_refinement_contracts.md",
+        "after_sha256": "9bde04cbdf3c390daf326014187a719527cfc989b518dacffd88d2b65c091985",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_45_proof_kernel_boundary.md",
+        "after_sha256": "d240f998de9b7c37abbb16f70b915f2a677c57dabb8b34f8faef14f0b9a45533",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_46_self_host_and_termination.md",
+        "after_sha256": "ff2f4e842c52009c9e7eaf4afb4409fa1d3b887bb63e487d6478ba35fdf0377d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_47_exact_complex_scalars.md",
+        "after_sha256": "a73dd4cf2ff0653fed879a7d107f354977d459927c9e9f748babcae72581e8e2",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_48_finite_hilbert_states.md",
+        "after_sha256": "453cff36f2246d0f94c7a1e92de7fdc7f03475dd5947cc19cb063f32eeccae88",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_49_spin_one_half_states.md",
+        "after_sha256": "df60dc9400b82a3f4ca44a7f4587ef219c2e944931944a4deb92c9452a535015",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_50_pauli_observables.md",
+        "after_sha256": "6ae98c56587ac21bc815c26dc94efcbba78096f5c5943881b00f677788f0951e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_51_born_instruments.md",
+        "after_sha256": "1820afc3cba9a42e0bf6461c7be526e68c369a7b28466813546af71afbc758f8",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_52_sequential_instruments.md",
+        "after_sha256": "53b38e3f6dfdea1171eba936d8f42c3693ea62c2b2da473dbdfe68224cc2da38",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_53_tensor_product_states.md",
+        "after_sha256": "2f1267208410f4d1709fec00cf7fea43628d9fc54caacbe80e9c0615a4a67507",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_54_entanglement_witness.md",
+        "after_sha256": "2b7e0a024607ec36ca867d42439d47ebffefc6597c19dfe16f6ffda34395d8c9",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_55_no_signaling_marginals.md",
+        "after_sha256": "30db2eb0b7db285c31e8f5bd7910b37c60c1f1c89a0147b7b0ec29f105ceaedd",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_56_environment_tracing.md",
+        "after_sha256": "cfd2ac62de1955223de4c9b1a4fd82ed00f84c9e964b20a263619e5b231f1d43",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_57_discrete_unitary_dynamics.md",
+        "after_sha256": "fee69b5b77f2a3416dad3290d731350c5e59e9baa494a058723123ce4db8ee74",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_58_contextuality_scenarios.md",
+        "after_sha256": "c231026152ca65079cf632df06ec6c43e0a288ef4f11981046ecf0a9ddfec79d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_59_bell_correlation_tests.md",
+        "after_sha256": "44161adfd303d234b604aca7f265697de7ebff8308037530adebdfe29c63537f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_60_quantum_error_correction.md",
+        "after_sha256": "9fbe4ba11e7f7b437ad3941f8c33563e9c9e2a3d7089ca95f4110bc9ae8e4b4e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_61_gauge_connections.md",
+        "after_sha256": "2ea1ca3a16ca197dd4c70c8e427f43ef0668ad3e736c8922fc6a88bb593d5ddd",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_62_discrete_lattice_gauge.md",
+        "after_sha256": "63115c6500f1eee30047c1f872ab57ec5ee36f3391c8fa56dac735ecd3a7da57",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_63_discrete_gravity.md",
+        "after_sha256": "d2ce1cbcffd2d2a553e64510fad95698a0c806291c5e7d4eb10f008b5609fc26",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_64_discrete_bianchi_tests.md",
+        "after_sha256": "bf7c535250b18fcb35cc02bbaf1e1047f8397cf7280a816f5fd73be333f64e21",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_65_quantum_gravity_interface.md",
+        "after_sha256": "8a4b0857185f5b39e8f5caa4c914e88bf6231d7a71ff7e8e41147c189ef9ad0b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_66_signed_sum_models.md",
+        "after_sha256": "cf8e4b420f7e4bda5223950d12666f5600a4a074e25e03de6512f93158d62ce8",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_67_sign_problem_lower_bounds.md",
+        "after_sha256": "c7e6ffae0ea257bb92bc9e329e1f813e7eac425ff7e6b3c897a6e95ba266799d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_68_interval_arithmetic.md",
+        "after_sha256": "64817962bfd37e551317bb38f53e425264464bb77ff15a22523d497d252bd2be",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_69_algebraic_real_numbers.md",
+        "after_sha256": "039a9e6b66eabb637d87947b685b0fd919efb74b0ba161d661249c1dd17dcf13",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_70_finite_transfer_spectra.md",
+        "after_sha256": "bf112542fe7619124a3fa47f9adfaa06bb4192a38f4ca9fe01143bfa34702bbf",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_71_analytic_limit_fences.md",
+        "after_sha256": "ce25c556076c73ed89e79b70e503267b8c5668caa782ab07626f1cf575e681b6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_72_finite_element_cochains.md",
+        "after_sha256": "a8291f7faedf4adb2591131c7a2c6da08a91ac556eea5b4cc3ed49497155c989",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_73_continuum_approximation.md",
+        "after_sha256": "d85d58307b01389eec2b17d975b1cb823f1d8b0f2690521e15d277b5eed71ab0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_74_relational_query_mapping.md",
+        "after_sha256": "e554dab81654b06f178d0d701d797c9c46fc2073477f9e0e39936c77f5b9ccd7",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_75_incremental_views.md",
+        "after_sha256": "f0023daea9703b4a9dab3506bb9cdd02531fe9c47896eef3e70cffe1f6dd04b1",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_76_topological_database_cells.md",
+        "after_sha256": "534591303ff146576ba7e3fab4b7ff4882180b55a4529c871cd1da0ed83fc37b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_77_transactional_receipts.md",
+        "after_sha256": "d53bdfd283e60d4706c0108e6400c2c03bb14489f894e2b6e99588f47f53377a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_78_distributed_event_logs.md",
+        "after_sha256": "48d027a2f0c6e1ac9179ec098a1841e0f5064fca9e0bd8b358c7b78720036186",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_79_convergent_replicated_data.md",
+        "after_sha256": "f5e810a7a916c3054512ea98f4a78f5b111adb4ac37504c2b93964be1b466c46",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_80_scoped_authorization.md",
+        "after_sha256": "3c1f2c110477b100dcc799e1c84ecfd632332a7cfaa670f99d84ee2943421a9a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_81_privacy_boundaries.md",
+        "after_sha256": "ac4f1d44dedc0ff884b71e1910ec2ef402beb8efbe080d20d3370741e7d2234f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_82_security_provenance.md",
+        "after_sha256": "98ba7dba472a8c2d0124b4612a65003a1ecc3ee463162cd0d095161c6ea1954e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_83_data_lineage.md",
+        "after_sha256": "9923dcef1c69926c128a0ae14e45c0ed3574aec8a3a29c7e495e32049b63277c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_84_llm_tool_calls.md",
+        "after_sha256": "4124e42957adef8d9ae22a7077db70085f55a89ba09ab96d726dafaab0624dc0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_85_agent_task_routing.md",
+        "after_sha256": "ed430973f0538acb0a06d07eb4377eb501ab5b7f1ad4af08c6e5d443993dd689",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_86_multi_agent_traces.md",
+        "after_sha256": "71398865dbd740372f643aae8f6ff63bb22ea95321162f3ea522845c205b2e1c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_87_audit_challenge.md",
+        "after_sha256": "c70e073ca6677dbe2307b1de9118aa3da4600c5be04bd9623f6577b0009a6a82",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_88_sandbox_boundaries.md",
+        "after_sha256": "f3ba933847354ea77c551b0959914b7e46f7ab8ada7dfb7025e33e8e5027ed7a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_89_error_accounting.md",
+        "after_sha256": "d4563f944e9797d6f54bee40804c62bcc6c3e863e13bfdc558bfa7d78fc43018",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_90_natural_language_fidelity.md",
+        "after_sha256": "b1e9487807dfbe9b639e292224fc83e6cd31a602af7fbd3ac075dd6db594f622",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_91_typed_translation.md",
+        "after_sha256": "809f31e8be3fa38bf5ac36f333226441b2a8a015b567e88a3744570c1db2fa44",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_92_proof_extraction.md",
+        "after_sha256": "6ceaa38310880c8a1f9950f2df4a61e4a44ba0fdcaf0a8c9f9f4904852f2b307",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_93_compiler_preservation.md",
+        "after_sha256": "91d4e624ad84adebad12f367ad63ba7bb406bfced9dea7dde53a22113c3ac0c6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_94_protocol_composition.md",
+        "after_sha256": "f9c0949338d73cc172581c3277067592415d474c5b4570ce245c618dedfd640c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_95_performance_receipts.md",
+        "after_sha256": "ee86674571408abc0aeb48e51e934992c86417be98cd96352b56295428a44f1f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_96_benchmark_trials.md",
+        "after_sha256": "4f52ae17734dbb2d4bc8ce987e15deb99fdf73f8d6ace9f21d15dc1650e0ad78",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_97_mutation_suites.md",
+        "after_sha256": "107eae4debd3c37ecfe96a287c44fa579701d8428b636626e8c15513444a0ba9",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_98_differential_checking.md",
+        "after_sha256": "8efadff17adf733d051e685e6e1a9f59a7d67f07ec031363d12a83ddbb2ce7bc",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_99_property_tests.md",
+        "after_sha256": "0e1cab88f462db5282f49ddfa95204b0cb89eee995947c8877c64f381e371a0d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md",
+        "after_sha256": "c2ba7046da941b8de2a13a6961cc9a10019e9c53cd29f9a120806c0d2365ef21",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/papers/README.md",
+        "after_sha256": "39c9ae0a0a4e05dc32d4e3ecc5798710dc2cda822e120e237f028c168fccd2f4",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/prompts/mssn_prompt.md",
+        "after_sha256": "1abd4131dfb0368d93b76309a6147189b6b38a205631a6442221f76134f7547a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/minimal_symbol_systems/reading_guide.md",
+        "after_sha256": "2950a101a24154542fd53879cc9dc36e3fd8523ac2de8472b05b3fcb14d3b7b0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/pregenesis_empty_mark/02_trial_record.md",
+        "after_sha256": "843cf1a3c9d49417ce522c5bcb59bd2414b5e6c5f4c79305ef8bbe30f41f2936",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/pregenesis_empty_mark/03_results_and_arguments.md",
+        "after_sha256": "0da866613adce00ce901eed0584b3f94c9c1da62ea7e7390de51375c61a1a252",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/pregenesis_empty_mark/04_named_failure_modes.md",
+        "after_sha256": "05202f4f71baca5f7ae2a7c4a3ba2fc4c2efc594eac451783afc400b4e565339",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/pregenesis_empty_mark/05_method_lessons.md",
+        "after_sha256": "144ec7389ccf8c1b9dc5419fde86dbd498c01917d44524cf537bc78ccd4ea10b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/pregenesis_empty_mark/curriculum/README.md",
+        "after_sha256": "b1bbf87faa568a815c33a0f22a785a9eb5bcec7bab2f7f406fbb651ba7dbb6bd",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/pregenesis_empty_mark/sources/README.md",
+        "after_sha256": "366c2a70c6b284d05161cf60ccbe3cbf0a9e21ffc5323a81bec0789a181fc612",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/symmetric_group_presentations/README.md",
+        "after_sha256": "77f7d8a432a958d660d8789c870e0eedd428b9212e520efd5180b734ac815e05",
+        "kind": "owned publication reference/source edit"
       },
       {
         "path": "education/symmetric_group_presentations/code/check_sn.py",
-        "before_sha256": "6da6f8e2a61efbe919eb95cebf59eb49bd89772e23608e4e47c30515dcdfe5ed",
         "after_sha256": "105f5b85ba5f27de5641ff39beace06fac64d9c357246cf9bbed214b1242758a",
-        "kind": "grammar source location"
+        "kind": "owned publication reference/source edit"
       },
       {
         "path": "education/symmetric_group_presentations/code/tests/test_sn_grammar.py",
-        "before_sha256": "67f7b40e1715d370df8a228e7937917855ffb9914834e838009ca9d4ed721fad",
         "after_sha256": "381b308314347ac825e774e9c2e593dc475cfe1d93c0ac3bfb0e3cd1d1645256",
-        "kind": "grammar source location"
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/symmetric_group_presentations/domains/databases/s21_topological_query.md",
+        "after_sha256": "3fd1f7fb56bd995b90c0ac9e94e9276419313d0e4c025f1766ed9761f1e57060",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/symmetric_group_presentations/domains/protocols/s24_session_types.md",
+        "after_sha256": "3677e86bb51e6dc2db7c6f963989505500bf84f5d4eef6c4e8d6f3fddc754fee",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/symmetric_group_presentations/papers/README.md",
+        "after_sha256": "39c9ae0a0a4e05dc32d4e3ecc5798710dc2cda822e120e237f028c168fccd2f4",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/symmetric_group_presentations/reading_guide.md",
+        "after_sha256": "13d202e323084e34de7117189c356cb55b87c45b0f600ae819c18a7cbc1ed7b0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/symmetric_group_presentations/sn.md",
+        "after_sha256": "96c4221a058880dca0ce9d8c3b489d1ba028e238beb3d8beba6c991be8bf661d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/README.md",
+        "after_sha256": "6d999d02ea9dde01168f148fe287c98fae46f0f00a3831b2b54aec8c08bbb0a3",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_01_foundational_bridges.md",
+        "after_sha256": "3f81f1d7dfc37c52183f4c1ea949686f68f48169f474ddccd6d634c35b69d448",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_04_admission_and_transport.md",
+        "after_sha256": "15340fa0b56420d397bb52b65281080e59fdd356ff138318ff27cc83431469e0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/710_wdp_finite_obstruction/concepts/lesson_710_05_observation_budgets_and_cost.md",
+        "after_sha256": "e8e4f6f4821bd4c1ceed6cef16f775134d3dda9f80fcd520875ae18238341043",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_04_boundary_separation_contraction.md",
+        "after_sha256": "e07e92ba85a9550ec206d277d8a0304a7374d9de7838f77ec80830a6ec6e5905",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_05_retention_discrete_succession.md",
+        "after_sha256": "b3d360905bdce5f9b15b7358c79621e5c202a8ec268c81342dff48e19a56d522",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_06_finite_event_valuations.md",
+        "after_sha256": "23e1fca42d2f7558fb80c43c233d4bf55c144277c083f96cf5afa61d2d3037bc",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_07_finite_probability_multiplicity.md",
+        "after_sha256": "1f50e20ed1b9bc870b54a1d80f5cc611ab072043e38ffe73b0f6089d9feea5ee",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_08_discrete_observer_layer.md",
+        "after_sha256": "703555e827340a8f182798d1da1f5d5b789a73db51fb70af950fe5354c8d615f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_09_behavioral_quotients_finite_states.md",
+        "after_sha256": "61da75634b01171f9366ecf7cdc811129f3e4ebd9202b176abba192437c4e5b6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_100_terminal_claim_ledger.md",
+        "after_sha256": "ecbe1f1430b438806c2df873a0b503a13a8a108b399f72d78a02986fc3c53074",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_10_observation_measurement_calibration.md",
+        "after_sha256": "539586c66793c67061f7fcb2ca9ef97265905db0a938052a5a62aecee5dbf85a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_11_linear_sensing_projection.md",
+        "after_sha256": "b986585df58cbc591f76ea5bea79bec85131dde7dc999ed75799702838a94b1f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_12_context_interference_state_spaces.md",
+        "after_sha256": "a4523c4149012553fefb9730feccd6819eebd872fbb1a72153a5b18f53d3536d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_13_self_reference_gaps_fixed_points.md",
+        "after_sha256": "d4f01ad12e15e6ce4ce24413b3ab5398fa3da91955c0582bb1937bf9d76fb107",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_14_traceability_provenance_receipts.md",
+        "after_sha256": "2fdbf2218bf09206331da4b5c85ee72d8d8b4e191d4548f7f135a89af3defd26",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_15_simplicial_branch.md",
+        "after_sha256": "0c317629d1b8fb303a8656a82f6aa83c439b3701d909e4b3ae2ff6f99ff9fefc",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_16_discrete_deformation_dynamics.md",
+        "after_sha256": "f806158b5b89e85c4d4c7adb9f4a0fec0960d928b00b305eb002c22f74de63bc",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_17_semiring_coarse_graining.md",
+        "after_sha256": "726d476032cda00da37ffa017ec859cfe42770010183669e3297415b5473ccf4",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_18_exact_rational_bounds.md",
+        "after_sha256": "f50a09cce6a9087590f126a07d0fe99ad244c9fbbcdb63f6790a2d439b9dba73",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_19_quantum_reconstruction_audit.md",
+        "after_sha256": "35c8402a75e306777c8b54332d2219dfbe3a713799abb95e8fa79899423cc83a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_20_finite_adequacy_continuum_limits.md",
+        "after_sha256": "319bcd91140d8b42750c608b7488be06042f06f632c7580153317bd8fcdcd6b0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_21_open_horizon_claim_ledger.md",
+        "after_sha256": "81f8bdfe750107a39cb39d6ea281c926630e5ad21df97ac45c750b145d63dfa9",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_22_genesis_to_wdp_bridges.md",
+        "after_sha256": "bcae4dd44c15534a4de62ff6792e151bb63de8cbbc1fb89fb3379745b428057f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_24_balance_preserving_edits.md",
+        "after_sha256": "7de52aa29c5431cec3ab091afca8ee9dfc2353147280ace6bc91c4abaabcc09c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/740_coda_terminal_factorization/concepts/lesson_740_01_terminal_factorization.md",
+        "after_sha256": "0bbfd487d3ad78d05a2a554daa55f523d27a64d9a66324a6a7fbbcfc7645ae56",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/curriculum/README.md",
+        "after_sha256": "faa272e4710d17ada9373370b03725928cc6ed8d4db3b68e7eb9b4108b2748b6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/derivation_review.md",
+        "after_sha256": "4cec5d91ba9f0ff11aafa6671876cdea8b46723b8dcdb41362f504c5431a4479",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/domains/coda/README.md",
+        "after_sha256": "98f3c19f1be13944cae60389535341c21485e0d8a2977e7c076df8ef45877df0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/domains/coda/coda_nine_layer_stack_and_descent_foundations.md",
+        "after_sha256": "78ac6b781dbdcc5dd0fe92779435c8daee11e4b5617114165cdbec43c0aa4890",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/domains/ddc/00_discrete_deformation_calculus_foundations.md",
+        "after_sha256": "9dc8176e98fe585215cf0293fc223f69ce36bc6a87ea8821d585b82c1ce5c385",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/domains/ddc/01_runtime_laws_and_tape_theorems.md",
+        "after_sha256": "bce03300169b79f6a3e97c2af3269c65cf7f05002c25fb08e0be338c11563d90",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/domains/ddc/README.md",
+        "after_sha256": "f1c7030934c1fb1694a6134701ec70c8f7234aa708bb552a00a015bc321e4f82",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/domains/prime/README.md",
+        "after_sha256": "81ba8ae9368255680e51f73b92bd2cc5e6eaad35b7e09418259a947bcdaeb3f4",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/README.md",
+        "after_sha256": "e8b1c139aee6e2119ab35399f59dc3c6019b36a8caf569612e7b39ad2f517a4a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_00_witnessed_difference.md",
+        "after_sha256": "9b7f7179b97d7ea9a612252e7b812d3a7ea4959bc371a0438a808b838cad3b0a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_01_observation_descent.md",
+        "after_sha256": "046dfee7b31f44c1ab389e978149471b229e52af7ef3674462d641762844f731",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_02_repair_exhaustion_extension.md",
+        "after_sha256": "c03981b8242ff203116f1d69bdec20237a22da483bc569659544f9093776fbcb",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_03_foc_cochain_trichotomy.md",
+        "after_sha256": "3762379f41de76cad6237a01132494e06ba40f42d589c7ac46c6d49a4a8af4c6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_04_certificate_primal_dual.md",
+        "after_sha256": "fe5d04722fa9fda233c9913e8ecedbf448dcd2b9292365f05505b7eaa9bbdb6f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_05_mur_transport_loss.md",
+        "after_sha256": "213f7c2eb90a8a8301e6dc64fb7f452f1e32b29588bd8b7704f9a2dba230f767",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_06_or_gluing_obstruction.md",
+        "after_sha256": "26a55672d1e555febd57bf36fe43b9f47c4d467fa51741dac0c9127f4468ebd1",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_07_cs_q_finite_shadows.md",
+        "after_sha256": "a14193ed2bad1090dad0ebc7f74389f7beeb0fcc9d85316c60bdfe9639a8ca70",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_08_fda_gtla_authority.md",
+        "after_sha256": "343ec0404c85ea831b6ce7b190a16b3ce491cd3e31149e8775344668f87274f6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/coda/level_09_typed_residuals_architecture.md",
+        "after_sha256": "1062cbac4cb092bdd17167223e0a176a043ad23ba5cc0bb26d9b49328cfc7c19",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/README.md",
+        "after_sha256": "81f4399c1684e1b2b97c199b9631d730ef82923de1e58eef5c70430ac3f4b073",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_01_e_exact_repair.md",
+        "after_sha256": "1e1bb67b33d34a56f742e905b6554ef5d36bb202c496d0c2b7d69248025ae0e6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_02_r_residual_projection.md",
+        "after_sha256": "8f02200209c7220b782fbc42febe4fe0b753fb0808fce0b0e244fefda73c4fb7",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_03_c_context_exposure.md",
+        "after_sha256": "2cb25caee8e74145372ee3cf8f8f61b463ad32fabe6f59c2b23e4613a6c8e3d7",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_04_i_integration.md",
+        "after_sha256": "4c7fe32c3aa34801f8ac531c81c5d5dfef92b163687c370e11657d5adf2c6439",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_05_lambda_structural_lift.md",
+        "after_sha256": "8dff1176f652422f60f248a242aab190dd1dea406c6e2bfc48d937aeefcdc631",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_06_d_descent.md",
+        "after_sha256": "0760adc7de193ec131d0497cca45da9b923d90f5fdc69aa7b2cf1d9b5c0af42c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_07_m_typed_refusal.md",
+        "after_sha256": "2c3cd4067f3d875f9d940745227908a164e45751b33af678263b74d24a4abcc7",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/ddc/level_08_t_terminalization.md",
+        "after_sha256": "5ca2ef22432062d7d237511125501b9cea5126dfc393bb754ee8310c085c9f9f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_00_admitted_cut.md",
+        "after_sha256": "07dc0f89524e6ca98a1dfd6cf21054037fb259659cd54bdc8abdbf7c5fa03bfa",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_01_witness_function.md",
+        "after_sha256": "d9bf24a0d1c3e2aa27603d91a97599b15247058e16fda4596b2d2249d12cb1c1",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_02_residuals_obstructions.md",
+        "after_sha256": "73506ab0079b90b97dd3770c2e8b9209516db30bf62a8e708221502e41c6f7c9",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_03_discrete_complex_cochains.md",
+        "after_sha256": "d9578b70b7bae2c22d2699262208b4838e5f5b6b978f0918487b827fbf280abb",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_04_boundary_separation_contraction.md",
+        "after_sha256": "21dc4baf25679e8095414b8a2b4b03bc2330247ea20c1c7615d8412325db66f3",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_05_retention_discrete_succession.md",
+        "after_sha256": "5f3312ab746a13c94a81a54706af1fcbb6b9d11a1cebaf04d331fe0248113577",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_06_finite_event_valuations.md",
+        "after_sha256": "2ced44c441d62458cca9924aa51ed0a8c5ddc46512a5eb24a887d058c97e8e1e",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_07_finite_probability_multiplicity.md",
+        "after_sha256": "2a72dff3bbf60f00d6206157bf810c95f99dccdd8bb702f8575cb4ae37b1ae53",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_08_discrete_observer_layer.md",
+        "after_sha256": "4c050b4d77950d3d9fb7564050be1cf28680886c876337444c18ec8cdf2f0a51",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_09_behavioral_quotients_finite_states.md",
+        "after_sha256": "5e085c1990a7123ad7cccb82e135cf9b84937410cda5e54b5568e33d29cd2bd7",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_100_terminal_claim_ledger.md",
+        "after_sha256": "db5ac7f27718b426fba1b296ba839899fe466b71d6d6141f5879ef2983d82e58",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_10_observation_measurement_calibration.md",
+        "after_sha256": "86329d1a189455135b1917af1cc9470aead940d576ca4b18ee36194db0d57fdf",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_11_linear_sensing_projection.md",
+        "after_sha256": "4e6169685a36081f95efda2af2cbd4272be1c0e168f5cefaf697a61acf7716d6",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_12_context_interference_state_spaces.md",
+        "after_sha256": "265b18ad4857bf14a6653e6d97b9bf83c1896aa2ae53dbd58109a9f96215d5c7",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_13_self_reference_gaps_fixed_points.md",
+        "after_sha256": "9b498a4b4a4c1db9b0809328ee75c5232d1457cffa42daf5056177203970cf32",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_14_traceability_provenance_receipts.md",
+        "after_sha256": "6e22306b8428222ad23f2b781d75806a92bf9c7e3e96c382fd2d82c55ef7b79f",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_15_simplicial_branch.md",
+        "after_sha256": "a7cf5d8ea163b8359ecad22164baa61b882f50e2d0a1aa8294369eb83e0059a0",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_16_discrete_deformation_dynamics.md",
+        "after_sha256": "eeaa9a5160c868ab6901b562480b4faffa2013b236d98855b6c157ac46aacecd",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_17_semiring_coarse_graining.md",
+        "after_sha256": "76110941a0281295bef9b07c5e78664170efc24036bfe11608712cfe85fd3b2b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_18_exact_rational_bounds.md",
+        "after_sha256": "190a5150eb711f97346cc13cded1b47e4450aaeb91bcbf435901c37d1b688cb9",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_19_quantum_reconstruction_audit.md",
+        "after_sha256": "d82087837644bc21b1f53ee1ffae1ca088be26a578646918f2f9ad42c1f85fc8",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_20_finite_adequacy_continuum_limits.md",
+        "after_sha256": "f3eac19ae7d839874a7c09884dd90b524bd0f92d2795ae5b76f1fd9ab89bce23",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_21_open_horizon_claim_ledger.md",
+        "after_sha256": "010c1e5384669761c340a64ec0601ee2d0b529733417ccafbf576d0553078a39",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_22_genesis_to_wdp_bridges.md",
+        "after_sha256": "10e3ec4c7701f6a0a8b0899abe9bbbcc4487fd6673a6ab4daa4e3b9ea3696d1a",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/level_23_sovereign_difference_grounding.md",
+        "after_sha256": "9c789fb6b4730e6564c3809df9cb506e8d4111980b2b79995115949582dc8528",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/README.md",
+        "after_sha256": "2e09b307e3a01b025d0af7344d6e5a7fa90413a71ab3308bf60bd2ee1fe923c4",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_00_prime_triad_architecture.md",
+        "after_sha256": "4ba88cb125c45646a735f5081544f93965573bbc244eea0ed362beb5da431e4b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_01_prime_minus_one_candidate_proposal.md",
+        "after_sha256": "20277d7d30a98606db2ad4a3f648cc910e82faa4ec38234e1de859280b84a29c",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_02_prime_000_seven_step_declaration.md",
+        "after_sha256": "50090c9b7a147ccb60b384ecff8f008532ca2f3b0df7d138bcc293a7d7a16c50",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_03_prime_000_twelve_step_fill_execution.md",
+        "after_sha256": "40d4b12b3408ccebd41498d4c037224e6fbe7d0a8698c2a1ed8d47ced2934a1d",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_04_prime_001_intake_transport_soundness.md",
+        "after_sha256": "7e1c687f893a1b2c5c5ea9e850339df77645fdc4f0dd9063e92d6f2c98c2dbaa",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_05_prime_002_continuation_and_can_continue.md",
+        "after_sha256": "b52036b3d6b88459a12a12ee9bc942dfc5936faf000e5ac3a5f88dc6de731783",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_06_prime_002_six_anti_cheat_halting_laws.md",
+        "after_sha256": "456b35e29c5f24b14ed6557f2449ab5994c8cf008e155949e947e1c32055df7b",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/levels/prime/level_07_coda_cn_ascent_and_recursive_reentry.md",
+        "after_sha256": "f4506496181a9916982c6936219f30825ceb70619233eb76415f87a3f270f512",
+        "kind": "owned publication reference/source edit"
+      },
+      {
+        "path": "education/witnessed_difference_programme/reading_guide.md",
+        "after_sha256": "2c2e9a02b9edfdda12fbc922a3d67df89994c42097956e19c787abb29147ec0e",
+        "kind": "owned publication reference/source edit"
+      }
+    ]
+  },
+  "renumbering_2026_11_06": {
+    "reason": "Folders given numbered prefixes in reading order (Pre-Genesis, S(n), MSS-N, Genesis, WDP) with git mv; research/genesis_foundations and research/genesis_language moved in as 6 and 7 (written in this repository, not imported); references retargeted. Entries above keep the paths they recorded.",
+    "folder_renames": {
+      "education/pregenesis_empty_mark": "education/1_pregenesis_empty_mark",
+      "education/symmetric_group_presentations": "education/2_symmetric_group_presentations",
+      "education/minimal_symbol_systems": "education/3_minimal_symbol_systems",
+      "education/genesis_primitives": "education/4_genesis_primitives",
+      "education/genesis_reading_notes": "education/5_genesis_reading_notes",
+      "research/genesis_foundations": "education/6_genesis_foundations",
+      "research/genesis_language": "education/7_genesis_language",
+      "education/witnessed_difference_programme": "education/8_witnessed_difference_programme"
+    },
+    "files": [
+      {
+        "path": "education/1_pregenesis_empty_mark/README.md",
+        "after_sha256": "4146cff5b0bf2c74102f2216eab2496ea5c1ebf7e6084603d1ea0686f5a6739d",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/1_pregenesis_empty_mark/curriculum/README.md",
+        "after_sha256": "82ce67c0a5ced6798e735d9cbba064e6db31198a9dec196fa5203633841e4441",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/1_pregenesis_empty_mark/docs/listed_history_summary_note.md",
+        "after_sha256": "87c30ebbe8023ffd220a4783a6b6d420051edd82dbdbff3cd06fdc9658a5fcfd",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/1_pregenesis_empty_mark/grammar/README.md",
+        "after_sha256": "c203d170d8515076870a1a9d3af27752ceba40426da0d8bcd6976dbae2cede19",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/README.md",
+        "after_sha256": "9d43f08a6f1384327e4a17feaf31791bbe6b142d70bf65b8bca2663686eb766f",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/code/README.md",
+        "after_sha256": "5b90c4a07915db01b50d239f3d74460e1b1c3043dc8f1a464499f1ba609ed83e",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/curriculum.md",
+        "after_sha256": "f5670d005f64769afffd71e91657e42b516abbb2c6ef1eee9e3dd840390f8604",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/docs/off_image_refusal_note.md",
+        "after_sha256": "fb8fe0f342d379125cd882905834d6afe637a0497920a4af9458a114d93d08c9",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/domains/domain_integration.md",
+        "after_sha256": "f58fa8a962a6e5ef17f819a0306110d4e2bf9b3c61b71cb6fcb7aaff149949ce",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/grammar/sn_guide.md",
+        "after_sha256": "05f099dbcd5c8c23c842fc2d65b94293ac5aca0bf9b1e184bcb2e0479a9e5e36",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/reading_guide.md",
+        "after_sha256": "297913e363baa29299f55318ebbb8978350ce4b891f1e93ffb91ef7114f7ea03",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/2_symmetric_group_presentations/rewriting/rewriting_strategies_sn_wire.md",
+        "after_sha256": "9f4aced19a1117cf1358dc52644b38fdc5be7733a5f69c7c66639c1b4842b7ea",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/3_minimal_symbol_systems/README.md",
+        "after_sha256": "36dfd83b2e9fea12f2c68837a9ed62491702224f2bb9bb0dcdb2a8a5e0ce703b",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/3_minimal_symbol_systems/code/README.md",
+        "after_sha256": "c9298b20f3b341001381cd89b71e25f0428ad025b4506de2a0fc58de186264c9",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/3_minimal_symbol_systems/domains/README.md",
+        "after_sha256": "ddc6eb49124fcd247fe8def1115bd2d2c48ef62bb7841861da859abf99970325",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/3_minimal_symbol_systems/grammar/README.md",
+        "after_sha256": "08572cbebe97c8ae70456452d4c23ca1cea4c239afc8e611226881d1dbf576a5",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/3_minimal_symbol_systems/lean4/README.md",
+        "after_sha256": "a934f58740de3b8d0ada5c9b78f26d675a59c3752eea87032210a8abf8dca26b",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/3_minimal_symbol_systems/reading_guide.md",
+        "after_sha256": "23f2faf90acf883d17ae000c65b6a020a33d64536c2a85b2237590e5f6bad35f",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/README.md",
+        "after_sha256": "25ae0769c47ef2c7e9b2a7828e870ba851a8a40c7c045d3af5aa66fa686e720c",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/_docs/genesis_research_and_level_engine_synthesis.md",
+        "after_sha256": "6d383dbbfa043dbdf6cd022149c840619fa911f4f4603133a96b7bd6bd68c60f",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/archive/genesis_pre_2026-10-09.md",
+        "after_sha256": "038676dab028471f9f0cd8bfbaaa4fd9a05162c63fe3ab283d201e620477fc40",
+        "kind": "reference retargeted to renumbered folders",
+        "removed": "2026-11-06: the archive folder was removed (repository typing epic, story S11)"
+      },
+      {
+        "path": "education/4_genesis_primitives/code/README.md",
+        "after_sha256": "1133c7616f7edffd00849ed9969ba6be8d791c28a6b1d03e47d2a0518c3c9f42",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/demos/README.md",
+        "after_sha256": "1d29720a30ef41d0c96af5f53a8635840c3fe6a381e04049f7832102000519f8",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/docs/supply_erasure_note.md",
+        "after_sha256": "40d68398d278aada0685c49214a491e2a56d878ba5c6074fe6082ac4c97e2c52",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/grammar/README.md",
+        "after_sha256": "d5e4d2e5a11a64a590de45054b12b61b145adaccef4ff6a1d2b4909de47a3d4d",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/primitives/README.md",
+        "after_sha256": "ef5efba06695072855bfe99bd6d766c0c31dff7fc1fcd94ab9d5cb93a298350d",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/primitives/primitives_monograph.md",
+        "after_sha256": "2f96c0c3f65c7d89f72c9bc78cda0b8773ce171bc04089e0a4d320125494236e",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/4_genesis_primitives/reading_guide.md",
+        "after_sha256": "1eca3c0d579ec033f59b893cd1480cbf2afb149fd1abcc6b90a43f64a9f12837",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/5_genesis_reading_notes/README.md",
+        "after_sha256": "504f4cb95b4894e4a0251778151abb0220acf0f61c348956124f50c947a40805",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/5_genesis_reading_notes/genesis_ongoing.md",
+        "after_sha256": "c5a4462d72dee5952ef486794fd0c31a6bae1c2a893ab18c52b82f8e622281ed",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/8_witnessed_difference_programme/README.md",
+        "after_sha256": "397fd9df0a081593fc56d89ca179b71e00b55587cd79806c7d0ee63d80d13ee7",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/8_witnessed_difference_programme/code/README.md",
+        "after_sha256": "0b47c9877e9b42435749a6e40953f7049816d72956febe2038ddb26a7c0baf8e",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/8_witnessed_difference_programme/curriculum/730_coda_foundations/concepts/lesson_730_01_coda_stack_and_descent.md",
+        "after_sha256": "9c86338fce358a990a3e3194173528da8971b611a3f752142bf15cf74e8e8494",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/8_witnessed_difference_programme/curriculum/770_ddc_foundations/concepts/lesson_770_01_ddc_simplicial_semantics.md",
+        "after_sha256": "8e3472326afcc3eb4b02f9285fda84346d9356fb553ee61f0b2d78f3586aae78",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/8_witnessed_difference_programme/curriculum/780_ddc_runtime_laws/concepts/lesson_780_01_runtime_laws_and_tapes.md",
+        "after_sha256": "13d555121e2b9afa279d1e02bbbacd94e86088158e519ab6ba6f9031454a7e23",
+        "kind": "reference retargeted to renumbered folders"
+      },
+      {
+        "path": "education/README.md",
+        "after_sha256": "17aa27f1d91469b6200fc6a08d118a96169dd0dd2463dfbef9240e1735d311ea",
+        "kind": "reference retargeted to renumbered folders"
       }
     ]
   }

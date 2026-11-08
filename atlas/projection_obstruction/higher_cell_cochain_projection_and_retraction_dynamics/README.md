@@ -79,10 +79,10 @@ Code, Lean sources, notebooks, and tooling: PolyForm Noncommercial 1.0.0
 
 Added residual uncertainty, explicit correction allowances and exact scalar budget witnesses. The new analytic statements retain their stated physical and enclosure assumptions. See `docs/residual_error_budget/claim.md` for the claim-to-evidence boundary.
 
-Current extension verification: **155 tests passed**. See [the retained replay](docs/residual_error_budget/verification.json). New continuous analysis is proved in the manuscript; exact scalar tests check the supplied budget assumptions.
+The October 23 test receipt in `docs/residual_error_budget/verification.json` describes that historical source state. Current review evidence is recorded in `docs/review_2026_11_05.md`. New continuous analysis is proved in the manuscript; exact scalar tests check the supplied budget assumptions.
 
 ## New formal bounds
 
-Run `python tools/replay_projection_bounds.py` for the fresh offline 20-theorem supplemental census. See `docs/projection_formalization.md` for premises and `lean4/AXIOM_CENSUS_INDEX.md` for the complete census index. The normal verification command includes this replay.
+Run `python tools/replay_projection_bounds.py --mathlib PATH_TO_PREPARED_MATHLIB` for the fresh 20-theorem supplemental census. See `docs/projection_formalization.md` for premises and `lean4/AXIOM_CENSUS_INDEX.md` for the complete census index. The normal verification command includes this replay.
 
 For an extracted ZIP without the outer archive beside it, run `python verify_deposit.py --extracted`. This verifies all payload hashes and full replays, and explicitly makes no outer-ZIP check. Use `--archive PATH` to bind the outer archive as well.

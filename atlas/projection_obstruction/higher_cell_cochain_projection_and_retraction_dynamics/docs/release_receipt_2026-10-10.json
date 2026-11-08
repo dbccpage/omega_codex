@@ -3,7 +3,7 @@
   "reviewed_snapshot": "79fd9db728055deb001b7618e321f86e9ed4f97c",
   "base_commit": "df84a59644c2a6837756273ccedd7b1233525407",
   "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
-  "archive_path": "papers/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip",
+  "archive_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/034_higher_cell_cochain_projection_and_retraction_dynamics/034_higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip",
   "archive_sha256": "9a4bdd42a2234be8281de0a20634360de105ea14c08ff628abb3997641ea8631",
   "archive_members": 63,
   "payload_files": 61,
@@ -60,7 +60,7 @@
         "verify_deposit.py",
         "--integrity-only",
         "--archive",
-        "papers/higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
+        "C:\\Users\\a343o\\.codex\\worktrees\\main-fresh-20261010\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\papers\\projection_obstruction\\higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
       ],
       "passed": true,
       "seconds": 2.609,
@@ -83,7 +83,7 @@
       "verify_deposit.py",
       "--integrity-only",
       "--archive",
-      "papers/higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
+      "C:\\Users\\a343o\\.codex\\worktrees\\main-fresh-20261010\\the_symbol_game\\omega_engine_atlas\\coda_atlas\\papers\\projection_obstruction\\higher_cell_cochain_projection_and_retraction_dynamics\\higher_cell_cochain_projection_and_retraction_dynamics_2026-10-10.zip"
     ],
     "cwd": "clean extraction",
     "exit_code": 0,

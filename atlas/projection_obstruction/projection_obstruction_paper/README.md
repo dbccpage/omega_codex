@@ -64,7 +64,7 @@ Section 7.10 connects protected native futures and joint report refinement to
 quantum observer sufficiency, distinguishing report collisions, support gluing
 and positive Bell extension. A classical correlated state illustrates the
 corrected partial-trace adapter. Reconstruction premises and the central-sector carrier test
-are referenced in sibling package 006_finite_qm (§13.8, formerly Appendix E).
+are referenced in sibling package finite_quantum_mechanics (§13.8, formerly Appendix E).
 The exact quantum CHSH 14/5 example and setting-dependent native CHSH 12/5
 example retain distinct assumptions. External Rust and Lean sources are
 referenced with their scopes; this editorial bridge adds no mechanization or
@@ -85,7 +85,7 @@ no bundled general Lean formalization.
 
 ## New in v6.9.14
 
-Proposition E.6 (now in 006_finite_qm §13.8) constructs a positive invariant trace form from explicit real
+Proposition E.6 (now in finite_quantum_mechanics §13.8) constructs a positive invariant trace form from explicit real
 spectral data and Jordan--Lie identities, with a scoped Lean proof and scalar
 inhabitant retained in PO-000. Proposition E.7 gives sharp central-weight bounds on extension
 purity and distance to a pure-composite marginal. Real quantum theory admits
@@ -499,8 +499,8 @@ before a release claim; earlier totals apply only to their earlier revisions.
 
 Added residual uncertainty, explicit correction allowances and exact scalar budget witnesses. The new analytic statements retain their stated physical and enclosure assumptions. See `docs/residual_error_budget/claim.md` for the claim-to-evidence boundary.
 
-Current extension verification: **1075 tests passed**. See [the retained replay](docs/residual_error_budget/verification.json). New continuous analysis is proved in the manuscript; exact scalar tests check the supplied budget assumptions.
+The October 23 test receipt in `docs/residual_error_budget/verification.json` describes that historical source state. Current review evidence is recorded in `docs/review_2026_11_05.md`. New continuous analysis is proved in the manuscript; exact scalar tests check the supplied budget assumptions.
 
 ## New formal bounds
 
-Run `python tools/replay_projection_bounds.py` for the fresh offline 20-theorem supplemental census. See `docs/projection_formalization.md` for premises and `lean4/AXIOM_CENSUS_INDEX.md` for the complete census index. The normal verification command includes this replay.
+Run `python tools/replay_projection_bounds.py --mathlib PATH_TO_PREPARED_MATHLIB` for the fresh 20-theorem supplemental census. See `docs/projection_formalization.md` for premises and `lean4/AXIOM_CENSUS_INDEX.md` for the complete census index. The normal verification command includes this replay.

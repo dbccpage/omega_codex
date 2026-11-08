@@ -5,7 +5,7 @@
   This module contains quarantined exploratory drafts beyond Paper 000 (parked, non-claim-bearing):
   1. Sharp Extrinsic Acceleration Bound: Exploratory model replacing 24*g^2 with acceleration a_e.
      Note (C23): The uniform hypothesis (∀ g > 0, a_e ≤ 24*g^2) on fixed scalar a_e forces a_e = 0
-     by contradiction as g → 0. It cannot support positive acceleration without coupling-dependent scale binding.
+     by contradiction as g → 0. It cannot admit positive acceleration without coupling-dependent scale binding.
   2. Mutual Information Pinsker Lower Bound: Establishes a quadratic leading rate for I(A:B).
   3. Perturbed Product State Stability: Extends normal escape rate certificates to initial \varepsilon-approximate product states.
   4. k-Local Hamiltonian Double Commutator Skeleton: Establishes the 4*k*(k+1)*g^2 combinatorial skeleton.

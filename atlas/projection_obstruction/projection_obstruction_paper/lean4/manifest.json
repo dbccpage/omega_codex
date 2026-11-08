@@ -1,7 +1,7 @@
 {
-  "programme": "002_projection_obstruction",
+  "programme": "projection_obstruction",
   "paper": "projection_obstruction_paper",
-  "published_root": "coda_atlas/F004_papers/002_projection_obstruction/projection_obstruction_paper",
+  "published_root": "atlas/papers/projection_obstruction/projection_obstruction_paper",
   "date": "2026-08-31",
   "authority_effect": "None",
   "verification_command": "cd lean4/mathlib_lab && lake env lean <absolute path to file>",

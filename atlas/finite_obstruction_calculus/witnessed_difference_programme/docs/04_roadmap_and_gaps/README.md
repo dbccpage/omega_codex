@@ -33,10 +33,10 @@ The register tracks five mandatory bridge obligations linking the discrete Genes
 ---
 
 ## Derivation DAG Synchronization & `omega_codex` Pre-Merge Ledger
-- **Standalone WDP DAG:** [`dag/wdp_derivation_dag.json`](../../../../../dag/wdp_derivation_dag.json) and [`WDP_DERIVATION_DAG.md`](./WDP_DERIVATION_DAG.md) (also placed at [`dag/WDP_DERIVATION_DAG.md`](../../../../../dag/WDP_DERIVATION_DAG.md)).
+- **WDP DAG:** the nodes of [`dag/derivation_dag.json`](../../../../../dag/derivation_dag.json) with stage `WDP`, read in [`WDP_DERIVATION_DAG.md`](./WDP_DERIVATION_DAG.md).
 - **Pre-Merge Debt Accounting:** Among the 68 core WDP/WD2 nodes, **60** are discharged/definitions (`42 PROVED_LEAN` including all 30 finite & tractable obligations across Batches 1–6, plus `18 DEFINITION`), **0** finite & tractable obligations remain open, and **8** are deferred continuum/hardware/institutional obligations (`Tier C`).
-- **Master Gate:** `PG-WDP-GENESIS-BRIDGE-OBLIGATIONS` (Status: `OPEN` in `dag/derivation_dag.json` and `dag/wdp_derivation_dag.json` for Tier C continuum, physical hardware, and institutional obligations; finite sub-obligations `O01`/`O03` and finite projections of `O02`/`O05` are discharged in `WdpBatch6.lean`).
-- **DAG Node Coverage:** Corresponds to records `TFQ-0559` through `TFQ-0587` in `dag/derivation_dag.json` and `dag/wdp_derivation_dag.json`.
+- **Master Gate:** `PG-WDP-GENESIS-BRIDGE-OBLIGATIONS` (Status: `OPEN` in `dag/derivation_dag.json` for Tier C continuum, physical hardware, and institutional obligations; finite sub-obligations `O01`/`O03` and finite projections of `O02`/`O05` are discharged in `WdpBatch6.lean`).
+- **DAG Node Coverage:** Corresponds to records `TFQ-0559` through `TFQ-0587` in `dag/derivation_dag.json`.
 
 ---
 

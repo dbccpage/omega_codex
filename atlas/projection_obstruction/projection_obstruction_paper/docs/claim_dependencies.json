@@ -199,7 +199,7 @@
       ],
       "formalization": "Lean 4.34.0 / Mathlib v4.34.0 E.1 component (two modules) of the scoped three-module E.1/E.6 target: associativity, involution, faithful multiplicative left representation, adjoint identity, positive squares, closed finite-dimensional C*-image, self-adjoint part and positive-cone equality from the complexified B1 identities. Seventeen axiom reports within propext/Classical.choice/Quot.sound. The real-to-complex input construction remains a written argument; E.2-E.5 are not formalized by this target.",
       "disposition": "imported_sibling",
-      "proof_file": "006_finite_qm/finite_quantum_mechanics.md",
+      "proof_file": "finite_quantum_mechanics/finite_quantum_mechanics.md",
       "authority_effect": "None"
     },
     {
@@ -218,7 +218,7 @@
       ],
       "formalization": "Written proof using finite-dimensional C*-structure theorem and trace duality. Pauli/density/effect checks are examples; block classification is not Lean formalized.",
       "disposition": "imported_sibling",
-      "proof_file": "006_finite_qm/finite_quantum_mechanics.md",
+      "proof_file": "finite_quantum_mechanics/finite_quantum_mechanics.md",
       "authority_effect": "None"
     },
     {
@@ -239,7 +239,7 @@
       ],
       "formalization": "Written tensor/corner identification; finite compression examples, no general Lean theorem.",
       "disposition": "imported_sibling",
-      "proof_file": "006_finite_qm/finite_quantum_mechanics.md",
+      "proof_file": "finite_quantum_mechanics/finite_quantum_mechanics.md",
       "authority_effect": "None"
     },
     {
@@ -261,7 +261,7 @@
       ],
       "formalization": "Written three-family classification within the stated base. Not a classification of all general probabilistic theories; no general Lean theorem.",
       "disposition": "imported_sibling",
-      "proof_file": "006_finite_qm/finite_quantum_mechanics.md",
+      "proof_file": "finite_quantum_mechanics/finite_quantum_mechanics.md",
       "authority_effect": "None"
     },
     {
@@ -282,7 +282,7 @@
       ],
       "formalization": "Written selector with classical/superselection deletion countermodels and explicit finite purification/Kraus checks. Neither B1-B4 nor P is inferred from obstruction data. No general Lean theorem.",
       "disposition": "imported_sibling",
-      "proof_file": "006_finite_qm/finite_quantum_mechanics.md",
+      "proof_file": "finite_quantum_mechanics/finite_quantum_mechanics.md",
       "authority_effect": "None"
     },
     {
@@ -405,7 +405,7 @@
       ],
       "formalization": "Written general proof; rational finite attainment and sector-swap controls. No general Lean theorem.",
       "disposition": "imported_sibling",
-      "proof_file": "006_finite_qm/finite_quantum_mechanics.md",
+      "proof_file": "finite_quantum_mechanics/finite_quantum_mechanics.md",
       "authority_effect": "None"
     },
     {
