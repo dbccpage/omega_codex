@@ -1626,6 +1626,46 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
             if node["id"] in open_obligations:
                 self.assertNotEqual(node["classification"], "PERFECTED")
 
+    def test_tier4_scenario06_wdp_education_lean_and_dag_completeness_audit(self):
+        """Scenario 6: Cross-check WDP education package, Lean WitnessedDifference modules, and DAG bindings."""
+        # 1. Every lean/WitnessedDifference/*.lean file is registered in dag/derivation_dag.json
+        wdp_lean_dir = ROOT / "lean" / "WitnessedDifference"
+        wdp_lean_files = {
+            f"lean/WitnessedDifference/{p.name}"
+            for p in wdp_lean_dir.glob("*.lean")
+        }
+        self.assertEqual(len(wdp_lean_files), 44)
+
+        dag_inventory_files = {entry["source"] for entry in self.dag["lean_inventory"]}
+        self.assertTrue(wdp_lean_files.issubset(dag_inventory_files))
+
+        dag_node_lean_files = {
+            n.get("artifacts", {}).get("lean_file")
+            for n in self.dag["nodes"]
+            if n.get("artifacts", {}).get("lean_file")
+        }
+        self.assertTrue(wdp_lean_files.issubset(dag_node_lean_files))
+
+        # 2. All 25 canonical WDP level files (00..23 and 100) and 3 domain registers exist
+        edu_wdp_dir = ROOT / "education" / "8_witnessed_difference_programme"
+        levels_dir = edu_wdp_dir / "levels"
+        level_files = sorted(levels_dir.glob("level_*.md"))
+        self.assertEqual(len(level_files), 25)
+        for lf in level_files:
+            self.assertGreater(lf.stat().st_size, 0)
+        for domain_subdir in ("coda", "prime", "ddc"):
+            self.assertTrue((levels_dir / domain_subdir).is_dir())
+
+        # 3. Execute education/8_witnessed_difference_programme/code/check_wdp.py in-process
+        import sys
+
+        check_wdp_dir = str(edu_wdp_dir / "code")
+        if check_wdp_dir not in sys.path:
+            sys.path.insert(0, check_wdp_dir)
+        import check_wdp
+
+        self.assertEqual(check_wdp.main(), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

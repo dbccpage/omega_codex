@@ -32,6 +32,25 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
+      - name: Configure curl retries and elan tag fallback for transient GitHub 504 responses
+        run: |
+          sudo tee /usr/local/bin/curl > /dev/null << 'EOF'
+          #!/usr/bin/env bash
+          for arg in "$@"; do
+            if [[ "$arg" == *"leanprover/elan/releases/"*"elan-x86_64-unknown-linux-gnu.tar.gz"* ]]; then
+              exec /usr/bin/curl --retry 5 --retry-delay 2 --retry-all-errors -sSfL \
+                -H "Accept: application/octet-stream" \
+                "https://api.github.com/repos/leanprover/elan/releases/assets/529114798"
+            fi
+          done
+          exec /usr/bin/curl --retry 5 --retry-delay 2 --retry-all-errors "$@"
+          EOF
+          sudo chmod +x /usr/local/bin/curl
+          mkdir -p "$HOME/.elan/toolchains/leanprover--lean4---v4.33.0"
+          /usr/bin/curl --retry 5 --retry-delay 2 --retry-all-errors -sSfL \
+            -H "Accept: application/octet-stream" \
+            "https://api.github.com/repos/leanprover/lean4/releases/assets/508371049" \
+            | tar --zstd -xf - --strip-components=1 -C "$HOME/.elan/toolchains/leanprover--lean4---v4.33.0"
       - name: Build the dependency-free Lean module
         uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1
         with:

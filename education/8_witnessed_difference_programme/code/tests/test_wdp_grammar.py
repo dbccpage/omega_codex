@@ -33,13 +33,14 @@ GRAMMAR_DIR = next(
     (
         p
         for p in (
+            REPO_ROOT / "atlas" / "finite_obstruction_calculus" / "pregenesis_to_minimal_symbol_systems" / "code" / "grammar",
             REPO_ROOT / "omega_engine_education" / "documentation" / "004_oepfp" / "grammar",
             REPO_ROOT / "omega_engine_education" / "documentation" / "030_the_symbol_game_proposal_fidelity_protocol_pfp" / "grammar",
             REPO_ROOT / "ow" / "omega_engine_pfp_v0.2" / "grammar",
         )
         if p.is_dir()
     ),
-    REPO_ROOT / "omega_engine_education" / "documentation" / "004_oepfp" / "grammar",
+    REPO_ROOT / "atlas" / "finite_obstruction_calculus" / "pregenesis_to_minimal_symbol_systems" / "code" / "grammar",
 )
 
 sys.path.insert(0, str(GRAMMAR_DIR))
