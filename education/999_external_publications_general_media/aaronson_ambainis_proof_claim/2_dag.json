@@ -1,0 +1,54 @@
+{
+  "title": "Claimed proof of the Aaronson-Ambainis conjecture: goals, claims, checks",
+  "how_to_read": [
+    "goals: what we want to finish. A goal is met when every claim it needs holds and its done_when tests pass.",
+    "claims: what we think is true. Each has a tag (witnessed, derived, supplied) and names what it rests on. A claim with a check holds only if that check in 8_checks.py passes. Agreement between reviewers counts for nothing.",
+    "tags: witnessed = we ran it or read it ourselves and the record is here; derived = follows by a short argument written in 5_dissection.md; supplied = stated by the authors or others and not checked by us.",
+    "withdrawn: claims we made and got wrong, with what caught them. Empty so far."
+  ],
+  "source": {
+    "paper": "D. Turturean, A proof of the Aaronson-Ambainis conjecture, 6 November 2026",
+    "repository": "https://github.com/physical-superintelligence/aaronson-ambainis",
+    "commit": "2a6ceaef872ae993708950f951989134084b851a",
+    "toolchain": "Lean 4.33.0, Mathlib v4.33.0"
+  },
+  "goals": [
+    {"id": "G1", "want": "Decide, on evidence only, whether the claimed proof holds.", "output": "5_dissection.md", "needs": ["S1", "S2", "S3", "L1", "L2", "L3", "L4", "C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "B1", "B2"], "done_when": ["our own Lean build finishes", "every check passes", "every claim is tagged"]},
+    {"id": "G2", "want": "Plain public replies that teach how to check a claimed formal proof.", "output": "4_replies.md", "needs": ["V1"], "done_when": ["each post at most 500 characters", "no in-house terms", "post 4 links to the write-up"]}
+  ],
+  "claims": [
+    {"id": "S1", "tag": "witnessed", "check": null, "says": "PrintedConjecture in Conjecture.lean is the conjecture as printed in Aaronson-Ambainis (Theory of Computing 2014, Conjecture 1.7), with C = 7.", "rests_on": "our line-by-line reading of Conjecture.lean against the printed statement; 8_proofs.lean restates it by Iff.rfl"},
+    {"id": "S2", "tag": "derived", "check": null, "says": "The edge cases d = 0, N = 0 and reading 'degree d' as 'degree at most d' do not weaken the statement.", "rests_on": "5_dissection.md Section 2"},
+    {"id": "S3", "tag": "witnessed", "check": null, "says": "Conjecture.lean imports only Mathlib and defines nothing of the project that the statement depends on.", "rests_on": "the file's import line and contents"},
+    {"id": "L1", "tag": "witnessed", "check": null, "says": "The library has no sorry, admit, axiom, opaque, native_decide, implemented_by, extern, unsafe, set_option, macro, elab, #eval or run_cmd. The four sorry occurrences are in Comparator/Challenge.lean, which no library file imports.", "rests_on": "our search of every .lean file below AaronsonAmbainis/"},
+    {"id": "L2", "tag": "witnessed", "check": null, "says": "lake build of the library succeeds on a clean checkout.", "rests_on": "our build", "record": "2026-11-08, commit 2a6ceaef, Lean 4.33.0, Mathlib v4.33.0 built from source (no cache) on a 4-core Linux container: 'Build completed successfully (8790 jobs).' No warning mentions sorry."},
+    {"id": "L3", "tag": "witnessed", "check": null, "says": "#print axioms on aaronson_ambainis, aaronson_ambainis_explicit and aaronson_ambainis_pm lists only propext, Classical.choice, Quot.sound.", "rests_on": "8_proofs.lean on our build", "record": "Output of `lake env lean 8_proofs.lean`: each of the three theorems 'depends on axioms: [propext, Classical.choice, Quot.sound]'. No sorryAx, no project axiom."},
+    {"id": "L4", "tag": "witnessed", "check": null, "says": "The hypotheses of PrintedConjecture can be met: p = X_0, N = d = 1, epsilon = 1/4, and the theorem then gives a concrete conclusion.", "rests_on": "8_proofs.lean on our build", "record": "8_proofs.lean theorem dictator_check: every hypothesis proved (degree, bounds, variance 1/4 >= 1/4) with no sorry; '#print axioms dictator_check' gives [propext, Classical.choice, Quot.sound]."},
+    {"id": "L5", "tag": "supplied", "check": null, "says": "The proof was also replayed by lean4lean, nanoda and comparator.", "rests_on": "the authors' verification records"},
+    {"id": "C1", "tag": "witnessed", "check": "bijection_theorem_all_n3", "says": "Theorem 3.1 (bijection theorem) holds on all 3-variable functions for many wing choices.", "rests_on": "exhaustive search"},
+    {"id": "C1b", "tag": "witnessed", "check": "bijection_theorem_random_n4", "says": "Theorem 3.1 holds on random 4-variable functions.", "rests_on": "search"},
+    {"id": "C2", "tag": "witnessed", "check": "all_pairs_inequality", "says": "Proposition 5.2 (all-pairs inequality) holds, with equality in some cases.", "rests_on": "random tests with least-cost and perturbed rows and random weights"},
+    {"id": "C2b", "tag": "witnessed", "check": "kulkarni_tal_positive", "says": "Rows at points of opposite value overlap on the coordinates where the points differ, so the all-pairs sum is finite.", "rests_on": "all 3-variable functions"},
+    {"id": "C3", "tag": "witnessed", "check": "two_sided_inequality", "says": "Theorem 1.5 holds; Example 5.5 gives equality; Example 2.5 gives 3/8.", "rests_on": "random tests and the two examples"},
+    {"id": "C4", "tag": "witnessed", "check": "third_moment_inequality", "says": "Theorem 7.6 (third-moment inequality) holds at every level.", "rests_on": "random real functions"},
+    {"id": "C5", "tag": "witnessed", "check": "theorems_1_3_and_1_4", "says": "Theorems 1.3 and 1.4 hold, and L(f) <= K.", "rests_on": "random real functions"},
+    {"id": "C6", "tag": "witnessed", "check": "row_bound_and_increment_sum", "says": "Theorem 6.8 (row cost <= pi^2 d^2) and Corollary 6.10 (increment sum <= 4 d^2) hold on random bounded polynomials.", "rests_on": "linear programming on random polynomials"},
+    {"id": "C6b", "tag": "witnessed", "check": "chebyshev_row_cost_near_2d2", "says": "The best constant in the row bound is at least 2 (Section 9.4).", "rests_on": "the Chebyshev example"},
+    {"id": "C7", "tag": "witnessed", "check": "main_theorem_on_random_polys", "says": "Theorem 1.1 holds on random bounded polynomials, far from tight.", "rests_on": "random tests"},
+    {"id": "C8", "tag": "witnessed", "check": "corollary_and_query_arithmetic", "says": "The constant of Corollary 1.2, the step to (epsilon/d)^7, and the query count (4T)^8 eps^-14 delta^-8 are right.", "rests_on": "arithmetic"},
+    {"id": "B1", "tag": "witnessed", "check": "lower_bound_examples", "says": "The claimed bound respects the known lower examples: the exponent of Var must be at least 2, and the bound must depend on d.", "rests_on": "the average and majority functions"},
+    {"id": "B2", "tag": "witnessed", "check": "tribes_distance_one_over_w", "says": "The tribes example against Lovett-Zhang Conjecture 37 has distance 1/w (checked for w = 2), as the paper says.", "rests_on": "linear programming over the convex hull"},
+    {"id": "B3", "tag": "supplied", "check": null, "says": "Experts (a Stanford group) have read the proof and are writing a shorter exposition.", "rests_on": "the paper's acknowledgements and news pages; not in the experts' own words"},
+    {"id": "V1", "tag": "derived", "check": null, "says": "On the evidence the proof holds.", "rests_on": "S1-S3, L1-L4, C1-C8, B1-B2"}
+  ],
+  "withdrawn": [],
+  "files": [
+    {"file": "1_README.md", "role": "reading order"},
+    {"file": "2_dag.json", "role": "this graph"},
+    {"file": "3_paper.md", "role": "where to get the paper at the commit above, with its SHA-256"},
+    {"file": "4_replies.md", "role": "public replies"},
+    {"file": "5_dissection.md", "role": "the write-up"},
+    {"file": "8_checks.py", "role": "numeric checks of every link, and the reply lengths"},
+    {"file": "8_proofs.lean", "role": "our Lean checks, run inside a build of the authors' repository"}
+  ]
+}
