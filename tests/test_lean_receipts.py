@@ -490,7 +490,9 @@ class CompilableMutationTests(unittest.TestCase):
                     actual = checker.check("WitnessedDifference.BridgeObligationReductions")
                     self.assertEqual(
                         actual["theorems_checked"],
-                        21 if label == "remove_bor" else 22,
+                        expected_bor["theorems_checked"] - 1
+                        if label == "remove_bor"
+                        else expected_bor["theorems_checked"],
                     )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_bor, "WitnessedDifference.BridgeObligationReductions")

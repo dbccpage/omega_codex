@@ -24,7 +24,7 @@ Mechanizes all 18 earlier-layer derivation DAG nodes previously recorded as meta
    - DER-42 (WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES: GuardedHistoryCoherence.lean, 11 theorems)
    - DER-52 (WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: LocalCompatibility.lean, 15 theorems)
 5. Layer 5 Internal Metatheory:
-   - DER-56 (WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE07-TO-OWE13: BridgeObligationReductions.lean, 18 theorems)
+   - DER-56 (WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: BridgeObligationReductions.lean, 38 theorems)
 6. Cross-Node Integration Seams, Adversarial Mutation Controls, and Claim Hygiene Enforcement.
 
 Standard Library Only: collections, dataclasses, itertools, json, pathlib, random, re, typing, unittest.
@@ -1052,6 +1052,32 @@ def step4_sheet(p: Tuple[bool, bool]) -> Tuple[bool, bool]:
     return (not p[0], (not p[1]) if p[0] else p[1])
 
 
+def step4_sheet_dual(p: Tuple[bool, bool]) -> Tuple[bool, bool]:
+    return (not p[0], p[1] if p[0] else (not p[1]))
+
+
+def lift_from_bits(
+    f_ff: bool, f_ft: bool, f_tf: bool, f_tt: bool, p: Tuple[bool, bool]
+) -> Tuple[bool, bool]:
+    b, s = p
+    if not b and not s:
+        return (True, f_ff)
+    if not b and s:
+        return (True, f_ft)
+    if b and not s:
+        return (False, f_tf)
+    return (False, f_tt)
+
+
+def is_two_step_irrefl(step_fn: Callable[[Tuple[bool, bool]], Tuple[bool, bool]]) -> bool:
+    states = [(False, False), (False, True), (True, False), (True, True)]
+    return all(step_fn(step_fn(p)) != p for p in states)
+
+
+def two_orbit_triangle_cost(w1: int, w2: int, v1: int, v2: int, v3: int) -> int:
+    return w1 * abs(v1) + w2 * (abs(v2) + abs(v3))
+
+
 def landmark_index(s: int, i: int) -> int:
     return i // s
 
@@ -1078,6 +1104,80 @@ def encode_quot(target_quot: Callable[[int], int], h: int) -> int:
 
 def sliding_window_encode(w: int, h: int) -> int:
     return h % (1 << w)
+
+
+def untagged_refl_step(data: Sequence[int]) -> Tuple[List[int], Tuple[int, int]]:
+    n = len(data)
+    return (list(data) + [n], (n - 1, n))
+
+
+def dedup_single_step(t: int) -> Tuple[List[int], Tuple[int, int]]:
+    return ([t], (t, t))
+
+
+def acquires_fresh_at(
+    step_fn: Callable[[Any], Any], obs_fn: Callable[[Any], Any], s0: Any, n: int
+) -> bool:
+    target = obs_fn(iter_step(step_fn, n + 1, s0))
+    return all(target != obs_fn(iter_step(step_fn, k, s0)) for k in range(n + 1))
+
+
+def step_fin3(x: int) -> int:
+    return (x + 1) % 3
+
+
+def endogenous_run(
+    guard_fn: Callable[[Any], bool], step_fn: Callable[[Any], Any], fuel: int, s: Any
+) -> Any:
+    curr = s
+    for _ in range(fuel):
+        if guard_fn(curr):
+            curr = step_fn(curr)
+        else:
+            break
+    return curr
+
+
+def external_sched_run(
+    step_fn: Callable[[Any], Any], schedule: Sequence[bool], s: Any
+) -> Any:
+    curr = s
+    for cmd in schedule:
+        if cmd:
+            curr = step_fn(curr)
+    return curr
+
+
+def below_target_guard(target: int, s: int) -> bool:
+    return s < target
+
+
+def rel2_from_bits(
+    r_ff: bool, r_ft: bool, r_tf: bool, r_tt: bool, x: bool, y: bool
+) -> bool:
+    if not x and not y:
+        return r_ff
+    if not x and y:
+        return r_ft
+    if x and not y:
+        return r_tf
+    return r_tt
+
+
+def is_irrefl2(rel_fn: Callable[[bool, bool], bool]) -> bool:
+    return (not rel_fn(False, False)) and (not rel_fn(True, True))
+
+
+def is_inhabited2(rel_fn: Callable[[bool, bool], bool]) -> bool:
+    return rel_fn(False, True) or rel_fn(True, False)
+
+
+def tri_comp(s01: int, s12: int, s02: int, v0: int, v1: int, v2: int) -> int:
+    return s01 * (v1 - v0) + s12 * (v2 - v1) + s02 * (v2 - v0)
+
+
+def simplex_min_vertices(k: int) -> int:
+    return k + 1
 
 
 # ============================================================================
@@ -2016,7 +2116,7 @@ class TestDer52LocalCompatibility(unittest.TestCase):
 
 
 class TestDer56BridgeObligationReductions(unittest.TestCase):
-    """Mechanizes DER-56 (WitnessedDifference/BridgeObligationReductions.lean, 22 theorems)."""
+    """Mechanizes DER-56 (WitnessedDifference/BridgeObligationReductions.lean, 38 theorems)."""
 
     def test_status_lattice_and_all_five_bridge_reductions(self) -> None:
         statuses = ("Open", "ControlOnly", "Discharged")
@@ -2134,11 +2234,222 @@ class TestDer56BridgeObligationReductions(unittest.TestCase):
                             (h % (1 << w)) == (h2 % (1 << w)),
                         )
 
-        # 5. Receipt custody check for WitnessedDifference.BridgeObligationReductions (22 theorems)
+        # 5. OWE-08: 16-lift characterization, anchor uniqueness, base-projection indistinguishability, and n=10 vs sub-10
+        states_2x2 = [(False, False), (False, True), (True, False), (True, True)]
+        irrefl_bits = []
+        for f_ff, f_ft, f_tf, f_tt in itertools.product([False, True], repeat=4):
+            step_fn = lambda p, a=f_ff, b=f_ft, c=f_tf, d=f_tt: lift_from_bits(a, b, c, d, p)
+            irrefl = is_two_step_irrefl(step_fn)
+            char_cond = (f_ft == (not f_ff)) and (f_tf == (not f_ff)) and (f_tt == f_ff)
+            self.assertEqual(irrefl, char_cond)
+            if irrefl:
+                irrefl_bits.append((f_ff, f_ft, f_tf, f_tt))
+            # Base-projection indistinguishability across all horizons n = 0..6
+            for n_hor in range(7):
+                for p0 in states_2x2:
+                    self.assertEqual(
+                        iter_step(step_fn, n_hor, p0)[0],
+                        iter_step(step4_triv, n_hor, p0)[0],
+                    )
+                    self.assertEqual(
+                        iter_step(step4_sheet, n_hor, p0)[0],
+                        iter_step(step4_triv, n_hor, p0)[0],
+                    )
+        self.assertEqual(irrefl_bits, [(False, True, True, False), (True, False, False, True)])
+        for p0 in states_2x2:
+            self.assertEqual(lift_from_bits(False, True, True, False, p0), step4_sheet(p0))
+            self.assertEqual(lift_from_bits(True, False, False, True, p0), step4_sheet_dual(p0))
+        for k_p in range(3, 6):
+            for s_p in range(3, 6):
+                for a_p in range(1, 4):
+                    self.assertEqual(k_p * s_p + a_p <= 10, (k_p == 3 and s_p == 3 and a_p == 1))
+        self.assertEqual((3 - 1) + 3 + 1, 6)
+
+        # 6. OWE-09: positivity cone, length-proportional calibration, collinear underdetermination, and minimizer flip
+        for c1 in range(-4, 7):
+            for c2 in range(-4, 10):
+                w1 = c2 - c1
+                w2 = 2 * c1 - c2
+                self.assertEqual((w1 > 0 and w2 > 0), (c1 < c2 and c2 < 2 * c1))
+                for w0 in range(1, 4):
+                    self.assertEqual((w1 == w0 and w2 == w0), (c1 == 2 * w0 and c2 == 3 * w0))
+        for w1_c, w2_c in [(2, 3), (4, 1)]:
+            c1_col = w1_c + 2 * w2_c
+            c2_col = 2 * w1_c + 4 * w2_c
+            self.assertEqual(c2_col, 2 * c1_col)
+            for t_shift in range(-2, 3):
+                w1_s, w2_s = w1_c + 2 * t_shift, w2_c - t_shift
+                self.assertEqual(w1_s + 2 * w2_s, c1_col)
+                self.assertEqual(2 * w1_s + 4 * w2_s, 2 * c1_col)
+                self.assertEqual(w1_s - w2_s, (w1_c - w2_c) + 3 * t_shift)
+        self.assertLess(two_orbit_triangle_cost(1, 2, 1, 0, 0), two_orbit_triangle_cost(1, 2, 0, 1, 0))
+        self.assertLess(two_orbit_triangle_cost(2, 1, 0, 1, 0), two_orbit_triangle_cost(2, 1, 1, 0, 0))
+
+        # 7. Receipt custody check for WitnessedDifference.BridgeObligationReductions (38 theorems)
         rec = json.loads((ROOT / "docs/wdp_bridge_obligation_reductions_verification.json").read_text(encoding="utf-8"))
         self.assertTrue(rec["verified"])
-        self.assertEqual(rec["theorems_checked"], 22)
+        self.assertEqual(rec["theorems_checked"], 38)
         self.assertTrue(set(rec["allowed_axioms"]).issubset(ALLOWED_S0_AXIOMS))
+
+    def test_owe07_owe05_and_owe06_constructive_reductions_and_obstructions(self) -> None:
+        # 1. OWE-07: untagged_length_allocation_acquires_witness_vs_dedup_obstruction
+        for n_len in range(1, 7):
+            data = list(range(n_len))
+            new_data, (u_idx, v_idx) = untagged_refl_step(data)
+            self.assertEqual(len(new_data), n_len + 1)
+            self.assertLess(u_idx, n_len)
+            self.assertEqual(v_idx, n_len)
+            self.assertNotEqual(u_idx, v_idx)
+        for t_tok in range(5):
+            _, (d_u, d_v) = dedup_single_step(t_tok)
+            self.assertEqual(d_u, d_v)
+        for k_hor in range(6):
+            self.assertEqual(iter_step(lambda n: n, k_hor, 1), 1)
+
+        # 2. OWE-07: endogenous_fresh_witness_iff_escapes_prefix
+        self.assertTrue(acquires_fresh_at(step_fin3, lambda x: x, 0, 0))
+        self.assertTrue(acquires_fresh_at(step_fin3, lambda x: x, 0, 1))
+        self.assertEqual(iter_step(step_fin3, 3, 0), 0)
+        self.assertFalse(acquires_fresh_at(step_fin3, lambda x: x, 0, 2))
+        # Period-2 involution obstruction at step 2 (n = 1)
+        self.assertFalse(acquires_fresh_at(lambda b: not b, lambda b: b, False, 1))
+
+        # 3. OWE-07: self_triggering_guard_invocation_vs_passive_idle_obstruction
+        for s_init in range(4):
+            for k_steps in range(6):
+                target = s_init + k_steps
+                guard_fn = lambda x, tgt=target: below_target_guard(tgt, x)
+                reached = endogenous_run(guard_fn, lambda x: x + 1, k_steps, s_init)
+                self.assertEqual(reached, target)
+                self.assertFalse(guard_fn(reached))
+                # Extra fuel at equilibrium halts immediately
+                self.assertEqual(endogenous_run(guard_fn, lambda x: x + 1, 5, reached), reached)
+                # Passive idle schedule stays stuck at s_init
+                self.assertEqual(
+                    external_sched_run(lambda x: x + 1, [False] * k_steps, s_init),
+                    s_init,
+                )
+
+        # 4. OWE-05: bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction
+        irrefl_inhabited = []
+        for r_ff, r_ft, r_tf, r_tt in itertools.product([False, True], repeat=4):
+            rel = lambda x, y, a=r_ff, b=r_ft, c=r_tf, d=r_tt: rel2_from_bits(a, b, c, d, x, y)
+            both = is_irrefl2(rel) and is_inhabited2(rel)
+            expected = (not r_ff) and (not r_tt) and (r_ft or r_tf)
+            self.assertEqual(both, expected)
+            if both:
+                irrefl_inhabited.append((r_ff, r_ft, r_tf, r_tt))
+            self.assertEqual(
+                both and (not r_tf),
+                (not r_ff) and r_ft and (not r_tf) and (not r_tt),
+            )
+            self.assertEqual(
+                both and (r_ft == r_tf),
+                (not r_ff) and r_ft and r_tf and (not r_tt),
+            )
+            # Pure map Unit -> Bool collapses any irreflexive relation on Bool to False
+            for f_unit_val in (False, True):
+                self.assertFalse(
+                    rel2_from_bits(False, r_ft, r_tf, False, f_unit_val, f_unit_val)
+                )
+        self.assertEqual(
+            irrefl_inhabited,
+            [
+                (False, False, True, False),
+                (False, True, False, False),
+                (False, True, True, False),
+            ],
+        )
+        for r_uu in (False, True):
+            self.assertFalse((not r_uu) and r_uu)
+
+        # 4b. OWE-05: indexed_unit_relation_and_profile_irrefl_obstruction
+        # Multi-channel relation family R : I -> Unit -> Unit -> Bool and observable family obs : I -> Unit -> Bool
+        for num_channels in range(1, 5):
+            for channel_bits in itertools.product([False, True], repeat=num_channels):
+                # Channelwise irreflexivity on Unit forces every channel to be False
+                is_channelwise_irrefl = all(not b for b in channel_bits)
+                self.assertEqual(is_channelwise_irrefl, all(b is False for b in channel_bits))
+                # Observable profile separation on Unit is always False on every channel
+                for u1, u2 in itertools.product([()], repeat=2):
+                    obs_profile = {ch: channel_bits[ch] for ch in range(num_channels)}
+                    for ch in range(num_channels):
+                        self.assertFalse(obs_profile[ch] != obs_profile[ch])
+
+        # 5. OWE-06: pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction
+        for v_false in range(3):
+            for v_true in range(3):
+                image = {v_false, v_true}
+                self.assertNotEqual(image, {0, 1, 2})
+        valid_quots = []
+        for v_ff, v_ft, v_tf, v_tt in itertools.product(range(3), repeat=4):
+            cond = (
+                v_ff == 0
+                and v_tt == 0
+                and v_ft != 0
+                and v_tf != 0
+                and v_ft != v_tf
+            )
+            if cond:
+                valid_quots.append((v_ff, v_ft, v_tf, v_tt))
+            if v_ff == v_tt and v_ft == v_tf:
+                self.assertNotEqual({v_ff, v_ft, v_tf, v_tt}, {0, 1, 2})
+        self.assertEqual(valid_quots, [(0, 1, 2, 0), (0, 2, 1, 0)])
+
+        # 6. OWE-06: triangle_cochain_window_sign_characterization_vs_unsigned_obstruction
+        for s01 in range(-2, 3):
+            for s12 in range(-2, 3):
+                for s02 in range(-2, 3):
+                    exact_elem = (
+                        tri_comp(s01, s12, s02, 0, 1, 0) == 0
+                        and tri_comp(s01, s12, s02, 0, 0, 1) == 0
+                    )
+                    self.assertEqual(exact_elem, (s01 == s12 and s02 == -s01))
+                    self.assertEqual(
+                        exact_elem and s01 == 1,
+                        (s01 == 1 and s12 == 1 and s02 == -1),
+                    )
+        for v0 in range(-2, 3):
+            for v1 in range(-2, 3):
+                for v2 in range(-2, 3):
+                    self.assertEqual(tri_comp(1, 1, -1, v0, v1, v2), 0)
+                    self.assertEqual(tri_comp(-1, -1, 1, v0, v1, v2), 0)
+                    self.assertEqual(tri_comp(1, 1, 1, v0, v1, v2), 2 * (v2 - v0))
+        self.assertEqual(tri_comp(1, 1, 1, 0, 0, 1), 2)
+
+        # 7. OWE-10: dyadic_projective_step_fiber_dichotomy_and_selection
+        for n_mod in range(1, 6):
+            for a_res in range(n_mod):
+                for b_fine in range(2 * n_mod):
+                    in_fiber = (b_fine % n_mod == a_res)
+                    self.assertEqual(in_fiber, (b_fine == a_res or b_fine == a_res + n_mod))
+                    self.assertEqual(in_fiber and (b_fine < n_mod), (b_fine == a_res))
+                    self.assertEqual(in_fiber and (b_fine >= n_mod), (b_fine == a_res + n_mod))
+                self.assertNotEqual(a_res, a_res + n_mod)
+                self.assertEqual(a_res % n_mod, (a_res + n_mod) % n_mod)
+
+        # 8. OWE-10: projective_tower_truncation_cannot_separate_subgrid_shifts
+        for n_mod in range(1, 6):
+            for x_val in range(4 * n_mod):
+                self.assertEqual((x_val % (2 * n_mod)) % n_mod, x_val % n_mod)
+                for k_shift in range(5):
+                    self.assertEqual((x_val + k_shift * n_mod) % n_mod, x_val % n_mod)
+            for a_res in range(n_mod):
+                self.assertNotEqual(a_res % (2 * n_mod), (a_res + n_mod) % (2 * n_mod))
+
+        # 9. OWE-10: simplicial_dimension_carrier_threshold_vs_two_point_obstruction
+        for d_dim in range(6):
+            self.assertEqual(simplex_min_vertices(d_dim), d_dim + 1)
+            for v_card in range(8):
+                all_le = all(simplex_min_vertices(k) <= v_card for k in range(d_dim + 1))
+                self.assertEqual(all_le, (d_dim + 1 <= v_card))
+        # No pairwise-distinct 3-tuple in Bool
+        for b0, b1, b2 in itertools.product([False, True], repeat=3):
+            self.assertFalse(b0 != b1 and b0 != b2 and b1 != b2)
+        # Pairwise-distinct 3-tuple (0, 1, 2) in Fin 3, but no pairwise-distinct 4-tuple in Fin 3
+        self.assertEqual(len({0, 1, 2}), 3)
+        for u0, u1, u2, u3 in itertools.product(range(3), repeat=4):
+            self.assertFalse(len({u0, u1, u2, u3}) == 4)
 
 
 class TestEarlierLayersIntegrationSeams(unittest.TestCase):

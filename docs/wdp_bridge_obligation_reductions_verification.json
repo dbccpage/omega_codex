@@ -1,11 +1,11 @@
 {
   "verified": true,
   "source": "lean/WitnessedDifference/BridgeObligationReductions.lean",
-  "source_sha256": "ee86a49dd62683fcf792844777d1a8561a9a2bebe2443f147a031536203ce0c5",
+  "source_sha256": "fa376e9a922ce5c7e75bc9423393b23d5b568ede4c1b5bdda6430a51ce38c2d3",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 22,
+  "theorems_checked": 38,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -24,12 +24,42 @@
     "two_state_autonomous_orbit_exhausted_by_step_two": [
       "propext"
     ],
+    "untagged_length_allocation_acquires_witness_vs_dedup_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "endogenous_fresh_witness_iff_escapes_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "self_triggering_guard_invocation_vs_passive_idle_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
     "two_step_irreflexivity_uniquely_forces_sheet_flip": [],
+    "base_intertwining_lift_characterization_and_uniqueness": [],
+    "base_projection_indistinguishable_across_all_16_lifts": [],
     "disjoint_three_slot_probes_plus_anchor_threshold": [
       "propext",
       "Quot.sound"
     ],
+    "disjoint_probe_and_anchor_uniquely_forces_ten_vs_overlapping_sub10": [
+      "propext",
+      "Quot.sound"
+    ],
     "two_orbit_cycle_calibration_uniquely_fixes_weights": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_orbit_positive_and_length_proportional_calibration_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collinear_cycle_incidences_underdetermine_orbit_weights": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_transitive_orbit_ratio_flips_l1_repair_minimizer": [
       "propext",
       "Quot.sound"
     ],
@@ -59,6 +89,25 @@
       "Quot.sound"
     ],
     "sliding_window_memory_retention_and_full_history_shortfall": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction": [],
+    "indexed_unit_relation_and_profile_irrefl_obstruction": [],
+    "pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction": [],
+    "triangle_cochain_window_sign_characterization_vs_unsigned_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_projective_step_fiber_dichotomy_and_selection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "projective_tower_truncation_cannot_separate_subgrid_shifts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simplicial_dimension_carrier_threshold_vs_two_point_obstruction": [
       "propext",
       "Quot.sound"
     ]

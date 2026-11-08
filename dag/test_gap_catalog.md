@@ -17,8 +17,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Unconditionally Perfected Nodes | 71 | 73.2% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 3 | 3.1% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 23 | 23.7% |
-| Nodes Missing Standalone Python Simulation (Meta-Only) | 45 | 46.4% |
-| Zero-Assertion Audit Check Scripts | 0 | N/A |
+| Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
+| Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 485 | N/A |
 | Total Missing Integration Test Prescriptions | 388 | N/A |
 | Total Missing End-to-End Test Prescriptions | 388 | N/A |
@@ -27,7 +27,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ## 2. Systemic Vulnerabilities
 
-### VULN-01: Zero-Assertion and Superficial Check Scripts in Audit Suite [RESOLVED]
+### VULN-01: Zero-Assertion and Superficial Check Scripts in Audit Suite
 
 - **Severity**: `CRITICAL`
 - **Affected Files**: `audit/2026-11-05_minimal_chain/2_mark_checks.py, audit/2026-11-05_minimal_chain/4_frozen_checks.py, audit/2026-11-05_minimal_chain/5_forcing_checks.py, audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py, audit/2026-11-05_minimal_chain/3_regime_deletions.py`
@@ -106,7 +106,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.LocalCompatibility. Formalizes section-backed and quotient-level decoder criteria modulo repair equivale...
@@ -155,7 +155,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-53` — WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT: Tetrahedral Bianchi Identity, Cochain Curvature vs. Regge Deficit Split, Combinatorial Discrete Gauss-Bonnet, and Lattice Light-Cone Calibration
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.DiscreteGaussBonnet. CRITICAL STRUCTURAL FINDING: Discrete Gauss-Bonnet (theorem discrete_gauss_bonnet_t...
@@ -205,7 +205,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-54` — WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY: Abstract Cochain Window Trichotomy, Degree-1 Quotient Descent iff d1 o d0 = 0, and Three-Class Diagnostic Classifier
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 24 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 24 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 24 Lean theorems in WitnessedDifference.FiniteWindowObstruction. Formalizes additive-group cochain windows, repair invariance of closure, three-...
@@ -254,7 +254,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-55` — WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS: Hollow-Tetrahedron H^2(S^2; Z) Monopole Obstruction and Primal-Dual L1 Duality, 4-Simplex Pentachoron Exactness, and Discrete Cayley Orthogonality
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 21 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.HigherSimplicialCohomology. CRITICAL STRUCTURAL FINDING: Euler characteristics are evaluated by `decide`...
@@ -544,7 +544,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-38` — WDP-COCHAIN-TRANSPORT-NATURALITY: Witnessed-Difference Contravariant Cochain Pullback, Coboundary Commutation, and Repair-Relation Transport
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 4 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 4 Lean theorems in WitnessedDifference.CochainTransport. Formalizes naturality of cochain transport under simplicial maps. Vulnerability: Zero d...
@@ -593,7 +593,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-42` — WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES: Witnessed-Difference Guarded History Coherence, Exact Boundary Annihilation, and Paid Defect Lower Bound
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 11 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 11 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.GuardedHistoryCoherence. Establishes exact boundaries for guarded history coherence. Vulnerability: Zero...
@@ -642,7 +642,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-47` — WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE: Witnessed-Difference Rooted Spanning-Tree Gauge Normalization, Fundamental Cycle Basis, and Unique Tree-Zero Gauge Representative
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 16 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 16 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 16 Lean theorems in WitnessedDifference.RootGaugeNormalization. Formalizes gauge normalization of integer tables (Table V := V -> V -> Int) rela...
@@ -692,7 +692,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-48` — WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS: Witnessed-Difference Sparse Chain Transport, Column/Row L1-Linfinity Operator Norm Bounds, and Submultiplicative Composition
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 45 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 45 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 45 Lean theorems in WitnessedDifference.SparseChainTransportBounds. Establishes operator norm and transport bounds on sparse chain complexes. Vu...
@@ -741,7 +741,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-49` — WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE: Witnessed-Difference Cyclic Product Trace/Determinant Invariance, 3x3 Characteristic Polynomial Identity, and Word-Reversal Transpose Law
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 33 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 33 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'scripts/trotter_characteristic_polynomials.py', 'tests/test_trotter_characteristic_polynomials.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 33 Lean theorems in WitnessedDifference.TrotterCharPoly. CRITICAL STRUCTURAL FINDING: All 33 theorems in TrotterCharPoly.lean check trivial inte...
@@ -790,7 +790,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-50` — WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS: Witnessed-Difference Batch-9 Primal-Dual Repair Synthesis, Quotient Descent Stability, and Holonomy Defect Certification
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.WdpBatch9. Formalizes primal-dual repair synthesis and L1 gauge optimization. Vulnerability: Zero dedica...
@@ -839,7 +839,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-51` — WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY: Witnessed-Difference Repair Quotient H^1 = C^1 / im(d0), Exact Sequence ker(kappa) = im(d0), Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 31 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.Obstruction. Establishes obstruction cohomology, weak duality, and strong duality for 1-cochains and 2-c...
@@ -887,10 +887,10 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ### Layer: 5_INTERNAL_METATHEORY (7 Nodes)
 
-#### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE07-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-07, OWE-08, OWE-09, OWE-12, and OWE-13
+#### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 38 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py', 'tests/test_owe12_cost_replay.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.BridgeObligationReductions with propext only. Formalizes minimal-premise algebraic reductions for the 5 ...
@@ -1179,7 +1179,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-28` — SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE: FullWDPWorld Multi-Step Trace Replay Commutation and Exact Singleton-View HWorld-to-Represented Guard Equivalence
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py', 'tests/test_orbit_decomposed_l1_weights.py']`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py', 'tests/test_orbit_decomposed_l1_weights.py', 'tests/test_owe12_cost_replay.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in InternalMetatheory.lean. Formalizes singleton view embedding and full replay verification. Vulnerability: Embeds singleton vi...
@@ -1229,7 +1229,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `OWE-01` — S0-HOST-SUBSTRATE: Constructive Type-Theoretic Host Substrate (S0)
 
 - **Layer**: `0_HOST_AND_ADMISSIONS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py']`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Carries 0 Lean 4 theorems. The entire formal framework relies on the constructive dependent type theory of Lean 4.33.0 (inductive types, function types, equalit...
@@ -1672,7 +1672,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-45` — WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION: Witnessed-Difference Primitive Admission Floor, Non-Empty Token Supply Requirement, and No-Phantom-Reduction Witnesses
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 8 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 8 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal...
@@ -2215,7 +2215,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-12` — RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM: Simplified-Model WDPWorld / HWorld Guarded Commutation at Zero Admission/Retention Cost (OQ-08)
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
-- **Current Coverage**: 8 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py']`
+- **Current Coverage**: 8 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py', 'tests/test_owe12_cost_replay.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as CONDITIONALLY_PERFECTED (requires open bridge OWE-12). Verified across 8 Lean theorems in RetentionAndRefusal.lean. Formalizes closure duality and...
@@ -2411,7 +2411,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-31` — WDP-GENERATIVE-HISTORY-COMPRESSION: Witnessed-Difference Free Path Category, Question-Preserving Context Congruence, and Compressed History Quotient
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 21 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.GenerativeHistoryCompression. Formalizes compression of history traces into generative equivalence profi...
@@ -2461,7 +2461,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-32` — WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT: Witnessed-Difference Genesis Replay, Typed History Extraction, and Literal Supply Root Construction
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 7 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in WitnessedDifference.GenesisConstruction. Constructs literal root transition from compressed initial history. Vulnerability: Z...
@@ -2510,15 +2510,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-33` — OMEGA-ADMISSION-REPLAY-WDP-BRIDGE: Omega Regime4-to-WitnessedDifference Admission Replay Adapter, Occurrence Pricing, and 365-Case Bounded Corpus
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 25 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_admission_replay.py']`
+- **Current Coverage**: 41 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_admission_replay.py', 'tests/test_owe12_cost_replay.py']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 41 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...
+- Formal limitation: Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, i...
 - Prose vs code gap: Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases....
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 41 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, instances) against independent context oracle. Vulnerability: Oracle evaluates finite instances by exhaustive iteration; does not test non-terminating or concurrent trace interleavings.
+- *Soundness*: Verified across 25 Lean theorems in AdmissionReplay.lean. Tested in tests/test_admission_replay.py (365 test cases). Soundly checks event traces (data, forms, instances) against independent context oracle. Vulnerability: Oracle evaluates finite instances by exhaustive iteration; does not test non-terminating or concurrent trace interleavings.
 - *Prose vs Code*: Prose describes admission replay as certifying operational reproducibility. Lean and Python implementations match closely for the declared 365 benchmark cases.
 - *Boundaries & Assumptions*: Boundary conditions: Empty trace; trace with malformed form indices; trace exceeding data bounds. Unstated assumption: events are strictly serialized.
 
@@ -2559,7 +2559,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-34` — WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT: Witnessed-Difference Finite Horizon Relations, Stabilization Pigeonhole Bound, No-Escape Congruence, and Minimal Deterministic Quotient
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 34 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 34 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.FiniteDistinction. Constructs minimal quotients on finite distinction horizons. Vulnerability: Zero dedi...
@@ -2608,7 +2608,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-35` — WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY: Witnessed-Difference Relational Retention, Greatest Bisimulation Quotient, Descending Refinement Stabilization, and Reachability Acyclicity
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 19 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 19 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 19 Lean theorems in WitnessedDifference.RelationalRetention. Establishes bisimulation and acyclic reachability invariants. Vulnerability: Zero d...
@@ -2657,7 +2657,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-36` — WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE: Witnessed-Difference Structural Retention Packets, All-Word Tolerance Compatibility, Readout Descent, and Nontransitive Tolerance Countermodel
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 17 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 17 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.RetentionChoices. Formalizes tolerance relations violating transitivity under retention choices. Vulnera...
@@ -2706,7 +2706,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-37` — WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION: Witnessed-Difference Seed-25 Pair Transport across Identification/Projection and Paid Partial-Run Trace Equivalence
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 10 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 10 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.Source25PairTransport. Formalizes pair transport along paid traces. Vulnerability: Zero dedicated Python...
@@ -2755,7 +2755,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-39` — WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS: Witnessed-Difference Finite-Word Behavioral Equivalence, Bounded Refinement Stabilization, and Coarsest Observable Quotient
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 17 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 17 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.BehavioralQuotient. Formalizes behavioral quotients on finite words. Vulnerability: Zero dedicated Pytho...
@@ -2804,7 +2804,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-40` — WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT: Witnessed-Difference Context-Word Kernel Refinement, Pair-Resolution Budget Lower Bounds, and Unconditional Refinement Failure
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 14 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 14 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.ContextReflection. Formalizes kernel refinement under context reflection. Vulnerability: Zero dedicated ...
@@ -2853,7 +2853,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-41` — WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY: Witnessed-Difference Faithful Profile Representation, Quotient Profile Injectivity, and 3-State Unfaithful Escape Countermodels
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 20 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 20 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 20 Lean theorems in WitnessedDifference.FaithfulRepresentation. Establishes profile injectivity for faithful representations. Vulnerability: Zer...
@@ -2902,7 +2902,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-43` — WDP-OBSERVER-DESCENT-KERNEL-FACTORS: Witnessed-Difference Observer Kernel Descent, Unique Quotient Factorization, and Cross-Fiber Collapse Obstruction
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 6 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in WitnessedDifference.ObserverDescent. Formalizes descent of operations through observer kernels. Vulnerability: Zero dedicated...
@@ -2951,7 +2951,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-44` — WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE: Witnessed-Difference Six-Field Original Genesis Observer, Reachable-Memory Quotient Descent, and O1/O2 Grammar-Replacement Invariance
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.OriginalGenesisObserver. Formalizes the six-field observer signature. Vulnerability: Zero dedicated Pyth...
@@ -3000,7 +3000,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-46` — WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION: Witnessed-Difference Primitive Context Floor, Context-Driven Separation, and Non-Collapsible Guarded Readings
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 11 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 11 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_earlier_layers_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.PrimitiveContextFloor. Establishes primitive context floor separation. Vulnerability: Zero dedicated Pyt...
@@ -3341,7 +3341,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `OWE-12` — OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE: Source-Level Bridge Between Prose WDP-CH01-D03 and Pinned Legacy Represented/Horizon (OQ-08)
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py']`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py', 'tests/test_owe12_cost_replay.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Classified as NON_PERFECTED. Carries 0 Lean 4 theorems in its own entry (reduced conditionally in DER-56; checked in 11_oq05_to_oq08_checks.py). Represents mult...
@@ -3931,7 +3931,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 29 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 29 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 29 Lean theorems in GuardedScheduleTopology.lean using core axioms propext and Quot.sound. Formalizes task start/finish scheduling and prefix-sa...
@@ -3979,7 +3979,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-58` — WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES: Formal Substrate Admission Certificates, Strict Refinement Height Bounds, and Endogenous Orbit-Weight Forcing
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in FoundationalBridges.lean with propext and Quot.sound. Formalizes distinction between empty inscription and nested empty insc...
@@ -4027,7 +4027,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-59` — WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION: Constructive Observer Adapter Completeness, Section-Backed Readout Factorization, and Kernel Inclusion
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 27 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorems in ObserverAdapterCompleteness.lean. Establishes that sectioned sort maps have constructive sections and that fiber-constant pr...
@@ -4075,7 +4075,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-60` — WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION: Cancellative Commutative Monoid Grothendieck Group Completion and Independent-Subsystem Tensor Costs
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 54 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 54 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 54 Lean theorems in AdditiveTensorCompletion.lean. Constructs free commutative monoid over generators, quotiented by interchange laws, and signe...
@@ -4123,7 +4123,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-61` — WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION: Dagger Relational Observer Pairing, Contra-Involutive Composition, and Conjugate Bilinear Symmetry
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 16 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 16 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 16 Lean theorems in DaggerObserverPairing.lean. Formalizes involutive dagger operation on signed carrier and positive-semidefinite bilinear pair...
@@ -4171,7 +4171,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-62` — WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES: Gaussian Integer Parseval Identity, 2-Adic Unnormalized Hadamard Obstruction, 3-Basis Qubit MUBs, Bell Schmidt Determinant, Discrete Noether Conservation, and Landauer Erasure
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 24 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 24 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 24 Lean theorems in GaussianIntQuantumReadout.lean. Formalizes Gaussian integers Z[i], 2-point Parseval identity, 2-adic valuation obstruction p...
@@ -4219,7 +4219,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-63` — WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE: Bilinear Tensor Balancing Quotient and Fourth-Root Phase Action Equivalence
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 14 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 14 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 14 Lean theorems in ComplexTensorBalancing.lean. Covers two-component and four-component integer coefficient identities under Z_4 cyclic phase a...
@@ -4267,7 +4267,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-64` — WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE: Marked Gauge Transport over Rooted Spanning Trees and Fundamental Cycle Holonomy Invariance
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 19 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 19 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 19 Lean theorems in MarkedGaugeTransport.lean. Analyzes gauge transport along rooted spanning trees and fundamental cycle holonomies on Source-2...
@@ -4315,7 +4315,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-65` — WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS: Cleared-Denominator Meron Action Constants, Plaquette Frustration Thresholds, and Thermodynamic Scaling Bounds
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in MeronThermoLimitConstants.lean. Establishes integer identities for cleared-denominator Meron actions and plaquette frustrati...
@@ -4363,7 +4363,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-66` — WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER: Constructive Sum-Indexed Constraint Representation and Canonical Evaluation Embedding
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 26 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 26 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 26 Lean theorems in FiniteConstraintRepresentation.lean. Formalizes constructive sheaf gluing for constraints over explicitly covered finite sco...
@@ -4411,7 +4411,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-67` — WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS: Constructive Dyadic Refinement Towers, Binary Restriction Fibers, and Compatible Projective Cochains
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in DyadicPresentation.lean. Formalizes dyadic level orders (2^n), binary inclusion maps, and arithmetic residue pairing across ...
@@ -4459,7 +4459,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-68` — WDP-SELF-REFERENCE-BRIDGES-AND-LINKED-REPORT-FACTORIZATION: Constructive Self-Reference Bridges, Partial Section Factorization, and Deferred Linked-Report Horizon
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 10 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 10 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in SelfReferenceBridges.lean. Formalizes self-reference bridges where reports factorize through presentation fibers without cir...
@@ -4507,7 +4507,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-69` — WDP-FUNCTIONAL-CLASSIFICATION-AND-BLIND-SPOT-LINKAGE: Decidable Functional Observer Classification, Zero-Tolerance Faithfulness, and Blind-Spot Linkage
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 11 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 11 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in FunctionalClassification.lean. Formalizes observer classification into linked, stable, and blind-spot states, showing that l...
@@ -4555,7 +4555,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-70` — WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING: Exact Admission Event Counting, Monotone Ledger Accumulation, and Budget Conservation Identities
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 12 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 12 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 12 Lean theorems in AdmissionCount.lean. Formalizes monotone accumulation of admission mass and potential bounds across step histories for Sourc...
@@ -4603,7 +4603,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-71` — WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE: Balance-Preserving Cochain Edits, Coboundary Perturbation Invariance, and Zero-Sum Cycle Conservation
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 10 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 10 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in BalancePreservingEdits.lean. Establishes integer cycle laws and coboundary perturbation invariance for Source-25 directed te...
@@ -4651,7 +4651,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-72` — WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS: WDP Batch 10 Synthesis: Multi-Step Transport Composition and Quotient Coherence
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WdpBatch10.lean. Synthesizes L1-to-L2 complex field embeddings, rational norm multiplicativity (gratNormSq), and multi-step ...
@@ -4699,7 +4699,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-73` — WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS: WDP Batch 11 Synthesis: Windowed Obstruction Bounds and Local-Global Glueing Certificates
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 12 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 12 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 12 Lean theorems in WdpBatch11.lean. Synthesizes Genesis succession element counts, admitting count inequalities (admittingCount <= everyCount),...
@@ -4747,7 +4747,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-74` — WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS: WDP Batch 12 Synthesis: Simplicial Bianchi Conservation and Curvature-Holonomy Coupling
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 18 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WdpBatch12.lean. Synthesizes Genesis engine class 144 capacities, rule observation counts, simplicial Bianchi identities (d^...
@@ -4795,7 +4795,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-75` — WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS: WDP Batch 13 Terminal Synthesis: End-to-End Witnessed Difference Programme Replay Closure
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 13 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `True`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py']`
+- **Current Coverage**: 13 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 13 Lean theorems in WdpBatch13.lean. Formalizes institutional boundary authorization firewalls (RespectsInstitutionalBoundary), guarded software...
@@ -4844,12 +4844,12 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
 |---|---|---|---|---:|:---:|---:|---:|---:|---:|---:|
-| `DER-52` | `WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | YES | 5 | 4 | 4 | 6 | **19** |
-| `DER-54` | `WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 24 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-55` | `WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 21 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE07-TO-OWE13` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 18 | YES | 5 | 4 | 4 | 5 | **18** |
-| `OWE-01` | `S0-HOST-SUBSTRATE` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | YES | 5 | 4 | 4 | 6 | **19** |
+| `DER-52` | `WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 15 | NO | 5 | 4 | 4 | 6 | **19** |
+| `DER-54` | `WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-55` | `WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 21 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 5 | **18** |
+| `OWE-01` | `S0-HOST-SUBSTRATE` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 6 | **19** |
 | `OWE-02` | `S1-INHABITED-OFFDIAGONAL-PAIR` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 1 | NO | 5 | 4 | 4 | 6 | **19** |
 | `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 6 | **19** |
 | `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
@@ -4883,27 +4883,27 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `DER-28` | `SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 5 | **18** |
 | `DER-29` | `SLICE-XIV-PAIR-QUOTIENT-MULTIPLICITY-AND-SYMMETRY-FLOOR-BRIDGE` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-30` | `SLICE-XV-SIMPLICIAL-COCHAIN-EXACTNESS-AND-PRIMAL-DUAL-L1-MIN` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 5 | **18** |
-| `DER-31` | `WDP-GENERATIVE-HISTORY-COMPRESSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 21 | YES | 5 | 4 | 4 | 6 | **19** |
-| `DER-32` | `WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 7 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-33` | `OMEGA-ADMISSION-REPLAY-WDP-BRIDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 6 | **19** |
-| `DER-34` | `WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 34 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-35` | `WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-36` | `WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-37` | `WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 4 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-39` | `WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-40` | `WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-41` | `WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 20 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 18 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 8 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 11 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | YES | 5 | 4 | 4 | 6 | **19** |
-| `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | YES | 5 | 4 | 4 | 5 | **18** |
-| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | YES | 5 | 4 | 4 | 5 | **18** |
+| `DER-31` | `WDP-GENERATIVE-HISTORY-COMPRESSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 21 | NO | 5 | 4 | 4 | 6 | **19** |
+| `DER-32` | `WDP-GENESIS-CONSTRUCTION-LITERAL-ROOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 7 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-33` | `OMEGA-ADMISSION-REPLAY-WDP-BRIDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 6 | **19** |
+| `DER-34` | `WDP-FINITE-DISTINCTION-HORIZON-AND-MINIMAL-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 34 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-35` | `WDP-RELATIONAL-RETENTION-BISIMULATION-AND-ACYCLIC-REACHABILITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-36` | `WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-37` | `WDP-SOURCE25-PAIR-TRANSPORT-AND-PAID-TRACE-PRESERVATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-38` | `WDP-COCHAIN-TRANSPORT-NATURALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 4 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-39` | `WDP-BEHAVIORAL-QUOTIENT-FINITE-WORDS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-40` | `WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-41` | `WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-42` | `WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-43` | `WDP-OBSERVER-DESCENT-KERNEL-FACTORS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-44` | `WDP-ORIGINAL-GENESIS-OBSERVER-SIX-FIELD-SIGNATURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-45` | `WDP-PRIMITIVE-ADMISSION-FLOOR-NO-PHANTOM-REDUCTION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-46` | `WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-47` | `WDP-ROOT-GAUGE-NORMALIZATION-SPANNING-TREE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 16 | NO | 5 | 4 | 4 | 6 | **19** |
+| `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 5 | **18** |
+| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 5 | **18** |
 | `OWE-05` | `PG-R-GAP-DIAMOND-TO-ROOT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
 | `OWE-06` | `PG-R-GAP-GENESIS-TO-WINDOW` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
 | `OWE-07` | `N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
@@ -4922,25 +4922,25 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `IMG-08` | `STAGE-11-SIMPLICIAL-REGGE-GRAVITY` | `7_IMAGINED_COSMOS_EXTENSION` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
 | `IMG-09` | `STAGE-12-CONSTRUCTOR-THEORY-AND-THERMODYNAMICS` | `7_IMAGINED_COSMOS_EXTENSION` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
 | `IMG-10` | `STAGE-13-COSMOS-SELF-HOSTING-METATHEORY` | `7_IMAGINED_COSMOS_EXTENSION` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 5 | **18** |
-| `DER-57` | `WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-58` | `WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-59` | `WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-60` | `WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 54 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-61` | `WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 16 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-62` | `WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 24 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-63` | `WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 14 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 19 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-65` | `WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-66` | `WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 26 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-67` | `WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 15 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-68` | `WDP-SELF-REFERENCE-BRIDGES-AND-LINKED-REPORT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-69` | `WDP-FUNCTIONAL-CLASSIFICATION-AND-BLIND-SPOT-LINKAGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 11 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-70` | `WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-71` | `WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-72` | `WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | YES | 5 | 4 | 4 | 4 | **17** |
-| `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 13 | YES | 5 | 4 | 4 | 4 | **17** |
+| `DER-57` | `WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-58` | `WDP-FOUNDATIONAL-BRIDGES-AND-SUBSTRATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-59` | `WDP-OBSERVER-ADAPTER-COMPLETENESS-AND-READOUT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-60` | `WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 54 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-61` | `WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 16 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-62` | `WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-63` | `WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 14 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-65` | `WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-66` | `WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 26 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-67` | `WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 15 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-68` | `WDP-SELF-REFERENCE-BRIDGES-AND-LINKED-REPORT-FACTORIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-69` | `WDP-FUNCTIONAL-CLASSIFICATION-AND-BLIND-SPOT-LINKAGE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-70` | `WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-71` | `WDP-BALANCE-PRESERVING-EDITS-AND-CYCLE-SPACE-INVARIANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-72` | `WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

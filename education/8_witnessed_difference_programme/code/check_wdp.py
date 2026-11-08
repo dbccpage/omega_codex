@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[3]
+REPO = HERE.parents[2]
 STRAND_DIR = HERE.parent
 WDP_EBNF_PATH = STRAND_DIR / "grammar" / "wdp.ebnf"
 CASES_PATH = STRAND_DIR / "grammar" / "wdp_conformance_cases.json"
@@ -19,13 +19,14 @@ GRAMMAR_DIR = next(
     (
         p
         for p in (
+            REPO / "atlas" / "finite_obstruction_calculus" / "pregenesis_to_minimal_symbol_systems" / "code" / "grammar",
             REPO / "omega_engine_education" / "documentation" / "004_oepfp" / "grammar",
             REPO / "omega_engine_education" / "documentation" / "030_the_symbol_game_proposal_fidelity_protocol_pfp" / "grammar",
             REPO / "ow" / "omega_engine_pfp_v0.2" / "grammar",
         )
         if p.is_dir()
     ),
-    REPO / "omega_engine_education" / "documentation" / "004_oepfp" / "grammar",
+    REPO / "atlas" / "finite_obstruction_calculus" / "pregenesis_to_minimal_symbol_systems" / "code" / "grammar",
 )
 if str(GRAMMAR_DIR) not in sys.path:
     sys.path.insert(0, str(GRAMMAR_DIR))

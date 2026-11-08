@@ -42,7 +42,7 @@ class DagMutationAndRecoveryBase(unittest.TestCase):
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
         self.assertEqual(recovered["total_nodes"], 97)
-        self.assertEqual(recovered["total_edges"], 428)
+        self.assertEqual(recovered["total_edges"], 433)
         self.assertEqual(recovered["requires_admission_edges"], 184)
         self.assertEqual(recovered["bucket_counts"], {"DERIVED": 75, "OWED": 12, "IMAGINED": 10})
 
