@@ -1,8 +1,15 @@
-"""Unit tests for po.core (Float firewall, GaussianRational, RationalMatrix, ROP types)."""
+"""Unit tests for po.core and po.caqd Hamiltonian trace-defect models (TFQ-0609)."""
 
+from dataclasses import replace
 from fractions import Fraction
 import pytest
 
+from po.caqd import (
+    build_concrete_two_site_hamiltonian_model,
+    certify_hamiltonian_short_time_defect,
+    matrix_commutator,
+    matrix_double_commutator,
+)
 from po.core import (
     Accepted,
     AuthorityEffect,
@@ -97,3 +104,46 @@ def test_rop_types() -> None:
     ref = Refused(code=RefusalCode.CERTIFICATE_MISMATCH, message="Tampered")
     assert ref.is_ok is False
     assert ref.code == RefusalCode.CERTIFICATE_MISMATCH
+
+
+def test_concrete_two_site_hamiltonian_model_discharges_tfq_0609() -> None:
+    h_mat = RationalMatrix.from_rows([[0, 1], [-1, 0]])
+    rho_0 = RationalMatrix.from_rows([[13, 0], [0, -13]])
+    comm1 = matrix_commutator(h_mat, rho_0)
+    comm2 = matrix_double_commutator(h_mat, rho_0)
+    assert comm1 != RationalMatrix.zeros(2, 2)
+    assert comm2 != RationalMatrix.zeros(2, 2)
+
+    model = build_concrete_two_site_hamiltonian_model()
+    outcome = certify_hamiltonian_short_time_defect(model, t=1)
+    assert isinstance(outcome, Accepted)
+    cert = outcome.value
+    assert cert.initial_defect_rate == Fraction(52)
+    assert cert.correlation_second_deriv_norm == Fraction(48)
+    assert cert.remainder_norm == Fraction(24)
+    assert cert.scalar_remainder_shift == Fraction(-24)
+    assert cert.trace_defect == Fraction(28)
+    assert cert.lower_bound == Fraction(28)
+    assert cert.trace_defect >= cert.lower_bound
+    assert cert.positive_window is True
+
+
+def test_hamiltonian_short_time_defect_rejects_violated_bounds() -> None:
+    model = build_concrete_two_site_hamiltonian_model()
+
+    # Negative time refused
+    neg_t = certify_hamiltonian_short_time_defect(model, t=-1)
+    assert isinstance(neg_t, Refused)
+    assert neg_t.code == RefusalCode.INVALID_INPUT
+
+    # Excessive two-site second derivative (> 24 * g^2) refused
+    bad_ab = replace(model, rho_ab_ddot=RationalMatrix.from_rows([[0, 13], [12, 0]]))
+    res_ab = certify_hamiltonian_short_time_defect(bad_ab, t=1)
+    assert isinstance(res_ab, Refused)
+    assert res_ab.code == RefusalCode.SCOPE_VIOLATION
+
+    # Excessive Taylor remainder (> ||F_e''||_1 * t^2 / 2) refused
+    bad_r2 = replace(model, r2_base=RationalMatrix.from_rows([[0, 13], [12, 0]]))
+    res_r2 = certify_hamiltonian_short_time_defect(bad_r2, t=1)
+    assert isinstance(res_r2, Refused)
+    assert res_r2.code == RefusalCode.CERTIFICATE_MISMATCH

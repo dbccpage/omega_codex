@@ -818,10 +818,39 @@
       "module": "ProjectionObstruction.Factorization.ShortTimeJets",
       "source": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
       "receipt": "docs/po_factorization_short_time_jets_verification.json",
-      "theorems_checked": 13,
+      "theorems_checked": 27,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
+      ],
+      "theorems": [
+        "one_site_rising",
+        "two_site_rising",
+        "one_site_factor",
+        "two_site_factor",
+        "sum_of_two_equal_bounds",
+        "factorial_normalization",
+        "integral_remainder_normalization",
+        "first_remainder",
+        "second_remainder",
+        "third_remainder",
+        "short_time_two_site_defect_lower_bound",
+        "short_time_two_site_defect_positive_window",
+        "connected_cumulant_steiner_onset_factor",
+        "second_order_commutator_factor_two_site_eq_remainder",
+        "leibniz_correlation_second_deriv_bound",
+        "hamiltonian_taylor_remainder_norm_bound",
+        "hamiltonian_model_discharges_remainder_envelope",
+        "hamiltonian_trace_defect_lower_bound",
+        "hamiltonian_trace_defect_positive_window",
+        "norm1_zero",
+        "norm1_neg",
+        "norm1_subadditive",
+        "norm1_smul",
+        "add_neg_cancel_right",
+        "norm1_reverse_triangle",
+        "concrete_commutators_non_zero",
+        "concrete_hamiltonian_defect_certified"
       ]
     },
     {
@@ -1548,7 +1577,7 @@
       "module": "OmegaCodex.Core",
       "source": "lean4/OmegaCodex/Core.lean",
       "receipt": "docs/omega_codex_core_verification.json",
-      "theorems_checked": 62,
+      "theorems_checked": 71,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1558,7 +1587,7 @@
       "module": "OmegaCodex.Recovery",
       "source": "lean4/OmegaCodex/Recovery.lean",
       "receipt": "docs/omega_codex_recovery_verification.json",
-      "theorems_checked": 31,
+      "theorems_checked": 34,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1568,7 +1597,7 @@
       "module": "OmegaCodex.Bridge",
       "source": "lean4/OmegaCodex/Bridge.lean",
       "receipt": "docs/omega_codex_bridge_verification.json",
-      "theorems_checked": 29,
+      "theorems_checked": 40,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -6484,7 +6513,16 @@
           "signed_permutation_of_counting_invariant",
           "counting_symmetries_are_signed_permutations",
           "iabs_of_nonneg",
-          "iabs_third_order_sum_zero"
+          "iabs_third_order_sum_zero",
+          "staging_bool_ext",
+          "nlSwapPair_involutive",
+          "nlSwap_involutive",
+          "nlSwapPair_neg",
+          "nlSwap_vneg",
+          "nlSwapPair_cost",
+          "nlSwap_countCost",
+          "nlSwap_not_additive",
+          "nlSwap_changes_counting_readout"
         ],
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
@@ -6553,7 +6591,10 @@
           "independent_iff_pol_zero",
           "reciprocity_of_law",
           "bit_clause_of_law",
-          "chsh_sq_le_eight_of_law"
+          "chsh_sq_le_eight_of_law",
+          "chsh_sq_le_eight_scaled_of_bitClause",
+          "bit_clause_scaled_of_law",
+          "chsh_sq_le_eight_scaled_of_law"
         ],
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
@@ -6620,7 +6661,18 @@
           "counting_third_order_sum_zero",
           "indefinite_capacity_conserves",
           "weak_positivity_does_not_give_pairing",
-          "no_counting_symmetry_mixes_sectors"
+          "no_counting_symmetry_mixes_sectors",
+          "rt2mul_comm",
+          "rt2conj_mul",
+          "rt2mul_assoc",
+          "gConj_mul",
+          "gMid_not_multiplicative",
+          "ratCap_conserves",
+          "sq_scale",
+          "ratProbe_bound",
+          "ratF_bound",
+          "ratG_bound",
+          "rational_chsh_example_scaled"
         ],
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
@@ -13198,7 +13250,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Po000 Short Time Two Site Defect Lower Bound",
-      "statement": "Under the admitted first-order Taylor jet decomposition D_e = nu_e * t + R_2 and second-order remainder envelope -(remainderFactor 1) * g^2 * t^2 <= R_2, the arithmetic identity remainderFactor 1 = 24 yields the conditional algebraic lower bound D_e >= nu_e * t - 24 * g^2 * t^2 (short_time_two_site_defect_lower_bound) and strict positivity D_e > 0 whenever 24 * g^2 * t^2 < nu_e * t (short_time_two_site_defect_positive_window).",
+      "statement": "In a finite-dimensional operator-valued short-time Hamiltonian trace-defect model (OperatorTraceNormSpace, HamiltonianTraceDefectModel) with k-site commutator derivative bounds ||rho_ab''||_1 <= 24 * g^2, ||rho_a''||_1 <= 8 * g^2, ||rho_b''||_1 <= 8 * g^2, and ||cross_dot_ab||_1 <= 4 * g^2, the Leibniz correlation second derivative satisfies ||F_e''||_1 <= 48 * g^2 = 2 * (remainderFactor 1) * g^2 (leibniz_correlation_second_deriv_bound) and the second-order Taylor remainder satisfies ||R_2(t)||_1 <= 24 * g^2 * t^2 (hamiltonian_taylor_remainder_norm_bound), discharging the remainder envelope premise (hamiltonian_model_discharges_remainder_envelope) of short_time_two_site_defect_lower_bound to establish D_e(t) >= nu_e * t - 24 * g^2 * t^2 (hamiltonian_trace_defect_lower_bound), strict positivity D_e(t) > 0 for 24 * g^2 * t^2 < nu_e * t (hamiltonian_trace_defect_positive_window), and concrete 2x2 non-commuting matrix certification (concrete_hamiltonian_defect_certified).",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -13221,7 +13273,21 @@
         "third_remainder",
         "short_time_two_site_defect_lower_bound",
         "short_time_two_site_defect_positive_window",
-        "connected_cumulant_steiner_onset_factor"
+        "connected_cumulant_steiner_onset_factor",
+        "second_order_commutator_factor_two_site_eq_remainder",
+        "leibniz_correlation_second_deriv_bound",
+        "hamiltonian_taylor_remainder_norm_bound",
+        "hamiltonian_model_discharges_remainder_envelope",
+        "hamiltonian_trace_defect_lower_bound",
+        "hamiltonian_trace_defect_positive_window",
+        "norm1_zero",
+        "norm1_neg",
+        "norm1_subadditive",
+        "norm1_smul",
+        "add_neg_cancel_right",
+        "norm1_reverse_triangle",
+        "concrete_commutators_non_zero",
+        "concrete_hamiltonian_defect_certified"
       ],
       "python_module": "code/python/src/po/core.py",
       "artifacts": {
@@ -13241,7 +13307,21 @@
           "third_remainder",
           "short_time_two_site_defect_lower_bound",
           "short_time_two_site_defect_positive_window",
-          "connected_cumulant_steiner_onset_factor"
+          "connected_cumulant_steiner_onset_factor",
+          "second_order_commutator_factor_two_site_eq_remainder",
+          "leibniz_correlation_second_deriv_bound",
+          "hamiltonian_taylor_remainder_norm_bound",
+          "hamiltonian_model_discharges_remainder_envelope",
+          "hamiltonian_trace_defect_lower_bound",
+          "hamiltonian_trace_defect_positive_window",
+          "norm1_zero",
+          "norm1_neg",
+          "norm1_subadditive",
+          "norm1_smul",
+          "add_neg_cancel_right",
+          "norm1_reverse_triangle",
+          "concrete_commutators_non_zero",
+          "concrete_hamiltonian_defect_certified"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",

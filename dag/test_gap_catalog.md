@@ -5573,7 +5573,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-83` — OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING: Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List
 
 - **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 62 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+- **Current Coverage**: 71 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forc...
@@ -5620,7 +5620,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-84` — OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES: Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity
 
 - **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+- **Current Coverage**: 34 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. Formalizes BitClause and chsh_sq_le_eight_of_bitClause, c...
@@ -5667,7 +5667,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-85` — OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM: Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries
 
 - **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 29 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+- **Current Coverage**: 40 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-sel...
@@ -12646,15 +12646,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `TFQ-0609` — PGW-PO-000-SHORT-TIME-BOUND: Po000 Short Time Two Site Defect Lower Bound
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 13 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time T...
+- Formal limitation: Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time T...
 - Prose vs code gap: Mathematical derivation paper for TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJ...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time Two Site Defect Lower Bound over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Soundness*: Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time Two Site Defect Lower Bound over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
 - *Prose vs Code*: Mathematical derivation paper for TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJets and executable Python checks in code/python/src/po/core.py.
 - *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
 
@@ -12667,7 +12667,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ShortTimeJets
 - [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
 - [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0609.
-- [Adversary 2 - Mechanization] Cross-check unit tests matching 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) and adjacent stage derivations.
@@ -12821,12 +12821,12 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - **Current Coverage**: 13 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cu...
+- Formal limitation: Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cu...
 - Prose vs code gap: Mathematical derivation paper for TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTime...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cumulants Steiner Tree Onset over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Soundness*: Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cumulants Steiner Tree Onset over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
 - *Prose vs Code*: Mathematical derivation paper for TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJets and executable Python checks in code/python/src/po/core.py.
 - *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
 
@@ -12839,7 +12839,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ShortTimeJets
 - [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
 - [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0613.
-- [Adversary 2 - Mechanization] Cross-check unit tests matching 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) and adjacent stage derivations.
@@ -13446,9 +13446,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 71 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 34 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 40 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `NON_PERFECTED` | 3 | NO | 6 | 4 | 4 | 4 | **18** |
 | `OWE-14` | `WDP-RECIPROCITY-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-15` | `WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -13539,7 +13539,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 6 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 1 | NO | 4 | 3 | 3 | 3 | **13** |
-| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 13 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 5 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 8 | NO | 4 | 3 | 3 | 3 | **13** |

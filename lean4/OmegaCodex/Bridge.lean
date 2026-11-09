@@ -188,6 +188,49 @@ theorem conjugate_sqrt2_homogeneous_on_grid :
       decide (gConj (rt2mul sqrt2 ⟨p, q⟩) = rt2double (gConj ⟨p, q⟩))) = true := by
   decide
 
+/-! ### S5: the conjugate rule is multiplicative; the midpoint mixture is not
+
+The two obstructions are separate. The conjugate rule `gConj x = σ(x)²` preserves
+multiplication (conjugation is a ring map), so multiplicativity alone cannot
+eliminate it; it is eliminated by reversing the declared order
+(`conjugate_reverses_order` above). The midpoint mixture fails multiplicativity. -/
+
+theorem rt2mul_comm (x y : Rt2) : rt2mul x y = rt2mul y x := by
+  cases x
+  cases y
+  simp only [rt2mul, Rt2.mk.injEq, Int.mul_comm]
+  constructor <;> first | trivial | omega
+
+theorem rt2conj_mul (x y : Rt2) : rt2conj (rt2mul x y) = rt2mul (rt2conj x) (rt2conj y) := by
+  cases x
+  cases y
+  simp only [rt2mul, rt2conj, Rt2.mk.injEq, Int.neg_mul, Int.mul_neg, Int.neg_neg]
+  constructor <;> first | trivial | omega
+
+theorem rt2mul_assoc (x y z : Rt2) : rt2mul (rt2mul x y) z = rt2mul x (rt2mul y z) := by
+  cases x
+  cases y
+  cases z
+  simp only [rt2mul, Rt2.mk.injEq, Int.add_mul, Int.mul_add, Int.mul_assoc, Int.mul_comm,
+    Int.mul_left_comm]
+  constructor <;> first | trivial | omega
+
+/-- S5. The conjugate readout is multiplicative on every pair scalar. -/
+theorem gConj_mul (x y : Rt2) : gConj (rt2mul x y) = rt2mul (gConj x) (gConj y) := by
+  unfold gConj
+  rw [rt2conj_mul]
+  -- (cx·cy)(cx·cy) = (cx·cx)(cy·cy)
+  rw [rt2mul_assoc, ← rt2mul_assoc (rt2conj y), rt2mul_comm (rt2conj y) (rt2conj x),
+    rt2mul_assoc, ← rt2mul_assoc]
+
+/-- S5. The midpoint mixture is not multiplicative: `gMid2` is twice the midpoint, so
+multiplicativity of the midpoint reads `gMid2 (x y) · 2 = gMid2 x · gMid2 y`, which fails
+at `x = y = 1 + √2` (`(1 + √2)² = 3 + 2√2`). -/
+theorem gMid_not_multiplicative :
+    rt2mul ⟨1, 1⟩ ⟨1, 1⟩ = ⟨3, 2⟩ ∧
+      rt2double (gMid2 (rt2mul ⟨1, 1⟩ ⟨1, 1⟩)) ≠ rt2mul (gMid2 ⟨1, 1⟩) (gMid2 ⟨1, 1⟩) := by
+  decide
+
 /-! ## S8: one mechanism -/
 
 /-- The two-sector quadratic capacity. -/
@@ -358,5 +401,57 @@ theorem no_counting_symmetry_mixes_sectors :
   have h := hc e1
   rw [hT] at h
   exact absurd h (by decide)
+
+/-! ### The rational CHSH example through the scaled law
+
+Capacity `x² + y²`, probes `f = (7/10)(x + y)`, `g = (7/10)(x − y)`, denominator
+`d = 10`: numerators `7(x + y)`, `7(x − y)` over `d`, capacity numerator `100 (x² + y²)`
+over `d²`. On the coordinate unit vectors the bit numerator is `392 ≤ 400` and
+`S_num = 28` with `784 ≤ 800`, while `784 > 4 · 100`: `S = 14/5 > 2`. The integer
+specialization `chsh_sq_le_eight_of_law` cannot instantiate this example; the scaled
+law does. -/
+
+def ratCap (u : Staging Bool) : Int := 100 * quadCapacity u
+def ratF (u : Staging Bool) : Int := 7 * (u false + u true)
+def ratG (u : Staging Bool) : Int := 7 * (u false - u true)
+
+theorem ratCap_conserves : CapacityConservation ratCap := by
+  intro u v
+  have h := quadCapacity_conserves u v
+  unfold ratCap
+  omega
+
+theorem sq_scale (k t : Int) : (k * t) * (k * t) = (k * k) * (t * t) := by
+  rw [Int.mul_assoc, Int.mul_left_comm t k t, ← Int.mul_assoc]
+
+theorem ratProbe_bound (s : Int) (a b : Int) (hs : s * s ≤ 2 * (a * a + b * b)) :
+    (7 * s) * (7 * s) ≤ 100 * (a * a + b * b) := by
+  rw [sq_scale]
+  have ha := int_sq_nonneg a
+  have hb := int_sq_nonneg b
+  omega
+
+theorem ratF_bound (w : Staging Bool) : ratF w * ratF w ≤ ratCap w :=
+  ratProbe_bound _ _ _ (sq_sum_le_twice (w false) (w true))
+
+theorem ratG_bound (w : Staging Bool) : ratG w * ratG w ≤ ratCap w := by
+  have h := sq_sum_le_twice (w false) (-(w true))
+  have hn : (-(w true)) * (-(w true)) = w true * w true := by
+    rw [Int.neg_mul, Int.mul_neg, Int.neg_neg]
+  rw [hn, ← Int.sub_eq_add_neg] at h
+  exact ratProbe_bound _ _ _ h
+
+/-- The rational example satisfies every hypothesis of the scaled law at `d = 10`,
+reaches `S_num = 28`, and exceeds the classical `|S| ≤ 2` (`28² > 4 · 10²`). -/
+theorem rational_chsh_example_scaled :
+    (ratF e1 + ratG e1 + ratF e2 - ratG e2) * (ratF e1 + ratG e1 + ratF e2 - ratG e2) ≤
+      8 * (10 * 10) ∧
+    (ratF e1, ratG e1, ratF e2, ratG e2) = (7, 7, 7, -7) ∧
+    (ratF e1 + ratF e2) * (ratF e1 + ratF e2) + (ratG e1 - ratG e2) * (ratG e1 - ratG e2) = 392 ∧
+    (28 * 28 : Int) = 784 ∧ (4 * (10 * 10) : Int) < 784 := by
+  refine ⟨?_, by decide, by decide, by decide, by decide⟩
+  exact chsh_sq_le_eight_scaled_of_law ratCap_conserves ratF ratG
+    (fun u v => by simp only [ratF, vadd]; omega) (fun u v => by simp only [ratG, vsub]; omega)
+    ratF_bound ratG_bound 10 e1 e2 (by decide) (by decide)
 
 end OmegaCodex.Bridge

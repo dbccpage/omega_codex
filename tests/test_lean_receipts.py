@@ -1179,6 +1179,65 @@ class CompilableMutationTests(unittest.TestCase):
                 root / "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean"
             ).write_bytes(orig_sc.encode("utf-8"))
 
+            # 7. ProjectionObstruction.Factorization.ShortTimeJets (TFQ-0609, 27 theorems)
+            expected_stj = json.loads(
+                (
+                    ROOT / checker.RECEIPTS["ProjectionObstruction.Factorization.ShortTimeJets"]
+                ).read_text(encoding="utf-8")
+            )
+            orig_stj = (
+                ROOT / "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+            ).read_text(encoding="utf-8")
+            target_stj = (
+                "/-- Recurrence theorem: The concrete `2x2` Hamiltonian model certifies the discharged lower bound\n"
+                "    `D_e(1) = 28 >= 52 * 1 - 24 * 1^2 * 1^2 = 28` and strict positivity `D_e(1) > 0` at `t = 1`. -/\n"
+                "theorem concrete_hamiltonian_defect_certified :\n"
+                "    traceDefect mat2x2Space concreteHamiltonianModel 1 ≥\n"
+                "      initialDefectRate mat2x2Space concreteHamiltonianModel * 1 - 24 * 1 ^ 2 * 1 ^ 2 ∧\n"
+                "    0 < traceDefect mat2x2Space concreteHamiltonianModel 1 ∧\n"
+                "    traceDefect mat2x2Space concreteHamiltonianModel 1 = 28 := by\n"
+                "  refine ⟨hamiltonian_trace_defect_lower_bound mat2x2Space concreteHamiltonianModel 1, ?_, by decide⟩\n"
+                "  exact hamiltonian_trace_defect_positive_window mat2x2Space concreteHamiltonianModel 1 (by decide)\n"
+            )
+            self.assertIn(target_stj, orig_stj)
+            stj_variants = {
+                "remove_stj": orig_stj.replace(target_stj, "", 1),
+                "weaken_stj_to_true": orig_stj.replace(
+                    target_stj,
+                    "theorem concrete_hamiltonian_defect_certified : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in stj_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (
+                        root / "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+                    ).write_bytes(source.encode("utf-8"))
+                    actual = checker.check("ProjectionObstruction.Factorization.ShortTimeJets")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        26 if label == "remove_stj" else 27,
+                    )
+                    if label == "weaken_stj_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["concrete_hamiltonian_defect_certified"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(
+                            actual,
+                            expected_stj,
+                            "ProjectionObstruction.Factorization.ShortTimeJets",
+                        )
+                    checker.verify_receipt(
+                        actual,
+                        copy.deepcopy(actual),
+                        "ProjectionObstruction.Factorization.ShortTimeJets",
+                    )
+            (
+                root / "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+            ).write_bytes(orig_stj.encode("utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

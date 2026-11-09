@@ -294,4 +294,45 @@ theorem chsh_sq_le_eight_of_law {S : Type} {cap : Staging S → Int}
   chsh_sq_le_eight_of_bitClause (f u) (g u) (f v) (g v)
     (bit_clause_of_law hL f g hf hg hfb hgb u v hu hv)
 
+/-! ### Cleared denominators: the scalar transfer of `S² ≤ 8`
+
+`chsh_sq_le_eight_of_law` takes integer probes and capacities, so on its domain
+`S² ≤ 8` already forces `|S| ≤ 2`. For rational probes `f/d` and capacities `cap/d²`
+the bound is the scaled statement below: bit numerator `≤ 4 d²` gives
+`S_num² ≤ 8 d²`. -/
+
+/-- S4, scaled. A bit-clause numerator bounded by `4 D` gives `S_num² ≤ 8 D`. -/
+theorem chsh_sq_le_eight_scaled_of_bitClause (e00 e01 e10 e11 D : Int)
+    (h : (e00 + e10) * (e00 + e10) + (e01 - e11) * (e01 - e11) ≤ 4 * D) :
+    (e00 + e01 + e10 - e11) * (e00 + e01 + e10 - e11) ≤ 8 * D := by
+  have hs := sq_sum_le_twice (e00 + e10) (e01 - e11)
+  have heq : e00 + e01 + e10 - e11 = (e00 + e10) + (e01 - e11) := by omega
+  rw [heq]
+  omega
+
+/-- S7, scaled. For probe numerators `f, g` over denominator `d` and capacity
+numerators over `d²`, the law gives the bit-clause numerator `≤ 4 d²`. -/
+theorem bit_clause_scaled_of_law {S : Type} {cap : Staging S → Int} (hL : CapacityConservation cap)
+    (f g : Staging S → Int)
+    (hf : ∀ u v, f (vadd u v) = f u + f v) (hg : ∀ u v, g (vsub u v) = g u - g v)
+    (hfb : ∀ w, f w * f w ≤ cap w) (hgb : ∀ w, g w * g w ≤ cap w)
+    (d : Int) (u v : Staging S) (hu : cap u ≤ d * d) (hv : cap v ≤ d * d) :
+    (f u + f v) * (f u + f v) + (g u - g v) * (g u - g v) ≤ 4 * (d * d) := by
+  have h1 := hfb (vadd u v)
+  have h2 := hgb (vsub u v)
+  rw [hf] at h1
+  rw [hg] at h2
+  have h3 := hL u v
+  omega
+
+/-- S7, scaled. The law implies `S_num² ≤ 8 d²` for probe numerators over `d`. -/
+theorem chsh_sq_le_eight_scaled_of_law {S : Type} {cap : Staging S → Int}
+    (hL : CapacityConservation cap) (f g : Staging S → Int)
+    (hf : ∀ u v, f (vadd u v) = f u + f v) (hg : ∀ u v, g (vsub u v) = g u - g v)
+    (hfb : ∀ w, f w * f w ≤ cap w) (hgb : ∀ w, g w * g w ≤ cap w)
+    (d : Int) (u v : Staging S) (hu : cap u ≤ d * d) (hv : cap v ≤ d * d) :
+    (f u + g u + f v - g v) * (f u + g u + f v - g v) ≤ 8 * (d * d) :=
+  chsh_sq_le_eight_scaled_of_bitClause (f u) (g u) (f v) (g v) (d * d)
+    (bit_clause_scaled_of_law hL f g hf hg hfb hgb d u v hu hv)
+
 end OmegaCodex.Recovery

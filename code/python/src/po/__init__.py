@@ -32,7 +32,17 @@ from po.covering_edge import (
     evaluate_prime002_budget,
 )
 from po.higher_cell import HigherCellOperatorSpace
-from po.caqd import QuantumCluster, adapt_cluster_partition, trapezoidal_defect_bound
+from po.caqd import (
+    HamiltonianTraceDefectModel,
+    QuantumCluster,
+    ShortTimeDefectCertificate,
+    adapt_cluster_partition,
+    build_concrete_two_site_hamiltonian_model,
+    certify_hamiltonian_short_time_defect,
+    matrix_commutator,
+    matrix_double_commutator,
+    trapezoidal_defect_bound,
+)
 from po.relational_spacetime import RelationalSpacetimeComplex
 from po.receipts import verify_lean_receipt_file
 
@@ -61,8 +71,14 @@ __all__ = [
     "compute_operator_cocycle_bianchi",
     "evaluate_prime002_budget",
     "HigherCellOperatorSpace",
+    "HamiltonianTraceDefectModel",
     "QuantumCluster",
+    "ShortTimeDefectCertificate",
     "adapt_cluster_partition",
+    "build_concrete_two_site_hamiltonian_model",
+    "certify_hamiltonian_short_time_defect",
+    "matrix_commutator",
+    "matrix_double_commutator",
     "trapezoidal_defect_bound",
     "RelationalSpacetimeComplex",
     "verify_lean_receipt_file",

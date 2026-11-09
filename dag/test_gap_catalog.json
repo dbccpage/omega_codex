@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 293 Derivation DAG Nodes",
-  "generated_at": "2026-11-09T10:44:00.115413+00:00",
+  "generated_at": "2026-11-09T10:50:14.241243+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -6310,7 +6310,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List",
       "current_coverage": {
-        "lean_theorems_count": 62,
+        "lean_theorems_count": 71,
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
           "tests/test_one_way_of_seeing.py",
@@ -6373,7 +6373,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity",
       "current_coverage": {
-        "lean_theorems_count": 31,
+        "lean_theorems_count": 34,
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
           "tests/test_one_way_of_seeing.py",
@@ -6436,7 +6436,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries",
       "current_coverage": {
-        "lean_theorems_count": 29,
+        "lean_theorems_count": 40,
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
           "tests/test_one_way_of_seeing.py",
@@ -11762,7 +11762,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Po000 Short Time Two Site Defect Lower Bound",
       "current_coverage": {
-        "lean_theorems_count": 13,
+        "lean_theorems_count": 27,
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_wave2_and_po.py"
@@ -11774,7 +11774,7 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time Two Site Defect Lower Bound over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
+        "soundness_critique": "Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time Two Site Defect Lower Bound over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
         "prose_vs_code": "Mathematical derivation paper for TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJets and executable Python checks in code/python/src/po/core.py.",
         "boundaries_and_assumptions": "Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host."
       },
@@ -11785,7 +11785,7 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time T...",
+        "Formal limitation: Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time T...",
         "Prose vs code gap: Mathematical derivation paper for TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJ...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
@@ -11793,7 +11793,7 @@
         "[Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ShortTimeJets",
         "[Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.",
         "[Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0609.",
-        "[Adversary 2 - Mechanization] Cross-check unit tests matching 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs."
+        "[Adversary 2 - Mechanization] Cross-check unit tests matching 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) and adjacent stage derivations.",
@@ -12006,7 +12006,7 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cumulants Steiner Tree Onset over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
+        "soundness_critique": "Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cumulants Steiner Tree Onset over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
         "prose_vs_code": "Mathematical derivation paper for TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJets and executable Python checks in code/python/src/po/core.py.",
         "boundaries_and_assumptions": "Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host."
       },
@@ -12017,7 +12017,7 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cu...",
+        "Formal limitation: Verified across 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cu...",
         "Prose vs code gap: Mathematical derivation paper for TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTime...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
@@ -12025,7 +12025,7 @@
         "[Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ShortTimeJets",
         "[Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.",
         "[Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0613.",
-        "[Adversary 2 - Mechanization] Cross-check unit tests matching 13 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs."
+        "[Adversary 2 - Mechanization] Cross-check unit tests matching 27 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs."
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) and adjacent stage derivations.",

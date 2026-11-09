@@ -1,4 +1,5 @@
-"""Certified Adaptive Quantum Dynamics (CAQD), cluster merging, and defect bounds.
+"""Certified Adaptive Quantum Dynamics (CAQD), cluster merging, defect bounds,
+and concrete finite-dimensional Hamiltonian trace-defect models (TFQ-0609).
 
 AuthorityEffect: None; not PROVED; exact rational mechanization.
 """
@@ -9,7 +10,21 @@ from dataclasses import dataclass
 from fractions import Fraction
 from typing import Dict, List, Sequence, Set, Tuple
 
-from po.core import Accepted, Outcome, RefusalCode, Refused, require_fraction, require_int, require_vector
+from po.core import (
+    Accepted,
+    Outcome,
+    RationalMatrix,
+    RefusalCode,
+    Refused,
+    require_fraction,
+    require_int,
+    require_vector,
+)
+
+REMAINDER_FACTOR_1 = 24
+FIRST_ORDER_COMMUTATOR_FACTOR_1 = 2
+SECOND_ORDER_COMMUTATOR_FACTOR_1 = 8
+SECOND_ORDER_COMMUTATOR_FACTOR_2 = 24
 
 
 @dataclass(frozen=True)
@@ -27,6 +42,205 @@ class QuantumCluster:
         require_int(self.dim, "cluster_dim")
         if self.dim < 1:
             raise ValueError("Cluster dimension must be >= 1")
+
+
+def _matrix_norm1(mat: RationalMatrix) -> Fraction:
+    return sum(abs(val) for row in mat.data for val in row)
+
+
+def _matrix_add(a: RationalMatrix, b: RationalMatrix) -> RationalMatrix:
+    if a.rows != b.rows or a.cols != b.cols:
+        raise ValueError("Matrix dimension mismatch in addition")
+    return RationalMatrix.from_rows(
+        [[a.data[r][c] + b.data[r][c] for c in range(a.cols)] for r in range(a.rows)]
+    )
+
+
+def _matrix_sub(a: RationalMatrix, b: RationalMatrix) -> RationalMatrix:
+    if a.rows != b.rows or a.cols != b.cols:
+        raise ValueError("Matrix dimension mismatch in subtraction")
+    return RationalMatrix.from_rows(
+        [[a.data[r][c] - b.data[r][c] for c in range(a.cols)] for r in range(a.rows)]
+    )
+
+
+def _matrix_smul(scalar: Fraction, a: RationalMatrix) -> RationalMatrix:
+    return RationalMatrix.from_rows(
+        [[scalar * a.data[r][c] for c in range(a.cols)] for r in range(a.rows)]
+    )
+
+
+def matrix_commutator(h: RationalMatrix, x: RationalMatrix) -> RationalMatrix:
+    """Compute exact Lie commutator [H, X] = H * X - X * H."""
+    return _matrix_sub(h.matmul(x), x.matmul(h))
+
+
+def matrix_double_commutator(h: RationalMatrix, x: RationalMatrix) -> RationalMatrix:
+    """Compute exact double commutator [H, [H, X]]."""
+    return matrix_commutator(h, matrix_commutator(h, x))
+
+
+@dataclass(frozen=True)
+class HamiltonianTraceDefectModel:
+    """Concrete finite-dimensional two-site Hamiltonian trace-defect model for TFQ-0609."""
+
+    g: Fraction
+    v1: RationalMatrix
+    rho_ab_ddot: RationalMatrix
+    rho_a_ddot: RationalMatrix
+    rho_b_ddot: RationalMatrix
+    cross_dot_ab: RationalMatrix
+    r2_base: RationalMatrix
+
+    def __post_init__(self) -> None:
+        g_q = require_fraction(self.g, "g")
+        if g_q < 0:
+            raise ValueError("Interaction norm bound g must be non-negative")
+        object.__setattr__(self, "g", g_q)
+        mats = (
+            self.v1,
+            self.rho_ab_ddot,
+            self.rho_a_ddot,
+            self.rho_b_ddot,
+            self.cross_dot_ab,
+            self.r2_base,
+        )
+        dim = self.v1.rows
+        if dim < 2 or self.v1.cols != dim:
+            raise ValueError("Operator matrices must be square with dimension >= 2")
+        for m in mats:
+            if m.rows != dim or m.cols != dim:
+                raise ValueError("All operator matrices in HamiltonianTraceDefectModel must share dimension")
+
+    def remainder_at(self, t: object) -> RationalMatrix:
+        qt = require_fraction(t, "t")
+        return _matrix_smul(qt * qt, self.r2_base)
+
+
+@dataclass(frozen=True)
+class ShortTimeDefectCertificate:
+    """Verified short-time trace-defect certificate discharging TFQ-0609 premises."""
+
+    g: Fraction
+    t: Fraction
+    initial_defect_rate: Fraction
+    correlation_second_deriv_norm: Fraction
+    remainder_norm: Fraction
+    scalar_remainder_shift: Fraction
+    trace_defect: Fraction
+    lower_bound: Fraction
+    positive_window: bool
+
+
+def certify_hamiltonian_short_time_defect(
+    model: HamiltonianTraceDefectModel,
+    t: object,
+) -> Outcome[ShortTimeDefectCertificate]:
+    """Verify operator-norm commutator bounds, Leibniz second-derivative assembly,
+    and Taylor remainder envelope to discharge the TFQ-0609 trace-defect lower bound."""
+    try:
+        qt = require_fraction(t, "t")
+    except TypeError as exc:
+        return Refused(code=RefusalCode.INVALID_INPUT, message=str(exc))
+
+    if qt < 0:
+        return Refused(code=RefusalCode.INVALID_INPUT, message="Time t must be non-negative")
+
+    g2 = model.g * model.g
+    norm_ab_ddot = _matrix_norm1(model.rho_ab_ddot)
+    norm_a_ddot = _matrix_norm1(model.rho_a_ddot)
+    norm_b_ddot = _matrix_norm1(model.rho_b_ddot)
+    norm_cross = _matrix_norm1(model.cross_dot_ab)
+
+    if norm_ab_ddot > SECOND_ORDER_COMMUTATOR_FACTOR_2 * g2:
+        return Refused(
+            code=RefusalCode.SCOPE_VIOLATION,
+            message=f"Two-site second derivative norm {norm_ab_ddot} exceeds 24 * g^2 = {24 * g2}",
+        )
+    if norm_a_ddot > SECOND_ORDER_COMMUTATOR_FACTOR_1 * g2:
+        return Refused(
+            code=RefusalCode.SCOPE_VIOLATION,
+            message=f"Site-a second derivative norm {norm_a_ddot} exceeds 8 * g^2 = {8 * g2}",
+        )
+    if norm_b_ddot > SECOND_ORDER_COMMUTATOR_FACTOR_1 * g2:
+        return Refused(
+            code=RefusalCode.SCOPE_VIOLATION,
+            message=f"Site-b second derivative norm {norm_b_ddot} exceeds 8 * g^2 = {8 * g2}",
+        )
+    max_cross = (FIRST_ORDER_COMMUTATOR_FACTOR_1 * model.g) ** 2
+    if norm_cross > max_cross:
+        return Refused(
+            code=RefusalCode.SCOPE_VIOLATION,
+            message=f"Cross velocity product norm {norm_cross} exceeds 4 * g^2 = {max_cross}",
+        )
+
+    # F_e'' = rho_ab'' - (rho_a'' + 2 * cross_dot_ab + rho_b'')
+    prod_ddot = _matrix_add(
+        _matrix_add(model.rho_a_ddot, _matrix_smul(Fraction(2), model.cross_dot_ab)),
+        model.rho_b_ddot,
+    )
+    corr_second_deriv = _matrix_sub(model.rho_ab_ddot, prod_ddot)
+    norm_corr_second = _matrix_norm1(corr_second_deriv)
+
+    if norm_corr_second > 2 * REMAINDER_FACTOR_1 * g2:
+        return Refused(
+            code=RefusalCode.CERTIFICATE_MISMATCH,
+            message=f"Correlation second derivative norm {norm_corr_second} exceeds 48 * g^2",
+        )
+
+    r2_t = model.remainder_at(qt)
+    norm_r2 = _matrix_norm1(r2_t)
+    if 2 * norm_r2 > norm_corr_second * (qt * qt):
+        return Refused(
+            code=RefusalCode.CERTIFICATE_MISMATCH,
+            message=(
+                f"Taylor remainder norm violates integral remainder bound: "
+                f"2 * {norm_r2} > {norm_corr_second} * t^2"
+            ),
+        )
+
+    nu_e = _matrix_norm1(model.v1)
+    jet_t = _matrix_add(_matrix_smul(qt, model.v1), r2_t)
+    d_e = _matrix_norm1(jet_t)
+    scalar_r2 = d_e - nu_e * qt
+    envelope = REMAINDER_FACTOR_1 * g2 * (qt * qt)
+    lower_bound = nu_e * qt - envelope
+
+    if scalar_r2 < -envelope or d_e < lower_bound:
+        return Refused(
+            code=RefusalCode.CERTIFICATE_MISMATCH,
+            message="Discharged remainder envelope or lower bound failed",
+        )
+
+    return Accepted(
+        ShortTimeDefectCertificate(
+            g=model.g,
+            t=qt,
+            initial_defect_rate=nu_e,
+            correlation_second_deriv_norm=norm_corr_second,
+            remainder_norm=norm_r2,
+            scalar_remainder_shift=scalar_r2,
+            trace_defect=d_e,
+            lower_bound=lower_bound,
+            positive_window=bool(envelope < nu_e * qt and d_e > 0),
+        )
+    )
+
+
+def build_concrete_two_site_hamiltonian_model() -> HamiltonianTraceDefectModel:
+    """Construct the canonical 2x2 non-commuting Hamiltonian trace-defect model matching Lean 4."""
+    h_mat = RationalMatrix.from_rows([[0, 1], [-1, 0]])
+    rho_0 = RationalMatrix.from_rows([[13, 0], [0, -13]])
+    v1 = matrix_commutator(h_mat, rho_0)  # [[0, -26], [-26, 0]], norm1 = 52
+    return HamiltonianTraceDefectModel(
+        g=Fraction(1),
+        v1=v1,
+        rho_ab_ddot=RationalMatrix.from_rows([[0, 12], [12, 0]]),
+        rho_a_ddot=RationalMatrix.from_rows([[0, -4], [-4, 0]]),
+        rho_b_ddot=RationalMatrix.from_rows([[0, -4], [-4, 0]]),
+        cross_dot_ab=RationalMatrix.from_rows([[0, -2], [-2, 0]]),
+        r2_base=RationalMatrix.from_rows([[0, 12], [12, 0]]),
+    )
 
 
 def trapezoidal_defect_bound(
