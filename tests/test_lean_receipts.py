@@ -31,7 +31,7 @@ class ReceiptTests(unittest.TestCase):
         self.assertEqual(set(checker.MODULES.keys()), set(checker.RECEIPTS.keys()))
         for module in checker.MODULES:
             with self.subTest(module=module):
-                rel_source = f"lean/{module.replace('.', '/')}.lean"
+                rel_source = f"lean4/{module.replace('.', '/')}.lean"
                 receipt_path = ROOT / checker.RECEIPTS[module]
                 self.assertTrue(receipt_path.exists(), f"Missing receipt for {module}")
                 receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
@@ -45,9 +45,9 @@ class ReceiptTests(unittest.TestCase):
 
     def test_contract_changes_fail_closed(self):
         mutations = {
-            "source": lambda r: r.update(source="lean/PrimitiveDifference.lean"),
+            "source": lambda r: r.update(source="lean4/PrimitiveDifference.lean"),
             "hash": lambda r: r.update(source_sha256="0" * 64),
-            "import": lambda r: r["direct_imports"].update({"lean/PrimitiveDifference.lean": "0" * 64}),
+            "import": lambda r: r["direct_imports"].update({"lean4/PrimitiveDifference.lean": "0" * 64}),
             "toolchain": lambda r: r.update(toolchain="leanprover/lean4:v4.34.0"),
             "version": lambda r: r.update(lean_version="Lean (version 4.34.0, Linux)"),
             "count": lambda r: r.update(theorems_checked=61),
@@ -73,18 +73,14 @@ class CompilableMutationTests(unittest.TestCase):
         base.mkdir(parents=True, exist_ok=True)
         tmp = tempfile.TemporaryDirectory(prefix="omega-mutation-", dir=base)
         root = Path(tmp.name)
-        (root / "lean" / "WitnessedDifference").mkdir(parents=True)
         for name in ("lean-toolchain", "lakefile.toml", "lake-manifest.json"):
             shutil.copyfile(ROOT / name, root / name)
-        for source in (ROOT / "lean").glob("*.lean"):
-            shutil.copyfile(source, root / "lean" / source.name)
-        for source in (ROOT / "lean" / "WitnessedDifference").glob("*.lean"):
-            shutil.copyfile(source, root / "lean" / "WitnessedDifference" / source.name)
+        shutil.copytree(ROOT / "lean4", root / "lean4")
         return tmp, root
 
     def test_unused_theorem_removal_and_weakening_are_rejected(self):
         expected = json.loads((ROOT / checker.RECEIPTS["ZeroEquivalence"]).read_text(encoding="utf-8"))
-        original = (ROOT / "lean/ZeroEquivalence.lean").read_text(encoding="utf-8")
+        original = (ROOT / "lean4/ZeroEquivalence.lean").read_text(encoding="utf-8")
         prefix = original.split("theorem static_kernel_does_not_determine_terminal", 1)[0]
         end = "end OmegaCodex.ZeroEquivalence\n"
         variants = {
@@ -96,7 +92,7 @@ class CompilableMutationTests(unittest.TestCase):
         with tmp_ctx:
             for label, source in variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/ZeroEquivalence.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/ZeroEquivalence.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("ZeroEquivalence")  # The altered source really compiles.
                     self.assertEqual(actual["theorems_checked"], 61 if label == "remove" else 62)
                     with self.assertRaises(RuntimeError):
@@ -108,7 +104,7 @@ class CompilableMutationTests(unittest.TestCase):
         expected = json.loads(
             (ROOT / checker.RECEIPTS["ProfilePreorderAndGenerator"]).read_text(encoding="utf-8")
         )
-        original = (ROOT / "lean/ProfilePreorderAndGenerator.lean").read_text(encoding="utf-8")
+        original = (ROOT / "lean4/ProfilePreorderAndGenerator.lean").read_text(encoding="utf-8")
         target_decl_der25 = (
             "/-- At `n = 3`, 1-stick configurations simultaneously witness mirror collapse\n"
             "    (`hamming3 stick3Left stick3Right = 2`, `reflResidual3 stick3Left stick3Right = 0`)\n"
@@ -153,7 +149,7 @@ class CompilableMutationTests(unittest.TestCase):
         with tmp_ctx:
             for label, source in variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/ProfilePreorderAndGenerator.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/ProfilePreorderAndGenerator.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("ProfilePreorderAndGenerator")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -171,7 +167,7 @@ class CompilableMutationTests(unittest.TestCase):
         expected = json.loads(
             (ROOT / checker.RECEIPTS["LocalGlobalObstruction"]).read_text(encoding="utf-8")
         )
-        original = (ROOT / "lean/LocalGlobalObstruction.lean").read_text(encoding="utf-8")
+        original = (ROOT / "lean4/LocalGlobalObstruction.lean").read_text(encoding="utf-8")
         target_decl = (
             "/-- General transitive uniformity theorem: if `σ` acts transitively on `{0, ..., n - 1}`\n"
             "    from `0` and leaves `weightedL1Gen w` invariant on unit cochains, then all `n` edge\n"
@@ -231,7 +227,7 @@ class CompilableMutationTests(unittest.TestCase):
         with tmp_ctx:
             for label, source in variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/LocalGlobalObstruction.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/LocalGlobalObstruction.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("LocalGlobalObstruction")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -262,7 +258,7 @@ class CompilableMutationTests(unittest.TestCase):
         expected_torsor = json.loads(
             (ROOT / checker.RECEIPTS["TorsorAndOperations"]).read_text(encoding="utf-8")
         )
-        orig_torsor = (ROOT / "lean/TorsorAndOperations.lean").read_text(encoding="utf-8")
+        orig_torsor = (ROOT / "lean4/TorsorAndOperations.lean").read_text(encoding="utf-8")
         target_der29 = (
             "/-- `pairToFin3` intertwines both `diagSwap` and `transposePair` on `Bool × Bool` with\n"
             "    the canonical `Fin 3` symmetry `swap3`, and pulls back the 2-element invariant offer\n"
@@ -288,7 +284,7 @@ class CompilableMutationTests(unittest.TestCase):
         expected_im = json.loads(
             (ROOT / checker.RECEIPTS["InternalMetatheory"]).read_text(encoding="utf-8")
         )
-        orig_im = (ROOT / "lean/InternalMetatheory.lean").read_text(encoding="utf-8")
+        orig_im = (ROOT / "lean4/InternalMetatheory.lean").read_text(encoding="utf-8")
         target_der28 = (
             "/-- For a singleton view `[v]`, the list-all carrier bound reduces to `decide (v < n)`. -/\n"
             "theorem singleton_view_bounded_eq (n v : Nat) :\n"
@@ -310,7 +306,7 @@ class CompilableMutationTests(unittest.TestCase):
         with tmp_ctx:
             for label, source in torsor_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/TorsorAndOperations.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/TorsorAndOperations.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("TorsorAndOperations")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -327,11 +323,11 @@ class CompilableMutationTests(unittest.TestCase):
                         )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_torsor, "TorsorAndOperations")
-            (root / "lean/TorsorAndOperations.lean").write_bytes(orig_torsor.encode("utf-8"))
+            (root / "lean4/TorsorAndOperations.lean").write_bytes(orig_torsor.encode("utf-8"))
 
             for label, source in im_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/InternalMetatheory.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/InternalMetatheory.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("InternalMetatheory")
                     self.assertEqual(actual["theorems_checked"], 35)
                     self.assertEqual(
@@ -349,7 +345,7 @@ class CompilableMutationTests(unittest.TestCase):
         expected_fd = json.loads(
             (ROOT / checker.RECEIPTS["WitnessedDifference.FiniteDistinction"]).read_text(encoding="utf-8")
         )
-        orig_fd = (ROOT / "lean/WitnessedDifference/FiniteDistinction.lean").read_text(encoding="utf-8")
+        orig_fd = (ROOT / "lean4/WitnessedDifference/FiniteDistinction.lean").read_text(encoding="utf-8")
         target_fd = (
             "/-- Theorem WD2-T5 (unfactored report counterexample, §7): On `S = {0, 1}` with constant\n"
             "observation `p = 0` and identity update `u_a(s) = s`, states `0` and `1` are related at every\n"
@@ -384,7 +380,7 @@ class CompilableMutationTests(unittest.TestCase):
         expected_s25 = json.loads(
             (ROOT / checker.RECEIPTS["WitnessedDifference.Source25PairTransport"]).read_text(encoding="utf-8")
         )
-        orig_s25 = (ROOT / "lean/WitnessedDifference/Source25PairTransport.lean").read_text(encoding="utf-8")
+        orig_s25 = (ROOT / "lean4/WitnessedDifference/Source25PairTransport.lean").read_text(encoding="utf-8")
         target_s25 = (
             "theorem every_partial_run_and_paid_trace_preserved (initial : State) (events : List Change) :\n"
             "    execute nativeFormulaStep initial events = execute sourceStep initial events := by\n"
@@ -403,7 +399,7 @@ class CompilableMutationTests(unittest.TestCase):
         with tmp_ctx:
             for label, source in fd_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/FiniteDistinction.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/FiniteDistinction.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.FiniteDistinction")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -411,11 +407,11 @@ class CompilableMutationTests(unittest.TestCase):
                     )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_fd, "WitnessedDifference.FiniteDistinction")
-            (root / "lean/WitnessedDifference/FiniteDistinction.lean").write_bytes(orig_fd.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/FiniteDistinction.lean").write_bytes(orig_fd.encode("utf-8"))
 
             for label, source in s25_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/Source25PairTransport.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/Source25PairTransport.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.Source25PairTransport")
                     self.assertEqual(actual["theorems_checked"], 10)
                     self.assertEqual(
@@ -424,12 +420,12 @@ class CompilableMutationTests(unittest.TestCase):
                     )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_s25, "WitnessedDifference.Source25PairTransport")
-            (root / "lean/WitnessedDifference/Source25PairTransport.lean").write_bytes(orig_s25.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/Source25PairTransport.lean").write_bytes(orig_s25.encode("utf-8"))
 
             expected_obs = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.Obstruction"]).read_text(encoding="utf-8")
             )
-            orig_obs = (ROOT / "lean/WitnessedDifference/Obstruction.lean").read_text(encoding="utf-8")
+            orig_obs = (ROOT / "lean4/WitnessedDifference/Obstruction.lean").read_text(encoding="utf-8")
             target_obs = (
                 "theorem observer_exact_class_stays_exact {Q R : Type}\n"
                 "    (O : Q → R) (Φ : Q → Int) (ΦO : R → Int)\n"
@@ -452,7 +448,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in obs_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/Obstruction.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/Obstruction.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.Obstruction")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -460,12 +456,12 @@ class CompilableMutationTests(unittest.TestCase):
                     )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_obs, "WitnessedDifference.Obstruction")
-            (root / "lean/WitnessedDifference/Obstruction.lean").write_bytes(orig_obs.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/Obstruction.lean").write_bytes(orig_obs.encode("utf-8"))
 
             expected_bor = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.BridgeObligationReductions"]).read_text(encoding="utf-8")
             )
-            orig_bor = (ROOT / "lean/WitnessedDifference/BridgeObligationReductions.lean").read_text(encoding="utf-8")
+            orig_bor = (ROOT / "lean4/WitnessedDifference/BridgeObligationReductions.lean").read_text(encoding="utf-8")
             target_bor = (
                 "/-- Adding a direct shortcut/witness edge between the two endpoints reduces their\n"
                 "combinatorial graph distance to `1`, which satisfies `1 ≤ 2 * d + 2` for every\n"
@@ -486,7 +482,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in bor_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/BridgeObligationReductions.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/BridgeObligationReductions.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.BridgeObligationReductions")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -496,12 +492,12 @@ class CompilableMutationTests(unittest.TestCase):
                     )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_bor, "WitnessedDifference.BridgeObligationReductions")
-            (root / "lean/WitnessedDifference/BridgeObligationReductions.lean").write_bytes(orig_bor.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/BridgeObligationReductions.lean").write_bytes(orig_bor.encode("utf-8"))
 
             expected_giq = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.GaussianIntQuantumReadout"]).read_text(encoding="utf-8")
             )
-            orig_giq = (ROOT / "lean/WitnessedDifference/GaussianIntQuantumReadout.lean").read_text(encoding="utf-8")
+            orig_giq = (ROOT / "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean").read_text(encoding="utf-8")
             target_giq = (
                 "/-- Discrete Noether charge conservation on a 2-vertex interval: if local continuity holds at both\n"
                 "sites (`(q0' - q0) + j01 = 0` and `(q1' - q1) - j01 = 0`), then total charge `q0' + q1' = q0 + q1`. -/\n"
@@ -521,7 +517,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in giq_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/GaussianIntQuantumReadout.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.GaussianIntQuantumReadout")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -537,7 +533,7 @@ class CompilableMutationTests(unittest.TestCase):
             expected_gst = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.GuardedScheduleTopology"]).read_text(encoding="utf-8")
             )
-            orig_gst = (ROOT / "lean/WitnessedDifference/GuardedScheduleTopology.lean").read_text(encoding="utf-8")
+            orig_gst = (ROOT / "lean4/WitnessedDifference/GuardedScheduleTopology.lean").read_text(encoding="utf-8")
             target_gst = (
                 "/-- With `active` tasks already open, a block is legal in every refinement\n"
                 "exactly when `active + starts ≤ capacity`. The premise prevents truncated\n"
@@ -567,7 +563,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in gst_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/GuardedScheduleTopology.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/GuardedScheduleTopology.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.GuardedScheduleTopology")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -581,13 +577,13 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_gst, "WitnessedDifference.GuardedScheduleTopology")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.GuardedScheduleTopology")
-            (root / "lean/WitnessedDifference/GuardedScheduleTopology.lean").write_bytes(orig_gst.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/GuardedScheduleTopology.lean").write_bytes(orig_gst.encode("utf-8"))
 
             # 2. WitnessedDifference.AdditiveTensorCompletion (DER-60, 54 theorems)
             expected_atc = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.AdditiveTensorCompletion"]).read_text(encoding="utf-8")
             )
-            orig_atc = (ROOT / "lean/WitnessedDifference/AdditiveTensorCompletion.lean").read_text(encoding="utf-8")
+            orig_atc = (ROOT / "lean4/WitnessedDifference/AdditiveTensorCompletion.lean").read_text(encoding="utf-8")
             target_atc = (
                 "/-- Every biadditive map factors through the tensor carrier. -/\n"
                 "theorem tensorFactor_factors {X Y : Type u} {G : AbelianGroup.{u}}\n"
@@ -632,7 +628,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in atc_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/AdditiveTensorCompletion.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/AdditiveTensorCompletion.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.AdditiveTensorCompletion")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -646,13 +642,13 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_atc, "WitnessedDifference.AdditiveTensorCompletion")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.AdditiveTensorCompletion")
-            (root / "lean/WitnessedDifference/AdditiveTensorCompletion.lean").write_bytes(orig_atc.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/AdditiveTensorCompletion.lean").write_bytes(orig_atc.encode("utf-8"))
 
             # 3. WitnessedDifference.DaggerObserverPairing (DER-61, 16 theorems)
             expected_dop = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.DaggerObserverPairing"]).read_text(encoding="utf-8")
             )
-            orig_dop = (ROOT / "lean/WitnessedDifference/DaggerObserverPairing.lean").read_text(encoding="utf-8")
+            orig_dop = (ROOT / "lean4/WitnessedDifference/DaggerObserverPairing.lean").read_text(encoding="utf-8")
             target_dop = (
                 "/-- The additive extension is itself involutive. -/\n"
                 "theorem signedDagger_involutive {X : Type u} (I : GeneratorDagger X)\n"
@@ -676,7 +672,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in dop_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/DaggerObserverPairing.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/DaggerObserverPairing.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.DaggerObserverPairing")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -690,7 +686,7 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_dop, "WitnessedDifference.DaggerObserverPairing")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.DaggerObserverPairing")
-            (root / "lean/WitnessedDifference/DaggerObserverPairing.lean").write_bytes(orig_dop.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/DaggerObserverPairing.lean").write_bytes(orig_dop.encode("utf-8"))
 
     def test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected(self):
         tmp_ctx, root = self._make_temp_workspace()
@@ -699,7 +695,7 @@ class CompilableMutationTests(unittest.TestCase):
             expected_fb = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.FoundationalBridges"]).read_text(encoding="utf-8")
             )
-            orig_fb = (ROOT / "lean/WitnessedDifference/FoundationalBridges.lean").read_text(encoding="utf-8")
+            orig_fb = (ROOT / "lean4/WitnessedDifference/FoundationalBridges.lean").read_text(encoding="utf-8")
             target_fb = (
                 "theorem binary_triangle_coboundary_zero {V : Type} (f : V -> Bool) (a b c : V) :\n"
                 "    bool_d1 (bool_d0 f) a b c = false := by\n"
@@ -717,7 +713,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in fb_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/FoundationalBridges.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/FoundationalBridges.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.FoundationalBridges")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -731,13 +727,13 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_fb, "WitnessedDifference.FoundationalBridges")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.FoundationalBridges")
-            (root / "lean/WitnessedDifference/FoundationalBridges.lean").write_bytes(orig_fb.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/FoundationalBridges.lean").write_bytes(orig_fb.encode("utf-8"))
 
             # 2. WitnessedDifference.RootGaugeNormalization (DER-38, 13 theorems)
             expected_rgn = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.RootGaugeNormalization"]).read_text(encoding="utf-8")
             )
-            orig_rgn = (ROOT / "lean/WitnessedDifference/RootGaugeNormalization.lean").read_text(encoding="utf-8")
+            orig_rgn = (ROOT / "lean4/WitnessedDifference/RootGaugeNormalization.lean").read_text(encoding="utf-8")
             target_rgn = (
                 "theorem normal_is_idempotent (root : V) (e : Table V) :\n"
                 "    normal root (normal root e) = normal root e := by\n"
@@ -762,7 +758,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in rgn_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/RootGaugeNormalization.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/RootGaugeNormalization.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.RootGaugeNormalization")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -776,13 +772,13 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_rgn, "WitnessedDifference.RootGaugeNormalization")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.RootGaugeNormalization")
-            (root / "lean/WitnessedDifference/RootGaugeNormalization.lean").write_bytes(orig_rgn.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/RootGaugeNormalization.lean").write_bytes(orig_rgn.encode("utf-8"))
 
             # 3. WitnessedDifference.SparseChainTransportBounds (DER-40, 27 theorems)
             expected_sctb = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.SparseChainTransportBounds"]).read_text(encoding="utf-8")
             )
-            orig_sctb = (ROOT / "lean/WitnessedDifference/SparseChainTransportBounds.lean").read_text(encoding="utf-8")
+            orig_sctb = (ROOT / "lean4/WitnessedDifference/SparseChainTransportBounds.lean").read_text(encoding="utf-8")
             target_sctb = (
                 "theorem geometricSum_eq_powerSum (D r : Nat) : geometricSum D r = powerSum D r := by\n"
                 "  induction r with\n"
@@ -803,7 +799,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in sctb_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/SparseChainTransportBounds.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/SparseChainTransportBounds.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.SparseChainTransportBounds")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -812,13 +808,13 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_sctb, "WitnessedDifference.SparseChainTransportBounds")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.SparseChainTransportBounds")
-            (root / "lean/WitnessedDifference/SparseChainTransportBounds.lean").write_bytes(orig_sctb.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/SparseChainTransportBounds.lean").write_bytes(orig_sctb.encode("utf-8"))
 
             # 4. WitnessedDifference.BalancePreservingEdits (DER-71, 10 theorems)
             expected_bpe = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.BalancePreservingEdits"]).read_text(encoding="utf-8")
             )
-            orig_bpe = (ROOT / "lean/WitnessedDifference/BalancePreservingEdits.lean").read_text(encoding="utf-8")
+            orig_bpe = (ROOT / "lean4/WitnessedDifference/BalancePreservingEdits.lean").read_text(encoding="utf-8")
             target_bpe = (
                 "theorem three_faces_do_not_force_fourth :\n"
                 "    cycle threeFaceCounter (0,1,3)=0 ∧ cycle threeFaceCounter (0,2,3)=0 ∧\n"
@@ -836,7 +832,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in bpe_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/BalancePreservingEdits.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/BalancePreservingEdits.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.BalancePreservingEdits")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -845,13 +841,13 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_bpe, "WitnessedDifference.BalancePreservingEdits")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.BalancePreservingEdits")
-            (root / "lean/WitnessedDifference/BalancePreservingEdits.lean").write_bytes(orig_bpe.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/BalancePreservingEdits.lean").write_bytes(orig_bpe.encode("utf-8"))
 
             # 5. WitnessedDifference.WdpBatch13 (DER-75, 13 theorems)
             expected_wb13 = json.loads(
                 (ROOT / checker.RECEIPTS["WitnessedDifference.WdpBatch13"]).read_text(encoding="utf-8")
             )
-            orig_wb13 = (ROOT / "lean/WitnessedDifference/WdpBatch13.lean").read_text(encoding="utf-8")
+            orig_wb13 = (ROOT / "lean4/WitnessedDifference/WdpBatch13.lean").read_text(encoding="utf-8")
             target_wb13 = (
                 "/-- Triangle inequality for `Int.natAbs`: `(x + y).natAbs ≤ x.natAbs + y.natAbs`. -/\n"
                 "theorem int_natAbs_add_le (x y : Int) : (x + y).natAbs ≤ x.natAbs + y.natAbs :=\n"
@@ -868,7 +864,7 @@ class CompilableMutationTests(unittest.TestCase):
             }
             for label, source in wb13_variants.items():
                 with self.subTest(label=label), patch.object(checker, "ROOT", root):
-                    (root / "lean/WitnessedDifference/WdpBatch13.lean").write_bytes(source.encode("utf-8"))
+                    (root / "lean4/WitnessedDifference/WdpBatch13.lean").write_bytes(source.encode("utf-8"))
                     actual = checker.check("WitnessedDifference.WdpBatch13")
                     self.assertEqual(
                         actual["theorems_checked"],
@@ -882,7 +878,311 @@ class CompilableMutationTests(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(actual, expected_wb13, "WitnessedDifference.WdpBatch13")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.WdpBatch13")
-            (root / "lean/WitnessedDifference/WdpBatch13.lean").write_bytes(orig_wb13.encode("utf-8"))
+            (root / "lean4/WitnessedDifference/WdpBatch13.lean").write_bytes(orig_wb13.encode("utf-8"))
+
+    def test_wave2_and_projection_obstruction_ast_mutations_are_rejected(self):
+        tmp_ctx, root = self._make_temp_workspace()
+        with tmp_ctx:
+            # 1. WitnessedDifference.PointedRelation (TFQ-169, 7 theorems)
+            expected_pr = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.PointedRelation"]).read_text(encoding="utf-8")
+            )
+            orig_pr = (ROOT / "lean4/WitnessedDifference/PointedRelation.lean").read_text(encoding="utf-8")
+            target_pr = (
+                "/-- Row WDP-CH01-P02 on finite carriers: a related pair on a one-point carrier\n"
+                "that is not distinct, a distinct pair on a two-point carrier that is not\n"
+                "related, and apartness from relatedness under irreflexivity. -/\n"
+                "theorem pointed_relation_independence_fin :\n"
+                "    (∃ (R : Fin 1 → Fin 1 → Prop) (a b : Fin 1), R a b ∧ a = b) ∧\n"
+                "    (∃ (R : Fin 2 → Fin 2 → Prop) (a b : Fin 2), a ≠ b ∧ ¬ R a b) ∧\n"
+                "    (∀ {X : Type} (R : X → X → Prop), (∀ x, ¬ R x x) → ∀ a b : X, R a b → a ≠ b) := by\n"
+                "  refine ⟨⟨fun _ _ => True, 0, 0, trivial, rfl⟩, ⟨fun _ _ => False, 0, 1, by decide, id⟩, ?_⟩\n"
+                "  intro X R hirrefl a b hrel heq\n"
+                "  subst heq\n"
+                "  exact hirrefl a hrel\n"
+            )
+            self.assertIn(target_pr, orig_pr)
+            pr_variants = {
+                "remove_pr": orig_pr.replace(target_pr, "", 1),
+                "weaken_pr_omega": orig_pr.replace(
+                    target_pr,
+                    "theorem pointed_relation_independence_fin : (0 : Nat) < 1 := by omega\n",
+                    1,
+                ),
+            }
+            for label, source in pr_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean4/WitnessedDifference/PointedRelation.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.PointedRelation")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        6 if label == "remove_pr" else 7,
+                    )
+                    if label == "weaken_pr_omega":
+                        self.assertEqual(
+                            actual["dependencies"]["pointed_relation_independence_fin"],
+                            ["propext", "Quot.sound"],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_pr, "WitnessedDifference.PointedRelation")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.PointedRelation")
+            (root / "lean4/WitnessedDifference/PointedRelation.lean").write_bytes(orig_pr.encode("utf-8"))
+
+            # 2. WitnessedDifference.TwoMoves (DER-85 / OWE-16, 9 theorems)
+            expected_tm = json.loads(
+                (ROOT / checker.RECEIPTS["WitnessedDifference.TwoMoves"]).read_text(encoding="utf-8")
+            )
+            orig_tm = (ROOT / "lean4/WitnessedDifference/TwoMoves.lean").read_text(encoding="utf-8")
+            prefix_tm = orig_tm.split("/-- Under the two moves, the polarised pairing", 1)[0]
+            end_tm = "end WitnessedDifference.TwoMoves\n"
+            tm_variants = {
+                "remove_tm": prefix_tm + end_tm,
+                "weaken_tm_to_true": prefix_tm + "theorem polar_is_the_readout : True := True.intro\n\n" + end_tm,
+            }
+            for label, source in tm_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean4/WitnessedDifference/TwoMoves.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("WitnessedDifference.TwoMoves")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        8 if label == "remove_tm" else 9,
+                    )
+                    if label == "weaken_tm_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["polar_is_the_readout"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_tm, "WitnessedDifference.TwoMoves")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.TwoMoves")
+            (root / "lean4/WitnessedDifference/TwoMoves.lean").write_bytes(orig_tm.encode("utf-8"))
+
+            # 3. ProjectionObstruction.DualWitness.ZeroGap (TFQ-202, 2 theorems)
+            expected_zg = json.loads(
+                (ROOT / checker.RECEIPTS["ProjectionObstruction.DualWitness.ZeroGap"]).read_text(encoding="utf-8")
+            )
+            orig_zg = (ROOT / "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean").read_text(encoding="utf-8")
+            target_zg = (
+                "/-- Theorem: Certificate optimality uniqueness.\n"
+                "    If dual_val = primal_val and dual_val' <= primal_val for all competitors,\n"
+                "    then the certified value is the exact global optimum. -/\n"
+                "theorem certificate_optimality\n"
+                "    (primal_opt dual_opt : Int)\n"
+                "    (h_gap : primal_opt = dual_opt)\n"
+                "    (h_competitor : forall any_primal : Int, dual_opt <= any_primal) :\n"
+                "    forall any_primal : Int, primal_opt <= any_primal := by\n"
+                "  intro any_primal\n"
+                "  rw [h_gap]\n"
+                "  exact h_competitor any_primal\n"
+            )
+            self.assertIn(target_zg, orig_zg)
+            zg_variants = {
+                "remove_zg": orig_zg.replace(target_zg, "", 1),
+                "weaken_zg_omega": orig_zg.replace(
+                    target_zg,
+                    "theorem certificate_optimality : (0 : Nat) < 1 := by omega\n",
+                    1,
+                ),
+            }
+            for label, source in zg_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean").write_bytes(
+                        source.encode("utf-8")
+                    )
+                    actual = checker.check("ProjectionObstruction.DualWitness.ZeroGap")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        1 if label == "remove_zg" else 2,
+                    )
+                    if label == "weaken_zg_omega":
+                        self.assertEqual(
+                            actual["dependencies"]["certificate_optimality"],
+                            ["propext", "Quot.sound"],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(
+                            actual, expected_zg, "ProjectionObstruction.DualWitness.ZeroGap"
+                        )
+                    checker.verify_receipt(
+                        actual, copy.deepcopy(actual), "ProjectionObstruction.DualWitness.ZeroGap"
+                    )
+            (root / "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean").write_bytes(
+                orig_zg.encode("utf-8")
+            )
+
+            # 4. ProjectionObstruction.Factorization.AuthorizationBoundary (TFQ-196, 7 theorems)
+            expected_ab = json.loads(
+                (
+                    ROOT / checker.RECEIPTS["ProjectionObstruction.Factorization.AuthorizationBoundary"]
+                ).read_text(encoding="utf-8")
+            )
+            orig_ab = (
+                ROOT / "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean"
+            ).read_text(encoding="utf-8")
+            target_ab = (
+                "/-- Extra input that retains the erased distinction recovers validity. -/\n"
+                "theorem extra_recovers_negative :\n"
+                "    ∀ x, withExtra pNeg id (fun _ e => e) x = validNeg x := by\n"
+                "  intro\n"
+                "  rfl\n"
+            )
+            self.assertIn(target_ab, orig_ab)
+            ab_variants = {
+                "remove_ab": orig_ab.replace(target_ab, "", 1),
+                "weaken_ab_omega": orig_ab.replace(
+                    target_ab,
+                    "theorem extra_recovers_negative : (0 : Nat) < 1 := by omega\n",
+                    1,
+                ),
+            }
+            for label, source in ab_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (
+                        root / "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean"
+                    ).write_bytes(source.encode("utf-8"))
+                    actual = checker.check("ProjectionObstruction.Factorization.AuthorizationBoundary")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        6 if label == "remove_ab" else 7,
+                    )
+                    if label == "weaken_ab_omega":
+                        self.assertEqual(
+                            actual["dependencies"]["extra_recovers_negative"],
+                            ["propext", "Quot.sound"],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(
+                            actual,
+                            expected_ab,
+                            "ProjectionObstruction.Factorization.AuthorizationBoundary",
+                        )
+                    checker.verify_receipt(
+                        actual,
+                        copy.deepcopy(actual),
+                        "ProjectionObstruction.Factorization.AuthorizationBoundary",
+                    )
+            (
+                root / "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean"
+            ).write_bytes(orig_ab.encode("utf-8"))
+
+            # 5. ProjectionObstruction.HigherCell.Theorem41_Idempotence (TFQ-204, 6 theorems)
+            expected_t41 = json.loads(
+                (
+                    ROOT / checker.RECEIPTS["ProjectionObstruction.HigherCell.Theorem41_Idempotence"]
+                ).read_text(encoding="utf-8")
+            )
+            orig_t41 = (
+                ROOT / "lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean"
+            ).read_text(encoding="utf-8")
+            target_t41 = (
+                "/-- Theorem 4.1 Part 3 (Tangent Annihilation):\n"
+                "    The complementary normal projector Q_sigma annihilates the tangent space:\n"
+                "    Q_sigma(P_sigma(Z)) = 0. -/\n"
+                "theorem theorem41_normal_annihilates_tangent (Z : V.E) :\n"
+                "    V.Q_sigma (V.P_sigma Z) = V.zero := by\n"
+                "  dsimp [Q_sigma]\n"
+                "  rw [theorem41_idempotence]\n"
+                "  exact V.sub_self (V.P_sigma Z)\n"
+            )
+            self.assertIn(target_t41, orig_t41)
+            t41_variants = {
+                "remove_t41": orig_t41.replace(target_t41, "", 1),
+                "weaken_t41_to_true": orig_t41.replace(
+                    target_t41,
+                    "theorem theorem41_normal_annihilates_tangent : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in t41_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (
+                        root / "lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean"
+                    ).write_bytes(source.encode("utf-8"))
+                    actual = checker.check("ProjectionObstruction.HigherCell.Theorem41_Idempotence")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        5 if label == "remove_t41" else 6,
+                    )
+                    if label == "weaken_t41_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["theorem41_normal_annihilates_tangent"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(
+                            actual,
+                            expected_t41,
+                            "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+                        )
+                    checker.verify_receipt(
+                        actual,
+                        copy.deepcopy(actual),
+                        "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+                    )
+            (
+                root / "lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean"
+            ).write_bytes(orig_t41.encode("utf-8"))
+
+            # 6. ProjectionObstruction.Presheaf.SheafContextuality (TFQ-211, 5 theorems)
+            expected_sc = json.loads(
+                (
+                    ROOT / checker.RECEIPTS["ProjectionObstruction.Presheaf.SheafContextuality"]
+                ).read_text(encoding="utf-8")
+            )
+            orig_sc = (
+                ROOT / "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean"
+            ).read_text(encoding="utf-8")
+            target_sc = (
+                "/-- Fine's Theorem Obstruction Soundness:\n"
+                "    If a model achieves S = 4, it cannot have a deterministic local hidden variable factorization. -/\n"
+                "theorem pr_box_non_lhv\n"
+                "    (a1 a2 b1 b2 : Int)\n"
+                "    (ha1 : a1 = 1 \\/ a1 = -1)\n"
+                "    (ha2 : a2 = 1 \\/ a2 = -1)\n"
+                "    (hb1 : b1 = 1 \\/ b1 = -1)\n"
+                "    (hb2 : b2 = 1 \\/ b2 = -1) :\n"
+                "    bellCHSH a1 a2 b1 b2 ≠ 4 := by\n"
+                "  have h_bound := bell_chsh_deterministic_bound a1 a2 b1 b2 ha1 ha2 hb1 hb2\n"
+                "  omega\n"
+            )
+            self.assertIn(target_sc, orig_sc)
+            sc_variants = {
+                "remove_sc": orig_sc.replace(target_sc, "", 1),
+                "weaken_sc_to_true": orig_sc.replace(
+                    target_sc,
+                    "theorem pr_box_non_lhv : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in sc_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (
+                        root / "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean"
+                    ).write_bytes(source.encode("utf-8"))
+                    actual = checker.check("ProjectionObstruction.Presheaf.SheafContextuality")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        4 if label == "remove_sc" else 5,
+                    )
+                    if label == "weaken_sc_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["pr_box_non_lhv"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(
+                            actual,
+                            expected_sc,
+                            "ProjectionObstruction.Presheaf.SheafContextuality",
+                        )
+                    checker.verify_receipt(
+                        actual,
+                        copy.deepcopy(actual),
+                        "ProjectionObstruction.Presheaf.SheafContextuality",
+                    )
+            (
+                root / "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean"
+            ).write_bytes(orig_sc.encode("utf-8"))
 
 
 if __name__ == "__main__":

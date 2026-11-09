@@ -143,11 +143,11 @@ def build_systemic_vulnerabilities() -> list[dict]:
             "title": "Missing Response Matrix Calculator in Trotter Characteristic Polynomials (DER-49)",
             "severity": "CRITICAL",
             "affected_files": [
-                "lean/WitnessedDifference/TrotterCharPoly.lean",
+                "lean4/WitnessedDifference/TrotterCharPoly.lean",
                 "dag/derivation_dag.json",
             ],
             "description": (
-                "The header of lean/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: "
+                "The header of lean4/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: "
                 "'This file does not build the response matrix and does not derive a characteristic polynomial. "
                 "The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.' "
                 "However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ "
@@ -167,8 +167,8 @@ def build_systemic_vulnerabilities() -> list[dict]:
             "title": "Integer Linear Arithmetic Substitutions in Discrete Gauss-Bonnet (DER-53) and Cohomology (DER-55)",
             "severity": "HIGH",
             "affected_files": [
-                "lean/WitnessedDifference/DiscreteGaussBonnet.lean",
-                "lean/WitnessedDifference/HigherSimplicialCohomology.lean",
+                "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+                "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
             ],
             "description": (
                 "In DiscreteGaussBonnet.lean:201-206, discrete_gauss_bonnet_triangulated_surface is a 4-variable integer linear "
@@ -191,10 +191,10 @@ def build_systemic_vulnerabilities() -> list[dict]:
             "title": "Memoryless Refusal Register in Primitive Difference (DER-01)",
             "severity": "MEDIUM",
             "affected_files": [
-                "lean/PrimitiveDifference.lean",
+                "lean4/PrimitiveDifference.lean",
             ],
             "description": (
-                "In lean/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ "
+                "In lean4/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ "
                 "discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating "
                 "an instantaneous function equality rather than accumulating operational history or state transitions."
             ),
@@ -252,8 +252,8 @@ def build_systemic_vulnerabilities() -> list[dict]:
             "title": "Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)",
             "severity": "MEDIUM",
             "affected_files": [
-                "lean/AdmissionReplay.lean",
-                "lean/WitnessedDifference/GuardedHistoryCoherence.lean",
+                "lean4/AdmissionReplay.lean",
+                "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
                 "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py",
             ],
             "description": (
@@ -275,7 +275,7 @@ def build_systemic_vulnerabilities() -> list[dict]:
             "affected_files": [
                 "docs/research_map.md",
                 "dag/README.md",
-                "lean/*",
+                "lean4/*",
             ],
             "description": (
                 "Mathematical prose documents employ terminology from continuous physics, differential geometry, and quantum field theory "
@@ -427,7 +427,7 @@ def synthesize_catalog():
 
     catalog = {
         "schema_version": "1.0.0",
-        "title": "Two-Person Adversarial Test Gap Catalog across 97 Derivation DAG Nodes",
+        "title": f"Two-Person Adversarial Test Gap Catalog across {len(synthesized_nodes)} Derivation DAG Nodes",
         "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "auditors": [
             {
@@ -441,7 +441,7 @@ def synthesize_catalog():
         ],
         "claim_hygiene_summary": {
             "supports": (
-                "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 97 "
+                f"A structured catalog of missing unit, integration, end-to-end, and mutation tests across all {len(synthesized_nodes)} "
                 "derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script "
                 "assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations."
             ),
@@ -451,9 +451,9 @@ def synthesize_catalog():
                 "continuum physics or general domain properties."
             ),
             "narrowest_defensible_claim": (
-                "The derivation DAG contains 71 unconditionally perfected, 3 conditionally perfected, and 23 non-perfected "
-                "nodes; 45 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), "
-                "3 check scripts in audit/ contain zero assertions, and 51 of 56 derived nodes drop transitive admission dependencies."
+                "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected "
+                "nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), "
+                "3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies."
             ),
             "next_test_needed": (
                 "Execution of prioritized unit and integration test suites during downstream test engineering cycles, "
@@ -487,7 +487,7 @@ def generate_markdown(catalog: dict) -> str:
     nodes = catalog["nodes"]
 
     md = []
-    md.append("# Two-Person Adversarial Test Gap Catalog across 97 Derivation DAG Nodes\n")
+    md.append(f"# Two-Person Adversarial Test Gap Catalog across {census['total_nodes_audited']} Derivation DAG Nodes\n")
 
     md.append("## Claim Hygiene Summary\n")
     md.append(f"1. **What it supports**: {catalog['claim_hygiene_summary']['supports']}")
@@ -499,7 +499,7 @@ def generate_markdown(catalog: dict) -> str:
     md.append(
         "This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** "
         "(`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** "
-        "(`challenger_adv_2`: Mechanization and Integration Architecture) across all 97 nodes of "
+        f"(`challenger_adv_2`: Mechanization and Integration Architecture) across all {census['total_nodes_audited']} nodes of "
         "the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit "
         "(`dag/tripartite_correspondence_audit.json`).\n"
     )

@@ -24,7 +24,7 @@ Our current focus is **whether difference can be primary while the identities of
 
 The [symmetric primitive difference investigation](docs/symmetric_primitive_difference.md) now proves that a symmetric two-position relation has a nonconstant, swap-invariant binary distinction while lacking an invariant unary side-labeling into a trivially acted-on Boolean output. Its unique counterpart operation does not privilege either participant. The generic equivalence between irreflexivity and universal relational soundness is checked directly.
 
-The [Lean module](lean/PrimitiveDifference.lean) contains 26 checked theorems and uses Lean core only. A separately admitted transition records a refusal bit; the static relation does not force that behavior. Whether structural obstruction itself deserves the name witnessing remains open.
+The [Lean module](lean4/PrimitiveDifference.lean) contains 26 checked theorems and uses Lean core only. A separately admitted transition records a refusal bit; the static relation does not force that behavior. Whether structural obstruction itself deserves the name witnessing remains open.
 
 The earlier [discussion of questions and judgment](docs/genesis_discussion.md) preserves the candidate with two admitted items and one unary question, followed by the user's challenge that a performed judgment may already assume witnessing. Its formal separability result does not by itself establish an executing or registering subsystem.
 

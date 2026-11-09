@@ -17,7 +17,7 @@ under `.lake/` before invoking the checker. See
 [the implementation report](research/route/2026-11-06-admission-replay-report.md).
 
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
-- Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean/`.
+- Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
 - Python: 3.9 or newer; verification uses the standard library only.
 - Local environment: `.venv`, ignored by Git. No project dependency on PFP's environment.

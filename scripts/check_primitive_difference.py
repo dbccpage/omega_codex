@@ -280,6 +280,171 @@ MODULES = {
         "allowed_axioms": {"Quot.sound", "propext"},
         "imports": ("WitnessedDifference.GuardedHistoryCoherence",),
     },
+    "WitnessedDifference.CountingCost": {
+        "namespace": "WitnessedDifference.CountingCost.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "WitnessedDifference.CountingFailure": {
+        "namespace": "WitnessedDifference.CountingFailure.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.CountingCost",),
+    },
+    "WitnessedDifference.ReadoutPlurality": {
+        "namespace": "WitnessedDifference.ReadoutPlurality.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.CountingCost", "WitnessedDifference.CountingFailure"),
+    },
+    "WitnessedDifference.BookkeepingObstruction": {
+        "namespace": "WitnessedDifference.BookkeepingObstruction.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.CountingCost",),
+    },
+    "WitnessedDifference.TwoMoves": {
+        "namespace": "WitnessedDifference.TwoMoves.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.CountingCost", "WitnessedDifference.CountingFailure"),
+    },
+    "WitnessedDifference.Descent": {
+        "namespace": "WitnessedDifference.Descent.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "WitnessedDifference.Difference": {
+        "namespace": "WitnessedDifference.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "WitnessedDifference.Measurement": {
+        "namespace": "WitnessedDifference.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Observer",),
+    },
+    "WitnessedDifference.Observer": {
+        "namespace": "WitnessedDifference.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Difference",),
+    },
+    "WitnessedDifference.ObserverResolution": {
+        "namespace": "WitnessedDifference.ObserverResolution.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "WitnessedDifference.PacketAdapter": {
+        "namespace": "WitnessedDifference.PacketAdapter.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Measurement",),
+    },
+    "WitnessedDifference.PointedRelation": {
+        "namespace": "WitnessedDifference.PointedRelation.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "WitnessedDifference.Probability": {
+        "namespace": "WitnessedDifference.Probability.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "WitnessedDifference.ReconstructionClassification": {
+        "namespace": "WitnessedDifference.ReconstructionClassification.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "WitnessedDifference.SemiringCoarseGraining": {
+        "namespace": "WitnessedDifference.SemiringCoarseGraining.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "WitnessedDifference.Succession": {
+        "namespace": "WitnessedDifference.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "WitnessedDifference.Symmetry": {
+        "namespace": "WitnessedDifference.Symmetry.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "WitnessedDifference.WdpBatch6": {
+        "namespace": "WitnessedDifference.WdpBatch6.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.Core",),
+    },
+    "ProjectionObstruction.CAQD.Core": {
+        "namespace": "ProjectionObstruction.CAQD.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.CAQD.Duhamel": {
+        "namespace": "ProjectionObstruction.CAQD.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("ProjectionObstruction.CAQD.Core",),
+    },
+    "ProjectionObstruction.Curvature.CurvedDerivation": {
+        "namespace": "ProjectionObstruction.Curvature.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.DualWitness.WeakDuality": {
+        "namespace": "ProjectionObstruction.DualWitness.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("ProjectionObstruction.DualWitness.DiscreteLinearSystem",),
+    },
+    "ProjectionObstruction.DualWitness.ZeroGap": {
+        "namespace": "ProjectionObstruction.DualWitness.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("ProjectionObstruction.DualWitness.DiscreteLinearSystem",),
+    },
+    "ProjectionObstruction.Factorization.AuthorizationBoundary": {
+        "namespace": "ProjectionObstruction.Factorization.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.Factorization.ProjectionFactor": {
+        "namespace": "ProjectionObstruction.Factorization.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.Factorization.ShortTimeJets": {
+        "namespace": "ProjectionObstruction.Factorization.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.GaugeRigidity.CycleQuotient": {
+        "namespace": "ProjectionObstruction.GaugeRigidity.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1": {
+        "namespace": "ProjectionObstruction.GaugeRigidity.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.HigherCell.Theorem41_Idempotence": {
+        "namespace": "ProjectionObstruction.HigherCell.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("ProjectionObstruction.HigherCell.Core",),
+    },
+    "ProjectionObstruction.OperatorNorm.SchattenOrthogonal": {
+        "namespace": "ProjectionObstruction.OperatorNorm.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.Presheaf.PrimeTriadRouter": {
+        "namespace": "ProjectionObstruction.Presheaf.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.Presheaf.SheafContextuality": {
+        "namespace": "ProjectionObstruction.Presheaf.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "ProjectionObstruction.Presheaf.StrictCompletion": {
+        "namespace": "ProjectionObstruction.Presheaf.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
 }
 
 
@@ -338,6 +503,39 @@ RECEIPTS = {
     "WitnessedDifference.ObserverAdapterCompleteness": "docs/wdp_observer_adapter_completeness_verification.json",
     "WitnessedDifference.FoundationalBridges": "docs/wdp_foundational_bridges_verification.json",
     "WitnessedDifference.GuardedScheduleTopology": "docs/wdp_guarded_schedule_topology_verification.json",
+    "WitnessedDifference.CountingCost": "docs/wdp_counting_cost_verification.json",
+    "WitnessedDifference.CountingFailure": "docs/wdp_counting_failure_verification.json",
+    "WitnessedDifference.ReadoutPlurality": "docs/wdp_readout_plurality_verification.json",
+    "WitnessedDifference.BookkeepingObstruction": "docs/wdp_bookkeeping_obstruction_verification.json",
+    "WitnessedDifference.TwoMoves": "docs/wdp_two_moves_verification.json",
+    "WitnessedDifference.Descent": "docs/wdp_descent_verification.json",
+    "WitnessedDifference.Difference": "docs/wdp_difference_verification.json",
+    "WitnessedDifference.Measurement": "docs/wdp_measurement_verification.json",
+    "WitnessedDifference.Observer": "docs/wdp_observer_verification.json",
+    "WitnessedDifference.ObserverResolution": "docs/wdp_observer_resolution_verification.json",
+    "WitnessedDifference.PacketAdapter": "docs/wdp_packet_adapter_verification.json",
+    "WitnessedDifference.PointedRelation": "docs/wdp_pointed_relation_verification.json",
+    "WitnessedDifference.Probability": "docs/wdp_probability_verification.json",
+    "WitnessedDifference.ReconstructionClassification": "docs/wdp_reconstruction_classification_verification.json",
+    "WitnessedDifference.SemiringCoarseGraining": "docs/wdp_semiring_coarse_graining_verification.json",
+    "WitnessedDifference.Succession": "docs/wdp_succession_verification.json",
+    "WitnessedDifference.Symmetry": "docs/wdp_symmetry_verification.json",
+    "WitnessedDifference.WdpBatch6": "docs/wdp_batch6_verification.json",
+    "ProjectionObstruction.CAQD.Core": "docs/po_caqd_core_verification.json",
+    "ProjectionObstruction.CAQD.Duhamel": "docs/po_caqd_duhamel_verification.json",
+    "ProjectionObstruction.Curvature.CurvedDerivation": "docs/po_curvature_curved_derivation_verification.json",
+    "ProjectionObstruction.DualWitness.WeakDuality": "docs/po_dual_witness_weak_duality_verification.json",
+    "ProjectionObstruction.DualWitness.ZeroGap": "docs/po_dual_witness_zero_gap_verification.json",
+    "ProjectionObstruction.Factorization.AuthorizationBoundary": "docs/po_factorization_authorization_boundary_verification.json",
+    "ProjectionObstruction.Factorization.ProjectionFactor": "docs/po_factorization_projection_factor_verification.json",
+    "ProjectionObstruction.Factorization.ShortTimeJets": "docs/po_factorization_short_time_jets_verification.json",
+    "ProjectionObstruction.GaugeRigidity.CycleQuotient": "docs/po_gauge_rigidity_cycle_quotient_verification.json",
+    "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1": "docs/po_gauge_rigidity_discrete_coordinate_l1_verification.json",
+    "ProjectionObstruction.HigherCell.Theorem41_Idempotence": "docs/po_higher_cell_theorem41_idempotence_verification.json",
+    "ProjectionObstruction.OperatorNorm.SchattenOrthogonal": "docs/po_operator_norm_schatten_orthogonal_verification.json",
+    "ProjectionObstruction.Presheaf.PrimeTriadRouter": "docs/po_presheaf_prime_triad_router_verification.json",
+    "ProjectionObstruction.Presheaf.SheafContextuality": "docs/po_presheaf_sheaf_contextuality_verification.json",
+    "ProjectionObstruction.Presheaf.StrictCompletion": "docs/po_presheaf_strict_completion_verification.json",
 }
 
 
@@ -363,7 +561,7 @@ def verify_receipt(actual, expected, module):
     Explicit receipt regeneration acknowledges drift; it does not establish that
     a changed mathematical statement retains its former strength.
     """
-    source = "lean/" + module.replace(".", "/") + ".lean"
+    source = "lean4/" + module.replace(".", "/") + ".lean"
     for item in (actual, expected):
         if item.get("verified") is not True or item.get("source") != source:
             raise RuntimeError("Receipt module identity or verification status mismatch")
@@ -385,9 +583,29 @@ def verify_receipt(actual, expected, module):
         raise RuntimeError("Stored receipt mismatch: theorem names or dependency sets")
 
 
+def _theorem_full_names(source, prefix):
+    ns_stack = []
+    out = []
+    for line in source.splitlines():
+        m_ns = re.match(r"^namespace\s+([\w.]+)", line)
+        if m_ns:
+            ns_stack.append(m_ns.group(1))
+            continue
+        m_end = re.match(r"^end\s+([\w.]+)", line)
+        if m_end and ns_stack and ns_stack[-1] == m_end.group(1):
+            ns_stack.pop()
+            continue
+        m_thm = re.match(r"^theorem\s+([\w.]+)", line)
+        if m_thm:
+            name = m_thm.group(1)
+            full = ".".join(ns_stack + [name]) if ns_stack else (prefix + name)
+            out.append((name, full))
+    return out
+
+
 def check(module="PrimitiveDifference"):
     config = MODULES[module]
-    source_path = ROOT / "lean" / (module.replace(".", "/") + ".lean")
+    source_path = ROOT / "lean4" / (module.replace(".", "/") + ".lean")
     prefix = config["namespace"]
     allowed_axioms = config["allowed_axioms"]
     build = subprocess.run(["lake", "build", module], cwd=ROOT, capture_output=True,
@@ -396,7 +614,8 @@ def check(module="PrimitiveDifference"):
         raise RuntimeError(build.stdout + build.stderr)
     raw = source_path.read_bytes()
     source = raw.decode("utf-8")
-    names = re.findall(r"^theorem\s+([\w.]+)", source, re.M)
+    thm_pairs = _theorem_full_names(source, prefix)
+    names = [name for name, _ in thm_pairs]
     if not names or len(names) != len(set(names)):
         raise RuntimeError("Missing or duplicate theorem declarations")
     if re.search(r"^\s*(?:axiom|opaque)\s|\b(?:sorry|admit|native_decide)\b", source, re.M):
@@ -405,7 +624,7 @@ def check(module="PrimitiveDifference"):
                     for name in line.split())
     if imports != config["imports"]:
         raise RuntimeError("Unexpected direct imports: " + repr(imports))
-    census = source + "\n" + "\n".join("#print axioms " + prefix + name for name in names)
+    census = source + "\n" + "\n".join("#print axioms " + full_name for _, full_name in thm_pairs)
     (ROOT / ".lake").mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="omega-lean-", dir=ROOT / ".lake") as temporary:
         path = Path(temporary) / (module.replace(".", "_") + "Census.lean")
@@ -415,8 +634,8 @@ def check(module="PrimitiveDifference"):
     if result.returncode:
         raise RuntimeError(result.stdout + result.stderr)
     dependencies = {}
-    for name in names:
-        pattern = "'" + re.escape(prefix + name) + "' (does not depend on any axioms|depends on axioms: \\[([^\\]]*)\\])"
+    for name, full_name in thm_pairs:
+        pattern = "'" + re.escape(full_name) + "' (does not depend on any axioms|depends on axioms: \\[([^\\]]*)\\])"
         match = re.search(pattern, result.stdout)
         if not match:
             raise RuntimeError("Missing axiom report for " + name)
@@ -431,9 +650,10 @@ def check(module="PrimitiveDifference"):
     return {"verified": True, "source": source_path.relative_to(ROOT).as_posix(),
             "source_sha256": hashlib.sha256(raw).hexdigest(),
             "direct_imports": {
-                "lean/" + name.replace(".", "/") + ".lean": hashlib.sha256(
-                    (ROOT / "lean" / (name.replace(".", "/") + ".lean")).read_bytes()).hexdigest()
-                for name in config["imports"]},
+                "lean4/" + name.replace(".", "/") + ".lean": hashlib.sha256(
+                    (ROOT / "lean4" / (name.replace(".", "/") + ".lean")).read_bytes()).hexdigest()
+                for name in config["imports"]
+                if not name.startswith("Init")},
             "toolchain": toolchain,
             "lean_version": version, "theorems_checked": len(names),
             "allowed_axioms": sorted(allowed_axioms), "dependencies": dependencies,

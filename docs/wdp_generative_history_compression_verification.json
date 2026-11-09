@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/GenerativeHistoryCompression.lean",
+  "source": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
   "source_sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

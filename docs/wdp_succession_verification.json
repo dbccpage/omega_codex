@@ -1,0 +1,37 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Succession.lean",
+  "source_sha256": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "append_assoc": [],
+    "duration_append": [
+      "propext"
+    ],
+    "duration_potential": [],
+    "exact_duration_path_independent": [],
+    "constitutiveOrder_trans": [],
+    "constitutiveOrder_irrefl_of_m3": [],
+    "immediateSuccession_irrefl_of_m3": [],
+    "immediateSuccession_asymm_of_m3": [],
+    "constitutive_arrow_under_closed_witness_free_admission": [],
+    "chain_beta_succeeds_alpha": [],
+    "chain_gamma_succeeds_beta": [],
+    "chain_gamma_does_not_immediately_succeed_alpha": [],
+    "immediateSuccession_not_transitive_witness": [],
+    "chain_k11_rank_strictly_increases": [],
+    "chainPacket_m3": [],
+    "chain_alpha_constitutively_precedes_gamma": [],
+    "chain_constitutive_order_separates_immediate_succession": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

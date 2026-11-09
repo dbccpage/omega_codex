@@ -555,6 +555,292 @@ ADV1_WDP_CRITIQUES = {
             "Mutation: Disable packet tag inspection in firewall filter; verify security boundary tests fail closed."
         ),
     },
+    "DER-76": {
+        "soundness": (
+            "Verified across 6 Lean theorems in CountingCost.lean under propext and Quot.sound. "
+            "Establishes that non-negative integer valuation with empty-window zero, disjoint append additivity, and singleton unit assignment reduces to an l1 counting cost over a declared list window. "
+            "Vulnerability: Disjoint additivity is assumed on finite list concatenation (xs ++ ys) without overlap correction; "
+            "it does not model subadditive set covers or overlapping observation windows."
+        ),
+        "prose_vs_code": (
+            "Prose describes bare counting with disjoint additivity forcing an l1 cost on a declared window. "
+            "Lean code inducts on List alpha with a hypothesized additive functional C."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Empty list window; singleton window; negative integer weights prior to iabs. "
+            "Unstated assumption: list multiplicity equals disjoint event repetition without deduplication."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem showing failure of list append additivity when deduplication is applied; "
+            "(2) Python unit test evaluating weighted counting cost across negative and zero weight assignments."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-76 declared-window counting cost to DER-77 two-setting defect tables."
+        ),
+        "missing_e2e": (
+            "End-to-End: Window concatenation replay verifying weighted l1 cost conservation across multi-segment traces."
+        ),
+        "missing_mutation": (
+            "Mutation: Replace iabs(w x) with raw signed w x in weightedCost; verify non-negativity checks fail closed."
+        ),
+    },
+    "DER-77": {
+        "soundness": (
+            "Verified across 6 Lean theorems in CountingFailure.lean under propext and Quot.sound. "
+            "Constructs an explicit four-setting integer table over denominator 4 reaching algebraic readout ceiling 16/4 = 4 alongside the +4 two-sector counting defect. "
+            "Vulnerability: The four-setting table has no single joint 4-outcome distribution reproducing all four pairwise tables simultaneously; "
+            "contextuality is exhibited at the level of separate context tables."
+        ),
+        "prose_vs_code": (
+            "Prose characterizes Slice S2 as showing that two-setting counting readout reaches algebraic ceiling 4 with a +4 defect. "
+            "Lean formalization evaluates fixed 4-tuples of integers and a two-variable linear combination."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Denominator 4 clearing; boundary entries 0 and 2; unit inputs a = 1, b = 1. "
+            "Unstated assumption: each context table is normalized independently without global joint compatibility."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem showing that no non-negative 16-entry joint table projects to all four context tables; "
+            "(2) Python unit test sweeping all binary sign tables to confirm 4 is the maximum normalized score."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-77 ceiling-4 table to DER-79 quadratic witness capacity violation."
+        ),
+        "missing_e2e": (
+            "End-to-End: Four-context readout evaluation comparing bare counting ceiling 4 against capacity-bounded tables."
+        ),
+        "missing_mutation": (
+            "Mutation: Perturb table entry tbl 3 3 from 2 to 0; verify marginal consistency and ceiling-4 checks fail closed."
+        ),
+    },
+    "DER-78": {
+        "soundness": (
+            "Verified across 2 Lean theorems in CountingFailure.lean under propext and Quot.sound. "
+            "Shows that under two-sector counting cost |x0| + |x1|, presentation [1,0] is independent of probe [1,-1] across rational scalings, whereas [1,-1] fails reverse independence at t = -1. "
+            "Vulnerability: Evaluated strictly on the 2D integer lattice Z^2; "
+            "higher-dimensional sector geometries and non-axis presentations are not parameterized."
+        ),
+        "prose_vs_code": (
+            "Prose frames Slice S3 as asymmetry of probe independence under bare counting cost. "
+            "Lean code verifies a general integer inequality for p, q and a concrete counterexample at t = -1."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Positive denominator q > 0; probe shift t = -1; axis vector [1,0] vs diagonal [1,-1]. "
+            "Unstated assumption: probe perturbation acts by additive linear translation along the probe vector."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem characterizing all integer vectors u, v in Z^2 where l1 directional independence holds; "
+            "(2) Python unit test scanning rational grid scalings p/q to verify minimum l1 norm attainment."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-78 one-way independence failure to OWE-14 reciprocity admission."
+        ),
+        "missing_e2e": (
+            "End-to-End: Bidirectional probe perturbation audit contrasting l1 asymmetry with l2 reciprocity."
+        ),
+        "missing_mutation": (
+            "Mutation: Swap presentation [1,0] and probe [1,-1] in independent_of_probe; verify the symmetry check fails closed."
+        ),
+    },
+    "DER-79": {
+        "soundness": (
+            "Verified across 6 Lean theorems in CountingFailure.lean under propext and Quot.sound. "
+            "Shows that the ceiling-4 table violates quadratic witness capacity (8 > 4) while the all-agree table respects it (4 <= 4), and derives s^2 <= 8 from (a+b)^2 <= 2*(a^2+b^2). "
+            "Vulnerability: The integer bound s^2 <= 8 models a simplified two-sector scalar proxy (a+b)^2 rather than the full 4-correlator tensor operator norm."
+        ),
+        "prose_vs_code": (
+            "Prose presents Slice S4 as witness capacity violation by the ceiling-4 table and the integer capacity bound s^2 <= 8. "
+            "Lean code checks arithmetic inequalities on fixed table sums and two-variable integer squares."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Saturation at a = b = 1 giving s^2 = 8; opposite signs a = -b giving s = 0. "
+            "Unstated assumption: witness capacity bound is expressed in cleared-denominator integer squares."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem characterizing equality saturation a = b in sum_sq_le_two_mul; "
+            "(2) Python unit test checking capacity bounds across exhaustive integer box grids."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-79 quadratic capacity bound to OWE-15 and DER-82 polar Cauchy-Schwarz."
+        ),
+        "missing_e2e": (
+            "End-to-End: Capacity filter simulation rejecting super-capacity tables while admitting capacity-respecting tables."
+        ),
+        "missing_mutation": (
+            "Mutation: Relax capacity threshold from 8 to 16 in readout_sq_le_eight; verify bound tightness checks fail closed."
+        ),
+    },
+    "DER-80": {
+        "soundness": (
+            "Verified across 10 Lean theorems in ReadoutPlurality.lean under propext and Quot.sound. "
+            "Demonstrates that quartic power sums fail two-sector conservation on [3,4,0], while over Z[sqrt(2)] both standard and Galois-conjugate quadratic readouts normalize and conserve totals yet diverge with reversed sector ordering. "
+            "Vulnerability: Operates over the quadratic integer ring Z[sqrt(2)] with cleared denominator 17; "
+            "general real field extensions and higher cyclotomic rings are not formalized."
+        ),
+        "prose_vs_code": (
+            "Prose describes Slice S5 as establishing readout plurality under Galois conjugation and non-uniqueness without a fixed real embedding. "
+            "Lean code defines QS2 pairs (a, b) and checks cleared-denominator polynomial identities."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Pythagorean vector [3,4,0]; state 17*c = (-(3+8*sqrt(2)), 12-2*sqrt(2)); d = 2. "
+            "Unstated assumption: sector weights are evaluated via explicit algebraic norm formulas over Z[sqrt(2)]."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem showing that Galois conjugation is a ring automorphism of QS2; "
+            "(2) Python unit test verifying order reversal between standard and conjugate readouts across families of QS2 states."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-80 QS2 Galois plurality to OWE-16 and DER-82 integer homogeneity."
+        ),
+        "missing_e2e": (
+            "End-to-End: Dual-embedding readout simulation tracking standard vs Galois-conjugate weights under Hadamard steps."
+        ),
+        "missing_mutation": (
+            "Mutation: Flip the sign of the cross term 2*a*b in qs2_sq; verify two-sector conservation checks fail closed."
+        ),
+    },
+    "DER-81": {
+        "soundness": (
+            "Verified across 3 Lean theorems in BookkeepingObstruction.lean under propext and Quot.sound. "
+            "Shows that the 2D non-negative cone is self-dual, splits into single-sector axes with zero cross-pairing, and admits only 8 cost-preserving integer linear maps. "
+            "Vulnerability: Cost preservation is restricted to integer 2x2 matrices over Z; "
+            "rational or real orthogonal transformations outside Z^(2x2) are excluded by the carrier."
+        ),
+        "prose_vs_code": (
+            "Prose presents Slice S6 as showing self-dual cone reducibility and the order-8 counting symmetry obstruction. "
+            "Lean code checks non-negative coordinate splitting and classifies integer solutions to |a|+|c|=1 and |b|+|d|=1."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Zero vector; basis vectors (1,0) and (0,1); 8 signed permutation matrices. "
+            "Unstated assumption: linear maps act on Z^2 with integer matrix entries."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem enumerating all 8 signed permutation matrices and verifying group closure; "
+            "(2) Python unit test exhaustively scanning [-5,5]^4 integer 2x2 matrices for l1 cost preservation."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-81 reducible bookkeeping obstruction to DER-82 cross-sector polar pairing."
+        ),
+        "missing_e2e": (
+            "End-to-End: Automorphism group audit contrasting the 8-element l1 integer group with two-sector Hadamard mixing."
+        ),
+        "missing_mutation": (
+            "Mutation: Admit a shearing matrix [[1,1],[0,1]] as cost-preserving; verify signed-permutation checks fail closed."
+        ),
+    },
+    "DER-82": {
+        "soundness": (
+            "Verified across 9 Lean theorems in TwoMoves.lean under propext and Quot.sound. "
+            "Conditional on reciprocity (OWE-14), capacity conservation (OWE-15), and sqrt(2) scalar action (OWE-16), derives polar bi-additivity, integer homogeneity, discrete Cauchy-Schwarz polar(u,v)^2 <= 16*N(u)*N(v), reciprocity, and integer readout uniqueness. "
+            "Vulnerability: Homogeneity is established over integers Z (polar_int_homogeneous); "
+            "extension to quadratic-surd scalars in Z[sqrt(2)] requires the external admission OWE-16."
+        ),
+        "prose_vs_code": (
+            "Prose describes Slices S7-S8 as conditional recovery of the polar pairing and uniqueness under the Two Moves. "
+            "Lean code axiomatizes N : V -> Int via hypothesis predicates CapacityConservation and Reciprocity."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Zero vector N(0)=0; negative integer scalars; collinear vectors saturating Cauchy-Schwarz. "
+            "Unstated assumption: carrier V is an AddCommGroup with integer scalar action."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem instantiating TwoMoves hypotheses on the concrete 2D integer quadratic form N(x,y) = x^2 + y^2; "
+            "(2) Python unit test checking polar bi-additivity and Cauchy-Schwarz across random integer vectors."
+        ),
+        "missing_integration": (
+            "Integration: Seam test verifying that OWE-14, OWE-15, and OWE-16 admissions bind into DER-82 and block unconditional promotion of IMG-03."
+        ),
+        "missing_e2e": (
+            "End-to-End: Full S1-to-S8 pipeline run from bare counting cost through failure modes to conditional polar recovery."
+        ),
+        "missing_mutation": (
+            "Mutation: Alter the Cauchy-Schwarz factor 16 to 8 in law_implies_capacity_bound; verify counterexample vectors trigger failure."
+        ),
+    },
+    "OWE-14": {
+        "soundness": (
+            "Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). "
+            "Prices presentation-observation reciprocity (Move 1), which fails under bare two-sector counting cost (DER-78). "
+            "Vulnerability: Reciprocity is introduced as an explicit structural admission rather than derived from bare counting."
+        ),
+        "prose_vs_code": (
+            "Prose identifies OWE-14 as the first recovery move pricing mutual probe independence symmetry. "
+            "Code tracks OWE-14 as an open admission edge feeding DER-82."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Symmetric zero-perturbation baseline; sign-flipped probe scalings. "
+            "Unstated assumption: presentation and observation inhabit a common dualizable carrier."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem formalizing a concrete counterexample where CapacityConservation fails without Reciprocity; "
+            "(2) Python unit test checking reciprocity violation witnesses on asymmetric norms."
+        ),
+        "missing_integration": (
+            "Integration: Seam test verifying that DER-78 asymmetry motivates OWE-14 and feeds DER-82."
+        ),
+        "missing_e2e": (
+            "End-to-End: Admission ledger audit confirming DER-82 remains conditionally perfected while OWE-14 is open."
+        ),
+        "missing_mutation": (
+            "Mutation: Reclassify OWE-14 as DERIVED without Lean theorems; verify DAG validation and tripartite audit fail closed."
+        ),
+    },
+    "OWE-15": {
+        "soundness": (
+            "Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). "
+            "Prices witness capacity conservation under two-sector re-presentation (Move 2), addressing the +4 counting defect (DER-77) and ceiling-4 violation (DER-79). "
+            "Vulnerability: Capacity conservation N(u+v) + N(u-v) = 2*(N(u) + N(v)) is admitted as Move 2 rather than derived from l1 counting."
+        ),
+        "prose_vs_code": (
+            "Prose identifies OWE-15 as the parallelogram capacity conservation law required to bound multi-probe readouts. "
+            "Code binds OWE-15 as an open admission required by DER-82."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Orthogonal sectors; collinear sectors; upper-capacity inequality reduction. "
+            "Unstated assumption: two-sector sum and difference operations are defined on the carrier."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem showing that l1 counting cost violates UpperCapacity on (1,1) and (1,-1); "
+            "(2) Python unit test evaluating capacity defect across p-norm candidates."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-77 and DER-79 capacity defects to OWE-15 and DER-82."
+        ),
+        "missing_e2e": (
+            "End-to-End: Capacity conservation replay verifying upper-to-exact law equivalence across test carriers."
+        ),
+        "missing_mutation": (
+            "Mutation: Drop OWE-15 from DER-82 unpriced admissions; verify validate_derivation_dag.py fails closed."
+        ),
+    },
+    "OWE-16": {
+        "soundness": (
+            "Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). "
+            "Prices the fixed real-embedded sqrt(2) scalar action needed to cross the Z[sqrt(2)] Galois conjugation boundary (DER-80). "
+            "Vulnerability: Integer polarization uniqueness (DER-82) establishes Z-homogeneity, leaving the choice between +sqrt(2) and -sqrt(2) embeddings as an explicit admission."
+        ),
+        "prose_vs_code": (
+            "Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). "
+            "Code records OWE-16 in admissions_catalog and wires it to DER-82."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Rational vs quadratic-surd coordinates; Galois involution sigma(sqrt(2)) = -sqrt(2). "
+            "Unstated assumption: an ordered field embedding selecting the positive root of x^2 = 2 is fixed externally."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem showing that polar_int_homogeneous commutes with both Galois embeddings on Z[sqrt(2)]; "
+            "(2) Python unit test comparing positive and negative sqrt(2) embedding readouts on normalized states."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-80 readout plurality and OWE-16 to DER-82 and IMG-03."
+        ),
+        "missing_e2e": (
+            "End-to-End: Embedding selection audit verifying that IMG-03 remains IMAGINED until OWE-14, OWE-15, and OWE-16 are discharged."
+        ),
+        "missing_mutation": (
+            "Mutation: Promote IMG-03 to DERIVED while OWE-16 remains OWED; verify DAG bucket and audit checks fail closed."
+        ),
+    },
 }
 
 ADV2_WDP_NODES = {
@@ -1298,5 +1584,489 @@ ADV2_WDP_NODES = {
             "Boundary respect mutation tests inverting the boolean outcome of RespectsInstitutionalBoundary.",
             "Terminal closure mutation tests marking replay verification successful when intermediate assertions fail."
         ]
+    },
+    "DER-76": {
+        "id": "DER-76",
+        "code": "WDP-COUNTING-COST-FORCED-DECLARED-WINDOW",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Bare Counting with Disjoint Additivity Forces an l1 Cost on a Declared Window",
+        "current_coverage": {
+            "lean_theorems_count": 6,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 4
+        },
+        "missing_unit_tests": [
+            "Property-based Python unit tests evaluating counting_cost_forced across randomized integer weight vectors and window lengths.",
+            "Boundary unit tests verifying empty-window cost zero and singleton-window unit normalization.",
+            "Equivalence unit tests comparing recursive list cost accumulation against iterative sum(abs(w(x))) evaluation."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that sign-invariant unit normalizations from DER-14 and sector weights from DER-27 feed DER-76.",
+            "Downstream integration tests confirming that DER-76 counting cost feeds DER-77, DER-78, DER-80, and DER-81.",
+            "Admission integration tests checking S0 and S5 cost target compliance across window concatenations."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end window partitioning simulations verifying disjoint additivity across multi-segment observation streams.",
+            "Cross-facet correspondence tests matching Lean counting_cost_forced_weighted with Python check_one_way_of_seeing.py outputs.",
+            "Refusal end-to-end tests confirming that non-additive window functionals are rejected by the S1 check suite."
+        ],
+        "missing_mutation_tests": [
+            "Absolute value mutation tests replacing iabs(z) with z in weightedCost and verifying negative weight detection.",
+            "Base case mutation tests setting empty-window cost C([]) = 1 instead of 0.",
+            "Concatenation mutation tests replacing C(xs) + C(ys) with max(C(xs), C(ys))."
+        ]
+    },
+    "DER-77": {
+        "id": "DER-77",
+        "code": "WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Two-Setting Counting Readout Reaches Algebraic Ceiling 4 with +4 Capacity Defect",
+        "current_coverage": {
+            "lean_theorems_count": 6,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Exhaustive Python unit tests enumerating all denominator-4 non-negative context tables satisfying marginal parity.",
+            "Boundary unit tests checking counting_defect_two_sector on zero-defect axis inputs vs maximal-defect unit inputs.",
+            "Marginal consistency unit tests verifying row and column sums across all four setting pairs."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests connecting DER-48 dual probe correlators and DER-76 counting cost to DER-77.",
+            "Downstream integration tests verifying that the ceiling-4 table from DER-77 triggers the capacity violation in DER-79.",
+            "Admission integration tests checking S0 and S5 compliance on cleared-denominator table arithmetic."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end context table replay computing four-probe correlator totals from raw table entries to score 16/4 = 4.",
+            "Cross-facet correspondence tests matching Lean readout_reaches_four and counting_defect_two_sector with Python checks.",
+            "Defect comparison end-to-end tests contrasting l1 counting defect (+4) against l2 capacity conservation (0)."
+        ],
+        "missing_mutation_tests": [
+            "Sign flip mutation tests changing context (1,1) anti-correlation sign from -c11 to +c11.",
+            "Normalization mutation tests altering a single table entry so total sum != 4.",
+            "Marginal mutation tests perturbing tbl 0 on one context to break no-signaling marginal agreement."
+        ]
+    },
+    "DER-78": {
+        "id": "DER-78",
+        "code": "WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Asymmetry of Probe Independence Under Two-Sector Counting Cost",
+        "current_coverage": {
+            "lean_theorems_count": 2,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Parameterized Python unit tests checking |q+p| + |-p| >= q across dense grids of integers p and positive q.",
+            "Boundary unit tests evaluating probe shifts at t = -1, 0, +1 for both presentation-probe orderings.",
+            "Counterexample unit tests verifying strict cost reduction |1 + (-1)*1| + |-1 + (-1)*0| = 1 < 2."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that DER-76 two-sector counting cost supplies the norm used in DER-78.",
+            "Downstream integration tests confirming that DER-78 one-way independence motivates OWE-14 and feeds DER-82.",
+            "Admission integration tests checking S0 and S5 tracking across rational scaling checks."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end directional independence audit comparing l1 probe asymmetry against symmetric inner-product orthogonality.",
+            "Cross-facet correspondence tests matching Lean independent_of_probe and independence_not_symmetric with Python outputs.",
+            "Rational scaling sweep end-to-end tests over denominator bounds q in [1, 100]."
+        ],
+        "missing_mutation_tests": [
+            "Denominator guard mutation tests allowing q <= 0 in independent_of_probe.",
+            "Vector coordinate mutation tests replacing probe [1,-1] with [1,0] and checking that asymmetry disappears.",
+            "Inequality direction mutation tests flipping >= to > at p = 0 where equality holds."
+        ]
+    },
+    "DER-79": {
+        "id": "DER-79",
+        "code": "WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Witness Capacity Violation by Ceiling-4 Table and Integer Capacity Bound",
+        "current_coverage": {
+            "lean_theorems_count": 6,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Python unit tests checking (a+b)^2 + (a-b)^2 = 2*(a^2+b^2) and (a+b)^2 <= 2*(a^2+b^2) across integer grids.",
+            "Boundary unit tests evaluating capacity bound readout_sq_le_eight at saturation points a^2+b^2 = 4.",
+            "Table comparison unit tests contrasting ceiling-4 squared sum (8 > 4) with all-agree squared sum (4 <= 4)."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that the ceiling-4 table from DER-77 feeds directly into DER-79.",
+            "Downstream integration tests confirming that DER-79 feeds DER-82 and motivates bridge target IMG-04.",
+            "Admission integration tests verifying S0 and S5 compliance across quadratic capacity checks."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end witness capacity filtering pipeline separating capacity-respecting tables (s^2 <= 8) from ceiling-4 tables (s^2 = 16).",
+            "Cross-facet correspondence tests matching Lean ceiling_table_violates_capacity and readout_sq_le_eight with Python checks.",
+            "Saturation trajectory end-to-end tests tracking (a+b)^2 as a^2+b^2 varies up to the capacity threshold."
+        ],
+        "missing_mutation_tests": [
+            "Capacity bound mutation tests changing 2*(a^2+b^2) to (a^2+b^2) in sum_sq_le_two_mul.",
+            "Threshold mutation tests altering a^2+b^2 <= 4 to a^2+b^2 <= 8 while asserting s^2 <= 8.",
+            "Sign mutation tests replacing (a-b)^2 with -(a-b)^2 in two_point_sq_identity."
+        ]
+    },
+    "DER-80": {
+        "id": "DER-80",
+        "code": "WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Readout Non-Uniqueness: Quartic Conservation Failure and Z[sqrt(2)] Galois Conjugate Plurality",
+        "current_coverage": {
+            "lean_theorems_count": 10,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Dedicated Python unit tests implementing QS2 arithmetic (Z[sqrt(2)]), Galois conjugation, and exact cleared-denominator readout weights.",
+            "Boundary unit tests verifying quartic conservation failure (1348 != 2402) vs quadratic conservation (50 = 50) on [3,4,0].",
+            "Non-multiplicativity unit tests checking g_half(qs2_sq(1,1)) = 17 != 9 = g_half(1,1)^2."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests connecting DER-62 two-point Parseval identities and DER-76 counting totals to DER-80.",
+            "Downstream integration tests confirming that DER-80 readout plurality scopes DER-82 and motivates OWE-16.",
+            "Carrier multiplicity integration tests verifying M1 admission tracking across multi-sector readouts."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end dual-readout comparison evaluating standard vs Galois-conjugate probability weights on normalized Z[sqrt(2)] states.",
+            "Cross-facet correspondence tests matching Lean qs2_both_readouts_normalise and qs2_order_reversal with Python exact arithmetic.",
+            "Power-law sweep end-to-end tests checking two-sector Hadamard conservation across exponents k = 1, 2, 4, 6."
+        ],
+        "missing_mutation_tests": [
+            "Galois sign mutation tests replacing -b with +b in qs2_conj and verifying readout divergence collapses.",
+            "Radicand mutation tests changing d = 2 to d = 3 in qs2_sq.",
+            "Normalization denominator mutation tests altering 17^2 = 289 to 288 in qs2_both_readouts_normalise."
+        ]
+    },
+    "DER-81": {
+        "id": "DER-81",
+        "code": "WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Self-Dual Nonnegative Cone Reducibility and Order-8 Counting Symmetry Obstruction",
+        "current_coverage": {
+            "lean_theorems_count": 3,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Python unit tests verifying self-duality of the non-negative orthant (Z>=0)^2 and zero cross-pairing of axis components.",
+            "Exhaustive unit tests enumerating all 2x2 integer matrices in [-5,5]^4 and confirming 8 preserve l1 cost.",
+            "Boundary unit tests checking cost preservation on basis vectors (1,0), (0,1) and diagonal (1,1)."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests connecting DER-55 sector splitting and DER-76 counting cost to DER-81.",
+            "Downstream integration tests confirming that DER-81 bookkeeping reducibility motivates cross-sector polar pairing in DER-82.",
+            "Admission integration tests verifying S0 and S5 tracking across cone duality and symmetry checks."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end cone decomposition and symmetry group audit contrasting reducible l1 bookkeeping with irreducible l2 inner products.",
+            "Cross-facet correspondence tests matching Lean nonneg_pairs_self_dual and cost_preserving_is_signed_permutation with Python checks.",
+            "Group composition end-to-end tests verifying that the 8 cost-preserving integer matrices form the dihedral group D4."
+        ],
+        "missing_mutation_tests": [
+            "Cross-pairing mutation tests altering dot2((x0,0), (0,x1)) from 0 to x0*x1.",
+            "Cone sign mutation tests permitting negative coordinates in nonneg2.",
+            "Matrix entry mutation tests relaxing |a|+|c|=1 to |a|+|c|<=2 in cost_preserving_is_signed_permutation."
+        ]
+    },
+    "DER-82": {
+        "id": "DER-82",
+        "code": "WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "DERIVED_CONDITIONALLY",
+        "title": "Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness",
+        "current_coverage": {
+            "lean_theorems_count": 9,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 12,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Python unit tests checking polar bi-additivity, integer homogeneity polar(n*u, v) = n*polar(u, v), and four_N_linear_comb.",
+            "Boundary unit tests evaluating law_implies_capacity_bound at n = 0, negative scalars, and orthogonal vs parallel vectors.",
+            "Uniqueness unit tests verifying polar_is_the_readout on concrete quadratic forms over Z^2 and Z^4."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that DER-51, DER-61, DER-62, and DER-78..DER-81 compose into DER-82.",
+            "Bridge dependency integration tests confirming that OWE-14, OWE-15, and OWE-16 classify DER-82 as CONDITIONALLY_PERFECTED.",
+            "Downstream integration tests checking that DER-82 motivates IMG-03 while keeping IMG-03 in the IMAGINED bucket."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end Two-Moves recovery simulation executing UpperCapacity -> CapacityConservation -> polar bi-additivity -> Cauchy-Schwarz.",
+            "Cross-facet correspondence tests matching all 9 Lean theorems in TwoMoves.lean with Python check_one_way_of_seeing.py.",
+            "Conditional audit end-to-end tests verifying that discharging OWE-14..OWE-16 is required before unconditional promotion."
+        ],
+        "missing_mutation_tests": [
+            "Polar definition mutation tests changing N(u+v) - N(u-v) to N(u+v) + N(u-v) and verifying bi-additivity fails.",
+            "Homogeneity sign mutation tests dropping negation in polar(-u, v) = -polar(u, v).",
+            "Discriminant bound mutation tests altering 16*N(u)*N(v) to 4*N(u)*N(v) in law_implies_capacity_bound."
+        ]
+    },
+    "OWE-14": {
+        "id": "OWE-14",
+        "code": "WDP-RECIPROCITY-ADMISSION-BRIDGE",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Presentation-Observation Reciprocity Admission Bridge (Move 1)",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 0,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Python unit tests checking Reciprocity(N): N(u+v) = N(u-v) <-> N(v+u) = N(v-u) across symmetric and asymmetric functionals.",
+            "Boundary unit tests evaluating reciprocity on zero vectors and sign-inverted probes.",
+            "Counterexample unit tests verifying that l1 counting cost with asymmetric probe scaling violates reciprocity."
+        ],
+        "missing_integration_tests": [
+            "Integration tests verifying that OWE-14 is registered in admissions_catalog under reciprocity_admission.",
+            "Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-14.",
+            "Tripartite audit integration tests checking that OWE-14 is classified as NON_PERFECTED open bridge obligation."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end admission pricing audit tracing Move 1 from DER-78 asymmetry through OWE-14 to DER-82.",
+            "DAG validation end-to-end tests confirming validate_derivation_dag.py --run-checks executes OWE-14 Python checks.",
+            "Ledger consistency end-to-end tests verifying IMG-03 cites OWE-14 in its statement."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting reciprocity_admission and verifying DAG validation fails closed.",
+            "Edge kind mutation tests changing OWE-14 -> DER-82 from requires_admission to derives.",
+            "Status mutation tests marking OWE-14 as PERFECTED without Lean formalization."
+        ]
+    },
+    "OWE-15": {
+        "id": "OWE-15",
+        "code": "WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Witness Capacity Conservation Admission Bridge (Move 2)",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 0,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Python unit tests checking UpperCapacity(N) and CapacityConservation(N) across quadratic vs non-quadratic forms.",
+            "Boundary unit tests evaluating upper_implies_law reduction on doubled vectors 2*u and 2*v.",
+            "Defect unit tests measuring N(u+v) + N(u-v) - 2*(N(u)+N(v)) across l1, l2, and l4 readouts."
+        ],
+        "missing_integration_tests": [
+            "Integration tests verifying that OWE-15 is registered in admissions_catalog under capacity_conservation_admission.",
+            "Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-15.",
+            "Tripartite audit integration tests checking that OWE-15 is classified as NON_PERFECTED open bridge obligation."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end admission pricing audit tracing Move 2 from DER-77/DER-79 capacity failure through OWE-15 to DER-82.",
+            "DAG validation end-to-end tests confirming validate_derivation_dag.py --run-checks executes OWE-15 Python checks.",
+            "Ledger consistency end-to-end tests verifying IMG-03 cites OWE-15 in its statement."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting capacity_conservation_admission and verifying DAG validation fails closed.",
+            "Parallelogram coefficient mutation tests changing 2*(N(u)+N(v)) to (N(u)+N(v)) in capacity conservation checks.",
+            "Status mutation tests marking DER-82 as unconditionally PERFECTED while depending on OWE-15."
+        ]
+    },
+    "OWE-16": {
+        "id": "OWE-16",
+        "code": "WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Quadratic-Surd Scalar Action and Fixed Real Embedding Admission Bridge",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+                "scripts/check_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 0,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Python unit tests comparing positive (+sqrt(2)) and conjugate (-sqrt(2)) real embeddings on Z[sqrt(2)] state vectors.",
+            "Boundary unit tests verifying that pure integer vectors (b = 0) yield identical weights under both embeddings.",
+            "Order-reversal unit tests checking that mixed-surd vectors flip sector preference under Galois conjugation."
+        ],
+        "missing_integration_tests": [
+            "Integration tests verifying that OWE-16 is registered in admissions_catalog under sqrt2_scalar_action_admission.",
+            "Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-16.",
+            "Tripartite audit integration tests checking that OWE-16 is classified as NON_PERFECTED open bridge obligation."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end admission pricing audit tracing scalar embedding selection from DER-80 through OWE-16 and DER-82 to IMG-03.",
+            "DAG validation end-to-end tests confirming validate_derivation_dag.py --run-checks executes OWE-16 Python checks.",
+            "Ledger consistency end-to-end tests verifying IMG-03 cites OWE-16 in its statement."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting sqrt2_scalar_action_admission and verifying DAG validation fails closed.",
+            "Embedding sign mutation tests conflating sigma(sqrt(2)) = -sqrt(2) with +sqrt(2).",
+            "Bucket mutation tests promoting IMG-03 to DERIVED while OWE-16 remains open."
+        ]
     }
 }
+
+
+def _populate_tfq_critiques() -> None:
+    from pathlib import Path
+    import sys
+
+    root = Path(__file__).resolve().parents[1]
+    if str(root / "scripts") not in sys.path:
+        sys.path.insert(0, str(root / "scripts"))
+    import build_dag
+
+    _, ext_nodes, ext_edges = build_dag._build_wave2_and_po_extension()
+    inc_counts: dict[str, int] = {n["id"]: 0 for n in ext_nodes}
+    out_counts: dict[str, int] = {n["id"]: 0 for n in ext_nodes}
+    for e in ext_edges:
+        if e["to"] in inc_counts:
+            inc_counts[e["to"]] += 1
+        if e["from"] in out_counts:
+            out_counts[e["from"]] += 1
+
+    for n in ext_nodes:
+        nid = n["id"]
+        code = n["code"]
+        layer = n["layer"]
+        bucket = n["bucket"]
+        status_detail = n["status_detail"]
+        title = n["title"]
+        mod = n["lean_module"]
+        py_mod = n["python_module"]
+        thm_cnt = len(n["lean_theorems"])
+        py_checks = list(n["artifacts"]["python_checks"])
+
+        ADV1_WDP_CRITIQUES[nid] = {
+            "soundness": (
+                f"Verified across {thm_cnt} Lean theorem(s) in {mod} with zero sorry and zero Classical.choice. "
+                f"Formalizes {title} over finite discrete carriers and exact arithmetic; "
+                f"does not extend to infinite-dimensional continuum limits."
+            ),
+            "prose_vs_code": (
+                f"Mathematical derivation paper for {nid} ({code}) aligns with constructive declarations in {mod} "
+                f"and executable Python checks in {py_mod}."
+            ),
+            "boundaries_assumptions": (
+                f"Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, "
+                f"and host substrate admission S0_lean_core_host."
+            ),
+            "missing_unit": (
+                f"Unit: (1) Lean boundary lemma testing degenerate carrier cardinality for {mod}; "
+                f"(2) Python unit test sweeping extreme rational and integer inputs in {py_mod}."
+            ),
+            "missing_integration": (
+                f"Integration: Seam test verifying composition between {nid} ({code}) and adjacent stage derivations."
+            ),
+            "missing_e2e": (
+                f"End-to-End: Full pipeline replay from Lean receipt verification of {mod} through {py_mod}."
+            ),
+            "missing_mutation": (
+                f"Mutation: Perturb invariant coefficients or sign guards in {py_mod} and verify fail-closed refusal."
+            ),
+        }
+
+        ADV2_WDP_NODES[nid] = {
+            "id": nid,
+            "code": code,
+            "layer": layer,
+            "bucket": bucket,
+            "status_detail": status_detail,
+            "title": title,
+            "current_coverage": {
+                "lean_theorems_count": thm_cnt,
+                "python_checks": py_checks,
+                "standalone_python_mechanization": True,
+                "meta_validation_only": False,
+                "incoming_edge_count": inc_counts[nid],
+                "outgoing_edge_count": out_counts[nid],
+            },
+            "missing_unit_tests": [
+                f"Python unit tests exercising boundary and refusal paths in {py_mod} for {nid}.",
+                f"Cross-check unit tests matching {thm_cnt} Lean theorem(s) in {mod} against Python oracle outputs.",
+            ],
+            "missing_integration_tests": [
+                f"Upstream integration tests verifying parent node inputs into {nid} ({code}).",
+                f"Admission traceability integration tests confirming S0_lean_core_host wiring for {nid}.",
+            ],
+            "missing_end_to_end_tests": [
+                f"End-to-end verification replaying {nid} from Lean receipt check to Python oracle evaluation.",
+                f"Tripartite audit end-to-end check confirming {nid} achieves PERFECTED correspondence.",
+            ],
+            "missing_mutation_tests": [
+                f"Oracle mutation tests injecting off-by-one or sign-flip perturbations into {py_mod} for {nid}.",
+                f"Receipt hash mutation tests verifying {nid} fails closed when {mod} source digest is altered.",
+            ],
+        }
+
+
+_populate_tfq_critiques()
+

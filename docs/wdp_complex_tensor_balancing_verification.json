@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/ComplexTensorBalancing.lean",
+  "source": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
   "source_sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",
