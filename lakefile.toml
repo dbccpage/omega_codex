@@ -9,7 +9,8 @@ defaultTargets = [
   "RetentionAndRefusal",
   "LocalGlobalObstruction",
   "InternalMetatheory",
-  "ProfilePreorderAndGenerator"
+  "ProfilePreorderAndGenerator",
+  "OccurrenceLadder"
 ]
 
 [[lean_lib]]
@@ -49,6 +50,10 @@ name = "ProfilePreorderAndGenerator"
 srcDir = "lean"
 
 # Explicit scoped target; the shared DAG/default build is maintained separately.
+[[lean_lib]]
+name = "OccurrenceLadder"
+srcDir = "lean"
+
 [[lean_lib]]
 name = "WitnessedDifference"
 srcDir = "lean"

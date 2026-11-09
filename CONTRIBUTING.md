@@ -105,6 +105,20 @@ The checker has a module-specific axiom policy: only `propext` for the two previ
 
 The next step is the three-way adversarial review of the coarsest-identification theorem and four-case classification. Completing this slice does not authorize torsor implementation or a continuation engine.
 
+## Occurrence ladder slice
+
+Requested by the user on 2026-11-09 as one bounded Genesis/PreWitness
+reconciliation with the read-only 19L57G1 `lean4/Derivation` sources at
+`45bb09864f9b52ed5ecf66e977ca81f0ed623de7`. See
+[docs/occurrence_ladder.md](docs/occurrence_ladder.md). It adds
+`lean/OccurrenceLadder.lean` (imports PrimitiveDifference and
+TorsorAndOperations; axioms within `propext`, `Quot.sound`), its receipt, and a
+statement-mutation test. Run `lake build OccurrenceLadder`,
+`python scripts/check_primitive_difference.py --module OccurrenceLadder --verify-receipt`
+and, with `OMEGA_TEST_LEAN_MUTATIONS=1`,
+`python -m unittest discover -s tests -p test_occurrence_ladder_mutations.py -v`.
+It does not authorize the deferred slices listed in that document.
+
 ## Reviewed receipt gate
 
 CI now uses `--verify-receipt` for each module. This compares current source/import

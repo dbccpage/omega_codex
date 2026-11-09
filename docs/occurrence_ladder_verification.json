@@ -1,0 +1,93 @@
+{
+  "verified": true,
+  "source": "lean/OccurrenceLadder.lean",
+  "source_sha256": "add88315baf72896ed7bae4a3bd965ca995dace49b5b996c2ba17567c637091a",
+  "direct_imports": {
+    "lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 46,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "irrefl_iff_witnessed_by_id": [],
+    "witnessed_implies_irrefl": [],
+    "constant_readout_witnesses_nothing": [],
+    "irrefl_iff_possibly_witnessed": [],
+    "no_readout_uniform_criterion": [],
+    "registerable_iff_ne": [],
+    "pair_separation_factors_through_some_bit": [
+      "propext"
+    ],
+    "triangle_needs_three": [
+      "propext"
+    ],
+    "bit_cuts_incomparable": [
+      "propext"
+    ],
+    "bit_register_on_prop_gives_wem": [
+      "propext"
+    ],
+    "apart_irrefl": [],
+    "apart_symm": [],
+    "oriented_not_a_readout": [],
+    "gap_not_a_readout": [
+      "propext"
+    ],
+    "apart_isApart_of_ne_dec": [],
+    "apart_isApart_of_decEq": [],
+    "located_dec": [],
+    "apart_isApart_of_located": [],
+    "prop_ne_cotrans_iff_wem": [
+      "propext"
+    ],
+    "id_readout_on_prop_isApart_iff_wem": [
+      "propext"
+    ],
+    "bit_register_on_prop_gives_isApart": [
+      "propext"
+    ],
+    "W_irrefl": [],
+    "W_witnessed_by_Q": [],
+    "W_is_truncation": [],
+    "ne_statable_without_events": [],
+    "possible_not_witnessed": [],
+    "occurred_not_witnessed": [],
+    "occurred_witnessed": [],
+    "self_event_not_a_difference": [],
+    "multiplicity_invisible_event": [],
+    "orientation_lost_in_readout": [],
+    "forgotten_not_decodable": [],
+    "occurrence_not_decodable_from_W_Q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invariant_run_of_allowed": [],
+    "invariant_run": [],
+    "proj_preserved_run": [],
+    "witnessed_iff_W": [],
+    "readout_only_run_records_nothing": [],
+    "record_accepted": [
+      "propext"
+    ],
+    "reread_same_inert": [],
+    "log_mem_persists": [],
+    "repetition_new_record_same_witness": [
+      "propext"
+    ],
+    "witness_retained_under_reread_iff": [],
+    "record_persists_witness_lost": [
+      "propext"
+    ],
+    "guarded_run_retains_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absorbing_stable_retains_nothing": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
