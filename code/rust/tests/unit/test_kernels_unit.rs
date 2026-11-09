@@ -101,6 +101,12 @@ fn test_exact_rat_256bit_comparison_and_overflow_guards() {
     assert!(ExactRat::new(i128::MIN, 1).is_err());
     assert!(ExactRat::new(1, i128::MIN).is_err());
     assert!(m.checked_add(ExactRat::one()).is_err());
+    let min_int = ExactRat::from_int(i128::MIN);
+    assert!(min_int.checked_add(ExactRat::one()).is_err());
+    assert!(min_int.checked_sub(ExactRat::one()).is_err());
+    assert!(min_int.checked_mul(ExactRat::one()).is_err());
+    assert!(min_int.checked_div(ExactRat::one()).is_err());
+    assert!(min_int.checked_abs().is_err());
 
     let overflow_trace = [
         LedgerEvent::InscribeMark(1),

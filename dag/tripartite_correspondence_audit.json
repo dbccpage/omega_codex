@@ -22573,10 +22573,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_wave2_and_po.py"
+            "scripts/check_wave2_and_po.py",
+            "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -23047,10 +23048,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_wave2_and_po.py"
+            "scripts/check_wave2_and_po.py",
+            "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -23513,10 +23515,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "scripts/check_wave2_and_po.py"
+            "scripts/check_wave2_and_po.py",
+            "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",

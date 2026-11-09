@@ -14,7 +14,11 @@ from wdp.genesis_and_sn import (
     first_separation_cost_floor,
     realify_2x2,
     verify_identity_is_index_not_profile,
+    verify_mirror_non_identification,
+    verify_primitive_difference_laws,
     verify_sn_postnikov_refusal,
+    verify_torsor_and_operations,
+    verify_zero_equivalence_quotient,
 )
 
 
@@ -100,4 +104,23 @@ def test_verify_genesis_record_seed_baseline():
     assert summary["verified"] is True
     assert summary["answers"] == 25
     assert summary["conversations"] == 9
+
+
+def test_primitive_difference_torsor_mirror_and_zero_equivalence():
+    """Verify DER-01..05 and DER-29 difference, torsor, mirror, and zero-equivalence laws."""
+    res_pd = verify_primitive_difference_laws()
+    assert res_pd["all_laws_hold"] is True
+
+    res_tor = verify_torsor_and_operations()
+    assert res_tor["torsor_verified"] is True
+
+    res_mir = verify_mirror_non_identification()
+    assert res_mir["non_identified"] is True
+    assert res_mir["two_torsion_obstruction"] is True
+
+    res_ze = verify_zero_equivalence_quotient()
+    assert res_ze["reflexive_ok"] is True
+    assert res_ze["symmetric_ok"] is True
+    assert res_ze["distinct_quotient_classes"] == 2
+
 

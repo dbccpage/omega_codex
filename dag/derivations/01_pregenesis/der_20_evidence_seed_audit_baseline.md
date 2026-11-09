@@ -35,15 +35,15 @@ The historical Genesis seed audit record in evidence/seed_audit_2026-11-01/ is p
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
-- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `NONE`.
+- **Carrier Domain**: Finite historical archive manifest entries and SHA-256 cryptographic digests in `migration_inventory.json` and `SHA256SUMS`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `NONE` (`NONE (Python-verified historical seed hash-manifest baseline)`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `scripts/verify_genesis_record.py`.
+Check the cryptographic hash-manifest baseline in `scripts/verify_genesis_record.py` against `migration_inventory.json` and `SHA256SUMS`.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `NONE` (`0` checked declaration(s)) and the executable checks in `scripts/verify_genesis_record.py` within the declared finite discrete model.
+- **What it supports**: The archive manifest integrity checks in `scripts/verify_genesis_record.py` across the 25 historical seed answers and 9 conversations.
 - **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
+- **Narrowest defensible claim**: In the Python manifest verification harness (`scripts/verify_genesis_record.py`) and matching unit test suite (`code/python/tests/unit/test_genesis_and_sn_unit.py`), all recorded seed archive SHA-256 digests match `migration_inventory.json`.
 - **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`.
 
 ---
@@ -56,7 +56,7 @@ Establish and check the invariant declarations in `NONE` (`NONE (Python-verified
 - **Verification Receipt**: `migration_inventory.json`
 
 ### 2.2 Primary Declarations & Theorems
-- None (`lean_module: null` in `dag/derivation_dag.json`; classified as `NON_PERFECTED` in `docs/tripartite_correspondence_audit.json`).
+- None (`lean_module: null` in `dag/derivation_dag.json`; classified as `NON_PERFECTED` in `dag/tripartite_correspondence_audit.json`).
 
 ### 2.3 Axiom Audit & Proof Tactics
 Node `DER-20` is a Python-verified historical archive hash-manifest baseline without a Lean 4 formalization (`lean_module: null` in `dag/derivation_dag.json`). Integrity is checked by `scripts/verify_genesis_record.py` against `migration_inventory.json` and `SHA256SUMS`.
@@ -80,7 +80,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `NONE` for which the target invariant fails in `scripts/verify_genesis_record.py`, or by a receipt hash mismatch in `migration_inventory.json`.
+This baseline would be falsified by any SHA-256 digest mismatch or missing seed archive entry reported by `scripts/verify_genesis_record.py` against `migration_inventory.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

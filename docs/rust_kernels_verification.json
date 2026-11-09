@@ -6,8 +6,8 @@
   "release_tests_passed": true,
   "file_sha256": {
     "code/rust/Cargo.toml": "71402b88b96baa87d73d8b12077be0ec8802fc37375942eec6111fa248da62bd",
-    "code/rust/src/lib.rs": "662732474aa11b2565a366d172a9e74d14bec51dd7e746432fff93e8e1f2aaad",
-    "code/rust/tests/unit/test_kernels_unit.rs": "acc9cda57afb23bafd234825b376c8880f2edaab5c850f3e1749861d4b8b6c02",
+    "code/rust/src/lib.rs": "f53d3c80dc1b74dc4ab051e41f21c7600bbe2a8998b17be648b14baa187cde8f",
+    "code/rust/tests/unit/test_kernels_unit.rs": "3ef50972f5bdac413d68686090bbb31e723c3244f79b347bccf0909466ec7c04",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "23dd7b7bc9a3ac68b89db087e36e10736133caf4cddc47e87973e83dcb5c0079",
     "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs": "149465ed7666d168505b5e8a68e3918a595365c28ba6b829579add7c58c4e1ba",
     "code/rust/tests/mutation/test_adversarial_mutations.rs": "ae06725fc85877b4e4f36896f20953d794dd940ba8f657a3ad639b29f2306da7"

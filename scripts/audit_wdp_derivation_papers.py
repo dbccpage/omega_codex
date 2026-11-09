@@ -80,10 +80,6 @@ DECL_REGEX = re.compile(
 ALLOWED_WDP_CORE_MODULES = {
     "WitnessedDifference.Core",
     "WitnessedDifference.Difference",
-    "PrimitiveDifference",
-    "MirrorNonIdentification",
-    "ZeroEquivalence",
-    "TorsorAndOperations",
 }
 
 DISALLOWED_PO_CORE_NODES = {

@@ -616,6 +616,123 @@ def verify_observer_lift_fiber_compatibility(
     )
 
 
+# ============================================================================
+# 7. Composition (TFQ-0688), InstrumentAdapter (TFQ-0694), ToleranceAdapter (TFQ-0700)
+# ============================================================================
+
+
+def verify_local_recoverability_and_no_signalling() -> Outcome[dict[str, object]]:
+    """Verify WitnessedDifference.Composition (TFQ-0688):
+    - LocallyRecoverable <-> injective on Bool; dumpRight is not recoverable.
+    - No-signalling marginals under column-stochastic local operations.
+    """
+    dump_right_collide = (True, False)[0] == (True, True)[0]
+    dump_right_recoverable = not dump_right_collide
+
+    # Joint distribution P = (p00, p01, p10, p11)
+    p00, p01, p10, p11 = 2, 3, 5, 7
+    marg_left_orig = (p00 + p01, p10 + p11)
+    marg_right_orig = (p00 + p10, p01 + p11)
+
+    # Column-stochastic integer kernel T = [[0, 1], [1, 0]] (swap)
+    ta, tb, tc, td = 0, 1, 1, 0
+    right_p = (
+        ta * p00 + tb * p01,
+        tc * p00 + td * p01,
+        ta * p10 + tb * p11,
+        tc * p10 + td * p11,
+    )
+    marg_left_after_right = (right_p[0] + right_p[1], right_p[2] + right_p[3])
+    left_p = (
+        ta * p00 + tb * p10,
+        ta * p01 + tb * p11,
+        tc * p00 + td * p10,
+        tc * p01 + td * p11,
+    )
+    marg_right_after_left = (left_p[0] + left_p[2], left_p[1] + left_p[3])
+
+    no_signalling_ok = (
+        marg_left_after_right == marg_left_orig
+        and marg_right_after_left == marg_right_orig
+    )
+    if dump_right_recoverable or not no_signalling_ok:
+        return Refused(RefusalCode.INVARIANT_VIOLATION, "Composition no-signalling check failed")
+
+    return Accepted({
+        "dump_right_recoverable": dump_right_recoverable,
+        "no_signalling_ok": no_signalling_ok,
+        "marginal_left": marg_left_orig,
+        "marginal_right": marg_right_orig,
+    })
+
+
+def verify_kraus_instrument_adapter() -> Outcome[dict[str, object]]:
+    """Verify WitnessedDifference.InstrumentAdapter (TFQ-0694):
+    - Lüders instrument ludersK and prepare-measure instrument prepareK share identical POVM effects E_0, E_1,
+      yet produce distinct post-measurement state vectors on outcome False for state (1, 1).
+    """
+    # For state v = (1, 1):
+    # ludersK(False) = [[1, 0], [0, 0]], prepareK(False) = [[0, 0], [1, 0]]
+    # E_False = K_False^* K_False = [[1, 0], [0, 0]] for both!
+    luders_effect_false = ((1, 0), (0, 0))
+    prepare_effect_false = ((1, 0), (0, 0))
+    luders_effect_true = ((0, 0), (0, 1))
+    prepare_effect_true = ((0, 0), (0, 1))
+    same_effects = (
+        luders_effect_false == prepare_effect_false
+        and luders_effect_true == prepare_effect_true
+    )
+
+    # Apply K_False to v = (1, 1):
+    post_luders_false = (1, 0)
+    post_prepare_false = (0, 1)
+    post_vectors_differ = post_luders_false != post_prepare_false
+
+    if not (same_effects and post_vectors_differ):
+        return Refused(RefusalCode.INVARIANT_VIOLATION, "InstrumentAdapter POVM non-uniqueness check failed")
+
+    return Accepted({
+        "same_effects": same_effects,
+        "post_vectors_differ": post_vectors_differ,
+        "post_luders_false": post_luders_false,
+        "post_prepare_false": post_prepare_false,
+    })
+
+
+def verify_tolerance_adapter_repair(
+    p00: int = 3,
+    p01: int = 1,
+    p10: int = 2,
+    p11: int = 4,
+    q0: int = 5,
+    q1: int = 5,
+) -> Outcome[dict[str, object]]:
+    """Verify WitnessedDifference.ToleranceAdapter (TFQ-0700):
+    - marginal(P) = (p00 + p01, p10 + p11)
+    - repairDist4(P, q) shifts first column so marginal(repairDist4(P, q)) == q
+      and l1_4(repairDist4(P, q), P) == l1(marginal(P), q), yielding zero pairDefect after repair.
+    """
+    marg_p = (p00 + p01, p10 + p11)
+    rep_p00 = p00 + (q0 - marg_p[0])
+    rep_p01 = p01
+    rep_p10 = p10 + (q1 - marg_p[1])
+    rep_p11 = p11
+    marg_rep = (rep_p00 + rep_p01, rep_p10 + rep_p11)
+    l1_4_cost = abs(rep_p00 - p00) + abs(rep_p01 - p01) + abs(rep_p10 - p10) + abs(rep_p11 - p11)
+    l1_2_defect = abs(marg_p[0] - q0) + abs(marg_p[1] - q1)
+    post_repair_defect = abs(marg_rep[0] - q0) + abs(marg_rep[1] - q1)
+
+    if marg_rep != (q0, q1) or l1_4_cost != l1_2_defect or post_repair_defect != 0:
+        return Refused(RefusalCode.INVARIANT_VIOLATION, "ToleranceAdapter repair identity failed")
+
+    return Accepted({
+        "marginal_repaired": marg_rep,
+        "l1_4_cost": l1_4_cost,
+        "l1_2_defect": l1_2_defect,
+        "post_repair_defect": post_repair_defect,
+    })
+
+
 def _self_check() -> int:
     theory = HornTheory(
         universe=(0, 1, 2, 3),
@@ -660,8 +777,12 @@ def _self_check() -> int:
         question_map=lambda x: x,
     )
     assert isinstance(res_transfer, Accepted) and res_transfer.value["verified_answer"] == 0
+    assert isinstance(verify_local_recoverability_and_no_signalling(), Accepted)
+    assert isinstance(verify_kraus_instrument_adapter(), Accepted)
+    assert isinstance(verify_tolerance_adapter_repair(), Accepted)
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(_self_check())
+

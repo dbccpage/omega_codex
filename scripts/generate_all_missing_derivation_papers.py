@@ -117,29 +117,29 @@ def slugify(text: str) -> str:
 # Explicit domain bindings for Lean modules referenced by DER-01..DER-86
 DER_LEAN_MODULE_BINDINGS: dict[str, tuple[str, str, str, str, str]] = {
     "PrimitiveDifference": (
-        "code/python/src/wdp/core.py",
-        "code/python/tests/unit/test_core_unit.py",
+        "code/python/src/wdp/genesis_and_sn.py",
+        "code/python/tests/unit/test_genesis_and_sn_unit.py",
         "code/python/tests/integration/test_lean_receipt_replay.py",
         "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
         "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py",
     ),
     "TorsorAndOperations": (
-        "code/python/src/wdp/core.py",
-        "code/python/tests/unit/test_core_unit.py",
+        "code/python/src/wdp/genesis_and_sn.py",
+        "code/python/tests/unit/test_genesis_and_sn_unit.py",
         "code/python/tests/integration/test_lean_receipt_replay.py",
         "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
         "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py",
     ),
     "MirrorNonIdentification": (
-        "code/python/src/wdp/core.py",
-        "code/python/tests/unit/test_core_unit.py",
+        "code/python/src/wdp/genesis_and_sn.py",
+        "code/python/tests/unit/test_genesis_and_sn_unit.py",
         "code/python/tests/integration/test_lean_receipt_replay.py",
         "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
         "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py",
     ),
     "ZeroEquivalence": (
-        "code/python/src/wdp/core.py",
-        "code/python/tests/unit/test_core_unit.py",
+        "code/python/src/wdp/genesis_and_sn.py",
+        "code/python/tests/unit/test_genesis_and_sn_unit.py",
         "code/python/tests/integration/test_lean_receipt_replay.py",
         "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py",
         "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py",
@@ -686,8 +686,8 @@ NEW_24_SPECS = [
         "composition-local-recoverability-and-witness-non-transitivity",
         "06_wdp",
         "WitnessedDifference.Composition",
-        "code/python/src/wdp/chapters/ch04_cochains_quotients.py",
-        "code/python/tests/unit/test_canonical_chapters_01_to_05_unit.py",
+        "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+        "code/python/tests/unit/test_standalone_calculi_unit.py",
         "code/python/tests/integration/test_lean_receipt_replay.py",
         "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
         "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
@@ -764,8 +764,8 @@ NEW_24_SPECS = [
         "instrument-adapter-quadratic-variation-and-calibration-bounds",
         "06_wdp",
         "WitnessedDifference.InstrumentAdapter",
-        "code/python/src/wdp/chapters/ch13_measurement_extension.py",
-        "code/python/tests/unit/test_canonical_chapters_12_to_17_unit.py",
+        "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+        "code/python/tests/unit/test_standalone_calculi_unit.py",
         "code/python/tests/integration/test_lean_receipt_replay.py",
         "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
         "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
@@ -842,8 +842,8 @@ NEW_24_SPECS = [
         "tolerance-adapter-pseudometric-laws-and-non-transitivity",
         "06_wdp",
         "WitnessedDifference.ToleranceAdapter",
-        "code/python/src/wdp/chapters/ch13_measurement_extension.py",
-        "code/python/tests/unit/test_canonical_chapters_12_to_17_unit.py",
+        "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py",
+        "code/python/tests/unit/test_standalone_calculi_unit.py",
         "code/python/tests/integration/test_lean_receipt_replay.py",
         "code/python/tests/e2e/test_tier4_real_world_scenarios.py",
         "code/python/tests/mutation/test_adversarial_boundary_mutations.py",
@@ -913,12 +913,17 @@ def render_paper(
         thms_block = "lean_theorems: []"
         lean_rel = "NONE (Python-verified historical seed hash-manifest baseline)"
         rec_rel = "migration_inventory.json"
-        thm_bullets = "- None (`lean_module: null` in `dag/derivation_dag.json`; classified as `NON_PERFECTED` in `docs/tripartite_correspondence_audit.json`)."
+        thm_bullets = "- None (`lean_module: null` in `dag/derivation_dag.json`; classified as `NON_PERFECTED` in `dag/tripartite_correspondence_audit.json`)."
         axiom_section = (
             "Node `DER-20` is a Python-verified historical archive hash-manifest baseline "
             "without a Lean 4 formalization (`lean_module: null` in `dag/derivation_dag.json`). "
             "Integrity is checked by `scripts/verify_genesis_record.py` against `migration_inventory.json` and `SHA256SUMS`."
         )
+        carrier_domain = "Finite historical archive manifest entries and SHA-256 cryptographic digests in `migration_inventory.json` and `SHA256SUMS`."
+        governing_obligation = f"Check the cryptographic hash-manifest baseline in `{python_oracle}` against `migration_inventory.json` and `SHA256SUMS`."
+        supports_claim = f"The archive manifest integrity checks in `{python_oracle}` across the 25 historical seed answers and 9 conversations."
+        narrow_claim = f"In the Python manifest verification harness (`{python_oracle}`) and matching unit test suite (`{unit_test}`), all recorded seed archive SHA-256 digests match `migration_inventory.json`."
+        falsification_boundary = f"This baseline would be falsified by any SHA-256 digest mismatch or missing seed archive entry reported by `{python_oracle}` against `{rec_rel}`."
     else:
         thms_yaml = "\n".join(f'  - "{t}"' for t in lean_theorems)
         thms_block = f"lean_theorems:\n{thms_yaml}"
@@ -930,6 +935,11 @@ def render_paper(
             f"and audited via `#print axioms`. The allowed axiom footprint is restricted to "
             f"`propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`."
         )
+        carrier_domain = f"Finite discrete types and exact integer or rational arithmetic over declared structures in `{lean_module}`."
+        governing_obligation = f"Establish and check the invariant declarations in `{lean_module}` (`{lean_rel}`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `{python_oracle}`."
+        supports_claim = f"The formal properties established by `{lean_module}` (`{len(lean_theorems)}` checked declaration(s)) and the executable checks in `{python_oracle}` within the declared finite discrete model."
+        narrow_claim = "In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations."
+        falsification_boundary = f"This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `{lean_module}` for which the target invariant fails in `{python_oracle}`, or by a receipt hash mismatch in `{rec_rel}`."
 
     body = f"""---
 id: "{nid}"
@@ -966,15 +976,15 @@ This derivation manuscript specifies the formal mathematical structure, construc
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: {adm_str}
-- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `{lean_module}`.
+- **Carrier Domain**: {carrier_domain}
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `{lean_module}` (`{lean_rel}`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `{python_oracle}`.
+{governing_obligation}
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `{lean_module}` (`{len(lean_theorems)}` checked declaration(s)) and the executable checks in `{python_oracle}` within the declared finite discrete model.
+- **What it supports**: {supports_claim}
 - **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
+- **Narrowest defensible claim**: {narrow_claim}
 - **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `{mutation_test}`.
 
 ---
@@ -1011,7 +1021,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `{lean_module}` for which the target invariant fails in `{python_oracle}`, or by a receipt hash mismatch in `{rec_rel}`.
+{falsification_boundary}
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

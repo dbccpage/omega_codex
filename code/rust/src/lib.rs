@@ -110,6 +110,9 @@ impl ExactRat {
         if self.den <= 0 || other.den <= 0 {
             return Err("non-positive denominator refused");
         }
+        if self.num == i128::MIN || other.num == i128::MIN || self.den == i128::MIN || other.den == i128::MIN {
+            return Err("i128::MIN overflow refused");
+        }
         let g = gcd_i128(self.den, other.den);
         let d1 = self.den / g;
         let d2 = other.den / g;
@@ -123,6 +126,9 @@ impl ExactRat {
     pub fn checked_sub(self, other: Self) -> Result<Self, &'static str> {
         if self.den <= 0 || other.den <= 0 {
             return Err("non-positive denominator refused");
+        }
+        if self.num == i128::MIN || other.num == i128::MIN || self.den == i128::MIN || other.den == i128::MIN {
+            return Err("i128::MIN overflow refused");
         }
         let g = gcd_i128(self.den, other.den);
         let d1 = self.den / g;
@@ -138,7 +144,7 @@ impl ExactRat {
         if self.den <= 0 || other.den <= 0 {
             return Err("non-positive denominator refused");
         }
-        if self.num == i128::MIN || other.num == i128::MIN {
+        if self.num == i128::MIN || other.num == i128::MIN || self.den == i128::MIN || other.den == i128::MIN {
             return Err("i128::MIN overflow refused");
         }
         let g1 = gcd_i128(self.num, other.den);
@@ -156,7 +162,7 @@ impl ExactRat {
         if other.num == 0 {
             return Err("division by zero rational refused");
         }
-        if other.num == i128::MIN || other.den == i128::MIN {
+        if self.num == i128::MIN || other.num == i128::MIN || self.den == i128::MIN || other.den == i128::MIN {
             return Err("i128::MIN overflow refused");
         }
         let inv = Self::new(other.den, other.num)?;

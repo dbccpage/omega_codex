@@ -21,6 +21,11 @@ from wdp.standalone_calculi import (
     verify_payload_digest,
     audit_lean_axiom_file,
 )
+from wdp.standalone_calculi.prime_triad_router import (
+    RelativeStatus,
+    route_relative_status,
+    verify_relative_status_routing,
+)
 from wdp.standalone_calculi.witnessed_reasoning import (
     HornRule,
     HornTheory,
@@ -52,6 +57,9 @@ from wdp.standalone_calculi.witnessed_reasoning import (
     compose_relational_update,
     verify_coordinate_retention_vs_overwrite,
     verify_observer_lift_fiber_compatibility,
+    verify_local_recoverability_and_no_signalling,
+    verify_kraus_instrument_adapter,
+    verify_tolerance_adapter_repair,
 )
 
 
@@ -432,6 +440,58 @@ def test_verify_lean_receipt_json_rejects_fabricated_proofs_and_authority_launde
     assert not res_exec.is_ok
     assert res_exec.code == RefusalCode.SCOPE_VIOLATION
 
+    # 5. Block-comment token boundary: theorem/- comment -/hidden must be parsed as theorem hidden
+    comment_lean = tmp_path / "CommentBound.lean"
+    comment_lean.write_text(
+        "namespace Fake\ntheorem ok : True := trivial\ntheorem/- inline -/hidden : True := trivial\nend Fake\n",
+        encoding="utf-8",
+    )
+    comment_sha = hashlib.sha256(comment_lean.read_bytes()).hexdigest()
+    comment_rec = tmp_path / "comment_bound_receipt.json"
+    comment_rec.write_text(
+        json.dumps({
+            "verified": True,
+            "source": "CommentBound.lean",
+            "source_sha256": comment_sha,
+            "theorems_checked": 1,
+            "allowed_axioms": ["propext"],
+            "dependencies": {"Fake.ok": []},
+        }),
+        encoding="utf-8",
+    )
+    res_comment = verify_lean_receipt_json(comment_rec, repo_root=tmp_path)
+    assert not res_comment.is_ok
+    assert res_comment.code == RefusalCode.CERTIFICATE_MISMATCH
+
+    # 6. Direct import containing forbidden axiom -> Refused
+    lean4_dir = tmp_path / "lean4" / "FakePkg"
+    lean4_dir.mkdir(parents=True, exist_ok=True)
+    imp_lean = lean4_dir / "BadImport.lean"
+    imp_lean.write_text("namespace FakePkg\naxiom secretAxiom : False\nend FakePkg\n", encoding="utf-8")
+    imp_sha = hashlib.sha256(imp_lean.read_bytes()).hexdigest()
+    top_lean = lean4_dir / "TopMod.lean"
+    top_lean.write_text(
+        "import FakePkg.BadImport\nnamespace FakePkg\ntheorem topThm : True := trivial\nend FakePkg\n",
+        encoding="utf-8",
+    )
+    top_sha = hashlib.sha256(top_lean.read_bytes()).hexdigest()
+    imp_rec = tmp_path / "bad_import_receipt.json"
+    imp_rec.write_text(
+        json.dumps({
+            "verified": True,
+            "source": "lean4/FakePkg/TopMod.lean",
+            "source_sha256": top_sha,
+            "direct_imports": {"lean4/FakePkg/BadImport.lean": imp_sha},
+            "theorems_checked": 1,
+            "allowed_axioms": ["propext"],
+            "dependencies": {"FakePkg.topThm": []},
+        }),
+        encoding="utf-8",
+    )
+    res_imp = verify_lean_receipt_json(imp_rec, repo_root=tmp_path)
+    assert not res_imp.is_ok
+    assert res_imp.code == RefusalCode.SCOPE_VIOLATION
+
 
 def test_witnessed_reasoning_horn_closure_trace_and_collision():
     """Verify WitnessedReasoning (TFQ-0702) Horn closure, trace checker, and report collision."""
@@ -561,5 +621,30 @@ def test_genesis_incidence_rejection_reuse_relation_and_transfer_laws():
     assert res_abstain.value["compatible_states"] == (0, 1)
     assert res_abstain.value["verified_answer"] is None
     assert res_abstain.value["abstain_required"] is True
+
+
+def test_composition_instrument_routing_and_tolerance_adapters():
+    """Verify Composition (TFQ-0688), InstrumentAdapter (TFQ-0694), Routing (TFQ-0698), and ToleranceAdapter (TFQ-0700)."""
+    res_comp = verify_local_recoverability_and_no_signalling()
+    assert res_comp.is_ok
+    assert res_comp.value["dump_right_recoverable"] is False
+    assert res_comp.value["no_signalling_ok"] is True
+
+    res_inst = verify_kraus_instrument_adapter()
+    assert res_inst.is_ok
+    assert res_inst.value["same_effects"] is True
+    assert res_inst.value["post_vectors_differ"] is True
+
+    res_tol = verify_tolerance_adapter_repair()
+    assert res_tol.is_ok
+    assert res_tol.value["post_repair_defect"] == 0
+    assert res_tol.value["l1_4_cost"] == res_tol.value["l1_2_defect"]
+
+    res_route = verify_relative_status_routing()
+    assert res_route.is_ok
+    assert res_route.value["outside_profile_ne_refuted"] is True
+    assert route_relative_status(False, True, True) == RelativeStatus.OUTSIDE_PROFILE
+    assert route_relative_status(True, True, False) == RelativeStatus.REFUTED
+
 
 

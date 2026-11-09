@@ -54,10 +54,14 @@ def _strip_lean_comments(text: str) -> str:
             continue
         if block_depth > 0 and text[i : i + 2] == "-/":
             block_depth -= 1
+            if block_depth == 0:
+                out.append(" ")
             i += 2
             continue
         if block_depth == 0:
             out.append(text[i])
+        elif text[i] == "\n":
+            out.append("\n")
         i += 1
     return "".join(out)
 
@@ -153,9 +157,21 @@ def _is_canonical_reviewed_receipt(
     return True
 
 
+def _find_elan_tool(tool_name: str) -> str | None:
+    found = shutil.which(tool_name)
+    if found:
+        return found
+    elan_bin_dir = Path.home() / ".elan" / "bin"
+    for suffix in (".exe", ""):
+        cand = elan_bin_dir / f"{tool_name}{suffix}"
+        if cand.is_file():
+            return str(cand)
+    return None
+
+
 @functools.lru_cache(maxsize=1)
 def _resolve_lean_executable() -> str | None:
-    elan_bin = shutil.which("elan")
+    elan_bin = _find_elan_tool("elan")
     if elan_bin:
         try:
             res = subprocess.run(
@@ -173,7 +189,7 @@ def _resolve_lean_executable() -> str | None:
                     return str(cand)
         except Exception:
             pass
-    lean_bin = shutil.which("lean")
+    lean_bin = _find_elan_tool("lean")
     if lean_bin:
         return lean_bin
     return None
@@ -211,7 +227,7 @@ def _run_lean_kernel_census(
         except Exception as err:
             return False, f"Failed to execute Lean 4 kernel: {err}", {}
     else:
-        lake_exe = shutil.which("lake")
+        lake_exe = _find_elan_tool("lake")
         if lake_exe is None or not _CANONICAL_REPO_ROOT.is_dir():
             return False, "Lake executable unavailable on host for module with imports", {}
         lake_dir = _CANONICAL_REPO_ROOT / ".lake"
@@ -364,6 +380,13 @@ def _verify_source_bound_lean_receipt(
             return Refused(
                 RefusalCode.CERTIFICATE_MISMATCH,
                 f"Direct import SHA-256 mismatch for {imp_rel}: expected {imp_sha}, got {actual_imp_sha}",
+            )
+        imp_clean = _strip_lean_comments(imp_path.read_text(encoding="utf-8"))
+        imp_forbidden = _FORBIDDEN_LEAN_SOURCE_RE.search(imp_clean)
+        if imp_forbidden:
+            return Refused(
+                RefusalCode.SCOPE_VIOLATION,
+                f"Direct import Lean source contains forbidden token '{imp_forbidden.group(0).strip()}': {imp_rel}",
             )
 
     thm_pairs = _extract_theorem_pairs(clean_source)

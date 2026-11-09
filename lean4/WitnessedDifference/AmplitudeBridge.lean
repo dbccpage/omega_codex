@@ -595,32 +595,65 @@ instance : Add RatQ := ⟨add⟩
 def eqRatQ (a b : RatQ) : Prop := a.num * b.den = b.num * a.den
 def one : RatQ := ⟨1, 1, by decide⟩
 def half : RatQ := ⟨1, 2, by decide⟩
-theorem half_add_half : eqRatQ (half + half) one := rfl
+
+instance setoid : Setoid RatQ where
+  r := eqRatQ
+  iseqv := ⟨
+    fun _ => rfl,
+    fun h => h.symm,
+    fun {a b c} hab hbc => by
+      dsimp [eqRatQ] at *
+      apply int_eq_of_pos_mul_eq b.den_pos
+      calc (a.num * c.den) * b.den
+        _ = (a.num * b.den) * c.den := by int_ring
+        _ = (b.num * a.den) * c.den := by rw [hab]
+        _ = (b.num * c.den) * a.den := by int_ring
+        _ = (c.num * b.den) * a.den := by rw [hbc]
+        _ = (c.num * a.den) * b.den := by int_ring
+  ⟩
 end RatQ
+
+abbrev RatQuot := Quotient RatQ.setoid
+
+namespace RatQuot
+def mk (q : RatQ) : RatQuot := Quotient.mk RatQ.setoid q
+def add (x y : RatQuot) : RatQuot :=
+  Quotient.liftOn₂ x y (fun a b => mk (RatQ.add a b)) (fun a₁ b₁ a₂ b₂ ha hb =>
+    Quotient.sound (by
+      dsimp [RatQ.eqRatQ, RatQ.add] at *
+      calc (a₁.num * b₁.den + b₁.num * a₁.den) * (a₂.den * b₂.den)
+        _ = (a₁.num * a₂.den) * (b₁.den * b₂.den) + (b₁.num * b₂.den) * (a₁.den * a₂.den) := by int_ring
+        _ = (a₂.num * a₁.den) * (b₁.den * b₂.den) + (b₂.num * b₁.den) * (a₁.den * a₂.den) := by rw [ha, hb]
+        _ = (a₂.num * b₂.den + b₂.num * a₂.den) * (a₁.den * b₁.den) := by int_ring))
+instance : Add RatQuot := ⟨add⟩
+def one : RatQuot := mk RatQ.one
+def half : RatQuot := mk RatQ.half
+instance : OfNat RatQuot 1 := ⟨one⟩
+theorem half_add_half : half + half = (1 : RatQuot) := Quotient.sound rfl
+end RatQuot
 
 /-- No homomorphism `φ : (ℚ, +) → unitary ℚ(i)` sends `1` to `phaseU = (3 + 4i)/5`. -/
 theorem no_rational_exponentiation :
-    ¬ ∃ (φ : RatQ → G),
-      (∀ q1 q2, RatQ.eqRatQ q1 q2 → eqRat (φ q1) (φ q2)) ∧
-      (∀ q1 q2, eqRat (φ (q1 + q2)) (φ q1 * φ q2)) ∧
-      (∀ q, isPhase (φ q)) ∧
-      eqRat (φ RatQ.one) phaseU := by
-  rintro ⟨φ, hcong, hhom, hphase, h1⟩
+    ¬ ∃ (φ : RatQuot → G),
+      (∀ q1 q2 : RatQuot, eqRat (φ (q1 + q2)) (φ q1 * φ q2)) ∧
+      (∀ q : RatQuot, isPhase (φ q)) ∧
+      eqRat (φ 1) phaseU := by
+  rintro ⟨φ, hhom, hphase, h1⟩
   apply phaseU_no_square_root
-  refine ⟨φ RatQ.half, hphase RatQ.half, ?_⟩
-  have hmul := eqRat_symm (hhom RatQ.half RatQ.half)
-  have hsum := hcong (RatQ.half + RatQ.half) RatQ.one RatQ.half_add_half
-  exact eqRat_trans hmul (eqRat_trans hsum h1)
+  refine ⟨φ RatQuot.half, hphase RatQuot.half, ?_⟩
+  have hmul := eqRat_symm (hhom RatQuot.half RatQuot.half)
+  rw [RatQuot.half_add_half] at hmul
+  exact eqRat_trans hmul h1
 
 theorem exponentiation_obstruction :
     (¬ ∃ w : G, isPhase w ∧ eqRat (w * w) phaseU) ∧
-    (¬ ∃ (φ : RatQ → G),
-      (∀ q1 q2, RatQ.eqRatQ q1 q2 → eqRat (φ q1) (φ q2)) ∧
-      (∀ q1 q2, eqRat (φ (q1 + q2)) (φ q1 * φ q2)) ∧
-      (∀ q, isPhase (φ q)) ∧
-      eqRat (φ RatQ.one) phaseU) ∧
+    (¬ ∃ (φ : RatQuot → G),
+      (∀ q1 q2 : RatQuot, eqRat (φ (q1 + q2)) (φ q1 * φ q2)) ∧
+      (∀ q : RatQuot, isPhase (φ q)) ∧
+      eqRat (φ 1) phaseU) ∧
     (∀ m n : Int, eqRat (zpow phaseU (m + n)) (zpow phaseU m * zpow phaseU n)) ∧
     (∀ n : Int, n ≠ 0 → ¬ eqRat (zpow phaseU n) 1) :=
   ⟨phaseU_no_square_root, no_rational_exponentiation, zpow_phaseU_add, phaseU_zpow_ne_one⟩
 
 end WitnessedDifference.AmplitudeBridge
+

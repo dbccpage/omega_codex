@@ -187,3 +187,76 @@ def carrier_cut_genesis_witness() -> dict[str, object]:
         "admissible_irreflexive_cut_cost_floor": cost_floor,
         "inert_seed_requires_external_supply": inert_seed_cost < cost_floor,
     }
+
+
+def verify_primitive_difference_laws(elements: Sequence[int] = (0, 1, 2, 3)) -> dict[str, object]:
+    """Verify PrimitiveDifference laws (DER-01, DER-03): self-nullity, inversion, and Chasles law."""
+    vals = [require_int(x, "element") for x in elements]
+    self_zero_ok = all((x - x) == 0 for x in vals)
+    swap_inv_ok = all((x - y) == -(y - x) for x in vals for y in vals)
+    chasles_ok = all(((x - y) + (y - z)) == (x - z) for x in vals for y in vals for z in vals)
+    return {
+        "self_zero_ok": self_zero_ok,
+        "swap_inv_ok": swap_inv_ok,
+        "chasles_ok": chasles_ok,
+        "all_laws_hold": self_zero_ok and swap_inv_ok and chasles_ok,
+    }
+
+
+def verify_torsor_and_operations(elements: Sequence[int] = (-2, -1, 0, 1, 2)) -> dict[str, object]:
+    """Verify TorsorAndOperations (DER-02, DER-04): gauge invariance of difference and unique torsor translation."""
+    vals = [require_int(x, "element") for x in elements]
+    gauge_shifts = (-3, 0, 5)
+    gauge_invariant = all(
+        ((x + g) - (y + g)) == (x - y)
+        for g in gauge_shifts
+        for x in vals
+        for y in vals
+    )
+    unique_translation = all(
+        ((y - x) + x) == y and ((x + d) - x) == d
+        for x in vals
+        for y in vals
+        for d in (-2, 0, 3)
+    )
+    return {
+        "gauge_invariant": gauge_invariant,
+        "unique_translation": unique_translation,
+        "torsor_verified": gauge_invariant and unique_translation,
+    }
+
+
+def verify_mirror_non_identification() -> dict[str, object]:
+    """Verify MirrorNonIdentification (DER-05): non-2-torsion orientation witness d != -d."""
+    witness_d = 1
+    mirror_d = -witness_d
+    non_identified = witness_d != mirror_d
+    two_torsion_obstruction = (witness_d + witness_d) != 0
+    return {
+        "witness_d": witness_d,
+        "mirror_d": mirror_d,
+        "non_identified": non_identified,
+        "two_torsion_obstruction": two_torsion_obstruction,
+    }
+
+
+def verify_zero_equivalence_quotient(
+    pairs: Sequence[tuple[int, int]] = ((1, 1), (2, 5), (4, 7), (3, 3)),
+) -> dict[str, object]:
+    """Verify ZeroEquivalence (DER-29): zero-difference quotient equivalence classes."""
+    diffs = [b - a for a, b in pairs]
+    zero_equivalent_indices = [
+        (i, j)
+        for i in range(len(diffs))
+        for j in range(len(diffs))
+        if (diffs[i] - diffs[j]) == 0
+    ]
+    reflexive_ok = all((i, i) in zero_equivalent_indices for i in range(len(diffs)))
+    symmetric_ok = all((j, i) in zero_equivalent_indices for (i, j) in zero_equivalent_indices)
+    return {
+        "differences": tuple(diffs),
+        "distinct_quotient_classes": len(set(diffs)),
+        "reflexive_ok": reflexive_ok,
+        "symmetric_ok": symmetric_ok,
+    }
+
