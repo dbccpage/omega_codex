@@ -119,3 +119,52 @@ def test_horizon_compression_and_collision():
     assert res_coll.is_ok
     assert res_coll.value.collided is True
     assert res_coll.value.t_boundary == 5
+
+
+def test_causal_poset_incomparability_reflexivity():
+    """Bug 3C: An element is never incomparable to itself (e <= e)."""
+    sys_poset = CausalSwapSystem(
+        events=("e1", "e2"),
+        precedences=(("e1", "e2"),),
+    )
+    assert sys_poset.is_incomparable("e1", "e1") is False
+    assert sys_poset.is_incomparable("e2", "e2") is False
+
+
+def test_causal_poset_incomparability_transitivity():
+    """Bug 3A & 3B: Transitive precedence chains e1 < e2 < e3 < e4 must be comparable."""
+    sys_chain = CausalSwapSystem(
+        events=("e1", "e2", "e3", "e4"),
+        precedences=(("e1", "e2"), ("e2", "e3"), ("e3", "e4")),
+    )
+    # Direct edges
+    assert sys_chain.is_incomparable("e1", "e2") is False
+    assert sys_chain.is_incomparable("e2", "e3") is False
+    # Transitive leaps
+    assert sys_chain.is_incomparable("e1", "e3") is False
+    assert sys_chain.is_incomparable("e1", "e4") is False
+    assert sys_chain.is_incomparable("e2", "e4") is False
+    # Symmetric reachability check
+    assert sys_chain.is_incomparable("e3", "e1") is False
+    assert sys_chain.is_incomparable("e4", "e1") is False
+
+
+def test_causal_poset_diamond_and_disjoint_incomparability():
+    """Verify true incomparability on diamond wings and disjoint components."""
+    # Diamond: u -> v1 -> w and u -> v2 -> w
+    sys_diamond = CausalSwapSystem(
+        events=("u", "v1", "v2", "w"),
+        precedences=(("u", "v1"), ("v1", "w"), ("u", "v2"), ("v2", "w")),
+    )
+    assert sys_diamond.is_incomparable("u", "w") is False
+    assert sys_diamond.is_incomparable("v1", "v2") is True
+    assert sys_diamond.is_incomparable("v2", "v1") is True
+
+    # Disjoint subgraphs: a -> b and c -> d
+    sys_disjoint = CausalSwapSystem(
+        events=("a", "b", "c", "d"),
+        precedences=(("a", "b"), ("c", "d")),
+    )
+    assert sys_disjoint.is_incomparable("a", "c") is True
+    assert sys_disjoint.is_incomparable("b", "d") is True
+    assert sys_disjoint.is_incomparable("a", "d") is True

@@ -63,3 +63,28 @@ def test_bool_injection_rejected():
     res_hor = evaluate_future_horizon_compression([True], h=1)
     assert not res_hor.is_ok
     assert res_hor.code == RefusalCode.INVALID_INPUT
+
+
+def test_router_float_and_bool_injection():
+    """Mutation test: inject float and bool into prime triad router."""
+    budgets = {"max_fuel": 10, "max_curvature": Fraction(5, 1), "max_loss": 10}
+
+    # Float curvature
+    res1 = route_packet({"authority_effect": "None", "step_curvature": 0.25}, [("a", "b")], budgets)
+    assert not res1.is_ok
+    assert res1.code == RefusalCode.INVALID_INPUT
+
+    # Float fuel
+    res2 = route_packet({"authority_effect": "None", "step_curvature": Fraction(1, 10)}, [("a", "b")], {"max_fuel": 5.0})
+    assert not res2.is_ok
+    assert res2.code == RefusalCode.INVALID_INPUT
+
+    # Boolean fuel
+    res3 = route_packet({"authority_effect": "None", "step_curvature": Fraction(1, 10)}, [("a", "b")], {"max_fuel": True})
+    assert not res3.is_ok
+    assert res3.code == RefusalCode.INVALID_INPUT
+
+    # Float loss dim
+    res4 = route_packet({"authority_effect": "None", "step_curvature": Fraction(1, 10), "step_loss_dim": 1.5}, [("a", "b")], budgets)
+    assert not res4.is_ok
+    assert res4.code == RefusalCode.INVALID_INPUT

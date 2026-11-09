@@ -7,7 +7,11 @@ from fractions import Fraction
 import pytest
 
 from wdp.core import RefusalCode
-from wdp.genesis_bridges import verify_swap_diamond, evaluate_future_horizon_compression
+from wdp.genesis_bridges import (
+    verify_swap_diamond,
+    evaluate_future_horizon_compression,
+    CausalSwapSystem,
+)
 from wdp.standalone_calculi import (
     DualWitnessCertificate,
     verify_dual_witness_certificate,
@@ -51,3 +55,30 @@ def test_horizon_compression_over_boundary_refused():
     res = evaluate_future_horizon_compression([3, 2], h=2)
     assert not res.is_ok
     assert res.code == RefusalCode.SCOPE_VIOLATION
+
+
+def test_tampered_poset_swap_cycle_creation():
+    """Mutation test: verify that attempting a swap between comparable chain elements is blocked."""
+    sys_chain = CausalSwapSystem(
+        events=("e1", "e2", "e3"),
+        precedences=(("e1", "e2"), ("e2", "e3")),
+    )
+    # e1 and e3 are comparable; swapping them would create e3 -> e1 and cycle e1 -> e2 -> e3 -> e1
+    assert sys_chain.is_incomparable("e1", "e3") is False
+    assert sys_chain.is_incomparable("e3", "e1") is False
+
+
+def test_tampered_router_stuttering_cycle_mutation():
+    """Mutation test: inject loop and disconnected paths into router."""
+    packet = {"authority_effect": "None", "step_curvature": Fraction(1, 10)}
+    budgets = {"max_fuel": 10, "max_curvature": Fraction(10, 1), "max_loss": 10}
+
+    # Stuttering self-loop
+    res_loop = route_packet(packet, [("x", "x")], budgets)
+    assert not res_loop.is_ok
+    assert res_loop.code == RefusalCode.NOT_RETAINED
+
+    # Disconnected transition
+    res_disc = route_packet(packet, [("x", "y"), ("z", "w")], budgets)
+    assert not res_disc.is_ok
+    assert res_disc.code == RefusalCode.INVALID_INPUT
