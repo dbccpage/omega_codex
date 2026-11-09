@@ -26,7 +26,7 @@
       "prose_documented": 160,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 1627,
+    "lean_formalized_total_theorems": 1634,
     "lean_formalized_total_modules": 90,
     "python_unique_check_scripts": 23,
     "rust_files_present": 0
@@ -10778,10 +10778,13 @@
           "source_file": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
           "receipt_file": "docs/po_dual_witness_zero_gap_verification.json",
           "receipt_verified": true,
-          "theorems_count": 2,
+          "theorems_count": 5,
           "theorems": [
             "zero_gap_identity",
-            "certificate_optimality"
+            "certificate_optimality",
+            "triangle_witness_is_cocycle",
+            "triangle_weak_duality",
+            "triangle_certificate_optimal"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -10915,10 +10918,13 @@
           "source_file": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
           "receipt_file": "docs/po_dual_witness_zero_gap_verification.json",
           "receipt_verified": true,
-          "theorems_count": 2,
+          "theorems_count": 5,
           "theorems": [
             "zero_gap_identity",
-            "certificate_optimality"
+            "certificate_optimality",
+            "triangle_witness_is_cocycle",
+            "triangle_weak_duality",
+            "triangle_certificate_optimal"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -10981,10 +10987,13 @@
           "source_file": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
           "receipt_file": "docs/po_dual_witness_zero_gap_verification.json",
           "receipt_verified": true,
-          "theorems_count": 2,
+          "theorems_count": 5,
           "theorems": [
             "zero_gap_identity",
-            "certificate_optimality"
+            "certificate_optimality",
+            "triangle_witness_is_cocycle",
+            "triangle_weak_duality",
+            "triangle_certificate_optimal"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -11468,7 +11477,7 @@
           "source_file": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
           "receipt_file": "docs/po_presheaf_strict_completion_verification.json",
           "receipt_verified": true,
-          "theorems_count": 8,
+          "theorems_count": 9,
           "theorems": [
             "strict_completion_from_covering_edges",
             "strict_completion_unique_from_chain",
@@ -11477,7 +11486,8 @@
             "identity",
             "chain_law",
             "diamond",
-            "diamond_from_chain_law"
+            "diamond_from_chain_law",
+            "bool_to_unit_restriction_non_injective"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -12027,7 +12037,7 @@
           "source_file": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
           "receipt_file": "docs/po_factorization_short_time_jets_verification.json",
           "receipt_verified": true,
-          "theorems_count": 10,
+          "theorems_count": 13,
           "theorems": [
             "one_site_rising",
             "two_site_rising",
@@ -12038,7 +12048,10 @@
             "integral_remainder_normalization",
             "first_remainder",
             "second_remainder",
-            "third_remainder"
+            "third_remainder",
+            "short_time_two_site_defect_lower_bound",
+            "short_time_two_site_defect_positive_window",
+            "connected_cumulant_steiner_onset_factor"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -12310,7 +12323,7 @@
           "source_file": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
           "receipt_file": "docs/po_factorization_short_time_jets_verification.json",
           "receipt_verified": true,
-          "theorems_count": 10,
+          "theorems_count": 13,
           "theorems": [
             "one_site_rising",
             "two_site_rising",
@@ -12321,7 +12334,10 @@
             "integral_remainder_normalization",
             "first_remainder",
             "second_remainder",
-            "third_remainder"
+            "third_remainder",
+            "short_time_two_site_defect_lower_bound",
+            "short_time_two_site_defect_positive_window",
+            "connected_cumulant_steiner_onset_factor"
           ],
           "allowed_axioms": [
             "Quot.sound",

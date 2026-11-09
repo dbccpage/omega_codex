@@ -2,7 +2,7 @@
 
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 160 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (90 modules, 1627 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (90 modules, 1634 theorems).
 2. **Facet 2: Code Mechanization** — Python 3 standard-library check scripts (`scripts/*.py`, `audit/2026-11-05_minimal_chain/*_checks.py`, `tests/test_*.py`), verified with exit code 0. (Rust mechanization count: 0 files in repository).
 3. **Facet 3: Mathematical Prose** — Derivation narratives, research map bindings, and mathematical specifications in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
@@ -32,7 +32,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 81 derived + 2 partial | 24 missing | 1627 theorems across 90 modules |
+| **Facet 1: Lean 4 Formalization** | 81 derived + 2 partial | 24 missing | 1634 theorems across 90 modules |
 | **Facet 2: Python Mechanization** | 82 derived + 13 owed | 12 missing | 23 check scripts (all exit code 0) |
 | **Facet 3: Mathematical Prose** | 160 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
@@ -160,17 +160,17 @@ The following 129 nodes possess complete, verified Lean 4 formalizations, execut
 | `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FaithfulRepresentation` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FoundationalBridges` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `6_WDP_CANONICAL_CHAPTER` | `AdmissionReplay` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0319` | `PGW-FO-SEALED-TERM-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0322` | `PGW-FO-EXTRA-DATA-OBSERVER-GAUGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0323` | `PGW-FO-REPORT-FIBERS-SECTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0324` | `PGW-FO-FIBER-PRESERVING-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0325` | `PGW-FO-PD-DISTINCT-FROM-P0` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0326` | `PGW-FO-HOST-COCHAIN-QUOTIENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.WeakDuality` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0600` | `PGW-PO-000-MASTER-ANCHOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.StrictCompletion` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.StrictCompletion` | 9 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0602` | `PGW-GS-000-COORD-ADDITIVITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0603` | `PGW-GS-001-M-COMPATIBLE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0604` | `PGW-GS-002-SO-K-RIGIDITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.GaugeRigidity.CycleQuotient` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
@@ -178,11 +178,11 @@ The following 129 nodes possess complete, verified Lean 4 formalizations, execut
 | `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.Core` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.HigherCell.Theorem41_Idempotence` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.CurvedDerivation` | 1 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.CAQD.Duhamel` | 4 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.SheafContextuality` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Core` | 62 | `scripts/check_omega_codex_seam.py` | `docs/one_way_of_seeing/02_glossary.md` |
 | `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Recovery` | 31 | `scripts/check_omega_codex_seam.py` | `docs/one_way_of_seeing/02_glossary.md` |
@@ -414,17 +414,17 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FaithfulRepresentation` | 20 | 2 scripts | `PERFECTED` |
 | `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FoundationalBridges` | 18 | 2 scripts | `PERFECTED` |
 | `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `AdmissionReplay` | 41 | 2 scripts | `PERFECTED` |
-| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
 | `TFQ-0319` | `PGW-FO-SEALED-TERM-MAP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
-| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 2 | 2 scripts | `PERFECTED` |
-| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 2 | 2 scripts | `PERFECTED` |
+| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.ZeroGap` | 5 | 2 scripts | `PERFECTED` |
 | `TFQ-0322` | `PGW-FO-EXTRA-DATA-OBSERVER-GAUGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
 | `TFQ-0323` | `PGW-FO-REPORT-FIBERS-SECTIONS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
 | `TFQ-0324` | `PGW-FO-FIBER-PRESERVING-MAP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
 | `TFQ-0325` | `PGW-FO-PD-DISTINCT-FROM-P0` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.AuthorizationBoundary` | 7 | 2 scripts | `PERFECTED` |
 | `TFQ-0326` | `PGW-FO-HOST-COCHAIN-QUOTIENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.WeakDuality` | 2 | 2 scripts | `PERFECTED` |
 | `TFQ-0600` | `PGW-PO-000-MASTER-ANCHOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | 2 scripts | `PERFECTED` |
-| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.StrictCompletion` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.StrictCompletion` | 9 | 2 scripts | `PERFECTED` |
 | `TFQ-0602` | `PGW-GS-000-COORD-ADDITIVITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
 | `TFQ-0603` | `PGW-GS-001-M-COMPATIBLE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` | 6 | 2 scripts | `PERFECTED` |
 | `TFQ-0604` | `PGW-GS-002-SO-K-RIGIDITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.GaugeRigidity.CycleQuotient` | 4 | 2 scripts | `PERFECTED` |
@@ -432,11 +432,11 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.CAQD.Core` | 2 | 2 scripts | `PERFECTED` |
 | `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.HigherCell.Theorem41_Idempotence` | 6 | 2 scripts | `PERFECTED` |
 | `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.CurvedDerivation` | 1 | 2 scripts | `PERFECTED` |
-| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | 2 scripts | `PERFECTED` |
 | `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.CAQD.Duhamel` | 4 | 2 scripts | `PERFECTED` |
 | `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.SheafContextuality` | 5 | 2 scripts | `PERFECTED` |
 | `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | 2 scripts | `PERFECTED` |
-| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | 2 scripts | `PERFECTED` |
 | `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | 2 scripts | `PERFECTED` |
 | `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Core` | 62 | 3 scripts | `PERFECTED` |
 | `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Recovery` | 31 | 3 scripts | `PERFECTED` |
@@ -449,7 +449,7 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 
 ### 5.1 Lean 4.33.0 Formalization Facet
 - **Total Modules Bound**: 90 Lean modules across `lean4/*.lean` and `lean4/WitnessedDifference/*.lean`.
-- **Total Theorems Audited**: 1627 theorems checked in constructive core Lean 4.33.0.
+- **Total Theorems Audited**: 1634 theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all 90 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 81 of 82 DERIVED nodes bind to verified Lean theorems. 2 OWED nodes (`OWE-02`, `OWE-09`) bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.

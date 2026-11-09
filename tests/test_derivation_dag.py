@@ -26,7 +26,7 @@ class DerivationDagTests(unittest.TestCase):
         self.assertEqual(summary["requires_admission_edges"], 258)
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 134, "OWED": 16, "IMAGINED": 10})
         self.assertEqual(summary["lean_modules_verified"], 90)
-        self.assertEqual(summary["total_lean_theorems"], 1627)
+        self.assertEqual(summary["total_lean_theorems"], 1634)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
@@ -257,6 +257,33 @@ class DerivationDagTests(unittest.TestCase):
                 break
         with self.assertRaisesRegex(ValueError, "must have kind 'requires_admission'"):
             validator.validate_dag_data(owed_wrong_kind, root=ROOT)
+
+    def test_tfq_0609_conditional_short_time_bound_binding(self) -> None:
+        node = next(n for n in self.data["nodes"] if n["id"] == "TFQ-0609")
+        self.assertIn("short_time_two_site_defect_lower_bound", node["lean_theorems"])
+        self.assertIn("short_time_two_site_defect_positive_window", node["lean_theorems"])
+        self.assertIn("short_time_two_site_defect_lower_bound", node["statement"])
+        self.assertIn("remainderFactor 1", node["statement"])
+
+    def test_ci_workflow_runs_code_python_tests_and_rejects_failures(self) -> None:
+        import subprocess
+        import sys
+
+        wf = (ROOT / ".github/workflows/verify-genesis.yml").read_text(encoding="utf-8")
+        self.assertIn("pytest code/python/tests", wf)
+
+        probe = ROOT / "code/python/tests/unit/test_ci_failure_probe_tmp.py"
+        try:
+            probe.write_text("def test_deliberate_failure():\n    assert False\n", encoding="utf-8")
+            res = subprocess.run(
+                [sys.executable, "-m", "pytest", str(probe)],
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+            )
+            self.assertNotEqual(res.returncode, 0)
+        finally:
+            probe.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

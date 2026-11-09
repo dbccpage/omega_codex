@@ -647,7 +647,7 @@
       "module": "ProjectionObstruction.DualWitness.ZeroGap",
       "source": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
       "receipt": "docs/po_dual_witness_zero_gap_verification.json",
-      "theorems_checked": 2,
+      "theorems_checked": 5,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -677,7 +677,7 @@
       "module": "ProjectionObstruction.Factorization.ShortTimeJets",
       "source": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
       "receipt": "docs/po_factorization_short_time_jets_verification.json",
-      "theorems_checked": 10,
+      "theorems_checked": 13,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -747,7 +747,7 @@
       "module": "ProjectionObstruction.Presheaf.StrictCompletion",
       "source": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
       "receipt": "docs/po_presheaf_strict_completion_verification.json",
-      "theorems_checked": 8,
+      "theorems_checked": 9,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -7763,7 +7763,10 @@
       "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
       "lean_theorems": [
         "zero_gap_identity",
-        "certificate_optimality"
+        "certificate_optimality",
+        "triangle_witness_is_cocycle",
+        "triangle_weak_duality",
+        "triangle_certificate_optimal"
       ],
       "python_module": "code/python/src/po/core.py",
       "artifacts": {
@@ -7772,7 +7775,10 @@
         "receipt_json": "docs/po_dual_witness_zero_gap_verification.json",
         "lean_theorems": [
           "zero_gap_identity",
-          "certificate_optimality"
+          "certificate_optimality",
+          "triangle_witness_is_cocycle",
+          "triangle_weak_duality",
+          "triangle_certificate_optimal"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -7871,7 +7877,10 @@
       "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
       "lean_theorems": [
         "zero_gap_identity",
-        "certificate_optimality"
+        "certificate_optimality",
+        "triangle_witness_is_cocycle",
+        "triangle_weak_duality",
+        "triangle_certificate_optimal"
       ],
       "python_module": "code/python/src/po/core.py",
       "artifacts": {
@@ -7880,7 +7889,10 @@
         "receipt_json": "docs/po_dual_witness_zero_gap_verification.json",
         "lean_theorems": [
           "zero_gap_identity",
-          "certificate_optimality"
+          "certificate_optimality",
+          "triangle_witness_is_cocycle",
+          "triangle_weak_duality",
+          "triangle_certificate_optimal"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -7920,7 +7932,10 @@
       "lean_module": "ProjectionObstruction.DualWitness.ZeroGap",
       "lean_theorems": [
         "zero_gap_identity",
-        "certificate_optimality"
+        "certificate_optimality",
+        "triangle_witness_is_cocycle",
+        "triangle_weak_duality",
+        "triangle_certificate_optimal"
       ],
       "python_module": "code/python/src/po/core.py",
       "artifacts": {
@@ -7929,7 +7944,10 @@
         "receipt_json": "docs/po_dual_witness_zero_gap_verification.json",
         "lean_theorems": [
           "zero_gap_identity",
-          "certificate_optimality"
+          "certificate_optimality",
+          "triangle_witness_is_cocycle",
+          "triangle_weak_duality",
+          "triangle_certificate_optimal"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -8328,7 +8346,8 @@
         "identity",
         "chain_law",
         "diamond",
-        "diamond_from_chain_law"
+        "diamond_from_chain_law",
+        "bool_to_unit_restriction_non_injective"
       ],
       "python_module": "code/python/src/po/covering_edge.py",
       "artifacts": {
@@ -8343,7 +8362,8 @@
           "identity",
           "chain_law",
           "diamond",
-          "diamond_from_chain_law"
+          "diamond_from_chain_law",
+          "bool_to_unit_restriction_non_injective"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -8756,7 +8776,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Po000 Short Time Two Site Defect Lower Bound",
-      "statement": "For Hamiltonian H with interaction norm g, the two-site trace defect satisfies D_e(t) >= nu_e t - 24 g^2 t^2 for small time t.",
+      "statement": "Under the admitted first-order Taylor jet decomposition D_e = nu_e * t + R_2 and second-order remainder envelope -(remainderFactor 1) * g^2 * t^2 <= R_2, the arithmetic identity remainderFactor 1 = 24 yields the conditional algebraic lower bound D_e >= nu_e * t - 24 * g^2 * t^2 (short_time_two_site_defect_lower_bound) and strict positivity D_e > 0 whenever 24 * g^2 * t^2 < nu_e * t (short_time_two_site_defect_positive_window).",
       "research_map_refs": [
         "N08",
         "RT-03"
@@ -8776,7 +8796,10 @@
         "integral_remainder_normalization",
         "first_remainder",
         "second_remainder",
-        "third_remainder"
+        "third_remainder",
+        "short_time_two_site_defect_lower_bound",
+        "short_time_two_site_defect_positive_window",
+        "connected_cumulant_steiner_onset_factor"
       ],
       "python_module": "code/python/src/po/core.py",
       "artifacts": {
@@ -8793,7 +8816,10 @@
           "integral_remainder_normalization",
           "first_remainder",
           "second_remainder",
-          "third_remainder"
+          "third_remainder",
+          "short_time_two_site_defect_lower_bound",
+          "short_time_two_site_defect_positive_window",
+          "connected_cumulant_steiner_onset_factor"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -9002,7 +9028,10 @@
         "integral_remainder_normalization",
         "first_remainder",
         "second_remainder",
-        "third_remainder"
+        "third_remainder",
+        "short_time_two_site_defect_lower_bound",
+        "short_time_two_site_defect_positive_window",
+        "connected_cumulant_steiner_onset_factor"
       ],
       "python_module": "code/python/src/po/core.py",
       "artifacts": {
@@ -9019,7 +9048,10 @@
           "integral_remainder_normalization",
           "first_remainder",
           "second_remainder",
-          "third_remainder"
+          "third_remainder",
+          "short_time_two_site_defect_lower_bound",
+          "short_time_two_site_defect_positive_window",
+          "connected_cumulant_steiner_onset_factor"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",

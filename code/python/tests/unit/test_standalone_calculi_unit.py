@@ -4,6 +4,8 @@ AuthorityEffect: None; exact constructive calculi mechanics.
 """
 
 from fractions import Fraction
+import hashlib
+import json
 from pathlib import Path
 import pytest
 
@@ -15,6 +17,7 @@ from wdp.standalone_calculi import (
     route_packet,
     solve_exact_primal_dual_lp,
     verify_dual_witness_certificate,
+    verify_lean_receipt_json,
     verify_payload_digest,
     audit_lean_axiom_file,
 )
@@ -201,3 +204,91 @@ def test_receipt_payload_digest():
     digest = "611beadae0fb269fccc9c2a304d248c6849c589dd8f6e57dc072fc0902f3d869"
     assert verify_payload_digest(data, digest) is True
     assert verify_payload_digest(data, "wrong_digest") is False
+
+
+def test_verify_lean_receipt_json_rejects_empty_and_unsigned_payloads(tmp_path: Path):
+    """Recurrence test for Finding 5:
+    - Empty JSON '{}' must fail verification.
+    - Missing/empty sha256 digest must fail verification.
+    - Tampered payload with digest removed must fail verification.
+    - Unsigned or non-source-verified payload naming 'Fake.noProof' must never report
+      'Fake.noProof' in theorems_verified.
+    """
+    # 1. Empty JSON {}
+    empty_file = tmp_path / "empty.json"
+    empty_file.write_text("{}", encoding="utf-8")
+    res_empty = verify_lean_receipt_json(empty_file)
+    assert not res_empty.is_ok
+    assert res_empty.code == RefusalCode.INVALID_INPUT
+
+    # 2. Missing sha256 digest with Fake.noProof
+    unsigned_fake = tmp_path / "unsigned_fake.json"
+    unsigned_fake.write_text(
+        json.dumps({
+            "authority_effect": "None",
+            "payload": {"step": 1},
+            "lean_theorems": ["Fake.noProof"],
+        }),
+        encoding="utf-8",
+    )
+    res_unsigned = verify_lean_receipt_json(unsigned_fake)
+    assert not res_unsigned.is_ok
+    assert res_unsigned.code == RefusalCode.CERTIFICATE_MISMATCH
+
+    # 3. Empty sha256 digest
+    empty_digest = tmp_path / "empty_digest.json"
+    empty_digest.write_text(
+        json.dumps({
+            "authority_effect": "None",
+            "payload": {"step": 1},
+            "sha256": "",
+        }),
+        encoding="utf-8",
+    )
+    res_empty_digest = verify_lean_receipt_json(empty_digest)
+    assert not res_empty_digest.is_ok
+    assert res_empty_digest.code == RefusalCode.CERTIFICATE_MISMATCH
+
+    # 4. Tampered payload with digest removed
+    tampered_no_digest = tmp_path / "tampered_no_digest.json"
+    tampered_no_digest.write_text(
+        json.dumps({
+            "authority_effect": "None",
+            "payload": {"step": 999, "tampered": True},
+        }),
+        encoding="utf-8",
+    )
+    res_tampered = verify_lean_receipt_json(tampered_no_digest)
+    assert not res_tampered.is_ok
+    assert res_tampered.code == RefusalCode.CERTIFICATE_MISMATCH
+
+    # 5. Validly signed payload naming 'Fake.noProof' keeps theorems_verified empty
+    payload = {"step": 1, "status": "OK"}
+    valid_sha = hashlib.sha256(json.dumps(payload, sort_keys=True).encode("utf-8")).hexdigest()
+    signed_payload = tmp_path / "signed_payload.json"
+    signed_payload.write_text(
+        json.dumps({
+            "authority_effect": "None",
+            "payload": payload,
+            "sha256": valid_sha,
+            "lean_theorems": ["Fake.noProof"],
+        }),
+        encoding="utf-8",
+    )
+    res_signed = verify_lean_receipt_json(signed_payload)
+    assert res_signed.is_ok
+    rep_signed = res_signed.value
+    assert rep_signed.valid is True
+    assert rep_signed.digest_verified is True
+    assert rep_signed.theorems_verified == ()
+    assert rep_signed.declared_theorems == ("Fake.noProof",)
+
+    # 6. Real source-bound Lean receipt verifies against on-disk .lean file
+    repo_root = Path(__file__).resolve().parents[4]
+    real_receipt = repo_root / "docs" / "po_dual_witness_zero_gap_verification.json"
+    res_real = verify_lean_receipt_json(real_receipt, repo_root=repo_root)
+    assert res_real.is_ok
+    rep_real = res_real.value
+    assert rep_real.valid is True
+    assert rep_real.digest_verified is True
+    assert "ProjectionObstruction.DualWitness.triangle_certificate_optimal" in rep_real.theorems_verified

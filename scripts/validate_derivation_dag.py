@@ -60,7 +60,7 @@ NODE_ID_REF_REGEX = re.compile(r"(?<!formerly )\b(?:OWE|DER|IMG)-\d{2}\b")
 
 
 def sha256_file(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def check_claim_hygiene_text(text: str, context: str) -> None:

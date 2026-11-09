@@ -3,6 +3,7 @@
 AuthorityEffect: None; exact rational quantum mechanics.
 """
 
+from dataclasses import replace
 from fractions import Fraction
 import pytest
 
@@ -37,7 +38,7 @@ def test_helstrom_bound_orthogonal_states():
     res = compute_helstrom_bound(rho, sigma, Fraction(1, 2))
     assert res.is_ok
     cert = res.value
-    assert cert.p_succ == Fraction(1, 1)  # perfectly distinguishable
+    assert cert.p_succ == Fraction(1, 1)  # exactly distinguishable
     assert cert.trace_distance == Fraction(1, 1)
 
     v_res = verify_helstrom_certificate(cert)
@@ -57,6 +58,33 @@ def test_helstrom_bound_identical_states():
     cert = res.value
     assert cert.p_succ == Fraction(1, 2)  # random guessing
     assert cert.trace_distance == Fraction(0, 1)
+
+
+def test_helstrom_unequal_priors_nondiagonal_states_with_diagonal_delta():
+    """Recurrence test for Finding 6:
+    When p = 1/3, rho = [[1/2, 1/2], [1/2, 1/2]], sigma = [[1/2, 1/4], [1/4, 1/2]],
+    Delta = p*rho - (1-p)*sigma = diag(-1/6, -1/6) is diagonal,
+    but rho - sigma = [[0, 1/4], [1/4, 0]] is non-diagonal with trace distance 1/4.
+    """
+    half = GaussianRational.from_parts(Fraction(1, 2), 0)
+    quarter = GaussianRational.from_parts(Fraction(1, 4), 0)
+    rho = ((half, half), (half, half))
+    sigma = ((half, quarter), (quarter, half))
+
+    res = compute_helstrom_bound(rho, sigma, Fraction(1, 3))
+    assert res.is_ok
+    cert = res.value
+    assert cert.trace_distance == Fraction(1, 4)
+    assert cert.p_succ == Fraction(2, 3)
+
+    v_res = verify_helstrom_certificate(cert)
+    assert v_res.is_ok and v_res.value is True
+
+    # Tampered trace distance 0 must be refused
+    bad_cert = replace(cert, trace_distance=Fraction(0, 1))
+    v_bad = verify_helstrom_certificate(bad_cert)
+    assert not v_bad.is_ok
+    assert v_bad.code == RefusalCode.CERTIFICATE_MISMATCH
 
 
 def test_orthogonal_additivity_schatten1():

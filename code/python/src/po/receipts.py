@@ -36,7 +36,7 @@ def verify_lean_receipt_file(receipt_path: Path, repo_root: Path) -> Outcome[Dic
     if not src_path.is_file():
         return Refused(code=RefusalCode.INVALID_INPUT, message=f"Referenced source file missing: {src_rel}")
 
-    actual_sha = hashlib.sha256(src_path.read_bytes()).hexdigest()
+    actual_sha = hashlib.sha256(src_path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
     if data.get("source_sha256") != actual_sha:
         return Refused(
             code=RefusalCode.CERTIFICATE_MISMATCH,

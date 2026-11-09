@@ -23,6 +23,29 @@ jobs:
         run: python3 scripts/validate_derivation_dag.py
       - name: Test corruption and answer misassociation
         run: python3 -m unittest discover -s tests -v
+      - name: Run code/python/tests suite and verify failing test rejection
+        run: |
+          python3 -m pip install --quiet pytest
+          python3 -m pytest code/python/tests
+          python3 - << 'PY'
+          from pathlib import Path
+          import subprocess
+          import sys
+
+          probe = Path("code/python/tests/unit/test_ci_failure_probe_tmp.py")
+          try:
+              probe.write_text("def test_deliberate_failure():\n    assert False\n", encoding="utf-8")
+              res = subprocess.run(
+                  [sys.executable, "-m", "pytest", str(probe)],
+                  stdout=subprocess.PIPE,
+                  stderr=subprocess.STDOUT,
+                  text=True,
+              )
+              if res.returncode == 0:
+                  raise SystemExit("Expected pytest to fail on deliberate failing test in code/python/tests")
+          finally:
+              probe.unlink(missing_ok=True)
+          PY
 
   primitive-difference:
     runs-on: ubuntu-latest

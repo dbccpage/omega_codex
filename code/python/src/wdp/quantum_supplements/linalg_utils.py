@@ -108,6 +108,50 @@ def gmat_is_hermitian(A: Sequence[Sequence[object]]) -> bool:
     return True
 
 
+def _hermitian_schur_is_psd(mat: GMatrix) -> bool:
+    n = len(mat)
+    if n == 0:
+        return False
+    zero = GaussianRational.from_parts(0, 0)
+    pivot = -1
+    for i in range(n):
+        diag_re = mat[i][i].re
+        if diag_re < 0:
+            return False
+        if pivot < 0 and diag_re > 0:
+            pivot = i
+    if pivot < 0:
+        return all(mat[i][j] == zero for i in range(n) for j in range(n))
+    if n == 1:
+        return True
+    p_val = mat[pivot][pivot]
+    rem = [i for i in range(n) if i != pivot]
+    schur: list[tuple[GaussianRational, ...]] = []
+    for a in rem:
+        row: list[GaussianRational] = []
+        for b in rem:
+            val = mat[a][b] - (mat[a][pivot] * mat[pivot][b]) / p_val
+            row.append(val)
+        schur.append(tuple(row))
+    return _hermitian_schur_is_psd(tuple(schur))
+
+
+def gmat_is_psd(A: Sequence[Sequence[object]]) -> bool:
+    """Check whether A is Hermitian positive semidefinite via exact Schur complements over Q(i)."""
+    mat = require_gaussian_matrix(A, "A")
+    if not gmat_is_hermitian(mat):
+        return False
+    return _hermitian_schur_is_psd(mat)
+
+
+def gmat_is_density_matrix(A: Sequence[Sequence[object]]) -> bool:
+    """Check whether A is a valid density matrix (Hermitian, PSD, and unit trace)."""
+    mat = require_gaussian_matrix(A, "A")
+    if not gmat_is_psd(mat):
+        return False
+    return gmat_trace(mat) == GaussianRational.from_parts(1, 0)
+
+
 def gmat_frobenius_sq(A: Sequence[Sequence[object]]) -> Fraction:
     mat = require_gaussian_matrix(A, "A")
     tot = Fraction(0, 1)
