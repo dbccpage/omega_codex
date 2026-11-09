@@ -47,7 +47,7 @@ In a guarded 3-cube schedule of state updates, the boundary faces satisfy $d_2 \
 - **Admitted**: 3-dimensional hypercube schedule with permutation transition actions.
 
 ### 1.4 Governing Obligation
-Prove path-independence on the unpunctured 3-cube and exhibit obstruction on punctured faces.
+Establish path-independence on the unpunctured 3-cube and exhibit obstruction on punctured faces.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Coherence of all six execution paths in the unpunctured guarded 3-cube.

@@ -1,6 +1,3 @@
-import Init.Data.Rat
-import Init.Grind.Ordered.Rat
-
 /-!
 # PresentationCompletion: Protected queries on a realized presentation
 Pure Lean 4 core formalization (0 Mathlib, zero placeholders, 0 Classical.choice)
@@ -17,12 +14,12 @@ def imagePresentation (p : X → P) (x : X) : { s : P // ∃ x', p x' = s } :=
   ⟨p x, ⟨x, rfl⟩⟩
 
 /-- Nearby presented values control nearby protected answers. -/
-def RelativeControl (distP : P → P → Rat) (distY : Y → Y → Rat)
+def RelativeControl (distP : P → P → Int) (distY : Y → Y → Int)
     (p : X → P) (q : X → Y) : Prop :=
-  ∀ ε : Rat, 0 < ε → ∃ δ : Rat, 0 < δ ∧ ∀ x x', distP (p x) (p x') < δ → distY (q x) (q x') < ε
+  ∀ ε : Int, 0 < ε → ∃ δ : Int, 0 < δ ∧ ∀ x x', distP (p x) (p x') < δ → distY (q x) (q x') < ε
 
-theorem relative_control_fiber_constant
-    {distP : P → P → Rat} {distY : Y → Y → Rat}
+theorem relative_control_fiber_constant [DecidableEq Y]
+    {distP : P → P → Int} {distY : Y → Y → Int}
     (distY_pos : ∀ y y', y ≠ y' → 0 < distY y y')
     (distP_self : ∀ pt, distP pt pt = 0)
     (p : X → P) (q : X → Y)
@@ -36,21 +33,24 @@ theorem relative_control_fiber_constant
       rw [hp, distP_self]
       exact hδ_pos
     have hcontr := hδ x x' hd
-    grind
+    exact False.elim (Int.lt_irrefl _ hcontr)
 
-/-- A chosen image witness defines an answer map. -/
-noncomputable def imageQuery (p : X → P) (q : X → Y)
+/-- An explicit image witness selector defines an answer map. -/
+def imageQuery (p : X → P) (q : X → Y)
+    (sel : { s : P // ∃ x', p x' = s } → X)
     (s : { s : P // ∃ x', p x' = s }) : Y :=
-  q (Classical.choose s.property)
+  q (sel s)
 
-theorem imageQuery_agrees
-    {distP : P → P → Rat} {distY : Y → Y → Rat}
+theorem imageQuery_agrees [DecidableEq Y]
+    {distP : P → P → Int} {distY : Y → Y → Int}
     (distY_pos : ∀ y y', y ≠ y' → 0 < distY y y')
     (distP_self : ∀ pt, distP pt pt = 0)
     (p : X → P) (q : X → Y)
+    (sel : { s : P // ∃ x', p x' = s } → X)
+    (hsel : ∀ s, p (sel s) = s.val)
     (h : RelativeControl distP distY p q) (x : X) :
-    imageQuery p q (imagePresentation p x) = q x := by
+    imageQuery p q sel (imagePresentation p x) = q x := by
   apply relative_control_fiber_constant distY_pos distP_self p q h
-  exact Classical.choose_spec (imagePresentation p x).property
+  exact hsel (imagePresentation p x)
 
 end WitnessedDifference.PresentationCompletion

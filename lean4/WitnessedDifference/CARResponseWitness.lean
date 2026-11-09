@@ -1,5 +1,3 @@
-import Std
-
 /-! The actual reconstructed M=1, theta=1/10 response, scaled to integers.
     Python independently binds this table to the declared sixteen-state CAR
     construction. Lean verifies these submitted matrix witnesses, not that

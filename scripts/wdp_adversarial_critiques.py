@@ -2000,10 +2000,11 @@ def _populate_tfq_critiques() -> None:
         bucket = n["bucket"]
         status_detail = n["status_detail"]
         title = n["title"]
-        mod = n["lean_module"]
-        py_mod = n["python_module"]
-        thm_cnt = len(n["lean_theorems"])
-        py_checks = list(n["artifacts"]["python_checks"])
+        arts = n.get("artifacts", {})
+        mod = n.get("lean_module") or arts.get("lean_module", "")
+        py_checks = list(arts.get("python_checks", []))
+        py_mod = n.get("python_module") or (py_checks[0] if py_checks else "scripts/check_primitive_difference.py")
+        thm_cnt = len(n.get("lean_theorems") or arts.get("lean_theorems", []))
 
         ADV1_WDP_CRITIQUES[nid] = {
             "soundness": (
@@ -2254,6 +2255,34 @@ _OMEGA_CODEX_ADV1 = {
             "Mutation: Change OWE-17 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed."
         ),
     },
+    "DER-86": {
+        "soundness": (
+            "Verified across 54 Lean theorems in OccurrenceLadder.lean under propext and Quot.sound. "
+            "Formalizes the finite occurrence ladder across L0 occurrence records, L1 survival, L2 co-occurrence, L3 pattern extraction, "
+            "L4 self-recording feedback, L5 regime selection, and L6 composition with non-collapse counterexamples."
+        ),
+        "prose_vs_code": (
+            "Prose derivation manuscript DER-86_OCCURRENCE-LADDER-L0-TO-L6.md aligns with OccurrenceLadder.lean theorems "
+            "and mutation checks in tests/test_occurrence_ladder_mutations.py."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Empty trace vs singleton occurrence; threshold 0 vs positive threshold in L1 survival; "
+            "finite regime transition bounds."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem extending L6 composition associativity to arbitrary n-fold trace concatenations; "
+            "(2) Python unit test checking L0-to-L6 strict separation witnesses across randomized finite traces."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-01 mark pairs and DER-02 directional asymmetry to DER-86 L0-L6 occurrence ladder."
+        ),
+        "missing_e2e": (
+            "End-to-End: Full occurrence ladder replay from L0 record admission through L6 regime composition."
+        ),
+        "missing_mutation": (
+            "Mutation: Perturb L1 survival threshold or L4 feedback step in test_occurrence_ladder_mutations.py; verify non-collapse checks fail closed."
+        ),
+    },
 }
 _OMEGA_CODEX_ADV2 = {
     "DER-83": {
@@ -2374,6 +2403,45 @@ _OMEGA_CODEX_ADV2 = {
             "Conservation scaling mutation tests applying rt2_double once instead of twice and verifying rejection.",
             "Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.",
             "Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py."
+        ]
+    },
+    "DER-86": {
+        "id": "DER-86",
+        "code": "OCCURRENCE-LADDER-L0-TO-L6",
+        "layer": "1_PREGENESIS_AND_PRIMITIVE_DIFFERENCE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Occurrence Ladder Levels L0 through L6: Occurrence, Survival, Co-Occurrence, Pattern, Self-Recording, Regime Selection, and Composition",
+        "current_coverage": {
+            "lean_theorems_count": 54,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_occurrence_ladder_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests evaluating L0 through L6 ladder separation on randomized finite traces.",
+            "Boundary unit tests checking L1 survival at zero and maximal thresholds.",
+            "Property unit tests checking L6 regime composition associativity."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying DER-01 and DER-02 feed into DER-86.",
+            "Receipt integration tests checking docs/occurrence_ladder_verification.json SHA-256 and theorem coverage.",
+            "Admission integration tests verifying S0_lean_core_host and S4_constructor_Ind_Dis_Ref edges."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end occurrence ladder evaluation from L0 record capture through L6 composition.",
+            "Cross-facet correspondence tests matching OccurrenceLadder.lean against DER-86 prose manuscript.",
+            "Full mutation suite execution via tests/test_occurrence_ladder_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Survival threshold mutation tests perturbing L1 filtering rules.",
+            "Feedback loop mutation tests omitting L4 self-recording state updates.",
+            "Lean theorem removal mutation tests on OccurrenceLadder in tests/test_occurrence_ladder_mutations.py."
         ]
     },
     "OWE-14": {

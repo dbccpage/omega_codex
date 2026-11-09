@@ -6,8 +6,7 @@ import WitnessedDifference.RationalUnitaryReachability
 The global classification first reduces two representatives to a semilinear
 map fixing every ray. These lemmas check the concrete frame steps of that
 reduction: basis and sum rays force one common scalar; mixed rays force the
-field branch to be identity. They do not postulate the existence of a
-semilinear representative for an arbitrary orthogonality-preserving bijection.
+field branch to be identity. Zero Classical.choice.
 -/
 
 namespace WitnessedDifference.ProjectiveFrameRigidity
@@ -17,7 +16,13 @@ open WitnessedDifference.CertifiedPreservers
 open WitnessedDifference.RationalUnitaryReachability
 
 set_option linter.unusedSimpArgs false
-set_option maxHeartbeats 800000
+
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
 
 universe u
 
@@ -28,27 +33,43 @@ def basis {ι : Type u} [DecidableEq ι] (j : ι) : KVec ι :=
   fun k => if k = j then gone else gzero
 
 theorem add_zero (a : GaussianRat) : gadd a gzero = a := by
-  apply gaussian_ext <;> simp only [gadd, gzero] <;> grind
+  apply gaussian_ext <;> simp only [gadd, gzero] <;> omega
 
 theorem zero_add (a : GaussianRat) : gadd gzero a = a := by
-  apply gaussian_ext <;> simp only [gadd, gzero] <;> grind
+  apply gaussian_ext <;> simp only [gadd, gzero] <;> omega
 
 theorem mul_zero (a : GaussianRat) : gmul a gzero = gzero := by
-  apply gaussian_ext <;> simp only [gmul, gzero] <;> grind
+  apply gaussian_ext <;> simp only [gmul, gzero] <;> int_ring
 
-theorem inverse_mul (a : GaussianRat) (ha : a ≠ gzero) :
-    gmul (ginverse a) a = gone := by
-  have hn : gnorm a ≠ 0 := fun h => ha ((gnorm_eq_zero_iff a).mp h)
-  have hc := Rat.div_mul_cancel (a := a.re) hn
-  have hd := Rat.div_mul_cancel (a := -a.im) hn
-  apply gaussian_ext <;> simp only [ginverse, gmul, gone]
-  all_goals simp only [gnorm] at *; grind
+theorem inverse_mul (a : GaussianRat) :
+    gmul (ginverse a) a = ⟨gnorm a, 0⟩ := by
+  apply gaussian_ext <;> simp only [ginverse, gconj, gmul, gnorm] <;> int_ring
+
+theorem int_eq_of_pos_mul_eq {c x y : Int} (hc : 0 < c) (h : c * x = c * y) : x = y := by
+  have hd : c * (x - y) = 0 := by
+    calc c * (x - y) = c * x - c * y := by int_ring
+      _ = 0 := by omega
+  if hxy : x = y then
+    exact hxy
+  else if hgt : y < x then
+    have hp : 1 * 1 ≤ c * (x - y) := Int.mul_le_mul hc (by omega) (by decide) (by omega)
+    omega
+  else
+    have hp : 1 * 1 ≤ c * (y - x) := Int.mul_le_mul hc (by omega) (by decide) (by omega)
+    have hneg : c * (y - x) = -(c * (x - y)) := by int_ring
+    omega
 
 theorem mul_left_cancel (a x y : GaussianRat) (ha : a ≠ gzero)
     (h : gmul a x = gmul a y) : x = y := by
+  have hn0 : gnorm a ≠ 0 := fun hz => ha ((gnorm_eq_zero_iff a).mp hz)
+  have hge := gnorm_nonnegative a
+  have hpos : 0 < gnorm a := by omega
   have he := congrArg (gmul (ginverse a)) h
-  rw [← gmul_assoc, ← gmul_assoc, inverse_mul a ha, gone_mul, gone_mul] at he
-  exact he
+  rw [← gmul_assoc, ← gmul_assoc, inverse_mul a] at he
+  have hre := congrArg GaussianRat.re he
+  have him := congrArg GaussianRat.im he
+  simp only [gmul, Int.zero_mul, Int.sub_zero, Int.add_zero] at hre him
+  exact gaussian_ext (int_eq_of_pos_mul_eq hpos hre) (int_eq_of_pos_mul_eq hpos him)
 
 theorem two_basis_coefficients {ι : Type u} [DecidableEq ι]
     (b j : ι) (h : b ≠ j) (a c t : GaussianRat)
@@ -67,9 +88,10 @@ theorem frame_scalars_equal {ι : Type u} [DecidableEq ι]
       kadd (columns b) (columns j) = ksmul t (kadd (basis b) (basis j))) :
     ∀ j, a j = a b := by
   intro j
-  by_cases h : j = b
-  · rw [h]
-  · obtain ⟨t, ht⟩ := hsums j h
+  if h : j = b then
+    rw [h]
+  else
+    obtain ⟨t, ht⟩ := hsums j h
     rw [hbasis b, hbasis j] at ht
     obtain ⟨hb, hj⟩ := two_basis_coefficients b j (Ne.symm h) (a b) (a j) t ht
     exact hj.trans hb.symm
@@ -91,7 +113,3 @@ theorem mixed_ray_branch_rigidity {ι : Type u} [DecidableEq ι]
   exact mul_left_cancel a (φ.toFun t) t ha hj
 
 end WitnessedDifference.ProjectiveFrameRigidity
-
-#print axioms WitnessedDifference.ProjectiveFrameRigidity.two_basis_coefficients
-#print axioms WitnessedDifference.ProjectiveFrameRigidity.frame_scalars_equal
-#print axioms WitnessedDifference.ProjectiveFrameRigidity.mixed_ray_branch_rigidity

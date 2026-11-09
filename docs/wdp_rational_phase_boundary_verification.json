@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+  "source_sha256": "616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "path_coboundary_telescopes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangular_holonomy_gauge_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "declared_character_carries_path_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalized_readouts_have_distinct_cross_products": [],
+    "both_normalization_denominators_positive": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

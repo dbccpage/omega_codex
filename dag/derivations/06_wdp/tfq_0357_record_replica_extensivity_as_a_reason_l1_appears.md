@@ -48,7 +48,7 @@ For disjointly supported cochains $x, y$, both weighted $\ell^1$ and squared $\e
 - **Admitted**: Rational vector spaces with $\ell^1$, unsquared $\ell^2$, and squared $\ell^2$ norms.
 
 ### 1.4 Governing Obligation
-Prove disjoint replica additivity and degree-1 positive homogeneity separation between L1 and L2.
+Establish disjoint replica additivity and degree-1 positive homogeneity separation between L1 and L2.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Axiomatic characterization separating L1 from squared L2 and unsquared L2 via replica additivity and scaling.

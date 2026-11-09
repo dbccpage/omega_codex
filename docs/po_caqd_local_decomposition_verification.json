@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean",
+  "source_sha256": "3b481b392f1e67d5f798dac0a0ae00d379e4a7cfcc3cb8f6d6166ee28bcb1ab9",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/CAQD/Duhamel.lean": "8391db380b45133c4606e0f7fb6fa57779ab15761a451e5ec43095b6384282a3"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "trajectory_residual_le_edge_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "certificate_honesty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "margin_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

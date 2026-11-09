@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WitnessedReasoning.lean",
+  "source_sha256": "17a743ceee1a52899612613ad7d5f10ed098cd074da044ee0582adbdd82c636d",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "derivation_sound": [],
+    "derivable_is_model": [],
+    "derivable_iff_entailed": [],
+    "countermodel_excludes_derivation": [],
+    "inert_seed_derives_nothing": [],
+    "checked_trace_derivable": [],
+    "checked_trace_sound": [],
+    "learned_rule_conservative": [],
+    "interpreted_claim_sound": [],
+    "derivation_substitution": [],
+    "theory_weakening": [],
+    "report_collision": [],
+    "processing_preserves_collision": [],
+    "history_collision": [
+      "Quot.sound"
+    ],
+    "constant_question_needs_no_injective_report": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,37 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WdpBatch7.lean",
+  "source_sha256": "325cb7b3dd05bf6b4c4f5081935af36bbddc9493b7404f2bb3cce46bc0e32fc5",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "closure_round_bound_allPairs": [],
+    "closure_fixpoint_no_unresolved_demand": [],
+    "collapsed_pair_needs_external_policy_or_supply": [],
+    "identity_is_index_not_profile_u0f": [
+      "propext"
+    ],
+    "distinct_indices_can_share_profile": [
+      "propext"
+    ],
+    "no_hom_from_self_loop_to_strict_clock": [],
+    "stuttered_adequate_process_not_state_minimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sealed_terminal_clauses_a_to_f_bundle": [],
+    "sn4_terminal_demand_empty_with_retained_history": [],
+    "complete_graph_cycle_rank_identity": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,175 @@
+---
+id: "DER-51"
+code: "WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY"
+title: "wdp_obstruction_cohomology_and_weak_strong_duality"
+stage: "06_wdp"
+status: "DERIVED"
+uuid: "9f4ead3c-5172-5bb0-8f84-bace4f364bb5"
+parents:
+  - "OWE-01"
+  - "OWE-03"
+  - "OWE-04"
+  - "DER-13"
+  - "DER-30"
+  - "DER-38"
+  - "DER-48"
+  - "DER-50"
+children:
+  - "DER-52"
+  - "DER-53"
+  - "DER-54"
+  - "DER-55"
+  - "DER-60"
+  - "DER-83"
+  - "DER-85"
+  - "DER-82"
+ledger_rows:
+  - "N26"
+  - "N27"
+  - "N28"
+  - "N29"
+  - "N30"
+  - "OQ-02"
+lean_module: "WitnessedDifference.Obstruction"
+lean_theorems:
+  - "mk_repair"
+  - "kappa_well_defined"
+  - "kappa_mk"
+  - "kappa_exact_sequence"
+  - "closure_ratio_le_opnorm"
+  - "closure_ratio_nonneg"
+  - "closure_charge_le_opnorm_mul_phi"
+  - "closure_ratio_bound_of_infimum"
+  - "closure_ratio_signature"
+  - "sumOver_add"
+  - "sumOver_le"
+  - "mul_le_weight_mul_qabs"
+  - "dual_certificate_lower_bound"
+  - "matching_certificate_is_optimal"
+  - "tri_d1_d0"
+  - "tri_dual_annihilates"
+  - "tri_dual_bounded"
+  - "tri_dual_pairing"
+  - "tri_residual_lower_bound"
+  - "tri_residual_at_witness"
+  - "tri_closure_charge"
+  - "tri_dual_linf"
+  - "tri_closure_ratio"
+  - "tri_d1_row"
+  - "tri_d1_row_bounded"
+  - "tri_d1_opbound"
+  - "tri_d1_opnorm_least"
+  - "filled_triangle_signature"
+  - "observer_passivity_of_infimum"
+  - "induced_observer_norm_largest_passive"
+  - "observer_exact_class_stays_exact"
+python_oracle: "tests/test_wdp_layer6_suites.py"
+test_tiers:
+  unit: "code/python/tests/unit/test_core_unit.py"
+  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
+  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
+  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+claim_hygiene: "STRICT_COMPLIANT"
+---
+
+# DER-51: Witnessed-Difference Repair Quotient H^1 = C^1 / im(d0), Exact Sequence ker(kappa) = im(d0), Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm
+
+## §1. Mathematical Statement
+
+### 1.1 Context & Scope
+This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-51` (`WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY`) within stage `06_wdp`.
+
+### 1.2 Formal Mathematical Statement
+In lean4/WitnessedDifference/Obstruction.lean, constructs the Classical.choice-free Lean-core port of the WDP cohomological obstruction calculus: defines the repair equivalence relation Repair d0 and first cohomology quotient H1 d0 = Quot (Repair d0) (mk_repair), shows well-definedness of the coboundary d1 on H1 under d1 o d0 = 0 and the exact sequence ker(kappa) = im(d0) via Quot.ind (kappa_well_defined, kappa_mk, kappa_exact_sequence), establishes cleared-denominator closure-ratio bounds, weak L1-Linfinity duality <z, phi - d0 u> <= ||z||_infty ||phi - d0 u||_1, and strong duality optimality of matching dual certificates (closure_ratio_le_opnorm, closure_ratio_nonneg, closure_charge_le_opnorm_mul_phi, closure_ratio_bound_of_infimum, closure_ratio_signature, sumOver_nil, sumOver_cons, sumOver_add, sumOver_le, mul_le_weight_mul_qabs, dual_certificate_lower_bound, matching_certificate_is_optimal), verifies the filled-triangle exactness, optimal dual witness z = (1, 1, 1), minimum gauge residual Phi_1 = 1, operator norm ||d1||_{1->1} = 1, and induced passive observer norm (tri_d1_d0, tri_dual_annihilates, tri_dual_bounded, tri_dual_pairing, tri_residual_lower_bound, tri_residual_at_witness, tri_closure_charge, tri_dual_linf, tri_closure_ratio, tri_d1_row, tri_d1_row_bounded, tri_d1_opbound, tri_d1_opnorm_least, filled_triangle_signature, observer_passivity_of_infimum, induced_observer_norm_largest_passive, observer_exact_class_stays_exact).
+
+### 1.3 Admitted Structural Imports
+- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`
+- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.Obstruction`.
+
+### 1.4 Governing Obligation
+Establish and check the invariant declarations in `WitnessedDifference.Obstruction` (`lean4/WitnessedDifference/Obstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `tests/test_wdp_layer6_suites.py`.
+
+### 1.5 Claim Hygiene Scope
+- **What it supports**: The formal properties established by `WitnessedDifference.Obstruction` (`31` checked declaration(s)) and the executable checks in `tests/test_wdp_layer6_suites.py` within the declared finite discrete model.
+- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
+- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
+- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
+
+---
+
+## §2. Formal Proof Correspondence
+
+### 2.1 Lean 4 Module
+- **Module**: `WitnessedDifference.Obstruction`
+- **Source File**: `lean4/WitnessedDifference/Obstruction.lean`
+- **Verification Receipt**: `docs/wdp_obstruction_verification.json`
+
+### 2.2 Primary Declarations & Theorems
+- `mk_repair`
+- `kappa_well_defined`
+- `kappa_mk`
+- `kappa_exact_sequence`
+- `closure_ratio_le_opnorm`
+- `closure_ratio_nonneg`
+- `closure_charge_le_opnorm_mul_phi`
+- `closure_ratio_bound_of_infimum`
+- `closure_ratio_signature`
+- `sumOver_add`
+- `sumOver_le`
+- `mul_le_weight_mul_qabs`
+- `dual_certificate_lower_bound`
+- `matching_certificate_is_optimal`
+- `tri_d1_d0`
+- `tri_dual_annihilates`
+- `tri_dual_bounded`
+- `tri_dual_pairing`
+- `tri_residual_lower_bound`
+- `tri_residual_at_witness`
+- `tri_closure_charge`
+- `tri_dual_linf`
+- `tri_closure_ratio`
+- `tri_d1_row`
+- `tri_d1_row_bounded`
+- `tri_d1_opbound`
+- `tri_d1_opnorm_least`
+- `filled_triangle_signature`
+- `observer_passivity_of_infimum`
+- `induced_observer_norm_largest_passive`
+- `observer_exact_class_stays_exact`
+
+### 2.3 Axiom Audit & Proof Tactics
+All declarations in `WitnessedDifference.Obstruction` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`.
+
+---
+
+## §3. Computational Complexity / Mechanics
+
+### 3.1 Implementation
+- **Primary Python Oracle / Check Script**: `tests/test_wdp_layer6_suites.py`
+- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+
+### 3.2 Algorithmic Complexity
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+
+### 3.3 Exact Arithmetic & Refusal Semantics
+Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
+
+---
+
+## §4. Falsification Criteria / Negative Controls
+
+### 4.1 Epistemic Falsification Boundary
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.Obstruction` for which the target invariant fails in `tests/test_wdp_layer6_suites.py`, or by a receipt hash mismatch in `docs/wdp_obstruction_verification.json`.
+
+### 4.2 Concrete Negative Controls & Countermodels
+Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+
+### 4.3 Test Suite Integration
+- **Unit Tier**: `code/python/tests/unit/test_core_unit.py`
+- **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
+- **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
+- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
+
+### 4.4 DAG Dependency Linkages
+- **Upstream Parents**: `OWE-01`, `OWE-03`, `OWE-04`, `DER-13`, `DER-30`, `DER-38`, `DER-48`, `DER-50`
+- **Downstream Children**: `DER-52`, `DER-53`, `DER-54`, `DER-55`, `DER-60`, `DER-83`, `DER-85`, `DER-82`

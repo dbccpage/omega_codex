@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/QuantumImports.lean",
+  "source_sha256": "46aa7043aaa72a7584d98e202bf6158bf3b72569bd8ae50fac7f6ebdfe33ceb8",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/Difference.lean": "50af42c7f401381fae86c4edbe3de9efc0678d22489534b678c32b1f01de6653"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "discrete_difference_supports_integer_permutation_isometry": [
+      "propext"
+    ],
+    "import1_unforced": [],
+    "import2_unforced": [],
+    "noncomm_witness": [],
+    "diagonal_commutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "import3_unforced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quarticVal_nonneg": [],
+    "import4_unforced": [],
+    "import5_unforced": [
+      "Quot.sound"
+    ],
+    "import6_unforced": [],
+    "import7_unforced": [],
+    "import8_unforced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quantum_reconstruction_boundary": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

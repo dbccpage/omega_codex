@@ -1,5 +1,3 @@
-import Std
-
 /-!
 # Exact finite zero detection behind Kraus outcome repeatability
 
@@ -76,7 +74,7 @@ theorem positive_switching_witness_iff
     0 < switchingNumerator products ↔
       ¬ (∀ product ∈ products, ∀ entry ∈ product.entries, IsZero entry) := by
   rw [← all_cross_products_zero_iff]
-  omega
+  constructor <;> omega
 
 /-- Missing cross-products are not silently supplied: a separate completeness
 obligation must relate this finite encoding to the full declared Kraus family. -/

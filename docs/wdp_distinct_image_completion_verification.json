@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DistinctImageCompletion.lean",
+  "source_sha256": "9df1252bb86e5987dff0866d4d943b01a36848fdb4e371616accc7520815a58a",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "both_rows_leave_only_zero": [
+      "propext"
+    ],
+    "quotient_row_kernel_lies_in_repair": [],
+    "quotient_row_hides_realizable_defect": [],
+    "joint_count_on_reverse_inclusion": [],
+    "separate_sum_exceeds_joint_on_reverse_inclusion": [],
+    "excess_is_the_visible_realizable_complement": [],
+    "proper_inclusion_counts": [],
+    "neither_inclusion_gap": [],
+    "annihilator_of_repair_line": [
+      "propext",
+      "Quot.sound"
+    ],
+    "every_repair_annihilator_misses_e1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "full_space_repair_is_quotient_trivial": [],
+    "admissible_preimage_realizes_defect": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

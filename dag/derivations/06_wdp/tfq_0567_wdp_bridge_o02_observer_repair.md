@@ -46,7 +46,7 @@ When edge transition costs are asymmetric ($c(u, v) \ne c(v, u)$), pair defects 
 - **Admitted**: Directed graph with asymmetric edge cost assignments over integers.
 
 ### 1.4 Governing Obligation
-Prove non-reflection of pair defects under asymmetric step costs.
+Establish non-reflection of pair defects under asymmetric step costs.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Orientation-sensitivity of pair defects in asymmetric transition networks.

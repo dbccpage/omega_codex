@@ -3,8 +3,7 @@ import Init.Data.List.Sublist
 
 /-! Two-sided belief-arena transport and constructive finite relation refinement.
     These are game laws, not extraction of a physical observer or verification
-    of the Python partition implementation. The finite relation algorithm uses
-    classical decisions; the supplied Python tables provide effective decisions. -/
+    of the Python partition implementation. -/
 namespace WitnessedDifference.BeliefGameQuotient
 
 open WitnessedDifference.CertifiedProgress
@@ -76,7 +75,7 @@ theorem budget_transport {S Q A} {fine : Game S A} {coarse : Game Q A} {q : S �
         exact hs (q y) (sim.forward x a hf y hy)
 
 theorem achievable_budgets_equal {S Q A} {fine : Game S A} {coarse : Game Q A} {q : S → Q}
-    (sim : TwoSided fine coarse q) (x : S) (budget : Rat) :
+    (sim : TwoSided fine coarse q) (x : S) (budget : Int) :
     (∃ n, BudgetReach fine n budget x) ↔ ∃ n, BudgetReach coarse n budget (q x) := by
   constructor
   · rintro ⟨n, hn⟩
@@ -128,35 +127,38 @@ theorem compatible_mono {S A} (G : Game S A) {R U : S → S → Prop}
     obtain ⟨z, hz, hr⟩ := hb t ht
     exact ⟨z, hz, subset z t hr⟩
 
-noncomputable def refinePairs {S A} (G : Game S A) (pairs : List (S × S)) : List (S × S) :=
-  by
-    classical
-    exact pairs.filter (fun p => decide (Compatible G (fun x y => (x, y) ∈ pairs) p.1 p.2))
+def refinePairs {S A} (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (pairs : List (S × S)) : List (S × S) :=
+  pairs.filter (fun p => decide (Compatible G (fun x y => (x, y) ∈ pairs) p.1 p.2))
 
-theorem mem_refinePairs {S A} (G : Game S A) (pairs : List (S × S)) (x y : S) :
+theorem mem_refinePairs {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (pairs : List (S × S)) (x y : S) :
     (x, y) ∈ refinePairs G pairs ↔
     (x, y) ∈ pairs ∧ Compatible G (fun z t => (z, t) ∈ pairs) x y := by
-  classical
   simp [refinePairs]
 
-theorem strict_refinement_decreases_length {S A} (G : Game S A)
+theorem strict_refinement_decreases_length {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
     (pairs : List (S × S)) (h : refinePairs G pairs ≠ pairs) :
     (refinePairs G pairs).length < pairs.length := by
-  classical
   have sub : List.Sublist (refinePairs G pairs) pairs := List.filter_sublist
   have le := sub.length_le
   have neq : (refinePairs G pairs).length ≠ pairs.length := fun he => h (sub.eq_of_length he)
   omega
 
-noncomputable def stabilize {S A} (G : Game S A) : Nat → List (S × S) → List (S × S)
+def stabilize {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)] :
+    Nat → List (S × S) → List (S × S)
   | 0, pairs => pairs
-  | n + 1, pairs => by
-    classical
-    exact if refinePairs G pairs = pairs then pairs else stabilize G n (refinePairs G pairs)
+  | n + 1, pairs =>
+    if refinePairs G pairs = pairs then pairs else stabilize G n (refinePairs G pairs)
 
-theorem stabilized_subset {S A} (G : Game S A) (n : Nat) (pairs : List (S × S)) :
+theorem stabilized_subset {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (n : Nat) (pairs : List (S × S)) :
     ∀ x y, (x, y) ∈ stabilize G n pairs → (x, y) ∈ pairs := by
-  classical
   induction n generalizing pairs with
   | zero => exact fun _ _ h => h
   | succ n ih =>
@@ -165,10 +167,10 @@ theorem stabilized_subset {S A} (G : Game S A) (n : Nat) (pairs : List (S × S))
     · exact fun _ _ h => h
     · exact fun x y h => ((mem_refinePairs G pairs x y).mp (ih _ x y h)).1
 
-theorem stabilization_is_fixed {S A} (G : Game S A) (n : Nat)
-    (pairs : List (S × S)) (bound : pairs.length ≤ n) :
+theorem stabilization_is_fixed {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (n : Nat) (pairs : List (S × S)) (bound : pairs.length ≤ n) :
     refinePairs G (stabilize G n pairs) = stabilize G n pairs := by
-  classical
   induction n generalizing pairs with
   | zero =>
     have empty : pairs = [] := List.length_eq_zero_iff.mp (by omega)
@@ -181,12 +183,13 @@ theorem stabilization_is_fixed {S A} (G : Game S A) (n : Nat)
     · have lt := strict_refinement_decreases_length G pairs (by assumption)
       exact ih _ (by omega)
 
-theorem stable_refinement_retained {S A} (G : Game S A) (R : S → S → Prop)
+theorem stable_refinement_retained {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (R : S → S → Prop)
     (stable : ∀ x y, R x y → Compatible G R x y)
     (n : Nat) (pairs : List (S × S))
     (included : ∀ x y, R x y → (x, y) ∈ pairs) :
     ∀ x y, R x y → (x, y) ∈ stabilize G n pairs := by
-  classical
   induction n generalizing pairs with
   | zero => exact included
   | succ n ih =>
@@ -198,7 +201,9 @@ theorem stable_refinement_retained {S A} (G : Game S A) (R : S → S → Prop)
       exact (mem_refinePairs G pairs x y).mpr
         ⟨included x y hR, compatible_mono G included (stable x y hR)⟩
 
-theorem coarsest_stable_relation {S A} (G : Game S A) (pairs : List (S × S)) :
+theorem coarsest_stable_relation {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (pairs : List (S × S)) :
     let result := stabilize G pairs.length pairs
     (∀ x y, (x, y) ∈ result → (x, y) ∈ pairs) ∧
     (∀ x y, (x, y) ∈ result → Compatible G (fun z t => (z, t) ∈ result) x y) ∧
@@ -249,7 +254,9 @@ theorem compatible_composition {S A} (G : Game S A) {R U : S → S → Prop}
     obtain ⟨p, hp, hR⟩ := hbx m hm
     exact ⟨p, hp, m, hR, hU⟩
 
-theorem stable_seed_equivalence {S A} (G : Game S A) (pairs : List (S × S))
+theorem stable_seed_equivalence {S A} [DecidableEq S] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (pairs : List (S × S))
     (refl : ∀ x, (x, x) ∈ pairs)
     (symm : ∀ x y, (x, y) ∈ pairs → (y, x) ∈ pairs)
     (trans : ∀ x y z, (x, y) ∈ pairs → (y, z) ∈ pairs → (x, z) ∈ pairs) :
@@ -283,20 +290,3 @@ theorem stable_seed_equivalence {S A} (G : Game S A) (pairs : List (S × S))
       x z ⟨y, hxy, hyz⟩
 
 end WitnessedDifference.BeliefGameQuotient
-
-#print axioms WitnessedDifference.BeliefGameQuotient.reach_transport
-#print axioms WitnessedDifference.BeliefGameQuotient.winning_transport
-#print axioms WitnessedDifference.BeliefGameQuotient.budget_transport
-#print axioms WitnessedDifference.BeliefGameQuotient.achievable_budgets_equal
-#print axioms WitnessedDifference.BeliefGameQuotient.optional_actions_preserve_budget
-#print axioms WitnessedDifference.BeliefGameQuotient.compatible_mono
-#print axioms WitnessedDifference.BeliefGameQuotient.mem_refinePairs
-#print axioms WitnessedDifference.BeliefGameQuotient.strict_refinement_decreases_length
-#print axioms WitnessedDifference.BeliefGameQuotient.stabilized_subset
-#print axioms WitnessedDifference.BeliefGameQuotient.stabilization_is_fixed
-#print axioms WitnessedDifference.BeliefGameQuotient.stable_refinement_retained
-#print axioms WitnessedDifference.BeliefGameQuotient.coarsest_stable_relation
-#print axioms WitnessedDifference.BeliefGameQuotient.compatible_reflexive
-#print axioms WitnessedDifference.BeliefGameQuotient.compatible_converse
-#print axioms WitnessedDifference.BeliefGameQuotient.compatible_composition
-#print axioms WitnessedDifference.BeliefGameQuotient.stable_seed_equivalence

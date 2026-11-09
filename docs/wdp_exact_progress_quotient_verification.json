@@ -1,0 +1,43 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ExactProgressQuotient.lean",
+  "source_sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805",
+  "direct_imports": {
+    "lean4/WitnessedDifference/BeliefGameQuotient.lean": "a594fac26786dd42f97a08f446fb38e80daf40d846db56dabca18a84de60c9a2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "fiber_laws_construct_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_implies_fiber_laws": [],
+    "exact_quotient_exists_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_preserves_all_budgets": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stabilized_reports_preserved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coarsest_reported_refinement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reported_refinement_fixed": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

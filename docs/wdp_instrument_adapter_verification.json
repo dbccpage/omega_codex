@@ -1,0 +1,64 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/InstrumentAdapter.lean",
+  "source_sha256": "d8bd10e0e1cca848afb9d4b78e0c176fec1974a0010460ddb1aa8b5354c38b77",
+  "direct_imports": {
+    "lean4/WitnessedDifference/AmplitudeBridge.lean": "9104b8d21c174fb2b824990c5247fb6173105f343819144aa7d113ddcefdef1b",
+    "lean4/WitnessedDifference/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "algebraMap_inj": [],
+    "rat_sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vnorm_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "algebraMap_vnorm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gram": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_vnorm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prob_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_sum_map_div": [
+      "propext"
+    ],
+    "sum_prob": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prob_eq_effect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ludersK_complete": [],
+    "prepareK_complete": [],
+    "same_effects": [],
+    "post_vectors_differ": [],
+    "povm_does_not_determine_the_instrument": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

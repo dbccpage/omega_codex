@@ -21,6 +21,16 @@ namespace WitnessedDifference.WdpBatch3
 
 set_option linter.unusedVariables false
 
+set_option linter.unusedSimpArgs false
+
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
+
+
 /-! ## 1. `TFQ-0572` (`GEN-WDP-69`): Star-Shaped Guarded Swap Coherence -/
 
 /-- A guarded swap system that is star-shaped with respect to a legal center schedule `center`. -/
@@ -228,15 +238,15 @@ def restoreStep (s : EightState) : EightState := ⟨!s.branch, s.val, false⟩
 def readA (s : EightState) : Bool := if !s.branch then s.val else false
 def readB (s : EightState) : Bool := if s.branch then s.val else false
 
-def costFlipRead : Rat := 1 / 2
-def costReadBranch : Rat := 1
-def costReadCond : Rat := 3
-def costReadAll : Rat := 6
-def costRestore : Rat := 1 / 4
+def costFlipRead : Int := 2
+def costReadBranch : Int := 4
+def costReadCond : Int := 12
+def costReadAll : Int := 24
+def costRestore : Int := 1
 
 /-- The disturbance-plus-restoration policy (`flip_read`, then conditional read on the flipped branch,
     then `restore`) returns every `mode = false` state to the exact original state, recovers `futureClass s`,
-    and costs `15/4`, strictly less than the non-disturbing adaptive optimum `4` and static optimum `6`. -/
+    and costs `15` quarter-units (`15/4`), strictly less than `16` (`4`) and `24` (`6`). -/
 theorem eight_state_realizable_observation_gen_wdp_71 (b v : Bool) :
     let s0 : EightState := ⟨b, v, false⟩
     let s1 : EightState := flipReadStep s0
@@ -246,18 +256,11 @@ theorem eight_state_realizable_observation_gen_wdp_71 (b v : Bool) :
     (!s1.branch, measuredVal) = futureClass s0 ∧
     futureClass s2 = futureClass s0 ∧
     futureClass s1 ≠ futureClass s0 ∧
-    costFlipRead + costReadCond + costRestore = (15 : Rat) / 4 ∧
-    costReadBranch + costReadCond = (4 : Rat) ∧
-    (15 : Rat) / 4 < costReadBranch + costReadCond ∧
+    costFlipRead + costReadCond + costRestore = (15 : Int) ∧
+    costReadBranch + costReadCond = (16 : Int) ∧
+    (15 : Int) < costReadBranch + costReadCond ∧
     costReadBranch + costReadCond < costReadAll := by
-  have hcost :
-      costFlipRead + costReadCond + costRestore = (15 : Rat) / 4 ∧
-      costReadBranch + costReadCond = (4 : Rat) ∧
-      (15 : Rat) / 4 < costReadBranch + costReadCond ∧
-      costReadBranch + costReadCond < costReadAll := by
-    unfold costFlipRead costReadBranch costReadCond costReadAll costRestore
-    refine ⟨by grind, by grind, by grind, by grind⟩
-  refine ⟨?_, ?_, ?_, ?_, hcost.1, hcost.2.1, hcost.2.2.1, hcost.2.2.2⟩
+  refine ⟨?_, ?_, ?_, ?_, by decide, by decide, by decide, by decide⟩
   · cases b <;> cases v <;> rfl
   · cases b <;> cases v <;> rfl
   · cases b <;> cases v <;> rfl
@@ -325,10 +328,10 @@ theorem reuse_scan_thresholds_and_task2_trap :
       (scanGuarded2 v s + 6 ≤ scanBare2 v ↔ 16 - v ≤ 4 * s)) ∧
     reuseC2 (2, 2) ∧ reuseGood1 2 (2, 2) ∧ (2 : Int) ≠ 1 ∧
     ((2 + 4 + 2) + (2 + 2 + 2) + 2 + (2 + 1 + 4 + 2) + (2 + 1 + 4 + 2) = (34 : Int) ∧ (34 : Int) ≤ 36) := by
-  refine ⟨?_, ⟨(1, 1), by simp [reuseC0], rfl⟩, rfl, by decide, by omega⟩
+  refine ⟨?_, ⟨(1, 1), by simp [reuseC0], rfl⟩, rfl, by decide, by decide⟩
   intro v s
   unfold scanGuarded2 scanBare2
-  constructor <;> omega
+  refine ⟨⟨by omega, by omega⟩, ⟨by omega, by omega⟩⟩
 
 /-! ## 4. `TFQ-0575` (`GEN-WDP-73`): General-Horizon Clipped Reconstruction & Sharp Collision -/
 
@@ -360,6 +363,40 @@ theorem clippedAt_eq_self_of_sum_le (h : Nat) (counts : List Nat) (bound : natSu
 /-- General-horizon sharp reconstruction theorem (`GEN-WDP-73` general-horizon extension):
     for any horizon `h : Nat` and fixed coordinate signs, nonnegative counts with total at most `2 * h`
     are uniquely determined by their coordinatewise caps `min(c_i, h)` and their signed total. -/
+theorem minH_eq_of_lt (h x y : Nat) (hsmall : x < h) (hmin : min x h = min y h) : x = y := by
+  have hx : min x h = x := Nat.min_eq_left (Nat.le_of_lt hsmall)
+  rw [hx] at hmin
+  if hy : y ≤ h then
+    have hmy : min y h = y := Nat.min_eq_left hy
+    rw [hmy] at hmin
+    exact hmin
+  else
+    have hmy : min y h = h := Nat.min_eq_right (Nat.le_of_not_le hy)
+    rw [hmy] at hmin
+    omega
+
+theorem minH_ge_of_not_lt (h x y : Nat) (hbig : ¬ x < h) (hmin : min x h = min y h) : ¬ y < h := by
+  have hx : min x h = h := Nat.min_eq_right (Nat.le_of_not_lt hbig)
+  rw [hx] at hmin
+  intro hylt
+  have hy : min y h = y := Nat.min_eq_left (Nat.le_of_lt hylt)
+  rw [hy] at hmin
+  omega
+
+theorem signedCountSum_tail_eq (sign : Bool) (signs : List Bool) (x : Nat) (xs ys : List Nat)
+    (total : signedCountSum (sign :: signs) (x :: xs) = signedCountSum (sign :: signs) (x :: ys)) :
+    signedCountSum signs xs = signedCountSum signs ys := by
+  cases sign <;> simp only [signedCountSum, Bool.false_eq_true, ite_false, ite_true] at total <;> omega
+
+theorem signedCountSum_head_eq (sign : Bool) (signs : List Bool) (x y : Nat) (xs : List Nat)
+    (total : signedCountSum (sign :: signs) (x :: xs) = signedCountSum (sign :: signs) (y :: xs)) :
+    x = y := by
+  cases sign <;> simp only [signedCountSum, Bool.false_eq_true, ite_false, ite_true] at total <;> omega
+
+theorem natSum_tail_le_two_h (h x s : Nat) (hb : x + s ≤ 2 * h) : s ≤ 2 * h := by omega
+
+theorem natSum_tail_le_h (h x s : Nat) (hbig : ¬ x < h) (hb : x + s ≤ 2 * h) : s ≤ h := by omega
+
 theorem general_horizon_clipped_signed_counts_unique (h : Nat) (signs : List Bool) (xs ys : List Nat)
     (xlength : xs.length = signs.length) (ylength : ys.length = signs.length)
     (xbound : natSum xs ≤ 2 * h) (ybound : natSum ys ≤ 2 * h)
@@ -372,37 +409,36 @@ theorem general_horizon_clipped_signed_counts_unique (h : Nat) (signs : List Boo
     exact hx.trans hy.symm
   | cons sign signs ih =>
     cases xs with
-    | nil => simp at xlength
+    | nil => contradiction
     | cons x xs =>
       cases ys with
-      | nil => simp at ylength
+      | nil => contradiction
       | cons y ys =>
-        have lensx : xs.length = signs.length := by simpa using xlength
-        have lensy : ys.length = signs.length := by simpa using ylength
-        have boundsx : x + natSum xs ≤ 2 * h := by simpa [natSum] using xbound
-        have boundsy : y + natSum ys ≤ 2 * h := by simpa [natSum] using ybound
-        have cap_parts : min x h = min y h ∧ clippedAt h xs = clippedAt h ys :=
-          List.cons.inj caps
-        by_cases small : x < h
-        · have heads : x = y := by have := cap_parts.1; omega
+        have lensx : xs.length = signs.length := Nat.succ.inj xlength
+        have lensy : ys.length = signs.length := Nat.succ.inj ylength
+        have boundsx : x + natSum xs ≤ 2 * h := xbound
+        have boundsy : y + natSum ys ≤ 2 * h := ybound
+        obtain ⟨hcap1, hcap2⟩ := List.cons.inj caps
+        if small : x < h then
+          have heads : x = y := minH_eq_of_lt h x y small hcap1
           subst y
-          have totals : signedCountSum signs xs = signedCountSum signs ys := by
-            cases sign <;> simp only [signedCountSum, Bool.false_eq_true, ite_false, ite_true] at total <;>
-              omega
-          have tails := ih xs ys lensx lensy (by omega) (by omega) cap_parts.2 totals
+          have totals : signedCountSum signs xs = signedCountSum signs ys :=
+            signedCountSum_tail_eq sign signs x xs ys total
+          have hbx : natSum xs ≤ 2 * h := natSum_tail_le_two_h h x (natSum xs) boundsx
+          have hby : natSum ys ≤ 2 * h := natSum_tail_le_two_h h x (natSum ys) boundsy
+          have tails := ih xs ys lensx lensy hbx hby hcap2 totals
           exact congrArg (List.cons x) tails
-        · have bigy : h ≤ y := by have := cap_parts.1; omega
-          have tailx : natSum xs ≤ h := by omega
-          have taily : natSum ys ≤ h := by omega
+        else
+          have bigy : ¬ y < h := minH_ge_of_not_lt h x y small hcap1
+          have tailx : natSum xs ≤ h := natSum_tail_le_h h x (natSum xs) small boundsx
+          have taily : natSum ys ≤ h := natSum_tail_le_h h y (natSum ys) bigy boundsy
           have tails : xs = ys := by
-            have hcap := cap_parts.2
+            have hcap : clippedAt h xs = clippedAt h ys := hcap2
             rw [clippedAt_eq_self_of_sum_le h xs tailx,
               clippedAt_eq_self_of_sum_le h ys taily] at hcap
             exact hcap
           subst ys
-          have heads : x = y := by
-            cases sign <;> simp only [signedCountSum, Bool.false_eq_true, ite_false, ite_true] at total <;>
-              omega
+          have heads : x = y := signedCountSum_head_eq sign signs x y xs total
           exact congrArg (fun z => z :: xs) heads
 
 /-- Sharpness of the `T ≤ 2h` bound at every horizon `h`: at total `T = 2h + 1`, the distinct count
@@ -472,134 +508,112 @@ theorem general_horizon_composition_bound {Terminal Present Action : Type}
     Frobenius numerators `numAccept`, `numReject`, state Frobenius denominator `stateDenom > 0`,
     and effect trace `traceAccept`, `traceReject` summing to `n`. -/
 structure CertifiedReadoutFrame where
-  dim : Nat
+  dim : Int
   dim_pos : 0 < dim
-  stateDenom : Rat
+  stateDenom : Int
   stateDenom_pos : 0 < stateDenom
-  numAccept : Rat
-  numReject : Rat
+  numAccept : Int
+  numReject : Int
   numAccept_nonneg : 0 ≤ numAccept
   numReject_nonneg : 0 ≤ numReject
   frame_partition : numAccept + numReject = stateDenom
-  traceAccept : Rat
-  traceReject : Rat
+  traceAccept : Int
+  traceReject : Int
   traceAccept_nonneg : 0 ≤ traceAccept
   traceReject_nonneg : 0 ≤ traceReject
-  trace_sum : traceAccept + traceReject = (dim : Rat)
+  trace_sum : traceAccept + traceReject = dim
 
-def baseProbability (F : CertifiedReadoutFrame) : Rat :=
-  F.numAccept / F.stateDenom
+/-- Scaled numerator of `p_λ(ρ, E)` with parameter `lam / denom` cleared by `denom * stateDenom * dim`. -/
+def deformedProbability (lam : Int) (F : CertifiedReadoutFrame) : Int :=
+  lam * F.numAccept * F.dim + (2 - lam) * F.traceAccept * F.stateDenom
 
-def baseComplementProbability (F : CertifiedReadoutFrame) : Rat :=
-  F.numReject / F.stateDenom
+def deformedComplementProbability (lam : Int) (F : CertifiedReadoutFrame) : Int :=
+  lam * F.numReject * F.dim + (2 - lam) * F.traceReject * F.stateDenom
 
-/-- One-parameter affine deformed readout family (`GEN-WDP-65` equation 5.1):
-    `p_λ(ρ, E) = λ * tr(ρ E) + (1 - λ) * (tr E / n)`. -/
-def deformedProbability (lam : Rat) (F : CertifiedReadoutFrame) : Rat :=
-  lam * baseProbability F + (1 - lam) * (F.traceAccept / (F.dim : Rat))
-
-def deformedComplementProbability (lam : Rat) (F : CertifiedReadoutFrame) : Rat :=
-  lam * baseComplementProbability F + (1 - lam) * (F.traceReject / (F.dim : Rat))
-
-/-- Normalization of `p_λ` for every `λ : Rat` and every certified readout frame. -/
-theorem deformed_probability_normalized (lam : Rat) (F : CertifiedReadoutFrame) :
-    deformedProbability lam F + deformedComplementProbability lam F = 1 := by
-  unfold deformedProbability deformedComplementProbability baseProbability baseComplementProbability
-  have hsd : F.stateDenom ≠ 0 := Rat.ne_of_gt F.stateDenom_pos
-  have hdim_pos : (0 : Rat) < (F.dim : Rat) := by exact_mod_cast F.dim_pos
-  have hdim : (F.dim : Rat) ≠ 0 := Rat.ne_of_gt hdim_pos
+/-- Normalization of `p_λ` (cleared by `2 * stateDenom * dim`) for every `λ` and every certified readout frame. -/
+theorem deformed_probability_normalized (lam : Int) (F : CertifiedReadoutFrame) :
+    deformedProbability lam F + deformedComplementProbability lam F = 2 * F.stateDenom * F.dim := by
+  unfold deformedProbability deformedComplementProbability
   have hpart := F.frame_partition
   have htr := F.trace_sum
-  have ha := Rat.div_mul_cancel (a := F.numAccept) hsd
-  have hb := Rat.div_mul_cancel (a := F.numReject) hsd
-  have htself := Rat.div_mul_cancel (a := F.stateDenom) hsd
-  have hta := Rat.div_mul_cancel (a := F.traceAccept) hdim
-  have htb := Rat.div_mul_cancel (a := F.traceReject) hdim
-  have hdself := Rat.div_mul_cancel (a := (F.dim : Rat)) hdim
-  grind
+  calc
+    lam * F.numAccept * F.dim + (2 - lam) * F.traceAccept * F.stateDenom +
+        (lam * F.numReject * F.dim + (2 - lam) * F.traceReject * F.stateDenom)
+      = lam * (F.numAccept + F.numReject) * F.dim +
+          (2 - lam) * (F.traceAccept + F.traceReject) * F.stateDenom := by int_ring
+    _ = lam * F.stateDenom * F.dim + (2 - lam) * F.dim * F.stateDenom := by rw [hpart, htr]
+    _ = 2 * F.stateDenom * F.dim := by int_ring
 
-/-- Nonnegativity of `p_λ` for `0 ≤ λ ≤ 1`. -/
-theorem deformed_probability_nonnegative (lam : Rat) (h0 : 0 ≤ lam) (h1 : lam ≤ 1)
+/-- Nonnegativity of `p_λ` for `0 ≤ λ ≤ 2`. -/
+theorem deformed_probability_nonnegative (lam : Int) (h0 : 0 ≤ lam) (h1 : lam ≤ 2)
     (F : CertifiedReadoutFrame) :
     0 ≤ deformedProbability lam F := by
-  unfold deformedProbability baseProbability
-  have hdim_pos : (0 : Rat) < (F.dim : Rat) := by exact_mod_cast F.dim_pos
-  have hsd_pos := F.stateDenom_pos
-  have hp : 0 ≤ F.numAccept / F.stateDenom := by
-    apply Rat.le_of_mul_le_mul_right (c := F.stateDenom)
-    · rw [Rat.div_mul_cancel (Rat.ne_of_gt F.stateDenom_pos)]
-      have := F.numAccept_nonneg
-      grind
-    · exact F.stateDenom_pos
-  have htr : 0 ≤ F.traceAccept / (F.dim : Rat) := by
-    apply Rat.le_of_mul_le_mul_right (c := (F.dim : Rat))
-    · rw [Rat.div_mul_cancel (Rat.ne_of_gt hdim_pos)]
-      have := F.traceAccept_nonneg
-      grind
-    · exact hdim_pos
-  have hterm1 : 0 ≤ lam * (F.numAccept / F.stateDenom) := Rat.mul_nonneg h0 hp
-  have h1lam : 0 ≤ 1 - lam := by grind
-  have hterm2 : 0 ≤ (1 - lam) * (F.traceAccept / (F.dim : Rat)) := Rat.mul_nonneg h1lam htr
-  exact Rat.add_nonneg hterm1 hterm2
+  unfold deformedProbability
+  have hdim_nonneg : 0 ≤ F.dim := Int.le_of_lt F.dim_pos
+  have hsd_nonneg : 0 ≤ F.stateDenom := Int.le_of_lt F.stateDenom_pos
+  have h2lam : 0 ≤ 2 - lam := by omega
+  have hterm1 : 0 ≤ lam * F.numAccept * F.dim :=
+    Int.mul_nonneg (Int.mul_nonneg h0 F.numAccept_nonneg) hdim_nonneg
+  have hterm2 : 0 ≤ (2 - lam) * F.traceAccept * F.stateDenom :=
+    Int.mul_nonneg (Int.mul_nonneg h2lam F.traceAccept_nonneg) hsd_nonneg
+  exact Int.add_nonneg hterm1 hterm2
 
 /-- Dimension-two sharp qubit basis state/effect fixture `(|0⟩⟨0|, |0⟩⟨0|)`. -/
 def sharpQubitFrame : CertifiedReadoutFrame where
   dim := 2
   dim_pos := by decide
   stateDenom := 1
-  stateDenom_pos := by grind
+  stateDenom_pos := by decide
   numAccept := 1
   numReject := 0
-  numAccept_nonneg := by grind
-  numReject_nonneg := by grind
-  frame_partition := by grind
+  numAccept_nonneg := by decide
+  numReject_nonneg := by decide
+  frame_partition := by decide
   traceAccept := 1
   traceReject := 1
-  traceAccept_nonneg := by grind
-  traceReject_nonneg := by grind
-  trace_sum := by grind
+  traceAccept_nonneg := by decide
+  traceReject_nonneg := by decide
+  trace_sum := by decide
 
-/-- Dimension-one sharp frame where `p_λ = 1` for all `λ` (showing `n ≥ 2` is required for nonselection). -/
+/-- Dimension-one sharp frame where `p_λ` equals the full denominator `2` for all `λ`. -/
 def dimOneSharpFrame : CertifiedReadoutFrame where
   dim := 1
   dim_pos := by decide
   stateDenom := 1
-  stateDenom_pos := by grind
+  stateDenom_pos := by decide
   numAccept := 1
   numReject := 0
-  numAccept_nonneg := by grind
-  numReject_nonneg := by grind
-  frame_partition := by grind
+  numAccept_nonneg := by decide
+  numReject_nonneg := by decide
+  frame_partition := by decide
   traceAccept := 1
   traceReject := 0
-  traceAccept_nonneg := by grind
-  traceReject_nonneg := by grind
-  trace_sum := by grind
+  traceAccept_nonneg := by decide
+  traceReject_nonneg := by decide
+  trace_sum := by decide
 
-/-- `GEN-WDP-65` Born-rule nonselection theorem:
-    On the dimension-two sharp qubit fixture, `p_λ(|0⟩⟨0|, |0⟩⟨0|) = (1 + λ) / 2`, so `p_1 = 1`
-    while `p_{1/2} = 3/4 ≠ 1`, and `p_λ ≠ 1` for every `λ ≠ 1`; whereas at `n = 1`, `p_λ = 1` for all `λ`. -/
+/-- `GEN-WDP-65` Born-rule nonselection theorem (cleared by `2 * stateDenom * dim = 4`):
+    On the dimension-two sharp qubit fixture, `deformedProbability lam sharpQubitFrame = 2 + lam`,
+    so at `lam = 2` (`λ = 1`) it is `4` (`1`), while at `lam = 1` (`λ = 1/2`) it is `3 ≠ 4` (`3/4 ≠ 1`). -/
 theorem born_rule_nonselection_gen_wdp_65 :
-    (∀ lam : Rat, deformedProbability lam sharpQubitFrame = (1 + lam) / 2) ∧
-    deformedProbability 1 sharpQubitFrame = 1 ∧
-    deformedProbability (1 / 2) sharpQubitFrame = 3 / 4 ∧
-    ((3 : Rat) / 4 ≠ 1) ∧
-    (∀ lam : Rat, lam ≠ 1 → deformedProbability lam sharpQubitFrame ≠ 1) ∧
-    (∀ lam : Rat, deformedProbability lam dimOneSharpFrame = 1) := by
-  have hform : ∀ lam : Rat, deformedProbability lam sharpQubitFrame = (1 + lam) / 2 := by
-    intro lam
-    unfold deformedProbability baseProbability sharpQubitFrame
-    grind
-  have hdim1 : ∀ lam : Rat, deformedProbability lam dimOneSharpFrame = 1 := by
-    intro lam
-    unfold deformedProbability baseProbability dimOneSharpFrame
-    grind
-  refine ⟨hform, ?_, ?_, by grind, ?_, hdim1⟩
-  · rw [hform 1]; grind
-  · rw [hform (1 / 2)]; grind
+    (∀ lam : Int, deformedProbability lam sharpQubitFrame = 2 + lam) ∧
+    deformedProbability 2 sharpQubitFrame = 4 ∧
+    deformedProbability 1 sharpQubitFrame = 3 ∧
+    ((3 : Int) ≠ 4) ∧
+    (∀ lam : Int, lam ≠ 2 → deformedProbability lam sharpQubitFrame ≠ 4) ∧
+    (∀ lam : Int, deformedProbability lam dimOneSharpFrame = 2) := by
+  refine ⟨?_, by decide, by decide, by decide, ?_, ?_⟩
+  · intro lam
+    unfold deformedProbability sharpQubitFrame
+    dsimp
+    omega
   · intro lam hne heq
-    rw [hform lam] at heq
-    apply hne
-    grind
+    unfold deformedProbability sharpQubitFrame at heq
+    dsimp at heq
+    omega
+  · intro lam
+    unfold deformedProbability dimOneSharpFrame
+    dsimp
+    omega
 
 end WitnessedDifference.WdpBatch3

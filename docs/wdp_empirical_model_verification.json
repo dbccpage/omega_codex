@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/EmpiricalModel.lean",
+  "source_sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 23,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "marginal_global": [],
+    "compatible_of_global": [],
+    "sum_global": [],
+    "sum_global_mul": [
+      "propext"
+    ],
+    "isGlobalSection_iff": [],
+    "not_noncontextual_of_strongly": [],
+    "freq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_freq": [],
+    "adapt_eq_inr_iff": [
+      "propext"
+    ],
+    "adapt_succeeds_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_deterministic_le": [],
+    "noncontextual_of_global_table": [],
+    "noncontextual_iff_global_table": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_le_two_of_noncontextual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prWeight_nonneg": [],
+    "sum_prWeight": [],
+    "prWeight_eq_global": [],
+    "sum_prSigned": [],
+    "prBox_stronglyContextual": [],
+    "chsh_prBox": [],
+    "prBox_signed_not_nonneg": [],
+    "chsh_le_two_of_global_table": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pr_box_packet_table": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

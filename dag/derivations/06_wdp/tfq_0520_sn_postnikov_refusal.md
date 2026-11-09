@@ -47,7 +47,7 @@ In algebraic topology, any Postnikov tower $P_j(X)$ of a single space $X$ preser
 - **Admitted**: Postnikov truncation functors and connected component counts $\pi_0$.
 
 ### 1.4 Governing Obligation
-Prove that Postnikov towers preserve $\pi_0$ and deduce refusal of the Postnikov interpretation for $S(n)$.
+Establish that Postnikov towers preserve $\pi_0$ and deduce refusal of the Postnikov interpretation for $S(n)$.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Refutation of the single-space Postnikov tower interpretation for $S(n)$.

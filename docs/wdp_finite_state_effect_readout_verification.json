@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+  "source_sha256": "d2685750166692519f467efa5a9f8efc89d91e6bcf98a2835145b0678a01da29",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "b28917421497af283b78cfc52ff8defa212b8470462f8d9dbc392f44e5a6e24a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "matrix_ext": [
+      "propext"
+    ],
+    "mmul_identity_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_mul_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_gram": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frobenius_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "born_numerator_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frame_partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "divide_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "divide_sum_one": [],
+    "probability_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "complement_probability_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probability_normalized": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probability_at_most_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probability_interval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "basis_state_positive": [],
+    "basis_effect_complete": [],
+    "basis_readout_is_sharp": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -100,6 +100,62 @@ theorem clipped_eq_self_of_sum_le_two (counts : List Nat) (bound : counts.sum �
     exact congrArg (List.cons c) (ih tail)
 
 /-- Exact count reconstruction at total bound four, for any fixed sign list. -/
+theorem min2_eq_of_lt2 (x y : Nat) (hsmall : x < 2) (hmin : min x 2 = min y 2) : x = y := by
+  cases x with
+  | zero =>
+    cases y with
+    | zero => rfl
+    | succ y1 =>
+      cases y1 with
+      | zero => contradiction
+      | succ y2 =>
+        have hy : min (y2 + 1 + 1) 2 = 2 := Nat.min_eq_right (by omega)
+        rw [hy] at hmin
+        contradiction
+  | succ x1 =>
+    cases x1 with
+    | zero =>
+      cases y with
+      | zero => contradiction
+      | succ y1 =>
+        cases y1 with
+        | zero => rfl
+        | succ y2 =>
+          have hy : min (y2 + 1 + 1) 2 = 2 := Nat.min_eq_right (by omega)
+          rw [hy] at hmin
+          contradiction
+    | succ x2 => omega
+
+theorem min2_ge2_of_not_lt2 (x y : Nat) (hbig : ¬ x < 2) (hmin : min x 2 = min y 2) : 2 ≤ y := by
+  cases x with
+  | zero => omega
+  | succ x1 =>
+    cases x1 with
+    | zero => omega
+    | succ x2 =>
+      have hx : min (x2 + 1 + 1) 2 = 2 := Nat.min_eq_right (by omega)
+      rw [hx] at hmin
+      cases y with
+      | zero => contradiction
+      | succ y1 =>
+        cases y1 with
+        | zero => contradiction
+        | succ y2 => omega
+
+theorem signedSum_tail_eq (sign : Bool) (signs : List Bool) (x : Nat) (xs ys : List Nat)
+    (total : signedSum (sign :: signs) (x :: xs) = signedSum (sign :: signs) (x :: ys)) :
+    signedSum signs xs = signedSum signs ys := by
+  cases sign <;> simp only [signedSum, Bool.false_eq_true, if_false, if_true] at total <;> omega
+
+theorem signedSum_head_eq (sign : Bool) (signs : List Bool) (x y : Nat) (xs : List Nat)
+    (total : signedSum (sign :: signs) (x :: xs) = signedSum (sign :: signs) (y :: xs)) :
+    x = y := by
+  cases sign <;> simp only [signedSum, Bool.false_eq_true, if_false, if_true] at total <;> omega
+
+theorem sum_tail_le_four (x s : Nat) (h : x + s ≤ 4) : s ≤ 4 := by omega
+
+theorem sum_tail_le_two (x s : Nat) (hbig : ¬ x < 2) (h : x + s ≤ 4) : s ≤ 2 := by omega
+
 theorem clipped_signed_counts_unique (signs : List Bool) (xs ys : List Nat)
     (xlength : xs.length = signs.length) (ylength : ys.length = signs.length)
     (xbound : xs.sum ≤ 4) (ybound : ys.sum ≤ 4)
@@ -112,37 +168,38 @@ theorem clipped_signed_counts_unique (signs : List Bool) (xs ys : List Nat)
     exact hx.trans hy.symm
   | cons sign signs ih =>
     cases xs with
-    | nil => simp at xlength
+    | nil => contradiction
     | cons x xs =>
       cases ys with
-      | nil => simp at ylength
+      | nil => contradiction
       | cons y ys =>
-        have lensx : xs.length = signs.length := by simpa using xlength
-        have lensy : ys.length = signs.length := by simpa using ylength
-        have boundsx : x + xs.sum ≤ 4 := by simpa using xbound
-        have boundsy : y + ys.sum ≤ 4 := by simpa using ybound
-        have cap_parts : min x 2 = min y 2 ∧ clipped xs = clipped ys :=
-          List.cons.inj caps
-        by_cases small : x < 2
-        · have heads : x = y := by have := cap_parts.1; omega
+        have lensx : xs.length = signs.length := Nat.succ.inj xlength
+        have lensy : ys.length = signs.length := Nat.succ.inj ylength
+        have boundsx : x + xs.sum ≤ 4 := xbound
+        have boundsy : y + ys.sum ≤ 4 := ybound
+        obtain ⟨hcap1, hcap2⟩ := List.cons.inj caps
+        if small : x < 2 then
+          have heads : x = y := min2_eq_of_lt2 x y small hcap1
           subst y
-          have totals : signedSum signs xs = signedSum signs ys := by
-            cases sign <;> simp only [signedSum, Bool.false_eq_true, if_false, if_true] at total <;>
-              omega
-          have tails := ih xs ys lensx lensy (by omega) (by omega) cap_parts.2 totals
+          have totals : signedSum signs xs = signedSum signs ys :=
+            signedSum_tail_eq sign signs x xs ys total
+          have hbx : xs.sum ≤ 4 := sum_tail_le_four x xs.sum boundsx
+          have hby : ys.sum ≤ 4 := sum_tail_le_four x ys.sum boundsy
+          have tails := ih xs ys lensx lensy hbx hby hcap2 totals
           exact congrArg (List.cons x) tails
-        · have bigy : 2 ≤ y := by have := cap_parts.1; omega
-          have tailx : xs.sum ≤ 2 := by omega
-          have taily : ys.sum ≤ 2 := by omega
+        else
+          have bigy : ¬ y < 2 := by
+            have hge := min2_ge2_of_not_lt2 x y small hcap1
+            exact Nat.not_lt.mpr hge
+          have tailx : xs.sum ≤ 2 := sum_tail_le_two x xs.sum small boundsx
+          have taily : ys.sum ≤ 2 := sum_tail_le_two y ys.sum bigy boundsy
           have tails : xs = ys := by
-            have h := cap_parts.2
+            have h : clipped xs = clipped ys := hcap2
             rw [clipped_eq_self_of_sum_le_two xs tailx,
               clipped_eq_self_of_sum_le_two ys taily] at h
             exact h
           subst ys
-          have heads : x = y := by
-            cases sign <;> simp only [signedSum, Bool.false_eq_true, if_false, if_true] at total <;>
-              omega
+          have heads : x = y := signedSum_head_eq sign signs x y xs total
           exact congrArg (fun z => z :: xs) heads
 
 /-- The second answer is the positive-count guard after one removal. -/
@@ -153,8 +210,30 @@ theorem two_removal_answers_determine_clip (x y : Nat)
     (answers : removalAnswers x = removalAnswers y) : min x 2 = min y 2 := by
   have first := congrArg Prod.fst answers
   have second := congrArg Prod.snd answers
-  simp only [removalAnswers, decide_eq_decide] at first second
-  omega
+  cases x with
+  | zero =>
+    cases y with
+    | zero => rfl
+    | succ y1 => simp [removalAnswers] at first
+  | succ x1 =>
+    cases x1 with
+    | zero =>
+      cases y with
+      | zero => simp [removalAnswers] at first
+      | succ y1 =>
+        cases y1 with
+        | zero => rfl
+        | succ y2 => simp [removalAnswers] at second
+    | succ x2 =>
+      cases y with
+      | zero => simp [removalAnswers] at first
+      | succ y1 =>
+        cases y1 with
+        | zero => simp [removalAnswers] at second
+        | succ y2 =>
+          have hx : min (x2 + 1 + 1) 2 = 2 := Nat.min_eq_right (by omega)
+          have hy : min (y2 + 1 + 1) 2 = 2 := Nat.min_eq_right (by omega)
+          rw [hx, hy]
 
 theorem removal_answers_determine_clips (xs ys : List Nat)
     (answers : xs.map removalAnswers = ys.map removalAnswers) : clipped xs = clipped ys := by

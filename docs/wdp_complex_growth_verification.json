@@ -1,0 +1,63 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ComplexGrowth.lean",
+  "source_sha256": "14bbbe2b01df9e12fa315a7a6cfa9cd52493c9640c2bbdcafebb04d53c7bf9d2",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumOver_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumOver_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumOver_le_of_sublist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_add_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weight_mul_qabs_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restriction_mass_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restriction_mass_le_sublist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_le_of_restriction": [
+      "propext"
+    ],
+    "restriction_phi_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "subdivision_residual_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "subdivision_phi_eq": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

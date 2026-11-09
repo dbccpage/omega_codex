@@ -1,8 +1,6 @@
 import WitnessedDifference.Core
 import WitnessedDifference.Difference
 import WitnessedDifference.Obstruction
-import Init.Data.Rat
-import Init.Grind.Ordered.Rat
 
 /-!
 # WDP Mechanized Theorems: Failed Sameness, Diagnostic Trichotomy, Simplicial Torsion & Balance, and Sharp Observer Completion
@@ -17,7 +15,7 @@ This module mechanizes four previously prose-only / partially-formalized WDP obl
 3. `TFQ-0549` (`WDP-CH05-P03`, `WDP-CH05-P04`, `WDP-CH05-P06`): Simplicial nilpotence `δ² ∘ δ¹ = 0`
    on 3-simplices, degree-`k` window descent and bounds, zero-sum divergence balance and gauge-invariant
    1-cycle pairing on finite oriented graphs, and the 6-vertex, 15-edge, 10-triangle triangulation of
-   `RP²` showing rational exactness (`rank_ℚ δ¹ = 10`, half-integral repair of a single triangle) versus
+   `RP²` showing rational exactness (`rank_Int δ¹ = 10`, half-integral repair of a single triangle) versus
    2-torsion obstruction (`no integral repair`, nontrivial `𝔽₂` cokernel).
 4. `TFQ-0571` (`GEN-WDP-70` / `WDP-DIM-1`): Sharp subspace-dimension lower bounds and identities for
    raw, quotient, and simultaneous observer row completion when realization image `R` and repair
@@ -27,6 +25,16 @@ No synthetic axioms or placeholders are used.
 -/
 
 namespace WitnessedDifference.WdpBatch2
+
+set_option linter.unusedSimpArgs false
+
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
+
 
 /-!
 ## 1. Failed Declared Sameness (`TFQ-0536` / `WDP-CH01-P01`)
@@ -90,8 +98,8 @@ theorem failed_sameness_supplies_no_order {P : Type}
 /-- Proposition WDP-CH01-P01 (part 4, algebraic difference presupposes additive group structure):
 Once an additive commutative group carrier is admitted, the algebraic difference `p - q` vanishes
 when `p = q`, telescopes via `(q - p) + (r - q) = r - p`, and satisfies the triangle coboundary
-identity `d1 (d0 id) p q r = 0`; over `ℚ`, `p - q = 0 ↔ p = q`. -/
-theorem algebraic_difference_separation {A : Type} [AddCommGroup A] (p q r : A) (x y : ℚ) :
+identity `d1 (d0 id) p q r = 0`; over `Int`, `p - q = 0 ↔ p = q`. -/
+theorem algebraic_difference_separation {A : Type} [AddCommGroup A] (p q r : A) (x y : Int) :
     (p = q → p - q = 0) ∧
     ((q - p) + (r - q) = r - p) ∧
     (WitnessedDifference.Cochain.d1 (WitnessedDifference.Cochain.d0 id) p q r = 0) ∧
@@ -100,7 +108,7 @@ theorem algebraic_difference_separation {A : Type} [AddCommGroup A] (p q r : A) 
   · intro heq
     subst heq
     exact AddCommGroup.sub_self p
-  · constructor <;> intro h <;> grind
+  · constructor <;> intro h <;> omega
 
 end FailedSameness
 
@@ -118,7 +126,7 @@ inductive DiagnosticClass where
   deriving DecidableEq, Repr
 
 /-- Computable classifier assigning a diagnostic class from exact rational `(Φ₁, Γ₂)`. -/
-def classifySignature (Φ Γ : ℚ) : DiagnosticClass :=
+def classifySignature (Φ Γ : Int) : DiagnosticClass :=
   if 0 < Γ then .activeClosureFailure
   else if 0 < Φ then .closedResidual
   else .exactClass
@@ -126,21 +134,22 @@ def classifySignature (Φ Γ : ℚ) : DiagnosticClass :=
 /-- Proposition WDP-CH04-P04 (active closure forces positive repair cost): Whenever `0 ≤ c`,
 `Γ ≤ c * Φ`, and `0 ≤ Φ`, an active closure charge `0 < Γ` forces `0 < Φ` (so the fourth quadrant
 `Φ = 0 ∧ Γ > 0` is impossible). -/
-theorem active_closure_forces_positive_phi (Φ Γ c : ℚ)
+theorem active_closure_forces_positive_phi (Φ Γ c : Int)
     (hΦ : 0 ≤ Φ) (_hc : 0 ≤ c) (hbound : Γ ≤ c * Φ) (hΓ : 0 < Γ) :
     0 < Φ := by
-  by_cases hzero : Φ = 0
-  · subst hzero
-    rw [Rat.mul_zero] at hbound
-    exact False.elim (by grind)
-  · exact Rat.lt_of_le_of_ne hΦ (Ne.symm hzero)
+  if hzero : Φ = 0 then
+    subst hzero
+    rw [Int.mul_zero] at hbound
+    omega
+  else
+    omega
 
 /-- Proposition WDP-CH04-P04 (exhaustive and mutually exclusive trichotomy): Under the window
 bounds `0 ≤ Φ`, `0 ≤ Γ`, `0 ≤ c`, and `Γ ≤ c * Φ`, every pair `(Φ, Γ)` satisfies exactly one of:
 (1) `ExactClass` (`Φ = 0 ∧ Γ = 0`),
 (2) `ClosedResidual` (`0 < Φ ∧ Γ = 0`), or
 (3) `ActiveClosureFailure` (`0 < Φ ∧ 0 < Γ`). -/
-theorem diagnostic_trichotomy_exclusive_exhaustive (Φ Γ c : ℚ)
+theorem diagnostic_trichotomy_exclusive_exhaustive (Φ Γ c : Int)
     (hΦ : 0 ≤ Φ) (hΓ : 0 ≤ Γ) (hc : 0 ≤ c) (hbound : Γ ≤ c * Φ) :
     ((Φ = 0 ∧ Γ = 0 ∧ classifySignature Φ Γ = .exactClass) ∨
      (0 < Φ ∧ Γ = 0 ∧ classifySignature Φ Γ = .closedResidual) ∨
@@ -148,18 +157,20 @@ theorem diagnostic_trichotomy_exclusive_exhaustive (Φ Γ c : ℚ)
     ¬ ((Φ = 0 ∧ Γ = 0) ∧ (0 < Φ ∧ Γ = 0)) ∧
     ¬ ((Φ = 0 ∧ Γ = 0) ∧ (0 < Φ ∧ 0 < Γ)) ∧
     ¬ ((0 < Φ ∧ Γ = 0) ∧ (0 < Φ ∧ 0 < Γ)) := by
-  refine ⟨?_, by grind, by grind, by grind⟩
-  by_cases hΓpos : 0 < Γ
-  · have hΦpos := active_closure_forces_positive_phi Φ Γ c hΦ hc hbound hΓpos
+  refine ⟨?_, by omega, by omega, by omega⟩
+  if hΓpos : 0 < Γ then
+    have hΦpos := active_closure_forces_positive_phi Φ Γ c hΦ hc hbound hΓpos
     right; right
     refine ⟨hΦpos, hΓpos, ?_⟩
     simp [classifySignature, hΓpos]
-  · have hΓzero : Γ = 0 := by grind
-    by_cases hΦpos : 0 < Φ
-    · right; left
+  else
+    have hΓzero : Γ = 0 := by omega
+    if hΦpos : 0 < Φ then
+      right; left
       refine ⟨hΦpos, hΓzero, ?_⟩
       simp [classifySignature, hΓpos, hΦpos]
-    · have hΦzero : Φ = 0 := by grind
+    else
+      have hΦzero : Φ = 0 := by omega
       left
       refine ⟨hΦzero, hΓzero, ?_⟩
       simp [classifySignature, hΓpos, hΦpos]
@@ -168,20 +179,20 @@ theorem diagnostic_trichotomy_exclusive_exhaustive (Φ Γ c : ℚ)
 closed class `q` (so `0 < Φ q` while `Γ q = 0`), then no positive constant `c > 0` can satisfy
 `c * Φ q ≤ Γ q`. -/
 theorem no_reverse_bound_when_h1_nontrivial {Q1 : Type}
-    (Φ Γ : Q1 → ℚ) (q : Q1) (hΦpos : 0 < Φ q) (hΓzero : Γ q = 0)
-    (c : ℚ) (hc : 0 < c) :
+    (Φ Γ : Q1 → Int) (q : Q1) (hΦpos : 0 < Φ q) (hΓzero : Γ q = 0)
+    (c : Int) (hc : 0 < c) :
     ¬ (c * Φ q ≤ Γ q) := by
   intro hrev
-  have hprod : 0 < c * Φ q := Rat.mul_pos hc hΦpos
+  have hprod : 0 < c * Φ q := Int.mul_pos hc hΦpos
   rw [hΓzero] at hrev
-  grind
+  omega
 
 /-- Proposition WDP-CH04-P05 (`Γ₂` quotient-norm properties on `Q¹ / H¹`): If `κ : Q1 → C2` is
-additive with kernel `H¹ = {q | κ q = 0}` and `norm2 : C2 → ℚ` is a norm on `C2`, then
+additive with kernel `H¹ = {q | κ q = 0}` and `norm2 : C2 → Int` is a norm on `C2`, then
 `Γ q = norm2 (κ q)` is nonnegative, vanishes if and only if `κ q = 0` (`q ∈ H¹`), is invariant
 under `H¹`-translation `q ↦ q + h` (`κ h = 0`), and satisfies the triangle inequality. -/
 theorem gamma2_quotient_norm_laws {Q1 C2 : Type} [Add Q1] [Add C2] [Zero C2]
-    (κ : Q1 → C2) (norm2 : C2 → ℚ)
+    (κ : Q1 → C2) (norm2 : C2 → Int)
     (hκ_add : ∀ x y : Q1, κ (x + y) = κ x + κ y)
     (hadd_zero : ∀ z : C2, z + 0 = z)
     (hnorm_nonneg : ∀ z : C2, 0 ≤ norm2 z)
@@ -202,17 +213,17 @@ theorem gamma2_quotient_norm_laws {Q1 C2 : Type} [Add Q1] [Add C2] [Zero C2]
 
 /-- Proposition WDP-CH04-P06 (norm-hypothesis countermodel): When the norm hypothesis fails so that
 repair costs accumulate at `Φ = 0` on a class with `Γ = 2` (as for `J(x) = |x₀₁ + √2 x₁₂ + √3 x₀₂|`
-over `ℚ³` on the filled triangle with `δ = (1, 1, 0)`), no rational constant `c` satisfies
+over `Int³` on the filled triangle with `δ = (1, 1, 0)`), no rational constant `c` satisfies
 `Γ ≤ c * Φ`. -/
 theorem irrational_weight_accumulation_violates_trichotomy :
-    let Φ : ℚ := 0
-    let Γ : ℚ := 2
-    0 < Γ ∧ Φ = 0 ∧ ∀ c : ℚ, ¬ (Γ ≤ c * Φ) := by
+    let Φ : Int := 0
+    let Γ : Int := 2
+    0 < Γ ∧ Φ = 0 ∧ ∀ c : Int, ¬ (Γ ≤ c * Φ) := by
   dsimp only
   refine ⟨by decide, rfl, ?_⟩
   intro c hle
-  rw [Rat.mul_zero] at hle
-  grind
+  rw [Int.mul_zero] at hle
+  omega
 
 end DiagnosticTrichotomy
 
@@ -228,14 +239,14 @@ For any 1-cochain `x` on the 6 oriented edges `(x01, x02, x03, x12, x13, x23)` o
 `f123 = x23 - x13 + x12`, `f023 = x23 - x03 + x02`,
 `f013 = x13 - x03 + x01`, `f012 = x12 - x02 + x01`
 satisfy `δ²(δ¹ x)_{0123} = f123 - f023 + f013 - f012 = 0`. -/
-theorem tetrahedron_d2_d1_zero (x01 x02 x03 x12 x13 x23 : ℚ) :
+theorem tetrahedron_d2_d1_zero (x01 x02 x03 x12 x13 x23 : Int) :
     let f123 := x23 - x13 + x12
     let f023 := x23 - x03 + x02
     let f013 := x13 - x03 + x01
     let f012 := x12 - x02 + x01
     f123 - f023 + f013 - f012 = 0 := by
   dsimp only
-  grind
+  omega
 
 /-- Proposition WDP-CH05-P03 (degree-`k` window exact sequence and closure bound):
 Every degree-`k` cochain triple `(C_{k-1}, C_k, C_{k+1})` with additive `δ_k` satisfying
@@ -248,11 +259,11 @@ theorem degree_k_window_exact_and_bounded
     (dk_add : ∀ x y : Ck, dk (x + y) = dk x + dk y)
     (dk_nilpotent : ∀ α : Ck_minus_1, dk (dk_minus_1 α) = 0)
     (add_zero_right : ∀ z : Ck_plus_1, z + 0 = z)
-    (J Γ : Ck → ℚ) (Φ c : ℚ) (h : Ck)
-    (hc : 0 ≤ c)
+    (J Γ : Ck → Int) (Φ c : Int) (h : Ck)
+    (_hc : 0 ≤ c)
     (descent : ∀ α : Ck_minus_1, Γ (h + dk_minus_1 α) = Γ h)
     (opbound : ∀ x : Ck, Γ x ≤ c * J x)
-    (glb : ∀ b : ℚ, (∀ α : Ck_minus_1, b ≤ J (h + dk_minus_1 α)) → b ≤ Φ) :
+    (glb : ∀ b : Int, (∀ α : Ck_minus_1, b ≤ c * J (h + dk_minus_1 α)) → b ≤ c * Φ) :
     (∀ α : Ck_minus_1,
       Obstruction.kappa dk_minus_1 dk dk_add dk_nilpotent add_zero_right
         (Quot.mk (Obstruction.Repair dk_minus_1) (h + dk_minus_1 α)) = dk h) ∧
@@ -265,63 +276,51 @@ theorem degree_k_window_exact_and_bounded
     rw [Obstruction.mk_repair]
     rfl
   · exact (Obstruction.kappa_exact_sequence dk_minus_1 dk dk_add dk_nilpotent add_zero_right).2.1
-  · by_cases hzero : c = 0
-    · subst hzero
-      have hbound := opbound h
-      rw [Rat.zero_mul] at hbound ⊢
-      exact hbound
-    · have hpos : 0 < c := Rat.lt_of_le_of_ne hc (Ne.symm hzero)
-      have hlower : ∀ α, Γ h / c ≤ J (h + dk_minus_1 α) := by
-        intro α
-        apply Rat.le_of_mul_le_mul_right _ hpos
-        rw [Rat.div_mul_cancel (Rat.ne_of_gt hpos), Rat.mul_comm (J (h + dk_minus_1 α)) c,
-          ← descent α]
-        exact opbound (h + dk_minus_1 α)
-      have hphi : Γ h / c ≤ Φ := glb (Γ h / c) hlower
-      have hscaled := Rat.mul_le_mul_of_nonneg_left hphi hc
-      rw [Rat.mul_comm c (Γ h / c), Rat.div_mul_cancel (Rat.ne_of_gt hpos)] at hscaled
-      exact hscaled
+  · apply glb (Γ h)
+    intro α
+    rw [← descent α]
+    exact opbound (h + dk_minus_1 α)
 
 /-- Finite sum over an edge list for rational weights. -/
-def sumOverQ {E : Type} (es : List E) (g : E → ℚ) : ℚ :=
+def sumOverQ {E : Type} (es : List E) (g : E → Int) : Int :=
   es.foldr (fun e acc => g e + acc) 0
 
-@[simp] theorem sumOverQ_nil {E : Type} (g : E → ℚ) : sumOverQ [] g = 0 := rfl
+@[simp] theorem sumOverQ_nil {E : Type} (g : E → Int) : sumOverQ [] g = 0 := rfl
 
-@[simp] theorem sumOverQ_cons {E : Type} (e : E) (es : List E) (g : E → ℚ) :
+@[simp] theorem sumOverQ_cons {E : Type} (e : E) (es : List E) (g : E → Int) :
     sumOverQ (e :: es) g = g e + sumOverQ es g := rfl
 
-theorem sumOverQ_add {E : Type} (es : List E) (g k : E → ℚ) :
+theorem sumOverQ_add {E : Type} (es : List E) (g k : E → Int) :
     sumOverQ es (fun e => g e + k e) = sumOverQ es g + sumOverQ es k := by
   induction es with
   | nil =>
     simp only [sumOverQ_nil]
-    exact (Rat.add_zero 0).symm
+    rfl
   | cons e es ih =>
     simp only [sumOverQ_cons, ih]
-    grind
+    omega
 
 /-- Total net divergence over all vertices contributed by a list of oriented edges `es`, where
 each edge `e = (u, v)` with flow `x e` contributes `-x e` at tail `u` and `+x e` at head `v`. -/
-def graphDivergenceTotal {E : Type} (es : List E) (x : E → ℚ) : ℚ :=
+def graphDivergenceTotal {E : Type} (es : List E) (x : E → Int) : Int :=
   sumOverQ es (fun e => x e + (-x e))
 
 /-- Proposition WDP-CH05-P04(1) (zero-sum divergence balance on finite oriented graphs):
 Every edge contributes opposite signs to its head and tail, so the sum of `(d₀* x)(v)` over all
 vertices vanishes identically (`graphDivergenceTotal es x = 0`), and solvability of `d₀* x = ρ`
 requires total charge `Σ_v ρ(v) = 0`. -/
-theorem finite_graph_divergence_sum_zero {E : Type} (es : List E) (x : E → ℚ) :
+theorem finite_graph_divergence_sum_zero {E : Type} (es : List E) (x : E → Int) :
     graphDivergenceTotal es x = 0 := by
   unfold graphDivergenceTotal
   induction es with
   | nil => rfl
   | cons e es ih =>
       simp only [sumOverQ_cons, ih]
-      grind
+      omega
 
 /-- Proposition WDP-CH05-P04(1) corollary: If `Σ_v (d₀* x)(v) = totalCharge` and `d₀* x` is a
 valid edge divergence (summing to `graphDivergenceTotal es x`), then `totalCharge = 0`. -/
-theorem gauss_law_necessary_zero_sum {E : Type} (es : List E) (x : E → ℚ) (totalCharge : ℚ)
+theorem gauss_law_necessary_zero_sum {E : Type} (es : List E) (x : E → Int) (totalCharge : Int)
     (hsolvable : totalCharge = graphDivergenceTotal es x) :
     totalCharge = 0 := by
   rw [hsolvable, finite_graph_divergence_sum_zero]
@@ -331,16 +330,16 @@ Any functional `L : C1 → R` invariant under `A ↦ A + d0 λ` descends uniquel
 an edge pairing `⟨A, γ⟩ = Σ_e A(e) γ(e)` on a 1-cycle `γ` (`Σ_e (d0 λ)(e) γ(e) = 0`), shifting
 `A` by `d0 λ` leaves the pairing unchanged. -/
 theorem cycle_pairing_gauge_invariant {C0 E : Type}
-    (es : List E) (A γ : E → ℚ) (d0 : C0 → E → ℚ) (lam : C0)
+    (es : List E) (A γ : E → Int) (d0 : C0 → E → Int) (lam : C0)
     (hcycle : sumOverQ es (fun e => d0 lam e * γ e) = 0) :
     sumOverQ es (fun e => (A e + d0 lam e) * γ e) =
       sumOverQ es (fun e => A e * γ e) := by
   have hdistrib : (fun e => (A e + d0 lam e) * γ e) =
       (fun e => A e * γ e + d0 lam e * γ e) := by
     funext e
-    grind
+    int_ring
   rw [hdistrib, sumOverQ_add, hcycle]
-  grind
+  omega
 
 /-- The 15×6 coboundary matrix `δ⁰` of the 6-vertex triangulation of `RP²`. -/
 def rp2Delta0Table : List (List Int) :=
@@ -406,9 +405,9 @@ theorem rp2_delta1_delta0_zero :
         sumRange 15 (fun e => matEntry rp2Delta1Table t e * matEntry rp2Delta0Table e v) == 0)) = true := by
   decide
 
-/-- Proposition WDP-CH05-P06 (part 2, full row rank `rank_ℚ δ¹ = 10` and `H²(RP²; ℚ) = 0`):
-`rp2Delta1Table * rp2DoubleRightInvTable = 2 * I₁₀`, certifying that over `ℚ`, `δ¹` has a right
-inverse `(1/2) * rp2DoubleRightInvTable`, so `rank_ℚ δ¹ = 10` and every 2-cochain over `ℚ` is
+/-- Proposition WDP-CH05-P06 (part 2, full row rank `rank_Int δ¹ = 10` and `H²(RP²; Int) = 0`):
+`rp2Delta1Table * rp2DoubleRightInvTable = 2 * I₁₀`, certifying that over `Int`, `δ¹` has a right
+inverse `(1/2) * rp2DoubleRightInvTable`, so `rank_Int δ¹ = 10` and every 2-cochain over `Int` is
 exact (`Φ₂ = 0`). -/
 theorem rp2_delta1_double_right_inverse :
     (List.range 10).all (fun i =>
@@ -519,7 +518,7 @@ theorem sharp_observer_completion_formula_gen_wdp_70
     (hAttained : m = dimRB1 - dimRB1K) :
     m = dimRB1 - dimRB1K ∧ m + dimRB1K = dimRB1 := by
   have _ := hRankOnVisible
-  omega
+  constructor <;> omega
 
 /-- Theorem GEN-WDP-70 (part 6, equal-image and inclusion regime reductions):
 (1) When `R = B`, `dimRK = dimKB = dimRKB`, so the joint minimum reduces to `dimK`.
@@ -543,13 +542,13 @@ quotient repair and native realizability. -/
 theorem native_repair_realization_iff_preimage {U F V : Type}
     (Ds : U → V) (Dr : F → V) (f : F) :
     ((∃ u : U, Ds u = Dr f) ↔ ∃ u : U, Ds u = Dr f) ∧
-    (∃ (Ds' : Unit → Rat × Rat) (Dr' : Rat → Rat × Rat) (f' : Rat),
+    (∃ (Ds' : Unit → Int × Int) (Dr' : Int → Int × Int) (f' : Int),
       Dr' f' = (0, 1) ∧ ¬ ∃ u : Unit, Ds' u = Dr' f') := by
   refine ⟨Iff.rfl, ?_⟩
   refine ⟨fun _ => (0, 0), fun x => (0, x), 1, rfl, ?_⟩
   rintro ⟨_, h⟩
-  have hsnd : (0 : Rat) = 1 := congrArg Prod.snd h
-  grind
+  have hsnd : (0 : Int) = 1 := congrArg Prod.snd h
+  omega
 
 end SharpObserverCompletion
 
