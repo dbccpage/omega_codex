@@ -1,0 +1,131 @@
+---
+id: "DER-67"
+code: "WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS"
+title: "wdp_dyadic_presentation_and_refinement_tower_projective_limits"
+stage: "06_wdp"
+status: "DERIVED"
+uuid: "5aac8ab3-53d2-5263-8a76-dcb2bff2fe5b"
+parents:
+  - "OWE-01"
+  - "OWE-04"
+  - "DER-56"
+  - "DER-58"
+children:
+  - "OWE-10"
+  - "IMG-01"
+ledger_rows:
+  - "N23"
+  - "N25"
+  - "N26"
+  - "OQ-05"
+lean_module: "WitnessedDifference.DyadicPresentation"
+lean_theorems:
+  - "order_positive"
+  - "inclusion_bound"
+  - "inclusion_injective"
+  - "inclusion_addition"
+  - "pairing_inclusion"
+  - "pairing_restriction"
+  - "restriction_bound"
+  - "restriction_composition"
+  - "lower_extension_restricts"
+  - "upper_extension_restricts"
+  - "extensions_in_carrier"
+  - "extensions_distinct"
+  - "restriction_fiber"
+  - "tower_pairing"
+  - "no_unique_adjacent_extension"
+python_oracle: "tests/test_wdp_layer6_suites.py"
+test_tiers:
+  unit: "tests/test_derivation_dag.py"
+  integration: "tests/test_tripartite_correspondence_audit.py"
+  e2e: "tests/test_e2e_wdp_suite.py"
+  mutation: "tests/test_dag_mutations.py"
+claim_hygiene: "STRICT_COMPLIANT"
+---
+
+# DER-67: Constructive Dyadic Refinement Towers, Binary Restriction Fibers, and Compatible Projective Cochains
+
+## §1. Mathematical Statement
+
+### 1.1 Context & Scope
+This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-67` (`WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS`) within stage `06_wdp`.
+
+### 1.2 Formal Mathematical Statement
+Constructive Lean 4.33.0 port of WitnessedDifference.DyadicPresentation (15 theorems, zero sorry, zero Classical.choice): formalizes dyadic cell refinement towers, two-branch binary extension fibers 2*k and 2*k+1, and projective restriction compatibility relating to OWE-10.
+
+### 1.3 Admitted Structural Imports
+- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`
+- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.DyadicPresentation`.
+
+### 1.4 Governing Obligation
+Establish and check the invariant declarations in `WitnessedDifference.DyadicPresentation` (`lean4/WitnessedDifference/DyadicPresentation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `tests/test_wdp_layer6_suites.py`.
+
+### 1.5 Claim Hygiene Scope
+- **What it supports**: The formal properties established by `WitnessedDifference.DyadicPresentation` (`15` checked declaration(s)) and the executable checks in `tests/test_wdp_layer6_suites.py` within the declared finite discrete model.
+- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
+- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
+- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `tests/test_dag_mutations.py`.
+
+---
+
+## §2. Formal Proof Correspondence
+
+### 2.1 Lean 4 Module
+- **Module**: `WitnessedDifference.DyadicPresentation`
+- **Source File**: `lean4/WitnessedDifference/DyadicPresentation.lean`
+- **Verification Receipt**: `docs/wdp_dyadic_presentation_verification.json`
+
+### 2.2 Primary Declarations & Theorems
+- `order_positive`
+- `inclusion_bound`
+- `inclusion_injective`
+- `inclusion_addition`
+- `pairing_inclusion`
+- `pairing_restriction`
+- `restriction_bound`
+- `restriction_composition`
+- `lower_extension_restricts`
+- `upper_extension_restricts`
+- `extensions_in_carrier`
+- `extensions_distinct`
+- `restriction_fiber`
+- `tower_pairing`
+- `no_unique_adjacent_extension`
+
+### 2.3 Axiom Audit & Proof Tactics
+All declarations in `WitnessedDifference.DyadicPresentation` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`.
+
+---
+
+## §3. Computational Complexity / Mechanics
+
+### 3.1 Implementation
+- **Primary Python Oracle / Check Script**: `tests/test_wdp_layer6_suites.py`
+- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+
+### 3.2 Algorithmic Complexity
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+
+### 3.3 Exact Arithmetic & Refusal Semantics
+Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
+
+---
+
+## §4. Falsification Criteria / Negative Controls
+
+### 4.1 Epistemic Falsification Boundary
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.DyadicPresentation` for which the target invariant fails in `tests/test_wdp_layer6_suites.py`, or by a receipt hash mismatch in `docs/wdp_dyadic_presentation_verification.json`.
+
+### 4.2 Concrete Negative Controls & Countermodels
+Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+
+### 4.3 Test Suite Integration
+- **Unit Tier**: `tests/test_derivation_dag.py`
+- **Integration Tier**: `tests/test_tripartite_correspondence_audit.py`
+- **End-to-End Tier**: `tests/test_e2e_wdp_suite.py`
+- **Mutation Tier**: `tests/test_dag_mutations.py`
+
+### 4.4 DAG Dependency Linkages
+- **Upstream Parents**: `OWE-01`, `OWE-04`, `DER-56`, `DER-58`
+- **Downstream Children**: `OWE-10`, `IMG-01`

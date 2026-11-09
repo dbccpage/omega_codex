@@ -17,8 +17,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGET_DIRS = [
-    ROOT / "dag" / "derivations" / "06_wdp",
+    ROOT / "dag" / "derivations" / "01_pregenesis",
     ROOT / "dag" / "derivations" / "03_finite_obstruction",
+    ROOT / "dag" / "derivations" / "06_wdp",
 ]
 LEAN_DIR = ROOT / "lean4"
 
@@ -76,7 +77,7 @@ def audit_papers() -> int:
     files = []
     for d in TARGET_DIRS:
         if d.is_dir():
-            files.extend(sorted(d.glob("tfq_*.md")))
+            files.extend(sorted(d.glob("*.md")))
     print(f"Auditing {len(files)} derivation papers across {[d.name for d in TARGET_DIRS]}...")
 
     errors: list[str] = []

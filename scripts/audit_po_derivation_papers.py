@@ -76,6 +76,7 @@ EXPECTED_IDS = [
     "TFQ-0600", "TFQ-0601", "TFQ-0602", "TFQ-0603", "TFQ-0604",
     "TFQ-0605", "TFQ-0606", "TFQ-0607", "TFQ-0608",
     "TFQ-0609", "TFQ-0610", "TFQ-0611", "TFQ-0612", "TFQ-0613", "TFQ-0614",
+    "TFQ-0679", "TFQ-0680", "TFQ-0681", "TFQ-0682", "TFQ-0683", "TFQ-0684", "TFQ-0685",
 ]
 
 def audit_paper(paper_path: Path) -> dict[str, any]:
@@ -135,8 +136,8 @@ def audit_paper(paper_path: Path) -> dict[str, any]:
 
 def main() -> int:
     paper_files = sorted(PAPERS_DIR.glob("tfq_*.md"))
-    if len(paper_files) != 24:
-        raise ValueError(f"Expected 24 papers in {PAPERS_DIR}, found {len(paper_files)}")
+    if len(paper_files) != 31:
+        raise ValueError(f"Expected 31 papers in {PAPERS_DIR}, found {len(paper_files)}")
 
     found_ids = set()
     node_by_id = {}

@@ -1,0 +1,171 @@
+---
+id: "DER-24"
+code: "OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE"
+title: "oq_05_regime4_transition_to_class_count_bridge"
+stage: "01_pregenesis"
+status: "DERIVED"
+uuid: "769f3410-e60c-5db1-9185-0f780bfd8a09"
+parents:
+  - "OWE-01"
+  - "OWE-04"
+  - "DER-06"
+children:
+  - "DER-08"
+  - "DER-33"
+ledger_rows:
+  - "N16"
+  - "OQ-05"
+  - "RT-09"
+lean_module: "MinimalSeparation"
+lean_theorems:
+  - "mem_foldr_append_iff"
+  - "mem_allSlotOptions4_iff"
+  - "mem_allSlotLists4_iff"
+  - "mem_allWfCtxs4_iff"
+  - "list_all_eq_true_iff4"
+  - "list_all_eq_false_iff4"
+  - "derivable4Bool_beq_eq_true_iff"
+  - "derivable4Bool_beq_eq_false_iff"
+  - "collapsed4_iff_collapsed4Bool"
+  - "separable4_iff_collapsed4Bool_false"
+  - "hasEarlierEquiv4_iff"
+  - "hasEarlierEquiv4_eq_false_iff"
+  - "isRep4_iff"
+  - "isRep4_eq_false_iff"
+  - "classCount4_le"
+  - "classCount4_pos_of_pos"
+  - "classCount4_mono_of_imp"
+  - "classCount4_strict_mono_of_witness"
+  - "collapsed4Bool_boolEquivOn4"
+  - "exists_rep_of_equiv4_aux"
+  - "exists_rep_of_equiv4"
+  - "isRep4_imp_of_refines"
+  - "exists_new_rep_of_strictRefinementOn4"
+  - "strict_refinement_classCount4_inc"
+  - "regimeClassCount4_le"
+  - "regimeClassCount4_pos"
+  - "strictRegimeTransition4_to_strictRefinementOn4"
+  - "regime4_strict_class_count_growth"
+  - "getD_append_last4"
+  - "mem_insertNew4_iff"
+  - "applyDelta4_freshUnaryDelta4"
+  - "stepFreshUnary4_strict_transition"
+  - "stepFreshUnary4_class_count_growth"
+  - "regimeRefinementRun4_to_quotRefRun"
+  - "regimeRefinementRun4_round_bound"
+  - "rt09_class_count_comparison"
+python_oracle: "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+test_tiers:
+  unit: "tests/test_derivation_dag.py"
+  integration: "tests/test_tripartite_correspondence_audit.py"
+  e2e: "tests/test_e2e_wdp_suite.py"
+  mutation: "tests/test_dag_mutations.py"
+claim_hygiene: "STRICT_COMPLIANT"
+---
+
+# DER-24: General Regime4 Transition-to-Class-Count Growth Bridge and Fresh-Unary Refinement Bound (OQ-05 / RT-09)
+
+## §1. Mathematical Statement
+
+### 1.1 Context & Scope
+This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-24` (`OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE`) within stage `01_pregenesis`.
+
+### 1.2 Formal Mathematical Statement
+Discharges the general Regime4 transition-to-class-count growth bridge (formerly OWE-11) in Lean 4.33.0 across all five components: (1) finite-carrier context enumeration (allSlotOptions4, allSlotLists4, allWfCtxs4, mem_allWfCtxs4_iff) and constructive boolean equivalence collapsed4Bool (collapsed4_iff_collapsed4Bool, separable4_iff_collapsed4Bool_false); (2) canonical least-element class representative counting on {0, ..., n - 1} (hasEarlierEquiv4, isRep4, classCount4, regimeClassCount4, classCount4_strict_mono_of_witness); (3) constructive canonical representative extraction (BoolEquivOn4, exists_rep_of_equiv4, StrictRefinementOn4, exists_new_rep_of_strictRefinementOn4, strict_refinement_classCount4_inc); (4) general StrictRegimeTransition4 class-count growth (regime4_strict_class_count_growth) and concrete fresh-unary form transitions (freshUnaryDelta4, stepFreshUnary4, applyDelta4_freshUnaryDelta4, stepFreshUnary4_strict_transition, stepFreshUnary4_class_count_growth); and (5) functorial bridge from m-step RegimeRefinementRun4 sequences to QuotRefRun (regimeRefinementRun4_to_quotRefRun, regimeRefinementRun4_round_bound m <= r.data - 1) and the RT-09 class-count comparison (rt09_class_count_comparison).
+
+### 1.3 Admitted Structural Imports
+- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`
+- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `MinimalSeparation`.
+
+### 1.4 Governing Obligation
+Establish and check the invariant declarations in `MinimalSeparation` (`lean4/MinimalSeparation.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`.
+
+### 1.5 Claim Hygiene Scope
+- **What it supports**: The formal properties established by `MinimalSeparation` (`36` checked declaration(s)) and the executable checks in `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` within the declared finite discrete model.
+- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
+- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
+- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `tests/test_dag_mutations.py`.
+
+---
+
+## §2. Formal Proof Correspondence
+
+### 2.1 Lean 4 Module
+- **Module**: `MinimalSeparation`
+- **Source File**: `lean4/MinimalSeparation.lean`
+- **Verification Receipt**: `docs/minimal_separation_verification.json`
+
+### 2.2 Primary Declarations & Theorems
+- `mem_foldr_append_iff`
+- `mem_allSlotOptions4_iff`
+- `mem_allSlotLists4_iff`
+- `mem_allWfCtxs4_iff`
+- `list_all_eq_true_iff4`
+- `list_all_eq_false_iff4`
+- `derivable4Bool_beq_eq_true_iff`
+- `derivable4Bool_beq_eq_false_iff`
+- `collapsed4_iff_collapsed4Bool`
+- `separable4_iff_collapsed4Bool_false`
+- `hasEarlierEquiv4_iff`
+- `hasEarlierEquiv4_eq_false_iff`
+- `isRep4_iff`
+- `isRep4_eq_false_iff`
+- `classCount4_le`
+- `classCount4_pos_of_pos`
+- `classCount4_mono_of_imp`
+- `classCount4_strict_mono_of_witness`
+- `collapsed4Bool_boolEquivOn4`
+- `exists_rep_of_equiv4_aux`
+- `exists_rep_of_equiv4`
+- `isRep4_imp_of_refines`
+- `exists_new_rep_of_strictRefinementOn4`
+- `strict_refinement_classCount4_inc`
+- `regimeClassCount4_le`
+- `regimeClassCount4_pos`
+- `strictRegimeTransition4_to_strictRefinementOn4`
+- `regime4_strict_class_count_growth`
+- `getD_append_last4`
+- `mem_insertNew4_iff`
+- `applyDelta4_freshUnaryDelta4`
+- `stepFreshUnary4_strict_transition`
+- `stepFreshUnary4_class_count_growth`
+- `regimeRefinementRun4_to_quotRefRun`
+- `regimeRefinementRun4_round_bound`
+- `rt09_class_count_comparison`
+
+### 2.3 Axiom Audit & Proof Tactics
+All declarations in `MinimalSeparation` are compiled under Lean 4.33.0 core without Mathlib and audited via `#print axioms`. The allowed axiom footprint is restricted to `propext` and `Quot.sound`, with zero occurrences of `sorryAx` or `Classical.choice`.
+
+---
+
+## §3. Computational Complexity / Mechanics
+
+### 3.1 Implementation
+- **Primary Python Oracle / Check Script**: `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`
+- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+
+### 3.2 Algorithmic Complexity
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+
+### 3.3 Exact Arithmetic & Refusal Semantics
+Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
+
+---
+
+## §4. Falsification Criteria / Negative Controls
+
+### 4.1 Epistemic Falsification Boundary
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `MinimalSeparation` for which the target invariant fails in `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`, or by a receipt hash mismatch in `docs/minimal_separation_verification.json`.
+
+### 4.2 Concrete Negative Controls & Countermodels
+Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
+
+### 4.3 Test Suite Integration
+- **Unit Tier**: `tests/test_derivation_dag.py`
+- **Integration Tier**: `tests/test_tripartite_correspondence_audit.py`
+- **End-to-End Tier**: `tests/test_e2e_wdp_suite.py`
+- **Mutation Tier**: `tests/test_dag_mutations.py`
+
+### 4.4 DAG Dependency Linkages
+- **Upstream Parents**: `OWE-01`, `OWE-04`, `DER-06`
+- **Downstream Children**: `DER-08`, `DER-33`

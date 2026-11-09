@@ -661,7 +661,11 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
     if str(ROOT / "scripts") not in sys.path:
         sys.path.insert(0, str(ROOT / "scripts"))
     import author_m4_papers as m4
+    import author_m5_papers as m5
     import check_primitive_difference as cpd
+    import generate_all_missing_derivation_papers as g_ext
+    import generate_wdp_derivation_papers as g_w1
+    import register_m5_dag_nodes as r5
     import register_wave2_dag_nodes as r2
 
     ext_inventory: list[dict[str, Any]] = []
@@ -683,6 +687,7 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
 
     # 1. 25 Wave 2 Canonical Chapter nodes (TFQ-0537 .. TFQ-0557)
     papers_w2_dir = ROOT / "dag" / "derivations" / "06_wdp"
+    w1_ids = [s["id"] for s in g_w1.NODES_SPEC]
     for idx, nid in enumerate(r2.ORDERED_NODE_IDS):
         num = nid.split("-")[1]
         paper_file = sorted(papers_w2_dir.glob(f"tfq_{num}_*.md"))[0]
@@ -695,6 +700,7 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
         rec_data = json.loads((ROOT / rec_rel).read_text(encoding="utf-8"))
         thm_names = list(rec_data["dependencies"].keys())
         doc_rel = f"dag/derivations/06_wdp/{paper_file.name}"
+        children_w2 = [r2.ORDERED_NODE_IDS[idx + 1]] if idx + 1 < len(r2.ORDERED_NODE_IDS) else [w1_ids[0]]
 
         ext_nodes.append(
             {
@@ -702,7 +708,7 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
                 "code": code_val,
                 "uuid": uuid_val,
                 "parents": ["DER-06"] if idx == 0 else [r2.ORDERED_NODE_IDS[idx - 1]],
-                "children": [r2.ORDERED_NODE_IDS[idx + 1]] if idx + 1 < len(r2.ORDERED_NODE_IDS) else [],
+                "children": children_w2,
                 "stage": "06_wdp",
                 "claim_type": "SOURCE_RECORD",
                 "bucket": "DERIVED",
@@ -760,7 +766,75 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
                 }
             )
 
-    # 2. 24 Milestone 4 Finite Obstruction & Gauge Selection nodes
+    # 2. 36 Wave 1 WDP Batch Derivation nodes (TFQ-0293 .. TFQ-1027)
+    for idx, spec in enumerate(g_w1.NODES_SPEC):
+        nid = spec["id"]
+        paper_file = papers_w2_dir / spec["filename"]
+        mod_val = spec["lean_mod"]
+        py_val = spec["py_mod"]
+        rec_rel = cpd.RECEIPTS[mod_val]
+        rec_data = json.loads((ROOT / rec_rel).read_text(encoding="utf-8"))
+        thm_names = list(rec_data["dependencies"].keys())
+        doc_rel = f"dag/derivations/06_wdp/{spec['filename']}"
+        parent_id = "TFQ-0557" if idx == 0 else w1_ids[idx - 1]
+        children_ids = [w1_ids[idx + 1]] if idx + 1 < len(w1_ids) else []
+        title_human = " ".join(w.capitalize() for w in spec["title"].split("-"))
+        stmt_human = g_ext.sanitize_hygiene(f"{spec['ctx']} {spec['narrowest']}")
+
+        ext_nodes.append(
+            {
+                "id": nid,
+                "code": spec["code"],
+                "uuid": spec["uuid"],
+                "parents": [parent_id],
+                "children": children_ids,
+                "stage": "06_wdp",
+                "claim_type": spec["status"],
+                "bucket": "DERIVED",
+                "layer": "6_WDP_CANONICAL_CHAPTER",
+                "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+                "title": title_human,
+                "statement": stmt_human,
+                "research_map_refs": ["N14", "RT-07"],
+                "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+                "defines_admissions": [],
+                "lean_module": mod_val,
+                "lean_theorems": thm_names,
+                "python_module": py_val,
+                "artifacts": {
+                    "lean_file": rec_data["source"],
+                    "lean_module": mod_val,
+                    "receipt_json": rec_rel,
+                    "lean_theorems": thm_names,
+                    "python_checks": [
+                        "scripts/check_primitive_difference.py",
+                        "scripts/check_wave2_and_po.py",
+                    ],
+                    "doc_refs": [
+                        "docs/research_map.md",
+                        doc_rel,
+                    ],
+                },
+            }
+        )
+        ext_edges.append(
+            {
+                "from": "OWE-01",
+                "to": nid,
+                "kind": "requires_admission",
+                "note": f"Node {nid} requires explicit admission(s) provided by OWE-01.",
+            }
+        )
+        ext_edges.append(
+            {
+                "from": parent_id,
+                "to": nid,
+                "kind": "derives",
+                "note": f"Wave 1 WDP progression derives {nid} from {parent_id}.",
+            }
+        )
+
+    # 3. 24 Milestone 4 Finite Obstruction & Gauge Selection nodes
     papers_m4_dir = ROOT / "dag" / "derivations" / "03_finite_obstruction"
     for p in m4.PAPERS:
         nid = p["id"]
@@ -776,6 +850,8 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
         doc_rel = f"dag/derivations/03_finite_obstruction/{p['filename']}"
         parents = ["DER-09" if par == "TFQ-0002" else par for par in p["parents"]]
         children = list(p["children"])
+        if nid == "TFQ-0614" and "TFQ-0615" not in children:
+            children.append("TFQ-0615")
 
         ext_nodes.append(
             {
@@ -831,14 +907,178 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
                 }
             )
 
+    # 4. 64 Milestone 5 WDP nodes (TFQ-0615 .. TFQ-0678)
+    m5_ids = [p[0] for p in m5.PAPERS]
+    wdp_ext_ids = [s[0] for s in g_ext.NEW_24_SPECS if s[3] == "06_wdp"]
+    for idx, (nid, filename, code, title_slug, lean_mod, lean_thms, _ledger_rows, py_oracle, _p_decl, _c_decl) in enumerate(m5.PAPERS):
+        paper_file = papers_w2_dir / filename
+        content = paper_file.read_text(encoding="utf-8")
+        m_uuid = re.search(r'uuid:\s*"([^"]+)"', content)
+        uuid_val = m_uuid.group(1) if m_uuid else ""
+        rec_rel = cpd.RECEIPTS[lean_mod]
+        rec_data = json.loads((ROOT / rec_rel).read_text(encoding="utf-8"))
+        thm_names = list(rec_data["dependencies"].keys())
+        doc_rel = f"dag/derivations/06_wdp/{filename}"
+        parent_id = "TFQ-0614" if idx == 0 else m5_ids[idx - 1]
+        children_ids = [m5_ids[idx + 1]] if idx + 1 < len(m5_ids) else [wdp_ext_ids[0]]
+
+        ext_nodes.append(
+            {
+                "id": nid,
+                "code": code,
+                "uuid": uuid_val,
+                "parents": [parent_id],
+                "children": children_ids,
+                "stage": "06_wdp",
+                "claim_type": "SOURCE_RECORD",
+                "bucket": "DERIVED",
+                "layer": "6_WDP_CANONICAL_CHAPTER",
+                "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+                "title": r5.clean_title(title_slug),
+                "statement": r5.clean_statement(title_slug, lean_thms),
+                "research_map_refs": ["N14", "RT-07"],
+                "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+                "defines_admissions": [],
+                "lean_module": lean_mod,
+                "lean_theorems": thm_names,
+                "python_module": py_oracle,
+                "artifacts": {
+                    "lean_file": rec_data["source"],
+                    "lean_module": lean_mod,
+                    "receipt_json": rec_rel,
+                    "lean_theorems": thm_names,
+                    "python_checks": [
+                        "scripts/check_primitive_difference.py",
+                        "scripts/check_wave2_and_po.py",
+                    ],
+                    "doc_refs": [
+                        "docs/research_map.md",
+                        doc_rel,
+                    ],
+                },
+            }
+        )
+        ext_edges.append(
+            {
+                "from": "OWE-01",
+                "to": nid,
+                "kind": "requires_admission",
+                "note": f"Node {nid} requires explicit admission(s) provided by OWE-01.",
+            }
+        )
+        ext_edges.append(
+            {
+                "from": parent_id,
+                "to": nid,
+                "kind": "derives",
+                "note": f"Canonical progression derives {nid} from {parent_id}.",
+            }
+        )
+
+    # 5. 24 Newly Registered PO & WDP Module Nodes (TFQ-0679 .. TFQ-0702)
+    po_ext_ids = [s[0] for s in g_ext.NEW_24_SPECS if s[3] == "03_finite_obstruction"]
+    for spec in g_ext.NEW_24_SPECS:
+        nid, code, title_slug, stage, lean_mod, py_oracle, _u, _i, _e, _m, desc = spec
+        num = nid.split("-")[1]
+        filename = f"tfq_{num}_{g_ext.slugify(title_slug)}.md"
+        doc_rel = f"dag/derivations/{stage}/{filename}"
+        paper_file = ROOT / doc_rel
+        content = paper_file.read_text(encoding="utf-8")
+        uuid_val = re.search(r'uuid:\s*"([^"]+)"', content).group(1)
+        rec_rel = cpd.RECEIPTS[lean_mod]
+        rec_data = json.loads((ROOT / rec_rel).read_text(encoding="utf-8"))
+        thm_names = list(rec_data["dependencies"].keys())
+
+        if stage == "03_finite_obstruction":
+            idx = po_ext_ids.index(nid)
+            parent_id = "DER-09" if idx == 0 else po_ext_ids[idx - 1]
+            children_ids = [po_ext_ids[idx + 1]] if idx + 1 < len(po_ext_ids) else []
+            layer_val = "3_FINITE_OBSTRUCTION_AND_GAUGE"
+            rm_refs = ["N08", "RT-03"]
+        else:
+            idx = wdp_ext_ids.index(nid)
+            parent_id = "TFQ-0678" if idx == 0 else wdp_ext_ids[idx - 1]
+            children_ids = [wdp_ext_ids[idx + 1]] if idx + 1 < len(wdp_ext_ids) else []
+            layer_val = "6_WDP_CANONICAL_CHAPTER"
+            rm_refs = ["N14", "RT-07"]
+
+        title_human = " ".join(w.capitalize() for w in title_slug.split("-"))
+        stmt = g_ext.sanitize_hygiene(
+            f"{desc} Constructively formalized in Lean 4.33.0 module {lean_mod} "
+            f"across {len(thm_names)} checked declaration(s)."
+        )
+
+        ext_nodes.append(
+            {
+                "id": nid,
+                "code": code,
+                "uuid": uuid_val,
+                "parents": [parent_id],
+                "children": children_ids,
+                "stage": stage,
+                "claim_type": "DERIVED",
+                "bucket": "DERIVED",
+                "layer": layer_val,
+                "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+                "title": title_human,
+                "statement": stmt,
+                "research_map_refs": rm_refs,
+                "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
+                "defines_admissions": [],
+                "lean_module": lean_mod,
+                "lean_theorems": thm_names,
+                "python_module": py_oracle,
+                "artifacts": {
+                    "lean_file": rec_data["source"],
+                    "lean_module": lean_mod,
+                    "receipt_json": rec_rel,
+                    "lean_theorems": thm_names,
+                    "python_checks": [
+                        "scripts/check_primitive_difference.py",
+                        "scripts/check_wave2_and_po.py",
+                    ],
+                    "doc_refs": [
+                        "docs/research_map.md",
+                        doc_rel,
+                    ],
+                },
+            }
+        )
+        ext_edges.append(
+            {
+                "from": "OWE-01",
+                "to": nid,
+                "kind": "requires_admission",
+                "note": f"Node {nid} requires explicit admission(s) provided by OWE-01.",
+            }
+        )
+        ext_edges.append(
+            {
+                "from": parent_id,
+                "to": nid,
+                "kind": "derives",
+                "note": f"Canonical progression derives {nid} from {parent_id}.",
+            }
+        )
+
     return ext_inventory, ext_nodes, ext_edges
 
 
 def build_dag(dag_path: Path = DAG_PATH) -> dict[str, Any]:
+    import copy
+    import warnings
+    if str(ROOT / "scripts") not in sys.path:
+        sys.path.insert(0, str(ROOT / "scripts"))
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", SyntaxWarning)
+        import generate_all_missing_derivation_papers as g_ext
+
     data = json.loads(dag_path.read_text(encoding="utf-8"))
-    ext_inventory, ext_nodes, ext_edges = _build_wave2_and_po_extension()
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", SyntaxWarning)
+        ext_inventory, ext_nodes, ext_edges = _build_wave2_and_po_extension()
     all_new_inventory = NEW_LEAN_INVENTORY + ext_inventory
-    all_new_nodes = NEW_NODES + ext_nodes
+    all_new_nodes = copy.deepcopy(NEW_NODES) + ext_nodes
     all_new_edges = NEW_EDGES + ext_edges
 
     # 1. Update lean_inventory idempotently
@@ -876,6 +1116,19 @@ def build_dag(dag_path: Path = DAG_PATH) -> dict[str, Any]:
             if "DER-79" not in node["statement"]:
                 node["statement"] = node["statement"].rstrip() + suffix
     nodes.extend(all_new_nodes)
+
+    # Bind DER-01 .. DER-82 to their derivation manuscripts in dag/derivations/
+    for node in nodes:
+        nid = node["id"]
+        if nid.startswith("DER-"):
+            num = int(nid.split("-")[1])
+            stage_dir = "01_pregenesis" if num <= 30 else "06_wdp"
+            title_slug = g_ext.slugify(node["code"])
+            der_doc = f"dag/derivations/{stage_dir}/der_{num:02d}_{title_slug}.md"
+            doc_refs = node.setdefault("artifacts", {}).setdefault("doc_refs", [])
+            if der_doc not in doc_refs:
+                doc_refs.append(der_doc)
+
     data["nodes"] = nodes
 
     # 4. Update edges idempotently
