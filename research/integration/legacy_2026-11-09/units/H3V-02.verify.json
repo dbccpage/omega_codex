@@ -1,0 +1,44 @@
+{
+ "unit": "H3V-02",
+ "checked": 24,
+ "corrections": [
+  {"id": "H3V-02/count-not-product", "field": "statement",
+   "old": "Results with n terms ... exceed the product of single-relation counts for n>=2 (20 vs 16 at n=2, total 2); equal for n<=1.",
+   "new": "Per total, the two-relation orbit count with n terms is >= the convolution product of single-relation counts; strict for n>=2 from total 2 (n=2: 20 vs 16, 60 vs 44), equal at total<=1 (4 vs 4) and for n<=1.",
+   "evidence": "counts.csv n=2 rows: total1 4/4, total2 20/16, total3 60/44; product_count is per-total convolution (eighth/orbits.py:218); reproduced by independent brute force."},
+  {"id": "H3V-02/eighth-cost-fails", "field": "statement",
+   "old": "one-term state costs 1 here vs costA8 = 5 named.",
+   "new": "Reach9 empty9 oneTerm9 1, costA8 (oneTerm9.name 0) = 5, and every Reach8 from givenA8 to that named state has >= 2 changes.",
+   "evidence": "lean4/Ninth/Compare.lean:151 eighth_cost_fails; 5 is the eighth cost value, the route bound is 2 <= n, not 5."},
+  {"id": "H3V-02/tenth-tagged-cost", "field": "omega_counterpart",
+   "old": "lean_decl lean4/WitnessedDifference/AdmissionCount.lean:potential (leftover costs 2, consistent with 1+2=3)",
+   "new": "none (analogy only; cite AdmissionCount.potential as contrast)",
+   "evidence": "AdmissionCount l counts removed copies re-admittable by admitR/S; tenth 'clearable' tag comes from an identification. 3=1+2 is numeric, not the same notion; tenth minimum is bounded BFS."},
+  {"id": "H3V-02/twelfth-recorded-cost", "field": "omega_counterpart",
+   "old": "lean_decl lean4/WitnessedDifference/AdmissionCount.lean:potential",
+   "new": "none (analogy only)",
+   "evidence": "Twelfth record tag is an identification record, not an AdmissionCount leftover; cost 3 is BFS within 2 terms/5 rounds (recorded.json); no Omega declaration states it."}
+ ],
+ "slice_notes": [
+  {"title": "Two-relation multiset states: fewest changes equals size (core Lean)", "keep": true,
+   "note": "Lean names verified. Deps understated: Ninth imports Eighth.Rename, uses seventh NSt/fewest_changes7, Finset sum; core rebuild needed (atlas Twentysecond template). Ninth remove isn't an AdmissionCount Step."},
+  {"title": "Identification is undone in one change iff a term is bare", "keep": true,
+   "note": "Criterion checked correct: only addTerm raises card; merging two non-bare terms leaves bare count +1 after addTerm. Needs renaming (legacy Equiv.Perm): put core rename in slice 1, not slice 3."},
+  {"title": "Reachability decided by having a term; reversal breaks no-return", "keep": true,
+   "note": "reach9_of_nonempty goes through eighth reach8_of_names (H3V-01 scope, absent in Omega); must be re-proved directly. DER-18 contrast is accurate (strict_measure_no_return at InternalMetatheory:602)."},
+  {"title": "Stdlib check: two-relation result counts and closed forms", "keep": true,
+   "note": "Brute force at n=2 reproduces 1,4,20,60 vs product 1,4,16,44; two-term closed form and C(p+q,p) checked by Burnside by hand. State equality at total 1. Path scripts/check_two_relation_counts.py is free."},
+  {"title": "Ledger: side records vs state tags and their cost", "keep": true,
+   "note": "Drop 'matching AdmissionCount weight 2 per leftover': analogy only. Mark tagged/recorded minima (3) as bounded BFS; Lean tagged_cost_fails gives only a 3-change route."},
+  {"title": "Fiber constancy is antitone under coarsening", "keep": true,
+   "note": "Lemma absent from Descent/RefinementFactorization, so it is new. dag_attach is wrong: Descent.lean is DER-43 (also TFQ-0593), not DER-41 (FaithfulRepresentation). Refresh docs/wdp_descent_verification.json."}
+ ],
+ "new_errors_or_overclaims": [
+  "Slice 6 dag_attach DER-41 is wrong; DAG artifacts put Descent.lean under DER-43.",
+  "count-not-product: 'exceeds for n>=2' fails at total 1 (4 = 4); the claim holds per total only from total 2.",
+  "Slice 1 'forgetful map to Totals (l=0) links to DER-70': ninth removal drops a copy with no leftover, so it is not an AdmissionCount Step; only the two minima agree at l=0.",
+  "Tenth/twelfth tagged-cost results tied to AdmissionCount.potential: the leftover notions differ; 1+2=3 is a numeric coincidence, not a counterpart.",
+  "Twelfth recorded_cost_is_size, like eleventh labeled_cost_is_size, is rfl on a size field; it says nothing about route length, and recorded.json reports recorded cost != size (47 failures). The name misleads.",
+  "Slices 1 and 3 list no dependency on the seventh/eighth layers (NSt, name9, rename8, reach8_of_names) that the legacy proofs import; est_decls are likely low for a core-only rebuild."
+ ]
+}

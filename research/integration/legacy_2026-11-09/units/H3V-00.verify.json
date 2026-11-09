@@ -1,0 +1,30 @@
+{"unit": "H3V-00", "checked": 31,
+ "corrections": [
+  {"id": "H3V-00/third-attempt-count", "field": "status", "old": "lean_proved", "new": "python_checked",
+   "evidence": "Ledger 3:D3: Lean gives only the classification (Try2.obstructed_iff, step2_or_xrx); the 1+n²−m / n counts are summary.json flags. Mapper's own reason says count is computed."},
+  {"id": "H3V-00/third-attempt-count", "field": "source", "old": "lean4/Third/Step.lean:Try2.obstructed_iff, Try2.step2_or_xrx", "new": "lean4/Third/Answers.lean:Try2.obstructed_iff, Try2.step2_or_xrx",
+   "evidence": "grep: both theorems are at lean4/Third/Answers.lean:54 and :42; Third/Step.lean has no Try2 declarations."},
+  {"id": "H3V-00/bra-independent", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "DUPLICATE",
+   "evidence": "Same Omega lemma the mapper uses for two-states: TorsorAndOperations.offdiag_nonempty_iff (<-) gives D2 (arb only) and S2Bool (both) irreflexive on Bool; Bool-valued Rel2."},
+  {"id": "H3V-00/bra-independent", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/PointedRelation.lean:pointed_relation_independence (nearby, not symmetry of the given pair)", "new": "lean4/TorsorAndOperations.lean:offdiag_nonempty_iff (D2 vs S2Bool, reverse direction)",
+   "evidence": "D2 := (false,true)↦true only; S2Bool := difference. Corollary, not a stated decl; a 2-line wrapper suffices if wanted."}
+ ],
+ "slice_notes": [
+  {"title": "Identification obstruction criterion (core Lean)", "keep": true,
+   "note": "Names and statements confirmed; no Omega counterpart for image_loop_iff/identification_obstructed_iff. Drop bra-independence (corollary of offdiag_nonempty_iff); IMG-09 attach is weak."},
+  {"title": "Additive reachability = containment, unique length, no return", "keep": true,
+   "note": "Confirmed; target path free; InternalMetatheory.strict_measure_no_return exists. Must not claim to discharge OWE-04 (M1); a worked example only. reach4_iff needs s.WF."},
+  {"title": "Carrying-map history and colouring-number monotonicity", "keep": true,
+   "note": "Reach3.carries/obstruction_persists/split_mono confirmed. Split colours all of ℕ (c : ℕ → Fin k), state that admission. Depends on slice 1."},
+  {"title": "Fewest-changes potential bound for the four-change seed", "keep": true,
+   "note": "~22 decls with heavy Finset is not one small PR; split cost bound vs paths. Scope only names a=0,b∈{0,1}; reach-ceiling must stay pinned, other writings OWED (O3). DER-18 attach loose."},
+  {"title": "Genesis-Ongoing first-four ledger and open items", "keep": true,
+   "note": "Path free. Must keep D18 as prose+counts and D12 if-direction as open (O3); separate Lean-proved from computed rows."},
+  {"title": "Orbit-count and colouring cross-check script", "keep": true,
+   "note": "scripts/ has no collision. Bound to ≤5 terms (6-term count 1540944 is costly); two-term totals 5151/2651/2601 re-derived correctly."}
+ ],
+ "new_errors_or_overclaims": [
+  "two-states DUPLICATE is modulo carrier: Omega offdiag_nonempty_iff is over Bool-valued Rel2, H3V over Prop-valued R with classical by_cases; equivalent only under decidability.",
+  "third-attempt-count was marked lean_proved; only the obstruction classification is Lean, the counting formula is computed.",
+  "Slice 2 wording 'M1-style unfreezing' risks reading as an OWE-04 discharge; the counted seed is a supplied multiplicity carrier (MSt.M), not derived."
+ ]}

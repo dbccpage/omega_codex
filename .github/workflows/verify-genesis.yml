@@ -41,8 +41,24 @@ jobs:
                   stderr=subprocess.STDOUT,
                   text=True,
               )
-              if res.returncode == 0:
-                  raise SystemExit("Expected pytest to fail on deliberate failing test in code/python/tests")
+              # Exit code 1 means "tests ran and some failed"; 2-5 are interruption,
+              # internal, usage, or no-tests errors and must not count as the assertion failing.
+              if res.returncode != 1 or "1 failed" not in res.stdout or "test_deliberate_failure" not in res.stdout:
+                  print(res.stdout)
+                  raise SystemExit(
+                      f"Expected exactly the deliberate assertion to fail (exit 1), got exit {res.returncode}"
+                  )
+              # Negative control: a collection error must be distinguished from an assertion failure.
+              probe.write_text("import module_that_does_not_exist_for_ci_probe\n", encoding="utf-8")
+              res = subprocess.run(
+                  [sys.executable, "-m", "pytest", str(probe)],
+                  stdout=subprocess.PIPE,
+                  stderr=subprocess.STDOUT,
+                  text=True,
+              )
+              if res.returncode == 1:
+                  print(res.stdout)
+                  raise SystemExit("Collection error was reported as an assertion failure")
           finally:
               probe.unlink(missing_ok=True)
           PY
@@ -89,20 +105,31 @@ jobs:
           use-github-cache: "false"
       - name: Check every theorem and its axiom dependencies
         run: |
-          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder
+          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity
           python3 - << 'PY'
           import json
           import sys
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 156, f"Expected 156 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 164, f"Expected 164 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
               checker.verify_receipt(actual, expected, mod)
               print(f"Verified reviewed receipt: {mod} ({actual['theorems_checked']} theorems)", flush=True)
           PY
+      - name: Strict compiled-artifact coverage and Lean-bound receipt verification
+        env:
+          OMEGA_REQUIRE_LEAN_ARTIFACTS: "1"
+        run: |
+          python3 -m pip install --quiet pytest
+          python3 -m pytest -rs code/python/tests/integration/test_po_lean_receipt_replay.py \
+            code/python/tests/integration/test_receipt_verifier_lean_binding.py | tee strict.log
+          if grep -q "SKIPPED" strict.log; then
+            echo "Strict Lean-artifact tests were skipped" >&2
+            exit 1
+          fi
       - name: Prove receipt gate rejects compilable theorem removal and weakening
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"
@@ -111,6 +138,18 @@ jobs:
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"
         run: python3 -m unittest discover -s tests -p test_occurrence_ladder_mutations.py -v
+      - name: Prove legacy wave 1 statement mutations fail to compile
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_identification_obstruction_mutations.py -v
+          python3 -m unittest discover -s tests -p test_pair_excess_cost_mutations.py -v
+          python3 -m unittest discover -s tests -p test_local_to_global_confluence_mutations.py -v
+          python3 -m unittest discover -s tests -p test_apartness_schema_prices_mutations.py -v
+          python3 -m unittest discover -s tests -p test_general_boundary_cancellation_mutations.py -v
+          python3 -m unittest discover -s tests -p test_requirement_channel_mutations.py -v
+          python3 -m unittest discover -s tests -p test_admission_acyclicity_mutations.py -v
+          python3 -m unittest discover -s tests -p test_cabello_parity_mutations.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py

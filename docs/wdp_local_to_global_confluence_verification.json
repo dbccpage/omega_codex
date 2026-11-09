@@ -1,0 +1,42 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+  "source_sha256": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "reflTransStep_single": [],
+    "reflTransStep_trans": [],
+    "normal_form_terminal": [],
+    "normal_form_unique": [],
+    "local_to_global_confluence": [],
+    "normal_form_unique_of_terminating": [],
+    "eqv_of_reflTransStep": [],
+    "eqv_of_joinable": [],
+    "joinable_of_eqv": [],
+    "eqv_iff_joinable": [],
+    "canonical_minimizer_elimination": [],
+    "external_minimizer_subsumption": [],
+    "kleeneReach2_sound": [
+      "propext"
+    ],
+    "kleene_locally_confluent": [
+      "propext"
+    ],
+    "kleene_not_confluent": [
+      "propext"
+    ],
+    "kleene_not_terminating": [
+      "propext"
+    ],
+    "termination_hypothesis_needed": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

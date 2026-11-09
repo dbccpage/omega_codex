@@ -1,0 +1,20 @@
+{"unit": "L57-research-22", "checked": 16,
+ "corrections": [
+  {"id": "L57-research-22/sc-presentation-quotient-obstruction", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/Descent.lean:presentation_descent_signature", "new": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy", "evidence": "Descent is about function factorization through q, not edge cochains. The result is: coboundary of P o q vanishes on an edge with q-equal ends, i.e. holonomy of a coboundary on a closed walk is 0."},
+  {"id": "L57-research-22/st-presentation-quotient-non-descent", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/Descent.lean:presentation_descent_signature", "new": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy (and intra-unit duplicate of sc-presentation-quotient-obstruction)", "evidence": "Obstruction.lean:48 proves omegaSgn e - delta0Pullback P e = 1 via pullback_coboundary_vanishes; a cochain statement, not presentation_descent_signature."},
+  {"id": "L57-research-22/sc-mu2-counting-contrast", "field": "source", "old": "research/seventh_constructor/lean/OperationalPricing.lean:circulation_cost_contrast", "new": "research/seventh_constructor/lean/OperationalPricing.lean:circulation_cost_contrast, cycle2_mu2_circulation_strictly_positive", "evidence": "circulation_cost_contrast states only cumulativeMu2 cycle2Events != 0; the value = 2 is cycle2_mu2_circulation_strictly_positive."},
+  {"id": "L57-research-22/ss-sum-blindness", "field": "verdict", "old": "INTEGRATE_CHECK", "new": "REFERENCE", "evidence": "test passes [(mover,1),(mover,-1)]: amplitudes cancel so twisted = total = 0 trivially; degenerate countermodel, not worth a port."},
+  {"id": "L57-research-22/st-carrier-parity-blind", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant", "new": "none", "evidence": "Cited Descent lemma is factorization iff fiber-constant, not invariant-and-anti-invariant => 0. No Omega lemma found; proof is omega from f r = -f r."}
+ ],
+ "slice_notes": [
+  {"title": "Presentation cycle versus quotient collapse under an admitted swap", "keep": true, "note": "Drop OWE-07 attach (N21 internal witness acquisition, unrelated). Obstruction should reuse coboundary_trivial_holonomy. State mu2 as chosen count; swap profile and MiniRegime models are unlinked."},
+  {"title": "Side-free control: admission order pays for separation", "keep": true, "note": "Claims verified in side_free/STATUS.md (min 1, withdraw_mark_permutations, NOTHING_IN_COST, OPEN on unfolding). Omega only inventories side_free; no collision. Record pinned commit 217130a."},
+  {"title": "Occurrence-slot relabel and sum-blindness checks beside DER-15", "keep": true, "note": "Keep occ relabel only (receipt: 65536 assignments, 8192 flips, 0/64 pointwise, min 2 slots). Drop sum-blindness: degenerate cancelling amplitudes. Target dir derivation_controls exists; no collision."},
+  {"title": "Overclaim ledger for sign_tower and seventh_constructor", "keep": true, "note": "Vacuity confirmed: kolmogorov_cylinder_consistency is c*1=c; isBalancedPair := s1 != s2. research/reviews exists; low value but cheap."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper used Descent.presentation_descent_signature as counterpart for edge-cochain non-descent; Descent concerns function factorization, the right Omega analogue is SemiringTransport.coboundary_trivial_holonomy.",
+  "sign_slice test_negative_twisted_equals_total_is_not_sufficient uses one transport with amplitudes +1 and -1, so both sums are 0; it shows no sum-blindness beyond cancellation.",
+  "seventh_constructor mu1_equals_potential_difference is in Nat with truncated subtraction over event lists; the DUPLICATE to Int holonomy_telescope is an instance-level match, not identical carrier.",
+  "Slice 1 dag_attach OWE-07 (operational internal witness acquisition) has no connection to the swap-cycle content."
+ ]}

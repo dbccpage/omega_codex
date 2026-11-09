@@ -1179,6 +1179,66 @@ class CompilableMutationTests(unittest.TestCase):
                 root / "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean"
             ).write_bytes(orig_sc.encode("utf-8"))
 
+            # 7. ProjectionObstruction.Factorization.ShortTimeJets (TFQ-0609, 81 theorems)
+            expected_stj = json.loads(
+                (
+                    ROOT / checker.RECEIPTS["ProjectionObstruction.Factorization.ShortTimeJets"]
+                ).read_text(encoding="utf-8")
+            )
+            orig_stj = (
+                ROOT / "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+            ).read_text(encoding="utf-8")
+            target_stj = (
+                "/-- Recurrence theorem: The concrete `4x4` two-qubit Kronecker Hamiltonian model certifies\n"
+                "    the discharged lower bound `D_e(1) = 28 >= 52 * 1 - 24 * 1^2 * 1^2 = 28` and strict\n"
+                "    positivity `0 < D_e(1)` on `mat4x4Space`. -/\n"
+                "theorem concrete_4x4_hamiltonian_defect_certified :\n"
+                "    traceDefect mat4x4Space concrete4x4HamiltonianModel 1 ≥\n"
+                "      initialDefectRate mat4x4Space concrete4x4HamiltonianModel * 1 - 24 * 1 ^ 2 * 1 ^ 2 ∧\n"
+                "    0 < traceDefect mat4x4Space concrete4x4HamiltonianModel 1 ∧\n"
+                "    traceDefect mat4x4Space concrete4x4HamiltonianModel 1 = 28 := by\n"
+                "  refine ⟨hamiltonian_trace_defect_lower_bound mat4x4Space concrete4x4HamiltonianModel 1, ?_, by decide⟩\n"
+                "  exact hamiltonian_trace_defect_positive_window mat4x4Space concrete4x4HamiltonianModel 1 (by decide)\n"
+            )
+            self.assertIn(target_stj, orig_stj)
+            stj_variants = {
+                "remove_stj": orig_stj.replace(target_stj, "", 1),
+                "weaken_stj_to_true": orig_stj.replace(
+                    target_stj,
+                    "theorem concrete_4x4_hamiltonian_defect_certified : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in stj_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (
+                        root / "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+                    ).write_bytes(source.encode("utf-8"))
+                    actual = checker.check("ProjectionObstruction.Factorization.ShortTimeJets")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        80 if label == "remove_stj" else 81,
+                    )
+                    if label == "weaken_stj_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["concrete_4x4_hamiltonian_defect_certified"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(
+                            actual,
+                            expected_stj,
+                            "ProjectionObstruction.Factorization.ShortTimeJets",
+                        )
+                    checker.verify_receipt(
+                        actual,
+                        copy.deepcopy(actual),
+                        "ProjectionObstruction.Factorization.ShortTimeJets",
+                    )
+            (
+                root / "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+            ).write_bytes(orig_stj.encode("utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

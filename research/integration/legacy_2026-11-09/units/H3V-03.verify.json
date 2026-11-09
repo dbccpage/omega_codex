@@ -1,0 +1,20 @@
+{"unit": "H3V-03", "checked": 36,
+ "corrections": [
+  {"id": "H3V-03/16-admission-costs-three", "field": "statement", "old": "An assertion reached by admission costs 3 changes (add, remove, admit; potentials 0,1,2,3,2 on the route) where direct addition costs 1; leftOne (one term, one leftover) has potential 3", "new": "admission_costs_three: ara16 is reached from empty in 2 changes and no fewer; a 4-change route via leftOne (term, add, remove, admit) exists; every length-2 run admits nothing. '3 vs 1' is the marginal count after the term", "evidence": "Sixteenth/Cost.lean:306 states Reach16 empty16 ara16 2, minimum 2, Reach16 empty16 ara16 4, and d=0 on length-2 ReachD runs; no theorem says 'costs 3'"},
+  {"id": "H3V-03/16-remove-admit-same", "field": "omega_counterpart", "old": "none", "new": "doc: education/6_genesis_foundations/genesis_ongoing.md:119 (citation only, not integrated; verdict INTEGRATE_LEAN stands)", "evidence": "genesis_ongoing.md lists RSt (l.46), Step16 (l.90,118), remove_admit_same (l.119), admit_remove_unbounded (l.289) as cited H3V7N5QF decls; no Omega Lean module"},
+  {"id": "H3V-03/16-carrying-criterion", "field": "statement", "old": "...agrees with search on 27,889 pairs (3 terms/5 rounds); necessity via mass in Lean, sufficiency open", "new": "...agrees with a 7-round bounded search on 27,889 ordered pairs of the 167 results at 3 terms/5 rounds (10,099 reached, 17,790 not found); necessity via Reach16.mass_le; sufficiency partly via reach16_admit_all, full sufficiency open (O3)", "evidence": "summary.json reachability: search_rounds 7, results 167, ordered_pairs_reachable 10099, unreachable 17790; ledger D6 cites reach16_by_additions, reach16_admit_all"}
+ ],
+ "slice_notes": [
+  {"title": "Pair-level feedback cost: record state projecting onto AdmissionCount (sixteenth seed, core Lean)", "keep": true, "note": "Paths and DER-86 free. Step16.proj targets Step9, not AdmissionCount.Step: the totals map is new proof needing finite support without Finset. Fix admission_costs_three wording. 26 decls is optimistic"},
+  {"title": "Feedback irreversibility and non-termination (sixteenth Reach.lean)", "keep": true, "note": "Paths free; depends on slice 1. Witnesses check out (ara16 mass 1, oneTerm16 mass 0). State C-R1 and the admission-as-fourth-kind typing as admissions for one_way16"},
+  {"title": "Carrying-criterion reachability check and owed sufficiency", "keep": true, "note": "Paths, OWE-18/19 free. Check must record the 7-round search bound ('refused' means not found within it), cite reach16_admit_all as partial sufficiency, reconstruct and not copy reach.py"},
+  {"title": "Sum readout fiber: coarse writing determines iff nothing asserted", "keep": true, "note": "No Omega counterpart: ReadoutPlurality and SemiringCoarseGraining are different. Paths free. dag_attach is empty, so it needs a new node or parent. Source determines quantifies over all NDSt, not WF only"},
+  {"title": "Ledger: off-state records keep the ninth cost; on-result tags break it (13th-15th)", "keep": true, "note": "genesis_ongoing.md l.87-90 already summarizes 13th-16th readings. Extend it, do not duplicate. Counts 25/131/137 vs 101 check out. A good place to fix stale DER-70 text"}
+ ],
+ "new_errors_or_overclaims": [
+  "Map reason for 16-proj-to-ninth says the pair-level step maps 'via totals' to AdmissionCount.Step; no source or Omega theorem proves this. It is owed work, not an existing bridge.",
+  "Slice 1 says the aggregate minimum becomes a corollary. Only the lower bound transfers by projection; the upper bound needs each Totals realized by a WF RSt, which is a separate lemma.",
+  "Map misses existing Omega doc citations of Sixteenth decls in education/6_genesis_foundations/genesis_ongoing.md (RSt, Step16, admitLeftover, remove_admit_same, admit_remove_unbounded, mass_admit).",
+  "Carrying-criterion 'agreement with search' is against a depth-7 bounded search, so the 17,790 'unreachable' pairs are only not found within that bound, apart from those excluded by mass."
+ ]
+}

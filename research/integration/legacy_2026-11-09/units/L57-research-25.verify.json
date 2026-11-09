@@ -1,0 +1,32 @@
+{
+ "unit": "L57-research-25",
+ "checked": 19,
+ "corrections": [
+  {"id": "L57-research-25/behavioral-congruence", "field": "verdict", "old": "DUPLICATE", "new": "SKIP",
+   "evidence": "BehavioralCongruent relates two formulas phi,psi pointwise over finite state/intervention lists; not action-closed. Omega BehavioralEq relates states under context words: different carrier, not 'stronger'."},
+  {"id": "L57-research-25/behavioral-congruence", "field": "omega_counterpart", "old": "lean_decl BehavioralQuotient:greatest_invariant_relation / behavioral_eq_observation", "new": "none (BehavioralQuotient is only an analogue on states)",
+   "evidence": "refl/symm/trans are rfl/.symm/rw; decorative_distinction_rejected := h_cong. No matching Omega statement on formulas."},
+  {"id": "L57-research-25/panel-agreement-not-truth", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Legacy is a one-model existential (shared coarseProj forces atom to one, I=[]). postprocessing_cannot_restore_decision is a two-point conditional no-decoder theorem; not the same statement."},
+  {"id": "L57-research-25/grounding-firewall-refusal", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Same guard-noop pattern as invalid/unpermitted_proposal_noop, but those are about admittedStep with Bool valid/permitted on generic State; legacy executeStep/PanelIllusion is a different statement."},
+  {"id": "L57-research-25/refusal-fuel-authority", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "zero_unilateral_authority/fuel_exhaustion_refusal are pattern instances of admittedStep no-op; fuel_monotonicity (Nat budget) has no Omega counterpart. Cite pattern, not a duplicate."}
+ ],
+ "slice_notes": [
+  {"title": "Support-indexed derivations and hitting-set retraction (core Lean)", "keep": true,
+   "note": "Paths free. Sources confirmed (derivation_soundness is a real induction). retraction_restores_consistency is a one-line use of its exhaustive-conflict hypothesis; label conditional. New DER id unspecified."},
+  {"title": "Heyting 3-chain semantics, LEM countermodel and isomorphism transport", "keep": true,
+   "note": "Paths free; no Omega Heyting/formula-transport found. Drop depends_on FiniteConstraintRepresentation (unused). DER-39 is behavioral quotient, not formula transport; attach a new node instead."},
+  {"title": "Exact minimum hitting set check with AGM postulate audit", "keep": true,
+   "note": "research/checks/ does not exist; Omega Python checks live in scripts/ with tests/ (stdlib only). Use scripts/check_minimum_hitting_set_retraction.py. Task/class/cost are stated, OK."},
+  {"title": "Ledger note: panel, firewall and agency laws reduce to ProposalAdmissionBridge", "keep": true,
+   "note": "Reword 'reduce to' as 'pattern instances of'; panel theorem is not an instance of postprocessing_cannot_restore_decision; fuel_monotonicity uncovered. research/reviews uses date-prefixed names."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper overclaim: panel_agreement_not_truth called 'same content' as Omega's no-decoder theorem; it is a degenerate single-model existential with I=[].",
+  "Mapper overclaim: 'Omega BehavioralEq is stronger' than BehavioralCongruent; the two relate different carriers (states vs formulas).",
+  "x302 retraction_restores_consistency never uses DerivTree structure: proof is hitting_set_invalidates_conflict applied to the supplied completeness hypothesis.",
+  "Heyting slice dag_attach DER-39 is a mismatch: DER-39 is finite-word behavioral equivalence and coarsest observable quotient."
+ ]
+}

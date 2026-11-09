@@ -1,0 +1,958 @@
+{
+ "unit": "L57-research-23",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Seven 19L57G1 research trees: standing_commitment (Lean: demands read off the represented World grow under one declared commitment; fixpoint reopens; peak-budget regularity refuted), symmetry_floor (equivariant floor, glyph-carrier exhaustions), target_a/target_b (graph runner, memory-depth countermodels, thread/sequence inverse limit), twin_pricing (dyadic twin quotient, declared tariff sums), thinghood (cost-5 minimum thing, ties) and two_sided_commitment (bounded apart/same stake search).",
+ "results": [
+  {
+   "id": "L57-research-23/sc-base-world",
+   "statement": "Represented World (data, views, reqs, refusals, budget, augLicensed, notes) with sepB/satB/violB/quiescentB, verbatim projection of sealed Derivation/Represented.lean.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Base.lean",
+   "admissions": [
+    "View := List Nat",
+    "Req := Nat x Nat",
+    "pinned blob 4c395d6d of Represented.lean"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:World, sepB, satB, violB, quiescentB"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega InternalMetatheory already carries the identical World and decidable observation semantics."
+  },
+  {
+   "id": "L57-research-23/sc-commitment-demands",
+   "statement": "Commitment = Bool predicate on ordered data pairs; demands C w = pairs of held data with C.holds and not satB w; grow w d prepends d to data only.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:Commitment, demands, grow, pairsOf",
+   "admissions": [
+    "Commitment supplied as input (holds : Nat -> Nat -> Bool)",
+    "total and empty commitments hand-declared",
+    "pairsOf ordering choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:demandAtPairBool, Stake (sibling on RungRegime, not on World)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Demand-as-read-off-state over InternalMetatheory.World is absent; WdpBatch10 has a stake analogue on a different state."
+  },
+  {
+   "id": "L57-research-23/sc-demands-congr",
+   "statement": "demands C w = demands C w' whenever w.data = w'.data and w.views = w'.views (fuel, authorization, refusals, notes irrelevant).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:demands_congr",
+   "admissions": [
+    "World record from Base"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Support/irrelevance lemma for demands; trivial to port over InternalMetatheory.World."
+  },
+  {
+   "id": "L57-research-23/sc-demands-grow",
+   "statement": "demands C (grow w d) = filter of new pairs (d,e), e in w.data, followed by demands C w; growth loses no demand.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:demands_grow, demands_persist_under_growth, satB_grow",
+   "admissions": [
+    "pairsOf_cons decomposition"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact growth decomposition of demand store; no Omega counterpart on World."
+  },
+  {
+   "id": "L57-research-23/sc-growth-generates",
+   "statement": "If d notin w.data, e in w.data, C.holds d e, satB w (d,e)=false then (d,e) in demands C (grow w d) and not in demands C w.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:growth_generates",
+   "admissions": [
+    "commitment C supplied",
+    "growth event d supplied externally",
+    "freshness hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts (RungRegime analogue, needs insts=[])"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General World-level version (any views, any C) is stronger than the RungRegime special case in WdpBatch10."
+  },
+  {
+   "id": "L57-research-23/sc-fixpoint-reopens",
+   "statement": "If demands C w = [] and the growth_generates hypotheses hold, demands C (grow w d) != []: a discharged state is not absorbing under growth.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:fixpoint_reopens",
+   "admissions": [
+    "same as growth_generates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Scopes TFQ-0451 fixpoint claim: fixpoint is terminal only absent external growth."
+  },
+  {
+   "id": "L57-research-23/sc-demand-count-grows",
+   "statement": "With w.views=[] and d fresh, |demands total (grow w d)| = |w.data| + |demands total w|.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:demand_count_grows",
+   "admissions": [
+    "total commitment (d != e)",
+    "viewless state",
+    "data distinct only via freshness of d"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact count; pairs with TS-09 countermodel showing it fails off the viewless state."
+  },
+  {
+   "id": "L57-research-23/sc-empty-generates-nothing",
+   "statement": "Under the empty commitment, demands empty (ds.foldl grow w) = [] for every w and ds.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:empty_commitment_generates_nothing, empty_commitment_has_no_demand",
+   "admissions": [
+    "empty commitment declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:free_stake_carries_no_demand"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Matching negative on World; Omega has the RungRegime freeStake analogue only."
+  },
+  {
+   "id": "L57-research-23/sc-accounting-instance",
+   "statement": "decide: total commitment on data [1,2,3], no views: demand count 3, then 6 after grow 4, then 10 after grow 5.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/standing_commitment/lean/StandingCommitment/Commitment.lean:accounting_instance",
+   "admissions": [
+    "concrete World literal"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cheap decided instance for the slice receipt."
+  },
+  {
+   "id": "L57-research-23/sc-peak-budget-regularity",
+   "statement": "On 4 frozen commitments x 7 run lengths (8..48), least clearing discharge budget = peak per-round generation in all 28 cases (total 23, shared_parity 11, adjacent 1, empty 0 at 24 rounds).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/standing_commitment/standing.py; receipts/standing_commitment.json",
+   "admissions": [
+    "discharge = declared budget, oldest first",
+    "one datum per round",
+    "four hand-declared commitments"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Finite race is reproducible; only meaningful with SC-14 countermodel attached."
+  },
+  {
+   "id": "L57-research-23/sc-bounded-countermodel",
+   "statement": "Post-freeze 'bounded' commitment (generation rises then stops) has peak 3 but least clearing budget 1 at every tested run length: peak!=threshold in general.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/standing_commitment/standing.py:holds_bounded; test_standing.py:test_the_bounded_commitment_refutes_that_regularity",
+   "admissions": [
+    "commitment constructed after freeze",
+    "declared run lengths"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Refutes the frozen-family regularity; keep together with SC-13."
+  },
+  {
+   "id": "L57-research-23/sc-backlog-checkpoints",
+   "statement": "Budget 1: total backlog 253 at 24 rounds, 1081 at 48; bounded backlog 0 at 24, 48, 96.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/standing_commitment/test_standing.py:test_total_fixed_budget_backlog_grows_at_declared_checkpoints",
+   "admissions": [
+    "declared checkpoints only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Finite contrast; no general backlog theorem."
+  },
+  {
+   "id": "L57-research-23/sc-open-backlog-theorem",
+   "statement": "OPEN: hypotheses on an arrival sequence for a fixed budget to accumulate or clear backlog; discharge as repair; commitments over forms/rules; discharge of a commitment.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/standing_commitment/STATUS.md:Leftovers",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-13"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Named leftovers; record as scoped open items under OWE-13/OWE-07, not as progress on endogenous generation."
+  },
+  {
+   "id": "L57-research-23/sf-floor",
+   "statement": "For any G, X, act : G->X->X, f : X->X with f (act g x) = act g (f x): act g s = s implies act g (f s) = f s. No group/action laws.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/symmetry_floor/lean/SymmetryFloor.lean:floor",
+   "admissions": [
+    "equivariance premise",
+    "fixed start s"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:equivariant_fixed_point_preserved"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement (sigma single map vs act g family; trivial specialization)."
+  },
+  {
+   "id": "L57-research-23/sf-floor-iterated",
+   "statement": "Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/symmetry_floor/lean/SymmetryFloor.lean:floor_iterated",
+   "admissions": [
+    "equivariance premise",
+    "fixed start"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Iterated form absent from Omega; 1-decl addition to TorsorAndOperations section 6."
+  },
+  {
+   "id": "L57-research-23/sf-set-valued-exit",
+   "statement": "On Fin 3 with swap fixing 0: {1,2} is swap-invariant, neither member is fixed, and no swap-fixed point lies in {1,2}.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/symmetry_floor/lean/SymmetryFloor.lean:offered_set_carried, members_move, price_is_two",
+   "admissions": [
+    "carrier Fin 3",
+    "chosen swap"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:swap3_deterministic_vs_multi_offer"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega swap3/offer12 theorem bundles all three facts (DER-03)."
+  },
+  {
+   "id": "L57-research-23/sf-containment-characterisation",
+   "statement": "On the 4-renaming glyph carrier (dividers<=2, data<=3), held-set containment is necessary and sufficient for an equivariant rule carrying one inscription to another: 30,625 pairs, 0 disagreements.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/symmetry_floor/floor.py:containment_matches_constructibility; test_symmetry_floor.py:test_containment_is_necessary_and_sufficient",
+   "admissions": [
+    "glyph carrier and renamings relabel/reflect declared",
+    "bounds dividers<=2, data<=3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Converse of the floor on a declared carrier; not in Omega (DER-03 has only the forward direction)."
+  },
+  {
+   "id": "L57-research-23/sf-map-count",
+   "statement": "Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the stabilizer-containment count.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/symmetry_floor/floor.py:counted_rule_count; test_exhaustion_over_every_map",
+   "admissions": [
+    "closed 8-inscription carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exhaustive cross-check of the characterisation; ~2.5 min runtime."
+  },
+  {
+   "id": "L57-research-23/sf-price-of-break",
+   "statement": "On the 175-inscription price carrier, invariant offered sets need >=2 successors to break one non-identity renaming and >=4 to break all three.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/symmetry_floor/floor.py:price_of_a_break",
+   "admissions": [
+    "declared finite carrier",
+    "cost = number of offered successors"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:swap3_deterministic_vs_multi_offer (Fin 3 size-2 case only)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Extends DER-03 price-2 instance to a priced finite carrier with task, class and cost stated."
+  },
+  {
+   "id": "L57-research-23/sf-thread-generations",
+   "statement": "To gen 8: one fully-held object per generation (data-free); held-by-all iff distance 0 and distance never falls (to gen 7); objects(k)=a(ceil(k/2))a(floor(k/2)), a(n)=(3^n+1)/2 (to 10).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/symmetry_floor/thread.py; test_symmetry_floor.py",
+   "admissions": [
+    "declared step relation",
+    "bounded generations"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded observations on a specific growth process; SF-OPEN-3/4 unproved; cite only."
+  },
+  {
+   "id": "L57-research-23/sf-open",
+   "statement": "OPEN: price of one start asymmetry vs dropping single-valuedness; refusing a first state; per-step floor f(n) for set-valued rules.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/symmetry_floor/CLAIM_LEDGER.md:SF-OPEN-1,2,5",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-04"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Matches OWE-04 unfreezing mechanisms (multiplicity M1 vs dynamics); record as open sub-items."
+  },
+  {
+   "id": "L57-research-23/ta-graph-runner",
+   "statement": "Graph-reading interpreter: lookup reads (f,[x,y]) edges from stored instances (lookup_mem); run_nil, run_evalWord agree with reference fold.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_a_execution/lean/Execution.lean:lookup_mem, run_nil, run_evalWord",
+   "admissions": [
+    "Inst := Nat x List Nat from sealed Derivation.Basic",
+    "encoding 3+k for operation forms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Engineering substrate; mostly definitional unfolding; low mathematical content for Omega."
+  },
+  {
+   "id": "L57-research-23/ta-branch-refusal",
+   "statement": "stepDetOf returns .inl branch when reader yields >=2 enabled ops; .inr s' implies exactly one enabled op fired; CFG analogue branch_non_selection/stepCFG_fork.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_a_execution/lean/Execution.lean:stepDetOf_inr, stepDetOf_branch; Branch.lean:branch_non_selection",
+   "admissions": [
+    "Reader parameter supplied",
+    "list order not used"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-selection is by construction of stepDetOf; cite as operational spec, keep separate from structural obstruction."
+  },
+  {
+   "id": "L57-research-23/ta-fire-accounting",
+   "statement": "fire ok implies clock+1, fuel-1, tape appended with new active (fire_clock, fire_fuel, fire_tape); fuel 0 gives exhausted; refusal leaves state unchanged.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_a_execution/lean/Execution.lean:fire_clock, fire_fuel, fire_tape, fire_exhausted, refusal_preserves_state",
+   "admissions": [
+    "represented fuel/clock fields",
+    "DECLARED_HOST_CONFIG"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (admission/budget accounting, different state)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Resource bookkeeping identities by definition; Omega already has budget-conservation identities (DER-70)."
+  },
+  {
+   "id": "L57-research-23/ta-memory-ladder",
+   "statement": "functional1 l -> functional2 l; twistTape [0,1,0,0] is functional2 but not functional1; twist2Tape [0,1,2,0,1,0] is not functional2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_a_execution/lean/Memory.lean:functional2_of_functional1, twist_not_functional1, twist_functional2, twist2_not_functional2",
+   "admissions": [
+    "Nat tapes",
+    "getD default 0",
+    "window depth 1 vs 2"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small clean memory-depth separation (Markov order) countermodels; complements DER-26 capacity scaling."
+  },
+  {
+   "id": "L57-research-23/ta-previous-synced",
+   "statement": "If s.tape = t ++ [s.active] and fire s k = ok s', then previous s' = s.active (depth-1 record readable from tape).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_a_execution/lean/Memory.lean:previous_fire_synced",
+   "admissions": [
+    "synced-tape hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tape bookkeeping lemma tied to target-A state; cite only."
+  },
+  {
+   "id": "L57-research-23/tb-thread-sequence-bijection",
+   "statement": "Thread c = compatible families of Stage c n = Fin n -> Fin c under prefix bond; ofSeq/toSeq are mutually inverse; eventual compatibility is not compatibility; even-scale restriction is equivalent.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_b_dynamics/lean/Limits.lean:toSeq_ofSeq, ofSeq_toSeq, eventual_not_compatible, restrictEven_eq, thread_even",
+   "admissions": [
+    "alphabet Fin c",
+    "prefix bonding",
+    "funext/Subtype ext"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean (dyadic tower, no thread/sequence bijection)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Constructive inverse-limit = sequence space is missing in Omega and is the base for twin quotient results."
+  },
+  {
+   "id": "L57-research-23/tb-twins-separated",
+   "statement": "Threads 0111... and 1000... over Fin 2 differ at scale 1 and are distinct threads; shift is not a function of the observed 2-prefix.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_b_dynamics/lean/Limits.lean:twins_differ_at_scale_one, twins_are_two_threads, shift_not_local",
+   "admissions": [
+    "Fin 2 alphabet"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small separation facts reused by twin_pricing; bundle with thread bijection."
+  },
+  {
+   "id": "L57-research-23/tb-commute-square",
+   "statement": "For F : Fin c -> Fin c, bond n (stepStage (n+1) F w) = stepStage n F (bond n w) (rfl), lifting to stepThread with toSeq (stepThread F t) = F o toSeq t.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_b_dynamics/lean/Commute.lean:bond_stepStage_commute, toSeq_stepThread",
+   "admissions": [
+    "pointwise F only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "rfl-level naturality; include in thread slice, no 'continuity' claim."
+  },
+  {
+   "id": "L57-research-23/tb-obs-prefix",
+   "statement": "obs n s is a prefix of obs (n+k) s for the deterministic runner; observations at scale n are fuel-independent for fuel >= n; tape-only observation loses fuel (lost_fuel).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_b_dynamics/lean/Observe.lean:obs_prefix, obs_prefix_add, obs_fuel_indep, lost_fuel",
+   "admissions": [
+    "target-A runner and State",
+    "fuel >= n hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on target-A substrate not in Omega; cite only."
+  },
+  {
+   "id": "L57-research-23/tb-chain-nondensity",
+   "statement": "Every realized deterministic tape is a Chain (x_{i+1}=nextOf x_i); [0,1,0,2] is not a Chain for any graph.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_b_dynamics/lean/RationalBounds.lean:chain_functional, twist_not_chain, non_density_witness",
+   "admissions": [
+    "single-valued nextOf from graph"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same shape as ta-memory-ladder twist (functional1 failure); merge into one memory-depth slice."
+  },
+  {
+   "id": "L57-research-23/tb-cycle-zeros-bound",
+   "statement": "zeros L = (L+2)/3 and L <= 3*zeros L <= L+2 for the 3-cycle readout; cycle program obs realizes it under fuel.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/target_b_dynamics/lean/RationalBounds.lean:zeros_eq, zeros_bound, cycle_run_bound",
+   "admissions": [
+    "declared 3-cycle program",
+    "Nat arithmetic only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Elementary Nat floor identity; rational epsilon bound is prose only."
+  },
+  {
+   "id": "L57-research-23/tw-twin-relation",
+   "statement": "Elementary twins w.a.(c-1)^inf and w.(a+1).0^inf (a+1<c) differ at coord n-1, are distinct threads, and are related by TwinRel (refl/symm/trans closure).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/twin_pricing/lean/TwinRelation.lean:twins_differ_at_scale, twins_are_distinct, twins_are_related, twin_pair_distinct_and_related",
+   "admissions": [
+    "alphabet c >= 2",
+    "TwinRel as inductive equivalence closure",
+    "Thread from Limits"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Distinct-in-thread-space but identified-in-quotient is a clean formal-distinction vs adapter-quotient result absent in Omega."
+  },
+  {
+   "id": "L57-research-23/tw-quotient-collapse",
+   "statement": "In TwinQuotient c = Quot TwinRel, elementary twins map to equal points while their cylinders are disjoint; quotient points distinct iff representatives not TwinRel-related.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/twin_pricing/lean/QuotientTopology.lean:twin_collapse_in_quotient, separation_quotient_contrast, cylinders_disjoint, quotient_points_distinct_iff",
+   "admissions": [
+    "Quot.sound",
+    "Quot.exact via equivalence closure"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Core of the twin slice; keep topology claims out."
+  },
+  {
+   "id": "L57-research-23/tw-valuation-difference",
+   "statement": "dyadicValInt of upper and lower twin representations differs by exactly 1 at every depth n+k (integer, unnormalized).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/twin_pricing/lean/QuotientTopology.lean:dyadic_valuation_difference_at_depth, dyadic_valuation_integer_difference",
+   "admissions": [
+    "base 2",
+    "integer valuation of an n-prefix"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicCompactOpen.lean:dyadicPoint (rational dyadic points, no twin valuation)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Links twins to dyadic readout; small."
+  },
+  {
+   "id": "L57-research-23/tw-tariff-sums",
+   "statement": "twinCount 2 n = 2^(n-1); sum_{n<=N} 1*twinCount = 2^N-1; sum n*twinCount = (N-1)2^N+1; both unbounded.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/twin_pricing/lean/ValuationPricing.lean:twinCount_base2, cumulative_mu1_formula, cumulative_mu2_formula, cumulative_mu1_unbounded, cumulative_mu2_unbounded",
+   "admissions": [
+    "declared per-pair tariffs mu1=1, mu2=n",
+    "separate identification per pair (no batching)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Arithmetic of a declared tariff, not an operational lower bound; record as priced admission in a doc/claim row."
+  },
+  {
+   "id": "L57-research-23/tw-markov-obstruction",
+   "statement": "'Markov obstruction measure' Sigma Omega(N) = N/2 diverges.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "research/twin_pricing/lean/ValuationPricing.lean:markov_obstruction_diverges, markovObstructionScaled",
+   "admissions": [
+    "markovObstructionScaled N := N by definition"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Lean theorem is rfl on a definition set equal to N; no measure is formalised."
+  },
+  {
+   "id": "L57-research-23/tw-open-topology",
+   "statement": "OPEN: quotient connectedness, Hausdorff separation, universal operational lower bound over batching/sharing strategies.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/twin_pricing/FINDINGS.md:R1.11a, R1.13a, R2.16",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-10"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Continuum-completeness bridge items belong under OWE-10 as open obligations."
+  },
+  {
+   "id": "L57-research-23/th-min-thing",
+   "statement": "Declared grammar (carrier<=3, <=3 edges, 6 laws, stores, flags): 120,640 candidates; least mu_additive_atoms cost for collapse_fails_law is 5; 4 minima in 2 iso classes (irreflexive, asymmetric).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/thinghood/thing.py:minimality_report; receipts/thing.json:minimality",
+   "admissions": [
+    "finite candidate grammar",
+    "cost mu_additive_atoms (one unit per atom)",
+    "collapse_fails_law predicate"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne (irreflexive class only)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Well-formed minimum (task, class, cost stated) with retained tie; not in Omega."
+  },
+  {
+   "id": "L57-research-23/th-lattice",
+   "statement": "In the declared space difference->datum, difference->thing, thing->datum hold; bare datum refutes datum->thing; asymmetric tie refutes thing->difference; 2-cycle: irreflexive not asymmetric.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/thinghood/thing.py:implication_lattice, law_order_report",
+   "admissions": [
+    "declared finite space"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Small countermodel lattice; port with th-min-thing."
+  },
+  {
+   "id": "L57-research-23/th-tick-probe",
+   "statement": "No-store/no-observer/no-closure probe: collision, equal profiles, directional residual have zero resource-free endogenous next-challenge survivors.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/thinghood/thing.py:tick_analysis",
+   "admissions": [
+    "declared tick grammar",
+    "no store/observer/closure"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "dag/derivations/06_wdp/tfq_0451_no_endogenous_demand_generator.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded negative on a narrow grammar; cite against TFQ-0451/OWE-07."
+  },
+  {
+   "id": "L57-research-23/th-q2-conditional",
+   "statement": "obstP factors through four independent gates; two_rule needs active protected obstruction; inscription forces no successor (cited sealed theorems, machine_check NOT_RUN).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/thinghood/CLAIM_LEDGER.md:TH-Q2-01..06",
+   "admissions": [
+    "sealed theorem names not elaborated in tree"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:generation_never_dries"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Restates sealed results; Omega already has generation_never_dries; nothing new to prove."
+  },
+  {
+   "id": "L57-research-23/ts-two-sided-stake",
+   "statement": "Two-sided commitment over datum indices (apart/same/free), declared once; demands read off profiles; growth is the only external event after declaration.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "research/two_sided_commitment/two_sided.py:Commitment, demands",
+   "admissions": [
+    "index-defined stake",
+    "sealed grammar and measures",
+    "<=2 items per response, <=5 data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:Stake, StakeLabel, demandAtPairBool"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega WdpBatch10 already formalises the apart/same/free stake with demand read-off."
+  },
+  {
+   "id": "L57-research-23/ts-both-kinds-no-flip",
+   "statement": "Under parity and residue_three all 8 runs answer both same and apart demands from one stake; grammar has zero flip events; 215 responses honour >=2 demands at once.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/two_sided_commitment/receipts/two_sided_commitment.json:prediction_detail.Q1,Q2",
+   "admissions": [
+    "declared bounds (15 rounds, node guard 250)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Bounded finite finding; record in claim ledger with bounds."
+  },
+  {
+   "id": "L57-research-23/ts-growth-at-most-one",
+   "statement": "Under total_apart, growth from a demand-free state yields at most one demand (sometimes none); refutes per-growth count n off the viewless state.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/two_sided_commitment/receipts/two_sided_commitment.json:Q3,Q7; CLAIM_LEDGER.md:TS-09",
+   "admissions": [
+    "declared bounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Scopes sc-demand-count-grows: viewless hypothesis is load-bearing."
+  },
+  {
+   "id": "L57-research-23/ts-at-most-one-empty-profile",
+   "statement": "CONJECTURE: at a demand-free total_apart state at most one held datum has empty profile, so a fresh datum yields at most one demand.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/two_sided_commitment/CLAIM_LEDGER.md:TS-14",
+   "admissions": [
+    "profile = separating views of a datum"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short pigeonhole proof over World/satB is likely; natural extension of the standing-commitment slice."
+  },
+  {
+   "id": "L57-research-23/ts-refusals-baseline",
+   "statement": "15 same-demand targets unanswerable within 2 items (14 at four data); total_apart does not reproduce sealed closed baselines (L: 7 vs 4, 3 vs 2; F: 64 vs 20, 10 vs 4); quotient key repair (TS-18).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/two_sided_commitment/receipts/two_sided_commitment.json:trees[].refusals, Q6_rows; test_two_sided.py",
+   "admissions": [
+    "2-item bound",
+    "index-defined quotient key"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded search artefacts tied to sealed grammar; cite only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "StandingCommitment: demands read off InternalMetatheory.World under growth",
+   "goal": "Port Commitment, demands, grow and the six growth theorems plus accounting_instance over OmegaCodex.InternalMetatheory.World, recording source 19L57G1@217130a.",
+   "result_ids": [
+    "L57-research-23/sc-commitment-demands",
+    "L57-research-23/sc-demands-congr",
+    "L57-research-23/sc-demands-grow",
+    "L57-research-23/sc-growth-generates",
+    "L57-research-23/sc-fixpoint-reopens",
+    "L57-research-23/sc-demand-count-grows",
+    "L57-research-23/sc-empty-generates-nothing",
+    "L57-research-23/sc-accounting-instance"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/StandingCommitment.lean",
+    "docs/standing_commitment_verification.json",
+    "dag: new DER node extending DER-72, edge to OWE-07"
+   ],
+   "dag_attach": [
+    "DER-72",
+    "OWE-07",
+    "OWE-13",
+    "TFQ-0451"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "General growth-generates/fixpoint-reopens on the represented World is absent; it sharpens TFQ-0451 scope while keeping commitment and growth as admissions (OWE-07 stays open)."
+  },
+  {
+   "title": "Dyadic thread space and twin quotient",
+   "goal": "Core-Lean Thread c, ofSeq/toSeq bijection, eventual_not_compatible, elementary TwinRel, twin collapse in Quot, cylinder disjointness, distinct-iff, valuation difference 1.",
+   "result_ids": [
+    "L57-research-23/tb-thread-sequence-bijection",
+    "L57-research-23/tb-twins-separated",
+    "L57-research-23/tb-commute-square",
+    "L57-research-23/tw-twin-relation",
+    "L57-research-23/tw-quotient-collapse",
+    "L57-research-23/tw-valuation-difference"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/DyadicTwinQuotient.lean",
+    "docs/dyadic_twin_quotient_verification.json"
+   ],
+   "dag_attach": [
+    "DER-67",
+    "OWE-10"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.DyadicPresentation"
+   ],
+   "est_decls": 22,
+   "value": "medium",
+   "why": "Formal distinction (distinct threads) vs supplied identification (quotient) made explicit; no topology claims; feeds OWE-10 continuum bridge."
+  },
+  {
+   "title": "Memory-depth functionality countermodels",
+   "goal": "functional1/functional2 on Nat tapes, ladder monotonicity, twist tapes [0,1,0,0], [0,1,2,0,1,0] and [0,1,0,2] non-chain, as a standalone module.",
+   "result_ids": [
+    "L57-research-23/ta-memory-ladder",
+    "L57-research-23/tb-chain-nondensity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TapeMemoryDepth.lean"
+   ],
+   "dag_attach": [
+    "DER-26"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 7,
+   "value": "low",
+   "why": "Exact depth-separation countermodels complement DER-26 2^k memory capacity; tiny and self-contained."
+  },
+  {
+   "title": "Symmetry floor converse and price checks",
+   "goal": "Add floor_iterated to TorsorAndOperations and port the glyph-carrier containment characterisation (30,625 pairs), 128/16,777,216 map count and price-of-break DP as a check script.",
+   "result_ids": [
+    "L57-research-23/sf-floor-iterated",
+    "L57-research-23/sf-containment-characterisation",
+    "L57-research-23/sf-map-count",
+    "L57-research-23/sf-price-of-break"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "lean4/TorsorAndOperations.lean (floor_iterated)",
+    "audit/checks/symmetry_floor_carrier.py"
+   ],
+   "dag_attach": [
+    "DER-03",
+    "OWE-04"
+   ],
+   "depends_on_omega": [
+    "TorsorAndOperations"
+   ],
+   "est_decls": 1,
+   "value": "medium",
+   "why": "DER-03 has only the forward floor on Fin 3; the converse and priced break on a declared carrier state task, class and cost."
+  },
+  {
+   "title": "Standing-commitment race and thinghood minimum check ports",
+   "goal": "Port the peak-vs-clearing-budget race with its post-freeze bounded countermodel and the thinghood cost-5 minimum/tie/lattice enumeration as deterministic check scripts with receipts.",
+   "result_ids": [
+    "L57-research-23/sc-peak-budget-regularity",
+    "L57-research-23/sc-bounded-countermodel",
+    "L57-research-23/sc-backlog-checkpoints",
+    "L57-research-23/th-min-thing",
+    "L57-research-23/th-lattice"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "audit/checks/standing_commitment_race.py",
+    "audit/checks/thinghood_minimum.py"
+   ],
+   "dag_attach": [
+    "OWE-07",
+    "OWE-02"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Finite results with explicit cost measures and a refuted regularity; reproducible evidence, no new claims on endogenous generation."
+  },
+  {
+   "title": "Ledger rows: two-sided commitment, twin tariffs, open items",
+   "goal": "Doc ledger recording TS bounded findings (both kinds, at most one demand), declared twin tariff sums as admissions, and SC/SF/twin open items under OWE-04/07/10/13.",
+   "result_ids": [
+    "L57-research-23/ts-both-kinds-no-flip",
+    "L57-research-23/ts-growth-at-most-one",
+    "L57-research-23/tw-tariff-sums",
+    "L57-research-23/tw-open-topology",
+    "L57-research-23/sc-open-backlog-theorem",
+    "L57-research-23/sf-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/recovered_sources/external_sources/19L57G1/research_L57_23_ledger.md"
+   ],
+   "dag_attach": [
+    "OWE-04",
+    "OWE-07",
+    "OWE-10",
+    "OWE-13"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps bounded computations and declared-tariff arithmetic visibly separate from theorems and open obligations."
+  }
+ ],
+ "errors_or_overclaims": [
+  "target_a CL-TA-13 says a step advances iff all protection obligations hold; Lean fire_protection_preserved proves only ok -> checks passed (one direction).",
+  "twin_pricing markov_obstruction_diverges is rfl on markovObstructionScaled N := N; no Markov/cylinder measure is formalised, so 'Sigma Omega(N)=N/2' is prose only.",
+  "twin_pricing locally_constant_chain is described as a connected-line / global-constancy property but only proves P constant along TwinRel classes (each of size <= 2).",
+  "twin_pricing FINDINGS calls Thread(c) a compact, totally disconnected Cantor space; no topology is defined or proved in the Lean.",
+  "target_b claims a 'continuous endomorphism' and a rational error bound |zeros/L-1/3| <= 2/(3L) in Q; Lean has only rfl commutation and Nat inequalities, no topology or Rat.",
+  "target_b CL-TB-08 'thread spaces are totally disconnected' has no Lean or check evidence.",
+  "target_a CL-TA-09 'endogenous route tracking' overstates previous_fire_synced, which is a tape-indexing lemma under a supplied synced-tape hypothesis.",
+  "symmetry_floor SF-5 says no one-member invariant offer breaks the renaming; price_is_two only shows swap-fixed points are outside {1,2} on Fin 3 (the general case rests on floor).",
+  "standing_commitment demand_count_grows needs a viewless state; two_sided TS-09 shows growth at a demand-free total_apart state yields at most one demand, so 'n demands per growth' is not general.",
+  "Omega TFQ-0451's zero-demand fixpoint is not absorbing: fixpoint_reopens shows one external growth step under a declared commitment reopens it, so its scope must say 'no growth'."
+ ]
+}

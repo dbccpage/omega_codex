@@ -21,12 +21,12 @@ class DerivationDagTests(unittest.TestCase):
     def test_canonical_dag_validates(self) -> None:
         summary = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(summary["valid"])
-        self.assertEqual(summary["total_nodes"], 285)
-        self.assertEqual(summary["total_edges"], 854)
-        self.assertEqual(summary["requires_admission_edges"], 386)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 259, "OWED": 16, "IMAGINED": 10})
-        self.assertEqual(summary["lean_modules_verified"], 156)
-        self.assertEqual(summary["total_lean_theorems"], 2777)
+        self.assertEqual(summary["total_nodes"], 293)
+        self.assertEqual(summary["total_edges"], 887)
+        self.assertEqual(summary["requires_admission_edges"], 401)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 267, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(summary["lean_modules_verified"], 164)
+        self.assertEqual(summary["total_lean_theorems"], 3065)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
@@ -260,10 +260,37 @@ class DerivationDagTests(unittest.TestCase):
 
     def test_tfq_0609_conditional_short_time_bound_binding(self) -> None:
         node = next(n for n in self.data["nodes"] if n["id"] == "TFQ-0609")
-        self.assertIn("short_time_two_site_defect_lower_bound", node["lean_theorems"])
-        self.assertIn("short_time_two_site_defect_positive_window", node["lean_theorems"])
-        self.assertIn("short_time_two_site_defect_lower_bound", node["statement"])
-        self.assertIn("remainderFactor 1", node["statement"])
+        for thm in (
+            "short_time_two_site_defect_lower_bound",
+            "short_time_two_site_defect_positive_window",
+            "leibniz_correlation_second_deriv_bound",
+            "hamiltonian_taylor_remainder_norm_bound",
+            "hamiltonian_model_discharges_remainder_envelope",
+            "hamiltonian_trace_defect_lower_bound",
+            "hamiltonian_trace_defect_positive_window",
+            "concrete_commutators_non_zero",
+            "concrete_hamiltonian_defect_certified",
+            "norm1_kron",
+            "partialTrace_kron_unit_trace",
+            "correlationDefectOp_kron_unit_trace",
+            "concrete_4x4_kronecker_partial_trace_witness",
+            "concrete_4x4_hamiltonian_defect_certified",
+            "nSitePartialTraceExceptPair_unit_trace",
+            "nSiteCorrelationDefect_unit_trace",
+            "norm1_partialTraceExceptPair_le",
+            "partialTraceExceptPair_kron3_unit_trace",
+            "edge_degree_eq_vertex_degree_sum_sub_two",
+            "graph_degree_factor_eq_two_mul_deg_sub_two",
+            "multi_edge_adjacent_commutator_degree_factor_bound",
+            "concrete_8x8_multi_edge_partial_trace_and_degree_witness",
+            "concrete_8x8_multi_edge_defect_certified",
+        ):
+            self.assertIn(thm, node["lean_theorems"])
+        self.assertIn("hamiltonian_model_discharges_remainder_envelope", node["statement"])
+        self.assertIn("hamiltonian_trace_defect_lower_bound", node["statement"])
+        self.assertIn("concrete_hamiltonian_defect_certified", node["statement"])
+        self.assertIn("partialTrace_kron_unit_trace", node["statement"])
+        self.assertIn("concrete_4x4_hamiltonian_defect_certified", node["statement"])
 
     def test_ci_workflow_runs_code_python_tests_and_rejects_failures(self) -> None:
         import subprocess

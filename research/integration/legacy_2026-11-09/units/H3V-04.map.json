@@ -1,0 +1,606 @@
+{
+ "unit": "H3V-04",
+ "repo": "H3V7N5QF",
+ "commit": "e38945d",
+ "summary": "Seventeenth to twentieth H3V7N5QF seed perturbations of the base (four changes, arb given, xrx ban). 17th strikes the ban: two obstruction readings M1 (what would become xrx) and M2 (outcome has xrx) agree exactly on loop-free states; performing an obstructed identification breaks the base cost bound. 18th: writings are distinct results. 19th: identification in one assertion never lowers the term count, so the one-term state is unreachable. 20th: order by total changes; recorded additions are not the round.",
+ "results": [
+  {
+   "id": "H3V-04/step17-unbanned-changes",
+   "statement": "Step17: the four change kinds (addTerm new, addAssertion new incl. xrx, remove asserted, identify u!=v present) with no ban side-conditions; Reach17 = unobstructed sequences, ReachAll = all sequences.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Step.lean:Step17, Reach17, ReachAll",
+   "admissions": [
+    "base St = (T : Finset Nat, A : Finset (Nat x Nat), a, b)",
+    "Step17 in Type (constructor-distinguishing obstruction)",
+    "Mathlib Finset"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Seventeenth/Step.lean (byte-identical copy, Mathlib, not built in Omega lean4/)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Base of the obstruction-readings slice; Omega lean4/ has no change-system with an obstruction predicate kept separate from the step relation."
+  },
+  {
+   "id": "H3V-04/m1-iff-m2-loopfree",
+   "statement": "On a loop-free state, M1 (addAssertion x=y, or identify with urv or vru asserted) and M2 (outcome asserts some xrx) name the same changes: m1_iff_m2_of_loopFree.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Step.lean:m1_iff_m2_of_loopFree",
+   "admissions": [
+    "LoopFree hypothesis on the source state",
+    "base identify_legal_iff, addAssertion_legal_iff"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact agreement of a local (cause) and global (outcome) obstruction reading under an invariant; new to Omega, small case proof."
+  },
+  {
+   "id": "H3V-04/m1-m2-disagree-loopy",
+   "statement": "loopyWitness = ({0,1,2},{(0,0)},0,1): identifying 1 with 2 is not M1-obstructed (loopy_m1_allows) but is M2-obstructed (loopy_m2_obstructs), since 0r0 persists.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Step.lean:loopy_m1_allows, loopy_m2_obstructs; State.lean:loopyWitness",
+   "admissions": [
+    "chosen carrier {0,1,2}",
+    "pre-existing loop (0,0)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/PointedRelation.lean:self_loop_countermodel (related self-loop; different statement)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows the loop-free hypothesis of m1_iff_m2 cannot be dropped; decide-sized countermodel."
+  },
+  {
+   "id": "H3V-04/hasxrx-iff-not-legal",
+   "statement": "HasXrx s <-> not s.Legal; LoopFree is the base Legal kept as a predicate, not a given.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/State.lean:hasXrx_iff_not_legal, hasXrx_iff_not_loopFree",
+   "admissions": [
+    "Classical by_contra"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line helper for the readings slice; constructive form available on Finset membership."
+  },
+  {
+   "id": "H3V-04/unobstructed-keeps-loopfree",
+   "statement": "An M1-unobstructed Step17 from a loop-free state lands loop-free (Step17.loopFree_out, no_xrx_of_unobstructed); hence Reach17 preserves LoopFree (Reach17.loopFree).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Step.lean:Step17.loopFree_out, Step17.no_xrx_of_unobstructed, Reach17.loopFree",
+   "admissions": [
+    "loop-free start",
+    "Classical.not_not"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Invariant derived from the start rather than assumed as a ban: matches the AGENTS separation of structural obstruction and operational spec."
+  },
+  {
+   "id": "H3V-04/step17-invariants",
+   "statement": "Every Step17 preserves WF, nonempty terms, and merged names (a=b stays); same for Reach17 and ReachAll, with no loop-freeness assumed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Step.lean:Step17.wf, Step17.nonempty, Step17.names_stay_merged, Reach17.*, ReachAll.*",
+   "admissions": [
+    "WF of start",
+    "base merge_mem_erase"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Finite.lean:Step.wf, Step.nonempty, Step.names_stay_merged (base, banned version)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Routine invariants needed by the readings slice; fold in rather than a separate result."
+  },
+  {
+   "id": "H3V-04/base-step-embedding",
+   "statement": "Base Step s s' iff an M1-unobstructed Step17 s s', with no hypothesis on s (Step.toStep17, Step.unobstructed17, Step17.toStep); Reach <-> Reach17 lengthwise.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Embed.lean:Step.toStep17, Step.unobstructed17, Step17.toStep, Reach.toReach17, Reach17.toReach",
+   "admissions": [
+    "base Step side-conditions are exactly M1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows the ban was carried entirely by step side-conditions (refusal) rather than state data; lets base cost results transfer."
+  },
+  {
+   "id": "H3V-04/cost17-transfer",
+   "statement": "Along Reach17 from givenA/givenB, base fewest-changes formula holds: costA t <= n+3, costB t <= n+4, and is attained for loop-free WF g with a=0, b in {0,1} (fewest_changes17_A/_B).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Embed.lean:fewest_changes17_lower_A, fewest_changes17_lower_B, fewest_changes17_A, fewest_changes17_B",
+   "admissions": [
+    "base costA/costB formula (size + 2*lost givens)",
+    "writing a=0, b in {0,1}",
+    "comparison class: Reach17 sequences; cost measure: number of changes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "base formula itself mapped in H3V-00 (FewestChangesFourKinds slice)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Pure transfer through the embedding; integrate only after the base fewest-changes slice of H3V-00 lands."
+  },
+  {
+   "id": "H3V-04/perform-breaks-cost-bound",
+   "statement": "Identifying a with b in givenA is one Step17 to oneLoop ({0},{(0,0)}); costA = 6 > 1+3 (cost_not_lower_bound_A); with bra costB = 8 > 1+4. Base lower bound fails on ReachAll.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Perform.lean:identify_givenA_eq, cost_not_lower_bound_A, cost_not_lower_bound_B, mergedA_hasXrx",
+   "admissions": [
+    "A-perform reading (obstructed change performed)",
+    "base cost formula"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Concrete witness that a cost lower bound depends on the comparison class (refusing vs performing); decide-checked."
+  },
+  {
+   "id": "H3V-04/arb-not-gone-after-merge",
+   "statement": "After the obstructed identification the names coincide and (a,b)=(0,0) is asserted, so base Reach.arb_gone_for_good fails along ReachAll (arb_not_gone, names_merged_with_loop).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Perform.lean:arb_not_gone, names_merged_with_loop",
+   "admissions": [
+    "reading 'ara is what arb became'"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same decide-sized state as perform-breaks-cost-bound; one extra lemma in that slice."
+  },
+  {
+   "id": "H3V-04/add-ara-unreachable-unobstructed",
+   "statement": "Adding ara is one Step17 (add_ara_reach) whose outcome has xrx; no Reach17 from givenA of any length reaches givenA.addAssertion 0 0 (add_ara_not_unobstructed).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Perform.lean:add_ara_reach, add_ara_hasXrx, add_ara_not_unobstructed",
+   "admissions": [
+    "givenA loop-free"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates performed vs refused closures: A-replace and A-perform results differ (ledger R3)."
+  },
+  {
+   "id": "H3V-04/refusal-does-not-enter",
+   "statement": "Remove-then-identify equals identify-then-remove (base remove_obstruction_first_or_last); the perform-first intermediate has xrx; ara-addition is obstructed and its outcome is not Reach17-reachable.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Answers.lean:remove_first_eq_perform_first, perform_first_givenA, perform_first_intermediate_has_xrx, perform_first_not_a_base_step, refusal_does_not_enter",
+   "admissions": [
+    "loop-free start",
+    "two answer readings A-replace / A-perform (chosen C7)"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-09 (refusal modes leave data unchanged; different system)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Equal endpoints with different intermediate status: an operational distinction invisible to the endpoint. Fits the readings slice."
+  },
+  {
+   "id": "H3V-04/rename-commutes",
+   "statement": "For injective pi, rename pi commutes with addTerm, addAssertion, remove, identify; Step17/Reach17/ReachAll map to same-kind steps; LoopFree is carried (Step17.rename, Reach17.rename, loopFree_rename).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventeenth/Rename.lean:rename_identify, Step17.rename, Reach17.rename, ReachAll.rename, loopFree_rename",
+   "admissions": [
+    "pi : Nat -> Nat injective",
+    "Finset.image_erase (Mathlib)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4_core/Twentysecond/Rename.lean:plain_rename, rename_wf, Same.rename (core-only, different St)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Discharges the base's unformalised rewriting step for change sequences; core-only atlas template exists but nothing in lean4/."
+  },
+  {
+   "id": "H3V-04/no-last-round-17",
+   "statement": "Adding a term is never M1-obstructed and yields a new term, so the A-replace and A-perform explorations have no last round.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "paper/seventeenth/claim_ledger.md:D10",
+   "admissions": [
+    "infinite term supply Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-18 (strict no-return under strictly increasing measure; related)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Immediate from obstructedM1 addTerm = False; record in ledger, no new Lean needed."
+  },
+  {
+   "id": "H3V-04/k17-census",
+   "statement": "Bound 3 terms/6 rounds, four runs: 201 A-replace and 1188 A-perform results; ara/brb beginnings only in A-perform; frontier 874 term-exits + 400 round-6 unexpanded; M1, M2 agree on loop-free.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/seventeenth/summary.json; code/seventeenth/explore.py, loop.py; results_bound3_rounds6.csv",
+   "admissions": [
+    "declared bound 3 terms / 6 rounds",
+    "both sameness readings",
+    "byte-for-byte regeneration (MANIFEST.sha256)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/evidence/seventeenth/summary.json"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded census separating refuse vs perform closures; a small stdlib port of the M1/M2 agreement check is worth having."
+  },
+  {
+   "id": "H3V-04/open-17",
+   "statement": "Open: closed form for fewest A-perform changes (O2); leaving the term bound cannot shorten A-perform rounds (O3); A-perform closure = all WF states in bound (O4); base cost at other writings (O5).",
+   "kind": "open",
+   "status": "open",
+   "source": "paper/seventeenth/claim_ledger.md:O2-O5",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Genuine open cells; O5 partly addressed by rename-commutes plus a cost-rename lemma."
+  },
+  {
+   "id": "H3V-04/writings-distinct-18",
+   "statement": "givenA, braWritten ({0,1},{(1,0)},0,1) and swappedGiven ({0,1},{(1,0)},1,0) are pairwise distinct states (given_ne_bra, swapped_ne_given, swapped_ne_bra).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Eighteenth/Writing.lean:given_ne_bra, swapped_ne_given, swapped_ne_bra",
+   "admissions": [
+    "DecidableEq St via decide"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Three decide inequalities; too thin to port on its own, cite in the ledger."
+  },
+  {
+   "id": "H3V-04/written-vs-class-census-18",
+   "statement": "Bound 3 terms, 12 rounds: named 137 written results over 109 base classes (28 in two writings); nameless 69 over 20 (15 split); orbit x stabilizer = n! on every reached state.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/eighteenth/summary.json; code/eighteenth/writing.py, explore.py",
+   "admissions": [
+    "declared bound",
+    "names-kept vs names-forgotten readings"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/evidence/eighteenth/summary.json"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Quantifies presentation dependence (written vs class) on a finite census; cheap orbit-stabilizer check."
+  },
+  {
+   "id": "H3V-04/named-round-equals-cost-18",
+   "statement": "With names kept, each written result's round equals base cost (rounds_above/below empty); without names the base count is a strict lower bound on 32 and 29 results, excess at most 2 and 4.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/eighteenth/summary.json:rounds_above_the_base_cost, greatest_excess_over_the_base_cost; claim_ledger.md:D3, D4",
+   "admissions": [
+    "declared bound 3 terms/12 rounds",
+    "base cost formula",
+    "writing a=0,b=1 for the Lean part"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Cost measure depends on presentation: a minimum over writings vs per writing; ledger entry tied to AGENTS minimum rule."
+  },
+  {
+   "id": "H3V-04/letter-supply-grows-18",
+   "statement": "If every rewriting is a result, the number of writings of a state grows with the letter supply (sample: 13800 writings with 25 letters), so no finite supply bounds the results.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "paper/eighteenth/claim_ledger.md:C2; summary.json:sample_letters_25",
+   "admissions": [
+    "reading: unreached writings count as results"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Elementary falling-factorial growth; cite only."
+  },
+  {
+   "id": "H3V-04/partial-identify-keeps-terms-19",
+   "statement": "performPartial rewrites one pair and leaves T unchanged (performPartial_terms); a pair naming both terms becomes (w,w) (cooccur_is_loop); side example is legal and not identify.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Nineteenth/Partial.lean:performPartial, performPartial_terms, cooccur_is_loop, side_partial_legal, side_not_identify, identify_smaller",
+   "admissions": [
+    "reading P1 of 'replaces both by one term in one chosen assertion'",
+    "survivor chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Local vs global identification as distinct operations; small decide-level lemmas."
+  },
+  {
+   "id": "H3V-04/term-count-monotone-19",
+   "statement": "Over a superset of the seed's changes (PStep, no side conditions) term count never falls (PStep.card_ge, PReach.card_ge); hence no PReach givenA oneTerm (oneTerm_unreachable).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Nineteenth/Partial.lean:PStep.card_ge, PReach.card_ge, oneTerm_unreachable",
+   "admissions": [
+    "PStep over-approximates the seed (rewriteOne without p in A)",
+    "Finset.card_le_card"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-18 (lean4/InternalMetatheory.lean:strict_measure_no_return; strict, append-only analogue)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Monotone-measure unreachability on a concrete change system; extends DER-18 from strict append-only to weakly monotone with removals."
+  },
+  {
+   "id": "H3V-04/partial-census-19",
+   "statement": "Bound 3/12: partial reading reaches 68 (named) / 19 (nameless) vs base 109 / 20; missing results are exactly those with a=b; P2 (pair names both) reaches same sets performing none; min terms 2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/nineteenth/summary.json; code/nineteenth/changes.py",
+   "admissions": [
+    "declared bound",
+    "P1/P2 readings"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/evidence/nineteenth/summary.json"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Census follows from term-count monotonicity plus base closure; cite in ledger."
+  },
+  {
+   "id": "H3V-04/additions-not-round-20",
+   "statement": "cleared ({0,1},empty) is 1 change with addedCount -1; oneTerm is reached in 2 changes with addedCount -2: fewer additions, later round (additions_diverge).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Twentieth/Order.lean:addedCount, reach_cleared, added_cleared, added_oneTerm, additions_diverge",
+   "admissions": [
+    "addedCount = size difference as Int (negative 'additions' reading)",
+    "base givenA_to_oneTerm (upper bound only)"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md:21 (a minimum must state task, comparison class and cost measure)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Minimal witness that two cost measures (net additions vs changes) order results differently; needs a 'oneTerm not in 1 change' lemma to be a true minimum."
+  },
+  {
+   "id": "H3V-04/order-invariance-20",
+   "statement": "Bound 3/12: base listing and (terms,assertions) listing give the base 109/20 closures, same rounds, same 700/112 frontier exits; capped global fewest-additions (O2) moves the frontier.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/twentieth/summary.json:layer_mismatch, frontier_mismatch, differs_from_base, capped_by_round_2, o2_closure_differs",
+   "admissions": [
+    "declared bound",
+    "cap = O1 round-2 count (12/11 expansions) and matched cap 4"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Closure is order-independent, truncated frontier is not; worth one ledger line next to the cost-measure witness."
+  },
+  {
+   "id": "H3V-04/no-short-return-20",
+   "statement": "No sequence leaving the 3-term bound and returning is shorter than the recorded round, from base fewest_changes_lower_A/_B plus differs_from_base empty.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "paper/twentieth/claim_ledger.md:W11; paper.md section 7",
+   "admissions": [
+    "base cost formula attained only at writings a=0, b in {0,1}",
+    "computed equality to base closure"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Combines a Lean lower bound with a Python equality; not a single proved statement; names-forgotten runs not directly covered."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Obstruction readings: local cause vs outcome, refuse vs perform (core Lean)",
+   "goal": "Core-only Lean: ban-free steps, M1/M2 obstruction predicates, agreement on loop-free states, loopy countermodel, loop-freeness kept by unobstructed steps, perform-first cost-bound failure.",
+   "result_ids": [
+    "H3V-04/step17-unbanned-changes",
+    "H3V-04/m1-iff-m2-loopfree",
+    "H3V-04/m1-m2-disagree-loopy",
+    "H3V-04/hasxrx-iff-not-legal",
+    "H3V-04/unobstructed-keeps-loopfree",
+    "H3V-04/step17-invariants",
+    "H3V-04/base-step-embedding",
+    "H3V-04/add-ara-unreachable-unobstructed",
+    "H3V-04/refusal-does-not-enter",
+    "H3V-04/perform-breaks-cost-bound",
+    "H3V-04/arb-not-gone-after-merge"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObstructionReadings.lean",
+    "docs/wdp_obstruction_readings_verification.json",
+    "dag node addition (DERIVED) child of TFQ-0537 and DER-09"
+   ],
+   "dag_attach": [
+    "TFQ-0537",
+    "DER-09",
+    "IMG-09"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.PointedRelation",
+    "WitnessedDifference.IdentificationObstruction (H3V-00 slice 1, if landed; else own list-based state)"
+   ],
+   "est_decls": 16,
+   "value": "high",
+   "why": "Keeps structural obstruction (predicate on a change) apart from the operational answer (refuse/perform), as AGENTS asks; proofs are case splits or decide on 1-3 term states."
+  },
+  {
+   "title": "Term count never falls under one-assertion identification (core Lean)",
+   "goal": "Core-only Lean: partial identification keeps the term set; term count is monotone along all such changes; the one-term state is unreachable; contrast with global identify that drops a term.",
+   "result_ids": [
+    "H3V-04/partial-identify-keeps-terms-19",
+    "H3V-04/term-count-monotone-19"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PartialIdentification.lean",
+    "docs/wdp_partial_identification_verification.json"
+   ],
+   "dag_attach": [
+    "DER-18",
+    "DER-02"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 9,
+   "value": "medium",
+   "why": "Weakly monotone measure gives unreachability with removals present, a sibling of DER-18 strict_measure_no_return; tiny and self-contained."
+  },
+  {
+   "title": "Change sequences commute with injective renaming (core Lean)",
+   "goal": "Core-only Lean: rename by an injective map commutes with the four changes and with reach (both refused and performed closures), and carries loop-freeness.",
+   "result_ids": [
+    "H3V-04/rename-commutes"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObstructionReadings.lean (rename section) or lean4/WitnessedDifference/ChangeRename.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0537"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ObstructionReadings (slice 1)"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Formalises the presentation-independence step the base left as prose; template exists in atlas lean4_core/Twentysecond/Rename.lean."
+  },
+  {
+   "title": "Two cost measures order results differently (Lean witness + ledger)",
+   "goal": "Lean: cleared in 1 change, oneTerm in exactly 2 (add lower bound), net additions -1 vs -2; ledger line stating task, comparison class and both cost measures per AGENTS:21.",
+   "result_ids": [
+    "H3V-04/additions-not-round-20",
+    "H3V-04/order-invariance-20",
+    "H3V-04/named-round-equals-cost-18"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObstructionReadings.lean (cost-measure section)",
+    "dag/derivations/06_wdp/h3v7n5qf_cost_measure_witness.md"
+   ],
+   "dag_attach": [
+    "DER-70",
+    "DER-18"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ObstructionReadings (slice 1)",
+    "WitnessedDifference.AdmissionCount"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "A concrete minimum whose answer flips with the cost measure; directly exercises the AGENTS minimum rule."
+  },
+  {
+   "title": "Ledger: seed perturbations 17-20 and what survives",
+   "goal": "One ledger doc: struck/reworded sentence per seed, which base claims survive (with reason), bounded censuses (1389, 137/69, 68/19, 109/20), open cells O2-O5 and errata.",
+   "result_ids": [
+    "H3V-04/no-last-round-17",
+    "H3V-04/k17-census",
+    "H3V-04/open-17",
+    "H3V-04/writings-distinct-18",
+    "H3V-04/written-vs-class-census-18",
+    "H3V-04/letter-supply-grows-18",
+    "H3V-04/partial-census-19",
+    "H3V-04/no-short-return-20",
+    "H3V-04/cost17-transfer"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/06_wdp/h3v7n5qf_seed_perturbations_17_20.md"
+   ],
+   "dag_attach": [
+    "TFQ-0537",
+    "DER-18",
+    "IMG-09"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Connects the atlas copy to DAG nodes without code; records source revision e38945d and which numbers are computed only."
+  },
+  {
+   "title": "Stdlib check: M1/M2 agreement and refuse/perform census",
+   "goal": "Port a small stdlib-only script: enumerate states up to 3 terms, check M1==M2 on loop-free states, recompute A-replace/A-perform result counts at a small bound against summary.json.",
+   "result_ids": [
+    "H3V-04/k17-census",
+    "H3V-04/written-vs-class-census-18"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_obstruction_readings.py",
+    "tests/test_obstruction_readings.py"
+   ],
+   "dag_attach": [
+    "TFQ-0537"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Gives the Lean slice a bounded Python cross-check; the full explorer stays in the atlas."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Twentieth W6/additions_diverge says oneTerm is 'reached later', but Lean only proves Reach givenA oneTerm 2 (an upper bound); that 1 change cannot reach it is computed, not proved.",
+  "Twentieth addedCount reads 'terms and assertions it adds' as a signed size difference (-1, -2); an additions-only reading gives 0 for both, so W7 depends on that chosen reading.",
+  "Twentieth W11 / section 7 'Nothing is left open' rests on base lower bounds whose attainment needs writing a=0, b in {0,1}; for names-forgotten runs it is a Python equality, not a Lean theorem.",
+  "Nineteenth PStep over-approximates the seed (rewriteOne needs no p in A); fine for card_ge, but N13 'closure is every result with at most 3 terms' is a census claim, not proved by card_ge.",
+  "All four Lean groups use Mathlib Finset and Classical (axioms propext, Classical.choice, Quot.sound); Omega lean4 requires core only, so nothing can be imported as is.",
+  "Seventeenth ledger D1 labels adding_xrx_step_obstructed as a derived result, but it is rfl by the definition of M1; only m1_iff_m2_of_loopFree carries content.",
+  "Eighteenth D1 is filed under Derived but its status is computed only (orbit_splits_factorial checked on reached states); no Lean statement."
+ ]
+}

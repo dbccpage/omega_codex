@@ -1,0 +1,680 @@
+{
+ "unit": "L57-research-22",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four 19L57G1 research trees on sign/parity and separation cost. seventh_constructor: an admitted conservative swap creates presentation 2-cycles that collapse under iso-quotient, with exact mu1 vs counting mu2. sign_tower: parity is invisible to canonical-factoring observables; several ledger theorems are vacuous. side_free: side-free control shows the admitted side primitive buys no price (admission order pays). sign_slice: bounded natural-section census and occurrence-relabel check.",
+ "results": [
+  {
+   "id": "L57-research-22/sc-native-potential-acyclic",
+   "statement": "On CardinalProfile (5 Nat counts, N=sum), every non-supply non-swap event raises N, so no nonempty such trajectory returns to its start (native_movegraph_acyclic).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/seventh_constructor/lean/MovegraphTopology.lean:native_movegraph_acyclic",
+   "admissions": [
+    "5-count CardinalProfile",
+    "supply and swap excluded by hypothesis",
+    "potential = sum of counts"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:strict_rank_excludes_cycle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Strict-rank-excludes-cycle already proved generically in Omega; this is an instance with N as rank."
+  },
+  {
+   "id": "L57-research-22/sc-swap-conservative",
+   "statement": "Admitted 7th event swap leaves CardinalProfile unchanged (N preserved); swapStep on MiniRegime preserves nData and instance count and is involutive.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/seventh_constructor/lean/ConservativeGrammar.lean:swap_preserves_cardinal_potential, swap_regime_involutive, swap_instances_cardinality",
+   "admissions": [
+    "swap is an ADMITTED constructor, not derived",
+    "swap modelled as identity on profile by definition"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Definitional on the profile; MiniRegime facts are transposition bookkeeping. Cite only."
+  },
+  {
+   "id": "L57-research-22/sc-presentation-2cycle",
+   "statement": "With r0={nData=2,instances=[(0,1)]}, r1=swapStep r0 0 1 has instances [(1,0)], r0!=r1, swap r1=r0; gamma2=r0->r1->r0 has zero boundary (z1_extended_nontrivial).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/seventh_constructor/lean/MovegraphTopology.lean:z1_extended_nontrivial",
+   "admissions": [
+    "2-token carrier",
+    "directed instance (0,1)",
+    "swap admitted"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Concrete witness that an admitted conservative involution creates presentation cycles; pairs with quotient collapse below."
+  },
+  {
+   "id": "L57-research-22/sc-quotient-cycle-collapse",
+   "statement": "Any q: MiniRegime->Nat constant on Isomorphic pairs gives q r0 = q r1; swapStep r 0 1 is Isomorphic to r via transposition 0 1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/seventh_constructor/lean/MovegraphTopology.lean:quotient_cycle_collapse, swap_step_isomorphic",
+   "admissions": [
+    "Isomorphic = same nData plus index bijection on instances",
+    "only indices 0 1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Abstract descent exists in Omega; the concrete swap-cycle collapse instance is new and small."
+  },
+  {
+   "id": "L57-research-22/sc-presentation-quotient-obstruction",
+   "statement": "For iso-invariant q and any P: Nat->Int, constant cochain 1 minus (P o q) coboundary equals 1 on edge r0->r1: a cochain nonzero on an edge with identified ends cannot descend.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/seventh_constructor/lean/MovegraphTopology.lean:presentation_quotient_obstruction",
+   "admissions": [
+    "presentationSignCochain defined as constant 1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:presentation_descent_signature"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Instance of Omega descent obstruction; include in same small module as the 2-cycle."
+  },
+  {
+   "id": "L57-research-22/sc-mu1-exact-coboundary",
+   "statement": "mu1(e)=N(step p e)-N(p) for every event; cumulative mu1 telescopes to N(end)-N(start); circulation vanishes on any closed trajectory.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/seventh_constructor/lean/OperationalPricing.lean:mu1_equals_potential_difference, cumulative_mu1_telescopes, mu1_closed_cycle_circulation_vanishes",
+   "admissions": [
+    "mu1 chosen as potential difference"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope, coboundary_trivial_holonomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves coboundary holonomy telescopes and vanishes on closed walks."
+  },
+  {
+   "id": "L57-research-22/sc-mu2-counting-contrast",
+   "statement": "mu2 = 1 per event; on cycle2Events=[swap,swap], cumulative mu1 = 0 and cumulative mu2 = 2 (circulation_cost_contrast).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/seventh_constructor/lean/OperationalPricing.lean:circulation_cost_contrast",
+   "admissions": [
+    "mu2 chosen as unit event count",
+    "cycle of 2 swaps"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cost-measure contrast (exact vs counting) on one cycle; worth stating with comparison class in the same module."
+  },
+  {
+   "id": "L57-research-22/sc-python-mirrors",
+   "statement": "Python modules conservative_grammar.py, movegraph.py, valuation_pricing.py with tests mirror the Lean statements on small regimes.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/seventh_constructor/python/tests/",
+   "admissions": [
+    "small enumerated regimes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mirror tests add nothing beyond the Lean statements."
+  },
+  {
+   "id": "L57-research-22/st-carrier-parity-blind",
+   "statement": "If f factors through canonical (MachineObservable) and f(rename r pi) = -f r for all r, then f = 0 (carrier_parity_blind); canonical(rename r pi)=canonical r by rfl.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/Carrier.lean:carrier_parity_blind, canonical_orbit_invariance",
+   "admissions": [
+    "canonical := structureKey field, invariant by construction",
+    "Perm without inverse laws"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small, true lemma: invariant-and-anti-invariant Int observable vanishes. Not in Omega in this form; one decl."
+  },
+  {
+   "id": "L57-research-22/st-rigid-witness-sign",
+   "statement": "On rigid2 (tokens 10,20) solveWitness picks id, on its transposed image tau: sign flips; on symm2 (equal tokens) both pick id, product +1. Witness key projected out.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/Carrier.lean:rigid_witness_sign_inverts, symm_witness_sign_product, witness_projected_out",
+   "admissions": [
+    "solver tie-break by <=",
+    "Fin 2 carrier",
+    "witness is auxiliary, discarded by projection"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Clean separation of supplied search witness from certified observable; record as operational-vs-structural note, not code."
+  },
+  {
+   "id": "L57-research-22/st-history-commutation-taxonomy",
+   "statement": "Fresh data admissions commute; data then instance is causally blocked; two forms of distinct arity in swapped order give distinct replay states.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/History.lean:fresh_data_commute, data_inst_causally_blocked, distinct_form_order_altering",
+   "admissions": [
+    "miniature State with arity list",
+    "Option-valued step"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Trace-commutation facts on a toy State; Omega has schedule/commutation machinery already."
+  },
+  {
+   "id": "L57-research-22/st-form-fiber-balance-mislabel",
+   "statement": "form_fiber_parity_balanced proves only that the two form orders replay to distinct states (isBalancedPair := s1 != s2); no parity balance or m>=4 fiber statement is proved.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "research/sign_tower/lean/History.lean:form_fiber_parity_balanced",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Name and ledger overclaim the content; nothing to integrate."
+  },
+  {
+   "id": "L57-research-22/st-native-monotone-acyclic",
+   "statement": "sign_tower Movegraph: native constructors raise N; trajectories never return (movegraph_acyclic, kill_condition_2_fires).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/Movegraph.lean:movegraph_acyclic",
+   "admissions": [
+    "supply excluded"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:strict_rank_excludes_cycle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as seventh_constructor native acyclicity; generic Omega lemma covers it."
+  },
+  {
+   "id": "L57-research-22/st-nat-not-signed-defect",
+   "statement": "No injective, zero-preserving, partial-additive map from {-1,0,+1} (partial add) into (Nat,+) exists (capability_not_isomorphic_to_signed_defect).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/Movegraph.lean:capability_not_isomorphic_to_signed_defect",
+   "admissions": [
+    "3-element DiagnosticDefect with partial addition"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "True but elementary (Nat has no nontrivial inverses); cite if a ledger needs it."
+  },
+  {
+   "id": "L57-research-22/st-presentation-quotient-non-descent",
+   "statement": "On TranspositionEdge, omegaSgn := 1 minus pullback coboundary P(q dst)-P(q src) (forced 0 since q dst = q src) equals 1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/Obstruction.lean:presentation_quotient_non_descent",
+   "admissions": [
+    "omegaSgn defined constant 1",
+    "edge endpoints share quotient key by structure"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:presentation_descent_signature"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as seventh_constructor obstruction; one copy suffices."
+  },
+  {
+   "id": "L57-research-22/st-w1-mod2-claim",
+   "statement": "Claims omega_sgn spans w1 in H^1(BS(n);Z2); Lean only proves 1+1=0 in a local Z2 and 1!=0. Braid relators, n, and H^1 are never formalized.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/sign_tower/lean/Obstruction.lean:mod2_involution_cocycle, w1_nontrivial",
+   "admissions": [
+    "constant cochain",
+    "no group presentation encoded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Overclaim; the mathematical fact (sgn gives w1) is standard but not proved here."
+  },
+  {
+   "id": "L57-research-22/st-rational-defect",
+   "statement": "omegaSgn(e)+omegaSgn(e)=2!=0 over Int, so constant 1 is not a Z-cocycle against the involution relator.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/Obstruction.lean:not_rational_cocycle",
+   "admissions": [
+    "constant cochain"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Arithmetic 1+1=2; the Maschke framing is prose only."
+  },
+  {
+   "id": "L57-research-22/st-rank-defect",
+   "statement": "For c>=2, c^(n+1)-c^n > 0, so Stage c (n+1) and Stage c n differ in size; bond is not an endomorphism in that counting sense.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/ScaleDynamics.lean:rank_defect_strictly_positive, bonding_not_endomorphism",
+   "admissions": [
+    "Stage c n := Fin n -> Fin c",
+    "dimension = cardinality"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Elementary arithmetic; the 'no generator' conclusion is prose."
+  },
+  {
+   "id": "L57-research-22/st-dyadic-twins",
+   "statement": "Two Fin 2 sequences differing at 0 give distinct compatible threads in the projective limit of Stage 2 n (twins_are_distinct_threads).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/sign_tower/lean/ScaleDynamics.lean:twins_are_distinct_threads",
+   "admissions": [
+    "thread = compatible family",
+    "sequences chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_to_continuum"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite-to-continuum material already treats thread spaces; cite only."
+  },
+  {
+   "id": "L57-research-22/st-kolmogorov-vacuous",
+   "statement": "kolmogorov_cylinder_consistency proves c*1=c and branching_ratio_unity proves c/c=1; no measure, cylinder or Kolmogorov consistency is formalized.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "research/sign_tower/lean/ScaleDynamics.lean:kolmogorov_cylinder_consistency, positivity_bridge_structural_gap",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Ledger 'Verified' theorem is vacuous relative to its name."
+  },
+  {
+   "id": "L57-research-22/sf-carrier-replay",
+   "statement": "SideFree carrier: Regime = list of mark labels; supply is a no-op; state changes only by admitMark/admitOccurrence; replay depends only on the admission subsequence; replay_append.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/side_free/lean/SideFree/Basic.lean:step_changes_only_by_admission, replay_deterministic, replay_append",
+   "admissions": [
+    "String labels",
+    "total carrier, no refusals"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega AdmissionReplay/DER-33 already carries admission replay; this carrier is a control."
+  },
+  {
+   "id": "L57-research-22/sf-forgetful-lemma",
+   "statement": "A renaming (any index list) fixing the side-typed key of r fixes the side-free key of forget r; so side-free separation implies side-typed separation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/side_free/lean/SideFree/Forget.lean:forgetful_lemma_keeping_labels, free_separation_implies_sided_separation",
+   "admissions": [
+    "key choices keepLabels true/false",
+    "renaming as index list read-out"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:refinement_transfers"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of Omega coarse-to-fine refinement transfer; the specific carrier need not be reconstructed."
+  },
+  {
+   "id": "L57-research-22/sf-retained-rows",
+   "statement": "At retained=[a,a]: exchange [1,0] is an automorphism under base, keep_labels, extra_mark; withdrawing mark permutations moves no index; exchange != identity.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/side_free/lean/SideFree/Forget.lean:base_exchange_is_an_automorphism, withdrawal_moves_no_index",
+   "admissions": [
+    "two-mark configuration",
+    "declared four candidates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Rows that back the comparison minimum; record with it."
+  },
+  {
+   "id": "L57-research-22/sf-side-free-minimum",
+   "statement": "Task: separate the two retained marks; class: 4 declared side-free candidates; cost mu1 (capabilities). Minimum 1, unique: withdraw_mark_permutations, satisfying by unfolding.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/side_free/STATUS.md:The answer; receipts/side_free.json",
+   "admissions": [
+    "declared candidate space",
+    "pinned requirement texts with phrase deleted",
+    "mu1 prices"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "A properly scoped minimum (task, class, cost); fits a claim ledger entry."
+  },
+  {
+   "id": "L57-research-22/sf-admitted-primitive-bought-nothing",
+   "statement": "Against the pinned side-typed world: delta 0 vs unnamed reading, +1 vs named; primitive bought 2 routes (withdraw_reflection, extra_mark), both side-mediated: NOTHING_IN_COST.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/side_free/STATUS.md:terminal sentence; receipts/comparison.json",
+   "admissions": [
+    "pinned receipts at 6c80c7ae",
+    "collapse map counterpart",
+    "mu1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Main scoped finding: what pays for separation without a container is admission order. Doc-level."
+  },
+  {
+   "id": "L57-research-22/sf-census-g5",
+   "statement": "Bounded census: 1344 cells, 2140 automorphisms, 0 violations; of 1280 cells with >=2 marks, 800 satisfy the corollary antecedent and 228 show the converse failing.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/side_free/STATUS.md; receipts/side_free.json:G5",
+   "admissions": [
+    "declared census domain and iteration order"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Cross-check of a Lean-proved lemma; the 228 is converse-failure, not non-vacuity."
+  },
+  {
+   "id": "L57-research-22/sf-requirement-exclusion-open",
+   "statement": "Whether the requirement should exclude routes satisfying by unfolding (withdraw_mark_permutations) is OPEN; secondary answer excluding it gives NO_SATISFYING_CANDIDATE.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/side_free/STATUS.md:P25; CLAIM_LEDGER.md",
+   "admissions": [
+    "inherited open from pinned tree"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "The tie depends on this open; must travel with the minimum claim."
+  },
+  {
+   "id": "L57-research-22/sf-comparison-47",
+   "statement": "Item-by-item price list: 47 items; control matches unnamed reading on 26, differs on 19, 2 no-statement; name- vs behaviour-criteria for 'reads a side' disagree on extra_mark_0/1 and named base.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/side_free/COMPARISON.md; receipts/comparison.json",
+   "admissions": [
+    "declared/computed cell typing"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Audit detail; name-based deletion criterion is shown unreliable, useful caution only."
+  },
+  {
+   "id": "L57-research-22/sf-prediction-mislabels",
+   "statement": "Frozen predictions: 27/27 HIT, but P24 is FORCED though labelled NOT FORCED, P17's second count mislabelled, P27 falsifier not implementable; 4 ledger cells declared not computed.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/side_free/STATUS.md:Six notes",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honest self-audit; shows how forced checks inflate hit counts."
+  },
+  {
+   "id": "L57-research-22/ss-census",
+   "statement": "GenPres slice under bounds (objects<=6, hops<=8, occupancy 2,3, unit/signed weightings): 12 members, 3 sectioned, 9 obstructed by reconstructed holonomy criterion.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/sign_slice/slice_set.py; receipts/sign_slice.json:phase_3_census",
+   "admissions": [
+    "declared grammar and bounds",
+    "criterion cited from natural_section_iff_holonomy"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-15"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded census over a declared grammar; DER-15 already carries the criterion."
+  },
+  {
+   "id": "L57-research-22/ss-sum-blindness",
+   "statement": "Countermodel: a declared signed walk list has twisted total equal to plain total at an obstructed member, so equality of totals does not imply a section.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/sign_slice/test_sign_slice.py:test_negative_twisted_equals_total_is_not_sufficient",
+   "admissions": [
+    "declared signed walk list"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-15"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Small concrete countermodel to a tempting summary statistic; port as check beside DER-15."
+  },
+  {
+   "id": "L57-research-22/ss-occ-relabel",
+   "statement": "On square_2x2_occ2 (16 slots, maps id or swap): 8192/65536 assignments section it, 0 of the 64 pointwise ones do; cheapest mover is 2 slots from pointwise.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/sign_slice/occ_relabel.py; receipts/sign_slice.json:phase_4_occ_relabel",
+   "admissions": [
+    "slot maps restricted to id/exchange",
+    "one member",
+    "non-pointwise slot maps change transport"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-15"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exhaustive bounded check: pointwise re-presentation cannot repair holonomy, slot-level changes can; separates re-presentation from structure change."
+  },
+  {
+   "id": "L57-research-22/ss-register",
+   "statement": "Obstruction register: 9 rows, each with a witness walk of length <=6, mover count, twisted vs total, repair-mass NOT_APPLICABLE, relabel outcome, unexecuted priced leftover.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/sign_slice/register.py; receipts/sign_slice.json:phase_5_register",
+   "admissions": [
+    "length bound 6"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bookkeeping over the census."
+  },
+  {
+   "id": "L57-research-22/ss-classification-open",
+   "statement": "Full classification refused; occurrence-relabel result beyond the one member and bound is OPEN and needs Lean.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/sign_slice/CLAIM_LEDGER.md:SS-09",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record the open boundary alongside any ported check."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Presentation cycle versus quotient collapse under an admitted swap",
+   "goal": "Core-only Lean module: concrete 2-token regime, admitted swap gives a presentation 2-cycle, iso-invariant readouts collapse it, constant cochain cannot descend, mu1=0 vs mu2=2 on the cycle.",
+   "result_ids": [
+    "L57-research-22/sc-presentation-2cycle",
+    "L57-research-22/sc-quotient-cycle-collapse",
+    "L57-research-22/sc-presentation-quotient-obstruction",
+    "L57-research-22/sc-mu2-counting-contrast",
+    "L57-research-22/st-carrier-parity-blind"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AdmittedSwapCycle.lean",
+    "docs/admitted_swap_cycle_verification.json",
+    "dag node addition (DERIVED) under DER-57/DER-35"
+   ],
+   "dag_attach": [
+    "DER-35",
+    "DER-57",
+    "OWE-07"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Descent",
+    "WitnessedDifference.GuardedScheduleTopology",
+    "WitnessedDifference.SemiringTransport"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Separates structural obstruction (no quotient cycle) from operational specification (admitted swap, chosen mu2) in one small file; reuses Omega strict-rank and descent lemmas instead of copying."
+  },
+  {
+   "title": "Side-free control: admission order pays for separation",
+   "goal": "Claim-ledger entry stating the scoped minimum (task, 4-candidate class, mu1), delta 0/+1 vs pinned readings, NOTHING_IN_COST, and the inherited OPEN on routes satisfying by unfolding.",
+   "result_ids": [
+    "L57-research-22/sf-side-free-minimum",
+    "L57-research-22/sf-admitted-primitive-bought-nothing",
+    "L57-research-22/sf-retained-rows",
+    "L57-research-22/sf-requirement-exclusion-open",
+    "L57-research-22/sf-forgetful-lemma"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/<stage>/side_free_admission_order_control.md",
+    "dag node addition (DERIVED, scoped) near DER-33/DER-45"
+   ],
+   "dag_attach": [
+    "DER-33",
+    "DER-45"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ComponentReports"
+   ],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "A rare well-scoped minimum with comparison class and cost measure; documents that the tie depends on an open requirement choice."
+  },
+  {
+   "title": "Occurrence-slot relabel and sum-blindness checks beside DER-15",
+   "goal": "Port a bounded check: on the 2x2 two-label square, 0/64 pointwise relabelings section it, 8192/65536 slot relabelings do (min distance 2); plus the sum-blindness countermodel.",
+   "result_ids": [
+    "L57-research-22/ss-occ-relabel",
+    "L57-research-22/ss-sum-blindness",
+    "L57-research-22/ss-classification-open"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/occ_slot_relabel/check.py",
+    "dag/derivations note under DER-15"
+   ],
+   "dag_attach": [
+    "DER-15"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Concrete, exhaustive, cheap; makes explicit that slot relabeling changes transport (structure), unlike pointwise re-presentation."
+  },
+  {
+   "title": "Overclaim ledger for sign_tower and seventh_constructor",
+   "goal": "Doc note recording which ledger 'Verified' theorems are vacuous or mislabelled (Kolmogorov, w1, form fiber balance) so no future slice imports them.",
+   "result_ids": [
+    "L57-research-22/st-kolmogorov-vacuous",
+    "L57-research-22/st-w1-mod2-claim",
+    "L57-research-22/st-form-fiber-balance-mislabel",
+    "L57-research-22/st-rigid-witness-sign"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/reviews/2026-11-09-l57-sign-tower-audit.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents reuse of name-inflated results; cheap."
+  }
+ ],
+ "errors_or_overclaims": [
+  "sign_tower ScaleDynamics.kolmogorov_cylinder_consistency proves c*1=c and branching_ratio_unity c/c=1; ledger marks a Kolmogorov cylinder-consistency theorem 'Verified' that is not formalized.",
+  "sign_tower Obstruction.mod2_involution_cocycle/w1_nontrivial: claims w1 in H^1(BS(n);Z2); Lean has a constant cochain on one edge, 1+1=0 in Z2. Braid relators and n are absent.",
+  "sign_tower History.form_fiber_parity_balanced: isBalancedPair is s1 != s2; FINDINGS' 'fibers 100% parity balanced for m>=4' is not proved in Lean.",
+  "sign_tower Carrier.canonical is a stored structureKey field, invariant under rename by construction (rfl); not sealed iso.canonical; 'every certified observable factors' is assumed.",
+  "seventh_constructor: swap is modelled separately on CardinalProfile (as identity) and on MiniRegime; the two models are never linked, so 'escapes DAG acyclicity' joins two unconnected toy models.",
+  "seventh_constructor: 'Z1(native)=0' excludes supply by hypothesis though supply is an identity self-loop; 'without external token supply' holds only because swap itself is an admitted constructor.",
+  "seventh_constructor: 'mu2 dissipative' is a chosen unit count per event; calling a counting cost 'operational action/dissipation' is a naming overclaim, not a derived property.",
+  "presentation_quotient_obstruction / presentation_quotient_non_descent: the 'sign cochain' is defined as constant 1, so the defect 1 is immediate; the label 'sign' carries no sign homomorphism content.",
+  "sign_tower FINDINGS: '14 valid executions in S(5) violating Lagrange' only shows the set is not a subgroup; no Lean or stated enumeration supports the figure here.",
+  "sign_slice: 'a finer convention group repairs an obstruction' conflates a non-pointwise slot relabeling (which changes transports, i.e. structure) with re-presentation of the same object.",
+  "side_free frozen P24 labelled NOT FORCED is forced; P17's 228 was cited as corollary non-vacuity but measures converse failure (800 is the right count); both corrected only in STATUS."
+ ]
+}

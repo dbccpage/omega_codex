@@ -331,7 +331,10 @@ def test_verify_lean_receipt_json_rejects_empty_and_unsigned_payloads(tmp_path: 
     rep_real = res_real.value
     assert rep_real.valid is True
     assert rep_real.digest_verified is True
-    assert "ProjectionObstruction.DualWitness.triangle_certificate_optimal" in rep_real.theorems_verified
+    # Integrity only: a source-hash match is not proof verification.
+    assert rep_real.evidence == "source_integrity"
+    assert rep_real.theorems_verified == ()
+    assert "ProjectionObstruction.DualWitness.triangle_certificate_optimal" in rep_real.declared_theorems
 
 
 def test_verify_lean_receipt_json_rejects_fabricated_proofs_and_authority_laundering(tmp_path: Path):
@@ -383,9 +386,26 @@ def test_verify_lean_receipt_json_rejects_fabricated_proofs_and_authority_launde
         }),
         encoding="utf-8",
     )
+    # Without a Lean checker the hash match is integrity only: nothing is laundered as proved.
     res_bad_body = verify_lean_receipt_json(bad_body_rec, repo_root=tmp_path)
-    assert not res_bad_body.is_ok
-    assert res_bad_body.code == RefusalCode.CERTIFICATE_MISMATCH
+    assert res_bad_body.is_ok
+    assert res_bad_body.value.evidence == "source_integrity"
+    assert res_bad_body.value.theorems_verified == ()
+
+    def failing_checker(module: str) -> dict:
+        raise RuntimeError("unknown tactic 'nonExistentTactic'")
+
+    bad_body_lean4 = tmp_path / "lean4" / "BadBody.lean"
+    bad_body_lean4.parent.mkdir(parents=True, exist_ok=True)
+    bad_body_lean4.write_bytes(bad_body_lean.read_bytes())
+    bad_body_rec4 = tmp_path / "bad_body_receipt4.json"
+    bad_body_rec4.write_text(
+        json.dumps({**json.loads(bad_body_rec.read_text(encoding="utf-8")), "source": "lean4/BadBody.lean"}),
+        encoding="utf-8",
+    )
+    res_bad_checked = verify_lean_receipt_json(bad_body_rec4, repo_root=tmp_path, lean_checker=failing_checker)
+    assert not res_bad_checked.is_ok
+    assert res_bad_checked.code == RefusalCode.CERTIFICATE_MISMATCH
 
     # 3. Forged axiom footprint (theorem uses propext while receipt claims [])
     forged_ax_lean = tmp_path / "ForgedAxiom.lean"
@@ -406,12 +426,30 @@ def test_verify_lean_receipt_json_rejects_fabricated_proofs_and_authority_launde
         }),
         encoding="utf-8",
     )
-    res_forged_ax = verify_lean_receipt_json(forged_ax_rec, repo_root=tmp_path)
+    forged_lean4 = tmp_path / "lean4" / "ForgedAxiom.lean"
+    forged_lean4.parent.mkdir(parents=True, exist_ok=True)
+    forged_lean4.write_bytes(forged_ax_lean.read_bytes())
+
+    def propext_census(module: str) -> dict:
+        assert module == "ForgedAxiom"
+        return {
+            "verified": True,
+            "source_sha256": forged_ax_sha,
+            "theorems_checked": 1,
+            "dependencies": {"Fake.usesPropext": ["propext"]},
+        }
+
+    forged_rec4 = tmp_path / "forged_ax_receipt4.json"
+    forged_rec4.write_text(
+        json.dumps({**json.loads(forged_ax_rec.read_text(encoding="utf-8")), "source": "lean4/ForgedAxiom.lean"}),
+        encoding="utf-8",
+    )
+    res_forged_ax = verify_lean_receipt_json(forged_rec4, repo_root=tmp_path, lean_checker=propext_census)
     assert not res_forged_ax.is_ok
     assert res_forged_ax.code == RefusalCode.CERTIFICATE_MISMATCH
-    assert "Forged axiom footprint" in res_forged_ax.message
+    assert "does not match" in res_forged_ax.message
 
-    # Verify that honest axiom footprint ['propext'] succeeds through the kernel
+    # The honest footprint ['propext'] is accepted as lean_checked through the checker
     honest_ax_rec = tmp_path / "honest_ax_receipt.json"
     honest_ax_rec.write_text(
         json.dumps({
@@ -424,8 +462,14 @@ def test_verify_lean_receipt_json_rejects_fabricated_proofs_and_authority_launde
         }),
         encoding="utf-8",
     )
-    res_honest = verify_lean_receipt_json(honest_ax_rec, repo_root=tmp_path)
+    honest_rec4 = tmp_path / "honest_ax_receipt4.json"
+    honest_rec4.write_text(
+        json.dumps({**json.loads(honest_ax_rec.read_text(encoding="utf-8")), "source": "lean4/ForgedAxiom.lean"}),
+        encoding="utf-8",
+    )
+    res_honest = verify_lean_receipt_json(honest_rec4, repo_root=tmp_path, lean_checker=propext_census)
     assert res_honest.is_ok
+    assert res_honest.value.evidence == "lean_checked"
     assert "Fake.usesPropext" in res_honest.value.theorems_verified
 
     # 4. authority_effect: Execute on a source-bound receipt -> Refused

@@ -450,6 +450,60 @@ def check_glossary_recurrence_controls() -> dict[str, Any]:
     }
 
 
+def nl_swap(u: Pair) -> Pair:
+    """Nonlinear involution: (2,0)<->(1,1), (-2,0)<->(-1,-1), identity elsewhere."""
+    table = {(2, 0): (1, 1), (1, 1): (2, 0), (-2, 0): (-1, -1), (-1, -1): (-2, 0)}
+    return table.get(u, u)
+
+
+def check_review_recurrence_controls() -> dict[str, Any]:
+    """Recurrence controls for the c38a5ff review (S6 additivity, S5 gConj, scaled CHSH)."""
+    # S6: the nonlinear involution is reversible, sign-respecting, and cost-preserving,
+    # but not additive and not induced by a signed permutation of sectors.
+    stagings = [(a, b) for a in range(-4, 5) for b in range(-4, 5)]
+    for u in stagings:
+        assert nl_swap(nl_swap(u)) == u
+        assert nl_swap((-u[0], -u[1])) == tuple(-x for x in nl_swap(u))
+        assert count_cost(nl_swap(u)) == count_cost(u)
+    e1: Pair = (1, 0)
+    e2: Pair = (0, 1)
+    assert nl_swap(e1) == e1 and nl_swap(e2) == e2
+    assert nl_swap((2, 0)) == (1, 1) != (2, 0)
+    assert counting_readout_weights((2, 0)) == ((2, 2), (0, 2))
+    assert counting_readout_weights(nl_swap((2, 0))) == ((1, 2), (1, 2))
+
+    # S5: the conjugate readout is multiplicative; the midpoint mixture is not.
+    pts: list[Rt2] = [(a, b) for a in range(-2, 3) for b in range(-2, 3)]
+    pairs = 0
+    for x in pts:
+        for y in pts:
+            pairs += 1
+            assert g_conj(rt2_mul(x, y)) == rt2_mul(g_conj(x), g_conj(y))
+    assert pairs == 625
+    c = (1, 1)
+    assert rt2_double(g_mid2(rt2_mul(c, c))) != rt2_mul(g_mid2(c), g_mid2(c))
+
+    # S4/S7 scaled: the rational example at d = 10.
+    d = 10
+    f = lambda u: 7 * (u[0] + u[1])
+    g = lambda u: 7 * (u[0] - u[1])
+    cap = lambda u: 100 * (u[0] * u[0] + u[1] * u[1])
+    for u in stagings:
+        assert f(u) * f(u) <= cap(u) and g(u) * g(u) <= cap(u)
+    e00, e01, e10, e11 = f(e1), g(e1), f(e2), g(e2)
+    bit_num = (e00 + e10) ** 2 + (e01 - e11) ** 2
+    s_num = e00 + e01 + e10 - e11
+    assert (e00, e01, e10, e11) == (7, 7, 7, -7)
+    assert bit_num == 392 <= 4 * d * d
+    assert s_num * s_num == 784 <= 8 * d * d
+    assert s_num * s_num > 4 * d * d  # S = 14/5 > 2
+    return {
+        "nl_swap_stagings": len(stagings),
+        "gconj_multiplicative_pairs": pairs,
+        "rational_chsh": {"d": d, "bit_numerator": bit_num, "s_numerator": s_num},
+    }
+
+
 def run_all() -> dict[str, Any]:
     return {
         "S2_counting_account": check_counting_account(),
@@ -461,6 +515,7 @@ def run_all() -> dict[str, Any]:
         "S8_polarization": check_polarization(),
         "B1_B2_B3_boundaries": check_boundaries(),
         "glossary_recurrence_controls": check_glossary_recurrence_controls(),
+        "review_recurrence_controls": check_review_recurrence_controls(),
     }
 
 

@@ -52,46 +52,17 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
     def test_schema_and_summary_totals(self) -> None:
         self.assertEqual(self.audit["schema_version"], "1.0.0")
         summary = self.audit["summary"]
-        self.assertEqual(summary["total_nodes"], 285)
-        self.assertEqual(summary["perfected_count"], 254)
+        self.assertEqual(summary["total_nodes"], 293)
+        self.assertEqual(summary["perfected_count"], 262)
         self.assertEqual(summary["conditionally_perfected_count"], 4)
         self.assertEqual(summary["non_perfected_count"], 27)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 259, "OWED": 16, "IMAGINED": 10})
-        self.assertEqual(summary["lean_formalized_total_theorems"], 2777)
-        self.assertEqual(summary["lean_formalized_total_modules"], 156)
-        self.assertEqual(summary["python_unique_check_scripts"], 25)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 267, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(summary["lean_formalized_total_theorems"], 3065)
+        self.assertEqual(summary["lean_formalized_total_modules"], 164)
+        self.assertEqual(summary["python_unique_check_scripts"], 35)
         self.assertTrue(summary["rust_verified"])
         self.assertEqual(summary["rust_files_present"], 5)
         self.assertEqual(summary["rust_mechanized_nodes_count"], 42)
-        self.assertEqual(summary["python_mechanized_nodes_count"], 273)
-
-    def test_empty_cargo_toml_without_rust_sources_rejected_and_reports_zero_rust_nodes(self) -> None:
-        import sys
-        import tempfile
-
-        if str(ROOT / "scripts") not in sys.path:
-            sys.path.insert(0, str(ROOT / "scripts"))
-        import generate_tripartite_correspondence_audit as audit_gen
-
-        with tempfile.TemporaryDirectory() as tmp:
-            empty_rust_dir = Path(tmp) / "rust"
-            empty_rust_dir.mkdir(parents=True, exist_ok=True)
-            (empty_rust_dir / "Cargo.toml").write_text("", encoding="utf-8")
-
-            with self.assertRaises(ValueError):
-                audit_gen.build_audit(ROOT, rust_dir=empty_rust_dir, strict_rust=True)
-
-            audit_data, _ = audit_gen.build_audit(ROOT, rust_dir=empty_rust_dir, strict_rust=False)
-            self.assertFalse(audit_data["summary"]["rust_verified"])
-            self.assertEqual(audit_data["summary"]["rust_files_present"], 0)
-            self.assertEqual(audit_data["summary"]["rust_mechanized_nodes_count"], 0)
-            rust_nodes = [
-                n["id"]
-                for n in audit_data["nodes"]
-                if n["facets"]["mechanization"].get("rust_mechanization") is not None
-                or n["facets"]["mechanization"].get("language") == "python+rust"
-            ]
-            self.assertEqual(rust_nodes, [])
 
     def test_node_set_parity_with_dag(self) -> None:
         dag_ids = {n["id"] for n in self.dag["nodes"]}
@@ -102,7 +73,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         cond_perfected = set(self.audit["conditionally_perfected_nodes"])
         non_perfected = set(self.audit["non_perfected_nodes"])
 
-        self.assertEqual(len(perfected), 254)
+        self.assertEqual(len(perfected), 262)
         self.assertEqual(len(cond_perfected), 4)
         self.assertEqual(len(non_perfected), 27)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)

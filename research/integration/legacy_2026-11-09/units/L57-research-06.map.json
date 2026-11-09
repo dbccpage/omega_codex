@@ -1,0 +1,634 @@
+{
+ "unit": "L57-research-06",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four post-seal 19L57G1 research trees: evidence_graph (provenance/coverage index over the repo, trivial rank-acyclicity lemma, audit findings); exchange_coefficients (ordered-occupancy coefficient equals transport sign, Z/2 loop gauge, 1,098-graph exchange sign census, open linear-forest criterion); f_class_distinctness (five reading-F Challenge-3 mu1 classes pairwise non-isomorphic, completeness open); family_embedding (flat Family into HFamily natural-section iff with obstructed/clean fixtures).",
+ "results": [
+  {
+   "id": "L57-research-06/fcd-five-pairwise-noniso",
+   "statement": "On R2F (data {0,1,2}, req (1,2)) the regimes MarkF,DiagF,LinkF,OutF,InF are pairwise non-isomorphic (10 Iso→False lemmas via arity, self-loop, sortPair req preservation).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/f_class_distinctness/lean/FClassDistinctness.lean:five_classes_pairwise_noniso",
+   "admissions": [
+    "legacy Regime/Iso from Derivation.Minimality(F)",
+    "five representatives named by hand from engine output",
+    "axioms propext, Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has Regime4/Iso4/R2F4 and mu2_unique_F_general (DER-07) but no mu1 class distinctness for reading F or L; proofs port directly."
+  },
+  {
+   "id": "L57-research-06/fcd-within-class-swaps",
+   "statement": "Swapping the required pair 1<->2 gives Iso DiagF' DiagF, LinkF' LinkF, OutF' OutF, InF' InF (mark case is sealed isoU2F_U0F).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/f_class_distinctness/lean/FClassDistinctness.lean:isoDiagF'_exists,isoLinkF'_exists,isoOutF'_exists,isoInF'_exists",
+   "admissions": [
+    "explicit swap12 dmap",
+    "decide on finite fields"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:iso4U2F_U0F (mark case only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Mark case already in Omega as iso4U2F_U0F; four binary swaps are new and belong with the pairwise slice."
+  },
+  {
+   "id": "L57-research-06/fcd-five-valid",
+   "statement": "Each of the five two-item deltas [newForm k, newInst 0 args] is a validResponse on R2F for requirement (1,2); the four binary results are separable at (1,2).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/f_class_distinctness/lean/FClassDistinctness.lean:five_valid_pairwise_noniso,delta*F_valid,*F_separable",
+   "admissions": [
+    "validResponse/separable from legacy Minimality",
+    "two-item response length fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:validResponse4,separable4 (definitions only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Validity witnesses are needed so the pairwise theorem is not vacuous; Omega's validResponse4 suffices."
+  },
+  {
+   "id": "L57-research-06/fcd-engine-count",
+   "statement": "Under Bounds(max_items=2,max_arity=2) the engine finds 5 mu1 classes in reading F and 3 in reading L; each named F rep is iso to exactly one engine class.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/f_class_distinctness/classes.py:class_record",
+   "admissions": [
+    "engine Bounds(2,2)",
+    "mu1 = item count",
+    "engine iso canonicalizer"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md:P2-MENU-TIE (NOT_CARRIED)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded engine enumeration; Omega ledger already records the L=3,F=5 tie as NOT_CARRIED; Lean completeness is the real target."
+  },
+  {
+   "id": "L57-research-06/fcd-catalog-completeness-open",
+   "statement": "Open: every valid two-item response on R2F is isomorphic to one of the five named representatives (Lean completeness of the mu1 catalog).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/f_class_distinctness/CLAIMS.md:CL-FCD-CATALOG",
+   "admissions": [
+    "comparison class: two-item responses on R2F",
+    "cost: mu1 item count"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Should be an OWED node next to DER-07; mu2_unique_F_general's case split suggests it is reachable in core Lean."
+  },
+  {
+   "id": "L57-research-06/fcd-l-carried",
+   "statement": "Reading L three-class distinctness (U0_not_iso_BL, U0_not_iso_BD, BL_not_iso_BD, isoU1U0) is carried from the sealed source, not re-proved; F does not cite them.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/f_class_distinctness/CLAIMS.md:CL-FCD-L-CARRIED",
+   "admissions": [
+    "sealed Derivation.Minimality"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:iso4U1U0 (only the U1~U0 collapse)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega lacks the L three-class non-iso theorems; they can be ported in the same slice with the same argument pattern."
+  },
+  {
+   "id": "L57-research-06/fe-natural-section-iff-embed",
+   "statement": "For F : Family X R, (∃ s, IsNatural F s) ↔ (∃ s', HIsNatural (H F) s') where H F has Hom a b = {f : F.Arr // src f = a ∧ tgt f = b}, iso recast by isoAlong; same section both ways.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/family_embedding/lean/FamilyEmbedding.lean:natural_section_iff_embed",
+   "admissions": [
+    "Family/HFamily/PresIso/DiffObs from Derivation.PresentationNaturality",
+    "single carrier X for all objects"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/levels/level_22_conservative_family_embedding.md"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega core has only the one-object fixed-pair criterion (DER-15); multi-object embedding is new in Lean and closes a stated §14 OPEN."
+  },
+  {
+   "id": "L57-research-06/fe-transport-lemmas",
+   "statement": "mapPair_along: (isoAlong hO hO' F).mapPair (hO ▸ p) = hO' ▸ F.mapPair p; isoAlong_rfl; embedIso_rfl; hnatural_of_natural; natural_of_hnatural.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/family_embedding/lean/FamilyEmbedding.lean:mapPair_along,isoAlong_rfl,embedIso_rfl,hnatural_of_natural,natural_of_hnatural",
+   "admissions": [
+    "Eq.rec transport on observer equalities"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Supporting lemmas of the iff; reconstruct with it."
+  },
+  {
+   "id": "L57-research-06/fe-one-object-recovers",
+   "statement": "At one object, a natural section of H (autoFamily O F) exists iff one of hAutoFamily O F exists (composes the iff with sealed hAuto_iff_auto); Hom () () inhabited.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/family_embedding/lean/FamilyEmbedding.lean:one_object_recovers,autoFamily_hom_inhabited",
+   "admissions": [
+    "sealed hAuto_iff_auto"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Links new embedding to Omega's existing one-object criterion; replace hAuto_iff_auto by the DER-15 theorem."
+  },
+  {
+   "id": "L57-research-06/fe-obstructed-countermodel",
+   "statement": "Two objects, boolEqObs at both, four arrows (loops = fixed-point-free negIso, crossings = refl): no natural section on flat F nor on H F; all four Hom cells inhabited.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/family_embedding/lean/FamilyEmbedding.lean:obstructed_no_section,obstructed_H_no_section,obstructed_hom_inhabited",
+   "admissions": [
+    "carrier Bool",
+    "negIso supplied",
+    "boolEqObs observer"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:selection_is_possible_naturality_is_not (one-object analog)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Anti-vacuity: non-empty Hom so the iff is not trivially satisfied on the H side."
+  },
+  {
+   "id": "L57-research-06/fe-clean-fixture",
+   "statement": "Same two objects/four arrows with refl everywhere: constant boolEqPair is a natural section of both flat F and H F; Hom cells inhabited.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/family_embedding/lean/FamilyEmbedding.lean:clean_natural,clean_has_section,clean_H_has_section,clean_hom_inhabited",
+   "admissions": [
+    "carrier Bool",
+    "identity isos"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Positive control pairs with the obstructed countermodel."
+  },
+  {
+   "id": "L57-research-06/fe-python-receipt",
+   "statement": "Python fixtures decide naturality on Arr walk and on a separate Hom table: obstructed none/none, clean yes/yes; emptying Hom with obstructed Arr makes the sides disagree.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/family_embedding/embedding.py; receipts/embedding.json",
+   "admissions": [
+    "2 objects, 4 arrows, 4 sections"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Lean fixtures already cover this; the empty-Hom control is worth one sentence in the doc, not a ported script."
+  },
+  {
+   "id": "L57-research-06/fe-heterogeneous-open",
+   "statement": "Open: embedding with heterogeneous crossing carriers (PresentationNaturality §14) is untouched; both fixtures use one carrier.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/family_embedding/STATUS.md:Non-claims",
+   "admissions": [
+    "single carrier assumption"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as OWED residual of the embedding slice so the one-carrier scope is explicit."
+  },
+  {
+   "id": "L57-research-06/ec-ordered-eq-transport",
+   "statement": "For loop-free adj : Nat→Nat→Bool and x<y, u<v: orderedCoeff adj (x,y) (u,v) = transportCoeff adj (x,y) (u,v) (hopB/flipB sign); scaled_eq for all t; finite_matrix_eq on Config n.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/exchange_coefficients/lean/ExchangeCoefficients.lean:ordered_eq_transport,scaled_eq,finite_matrix_eq,insert_left,insert_right,insert_zero_off_target",
+   "admissions": [
+    "sorted two-site occupancy",
+    "insertion/removal sign (-1)^r",
+    "unit negative move weight",
+    "pinned hopB/flipB from NaturalSections.HopFixture",
+    "loop-free adjacency"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md:P-FERMION (NOT_CARRIED)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact operational-specification correspondence; Omega only lists a sibling port as NOT_CARRIED. Integrate as specification identity, not as derivation."
+  },
+  {
+   "id": "L57-research-06/ec-insertion-exclusion",
+   "statement": "insertCoeff p p u v = 0: creation on an occupied site is zero, by the supplied convention.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/exchange_coefficients/lean/ExchangeCoefficients.lean:insertion_exclusion",
+   "admissions": [
+    "holds by definition of insertCoeff"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Definitional; exclusion is an admission of the convention, not a derived fact. Fold a one-line remark into the coefficient slice."
+  },
+  {
+   "id": "L57-research-06/ec-three-fixtures",
+   "statement": "Ordered and transport matrices agree entrywise on chain, square and star 4-site fixtures (Pair4, decide).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/exchange_coefficients/lean/ExchangeCoefficients.lean:three_fixtures",
+   "admissions": [
+    "Pair4 six states",
+    "chainAdj/squareAdj/starAdj"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cheap decide witnesses that the general theorem is non-vacuous; include in coefficient slice."
+  },
+  {
+   "id": "L57-research-06/ec-z2-path-gauge",
+   "statement": "Bool loop parity: pathParity (twist g edge) a l = g a xor pathParity edge a l xor g(endpoint); a closed odd loop stays odd under every vertex sign assignment g.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/exchange_coefficients/lean/ExchangeCoefficients.lean:path_gauge,closed_odd_gauge",
+   "admissions": [
+    "Bool (Z/2) edge labels",
+    "vertex sign g arbitrary"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Z/2 twisted analog of Omega's Int coboundary telescope; not a duplicate (twisted, xor), small and general."
+  },
+  {
+   "id": "L57-research-06/ec-negative-exchange-loops",
+   "statement": "Two-occupant configuration graphs of the 4-site star and square each contain a closed walk with odd flip parity (star 6-cycle, square 4-cycle); both site graphs are bipartite.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/exchange_coefficients/lean/ExchangeCoefficients.lean:star_odd,square_odd",
+   "admissions": [
+    "sorted two-occupant basis",
+    "flipB sign convention"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "With closed_odd_gauge this certifies no diagonal ±1 rephasing removes the sign, so site bipartiteness alone does not certify sign-rephasability."
+  },
+  {
+   "id": "L57-research-06/ec-bipartite-index",
+   "statement": "All 1,098 labelled simple graphs on 2..5 sites: 249 bipartite rephasable, 177 bipartite obstructed, 672 nonbipartite obstructed; each row carries a checked sign assignment or negative loop.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/exchange_coefficients/bipartite_index.py; evidence/bipartite_summary.json",
+   "admissions": [
+    "two occupants, no interactions",
+    "transformation class: diagonal ±1 rephasing",
+    "labelled graphs, no iso quotient"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Certificate-carrying finite census; certificates are checkable by a small stdlib script."
+  },
+  {
+   "id": "L57-research-06/ec-linear-forest-conjecture",
+   "statement": "Conjecture: the two-occupant exchange matrix of G is diagonally ±1 rephasable iff every component of G is a path or isolated vertex. Holds on all 1,098 graphs n<=5 (re-checked independently here).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/exchange_coefficients/EXCHANGE_SIGN_INDEX.md:linear_forest",
+   "admissions": [
+    "two occupants",
+    "sorted basis",
+    "diagonal ±1 rephasing only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Precise open obligation with stated class and transform; fits an OWED node. Mapper BFS re-check: 0 mismatches, counts 2,7,34,206."
+  },
+  {
+   "id": "L57-research-06/ec-star-charpoly",
+   "statement": "Star K_{1,3} two-occupant matrices: signed char poly λ²(λ²−3)², unsigned (λ²−4)(λ²−1)²; vertex sign changes preserve the signed polynomial.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/exchange_coefficients/examples.py",
+   "admissions": [
+    "exact trace recurrence",
+    "seven-point determinant check"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Spectral illustration; consistent with free-fermion sums of ±√3,0,0; no Omega target."
+  },
+  {
+   "id": "L57-research-06/ec-insert-remove-identities",
+   "statement": "10,350 basis equalities of removal/insertion identities at sizes 1..6 checked; general operator library open.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/exchange_coefficients/examples.py",
+   "admissions": [
+    "finite sizes 1..6"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite sweep of a convention; low value for Omega."
+  },
+  {
+   "id": "L57-research-06/ec-inherited-pins",
+   "statement": "Audit reports inherited d2_zero_unrestricted (signed boundary cancels), SlotEx.oddW_diag_zero, Receiver.half_add_half, half_ne_zero with axioms within {propext,Quot.sound}.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/exchange_coefficients/lean/ExamplesAudit.lean",
+   "admissions": [
+    "pinned legacy modules"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed,boundary_cancellation_tet_unsigned_fails"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Inherited, not new here; Omega has the tetrahedral signed/unsigned boundary cancellation pair."
+  },
+  {
+   "id": "L57-research-06/ec-claim-gate",
+   "statement": "ClaimExample.State P (certified proof | conjecture | refused); isCertified s = true → P; checked (1=2) refused, checked (1+1=2) certified.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/exchange_coefficients/lean/ClaimExample.lean:certified_has_proof",
+   "admissions": [
+    "Decidable P",
+    "holds by construction"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md:P-GATE (NOT_CARRIED)"
+   },
+   "verdict": "SKIP",
+   "reason": "By construction; Omega ledger already rejects it as coarser than its status set."
+  },
+  {
+   "id": "L57-research-06/eg-rank-acyclic",
+   "statement": "DependencyPath rank a b with strictly rank-decreasing edges implies rank b < rank a; hence no path a→a.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/evidence_graph/lean/ResearchEvidenceGraph.lean:rank_decreases,no_self_dependency",
+   "admissions": [
+    "supplied rank : Nat → Nat",
+    "encoded path type only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial well-foundedness lemma about an encoded path type; no mathematical content for Omega."
+  },
+  {
+   "id": "L57-research-06/eg-census",
+   "statement": "Frozen snapshot ed028912: 2,665 files, 103 research trees, 23,426 public text blocks in 375 files, each with a disposition; regeneration byte-identical.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/evidence_graph/CLAIMS.md:CL-EG-CENSUS,CL-EG-DETERMINISM",
+   "admissions": [
+    "frozen population definition",
+    "source snapshot ed028912"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Provenance index over 19L57G1 itself; useful as a citation when triaging, not as Omega content."
+  },
+  {
+   "id": "L57-research-06/eg-theorem-capture",
+   "statement": "3,953 public compiled theorem records from 23 package reports, with elaborated type, binders and axioms; compiled type does not establish prose scope.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/evidence_graph/evidence/capture.json",
+   "admissions": [
+    "selected packages"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/reviews/tfqm_lean_inventory.json"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega keeps its own Lean inventory; the capture is a cross-check source only."
+  },
+  {
+   "id": "L57-research-06/eg-command-audit",
+   "statement": "31 independent commands over 24 trees: 30 pass; endogenous_demand verifier fails its coverage thresholds (57.34% statements, 61.84% branches) despite 90 passing tests.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/evidence_graph/README.md; evidence/coverage.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Health finding about legacy repo; relevant if a later unit ports endogenous_demand."
+  },
+  {
+   "id": "L57-research-06/eg-import-census",
+   "statement": "Direct native-import census: 35 files in 22 trees plus 4 comment-only mentions; the supplied figure 38 has no named population and is kept as a discrepancy.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/evidence_graph/README.md; evidence/imports.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Count correction internal to 19L57G1."
+  },
+  {
+   "id": "L57-research-06/eg-headlines-open",
+   "statement": "Open: adequate support for every public headline is not established while unresolved scope rows remain; bridges/frontier rows require more evidence; 12 Section-3 subjects stay OPEN.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/evidence_graph/CLAIMS.md:CL-EG-HEADLINES,CL-EG-BRIDGES,CL-EG-CORRECTIONS",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Confirms legacy headlines must not be imported on label alone; consistent with Omega NOT_CARRIED practice."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Reading-F mu1 five-class distinctness on Regime4",
+   "goal": "Port MarkF/DiagF/LinkF/OutF/InF as Regime4 values, prove validity on R2F4, four swap isos, and ten Iso4→False lemmas; optionally the L three-class analogs.",
+   "result_ids": [
+    "L57-research-06/fcd-five-pairwise-noniso",
+    "L57-research-06/fcd-within-class-swaps",
+    "L57-research-06/fcd-five-valid",
+    "L57-research-06/fcd-l-carried"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ChallengeThreeClasses.lean",
+    "docs/challenge_three_classes_verification.json",
+    "dag node addition extending DER-07"
+   ],
+   "dag_attach": [
+    "DER-07"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 30,
+   "value": "high",
+   "why": "Omega has R2F4/Iso4 and mu2 uniqueness but no mu1 class separation; proofs are short arity/instance/sortPair arguments; makes the mu1 tie a theorem instead of a NOT_CARRIED row."
+  },
+  {
+   "title": "Flat family into heterogeneous family: section-existence iff",
+   "goal": "Reconstruct minimal DiffObs/PresIso/Family/HFamily, prove natural_section_iff_embed with transport lemmas, plus obstructed and clean two-object fixtures.",
+   "result_ids": [
+    "L57-research-06/fe-natural-section-iff-embed",
+    "L57-research-06/fe-transport-lemmas",
+    "L57-research-06/fe-one-object-recovers",
+    "L57-research-06/fe-obstructed-countermodel",
+    "L57-research-06/fe-clean-fixture",
+    "L57-research-06/fe-heterogeneous-open"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FamilyEmbedding.lean",
+    "docs/family_embedding_verification.json",
+    "dag node extending DER-15 + OWED residual for heterogeneous carriers"
+   ],
+   "dag_attach": [
+    "DER-15"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction"
+   ],
+   "est_decls": 35,
+   "value": "medium",
+   "why": "Lifts DER-15's one-object criterion to multi-object families with an anti-vacuity countermodel; needs reconstructing Family types since core lacks them."
+  },
+  {
+   "title": "Two-occupant exchange sign index check and linear-forest OWED node",
+   "goal": "Port a stdlib checker that regenerates the 1,098-graph census with certificates and verifies the linear-forest agreement; add OWED node stating the general criterion.",
+   "result_ids": [
+    "L57-research-06/ec-bipartite-index",
+    "L57-research-06/ec-linear-forest-conjecture"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_exchange_sign_index.py",
+    "dag/derivation_dag.json: new OWE node"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Certificate-carrying finite result with a sharp open characterization; clean separation of operational specification (convention) from structural obstruction (negative loop)."
+  },
+  {
+   "title": "Ordered-occupancy coefficient equals transport sign; Z/2 loop gauge",
+   "goal": "Define hop/flip signs core-only, prove ordered_eq_transport, finite_matrix_eq, three fixtures, path_gauge, closed_odd_gauge, star_odd, square_odd.",
+   "result_ids": [
+    "L57-research-06/ec-ordered-eq-transport",
+    "L57-research-06/ec-three-fixtures",
+    "L57-research-06/ec-z2-path-gauge",
+    "L57-research-06/ec-negative-exchange-loops",
+    "L57-research-06/ec-insertion-exclusion"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ExchangeTransportSign.lean",
+    "docs/exchange_transport_sign_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "WitnessedDifference.SemiringTransport"
+   ],
+   "est_decls": 20,
+   "value": "medium",
+   "why": "General theorem plus Lean-certified sign obstruction; must be labeled operational specification (supplied convention), since Omega's ledger treats the fermion reading as out of scope."
+  },
+  {
+   "title": "Ledger rows: F catalog completeness and evidence-graph audit notes",
+   "goal": "Add OWED row for Lean completeness of the five-class catalog and cite evidence_graph audit findings (headline OPEN, coverage failure) in the source-coverage doc.",
+   "result_ids": [
+    "L57-research-06/fcd-catalog-completeness-open",
+    "L57-research-06/fcd-engine-count",
+    "L57-research-06/eg-headlines-open",
+    "L57-research-06/eg-command-audit"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md",
+    "dag/derivation_dag.json: OWED node beside DER-07"
+   ],
+   "dag_attach": [
+    "DER-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps the completeness gap explicit so slice 1 is not read as classifying all mu1 minima."
+  }
+ ],
+ "errors_or_overclaims": [
+  "f_class_distinctness README calls five_classes_pairwise_noniso 'axiom-clean', but evidence/lean.json has axiom_free_count 0; proofs use propext/Quot.sound.",
+  "exchange_coefficients integration limit: adding its namespace breaks second_stream's byte-equality pin on the prose census; its own verifier PASS does not discharge that failing check.",
+  "family_embedding FE-07: claim that pins also hold at HEAD withdrawn 2026-09-22; STATUS commands table still shows the old verify_pins run under the earlier wording (stale record).",
+  "ClaimExample.certified_has_proof holds by construction; README lists it among 'new theorems', overstating its content as a claim gate.",
+  "evidence_graph CL-EG-RANK is presented as a claim but only says rank-decreasing encoded paths are acyclic; it does not show the actual graph's edges decrease rank.",
+  "EXCHANGE_SIGN_INDEX linear-forest criterion is a conjecture beyond n=5; finite agreement (re-checked: 0 mismatches over 1,098 graphs) must not be cited as a theorem.",
+  "evidence_graph: supplied native-import count 38 is unreconstructable; reproducible census is 35 direct files plus 4 comment-only mentions."
+ ]
+}

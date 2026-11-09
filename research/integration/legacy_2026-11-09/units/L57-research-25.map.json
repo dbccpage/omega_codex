@@ -1,0 +1,524 @@
+{
+ "unit": "L57-research-25",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four 19L57G1 research targets: x301 three-valued Heyting formula semantics with isomorphism transport, intervention-relative reference and a 'panel agreement is not truth' guard; x302 support-tracked derivations, conflict sets and hitting-set retraction (Python AGM checks); x303 viability-envelope licensed agent steps with refusal/fuel laws; x310 a six-stage Python harness whose Lean companion is definitional (rfl commutation, identity codec).",
+ "results": [
+  {
+   "id": "L57-research-25/three-chain-heyting",
+   "statement": "TruthVal {zero<half<one} with meet=min, join=max, Heyting imp; order laws, imp_self=one, modus ponens meet a (imp a b) <= b, meet a (neg a)=zero (constructive_non_contradiction).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:heyting_modus_ponens",
+   "admissions": [
+    "carrier: 3-element chain",
+    "DecidableEq derived"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Heyting-valued truth carrier in Omega lean4; small decide-only fragment, ship only as support for transport/LEM slice."
+  },
+  {
+   "id": "L57-research-25/lem-fails-at-half",
+   "statement": "constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level countermodel.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:constructive_lem_fails",
+   "admissions": [
+    "carrier: 3-element chain",
+    "neg a := imp a zero"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean finite countermodel separating Boolean readout from 3-valued evidence; one decide proof."
+  },
+  {
+   "id": "L57-research-25/compositional-satisfaction",
+   "statement": "Satisfies M s phi := eval = one; conj satisfied iff both, disj from either, neg satisfied iff eval=zero, modus ponens, no phi with both phi and neg phi satisfied.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:satisfaction_refuses_contradiction",
+   "admissions": [
+    "RelModel relVal : Nat -> List Nat -> TruthVal supplied",
+    "bounded quantifiers range over explicit List Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Needed scaffolding for the transport theorem; no counterpart for Heyting-valued finite formula semantics."
+  },
+  {
+   "id": "L57-research-25/iso-transport-invariance",
+   "statement": "translation_commutes_satisfaction: for Iso tau:M->N (Nat bijections on data and relation symbols with rel_compat), Satisfies M s phi <-> Satisfies N (f_data o s) (renameFormula tau phi).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:translation_commutes_satisfaction",
+   "admissions": [
+    "Iso is a bijection on all of Nat, not Fin dataCount; dataCount not required to match",
+    "quantifier domains renamed pointwise"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:rename_predicate_iff (predicate-level only, no formula induction)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has predicate renaming, not structural induction over a formula syntax; genuine but small theorem worth a core-only port."
+  },
+  {
+   "id": "L57-research-25/python-challenge3-classes",
+   "statement": "Python isomorphism.py checks truth invariance across 3 Reading-L classes (U0,BL,BD) and 5 Reading-F classes (MarkF,DiagF,LinkF,OutF,InF) on fixed 5-partition carriers with Fraction values.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/x301_formal_semantics/isomorphism.py",
+   "admissions": [
+    "chosen canonical classes",
+    "Fraction-valued readout in [0,1]"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Sample-based check on supplied models; Lean theorem subsumes the invariance claim, class list is legacy-specific."
+  },
+  {
+   "id": "L57-research-25/intervention-reference",
+   "statement": "HasEmpiricalReferenceAt adm M s phi := exists I in adm, eval(applySeq I M) != eval M; witnesses introduce it; empty intervention never discriminates.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:empty_intervention_cannot_discriminate",
+   "admissions": [
+    "admissible intervention list supplied",
+    "atomic interventions setRel/addData supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (analogous context-word discrimination)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Definitional; reference is relative to a supplied intervention list. Record as an operational-specification note against DER-39, no new code."
+  },
+  {
+   "id": "L57-research-25/behavioral-congruence",
+   "statement": "BehavioralCongruent adm states s phi psi (equal readout after every admissible intervention on every listed state) is refl/symm/trans; decorative_distinction_rejected restates the hypothesis.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:behavioral_congruence_trans",
+   "admissions": [
+    "finite supplied state and intervention lists"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:greatest_invariant_relation / behavioral_eq_observation"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's BehavioralEq over all context words is stronger; decorative_distinction_rejected is h_cong itself."
+  },
+  {
+   "id": "L57-research-25/panel-agreement-not-truth",
+   "statement": "panel_agreement_not_truth: exists panel of 3 observers, M, s, phi, I with all votes on projected M = one while eval(applySeq I M) phi = zero.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:panel_agreement_not_truth",
+   "admissions": [
+    "all three observers share one coarseProj that sets the atom to one",
+    "witness I = [] (ground state, no intervention)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as Omega's equal-report/opposite-decision no-decoder theorem: a lossy projection, copied N times, cannot determine truth."
+  },
+  {
+   "id": "L57-research-25/grounding-firewall-refusal",
+   "statement": "grounding_firewall_refuses_panel_illusion: PanelIllusion implies groundingFirewall returns refusal; refusal_preserves_state: executeStep then returns the current state.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x301_formal_semantics/lean/FormalSemantics.lean:refusal_preserves_state",
+   "admissions": [
+    "firewall uses the supplied test intervention",
+    "receipt is a plain structure, not a hash"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop / unpermitted_proposal_noop"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Guarded step returning the input on failed guard is Omega's admittedStep no-op law; unfolds the definition."
+  },
+  {
+   "id": "L57-research-25/python-panel-receipt",
+   "statement": "Python panel.py emits a SHA-256 PanelIllusionReceipt and StepResult.refusal with unmutated carrier on panel-vs-intervention conflict (47 pytest pass).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/x301_formal_semantics/panel.py",
+   "admissions": [
+    "SHA-256 of sorted JSON",
+    "supplied observers/projections"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Engineering receipt plumbing; no mathematical content beyond the Lean guard lemma."
+  },
+  {
+   "id": "L57-research-25/support-tracked-derivations",
+   "statement": "DerivTree Axioms hyp f s indexes derivations by hypothesis support list s: axiom leaf support [], hypothesis h support [h], MP/conj-intro concatenate, conj-elim preserves support.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/x302_operational_reasoning/lean/OperationalReasoning.lean:hyp_leaf_support_singleton",
+   "admissions": [
+    "Axioms predicate and hypFormula map supplied",
+    "support as List Nat (duplicates allowed)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No support-indexed derivation calculus in Omega; the inductive itself is the reusable object."
+  },
+  {
+   "id": "L57-research-25/conflict-sets",
+   "statement": "direct_contradiction_conflict_set and valuation_contradiction_conflict_set: derivations of f and notF f (or eqVal x v1, eqVal x v2 with v1!=v2) yield DerivTree bot with support s1++s2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x302_operational_reasoning/lean/OperationalReasoning.lean:valuation_contradiction_conflict_set",
+   "admissions": [
+    "eqVal atoms over Nat variables/values"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Constructor-level, but defines the conflict-set notion used by retraction."
+  },
+  {
+   "id": "L57-research-25/derivation-soundness",
+   "statement": "derivation_soundness: if valuation v satisfies all Axioms then every DerivTree f s with all hypotheses in s true under v has eval v f true; hence no bot derivation has satisfied support.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x302_operational_reasoning/lean/OperationalReasoning.lean:derivation_soundness",
+   "admissions": [
+    "valuation v supplied",
+    "Axioms satisfiable assumed as hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The one non-trivial x302 theorem: support-relative soundness; consistent-axiom contradictions must depend on a hypothesis."
+  },
+  {
+   "id": "L57-research-25/hitting-set-restores-consistency",
+   "statement": "retraction_restores_consistency: if R hits every listed conflict set and every bot derivation's support is listed, no bot derivation has support disjoint from R.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x302_operational_reasoning/lean/OperationalReasoning.lean:retraction_restores_consistency",
+   "admissions": [
+    "completeness of the conflict list is a hypothesis, not derived",
+    "minimality not stated"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Correct but conditional on a supplied exhaustive conflict list; port with that admission named."
+  },
+  {
+   "id": "L57-research-25/axiom-immutability-vacuous",
+   "statement": "axiom_immutability (f R) : DisjointFrom [] R; foundational_contradiction_no_hypothesis, vacuous_revision_* are statements about the empty list.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x302_operational_reasoning/lean/OperationalReasoning.lean:axiom_immutability",
+   "admissions": [
+    "none"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Statement does not mention f or axioms; vacuous list lemmas carry no content beyond List.not_mem_nil."
+  },
+  {
+   "id": "L57-research-25/python-min-hitting-agm",
+   "statement": "Python reasoning.py computes all minimum-cardinality hitting sets by enumeration, ties by entrenchment sum then lexicographic; tests check AGM Success/Inclusion/Vacuity/Consistency/axiom invariance (34 pass).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/x302_operational_reasoning/reasoning.py",
+   "admissions": [
+    "integer entrenchment weights >=1",
+    "lexicographic tie-break chosen",
+    "finite hypothesis universe"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact brute-force minimum is a stated task/class/cost (min |R| over hitting sets, tie by weight); worth a small check beside the Lean slice."
+  },
+  {
+   "id": "L57-research-25/viability-licensed-step",
+   "statement": "viability_preservation: stepExecution env s agent a lic idx = admitted s' .. implies isViable env s'; licensed_action_preserves_viability projects h_lic.2.2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x303_bounded_agency/lean/BoundedAgency.lean:viability_preservation",
+   "admissions": [
+    "ViabilityEnvelope bounds supplied",
+    "isLicensed includes viability of projection as a conjunct"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:admitted_proposal_transition"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Viability is checked by the guard and then read back; guard-implies-postcondition is already Omega's admittedStep pattern."
+  },
+  {
+   "id": "L57-research-25/refusal-fuel-authority",
+   "statement": "zero_unilateral_authority (lic=none => refusal), fuel_exhaustion_refusal (fuel=0 => refusal s agent), state_preservation_on_refusal, fuel_monotonicity (fuel' <= fuel).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x303_bounded_agency/lean/BoundedAgency.lean:fuel_exhaustion_refusal",
+   "admissions": [
+    "actionCost >= 1 for every action (actionCost_pos)",
+    "Nat fuel"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:unpermitted_proposal_noop"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Guarded-step refusal/no-op laws; budget monotonicity is a Nat subtraction fact. Omega covers the no-op pattern."
+  },
+  {
+   "id": "L57-research-25/memory-bounded",
+   "statement": "memory_bounded: FIFO push onto BoundedMemory keeps length <= horizon.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x303_bounded_agency/lean/BoundedAgency.lean:memory_bounded",
+   "admissions": [
+    "horizon supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "List truncation bound; no programme content."
+  },
+  {
+   "id": "L57-research-25/pareto-strict-order",
+   "statement": "paretoDominates on (margin,fuel,goal) Nat triples is irreflexive, transitive, asymmetric.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x303_bounded_agency/lean/BoundedAgency.lean:pareto_dominance_transitive",
+   "admissions": [
+    "three Nat criteria chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Standard product-order fact, unconnected to any Omega node."
+  },
+  {
+   "id": "L57-research-25/python-licensed-driver",
+   "statement": "Python LicensedDriver.apply_licensed returns the projected model iff its CanonKey is in the license's authorized keys, else UnlicensedActionError; default authorizer allows every viable evaluation (32 pass).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/x303_bounded_agency/licensing.py",
+   "admissions": [
+    "default authorizer = permit-all-viable policy",
+    "CanonKey from x301 model"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Policy plumbing; the CLAIMS file itself says the authorizer is a declared policy, not a derivation."
+  },
+  {
+   "id": "L57-research-25/x310-definitional-commutation",
+   "statement": "end_to_end_commutation, readout1_stepL2_commutation, readout_stepM_commutation, readout1_readout2_comm, spacelike_non_signaling_preservation: rfl, because readout and step write disjoint Nat fields.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x310_vertical_integration/lean/VerticalIntegration.lean:end_to_end_commutation",
+   "admissions": [
+    "SubstrateState is a Nat record with disjoint fields by construction"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Module header admits these are definitional; disjoint-footprint commutation is covered by unit L57-research-03 concurrency."
+  },
+  {
+   "id": "L57-research-25/x310-identity-codec",
+   "statement": "codec_roundtrip_identity: decodeSignature (encodeSignature s) = s with both maps defined as id.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/x310_vertical_integration/lean/VerticalIntegration.lean:codec_roundtrip_identity",
+   "admissions": [
+    "encode = decode = id"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Identity round trip; CLAIMS states T^{-1}T=id on full SubstrateState is not supported."
+  },
+  {
+   "id": "L57-research-25/x310-pipeline-receipt",
+   "statement": "Python six-stage harness calling x300..x303 under fixed timestamp yields a stable SHA-256 grand receipt (6170979a...); count-projection descent square after <=2 X301 additions.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/x310_vertical_integration/pipeline.py",
+   "admissions": [
+    "PipelineConfig.timestamp_fixed",
+    "count projection forgets identities and relations"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Determinism of a harness, not a mathematical result; CLAIMS proof obligations (native codec) are a useful OPEN item to cite."
+  },
+  {
+   "id": "L57-research-25/x310-native-bridge-open",
+   "statement": "Open: define encode/decode on a stated native state domain, prove both round trips with all metadata, and prove transition commutation per native event.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/x310_vertical_integration/CLAIMS.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-12"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same shape as Omega's source-level bridge obligation; cite, do not add a node."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Support-indexed derivations and hitting-set retraction (core Lean)",
+   "goal": "Reconstruct DerivTree with hypothesis support, conflict sets, support-relative derivation_soundness and retraction_restores_consistency with the exhaustive-conflict-list admission explicit.",
+   "result_ids": [
+    "L57-research-25/support-tracked-derivations",
+    "L57-research-25/conflict-sets",
+    "L57-research-25/derivation-soundness",
+    "L57-research-25/hitting-set-restores-consistency"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SupportedRetraction.lean",
+    "docs/supported_retraction_verification.json",
+    "new DER node in dag/derivation_dag.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 14,
+   "value": "medium",
+   "why": "Omega has no support-tracked derivation calculus; soundness is genuinely proved by induction and the retraction lemma is honest once the conflict-list hypothesis is named. Source 19L57G1@217130a."
+  },
+  {
+   "title": "Heyting 3-chain semantics, LEM countermodel and isomorphism transport",
+   "goal": "Port TruthVal 3-chain, finite formula evaluation, constructive_lem_fails and translation_commutes_satisfaction, stating that Iso is a Nat bijection with rel_compat and no dataCount condition.",
+   "result_ids": [
+    "L57-research-25/three-chain-heyting",
+    "L57-research-25/lem-fails-at-half",
+    "L57-research-25/compositional-satisfaction",
+    "L57-research-25/iso-transport-invariance"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/HeytingFormulaTransport.lean",
+    "docs/heyting_formula_transport_verification.json"
+   ],
+   "dag_attach": [
+    "DER-39"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.FiniteConstraintRepresentation"
+   ],
+   "est_decls": 16,
+   "value": "medium",
+   "why": "Formula-level transport by structural induction is absent from Omega (only predicate renaming); LEM-fails gives a finite separation of Boolean readout from 3-valued evidence."
+  },
+  {
+   "title": "Exact minimum hitting set check with AGM postulate audit",
+   "goal": "Port enumeration of minimum-cardinality hitting sets (task: restore consistency; class: subsets of non-axiom hypotheses; cost: |R| then entrenchment sum) with Success/Inclusion/Vacuity/Consistency asserts.",
+   "result_ids": [
+    "L57-research-25/python-min-hitting-agm"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/minimum_hitting_set_retraction.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Supplies the minimality the Lean file never states, with comparison class and cost measure explicit per AGENTS.md."
+  },
+  {
+   "title": "Ledger note: panel, firewall and agency laws reduce to ProposalAdmissionBridge",
+   "goal": "Record that panel_agreement_not_truth, grounding firewall refusal and x303 refusal/fuel laws are instances of postprocessing_cannot_restore_decision and admittedStep no-op lemmas; log overclaims.",
+   "result_ids": [
+    "L57-research-25/panel-agreement-not-truth",
+    "L57-research-25/grounding-firewall-refusal",
+    "L57-research-25/refusal-fuel-authority",
+    "L57-research-25/viability-licensed-step",
+    "L57-research-25/intervention-reference",
+    "L57-research-25/x310-native-bridge-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/reviews/19L57G1_x301_x310_reconciliation.md"
+   ],
+   "dag_attach": [
+    "DER-39",
+    "OWE-12"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge",
+    "WitnessedDifference.BehavioralQuotient"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents duplicate porting of definitional guard lemmas and records the legacy overclaims once."
+  }
+ ],
+ "errors_or_overclaims": [
+  "x301 CLAIMS: truth structure is 'rational Heyting in [0,1]∩Q' but the Lean TruthVal is a 3-element chain; Lean results do not cover the Python Fraction semantics.",
+  "panel_agreement_not_truth: the three 'independent' observers share one identical coarseProj, and the refuting intervention is [] (ground state), so no counterfactual intervention is exercised.",
+  "x301 'cryptographically-pinned receipt' is a plain Lean structure; SHA-256 exists only in Python. grounding firewall theorems unfold the definition.",
+  "x302 axiom_immutability(f R) proves DisjointFrom [] R and never mentions f or Axioms; 'axiom invariance' is not established in Lean.",
+  "x302 CLAIMS 'minimal retraction / minimum hitting set / AGM postulates' are Python-only; Lean proves only that a hitting set of an assumed-exhaustive conflict list blocks bot.",
+  "x310 Lean header advertises 'exact rational Farkas certificates' and 'minimal hitting set belief revision'; positive_rhs_is_not_le_zero is 0<r -> not 0>=r, minimalHittingSetRetract returns the first non-axiom candidate.",
+  "x310 commutation/non-signaling 'TVD = 0' theorems are rfl on disjoint Nat fields; codec_roundtrip_identity is id∘id = id. Header and CLAIMS concede this but theorem names overclaim.",
+  "x303 CLAIMS 'causal_action_selection_soundness' only projects conjuncts of isLicensed; 'empirically grounded' is a supplied predicate, not derived."
+ ]
+}

@@ -1,0 +1,903 @@
+{
+ "unit": "L57-research-21",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Six 19L57G1 genesis-continuation trees. second_stake: finite census of the E1-E9 stake menu (none both invariant and two-kinded). second_stream: no datum on 1,680 selected three-item minima, plus the two-item refusals answered. second_succession: CHANGING count = size difference (Lean), EVERY/ADMITTING not definable. second_symmetry: automorphism fixer-meet per event (Lean). self_interpreter: Fin k pigeonhole capacity bound. setting_translation: finite PD settings as binary regimes, separability = visibility, bounded chain criterion.",
+ "results": [
+  {
+   "id": "L57-research-21/stake-menu-declared",
+   "statement": "Rung 2 track 2 declares six observables O1-O6 and nine stake rules E1-E9 (E6 reads O3,O4; E7 reads O2; E9 reads O5) plus five controls; a declared finite menu, not a forced class.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "research/second_stake/PREDICTIONS.md; research/second_stake/rules.py:MENU",
+   "admissions": [
+    "frozen menu and capability counts",
+    "four-data rectangle, node guard 250"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:StakeMenuRule,StakeObservable,primaryObservable"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega encodes the same nine-rule menu; but its primaryObservable mislabels E7 and E9 (see errors)."
+  },
+  {
+   "id": "L57-research-21/stake-invariance-checked",
+   "statement": "E1,E2,E5,E7,E8,E9 and the two constant controls commute with pair renaming on all 1,345,706 cases over 847 reached regimes (2026-09-04).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_stake/run_stake.py; receipts/stake.json:invariance",
+   "admissions": [
+    "847 regimes reached in the frozen rectangle",
+    "declared renaming population"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:checkedInvariantOnRectangle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega records the same six CHECKED rows as a Bool constant; source is the finite evidence behind it."
+  },
+  {
+   "id": "L57-research-21/stake-orbit-readers-open",
+   "statement": "Invariance of the O4 (pair-orbit) readers E3,E4,E6 is OPEN: source O4 values computed for 3,695 pairs but target-regime labels not replayed.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_stake/STATUS.md:Stage two; CLAIM_LEDGER.md:ST-13,ST-14,ST-16",
+   "admissions": [
+    "orbit membership via regime automorphisms"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:readsPairOrbit"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "OPEN status may be stale: second_engine (L57-research-19 eng-stakes-carried) reports E3/E4 carried; DAG should record E6 alone open."
+  },
+  {
+   "id": "L57-research-21/stake-control-refutations",
+   "statement": "parity, residue_three and chain fail renaming transport at stored witnesses (e.g. chain at regime 56, pair (0,1), datum map (0,2,1): apart->free); total_apart/total_same are invariant.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/second_stake/STATUS.md:Stage two; test_stake.py:test_control_refutations_name_replayable_witnesses",
+   "admissions": [
+    "controls defined on datum indices"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung4_uniform_transport_and_nonuniform_escape,chainStake"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already exhibits index-reading stake escape with chainStake/indexReader12Stake; concrete regime-56 witness adds little."
+  },
+  {
+   "id": "L57-research-21/stake-controls-refuted-is-false",
+   "statement": "The blanket proposition controls_refuted is REFUTED by the invariant constants; legacy label OPEN_AT_CONTROLS_REFUTED names an unmet workflow target, not an OPEN truth value.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "research/second_stake/CLAIM_LEDGER.md:ST-22",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Correct truth status for the controls row; prevents an OPEN cell that is actually false."
+  },
+  {
+   "id": "L57-research-21/stake-E4-two-kinded",
+   "statement": "E4 alone generates both apart and same demands under growth: 683 re-labels, 204 refusals, 152 fixpoints, 151 guarded nodes; the other eight menu rules generate none.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_stake/STATUS.md:Stage three; receipts/stake.json:generation",
+   "admissions": [
+    "frozen rectangle; guarded counts are not exhaustive"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:generatesBothDemandKinds"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same fact encoded as a Bool in Omega."
+  },
+  {
+   "id": "L57-research-21/stake-no-endogenous-stake-in-menu",
+   "statement": "No menu member is both CHECKED invariant and two-kinded within the menu and four-data rectangle (terminal NO_ENDOGENOUS_STAKE_IN_MENU); declared input count stays two.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/second_stake/CLAIM_LEDGER.md:ST-23,ST-24",
+   "admissions": [
+    "menu E1-E9",
+    "rectangle bounds"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:rung2b_stake_menu_no_member_both_invariant_and_two_kinded,DeclaredRemainingInput"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega theorem states exactly this over its Bool encoding; scope (menu+rectangle) should stay explicit."
+  },
+  {
+   "id": "L57-research-21/stake-growth-vs-response-populations",
+   "statement": "Growth-origin and accepted-response target kind unions are separate populations that happen to agree on all 14 rows; frozen P-G scores use response targets.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/second_stake/CLAIM_LEDGER.md:ST-31",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Apparatus hygiene; cite only."
+  },
+  {
+   "id": "L57-research-21/stake-X-five-data",
+   "statement": "Prediction X: all nine four-data survivors keep their dispositions at five data; PENDING, not computed.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_stake/STATUS.md:Stage five",
+   "admissions": [
+    "five-data rectangle"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Priced leftover; record as OWED beside DER-50 stake menu."
+  },
+  {
+   "id": "L57-research-21/stream-no-datum-on-selected-edges",
+   "statement": "At item bound three, 0 of 1,680 retained minimum response edges (V1, both readings, five stakes, two measures) carry a fresh datum item; 32 selected at three items.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_stream/CLAIM_LEDGER.md:ST-09,ST-10; receipts/stream.json:aggregate",
+   "admissions": [
+    "declared three-item candidate space",
+    "guard-truncated first-refusal tree",
+    "validity V1 = two_sided.response_valid"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Scoped finite fact about the stream as response; universal question stays OPEN (1,039 guard-stopped nodes)."
+  },
+  {
+   "id": "L57-research-21/stream-ts16-refusals-answered",
+   "statement": "All 14 distinct refusal situations of the two-item sibling (15 records) admit a valid three-item response under V1 and V2, closing sibling TS-16 for that population only.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_stream/CLAIM_LEDGER.md:ST-11",
+   "admissions": [
+    "sibling pinned refusal records"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Discharges a recorded two-item refusal list; worth a ledger row with its scope."
+  },
+  {
+   "id": "L57-research-21/stream-refusal-survives-wider-bound",
+   "statement": "The three-item tree still records two first-refusal records across 20 runs: widening answers old refusals and reaches new refusing states.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_stream/CLAIM_LEDGER.md:ST-12",
+   "admissions": [
+    "item bound three"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Shows refusal is not a bound artefact that one more item removes; ledger row."
+  },
+  {
+   "id": "L57-research-21/stream-v2-vs-v1",
+   "statement": "V2 (honour pairs among data the response introduces) is strictly stronger than V1 as a predicate yet yields the same valid set on all 19 compared situations.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_stream/stream.py:strict_response_valid; CLAIM_LEDGER.md:ST-07,ST-08",
+   "admissions": [
+    "declared strengthening V2"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Apparatus comparison on 19 situations only."
+  },
+  {
+   "id": "L57-research-21/stream-same-mechanism-refuted",
+   "statement": "58 of 219 priced-out availability rows answer a same demand, refuting the mechanism that an addition landing on both members cannot serve a same demand (R1-9 MISS).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/second_stream/CLAIM_LEDGER.md:ST-16,ST-17; receipts/stream.json:prediction_detail.R1-9",
+   "admissions": [
+    "two-item availability census"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Substantive refutation of a stated mechanism; should be recorded so no later node reuses it."
+  },
+  {
+   "id": "L57-research-21/stream-sibling-reconstruction",
+   "statement": "With bound two the loop reproduces all 20 sibling trees on four quantities and agrees with two_sided.min_responses on 744 state-target pairs.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_stream/CLAIM_LEDGER.md:ST-14,ST-15",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Driver control; cite only."
+  },
+  {
+   "id": "L57-research-21/stream-universal-open",
+   "statement": "The frozen universal question (fresh datum ever in a minimum at bound three), the four-item bound R1-X, V2 over the whole rectangle and the narrow-constant comparison remain OPEN.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_stream/CLAIM_LEDGER.md:ST-13,ST-25,ST-27",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Named OWED items for the stream input."
+  },
+  {
+   "id": "L57-research-21/succ-changes-counted",
+   "statement": "For every base b and history h with replayE h b = some r: size r = size b + changes b h (size = data+forms+insts+rules+reqs, changes = number of regime-changing steps).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_succession/lean/SecondSuccession/Count.lean:changes_counted,step_grows",
+   "admissions": [
+    "element count counts list entries as listed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:stepRung_change_eq_elems_diff (one step); WdpBatch9.lean:replayRung_elems_le (inequality only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the single-step identity and monotonicity but not the exact multi-step count; kernel is identical to RungRegime/stepRung."
+  },
+  {
+   "id": "L57-research-21/succ-changes-given-base",
+   "statement": "Corollaries: changes is path-free (same b,r give same count); changes b h = size r - size b; from genesis changes = size r (no base named).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_succession/lean/SecondSuccession/Count.lean:changes_path_free,changes_given_base,changes_from_genesis",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Positive half of the succession census row; absent from Omega."
+  },
+  {
+   "id": "L57-research-21/succ-every-admitting-not-given-base",
+   "statement": "No F : Regime->Regime->Nat gives the EVERY count (length) or ADMITTING count (non-supply events) of replayed histories; witnesses [] vs [supply 0], admitForm 1 + admitRuleAll 0 once vs twice.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_succession/lean/SecondSuccession/Readings.lean:every_not_given_base,admitting_not_given_base",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels (concrete equalities only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega states the witness equalities but not the universally quantified non-definability; two short proofs."
+  },
+  {
+   "id": "L57-research-21/succ-changing-not-of-regime",
+   "statement": "No F : Regime->Nat gives the CHANGING count across bases: R2L reached from genesis with count 3 and from itself with count 0.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_succession/lean/SecondSuccession/Readings.lean:changing_not_of_regime,base_matters",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same gap: Omega has the witness, not the negated existence statement."
+  },
+  {
+   "id": "L57-research-21/succ-changes-le-admitting",
+   "statement": "For every base and history (replayed or not) changes b h <= admitting h <= h.length.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_succession/lean/SecondSuccession/Count.lean:changes_le_admitting,admitting_le_every",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:admittingCount_le_everyCount"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only admitting <= every; multi-step changes <= admitting is missing."
+  },
+  {
+   "id": "L57-research-21/succ-rectangle-census",
+   "statement": "Over rung three's rectangle (577/3928/14293 sequences): CHANGING never splits; EVERY splits 33/118/276 regimes, ADMITTING 15/100/259; 402 iso classes, 86 multi-base, base-relative counts differ.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_succession/succession.py; receipts/succession.json",
+   "admissions": [
+    "implemented isomorphism canonicaliser",
+    "four-event rectangle"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Low-cost cross-check of the Lean laws over RungRegime replay; also tests the counted-from-genesis law."
+  },
+  {
+   "id": "L57-research-21/succ-kernel-reconstruction",
+   "statement": "Kernel.lean reproduces 37 sealed declarations verbatim (Regime, wf, Ctx, derivable, collapsed, separable, Event, stepE, replayE, R2L, R2F).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/second_succession/lean/SecondSuccession/Kernel.lean; test_reconstruction.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungRegime,RungEvent,stepRung,replayRung,baseR2L,baseR2F"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Step and regime are field-for-field identical to Omega's RungRegime port."
+  },
+  {
+   "id": "L57-research-21/succ-iso-open",
+   "statement": "That the CHANGING count is a function of the iso class of a regime is OPEN, blocked by Z-1 (element count across the sealed isomorphism).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_succession/CLAIM_LEDGER.md:SUC-13",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:size_iso,sameComponentCounts (surrogate, not the sealed Iso)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega's rung8 proves size invariance only for equal component counts; true Iso version remains OWED."
+  },
+  {
+   "id": "L57-research-21/sym-automorphism-def",
+   "statement": "An automorphism is the sealed Iso r r: datum/form bijections on admitted ranges preserving arities, instances, rules and sortPair-ordered requirements.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/second_symmetry/lean/SecondSymmetry/IsoKernel.lean:Iso,isoRefl",
+   "admissions": [
+    "two-sided inverses on List.range",
+    "sortPair ordering of requirements"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:Iso4 (Regime4, no rules); lean4/WitnessedDifference/WdpBatch10.lean:permPreservesInstsBool (S3 proxy)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no Iso on RungRegime; prerequisite shared with L57-research-19 GenesisIsoTransport slice."
+  },
+  {
+   "id": "L57-research-21/sym-datum-form-lift",
+   "statement": "Supply keeps every automorphism; for wf r every automorphism extends (fixing the new index) after admitDatum and after admitForm, so these kinds lose none.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_symmetry/lean/SecondSymmetry/Aut.lean:supply_keeps; Grow.lean:datum_lift,form_lift",
+   "admissions": [
+    "r.wf"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural law along events; Omega only counts S3 maps on unary instances."
+  },
+  {
+   "id": "L57-research-21/sym-fixer-meet",
+   "statement": "For a new well-formed instance/rule/requirement e: sigma in Aut r survives into Aut(add r e) iff sigma fixes e; with r wf, Aut after restricted to fixers of e descends to Aut before.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_symmetry/lean/SecondSymmetry/Meet.lean:inst_meet,inst_meet_after,rule_meet,rule_meet_after,req_meet,req_meet_after",
+   "admissions": [
+    "e not already admitted",
+    "r.wf for the after direction"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact stabiliser description of symmetry change per event; absent in Omega and is the real content behind rung 5."
+  },
+  {
+   "id": "L57-research-21/sym-kinds-move-both-ways",
+   "statement": "Each adding kind (instance, rule, requirement) has a regime where an automorphism is lost and one where an automorphism is gained (six exhibited Iso witnesses).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_symmetry/lean/SecondSymmetry/Witness.lean:kinds_move_both_ways,inst_loss,inst_gain,rule_loss,rule_gain,req_loss,req_gain",
+   "admissions": [
+    "concrete small regimes"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (admitInst only, S3 count)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega covers instance kind via counts; rule and requirement witnesses and real Iso objects missing."
+  },
+  {
+   "id": "L57-research-21/sym-size-step-no-return",
+   "statement": "Every step keeps the regime or raises size by exactly 1; size is monotone along replay; no history returns to a regime left by a changing event (no_return).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_symmetry/lean/SecondSymmetry/Grow.lean:size_step,size_counts_changes,size_replay_mono,no_return",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:stepRung_eq_or_elems_succ; WdpBatch9.lean:replayRung_elems_le"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Step law and monotonicity are in Omega; exact count and regime no_return go with the succession slice."
+  },
+  {
+   "id": "L57-research-21/sym-rectangle-census",
+   "statement": "On 2316 rectangle regimes Aut size 1..240; datum edges multiply by (untouched data+1), form edges by (untouched same-arity forms+1); size*images law on 12300 adding edges; largest fall 24 (K-14 MISS).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_symmetry/symmetry.py; receipts/symmetry.json:edges",
+   "admissions": [
+    "brute-force bijection enumeration",
+    "four-event rectangle"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Numeric orbit-stabiliser laws are only computed; a port grounds Omega's autCountS3 beyond S3."
+  },
+  {
+   "id": "L57-research-21/sym-count-across-iso-open",
+   "statement": "That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric size/images law is not proved.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_symmetry/CLAIM_LEDGER.md:SYM-14,CENSUS-irreversibility",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter (sameComponentCounts surrogate)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "OWED item; Omega rung8 needs an honest scope note or a real Iso proof (requires clean regimes)."
+  },
+  {
+   "id": "L57-research-21/si-capacity-repetition",
+   "statement": "Any deterministic machine on Fin k (init, step, emit) repeats a state, hence an observation, at some i<j<=k; constructive pigeonhole fin_pigeonhole for Nat->Fin k.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/self_interpreter/SelfInterpreterObstruction.lean:fin_pigeonhole,capacity_repetition,capacity_obs_repetition",
+   "admissions": [
+    "carrier Fin k",
+    "emit : Fin k -> Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (k=2 only); ObserverResolution.lean:pigeonhole_resolution_limit"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generalises Omega's Bool-only autonomous-orbit exhaustion used in OWE-07 to every finite k."
+  },
+  {
+   "id": "L57-research-21/si-capacity-separation",
+   "statement": "No k-state machine's observations match the cyclic guest on Fin m (m>k, v->v+1 mod m, emit=val) on times 0..k.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/self_interpreter/SelfInterpreterObstruction.lean:state_capacity_obstruction,capacity_separation,cyclicGuest_obs_injective",
+   "admissions": [
+    "chosen guest family cyclicGuest",
+    "faithfulness = prefix observation equality"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion (different, diagonal mechanism)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short corollary; gives a capacity floor for internal witnessing, distinct from DER-17's diagonal."
+  },
+  {
+   "id": "L57-research-21/si-interpreter-framing",
+   "statement": "Names 'self-interpreter obstruction' and 'stratification boundary irreducible' describe only a pigeonhole bound against one cyclic guest; no interpreter or code is modelled.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/self_interpreter/SelfInterpreterObstruction.lean:header,stratification_boundary_irreducible",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Use the mathematics, not the framing; do not attach to IMG-10 or interpreter nodes."
+  },
+  {
+   "id": "L57-research-21/st-encode-faithful",
+   "statement": "FiniteSetting (n, Bool stores, endpoints, k ops) encodes as a wf regime, forms [2,2,2]++k binary, no rules/reqs; (f,[x,y]) derivable iff store f asserts (x,y); (3+k,[x,y]) iff y = op_k x.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/setting_translation/lean/Translation.lean:encode,encode_wf,derivable_rel,derivable_ret,derivable_prot,derivable_op",
+   "admissions": [
+    "Bool-valued (decidable) stores",
+    "finite op list closed on carrier",
+    "imports sealed Derivation.Basic, PrimitiveCore"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitiveCore.lean (Setting; no regime image)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Connects the PD setting signature to the regime grammar; needs a general binary-form regime in Omega lean4."
+  },
+  {
+   "id": "L57-research-21/st-readings-on-encoding",
+   "statement": "Readings W,A,Bs,Bc,Bl,C,D,F of the presented setting are each equivalent to a decidable statement about derivable instances of encode F at the designated pair; Bl = A by located_of_decidable.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/setting_translation/lean/Translation.lean:W_iff,A_iff,Bs_iff,Bc_iff,Bl_iff,C_iff,D_iff,F_iff",
+   "admissions": [
+    "designated pair carried beside the encoding",
+    "decidable stores"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitiveCore.lean:W,A,Bs,Bl,located_of_decidable"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Regime-level forms of the 9-reading matrix; port only with the PrimitiveCore readings reconstructed."
+  },
+  {
+   "id": "L57-research-21/st-chain-criterion",
+   "statement": "Reading E (no closure member identifies endpoints) iff no op word identifies them iff no word of length <= n*n does; decidable NoChain.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/setting_translation/lean/Chains.lean:E_iff,E_iff_noChain,word_in_clos,clos_word,shorten,cut",
+   "admissions": [
+    "finite carrier n",
+    "pigeonhole on coded position pairs (sealed CapacityBound.encode)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:Clos (no bounded-word criterion)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Self-contained decidability of closure-irreducibility on finite carriers; Omega has Clos but no bound."
+  },
+  {
+   "id": "L57-research-21/st-separable-iff-visible",
+   "statement": "In a regime with all forms binary, x,y separable (wf context differing) iff some form's self-instance, row at z or column at z differs; for admitted data the self clause is redundant.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/setting_translation/lean/Visible.lean:wfCtx_binary,separable_iff_visible,collapsed_iff_not_visible,visible_iff_rows_columns",
+   "admissions": [
+    "all forms arity two",
+    "wfCtx of sealed grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false (decision by context enumeration only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural separability criterion Omega lacks; high value for formal distinction vs collapse."
+  },
+  {
+   "id": "L57-research-21/st-A-internal-W-not",
+   "statement": "A (witnessed irreflexive pair) makes the encoded pair separable in both orders via the row context at the second endpoint; the constant relation on two points (W) leaves it collapsed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/setting_translation/lean/Visible.lean:A_separable,A_separable_rev,witness_alone_invisible,everyPair_collapsed,noPair_collapsed",
+   "admissions": [
+    "two-point exhibits decided"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates a bare witness from internal difference; direct companion to the visibility criterion."
+  },
+  {
+   "id": "L57-research-21/st-engine-minima",
+   "statement": "At a collapsed pair of a binary regime with no reqs, every absent link or self-instance is a valid one-item response, minimal under both measures; at an A pair the engine does not fire.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/setting_translation/lean/Visible.lean:link_valid,self_valid,one_inst_min,link_min,self_min,A_no_fire,seed_embeds",
+   "admissions": [
+    "merged magnification engine relation and Measure",
+    "reqs = []"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Depends on the sealed engine/validResponse not present in Omega Lean; record scope in a ledger."
+  },
+  {
+   "id": "L57-research-21/st-universe-census",
+   "statement": "On 56,088 sealed-universe settings encode/readings/visibility match sealed evaluators; of 37,248 with distinct endpoints all 2,352 A are visible, 66 W pairs collapsed, 132 collapsed total.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/setting_translation/translation.py; evidence/census.json:universe",
+   "admissions": [
+    "sealed universe decoration of stores",
+    "sealed Python evaluators"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap independent check of the visibility criterion over small carriers."
+  },
+  {
+   "id": "L57-research-21/st-transcription",
+   "statement": "The 13 sealed concrete settings on Unit, Bool, Fin 3 are transcribed as FiniteSettings and their 42 sealed verdicts re-proved by decide; no isomorphism of settings to transcriptions is proved.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/setting_translation/lean/Transcription.lean",
+   "admissions": [
+    "false=0,true=1; merger as constant op to 0"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitiveCore.lean (42 verdicts)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-verification of known verdicts; no new statement."
+  },
+  {
+   "id": "L57-research-21/st-closes-pr149-open",
+   "statement": "PR #149's unclaimed item (translating a setting's operations, retention, protection into the sealed grammar) is closed for finite carrier, decidable stores, finite ops; protection is not enforced.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "research/setting_translation/CLAIMS.md:CL-ST-08",
+   "admissions": [
+    "finite carrier",
+    "decidable stores",
+    "finite op family"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger row with its three-hypothesis scope; infinite cases unclaimed."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Exact changing-count succession on RungRegime",
+   "goal": "Prove size r = size b + changes b h along replayRung, its path-free/given-base/from-genesis corollaries, changes<=admitting<=length, the three non-definability countermodels and regime no_return.",
+   "result_ids": [
+    "L57-research-21/succ-changes-counted",
+    "L57-research-21/succ-changes-given-base",
+    "L57-research-21/succ-every-admitting-not-given-base",
+    "L57-research-21/succ-changing-not-of-regime",
+    "L57-research-21/succ-changes-le-admitting",
+    "L57-research-21/sym-size-step-no-return"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RungSuccessionCount.lean",
+    "docs/wdp_rung_succession_count_verification.json"
+   ],
+   "dag_attach": [
+    "DER-73"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.WdpBatch10",
+    "WitnessedDifference.WdpBatch11"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "Kernel is identical to Omega's stepRung, so the port is mechanical; turns rung6's concrete witnesses into the actual definability theorem."
+  },
+  {
+   "title": "Binary-regime separability is row/column visibility",
+   "goal": "Define a binary regime with wf contexts, prove separable_iff_visible, collapsed_iff_not_visible, row/column redundancy, and the A-internal / W-collapsed two-point exhibits.",
+   "result_ids": [
+    "L57-research-21/st-separable-iff-visible",
+    "L57-research-21/st-A-internal-W-not"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/BinaryVisibility.lean",
+    "docs/wdp_binary_visibility_verification.json"
+   ],
+   "dag_attach": [
+    "DER-24",
+    "DER-73"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9 (RungRegime, RungCtx)",
+    "MinimalSeparation"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "Structural criterion replacing context enumeration; must add a wf-context predicate since Omega's collapsedRung ignores wf."
+  },
+  {
+   "title": "Automorphism fixer meet along sealed events",
+   "goal": "On RungRegime with an Iso structure, prove supply_keeps, datum_lift, form_lift, inst/rule/req meet theorems and the six loss/gain witnesses.",
+   "result_ids": [
+    "L57-research-21/sym-automorphism-def",
+    "L57-research-21/sym-datum-form-lift",
+    "L57-research-21/sym-fixer-meet",
+    "L57-research-21/sym-kinds-move-both-ways"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RungAutomorphismMeet.lean"
+   ],
+   "dag_attach": [
+    "DER-72"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.GenesisIsoTransport (L57-research-19 slice 1)"
+   ],
+   "est_decls": 24,
+   "value": "medium",
+   "why": "Real content behind rung5; replaces the S3 count proxy. Blocked on the shared RungRegime Iso definition."
+  },
+  {
+   "title": "Finite-capacity orbit repetition",
+   "goal": "Generalise two_state_autonomous_orbit_exhausted_by_step_two to any step : Fin k -> Fin k and prove the cyclic-guest capacity separation.",
+   "result_ids": [
+    "L57-research-21/si-capacity-repetition",
+    "L57-research-21/si-capacity-separation"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CapacityRepetition.lean"
+   ],
+   "dag_attach": [
+    "OWE-07",
+    "DER-56"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ObserverResolution (fin_collision_of_lt)",
+    "WitnessedDifference.BridgeObligationReductions"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Small, core-only, strengthens the converse half of OWE-07 from Bool to every finite carrier."
+  },
+  {
+   "title": "Bounded-word criterion for closure irreducibility",
+   "goal": "For finitely many ops on Fin n, show Clos-identification of endpoints iff a word of length <= n*n identifies them, giving decidability.",
+   "result_ids": [
+    "L57-research-21/st-chain-criterion"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ClosureChainBound.lean"
+   ],
+   "dag_attach": [
+    "DER-02"
+   ],
+   "depends_on_omega": [
+    "TorsorAndOperations",
+    "ProfilePreorderAndGenerator (pigeonhole_inj_le)"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Self-contained decidability result for reading E; independent of the sealed grammar."
+  },
+  {
+   "title": "Stake/stream/symmetry ledger and Omega corrections",
+   "goal": "Record stake and stream finite results with scope, OPEN items (E6 orbit, X, R1-X, Z-1), the refuted same-demand mechanism, and fix primaryObservable and rung8 iso wording.",
+   "result_ids": [
+    "L57-research-21/stake-orbit-readers-open",
+    "L57-research-21/stake-controls-refuted-is-false",
+    "L57-research-21/stake-X-five-data",
+    "L57-research-21/stream-no-datum-on-selected-edges",
+    "L57-research-21/stream-ts16-refusals-answered",
+    "L57-research-21/stream-refusal-survives-wider-bound",
+    "L57-research-21/stream-same-mechanism-refuted",
+    "L57-research-21/stream-universal-open",
+    "L57-research-21/succ-iso-open",
+    "L57-research-21/sym-count-across-iso-open",
+    "L57-research-21/st-engine-minima",
+    "L57-research-21/st-closes-pr149-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivation_dag.json (OWED nodes for Z-1, R1-X, X)",
+    "dag/derivations/06_wdp/",
+    "lean4/WitnessedDifference/WdpBatch9.lean (primaryObservable doc fix)"
+   ],
+   "dag_attach": [
+    "DER-50",
+    "DER-72",
+    "DER-73"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Keeps finite computation, declared policy and OPEN separate in the DAG and corrects two Omega misstatements."
+  },
+  {
+   "title": "Rectangle cross-checks for succession and symmetry",
+   "goal": "Python enumerator over RungRegime replay (<=4 events from genesis, R2L, R2F) checking changing-count law, EVERY/ADMITTING splits, datum/form multiplication and meet laws.",
+   "result_ids": [
+    "L57-research-21/succ-rectangle-census",
+    "L57-research-21/sym-rectangle-census"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_rung_succession_symmetry.py"
+   ],
+   "dag_attach": [
+    "DER-72",
+    "DER-73"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9 (RungRegime semantics)"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Grounds autCountS3 beyond S3 and checks the numeric orbit-stabiliser law that is not proved."
+  },
+  {
+   "title": "Setting-to-regime encoding and visibility census",
+   "goal": "Encode FiniteSetting as a binary regime with faithfulness and reading equivalences, plus a small-carrier census script.",
+   "result_ids": [
+    "L57-research-21/st-encode-faithful",
+    "L57-research-21/st-readings-on-encoding",
+    "L57-research-21/st-universe-census"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SettingEncoding.lean",
+    "scripts/check_setting_visibility.py"
+   ],
+   "dag_attach": [
+    "DER-01",
+    "DER-02"
+   ],
+   "depends_on_omega": [
+    "BinaryVisibility (slice 2)",
+    "PrimitiveDifference"
+   ],
+   "est_decls": 30,
+   "value": "low",
+   "why": "Requires reconstructing PrimitiveCore readings in Omega lean4; worthwhile only after slice 2."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Omega WdpBatch9.primaryObservable gives E7 classCount and E9 profileEquality; source rules.py has E7 reading O2 (profile emptiness) and E9 reading O5 (class count), and E6 reads O3 and O4.",
+  "Omega WdpBatch11 rung8 'element count across iso' uses sameComponentCounts, not the sealed Iso; source SYM-14 and SUC-13 record that claim as OPEN (Z-1).",
+  "second_stake ST-13/14/16 list E3,E4 invariance OPEN; second_engine (L57-research-19) reports E3/E4 carried, so only E6 should stay OPEN. Check before importing.",
+  "second_stake legacy terminal OPEN_AT_CONTROLS_REFUTED reads like an OPEN cell, but controls_refuted is REFUTED by the invariant constant controls.",
+  "second_stream: the mechanism given for R1-5/R1-6 (fresh addition cannot serve a same demand) is refuted by 58 same-kind priced-out rows; the hits do not support the mechanism.",
+  "second_stream withdrew two claims: narrow-constant outcome neutrality (ST-13) and four-generation replay determinism (ST-20). Neither may be cited.",
+  "self_interpreter's 'stratification boundary irreducible' / 'evaluate all guest graphs' framing overclaims: the theorem is pigeonhole against one cyclic guest and no interpreter is modelled.",
+  "Omega collapsedRung quantifies over all RungCtx without arity or datum well-formedness, unlike the sealed collapsed (wfCtx); ports of separable_iff_visible must not reuse it unchanged.",
+  "setting_translation: zero collapsed C pairs in the universe is an artefact of how protection is decorated (self-flagged); no theorem says C makes a pair internal."
+ ]
+}

@@ -1,0 +1,19 @@
+{"unit": "L57-research-10", "checked": 28,
+ "corrections": [
+  {"id": "L57-research-10/refusal-preserves-state", "field": "verdict", "old": "DUPLICATE", "new": "SKIP", "evidence": "Legacy is a match tautology on abstract StepOutcome plus (exists r, True); Omega RetentionAndRefusal DER-09 states a different, real-step fact. Not the same statement, nothing to integrate."},
+  {"id": "L57-research-10/refusal-preserves-state", "field": "omega_counterpart", "old": "lean4/RetentionAndRefusal.lean:nonreify_data_preserved_on_dup, silent_eq_metaMarker (DER-09)", "new": "none (related only: lean4/RetentionAndRefusal.lean DER-09)", "evidence": "Different carrier and content; cite as related, not counterpart."},
+  {"id": "L57-research-10/verdict-entails-supp", "field": "omega_counterpart", "old": "lean4/InternalMetatheory.lean:support_determines (contrapositive source)", "new": "lean4/InternalMetatheory.lean:effectual_outside_dichotomy (quiescence conjunct at h=[])", "evidence": "Source uses NoOutside.support_quiescent (supp eq -> quiescentB eq); Omega's effectual_outside_dichotomy already gives exactly that; support_determines is about step, not quiescence."},
+  {"id": "L57-research-10/vsep-apartness", "field": "omega_counterpart", "old": "lean4/PrimitiveDifference.lean:Irrefl (definition only; no Cotrans/apartness in Omega lean4)", "new": "lean4/PrimitiveDifference.lean:Irrefl; evalOpt is lean4/InternalMetatheory.lean:evalOpt", "evidence": "evalOpt lives in InternalMetatheory, not PrimitiveDifference; Cotrans and FidelityObstruction confirmed absent from Omega lean4."}
+ ],
+ "slice_notes": [
+  {"title": "InterpreterVerdict: verdict-level interpreter boundary on Omega World", "keep": true, "note": "World/ConstitutionDesc/interpStep/genesis/supp match Omega verbatim. Must newly define Cotrans, FidelityObstruction, obstruction_under_irrefl (absent); use effectual_outside_dichotomy; state funext and Interprets/Quotes admissions."},
+  {"title": "Well-formed reachable separation witness (accWorld)", "keep": true, "note": "No WF predicate in Omega lean4 (source Represented.WF: reqs distinct and in data range); slice must add WF plus wf_step-style lemma. No path collision."},
+  {"title": "Bounded CL-ISO-SOUND hunt check for atlas iso.py", "keep": false, "note": "Targets edit the hashed genesis deposit (docs/source_coverage.md is in SHA256SUMS/MANIFEST.sha256), against AGENTS.md 'keep manifests unchanged'. Retarget to scripts/ importing atlas iso.py, then keep."},
+  {"title": "Interpreter-boundary and iso open cells ledger", "keep": true, "note": "dag/derivations/DER-17.md does not exist; write-ups live under dag/derivations/<stage>/tfq_*.md. Retarget to that convention or DAG node text. Drop the cl-iso-sound-open row (already DUPLICATE)."}
+ ],
+ "new_errors_or_overclaims": [
+  "interp-not-step reason says it 'strengthens' DER-17 diagonal_non_exhaustion; it is a different verdict-level separation from step functions, not a strengthening of the total-evaluator diagonal.",
+  "vsep-locatedness-open reason: finite carrier (65) does not make VSep decidable, since VSep quantifies over all RWorld (infinite World) and events; decidability is not 'reachable' from finiteness alone.",
+  "verdict-entails-supp is a one-line contrapositive of an existing Omega theorem; integrate only as a corollary inside slice 1, not as a separate result.",
+  "Slice 1 depends_on_omega omits that PrimitiveCore.Cotrans and PrimDiff.FidelityObstruction/obstruction_under_irrefl must be reconstructed; est_decls 35 likely low by ~3-5."
+ ]}

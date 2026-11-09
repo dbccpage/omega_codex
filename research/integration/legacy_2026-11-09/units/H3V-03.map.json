@@ -1,0 +1,856 @@
+{
+ "unit": "H3V-03",
+ "repo": "H3V7N5QF",
+ "commit": "e38945d",
+ "summary": "Derivations 13-16 of the H3V7N5QF seed ladder on the ninth's two-relation counted states. 13: sum 'coarse' readout (determines iff nothing asserted). 14: leftover writing recorded off the state. 15: admitted vs reached flag. Each keeps the ninth's cost by identity; tagged readings break it. 16: leftovers become an on-state record that can be admitted back: exact potential size+2*record, mass monotone, one-way reachability, unbounded cycles, carrying criterion checked in Python.",
+ "results": [
+  {
+   "id": "H3V-03/13-coarse-def",
+   "statement": "coarse s: one-relation state on s.T with multiplicity M_r(p)+M_s(p) (chosen reading C-C1 of the coarser writing); result stays a two-relation NDSt",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Thirteenth/State.lean:coarse",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen sum reading C-C1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Sum readout of a two-sector count; Omega has no pair-level coarse readout; small and useful as a fiber example"
+  },
+  {
+   "id": "H3V-03/13-determines-iff-empty",
+   "statement": "coarse s determines s (unique preimage) iff nothing is asserted; Lean proves the 'if' direction generally and 'only if' at one witness twoBetween",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Thirteenth/State.lean:determines_of_nothing, not_determines_twoBetween, empty_determines",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "converse only by witness in Lean; general converse in prose (splits of N unique iff N=0) and Python within 3 terms/6 rounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean readout-fiber result; general converse is easy to prove in core Lean and should be, not left to one witness"
+  },
+  {
+   "id": "H3V-03/13-coarse-swap-size",
+   "statement": "coarse is invariant under r/s exchange; size(coarse s)=size s; coarse keeps having a term; add-r and add-s give the same coarse writing",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Thirteenth/State.lean:coarse_swap, size_coarse; Compare.lean:coarse_has_term, coarse_cost_descends",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cost descends through the sum readout; fits with the coarse-fiber module"
+  },
+  {
+   "id": "H3V-03/13-ninth-identity",
+   "statement": "Under C-C1 cost (fewest changes = size), reachability (has-a-term) and jointly free results are the ninth's verbatim: fewest_changes13 := fewest_changes9 etc.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Thirteenth/Compare.lean:fewest_changes13, reach13_iff, results_pair13",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "Step13 is definitionally Step9"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Thirteenth/Compare.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Pure re-export of ninth results by identity of steps; integrate the ninth (other unit), cite this"
+  },
+  {
+   "id": "H3V-03/13-no-third-rel",
+   "statement": "no_third_rel / coarse_not_assertion: the projections of s are its M fields (rfl); records that coarse is not a third multiplicity only by construction",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "lean4/Thirteenth/Compare.lean:no_third_rel",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Definitional rfl; carries no mathematical content beyond the type design"
+  },
+  {
+   "id": "H3V-03/13-cc2-count",
+   "statement": "Unchosen reading C-C2 (result = coarse writing): 25 coarse results vs the ninth's 101 at 2 terms/5 rounds; equals seventh's independent count; cost-as-size survives",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/thirteenth/coarse.json; code/thirteenth/coarse.py",
+   "admissions": [
+    "bound 2 terms/5 rounds",
+    "canonical renaming up to term rewriting",
+    "C-C2 reading"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Bounded count comparison; record as reading-dependence in a claim ledger, not code"
+  },
+  {
+   "id": "H3V-03/13-coarse-statements",
+   "statement": "No coarser statement holds of every result within 2 terms/8 rounds (coarse_statements_holding_of_every_result empty)",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/thirteenth/summary_bound2_rounds8.json; code/thirteenth/follows.py",
+   "admissions": [
+    "bound 2 terms/8 rounds",
+    "chosen statement list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded does-not-follow sweep; cite only"
+  },
+  {
+   "id": "H3V-03/13-preimage-count-open",
+   "statement": "Number of finer preimages of a coarse writing up to term rewriting (open in Lean; Python splits in fixed writing)",
+   "kind": "open",
+   "status": "open",
+   "source": "paper/thirteenth/claim_ledger.md:O2",
+   "admissions": [
+    "fixed term writing"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Fixed-writing count is prod_p (N_p+1); up-to-rewriting count is the open part; record as owed"
+  },
+  {
+   "id": "H3V-03/14-leftover-writing",
+   "statement": "LeftWriting = nothing | pair x y | merge u v; additions leave nothing, removal of xqy leaves pair x y (names no relation), identify u v leaves merge u v; leftover is on the change (C-F1)",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Fourteenth/State.lean:LeftWriting; Step.lean:leftoverAdd, leftoverRemove, leftoverIdentify",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-F1: leftover recorded off the state"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/6_genesis_foundations/genesis_ongoing.md (LeftWriting listed)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "By-construction tag type; superseded by the sixteenth's record on the state"
+  },
+  {
+   "id": "H3V-03/14-leftover-defs-rfl",
+   "statement": "leftover_not_assertion, leftover_remove_r_s, clearing_not_a_kind, leftover_not_answer: all rfl or tautologies (leftover_not_answer is L=nothing \\/ L!=nothing)",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "lean4/Fourteenth/Step.lean:leftover_not_answer, clearing_not_a_kind, leftover_remove_r_s",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Ledger itself discloses these as definitional/tautological; no content to port"
+  },
+  {
+   "id": "H3V-03/14-ninth-identity",
+   "statement": "Under C-F1 fewest_changes14, reach14_iff, results_pair14 are the ninth's by Step14 = Step9",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fourteenth/Compare.lean:fewest_changes14, reach14_iff",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "Step14 is definitionally Step9"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Fourteenth/Compare.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Identity re-export of ninth"
+  },
+  {
+   "id": "H3V-03/14-tagged-cost-fails",
+   "statement": "Unchosen C-F2 (leftover tags the result): one-term state is 3 results (nothing, 0l0, ~0); tagged route to pair tag has length 3 > size 1; 131 tagged results vs 101 at 2 terms/5 rounds",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Fourteenth/Compare.lean:tagged_one_nothing, tagged_extra, tagged_cost_fails; evidence/fourteenth/tagged.json",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "C-F2 reading",
+    "Lean gives a route (upper bound); minimum 3 is BFS-computed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Shows recording a history tag on the result breaks size-as-cost; one ledger line under the cost node"
+  },
+  {
+   "id": "H3V-03/14-step-to-leftover-open",
+   "statement": "A Lean function Step9 s t -> LeftWriting cannot be defined by elimination (Step9 is a Prop)",
+   "kind": "open",
+   "status": "open",
+   "source": "paper/fourteenth/claim_ledger.md:O2",
+   "admissions": [
+    "Step9 : Prop"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Artifact of Prop-valued steps; Omega should use a Type-valued step if it ever needs it"
+  },
+  {
+   "id": "H3V-03/15-admission-record",
+   "statement": "Admission = notAdmitted | admitted recorded with the result; reaching := notAdmitted; all D3-D8 lemmas are rfl on this constant",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Fifteenth/State.lean:Admission; Step.lean:reaching, reaching_does_not_admit, admission_not_a_kind",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-A1: reaching sets notAdmitted"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/6_genesis_foundations/genesis_ongoing.md (Admission listed)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Reached vs admitted separation is by construction only; cite in the reach/admit distinction doc"
+  },
+  {
+   "id": "H3V-03/15-every-reached-admissible",
+   "statement": "every_reached_can_be_admitted is the StepTagged.record constructor; it exhibits an admitted copy, it does not derive admissibility from reaching",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "lean4/Fifteenth/Compare.lean:every_reached_can_be_admitted",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "C-A2 tagged step adds a free record move"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Constructor restatement; ledger discloses it"
+  },
+  {
+   "id": "H3V-03/15-ninth-identity",
+   "statement": "Under C-A1 fewest_changes15, reach15_iff, results_pair15 are the ninth's (Step15 = Step9)",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifteenth/Compare.lean:fewest_changes15",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Fifteenth/Compare.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Identity re-export"
+  },
+  {
+   "id": "H3V-03/15-tagged-cost-fails",
+   "statement": "Unchosen C-A2: one-term state is two results; admitted tag costs 2 against size 1 (route in Lean, minimum by BFS); 137 tagged results vs 101 at 2 terms/5 rounds",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Fifteenth/Compare.lean:tagged_one_nothing, tagged_extra, tagged_cost_fails; evidence/fifteenth/tagged.json",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "C-A2 reading: admission record is an extra step"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Admission-as-performed-step raises cost above size; matches Omega's admission-vs-reaching separation; ledger line"
+  },
+  {
+   "id": "H3V-03/16-rst-step16",
+   "statement": "RSt = ninth state + record L : Nat x Nat -> Nat; Step16: addTerm, addAssertion, remove (raises L(x,y)), admitLeftover q x y (needs L(x,y)!=0, adds xqy, lowers L), identify (sums M and L)",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/State.lean:RSt; Step.lean:Step16",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Step"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's AdmissionCount is the aggregate (n,r,s,l) shadow only; its docstring disclaims pair-level enabled predicates"
+  },
+  {
+   "id": "H3V-03/16-proj-to-ninth",
+   "statement": "Step16.proj: every sixteenth change projects to a ninth change on the ninth state (admission to direct addition); Add9/Step9 embed (removal into a state with one leftover)",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Step.lean:Step16.proj, Add9.embed, Step9.embed, Step9.embed_identify",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives the explicit map pair-level -> ninth and, via totals, -> AdmissionCount.Step; the bridge Omega is missing"
+  },
+  {
+   "id": "H3V-03/16-potential-step",
+   "statement": "potential = size + 2*record total; every change moves it by exactly 1: +1 for term/direct assertion/removal, -1 for admission/identification (Step16.potential_step); parity of run length",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Cost.lean:Step16.potential_step, Reach16.potential_parity; State.lean:potential_addTerm..potential_identify",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the upper bound at aggregate level; exact +-1 and parity at pair level are new"
+  },
+  {
+   "id": "H3V-03/16-fewest-changes",
+   "statement": "fewest_changes16: WF g is reached from empty16 in g.potential changes and every run has length >= potential (task: reach g from empty; class: Step16 runs; cost: change count)",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Cost.lean:fewest_changes16, fewest_changes16_lower, reach16_by_additions, reach16_record",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pair-level strengthening of Omega's aggregate minimum; aggregate one is a corollary via projection"
+  },
+  {
+   "id": "H3V-03/16-no-fall-shortest",
+   "statement": "no_fall_on_shortest16: a run from empty of length = potential contains no admission or identification (Rise16/Fall16 split, ReachD counts falls)",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Cost.lean:no_fall_on_shortest16, Step16.rise_or_fall, ReachD.potential",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Characterizes shortest runs; generalizes additions-only to 'no fall'; absent in Omega"
+  },
+  {
+   "id": "H3V-03/16-admission-costs-three",
+   "statement": "An assertion reached by admission costs 3 changes (add, remove, admit; potentials 0,1,2,3,2 on the route) where direct addition costs 1; leftOne (one term, one leftover) has potential 3",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Cost.lean:admission_costs_three, leftOne_potential, leftOne_admit",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small priced example of admission-through-record vs direct supply; good witness for the cost node"
+  },
+  {
+   "id": "H3V-03/16-ninth-cost-fails-off-empty",
+   "statement": "Size is the fewest changes exactly on empty-record results (fewest_changes16_of_empty_record); fails off them (ninth_cost_fails_off_empty_record, witness leftOne size 1, cost 3)",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Cost.lean:fewest_changes16_of_empty_record, ninth_cost_fails_off_empty_record",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "States exactly where the earlier size minimum survives; keeps comparison class explicit"
+  },
+  {
+   "id": "H3V-03/16-remove-admit-same",
+   "statement": "remove_admit_same: remove xqy then admit its leftover into q is the identity on RSt; remove_admit_other_ne(_direct): admitting into the other relation differs from start and from direct addition",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/State.lean:remove_admit_same, remove_admit_other_ne, remove_admit_other_ne_direct",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Headline identity of the feedback; the relation-blind leftover can be re-routed into the other relation"
+  },
+  {
+   "id": "H3V-03/16-mass-monotone",
+   "statement": "mass = total r + total s + record total never falls along a change (Step16.mass_le, Reach16.mass_le)",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Reach.lean:Step16.mass_le, Reach16.mass_le; State.lean:mass_*",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_run_mass_monotone"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Aggregate version exists in Omega; pair-level follows from the projection, port as corollary not reproof"
+  },
+  {
+   "id": "H3V-03/16-one-way",
+   "statement": "has_term_criterion_fails16 and one_way16: oneTerm reaches ara (one r-loop) in 1 change but ara never reaches oneTerm (mass 1 > 0); ninth's has-a-term reachability criterion fails",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Reach.lean:has_term_criterion_fails16, one_way16",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean irreversibility witness from the record feeding back; small; ties to Omega's one-way themes"
+  },
+  {
+   "id": "H3V-03/16-unbounded-cycles",
+   "statement": "2-change cycles at every state with a term (add fresh term, identify it away) or an assertion (remove, admit); so runs are unbounded (Reach16.unbounded); add-then-remove is no cycle",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Reach.lean:cycle2_16, cycle2_assert16, Reach16.unbounded, admit_remove_unbounded; State.lean:add_remove_ne, NSt.identify_addTerm",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Non-termination of the feedback stated exactly; needed by any finite-run experiment (route plan stage D)"
+  },
+  {
+   "id": "H3V-03/16-result-iff-wf",
+   "statement": "result16_iff: a state is reachable from empty16 iff WF; results_ninth_iff16: the ninth's results are exactly the empty-record results; results_pair16: jointly free with any record",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Reach.lean:result16_iff, results_ninth_iff16, results_pair16",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Completeness of reachable results; one-line consequence of the constructive reach16_by_additions"
+  },
+  {
+   "id": "H3V-03/16-exchange",
+   "statement": "Exchange of r and s is a symmetry of Step16, results, potential and mass; record unchanged (Step16.swap, exchange_symmetry16, potential_swap)",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Reach.lean:result16_swap; Compare.lean:exchange_symmetry16; State.lean:potential_swap",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cheap symmetry lemma to include with the module"
+  },
+  {
+   "id": "H3V-03/16-record-moves",
+   "statement": "record_not_raised_by_addition (rfl), record_moved_only_by_removal_and_admission, admitted_leftover_is_the_assertion, clearing_is_a_kind16, r_leftover_admitted_into_s",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixteenth/Compare.lean:record_moved_only_by_removal_and_admission, clearing_is_a_kind16, r_leftover_admitted_into_s",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Mostly definitional bookkeeping of C-R1; record the reading in the DAG node rather than porting each lemma"
+  },
+  {
+   "id": "H3V-03/16-carrying-criterion",
+   "statement": "g reaches h iff g empty or some map of g's terms into h's carries at most each pair's mass onto it; agrees with search on 27,889 pairs (3 terms/5 rounds); necessity via mass in Lean, sufficiency open",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/sixteenth/reach.py:carries; evidence/sixteenth/reach_bound3_rounds5.csv; summary.json:reachability",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record",
+    "bound 3 terms/5 rounds",
+    "term rewriting canonicalization"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact reachability criterion with a bounded witness; port as check and record sufficiency as OWED"
+  },
+  {
+   "id": "H3V-03/16-mass-invariants-insufficient",
+   "statement": "The two mass invariants (total and diagonal) admit 4,227 ordered pairs that the carrying criterion and search refuse; the ninth's criterion admits 17,624 pairs this seed refuses, none the reverse",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/sixteenth/summary.json:reachability",
+   "admissions": [
+    "bound 3 terms/5 rounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Shows aggregate invariants do not decide pair-level reachability: argues why AdmissionCount alone is not enough"
+  },
+  {
+   "id": "H3V-03/16-one-term-closed-form",
+   "statement": "One-term results first reached at round k>=1 number (floor((k-1)/2)+1)(ceil((k-1)/2)+1) (solutions of a+b+2l=k-1); replaces ninth's count k",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/sixteenth/orbits.py:one_term_round_count; evidence/sixteenth/counts.csv",
+   "admissions": [
+    "round = potential (from fewest_changes16)",
+    "term rewriting"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Follows from potential; trivially provable in core Lean too; include as a check or a decide lemma"
+  },
+  {
+   "id": "H3V-03/16-counts-series",
+   "statement": "Result counts: 10,697 (3 terms/8 rounds), 3,033 (4/7), 15,561 (2/10); empty-record parts equal the ninth's; orbit series with extra factor 1/(1-x^{2L}); not a product from 2 terms on",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/sixteenth/summary.json, counts.csv, rounds_*.csv; code/sixteenth/orbits.py",
+   "admissions": [
+    "declared bounds",
+    "Polya-style orbit count under term rewriting"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded enumeration data; cite with source revision, no port needed"
+  },
+  {
+   "id": "H3V-03/16-alternatives",
+   "statement": "Unchosen C-R2 (record as set): same-relation identity fails (10 failures), no criterion found; C-R3 (identify drops leftovers): identity holds, ninth has-a-term criterion agrees with search",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/sixteenth/alternatives.json; code/sixteenth/changes.py:Reading",
+   "admissions": [
+    "bounds 2 terms/6 rounds, reach 2/5 along 8",
+    "SET/DROP readings"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean docstring: 'SET and DROP are outside this model'"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reading-dependence of reachability; belongs in DAG node admissions list"
+  },
+  {
+   "id": "H3V-03/16-open-sufficiency",
+   "statement": "O3: sufficiency of the carrying criterion in Lean; O4: diagonal mass invariant in Lean; O2: criterion for set reading; O6: changes commute with renaming in Lean",
+   "kind": "open",
+   "status": "open",
+   "source": "paper/sixteenth/claim_ledger.md:O2-O6",
+   "admissions": [
+    "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+    "axioms propext/Classical.choice/Quot.sound",
+    "two relations encoded as Bool",
+    "chosen reading C-R1: record is a per-pair count carried on the state",
+    "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+    "sum reading of identification applied to the record"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete owed items; add as OWED nodes attached to the new pair-level node"
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Pair-level feedback cost: record state projecting onto AdmissionCount (sixteenth seed, core Lean)",
+   "goal": "Rebuild RSt (core-only token lists), Step16, projection to AdmissionCount.Step, potential +-1, fewest_changes16, no_fall_on_shortest, admission_costs_three, size fails off empty record",
+   "result_ids": [
+    "H3V-03/16-rst-step16",
+    "H3V-03/16-proj-to-ninth",
+    "H3V-03/16-potential-step",
+    "H3V-03/16-fewest-changes",
+    "H3V-03/16-no-fall-shortest",
+    "H3V-03/16-admission-costs-three",
+    "H3V-03/16-ninth-cost-fails-off-empty",
+    "H3V-03/16-remove-admit-same",
+    "H3V-03/16-exchange"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+    "docs/wdp_feedback_record_cost_verification.json",
+    "dag node DER-86 (pair-level refinement of DER-70)"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.AdmissionCount"
+   ],
+   "est_decls": 26,
+   "value": "high",
+   "why": "Fills the pair-level gap AdmissionCount disclaims; exact minimum with stated task/class/cost; aggregate theorem becomes a corollary via projection; source H3V7N5QF@e38945d lean4/Sixteenth"
+  },
+  {
+   "title": "Feedback irreversibility and non-termination (sixteenth Reach.lean)",
+   "goal": "On the slice-1 state: mass monotone via projection, one_way16 and has-term criterion failure, two-change cycles and Reach16.unbounded, result16_iff (reachable iff WF)",
+   "result_ids": [
+    "H3V-03/16-mass-monotone",
+    "H3V-03/16-one-way",
+    "H3V-03/16-unbounded-cycles",
+    "H3V-03/16-result-iff-wf"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+    "docs/wdp_feedback_record_reach_verification.json"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.AdmissionCount",
+    "WitnessedDifference.FeedbackRecordCost (slice 1)"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "Gives the halt/cycle/growth distinction the route plan stage D (feedback experiment) asks for, with an exact irreversibility witness"
+  },
+  {
+   "title": "Carrying-criterion reachability check and owed sufficiency",
+   "goal": "Port reach.py carries + BFS comparison at 3 terms/5 rounds (27,889 pairs), mass-invariant insufficiency (4,227), one-term closed form; add OWED nodes for Lean sufficiency (O3), diagonal mass (O4)",
+   "result_ids": [
+    "H3V-03/16-carrying-criterion",
+    "H3V-03/16-mass-invariants-insufficient",
+    "H3V-03/16-one-term-closed-form",
+    "H3V-03/16-open-sufficiency"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_feedback_record_reach.py",
+    "tests/test_feedback_record_reach.py",
+    "dag nodes OWE-18, OWE-19"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Exact pair-level reachability is the piece aggregate counts cannot decide; bounded check plus explicit owed proof keeps witnessing and claim separate"
+  },
+  {
+   "title": "Sum readout fiber: coarse writing determines iff nothing asserted",
+   "goal": "Core-Lean lemma on a two-sector count table: the sum readout is swap-invariant, preserves size, and has a unique preimage iff all cells are zero (both directions general)",
+   "result_ids": [
+    "H3V-03/13-coarse-def",
+    "H3V-03/13-determines-iff-empty",
+    "H3V-03/13-coarse-swap-size"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SumReadoutFiber.lean",
+    "docs/wdp_sum_readout_fiber_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Small exact readout-fiber result (formal distinction lost by a readout) and fixes the source's one-witness converse"
+  },
+  {
+   "title": "Ledger: off-state records keep the ninth cost; on-result tags break it (13th-15th)",
+   "goal": "Doc/ledger entry: under C-C1/C-F1/C-A1 results and cost are the ninth's by identity; tagged readings C-C2/C-F2/C-A2 give 25/131/137 vs 101 results and tag costs 3 and 2 vs size 1",
+   "result_ids": [
+    "H3V-03/13-cc2-count",
+    "H3V-03/14-tagged-cost-fails",
+    "H3V-03/15-tagged-cost-fails",
+    "H3V-03/16-alternatives",
+    "H3V-03/16-record-moves",
+    "H3V-03/13-preimage-count-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/06_wdp/ (new write-up on record placement readings)",
+    "education/6_genesis_foundations/genesis_ongoing.md cross-link"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Records reading-dependence (where a record lives decides whether size is the minimum) without porting definitional lemmas"
+  }
+ ],
+ "errors_or_overclaims": [
+  "Thirteenth D3 claims 'determines iff nothing asserted' as derived; Lean proves only the 'if' direction generally (determines_of_nothing) and 'only if' at one witness (not_determines_twoBetween).",
+  "Fourteenth/fifteenth D3-D8 Lean evidence is definitional (rfl or tautology, e.g. leftover_not_answer is L=nothing or not); ledger discloses it, but these are not derivations.",
+  "Fifteenth every_reached_can_be_admitted is the StepTagged.record constructor; it exhibits an admitted copy and does not prove reached implies admissible.",
+  "Tagged cost lemmas (14/15 tagged_cost_fails) give routes (upper bounds 3 and 2); the minimum is only BFS-computed within bounds, not Lean-proved.",
+  "Sixteenth D6 carrying criterion is stated as an iff but only necessity (via mass) is in Lean; sufficiency is Python-checked within 3 terms/5 rounds (ledger O3).",
+  "Sixteenth clearing_is_a_kind16 depends on the chosen typing of admission as an assertion addition; under a fifth-kind reading 14:D6 would survive.",
+  "Omega DER-70 statement says AdmissionCount proves budget conservation initial=remaining+spent; the module has no budget terms and proves potential/mass aggregate laws (stale node text)."
+ ]
+}

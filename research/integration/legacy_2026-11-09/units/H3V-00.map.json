@@ -1,0 +1,682 @@
+{
+ "unit": "H3V-00",
+ "repo": "H3V7N5QF",
+ "commit": "e38945d",
+ "summary": "First four H3V7N5QF blind derivations on terms, xry assertions, ban on xrx: (1) four changes with removal: identification obstruction iff urv or vru, fewest-changes cost formula; (2) no removal: carrying maps, obstructions never cleared, colouring monotone; (3) additions only: reach iff containment, unique length, no return; (4) multiplicity: counted containment, conservative on simple states. Plus Python explorations, counts and CI gates.",
+ "results": [
+  {
+   "id": "H3V-00/given-distinct",
+   "statement": "Legal R (no xRx) and R a b imply a ≠ b.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Basic.lean:Seed.given_distinct",
+   "admissions": [
+    "R : T → T → Prop",
+    "Legal := ∀x, ¬R x x"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/PointedRelation.lean:irreflexive_related_implies_distinct"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement already in Omega (TFQ-0537)."
+  },
+  {
+   "id": "H3V-00/bra-independent",
+   "statement": "bra is neither derived nor refuted: Bool relations exist that are legal with arb, one with bra and one without.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Basic.lean:bra_not_derived, bra_not_refuted",
+   "admissions": [
+    "carrier Bool",
+    "a=false, b=true"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/PointedRelation.lean:pointed_relation_independence (nearby, not symmetry of the given pair)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Two decide-level countermodels; converse-pair independence not stated in Omega; 2 decls."
+  },
+  {
+   "id": "H3V-00/two-states-on-given-terms",
+   "statement": "On Bool, a legal R with R false true is exactly {arb} or {arb,bra}; the two differ.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Basic.lean:two_states_on_given_terms, two_states_differ",
+   "admissions": [
+    "carrier Bool",
+    "classical by_cases (std axioms)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:offdiag_nonempty_iff / DER-02 census of 4 irreflexive Bool relations"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-02 census (4 irreflexive relations on Bool, D2 and S2Bool) already contains this as a sub-case."
+  },
+  {
+   "id": "H3V-00/passing-on-refutes-bra",
+   "statement": "If a legal R is transitive and R a b then ¬R b a.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Basic.lean:passing_on_refutes_bra",
+   "admissions": [
+    "transitivity supplied as hypothesis (not given by seed)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line core lemma; useful as conditional fact beside the obstruction module."
+  },
+  {
+   "id": "H3V-00/image-loop-iff",
+   "statement": "For q : T → U, the image relation has a loop iff q merges the endpoints of some asserted pair.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Basic.lean:image_loop_iff",
+   "admissions": [
+    "Image q R x' y' := ∃x y, q x = x' ∧ q y = y' ∧ R x y"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:merger_erases (different: closure-irreducibility, not image loops)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Core-only, axiom-free; the general identification-obstruction criterion is absent from Omega."
+  },
+  {
+   "id": "H3V-00/identification-obstructed-iff",
+   "statement": "In a legal R, identifying u,v (merge v↦u) creates some xrx iff R u v ∨ R v u.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Basic.lean:identification_obstructed_iff",
+   "admissions": [
+    "DecidableEq T",
+    "merge u v x := if x = v then u else x"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact obstruction criterion for identifications; propext only; central to finite QM node PG-GEN-ONGOING-OBSTRUCTION."
+  },
+  {
+   "id": "H3V-00/loop-persists-only-removal-restores",
+   "statement": "An asserted xrx survives every term replacement and every addition; an illegal R becomes legal only by un-asserting some pair.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Basic.lean:loop_survives_replacement, loop_survives_additions, only_removal_restores",
+   "admissions": [
+    "only_removal_restores uses by_contra (Classical)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean (DER-18 no-return is a different monotone law)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small obstruction-persistence triple; constructive form of only_removal_restores needs a contrapositive restatement."
+  },
+  {
+   "id": "H3V-00/finite-change-obstruction",
+   "statement": "On finite states St (Finset terms/pairs, names a,b): identify legal iff (u,v),(v,u)∉A; addAssertion x x never legal; remove/addTerm keep legality.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Finite.lean:identify_legal_iff, addAssertion_legal_iff, adding_xrx_always_obstructed, remove_legal, addTerm_legal",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "terms are ℕ",
+    "names a b as fields"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Finite.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "State-level version of the obstruction criterion; needs core-only carrier (List or decidable predicate) to enter Omega."
+  },
+  {
+   "id": "H3V-00/step-invariants-first",
+   "statement": "Each performed change keeps legality, well-formedness and nonemptiness; ANCHORED names once merged stay merged and arb is gone for good.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Cost.lean:Reach.legal, Reach.wf, Reach.nonempty, Reach.names_stay_merged, Reach.arb_gone_for_good",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "Step = 4 change kinds with side conditions"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Cost.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Routine invariants of the first seed; cite only unless the first-seed state module is reconstructed."
+  },
+  {
+   "id": "H3V-00/fewest-changes-first",
+   "statement": "From givenA (resp. givenB), min #changes to legal WF g with a=0,b∈{0,1} equals costA g − 3 (resp. costB g − 4), cost = |T|+|A|+2·destroyed givens.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Paths.lean:fewest_changes_A, fewest_changes_B; Cost.lean:Step.costA_le",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "names pinned a=0, b∈{0,1} (other writings open, O3)",
+    "task: reach g; class: Step sequences; cost: count of changes"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Paths.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A stated minimum with task, class and measure (potential-function lower bound + explicit path); medium size (~20 decls)."
+  },
+  {
+   "id": "H3V-00/reach-ceiling-first",
+   "statement": "Every finite legal WF state with ≥1 term is reachable from either beginning (Lean only for names at a=0,b=1 or a=b=0).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Paths.lean:reach_by_edits, givenA_to_oneTerm, givenB_to_oneTerm",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "names pinned; general writings by paper rewriting step"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Paths.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as DAG claim (finite QM PGW-GO-REACH-CEILING); Lean scope narrower than ledger D9 wording."
+  },
+  {
+   "id": "H3V-00/answers-first",
+   "statement": "Removing the obstruction first or last gives the same state; a build adds one fresh term t and xrt (or trx), and identifying t back to x returns the would-be outcome.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Answers.lean:remove_obstruction_first_or_last, build_answer, build_gives_back, build_reverse_gives_back",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "fresh term t ∉ T",
+    "chosen reading C7 of 'build structure'"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Answers.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Protocol-specific; cite in a doc ledger of answer readings."
+  },
+  {
+   "id": "H3V-00/build-needs-term",
+   "statement": "Any build g with q mapping g back to the would-be xrx outcome adds an assertion mentioning a term outside the old terms.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/H3V7N5QF/Answers.lean:build_needs_term_and_assertion",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "no WF hypothesis on the build"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Weaker than ledger D11 says (ledger itself notes this); cite only."
+  },
+  {
+   "id": "H3V-00/first-explore-counts",
+   "statement": "Legal states up to FREE sameness with 1–6 terms: 1,3,16,218,9608,1540944; results in bound: 9846 FREE (≤5 terms), 2973 ANCHORED (≤4); round = formula on every result.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "paper/claim_ledger.md:K1,K2,D8; evidence/summary.json; code/xry/orbits.py",
+   "admissions": [
+    "bound 5 terms FREE / 4 ANCHORED",
+    "sameness readings FREE/ANCHORED chosen (C4)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/evidence/summary.json"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Orbit counts of irreflexive digraphs are an independent cross-check for any Omega cost formula; small port."
+  },
+  {
+   "id": "H3V-00/identification-only-colouring",
+   "statement": "For all 238 legal states ≤4 terms: min terms of an identification-only end state = fewest independent-class split; max = most pairwise-related classes split.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/identification_only.py; research/notes.md:§1",
+   "admissions": [
+    "bound ≤4 terms FREE",
+    "not cited as evidence by the source"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Chromatic/complete-colouring characterisation of identification closure; no Omega counterpart; side note only."
+  },
+  {
+   "id": "H3V-00/second-carrying-map",
+   "statement": "Without removal (second seed): every change sequence has a carrying map q (terms to terms, asserted xry to asserted q x r q y, names to names).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Second/Carry.lean:Step3.carries, Reach3.carries",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "Step3 = identify / addTerm / addAssertion"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Carry.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Homomorphism-persistence of history; links obstruction to relation homomorphisms; small (~6 decls)."
+  },
+  {
+   "id": "H3V-00/second-obstruction-never-cleared",
+   "statement": "Without removal, if (u,v) asserted then after any sequence the images q u, q v are related, so identifying them stays obstructed; no Step3 equals a removal.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Second/Carry.lean:Reach3.obstruction_persists, Reach3.identify_images_obstructed; Step.lean:Step3.ne_remove; Answers.lean:removal_answer_outcome_unreachable",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Carry.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Sequence version of obstruction persistence (closes first seed O6 for this seed)."
+  },
+  {
+   "id": "H3V-00/second-split-mono",
+   "statement": "The least k with a k-class split having no related pair in a class never decreases along Reach3.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Second/Carry.lean:Reach3.split_mono",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "Split t k := colouring of t.T into k classes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Chromatic-number monotonicity under homomorphic history; a clean obstruction-number invariant absent from Omega."
+  },
+  {
+   "id": "H3V-00/second-results-and-cost",
+   "statement": "Second seed: results are exactly legal WF states with a≠b and arb (names kept); fewest changes = |T|+|A|−3 for every writing (−4 with bra); bra beginning never reaches arb-only.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Second/Rename.lean:result_iff_A, result_iff_B, fewest_changes3_every_writing_A; Cost.lean:givenB_never_givenA",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "writings via Equiv.Perm ℕ"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Rename.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Seed-specific census; cite under the doc ledger."
+  },
+  {
+   "id": "H3V-00/second-rename-commutes",
+   "statement": "Changes commute with injective rewriting of terms; size invariant.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Second/Rename.lean:Step3.rename, Reach3.rename, size_rename",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "π injective"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Needed only if second-seed state module is reconstructed; finite QM cites 3 names here that do not exist."
+  },
+  {
+   "id": "H3V-00/second-reach-iff-carry",
+   "statement": "Reachability between results iff a carrying map exists: only-if in Lean; if-direction with merging maps only on paper, checked on 1834 ordered pairs within 3 terms.",
+   "kind": "open",
+   "status": "python_checked",
+   "source": "paper/second/claim_ledger.md:D12,O3; evidence/second/reach_bound3_*.csv",
+   "admissions": [
+    "bound 3 terms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as OWED/open item; Lean 'if' direction when q merges terms is open."
+  },
+  {
+   "id": "H3V-00/third-reach-iff-contains",
+   "statement": "Additions-only seed: g legal WF is reachable from s iff s ⊆ g (terms, assertions, names fixed); up to writing iff some embedding.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Third/Cost.lean:reach2_iff, reach2_of_contains; Rename.lean:reach2_iff_some_writing",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "Contains = subset on T and A with names equal"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean characterisation: free additive closure reachability = containment; ~8 decls core-only."
+  },
+  {
+   "id": "H3V-00/third-length-unique-antisymm",
+   "statement": "Each additions-only step raises size by exactly 1, so all sequences s→t have equal length; reach both ways forces n=m=0 and s=t; no return.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Third/Cost.lean:Step2.size_eq, Reach2.length_unique, Reach2.antisymm, Reach2.no_return",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "size = |T|+|A|"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18, general strict-measure version)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Instance of DER-18 pattern plus exact length uniqueness (new); attach as DER-18 instance."
+  },
+  {
+   "id": "H3V-00/third-attempt-count",
+   "statement": "A result with n terms and m assertions has 1+n²−m attempted changes, exactly n obstructed (adding xrx).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Third/Step.lean:Try2.obstructed_iff, Try2.step2_or_xrx; evidence/third/summary.json",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "attempt = addTerm fresh or addAssertion on present terms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Counting formula Python-checked in all runs; Lean gives the classification, count is computed."
+  },
+  {
+   "id": "H3V-00/third-step-embeds-second",
+   "statement": "Every second-seed change is an identification or a third-seed change; no third change equals a removal or identification.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Third/Step.lean:Step3.identify_or_step2, Step2.ne_remove, Step2.ne_identify",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Seed-contraction bookkeeping (finite QM PGW-GO-CONTRACTION-STEP2-STEP3); cite."
+  },
+  {
+   "id": "H3V-00/third-two-sequences",
+   "statement": "Result a b c; arb bra is reached from givenA by two distinct sequences of equal length 2.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Third/Answers.lean:two_sequences",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "terms 0,1,2"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Small witness that paths are not unique though lengths are."
+  },
+  {
+   "id": "H3V-00/fourth-multiplicity-containment",
+   "statement": "Counted seed: reachability = counted containment (terms ⊆, M p ≤ M' p pointwise, names fixed); multiplicities never fall; size = |T|+ΣM rises by 1 per step.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fourth/Cost.lean:reach4_iff, Reach4.length_unique, Reach4.antisymm; Contain.lean:Reach4.mult_le",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "MSt.M : ℕ×ℕ → ℕ",
+    "WF hypothesis on source"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Multiset generalisation of the containment law; candidate concrete M1-style multiplicity witness; ~10 decls."
+  },
+  {
+   "id": "H3V-00/fourth-simple-coincides-third",
+   "statement": "On simple (multiplicity ≤1) WF states, counted reachability equals third-seed reachability of supports in the same number of steps.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fourth/Compare.lean:reach4_iff_reach2, contains4_iff_contains",
+   "admissions": [
+    "Mathlib Finset/Equiv.Perm carrier",
+    "Simple := ∀p, M p ≤ 1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Conservativity of the multiplicity extension; pairs with the containment slice."
+  },
+  {
+   "id": "H3V-00/fourth-two-term-closed-form",
+   "statement": "Two terms: round r has r+1 ANCHORED results, ⌊(r+1)/2⌋+1 FREE (no bra), ⌊r/2⌋+1 FREE (bra); sequences to (1+i,j) are C(i+j,i); 2^r per round.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "paper/fourth/claim_ledger.md:D17; evidence/fourth/rounds_bound2_rounds100_*.csv",
+   "admissions": [
+    "two terms",
+    "100 rounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Closed forms checked to round 100 (totals 5151/2651/2601 consistent); Lean-provable later."
+  },
+  {
+   "id": "H3V-00/fourth-bra-correspondence",
+   "statement": "Names kept, adding bra once is a bijection between results without and with bra, round by round, commuting with changes.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "paper/fourth/claim_ledger.md:D18",
+   "admissions": [
+    "ANCHORED reading"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Paper-only derivation; record in ledger as prose with counts as evidence."
+  },
+  {
+   "id": "H3V-00/oewas-gates",
+   "statement": "CI gates: vacuous self-comparison detector, definitional-citation gate, mutation-bite, axiom-citation and prose-watchlist checks, each injection-tested.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "ci/OEWAS_GATES.md; ci/check_vacuous_checks.py; ci/check_definitional_citations.py; ci/check_mutation_bite.py",
+   "admissions": [
+    "Python AST heuristics, narrow by design"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Process tooling, not mathematics; Omega has its own receipt checker; cite as method."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Identification obstruction criterion (core Lean)",
+   "goal": "Core-only reconstruction (source H3V7N5QF e38945d) of Image, merge, image_loop_iff, identification_obstructed_iff, loop persistence, only_removal_restores, bra independence.",
+   "result_ids": [
+    "H3V-00/image-loop-iff",
+    "H3V-00/identification-obstructed-iff",
+    "H3V-00/loop-persists-only-removal-restores",
+    "H3V-00/passing-on-refutes-bra",
+    "H3V-00/bra-independent"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/IdentificationObstruction.lean",
+    "docs/wdp_identification_obstruction_verification.json",
+    "dag node addition (DERIVED) child of TFQ-0537"
+   ],
+   "dag_attach": [
+    "TFQ-0537",
+    "DER-02",
+    "IMG-09"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.PointedRelation"
+   ],
+   "est_decls": 12,
+   "value": "high",
+   "why": "Relation-level, Mathlib-free, mostly axiom-free; gives Omega the exact obstruction law for merging two terms that finite QM cites (PG-GEN-ONGOING-OBSTRUCTION)."
+  },
+  {
+   "title": "Additive reachability = containment, unique length, no return",
+   "goal": "Core-only states: additions-only steps raise size by 1; reach iff containment; unique length; antisymmetry; counted variant with pointwise multiplicity, conservative on simple states.",
+   "result_ids": [
+    "H3V-00/third-reach-iff-contains",
+    "H3V-00/third-length-unique-antisymm",
+    "H3V-00/fourth-multiplicity-containment",
+    "H3V-00/fourth-simple-coincides-third"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+    "docs/wdp_additive_reach_containment_verification.json"
+   ],
+   "dag_attach": [
+    "DER-18",
+    "OWE-04"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 16,
+   "value": "high",
+   "why": "Exact characterisation plus a concrete instance of DER-18's no-return law and a minimum (length) with task/class/measure; multiplicity version is a worked M1-style unfreezing example."
+  },
+  {
+   "title": "Carrying-map history and colouring-number monotonicity",
+   "goal": "Under identify/add changes, every history yields a relation homomorphism; obstructions persist along sequences; the fewest independent-class split number never decreases.",
+   "result_ids": [
+    "H3V-00/second-carrying-map",
+    "H3V-00/second-obstruction-never-cleared",
+    "H3V-00/second-split-mono"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CarryingMapObstruction.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0537",
+    "DER-02"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.IdentificationObstruction (slice 1)"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Turns one-step obstruction into a history invariant (homomorphism + chromatic monotone); depends on slice 1."
+  },
+  {
+   "title": "Fewest-changes potential bound for the four-change seed",
+   "goal": "Reconstruct cost = |T|+|A|+2·destroyed givens, Step cost ≤ +1 and explicit edit paths, stating task, comparison class (Step sequences) and measure; leave other writings as OWED.",
+   "result_ids": [
+    "H3V-00/fewest-changes-first",
+    "H3V-00/finite-change-obstruction",
+    "H3V-00/reach-ceiling-first"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FewestChangesFourKinds.lean"
+   ],
+   "dag_attach": [
+    "DER-18"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.IdentificationObstruction (slice 1)"
+   ],
+   "est_decls": 22,
+   "value": "medium",
+   "why": "A genuine minimum theorem, but heavy Finset use makes the core-only port the largest slice."
+  },
+  {
+   "title": "Genesis-Ongoing first-four ledger and open items",
+   "goal": "Doc ledger tying the first four derivations' claims (counts, closed forms, bra correspondence, open reach-iff-carry 'if' direction) to atlas paths and the Omega nodes above.",
+   "result_ids": [
+    "H3V-00/reach-ceiling-first",
+    "H3V-00/second-reach-iff-carry",
+    "H3V-00/fourth-bra-correspondence",
+    "H3V-00/fourth-two-term-closed-form",
+    "H3V-00/first-explore-counts"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/genesis_ongoing_integration_ledger.md"
+   ],
+   "dag_attach": [
+    "TFQ-0537",
+    "DER-18"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Makes clear which atlas results are connected and which remain prose/open, without code."
+  },
+  {
+   "title": "Orbit-count and colouring cross-check script",
+   "goal": "Port irreflexive-digraph orbit counts (1,3,16,218,9608), two-term closed forms and identification-only colouring check as a bounded Python check.",
+   "result_ids": [
+    "H3V-00/first-explore-counts",
+    "H3V-00/identification-only-colouring",
+    "H3V-00/fourth-two-term-closed-form",
+    "H3V-00/third-attempt-count"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_genesis_ongoing_counts.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Independent bounded evidence for the Lean slices; cheap."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Ledger 1:D9 says every finite legal state with ≥1 term, names anywhere, is a result; Lean covers only names a=0,b=1 or a=b=0 (rest open, O3).",
+  "Ledger 1:D11 'no build does with less' is stronger than Lean build_needs_term_and_assertion, which assumes no well-formedness of the build (ledger admits this).",
+  "Ledger 1:D5 for sequences of changes is paper-only (O6); only one-step obstruction_persists is in Lean.",
+  "Ledger 2:D12 'reachable iff carrying map exists' is Lean only one way; the if-direction for merging maps is paper plus a 3-term check (O3).",
+  "README: finite QM cites three lean4/Second/Rename.lean names that do not occur in this repo; stale external citations.",
+  "All H3V lean4/ modules import Mathlib (Finset, Equiv.Perm, simp/omega tactics) and many use Classical.choice; none port verbatim to Omega's core-only Lean.",
+  "Fourth D18 (bra bijection) is prose-only, supported by equal counts; the ledger status 'derived' overstates it relative to Lean evidence."
+ ]
+}

@@ -1,0 +1,894 @@
+{
+ "unit": "L57-textbook-01",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "19L57G1 textbook check suite (units 00-74) plus two beginner routes. Book Lean files re-prove library Derivation theorems on instances (separation, collapse, minimality, irreflexivity, quotients, apartness, compression, fidelity) and add audit probes on library hypotheses. first_steps teaches questions/signatures/recovery over supplied Boolean tables; growth_lab teaches standing_commitment demands, reopening and a refuted budget rule. Mostly duplicates of Omega Regime4/primitive modules or atlas Derivation copies.",
+ "results": [
+  {
+   "id": "L57-textbook-01/context-search-decides-collapse",
+   "statement": "Enumerating slotLists over forms gives allContexts r, sound and complete for wfCtx; firstWitness r d e = none iff collapsed r d e, and some c is a separating witness.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/context_search_lean.py:firstWitness_none_iff_collapsed,allContexts_complete,separable_of_not_collapsed",
+   "admissions": [
+    "Regime/Ctx from Derivation.Basic",
+    "contexts bounded by declared data and form arities"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:mem_allWfCtxs4_iff,separable4_iff_collapsed4Bool_false"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega Regime4 already has the finite context enumeration and Bool decision of collapse/separability."
+  },
+  {
+   "id": "L57-textbook-01/not-collapsed-gives-separable-choice-free",
+   "statement": "separable_of_not_collapsed proved via finite search with axioms only [propext, Quot.sound], no Classical.choice.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/context_search_lean.py:separable_of_not_collapsed",
+   "admissions": [
+    "finite enumeration of contexts"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same constructive content already in Omega Regime4 decision procedure."
+  },
+  {
+   "id": "L57-textbook-01/event-grammar-closed",
+   "statement": "Every Genesis event is one of six kinds; no event means no change; a ledger change needs a non-supply event (event_is_one_of_six, no_event_no_change, change_needs_non_supply).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u04_lean.py",
+   "admissions": [
+    "Genesis Event/Regime types supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Inertia.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Teaching re-statement of Derivation.Inertia; library copy present in atlas."
+  },
+  {
+   "id": "L57-textbook-01/two-readings-L-F",
+   "statement": "Readings R2L and R2F differ by one admitted datum (the initial inscription); subreadings converge after erasure but full readings do not (R2L_ne_R2F, readings_do_not_converge).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "textbook/checks/u05_lean.py; u05_two_readings.py",
+   "admissions": [
+    "recorded histories GENESIS_L and GENESIS_F supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Erasure.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instances of library Erasure/Inertia facts."
+  },
+  {
+   "id": "L57-textbook-01/readmission-designates",
+   "statement": "Re-admitting a present token designates and adds nothing (readmit_designates, twice_is_once); token erasure maps duplicate admissions to supplies (readmit_erases_to_supply, tL_erases).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u06_lean.py; u07_lean.py",
+   "admissions": [
+    "token-aware tgenesis model"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Erasure.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Book re-proof of Derivation.Erasure; native Omega AdmissionReplay covers replay counting."
+  },
+  {
+   "id": "L57-textbook-01/collapsed-iff-not-separable",
+   "statement": "collapsed iff not separable on Derivation.Basic regimes; no instances collapses every pair; one instance can separate (collapsed_iff_not_separable, collapsed_of_no_insts', one_inst_separates).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u09_lean.py; u10_lean.py",
+   "admissions": [
+    "Regime, wfCtx, derivable from Derivation.Basic"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_not_collapsed4,collapsed4_of_no_insts"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Regime4 versions exist natively (DER-06)."
+  },
+  {
+   "id": "L57-textbook-01/uniform-rule-masks-instance",
+   "statement": "A uniform rule can make both plugs derivable and mask a separating instance (uniform_rule_can_mask_instance, ruled_collapsed).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u10_lean.py:uniform_rule_can_mask_instance",
+   "admissions": [
+    "one admitted uniform rule"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega covers rule direction; example is pedagogical."
+  },
+  {
+   "id": "L57-textbook-01/single-token-bound",
+   "statement": "Histories over a single-token alphabet stay atMostTok 1; two data require two distinct tokens (busy_bound, bound_is_sharp, second_token_required').",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u11_lean.py; u13_lean.py; u11_single_token.py; u13_second_token.py",
+   "admissions": [
+    "token alphabet supplied",
+    "exhaustive Python to 7/5 events"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Bridge.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Library Bridge results restated on instances."
+  },
+  {
+   "id": "L57-textbook-01/fresh-datum-preserves-old-collapse",
+   "statement": "A fresh datum changes state but not any old pair's collapse status; separations preserved (old_pair_still_collapsed, separation_preserved_fresh).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u12_lean.py; u12_fresh_datum.py",
+   "admissions": [
+    "Mention lemma imported"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_datum_imp"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native Regime4 fresh-datum lemma."
+  },
+  {
+   "id": "L57-textbook-01/factor-through-point-iff-eq",
+   "statement": "A pair of values factors through a one-point carrier iff equal; A3 is inequality (factors_through_point_iff', A3_is_ne).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u14_lean.py",
+   "admissions": [
+    "Bool carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Factorization/fiber criterion native in Omega."
+  },
+  {
+   "id": "L57-textbook-01/meta-diff-without-assertion",
+   "statement": "emptyRel asserts no pair yet false != true metatheoretically; same points carry different relations (meta_diff_without_assertion', same_points_different_relations).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u15_lean.py",
+   "admissions": [
+    "Bool carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimDiff.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Library PrimDiff fact; separation of formal distinction vs asserted relation already in Omega audit chain."
+  },
+  {
+   "id": "L57-textbook-01/impose-guard",
+   "statement": "Impose (0,1) on R2 yields R2L; self, out-of-range and reversed demands rejected; impose_succeeds_iff characterises the guard.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u17_lean.py:impose_succeeds_iff",
+   "admissions": [
+    "ordered requirement convention"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Library Minimality guard."
+  },
+  {
+   "id": "L57-textbook-01/cost1-insufficient",
+   "statement": "No delta of at most one item answers the R2L demand; empty, datum-alone, form-alone fail; instance/rule-alone rejected (empty_delta_fails, R5_cost1_fails).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u18_lean.py; u18_cost1.py",
+   "admissions": [
+    "cost = item count"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native general cost-1 insufficiency."
+  },
+  {
+   "id": "L57-textbook-01/link-vs-loop-minima",
+   "statement": "Binary link BL and self-loop BD both separate at cost 2, are not isomorphic, and mu1 minimum is non-unique (BL_separable', BD_separable', link_not_loop, minimum_not_unique_core).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u19_lean.py; u20_lean.py; u21_lean.py; u21_mu1_not_unique.py",
+   "admissions": [
+    "mu1 = item count",
+    "bounds 2 items arity 2"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-07"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-07 records unary separator uniqueness under mu2 and the mu1 non-uniqueness context."
+  },
+  {
+   "id": "L57-textbook-01/mu2-unique-mark",
+   "statement": "Under mu2 (arity-weighted) the minimum response is the unary mark up to iso; reading F adds a case (mu2_breaks_tie, three_cases).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u22_lean.py; u32_lean.py",
+   "admissions": [
+    "mu2 cost measure supplied",
+    "task: separate demanded pair"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:mu2_unique_general,mu2_unique_F_general"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native general mu2 uniqueness, both readings."
+  },
+  {
+   "id": "L57-textbook-01/selfdiff-A1-not-A3",
+   "statement": "A self-assertion on one point is consistent with identity: A1 does not imply A3 (A1_not_A3, selfdiff_consistent').",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u23_lean.py",
+   "admissions": [
+    "Unit carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the non-forcing of irreflexivity."
+  },
+  {
+   "id": "L57-textbook-01/irrefl-witness-ne",
+   "statement": "Under irreflexivity a witnessed pair is distinct; irrefl iff every witness has distinct endpoints (irrefl_witness_ne', irrefl_iff_witness_ne).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u24_lean.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,irrefl_iff_soundness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exact native counterpart."
+  },
+  {
+   "id": "L57-textbook-01/merge-obstruction",
+   "statement": "Merging D2's points collides the witness; obstruction iff collision; transitivity loss is not a fidelity obstruction (obstruction_iff_collision, transitivity_loss_not_fidelity_obstruction).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u25_lean.py",
+   "admissions": [
+    "D2 oriented two-point relation"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:identified_witness_violates_irrefl"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native identified-witness obstruction; transitivity contrast is pedagogical extra."
+  },
+  {
+   "id": "L57-textbook-01/irrefl-law-not-entailed",
+   "statement": "Extending a relation by a self-pair keeps all positive facts but breaks irreflexivity; no positive facts entail the law (irrefl_law_not_entailed', no_facts_entail_law).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u26_lean.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same non-entailment natively."
+  },
+  {
+   "id": "L57-textbook-01/quot-barrier",
+   "statement": "A function respecting collapse descends through Quot; a raw function separating collapsed points cannot (quot_barrier', descend_agrees).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u27_lean.py",
+   "admissions": [
+    "Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff,unary_no_factor_of_witness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native descent criterion."
+  },
+  {
+   "id": "L57-textbook-01/closure-round-bound",
+   "statement": "allPairs n has n(n-1)/2 pairs; closed runs without supply stop within that many rounds (allPairs_four, accepted_round_bound, no_bound_without_growth).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u28_lean.py; u28_closure_bound.py; u34_lean.py",
+   "admissions": [
+    "supply disabled",
+    "one demand per round"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native pair round bound (DER-24)."
+  },
+  {
+   "id": "L57-textbook-01/rename-invariance",
+   "statement": "Collapse and collapsed-pair counts are preserved under data permutations; renaming carries requirements (cm_transport, mapReq_swap_01); index-least selection is not rename-invariant.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u29_lean.py; u31_lean.py; u31_transition.py",
+   "admissions": [
+    "bijective data renaming"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native permutation invariance (DER-06)."
+  },
+  {
+   "id": "L57-textbook-01/mention-lemma-stale-instance",
+   "statement": "Mention lemma: only marks mentioning a datum separate it; omitting the old-form range condition lets a stale raw instance activate on form append (raw_form_activation).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u30_lean.py:raw_form_activation; u35_lean.py:stale_rule_breaks_mark",
+   "admissions": [
+    "regime well-formedness condition dropped"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_form_iff"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mention irrelevance native (DER-06); stale-instance probe shows wf hypothesis is necessary."
+  },
+  {
+   "id": "L57-textbook-01/rule-bearing-never-minimal",
+   "statement": "A rule-bearing delta is never a minimum: dropping rules keeps a valid shorter response (ruleDelta_never_minimal, dropRules_idem).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u33_lean.py; u33_rule_bridge.py",
+   "admissions": [
+    "cost = item count"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/RuleBridge.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Library RuleBridge; Omega has rules-to-separable direction only."
+  },
+  {
+   "id": "L57-textbook-01/fresh-mark-progress",
+   "statement": "A fresh unary mark on the second target is always a valid response when imposed demands are met (second_mark_valid, longer_repair_valid).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u35_lean.py; u35_progress.py",
+   "admissions": [
+    "well-formed base"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:applyDelta4_freshUnaryDelta4"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Native fresh-unary delta."
+  },
+  {
+   "id": "L57-textbook-01/list-vs-extensional-regime",
+   "statement": "Admission orders give distinct Lean lists (twoA_ne_twoB) but equal extensional regimes and observables (twoA_ext_twoB, separable_agrees).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u36_lean.py; u36_ext.py",
+   "admissions": [
+    "RegimeExt relation"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Ext.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Presentation vs extension distinction; library Ext."
+  },
+  {
+   "id": "L57-textbook-01/observer-inventory-two-point",
+   "statement": "Four local states on the two-point carrier are pairwise distinct; irreflexivity underdetermined; swap is an automorphism of S2 only (swap_auto_S2_only, irrefl_underdetermined).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "textbook/checks/u37_lean.py; u37_inventory.py",
+   "admissions": [
+    "nine-slot inventory artifact"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/legacy_observer_inventory.json"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already inventories legacy observer slots."
+  },
+  {
+   "id": "L57-textbook-01/refusal-frontier-protocols",
+   "statement": "Five re-admission disciplines and 44 declared refusal protocols with minimum tables under two cost orders; silent repetition inert (silent_inert_here).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/checks/u38_refusal.py; u39_refusal_frontier.py; u39_lean.py",
+   "admissions": [
+    "44 declared protocols",
+    "two declared cost orders"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/RefusalFrontier.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Library teaching replay."
+  },
+  {
+   "id": "L57-textbook-01/capacity-outrun",
+   "statement": "Reflective chains: depth-1 obstructions = interior pairs (lengths 1-15); radius-d profiles collide on deep pairs; pigeonhole bound; de Bruijn view separates (outrun_general, deBruijn_separates_deep).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u40_lean.py; u41_lean.py; u42_lean.py; u43_lean.py",
+   "admissions": [
+    "finite colour alphabet",
+    "radius d supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-23"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-23 records radius-d profile collision and generator growth."
+  },
+  {
+   "id": "L57-textbook-01/axiom-report-not-lower-bound",
+   "statement": "beq_self_eq_true pulls Classical.choice for (n==n)=true, while beq_without_choice proves the same by decide_eq_true rfl with no axioms: per-proof reports are not lower bounds.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "textbook/checks/u42_lean.py:beq_trap,beq_without_choice",
+   "admissions": [
+    "Nat BEq instance reduces to decide"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "lean4/WitnessedDifference/AxiomReport.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful hygiene note for Omega axiom receipts; trivially reproducible, belongs in verification docs."
+  },
+  {
+   "id": "L57-textbook-01/observer-spec-vs-decider",
+   "statement": "For flagObserver P, ZeroRel false true iff P; so a decider for the zero relation decides P: observer specification is not a decision procedure (cross_zero_iff, deciderForP).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u44_observer_spec_lean.py:cross_zero_iff",
+   "admissions": [
+    "Prop-valued zero relation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates operational specification from decision; grep found no Omega analogue; 2-3 decls core-only."
+  },
+  {
+   "id": "L57-textbook-01/represented-completion-noOutside",
+   "statement": "Pigeonhole progress story replayed for Represented, Completion, NoOutside, Constitution, Initiality and Horizon worlds; budget trichotomy; 64-descriptor family with unique compliant member.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "textbook/checks/u45_lean.py..u50_lean.py; u45_represented.py..u50_horizon.py",
+   "admissions": [
+    "story history supplied",
+    "64 declared descriptors"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-16"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-16/DER-17 already carry constitution, initiality and outside dichotomy."
+  },
+  {
+   "id": "L57-textbook-01/primitive-core-tally",
+   "statement": "The 72-cell 9x9 reading matrix tallies 17 IMPLIES, 51 COUNTERMODEL, 4 OPEN_LOCATED; every OPEN cell targets the located axis Bl (tally, open_cells_target_bl).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "textbook/checks/u51_lean.py; u51_primitive_core.py",
+   "admissions": [
+    "carriers 1-3 points for countermodel scan"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitiveCore.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Library proves only matrix length; the tally and OPEN localisation deserve a ledger line in Omega."
+  },
+  {
+   "id": "L57-textbook-01/wideObj0-initial",
+   "statement": "wideObj 0 on Fin 2 is initial, so the claim that every wideObj admits two distinct morphisms out fails at n=0 (wideObj0_initial).",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "textbook/checks/u52_lean.py:wideObj0_initial",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitiveCats.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Boundary case of a library prose claim; record in audit ledger."
+  },
+  {
+   "id": "L57-textbook-01/apartness-countermodels",
+   "statement": "Symmetric irreflexive edge on 3 points fails cotransitivity (tri_not_cotrans); colour agreement is not identity (colour_agreement_not_identity); swap fixes apartness but moves the witness.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u56_lean.py",
+   "admissions": [
+    "Fin 3 carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exact native countermodel edge01OnFin3."
+  },
+  {
+   "id": "L57-textbook-01/d2-spotcheck-vacuous",
+   "statement": "Conjuncts 1-2 of LadderGeneral.d2_zero_dims_2_3_4 test coefficients one dimension above the support, so they stay true for signless bdNoSign; only conjunct 3 discriminates.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "textbook/checks/u60_lean.py:conj1_vacuous_signless,conj2_vacuous_signless,conj3_signless_fails",
+   "admissions": [
+    "dims 2-4 on 5 vertices"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/LadderGeneral.lean:d2_zero_dims_2_3_4"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "General d2_zero_unrestricted supersedes it, but atlas copy still exports the vacuous spot-check; record finding."
+  },
+  {
+   "id": "L57-textbook-01/alt-statistic-not-invariant",
+   "statement": "The alternating statistic of HigherStructure growth takes different values at two stages and moves when a vertex is admitted (altNum_not_invariant).",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "textbook/checks/u55_lean.py:altNum_not_invariant",
+   "admissions": [
+    "K4 event history supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/HigherStructure.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Blocks reading the statistic as a growth invariant."
+  },
+  {
+   "id": "L57-textbook-01/compression-split-labels",
+   "statement": "SplitsAt iff some SigEq partner is separated by a new question; a non-sub split can keep class count; first-match labels depend on order (splits_iff_without_sub, first_match_order_changes_labels).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u61_lean.py",
+   "admissions": [
+    "finite domain D",
+    "Nat-valued presentations"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Compression.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Compression library restated; class-count refinement native as classCount4_strict_mono_of_witness."
+  },
+  {
+   "id": "L57-textbook-01/stable-content-converse-fails",
+   "statement": "Genesis-reachable halted state is trace-stable but not protected; reachable live unfunded state is restricted-stable but not trace-stable (reachable_halted_stable_not_protected).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u62_lean.py",
+   "admissions": [
+    "histHalt, histLive histories supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/StableContent.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reachable countermodels to converses of protSep_trace_stable; worth a ledger line."
+  },
+  {
+   "id": "L57-textbook-01/zero-scale-hypothesis-redundant",
+   "statement": "WeightProfile.zero_scale_boundary holds without 0 < total; presentation_profile_redundant holds on duplicated list [0,0]; SameProfile with a zero middle is not transitive.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "textbook/checks/u64_lean.py:zero_scale_boundary_unconditional,dup_presentation_profile_redundant,zero_middle_breaks_trans",
+   "admissions": [
+    "Nat weights"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/WeightProfile.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Library hypotheses stronger than needed; zero-total intransitivity is a real boundary."
+  },
+  {
+   "id": "L57-textbook-01/kernel-onto-audit",
+   "statement": "boolKernel is DeltaOnto so VHom out of it is unique given f; unitValKernel is not DeltaOnto (2 off image), so uniqueness lemma does not apply there.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "textbook/checks/u69_lean.py:unitValKernel_not_deltaOnto,boolKernel_vhom_unique",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/ContactKernel.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Hypothesis-necessity probe for vhom_unique_of_onto."
+  },
+  {
+   "id": "L57-textbook-01/natural-section-fixed-pair",
+   "statement": "A natural section over the automorphism family of a presentation iso exists iff the iso fixes some admissible nonzero pair (natural_section_iff_fixed_pair).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/checks/u70_lean.py:natural_section_iff_fixed_pair",
+   "admissions": [
+    "DiffObs presentation, PresIso F"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Already inventoried in Omega audit chain."
+  },
+  {
+   "id": "L57-textbook-01/fidelity-audit-probes",
+   "statement": "Coincident injective images on Bool can fail round-trip coherence; a swap loop gives holonomy residual refusing faithful network descent; universalCollapse identifies all classes by True.intro.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "textbook/checks/u72_lean.py:flip_coincident_but_incoherent,loopNet_no_faithful_descent,universalCollapse_always_eq",
+   "admissions": [
+    "Bool carriers",
+    "Unit-indexed network"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/FidelityClosure.lean"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "universalCollapse is trivially total: any claim it witnesses fidelity is vacuous; record in ledger."
+  },
+  {
+   "id": "L57-textbook-01/selector-equivariant-not-orbit-constant",
+   "statement": "On boolBreak the identity selector Represents and is Equivariant but not OrbitConstant; emptySel vacuous on emptyBreak (idSel_equivariant_not_orbitConstant).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u73_lean.py",
+   "admissions": [
+    "Bool break"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Breaking.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Library separation of selector properties."
+  },
+  {
+   "id": "L57-textbook-01/unordered-no-self-iso",
+   "statement": "With sortPair-normalised requirements, a regime holding the disordered requirement (2,0) has no self-isomorphism (unordered_no_self_iso).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/checks/u74_lean.py:unordered_no_self_iso",
+   "admissions": [
+    "sortPair convention on reqs"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/IsoCanonCompat.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Ordered-requirement convention probe."
+  },
+  {
+   "id": "L57-textbook-01/first-steps-question-model",
+   "statement": "For supplied Boolean answer tables, a question set separates two items iff some answer differs; adding a question refines groups, replacing may merge; recovery fails iff a blocking pair exists.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "textbook/first_steps/model.mjs; checks.py; SOURCE_MAP.md",
+   "admissions": [
+    "three-position carrier and answer tables supplied",
+    "unary-form encoding, no rules"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ReconstructionClassification.lean:factors_of_fibre_invariance,fibre_invariance_of_factorization"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Pedagogy over existing factorization facts; 64-table correspondence is encoding-specific."
+  },
+  {
+   "id": "L57-textbook-01/viewless-growth-count",
+   "statement": "Under total commitment with no views, admitting fresh item adds exactly n demands and keeps old ones; with views {0,1},{1,2} on 0..3 a fresh 4 adds only 4/3.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "textbook/growth_lab/03_grow_without_repair.md; 04_quiet_is_not_finished.md; run_lab.py; lean_cases.py",
+   "admissions": [
+    "commitment and views supplied",
+    "fresh label"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Theorems owned by research/standing_commitment (demand_count_grows, fixpoint_reopens); absent from Omega, map there."
+  },
+  {
+   "id": "L57-textbook-01/budget-rule-refuted",
+   "statement": "bounded commitment over 8 rounds: arrivals 0,1,2,3,0,0,0,0; budget 1 backlog 0,0,1,3,2,1,0,0 clears, budget 0 leaves 6: least clearing budget 1 < peak arrival 3.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "textbook/growth_lab/06_test_the_budget_rule.md; recorded_lab.json",
+   "admissions": [
+    "task: final backlog 0 at horizon 8",
+    "class: constant per-round budgets",
+    "cost: budget value",
+    "FIFO discharge, no saved capacity"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small decide-checkable refutation of peak=least-budget; complements DER-70 budget identities."
+  },
+  {
+   "id": "L57-textbook-01/total-backlog-21",
+   "statement": "Under total commitment, budget 1 leaves 21 waiting after 8 rounds (28 generated, 7 discharged).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/growth_lab/06_test_the_budget_rule.md; figures/04_total_backlog.svg",
+   "admissions": [
+    "start label 0, one arrival per round"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Companion instance to the budget countermodel."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Service-race budget countermodel",
+   "goal": "Core-only Lean module: queue race on Nat lists, decide that bounded commitment clears at budget 1 by round 8 with peak arrival 3, budget 0 fails, total leaves 21.",
+   "result_ids": [
+    "L57-textbook-01/budget-rule-refuted",
+    "L57-textbook-01/total-backlog-21"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ServiceRaceBudget.lean",
+    "docs/service_race_budget_verification.json"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/AdmissionCount.lean"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Only genuinely new mathematical content here; states task, class and cost for the minimum; record source 19L57G1@217130a research/standing_commitment/standing.py."
+  },
+  {
+   "title": "19L57G1 textbook audit-findings ledger",
+   "goal": "Ledger of audit probes on atlas Derivation: vacuous d2 spot-check, redundant WeightProfile hypotheses, wideObj0 initial, altNum, universalCollapse, stable-content converses, 72-cell tally.",
+   "result_ids": [
+    "L57-textbook-01/d2-spotcheck-vacuous",
+    "L57-textbook-01/zero-scale-hypothesis-redundant",
+    "L57-textbook-01/wideObj0-initial",
+    "L57-textbook-01/alt-statistic-not-invariant",
+    "L57-textbook-01/fidelity-audit-probes",
+    "L57-textbook-01/stable-content-converse-fails",
+    "L57-textbook-01/primitive-core-tally"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/genesis/docs/textbook_audit_findings.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Atlas copy exports these library statements unqualified; findings bound what they mean without code."
+  },
+  {
+   "title": "Observer specification is not a decider",
+   "goal": "Lean: flagObserver P with ZeroRel false true iff P; any Decidable instance for that zero relation yields Decidable P.",
+   "result_ids": [
+    "L57-textbook-01/observer-spec-vs-decider"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObserverSpecification.lean"
+   ],
+   "dag_attach": [
+    "DER-69"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Observer.lean"
+   ],
+   "est_decls": 3,
+   "value": "low",
+   "why": "Keeps operational specification separate from decision; tiny, core-only."
+  },
+  {
+   "title": "Axiom-report lower-bound caveat",
+   "goal": "Add note plus beq_without_choice example to verification docs: a choice-dependent report for one proof does not show the proposition needs choice.",
+   "result_ids": [
+    "L57-textbook-01/axiom-report-not-lower-bound"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "docs/axiom_report_methodology.md"
+   ],
+   "dag_attach": [
+    "DER-11"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/AxiomReport.lean"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents misreading receipts; RetentionAndRefusal.lean already uses beq_self_eq_true."
+  }
+ ],
+ "errors_or_overclaims": [
+  "LadderGeneral.d2_zero_dims_2_3_4 conjuncts 1-2 are vacuous (true for signless boundary); only conjunct 3 tests d2=0. Superseded by d2_zero_unrestricted but still exported.",
+  "WeightProfile.zero_scale_boundary carries an unneeded 0 < total hypothesis; presentation_profile_redundant does not need CarrierList (holds on [0,0]).",
+  "PrimitiveCats prose 'every wideObj admits two distinct morphisms out' fails at n=0: wideObj 0 is initial.",
+  "standing.py field ever_cleared_after_first checks round index > 0, not time after the first positive generation; name overstates.",
+  "standing_commitment peak-arrival = least-budget pattern held on four frozen commitments only; bounded was added post-freeze as refutation, not a confirmed prediction.",
+  "EndogenousFidelityGenerator.universalCollapse identifies all classes by True.intro, so it witnesses nothing about fidelity.",
+  "first_steps unary encoding reads 'no' as non-derivability under a rule-free ledger, not a proved negative fact; 64-table agreement is no Python-to-Lean refinement."
+ ]
+}

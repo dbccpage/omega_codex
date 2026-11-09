@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+  "source_sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "cotrans_schema_iff_wlem": [],
+    "stability_schema_iff_dne": [],
+    "located_schema_implies_wlem": [],
+    "located_of_decidable": [],
+    "obsApart_cotrans_of_decidable": [],
+    "boolObs_cotrans": [],
+    "boolObs_located": [],
+    "oriented_not_cotrans": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

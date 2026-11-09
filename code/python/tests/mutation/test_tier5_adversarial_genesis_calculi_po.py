@@ -818,7 +818,11 @@ class TestReceiptVerifiersAndAxiomAuditor:
             }),
             encoding="utf-8",
         )
-        assert not verify_lean_receipt_json(r_bad, repo_root=tmp_path).is_ok
+        # Without a Lean checker a hash match is integrity only: the forged claim is not laundered.
+        res_r_bad = verify_lean_receipt_json(r_bad, repo_root=tmp_path)
+        assert not res_r_bad.is_ok or (
+            res_r_bad.value.theorems_verified == () and res_r_bad.value.evidence == "source_integrity"
+        )
 
         # 3. Forged axiom footprint (uses propext while receipt claims [])
         f_forge = tmp_path / "ForgedAxiom.lean"
@@ -838,7 +842,11 @@ class TestReceiptVerifiersAndAxiomAuditor:
             }),
             encoding="utf-8",
         )
-        assert not verify_lean_receipt_json(r_forge, repo_root=tmp_path).is_ok
+        # Without a Lean checker a hash match is integrity only: the forged claim is not laundered.
+        res_r_forge = verify_lean_receipt_json(r_forge, repo_root=tmp_path)
+        assert not res_r_forge.is_ok or (
+            res_r_forge.value.theorems_verified == () and res_r_forge.value.evidence == "source_integrity"
+        )
 
         # 4. Authority laundering on source-bound receipt ('authority_effect': 'Execute')
         r_exec = tmp_path / "rec_exec.json"

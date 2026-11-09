@@ -1,0 +1,812 @@
+{
+ "unit": "L57-research-09",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Five 19L57G1 research trees: higher_order_diagonalization (pigeonhole relabelled as observer diagonalization; duplicate of Omega ObserverResolution); identification_dual (Python dual of the sealed separation search: identification floor 1, non-locality, persistence blocking); ignition (growth-demand lemmas and a schedule-supplied productive run); instance_demand (instance provenance, materialization, scoped no-go for endogenous demand); institution_forces (exact seat-redundancy robustness thresholds for joint knowledge, staleness and ballot compression). Main new Lean: robust_iff family and growth/provenance lemmas.",
+ "results": [
+  {
+   "id": "L57-research-09/hod-observer-capacity",
+   "statement": "Observer k (evalSignature bounded by 2^resolutionDepth, depth<=k) on canonical prefix: eval O r < 2^k and eval respects canonical (bit-flip) isomorphism.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/higher_order_diagonalization/lean/ObserverHierarchy.lean:eval_lt_capacity",
+   "admissions": [
+    "binary carrier Fin 2",
+    "bound 2^depth is a field of Observer, not derived",
+    "bit-flip relabeling chosen as the only iso"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:grammar_resolution_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Bounded-codomain observer; Omega's grammar_resolution_bound already states report-capacity bound generically."
+  },
+  {
+   "id": "L57-research-09/hod-pigeonhole",
+   "statement": "Choice-free pigeonhole: f with f p < B for all p < B+1 has p != q < B+1 with f p = f q.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/higher_order_diagonalization/lean/Diagonalization.lean:pigeonhole",
+   "admissions": [
+    "Nat-indexed rather than Fin"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:fin_collision_of_lt"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement as fin_collision_of_lt / pigeonhole_resolution_limit."
+  },
+  {
+   "id": "L57-research-09/hod-test-family",
+   "statement": "testRegime k i (0 :: natToBits (k+1) i) for i < 2^(k+1) are pairwise non-isomorphic depth-(k+2) regimes; capacityGap k (k+2) = 2^k > 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/higher_order_diagonalization/lean/SeparationCapacity.lean:testRegime_pairwise_non_isomorphic",
+   "admissions": [
+    "chosen test family",
+    "capacityGap defined as 2^(d-1) - 2^k"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean (DER-26 2^k memory capacity scaling)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Arithmetic on a chosen family; Omega DER-26 already carries 2^k capacity scaling."
+  },
+  {
+   "id": "L57-research-09/hod-higher-order-diagonalization",
+   "statement": "For every Observer k there exist non-isomorphic r1 r2 with eval O r1 = eval O r2 (and a non-singleton evaluation fiber).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/higher_order_diagonalization/lean/Diagonalization.lean:higher_order_diagonalization",
+   "admissions": [
+    "observer codomain bounded by 2^k by fiat",
+    "no diagonal construction: pigeonhole on test family"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Pigeonhole instance relabelled 'diagonalization'; Omega pigeonhole_resolution_limit subsumes it."
+  },
+  {
+   "id": "L57-research-09/hod-duality-cooccurrence",
+   "statement": "higher_order_diagonal_duality: conjunction of collision existence and capacityGap k (k+2) > 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/higher_order_diagonalization/lean/Diagonalization.lean:higher_order_diagonal_duality",
+   "admissions": [
+    "conjunction of two independent facts"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "A bare conjunction; no duality content beyond its conjuncts."
+  },
+  {
+   "id": "L57-research-09/idd-cost-floor-one",
+   "statement": "Reading R: at each of 19 sealed genesis fixpoints the least identification (RequireSame) cost over separated-pair probes is 1 item; 43 probes cost 1, 8 cost 2 per measure.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-06",
+   "admissions": [
+    "declared bounds: <=2 items, arity<=2, 15 rounds, 250-node guard",
+    "RequireSame is externally imposed",
+    "mu1/mu2 sealed measures"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-07"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Dual of DER-07 cost-2 separation floor: identification floor is 1; worth a ledger row on DER-07, not code."
+  },
+  {
+   "id": "L57-research-09/idd-rule-items-dominate",
+   "statement": "Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum admits a form; mu1 and mu2 trees coincide.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-07",
+   "admissions": [
+    "declared bounds",
+    "sealed mu1/mu2"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Finite census showing rules (never minimal for separation) are the common identification minimum."
+  },
+  {
+   "id": "L57-research-09/idd-third-party-countermodel",
+   "statement": "208 of 288 accepted identification minima change the profile of a datum outside the target pair: identification is not local.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-08",
+   "admissions": [
+    "binary forms present",
+    "declared bounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Locality countermodel for identification responses; a named finite witness could be extracted later."
+  },
+  {
+   "id": "L57-research-09/idd-closure-round-bound",
+   "statement": "Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no cut, no terminal_no_response.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-09",
+   "admissions": [
+    "declared bounds",
+    "n<=3 data only"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-08"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Identification-side analogue of DER-08 round bound; finite support only."
+  },
+  {
+   "id": "L57-research-09/idd-reversal-costs-two",
+   "statement": "At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a fresh form, never on a ruled form (544 orbits).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-10",
+   "admissions": [
+    "declared bounds"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-07"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Consistent with sealed separable_of_subrules and DER-07 floor; ledger note."
+  },
+  {
+   "id": "L57-research-09/idd-persistence-blocks",
+   "statement": "Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some never-required pairs also refuse identification within 2 items via shared binary forms.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-11",
+   "admissions": [
+    "standing reqs from seal",
+    "declared bounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Missed prediction P6 is a real finding: requirement persistence blocks identification beyond required pairs."
+  },
+  {
+   "id": "L57-research-09/idd-exhaustion-not-rule",
+   "statement": "Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise across some cycle in 18 of 38 runs (forms saturated by instances).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-12",
+   "admissions": [
+    "Switch is a declared event",
+    "all runs guard- or round-cut"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Missed P8: right invariant is form exhaustion, not rule membership."
+  },
+  {
+   "id": "L57-research-09/idd-ties",
+   "statement": "182 of 288 accepted edges are in ties of >=2 non-isomorphic minimum classes, including instance-only vs rule-only ties under plain count.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/identification_dual/STATUS.md:NO_UNIQUENESS",
+   "admissions": [
+    "plain count measure"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "audit/2026-11-05_minimal_chain/4_priced_containers.md (tie selection Supplied)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Agrees with Omega audit that tie selection is supplied."
+  },
+  {
+   "id": "L57-research-09/idd-conjectures",
+   "statement": "ID-13/14/15 conjectures: one-item identification when profiles differ in one context; n-1 round bound; re-separation at all-collapsed state needs a fresh form. No Lean.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-13..ID-15",
+   "admissions": [
+    "no standing separations"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as OWED candidates; ID-15 ruled case already follows from sealed separable_of_subrules."
+  },
+  {
+   "id": "L57-research-09/idd-merge-open",
+   "statement": "ID-16: RequireSame as internal identity (same index) is unreachable by any sealed admission event; a merge event would be a new primitive.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/identification_dual/CLAIM_LEDGER.md:ID-16",
+   "admissions": [
+    "sealed six-event grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "DER-02 (closure/merger algebra)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Names a missing primitive; belongs as an OWED note near DER-02 merger algebra."
+  },
+  {
+   "id": "L57-research-09/ig-idle-lawful",
+   "statement": "Any all-supply history replays to its start: replayE (List.replicate n (supply 0)) r = some r.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:inert_history",
+   "admissions": [
+    "sealed stepE"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same history-level supply no-op on RungRegime."
+  },
+  {
+   "id": "L57-research-09/ig-grow-demand-iff",
+   "statement": "For wf rule-free r: collapsed (grow r) a r.data iff a is not mentioned by any instance of r.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:grow_demand_iff",
+   "admissions": [
+    "r.wf",
+    "r.rules = []",
+    "grow = admitDatum"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts (insts = [] case only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the no-instances special case; exact unmentioned characterization is new."
+  },
+  {
+   "id": "L57-research-09/ig-at-most-one-demand",
+   "statement": "At an all-pairs-separated state, one growth makes at most one admitted datum collapsed with the fresh datum.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:grow_at_most_one_demand",
+   "admissions": [
+    "all admitted pairs separable"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short, clean lemma (collapse transitivity + separability persists under growth); settles TS-14 on sealed carrier."
+  },
+  {
+   "id": "L57-research-09/ig-two-grows-and-verdicts",
+   "statement": "For wf r: collapsed (grow (grow r)) r.data (r.data+1); and grow preserves every collapsed/separable verdict between old data.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:two_grows_collapsed",
+   "admissions": [
+    "r.wf"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replay_admitDatum_growth (insts = [] collapse only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General-r version (with instances) not in Omega; pairs with grow_demand_iff."
+  },
+  {
+   "id": "L57-research-09/ig-good-preserved",
+   "statement": "Good (wf, rule-free, all reqs separated) is preserved by growth and by rule-free valid TransStep; applyDelta preserves wf and reqs-separation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:good_xstep",
+   "admissions": [
+    "no newRuleAll in delta",
+    "sealed applyItem/applyDelta"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Plumbing for the productive run; Omega audit classifies the run as re-encoding M1+M2."
+  },
+  {
+   "id": "L57-research-09/ig-productive-run",
+   "statement": "For Good r and all k, runHist r k (two growths + fresh-pair mark per block) replays to runState r k with data r.data+2k, forms +k, reqs +k, Good.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:runHist_replays",
+   "admissions": [
+    "schedule and mark response prescribed by definition",
+    "occurrence of history supplied (L3)"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md:[5c] (Drop; re-encodes M1+M2)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Unbounded run exists only under a supplied schedule; Omega audit already priced this as supplied."
+  },
+  {
+   "id": "L57-research-09/ig-idle-and-active",
+   "statement": "From every Good state both the bare-supply history (state unchanged) and the block (state changed, collapsed pair separated) are lawful replays.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:idle_and_active_both_lawful",
+   "admissions": [
+    "Good r",
+    "no occurrence law"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "audit/2026-11-05_minimal_chain/4_priced_containers.md (F1/F2-frozen, M2 schedule Supplied)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega audit records exactly this idle-vs-active boundary as M2 being supplied."
+  },
+  {
+   "id": "L57-research-09/ig-demand-residual",
+   "statement": "For admitted i,j: i != j and collapsed r i j iff the signature quotient of questions r identifies them while id separates them; no function of the profile signature equals id when such a pair exists.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:identity_not_signature_determined",
+   "admissions": [
+    "sealed Compression.pQ / sigList",
+    "context enumeration ctxList"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (DER-43 kernel-inclusion descent)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of generic kernel-descent failure already in DER-43; carrier-specific only."
+  },
+  {
+   "id": "L57-research-09/ig-future-factors-endpoint",
+   "statement": "Two histories replaying from b to the same s agree after every common event suffix.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:future_factors_through_endpoint",
+   "admissions": [
+    "replayE suffix law"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Immediate corollary of replay_append; Omega index_is_not_a_function_of_the_reached_regime covers the dual point."
+  },
+  {
+   "id": "L57-research-09/ig-route-cost-differ",
+   "statement": "Commit-early [admitRuleAll 0, admitDatum] and commit-late reach the same endpoint from routeBase but have span totals 2 vs 3.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/ignition/lean/Ignition.lean:routes_cost_differ",
+   "admissions": [
+    "spanCost declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Restates merged path_dependent_cost witness; cost is a declared ledger."
+  },
+  {
+   "id": "L57-research-09/ind-instance-provenance",
+   "statement": "After a successful stepE, i in s.insts iff i in r.insts or e = admitInst i; lifted to replay: every stored instance has its admission event in the history.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/instance_demand/lean/InstanceDemand.lean:step_insts_mem",
+   "admissions": [
+    "sealed six-event grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small exact provenance law over RungRegime/stepRung missing in Omega; supports 'demand is supplied' audit claims formally."
+  },
+  {
+   "id": "L57-research-09/ind-rule-keeps-insts",
+   "statement": "Uniform rule admission does not write insts; a derivable unstored tuple implies its form is uniformly ruled.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/instance_demand/lean/InstanceDemand.lean:new_derivable_is_uniform",
+   "admissions": [
+    "sealed derivable = stored or uniform rule"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line companion to provenance; pairs naturally."
+  },
+  {
+   "id": "L57-research-09/ind-materialization",
+   "statement": "Materializing all well-formed uniform conclusions replays via admitInst, emits no impose, preserves every collapsed/separable verdict, and is idempotent.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/instance_demand/lean/ClosureMaterialization.lean:materialize_idempotent",
+   "admissions": [
+    "host materializer loop supplied",
+    "tuple enumeration"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md:[5b] (Drop; M1+M2)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega audit drops it as host-loop plumbing."
+  },
+  {
+   "id": "L57-research-09/ind-emission-dynamics",
+   "statement": "Two-edge composition emitter: budget forms*data^2 strictly decreases per nonempty round; stabilizes by budget r; terminal state is least closed extension.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/instance_demand/lean/EmissionDynamics.lean:terminal_least",
+   "admissions": [
+    "supplied host rounds r n",
+    "form-0 ternary instruction layout"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean:least_closed_region"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard finite-closure fixpoint under a supplied loop; Omega has generic least-closed result."
+  },
+  {
+   "id": "L57-research-09/ind-nogo-inclass",
+   "statement": "no_member_is_endogenous: no InClass stored instruction yields an output satisfying E1 and E2' and E3 (fresh, rule-produced, owed pair); same for I1Class pair-instances.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/instance_demand/lean/NoGo.lean:no_member_is_endogenous",
+   "admissions": [
+    "E1/E2'/E3 predicates declared by the tree",
+    "scoped to InClass and I1Class"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Scoped negative evidence for OWE-07 endogenous witness acquisition; cite with scope, not port."
+  },
+  {
+   "id": "L57-research-09/ind-ob1-open",
+   "statement": "OB-1 stays OPEN outside InClass and I1Class: no admitted program shown to emit a fresh demand-instance meeting E1-E4 plus dynamics.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/instance_demand/CLAIMS.md:CL-ID-08",
+   "admissions": [
+    "E1-E4 declared"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Exact open cell to record against OWE-07."
+  },
+  {
+   "id": "L57-research-09/ind-finite-census",
+   "statement": "Bounded sweeps: 1062-state binary rectangle (17762 extensions, 2337 uniform conclusions); 5140-state graph census; 2124-config dynamics census.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/instance_demand/CLAIMS.md:CL-ID-07,18,27,36",
+   "admissions": [
+    "bounds 0..3 data, one binary form"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Supports scoped Lean; no new mathematical content."
+  },
+  {
+   "id": "L57-research-09/if-knows-iff-redundancy",
+   "statement": "Knows D Q q iff every q-separated pair of D has redundancy Q x y > 0 (number of seats separating it); redundancy additive over append, symmetric, <= length.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/institution_forces/lean/ResearchInstitutionForces/Joint.lean:knows_iff_redundancy",
+   "admissions": [
+    "seats are list positions (duplicates count twice)",
+    "carrier List Nat, presentations Nat->Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has joint-fiber determination but not the seat-count form needed for robustness."
+  },
+  {
+   "id": "L57-research-09/if-robust-iff",
+   "statement": "robust_iff: every Q' with <= k seats replaced knows q on D iff every q-separated pair has >= k+1 separating seats; deletion_robust_iff gives the same threshold for deletion.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/institution_forces/lean/ResearchInstitutionForces/Robust.lean:robust_iff",
+   "admissions": [
+    "Repl/Del grammars with count k as only cost",
+    "replacement ranges over all Nat->Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact k-fault-tolerance threshold for joint observation; new to Omega, small, core-only."
+  },
+  {
+   "id": "L57-research-09/if-removal-extension",
+   "statement": "removal_iff: kept K of K++R knows q iff each q-separated pair has more separating seats in K++R than in R; extension_iff: knowledge survives adding x iff q constant on x's signature class.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/institution_forces/lean/ResearchInstitutionForces/Staleness.lean:removal_iff",
+   "admissions": [
+    "shared carrier",
+    "seats as positions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact staleness conditions; pairs with robust_iff in one module."
+  },
+  {
+   "id": "L57-research-09/if-relabel-witnesses",
+   "statement": "On [0..3] with seats [parity, half]: swap02 on parity keeps knowledge of id, swap12 breaks it; so bijective relabelling is not decided by counts (plan F3 refuted).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/institution_forces/lean/ResearchInstitutionForces/Staleness.lean:relabel_can_be_harmless",
+   "admissions": [
+    "four-point carrier",
+    "chosen seats"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decidable witnesses showing counts are sufficient not necessary for bijective relabelling."
+  },
+  {
+   "id": "L57-research-09/if-ballot-compression",
+   "statement": "If every ballot is known by Q, whatever ballots know Q knows; sincere ballots are known by their seat; converse fails: [parity,half] knows xorPH, sincere ballots do not, an injective ballot does.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean:ballot_loses_exceeding",
+   "admissions": [
+    "ballot values 0/1/2 reading",
+    "sincere rule declared",
+    "four-point witness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Data-processing bound plus exceeding-knowledge loss witness; fits observer-resolution layer."
+  },
+  {
+   "id": "L57-research-09/if-open-cells",
+   "statement": "IF-15o source-capture robustness needs a seat->source map; IF-16o exact bijective-relabel condition; IF-17o ScopedSound unpriced.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/institution_forces/CLAIMS.md:IF-15o..IF-17o",
+   "admissions": [
+    "none"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Open cells to log with the module."
+  },
+  {
+   "id": "L57-research-09/if-finite-checks",
+   "statement": "Exhaustive checks on [0..3], Boolean seats, <=3 seats (4369 institutions): L0, L1, L2, L3 hold; e.g. 279616 L1 cases, 48109840 L3 cases, no violation.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/institution_forces/model.py:l1_check",
+   "admissions": [
+    "bound: 4 points, Boolean tables, <=3 seats"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded cross-check worth porting in reduced form (L1 threshold) alongside the Lean module."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Seat-redundancy robustness of joint observation",
+   "goal": "Reconstruct core-only Lean: redundancy, knows_iff_redundancy, Repl/Del, robust_iff, deletion_robust_iff, removal_iff, extension_iff with parity/half witnesses by decide.",
+   "result_ids": [
+    "L57-research-09/if-knows-iff-redundancy",
+    "L57-research-09/if-robust-iff",
+    "L57-research-09/if-removal-extension",
+    "L57-research-09/if-relabel-witnesses"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObserverRedundancy.lean",
+    "docs/observer_redundancy_verification.json",
+    "dag node addition DER-83"
+   ],
+   "dag_attach": [
+    "DER-43",
+    "DER-59",
+    "TFQ-0553"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/ObserverResolution.lean",
+    "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Exact k-fault threshold (task: keep knowing q; class: <=k replaced/deleted seats; cost: seat count) is absent in Omega and self-contained."
+  },
+  {
+   "title": "Growth demand characterization on RungRegime",
+   "goal": "Port grow_demand_iff, grow_at_most_one_demand, two_grows_collapsed, grow_keeps_verdicts onto WdpBatch9 RungRegime/stepRung admitDatum.",
+   "result_ids": [
+    "L57-research-09/ig-grow-demand-iff",
+    "L57-research-09/ig-at-most-one-demand",
+    "L57-research-09/ig-two-grows-and-verdicts"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GrowthDemand.lean",
+    "docs/growth_demand_verification.json"
+   ],
+   "dag_attach": [
+    "DER-24",
+    "OWE-04"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/WdpBatch9.lean",
+    "lean4/WitnessedDifference/WdpBatch10.lean"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Generalizes Omega's insts=[] growth lemmas to arbitrary rule-free states; at-most-one-demand is a crisp new fact."
+  },
+  {
+   "title": "Instance provenance law",
+   "goal": "Prove on RungRegime: step/replay instance membership iff old or own admitInst event; rule admission writes no instance; unstored derivable implies uniform rule.",
+   "result_ids": [
+    "L57-research-09/ind-instance-provenance",
+    "L57-research-09/ind-rule-keeps-insts"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/InstanceProvenance.lean"
+   ],
+   "dag_attach": [
+    "OWE-07",
+    "OWE-04"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/WdpBatch9.lean"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Formal backing for the audit's 'demand/instances are supplied' verdict at the event level."
+  },
+  {
+   "title": "Identification-dual and instance-demand ledger rows",
+   "goal": "Add ledger notes: identification floor 1 vs DER-07 floor 2, third-party countermodel, persistence blocking, exhaustion invariant, merge-primitive gap, OB-1 scoped no-go under OWE-07.",
+   "result_ids": [
+    "L57-research-09/idd-cost-floor-one",
+    "L57-research-09/idd-third-party-countermodel",
+    "L57-research-09/idd-persistence-blocks",
+    "L57-research-09/idd-exhaustion-not-rule",
+    "L57-research-09/idd-closure-round-bound",
+    "L57-research-09/idd-conjectures",
+    "L57-research-09/idd-merge-open",
+    "L57-research-09/ind-nogo-inclass",
+    "L57-research-09/ind-ob1-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/DER-07.md",
+    "dag/derivations/OWE-07.md",
+    "research/recovered_sources/external_sources/19L57G1/LEDGER_identification_dual.md"
+   ],
+   "dag_attach": [
+    "DER-07",
+    "DER-08",
+    "DER-02",
+    "OWE-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Finite computations with recorded bounds; keep as operational findings, not theorems, with source revision 217130a."
+  },
+  {
+   "title": "Ballot compression and exceeding-knowledge loss",
+   "goal": "Port knows_of_known_members, ballot_compression, sincere_known, ballot_loses_exceeding, injective_ballot_keeps as core-only Lean.",
+   "result_ids": [
+    "L57-research-09/if-ballot-compression"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObserverRedundancy.lean (section Ballot)"
+   ],
+   "dag_attach": [
+    "DER-43"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/ObserverResolution.lean"
+   ],
+   "est_decls": 9,
+   "value": "low",
+   "why": "Data-processing bound is generic; the xorPH witness is the only distinctive part."
+  },
+  {
+   "title": "Bounded L1 threshold check",
+   "goal": "Port reduced model.py l1_check (4 points, Boolean seats, <=3 seats) as a check script cross-validating robust_iff.",
+   "result_ids": [
+    "L57-research-09/if-finite-checks"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/observer_redundancy_check.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Cheap independent confirmation for the Lean slice."
+  }
+ ],
+ "errors_or_overclaims": [
+  "higher_order_diagonalization: 'Higher-Order Diagonalization Theorem' is plain pigeonhole on a 2^(k+1) family into a 2^k codomain; no diagonal construction occurs.",
+  "higher_order_diagonalization: the 2^resolutionDepth bound is a structure field of Observer, so 'bounded capacity forced' is assumed, not derived.",
+  "higher_order_diagonalization: observer_equiv_coarsening is described as a 'strict' coarsening; strictness is not proved by that theorem.",
+  "higher_order_diagonalization: higher_order_diagonal_duality is a bare conjunction of two independent facts; 'duality synthesis' overclaims.",
+  "higher_order_diagonalization FINDINGS: 'exact resolution deficit of at least 2^k unseparated classes' is not a Lean theorem; only one colliding pair is proved.",
+  "ignition: the productive run (runHist_replays) depends on a prescribed schedule and mark response; Omega audit already classifies it as re-encoding supplied M1+M2.",
+  "identification_dual ID-14 cites 'strict class-count fall on all 288 edges' only as finite support; the n-1 round bound is a conjecture at n<=3, not a law.",
+  "institution_forces: the plan's L2(b) relabelling reading (IF-08r) and L3 ballot sentence (IF-13r) are refuted in Lean; downstream citations of the plan versions are stale."
+ ]
+}

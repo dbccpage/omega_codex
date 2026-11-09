@@ -1,0 +1,814 @@
+{
+ "unit": "H3V-01",
+ "repo": "H3V7N5QF",
+ "commit": "e38945d146faaa2c60dcae96cb6b6c6c5123bf38",
+ "summary": "Derivations 5-8 of the H3V7N5QF seed ladder: counted relational states with four change kinds (add term, add assertion, remove, identify). Fifth keeps the xrx ban with obstruction/answers; sixth drops it; seventh starts from empty; eighth adds a second relation s. Each proves in Mathlib Lean an exact fewest-changes potential (size + 2*lost given), names-decide reachability and one-way merge, plus Python exploration with closed-form round counts.",
+ "results": [
+  {
+   "id": "H3V-01/fifth-step5-def",
+   "statement": "Step5: four change kinds on counted states (add term, add x!=y assertion, remove asserted pair, identify u!=v with M(u,v)=M(v,u)=0); identify sums merged multiplicities",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Step.lean:Step5",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')",
+    "xrx ban as legality"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pair-level change model absent from Omega; AdmissionCount is aggregate-only by its own docstring"
+  },
+  {
+   "id": "H3V-01/fifth-obstruction-iff",
+   "statement": "Try5.obstructed_iff: from a legal state an attempt is illegal iff it adds some xrx or identifies two related terms",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Answers.lean:Try5.obstructed_iff",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational obstruction protocol specific to the fifth seed; cite only"
+  },
+  {
+   "id": "H3V-01/fifth-obstruction-persists",
+   "statement": "obstruction_persists5: an asserted uRv survives every Step5 except its removal (possibly renamed by an identification); remove_answer5 clears it in M(u,v)+M(v,u)+1 changes",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Answers.lean:obstruction_persists5",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Structural obstruction persistence; useful citation for refusal/answer ladders but not a minimal slice"
+  },
+  {
+   "id": "H3V-01/fifth-names-stay-merged",
+   "statement": "Step5.names_stay_merged / Reach5.names_stay_merged: once a=b they stay equal; merged_never_apart: oneTerm4 never reaches givenA4",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Step.lean:Step5.names_stay_merged",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-way merge invariant; core of the names-decide reachability criterion"
+  },
+  {
+   "id": "H3V-01/fifth-cost-potential",
+   "statement": "Step5.costA_le: costA5 = size + 2*lostA5 rises by at most 1 per change; fewest_changes5_lower_A: Reach5 givenA4 t n -> costA5 t <= n+3",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Cost.lean:Step5.costA_le",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pair-level refinement of the aggregate potential bound in DER-70; adds a destroyed-given term"
+  },
+  {
+   "id": "H3V-01/fifth-fewest-changes",
+   "statement": "fewest_changes5_A/_B: legal WF g with a=0, b in {0,1} is reached from givenA4 (givenB4) in exactly costA5 g - 3 (costB5 g - 4) changes and no fewer",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Cost.lean:fewest_changes5_A",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')",
+    "legality hypothesis g.Legal"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact minimum with task=reach g from given, class=Step5 sequences, cost=number of changes"
+  },
+  {
+   "id": "H3V-01/fifth-reach-iff",
+   "statement": "reach5_iff: legal WF g is reachable from WF s iff (s.a=s.b -> g.a=g.b); result5_iff_A: results are exactly legal WF states",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Reach.lean:reach5_iff",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Names-decide reachability criterion; no Omega counterpart found"
+  },
+  {
+   "id": "H3V-01/fifth-cycles-nonunique",
+   "statement": "cycle2 / Reach5.cycles: every nonempty WF state reaches itself in 2k changes; length_not_unique, no_return_fails, antisymm_fails",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Reach.lean:cycle2",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Shows reachability is not a partial order; contrasts with DER-18 no-return but different setting"
+  },
+  {
+   "id": "H3V-01/fifth-size-parity",
+   "statement": "Reach5.size_parity: size(s)+size(t)+n is even; no change keeps the round",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Cost.lean:Reach5.size_parity",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cheap corollary of size_step; belongs with the pair-level cost module"
+  },
+  {
+   "id": "H3V-01/fifth-rename-invariance",
+   "statement": "Step5.rename / costA5_rename: changes commute with injective term rewriting; cost invariant",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Rename.lean:Step5.rename",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Presentation invariance; reconstruct only if a slice needs it"
+  },
+  {
+   "id": "H3V-01/fifth-answers-builds",
+   "statement": "D10: every answer is a sequence of performed changes; exactly two one-term builds; build_answer5",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "lean4/Fifth/Answers.lean:build_answer5",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')",
+    "chosen reading of build structure (C7)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Specific to the answer protocol of the seed; record-level O4/O6 left open"
+  },
+  {
+   "id": "H3V-01/fifth-two-term-rounds",
+   "statement": "D17: two terms, names kept: new results per round 1,3,5,6 then 2r (no bra), 1,4,6,7 then 2r (bra); shortest sequences C(i+j,i)",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "code/fifth/evidence.py:two_term_round_count",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')",
+    "FREE/ANCHORED sameness reading"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Closed-form count checked on 100 rounds; small BFS port is feasible"
+  },
+  {
+   "id": "H3V-01/fifth-unchosen-identify",
+   "statement": "D19: max-reading of identification gives same results, cost and reach criterion (paper argument only)",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "paper/fifth/paper.md:D19",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reading-dependence note for a ledger; no Lean or computation"
+  },
+  {
+   "id": "H3V-01/fifth-cost-raise-rule-open",
+   "statement": "O7: Lean statements of D8(iv) (which changes raise cost) and D14 exactness are open; checked by computation only",
+   "kind": "open",
+   "status": "open",
+   "source": "paper/fifth/claim_ledger.md:O7",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as open in any ledger entry"
+  },
+  {
+   "id": "H3V-01/sixth-step6-nothing-forbidden",
+   "statement": "Step6: four kinds with xrx allowed; try5_iff_step6: fifth attempts are exactly sixth changes; legal_not_kept",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixth/Step.lean:Step6",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Dropping the loop ban is the clean general model; Fifth is its legal-restricted case"
+  },
+  {
+   "id": "H3V-01/sixth-cost-merged-correction",
+   "statement": "costA6 = size + 2*lostA6, lostA6 = 2 - min(M(a,a),1) when a=b; fewest_changes6_A exact from givenA4 for every WF g",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixth/Cost.lean:fewest_changes6_A",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact pair-level minimum with given; arb survives merge as ara"
+  },
+  {
+   "id": "H3V-01/sixth-fifth-potential-fails",
+   "statement": "fifth_potential_fails: identify 0 1 on givenA4 is one Step6 to a state with costA5=6 but costA6=4; cost_loopState: costA6(loopState k)=k+3",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Sixth/Cost.lean:fifth_potential_fails",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small decidable countermodel showing the potential depends on the change class"
+  },
+  {
+   "id": "H3V-01/sixth-reach-iff",
+   "statement": "reach6_iff: WF g reachable from WF s iff (s.a=s.b -> g.a=g.b); result6_iff_A: results = all WF states",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Sixth/Reach.lean:reach6_iff",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same criterion without legality; preferred target over reach5_iff"
+  },
+  {
+   "id": "H3V-01/sixth-first-or-last-fails",
+   "statement": "first_or_last_fails / remove_answer_differs: without legality, removing the obstruction then identifying vs identifying first gives different states",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Sixth/Compare.lean:first_or_last_fails",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Order-dependence countermodel; cite"
+  },
+  {
+   "id": "H3V-01/sixth-two-term-rounds",
+   "statement": "D17: two-term round counts C(r+3,3)+C(r+1,2)+C(r+1,3)+C(r-1,2)+one(r) (no bra); multinomial shortest-sequence counts",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "code/sixth/evidence.py:two_term_round_count",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Closed form checked on all rounds; port with the fifth/seventh counts"
+  },
+  {
+   "id": "H3V-01/sixth-unchosen-identify",
+   "statement": "D19: max-reading gives same results/reach and cost without bra; different cost with bra (witness a b; arb bra -> ara(2) vs ara)",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "paper/sixth/paper.md:D19",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reading-dependence of the cost; witness is one-step and could become a decide check"
+  },
+  {
+   "id": "H3V-01/seventh-nst-model",
+   "statement": "NSt: unnamed counted states (T, M); empty state; Step7 four kinds; first_change_adds_term",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Seventh/Step.lean:Step7",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen sum reading of identification"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Step"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pair-level counterpart of AdmissionCount.Step (aggregate, from empty); minimal model of the ladder"
+  },
+  {
+   "id": "H3V-01/seventh-size-step",
+   "statement": "Step7.size_step: on WF states every change moves size = |T| + total multiplicity by exactly +-1; Reach7.size_parity",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventh/Cost.lean:Step7.size_step",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact +-1 is stronger than the aggregate <=+1 bound; needs identify sum reading"
+  },
+  {
+   "id": "H3V-01/seventh-fewest-changes",
+   "statement": "fewest_changes7: every WF g is reached from empty in exactly g.size changes and no fewer",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventh/Cost.lean:fewest_changes7",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pair-level exact minimum (task=reach g from empty, class=Step7 runs, cost=#changes); DER-70 only aggregates"
+  },
+  {
+   "id": "H3V-01/seventh-shortest-additions",
+   "statement": "shortest_are_additions: every length-size sequence from empty uses only additions (Add7)",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventh/Cost.lean:shortest_are_additions",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Characterises minimal witnesses; follows from size_step"
+  },
+  {
+   "id": "H3V-01/seventh-reach-iff",
+   "statement": "reach7_iff: WF g reachable from WF s iff (s nonempty -> g nonempty); result7_iff: results = WF states; empty_never_returned",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Seventh/Reach.lean:reach7_iff",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Leaving empty is the only irreversible change; clean one-way criterion"
+  },
+  {
+   "id": "H3V-01/seventh-sixth-cost-fails",
+   "statement": "sixth_cost_fails: oneTerm7 is 1 change from empty but its named form needs >=2 from givenA4 (costA6=5)",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Seventh/Compare.lean:sixth_cost_fails",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Cross-seed comparison; depends on Sixth; cite"
+  },
+  {
+   "id": "H3V-01/seventh-two-term-closed-form",
+   "statement": "D11: results of round r with <=2 terms = [r=0]+[r>=1]+[r>=2](C(r+1,3)+[r even]r/2)/2 (Burnside on swap)",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "code/seventh/orbits.py:two_term_round_count",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "sameness up to term rewriting"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Re-verified here for r<=10 against rounds_bound2_rounds40.csv; Burnside derivation is short"
+  },
+  {
+   "id": "H3V-01/seventh-no-statement-holds",
+   "statement": "D14: no tested statement about asserting holds in every result; 'at least one term' fails at round 0",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/seventh/follows.py",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empty beginning trivially refutes; cite only"
+  },
+  {
+   "id": "H3V-01/eighth-dst-model",
+   "statement": "DSt: two-relation counted state (M : Bool -> Nat x Nat -> Nat, names a b); Step8; proj to sixth states; identify acts on both relations",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Eighth/State.lean:DSt",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')",
+    "Rel := Bool for relations r,s"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Totals"
+   },
+   "verdict": "REFERENCE",
+   "reason": "AdmissionCount already tracks r and s aggregates; pair-level two-relation port only after single-relation slice"
+  },
+  {
+   "id": "H3V-01/eighth-cost-additive",
+   "statement": "costA8_eq: costA8 s = costA6 (proj r) + total (proj s); fewest_changes8_A exact; s_costs_its_total",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Eighth/Cost.lean:costA8_eq",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Additivity of cost across independent relations; small extension of the single-relation module"
+  },
+  {
+   "id": "H3V-01/eighth-reach-r-part",
+   "statement": "reach8_iff_r: two-relation reachability equals sixth reachability of r parts; results_pair: any WF r and s parts on same terms form a result",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Eighth/Reach.lean:reach8_iff_r",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Interaction only through terms/names (D12 interaction); cite unless two-relation slice is taken"
+  },
+  {
+   "id": "H3V-01/eighth-non-product-count",
+   "statement": "D10/R10: result count is not the product of single-relation counts for n>=2 (20 vs 16, 8 vs 4), equal for n=1",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/eighth/orbits.py",
+   "admissions": [
+    "terms as Finset Nat (Mathlib)",
+    "multiplicity map Nat x Nat -> Nat",
+    "axioms propext/Classical.choice/Quot.sound",
+    "chosen beginning givenA4 (a=0,b=1, arb once) or givenB4 (+bra)",
+    "chosen sum reading of identification (C5'')",
+    "sameness up to rewriting"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Small orbit-count fact; Lean statement open (O3)"
+  },
+  {
+   "id": "H3V-01/exploration-completeness",
+   "statement": "Fifth-eighth D14/D10: bounded exploration equals independent orbit count; frontier exact; byte-regenerable evidence with MANIFEST.sha256",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/fifth/orbits.py",
+   "admissions": [
+    "declared bounds on terms and rounds",
+    "FREE/ANCHORED readings"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/evidence/fifth"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Evidence already byte-identical in atlas; presence is not integration, cite as provenance"
+  },
+  {
+   "id": "H3V-01/lean-axiom-reports",
+   "statement": "Lean axiom logs (meta/review baseline and repair_suite 34-38): builds pass, no sorry/admit; theorems use propext, Classical.choice, Quot.sound",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "meta/review/baseline/34-axioms_fifth.log",
+   "admissions": [
+    "Mathlib rev 56a00585"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mathlib + Classical.choice, so not admissible as Omega core-only receipts; re-prove"
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Pair-level change cost from nothing (seventh seed, core Lean)",
+   "goal": "Reconstruct NSt-style finite counted states, four change kinds with sum-identify, size_step (+-1), fewest_changes = size from empty, parity and additions-only shortest runs, core-only and choice-free",
+   "result_ids": [
+    "H3V-01/seventh-nst-model",
+    "H3V-01/seventh-size-step",
+    "H3V-01/seventh-fewest-changes",
+    "H3V-01/seventh-shortest-additions",
+    "H3V-01/seventh-reach-iff"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PairChangeCost.lean",
+    "docs/wdp_pair_change_cost_verification.json",
+    "dag node DER-xx (pair-level refinement of DER-70)"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.AdmissionCount"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Fills the pair-level gap AdmissionCount explicitly leaves; gives an exact minimum with stated task, class and cost; source H3V7N5QF@e38945d lean4/Seventh"
+  },
+  {
+   "title": "Given-anchored cost and names-decide reachability (sixth seed)",
+   "goal": "Add named states with given arb, potential size+2*lost with merged correction, fewest_changes6_A, reach6_iff and the fifth_potential_fails countermodel",
+   "result_ids": [
+    "H3V-01/sixth-step6-nothing-forbidden",
+    "H3V-01/sixth-cost-merged-correction",
+    "H3V-01/sixth-reach-iff",
+    "H3V-01/sixth-fifth-potential-fails",
+    "H3V-01/fifth-names-stay-merged",
+    "H3V-01/fifth-cost-potential"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GivenPairChangeCost.lean"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.PairChangeCost (slice 1)"
+   ],
+   "est_decls": 30,
+   "value": "medium",
+   "why": "Exact minimum relative to a nonempty given and a one-way merge criterion; countermodel shows cost depends on admitted change class"
+  },
+  {
+   "title": "Two-term round counts and cost-vs-BFS check",
+   "goal": "Port a small check script: BFS over two-term counted states for fifth/sixth/seventh seeds, compare rounds with closed forms and fewest changes with the potential",
+   "result_ids": [
+    "H3V-01/seventh-two-term-closed-form",
+    "H3V-01/sixth-two-term-rounds",
+    "H3V-01/fifth-two-term-rounds",
+    "H3V-01/eighth-non-product-count"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_pair_change_rounds.py",
+    "tests/test_pair_change_rounds.py"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Independent numerical witness for the Lean slice and the Burnside closed forms; bounded and fast"
+  },
+  {
+   "title": "Two-relation cost additivity (eighth seed)",
+   "goal": "Extend slice 1/2 to two relations: cost = r-part cost + s total (costA8_eq), reachability decided by r-part names",
+   "result_ids": [
+    "H3V-01/eighth-cost-additive",
+    "H3V-01/eighth-reach-r-part"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.PairChangeCost",
+    "WitnessedDifference.AdmissionCount"
+   ],
+   "est_decls": 14,
+   "value": "low",
+   "why": "Connects to AdmissionCount's r/s split at pair level; only worthwhile after slices 1-2"
+  },
+  {
+   "title": "Seed-ladder ledger for derivations 5-8",
+   "goal": "Doc ledger mapping fifth-eighth claim IDs to Omega counterparts, readings chosen (sum identify, FREE/ANCHORED), open items (O7, O3) and unchosen-reading notes",
+   "result_ids": [
+    "H3V-01/fifth-unchosen-identify",
+    "H3V-01/sixth-unchosen-identify",
+    "H3V-01/fifth-cost-raise-rule-open",
+    "H3V-01/exploration-completeness",
+    "H3V-01/lean-axiom-reports"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/recovered_sources/external_sources/H3V7N5QF/ledger_fifth_to_eighth.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps formal, operational and computed statuses separate and records source revision e38945d"
+  }
+ ],
+ "errors_or_overclaims": [
+  "Ledger rows D14 (fifth/sixth), D10 (seventh/eighth), D17, D19 are marked 'derived' but only paper arguments plus computation exist; O7/O3 confirm no Lean statement. Treat as prose_only+python_checked.",
+  "All cited Lean theorems depend on Mathlib (Finset) and Classical.choice per evidence/*/lean_axioms.txt; they cannot serve as Omega core-only receipts and must be re-proved.",
+  "Fifth/sixth fewest-changes theorems hold only for targets written with a=0 and b in {0,1}; the 'same in every writing' extension rests on rename lemmas, not on the minimum theorem itself.",
+  "Sixth D19 asserts the cost differs under the max reading with bra, while O6 says that cost is not computed; only a single one-step witness supports it.",
+  "Omega-side: DER-70 statement claims budget conservation initial_budget = remaining + spent, but AdmissionCount.lean proves an aggregate potential minimum and contains no budget identity.",
+  "Atlas copy paper/{fifth..eighth}/change_log.md differs from e38945d (run_contract.md vs CLAUDE.md wording); provenance for any slice should cite the source commit, not the atlas copy."
+ ]
+}

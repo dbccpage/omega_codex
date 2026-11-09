@@ -1,0 +1,25 @@
+{"unit": "L57-research-00", "checked": 40,
+ "corrections": [
+  {"id": "L57-research-00/chain-bound-tight", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "sharp_chain_general_witness is a Moore-machine word-length witness (sharpUpdate states), not a chain of institutions/partitions; different carrier. Tightness here is a trivial Python check."},
+  {"id": "L57-research-00/evidence-not-digest", "field": "omega_counterpart", "old": "ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision", "new": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder", "evidence": "Exact match: equal report (sigList) + opposite decision (p) => no decoder; postprocessing_ is the post-composed corollary. DUPLICATE stands."},
+  {"id": "L57-research-00/two-history-character", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "DER-02 states the S2Bool C2-torsor; it does not classify characters (trivial/sign) nor state laws do not force nontriviality. Nearest: plan_7d_csq_character_classification (Python, Z/2^k)."},
+  {"id": "L57-research-00/occurrence-count-algebra", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "AdmissionCount.lean (DER-70) is Run potential/mass bounds; no permutation invariance or ordered-forget non-quotient. Content is core List.count lemmas; cite only."},
+  {"id": "L57-research-00/no-free-three-involution", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "DER-15 is natural-section criterion with a Fin 3 single-fixed-point witness, not 'no fixed-point-free involution on 3 points'. Trivial by decide; cite only."},
+  {"id": "L57-research-00/section-type-mismatch", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "DER-15 gives only one direction (raw selection exists, naturality obstructed); the converse (natural choice without report section, empty report) is not in Omega. Weaker counterpart."},
+  {"id": "L57-research-00/admit-leftover-assert", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "source_coverage.md:265 is only a registration row 'Local receipt; parked'; the assertWit/one-atom audit content is not stated in Omega."},
+  {"id": "L57-research-00/uncovered-pair-constructive", "field": "omega_counterpart", "old": "none", "new": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean:nodup_subset_length", "evidence": "Omega atlas has the same choice-free Nodup-subset length lemma (Nat-specialized). uncovered_pair itself is absent, so INTEGRATE_LEAN stands; reuse the lemma."},
+  {"id": "L57-research-00/acquisition-cost-exact", "field": "omega_counterpart", "old": "WdpBatch7.lean:allPairsCount; DER-08 explicit_pair_round_bound", "new": "add atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Counting.lean:allPairs, allPairs_length", "evidence": "Acquisition.lean imports Derivation.Counting; allPairs and its length already sit in Omega atlas (not lean4/). Lower bound itself is absent; INTEGRATE_LEAN stands."}
+ ],
+ "slice_notes": [
+  {"title": "Probe acquisition cost: exact n(n-1)/2 adaptive lower bound", "keep": true, "note": "Paths/DER-86 free. depends_on_omega wrong: FactorsOn not needed; must reconstruct allPairs, classCount, Sharp (two_theorems/Derivation.Counting, not in lean4/). acquires_implies_fixes belongs here."},
+  {"title": "Institution knowledge: exceeding families, minimal counts, renaming", "keep": true, "note": "No collision. Must reconstruct Institution/Knows/information/sigList from two_theorems (not in Omega); chain corollary should cite DER-34 pigeonhole, not reprove it."},
+  {"title": "Assert/demur policy and scoped authorization", "keep": true, "note": "dag_attach DER-82 (TwoMoves polar bi-additivity) is unrelated; attach to TFQ-0626 write-up (ProposalAdmissionBridge). ScopedSound must stay a named admission. Depends on slice 2."},
+  {"title": "OWED nodes for acquisition open cells", "keep": true, "note": "OWE-18/OWE-19 free (max is OWE-17). Drop acquires-implies-fixes (lean_proved, slice 1). Keep finite n<=5/6 evidence labelled VERIFIED_FINITE, not theorem."},
+  {"title": "Admission ledger note: sign and integer unit are priced admissions", "keep": true, "note": "Low value. OWE-17 is sqrt2-homogeneity, only an analogy; cite DER-76/DER-83 for unit non-selection; record source 19L57G1@217130a."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper assigned DUPLICATE on analogy (DER-02, DER-15, DER-70, sharp_chain witness, a parked registration row) where Omega states a different or weaker thing; 6 verdicts downgraded to REFERENCE.",
+  "Slice 3 dag_attach DER-82 is the TwoMoves conditional closure node, unrelated to authorization/correctness; the ProposalAdmissionBridge record is TFQ-0626.",
+  "Mapper overclaim item on AI-19 is not a source overclaim: CLAIMS.md AI-19 explicitly scopes REFUTED to the 'exactly N' reading and keeps AI-19o OPEN.",
+  "Mapper missed Omega atlas copies of nodup_subset_length (Paper001.lean) and allPairs/allPairs_length (genesis/lean4/Derivation/Counting.lean)."
+ ]}

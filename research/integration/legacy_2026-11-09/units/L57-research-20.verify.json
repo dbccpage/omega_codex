@@ -1,0 +1,32 @@
+{
+ "unit": "L57-research-20",
+ "checked": 36,
+ "corrections": [
+  {"id": "L57-research-20/sealed-kernel-recon", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/WdpBatch9.lean:RungRegime/RungEvent/stepRung/replayRung/collapsedRung_of_no_insts", "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Basic.lean:Regime/Regime.wf/wfCtx/collapsed/separable/stepE/replayE + Derivation/Inertia.lean:supply_no_op/collapsed_of_no_insts (SecondRun/Kernel.lean byte-identical to legacy second_run kernel)", "evidence": "WdpBatch9 has no wfCtx, separable or Regime.wf; collapsedRung quantifies over all contexts. Verbatim wf kernel exists only in atlas genesis Derivation/Basic.lean."},
+  {"id": "L57-research-20/two-sided-stake", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Omega Stake is a bare Nat->Nat->StakeLabel (no diag), honour via unary Bool separation, demand at i!=j; legacy is Prop Demand i<j over wf-context separable/collapsed. Different carrier."},
+  {"id": "L57-research-20/growth-generates-apart", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Omega growth_generates_apart_of_no_insts fixes pair (0,data), unary Bool carrier, no 'not before' half; legacy Propagate.lean:120 is any held e, Prop Demand, both halves. Omega is weaker."},
+  {"id": "L57-research-20/first-demand-general-open", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_DOC", "evidence": "NF-32d is OPEN for the sealed Prop carrier; Omega IsFirstDemandIndex/first_demand_unique is an abstract spec plus Bool firstDemandIndexOpt, not a closure. Record the partial cover in ledger."},
+  {"id": "L57-research-20/one-inst-moves-two", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Legacy: ONE admitInst on wf 3-datum regime separates two pairs / separates one while collapsing another. Omega rung10 only shows a second instance re-collapsing (0,1) on 2 data."},
+  {"id": "L57-research-20/succession-duration-countermodel", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Legacy CEN-3/4 is an engine-state countermodel (node 86, E-one mu1); Omega rung6/rung7 are different regime-history countermodels. Analogous, not the same statement."},
+  {"id": "L57-research-20/run-census", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega has only a 12-row Bool FORCED column (WdpBatch9 CensusRow) and a source_coverage row; the 288-run census, 35 run-iso classes and CEN-1..13 are not in Omega."},
+  {"id": "L57-research-20/refusal-transitivity-shape", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "DUPLICATE", "evidence": "Shape lemmas collapsed_through/not_separable_through already in atlas/finite_obstruction_calculus/genesis/lean4/SecondRun/Run.lean:288,296 (byte-identical to legacy). 772 count is finite only."},
+  {"id": "L57-research-20/refusal-transitivity-shape", "field": "omega_counterpart", "old": "none", "new": "atlas/finite_obstruction_calculus/genesis/lean4/SecondRun/Run.lean:not_separable_through", "evidence": "diff of legacy second_run/lean/SecondRun/Run.lean vs atlas copy is empty."},
+  {"id": "L57-research-20/refusal-transitivity-shape", "field": "status", "old": "python_checked", "new": "lean_proved (shape) + python_checked (772 count)", "evidence": "RUN-9 ledger: PROVED_THEOREM for the shape (not_separable_through), FINITE_COMPUTATION for the counts."},
+  {"id": "L57-research-20/supplies-preserve", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/WdpBatch10.lean:supply_preserves_demands", "new": "lean4/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op + WdpBatch10.lean:supply_preserves_demands", "evidence": "Replay form already in lean4 WdpBatch9 (replay_supplies_no_op), not only in education SupplyErasure.lean."}
+ ],
+ "slice_notes": [
+  {"title": "Stake demand inertia over full sealed contexts", "keep": true, "note": "lean4 lacks wfCtx/separable/Regime.wf on RungRegime: reconstruct minimally (source atlas Derivation/Basic). Add two-sided-stake def. 'DER-xx' placeholder; atlas Mention.collapsed_fresh_form is prior art."},
+  {"title": "Two-ness floor and step-keep over all histories", "keep": true, "note": "Verified twoness_needs_four (Stage.lean:136) is universal over genesis histories; minimum states task/class/cost. No collision. Needs Prop HoldsTwo over wfCtx, absent in lean4."},
+  {"title": "Separation needs a mentioning instance", "keep": true, "note": "Cite atlas Derivation/Mention.lean:collapsed_append_unmentioning as existing one-step analogue. Drop 'prices OWE-07': structural obstruction, not operational witness acquisition."},
+  {"title": "Growth propagation bounds for two-sided stakes", "keep": true, "note": "Add growth-generates-apart to result_ids (goal names it). Drop refusal-transitivity-shape: already in atlas SecondRun/Run.lean; at most a 2-line reconstruction."},
+  {"title": "Iso transport and exhaustion invariance", "keep": true, "note": "Reconstruct (not copy) sealed Iso from atlas Derivation/IsoCollapse.lean; separable_iso absent from Omega Lean (only named in genesis closeout.txt). Largest slice; may split."},
+  {"title": "Ledger: definitional assemblies, open class count, carrier note", "keep": true, "note": "Also record first-demand-general-open (NF-32d) as partially covered by WdpBatch10 PGW-RUNG3 on the Bool carrier only, and the i<j vs i!=j demand convention."}
+ ],
+ "new_errors_or_overclaims": [
+  "DAG DER-72/DER-73 statements describe 'multi-step transport composition/quotient coherence' and 'windowed obstruction bounds', but WdpBatch10/11.lean actually hold stake/first-demand and two-ness/exhaustion rungs; attaching slices there inherits stale text.",
+  "Omega collapsedRung quantifies over all contexts (no wfCtx); it coincides with sealed collapsed only on wf regimes. collapse-equivalence DUPLICATE holds for the fact, not the same predicate.",
+  "Mapper marked DUPLICATE while its own reasons conceded the legacy statement is stronger or on a different carrier (two-sided-stake, growth-generates-apart, first-demand-general-open); brief forbids this.",
+  "Legacy Demand uses ordered i<j; Omega demandAtPairBool uses i!=j (both orders), so demand counts differ by a factor of two under symmetric stakes.",
+  "Mapper missed atlas genesis SecondRun/Run.lean not_separable_through and Derivation/Mention.lean collapsed_append_unmentioning/collapsed_fresh_form as partial Omega counterparts."
+ ]
+}

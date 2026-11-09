@@ -1,11 +1,11 @@
 {
   "verified": true,
   "source": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
-  "source_sha256": "a23a11d7b686c96fdf07355bff197aa4ac59c2c35dac377799b38ee4617c79d9",
+  "source_sha256": "55d46243ad8fd7ce9e920469663965853c6aa02fa4426dea26249ba949ac03b2",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 13,
+  "theorems_checked": 81,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -45,6 +45,221 @@
     ],
     "connected_cumulant_steiner_onset_factor": [
       "propext"
+    ],
+    "second_order_commutator_factor_two_site_eq_remainder": [],
+    "leibniz_correlation_second_deriv_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hamiltonian_taylor_remainder_norm_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hamiltonian_model_discharges_remainder_envelope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hamiltonian_trace_defect_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hamiltonian_trace_defect_positive_window": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_zero": [],
+    "norm1_neg": [],
+    "norm1_subadditive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_smul": [
+      "propext"
+    ],
+    "add_neg_cancel_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_reverse_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concrete_commutators_non_zero": [],
+    "concrete_hamiltonian_defect_certified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intSmul_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_intSmul": [
+      "propext"
+    ],
+    "trace_intSmul": [
+      "propext"
+    ],
+    "natAbs_trace_le_norm1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_neg_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_4x4_zero": [],
+    "norm1_4x4_neg": [],
+    "norm1_4x4_subadditive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_4x4_smul": [
+      "propext"
+    ],
+    "add_neg_4x4_cancel_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_4x4_reverse_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_kron": [
+      "propext"
+    ],
+    "trace_partialTraceA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_partialTraceB": [],
+    "norm1_partialTraceA_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_partialTraceB_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "partialTraceB_kron": [
+      "propext"
+    ],
+    "partialTraceA_kron": [
+      "propext"
+    ],
+    "partialTrace_kron_unit_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "correlationDefectOp_kron_unit_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kron_cross_velocity_norm_bound": [
+      "propext"
+    ],
+    "kron_marginal_second_deriv_norm_bounds": [
+      "propext"
+    ],
+    "concrete_4x4_kronecker_partial_trace_witness": [],
+    "concrete_4x4_hamiltonian_defect_certified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intSmul_4x4_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intSmul_4x4_zero": [
+      "propext"
+    ],
+    "norm1_4x4_intSmul": [
+      "propext"
+    ],
+    "trace_4x4_intSmul": [
+      "propext"
+    ],
+    "natAbs_trace_4x4_le_norm1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nSiteEnvTraceProd_unit_trace": [],
+    "nSitePartialTraceExceptPair_unit_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nSiteCorrelationDefect_unit_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_8x8_zero": [],
+    "norm1_8x8_neg": [],
+    "norm1_8x8_subadditive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_8x8_smul": [
+      "propext"
+    ],
+    "add_neg_8x8_cancel_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_8x8_reverse_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm1_kron1_2": [
+      "propext"
+    ],
+    "norm1_kron3": [
+      "propext"
+    ],
+    "norm1_partialTraceExceptPair_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "partialTraceOut2_kron1_2": [
+      "propext"
+    ],
+    "partialTraceOut1_kron1_2": [
+      "propext"
+    ],
+    "partialTraceOut0_kron1_2": [
+      "propext"
+    ],
+    "partialTraceExceptPair_kron3_unit_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bool_or_disjoint_indicator": [],
+    "single_edge_degree_partition": [],
+    "edge_degree_add_two_self_eq_vertex_degree_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "edge_degree_eq_vertex_degree_sum_sub_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graph_degree_factor_eq_two_mul_deg_sub_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_edge_non_self_commutator_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_edge_adjacent_commutator_degree_factor_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concrete_8x8_multi_edge_partial_trace_and_degree_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concrete_8x8_multi_edge_defect_certified": [
+      "propext",
+      "Quot.sound"
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."

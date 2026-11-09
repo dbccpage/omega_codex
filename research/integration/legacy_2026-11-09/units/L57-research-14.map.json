@@ -1,0 +1,707 @@
+{
+ "unit": "L57-research-14",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Seven legacy research trees: observer_visibility (core-only Lean passivity J<=I, All-Green iff joint kernel, three-patch countermodel with unbounded All-Green mass, decision script); oriented_boundary (stipulated Bool swap/Aut tautology plus withdrawn blind-run claims); P200/P201/P203/P204 operational toy records (rfl field independence called non-signaling, hard-coded clocks, Nat marginalization); P208a path interference (I2 witnesses, I3=0 on Gaussian integers, Python-only general I_k).",
+ "results": [
+  {
+   "id": "L57-research-14/ov-passivity-j-le-i",
+   "statement": "For an observer given as a list of optional contractive watchers (unwatched slots add only to I), J <= I; I = 0 forces every listed observer's J = 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:passivity_term,j_le_i,j_le_i_unwatched,jobs_zero_of_i_zero,i_zero_forces_every_j_zero",
+   "admissions": [
+    "Nat-valued gauge nu (no reals)",
+    "contraction bound supplied as LinCon field",
+    "AbGroup structure supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.tally_le_rawNorm,localGreen_of_globalGreen; lean4/WitnessedDifference/Obstruction.lean:observer_passivity_of_infimum"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Atlas copy is Mathlib-only (real seminorms); Omega core lean4 has no list-based All-Green passivity. Core-only Nat gauge version is reconstructible."
+  },
+  {
+   "id": "L57-research-14/ov-allgreen-iff-joint-kernel",
+   "statement": "All-Green (every listed watcher reads 0 on every edge coboundary) iff each coboundary lies in the joint watcher kernel K_e.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:allGreen_iff_in_joint_ker,allGreen_of_in_joint_ker,in_joint_ker_of_allGreen",
+   "admissions": [
+    "watchers as list of optional LinCon",
+    "zero of target supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.allGreen_iff_kernel"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same statement as atlas H4 but core-only; belongs in the same core module as the passivity slice."
+  },
+  {
+   "id": "L57-research-14/ov-three-patch-witness",
+   "statement": "Three-patch Cech nerve (6 edges, identity restrictions, first-coordinate watcher, section (0,1) on overlaps): All-Green, full coverage, coboundary mass I = 6.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:patch3_mass,patch3_allGreen,patch3_full_coverage,no_recovery_modulus",
+   "admissions": [
+    "carrier Int x Int",
+    "l1 gauge |x|+|y|",
+    "chosen edge list over Nat objects 0..5",
+    "first-coordinate readout"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.ThreePatch.three_patch_witness"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decidable core-only witness (by decide) of atlas H5; small and useful for the core module."
+  },
+  {
+   "id": "L57-research-14/ov-no-recovery-modulus-unbounded",
+   "statement": "Scaled section (0,lam) has mass 6*|lam| and stays All-Green for every Int lam; so for every B some All-Green section has I > B: no f : Nat -> Nat gives I <= f(max J).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:patch3_s_scale,patch3_scale_mass,patch3_scale_allGreen,no_recovery_modulus_unbounded",
+   "admissions": [
+    "same carrier/readout as three-patch witness",
+    "max J fixed to 0 by the family, not computed as a max"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.ThreePatch.rawNorm_scaled,no_recovery_modulus"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Core-only version of atlas H6; stronger than the f 0 = 0 form. Headline result of the core slice."
+  },
+  {
+   "id": "L57-research-14/ov-trivial-kernel-sound",
+   "statement": "A watcher with trivial kernel plus All-Green for it forces coboundary mass 0; instantiated on the identity watcher.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:trivial_ker_allGreen_implies_sound,id_allGreen_implies_I_zero,idCon_ker_trivial,Iof_zero_iff,trivial_kers_imply_sound",
+   "admissions": [
+    "faithful nu (nu x = 0 -> x = 0) proved for the Int x Int gauge"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.rawNorm_eq_zero_of_allGreen"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Core-only form of atlas H7 sufficiency; fold into the same module."
+  },
+  {
+   "id": "L57-research-14/ov-sound-iff-imD-cap-K",
+   "statement": "On Int x Int with identity restrictions and first-coordinate watcher, soundness iff im(D) meets prod K_e only at 0; allGreenS_iff_inK is Iff.rfl, so this is nu-faithfulness.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:sound_iff_imD_cap_K,allGreenS_iff_inK,Iof_zero_iff",
+   "admissions": [
+    "definitional: All-Green defined as kernel membership",
+    "faithful nu"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.Coupled.allGreen_forces_zero"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Content is definitional (Iff.rfl + faithfulness); atlas H8 coupled carrier is the substantive necessity settlement."
+  },
+  {
+   "id": "L57-research-14/ov-self-loop-sound-nontrivial-kernel",
+   "statement": "Self-loop family [(0,0)] is sound (coboundary identically 0) while the first-coordinate kernel contains (0,1) != 0: soundness does not require K_e = {0} edgewise.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:cob_self_loop,loop_sound,coord_ker_nontrivial",
+   "admissions": [
+    "degenerate self-loop edge"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.Coupled.full_coverage,joint_kernel_nontrivial,allGreen_forces_zero"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Degenerate (zero-coboundary) exhibit of the point the atlas coupled two-edge carrier makes non-degenerately."
+  },
+  {
+   "id": "L57-research-14/ov-decide-vs-brute",
+   "statement": "Q-nullspace decision of W o D returns OV3 unsound; its RREF-generator witness matches the box [-1,1]^12 minimum (support 1, mass 2); agrees with brute on 20 seeded diagrams (seed 20260830).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/observer_visibility/decide.py; receipts/decide.json:patch3_decision,patch3_generator_matches_box_min,seeded_agree",
+   "admissions": [
+    "box [-1,1]^12 search range",
+    "seed 20260830",
+    "two-object random diagrams"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "No Omega checker decides im(D) cap K = {0}; a small exact-rational decision script is portable, with its box/seed scope stated."
+  },
+  {
+   "id": "L57-research-14/ov-chord-square-zn-pricing",
+   "statement": "On the chord square (4 objects, 5 edges, 2 faces) over Z_N, N in {2,3,4}, the whole C^1 = Z_N^5 satisfies Phi = 0 iff both face fluxes vanish; real infimum OPEN.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/observer_visibility/pricing.py; receipts/pricing.json",
+   "admissions": [
+    "finite fibre Z_N",
+    "N in {2,3,4} only",
+    "l1 over residues"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean (DER-51 ker kappa = im d0); lean4/LocalGlobalObstruction.lean (DER-30 triangle exactness)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of ker(kappa)=im(d0) on a filled 2-complex, already covered by DER-30/DER-51."
+  },
+  {
+   "id": "L57-research-14/ov-cob-along-path",
+   "statement": "Chord coboundary equals sum of the two path coboundaries (cob_along_path); a zero coboundary list has mass 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:cob_along_path,phi_zero_of_zero_coboundary,int_path",
+   "admissions": [
+    "Int x Int carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
+   },
+   "verdict": "SKIP",
+   "reason": "Telescoping identity; Omega already has d1 o d0 = 0 on simplices."
+  },
+  {
+   "id": "L57-research-14/ov-gap-split",
+   "statement": "I - maxJ = (I - observed) + (observed - maxJ) when maxJ <= observed <= I; split-observer fixture makes fragment the whole gap (1).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:nat_gap,gap_splits,obs_le_mass,disjoint_fragment",
+   "admissions": [
+    "Nat truncated subtraction",
+    "maxJ supplied, not computed"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/projection_obstruction_claim_ledger.md:H2 (Python only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Atlas H2 split is Python-only; nat_gap is arithmetic but disjoint_fragment fixture is a cheap add to the core module."
+  },
+  {
+   "id": "L57-research-14/ov-dual-lower-bound",
+   "statement": "A dual vector y with |y_e| <= 1 on the second coordinate satisfies |sum y_e d_e.2| <= I; y_e = -1 pairs to 6 on the OV3 section.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/observer_visibility/lean/ObserverVisibility.lean:dual_one,dual_pair_le_mass",
+   "admissions": [
+    "Int coefficients",
+    "pairing only on second coordinate"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/WeakDuality.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Weak l1/l-inf duality already in Omega DualWitness; only the OV3 pairing instance is new."
+  },
+  {
+   "id": "L57-research-14/ov-provenance-manifest",
+   "statement": "12 sealed modules are the import closure of Derivation.PresentationNaturality, pinned at snapshot df7a113; clean build writes nothing outside the write root.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/observer_visibility/verify_pins.py,verify_lean.py,SOURCE_MANIFEST.json",
+   "admissions": [
+    "git snapshot df7a1136"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Repo-hygiene receipts for the legacy tree; not mathematics."
+  },
+  {
+   "id": "L57-research-14/ob-b-is-empty",
+   "statement": "On Judgment := Bool x Bool, swapInAut js = true iff no d in js has d.1 != d.2; swapInAut js = false forces some distinguishing d (not_in_aut_needs_witness).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/oriented_boundary/lean/OrientedBoundary/Basic.lean:swap_iff,b_is_empty,not_in_aut_needs_witness",
+   "admissions": [
+    "distinguishes and swapPreserves stipulated as exact Boolean opposites",
+    "judgment read only on one pair"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RelationalRetention.lean:swapping_symmetry_forbids_asymmetric_pair"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tautology of the stipulated model (ledger itself says so); Omega has the general swap-invariance-forbids-asymmetry theorem."
+  },
+  {
+   "id": "L57-research-14/ob-one-witness",
+   "statement": "Unoriented [(false,false)] keeps swap in Aut; adding (true,false) removes it, with exactly one distinguishing judgment (filter length 1).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/oriented_boundary/lean/OrientedBoundary/Basic.lean:s2u_swap_is_automorphism,s2o_swap_is_not_automorphism,s2o_breaks_at_one_witness",
+   "admissions": [
+    "chosen judgment lists",
+    "count of witnesses, not a cost measure over a comparison class"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MirrorNonIdentification.lean (DER-04); lean4/PrimitiveDifference.lean (DER-01)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Decide-level fixture; 'orientation costs exactly one capability' lacks task, comparison class and cost measure."
+  },
+  {
+   "id": "L57-research-14/ob-exhaustive-16",
+   "statement": "Over all 16 subsets of the four Bool x Bool judgments, swap in Aut iff no asymmetric admitted judgment.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/oriented_boundary/oriented_boundary.py; test_oriented_boundary.py",
+   "admissions": [
+    "four-judgment universe"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Exhaustive replay of a tautology already decided by b_is_empty."
+  },
+  {
+   "id": "L57-research-14/ob-kind-not-container",
+   "statement": "Analytic: an order is a symmetry-breaking admitted relation (mechanism A), not a container; boundary exists before contents, order only with them; orientation is not succession/time.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/oriented_boundary/CLOSURE.md:\u00a72-4; CLAIM_LEDGER.md:OB-KIND,OB-NOT-TIME,OB-DEFERRED",
+   "admissions": [
+    "seed's existence-condition reading",
+    "author-in-session analysis"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-03"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Interpretive prose; at most a cited note under OWE-03 symmetry admission. No formal content."
+  },
+  {
+   "id": "L57-research-14/ob-blind-run-audit",
+   "statement": "Audit: TIME_PROMPT_v2 cited as independent confirmation, withdrawn (prompt disclosed the premise); blind synthesis unauthenticated, shared environment, distinct counters; SF-OPEN-A open.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/oriented_boundary/BLIND_RECONCILIATION.md; BLIND_RUN_REPORT_20260916.md; CLAIM_LEDGER.md:OB-SF-OPEN-A",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Useful provenance lesson for Omega's claim hygiene; no result to integrate."
+  },
+  {
+   "id": "L57-research-14/p200-footprint-commutation",
+   "statement": "On a 6-field Nat record (l1,l2,m,r1,r2,dist), readout2 commutes with stepL1/stepM, readout1 with stepL2/stepM, and with replayed L1 lists; all by rfl.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p200_operational_protocols/lean/Commutation.lean:readout_step_commutation,readout1_stepL2_commutation,readout2_stepM_commutation,readout1_stepM_commutation,readout_replayL1_commutation",
+   "admissions": [
+    "record carrier with Nat fields",
+    "disjointness is by field choice, no footprint predicate"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
+   },
+   "verdict": "SKIP",
+   "reason": "Structure-eta rfl facts; Omega already states commutation of independent steps generically."
+  },
+  {
+   "id": "L57-research-14/p200-disturbing-readout",
+   "statement": "A readout that zeroes l1 and increments dist fails to commute with l1 := l1+10 (witness at l1 = 5, differing in r1).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/p200_operational_protocols/lean/Commutation.lean:disturbing_readout_fails_commute",
+   "admissions": [
+    "chosen step and readout",
+    "dist counter is not used in the proof"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Single decide witness; 'disturbance pricing' is a counter field never constrained."
+  },
+  {
+   "id": "L57-research-14/p200-duplicate-observer-swap",
+   "statement": "Locus swap is involutive; readout2 o swap = swap o readout1; on l1 = l2 both observers record equal marks; asymmetric preparation diverges under an injective probe.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p200_operational_protocols/lean/Observers.lean:swap_involutive,readout1_swap,readout2_swap,inter_observer_agreement,inter_observer_coincidence,asymmetric_observation_divergence",
+   "admissions": [
+    "swap chosen on record fields",
+    "probe arbitrary Nat -> Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MirrorNonIdentification.lean (DER-04)"
+   },
+   "verdict": "SKIP",
+   "reason": "rfl-level; DER-04 already covers swap-equivariant observation on S2Bool."
+  },
+  {
+   "id": "L57-research-14/p200-spacelike-non-signaling",
+   "statement": "Observer 2's record r2 after readout2 is unchanged by any interveneL1 f (and sequences); relay l1 -> m -> l2 makes r2 depend on l1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p200_operational_protocols/lean/NonSignaling.lean:spacelike_non_signaling,spacelike_marginal_invariance,spacelike_sequence_non_signaling,causal_signaling_divergence",
+   "admissions": [
+    "no distributions in Lean; 'marginal' is a field projection"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CountingFailure.lean:marginal_first,marginal_second"
+   },
+   "verdict": "SKIP",
+   "reason": "Field-independence by rfl; 'spacelike' and TVD claims are Python/prose naming only."
+  },
+  {
+   "id": "L57-research-14/p201-dimensionless-ratio",
+   "statement": "For Nat-fraction quantities rescaled by the same (sn,sd), the cross-product ratio is preserved (a commutative-semiring identity via ac_rfl).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p201_relational_spacetime/lean/RelationalSpacetime.lean:rescale_unit,dimensionless_ratio_invariant,cross_dimension_disjoint",
+   "admissions": [
+    "Nat numerators/denominators",
+    "Dimension as a 4-constructor inductive"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "ac_rfl identity; 'cross-dimensional refusal' is only length != duration."
+  },
+  {
+   "id": "L57-research-14/p201-future-equiv-congruence",
+   "statement": "FutureEquiv (equal readouts for all k-step iterates) is an equivalence and a step congruence on a fixed 4-register step.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p201_relational_spacetime/lean/RelationalSpacetime.lean:FutureEquiv,future_equiv_refl,future_equiv_symm,future_equiv_trans,future_equiv_step_congruence",
+   "admissions": [
+    "one fixed deterministic step",
+    "readout = (regA, regB)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:rInfinity_coarsest_congruence"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the general coarsest-congruence result over arbitrary finite systems."
+  },
+  {
+   "id": "L57-research-14/p201-clock-ratio",
+   "statement": "After k steps, clock_fast advances 2k and clock_slow k, so the advance ratio is exactly 2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p201_relational_spacetime/lean/RelationalSpacetime.lean:step_k_fast,step_k_slow,relational_clock_ratio",
+   "admissions": [
+    "step hard-codes +2 and +1"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-02"
+   },
+   "verdict": "SKIP",
+   "reason": "Ratio is put into the step by hand; not a derived relational clock. IMG-02 stays IMAGINED."
+  },
+  {
+   "id": "L57-research-14/p203-tensor-assoc",
+   "statement": "Product associator (a,b),c <-> a,(b,c) is an isomorphism preserving the three projections; Carrier3State round-trips.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p203_composite_systems/lean/CompositeSystems.lean:tensor_assoc,tensor_assoc_left_inv,tensor_assoc_right_inv,assoc_preserves_projA,assoc_carrier_commute",
+   "admissions": [
+    "Lean product types",
+    "Iso structure supplied locally"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean (DER-60)"
+   },
+   "verdict": "SKIP",
+   "reason": "Cartesian-product associativity, rfl; not a tensor product in any amplitude sense."
+  },
+  {
+   "id": "L57-research-14/p203-bipartite-non-signaling",
+   "statement": "Any f on (a1,a2) leaves any observable of (b1,b2) unchanged; leaky intervention or relay A->B changes it (decide witnesses).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p203_composite_systems/lean/CompositeSystems.lean:non_signaling_bipartite,non_signaling_sequenceA,leaky_footprint_divergence,mediated_signaling_divergence",
+   "admissions": [
+    "record fields as the cut",
+    "no distributions in Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Same rfl field-independence as P200; TVD = 0 is Python-only."
+  },
+  {
+   "id": "L57-research-14/p203-prespatial-graph",
+   "statement": "Claimed: interaction graph and distance derived from footprints; Lean only proves hasMediatingBridge b = b for b in {false,true}.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/p203_composite_systems/lean/CompositeSystems.lean:hasMediatingBridge,disconnected_cut_no_bridge,connected_cut_with_bridge",
+   "admissions": [
+    "Bool identity function"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Lean content is vacuous; graph/distance exist only in composite_systems.py."
+  },
+  {
+   "id": "L57-research-14/p204-valuation-bilinearity",
+   "statement": "Nat-valued 2-outcome effect pairing is bilinear in state and effect; unit effect returns p0+p1; Nat-coefficient decomposition into delta0,delta1 is unique.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p204_operational_valuations/lean/OperationalValuations.lean:eval2_unit_effect,eval2_linearity_state,eval2_linearity_effect,eval2_joint_bilinearity,classical_simplex_unique_decomposition",
+   "admissions": [
+    "Nat weights, not rationals",
+    "two outcomes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Nat arithmetic; uniqueness proof is coordinate reading."
+  },
+  {
+   "id": "L57-research-14/p204-square-nonunique",
+   "statement": "Center (1/4,1/4,1/4,1/4) equals 1/2 v1 + 1/2 v3 and 1/2 v2 + 1/2 v4 (componentwise QVal eqv), and the two weight vectors differ.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/p204_operational_valuations/lean/OperationalValuations.lean:sq_decomp1_p0_eqv..sq_decomp2_p3_eqv,sq_weights_distinct",
+   "admissions": [
+    "v1..v4 chosen inside the 4-outcome classical simplex",
+    "extremality in conv{v1..v4} not proved",
+    "unnormalized QVal"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct arithmetic, but the 'square' sits inside a classical simplex, so it does not separate non-classical state spaces."
+  },
+  {
+   "id": "L57-research-14/p204-operational-non-signaling",
+   "statement": "For a 2x2 Nat joint table and Nat coefficients with a_i+b_i=1, summing the A-split weighted pairings equals eval2 eB (marginalB s); symmetric version for A.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p204_operational_valuations/lean/OperationalValuations.lean:non_signaling_term,operational_non_signaling_bipartite,operational_non_signaling_symmetric",
+   "admissions": [
+    "Nat coefficients force a_i,b_i in {0,1}",
+    "2x2 table",
+    "unnormalized counts"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CountingFailure.lean:marginal_first,marginal_second"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct marginalization identity, but over Nat it covers only sharp 0/1 partitions, not general effects."
+  },
+  {
+   "id": "L57-research-14/p208a-I2-witnesses",
+   "statement": "On Gaussian integers with P(a)=|a|^2: I2(1,1)=2, I2(1,i)=0, I2(1,-1)=-2, I2(5,3+4i)=30 (scaled 6/5); I2 = 2 Re(a conj b).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208a_path_interference/lean/PathInterference.lean:P_mul_star_eq,I2_eq_cross,I2_constructive_nonzero,I2_orthogonal_delay,I2_destructive_shift,I2_pythagorean_shift",
+   "admissions": [
+    "Int x Int Gaussian integers",
+    "rational 3/5+4/5 i replaced by scaled 5, 3+4i"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I2_cross"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves I2 = B a b + B b a for any biadditive pairing; the numeric instances add nothing."
+  },
+  {
+   "id": "L57-research-14/p208a-I3-zero",
+   "statement": "Sorkin I3(a,b,c) = 0 for all Gaussian integers under P(a)=|a|^2; gauss_quadratic_valuation instance of a QuadraticValuation structure.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208a_path_interference/lean/PathInterference.lean:sorkin_I3_identically_zero,QuadraticValuation,I3_val,gauss_quadratic_valuation_I3_zero",
+   "admissions": [
+    "GaussInt only",
+    "P_two/P_three supplied as structure fields; no abstract I3_val theorem"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I3_biadditive"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's biadditive-pairing theorem is strictly more general."
+  },
+  {
+   "id": "L57-research-14/p208a-Ik-zero-general",
+   "statement": "For k >= 3 paths, I_k(sigma) = sum over tau subset sigma of (-1)^{|sigma|-|tau|} P(tau) vanishes when P is quadratic in path indicators (degree-2 finite difference).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "research/p208a_path_interference/tests/test_interference.py:test_higher_order_path_interference_discrete_difference,test_bilinear_structure_algebraic_proof",
+   "admissions": [
+    "checked only for k in 3..6",
+    "rational Pythagorean and cyclotomic samples"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Interference.lean (docstring: 'there is no general-k statement')"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega states only k=2,3; a general-k vanishing for biadditive pairings over lists closes an explicit gap in TFQ-0620."
+  },
+  {
+   "id": "L57-research-14/p208a-cyclotomic-sweep",
+   "statement": "I3 = 0 checked exactly in Q[x]/(Phi_n) for n in {3,4,6,8,12} and on 460 Pythagorean configurations.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/p208a_path_interference/path_interference.py; evidence/receipt.json",
+   "admissions": [
+    "finite n list",
+    "sample sweep"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I3_biadditive"
+   },
+   "verdict": "SKIP",
+   "reason": "Subsumed by the general biadditive theorem; sampling adds no evidence."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Core-only observer visibility: passivity, kernel cover, unbounded All-Green gap",
+   "goal": "Reconstruct in core Lean: J<=I, All-Green iff joint kernel, three-patch witness I=6, scaled family I=6|lam| defeating every recovery modulus, trivial-kernel sufficiency, gap split.",
+   "result_ids": [
+    "L57-research-14/ov-passivity-j-le-i",
+    "L57-research-14/ov-allgreen-iff-joint-kernel",
+    "L57-research-14/ov-three-patch-witness",
+    "L57-research-14/ov-no-recovery-modulus-unbounded",
+    "L57-research-14/ov-trivial-kernel-sound",
+    "L57-research-14/ov-gap-split"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObserverVisibility.lean",
+    "docs/wdp_observer_visibility_verification.json",
+    "new DER node in dag/derivation_dag.json"
+   ],
+   "dag_attach": [
+    "DER-43",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Core"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Omega's only All-Green mechanization is Mathlib-only in the atlas; a core-only, decide-checkable version moves the local-green/global-red result into the kernel-checked DAG. Record source rev 217130a."
+  },
+  {
+   "title": "General-k Sorkin vanishing for biadditive pairings",
+   "goal": "Prove I_k = 0 for every k >= 3 over a list of amplitudes for any biadditive B (finite inclusion-exclusion over sublists), extending Interference.lean beyond k = 3.",
+   "result_ids": [
+    "L57-research-14/p208a-Ik-zero-general"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/Interference.lean (or InterferenceGeneral.lean)",
+    "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md"
+   ],
+   "dag_attach": [
+    "IMG-04"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Interference",
+    "WitnessedDifference.Core"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Omega's Interference docstring names the missing general-k statement; legacy has only Python for k<=6. Bounded, self-contained theorem."
+  },
+  {
+   "title": "Exact soundness decider for im(D) cap prod K_e",
+   "goal": "Port decide.py as an exact-rational check: given diagram, restrictions and watchers, return SOUND or a min-support witness; replay OV3, self-loop and 20 seeded diagrams vs brute.",
+   "result_ids": [
+    "L57-research-14/ov-decide-vs-brute"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "atlas/projection_obstruction/checks/observer_visibility_decide.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Gives the core module a computable companion; state box [-1,1]^12 and seed scope, and that min-over-RREF is not a global minimum in general."
+  },
+  {
+   "title": "Ledger note: oriented-boundary blind-run provenance and P200-P204 non-signaling overclaims",
+   "goal": "Record in a doc ledger that OB results are model tautologies, the TIME_PROMPT_v2 confirmation was withdrawn, and P200/P203/P204 'non-signaling' is field independence or Nat 0/1 marginalization.",
+   "result_ids": [
+    "L57-research-14/ob-blind-run-audit",
+    "L57-research-14/ob-kind-not-container",
+    "L57-research-14/p203-prespatial-graph",
+    "L57-research-14/p204-square-nonunique",
+    "L57-research-14/p204-operational-non-signaling"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/recovered_sources/external_sources/19L57G1/RECONCILIATION_research_14.md"
+   ],
+   "dag_attach": [
+    "OWE-03",
+    "IMG-05"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops later passes from re-importing these as results; keeps operational specification separate from structural obstruction."
+  }
+ ],
+ "errors_or_overclaims": [
+  "oriented_boundary: OB-ONE-CAPABILITY 'orientation costs exactly one capability' names no task, comparison class or cost measure; the ledger itself concedes the general toll claim is withdrawn.",
+  "oriented_boundary: b_is_empty is true by stipulation (distinguishes and swapPreserves defined as Boolean opposites); CLOSURE.md's 'discharge' of SF-OPEN-A is withdrawn by the control.",
+  "oriented_boundary: TIME_PROMPT_v2.md run was cited as independent confirmation though the prompt disclosed the premise; withdrawn 2026-09-16, yet CLOSURE.md body keeps the old wording.",
+  "p200/p203: 'spacelike non-signaling' and 'TVD = 0.0 over any distribution' are claimed as Lean results, but Lean has no distributions; theorems are rfl record-field independence.",
+  "p200: 'disturbance is explicitly priced/recorded' \u2014 dist is an unconstrained counter; disturbing_readout_fails_commute is one decide witness that never uses dist.",
+  "p201: 'cross-dimensional operations return an explicit refusal' \u2014 Lean proves only Dimension.length != Dimension.duration; no refusing operation exists.",
+  "p201: relational_clock_ratio's exact ratio 2 is hard-coded in step (+2/+1), so 'independent of host scheduling' is not derived; covariance Q(x; lam U) = lam^-1 Q is not stated as a theorem.",
+  "p203: CL-P203-02 says interaction graphs and distances are derived from footprints in Lean; Lean has only hasMediatingBridge b = b.",
+  "p203: 'associative tensor composition' is the Cartesian product associator, not a tensor product of state spaces.",
+  "p204: square state space v1..v4 lies inside the classical 4-outcome simplex; non-unique decomposition there does not separate general convex theories from simplices.",
+  "p204: non-signaling theorem uses Nat coefficients with a_i + b_i = 1, so it covers only sharp 0/1 partitions, not 'any operational partition of unity'; claimed rational effects are not used.",
+  "p208a: Claim 2 says I3 = 0 is proved for any commutative ring with involution; Lean proves it only for GaussInt (the QuadraticValuation instance has P_two/P_three supplied, no abstract theorem).",
+  "p208a: Claim 3 (I_k = 0 for all k >= 3) is Python-only for k <= 6; ledger lists no Lean evidence for it but the summary asserts it as established.",
+  "observer_visibility: sound_iff_imD_cap_K is definitional (allGreenS_iff_inK is Iff.rfl); STATUS's first results paragraph cited withdrawn theorem names (sound_iff_intersection_trivial etc.).",
+  "observer_visibility: loop_sound exhibits 'sound with nontrivial kernel' only on a self-loop whose coboundary is always 0; the non-degenerate settlement is the atlas H8 coupled carrier."
+ ]
+}

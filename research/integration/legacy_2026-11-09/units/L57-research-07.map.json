@@ -1,0 +1,634 @@
+{
+ "unit": "L57-research-07",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Five 19L57G1 research trees: fresh_characters (Mobius-type divisor balance with general uniqueness, Q/Z reduced representatives, Z/n character count, cyclotomic fresh-part carrier, bounded identities total=balance, certificate refusal [2,-1,-1]); full_accounting (repo history census); g001 (toy 'TOE adequacy' predicates, simulation-morphism category); g010 (straight-line branching obstruction, trivial memory/pigeonhole lemmas); g011 (Nat-clone arithmetic, fresh tree addresses, fuel runs).",
+ "results": [
+  {
+   "id": "L57-research-07/fc-balance-divisor-sum",
+   "statement": "Fueled balance b(1)=1 with b(n)=-sum of b over proper divisors; for every n>=2 the divisor sum of b vanishes (balance_divisor_sum); b is the Mobius function.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/Balance.lean:balance_divisor_sum,balance_one,balance_eq_fuel,balanceFuel_stable",
+   "admissions": [
+    "verbatim from natural_sections/LayerBalance.lean pinned blob",
+    "explicit fuel",
+    "axioms propext, Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no divisor-recursion balance; general core-Lean proof, small and self-contained."
+  },
+  {
+   "id": "L57-research-07/fc-balance-unique",
+   "statement": "Any g:Nat->Int with g 1 = 1 and vanishing divisor sums at every n>=2 equals balance on n>=1 (balance_unique): divisor-sum characterisation of the balance.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/Balance.lean:balance_unique",
+   "admissions": [
+    "divisor list via divisorsBelow filter",
+    "strong induction with bound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Uniqueness is the lever for any later general identity; no Omega counterpart."
+  },
+  {
+   "id": "L57-research-07/fc-fresh-rep",
+   "statement": "Q/Z receiver as Nat x Nat pairs mod cross-multiplication: layers inject (layer_inj), every element has a fresh (gcd=1) representative (fresh_rep_exists), unique (fresh_rep_unique).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/Balance.lean:layer_inj,fresh_not_below,reduce_below,fresh_rep_exists,fresh_rep_unique",
+   "admissions": [
+    "Receiver.lean verbatim from natural_sections/PhaseReceiver.lean",
+    "Raw = Nat x Nat with den k = k+1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean (comment only: Q/Z arithmetic owned elsewhere; no reduced-form theorem)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega names Q/Z phases but proves no reduced-representative existence/uniqueness; needed by fresh totals."
+  },
+  {
+   "id": "L57-research-07/fc-balance-instances",
+   "statement": "Kernel-decided: balance and freshCount at n=1..12, divisor-sum partition and inversion instances, and running-balance checkpoints.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/Balance.lean:balance_values,freshCount_values,partition_instances,inversion_instances,runningBalance_checkpoints",
+   "admissions": [
+    "decide on bounded ranges"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cheap decided regressions to ship alongside the general balance theorems."
+  },
+  {
+   "id": "L57-research-07/fc-characters-are-steps",
+   "statement": "Layer n>0: exponent a c = a*c mod n is a character for each step a<n, distinct steps give distinct words, every character agrees with exactly one step; so exactly n characters (characters_are_steps).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/Characters.lean:characters_are_steps,exponent_is_character,exponent_step_injective,character_determined_by_unit",
+   "admissions": [
+    "IsCharacter stated carrier-free on exponent words in Z/n",
+    "Steps.repAdd pinned step action"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Character group of Z/n counted constructively; Omega has character quotients (ProtectedCharacterQuotient) but not this count."
+  },
+  {
+   "id": "L57-research-07/fc-fresh-total-laws",
+   "statement": "freshExp n a (exponents over fresh members): length = freshCount, step 0 gives zeros, restricts along divisor arrows (exponent_embed), well-defined on receiver (freshExp_wf).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/Characters.lean:freshExp_length,freshExp_zero,exponent_embed,freshExp_wf",
+   "admissions": [
+    "freshExp_wf reduces to k=k' via fresh_rep_unique (near-trivial)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small structural laws needed before any fresh-total identity; port with characters slice."
+  },
+  {
+   "id": "L57-research-07/fc-additive-obstruction",
+   "statement": "In an additive carrier with absorbing zero the step-zero fresh total is zero, so it differs from freshCount whenever freshCount>0 (additive_trivial_total_ne_freshCount): menu member V1 fails.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/Characters.lean:additive_step_zero_total,additive_trivial_total_ne_freshCount",
+   "admissions": [
+    "carrier V1 = Int under +, chosen menu"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Tiny carrier-choice obstruction; keeps readout choice explicit per Omega rules."
+  },
+  {
+   "id": "L57-research-07/fc-fresh-part-poly",
+   "statement": "freshPart n = (x^n - 1) divided by fresh parts of proper divisors via monic integer division (cyclotomic polynomial); defined in core Lean with List Int polynomials and fuel.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/FreshPart.lean:freshPart,layerDiff,pdivmod,freshPoly,reduceMod",
+   "admissions": [
+    "little-endian List Int polynomials",
+    "fuel-bounded monic division",
+    "exactness only checked (FC-26 METATHEORY)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Definitions needed for the decided total identities; no polynomial carrier in Omega lean4."
+  },
+  {
+   "id": "L57-research-07/fc-total-identity-bounded",
+   "statement": "Under the fresh-part quotient, fresh totals are constants and the unit-step total equals balance, step-0 total equals freshCount, for n=1..20 (total_unit_step_is_balance_to_20 etc.).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/FreshPart.lean:total_is_constant_to_20,total_unit_step_is_balance_to_20,total_zero_step_is_freshCount_to_20",
+   "admissions": [
+    "decide +kernel to n=20",
+    "carrier V6 chosen at freeze time"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Bounded instance of sum of primitive n-th roots = mu(n); port as decided theorems, label bound."
+  },
+  {
+   "id": "L57-research-07/fc-divisor-recursion-gcd",
+   "statement": "Divisor sum over d|n of fresh totals is n at step 0 and 0 otherwise (to 16), and totals depend on step only via gcd(step,n) (to 20), kernel-decided.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/fresh_characters/lean/FreshCharacters/FreshPart.lean:divisor_recursion_to_16,total_depends_on_shared_divisor_to_20",
+   "admissions": [
+    "decide +kernel bounded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Bounded instances of Ramanujan-sum orthogonality and gcd dependence; both are classical general theorems."
+  },
+  {
+   "id": "L57-research-07/fc-menu-search-python",
+   "statement": "Of 24 (carrier,step) pairs exactly two give fresh total = balance for n=1..60 (V6 at step 1 and step n-1); direct to 600; Mertens checkpoints to 10^6 reproduced (-1,-3,1,2,-23,-48,212).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/fresh_characters/run_fresh_characters.py;characters.py;fresh_totals.py;receipts/fresh_characters.json:stage_2_total_identity",
+   "admissions": [
+    "declared six-member menu",
+    "bounds 60/600/10^6"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Menu search is a run artefact; the two hits are general theorems (mu(n)=c_n(1)=c_n(n-1)), cite only."
+  },
+  {
+   "id": "L57-research-07/fc-row-certificate-refusal",
+   "statement": "Row families (totals over all steps of layer n, n<=60): 54/150 carry >=2 magnitudes; 29 admit no cancellation certificate, smallest n=3 terms [2,-1,-1]; all refusals at odd n.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/fresh_characters/magnitude_census.py;receipts/fresh_characters.json:stage_4_magnitude_census",
+   "admissions": [
+    "pinned certificate_iff_dominated criterion (sign_slice) reconstructed in Python",
+    "rectangle n<=60"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "First concrete refusal witness of the per-magnitude domination criterion; [2,-1,-1] is a tiny portable check."
+  },
+  {
+   "id": "L57-research-07/fc-criterion-bruteforce",
+   "statement": "Per-magnitude domination criterion agrees with brute-force search for pairing into exact opposites plus single-signed residual on the rectangle and all length-5 lists over {-2..2}.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/fresh_characters/magnitude_census.py:certificate_decision;test_fresh_characters.py:test_the_criterion_matches_a_brute_force_search",
+   "admissions": [
+    "finite enumeration bound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cross-check of a CONDITIONAL_THEOREM; port with the refusal check script."
+  },
+  {
+   "id": "L57-research-07/fc-conjecture-mu",
+   "statement": "FC-17 CONJECTURE: for every n the V6 fresh total at step 1 (and at n-1) equals balance. Support only bounded; stated proved nowhere.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/fresh_characters/CLAIM_LEDGER.md:FC-17;STATUS.md",
+   "admissions": [
+    "none"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Mislabelled: this is the classical theorem sum of primitive n-th roots of unity = mu(n); record as owed general proof, not open."
+  },
+  {
+   "id": "L57-research-07/fc-growth-open",
+   "statement": "Growth of the running balance (Mertens function) is a protected OPEN; no sentence about it past checkpoints.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/fresh_characters/CLAIM_LEDGER.md:FC-29",
+   "admissions": [
+    "none"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Genuinely open (RH-equivalent bounds); cite only, do not import into DAG."
+  },
+  {
+   "id": "L57-research-07/fc-process-audit",
+   "statement": "Run records FW-LEAD breached (session wrote sealed bet), Lean built before prediction freeze 1, four predictions missed and kept unedited.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/fresh_characters/STATUS.md:Declared readings 1-2;Predictions disposed",
+   "admissions": [
+    "self-reported"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Provenance caveat to cite if any result is integrated; not mathematical content."
+  },
+  {
+   "id": "L57-research-07/fa-history-census",
+   "statement": "Commit ledger of 19L57G1 at walk snapshot 0e781408: 766 commits/30 days, origin 770; Derivation modules 55->75, axiom reports 1314->1530; native map 19 PROVED/2 DECLARED/8 FALSE/1 OPEN.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/full_accounting/README.md;census.md;verify.py",
+   "admissions": [
+    "fixed git objects",
+    "no subject index tracked"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/source_crosswalk.md (row research/full_accounting)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Repo-history accounting; Omega crosswalk already records it; no mathematical content to integrate."
+  },
+  {
+   "id": "L57-research-07/fa-path-forward",
+   "statement": "Planning note: ten native 'price list' items (inertia, collapse, tied next, orientation toll, optional container, order != container, ...) and new-seed vs cleanup options.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/full_accounting/path_forward.md",
+   "admissions": [
+    "author reading"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-01..OWE-04 (S0-S5, M1-M3 admissions already enumerated)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Summary of sealed results already carried by Omega DAG nodes DER-01..DER-09 and OWE-01..04."
+  },
+  {
+   "id": "L57-research-07/g001-adequacy-preds",
+   "statement": "TargetSystem (State,Op,Obs,partial step,observe) with Computational/Mathematical/Physical/Empirical adequacy predicates; binaryToggleSystem satisfies all, trivialSystem fails three.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/g001_target_charter/lean/Adequacy.lean:TargetClassAdequate,binaryToggle_target_class_adequate,trivial_not_adequate",
+   "admissions": [
+    "two-state toggle witness",
+    "decidable equality on TwoState"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Toy predicates (nonconstant observe, a state change); no Omega node needs a 'TOE adequacy' charter."
+  },
+  {
+   "id": "L57-research-07/g001-physical-vacuous",
+   "statement": "PhysicalAdequacy (step s op = some s1 -> = some s2 -> s1 = s2) holds for every TargetSystem since step is a function; the predicate is vacuous.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/g001_target_charter/lean/Adequacy.lean:PhysicalAdequacy",
+   "admissions": [
+    "observation by inspection"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Audit finding: one of four adequacy dimensions is a tautology; record in claim ledger if g001 is ever cited."
+  },
+  {
+   "id": "L57-research-07/g001-morphism-category",
+   "statement": "ComparisonMorphisms (maps commuting with step/observe, faithful on Obs) form a category (id_comp, comp_id, comp_assoc); preserve Math/Empirical adequacy, Computational if state-injective.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g001_target_charter/lean/Morphism.lean:id_comp,comp_id,comp_assoc,preserves_mathematical,preserves_empirical,preserves_computational",
+   "admissions": [
+    "faithful_obs field supplied",
+    "InjectiveState hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean and FaithfulRepresentation.lean (faithful observer transport)"
+   },
+   "verdict": "SKIP",
+   "reason": "Standard simulation-morphism bookkeeping; Omega already has faithful observer/representation transport."
+  },
+  {
+   "id": "L57-research-07/g001-charter-freeze",
+   "statement": "Nine named criteria (allCriteria_length = 9, allCriteria_nodup) with 4-way dimension map and frozen status string; Python evaluator refuses circular self-definition and host oracles.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/g001_target_charter/lean/Charter.lean:allCriteria_nodup,frozenCharter_status;adequacy.py;charter.py",
+   "admissions": [
+    "criteria named by hand",
+    "status string"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Enumeration bookkeeping; only four of nine criteria have any formal content."
+  },
+  {
+   "id": "L57-research-07/g010-branching-obstruction",
+   "statement": "Jump-free LinearOp programs: pc, halt and tape length are independent of register inputs (linear_run_control), so none emits length 1 on [0] and 2 on [1] (branching_obstruction).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g010_primitive_removal/lean/Obstruction.lean:linear_step_control,linear_run_control,linear_inputs_tape_len_eq,branching_obstruction",
+   "admissions": [
+    "chosen instruction set without jumps",
+    "fuel",
+    "task = length-1 vs length-2 output"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean data-independent-control obstruction with explicit task; fits computation atlas, small port."
+  },
+  {
+   "id": "L57-research-07/g010-adapter",
+   "statement": "Any length-preserving post-processor of observations keeps the branching obstruction (adapter_cannot_bypass_branching).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g010_primitive_removal/lean/Obstruction.lean:adapter_cannot_bypass_branching,LengthPreserving",
+   "admissions": [
+    "adapter restricted to length-preserving maps"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line corollary; ship with the branching obstruction."
+  },
+  {
+   "id": "L57-research-07/g010-linear-embed",
+   "statement": "Linear programs embed into FullOp machine with step commutation and equal public observation (linear_step_embed, linear_embed_step_observe, project_embedLinearState).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g010_primitive_removal/lean/Restriction.lean:linear_step_embed,linear_embed_step_observe,project_embedLinearState",
+   "admissions": [
+    "FullOp instruction set with jumps/heap/alloc chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Simulation lemma for a bespoke machine; only needed if the full machine is ported."
+  },
+  {
+   "id": "L57-research-07/g010-memory-obstruction",
+   "statement": "memory_retention_obstruction: after zeroing all registers before the run, outputs cannot recover distinct inputs x != y.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g010_primitive_removal/lean/Obstruction.lean:clobber_eq,memoryless_clobber_erasure,memory_retention_obstruction",
+   "admissions": [
+    "clobber applied to input, not derived from absence of memory"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Tautological: a constant pre-map erases distinction; says nothing about memoryless interpreters."
+  },
+  {
+   "id": "L57-research-07/g010-pigeonhole",
+   "statement": "No injective map Fin 3 -> Fin 2 (static_pigeonhole_collision), by 8-case split.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g010_primitive_removal/lean/Obstruction.lean:static_pigeonhole_collision",
+   "admissions": [
+    "Fin 3, Fin 2 fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:not_injective_fin_of_lt"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the general Fin n -> Fin m, m<n pigeonhole."
+  },
+  {
+   "id": "L57-research-07/g010-refusal-python",
+   "statement": "Python restricted interpreters refuse programs using removed primitives (branch, memory, alloc) at load time.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/g010_primitive_removal/restriction.py;tests/test_restriction.py",
+   "admissions": [
+    "Python AST validator"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Engineering behaviour of a Python VM; no Omega counterpart needed."
+  },
+  {
+   "id": "L57-research-07/g011-ordinal-arith",
+   "statement": "Inductive Ordinal (zero,succ) — a Nat clone — with add/mul commutative, associative, distributive (mul_add), sub_add_cancel, decidable order and trichotomy.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g011_finitary_substrate/lean/Ordinal.lean:add_comm,mul_comm,mul_add,sub_add_cancel,trichotomy",
+   "admissions": [
+    "inductive type isomorphic to Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Re-proves Nat semiring laws already in Lean core; 'ordinal' is a misnomer."
+  },
+  {
+   "id": "L57-research-07/g011-address-freshness",
+   "statement": "Tree addresses with prefix order: siblings disjoint (disjoint_siblings); freshAddress L = child root (succ max index) is not in L (freshAddress_not_mem).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g011_finitary_substrate/lean/Address.lean:disjoint_siblings,isPrefix_depth;lean/Freshness.lean:freshAddress_not_mem,allocate_fresh",
+   "admissions": [
+    "registry list supplied",
+    "root-child addressing only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Deterministic fresh-name allocation; possibly citable for admission-token supply (DER-45) but not needed."
+  },
+  {
+   "id": "L57-research-07/g011-fuel-run",
+   "statement": "runWithFuel ends halted or outOfFuel (runWithFuel_totality); step_deterministic is congruence of a function under s1 = s2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g011_finitary_substrate/lean/Recursion.lean:runWithFuel_totality,step_deterministic,runWithFuel_deterministic",
+   "admissions": [
+    "fuel as Ordinal"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Totality is by construction and determinism lemmas are congruence; no content beyond Lean definitional behaviour."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Divisor-recursion balance and reduced fresh representatives",
+   "goal": "Core-Lean module with fueled balance, balance_divisor_sum, balance_unique, Q/Z layer receiver with fresh_rep_exists/unique, and decided value instances.",
+   "result_ids": [
+    "L57-research-07/fc-balance-divisor-sum",
+    "L57-research-07/fc-balance-unique",
+    "L57-research-07/fc-fresh-rep",
+    "L57-research-07/fc-balance-instances"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/LayerBalance.lean",
+    "lean4/WitnessedDifference/LayerBalanceAxiomReport.lean",
+    "docs/wdp_layer_balance_verification.json",
+    "dag node DER-xx (new)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 30,
+   "value": "high",
+   "why": "General proved theorems with no Omega counterpart; self-contained, already core-only and axiom-audited; record source revision 217130a."
+  },
+  {
+   "title": "Layer characters and fresh totals with bounded identities",
+   "goal": "Port characters_are_steps, freshExp laws, V1 additive obstruction, freshPart polynomial carrier and kernel-decided identities (to 20/16), stated with bounds.",
+   "result_ids": [
+    "L57-research-07/fc-characters-are-steps",
+    "L57-research-07/fc-fresh-total-laws",
+    "L57-research-07/fc-additive-obstruction",
+    "L57-research-07/fc-fresh-part-poly",
+    "L57-research-07/fc-total-identity-bounded",
+    "L57-research-07/fc-divisor-recursion-gcd"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FreshCharacters.lean",
+    "docs/wdp_fresh_characters_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "WitnessedDifference.LayerBalance (slice 1)"
+   ],
+   "est_decls": 40,
+   "value": "medium",
+   "why": "Proved structural laws plus decided instances; carrier choice V6 kept explicit; decide +kernel cost must be checked under Lean 4.33."
+  },
+  {
+   "title": "Owed general fresh-total identity (reclassify FC-17/FC-19)",
+   "goal": "DAG OWED node: for all n, sum over fresh members of the unit-step character equals balance(n), and totals depend on step via gcd; classical, proof route via balance_unique.",
+   "result_ids": [
+    "L57-research-07/fc-conjecture-mu",
+    "L57-research-07/fc-divisor-recursion-gcd",
+    "L57-research-07/fc-menu-search-python"
+   ],
+   "kind": "dag_nodes",
+   "target_paths": [
+    "dag/derivation_dag.json (new OWE node)",
+    "dag/derivations/"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Source mislabels a known theorem as CONJECTURE; Omega should record it as an owed proof with a concrete price, not an open."
+  },
+  {
+   "title": "Cancellation-certificate refusal check",
+   "goal": "Stdlib Python check: per-magnitude domination vs brute force on lists over {-2..2} length 5, and refusal witness [2,-1,-1] (row n=3).",
+   "result_ids": [
+    "L57-research-07/fc-row-certificate-refusal",
+    "L57-research-07/fc-criterion-bruteforce"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_certificate_refusal.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Small, concrete refusal witness; full value depends on whether the sign_slice criterion is integrated from another unit."
+  },
+  {
+   "title": "Straight-line branching obstruction",
+   "goal": "Core-Lean module: jump-free instruction machine, control independent of data, no program separates output length on inputs [0],[1], plus length-preserving adapter corollary.",
+   "result_ids": [
+    "L57-research-07/g010-branching-obstruction",
+    "L57-research-07/g010-adapter"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/StraightLineObstruction.lean",
+    "atlas/computation_complexity_pvnp/checks"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 12,
+   "value": "low",
+   "why": "States task, comparison class (jump-free programs) and observable; small but peripheral to the DAG."
+  }
+ ],
+ "errors_or_overclaims": [
+  "fresh_characters FC-17 marks fresh total = balance for all n as CONJECTURE 'proved nowhere'; it is the classical theorem that primitive n-th roots of unity sum to mu(n) (also at step n-1).",
+  "fresh_characters FC-19 gcd-dependence and FC-18 divisor recursion are recorded as bounded only; both are classical general facts about Ramanujan sums c_n(a).",
+  "Omega education level_66 cites research/fresh_characters/CLAIM_LEDGER.md for signed transport, product cancellation and iid sampling; that ledger contains none of these (stale or wrong citation).",
+  "fresh_characters FW-LEAD breach: the same session wrote the sealed expectation, and Lean results preceded prediction freeze 1; outside-bet blindness did not hold.",
+  "g001 PhysicalAdequacy is true for every TargetSystem (step is a function), so the 4-way adequacy conjunction has a vacuous dimension; the 'nine criteria' have only four formal predicates.",
+  "g001 'TOE target-class' framing overclaims: criteria 7-9 (uniqueness, comparison distortion) have no formal content beyond names and a membership list.",
+  "g010 memory_retention_obstruction is tautological: registers are zeroed before the run, so it shows a constant map erases distinction, not that a memoryless interpreter cannot retain.",
+  "g010 and g011 ledgers say 'None (0 axioms)' while census reports allow {propext, Quot.sound}; status labels mix the two.",
+  "g011 'finitary ordinals' are a Nat clone; step_deterministic/runWithFuel_deterministic are congruence lemmas (h : s1 = s2), not determinism results."
+ ]
+}

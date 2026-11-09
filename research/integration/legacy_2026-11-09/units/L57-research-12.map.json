@@ -1,0 +1,834 @@
+{
+ "unit": "L57-research-12",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Six legacy research packages: M109 square-complex nilpotency and exact-Q Betti numbers; M114 Farkas soundness and fuel/refusal for a bounded solver adapter; magnification (engine step relation over the sealed carrier, restart, context-dependent minima); depth ladder of window determinism; multi-magnitude cyclotomic certificate refusal (Python); native_bridge (paths of deterministic steps, commuting translations, register counterencoding, observation-preserving refusal).",
+ "results": [
+  {
+   "id": "L57-research-12/m109-square-nilpotency",
+   "statement": "For any MoveComplex square (4 edges u->v1->w, u->v2->w), the boundary of the 2-cell evaluates to 0 and delta1(delta0 P)=0 (4-term telescope).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m109_obstruction_homology/lean/ObstructionHomology.lean:move_boundary_nilpotent,move_coboundary_nilpotent",
+   "admissions": [
+    "square incidence supplied as structure fields",
+    "Int coefficients",
+    "DecidableEq V"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0; lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Square analogue of Omega's triangle/tetrahedron d1 d0 = 0; a 4-term omega telescope with no new structure."
+  },
+  {
+   "id": "L57-research-12/m109-abstract-nilpotency",
+   "statement": "abstract_chain_nilpotency restates the GradedComplex2.nilpotent field; abstract_coboundary_nilpotency: P(d1(d2 c))=P zero0=0 given P zero0=0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m109_obstruction_homology/lean/ObstructionHomology.lean:abstract_chain_nilpotency,abstract_coboundary_nilpotency",
+   "admissions": [
+    "nilpotency supplied as a structure field",
+    "zero0 as a bare point, no group structure"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:kappa_well_defined (d1_d0 hypothesis)"
+   },
+   "verdict": "SKIP",
+   "reason": "Restates a supplied hypothesis; Omega already carries d1 o d0 = 0 as an explicit hypothesis."
+  },
+  {
+   "id": "L57-research-12/m109-square-circulation-obstruction",
+   "statement": "If top+right-(bottom+left) != 0 on a square, no potential P:V->Int has those four edge differences (obstruction_criterion).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m109_obstruction_homology/lean/ObstructionHomology.lean:obstruction_criterion",
+   "admissions": [
+    "Int-valued potential",
+    "fixed 4-vertex square"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact; lean4/WitnessedDifference/MarkedGaugeTransport.lean:nonzero_cycle_forbids_gradient"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the general cycle-pairing version and the triangle gradient version."
+  },
+  {
+   "id": "L57-research-12/m109-rule-span-square",
+   "statement": "On the 4-edge square over Nat x Bool states, rule_span = (0,0,0,1) has circulation -1 and is not delta0 of any P (native_rule_span_not_exact); the square boundary is a cycle.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/m109_obstruction_homology/lean/ObstructionHomology.lean:native_rule_span_circulation,native_rule_span_not_exact,native_boundary_is_cycle",
+   "admissions": [
+    "hand-encoded square states (0,f),(0,t),(1,f),(1,t)",
+    "chosen cost readout rule_span",
+    "edge weights supplied, not computed from the move graph in Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (ActiveClosureFailure)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "The cochain is not closed on its own 2-cell, so it is Omega's ActiveClosureFailure sector, not a cohomology class; record that classification."
+  },
+  {
+   "id": "L57-research-12/m109-lean-alias-audit",
+   "statement": "stokes_coboundary_square, coboundary_is_cocycle, boundary_is_cycle restate move_(co)boundary_nilpotent; IsCycle1 is unused; no pairing identity <dw,c>=<w,dc> is in Lean.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/m109_obstruction_homology/lean/ObstructionHomology.lean",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "12-theorem count is inflated by aliases; the Stokes pairing exists only in Python."
+  },
+  {
+   "id": "L57-research-12/m109-exact-betti",
+   "statement": "Fraction-exact elimination gives Betti numbers over Q for C_n, torus grid, S^2, cubical cavity/filled cube; dim H_k = dim H^k and Euler characteristic match.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/m109_obstruction_homology/homology.py; tests/test_homology.py",
+   "admissions": [
+    "coefficients Q",
+    "complexes built by hand-coded constructors"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic,hollow_tet_monopole_nonexact_witness"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Generic linear algebra on textbook complexes; Omega already has hollow-tetrahedron H^2 and Euler checks."
+  },
+  {
+   "id": "L57-research-12/m109-target7-complex",
+   "statement": "Target 7 depth-3 move graph: 262 regimes, 638 moves, 146 pure commuting squares (770 all); over Q beta0=2, beta1=232 (378-146), beta2=0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/m109_obstruction_homology/homology.py:build_target7_complex; tests/test_homology.py:test_target7_pure_complex",
+   "admissions": [
+    "legacy code/movegraph.py and research/path_dependent_cost/exactness.py",
+    "depth-3 bound",
+    "choice of pure squares as 2-cells"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on the legacy move-graph generator, which Omega does not carry; the numbers are contingent on depth and square selection."
+  },
+  {
+   "id": "L57-research-12/m109-target7-costs-not-closed",
+   "statement": "On the pure-square Target 7 complex, rule_span, width_at_admission, empty_admission and mention_deficit are all not cocycles (delta1 w != 0 on some pure square).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/m109_obstruction_homology/tests/test_homology.py:test_target7_native_candidates",
+   "admissions": [
+    "four chosen cost readouts",
+    "pure-square 2-cells"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Order-sensitivity of declared costs on commuting squares is an ActiveClosureFailure finding worth one ledger line with its source revision."
+  },
+  {
+   "id": "L57-research-12/m114-farkas-soundness",
+   "statement": "Int constraints eval x <= rhs over any alpha: Nat-weighted terms from cs with weighted LHS = 0 for all x and weighted RHS < 0 imply cs is infeasible (farkas_dual_soundness).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m114_solver_adapter/lean/SolverAdapter.lean:farkas_dual_soundness,dual_combination_le,int_nat_mul_le_mul",
+   "admissions": [
+    "Int coefficients (cleared denominators), not Q",
+    "Nat weights",
+    "cancellation stated semantically: forall x, sumLHS = 0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore (placeholder fields only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's DualWitness structure has vacuous True/trivial fields; a real certificate-implies-infeasible lemma is missing."
+  },
+  {
+   "id": "L57-research-12/m114-primal-soundness",
+   "statement": "An x satisfying every constraint witnesses IsFeasible (primal_soundness).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m114_solver_adapter/lean/SolverAdapter.lean:primal_soundness",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Existential introduction; no content."
+  },
+  {
+   "id": "L57-research-12/m114-fuel-refusal",
+   "statement": "The abstract step with supplied do_eliminate: a continue step lowers fuel by exactly 1; a refusal (fuel 0 or elimination none) keeps the constraint list.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m114_solver_adapter/lean/SolverAdapter.lean:fuel_monotonicity,refusal_preserves_state",
+   "admissions": [
+    "elimination oracle supplied as a parameter",
+    "fuel as declared cost measure"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:evalOpt_typed_refusal_and_embedding; lean4/RetentionAndRefusal.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification of a supplied solver step; Omega already has typed refusal results."
+  },
+  {
+   "id": "L57-research-12/m114-python-receipts",
+   "statement": "Exact Fraction Fourier-Motzkin plus bounded branch-and-bound returns a verified primal witness, a Farkas dual (y>=0, yA=0, yb<0), an integer split receipt, or a typed FUEL_EXHAUSTED refusal; 43 tests.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/m114_solver_adapter/solver_adapter.py; tests/test_solver_adapter.py",
+   "admissions": [
+    "declared fuel",
+    "linear constraints only",
+    "integer receipt is a branch split on one fractional witness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Only the independent Farkas-certificate verifier is worth porting, as a checker for slice dual-witness receipts."
+  },
+  {
+   "id": "L57-research-12/mg-isMin-no-rule",
+   "statement": "A minimum (InBounds: <=2 items, new-form arity <=2; lexicographic cost mu1 or mu2) at a pair carries no newRuleAll item (isMin_no_rule).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/EngineClass.lean:isMin_no_rule",
+   "admissions": [
+    "sealed 5-field Regime with rules",
+    "declared candidate bounds",
+    "two declared measures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's Regime4 drops rules (DER-06), so the statement is vacuous there."
+  },
+  {
+   "id": "L57-research-12/mg-engine-relation",
+   "statement": "Fire, OrbitRep (least pair in its automorphism orbit), EngineStep (fire on orbit demand, or grow when quiet), Path, Rooted; Good is preserved along paths (good_path, good_rooted).",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/EngineClass.lean:EngineStep,Path,Rooted,good_path,good_rooted",
+   "admissions": [
+    "sealed Regime/collapsed/validResponse",
+    "declared measure and supply flag",
+    "seed target supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:History, history_keeps_separation"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Defined over the sealed 19L57G1 carrier; Omega's Regime4 History already gives separation retention along histories."
+  },
+  {
+   "id": "L57-research-12/mg-step-replays",
+   "statement": "Every engine step and path decodes to a sealed event block replaying to its endpoint (fire_replays, grow_replays, path_replays, rooted_replays).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/EngineClass.lean:fire_replays,path_replays,rooted_replays",
+   "admissions": [
+    "sealed LocalReuse replay theorems"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:accepted_iff_history,replay_eq_applyDelta"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has replay/history equivalence for Regime4 (DER-33)."
+  },
+  {
+   "id": "L57-research-12/mg-restart",
+   "statement": "Path r (l1++l2) t iff exists c, Path r l1 c and Path c l2 t; the cut state is unique; rooted states restart along paths (path_append_iff, path_cut_unique, rooted_restart, rooted_iff_path).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/Restart.lean:path_append_iff,path_cut_unique,rooted_restart,rooted_iff_path",
+   "admissions": [
+    "fixed measure and supply policy"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc,transitionEvents_comp"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Path composition/splitting is generic and already in DER-31; no liveness content."
+  },
+  {
+   "id": "L57-research-12/mg-fire-rename",
+   "statement": "For a datum bijection sigma and Good r, Fire transports to the renamed regime and renamed response; cost and InBounds are rename-invariant (fire_rename, fire_auto, cost_map, inBounds_map).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/Restart.lean:fire_rename,fire_auto,cost_map",
+   "admissions": [
+    "datum bijections only (no form bijections)",
+    "r.data = n"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has permutation invariance of separability (DER-06); minimum transport is a small extension, lower priority."
+  },
+  {
+   "id": "L57-research-12/mg-seed-orbit",
+   "statement": "OrbitRep rootL 0 1 and OrbitRep rootF 0 1 hold, but not OrbitRep rootF 1 2: the reading-F seed target (1,2) is not the least pair in its orbit under swap01.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/Restart.lean:orbitRep_rootL_01,orbitRep_rootF_01,not_orbitRep_rootF_12",
+   "admissions": [
+    "lexicographic pair order as orbit representative rule",
+    "rootF = 3 data, no forms"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:R2F4"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Notes that the F reading's declared target is a convention, not an orbit-selected demand; one line on DER-07/R2F4."
+  },
+  {
+   "id": "L57-research-12/mg-induced-constant",
+   "statement": "induced S := R2L for every PrimitiveCore.Setting; induced_eq_R2L, induced_constant, induced_wf, induced_collapsed.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/Magnification.lean:induced,induced_eq_R2L",
+   "admissions": [
+    "the map ignores every field of the setting"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "A declared constant map; the package itself states it derives nothing."
+  },
+  {
+   "id": "L57-research-12/mg-fresh-form-valid",
+   "statement": "For Good r and admitted distinct i,j, any fresh form with one instance mentioning i (unary mark, binary link, self-loop) is a valid response (fresh_form_valid, bare_round_embeds).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/Magnification.lean:fresh_form_valid,bare_round_embeds",
+   "admissions": [
+    "Good r (all standing reqs already separated)",
+    "i,j < r.data, i != j"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:fresh_response_has_history; lean4/MinimalSeparation.lean:collapsed4_fresh_form_iff"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega proves the fresh unary delta replays but not that it is a valid separating response at every distinct pair in context."
+  },
+  {
+   "id": "L57-research-12/mg-context-changes-minimum",
+   "statement": "At R2L no <=1-item response is valid; in ctxRegime=<3,[1],[(0,[0])]> at (1,2), [newInst 0 [2]] is a mu1 minimum and the seed mark [newForm 1,newInst 1 [1]] is valid, not minimal.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/magnification/lean/Magnification.lean:context_changes_minimum,ctx_min1,bare_mark_not_min_in_context",
+   "admissions": [
+    "candidate space: <=2 items, arity <=2",
+    "measure mu1 = item count",
+    "chosen context regime"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general (first conjunct only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows a minimum is relative to task, comparison class and cost measure; Omega has only the bare half."
+  },
+  {
+   "id": "L57-research-12/mg-export-census",
+   "statement": "Over six pinned exports (5240 nodes, 5498 edges, 1003 fans, 4546 rounds, 952 supplies) every status and fan matches the engine order and minimum classes, 0 failures; cutoff depths 1,3,6,15,5,15.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/magnification/magnification.py:check_export; evidence/census.json",
+   "admissions": [
+    "sealed Python kernel and pinned exports",
+    "representative-level only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Certifies legacy exports; not a universal engine refinement and depends on non-ported code."
+  },
+  {
+   "id": "L57-research-12/mg-orbit-bruteforce",
+   "statement": "On 2461 exported nodes with <=5 data and <=3 forms, closure_challenge_orbits equals brute-force least-per-orbit under all datum x form bijections; 0 disagreements.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/magnification/magnification.py:brute_orbit_check",
+   "admissions": [
+    "size cut 5 data / 3 forms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite agreement on legacy exports; orbit-selection bridge stays unproved."
+  },
+  {
+   "id": "L57-research-12/mg-two-step-restart",
+   "statement": "For 823 fully expanded exported nodes, keys two steps away recomputed from freshly replayed raw children equal the DAG's grandchild classes; three restarts of tree_L_mu2 agree to depth 4.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/magnification/magnification.py:restart_check,restart_from_node",
+   "admissions": [
+    "one deterministic raw representative per key"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite restart sample; explicitly not universal equivariance."
+  },
+  {
+   "id": "L57-research-12/mg-minima-census",
+   "statement": "Of 4282 exported creation rounds, 4119 have one-item minima, 157 have a chosen seed delta among the minima, and 6 have two-item mu2 minima of secondary cost 0 on existing forms.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/magnification/evidence/census.json; README.md",
+   "admissions": [
+    "six sealed exports",
+    "mu1/mu2 measures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Frequency evidence that context-dependent minima are the norm; cite beside the Lean countermodel."
+  },
+  {
+   "id": "L57-research-12/md-ladder-monotonic",
+   "statement": "For any tape : List Nat and k, if all length-(k+1) windows agreeing on their first k entries are equal, the same holds for length-(k+2) windows on their first k+1 entries (ladder_monotonic).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/multi_depth/lean/DepthLadder.lean:ladder_monotonic",
+   "admissions": [
+    "alphabet Nat",
+    "finite tape",
+    "contiguous windows"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean core-only order-k determinism monotonicity; no Omega counterpart found."
+  },
+  {
+   "id": "L57-research-12/md-ladder-strict",
+   "statement": "twist_tape(k) = [0..k-1,k,k+1,0..k-1,k+2,k+3] is functional at depth k+1 but not at depth k, for k=1..5.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/multi_depth/multi_depth.py:twist_tape; test_multi_depth.py",
+   "admissions": [
+    "k range 1..5 only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Strictness for all k is easy to prove in Lean and should accompany the monotonicity lemma."
+  },
+  {
+   "id": "L57-research-12/md-depth1-sweep",
+   "statement": "Renaming invariance of depth-1 retained-record machines over 1152 runs (6 permutations x 64 programs x 3 initial states).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/multi_depth/multi_depth.py; receipts/multi_depth.json",
+   "admissions": [
+    "depth 1 only",
+    "sealed grammar control forms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depth-1 only; not evidence for the ladder."
+  },
+  {
+   "id": "L57-research-12/mm-cyclotomic-refusal",
+   "statement": "Per-magnitude domination: with magnitude 1 only, one side always dominates; row [2,-1,-1] (n=3, V6) is neither side dominated, so refused; n<=60: 54 diverse rows, 29 refusals.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/multi_magnitude/cyclotomic.py:certificate_decision,cyclotomic_census",
+   "admissions": [
+    "V6 cyclotomic reduction as the row rule",
+    "per-magnitude count domination as the certificate criterion"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/levels/level_66_signed_sum_character_refusal.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "The single-magnitude degeneracy lemma and the [2,-1,-1] witness are a short ledger note; the census is contingent on V6."
+  },
+  {
+   "id": "L57-research-12/mm-channel-separation",
+   "statement": "On 6 hand-built presentations with cyclotomic arrow weights (walk magnitudes 1,2,4,8,16), cells a_only=3, b_only=1, both=1, neither=1, so CHANNELS_SEPARATED.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/multi_magnitude/carrier.py; separation_proof.py; receipts/carrier.json",
+   "admissions": [
+    "channel A is a slot-count proxy (distinct transports vs bound 2)",
+    "hand-chosen presentations",
+    "walk bound 4"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Channel A is a proxy, not the convention_price receipt, so separation is between a proxy and channel B."
+  },
+  {
+   "id": "L57-research-12/nb-path-events",
+   "statement": "For deterministic f, Path f s t is in bijection with {l // run f l s = t} (toSub/ofSub), events is injective, and paths form a category with events sending append to ++ (NB-1, NB-2).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Path.lean:toSub_ofSub,ofSub_toSub,events_injective,append_assoc,events_append",
+   "admissions": [
+    "deterministic total step"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc,replay_transitionEvents,transitionEvents_comp"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's free path category over a TransitionSystem covers composition and event replay (DER-31)."
+  },
+  {
+   "id": "L57-research-12/nb-cycle-core",
+   "statement": "If no step lowers measure mu and steps that keep mu keep core, every state on a cycle through s has core s (Path.cycle_core); passage instance: cycles move only budget and license (NB-6).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Path.lean:cycle_core,core_eq_of_measure_eq; Passage.lean:passage_cycle_budget_license",
+   "admissions": [
+    "keep-or-grow measure supplied",
+    "core projection supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generic, short, and gives a structural no-cycle criterion Omega lacks."
+  },
+  {
+   "id": "L57-research-12/nb-sim-lift",
+   "statement": "A commuting translation (run f (tr s e) (enc s) = enc (g s e)) lifts paths functorially; if core o enc is injective, no source cycle passes two distinct states (NB-7, NB-8).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Sim.lean:run_trHist,lift_append,acyclic_of_core_injective",
+   "admissions": [
+    "translation event lists supplied (NB-15 open)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:Transport"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's Transport is witness-level; replay-square simulation with cycle obstruction is new."
+  },
+  {
+   "id": "L57-research-12/nb-register-counterencoding",
+   "statement": "Refuted: commuting square + injective encoding implies structure reproduction. Any numbered system commutes into the passage by budget writes alone, e.g. the 2-state toggle (budgetSim).",
+   "kind": "countermodel",
+   "status": "refuted",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Sim.lean:budgetSim,budgetSim_enc_injective,toggleSim,toggle_encoding",
+   "admissions": [
+    "target has a freely writable register (budget)",
+    "injective numbering code"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (native_bridge lesson, prose only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Directly enforces Omega's separation of formal distinction from representation; currently prose only in Omega."
+  },
+  {
+   "id": "L57-research-12/nb-observation-sim",
+   "statement": "Target observation factors through core, so an observation-preserving translation is constant on source cycles when obsMap is faithful; the toggle has none, identity has one (NB-16).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Observe.lean:ObsSim.obs_const_on_cycle,budget_obs_const,toggle_no_faithful_obs,idObsSim_faithful",
+   "admissions": [
+    "native observation chosen as (zero relation, obstruction, refusals)",
+    "observation map supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Names what a translation must preserve beyond commuting; pairs with the counterencoding."
+  },
+  {
+   "id": "L57-research-12/nb-passage-traces",
+   "statement": "Passage paths give aligned typed traces with same events and end, legal when all steps accepted; aligned traces are paths; refusals persist; halted states end paths (NB-3,4,5).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Passage.lean:eraseTrace_records,records_legal,events_ofAligned,refusals_mono,halted_path",
+   "admissions": [
+    "sealed PrimitivePassage and TraceAlgebra"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tied to the sealed passage carrier, which Omega does not host."
+  },
+  {
+   "id": "L57-research-12/nb-admission-acyclic",
+   "statement": "Option-valued admission paths replay under replayE and are determined by events; every successful stepE keeps the regime or grows rsize, so no cycle passes through two distinct regimes (NB-10, NB-11).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Admission.lean:PPath.events_injective,stepE_keep_or_grow,admission_cycle,events_liftT",
+   "admissions": [
+    "sealed Regime/Event/stepE",
+    "size measure rsize"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:accepted_iff_history"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Reconstruct as Regime4/applyItem4 keep-or-grow plus acyclicity of Omega's History; the acyclicity is not in Omega."
+  },
+  {
+   "id": "L57-research-12/nb-g013-readback",
+   "statement": "G013 trace read-back succeeds iff each decoded label steps to the recorded target; a genesis-to-halted step labelled admission is refused though a native path joins its ends (NB-12,13).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/native_bridge/lean/ResearchNativeBridge/Realize.lean:realize_iff,unrealized_step",
+   "admissions": [
+    "G013 Trace module",
+    "supplied label decoder"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on G013 and sealed passage; lesson that endpoint reachability is not trace realization is already in the counterencoding slice."
+  },
+  {
+   "id": "L57-research-12/nb-finite-battery",
+   "statement": "Over 28 events and 2272 states (<=6 steps from 12 named states), all 63616 state-event pairs keep core or grow; 243 nontrivial SCCs vary only budget/license; 1555 histories satisfy the record square.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/native_bridge/bridge.py; evidence/receipt.json; tests/test_bridge.py",
+   "admissions": [
+    "declared battery in input.json",
+    "sealed Python dynamics"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite confirmation of the Lean theorem on the legacy carrier."
+  },
+  {
+   "id": "L57-research-12/nb-open-event-selection",
+   "statement": "Open: no rule selects a translation's target event lists from a source system, and none is shown canonical (NB-15); read-back of X310 carrier and G012 codec (NB-17).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/native_bridge/CLAIMS.md:NB-15,NB-17",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-12"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as an owed item beside the simulation slice so tr is listed as supplied."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Commuting translations: cycle-core lemma, register counterencoding and observation preservation",
+   "goal": "Core-only generic module: deterministic-step paths, keep-or-grow cycle_core, Sim lift and acyclicity, register counterencoding, ObsSim constancy on cycles, toggle countermodel.",
+   "result_ids": [
+    "L57-research-12/nb-cycle-core",
+    "L57-research-12/nb-sim-lift",
+    "L57-research-12/nb-register-counterencoding",
+    "L57-research-12/nb-observation-sim",
+    "L57-research-12/nb-open-event-selection"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CommutingTranslation.lean",
+    "docs/wdp_commuting_translation_verification.json",
+    "dag node DER-new (DERIVED) + note on OWE-12 that tr is supplied"
+   ],
+   "dag_attach": [
+    "DER-31",
+    "DER-41",
+    "OWE-12"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GenerativeHistoryCompression"
+   ],
+   "est_decls": 24,
+   "value": "high",
+   "why": "Turns a prose lesson into proof: a commuting square with an injective encoding can live in one register; what must be preserved has to be named. Generic, no sealed carrier needed."
+  },
+  {
+   "title": "Context changes the minimum on Regime4",
+   "goal": "Add InBounds, item-count cost and IsMin4 over Regime4; prove the one-item minimum at (1,2) in <3,[1],[(0,[0])],[]>, the seed mark valid but not minimal, paired with cost1_insufficient_general.",
+   "result_ids": [
+    "L57-research-12/mg-context-changes-minimum",
+    "L57-research-12/mg-fresh-form-valid",
+    "L57-research-12/mg-minima-census"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/MinimalResponseContext.lean",
+    "docs/minimal_response_context_verification.json",
+    "DER-07 statement extension"
+   ],
+   "dag_attach": [
+    "DER-07",
+    "DER-06",
+    "DER-24"
+   ],
+   "depends_on_omega": [
+    "OmegaCodex.MinimalSeparation",
+    "AdmissionReplay"
+   ],
+   "est_decls": 12,
+   "value": "high",
+   "why": "States a minimum with task, comparison class and cost measure, and shows the minimum family is not determined by the pair alone."
+  },
+  {
+   "title": "Admission kernel acyclicity for Regime4 histories",
+   "goal": "Prove applyItem4 keeps or strictly grows a size measure and derive that Omega's History has no cycle through two distinct Regime4 states.",
+   "result_ids": [
+    "L57-research-12/nb-admission-acyclic",
+    "L57-research-12/nb-cycle-core"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/AdmissionReplay.lean (append section) or lean4/AdmissionAcyclicity.lean"
+   ],
+   "dag_attach": [
+    "DER-33"
+   ],
+   "depends_on_omega": [
+    "OmegaCodex.MinimalSeparation",
+    "AdmissionReplay"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Small structural fact about the admission dynamics Omega already hosts; reuses the slice-1 cycle lemma."
+  },
+  {
+   "title": "Farkas certificate soundness for finite integer constraint systems",
+   "goal": "Prove Nat-weighted combinations with zero coefficient sums and negative RHS refute feasibility, stated on List Int rows, with a decide-checked instance.",
+   "result_ids": [
+    "L57-research-12/m114-farkas-soundness",
+    "L57-research-12/m114-python-receipts"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/DualWitness/FarkasSoundness.lean",
+    "scripts/check_farkas_certificate.py"
+   ],
+   "dag_attach": [
+    "DER-50",
+    "DER-51"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Omega's DualWitnessCertificateCore fields are vacuous; a real certificate-implies-infeasible lemma makes dual witnesses checkable."
+  },
+  {
+   "title": "Depth ladder: order-k window determinism is monotone and strict",
+   "goal": "Port windowsOf/functional and ladder_monotonic, and prove strictness for every k >= 1 via twist_tape.",
+   "result_ids": [
+    "L57-research-12/md-ladder-monotonic",
+    "L57-research-12/md-ladder-strict"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WindowDeterminismLadder.lean"
+   ],
+   "dag_attach": [
+    "DER-34"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "low",
+   "why": "Clean general fact about how much retained record determines a successor; the link to Omega retention nodes still has to be stated."
+  },
+  {
+   "title": "Ledger lines: closure failure of path-dependent costs and magnitude degeneracy",
+   "goal": "Doc-only: classify rule_span square and Target 7 costs as ActiveClosureFailure, not cohomology classes; record magnitude-1 degeneracy, [2,-1,-1] refusal, F-seed not orbit-selected.",
+   "result_ids": [
+    "L57-research-12/m109-rule-span-square",
+    "L57-research-12/m109-target7-costs-not-closed",
+    "L57-research-12/mm-cyclotomic-refusal",
+    "L57-research-12/mg-seed-orbit"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md",
+    "dag/derivations/ (DER-54 note)"
+   ],
+   "dag_attach": [
+    "DER-54",
+    "DER-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Fixes the legacy labels so Omega does not inherit 'obstruction class' for cochains that are simply not closed."
+  }
+ ],
+ "errors_or_overclaims": [
+  "m109 CLAIMS calls rule_span etc. obstruction classes, but they are not cocycles (the test asserts is_cocycle False); non-exactness follows from non-closure. That is closure failure, not H^1.",
+  "m109 claims a Lean discrete Stokes-Cartan pairing; stokes_coboundary_square is only delta1 delta0 = 0. Three of the 12 theorems are aliases, one restates a structure field.",
+  "m109 Lean native witness hard-codes the square and edge weights; nothing in Lean ties it to the Target 7 move graph or the cost definition.",
+  "m114 README/CLAIMS say Lean establishes exact rational Farkas in Q; Lean is over Int with Nat weights, QRat is defined and unused, cancellation is semantic (forall x), and only soundness is proved.",
+  "m114 'either primal witness or Farkas certificate' holds only for the linear case; integer infeasibility uses a branch-split receipt, and fuel exhaustion gives refusal.",
+  "multi_depth CLAIMS cites 'Python validation across 1,152 sweep cases' for depth-d monotonicity; README admits the sweep is depth-1 renaming invariance, not a ladder census.",
+  "multi_depth strict ladder separation is Python-only for k=1..5 but is presented as proving strict inclusion.",
+  "multi_magnitude status 'LP4_RESOLVED_AND_UNBLOCKED' overclaims: channel A is a slot-count proxy, not the convention_price exhaust receipts (CLAIMS concedes this).",
+  "magnification 'induced' map is a constant and takes no difference witness; the name suggests a derived restart that is not there (the package concedes this).",
+  "magnification CL-MG-04 representative-level fan checks are 'complete fans' only at recorded representatives; the orbit-selection and quotient-transport bridges stay unproved."
+ ]
+}
