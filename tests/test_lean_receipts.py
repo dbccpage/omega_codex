@@ -74,12 +74,15 @@ class CompilableMutationTests(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory(prefix="omega-mutation-", dir=base)
         root = Path(tmp.name)
         (root / "lean" / "WitnessedDifference").mkdir(parents=True)
+        (root / "lean" / "OmegaCodex").mkdir(parents=True)
         for name in ("lean-toolchain", "lakefile.toml", "lake-manifest.json"):
             shutil.copyfile(ROOT / name, root / name)
         for source in (ROOT / "lean").glob("*.lean"):
             shutil.copyfile(source, root / "lean" / source.name)
         for source in (ROOT / "lean" / "WitnessedDifference").glob("*.lean"):
             shutil.copyfile(source, root / "lean" / "WitnessedDifference" / source.name)
+        for source in (ROOT / "lean" / "OmegaCodex").glob("*.lean"):
+            shutil.copyfile(source, root / "lean" / "OmegaCodex" / source.name)
         return tmp, root
 
     def test_unused_theorem_removal_and_weakening_are_rejected(self):
@@ -883,6 +886,131 @@ class CompilableMutationTests(unittest.TestCase):
                         checker.verify_receipt(actual, expected_wb13, "WitnessedDifference.WdpBatch13")
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.WdpBatch13")
             (root / "lean/WitnessedDifference/WdpBatch13.lean").write_bytes(orig_wb13.encode("utf-8"))
+
+    def test_omega_codex_seam_der76_to_der78_mutations_are_rejected(self):
+        tmp_ctx, root = self._make_temp_workspace()
+        with tmp_ctx:
+            # 1. OmegaCodex.Core (DER-76, 62 theorems)
+            expected_core = json.loads(
+                (ROOT / checker.RECEIPTS["OmegaCodex.Core"]).read_text(encoding="utf-8")
+            )
+            orig_core = (ROOT / "lean/OmegaCodex/Core.lean").read_text(encoding="utf-8")
+            target_core = (
+                "theorem iabs_third_order_sum_zero (x y z : Int) (hx : 0 ≤ x) (hy : 0 ≤ y) (hz : 0 ≤ z) :\n"
+                "    iabs (x + y + z) - iabs (x + y) - iabs (x + z) - iabs (y + z) +\n"
+                "      iabs x + iabs y + iabs z = 0 := by\n"
+                "  rw [iabs_of_nonneg (show 0 ≤ x + y + z by omega), iabs_of_nonneg (show 0 ≤ x + y by omega),\n"
+                "    iabs_of_nonneg (show 0 ≤ x + z by omega), iabs_of_nonneg (show 0 ≤ y + z by omega),\n"
+                "    iabs_of_nonneg hx, iabs_of_nonneg hy, iabs_of_nonneg hz]\n"
+                "  omega\n"
+            )
+            self.assertIn(target_core, orig_core)
+            core_variants = {
+                "remove_core": orig_core.replace(target_core, "", 1),
+                "weaken_core_to_true": orig_core.replace(
+                    target_core,
+                    "theorem iabs_third_order_sum_zero : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in core_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/OmegaCodex/Core.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("OmegaCodex.Core")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        61 if label == "remove_core" else 62,
+                    )
+                    if label == "weaken_core_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["iabs_third_order_sum_zero"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_core, "OmegaCodex.Core")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "OmegaCodex.Core")
+            (root / "lean/OmegaCodex/Core.lean").write_bytes(orig_core.encode("utf-8"))
+
+            # 2. OmegaCodex.Recovery (DER-77, 31 theorems)
+            expected_rec = json.loads(
+                (ROOT / checker.RECEIPTS["OmegaCodex.Recovery"]).read_text(encoding="utf-8")
+            )
+            orig_rec = (ROOT / "lean/OmegaCodex/Recovery.lean").read_text(encoding="utf-8")
+            target_rec = (
+                "/-- S7. The law implies `S² ≤ 8` for additive probes bounded by the capacity. -/\n"
+                "theorem chsh_sq_le_eight_of_law {S : Type} {cap : Staging S → Int}\n"
+                "    (hL : CapacityConservation cap) (f g : Staging S → Int)\n"
+                "    (hf : ∀ u v, f (vadd u v) = f u + f v) (hg : ∀ u v, g (vsub u v) = g u - g v)\n"
+                "    (hfb : ∀ w, f w * f w ≤ cap w) (hgb : ∀ w, g w * g w ≤ cap w)\n"
+                "    (u v : Staging S) (hu : cap u ≤ 1) (hv : cap v ≤ 1) :\n"
+                "    (f u + g u + f v - g v) * (f u + g u + f v - g v) ≤ 8 :=\n"
+                "  chsh_sq_le_eight_of_bitClause (f u) (g u) (f v) (g v)\n"
+                "    (bit_clause_of_law hL f g hf hg hfb hgb u v hu hv)\n"
+            )
+            self.assertIn(target_rec, orig_rec)
+            rec_variants = {
+                "remove_rec": orig_rec.replace(target_rec, "", 1),
+                "weaken_rec_omega": orig_rec.replace(
+                    target_rec,
+                    "theorem chsh_sq_le_eight_of_law : (0 : Nat) < 1 := by omega\n",
+                    1,
+                ),
+            }
+            for label, source in rec_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/OmegaCodex/Recovery.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("OmegaCodex.Recovery")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        30 if label == "remove_rec" else 31,
+                    )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_rec, "OmegaCodex.Recovery")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "OmegaCodex.Recovery")
+            (root / "lean/OmegaCodex/Recovery.lean").write_bytes(orig_rec.encode("utf-8"))
+
+            # 3. OmegaCodex.Bridge (DER-78, 29 theorems)
+            expected_br = json.loads(
+                (ROOT / checker.RECEIPTS["OmegaCodex.Bridge"]).read_text(encoding="utf-8")
+            )
+            orig_br = (ROOT / "lean/OmegaCodex/Bridge.lean").read_text(encoding="utf-8")
+            target_br = (
+                "/-- B3. No cost-preserving symmetry of the counting account sends `e1` to `(1, 1)`. -/\n"
+                "theorem no_counting_symmetry_mixes_sectors :\n"
+                "    ¬ ∃ T : Staging Bool → Staging Bool,\n"
+                "      (∀ u v, T (vadd u v) = vadd (T u) (T v)) ∧ (∀ u, T (vneg u) = vneg (T u)) ∧\n"
+                "      (∀ u, countCost (T u) = countCost u) ∧ T e1 = fplus := by\n"
+                "  rintro ⟨T, _, _, hc, hT⟩\n"
+                "  have h := hc e1\n"
+                "  rw [hT] at h\n"
+                "  exact absurd h (by decide)\n"
+            )
+            self.assertIn(target_br, orig_br)
+            br_variants = {
+                "remove_br": orig_br.replace(target_br, "", 1),
+                "weaken_br_to_true": orig_br.replace(
+                    target_br,
+                    "theorem no_counting_symmetry_mixes_sectors : True := True.intro\n",
+                    1,
+                ),
+            }
+            for label, source in br_variants.items():
+                with self.subTest(label=label), patch.object(checker, "ROOT", root):
+                    (root / "lean/OmegaCodex/Bridge.lean").write_bytes(source.encode("utf-8"))
+                    actual = checker.check("OmegaCodex.Bridge")
+                    self.assertEqual(
+                        actual["theorems_checked"],
+                        28 if label == "remove_br" else 29,
+                    )
+                    if label == "weaken_br_to_true":
+                        self.assertEqual(
+                            actual["dependencies"]["no_counting_symmetry_mixes_sectors"],
+                            [],
+                        )
+                    with self.assertRaises(RuntimeError):
+                        checker.verify_receipt(actual, expected_br, "OmegaCodex.Bridge")
+                    checker.verify_receipt(actual, copy.deepcopy(actual), "OmegaCodex.Bridge")
+            (root / "lean/OmegaCodex/Bridge.lean").write_bytes(orig_br.encode("utf-8"))
 
 
 if __name__ == "__main__":

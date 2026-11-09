@@ -69,6 +69,26 @@ class TestOneWayOfSeeing(unittest.TestCase):
         res = ows.check_boundaries()
         self.assertEqual(res["indefinite_capacity_values"], [1, 1, 6, -2])
 
+    def test_rt2_pos_strict_at_zero(self) -> None:
+        self.assertFalse(ows.rt2_pos((0, 0)))
+        self.assertTrue(ows.rt2_pos((1, 0)))
+        self.assertTrue(ows.rt2_pos((0, 1)))
+        self.assertTrue(ows.rt2_pos((-1, 1)))
+        self.assertFalse(ows.rt2_pos((1, -1)))
+
+    def test_q1_vs_h1_and_weight_separation_recurrence(self) -> None:
+        res = ows.check_glossary_recurrence_controls()
+        self.assertEqual(res["active_triangle_closure"], 1)
+        self.assertFalse(res["active_triangle_in_h1"])
+        self.assertEqual(res["zero_weight_active_residual"], 0)
+        self.assertEqual(res["positive_weight_active_residual"], 1)
+
+    def test_gauge_normalization_not_cost_preserving_and_readout_nonnegative(self) -> None:
+        res = ows.check_glossary_recurrence_controls()
+        self.assertEqual(res["gauge_shifted_costs"], [0, 2])
+        self.assertEqual(res["signed_readout_weights"], [[1, 2], [1, 2]])
+        self.assertEqual(ows.counting_readout_weights((0, 0)), ((0, 0), (0, 0)))
+
     def test_mutations_rejected(self) -> None:
         # 1. Table entry changed (e = 2) fails nonnegativity at (a=1, b=-1)
         self.assertLess(ows.prob4(2, 1, -1), 0)

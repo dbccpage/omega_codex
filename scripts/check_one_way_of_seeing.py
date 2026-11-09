@@ -54,13 +54,10 @@ def rt2_double(x: Rt2) -> Rt2:
 
 def rt2_pos(x: Rt2) -> bool:
     a, b = x
-    if a >= 0 and b >= 0:
-        return True
-    if a <= 0 and b <= 0:
-        return False
-    if a >= 0 and b < 0:
-        return a * a >= 2 * b * b
-    return 2 * b * b >= a * a
+    return (
+        (a > 0 and (b >= 0 or 2 * b * b < a * a))
+        or (b > 0 and (a >= 0 or a * a < 2 * b * b))
+    )
 
 
 def rt2_lt(x: Rt2, y: Rt2) -> bool:
@@ -240,6 +237,10 @@ def check_pair_scalars() -> dict[str, Any]:
     assert g_mid2((3, 2)) == (34, 0)
     assert rt2_mul(g_mid2((1, 1)), g_mid2((1, 1))) != rt2_double(g_mid2((3, 2)))
 
+    assert not rt2_pos((0, 0))
+    assert rt2_pos((-1, 1))
+    assert rt2_pos((2, -1))
+    assert rt2_pos((2, 2))
     assert rt2_lt(g_quad((-1, 1)), g_quad((1, 0)))
     assert rt2_lt(g_conj((1, 0)), g_conj((-1, 1)))
 
@@ -326,6 +327,129 @@ def check_boundaries() -> dict[str, Any]:
     return {"indefinite_capacity_values": list(vals)}
 
 
+TriCochain = tuple[int, int, int]
+
+
+def tri_d0(u: TriCochain) -> TriCochain:
+    return (u[1] - u[0], u[2] - u[1], u[0] - u[2])
+
+
+def tri_d1(phi: TriCochain) -> int:
+    return phi[0] + phi[1] + phi[2]
+
+
+def tri_normal_root0(phi: TriCochain) -> TriCochain:
+    pot: TriCochain = (0, phi[0], phi[0] + phi[1])
+    grad = tri_d0(pot)
+    return (phi[0] - grad[0], phi[1] - grad[1], phi[2] - grad[2])
+
+
+def tri_weighted_cost(w: TriCochain, phi: TriCochain) -> int:
+    return w[0] * iabs(phi[0]) + w[1] * iabs(phi[1]) + w[2] * iabs(phi[2])
+
+
+def tri_residual(w: TriCochain, phi: TriCochain, bound: int = 4) -> int:
+    best: int | None = None
+    for u1 in range(-bound, bound + 1):
+        for u2 in range(-bound, bound + 1):
+            grad = tri_d0((0, u1, u2))
+            rep: TriCochain = (phi[0] - grad[0], phi[1] - grad[1], phi[2] - grad[2])
+            cost = tri_weighted_cost(w, rep)
+            if best is None or cost < best:
+                best = cost
+    assert best is not None
+    return best
+
+
+def counting_readout_weights(u: Pair, w: Pair = (1, 1)) -> tuple[Pair, Pair]:
+    n0 = w[0] * iabs(u[0])
+    n1 = w[1] * iabs(u[1])
+    denom = n0 + n1
+    if denom == 0:
+        return ((0, 0), (0, 0))
+    return ((n0, denom), (n1, denom))
+
+
+def check_glossary_recurrence_controls() -> dict[str, Any]:
+    # 1. Q1 vs H1: triangle cochain with nonzero closure has a Q1 class and fails H1 inclusion.
+    active_phi: TriCochain = (1, 0, 0)
+    assert tri_d1(active_phi) == 1
+    in_h1_active = tri_d1(active_phi) == 0
+    assert not in_h1_active
+    for u1 in range(-2, 3):
+        for u2 in range(-2, 3):
+            grad = tri_d0((0, u1, u2))
+            repaired: TriCochain = (
+                active_phi[0] + grad[0],
+                active_phi[1] + grad[1],
+                active_phi[2] + grad[2],
+            )
+            assert tri_normal_root0(repaired) == tri_normal_root0(active_phi) == (0, 0, 1)
+            assert tri_d1(repaired) == 1
+
+    closed_phi = tri_d0((0, 1, -1))
+    assert tri_d1(closed_phi) == 0
+    assert tri_normal_root0(closed_phi) == (0, 0, 0)
+
+    # 2. Zero-weight triangle negative control vs positive-weight separation.
+    zero_w: TriCochain = (0, 0, 0)
+    assert tri_residual(zero_w, active_phi) == 0
+    assert tri_d1(active_phi) != 0
+    assert tri_normal_root0(active_phi) != (0, 0, 0)
+
+    for w0 in (1, 2):
+        for w1 in (1, 2):
+            for w2 in (1, 2):
+                pos_w: TriCochain = (w0, w1, w2)
+                for c0 in (-1, 0, 1):
+                    for c1 in (-1, 0, 1):
+                        for c2 in (-1, 0, 1):
+                            phi: TriCochain = (c0, c1, c2)
+                            res = tri_residual(pos_w, phi, bound=3)
+                            circ = iabs(tri_d1(phi))
+                            assert res == min(pos_w) * circ
+                            assert (res == 0) == (circ == 0) == (tri_normal_root0(phi) == (0, 0, 0))
+
+    # 3. Root gauge normalization is non-injective and changes raw l1 cost on C1.
+    base_phi: TriCochain = (0, 0, 0)
+    shifted_phi: TriCochain = tri_d0((0, 1, 0))  # (1, -1, 0)
+    assert base_phi != shifted_phi
+    assert tri_normal_root0(base_phi) == tri_normal_root0(shifted_phi) == (0, 0, 0)
+    unit_w: TriCochain = (1, 1, 1)
+    assert tri_weighted_cost(unit_w, base_phi) == 0
+    assert tri_weighted_cost(unit_w, shifted_phi) == 2
+
+    # 4. Counting readout weights on signed inputs are nonnegative and sum to 1 when denom > 0.
+    signed_u: Pair = (-1, 1)
+    p0, p1 = counting_readout_weights(signed_u)
+    assert p0 == (1, 2) and p1 == (1, 2)
+    assert p0[0] >= 0 and p1[0] >= 0 and p0[0] + p1[0] == p0[1] == 2
+    assert signed_u[0] + signed_u[1] == 0  # raw signed numerators fail normalization
+
+    for w in ((1, 1), (1, 2), (2, 3)):
+        assert counting_readout_weights((0, 0), w) == ((0, 0), (0, 0))
+        for u0 in range(-3, 4):
+            for u1 in range(-3, 4):
+                if (u0, u1) == (0, 0):
+                    continue
+                q0, q1 = counting_readout_weights((u0, u1), w)
+                assert q0[0] >= 0 and q1[0] >= 0
+                assert q0[1] == q1[1] > 0
+                assert q0[0] + q1[0] == q0[1]
+
+    return {
+        "active_triangle_closure": tri_d1(active_phi),
+        "active_triangle_in_h1": in_h1_active,
+        "zero_weight_active_residual": tri_residual(zero_w, active_phi),
+        "positive_weight_active_residual": tri_residual(unit_w, active_phi),
+        "gauge_shifted_costs": [
+            tri_weighted_cost(unit_w, base_phi),
+            tri_weighted_cost(unit_w, shifted_phi),
+        ],
+        "signed_readout_weights": [list(p0), list(p1)],
+    }
+
+
 def run_all() -> dict[str, Any]:
     return {
         "S2_counting_account": check_counting_account(),
@@ -336,6 +460,7 @@ def run_all() -> dict[str, Any]:
         "S5_S7_conservation_grid": check_conservation_grid(),
         "S8_polarization": check_polarization(),
         "B1_B2_B3_boundaries": check_boundaries(),
+        "glossary_recurrence_controls": check_glossary_recurrence_controls(),
     }
 
 

@@ -72,7 +72,7 @@ Status column: **ported** = a native statement with the same mathematical conten
 |---|---|
 | TFQ-0004 (GAP) | glossary row 2.1; the window is declared in `Core` as `Staging S` with the sector list |
 | TFQ-0005 (GAP) | glossary row 2.4; weights are declared; S1 derives the form, not the weights |
-| TFQ-0422 | glossary rows 2.2, 2.3 (`mk_repair`) |
+| TFQ-0422 | glossary rows 2.2, 2.3 (`Quot.mk (Repair d0) : C^1 → Q1 d0`; `mk_repair`) |
 | TFQ-0539 | glossary row 4.1 label (Supplied) |
 | TFQ-0580 | glossary row 5.2; `shared_part_has_no_integer_normalizer`, `no_integer_scalar_squares_to_two` (DER-78) |
 | L1-WDP-WITNESS-MASS | glossary row X7 (weight / mass / cost) (Supplied) |
