@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
+  "source_sha256": "dd8a50e44dd046d8962ee242b9f4a1b2f95c77eeefec5b4fb01164c4e39e868d",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "ce1_quadratic_not_l1_scalar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ce2_weighted_l1_not_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ce3_cross_edge_coupling_not_edge_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ce5_lp_not_homogeneous": [],
+    "edge_uniformity_collapses_two_edge_l1": [],
+    "list_weighted_sum_uniform": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/DiscreteGaussBonnet.lean",
+  "source": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
   "source_sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

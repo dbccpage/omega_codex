@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/BridgeObligationReductions.lean",
+  "source": "lean4/WitnessedDifference/BridgeObligationReductions.lean",
   "source_sha256": "fa376e9a922ce5c7e75bc9423393b23d5b568ede4c1b5bdda6430a51ce38c2d3",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

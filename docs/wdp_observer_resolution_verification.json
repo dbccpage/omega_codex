@@ -1,0 +1,59 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ObserverResolution.lean",
+  "source_sha256": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "observer_kernel_preorder": [],
+    "observer_same_kernel_equivalence": [],
+    "identity_observer_finest": [],
+    "zero_observer_coarsest": [],
+    "finest_iff_injective": [],
+    "coarsest_iff_constant": [],
+    "grammar_cardinality_bound": [],
+    "grammar_no_injective_visible_count_if_over_capacity": [],
+    "finPredVal_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finPredAbove_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_injective_fin_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fin_collision_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pigeonhole_resolution_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grammar_observer_not_finest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "visible_classes_le_grammar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grammar_resolution_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "declared_family_order": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

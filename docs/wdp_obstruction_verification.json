@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/Obstruction.lean",
+  "source": "lean4/WitnessedDifference/Obstruction.lean",
   "source_sha256": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/OriginalGenesisObserver.lean",
+  "source": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
   "source_sha256": "14c5fdc06377d5bcde041163fb2f623a1b08a5a8da6eeb05ae585af5923f0b76",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

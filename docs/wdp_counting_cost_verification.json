@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/CountingCost.lean",
+  "source_sha256": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "iabs_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_of_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counting_cost_forced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counting_cost_forced_weighted": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

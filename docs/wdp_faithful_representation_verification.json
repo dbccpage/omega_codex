@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/FaithfulRepresentation.lean",
+  "source": "lean4/WitnessedDifference/FaithfulRepresentation.lean",
   "source_sha256": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

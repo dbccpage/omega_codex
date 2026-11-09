@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
+  "source_sha256": "533e5847fd5224102d0487717685bf2092ba8e1450e74f5f2852edede12ca35a",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "one_site_rising": [
+      "propext"
+    ],
+    "two_site_rising": [
+      "propext"
+    ],
+    "one_site_factor": [
+      "propext"
+    ],
+    "two_site_factor": [
+      "propext"
+    ],
+    "sum_of_two_equal_bounds": [
+      "propext"
+    ],
+    "factorial_normalization": [
+      "propext"
+    ],
+    "integral_remainder_normalization": [
+      "propext"
+    ],
+    "first_remainder": [],
+    "second_remainder": [],
+    "third_remainder": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

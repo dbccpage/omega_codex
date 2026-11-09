@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/TrotterCharPoly.lean",
+  "source": "lean4/WitnessedDifference/TrotterCharPoly.lean",
   "source_sha256": "9ad3748f71e0ff1a1814017673c8cdcf730fa12b3d20cd05856060f269625eff",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+  "source_sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "negative_indicator_no_classical_realization": [],
+    "signed_countermodel_positive_total": [],
+    "pr_violates_quantum_squared_bound": [],
+    "rational_quantum_witness_bound": [],
+    "rational_quantum_witness_nonclassical": [],
+    "factors_of_fibre_invariance": [],
+    "fibre_invariance_of_factorization": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

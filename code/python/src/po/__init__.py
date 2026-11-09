@@ -1,0 +1,69 @@
+"""Projection Obstruction Core Package.
+
+AuthorityEffect: None; not PROVED; exact rational mechanization.
+"""
+
+from po.core import (
+    Accepted,
+    AuthorityEffect,
+    GaussianRational,
+    Outcome,
+    RationalMatrix,
+    RefusalCode,
+    Refused,
+    require_fraction,
+    require_int,
+    require_matrix,
+    require_vector,
+)
+from po.simplicial import Simplex, SimplicialComplex
+from po.dual_certifier import (
+    DiagnosticTrichotomy,
+    DualWitnessCertificate,
+    classify_diagnostic_trichotomy,
+    solve_exact_l1_lp,
+    solve_projection_obstruction,
+    verify_dual_witness_certificate,
+)
+from po.covering_edge import (
+    CurvatureCochain,
+    FinitePoset,
+    compute_operator_cocycle_bianchi,
+    evaluate_prime002_budget,
+)
+from po.higher_cell import HigherCellOperatorSpace
+from po.caqd import QuantumCluster, adapt_cluster_partition, trapezoidal_defect_bound
+from po.relational_spacetime import RelationalSpacetimeComplex
+from po.receipts import verify_lean_receipt_file
+
+__all__ = [
+    "Accepted",
+    "AuthorityEffect",
+    "GaussianRational",
+    "Outcome",
+    "RationalMatrix",
+    "RefusalCode",
+    "Refused",
+    "require_fraction",
+    "require_int",
+    "require_matrix",
+    "require_vector",
+    "Simplex",
+    "SimplicialComplex",
+    "DiagnosticTrichotomy",
+    "DualWitnessCertificate",
+    "classify_diagnostic_trichotomy",
+    "solve_exact_l1_lp",
+    "solve_projection_obstruction",
+    "verify_dual_witness_certificate",
+    "CurvatureCochain",
+    "FinitePoset",
+    "compute_operator_cocycle_bianchi",
+    "evaluate_prime002_budget",
+    "HigherCellOperatorSpace",
+    "QuantumCluster",
+    "adapt_cluster_partition",
+    "trapezoidal_defect_bound",
+    "RelationalSpacetimeComplex",
+    "verify_lean_receipt_file",
+]

@@ -1,0 +1,40 @@
+import ProjectionObstruction.CAQD.Core
+import ProjectionObstruction.CAQD.Duhamel
+import ProjectionObstruction.CAQD.LocalDecomposition
+import ProjectionObstruction.CAQD.ErrorBound
+import ProjectionObstruction.CAQD.ShortTimeRate
+import ProjectionObstruction.CAQD.AxiomAudit
+
+import ProjectionObstruction.HigherCell.Core
+import ProjectionObstruction.HigherCell.Theorem41_Idempotence
+import ProjectionObstruction.HigherCell.Theorem42_Isolation
+import ProjectionObstruction.HigherCell.AxiomAudit
+
+import ProjectionObstruction.DualWitness.DiscreteLinearSystem
+import ProjectionObstruction.DualWitness.WeakDuality
+import ProjectionObstruction.DualWitness.ZeroGap
+
+import ProjectionObstruction.Curvature.CurvedDerivation
+import ProjectionObstruction.Curvature.ReggeBianchi
+import ProjectionObstruction.Curvature.SU2Curvature
+
+import ProjectionObstruction.OperatorNorm.SchattenOrthogonal
+
+import ProjectionObstruction.Presheaf.StrictCompletion
+import ProjectionObstruction.Presheaf.PrimeTriadRouter
+import ProjectionObstruction.Presheaf.SheafContextuality
+
+import ProjectionObstruction.Factorization.AuthorizationBoundary
+import ProjectionObstruction.Factorization.ProjectionFactor
+import ProjectionObstruction.Factorization.EvalAuthFactor
+import ProjectionObstruction.Factorization.ShortTimeJets
+
+import ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1
+import ProjectionObstruction.GaugeRigidity.CycleQuotient
+
+/-!
+# ProjectionObstruction Umbrella Library Module
+Milestone 4: Projection Obstruction & Gauge Selection Tri-Modal Integration.
+
+AuthorityEffect: None.
+-/

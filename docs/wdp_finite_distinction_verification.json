@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/FiniteDistinction.lean",
+  "source": "lean4/WitnessedDifference/FiniteDistinction.lean",
   "source_sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",
