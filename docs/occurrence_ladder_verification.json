@@ -1,14 +1,14 @@
 {
   "verified": true,
   "source": "lean/OccurrenceLadder.lean",
-  "source_sha256": "add88315baf72896ed7bae4a3bd965ca995dace49b5b996c2ba17567c637091a",
+  "source_sha256": "946f8d0128b22a77ab3c39b398e2c96e813fe3ac3077f5eaacc5d576e5cc34ba",
   "direct_imports": {
     "lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 46,
+  "theorems_checked": 54,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -20,7 +20,7 @@
     "irrefl_iff_possibly_witnessed": [],
     "no_readout_uniform_criterion": [],
     "registerable_iff_ne": [],
-    "pair_separation_factors_through_some_bit": [
+    "pair_has_separating_boolean_coarsening": [
       "propext"
     ],
     "triangle_needs_three": [
@@ -66,28 +66,45 @@
       "propext",
       "Quot.sound"
     ],
+    "occModel_W": [],
+    "second_occurrence_not_decodable_from_W_Q": [
+      "propext",
+      "Quot.sound"
+    ],
     "invariant_run_of_allowed": [],
     "invariant_run": [],
     "proj_preserved_run": [],
-    "witnessed_iff_W": [],
+    "observableNow_iff_W": [],
     "readout_only_run_records_nothing": [],
     "record_accepted": [
       "propext"
     ],
     "reread_same_inert": [],
     "log_mem_persists": [],
-    "repetition_new_record_same_witness": [
+    "repetition_new_record_same_observable": [
       "propext"
     ],
-    "witness_retained_under_reread_iff": [],
-    "record_persists_witness_lost": [
+    "observable_retained_under_reread_iff": [],
+    "record_persists_observable_lost": [
       "propext"
     ],
-    "guarded_run_retains_witness": [
+    "guarded_run_retains_observable": [
       "propext",
       "Quot.sound"
     ],
-    "absorbing_stable_retains_nothing": []
+    "absorbing_stable_retains_nothing": [],
+    "reread_makes_observable_retroactively": [],
+    "toLog_step": [
+      "propext"
+    ],
+    "witnessedAt_persists": [],
+    "record_witnessedAt_iff": [
+      "propext"
+    ],
+    "observableNow_ne_witnessedAt": [
+      "propext"
+    ],
+    "witnessedAt_ne_observableNow": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

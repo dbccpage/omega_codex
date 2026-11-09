@@ -24,8 +24,19 @@ Ladder, with each arrow an obligation rather than a derivation:
   supplied `Occurred` predicate or a `record` step; readout-only runs record
   nothing.
 * recorded -> retained observable consequence: the record persists by the
-  event grammar; witnessing persists only under an admitted guard, and the
-  single-step guard is exactly separation-monotonicity.
+  event grammar; CURRENT separation (`ObservableNow`) persists only under an
+  admitted guard, and the single-step guard is exactly
+  separation-monotonicity. `ObservableNow` is present-day decodability of an
+  old log, not event-time witnessing: a later reread can make an old event
+  separable retroactively (`reread_makes_observable_retroactively`). The
+  event-time notion is `WitnessedAt`, which reads the receipt stored when the
+  event was recorded and is invariant under every later step.
+
+Scope: this is a SUFFICIENT, EXPLICITLY ADMITTED witness schema. `EvModel`
+supplies `Event`, `src`, `dst`, `Occurred` and `Q`, and `W` contains the
+readout conjunct by definition, so `W_irrefl` is definitional. The negative
+fixtures show that no field can be dropped *within this schema*; no lower
+bound against an independent comparison class or cost measure is proved here.
 
 The carrier "two" enters only as admitted `Event := Bool` or `P := Bool`.
 The cost-two minima of the legacy `Minimality` files are a different notion
@@ -89,9 +100,12 @@ theorem registerable_iff_ne {α : Type u} (a b : α) :
   · intro h
     exact ⟨α, id, h⟩
 
-/-- Every single-pair separation factors through SOME bit, given decidable
-register equality. The bit is not canonical (`bit_cuts_incomparable`). -/
-theorem pair_separation_factors_through_some_bit {α : Type u} {O : Type v}
+/-- Every separated pair has a separating Boolean COARSENING `g ∘ Q`, given
+decidable register equality. This is a postcomposition that loses information;
+it does not say that `Q` factors through `Bool` (false whenever `Q` takes more
+than two values on the pairs of interest). The coarsening is not canonical
+(`bit_cuts_incomparable`). -/
+theorem pair_has_separating_boolean_coarsening {α : Type u} {O : Type v}
     [DecidableEq O] (Q : α → O) {a b : α} (h : Q a ≠ Q b) :
     ∃ g : O → Bool, g (Q a) = true ∧ g (Q b) = false :=
   ⟨fun o => decide (o = Q a), by simp, by simp [Ne.symm h]⟩
@@ -331,6 +345,39 @@ theorem occurrence_not_decodable_from_W_Q :
   rw [this]
   rfl
 
+/-- Event `false` occurs; event `true` occurs iff `extra`. Both events run
+from `false` to `true`, and the readout is `id`. -/
+def occModel (extra : Prop) : EvModel Bool Bool :=
+  ⟨Bool, fun _ => false, fun _ => true, fun e => e = false ∨ extra, id⟩
+
+theorem occModel_W (extra : Prop) (a b : Bool) :
+    (occModel extra).W a b ↔ a = false ∧ b = true :=
+  ⟨fun ⟨_, _, hs, hd, _⟩ => ⟨hs.symm, hd.symm⟩,
+   fun ⟨ha, hb⟩ => ⟨false, Or.inl rfl, ha.symm, hb.symm, by subst ha; subst hb; exact Bool.noConfusion⟩⟩
+
+/-- Control for a SEPARATING readout: the same nonempty `W` and the same `Q`,
+yet whether the second event occurred differs. Occurrence (and multiplicity) is
+not a function of `(W, Q)` even when `W` is inhabited
+(PrimDiff `multiplicity_invisible_to_presence`). -/
+theorem second_occurrence_not_decodable_from_W_Q :
+    (occModel False).W false true ∧
+    (occModel False).W = (occModel True).W ∧
+    (occModel False).Q = (occModel True).Q ∧
+    ¬ (occModel False).Occurred true ∧ (occModel True).Occurred true ∧
+    ¬ ∃ f : (Bool → Bool → Prop) × (Bool → Bool) → Prop,
+      ∀ x : Prop, f ((occModel x).W, (occModel x).Q) = (occModel x).Occurred true := by
+  have hW : (occModel False).W = (occModel True).W :=
+    funext fun a => funext fun b => propext ((occModel_W _ a b).trans (occModel_W _ a b).symm)
+  refine ⟨(occModel_W _ _ _).mpr ⟨rfl, rfl⟩, hW, rfl,
+    fun h => h.elim Bool.noConfusion id, Or.inr trivial, ?_⟩
+  refine forgotten_not_decodable (fun x : Prop => ((occModel x).W, (occModel x).Q))
+    (fun x => (occModel x).Occurred true) True False ?_ ?_
+  · show ((occModel True).W, (occModel True).Q) = ((occModel False).W, (occModel False).Q)
+    rw [hW]; rfl
+  · intro h
+    have : (occModel False).Occurred true := h ▸ (Or.inr trivial : (occModel True).Occurred true)
+    exact this.elim Bool.noConfusion id
+
 /-! ## Section 4: Runs; occurrence as a recorded step; readout-only runs record nothing -/
 
 def run {S : Type u} {E : Type v} (step : S → E → S) : S → List E → S
@@ -382,7 +429,10 @@ def LogEvent.isReadout {Ev : Type u} {P : Type v} {R : Type w} : LogEvent Ev P R
   | .record _ => False
   | .reread _ => True
 
-def Witnessed {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
+/-- Present-day decodability: some logged event's endpoints are separated by
+the CURRENT readout `s.Q`. This is not event-time witnessing; see
+`reread_makes_observable_retroactively` and `WitnessedAt`. -/
+def ObservableNow {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
     (s : LogState Ev P R) (a b : P) : Prop :=
   ∃ e, e ∈ s.log ∧ src e = a ∧ dst e = b ∧ s.Q a ≠ s.Q b
 
@@ -390,9 +440,9 @@ def toEvModel {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
     (s : LogState Ev P R) : EvModel P R :=
   ⟨Ev, src, dst, (· ∈ s.log), s.Q⟩
 
-theorem witnessed_iff_W {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
+theorem observableNow_iff_W {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
     (s : LogState Ev P R) (a b : P) :
-    Witnessed src dst s a b ↔ (toEvModel src dst s).W a b :=
+    ObservableNow src dst s a b ↔ (toEvModel src dst s).W a b :=
   Iff.rfl
 
 /-- Readout-only runs cannot make anything occur. -/
@@ -424,11 +474,11 @@ theorem log_mem_persists {Ev : Type u} {P : Type v} {R : Type w} (s : LogState E
       | record _ => exact List.mem_append_left _ h
       | reread _ => exact h) l s he
 
-/-- Repetition: a new record (log grows), no new content (same `Witnessed`). -/
-theorem repetition_new_record_same_witness {Ev : Type u} {P : Type v} {R : Type w}
+/-- Repetition: a new record (log grows), no new content (same `ObservableNow`). -/
+theorem repetition_new_record_same_observable {Ev : Type u} {P : Type v} {R : Type w}
     (src dst : Ev → P) (s : LogState Ev P R) (e : Ev) :
-    (∀ a b, Witnessed src dst (run logStep s [.record e, .record e]) a b ↔
-      Witnessed src dst (run logStep s [.record e]) a b) ∧
+    (∀ a b, ObservableNow src dst (run logStep s [.record e, .record e]) a b ↔
+      ObservableNow src dst (run logStep s [.record e]) a b) ∧
     run logStep s [.record e, .record e] ≠ run logStep s [.record e] := by
   constructor
   · intro a b
@@ -452,11 +502,12 @@ theorem repetition_new_record_same_witness {Ev : Type u} {P : Type v} {R : Type 
 
 /-! ## Section 5: Retention after a subsequent transition -/
 
-/-- Exact single-step condition: every witness survives a readout update iff the
-update is separation-monotone on the logged pairs. -/
-theorem witness_retained_under_reread_iff {Ev : Type u} {P : Type v} {R : Type w}
+/-- Exact single-step condition: every currently observable pair stays observable
+after a readout update iff the update is separation-monotone on the logged
+pairs. This is persistence of current separation, not of a past observation. -/
+theorem observable_retained_under_reread_iff {Ev : Type u} {P : Type v} {R : Type w}
     (src dst : Ev → P) (s : LogState Ev P R) (Q' : P → R) :
-    (∀ a b, Witnessed src dst s a b → Witnessed src dst (logStep s (.reread Q')) a b) ↔
+    (∀ a b, ObservableNow src dst s a b → ObservableNow src dst (logStep s (.reread Q')) a b) ↔
     (∀ e ∈ s.log, s.Q (src e) ≠ s.Q (dst e) → Q' (src e) ≠ Q' (dst e)) := by
   constructor
   · intro h e he hsep
@@ -468,19 +519,19 @@ theorem witness_retained_under_reread_iff {Ev : Type u} {P : Type v} {R : Type w
 
 def srcU : Unit → Bool := fun _ => false
 def dstU : Unit → Bool := fun _ => true
-def witnessedState : LogState Unit Bool Bool := ⟨[()], id⟩
+def separatedState : LogState Unit Bool Bool := ⟨[()], id⟩
 
-/-- Record persists, witness lost: an accepted later readout update keeps the
+/-- Record persists, current separation lost: an accepted later readout update keeps the
 event in the log and erases `Q a ≠ Q b`. -/
-theorem record_persists_witness_lost :
-    Witnessed srcU dstU witnessedState false true ∧
-    Accepted logStep witnessedState (.reread fun _ => false) ∧
-    () ∈ (logStep witnessedState (.reread fun _ => false)).log ∧
-    ¬ Witnessed srcU dstU (logStep witnessedState (.reread fun _ => false)) false true := by
+theorem record_persists_observable_lost :
+    ObservableNow srcU dstU separatedState false true ∧
+    Accepted logStep separatedState (.reread fun _ => false) ∧
+    () ∈ (logStep separatedState (.reread fun _ => false)).log ∧
+    ¬ ObservableNow srcU dstU (logStep separatedState (.reread fun _ => false)) false true := by
   refine ⟨⟨(), List.Mem.head _, rfl, rfl, by decide⟩, ?_, List.Mem.head _, fun ⟨_, _, _, _, h⟩ => h rfl⟩
   intro h
   have := congrArg (fun t => t.Q true) h
-  simp [logStep, witnessedState] at this
+  simp [logStep, separatedState] at this
 
 /-- Guard: the new readout keeps every logged pair that the old one separated. -/
 def sepMono {Ev : Type u} {P : Type v} {R : Type w} [DecidableEq R] (src dst : Ev → P)
@@ -492,11 +543,12 @@ def guardedStep {Ev : Type u} {P : Type v} {R : Type w} [DecidableEq R] (src dst
   | .record e => logStep s (.record e)
   | .reread Q' => if sepMono src dst s Q' then logStep s (.reread Q') else s
 
-/-- Retention after every subsequent transition is bought by the guard. -/
-theorem guarded_run_retains_witness {Ev : Type u} {P : Type v} {R : Type w} [DecidableEq R]
-    (src dst : Ev → P) (s : LogState Ev P R) (a b : P) (h : Witnessed src dst s a b)
-    (l : List (LogEvent Ev P R)) : Witnessed src dst (run (guardedStep src dst) s l) a b := by
-  refine invariant_run (guardedStep src dst) (fun t => Witnessed src dst t a b) ?_ l s h
+/-- Retention of current separation after every subsequent transition is bought
+by the guard. -/
+theorem guarded_run_retains_observable {Ev : Type u} {P : Type v} {R : Type w} [DecidableEq R]
+    (src dst : Ev → P) (s : LogState Ev P R) (a b : P) (h : ObservableNow src dst s a b)
+    (l : List (LogEvent Ev P R)) : ObservableNow src dst (run (guardedStep src dst) s l) a b := by
+  refine invariant_run (guardedStep src dst) (fun t => ObservableNow src dst t a b) ?_ l s h
   intro t ev ⟨e, he, hs, hd, hab⟩
   cases ev with
   | record e' => exact ⟨e, List.mem_append_left _ he, hs, hd, hab⟩
@@ -518,11 +570,100 @@ property trace-stable, and nothing is witnessed. -/
 theorem absorbing_stable_retains_nothing :
     (∀ l : List (LogEvent Unit Bool Bool),
       run (fun t _ => t) (⟨[], id⟩ : LogState Unit Bool Bool) l = ⟨[], id⟩) ∧
-    ∀ a b, ¬ Witnessed srcU dstU (⟨[], id⟩ : LogState Unit Bool Bool) a b := by
+    ∀ a b, ¬ ObservableNow srcU dstU (⟨[], id⟩ : LogState Unit Bool Bool) a b := by
   refine ⟨?_, fun _ _ ⟨_, h, _⟩ => nomatch h⟩
   intro l
   induction l with
   | nil => rfl
   | cons e l ih => exact ih
+
+/-! ## Section 6: Present-day decodability versus event-time receipts -/
+
+/-- Countermodel (review of PR #20): an old event that was not separable when
+recorded becomes `ObservableNow` after a later reread, with no new occurrence. -/
+theorem reread_makes_observable_retroactively :
+    ¬ ObservableNow srcU dstU (⟨[()], fun _ => false⟩ : LogState Unit Bool Bool) false true ∧
+    ObservableNow srcU dstU
+      (logStep (⟨[()], fun _ => false⟩ : LogState Unit Bool Bool) (.reread id)) false true ∧
+    (logStep (⟨[()], fun _ => false⟩ : LogState Unit Bool Bool) (.reread id)).log = [()] :=
+  ⟨fun ⟨_, _, _, _, h⟩ => h rfl, ⟨(), List.Mem.head _, rfl, rfl, by decide⟩, rfl⟩
+
+/-- An event-time receipt: the event together with the readout in force when it
+was recorded. Still a formal record; it does not show that anything physical
+was performed. -/
+structure Receipt (Ev : Type u) (P : Type v) (R : Type w) where
+  ev : Ev
+  q : P → R
+
+structure ReceiptState (Ev : Type u) (P : Type v) (R : Type w) where
+  receipts : List (Receipt Ev P R)
+  Q : P → R
+
+def receiptStep {Ev : Type u} {P : Type v} {R : Type w} (s : ReceiptState Ev P R) :
+    LogEvent Ev P R → ReceiptState Ev P R
+  | .record e => ⟨s.receipts ++ [⟨e, s.Q⟩], s.Q⟩
+  | .reread Q' => ⟨s.receipts, Q'⟩
+
+/-- Forget the stored readouts: the plain log of the same history. -/
+def ReceiptState.toLog {Ev : Type u} {P : Type v} {R : Type w} (s : ReceiptState Ev P R) :
+    LogState Ev P R :=
+  ⟨s.receipts.map Receipt.ev, s.Q⟩
+
+theorem toLog_step {Ev : Type u} {P : Type v} {R : Type w} (s : ReceiptState Ev P R)
+    (ev : LogEvent Ev P R) : (receiptStep s ev).toLog = logStep s.toLog ev := by
+  cases ev <;> simp [receiptStep, logStep, ReceiptState.toLog]
+
+/-- Event-time witnessing: some recorded event's endpoints were separated by the
+readout in force at its recording. -/
+def WitnessedAt {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
+    (s : ReceiptState Ev P R) (a b : P) : Prop :=
+  ∃ r, r ∈ s.receipts ∧ src r.ev = a ∧ dst r.ev = b ∧ r.q a ≠ r.q b
+
+/-- Event-time witnessing is retained after EVERY later transition, by grammar:
+receipts are only appended and never re-evaluated. No guard is needed, which is
+exactly why it says nothing about what is separable now. -/
+theorem witnessedAt_persists {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
+    (s : ReceiptState Ev P R) (a b : P) (h : WitnessedAt src dst s a b)
+    (l : List (LogEvent Ev P R)) : WitnessedAt src dst (run receiptStep s l) a b := by
+  refine invariant_run receiptStep (fun t => WitnessedAt src dst t a b) ?_ l s h
+  intro t ev ⟨r, hr, hs, hd, hq⟩
+  cases ev with
+  | record _ => exact ⟨r, List.mem_append_left _ hr, hs, hd, hq⟩
+  | reread _ => exact ⟨r, hr, hs, hd, hq⟩
+
+/-- Recording under the current readout: the new receipt witnesses its pair iff
+the readout in force separates it at that moment. -/
+theorem record_witnessedAt_iff {Ev : Type u} {P : Type v} {R : Type w} (src dst : Ev → P)
+    (s : ReceiptState Ev P R) (e : Ev) (hfresh : ∀ a b, ¬ WitnessedAt src dst s a b) :
+    WitnessedAt src dst (receiptStep s (.record e)) (src e) (dst e) ↔
+      s.Q (src e) ≠ s.Q (dst e) := by
+  constructor
+  · intro ⟨r, hr, hs, hd, hq⟩
+    simp only [receiptStep, List.mem_append, List.mem_singleton] at hr
+    rcases hr with hr | hr
+    · exact (hfresh _ _ ⟨r, hr, hs, hd, hq⟩).elim
+    · subst hr; exact hq
+  · intro h
+    exact ⟨⟨e, s.Q⟩, List.mem_append_right _ (List.Mem.head _), rfl, rfl, h⟩
+
+/-- The two notions come apart in both directions on one history:
+record under a blind readout, then reread with `id`. Observable now, never
+witnessed at its time; and (`record_persists_observable_lost` lifted) witnessed
+at its time, no longer observable. -/
+theorem observableNow_ne_witnessedAt :
+    let s₀ : ReceiptState Unit Bool Bool := ⟨[], fun _ => false⟩
+    let s₁ := run receiptStep s₀ [.record (), .reread id]
+    ObservableNow srcU dstU s₁.toLog false true ∧ ¬ WitnessedAt srcU dstU s₁ false true := by
+  refine ⟨⟨(), List.Mem.head _, rfl, rfl, by decide⟩, ?_⟩
+  intro ⟨r, hr, _, _, hq⟩
+  simp [run, receiptStep] at hr
+  subst hr
+  exact hq rfl
+
+theorem witnessedAt_ne_observableNow :
+    let s₀ : ReceiptState Unit Bool Bool := ⟨[], id⟩
+    let s₁ := run receiptStep s₀ [.record (), .reread fun _ => false]
+    WitnessedAt srcU dstU s₁ false true ∧ ¬ ObservableNow srcU dstU s₁.toLog false true :=
+  ⟨⟨⟨(), id⟩, List.Mem.head _, rfl, rfl, by decide⟩, fun ⟨_, _, _, _, h⟩ => h rfl⟩
 
 end OmegaCodex.OccurrenceLadder

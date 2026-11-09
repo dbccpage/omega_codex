@@ -15,21 +15,33 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "lean/OccurrenceLadder.lean"
 
 MUTATIONS = {
+    "M14_retroactive_not_observable": [
+        "    ObservableNow srcU dstU\n      (logStep (⟨[()], fun _ => false⟩ : LogState Unit Bool Bool) (.reread id)) false true ∧\n",
+        "    ¬ ObservableNow srcU dstU\n      (logStep (⟨[()], fun _ => false⟩ : LogState Unit Bool Bool) (.reread id)) false true ∧\n"
+    ],
+    "M15_receipt_witnessed_by_later_reread": [
+        "    ObservableNow srcU dstU s₁.toLog false true ∧ ¬ WitnessedAt srcU dstU s₁ false true := by\n",
+        "    ObservableNow srcU dstU s₁.toLog false true ∧ WitnessedAt srcU dstU s₁ false true := by\n"
+    ],
+    "M16_second_occurrence_decodable": [
+        "    ¬ ∃ f : (Bool → Bool → Prop) × (Bool → Bool) → Prop,\n      ∀ x : Prop, f ((occModel x).W, (occModel x).Q) = (occModel x).Occurred true := by\n",
+        "    ∃ f : (Bool → Bool → Prop) × (Bool → Bool) → Prop,\n      ∀ x : Prop, f ((occModel x).W, (occModel x).Q) = (occModel x).Occurred true := by\n"
+    ],
     "M10_iff_weak_rhs": [
         "    (∀ e ∈ s.log, s.Q (src e) ≠ s.Q (dst e) → Q' (src e) ≠ Q' (dst e)) := by\n",
         "    (∀ e ∈ s.log, Q' (src e) ≠ Q' (dst e)) := by\n"
     ],
     "M11_guard_to_logStep": [
-        "    (l : List (LogEvent Ev P R)) : Witnessed src dst (run (guardedStep src dst) s l) a b := by\n  refine invariant_run (guardedStep src dst) (fun t => Witnessed src dst t a b) ?_ l s h\n",
-        "    (l : List (LogEvent Ev P R)) : Witnessed src dst (run logStep s l) a b := by\n  refine invariant_run logStep (fun t => Witnessed src dst t a b) ?_ l s h\n"
+        "    (l : List (LogEvent Ev P R)) : ObservableNow src dst (run (guardedStep src dst) s l) a b := by\n  refine invariant_run (guardedStep src dst) (fun t => ObservableNow src dst t a b) ?_ l s h\n",
+        "    (l : List (LogEvent Ev P R)) : ObservableNow src dst (run logStep s l) a b := by\n  refine invariant_run logStep (fun t => ObservableNow src dst t a b) ?_ l s h\n"
     ],
     "M12_W_symm": [
         "theorem W_irrefl {P : Type u} {R : Type v} (M : EvModel.{u, v, w} P R) : Irrefl M.W :=\n",
         "theorem W_irrefl {P : Type u} {R : Type v} (M : EvModel.{u, v, w} P R) : ∀ a b, M.W a b → M.W b a :=\n"
     ],
     "M13_absorbing_exists": [
-        "    ∀ a b, ¬ Witnessed srcU dstU (⟨[], id⟩ : LogState Unit Bool Bool) a b := by\n",
-        "    ∃ a b, Witnessed srcU dstU (⟨[], id⟩ : LogState Unit Bool Bool) a b := by\n"
+        "    ∀ a b, ¬ ObservableNow srcU dstU (⟨[], id⟩ : LogState Unit Bool Bool) a b := by\n",
+        "    ∃ a b, ObservableNow srcU dstU (⟨[], id⟩ : LogState Unit Bool Bool) a b := by\n"
     ],
     "M1_possibly_forall": [
         "    Irrefl W ↔ ∃ (O : Type u) (Q : α → O), WitnessedBy W Q := by\n",
@@ -64,8 +76,8 @@ MUTATIONS = {
         "    (l : List (LogEvent Ev P R)) (s : LogState Ev P R) :\n"
     ],
     "M9_witness_kept": [
-        "    ¬ Witnessed srcU dstU (logStep witnessedState (.reread fun _ => false)) false true := by\n",
-        "    Witnessed srcU dstU (logStep witnessedState (.reread fun _ => false)) false true := by\n"
+        "    ¬ ObservableNow srcU dstU (logStep separatedState (.reread fun _ => false)) false true := by\n",
+        "    ObservableNow srcU dstU (logStep separatedState (.reread fun _ => false)) false true := by\n"
     ]
 }
 
