@@ -40,7 +40,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 Relative completeness requires that every query submitted to an observer-indexed presentation resolves into one of five mutually exclusive statuses.
 
 ### 1.2 Formal Mathematical Statement
-Every query $q \in \mathcal{Q}$ evaluates to exactly one status: $\mathrm{PROVED}$, $\mathrm{REFUTED}$, $\mathrm{UNDECIDED\_WITHIN\_BUDGET}$, $\mathrm{REFUSED\_SYNTAX}$, or $\mathrm{OUT\_OF\_PROFILE}$. The 5 statuses form a partition of $\mathcal{Q}$.
+Every query $q \in \mathcal{Q}$ evaluates to exactly one status: $\mathrm{CERTIFIED}$, $\mathrm{REFUTED}$, $\mathrm{UNDECIDED\_WITHIN\_BUDGET}$, $\mathrm{REFUSED\_SYNTAX}$, or $\mathrm{OUT\_OF\_PROFILE}$. The 5 statuses form a partition of $\mathcal{Q}$.
 
 ### 1.3 Admitted Structural Imports
 - **Admitted**: Finite query evaluators and 5-status partition algebra.

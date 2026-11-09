@@ -15,6 +15,7 @@ lean_module: "ProjectionObstruction.Factorization.ShortTimeJets"
 lean_theorems:
   - "ProjectionObstruction.Factorization.sum_of_two_equal_bounds"
   - "ProjectionObstruction.Factorization.two_site_rising"
+  - "ProjectionObstruction.Factorization.connected_cumulant_steiner_onset_factor"
 python_oracle: "code/python/src/po/core.py"
 test_tiers:
   unit: "code/python/tests/unit/test_po_core_unit.py"
@@ -37,21 +38,21 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-Connected cumulants, Steiner tree onset bound m_{onset} >= tau_G(S), and persistent-zero certificates.
+Short-time Taylor jet combinatorial factor for connected cumulant Steiner-tree onset (`connected_cumulant_steiner_onset_factor`).
 
 ### 1.2 Formal Mathematical Statement
-For any subset S of sites, the connected cumulant <O_S>_c vanishes at short times up to the minimal Steiner tree weight tau_G(S) connecting S in graph G.
+For any order $L \in \mathbb{N}$ corresponding to a connected Steiner tree of size $L$, the short-time jet combinatorial factor satisfies $\mathrm{jetFactor}\ L = 2^{L+1}(L+1) L!$. Combined with the admitted cluster-expansion vanishing of disconnected commutator trees below minimal Steiner weight $\tau_G(S)$, this gives the onset coefficient at order $L = \tau_G(S)$.
 
 ### 1.3 Admitted Structural Imports
-- **Admitted**: Connected cumulant expansions, graph Steiner trees, and short-time Taylor jets.
+- **Admitted**: Connected cumulant cluster-expansion bridge showing that nested commutators on graph $G$ vanish below minimal Steiner tree weight $\tau_G(S)$.
 
 ### 1.4 Governing Obligation
-Derive the Steiner tree onset bound for connected correlation cumulants.
+Verify the exact combinatorial jet normalization $\mathrm{jetFactor}\ L = 2^{L+1}(L+1) L!$ for the Steiner onset order $L$.
 
 ### 1.5 Claim Hygiene Scope
-1. **What it supports**: Rigorous geometric lower bounds on correlation onset times across arbitrary graphs.
-2. **What it does not support**: Unbounded long-range interactions.
-3. **The narrowest defensible claim**: Connected cumulants vanish identically for Taylor jet orders strictly below the Steiner tree weight.
+1. **What it supports**: Exact combinatorial normalization $\mathrm{jetFactor}\ L = 2^{L+1}(L+1) L!$ in `ShortTimeJets.lean` (`connected_cumulant_steiner_onset_factor`).
+2. **What it does not support**: Unconditional operator-algebra cluster expansions without the admitted Steiner tree commutator bridge, or unbounded long-range interactions.
+3. **The narrowest defensible claim**: In `ProjectionObstruction.Factorization.ShortTimeJets`, `connected_cumulant_steiner_onset_factor` checks `jetFactor L = 2 ^ (L + 1) * (L + 1) * factorial L`.
 4. **The next test needed**: Evaluate Steiner tree onset on ladder graph with 4-point correlation.
 
 ---
@@ -65,6 +66,7 @@ Derive the Steiner tree onset bound for connected correlation cumulants.
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.sum_of_two_equal_bounds`
 - `ProjectionObstruction.Factorization.two_site_rising`
+- `ProjectionObstruction.Factorization.connected_cumulant_steiner_onset_factor`
 
 ### 2.3 Axiom Audit & Proof Tactics
 All declarations evaluate under standard Lean 4 foundations (`Quot.sound`, `propext`) with zero unproven placeholders (`sorry`), zero `admit`, and zero `Classical.choice`. Proofs evaluate constructively via `omega`, `decide`, or structural induction.
@@ -88,7 +90,7 @@ Calculations are executed using exact rational arithmetic (`fractions.Fraction`)
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-Non-zero connected cumulant appearing at order below Steiner tree weight refutes this derivation.
+Non-zero connected cumulant appearing at order below Steiner tree weight under the admitted cluster expansion refutes this derivation.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Direct coupling edge added between distant sites.

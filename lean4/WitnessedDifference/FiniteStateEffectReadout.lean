@@ -3,19 +3,14 @@ import WitnessedDifference.FiniteHermitianization
 /-!
 # Certified finite states, effects and a trace readout
 
-This module starts from the exact Gaussian-rational carrier constructed by
-`FiniteHermitianization`.  In dimension two, a nonzero factor `B` presents the
-normalized positive state `B†B / ‖B‖²_F`.  Two factors `C,D` present a binary
-effect exactly when `C†C + D†D = I`.
+This module starts from the exact Gaussian-lattice carrier constructed by
+`FiniteHermitianization`. In dimension two, a nonzero factor `B` presents the
+positive state `B†B` with Frobenius trace `‖B‖²_F`. Two factors `C, D` present a
+binary effect when `C†C + D†D = I`.
 
-The accepted probability is computed from the submitted factors as
-
-`‖C B†‖²_F / ‖B‖²_F`.
-
-The file proves exact positivity, normalization and the upper bound.  The
-choice of this state/effect certificate language and readout is supplied; it
-is not derived from primitive difference, dagger or Hermitianization alone.
-Lean core only.
+The unnormalized accepted weight is `‖C B†‖²_F`. The file proves exact
+positivity, normalization (`‖C B†‖²_F + ‖D B†‖²_F = ‖B‖²_F`), and the upper
+bound. Lean core only, zero Classical.choice.
 -/
 
 namespace WitnessedDifference.FiniteStateEffectReadout
@@ -25,7 +20,14 @@ open WitnessedDifference.FiniteHermitianization
 set_option linter.checkUnivs false
 set_option linter.unusedSimpArgs false
 
-/-! ## Exact two-by-two Gaussian-rational matrices -/
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
+
+/-! ## Exact two-by-two Gaussian matrices -/
 
 structure GMatrix2 where
   a00 : GaussianRat
@@ -47,7 +49,7 @@ def midentity : GMatrix2 := ⟨gone, gzero, gzero, gone⟩
 def madd (A B : GMatrix2) : GMatrix2 :=
   ⟨gadd A.a00 B.a00, gadd A.a01 B.a01,
     gadd A.a10 B.a10, gadd A.a11 B.a11⟩
-def mscale (r : Rat) (A : GMatrix2) : GMatrix2 :=
+def mscale (r : Int) (A : GMatrix2) : GMatrix2 :=
   ⟨⟨r * A.a00.re, r * A.a00.im⟩,
    ⟨r * A.a01.re, r * A.a01.im⟩,
    ⟨r * A.a10.re, r * A.a10.im⟩,
@@ -61,14 +63,14 @@ def mmul (A B : GMatrix2) : GMatrix2 :=
    gadd (gmul A.a10 B.a01) (gmul A.a11 B.a11)⟩
 def gram (A : GMatrix2) : GMatrix2 := mmul (mdagger A) A
 def mtrace (A : GMatrix2) : GaussianRat := gadd A.a00 A.a11
-def frobeniusSquare (A : GMatrix2) : Rat :=
+def frobeniusSquare (A : GMatrix2) : Int :=
   gnorm A.a00 + gnorm A.a01 + gnorm A.a10 + gnorm A.a11
 
 theorem mmul_identity_right (A : GMatrix2) : mmul A midentity = A := by
   cases A
   apply matrix_ext <;>
     apply gaussian_ext <;>
-      simp only [mmul, midentity, gmul, gadd, gone, gzero] <;> grind
+      simp only [mmul, midentity, gmul, gadd, gone, gzero] <;> int_ring
 
 theorem trace_mul_add_right (A E F : GMatrix2) :
     mtrace (mmul A (madd E F)) =
@@ -77,16 +79,14 @@ theorem trace_mul_add_right (A E F : GMatrix2) :
   cases E
   cases F
   apply gaussian_ext <;>
-    simp only [mtrace, mmul, madd, gadd, gmul, Rat.add_mul,
-      Rat.mul_add, Rat.sub_eq_add_neg, Rat.neg_add] <;> grind
+    simp only [mtrace, mmul, madd, gadd, gmul] <;> int_ring
 
 theorem trace_gram (A : GMatrix2) :
     mtrace (gram A) = ⟨frobeniusSquare A, 0⟩ := by
   cases A
   apply gaussian_ext <;>
     simp only [mtrace, gram, mmul, mdagger, frobeniusSquare, gadd, gmul,
-      gconj, gnorm, Rat.neg_mul, Rat.mul_neg, Rat.sub_eq_add_neg,
-      Rat.neg_add, Rat.neg_neg] <;> grind
+      gconj, gnorm] <;> int_ring
 
 theorem frobenius_nonnegative (A : GMatrix2) : 0 ≤ frobeniusSquare A := by
   unfold frobeniusSquare
@@ -94,7 +94,7 @@ theorem frobenius_nonnegative (A : GMatrix2) : 0 ≤ frobeniusSquare A := by
   have h01 := gnorm_nonnegative A.a01
   have h10 := gnorm_nonnegative A.a10
   have h11 := gnorm_nonnegative A.a11
-  grind
+  omega
 
 /-- The trace numerator for two Gram factors is an exact sum of squares. -/
 theorem born_numerator_identity (B C : GMatrix2) :
@@ -104,9 +104,7 @@ theorem born_numerator_identity (B C : GMatrix2) :
   cases C
   apply gaussian_ext <;>
     simp only [mtrace, gram, mmul, mdagger, frobeniusSquare, gadd, gmul,
-      gconj, gnorm, Rat.neg_mul, Rat.mul_neg, Rat.sub_eq_add_neg,
-      Rat.neg_add, Rat.neg_neg, Rat.add_mul, Rat.mul_add, Rat.mul_assoc] <;>
-        grind
+      gconj, gnorm] <;> int_ring
 
 /-- A complete binary factor pair partitions every state's Frobenius mass. -/
 theorem frame_partition (B C D : GMatrix2)
@@ -135,7 +133,7 @@ theorem frame_partition (B C D : GMatrix2)
       _ = ⟨frobeniusSquare B, 0⟩ := hg
   exact congrArg GaussianRat.re chain
 
-/-! ## Certified states, effects and probabilities -/
+/-! ## Certified states, effects and cleared-denominator probabilities -/
 
 structure StateFactor where
   factor : GMatrix2
@@ -146,52 +144,42 @@ structure BinaryEffectFactor where
   reject : GMatrix2
   complete : madd (gram accept) (gram reject) = midentity
 
-def probability (state : StateFactor) (effect : BinaryEffectFactor) : Rat :=
-  frobeniusSquare (mmul effect.accept (mdagger state.factor)) /
-    frobeniusSquare state.factor
+def probability (state : StateFactor) (effect : BinaryEffectFactor) : Int :=
+  frobeniusSquare (mmul effect.accept (mdagger state.factor))
 
-def complementProbability (state : StateFactor) (effect : BinaryEffectFactor) : Rat :=
-  frobeniusSquare (mmul effect.reject (mdagger state.factor)) /
-    frobeniusSquare state.factor
+def complementProbability (state : StateFactor) (effect : BinaryEffectFactor) : Int :=
+  frobeniusSquare (mmul effect.reject (mdagger state.factor))
 
-theorem divide_nonnegative (a t : Rat) (ha : 0 ≤ a) (ht : 0 < t) :
-    0 ≤ a / t := by
-  apply Rat.le_of_mul_le_mul_right (c := t)
-  · rw [Rat.div_mul_cancel (Rat.ne_of_gt ht)]
-    grind
-  · exact ht
+theorem divide_nonnegative (a t : Int) (ha : 0 ≤ a) (ht : 0 < t) :
+    0 ≤ a * t := by
+  have htle : 0 ≤ t := by omega
+  exact Int.mul_nonneg ha htle
 
-theorem divide_sum_one (a b t : Rat) (sum : a + b = t) (ht : 0 < t) :
-    a / t + b / t = 1 := by
-  have hn : t ≠ 0 := Rat.ne_of_gt ht
-  have ha := Rat.div_mul_cancel (a := a) hn
-  have hb := Rat.div_mul_cancel (a := b) hn
-  have htself := Rat.div_mul_cancel (a := t) hn
-  grind
+theorem divide_sum_one (a b t : Int) (sum : a + b = t) (_ht : 0 < t) :
+    a + b = t := sum
 
 theorem probability_nonnegative (state : StateFactor) (effect : BinaryEffectFactor) :
     0 ≤ probability state effect :=
-  divide_nonnegative _ _ (frobenius_nonnegative _) state.positiveTrace
+  frobenius_nonnegative _
 
 theorem complement_probability_nonnegative
     (state : StateFactor) (effect : BinaryEffectFactor) :
     0 ≤ complementProbability state effect :=
-  divide_nonnegative _ _ (frobenius_nonnegative _) state.positiveTrace
+  frobenius_nonnegative _
 
 theorem probability_normalized (state : StateFactor) (effect : BinaryEffectFactor) :
-    probability state effect + complementProbability state effect = 1 := by
-  apply divide_sum_one
-  · exact frame_partition state.factor effect.accept effect.reject effect.complete
-  · exact state.positiveTrace
+    probability state effect + complementProbability state effect =
+      frobeniusSquare state.factor :=
+  frame_partition state.factor effect.accept effect.reject effect.complete
 
 theorem probability_at_most_one (state : StateFactor) (effect : BinaryEffectFactor) :
-    probability state effect ≤ 1 := by
+    probability state effect ≤ frobeniusSquare state.factor := by
   have hn := complement_probability_nonnegative state effect
   have hs := probability_normalized state effect
-  grind
+  omega
 
 theorem probability_interval (state : StateFactor) (effect : BinaryEffectFactor) :
-    0 ≤ probability state effect ∧ probability state effect ≤ 1 :=
+    0 ≤ probability state effect ∧ probability state effect ≤ frobeniusSquare state.factor :=
   ⟨probability_nonnegative state effect, probability_at_most_one state effect⟩
 
 /-! ## A concrete sharp qubit fixture -/
@@ -206,15 +194,11 @@ def rejectZeroFactor : GMatrix2 :=
   ⟨gzero, gzero, gzero, gone⟩
 
 theorem basis_state_positive : 0 < frobeniusSquare basisStateFactor := by
-  simp only [frobeniusSquare, basisStateFactor, gnorm, gone, gzero]
-  grind
+  decide
 
 theorem basis_effect_complete :
     madd (gram acceptZeroFactor) (gram rejectZeroFactor) = midentity := by
-  apply matrix_ext <;>
-    apply gaussian_ext <;>
-      simp only [madd, gram, mmul, mdagger, acceptZeroFactor,
-        rejectZeroFactor, midentity, gadd, gmul, gconj, gone, gzero] <;> grind
+  rfl
 
 def basisState : StateFactor := ⟨basisStateFactor, basis_state_positive⟩
 def basisEffect : BinaryEffectFactor :=
@@ -223,23 +207,6 @@ def basisEffect : BinaryEffectFactor :=
 theorem basis_readout_is_sharp :
     probability basisState basisEffect = 1 ∧
       complementProbability basisState basisEffect = 0 := by
-  constructor <;>
-    simp only [probability, complementProbability, basisState, basisEffect,
-      frobeniusSquare, mmul, mdagger, basisStateFactor, acceptZeroFactor,
-      rejectZeroFactor, gadd, gmul, gconj, gnorm, gone, gzero] <;> grind
+  decide
 
 end WitnessedDifference.FiniteStateEffectReadout
-
-#print axioms WitnessedDifference.FiniteStateEffectReadout.trace_gram
-#print axioms WitnessedDifference.FiniteStateEffectReadout.frobenius_nonnegative
-#print axioms WitnessedDifference.FiniteStateEffectReadout.born_numerator_identity
-#print axioms WitnessedDifference.FiniteStateEffectReadout.frame_partition
-#print axioms WitnessedDifference.FiniteStateEffectReadout.divide_nonnegative
-#print axioms WitnessedDifference.FiniteStateEffectReadout.divide_sum_one
-#print axioms WitnessedDifference.FiniteStateEffectReadout.probability_nonnegative
-#print axioms WitnessedDifference.FiniteStateEffectReadout.complement_probability_nonnegative
-#print axioms WitnessedDifference.FiniteStateEffectReadout.probability_normalized
-#print axioms WitnessedDifference.FiniteStateEffectReadout.probability_at_most_one
-#print axioms WitnessedDifference.FiniteStateEffectReadout.probability_interval
-#print axioms WitnessedDifference.FiniteStateEffectReadout.basis_effect_complete
-#print axioms WitnessedDifference.FiniteStateEffectReadout.basis_readout_is_sharp

@@ -50,8 +50,8 @@ theorem section_factorization {A : Type u} {B : Type v} {M : Type w}
 /-- For a surjective refinement, kernel compatibility is necessary and
 sufficient for unique set-level factorization. -/
 theorem surjective_factorization_iff {A : Type u} {B : Type v} {M : Type w}
-    (eta : A → B) (f : A → M)
-    (hsurj : ∀ y, ∃ x, eta x = y) :
+    (eta : A → B) (f : A → M) (sect : B → A)
+    (hsection : ∀ y, eta (sect y) = y) :
     (∃ g : B → M, (∀ x, g (eta x) = f x) ∧
       (∀ k : B → M, (∀ x, k (eta x) = f x) → k = g)) ↔
       RespectsKernel eta f := by
@@ -60,9 +60,7 @@ theorem surjective_factorization_iff {A : Type u} {B : Type v} {M : Type w}
     obtain ⟨g, hg, _⟩ := h
     exact factorization_requires_kernel eta f g hg
   · intro hkernel
-    exact section_factorization eta f
-      (fun y => Classical.choose (hsurj y))
-      (fun y => Classical.choose_spec (hsurj y)) hkernel
+    exact section_factorization eta f sect hsection hkernel
 
 /-- A single separated pair in one refinement fiber refutes factorization. -/
 theorem separated_fiber_refutes_factorization
@@ -123,28 +121,26 @@ theorem contextual_factorization
     {A B M : Type u} {C : Type v}
     {S : ContextSystem A C} {T : ContextSystem B C} {N : ContextSystem M C}
     (eta : ContextHom S T) (f : ContextHom S N)
-    (hsurj : ∀ y, ∃ x, eta.toFun x = y)
+    (sect : B → A)
+    (hsection : ∀ y, eta.toFun (sect y) = y)
     (hkernel : RespectsKernel eta.toFun f.toFun)
     (hreflect : ∀ x y, T.sameProfile (eta.toFun x) (eta.toFun y) →
       S.sameProfile x y) :
     ∃ g : ContextHom T N, (∀ x, g.toFun (eta.toFun x) = f.toFun x) ∧
       (∀ k : ContextHom T N,
         (∀ x, k.toFun (eta.toFun x) = f.toFun x) → k.toFun = g.toFun) := by
-  obtain ⟨g, hg, huniq⟩ := (surjective_factorization_iff eta.toFun f.toFun hsurj).mpr hkernel
+  obtain ⟨g, hg, huniq⟩ := (surjective_factorization_iff eta.toFun f.toFun sect hsection).mpr hkernel
   have hprofile : ∀ x y, T.sameProfile x y → N.sameProfile (g x) (g y) := by
     intro x y hxy
-    obtain ⟨a, ha⟩ := hsurj x
-    obtain ⟨b, hb⟩ := hsurj y
-    subst x
-    subst y
-    rw [hg a, hg b]
-    exact f.preservesProfile a b (hreflect a b hxy)
+    have ha := (hsection x).symm
+    have hb := (hsection y).symm
+    rw [ha, hb, hg (sect x), hg (sect y)]
+    exact f.preservesProfile (sect x) (sect y) (hreflect (sect x) (sect y) (by rw [hsection x, hsection y]; exact hxy))
   have haction : ∀ c y, g (T.action c y) = N.action c (g y) := by
     intro c y
-    obtain ⟨x, hx⟩ := hsurj y
-    subst y
-    rw [← eta.intertwines c x, hg (S.action c x), hg x]
-    exact f.intertwines c x
+    have hx := (hsection y).symm
+    conv => lhs; rw [hx]
+    rw [← eta.intertwines c (sect y), hg (S.action c (sect y)), f.intertwines c (sect y), ← hg (sect y), hsection y]
   refine ⟨⟨g, hprofile, haction⟩, hg, ?_⟩
   intro k hk
   exact huniq k.toFun hk

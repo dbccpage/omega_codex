@@ -1,5 +1,3 @@
-import Std
-
 /-! Concrete L = 3 encoding of the periodic toric commutation syndrome.
     Lattice assumption: periodic Z_3 x Z_3, one qubit on each edge.
     Weight convention of the shipped checker: wt(e) = |supp e_X| + |supp e_Z|.

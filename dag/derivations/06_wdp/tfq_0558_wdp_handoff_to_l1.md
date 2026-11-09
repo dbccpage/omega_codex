@@ -46,7 +46,7 @@ The LGGR quotient adapter evaluates $(\Phi_1([\delta]), \Gamma_2([\delta]))$ and
 - **Admitted**: Quotient obstruction signature $(\Phi_1, \Gamma_2)$ over rational cochains.
 
 ### 1.4 Governing Obligation
-Define the LGGR verdict and prove separation from raw boundary leakage on harmonic cycles.
+Define the LGGR verdict and demonstrate separation from raw boundary leakage on harmonic cycles.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Shift-invariant acceptance criterion separating exact coboundaries from harmonic cycles.

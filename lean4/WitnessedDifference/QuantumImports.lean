@@ -50,44 +50,40 @@ theorem discrete_difference_supports_integer_permutation_isometry :
       dot2 (permAct σ u) (permAct σ v) = dot2 u v ∧
       l1Norm2 (permAct σ u) = l1Norm2 u := by
   intro σ u v
-  by_cases hf : σ.invFun false = false
-  · have ht : σ.invFun true = true := by
-      by_cases ht' : σ.invFun true = false
-      · have h_contra : false = true := by
+  cases hf : σ.invFun false with
+  | false =>
+    have ht : σ.invFun true = true := by
+      cases ht' : σ.invFun true with
+      | false =>
+        have h_contra : false = true := by
           have h1 : σ.toFun (σ.invFun false) = σ.toFun (σ.invFun true) := by
             rw [hf, ht']
           rw [σ.right_inv false, σ.right_inv true] at h1
           exact h1
         cases h_contra
-      · cases h_bool : σ.invFun true with
-        | false => contradiction
-        | true => rfl
+      | true => rfl
     constructor
     · show (u (σ.invFun false) * v (σ.invFun false) + u (σ.invFun true) * v (σ.invFun true)) = u false * v false + u true * v true
       rw [hf, ht]
     · show (u (σ.invFun false)).natAbs + (u (σ.invFun true)).natAbs = (u false).natAbs + (u true).natAbs
       rw [hf, ht]
-  · have hf_true : σ.invFun false = true := by
-      cases h_bool : σ.invFun false with
-      | false => contradiction
-      | true => rfl
+  | true =>
     have ht : σ.invFun true = false := by
-      by_cases ht' : σ.invFun true = true
-      · have h_contra : false = true := by
+      cases ht' : σ.invFun true with
+      | false => rfl
+      | true =>
+        have h_contra : false = true := by
           have h1 : σ.toFun (σ.invFun false) = σ.toFun (σ.invFun true) := by
-            rw [hf_true, ht']
+            rw [hf, ht']
           rw [σ.right_inv false, σ.right_inv true] at h1
           exact h1
         cases h_contra
-      · cases h_bool : σ.invFun true with
-        | false => rfl
-        | true => contradiction
     constructor
     · show (u (σ.invFun false) * v (σ.invFun false) + u (σ.invFun true) * v (σ.invFun true)) = u false * v false + u true * v true
-      rw [hf_true, ht]
+      rw [hf, ht]
       exact Int.add_comm (u true * v true) (u false * v false)
     · show (u (σ.invFun false)).natAbs + (u (σ.invFun true)).natAbs = (u false).natAbs + (u true).natAbs
-      rw [hf_true, ht]
+      rw [hf, ht]
       exact Nat.add_comm (u true).natAbs (u false).natAbs
 
 /-! ## Import 1: Continuous Field ℂ (Unforced) -/
@@ -245,7 +241,19 @@ def IsExtremalCount (c : Bool → Nat) : Prop :=
 theorem import8_unforced (c : Bool → Nat) (h : IsExtremalCount c) :
     (c false = 1 ∧ c true = 0) ∨ (c false = 0 ∧ c true = 1) := by
   dsimp [IsExtremalCount] at h
-  omega
+  cases h0 : c false with
+  | zero =>
+    right
+    refine ⟨rfl, ?_⟩
+    omega
+  | succ n =>
+    cases n with
+    | zero =>
+      left
+      refine ⟨rfl, ?_⟩
+      omega
+    | succ m =>
+      omega
 
 /-! ## Conjunction of the finite witnesses -/
 

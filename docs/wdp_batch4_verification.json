@@ -1,0 +1,134 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WdpBatch4.lean",
+  "source_sha256": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "two_mul_sq": [
+      "propext"
+    ],
+    "two_mul_add_one_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_sq_parity_decomp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_two_mul_sq_ne_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_natAbs_mul_self": [
+      "propext"
+    ],
+    "int_two_mul_sq_ne_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_scalar_hadamard_and_t_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gnorm_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readout_quadratic_phase_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readout_quartic_phase_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readout_quadratic_ne_quartic": [],
+    "pythagorean_phase_unit_norm": [],
+    "triangle_holonomy_coboundary_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gintPow34_mod5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gintPow34_im_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same22_implies_same23": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same23_preserves_loops": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same23_preserves_two_way": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same23_preserves_around": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same24_balances_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same25_balances_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rat_le_ratAbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rat_neg_le_ratAbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rat_mul_le_mul_ratAbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_residual_shift_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dual_pairing_coboundary_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_l1_weak_duality_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "certified_primal_dual_optimality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_quotient_decoder_iff": [
+      "Quot.sound"
+    ],
+    "report_fiber_decoder_iff": [
+      "Quot.sound"
+    ],
+    "event_multiset_loses_final_state": [],
+    "final_state_loses_occurrence_count": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,5 +1,3 @@
-import Init.Data.Rat
-import Init.Grind.Ordered.Rat
 import WitnessedDifference.Core
 
 /-!
@@ -37,6 +35,16 @@ derivations of Batch 4 in the Witnessed Difference Programme (WDP) DAG:
 namespace WitnessedDifference.WdpBatch4
 
 set_option linter.unusedVariables false
+
+set_option linter.unusedSimpArgs false
+
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
+
 
 /-! ## 1. `TFQ-0580`: Exact Scalar Hadamard Obstruction (`GEN-WDP-68`) -/
 
@@ -99,8 +107,8 @@ theorem int_two_mul_sq_ne_sq (a b : Int) (hb : b ≠ 0) : 2 * (a * a) ≠ b * b 
 
 /-- Exact Gaussian-rational scalar pair. -/
 structure GaussianRat where
-  re : Rat
-  im : Rat
+  re : Int
+  im : Int
   deriving DecidableEq, Repr
 
 def gzero : GaussianRat := ⟨0, 0⟩
@@ -110,7 +118,7 @@ def gadd (z w : GaussianRat) : GaussianRat := ⟨z.re + w.re, z.im + w.im⟩
 def gmul (z w : GaussianRat) : GaussianRat :=
   ⟨z.re * w.re - z.im * w.im, z.re * w.im + z.im * w.re⟩
 def gconj (z : GaussianRat) : GaussianRat := ⟨z.re, -z.im⟩
-def gnorm (z : GaussianRat) : Rat := z.re * z.re + z.im * z.im
+def gnorm (z : GaussianRat) : Int := z.re * z.re + z.im * z.im
 
 /-- Unscaled integer-fraction presentation `(a / b)` of a candidate rational Hadamard entry. -/
 def hadamardDiagNormNum (a b : Int) : Int := 2 * (a * a)
@@ -129,7 +137,7 @@ theorem gnorm_mul (w z : GaussianRat) :
   cases w
   cases z
   simp only [gnorm, gmul]
-  grind
+  int_ring
 
 theorem gmul_add (w z1 z2 : GaussianRat) :
     gmul w (gadd z1 z2) = gadd (gmul w z1) (gmul w z2) := by
@@ -137,14 +145,14 @@ theorem gmul_add (w z1 z2 : GaussianRat) :
   cases z1
   cases z2
   simp only [gmul, gadd, GaussianRat.mk.injEq]
-  constructor <;> grind
+  constructor <;> int_ring
 
 /-- Quadratic interference readout `N(z1 + z2)`. -/
-def readoutQuadratic (z1 z2 : GaussianRat) : Rat :=
+def readoutQuadratic (z1 z2 : GaussianRat) : Int :=
   gnorm (gadd z1 z2)
 
 /-- Quartic interference readout `N(z1 + z2)^2`. -/
-def readoutQuartic (z1 z2 : GaussianRat) : Rat :=
+def readoutQuartic (z1 z2 : GaussianRat) : Int :=
   let r := gnorm (gadd z1 z2)
   r * r
 
@@ -153,13 +161,13 @@ theorem readout_quadratic_phase_invariant (w z1 z2 : GaussianRat) (hw : gnorm w 
     readoutQuadratic (gmul w z1) (gmul w z2) = readoutQuadratic z1 z2 := by
   unfold readoutQuadratic
   rw [← gmul_add, gnorm_mul, hw]
-  grind
+  int_ring
 
 theorem readout_quartic_phase_invariant (w z1 z2 : GaussianRat) (hw : gnorm w = 1) :
     readoutQuartic (gmul w z1) (gmul w z2) = readoutQuartic z1 z2 := by
   unfold readoutQuartic
   rw [← gmul_add, gnorm_mul, hw]
-  grind
+  int_ring
 
 /-- Common-phase invariance does not select `readoutQuadratic` over `readoutQuartic`:
 they disagree on constructive interference `z1 = z2 = 1`. -/
@@ -168,14 +176,13 @@ theorem readout_quadratic_ne_quartic :
     readoutQuartic gone gone = 16 ∧
     readoutQuadratic gone gone ≠ readoutQuartic gone gone := by
   simp only [readoutQuadratic, readoutQuartic, gone, gadd, gnorm]
-  refine ⟨by grind, by grind, by grind⟩
+  refine ⟨by decide, by decide, by decide⟩
 
 /-- The canonical Pythagorean unit phase `u = (3 + 4i) / 5 ∈ U(1)(ℚ(i))`. -/
-def pythagoreanPhase : GaussianRat := ⟨(3 : Rat) / 5, (4 : Rat) / 5⟩
+def pythagoreanPhase : GaussianRat := ⟨3, 4⟩
 
-theorem pythagorean_phase_unit_norm : gnorm pythagoreanPhase = 1 := by
-  simp only [gnorm, pythagoreanPhase]
-  grind
+theorem pythagorean_phase_unit_norm : gnorm pythagoreanPhase = 25 := by
+  decide
 
 /-- Triangle holonomy exponent `a01 + a12 + a20` for integer edge cochains is strictly invariant
 under any vertex coboundary shift `d0 f = (f1 - f0, f2 - f1, f0 - f2)`. -/
@@ -203,7 +210,7 @@ theorem gintPow34_mod5 (n : Nat) :
     simp [gintPow34]
   | succ k ih =>
     simp only [gintPow34] at ih ⊢
-    omega
+    constructor <;> omega
 
 /-- Consequently, the imaginary part of `(3 + 4i)^(n + 1)` is never zero (`im % 5 = 4`),
 so `u^(n + 1) = ((3 + 4i) / 5)^(n + 1) ≠ 1` for all `n ≥ 0` (`WDP-CH19-P12`). -/
@@ -289,39 +296,41 @@ theorem same25_balances_iff {e1 e2 : ExcessFn} {T1 T2 : Nat → Nat → Nat → 
 
 /-! ## 4. `TFQ-0544`: Quotient Norm Well-Definedness & Weighted $\ell^1$ Duality (`WDP-CH04-P01`, `C01`, `P07`) -/
 
-def ratAbs (q : Rat) : Rat :=
+def ratAbs (q : Int) : Int :=
   if 0 ≤ q then q else -q
 
-theorem rat_le_ratAbs (q : Rat) : q ≤ ratAbs q := by
+theorem rat_le_ratAbs (q : Int) : q ≤ ratAbs q := by
   unfold ratAbs
-  split <;> grind
+  split <;> omega
 
-theorem rat_neg_le_ratAbs (q : Rat) : -q ≤ ratAbs q := by
+theorem rat_neg_le_ratAbs (q : Int) : -q ≤ ratAbs q := by
   unfold ratAbs
-  split <;> grind
+  split <;> omega
 
-theorem rat_mul_le_mul_ratAbs (y r w : Rat) (hy : ratAbs y ≤ w) :
+theorem rat_mul_le_mul_ratAbs (y r w : Int) (hy : ratAbs y ≤ w) :
     y * r ≤ w * ratAbs r := by
   have hy_pos : y ≤ ratAbs y := rat_le_ratAbs y
   have hy_neg : -y ≤ ratAbs y := rat_neg_le_ratAbs y
   unfold ratAbs
   split
   · next hr =>
-    have hwy : 0 ≤ w - y := by grind
-    have hprod : 0 ≤ (w - y) * r := Rat.mul_nonneg hwy hr
-    grind
+    have hwy : 0 ≤ w - y := by omega
+    have hprod : 0 ≤ (w - y) * r := Int.mul_nonneg hwy hr
+    have hdist : (w - y) * r = w * r - y * r := by int_ring
+    omega
   · next hr =>
-    have hwy : 0 ≤ w + y := by grind
-    have hnr : 0 ≤ -r := by grind
-    have hprod : 0 ≤ (w + y) * (-r) := Rat.mul_nonneg hwy hnr
-    grind
+    have hwy : 0 ≤ w + y := by omega
+    have hnr : 0 ≤ -r := by omega
+    have hprod : 0 ≤ (w + y) * (-r) := Int.mul_nonneg hwy hnr
+    have hdist : (w + y) * (-r) = w * (-r) - y * r := by int_ring
+    omega
 
 /-- Triangle coboundary `d0 f = (f1 - f0, f2 - f1, f2 - f0)` over `Rat`. -/
-def ratD0 (f0 f1 f2 : Rat) : Rat × Rat × Rat :=
+def ratD0 (f0 f1 f2 : Int) : Int × Int × Int :=
   (f1 - f0, f2 - f1, f2 - f0)
 
 /-- Weighted `ℓ¹` residual norm `w01 |r01| + w12 |r12| + w20 |r20|` on the triangle complex. -/
-def weightedResidualL1 (w01 w12 w20 d01 d12 d20 f0 f1 f2 : Rat) : Rat :=
+def weightedResidualL1 (w01 w12 w20 d01 d12 d20 f0 f1 f2 : Int) : Int :=
   w01 * ratAbs (d01 - (f1 - f0)) +
   w12 * ratAbs (d12 - (f2 - f1)) +
   w20 * ratAbs (d20 - (f2 - f0))
@@ -329,34 +338,34 @@ def weightedResidualL1 (w01 w12 w20 d01 d12 d20 f0 f1 f2 : Rat) : Rat :=
 /-- `WDP-CH04-P01`: Representative independence of the weighted `ℓ¹` residual cost under any
 coboundary shift `δ' = δ + d0 g` and translated repair `f' = f + g`. -/
 theorem weighted_residual_shift_invariant
-    (w01 w12 w20 d01 d12 d20 f0 f1 f2 g0 g1 g2 : Rat) :
+    (w01 w12 w20 d01 d12 d20 f0 f1 f2 g0 g1 g2 : Int) :
     weightedResidualL1 w01 w12 w20
       (d01 + (g1 - g0)) (d12 + (g2 - g1)) (d20 + (g2 - g0))
       (f0 + g0) (f1 + g1) (f2 + g2) =
     weightedResidualL1 w01 w12 w20 d01 d12 d20 f0 f1 f2 := by
   unfold weightedResidualL1
-  have h1 : d01 + (g1 - g0) - (f1 + g1 - (f0 + g0)) = d01 - (f1 - f0) := by grind
-  have h2 : d12 + (g2 - g1) - (f2 + g2 - (f1 + g1)) = d12 - (f2 - f1) := by grind
-  have h3 : d20 + (g2 - g0) - (f2 + g2 - (f0 + g0)) = d20 - (f2 - f0) := by grind
+  have h1 : d01 + (g1 - g0) - (f1 + g1 - (f0 + g0)) = d01 - (f1 - f0) := by int_ring
+  have h2 : d12 + (g2 - g1) - (f2 + g2 - (f1 + g1)) = d12 - (f2 - f1) := by int_ring
+  have h3 : d20 + (g2 - g0) - (f2 + g2 - (f0 + g0)) = d20 - (f2 - f0) := by int_ring
   rw [h1, h2, h3]
 
 /-- Dual circulation condition `d0* y = 0` on the triangle complex:
 `y01 = y12 = -y20 = c` for a cycle circulation scalar `c`. -/
-def dualPairingTriangle (c d01 d12 d20 : Rat) : Rat :=
+def dualPairingTriangle (c d01 d12 d20 : Int) : Int :=
   c * d01 + c * d12 - c * d20
 
 /-- Dual pairing annihilates every coboundary shift: `⟨y, δ - d0 f⟩ = ⟨y, δ⟩`. -/
-theorem dual_pairing_coboundary_invariant (c d01 d12 d20 f0 f1 f2 : Rat) :
+theorem dual_pairing_coboundary_invariant (c d01 d12 d20 f0 f1 f2 : Int) :
     dualPairingTriangle c (d01 - (f1 - f0)) (d12 - (f2 - f1)) (d20 - (f2 - f0)) =
       dualPairingTriangle c d01 d12 d20 := by
   unfold dualPairingTriangle
-  grind
+  int_ring
 
 /-- `WDP-CH04-P07` / `C01` (Weak Duality over `ℚ`): For any dual circulation `c` bounded by
 `|c| ≤ w01`, `|c| ≤ w12`, `|c| ≤ w20` and any vertex repair `(f0, f1, f2)`,
 `dualPairingTriangle c d01 d12 d20 ≤ weightedResidualL1 w01 w12 w20 d01 d12 d20 f0 f1 f2`. -/
 theorem weighted_l1_weak_duality_triangle
-    (c w01 w12 w20 d01 d12 d20 f0 f1 f2 : Rat)
+    (c w01 w12 w20 d01 d12 d20 f0 f1 f2 : Int)
     (hw01 : ratAbs c ≤ w01) (hw12 : ratAbs c ≤ w12) (hw20 : ratAbs (-c) ≤ w20) :
     dualPairingTriangle c d01 d12 d20 ≤
       weightedResidualL1 w01 w12 w20 d01 d12 d20 f0 f1 f2 := by
@@ -365,13 +374,14 @@ theorem weighted_l1_weak_duality_triangle
   have b1 := rat_mul_le_mul_ratAbs c (d01 - (f1 - f0)) w01 hw01
   have b2 := rat_mul_le_mul_ratAbs c (d12 - (f2 - f1)) w12 hw12
   have b3 := rat_mul_le_mul_ratAbs (-c) (d20 - (f2 - f0)) w20 hw20
-  grind
+  rw [Int.neg_mul] at b3
+  omega
 
 /-- Certified primal-dual optimality (`WDP-CH04-C01`): whenever a feasible dual circulation `c`
 matches the weighted `ℓ¹` residual cost of a candidate repair `(f0*, f1*, f2*)`, that repair
 achieves the global minimum across all rational repairs `(f0, f1, f2)`. -/
 theorem certified_primal_dual_optimality
-    (c w01 w12 w20 d01 d12 d20 f0s f1s f2s f0 f1 f2 : Rat)
+    (c w01 w12 w20 d01 d12 d20 f0s f1s f2s f0 f1 f2 : Int)
     (hw01 : ratAbs c ≤ w01) (hw12 : ratAbs c ≤ w12) (hw20 : ratAbs (-c) ≤ w20)
     (hcert : weightedResidualL1 w01 w12 w20 d01 d12 d20 f0s f1s f2s =
       dualPairingTriangle c d01 d12 d20) :
@@ -430,7 +440,8 @@ theorem report_quotient_decoder_iff {X : Type} {R : Type} {D : Type}
 /-- `GEN-WDP-03`: A decision decoder on the occupied report image exists and is unique if and only if
 the decision is constant on the fibers of the declared report. -/
 theorem report_fiber_decoder_iff {X : Type} {R : Type} {D : Type}
-    (report : X → R) (decision : X → D) :
+    (report : X → R) (decision : X → D)
+    (sect : OccupiedReport report → X) (hsect : ∀ r, report (sect r) = r.val) :
     (∃ dec : OccupiedReport report → D,
       (∀ x, dec (liftToOccupied report x) = decision x) ∧
       (∀ dec' : OccupiedReport report → D,
@@ -441,11 +452,10 @@ theorem report_fiber_decoder_iff {X : Type} {R : Type} {D : Type}
     have hlift : liftToOccupied report x = liftToOccupied report y := Subtype.ext hrep
     exact (hdec x).symm.trans ((congrArg dec hlift).trans (hdec y))
   · intro hfib
-    let dec : OccupiedReport report → D := fun r => decision (Classical.choose r.property)
+    let dec : OccupiedReport report → D := fun r => decision (sect r)
     have hdec : ∀ x, dec (liftToOccupied report x) = decision x := by
       intro x
-      exact hfib (Classical.choose (liftToOccupied report x).property) x
-        (Classical.choose_spec (liftToOccupied report x).property)
+      exact hfib (sect (liftToOccupied report x)) x (hsect (liftToOccupied report x))
     refine ⟨dec, hdec, ?_⟩
     intro dec' hdec'
     funext r

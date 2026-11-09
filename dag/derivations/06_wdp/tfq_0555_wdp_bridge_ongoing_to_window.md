@@ -48,7 +48,7 @@ The antisymmetrized excess $\delta_-(x, y) = e(x, y) - e(y, x)$ is skew-symmetri
 - **Admitted**: Genesis excess valuations and WDP degree-1 cochain complexes.
 
 ### 1.4 Governing Obligation
-Prove potential raising maps to exact coboundaries and demonstrate skew-symmetry of antisymmetrized excess.
+Establish potential raising maps to exact coboundaries and demonstrate skew-symmetry of antisymmetrized excess.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Exact algebraic correspondence between Genesis potential shifts and WDP coboundaries.

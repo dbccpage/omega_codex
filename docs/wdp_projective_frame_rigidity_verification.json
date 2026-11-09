@@ -1,0 +1,54 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ProjectiveFrameRigidity.lean",
+  "source_sha256": "e31f4bded34d5c35240634741b9e7cab6bfb30a555c45de7e3de76a6909804d0",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RationalUnitaryReachability.lean": "e65cd3201c117e50b213b80c195298c9f53a3e7b1359e9b45ce1c5d88220b648"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "add_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inverse_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_eq_of_pos_mul_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_left_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_basis_coefficients": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frame_scalars_equal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixed_ray_branch_rigidity": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

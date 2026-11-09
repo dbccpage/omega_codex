@@ -1,0 +1,91 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/GenesisIncidence.lean",
+  "source_sha256": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 24,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "combine_zero": [
+      "propext"
+    ],
+    "d1_columns_independent": [
+      "propext"
+    ],
+    "third_column_in_span": [],
+    "d1_as_combine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_image_is_plane": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_kernel_is_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_boundary_filled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filled_kernel_equals_face_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filled_face_is_injective": [
+      "propext"
+    ],
+    "d1_columns_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_kernel_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d2_facts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_image_rank_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_kernel_dim_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d2_rank_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_rank_nullity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d2_rank_eq_kernel_dim": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_rational_betti": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filled_rational_betti": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_incidence_eq": [],
+    "filled_incidence_eq": [],
+    "reversed_endpoint_refused": [],
+    "missing_face_refused": [],
+    "duplicate_cell_refused": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

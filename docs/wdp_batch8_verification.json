@@ -1,0 +1,43 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WdpBatch8.lean",
+  "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "postnikov_preserves_pi0_refutes_sn_tower": [],
+    "sn_stage_and_postnikov_depth_independent": [],
+    "first_separation_cost_two_floor": [],
+    "first_separation_six_mu1_ties_and_two_mu2_unary_minima": [],
+    "edgewise_weighted_l1_scaling_and_disjoint_additivity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orbit_constant_weights_collapse_to_unweighted_l1": [
+      "propext"
+    ],
+    "gs000_counterexamples_ce1_to_ce5": [],
+    "realify2x2_mul_and_transpose_hom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realify2x2_trace_and_hermitian_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_baseline_reading_l_and_f_tree_census": [],
+    "all_branches_terminate_iff_zero_cut_or_open": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

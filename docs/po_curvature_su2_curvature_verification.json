@@ -1,0 +1,60 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+  "source_sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mul_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "re_mul_comm": [
+      "propext"
+    ],
+    "tr_mul_comm": [
+      "propext"
+    ],
+    "conj_conj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conj_one": [],
+    "qi_is_unit": [],
+    "qj_is_unit": [],
+    "qk_is_unit": [],
+    "qi_mul_qj": [],
+    "qj_mul_qi": [],
+    "non_abelian_witness": [],
+    "flatness_of_one": [],
+    "flat_unit_q0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "commutator_is_neg_one": [],
+    "non_abelian_curvature_defect": [],
+    "gauge_conjugation_re": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curvature_gauge_invariance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_curvature_additive": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

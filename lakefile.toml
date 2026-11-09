@@ -10,7 +10,11 @@ defaultTargets = [
   "LocalGlobalObstruction",
   "InternalMetatheory",
   "ProfilePreorderAndGenerator",
-  "OccurrenceLadder"
+  "OccurrenceLadder",
+  "WitnessedDifference",
+  "AdmissionReplay",
+  "ProjectionObstruction",
+  "OmegaCodex"
 ]
 
 [[lean_lib]]
@@ -49,7 +53,6 @@ srcDir = "lean4"
 name = "ProfilePreorderAndGenerator"
 srcDir = "lean4"
 
-# Explicit scoped target; the shared DAG/default build is maintained separately.
 [[lean_lib]]
 name = "OccurrenceLadder"
 srcDir = "lean4"
@@ -190,7 +193,19 @@ roots = [
   "WitnessedDifference.ProtectedCharacterQuotient",
   "WitnessedDifference.ProtectedCharacterQuotientAxiomReport",
   "WitnessedDifference.SparseChainTransportBoundsAxiomReport",
-  "WitnessedDifference.AxiomReport"
+  "WitnessedDifference.AxiomReport",
+  "WitnessedDifference.TransferLaws",
+  "WitnessedDifference.RelationLaws",
+  "WitnessedDifference.GenesisIncidence",
+  "WitnessedDifference.WitnessedReasoning",
+  "WitnessedDifference.ExecutableReasoning",
+  "WitnessedDifference.RejectionReuse",
+  "WitnessedDifference.ClassicalCorner",
+  "WitnessedDifference.ClassicalPackage",
+  "WitnessedDifference.EmpiricalModel",
+  "WitnessedDifference.Composition",
+  "WitnessedDifference.InstrumentAdapter",
+  "WitnessedDifference.ToleranceAdapter"
 ]
 
 [[lean_lib]]

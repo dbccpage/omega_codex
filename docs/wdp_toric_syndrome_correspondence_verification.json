@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+  "source_sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "commutation_quotient_dimension": [
+      "propext"
+    ],
+    "quotient_at_L3": [],
+    "face_rank": [
+      "propext"
+    ],
+    "star_rank": [
+      "propext"
+    ],
+    "logical_z1_in_face_kernel": [],
+    "logical_z1_not_in_star_span": [
+      "propext"
+    ],
+    "logical_z1_weight": [],
+    "row_flux_of_logical": [],
+    "stars_have_zero_row_flux": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

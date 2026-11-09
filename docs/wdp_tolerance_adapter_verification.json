@@ -1,0 +1,109 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+  "source_sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "absRat_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absRat_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absRat_add_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "absRat_neg_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairDefect_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairDefect_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isTolerant_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "IsTolerant_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "marginal_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_marginal_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tolerant_of_within": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_fibreMass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repairWeight_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fibreMass_repair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_repair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "marginal_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restrict_extend": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_avgMarginal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_repair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_context_tolerance_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adaptTol_eq_inr_iff": [],
+    "adaptTol_succeeds_iff": [
+      "Quot.sound"
+    ],
+    "adaptTol_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adaptTol_zero_iff_adapt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tolerant_adapter_signature": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

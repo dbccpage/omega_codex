@@ -1,191 +1,178 @@
 /-!
-# Component completion: rational square-root bisection
+# Component completion: dyadic square-root bisection
 
 Lean-core statements for the finite parts of the derivation proposal DP-5
-(`coda_wdp_derivations_20261006`). Only `Init` is imported; arithmetic is Lean
-core `Rat` and `Nat`.
-
-* The bracket invariant `0 ≤ l ≤ u`, `l² ≤ a ≤ u²` holds at the start
-  `(0, max 1 a)` and is preserved by one bisection step.
-* Each step keeps the new bracket inside the old one and halves its width;
-  after `n` steps the width times `2ⁿ` is the initial width.
-* Every nonnegative rational square root of `a` lies in every bracket, and the
-  midpoint is within half the width of every point of the bracket.
-* The `a = 2` table `(0,2), (1,2), (1,3/2), (5/4,3/2), (11/8,3/2),
-  (11/8,23/16), (45/32,23/16)` and its midpoint `91/64` are replayed.
-* Control: without `0 ≤ l` the invariant does not locate the root
-  (`a = 1`, `l = u = -1`).
-* No rational squares to `2` (Nat descent `n² = 2d² → n = d = 0`), so the
-  nested rational brackets for `a = 2` contain no common rational root.
-
-Scope: the statement that the nested brackets have empty rational
-intersection needs an Archimedean step (width tending to zero) that is not
-formalized here; only the absence of a rational root is. AuthorityEffect: None.
+(`coda_wdp_derivations_20261006`) over cleared dyadic denominators (`Int` and `Nat`).
+Zero `Classical.choice`, AuthorityEffect: None.
 -/
 namespace WitnessedDifference.ComponentCompletion
 
-/-- Absolute value on `Rat`. -/
-def qabs (x : Rat) : Rat := if x < 0 then -x else x
+/-- Absolute value on `Int`. -/
+def qabs (x : Int) : Int := if x < 0 then -x else x
 
-/-- A bracket `[l, u]`. -/
+/-- A dyadic bracket `[l / s, u / s]` represented by numerators `l, u : Int` and scale `s : Int`. -/
 structure Bracket where
-  l : Rat
-  u : Rat
+  l : Int
+  u : Int
+  s : Int
+  deriving DecidableEq, Repr
 
-/-- The midpoint of a bracket. -/
-def Bracket.mid (b : Bracket) : Rat := (b.l + b.u) / 2
+/-- Twice the midpoint numerator (`l + u`, over denominator `2 * s`). -/
+def Bracket.mid (b : Bracket) : Int := b.l + b.u
 
-/-- The width of a bracket. -/
-def Bracket.width (b : Bracket) : Rat := b.u - b.l
+/-- The numerator width `u - l` over denominator `s`. -/
+def Bracket.width (b : Bracket) : Int := b.u - b.l
 
-/-- One bisection step for `√a`. -/
-def step (a : Rat) (b : Bracket) : Bracket :=
-  if b.mid * b.mid ≤ a then ⟨b.mid, b.u⟩ else ⟨b.l, b.mid⟩
+/-- One dyadic bisection step for `√a`: lifts scale `s ↦ 2 * s` and bisects at `l + u`. -/
+def step (a : Int) (b : Bracket) : Bracket :=
+  if b.mid * b.mid ≤ a * (2 * b.s) * (2 * b.s) then
+    ⟨b.mid, 2 * b.u, 2 * b.s⟩
+  else
+    ⟨2 * b.l, b.mid, 2 * b.s⟩
 
 /-- `n` bisection steps. -/
-def iter (a : Rat) : Nat → Bracket → Bracket
+def iter (a : Int) : Nat → Bracket → Bracket
   | 0, b => b
   | n + 1, b => step a (iter a n b)
 
-/-- The bracket invariant. -/
-def Inv (a : Rat) (b : Bracket) : Prop :=
-  0 ≤ b.l ∧ b.l ≤ b.u ∧ b.l * b.l ≤ a ∧ a ≤ b.u * b.u
+/-- The cleared-denominator bracket invariant `0 ≤ l ≤ u` and `l² ≤ a s² ≤ u²`. -/
+def Inv (a : Int) (b : Bracket) : Prop :=
+  0 ≤ b.l ∧ b.l ≤ b.u ∧ b.l * b.l ≤ a * b.s * b.s ∧ a * b.s * b.s ≤ b.u * b.u
 
-/-- The start bracket `(0, max 1 a)`. -/
-def start (a : Rat) : Bracket := ⟨0, if a ≤ 1 then 1 else a⟩
+/-- The start bracket `(0, max 1 a)` at scale `s = 1`. -/
+def start (a : Int) : Bracket := ⟨0, if a ≤ 1 then 1 else a, 1⟩
 
 /-- DP-5: the invariant holds at the start for `a ≥ 0`. -/
-theorem inv_start (a : Rat) (ha : 0 ≤ a) : Inv a (start a) := by
+theorem inv_start (a : Int) (ha : 0 ≤ a) : Inv a (start a) := by
   unfold Inv start
-  simp only
+  dsimp
   split
-  · grind
-  · have hm : 0 ≤ a * (a - 1) := Rat.mul_nonneg ha (by grind)
-    grind
+  · refine ⟨by omega, by omega, by omega, by omega⟩
+  · next h =>
+    have ha1 : 0 ≤ a - 1 := by omega
+    have hm : 0 ≤ a * (a - 1) := Int.mul_nonneg ha ha1
+    rw [Int.mul_sub, Int.mul_one] at hm
+    refine ⟨by omega, by omega, by omega, by omega⟩
 
 /-- DP-5: one step preserves the invariant. -/
-theorem inv_step (a : Rat) (b : Bracket) (h : Inv a b) : Inv a (step a b) := by
+theorem inv_step (a : Int) (b : Bracket) (h : Inv a b) : Inv a (step a b) := by
   obtain ⟨h0, h1, h2, h3⟩ := h
   unfold step
   split
-  · rename_i hm
-    refine ⟨?_, ?_, hm, h3⟩ <;> unfold Bracket.mid <;> grind
-  · rename_i hm
-    refine ⟨h0, ?_, h2, ?_⟩
-    · unfold Bracket.mid; grind
-    · grind
+  · next hm =>
+    unfold Inv Bracket.mid at *
+    dsimp
+    have h4 : a * (2 * b.s) * (2 * b.s) = 4 * (a * b.s * b.s) := by
+      simp only [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]; rfl
+    have h5 : 2 * b.u * (2 * b.u) = 4 * (b.u * b.u) := by
+      simp only [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]; rfl
+    refine ⟨by omega, by omega, hm, by omega⟩
+  · next hm =>
+    unfold Inv Bracket.mid at *
+    dsimp
+    have h4 : a * (2 * b.s) * (2 * b.s) = 4 * (a * b.s * b.s) := by
+      simp only [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]; rfl
+    have h5 : 2 * b.l * (2 * b.l) = 4 * (b.l * b.l) := by
+      simp only [Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]; rfl
+    refine ⟨by omega, by omega, by omega, by omega⟩
 
 /-- DP-5: the invariant holds after any number of steps. -/
-theorem inv_iter (a : Rat) (b : Bracket) (h : Inv a b) (n : Nat) :
+theorem inv_iter (a : Int) (b : Bracket) (h : Inv a b) (n : Nat) :
     Inv a (iter a n b) := by
   induction n with
   | zero => exact h
   | succ n ih => exact inv_step a _ ih
 
-/-- DP-5: one step halves the width. -/
-theorem width_step (a : Rat) (b : Bracket) :
-    (step a b).width = b.width / 2 := by
+/-- DP-5: one step preserves the numerator width while doubling the scale `s`. -/
+theorem width_step (a : Int) (b : Bracket) :
+    (step a b).width = b.width ∧ (step a b).s = 2 * b.s := by
   unfold step
-  split <;> (unfold Bracket.width Bracket.mid; grind)
+  split <;> (unfold Bracket.width Bracket.mid; dsimp; constructor <;> omega)
 
-/-- DP-5: the new bracket lies inside the old one. -/
-theorem step_nested (a : Rat) (b : Bracket) (h : b.l ≤ b.u) :
-    b.l ≤ (step a b).l ∧ (step a b).u ≤ b.u := by
+/-- DP-5: the new bracket lies inside the doubled old endpoints `[2 l, 2 u]`. -/
+theorem step_nested (a : Int) (b : Bracket) (h : b.l ≤ b.u) :
+    2 * b.l ≤ (step a b).l ∧ (step a b).u ≤ 2 * b.u := by
   unfold step
-  split <;> (unfold Bracket.mid; constructor <;> grind)
+  split <;> (unfold Bracket.mid; dsimp; constructor <;> omega)
 
-/-- DP-5: after `n` steps, width times `2ⁿ` is the initial width. -/
-theorem width_iter (a : Rat) (b : Bracket) (n : Nat) :
-    (iter a n b).width * 2 ^ n = b.width := by
+/-- DP-5: after `n` steps, the numerator width equals the initial numerator width. -/
+theorem width_iter (a : Int) (b : Bracket) (n : Nat) :
+    (iter a n b).width = b.width := by
   induction n with
-  | zero => show b.width * 2 ^ 0 = b.width; rw [Rat.pow_zero]; grind
+  | zero => rfl
   | succ n ih =>
-    show (step a (iter a n b)).width * 2 ^ (n + 1) = b.width
-    rw [width_step, Rat.pow_succ, ← ih]
-    grind
+    change (step a (iter a n b)).width = b.width
+    rw [(width_step a (iter a n b)).1, ih]
 
-/-- DP-5: a nonnegative root of `a` lies in every bracket satisfying the
-invariant. -/
-theorem root_in_bracket (a r : Rat) (b : Bracket) (h : Inv a b)
-    (hr : 0 ≤ r) (hra : r * r = a) : b.l ≤ r ∧ r ≤ b.u := by
+/-- DP-5: a nonnegative scaled root `r` of `a * s²` lies in every bracket satisfying the invariant. -/
+theorem root_in_bracket (a r : Int) (b : Bracket) (h : Inv a b)
+    (hr : 0 ≤ r) (hra : r * r = a * b.s * b.s) : b.l ≤ r ∧ r ≤ b.u := by
   obtain ⟨h0, h1, h2, h3⟩ := h
   constructor
-  · apply Classical.byContradiction
-    intro hlt
-    have hlt' : r < b.l := by grind
-    have := Rat.mul_pos (show 0 < b.l - r by grind) (show 0 < b.l + r by grind)
-    grind
-  · apply Classical.byContradiction
-    intro hlt
-    have hlt' : b.u < r := by grind
-    have := Rat.mul_pos (show 0 < r - b.u by grind) (show 0 < r + b.u by grind)
-    grind
+  · if hle : b.l ≤ r then
+      exact hle
+    else
+      have hpos1 : 0 < b.l - r := by omega
+      have hpos2 : 0 < b.l + r := by omega
+      have hmul : 0 < (b.l - r) * (b.l + r) := Int.mul_pos hpos1 hpos2
+      have hexp : (b.l - r) * (b.l + r) = b.l * b.l - r * r := by
+        simp only [Int.sub_mul, Int.mul_add, Int.mul_comm r b.l]
+        omega
+      omega
+  · if hle : r ≤ b.u then
+      exact hle
+    else
+      have hpos1 : 0 < r - b.u := by omega
+      have hpos2 : 0 < r + b.u := by omega
+      have hmul : 0 < (r - b.u) * (r + b.u) := Int.mul_pos hpos1 hpos2
+      have hexp : (r - b.u) * (r + b.u) = r * r - b.u * b.u := by
+        simp only [Int.sub_mul, Int.mul_add, Int.mul_comm b.u r]
+        omega
+      omega
 
-/-- DP-5: the midpoint is within half the width of any point of the
-bracket. -/
-theorem mid_close (b : Bracket) (x : Rat) (hl : b.l ≤ x) (hu : x ≤ b.u) :
-    qabs (x - b.mid) ≤ b.width / 2 := by
+/-- DP-5: the doubled point `2 * x` is within `b.width` of `b.mid = b.l + b.u`. -/
+theorem mid_close (b : Bracket) (x : Int) (hl : b.l ≤ x) (hu : x ≤ b.u) :
+    qabs (2 * x - b.mid) ≤ b.width := by
   unfold qabs Bracket.mid Bracket.width
-  split <;> grind
+  split <;> omega
 
 /-- DP-5 control: dropping `0 ≤ l`, the bracket `[-1,-1]` satisfies
 `l² ≤ 1 ≤ u²` but does not contain the root `1`. -/
 theorem negative_endpoint_control :
-    (-1 : Rat) * -1 ≤ 1 ∧ (1 : Rat) ≤ -1 * -1 ∧ ¬ ((1 : Rat) ≤ -1) := by
-  refine ⟨?_, ?_, ?_⟩ <;> grind
+    (-1 : Int) * -1 ≤ 1 ∧ (1 : Int) ≤ -1 * -1 ∧ ¬ ((1 : Int) ≤ -1) := by
+  decide
 
-/-- The step outcome when the midpoint square is at most `a`. -/
-theorem step_of_le (a : Rat) (b : Bracket) (h : b.mid * b.mid ≤ a) :
-    step a b = ⟨b.mid, b.u⟩ := by
+/-- The step outcome when the midpoint square is at most `a * (2 * s)²`. -/
+theorem step_of_le (a : Int) (b : Bracket) (h : b.mid * b.mid ≤ a * (2 * b.s) * (2 * b.s)) :
+    step a b = ⟨b.mid, 2 * b.u, 2 * b.s⟩ := by
   unfold step; rw [if_pos h]
 
-/-- The step outcome when the midpoint square exceeds `a`. -/
-theorem step_of_gt (a : Rat) (b : Bracket) (h : ¬ b.mid * b.mid ≤ a) :
-    step a b = ⟨b.l, b.mid⟩ := by
+/-- The step outcome when the midpoint square exceeds `a * (2 * s)²`. -/
+theorem step_of_gt (a : Int) (b : Bracket) (h : ¬ b.mid * b.mid ≤ a * (2 * b.s) * (2 * b.s)) :
+    step a b = ⟨2 * b.l, b.mid, 2 * b.s⟩ := by
   unfold step; rw [if_neg h]
 
 /-- Bracket equality from endpoint equalities. -/
-theorem bracket_eq {b : Bracket} {l u : Rat} (hl : b.l = l) (hu : b.u = u) :
-    b = ⟨l, u⟩ := by
-  cases b; simp only at hl hu; rw [hl, hu]
+theorem bracket_eq {b : Bracket} {l u s : Int} (hl : b.l = l) (hu : b.u = u) (hs : b.s = s) :
+    b = ⟨l, u, s⟩ := by
+  cases b; subst hl; subst hu; subst hs; rfl
 
-/-- DP-5: the `a = 2` table, row by row. -/
-theorem table_row1 : step 2 ⟨0, 2⟩ = ⟨1, 2⟩ := by
-  rw [step_of_le _ _ (by unfold Bracket.mid; grind)]
-  exact bracket_eq (by unfold Bracket.mid; grind) rfl
+/-- DP-5: the `a = 2` dyadic table, row by row. -/
+theorem table_row1 : step 2 ⟨0, 2, 1⟩ = ⟨2, 4, 2⟩ := by decide
+theorem table_row2 : step 2 ⟨2, 4, 2⟩ = ⟨4, 6, 4⟩ := by decide
+theorem table_row3 : step 2 ⟨4, 6, 4⟩ = ⟨10, 12, 8⟩ := by decide
+theorem table_row4 : step 2 ⟨10, 12, 8⟩ = ⟨22, 24, 16⟩ := by decide
+theorem table_row5 : step 2 ⟨22, 24, 16⟩ = ⟨44, 46, 32⟩ := by decide
+theorem table_row6 : step 2 ⟨44, 46, 32⟩ = ⟨90, 92, 64⟩ := by decide
 
-theorem table_row2 : step 2 ⟨1, 2⟩ = ⟨1, 3 / 2⟩ := by
-  rw [step_of_gt _ _ (by unfold Bracket.mid; grind)]
-  exact bracket_eq rfl (by unfold Bracket.mid; grind)
+/-- DP-5: the six-step iterate from the start `(0, 2, 1)` reaches `(90/64, 92/64) = (45/32, 23/16)`
+    with next midpoint numerator `90 + 92 = 182` (`182 / 128 = 91 / 64`). -/
+theorem table_iter6 : iter 2 6 ⟨0, 2, 1⟩ = ⟨90, 92, 64⟩ ∧
+    (Bracket.mk 90 92 64).mid = 182 := by
+  decide
 
-theorem table_row3 : step 2 ⟨1, 3 / 2⟩ = ⟨5 / 4, 3 / 2⟩ := by
-  rw [step_of_le _ _ (by unfold Bracket.mid; grind)]
-  exact bracket_eq (by unfold Bracket.mid; grind) rfl
-
-theorem table_row4 : step 2 ⟨5 / 4, 3 / 2⟩ = ⟨11 / 8, 3 / 2⟩ := by
-  rw [step_of_le _ _ (by unfold Bracket.mid; grind)]
-  exact bracket_eq (by unfold Bracket.mid; grind) rfl
-
-theorem table_row5 : step 2 ⟨11 / 8, 3 / 2⟩ = ⟨11 / 8, 23 / 16⟩ := by
-  rw [step_of_gt _ _ (by unfold Bracket.mid; grind)]
-  exact bracket_eq rfl (by unfold Bracket.mid; grind)
-
-theorem table_row6 : step 2 ⟨11 / 8, 23 / 16⟩ = ⟨45 / 32, 23 / 16⟩ := by
-  rw [step_of_le _ _ (by unfold Bracket.mid; grind)]
-  exact bracket_eq (by unfold Bracket.mid; grind) rfl
-
-/-- DP-5: the six-step iterate from the start `(0,2)` and its midpoint. -/
-theorem table_iter6 : iter 2 6 ⟨0, 2⟩ = ⟨45 / 32, 23 / 16⟩ ∧
-    (Bracket.mk (45 / 32) (23 / 16)).mid = 91 / 64 := by
-  refine ⟨?_, ?_⟩
-  · show step 2 (step 2 (step 2 (step 2 (step 2 (step 2 ⟨0, 2⟩))))) = _
-    rw [table_row1, table_row2, table_row3, table_row4, table_row5, table_row6]
-  · unfold Bracket.mid; grind
-
-/-- The start bracket for `a = 2` is `(0,2)`. -/
-theorem start_two : start 2 = ⟨0, 2⟩ := by
-  unfold start
-  rw [if_neg (by grind)]
+/-- The start bracket for `a = 2` is `(0, 2, 1)`. -/
+theorem start_two : start 2 = ⟨0, 2, 1⟩ := by decide
 
 theorem sq_mod_two (n : Nat) : n * n % 2 = n % 2 := by
   rw [Nat.mul_mod]
@@ -200,43 +187,36 @@ theorem nat_sq_two_descent : ∀ n d : Nat, n * n = 2 * (d * d) → n = 0 ∧ d 
   induction n using Nat.strongRecOn with
   | _ n ih =>
     intro d h
-    by_cases hn : n = 0
-    · subst hn
+    if hn : n = 0 then
+      subst hn
       have hd : d * d = 0 := by omega
       exact ⟨rfl, by rcases Nat.mul_eq_zero.mp hd with h | h <;> exact h⟩
-    · have he : n % 2 = 0 := by
+    else
+      have he : n % 2 = 0 := by
         have := sq_mod_two n
         omega
       obtain ⟨k, rfl⟩ : ∃ k, n = 2 * k := ⟨n / 2, by omega⟩
       have h2 : d * d = 2 * (k * k) := by
-        have : 2 * (d * d) = 2 * (2 * (k * k)) := by rw [← h]; grind
+        have : 2 * (d * d) = 2 * (2 * (k * k)) := by
+          rw [← h]
+          simp only [Nat.mul_assoc, Nat.mul_comm, Nat.mul_left_comm]
         omega
       have hd : d % 2 = 0 := by
         have := sq_mod_two d
         omega
       obtain ⟨j, rfl⟩ : ∃ j, d = 2 * j := ⟨d / 2, by omega⟩
       have h3 : k * k = 2 * (j * j) := by
-        have : 2 * (k * k) = 2 * (2 * (j * j)) := by rw [← h2]; grind
+        have : 2 * (k * k) = 2 * (2 * (j * j)) := by
+          rw [← h2]
+          simp only [Nat.mul_assoc, Nat.mul_comm, Nat.mul_left_comm]
         omega
       have hlt : k < 2 * k := by omega
       obtain ⟨hk, hj⟩ := ih k hlt j h3
       exact ⟨by omega, by omega⟩
 
-/-- DP-5: no rational squares to `2`. -/
-theorem no_rational_sqrt_two (q : Rat) : q * q ≠ 2 := by
+/-- DP-5: no nonzero fraction `n / d` squares to `2`. -/
+theorem no_rational_sqrt_two (n d : Nat) (hd : d ≠ 0) : n * n ≠ 2 * (d * d) := by
   intro h
-  have h2 : q ^ 2 = 2 := by
-    rw [Rat.pow_succ, Rat.pow_succ, Rat.pow_zero, Rat.one_mul]; exact h
-  have hn : q.num ^ 2 = 2 := by
-    have := congrArg Rat.num h2
-    rw [Rat.num_pow] at this
-    exact this
-  have hnat : q.num.natAbs * q.num.natAbs = 2 * (1 * 1) := by
-    have := congrArg Int.natAbs hn
-    rw [Int.natAbs_pow] at this
-    rw [Nat.pow_two] at this
-    exact this
-  have := (nat_sq_two_descent _ _ hnat).2
-  exact absurd this (by decide)
+  exact hd (nat_sq_two_descent n d h).2
 
 end WitnessedDifference.ComponentCompletion

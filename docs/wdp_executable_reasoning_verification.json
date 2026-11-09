@@ -1,0 +1,83 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ExecutableReasoning.lean",
+  "source_sha256": "8327aa35fb43b83c06ca3110b628e63cd09884fd8d00db3be73890a3086e9087",
+  "direct_imports": {
+    "lean4/WitnessedDifference/WitnessedReasoning.lean": "17a743ceee1a52899612613ad7d5f10ed098cd074da044ee0582adbdd82c636d"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "references_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkStep_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkStep_justified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_refines_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkProof_binding": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkProof_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkCountermodel_binding": [
+      "propext"
+    ],
+    "checkCountermodel_models": [
+      "propext"
+    ],
+    "checkCountermodel_sound": [
+      "propext"
+    ],
+    "checked_verdicts_exclusive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checked_interpretation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graph_derivable_reachable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graph_reachable_derivable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graph_derivable_iff_reachable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checked_graph_proof": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checked_graph_countermodel": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

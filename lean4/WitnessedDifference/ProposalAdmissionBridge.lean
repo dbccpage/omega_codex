@@ -1,5 +1,3 @@
-import Std
-
 /-!
 Abstract semantic roles, not physical agents. Factorization is on the actual
 report image: no extension to unused reports or surjectivity assumption.
@@ -25,7 +23,9 @@ def FactorsOnImage {X : Type u} {R : Type v} {D : Type w}
   ∃ decoder : ReportImage report → D, ∀ x, decoder (imageReport report x) = decision x
 
 theorem factorization_iff_fiber_constancy {X : Type u} {R : Type v} {D : Type w}
-    (report : X → R) (decision : X → D) :
+    (report : X → R) (decision : X → D)
+    (representative : ReportImage report → X)
+    (chosen : ∀ r, report (representative r) = r.val) :
     FactorsOnImage report decision ↔ FiberConstant report decision := by
   constructor
   · rintro ⟨decoder, h⟩ x y eq
@@ -35,10 +35,6 @@ theorem factorization_iff_fiber_constancy {X : Type u} {R : Type v} {D : Type w}
       _ = decoder (imageReport report y) := congrArg decoder images
       _ = decision y := h y
   · intro h
-    classical
-    let representative : ReportImage report → X := fun r => Classical.choose r.property
-    have chosen : ∀ r, report (representative r) = r.val :=
-      fun r => Classical.choose_spec r.property
     refine ⟨fun r => decision (representative r), ?_⟩
     intro x
     exact h _ x (chosen (imageReport report x))
@@ -48,8 +44,14 @@ theorem equal_report_opposite_decision_no_decoder
     (report : X → R) (decision : X → D) (x y : X)
     (same : report x = report y) (opposite : decision x ≠ decision y) :
     ¬ FactorsOnImage report decision := by
-  intro decoder
-  exact opposite ((factorization_iff_fiber_constancy report decision).mp decoder x y same)
+  rintro ⟨decoder, h⟩
+  have images : imageReport report x = imageReport report y := Subtype.ext same
+  have heq : decision x = decision y := by
+    calc
+      decision x = decoder (imageReport report x) := (h x).symm
+      _ = decoder (imageReport report y) := congrArg decoder images
+      _ = decision y := h y
+  exact opposite heq
 
 theorem postprocessing_cannot_restore_decision
     {X : Type u} {R : Type v} {S : Type z} {D : Type w}

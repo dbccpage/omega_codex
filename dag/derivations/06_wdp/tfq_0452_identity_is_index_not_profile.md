@@ -89,7 +89,7 @@ Calculations are executed using exact rational arithmetic (`fractions.Fraction`)
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-Proving that any two tokens sharing observation profiles must have identical indices refutes this derivation.
+Demonstrating in this discrete setting that any two tokens sharing observation profiles must have identical indices refutes this derivation.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Equating identical profiles with index equality asserts false.

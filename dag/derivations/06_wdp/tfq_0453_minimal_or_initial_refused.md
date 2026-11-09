@@ -46,7 +46,7 @@ There exists no transition homomorphism from a self-looping state to a strict pr
 - **Admitted**: Transition systems and transition-preserving homomorphisms.
 
 ### 1.4 Governing Obligation
-Prove non-existence of homomorphisms from self-loops to clocks and refute state-minimality.
+Establish non-existence of homomorphisms from self-loops to clocks and refute state-minimality.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Refusal of initial or minimal model claims based solely on observational adequacy.

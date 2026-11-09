@@ -1,0 +1,137 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/NativeFutureCompression.lean",
+  "source_sha256": "c58fab03c2f6e34b1eca0bbb97376276eeb5ac27c7b5e24072dbac4ac1963988",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 36,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumOn_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumOn_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumOn_zero": [
+      "propext"
+    ],
+    "sumOn_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalization_preserves_signed_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumOn_permutation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_sum_permutation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clipped_eq_self_of_sum_le_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "min2_eq_of_lt2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "min2_ge2_of_not_lt2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signedSum_tail_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signedSum_head_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_tail_le_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_tail_le_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clipped_signed_counts_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_removal_answers_determine_clip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "removal_answers_determine_clips": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_report_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unequal_counts_have_separating_observation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adequate_report_is_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bound_five_clipped_collision": [],
+    "priceAdd_zero": [
+      "propext"
+    ],
+    "zero_priceAdd": [
+      "propext"
+    ],
+    "priceAdd_assoc": [
+      "propext"
+    ],
+    "step_projection": [
+      "propext"
+    ],
+    "step_reflection": [
+      "propext"
+    ],
+    "layer_path_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fine_path_append": [
+      "propext"
+    ],
+    "fine_path_deterministic": [],
+    "layer_path_append": [
+      "propext"
+    ],
+    "project_fine_path": [
+      "propext"
+    ],
+    "lift_layer_path": [
+      "propext"
+    ],
+    "lifted_empty_path_is_identity": [],
+    "zero_price_step_retains_occurrence": [],
+    "occurrence_count_composes": [
+      "propext"
+    ],
+    "horizon_two_composition_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

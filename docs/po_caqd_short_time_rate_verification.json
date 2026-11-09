@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean",
+  "source_sha256": "782571fc58813d80e8a3e7d5d785baab2c21ae56f0e1aa690ce08431c9e304b9",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/CAQD/ErrorBound.lean": "08280df99a811fe8b7f81fee8a5cc77b427838c0be65e01fab304e4064f3f76b"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "single_step_rate": [],
+    "sumEdgeRates_eq": [],
+    "leading_linear_rate_matches_defect_sum": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

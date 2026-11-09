@@ -16,6 +16,9 @@ lean_module: "ProjectionObstruction.DualWitness.ZeroGap"
 lean_theorems:
   - "ProjectionObstruction.DualWitness.zero_gap_identity"
   - "ProjectionObstruction.DualWitness.certificate_optimality"
+  - "ProjectionObstruction.DualWitness.triangle_witness_is_cocycle"
+  - "ProjectionObstruction.DualWitness.triangle_weak_duality"
+  - "ProjectionObstruction.DualWitness.triangle_certificate_optimal"
 python_oracle: "code/python/src/po/core.py"
 test_tiers:
   unit: "code/python/tests/unit/test_po_core_unit.py"
@@ -66,6 +69,7 @@ State the finite obstruction signature on a declared discrete carrier with cross
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.DualWitness.zero_gap_identity`
 - `ProjectionObstruction.DualWitness.certificate_optimality`
+- `ProjectionObstruction.DualWitness.triangle_certificate_optimal`
 
 ### 2.3 Axiom Audit & Proof Tactics
 All declarations evaluate under standard Lean 4 foundations (`Quot.sound`, `propext`) with zero unproven placeholders (`sorry`), zero `admit`, and zero `Classical.choice`. Proofs evaluate constructively via `omega`, `decide`, or structural induction.

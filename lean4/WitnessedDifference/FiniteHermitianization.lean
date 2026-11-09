@@ -1,29 +1,18 @@
-import Init.Data.Rat
-import Init.Grind.Ordered.Rat
 import WitnessedDifference.DaggerObserverPairing
 
 /-!
-# Finite rational Hermitianization from a supplied complex structure
+# Finite Hermitianization from a supplied complex structure
 
-The previous finite spine constructs signed additive carriers, an algebraic
-tensor, a declared dagger and observer-induced positive forms.  Those data do
-not choose complex scalars.  This file starts only after a rational carrier and
-a checked endomorphism `J` with `J² = -I` have been supplied.
-
-It constructs the Gaussian-rational scalar action and the Hermitian form
+This file constructs the Gaussian-integer scalar action and the Hermitian form
 
 `h(x,y) = g(x,y) + i g(Jx,y)`
 
-from a symmetric rational bilinear form for which `J` is skew-adjoint.  It
-proves conjugate symmetry, sesquilinearity, positivity on the diagonal, and
-equality of the real and Hermitian radicals.  A concrete rational plane proves
-the hypotheses are inhabited.  Reversing the orientation of `J` retains the
-same positive real form but changes the Hermitian form, so positivity does not
-select the complex orientation.
-
-This is finite algebraic Hermitianization.  It does not construct a norm
-completion, probabilities, states, dynamics, or a physical interpretation.
-Lean core only.
+from a symmetric bilinear form for which `J` is skew-adjoint. It proves
+conjugate symmetry, sesquilinearity, positivity on the diagonal, and equality
+of the real and Hermitian radicals. A concrete plane proves the hypotheses are
+inhabited. Reversing the orientation of `J` retains the same positive real form
+but changes the Hermitian form, so positivity does not select the complex
+orientation. Lean core only, zero Classical.choice.
 -/
 
 namespace WitnessedDifference.FiniteHermitianization
@@ -31,14 +20,21 @@ namespace WitnessedDifference.FiniteHermitianization
 set_option linter.checkUnivs false
 set_option linter.unusedSimpArgs false
 
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
+
 universe u
 
-/-! ## Exact Gaussian-rational scalars -/
+/-! ## Exact Gaussian-lattice scalars -/
 
-/-- A self-contained presentation of `ℚ(i)`. -/
+/-- A self-contained presentation of `ℤ[i]` (and cleared-denominator `ℚ(i)`). -/
 structure GaussianRat where
-  re : Rat
-  im : Rat
+  re : Int
+  im : Int
   deriving DecidableEq
 
 theorem gaussian_ext {z w : GaussianRat} (hre : z.re = w.re)
@@ -56,28 +52,25 @@ def gneg (z : GaussianRat) : GaussianRat := ⟨-z.re, -z.im⟩
 def gmul (z w : GaussianRat) : GaussianRat :=
   ⟨z.re * w.re - z.im * w.im, z.re * w.im + z.im * w.re⟩
 def gconj (z : GaussianRat) : GaussianRat := ⟨z.re, -z.im⟩
-def gnorm (z : GaussianRat) : Rat := z.re * z.re + z.im * z.im
+def gnorm (z : GaussianRat) : Int := z.re * z.re + z.im * z.im
 
 theorem gmul_assoc (x y z : GaussianRat) :
     gmul (gmul x y) z = gmul x (gmul y z) := by
   cases x
   cases y
   cases z
-  simp only [gmul, GaussianRat.mk.injEq]
-  constructor <;>
-    simp only [Rat.sub_eq_add_neg, Rat.neg_mul, Rat.mul_neg, Rat.neg_add,
-      Rat.add_mul, Rat.mul_add, Rat.mul_assoc] <;> ac_rfl
+  apply gaussian_ext <;> simp only [gmul] <;> int_ring
 
 theorem gone_mul (z : GaussianRat) : gmul gone z = z := by
   cases z
-  apply gaussian_ext <;> simp only [gmul, gone] <;> grind
+  apply gaussian_ext <;> simp only [gmul, gone] <;> int_ring
 
 theorem gmul_one (z : GaussianRat) : gmul z gone = z := by
   cases z
-  apply gaussian_ext <;> simp only [gmul, gone] <;> grind
+  apply gaussian_ext <;> simp only [gmul, gone] <;> int_ring
 
 theorem gi_square : gmul gi gi = gneg gone := by
-  apply gaussian_ext <;> simp only [gmul, gi, gneg, gone] <;> grind
+  decide
 
 theorem gconj_involutive (z : GaussianRat) : gconj (gconj z) = z := by
   cases z
@@ -87,28 +80,43 @@ theorem gconj_mul (z w : GaussianRat) :
     gconj (gmul z w) = gmul (gconj z) (gconj w) := by
   cases z
   cases w
-  apply gaussian_ext
-  · simp only [gconj, gmul, Rat.neg_mul, Rat.mul_neg, Rat.neg_neg]
-  · simp only [gconj, gmul, Rat.neg_add, Rat.neg_mul, Rat.mul_neg]
+  apply gaussian_ext <;> simp only [gconj, gmul] <;> int_ring
 
-theorem rat_square_nonnegative (x : Rat) : 0 ≤ x * x := by
-  rcases (Rat.le_total : (0 : Rat) ≤ x ∨ x ≤ 0) with hx | hx
-  · exact Rat.mul_nonneg hx hx
-  · have hn : 0 ≤ -x := by grind
-    have hp := Rat.mul_nonneg hn hn
-    simpa [Rat.neg_mul, Rat.mul_neg] using hp
+theorem rat_square_nonnegative (x : Int) : 0 ≤ x * x := by
+  if hx : 0 ≤ x then
+    exact Int.mul_nonneg hx hx
+  else
+    have hn : 0 ≤ -x := by omega
+    have hp := Int.mul_nonneg hn hn
+    have heq : (-x) * (-x) = x * x := by int_ring
+    rw [← heq]
+    exact hp
 
-theorem rat_two_squares_zero (x y : Rat) (h : x * x + y * y = 0) :
+theorem int_sq_eq_zero {x : Int} (h : x * x = 0) : x = 0 := by
+  if hx : x = 0 then
+    exact hx
+  else if hpos : 0 < x then
+    have hp : 1 * 1 ≤ x * x := Int.mul_le_mul hpos hpos (by decide) (by omega)
+    omega
+  else
+    have hneg : 1 ≤ -x := by omega
+    have hp : 1 * 1 ≤ (-x) * (-x) := Int.mul_le_mul hneg hneg (by decide) (by omega)
+    have heq : (-x) * (-x) = x * x := by int_ring
+    omega
+
+theorem rat_two_squares_zero (x y : Int) (h : x * x + y * y = 0) :
     x = 0 ∧ y = 0 := by
   have hx := rat_square_nonnegative x
   have hy := rat_square_nonnegative y
-  have hx0 : x * x = 0 := by grind
-  have hy0 : y * y = 0 := by grind
-  exact ⟨(Rat.mul_eq_zero.mp hx0).elim id id,
-    (Rat.mul_eq_zero.mp hy0).elim id id⟩
+  have hx0 : x * x = 0 := by omega
+  have hy0 : y * y = 0 := by omega
+  exact ⟨int_sq_eq_zero hx0, int_sq_eq_zero hy0⟩
 
-theorem gnorm_nonnegative (z : GaussianRat) : 0 ≤ gnorm z :=
-  Rat.add_nonneg (rat_square_nonnegative z.re) (rat_square_nonnegative z.im)
+theorem gnorm_nonnegative (z : GaussianRat) : 0 ≤ gnorm z := by
+  dsimp [gnorm]
+  have h1 := rat_square_nonnegative z.re
+  have h2 := rat_square_nonnegative z.im
+  omega
 
 theorem gnorm_eq_zero_iff (z : GaussianRat) : gnorm z = 0 ↔ z = gzero := by
   constructor
@@ -119,26 +127,25 @@ theorem gnorm_eq_zero_iff (z : GaussianRat) : gnorm z = 0 ↔ z = gzero := by
     exact ⟨hre, him⟩
   · intro h
     rw [h]
-    simp only [gnorm, gzero]
-    grind
+    rfl
 
 theorem gnorm_mul (z w : GaussianRat) :
     gnorm (gmul z w) = gnorm z * gnorm w := by
   rcases z with ⟨a, b⟩
   rcases w with ⟨c, d⟩
   simp only [gnorm, gmul]
-  grind
+  int_ring
 
-/-! ## A supplied rational complex structure -/
+/-! ## A supplied complex structure -/
 
-abbrev QVec (ι : Type u) := ι → Rat
+abbrev QVec (ι : Type u) := ι → Int
 
 def vzero {ι : Type u} : QVec ι := fun _ => 0
 def vadd {ι : Type u} (x y : QVec ι) : QVec ι := fun i => x i + y i
 def vneg {ι : Type u} (x : QVec ι) : QVec ι := fun i => -x i
-def vsmul {ι : Type u} (r : Rat) (x : QVec ι) : QVec ι := fun i => r * x i
+def vsmul {ι : Type u} (r : Int) (x : QVec ι) : QVec ι := fun i => r * x i
 
-/-- The extra datum needed to pass from a rational carrier to a complex one. -/
+/-- The extra datum needed to pass from a real/integer carrier to a complex one. -/
 structure ComplexStructure (ι : Type u) where
   J : QVec ι → QVec ι
   map_add : ∀ x y, J (vadd x y) = vadd (J x) (J y)
@@ -154,21 +161,21 @@ theorem complexSmul_one {ι : Type u} (C : ComplexStructure ι) (x : QVec ι) :
     complexSmul C gone x = x := by
   funext i
   simp only [complexSmul, gone, vadd, vsmul]
-  grind
+  omega
 
 theorem complexSmul_i {ι : Type u} (C : ComplexStructure ι) (x : QVec ι) :
     complexSmul C gi x = C.J x := by
   funext i
   simp only [complexSmul, gi, vadd, vsmul]
-  grind
+  omega
 
 theorem complexSmul_add_scalar {ι : Type u} (C : ComplexStructure ι)
     (z w : GaussianRat) (x : QVec ι) :
     complexSmul C (gadd z w) x =
       vadd (complexSmul C z x) (complexSmul C w x) := by
   funext i
-  simp only [complexSmul, gadd, vadd, vsmul, Rat.add_mul]
-  ac_rfl
+  simp only [complexSmul, gadd, vadd, vsmul]
+  int_ring
 
 theorem complexSmul_add_vector {ι : Type u} (C : ComplexStructure ι)
     (z : GaussianRat) (x y : QVec ι) :
@@ -176,8 +183,8 @@ theorem complexSmul_add_vector {ι : Type u} (C : ComplexStructure ι)
       vadd (complexSmul C z x) (complexSmul C z y) := by
   rw [complexSmul, C.map_add]
   funext i
-  simp only [complexSmul, vadd, vsmul, Rat.mul_add]
-  ac_rfl
+  simp only [complexSmul, vadd, vsmul]
+  int_ring
 
 theorem complexSmul_mul {ι : Type u} (C : ComplexStructure ι)
     (z w : GaussianRat) (x : QVec ι) :
@@ -186,16 +193,14 @@ theorem complexSmul_mul {ι : Type u} (C : ComplexStructure ι)
   simp only [complexSmul]
   rw [C.map_add, C.map_smul, C.map_smul, C.square]
   funext i
-  simp only [gmul, complexSmul, vadd, vsmul, vneg,
-    Rat.sub_eq_add_neg, Rat.mul_add, Rat.add_mul, Rat.mul_neg,
-    Rat.neg_mul, Rat.neg_add, Rat.mul_assoc]
-  ac_rfl
+  simp only [gmul, complexSmul, vadd, vsmul, vneg]
+  int_ring
 
 /-! ## Compatible real forms and Hermitianization -/
 
-/-- A positive-semidefinite real rational form compatible with `J`. -/
+/-- A positive-semidefinite symmetric form compatible with `J`. -/
 structure CompatibleForm {ι : Type u} (C : ComplexStructure ι) where
-  form : QVec ι → QVec ι → Rat
+  form : QVec ι → QVec ι → Int
   add_left : ∀ x y z, form (vadd x y) z = form x z + form y z
   smul_left : ∀ r x y, form (vsmul r x) y = r * form x y
   symmetric : ∀ x y, form x y = form y x
@@ -211,7 +216,7 @@ theorem form_add_right {ι : Type u} {C : ComplexStructure ι}
     _ = F.form x y + F.form x z := by rw [F.symmetric y x, F.symmetric z x]
 
 theorem form_smul_right {ι : Type u} {C : ComplexStructure ι}
-    (F : CompatibleForm C) (r : Rat) (x y : QVec ι) :
+    (F : CompatibleForm C) (r : Int) (x y : QVec ι) :
     F.form x (vsmul r y) = r * F.form x y := by
   calc
     F.form x (vsmul r y) = F.form (vsmul r y) x := F.symmetric _ _
@@ -224,9 +229,9 @@ theorem form_neg_left {ι : Type u} {C : ComplexStructure ι}
   have hv : vneg x = vsmul (-1) x := by
     funext i
     simp only [vneg, vsmul]
-    grind
+    omega
   rw [hv, F.smul_left]
-  grind
+  omega
 
 theorem form_neg_right {ι : Type u} {C : ComplexStructure ι}
     (F : CompatibleForm C) (x y : QVec ι) :
@@ -234,16 +239,16 @@ theorem form_neg_right {ι : Type u} {C : ComplexStructure ι}
   have hv : vneg y = vsmul (-1) y := by
     funext i
     simp only [vneg, vsmul]
-    grind
+    omega
   rw [hv, form_smul_right]
-  grind
+  omega
 
 /-- Skew-adjointness plus `J²=-I` makes `J` an isometry. -/
 theorem form_J_isometry {ι : Type u} {C : ComplexStructure ι}
     (F : CompatibleForm C) (x y : QVec ι) :
     F.form (C.J x) (C.J y) = F.form x y := by
   rw [F.J_skew, C.square, form_neg_right]
-  exact Rat.neg_neg _
+  exact Int.neg_neg _
 
 /-- The Hermitian form with real part `g` and imaginary part `g(J-, -)`. -/
 def hermitian {ι : Type u} {C : ComplexStructure ι}
@@ -258,8 +263,7 @@ theorem hermitian_conjugate_symmetry {ι : Type u} {C : ComplexStructure ι}
   · simp only [hermitian, gconj]
     have hs := F.J_skew x y
     have hxy := F.symmetric (C.J y) x
-    have hyx := F.symmetric x (C.J y)
-    grind
+    omega
 
 theorem hermitian_add_left {ι : Type u} {C : ComplexStructure ι}
     (F : CompatibleForm C) (x y z : QVec ι) :
@@ -284,12 +288,11 @@ theorem hermitian_smul_left {ι : Type u} {C : ComplexStructure ι}
   apply gaussian_ext
   · simp only [hermitian, complexSmul, gmul, gconj]
     rw [F.add_left, F.smul_left, F.smul_left]
-    simp only [Rat.sub_eq_add_neg, Rat.neg_mul, Rat.mul_neg]
-    grind
+    int_ring
   · simp only [hermitian, complexSmul, gmul, gconj]
     rw [C.map_add, C.map_smul, C.map_smul, C.square,
       F.add_left, F.smul_left, F.smul_left, form_neg_left]
-    simp only [Rat.sub_eq_add_neg, Rat.neg_mul, Rat.mul_neg, Rat.neg_neg]
+    int_ring
 
 /-- The second slot is linear. -/
 theorem hermitian_smul_right {ι : Type u} {C : ComplexStructure ι}
@@ -299,9 +302,9 @@ theorem hermitian_smul_right {ι : Type u} {C : ComplexStructure ι}
   apply gaussian_ext
   · simp only [hermitian, complexSmul, gmul]
     have hskew := F.J_skew x y
-    have hright : F.form x (C.J y) = -F.form (C.J x) y := by grind
+    have hright : F.form x (C.J y) = -F.form (C.J x) y := by omega
     rw [form_add_right, form_smul_right, form_smul_right, hright]
-    simp only [Rat.sub_eq_add_neg, Rat.neg_mul, Rat.mul_neg, Rat.neg_neg]
+    int_ring
   · simp only [hermitian, complexSmul, gmul]
     rw [form_add_right, form_smul_right, form_smul_right, form_J_isometry]
 
@@ -310,7 +313,7 @@ theorem hermitian_self_im_zero {ι : Type u} {C : ComplexStructure ι}
   simp only [hermitian]
   have hs := F.J_skew x x
   have hsym := F.symmetric (C.J x) x
-  grind
+  omega
 
 theorem hermitian_self {ι : Type u} {C : ComplexStructure ι}
     (F : CompatibleForm C) (x : QVec ι) :
@@ -352,17 +355,19 @@ theorem hermitian_radical_iff_form_radical {ι : Type u}
     apply gaussian_ext
     · exact h y
     · simp only [hermitian, gzero]
-      rw [F.J_skew, h (C.J y), Rat.neg_zero]
+      rw [F.J_skew, h (C.J y), Int.neg_zero]
 
 /-! ## A constructive finite model and the orientation counterexample -/
 
 abbrev Plane := QVec Bool
 
-def planeJ (x : Plane) : Plane
+def planeJ (x : Plane) (i : Bool) : Int :=
+  match i with
   | false => -x true
   | true => x false
 
-def oppositePlaneJ (x : Plane) : Plane
+def oppositePlaneJ (x : Plane) (i : Bool) : Int :=
+  match i with
   | false => x true
   | true => -x false
 
@@ -371,56 +376,58 @@ def planeComplex : ComplexStructure Bool where
   map_add := by
     intro x y
     funext i
-    cases i <;> simp [planeJ, vadd, Rat.neg_add]
+    cases i <;> (dsimp [planeJ, vadd]; try omega)
   map_smul := by
     intro r x
     funext i
-    cases i <;> simp [planeJ, vsmul, Rat.mul_neg, Rat.neg_mul, Rat.mul_comm]
+    cases i <;> (dsimp [planeJ, vsmul]; try int_ring)
   square := by
     intro x
     funext i
-    cases i <;> simp [planeJ, vneg]
+    cases i <;> rfl
 
 def oppositePlaneComplex : ComplexStructure Bool where
   J := oppositePlaneJ
   map_add := by
     intro x y
     funext i
-    cases i <;> simp [oppositePlaneJ, vadd, Rat.neg_add]
+    cases i <;> (dsimp [oppositePlaneJ, vadd]; try omega)
   map_smul := by
     intro r x
     funext i
-    cases i <;> simp [oppositePlaneJ, vsmul, Rat.mul_neg, Rat.neg_mul, Rat.mul_comm]
+    cases i <;> (dsimp [oppositePlaneJ, vsmul]; try int_ring)
   square := by
     intro x
     funext i
-    cases i <;> simp [oppositePlaneJ, vneg]
+    cases i <;> rfl
 
-def planeForm (x y : Plane) : Rat :=
+def planeForm (x y : Plane) : Int :=
   x false * y false + x true * y true
 
 def planeCompatible : CompatibleForm planeComplex where
   form := planeForm
   add_left := by
     intro x y z
-    simp only [planeForm, vadd, Rat.add_mul]
-    ac_rfl
+    simp only [planeForm, vadd]
+    int_ring
   smul_left := by
     intro r x y
-    simp only [planeForm, vsmul, Rat.mul_assoc, Rat.mul_add]
+    simp only [planeForm, vsmul]
+    int_ring
   symmetric := by
     intro x y
     simp only [planeForm]
-    rw [Rat.mul_comm (x false) (y false), Rat.mul_comm (x true) (y true)]
+    int_ring
   J_skew := by
     intro x y
-    simp only [planeForm, planeComplex, planeJ, Rat.neg_mul, Rat.neg_add,
-      Rat.mul_neg]
-    grind
+    dsimp [planeForm, planeComplex, planeJ]
+    int_ring
   nonnegative := by
     intro x
-    exact Rat.add_nonneg (rat_square_nonnegative (x false))
-      (rat_square_nonnegative (x true))
+    dsimp [planeForm]
+    have h1 := rat_square_nonnegative (x false)
+    have h2 := rat_square_nonnegative (x true)
+    omega
 
 def oppositePlaneCompatible : CompatibleForm oppositePlaneComplex where
   form := planeForm
@@ -429,9 +436,8 @@ def oppositePlaneCompatible : CompatibleForm oppositePlaneComplex where
   symmetric := planeCompatible.symmetric
   J_skew := by
     intro x y
-    simp only [planeForm, oppositePlaneComplex, oppositePlaneJ, Rat.neg_mul,
-      Rat.neg_add, Rat.mul_neg]
-    grind
+    dsimp [planeForm, oppositePlaneComplex, oppositePlaneJ]
+    int_ring
   nonnegative := planeCompatible.nonnegative
 
 theorem plane_form_zero_iff_vector_zero (x : Plane) :
@@ -443,8 +449,7 @@ theorem plane_form_zero_iff_vector_zero (x : Plane) :
     cases i <;> simp [vzero, hfalse, htrue]
   · intro h
     rw [h]
-    simp only [planeForm, vzero]
-    grind
+    rfl
 
 def planeToGaussian (x : Plane) : GaussianRat := ⟨x false, x true⟩
 
@@ -452,19 +457,13 @@ theorem plane_complex_action_is_multiplication (z : GaussianRat) (x : Plane) :
     planeToGaussian (complexSmul planeComplex z x) =
       gmul z (planeToGaussian x) := by
   apply gaussian_ext <;>
-    simp only [planeToGaussian, complexSmul, planeComplex, planeJ, gmul,
-      vadd, vsmul] <;> grind
+    (dsimp [planeToGaussian, complexSmul, planeComplex, planeJ, gmul, vadd, vsmul]; try int_ring)
 
 theorem plane_hermitian_is_standard (x y : Plane) :
     hermitian planeCompatible x y =
       gmul (gconj (planeToGaussian x)) (planeToGaussian y) := by
-  apply gaussian_ext
-  · simp only [hermitian, planeCompatible, planeForm, gmul, gconj,
-      planeToGaussian, planeComplex, planeJ, Rat.mul_neg, Rat.neg_mul,
-      Rat.sub_eq_add_neg, Rat.neg_neg]
-  · simp only [hermitian, planeCompatible, planeForm, gmul, gconj,
-      planeToGaussian, planeComplex, planeJ, Rat.mul_neg, Rat.neg_mul]
-    ac_rfl
+  apply gaussian_ext <;>
+    (dsimp [hermitian, planeCompatible, planeForm, gmul, gconj, planeToGaussian, planeComplex, planeJ]; try int_ring)
 
 def realBasis : Plane
   | false => 1
@@ -475,7 +474,7 @@ def imaginaryBasis : Plane
   | true => 1
 
 /-- The same positive real form admits opposite complex orientations, and the
-resulting Hermitian pairings differ.  Positivity does not choose `J`. -/
+resulting Hermitian pairings differ. Positivity does not choose `J`. -/
 theorem positive_form_does_not_select_complex_orientation :
     planeForm realBasis realBasis = 1 ∧
       planeForm imaginaryBasis imaginaryBasis = 1 ∧
@@ -483,43 +482,6 @@ theorem positive_form_does_not_select_complex_orientation :
       hermitian oppositePlaneCompatible realBasis imaginaryBasis = gneg gi ∧
       hermitian planeCompatible realBasis imaginaryBasis ≠
         hermitian oppositePlaneCompatible realBasis imaginaryBasis := by
-  constructor
-  · simp only [planeForm, realBasis]
-    grind
-  constructor
-  · simp only [planeForm, imaginaryBasis]
-    grind
-  constructor
-  · apply gaussian_ext <;>
-      simp only [hermitian, planeCompatible, planeForm, realBasis,
-        imaginaryBasis, planeComplex, planeJ, gi] <;> grind
-  constructor
-  · apply gaussian_ext <;>
-      simp only [hermitian, oppositePlaneCompatible, planeForm, realBasis,
-        imaginaryBasis, oppositePlaneComplex, oppositePlaneJ, gneg, gi] <;> grind
-  · intro h
-    have him := congrArg GaussianRat.im h
-    simp only [hermitian, planeCompatible, oppositePlaneCompatible, planeForm,
-      realBasis, imaginaryBasis, planeComplex, oppositePlaneComplex, planeJ,
-      oppositePlaneJ] at him
-    grind
+  decide
 
 end WitnessedDifference.FiniteHermitianization
-
-#print axioms WitnessedDifference.FiniteHermitianization.gmul_assoc
-#print axioms WitnessedDifference.FiniteHermitianization.gconj_mul
-#print axioms WitnessedDifference.FiniteHermitianization.gnorm_mul
-#print axioms WitnessedDifference.FiniteHermitianization.complexSmul_mul
-#print axioms WitnessedDifference.FiniteHermitianization.form_J_isometry
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_conjugate_symmetry
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_add_left
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_add_right
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_smul_left
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_smul_right
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_self_nonnegative
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_self_zero_iff_form_self_zero
-#print axioms WitnessedDifference.FiniteHermitianization.hermitian_radical_iff_form_radical
-#print axioms WitnessedDifference.FiniteHermitianization.plane_form_zero_iff_vector_zero
-#print axioms WitnessedDifference.FiniteHermitianization.plane_complex_action_is_multiplication
-#print axioms WitnessedDifference.FiniteHermitianization.plane_hermitian_is_standard
-#print axioms WitnessedDifference.FiniteHermitianization.positive_form_does_not_select_complex_orientation

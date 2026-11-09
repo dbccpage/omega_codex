@@ -23,7 +23,9 @@ from .linalg_utils import (
     GMatrix,
     gmat_add,
     gmat_eye,
+    gmat_is_density_matrix,
     gmat_is_hermitian,
+    gmat_is_psd,
     gmat_mul,
     gmat_scale,
     gmat_sub,
@@ -66,6 +68,38 @@ def _exact_rational_sqrt(f: Fraction) -> Fraction | None:
     return None
 
 
+def _compute_trace_distance(r_mat: GMatrix, s_mat: GMatrix) -> Outcome[Fraction]:
+    """Compute exact trace distance 1/2 ||rho - sigma||_1 directly from rho - sigma."""
+    diff = gmat_sub(r_mat, s_mat)
+    n = len(diff)
+    if _is_diagonal(diff):
+        tr_dist = sum((abs(diff[i][i].re) for i in range(n)), Fraction(0, 1)) / 2
+        return Accepted(tr_dist)
+
+    if n == 2:
+        a_df = diff[0][0].re
+        d_df = diff[1][1].re
+        b_df = diff[0][1].re
+        c_df = -diff[0][1].im
+        tr_df = a_df + d_df
+        det_df = a_df * d_df - (b_df * b_df + c_df * c_df)
+        disc_df = tr_df * tr_df - 4 * det_df
+        s_disc_df = _exact_rational_sqrt(disc_df)
+        if s_disc_df is None:
+            return Refused(
+                RefusalCode.UNBOUNDED,
+                f"Trace-distance discriminant {disc_df} is not a rational square",
+            )
+        mu_plus = (tr_df + s_disc_df) / 2
+        mu_minus = (tr_df - s_disc_df) / 2
+        return Accepted((abs(mu_plus) + abs(mu_minus)) / 2)
+
+    return Refused(
+        RefusalCode.UNBOUNDED,
+        f"Higher dimension non-diagonal trace distance requires rational eigensystem solver (dim={n})",
+    )
+
+
 def compute_helstrom_bound(
     rho: Sequence[Sequence[object]],
     sigma: Sequence[Sequence[object]],
@@ -88,6 +122,16 @@ def compute_helstrom_bound(
     n = len(r_mat)
     if not gmat_is_hermitian(r_mat) or not gmat_is_hermitian(s_mat):
         return Refused(RefusalCode.INVALID_INPUT, "Density matrices must be Hermitian")
+    if not gmat_is_density_matrix(r_mat) or not gmat_is_density_matrix(s_mat):
+        return Refused(
+            RefusalCode.INVALID_INPUT,
+            "Density matrices must be positive semidefinite with unit trace",
+        )
+
+    tr_dist_out = _compute_trace_distance(r_mat, s_mat)
+    if not tr_dist_out.is_ok:
+        return tr_dist_out  # type: ignore[return-value]
+    tr_dist = tr_dist_out.value
 
     # Delta = p * rho - (1 - p) * sigma
     one_minus_p = Fraction(1, 1) - p_frac
@@ -115,10 +159,6 @@ def compute_helstrom_bound(
             pi_m_rows.append(tuple(row_m))
         pi_plus = tuple(pi_p_rows)
         pi_minus = tuple(pi_m_rows)
-
-        # Trace distance = 1/2 ||rho - sigma||_1
-        diff = gmat_sub(r_mat, s_mat)
-        tr_dist = sum(abs(diff[i][i].re) for i in range(n)) / 2
 
         # P_succ = p tr(pi_plus rho) + (1-p) tr(pi_minus sigma)
         p_succ = (Fraction(1, 1) + norm1) / 2
@@ -176,16 +216,6 @@ def compute_helstrom_bound(
                 pi_plus = eye
                 pi_minus = gmat_zeros(2, 2)
 
-        # Compute trace distance for rho - sigma
-        diff = gmat_sub(r_mat, s_mat)
-        a_df = diff[0][0].re
-        d_df = diff[1][1].re
-        b_df = diff[0][1].re
-        c_df = -diff[0][1].im
-        disc_df = (a_df - d_df) ** 2 + 4 * (b_df ** 2 + c_df ** 2)
-        s_disc_df = _exact_rational_sqrt(disc_df)
-        tr_dist = s_disc_df / 2 if s_disc_df is not None else Fraction(0, 1)
-
         cert = HelstromCertificate(
             p=p_frac,
             rho=r_mat,
@@ -203,28 +233,108 @@ def compute_helstrom_bound(
 
 
 def verify_helstrom_certificate(cert: HelstromCertificate) -> Outcome[bool]:
-    """Verify validity of HelstromCertificate."""
+    """Verify state validity, measurement feasibility, spectral optimality, and zero-gap primal-dual agreement."""
     if not isinstance(cert, HelstromCertificate):
         return Refused(RefusalCode.INVALID_INPUT, "Expected HelstromCertificate instance")
 
-    n = len(cert.rho)
+    try:
+        p_frac = require_fraction(cert.p, "cert.p")
+        p_succ = require_fraction(cert.p_succ, "cert.p_succ")
+        tr_dist = require_fraction(cert.trace_distance, "cert.trace_distance")
+        r_mat = require_gaussian_matrix(cert.rho, "cert.rho")
+        s_mat = require_gaussian_matrix(cert.sigma, "cert.sigma")
+        d_mat = require_gaussian_matrix(cert.delta, "cert.delta")
+        pi_plus = require_gaussian_matrix(cert.pi_plus, "cert.pi_plus")
+        pi_minus = require_gaussian_matrix(cert.pi_minus, "cert.pi_minus")
+    except (TypeError, ValueError) as err:
+        return Refused(RefusalCode.INVALID_INPUT, str(err))
+
+    if p_frac < 0 or p_frac > 1:
+        return Refused(RefusalCode.CERTIFICATE_MISMATCH, f"Prior p must lie in [0, 1], got {p_frac}")
+
+    n = len(r_mat)
+    if n == 0 or any(len(m) != n or len(m[0]) != n for m in (r_mat, s_mat, d_mat, pi_plus, pi_minus)):
+        return Refused(RefusalCode.CERTIFICATE_MISMATCH, "Certificate matrices must be square of identical dimension")
+
+    if not isinstance(cert.gap_zero_witness, bool) or not cert.gap_zero_witness:
+        return Refused(RefusalCode.CERTIFICATE_MISMATCH, "Helstrom certificate requires gap_zero_witness=True")
+
+    # 1. Validate states rho and sigma (Hermitian, PSD, unit trace)
+    if not gmat_is_density_matrix(r_mat) or not gmat_is_density_matrix(s_mat):
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            "States rho and sigma must be valid density matrices (Hermitian, PSD, trace 1)",
+        )
+
     eye = gmat_eye(n)
 
-    # 1. Projectors must sum to I
-    sum_pi = gmat_add(cert.pi_plus, cert.pi_minus)
+    # 2. Measurement completeness: Pi_+ + Pi_- == I
+    sum_pi = gmat_add(pi_plus, pi_minus)
     if sum_pi != eye:
         return Refused(RefusalCode.CERTIFICATE_MISMATCH, "Pi_+ + Pi_- != I")
 
-    # 2. Both projectors must be Hermitian
-    if not gmat_is_hermitian(cert.pi_plus) or not gmat_is_hermitian(cert.pi_minus):
+    # 3. Measurement Hermiticity and positivity (0 <= Pi_+ <= I, 0 <= Pi_- <= I)
+    if not gmat_is_hermitian(pi_plus) or not gmat_is_hermitian(pi_minus):
         return Refused(RefusalCode.CERTIFICATE_MISMATCH, "Projectors must be Hermitian")
+    if not gmat_is_psd(pi_plus) or not gmat_is_psd(pi_minus):
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            "Measurement operators Pi_+ and Pi_- must be positive semidefinite",
+        )
 
-    # 3. Success probability primal computation
-    term1 = gmat_trace(gmat_mul(cert.pi_plus, cert.rho)).re * cert.p
-    term2 = gmat_trace(gmat_mul(cert.pi_minus, cert.sigma)).re * (Fraction(1, 1) - cert.p)
+    # 4. Reconstruct Helstrom operator Delta = p * rho - (1 - p) * sigma
+    one_minus_p = Fraction(1, 1) - p_frac
+    expected_delta = gmat_sub(gmat_scale(p_frac, r_mat), gmat_scale(one_minus_p, s_mat))
+    if d_mat != expected_delta:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            "Certificate delta does not match reconstructed p * rho - (1 - p) * sigma",
+        )
+
+    # 5. Success probability primal computation
+    term1 = gmat_trace(gmat_mul(pi_plus, r_mat)).re * p_frac
+    term2 = gmat_trace(gmat_mul(pi_minus, s_mat)).re * one_minus_p
     p_primal = term1 + term2
+    if p_primal != p_succ:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            f"Primal value {p_primal} does not match cert.p_succ {p_succ}",
+        )
 
-    if abs(p_primal - cert.p_succ) > Fraction(0, 1):
-        return Refused(RefusalCode.CERTIFICATE_MISMATCH, f"Primal value {p_primal} does not match cert.p_succ {cert.p_succ}")
+    # 6. Spectral / primal-dual optimality check:
+    # Pi_+ and Pi_- must commute with Delta and decompose Delta into positive and negative parts:
+    #   Pi_+ * Delta >= 0  and  -Pi_- * Delta >= 0
+    pi_p_delta = gmat_mul(pi_plus, expected_delta)
+    delta_pi_p = gmat_mul(expected_delta, pi_plus)
+    if pi_p_delta != delta_pi_p:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            "Measurement operator Pi_+ does not commute with Helstrom operator Delta",
+        )
+    neg_pi_m_delta = gmat_scale(Fraction(-1, 1), gmat_mul(pi_minus, expected_delta))
+    if not gmat_is_psd(pi_p_delta) or not gmat_is_psd(neg_pi_m_delta):
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            "Measurement operators do not satisfy spectral optimality (Pi_+ Delta >= 0 and -Pi_- Delta >= 0)",
+        )
+
+    # 7. Verify trace distance and optimal Helstrom bound value
+    tr_out = _compute_trace_distance(r_mat, s_mat)
+    if not tr_out.is_ok:
+        return Refused(RefusalCode.CERTIFICATE_MISMATCH, tr_out.message)
+    if tr_dist != tr_out.value:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            f"Trace distance {tr_dist} does not match exact 1/2 ||rho - sigma||_1 = {tr_out.value}",
+        )
+
+    opt_out = compute_helstrom_bound(r_mat, s_mat, p_frac)
+    if not opt_out.is_ok:
+        return Refused(RefusalCode.CERTIFICATE_MISMATCH, opt_out.message)
+    if p_succ != opt_out.value.p_succ:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            f"Suboptimal success probability {p_succ} != optimal Helstrom bound {opt_out.value.p_succ}",
+        )
 
     return Accepted(True)

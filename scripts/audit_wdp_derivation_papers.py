@@ -17,27 +17,48 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 TARGET_DIRS = [
-    ROOT / "dag" / "derivations" / "06_wdp",
+    ROOT / "dag" / "derivations" / "01_pregenesis",
     ROOT / "dag" / "derivations" / "03_finite_obstruction",
+    ROOT / "dag" / "derivations" / "06_wdp",
 ]
 LEAN_DIR = ROOT / "lean4"
 
-FORBIDDEN_WORDS = [
+FORBIDDEN_PHRASES = (
     "proves",
+    "prove",
+    "proved",
+    "proving",
     "guarantees",
+    "guarantee",
+    "guaranteed",
+    "guaranteeing",
     "mathematically verifies",
+    "mathematically verify",
+    "mathematically verified",
+    "mathematical verification",
     "fundamentally",
     "true intelligence",
     "impossible",
     "universal",
     "flawless",
+    "flawlessly",
     "perfectly",
     "clearly",
     "obviously",
     "simply",
     "merely",
     "weaponized",
-]
+    "metaphysics",
+    "metaphysical",
+    "ontology",
+    "philosophy",
+    "philosophical",
+)
+
+FORBIDDEN_REGEX = re.compile(
+    r"\b(?:" + "|".join(re.escape(p) for p in FORBIDDEN_PHRASES) + r")\b",
+    re.IGNORECASE,
+)
 
 REQUIRED_SECTIONS = [
     "## §1. Mathematical Statement",
@@ -56,7 +77,7 @@ def audit_papers() -> int:
     files = []
     for d in TARGET_DIRS:
         if d.is_dir():
-            files.extend(sorted(d.glob("tfq_*.md")))
+            files.extend(sorted(d.glob("*.md")))
     print(f"Auditing {len(files)} derivation papers across {[d.name for d in TARGET_DIRS]}...")
 
     errors: list[str] = []
@@ -73,10 +94,10 @@ def audit_papers() -> int:
                 errors.append(f"{paper_name}: Missing required section header '{sec}'")
 
         # 2. Claim Hygiene Forbidden Term Checks
-        for word in FORBIDDEN_WORDS:
-            match = re.search(r"\b" + re.escape(word) + r"\b", content, re.IGNORECASE)
-            if match:
-                errors.append(f"{paper_name}: Forbidden Claim Hygiene term '{word}' found")
+        for match in FORBIDDEN_REGEX.finditer(content):
+            errors.append(
+                f"{paper_name}: Forbidden Claim Hygiene term '{match.group(0)}' found"
+            )
 
         # 3. YAML Frontmatter Parsing
         fm_match = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)
@@ -126,6 +147,34 @@ def audit_papers() -> int:
                     f"{paper_name}: Declared theorem '{thm}' not found in {mod_name} (lean4/{rel_lean_path})"
                 )
 
+        # 6. Python Oracle Existence Check
+        m_py = re.search(r'python_oracle:\s*"([^"]+)"', fm)
+        if not m_py:
+            errors.append(f"{paper_name}: Missing 'python_oracle' in YAML frontmatter")
+        else:
+            py_oracle_rel = m_py.group(1)
+            if not (ROOT / py_oracle_rel).is_file():
+                errors.append(
+                    f"{paper_name}: Declared python_oracle '{py_oracle_rel}' file not found on disk"
+                )
+
+        # 7. 4-Tier Test Existence & Location Check
+        for tier in ("unit", "integration", "e2e", "mutation"):
+            m_tier = re.search(rf'{tier}:\s*"([^"]+)"', fm)
+            if not m_tier:
+                errors.append(f"{paper_name}: Missing test_tiers.{tier} in YAML frontmatter")
+            else:
+                tier_rel = m_tier.group(1)
+                expected_prefix = f"code/python/tests/{tier}/"
+                if not tier_rel.startswith(expected_prefix):
+                    errors.append(
+                        f"{paper_name}: test_tiers.{tier} '{tier_rel}' must reside under '{expected_prefix}'"
+                    )
+                if not (ROOT / tier_rel).is_file():
+                    errors.append(
+                        f"{paper_name}: Declared test_tiers.{tier} '{tier_rel}' file not found on disk"
+                    )
+
     if errors:
         print(f"\nAUDIT FAILED with {len(errors)} error(s):")
         for err in errors:
@@ -136,7 +185,7 @@ def audit_papers() -> int:
     print(f"  - Verified papers: {len(files)}")
     print(f"  - Verified Lean modules: {len(modules_verified)}")
     print(f"  - Verified Lean theorems: {total_theorems_verified}")
-    print("  - All structural sections and Claim Hygiene tokens strictly satisfied.")
+    print("  - All structural sections, Pillar 3 test_tiers, and Claim Hygiene tokens strictly satisfied.")
     return 0
 
 

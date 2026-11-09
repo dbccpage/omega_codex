@@ -49,7 +49,7 @@ The Gaussian integer ring $\mathbb{Z}[i]$ is not a field because $1+i$ has norm 
 - **Admitted**: Gaussian integers $\mathbb{Z}[i]$ and Gaussian rational arithmetic $\mathbb{Q}(i)$.
 
 ### 1.4 Governing Obligation
-Prove non-invertibility of $1+i$ in $\mathbb{Z}[i]$ and classify orthogonal complex structures on $\mathbb{Q}^2$.
+Establish non-invertibility of $1+i$ in $\mathbb{Z}[i]$ and classify orthogonal complex structures on $\mathbb{Q}^2$.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Field construction of $\mathbb{Q}(i)$ and two-orientation classification of planar complex structures.

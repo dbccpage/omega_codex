@@ -80,45 +80,37 @@ theorem exact_quotient_exists_iff {S Q A R} (G : Game S A) (q : S → Q)
 
 theorem exact_preserves_all_budgets {S Q A R} (G : Game S A) (q : S → Q)
     (representative : Q → S) (hs : ∀ z, q (representative z) = z) (report : S → R)
-    (h : FiberExact G q report) (x : S) (budget : Rat) :
+    (h : FiberExact G q report) (x : S) (budget : Int) :
     (∃ n, BudgetReach G n budget x) ↔
       ∃ n, BudgetReach (quotient G q representative) n budget (q x) :=
   achievable_budgets_equal (fiber_laws_construct_exact G q representative hs report h) x budget
 
-noncomputable def reportSeed {S R} (pairs : List (S × S)) (report : S → R) : List (S × S) := by
-  classical
-  exact pairs.filter (fun p => report p.1 = report p.2)
+def reportSeed {S R} [DecidableEq R] (pairs : List (S × S)) (report : S → R) : List (S × S) :=
+  pairs.filter (fun p => decide (report p.1 = report p.2))
 
-theorem stabilized_reports_preserved {S A R} (G : Game S A) (pairs : List (S × S))
-    (report : S → R) (n : Nat) (x y : S)
+theorem stabilized_reports_preserved {S A R} [DecidableEq S] [DecidableEq R] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (pairs : List (S × S)) (report : S → R) (n : Nat) (x y : S)
     (h : (x,y) ∈ stabilize G n (reportSeed pairs report)) : report x = report y := by
-  classical
   have hs := stabilized_subset G n (reportSeed pairs report) x y h
   exact of_decide_eq_true (List.mem_filter.mp hs).2
 
-theorem coarsest_reported_refinement {S A R} (G : Game S A) (pairs : List (S × S))
-    (report : S → R) (U : S → S → Prop)
+theorem coarsest_reported_refinement {S A R} [DecidableEq S] [DecidableEq R] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (pairs : List (S × S)) (report : S → R) (U : S → S → Prop)
     (stable : ∀ x y, U x y → Compatible G U x y)
     (labels : ∀ x y, U x y → report x = report y)
     (included : ∀ x y, U x y → (x,y) ∈ pairs) (n : Nat) :
     ∀ x y, U x y → (x,y) ∈ stabilize G n (reportSeed pairs report) := by
-  classical
   apply stable_refinement_retained G U stable n (reportSeed pairs report)
   intro x y h
-  exact List.mem_filter.mpr ⟨included x y h, by simp [labels x y h]⟩
+  exact List.mem_filter.mpr ⟨included x y h, decide_eq_true (labels x y h)⟩
 
-theorem reported_refinement_fixed {S A R} (G : Game S A) (pairs : List (S × S))
-    (report : S → R) :
+theorem reported_refinement_fixed {S A R} [DecidableEq S] [DecidableEq R] (G : Game S A)
+    [∀ (pairs : List (S × S)) x y, Decidable (Compatible G (fun z t => (z, t) ∈ pairs) x y)]
+    (pairs : List (S × S)) (report : S → R) :
     refinePairs G (stabilize G (reportSeed pairs report).length (reportSeed pairs report)) =
       stabilize G (reportSeed pairs report).length (reportSeed pairs report) :=
   stabilization_is_fixed G _ _ (Nat.le_refl _)
 
 end WitnessedDifference.ExactProgressQuotient
-
-#print axioms WitnessedDifference.ExactProgressQuotient.fiber_laws_construct_exact
-#print axioms WitnessedDifference.ExactProgressQuotient.exact_implies_fiber_laws
-#print axioms WitnessedDifference.ExactProgressQuotient.exact_quotient_exists_iff
-#print axioms WitnessedDifference.ExactProgressQuotient.exact_preserves_all_budgets
-#print axioms WitnessedDifference.ExactProgressQuotient.stabilized_reports_preserved
-#print axioms WitnessedDifference.ExactProgressQuotient.coarsest_reported_refinement
-#print axioms WitnessedDifference.ExactProgressQuotient.reported_refinement_fixed
