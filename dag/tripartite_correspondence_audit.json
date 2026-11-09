@@ -26,7 +26,7 @@
       "prose_documented": 285,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 2618,
+    "lean_formalized_total_theorems": 2632,
     "lean_formalized_total_modules": 156,
     "python_unique_check_scripts": 24,
     "rust_files_present": 5
@@ -17218,7 +17218,7 @@
           "source_file": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
           "receipt_file": "docs/po_factorization_short_time_jets_verification.json",
           "receipt_verified": true,
-          "theorems_count": 13,
+          "theorems_count": 27,
           "theorems": [
             "one_site_rising",
             "two_site_rising",
@@ -17232,7 +17232,21 @@
             "third_remainder",
             "short_time_two_site_defect_lower_bound",
             "short_time_two_site_defect_positive_window",
-            "connected_cumulant_steiner_onset_factor"
+            "connected_cumulant_steiner_onset_factor",
+            "second_order_commutator_factor_two_site_eq_remainder",
+            "leibniz_correlation_second_deriv_bound",
+            "hamiltonian_taylor_remainder_norm_bound",
+            "hamiltonian_model_discharges_remainder_envelope",
+            "hamiltonian_trace_defect_lower_bound",
+            "hamiltonian_trace_defect_positive_window",
+            "norm1_zero",
+            "norm1_neg",
+            "norm1_subadditive",
+            "norm1_smul",
+            "add_neg_cancel_right",
+            "norm1_reverse_triangle",
+            "concrete_commutators_non_zero",
+            "concrete_hamiltonian_defect_certified"
           ],
           "allowed_axioms": [
             "Quot.sound",
