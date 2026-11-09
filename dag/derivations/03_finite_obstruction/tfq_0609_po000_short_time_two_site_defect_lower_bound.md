@@ -31,6 +31,15 @@ lean_theorems:
   - "ProjectionObstruction.Factorization.Mat4x4.kron_marginal_second_deriv_norm_bounds"
   - "ProjectionObstruction.Factorization.concrete_4x4_kronecker_partial_trace_witness"
   - "ProjectionObstruction.Factorization.concrete_4x4_hamiltonian_defect_certified"
+  - "ProjectionObstruction.Factorization.nSitePartialTraceExceptPair_unit_trace"
+  - "ProjectionObstruction.Factorization.nSiteCorrelationDefect_unit_trace"
+  - "ProjectionObstruction.Factorization.Mat8x8.norm1_partialTraceExceptPair_le"
+  - "ProjectionObstruction.Factorization.Mat8x8.partialTraceExceptPair_kron3_unit_trace"
+  - "ProjectionObstruction.Factorization.edge_degree_eq_vertex_degree_sum_sub_two"
+  - "ProjectionObstruction.Factorization.graph_degree_factor_eq_two_mul_deg_sub_two"
+  - "ProjectionObstruction.Factorization.multi_edge_adjacent_commutator_degree_factor_bound"
+  - "ProjectionObstruction.Factorization.concrete_8x8_multi_edge_partial_trace_and_degree_witness"
+  - "ProjectionObstruction.Factorization.concrete_8x8_multi_edge_defect_certified"
 python_oracle: "code/python/src/po/caqd.py"
 test_tiers:
   unit: "code/python/tests/unit/test_po_core_unit.py"
@@ -67,7 +76,7 @@ Verify the exact jet remainder coefficient $\mathrm{remainderFactor}\ 1 = 24$, t
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Exact arithmetic evaluation $\mathrm{remainderFactor}\ 1 = 24$, Leibniz product-rule assembly $\|F_e''\|_1 \le 48 g^2$, operator-level discharge of the remainder envelope yielding $D_e(t) \ge \nu_e t - 24 g^2 t^2$ in `HamiltonianTraceDefectModel`, exact $4\times 4$ Kronecker norm multiplicativity $\|A \otimes B\|_1 = \|A\|_1 \|B\|_1$ and partial-trace identities ($\mathrm{Tr}_a, \mathrm{Tr}_b$), and inhabited $2\times 2$ and $4\times 4$ two-qubit Hamiltonian instances certifying $D_e(1) = 28 \ge 52 - 24 > 0$.
 2. **What it does not support**: Infinite-dimensional unbounded-operator domain theory or asymptotic long-time thermalization rates.
-3. **The narrowest defensible claim**: In `ProjectionObstruction.Factorization.ShortTimeJets` (`51` verified theorems), `hamiltonian_model_discharges_remainder_envelope` and `hamiltonian_trace_defect_lower_bound` discharge the conditional remainder premise of `short_time_two_site_defect_lower_bound`, and `concrete_4x4_hamiltonian_defect_certified` checks an explicit $4\times 4$ two-qubit Kronecker tensor-product and partial-trace model.
+3. **The narrowest defensible claim**: In `ProjectionObstruction.Factorization.ShortTimeJets` (`81` verified theorems), `hamiltonian_model_discharges_remainder_envelope` and `hamiltonian_trace_defect_lower_bound` discharge the conditional remainder premise of `short_time_two_site_defect_lower_bound`, and `concrete_4x4_hamiltonian_defect_certified` checks an explicit $4\times 4$ two-qubit Kronecker tensor-product and partial-trace model.
 4. **The next test needed**: Extend the two-qubit Kronecker model to 3-site ($8\times 8$) connected cumulant Steiner onset carriers (`TFQ-0613`).
 
 ---
