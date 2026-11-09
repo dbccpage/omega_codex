@@ -137,3 +137,52 @@ def evaluate_prime002_budget(
         code=RefusalCode.BUDGET_EXHAUSTED,
         message=f"Accumulated loss {qloss} exceeds authorization budget {qbudget}",
     )
+
+
+def verify_eval_auth_factorization_obstruction() -> Outcome[Dict[str, object]]:
+    """Verify EvalAuthFactor (TFQ-0684): joint evaluation and authorization factorization obstruction across Models A, B, C."""
+    states_ab = ((False, False), (False, True), (True, False), (True, True))
+
+    def has_joint_close(states, p_fn, exact_fn, valid_fn) -> bool:
+        seen: Dict[object, Tuple[bool, bool]] = {}
+        for x in states:
+            rep = p_fn(x)
+            pair = (exact_fn(x), valid_fn(x))
+            if rep in seen and seen[rep] != pair:
+                return False
+            seen[rep] = pair
+        return True
+
+    # Model A: always-exact eval, hidden auth bit -> auth splits report fiber
+    model_a_closes = has_joint_close(
+        states_ab,
+        p_fn=lambda x: x[0],
+        exact_fn=lambda _x: True,
+        valid_fn=lambda x: x[1],
+    )
+    # Model B: everyone authorized, residual in hidden bit -> eval splits report fiber
+    model_b_closes = has_joint_close(
+        states_ab,
+        p_fn=lambda x: x[0],
+        exact_fn=lambda x: bool(x[1]),
+        valid_fn=lambda _x: True,
+    )
+    # Model C: license lives in the report -> joint close exists
+    model_c_closes = has_joint_close(
+        (False, True),
+        p_fn=lambda x: x,
+        exact_fn=lambda _x: True,
+        valid_fn=lambda x: x,
+    )
+
+    if model_a_closes or model_b_closes or not model_c_closes:
+        return Refused(RefusalCode.INVARIANT_VIOLATION, "EvalAuthFactor model closure mismatch")
+
+    return Accepted({
+        "model_a_joint_close": model_a_closes,
+        "model_b_joint_close": model_b_closes,
+        "model_c_joint_close": model_c_closes,
+        "auth_split_obstructs": not model_a_closes,
+        "eval_split_obstructs": not model_b_closes,
+    })
+

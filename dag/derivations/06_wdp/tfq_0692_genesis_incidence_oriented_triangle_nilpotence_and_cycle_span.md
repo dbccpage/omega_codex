@@ -37,12 +37,12 @@ lean_theorems:
   - "reversed_endpoint_refused"
   - "missing_face_refused"
   - "duplicate_cell_refused"
-python_oracle: "code/python/src/wdp/core.py"
+python_oracle: "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py"
 test_tiers:
-  unit: "code/python/tests/unit/test_core_unit.py"
-  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
+  unit: "code/python/tests/unit/test_standalone_calculi_unit.py"
+  integration: "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py"
   e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
-  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
+  mutation: "code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -54,20 +54,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `TFQ-0692` (`WDP-STANDALONE-GENESIS-INCIDENCE`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-Oriented incidence boundary matrices on the elementary triangle, establishing d1 o d0 = 0 and rank-2 column span. Constructively formalized in Lean 4.33.0 module WitnessedDifference.GenesisIncidence across 24 checked declaration(s): combine_zero, d1_columns_independent, third_column_in_span, d1_as_combine, d1_image_is_plane, d1_kernel_is_cycle....
+Oriented incidence boundary matrices on the elementary triangle, establishing d1 o d2 = 0 and rank-2 column span. Constructively formalized in Lean 4.33.0 module WitnessedDifference.GenesisIncidence across 24 checked declaration(s): combine_zero, d1_columns_independent, third_column_in_span, d1_as_combine, d1_image_is_plane, d1_kernel_is_cycle....
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.GenesisIncidence`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.GenesisIncidence` (`lean4/WitnessedDifference/GenesisIncidence.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/core.py`.
+Establish and check the invariant declarations in `WitnessedDifference.GenesisIncidence` (`lean4/WitnessedDifference/GenesisIncidence.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `WitnessedDifference.GenesisIncidence` (`24` checked declaration(s)) and the executable checks in `code/python/src/wdp/core.py` within the declared finite discrete model.
+- **What it supports**: The formal properties established by `WitnessedDifference.GenesisIncidence` (`24` checked declaration(s)) and the executable checks in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py` within the declared finite discrete model.
 - **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
 - **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
+- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py`.
 
 ---
 
@@ -112,11 +112,11 @@ All declarations in `WitnessedDifference.GenesisIncidence` are compiled under Le
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `code/python/src/wdp/core.py`
+- **Primary Python Oracle / Check Script**: `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`
 - **Rust Kernel Workspace**: `code/rust/src/lib.rs`
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
 Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
@@ -126,16 +126,16 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.GenesisIncidence` for which the target invariant fails in `code/python/src/wdp/core.py`, or by a receipt hash mismatch in `docs/wdp_genesis_incidence_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.GenesisIncidence` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`, or by a receipt hash mismatch in `docs/wdp_genesis_incidence_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_core_unit.py`
-- **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
+- **Unit Tier**: `code/python/tests/unit/test_standalone_calculi_unit.py`
+- **Integration Tier**: `code/python/tests/integration/test_m5_standalone_calculi_pipeline.py`
 - **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
-- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
+- **Mutation Tier**: `code/python/tests/mutation/test_tier5_adversarial_genesis_calculi_po.py`
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `TFQ-0691`

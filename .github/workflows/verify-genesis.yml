@@ -62,6 +62,10 @@ jobs:
           finally:
               probe.unlink(missing_ok=True)
           PY
+      - name: Run Rust kernel test suite (debug and release)
+        run: |
+          cargo test --manifest-path code/rust/Cargo.toml
+          cargo test --release --manifest-path code/rust/Cargo.toml
 
   primitive-difference:
     runs-on: ubuntu-latest

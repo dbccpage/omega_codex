@@ -1035,6 +1035,11 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
                     "python_checks": [
                         "scripts/check_primitive_difference.py",
                         "scripts/check_wave2_and_po.py",
+                        *(
+                            [py_oracle]
+                            if py_oracle == "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py"
+                            else []
+                        ),
                     ],
                     "doc_refs": [
                         "docs/research_map.md",

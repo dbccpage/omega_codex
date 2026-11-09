@@ -121,6 +121,17 @@ def test_rop_types() -> None:
     assert ref.code == RefusalCode.CERTIFICATE_MISMATCH
 
 
+def test_po_receipts_verify_lean_receipt_file() -> None:
+    from pathlib import Path
+    from po.receipts import verify_lean_receipt_file
+
+    repo_root = Path(__file__).resolve().parents[4]
+    rec_path = repo_root / "docs" / "po_dual_witness_zero_gap_verification.json"
+    res = verify_lean_receipt_file(rec_path, repo_root)
+    assert res.is_ok is True
+    assert res.value["verified"] is True
+
+
 def test_concrete_two_site_hamiltonian_model_discharges_tfq_0609() -> None:
     h_mat = RationalMatrix.from_rows([[0, 1], [-1, 0]])
     rho_0 = RationalMatrix.from_rows([[13, 0], [0, -13]])

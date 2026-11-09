@@ -21,7 +21,13 @@ _SECTION_RE = re.compile(r"^\s*section\b\s*([A-Za-z0-9_'.]*)")
 _MUTUAL_RE = re.compile(r"^\s*mutual\b")
 _END_RE = re.compile(r"^\s*end\b\s*([A-Za-z0-9_'.]*)")
 # Declarations or proof escapes that a source-hash check cannot account for.
-_UNTRUSTED_SOURCE_RE = re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protected\s+|noncomputable\s+|unsafe\s+)*(?:axiom|opaque|constant)\s|\b(?:sorry|admit|native_decide|implemented_by|extern)\b", re.MULTILINE)
+_UNTRUSTED_SOURCE_RE = re.compile(
+    r"^\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protected\s+|noncomputable\s+|unsafe\s+)*(?:axiom|opaque|constant)\s"
+    r"|(?<![\w.])(?:axiom|opaque)\s+[A-Za-z_]"
+    r"|\b(?:sorry|admit|native_decide|implemented_by|extern)\b",
+    re.MULTILINE,
+)
+_IMPORT_RE = re.compile(r"^\s*import\s+([^\r\n]+)", re.MULTILINE)
 _ALLOWED_LEAN_AXIOMS = frozenset({"propext", "Quot.sound"})
 
 
@@ -67,6 +73,9 @@ def _strip_lean_comments(text: str) -> str:
                 i += 1
             continue
         if text[i : i + 2] == "/-":
+            if block_depth == 0:
+                # A block comment separates tokens: `theorem/- c -/hidden` is `theorem hidden`.
+                out.append(" ")
             block_depth += 1
             i += 2
             continue
@@ -76,6 +85,9 @@ def _strip_lean_comments(text: str) -> str:
             continue
         if block_depth == 0:
             out.append(text[i])
+        elif text[i] == "\n":
+            # Keep line structure so line-anchored declaration scans see every line.
+            out.append("\n")
         i += 1
     return "".join(out)
 
@@ -110,11 +122,19 @@ def _is_str_list(value: Any) -> bool:
     return isinstance(value, list) and all(isinstance(x, str) for x in value)
 
 
-def _declared_theorem_full_names(clean_source: str) -> set[str]:
-    """Fully qualified theorem names, tracking ``namespace``/``section``/``end`` scopes."""
+def _declared_theorem_full_names(clean_source: str, *, public_only: bool = False) -> set[str]:
+    """Fully qualified theorem names, tracking ``namespace``/``section``/``end`` scopes.
+
+    With ``public_only`` the ``private`` theorems are left out; the reviewed receipts
+    census exactly the non-private theorems of a module.
+    """
     scopes: list[tuple[str, str]] = []  # (kind, name)
     names: set[str] = set()
-    for line in clean_source.splitlines():
+    # One-line sources (`namespace A theorem t : T := p end A`) are split so that each
+    # scope opener, `end` and theorem declaration starts its own line.
+    normalized = re.sub(r"(?<!private)(?<!protected)(?<!\])[ \t]+(?=(?:(?:private|protected)[ \t]+)?theorem\s)", "\n", clean_source)
+    normalized = re.sub(r"[ \t]+(?=(?:namespace|end)[ \t]+[A-Za-z_])", "\n", normalized)
+    for line in normalized.splitlines():
         m = _NAMESPACE_RE.match(line)
         if m:
             scopes.append(("namespace", m.group(1)))
@@ -131,7 +151,7 @@ def _declared_theorem_full_names(clean_source: str) -> set[str]:
             scopes.pop()
             continue
         m = _THEOREM_DECL_RE.match(line)
-        if m:
+        if m and not (public_only and line.lstrip().startswith("private")):
             prefix = ".".join(name for kind, name in scopes if kind == "namespace")
             names.add(f"{prefix}.{m.group(1)}" if prefix else m.group(1))
     return names
@@ -228,18 +248,49 @@ def _verify_source_bound_lean_receipt(
             f"Bound Lean source declares an axiom/opaque or uses a proof escape (sorry/admit/native_decide): {source_rel}",
         )
 
+    # The receipt must bind exactly the source's project imports (Init/Std/Lean are the toolchain's),
+    # and no bound import may declare an axiom or use a proof escape either.
+    project_imports = {
+        name
+        for line in _IMPORT_RE.findall(clean_source)
+        for name in line.split()
+        if name.split(".")[0] not in {"Init", "Std", "Lean"}
+    }
+    expected_import_keys = {f"lean4/{name.replace('.', '/')}.lean" for name in project_imports}
+    if set(direct_imports) != expected_import_keys:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            f"Direct imports mismatch for {source_rel}: expected {sorted(expected_import_keys)}, got {sorted(direct_imports)}",
+        )
+    for imp_rel in direct_imports:
+        imp_path = _resolve_lean_source(path.resolve(), imp_rel, repo_root)
+        assert imp_path is not None  # digests were checked above
+        if _UNTRUSTED_SOURCE_RE.search(_strip_lean_comments(imp_path.read_text(encoding="utf-8"))):
+            return Refused(
+                RefusalCode.SCOPE_VIOLATION,
+                f"Direct import declares an axiom/opaque or uses a proof escape: {imp_rel}",
+            )
+
     declared = _declared_theorem_full_names(clean_source)
     matched: list[str] = []
+    matched_full: set[str] = set()
     for key in declared_deps:
         full = _match_declared_name(key, declared)
-        if full is None:
+        if full is None or full in matched_full:
             return Refused(
                 RefusalCode.CERTIFICATE_MISMATCH,
-                f"Declared theorem '{key}' does not name a theorem declared in bound Lean source {source_rel}",
+                f"Declared theorem '{key}' does not name a distinct theorem declared in bound Lean source {source_rel}",
             )
+        matched_full.add(full)
         matched.append(key)
         if full != key:
             matched.append(full)
+    missing = _declared_theorem_full_names(clean_source, public_only=True) - matched_full
+    if missing:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            f"Bound Lean source declares theorems missing from the receipt: {sorted(missing)} in {source_rel}",
+        )
     matched_tuple = tuple(matched)
 
     if lean_checker is None:

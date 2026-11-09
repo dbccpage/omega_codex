@@ -85,3 +85,33 @@ fn test_multi_ledger_replay_acceptance_and_budget() {
     assert_eq!(rec.composition_cost, 3);
     assert_eq!(rec.total_cost, 7);
 }
+
+#[test]
+fn test_exact_rat_256bit_comparison_and_overflow_guards() {
+    let m = ExactRat::new(i128::MAX, 1).unwrap();
+    let half = ExactRat::new(1, 2).unwrap();
+    let neg_m = ExactRat::new(-i128::MAX, 1).unwrap();
+    let neg_half = ExactRat::new(-1, 2).unwrap();
+
+    assert!(m > half);
+    assert!(half < m);
+    assert!(neg_m < neg_half);
+    assert!(neg_half > neg_m);
+
+    assert!(ExactRat::new(i128::MIN, 1).is_err());
+    assert!(ExactRat::new(1, i128::MIN).is_err());
+    assert!(m.checked_add(ExactRat::one()).is_err());
+    let min_int = ExactRat::from_int(i128::MIN);
+    assert!(min_int.checked_add(ExactRat::one()).is_err());
+    assert!(min_int.checked_sub(ExactRat::one()).is_err());
+    assert!(min_int.checked_mul(ExactRat::one()).is_err());
+    assert!(min_int.checked_div(ExactRat::one()).is_err());
+    assert!(min_int.checked_abs().is_err());
+
+    let overflow_trace = [
+        LedgerEvent::InscribeMark(1),
+        LedgerEvent::ComposeStep(u64::MAX),
+    ];
+    assert!(replay_admission_ledger(&overflow_trace, 0).is_err());
+}
+

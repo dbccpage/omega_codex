@@ -236,3 +236,46 @@ def route_packet(
     """Helper entry point for PrimeTriadRouter."""
     router = PrimeTriadRouter()
     return router.route_packet(packet, path, budgets)
+
+
+class RelativeStatus(str, Enum):
+    """Relative-status routing outcomes matching WitnessedDifference.Routing (TFQ-0698)."""
+    SUPPORTED = "supported"
+    REFUTED = "refuted"
+    OUTSIDE_PROFILE = "outsideProfile"
+    UNDETERMINED = "undetermined"
+
+
+def route_relative_status(in_profile: bool, contradicted: bool, supported: bool) -> RelativeStatus:
+    """Route relative status: outsideProfile when not in_profile; refuted only when in_profile and contradicted."""
+    if not in_profile:
+        return RelativeStatus.OUTSIDE_PROFILE
+    if contradicted:
+        return RelativeStatus.REFUTED
+    if supported:
+        return RelativeStatus.SUPPORTED
+    return RelativeStatus.UNDETERMINED
+
+
+def verify_relative_status_routing() -> Outcome[dict[str, Any]]:
+    """Verify WitnessedDifference.Routing (TFQ-0698): outsideProfile != refuted and refuted requires inProfile."""
+    outside_ok = all(
+        route_relative_status(False, c, s) == RelativeStatus.OUTSIDE_PROFILE
+        for c in (False, True)
+        for s in (False, True)
+    )
+    refuted_requires_profile = all(
+        in_p is True
+        for in_p in (False, True)
+        for c in (False, True)
+        for s in (False, True)
+        if route_relative_status(in_p, c, s) == RelativeStatus.REFUTED
+    )
+    if not outside_ok or not refuted_requires_profile:
+        return Refused(RefusalCode.INVARIANT_VIOLATION, "RelativeStatus routing law violated")
+    return Accepted({
+        "outside_profile_ne_refuted": RelativeStatus.OUTSIDE_PROFILE != RelativeStatus.REFUTED,
+        "outside_ok": outside_ok,
+        "refuted_requires_profile": refuted_requires_profile,
+    })
+

@@ -15,6 +15,8 @@ ledger_rows:
 lean_module: "WitnessedDifference.AmplitudeBridge"
 lean_theorems:
   - "WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant"
+  - "WitnessedDifference.AmplitudeBridge.phaseU_no_square_root"
+  - "WitnessedDifference.AmplitudeBridge.no_rational_exponentiation"
   - "WitnessedDifference.AmplitudeBridge.exponentiation_obstruction"
 python_oracle: "code/python/src/wdp/quantum_supplements/amplitude_bridge.py"
 test_tiers:
@@ -65,6 +67,8 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant`
+- `WitnessedDifference.AmplitudeBridge.phaseU_no_square_root`
+- `WitnessedDifference.AmplitudeBridge.no_rational_exponentiation`
 - `WitnessedDifference.AmplitudeBridge.exponentiation_obstruction`
 
 ### 2.3 Axiom Audit & Proof Tactics

@@ -14,8 +14,10 @@ def test_existing_wdp_receipts_replay() -> None:
     repo_root = Path(__file__).resolve().parents[4]
     docs_dir = repo_root / "docs"
 
-    # Test that existing receipts pass verify_lean_receipt_file
-    receipt_files = list(docs_dir.glob("*_verification.json"))
+    # Test that existing Lean receipts pass verify_lean_receipt_file
+    receipt_files = [
+        p for p in docs_dir.glob("*_verification.json") if p.name != "rust_kernels_verification.json"
+    ]
     assert len(receipt_files) > 0
 
     for r_path in receipt_files:

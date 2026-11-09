@@ -75,4 +75,38 @@ fn test_adversarial_mutations_refused_fail_closed() {
         10
     )
     .is_err());
+
+    // Mutation 5: Finding 4 — i128::MAX flow on triangle against capacity 1/2 must be rejected in debug & release
+    let max_flow_val = ExactRat::new(i128::MAX, 1).unwrap();
+    let neg_max_flow_val = ExactRat::new(-i128::MAX, 1).unwrap();
+    let half_cap = ExactRat::new(1, 2).unwrap();
+    assert!(max_flow_val > half_cap);
+    assert!(neg_max_flow_val.checked_abs().unwrap() > half_cap);
+
+    let mut half_weights = BTreeMap::new();
+    half_weights.insert(e01, half_cap);
+    half_weights.insert(e12, half_cap);
+    half_weights.insert(e02, half_cap);
+
+    let mut max_triangle_flow = BTreeMap::new();
+    max_triangle_flow.insert(e01, max_flow_val);
+    max_triangle_flow.insert(e12, max_flow_val);
+    max_triangle_flow.insert(e02, neg_max_flow_val);
+
+    assert!(DualCirculationWitness {
+        flow: max_triangle_flow
+    }
+    .certify_lower_bound(&complex, &omega, &half_weights)
+    .is_err());
+
+    // Mutation 6: Finding 4 — [InscribeMark(1), ComposeStep(u64::MAX)] with budget 0 must be rejected in debug & release
+    assert!(replay_admission_ledger(
+        &[
+            LedgerEvent::InscribeMark(1),
+            LedgerEvent::ComposeStep(u64::MAX)
+        ],
+        0
+    )
+    .is_err());
 }
+

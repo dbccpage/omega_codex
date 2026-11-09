@@ -26,11 +26,17 @@ lean_theorems:
   - "sum_funWeight"
   - "mixture_of_functions"
   - "stochastic_updates_are_mixtures_of_functions"
+  - "Instrument_step_nonneg"
+  - "mulVec_nonneg"
+  - "Instrument_run_nonneg"
+  - "Instrument_law_nonneg"
+  - "Instrument_sum_step"
   - "Instrument_run_append"
+  - "signed_cancellation_fixture_rejected"
   - "classical_package_and_sharpness"
-python_oracle: "code/python/src/wdp/core.py"
+python_oracle: "code/python/src/wdp/chapters/ch18_quantum_audit.py"
 test_tiers:
-  unit: "code/python/tests/unit/test_core_unit.py"
+  unit: "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py"
   integration: "code/python/tests/integration/test_lean_receipt_replay.py"
   e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
   mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
@@ -45,17 +51,17 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `TFQ-0687` (`WDP-CH18-CLASSICAL-PACKAGE-CLOSURE`) within stage `06_wdp`.
 
 ### 1.2 Formal Mathematical Statement
-Closure of classical Markov transition kernels under identity, composition, and intertwined coarse-graining. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalPackage across 15 checked declaration(s): isKernel_iff_isStochastic, isKernel_one, isKernel_mul, funMatrix_isKernel, funMatrix_mul, funMatrix_id....
+Closure of classical Markov transition kernels under identity, composition, and intertwined coarse-graining. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalPackage across 21 checked declaration(s): isKernel_iff_isStochastic, isKernel_one, isKernel_mul, funMatrix_isKernel, funMatrix_mul, funMatrix_id....
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `WitnessedDifference.ClassicalPackage`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `WitnessedDifference.ClassicalPackage` (`lean4/WitnessedDifference/ClassicalPackage.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/core.py`.
+Establish and check the invariant declarations in `WitnessedDifference.ClassicalPackage` (`lean4/WitnessedDifference/ClassicalPackage.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch18_quantum_audit.py`.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `WitnessedDifference.ClassicalPackage` (`15` checked declaration(s)) and the executable checks in `code/python/src/wdp/core.py` within the declared finite discrete model.
+- **What it supports**: The formal properties established by `WitnessedDifference.ClassicalPackage` (`21` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch18_quantum_audit.py` within the declared finite discrete model.
 - **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
 - **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
 - **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
@@ -83,7 +89,13 @@ Establish and check the invariant declarations in `WitnessedDifference.Classical
 - `sum_funWeight`
 - `mixture_of_functions`
 - `stochastic_updates_are_mixtures_of_functions`
+- `Instrument_step_nonneg`
+- `mulVec_nonneg`
+- `Instrument_run_nonneg`
+- `Instrument_law_nonneg`
+- `Instrument_sum_step`
 - `Instrument_run_append`
+- `signed_cancellation_fixture_rejected`
 - `classical_package_and_sharpness`
 
 ### 2.3 Axiom Audit & Proof Tactics
@@ -94,11 +106,11 @@ All declarations in `WitnessedDifference.ClassicalPackage` are compiled under Le
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `code/python/src/wdp/core.py`
+- **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch18_quantum_audit.py`
 - **Rust Kernel Workspace**: `code/rust/src/lib.rs`
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
 Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
@@ -108,13 +120,13 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.ClassicalPackage` for which the target invariant fails in `code/python/src/wdp/core.py`, or by a receipt hash mismatch in `docs/wdp_classical_package_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.ClassicalPackage` for which the target invariant fails in `code/python/src/wdp/chapters/ch18_quantum_audit.py`, or by a receipt hash mismatch in `docs/wdp_classical_package_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_core_unit.py`
+- **Unit Tier**: `code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py`
 - **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
 - **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
 - **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`

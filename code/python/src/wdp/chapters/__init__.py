@@ -108,7 +108,9 @@ from .ch18_quantum_audit import (
     census_gaussian_integer_2x2_unitaries,
     evaluate_ch18,
     kochen_specker_18_vectors_uncolorable,
+    signed_cancellation_fixture_rejected,
     signed_shear_breaks_corner,
+    verify_classical_instrument,
     verify_stochastic_and_permutation_inverse,
 )
 from .ch19_unpaid_interfaces import (
@@ -219,6 +221,8 @@ __all__ = [
     "verify_stochastic_and_permutation_inverse",
     "census_gaussian_integer_2x2_unitaries",
     "signed_shear_breaks_corner",
+    "verify_classical_instrument",
+    "signed_cancellation_fixture_rejected",
     "kochen_specker_18_vectors_uncolorable",
     "evaluate_ch18",
     # Ch 19

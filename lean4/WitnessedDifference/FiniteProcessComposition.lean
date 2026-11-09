@@ -18,49 +18,35 @@ open WitnessedDifference.FiniteStateEffectReadout
 set_option linter.checkUnivs false
 set_option linter.unusedSimpArgs false
 
-macro "int_ring" : tactic =>
-  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
-    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
-    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
-    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
-    Int.add_zero, Int.zero_add]; try omega))
-
-theorem mdagger_involutive (A : GMatrix2) : mdagger (mdagger A) = A := by
-  cases A
-  apply matrix_ext <;>
-    simp only [mdagger, gconj_involutive]
+theorem mdagger_involutive (A : GMatrix2) : mdagger (mdagger A) = A :=
+  mdagger_involutive_aux A
 
 theorem mdagger_mmul (A B : GMatrix2) :
-    mdagger (mmul A B) = mmul (mdagger B) (mdagger A) := by
-  cases A
-  cases B
-  apply matrix_ext <;>
-    apply gaussian_ext <;>
-      simp only [mdagger, mmul, gconj, gadd, gmul] <;> int_ring
+    mdagger (mmul A B) = mmul (mdagger B) (mdagger A) :=
+  mdagger_mmul_aux A B
 
 theorem mmul_assoc (A B C : GMatrix2) :
-    mmul (mmul A B) C = mmul A (mmul B C) := by
-  cases A
-  cases B
-  cases C
-  apply matrix_ext <;>
-    apply gaussian_ext <;>
-      simp only [mmul, gadd, gmul] <;> int_ring
+    mmul (mmul A B) C = mmul A (mmul B C) :=
+  mmul_assoc_aux A B C
 
 theorem frobenius_dagger (A : GMatrix2) :
     frobeniusSquare (mdagger A) = frobeniusSquare A := by
-  cases A
-  simp only [frobeniusSquare, mdagger, gnorm, gconj]
-  int_ring
+  dsimp [frobeniusSquare, mdagger]
+  have h00 : gnorm (gconj A.a00) = gnorm A.a00 := by dsimp [gnorm, gconj]; rat_ring
+  have h01 : gnorm (gconj A.a01) = gnorm A.a01 := by dsimp [gnorm, gconj]; rat_ring
+  have h10 : gnorm (gconj A.a10) = gnorm A.a10 := by dsimp [gnorm, gconj]; rat_ring
+  have h11 : gnorm (gconj A.a11) = gnorm A.a11 := by dsimp [gnorm, gconj]; rat_ring
+  rw [h00, h01, h10, h11]
+  rat_ring
 
 theorem gram_zero : gram mzero = mzero := by
-  rfl
+  apply matrix_ext <;> apply gaussian_ext <;> decide
 
 theorem madd_zero_right (A : GMatrix2) : madd A mzero = A := by
   cases A
   apply matrix_ext <;>
     apply gaussian_ext <;>
-      simp only [madd, mzero, gadd, gzero] <;> omega
+      dsimp [madd, mzero, gadd, gzero] <;> rat_ring
 
 /-- Applying branch operator `K` to a state factor `B`. -/
 def postFactor (B K : GMatrix2) : GMatrix2 := mmul B (mdagger K)
@@ -95,16 +81,28 @@ structure UnitaryFactor where
   op : GMatrix2
   complete : gram op = midentity
 
+theorem gmul_zero_right (z : GaussianRat) : gmul z gzero = gzero := by
+  apply gaussian_ext <;> dsimp [gmul, gzero] <;> rat_ring
+
+theorem gadd_zero_self : gadd gzero gzero = gzero := by
+  apply gaussian_ext <;> dsimp [gadd, gzero] <;> rat_ring
+
+theorem postFactor_zero (B : GMatrix2) : postFactor B mzero = mzero := by
+  have hz : mdagger mzero = mzero := by apply matrix_ext <;> apply gaussian_ext <;> decide
+  unfold postFactor
+  rw [hz]
+  apply matrix_ext <;> (dsimp [mmul, mzero]; rw [gmul_zero_right, gmul_zero_right, gadd_zero_self])
+
 theorem unitary_mass_preserving (B : GMatrix2) (U : UnitaryFactor) :
     frobeniusSquare (postFactor B U.op) = frobeniusSquare B := by
   have complete : madd (gram U.op) (gram mzero) = midentity := by
     rw [U.complete, gram_zero, madd_zero_right]
   have partition := post_mass_partition B U.op mzero complete
   have zeroMass : frobeniusSquare (postFactor B mzero) = 0 := by
-    simp only [postFactor, mzero, mdagger, mmul, gadd, gmul, gconj,
-      frobeniusSquare, gnorm, gzero]
-    int_ring
-  omega
+    rw [postFactor_zero]
+    decide
+  rw [zeroMass, Q.add_zero] at partition
+  exact partition
 
 /-- Applying the declared adjoint after a unitary branch recovers the factor. -/
 theorem unitary_reversible (B : GMatrix2) (U : UnitaryFactor) :
@@ -119,7 +117,7 @@ theorem unitary_reversible (B : GMatrix2) (U : UnitaryFactor) :
 def xGate : GMatrix2 := ⟨gzero, gone, gone, gzero⟩
 
 theorem x_gate_unitary : gram xGate = midentity := by
-  rfl
+  apply matrix_ext <;> apply gaussian_ext <;> decide
 
 def xUnitary : UnitaryFactor := ⟨xGate, x_gate_unitary⟩
 
@@ -127,7 +125,7 @@ def basisOneFactor : GMatrix2 := ⟨gzero, gone, gzero, gzero⟩
 
 theorem x_gate_transports_basis_factor :
     postFactor basisStateFactor xGate = basisOneFactor := by
-  rfl
+  apply matrix_ext <;> apply gaussian_ext <;> decide
 
 theorem x_gate_round_trip :
     postFactor (postFactor basisStateFactor xGate) (mdagger xGate) =

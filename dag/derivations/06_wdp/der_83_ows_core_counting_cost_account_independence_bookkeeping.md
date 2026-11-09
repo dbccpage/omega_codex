@@ -86,9 +86,9 @@ lean_theorems:
   - "counting_symmetries_are_signed_permutations"
   - "iabs_of_nonneg"
   - "iabs_third_order_sum_zero"
-python_oracle: "scripts/check_omega_codex_seam.py"
+python_oracle: "code/python/src/wdp/chapters/ch22_synthesis_calculus.py"
 test_tiers:
-  unit: "code/python/tests/unit/test_core_unit.py"
+  unit: "code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py"
   integration: "code/python/tests/integration/test_lean_receipt_replay.py"
   e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
   mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
@@ -110,10 +110,10 @@ In lean/OmegaCodex/Core.lean: on a declared repeat-free sector list, a cost that
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `OmegaCodex.Core`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `OmegaCodex.Core` (`lean4/OmegaCodex/Core.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `scripts/check_omega_codex_seam.py`.
+Establish and check the invariant declarations in `OmegaCodex.Core` (`lean4/OmegaCodex/Core.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `OmegaCodex.Core` (`62` checked declaration(s)) and the executable checks in `scripts/check_omega_codex_seam.py` within the declared finite discrete model.
+- **What it supports**: The formal properties established by `OmegaCodex.Core` (`62` checked declaration(s)) and the executable checks in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py` within the declared finite discrete model.
 - **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
 - **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
 - **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
@@ -199,11 +199,11 @@ All declarations in `OmegaCodex.Core` are compiled under Lean 4.33.0 core withou
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `scripts/check_omega_codex_seam.py`
+- **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`
 - **Rust Kernel Workspace**: `code/rust/src/lib.rs`
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
 Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
@@ -213,13 +213,13 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `OmegaCodex.Core` for which the target invariant fails in `scripts/check_omega_codex_seam.py`, or by a receipt hash mismatch in `docs/omega_codex_core_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `OmegaCodex.Core` for which the target invariant fails in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`, or by a receipt hash mismatch in `docs/omega_codex_core_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_core_unit.py`
+- **Unit Tier**: `code/python/tests/unit/test_canonical_chapters_18_to_22_unit.py`
 - **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
 - **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
 - **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`

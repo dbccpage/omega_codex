@@ -26,7 +26,7 @@ class DerivationDagTests(unittest.TestCase):
         self.assertEqual(summary["requires_admission_edges"], 401)
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 267, "OWED": 16, "IMAGINED": 10})
         self.assertEqual(summary["lean_modules_verified"], 164)
-        self.assertEqual(summary["total_lean_theorems"], 2906)
+        self.assertEqual(summary["total_lean_theorems"], 3065)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
@@ -311,6 +311,63 @@ class DerivationDagTests(unittest.TestCase):
             self.assertNotEqual(res.returncode, 0)
         finally:
             probe.unlink(missing_ok=True)
+
+    def test_wdp_derivation_papers_audit_and_negative_controls(self) -> None:
+        audit_spec = importlib.util.spec_from_file_location(
+            "audit_wdp_papers", ROOT / "scripts/audit_wdp_derivation_papers.py"
+        )
+        audit_mod = importlib.util.module_from_spec(audit_spec)
+        audit_spec.loader.exec_module(audit_mod)
+
+        self.assertEqual(audit_mod.audit_papers(ROOT), 0)
+
+        dag_nodes_by_id = {n["id"]: n for n in self.data["nodes"]}
+        tfq_0702_path = (
+            ROOT
+            / "dag/derivations/06_wdp/tfq_0702_witnessed_reasoning_horn_closure_completeness_and_soundness.md"
+        )
+        tfq_0702_text = tfq_0702_path.read_text(encoding="utf-8")
+
+        # Negative control 1: generic wdp/core.py fallback on non-core module must be rejected
+        bad_fallback = tfq_0702_text.replace(
+            'python_oracle: "code/python/src/wdp/standalone_calculi/witnessed_reasoning.py"',
+            'python_oracle: "code/python/src/wdp/core.py"',
+        )
+        errs_fallback, _ = audit_mod.audit_single_paper_text(
+            tfq_0702_path.name, bad_fallback, dag_nodes_by_id, root=ROOT
+        )
+        self.assertTrue(
+            any("Generic fallback python_oracle" in e for e in errs_fallback),
+            f"Expected generic fallback error, got {errs_fallback}",
+        )
+
+        # Negative control 2: mismatched test_tiers.unit that does not reference python_oracle must be rejected
+        bad_unit = tfq_0702_text.replace(
+            'unit: "code/python/tests/unit/test_standalone_calculi_unit.py"',
+            'unit: "code/python/tests/unit/test_po_core_unit.py"',
+        )
+        errs_unit, _ = audit_mod.audit_single_paper_text(
+            tfq_0702_path.name, bad_unit, dag_nodes_by_id, root=ROOT
+        )
+        self.assertTrue(
+            any("does not import or reference declared python_oracle" in e for e in errs_unit),
+            f"Expected unit-to-oracle reference error, got {errs_unit}",
+        )
+
+        # Negative control 3: DER-20 (lean_module=null in DAG) claiming a Lean module must be rejected
+        der_20_path = ROOT / "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md"
+        der_20_text = der_20_path.read_text(encoding="utf-8")
+        bad_der20 = der_20_text.replace(
+            'lean_module: "NONE"\nlean_theorems: []',
+            'lean_module: "WitnessedDifference.Core"\nlean_theorems:\n  - "WitnessedDifference.Carrier"',
+        )
+        errs_der20, _ = audit_mod.audit_single_paper_text(
+            der_20_path.name, bad_der20, dag_nodes_by_id, root=ROOT
+        )
+        self.assertTrue(
+            any("lean_module=null" in e for e in errs_der20),
+            f"Expected lean_module=null mismatch error for DER-20, got {errs_der20}",
+        )
 
 
 if __name__ == "__main__":

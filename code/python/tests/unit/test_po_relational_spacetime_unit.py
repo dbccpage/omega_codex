@@ -3,7 +3,13 @@
 from fractions import Fraction
 import pytest
 
-from po.relational_spacetime import RelationalSpacetimeComplex
+from po.relational_spacetime import (
+    Quat,
+    RelationalSpacetimeComplex,
+    commutator_loop,
+    verify_regge_bianchi_operator_identity,
+    verify_su2_plaquette_curvature,
+)
 from po.simplicial import SimplicialComplex
 
 
@@ -63,3 +69,19 @@ def test_projection_friction_dimension_mismatch_refusal() -> None:
     assert not outcome.is_ok
     assert outcome.code.value == "INVALID_INPUT"
     assert "Dimension mismatch" in outcome.message
+
+
+def test_su2_plaquette_curvature_and_regge_bianchi() -> None:
+    """Verify SU2Curvature (TFQ-0683) and ReggeBianchi (DER-48) operator identities."""
+    res_su2 = verify_su2_plaquette_curvature()
+    assert res_su2.is_ok
+    assert res_su2.value["non_abelian"] is True
+    assert res_su2.value["commutator_defect"] == 2
+    assert res_su2.value["flat_defect"] == 0
+    assert res_su2.value["gauge_invariant"] is True
+    assert commutator_loop() == Quat(-1, 0, 0, 0)
+
+    res_rb = verify_regge_bianchi_operator_identity()
+    assert res_rb.is_ok
+    assert res_rb.value["unconditional_bianchi_zero"] is True
+

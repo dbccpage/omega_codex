@@ -80,7 +80,7 @@ All declarations in `WitnessedDifference.Core` are compiled under Lean 4.33.0 co
 - **Rust Kernel Workspace**: `code/rust/src/lib.rs`
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
 Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.

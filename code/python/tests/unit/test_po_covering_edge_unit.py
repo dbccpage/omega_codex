@@ -8,6 +8,7 @@ from po.covering_edge import (
     FinitePoset,
     compute_operator_cocycle_bianchi,
     evaluate_prime002_budget,
+    verify_eval_auth_factorization_obstruction,
 )
 
 
@@ -60,3 +61,15 @@ def test_prime002_router_budget() -> None:
     )
     assert res_self.is_ok is False
     assert res_self.code.value == "NO_RULE"
+
+
+def test_eval_auth_factorization_obstruction() -> None:
+    """Verify EvalAuthFactor (TFQ-0684) Models A, B, and C."""
+    res = verify_eval_auth_factorization_obstruction()
+    assert res.is_ok
+    assert res.value["model_a_joint_close"] is False
+    assert res.value["model_b_joint_close"] is False
+    assert res.value["model_c_joint_close"] is True
+    assert res.value["auth_split_obstructs"] is True
+    assert res.value["eval_split_obstructs"] is True
+

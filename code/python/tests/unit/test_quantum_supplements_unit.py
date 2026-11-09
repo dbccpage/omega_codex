@@ -180,6 +180,55 @@ def test_pythagorean_unitary_and_reachability():
     assert res_reach.value.reachable is True
 
 
+def test_pythagorean_rotation_maps_5_0_to_3_4_and_lean_correspondence():
+    """Verify U = (1/5)[[3, -4], [4, 3]] maps (5, 0) -> (3, 4) in Python and matches
+    RationalUnitaryReachability.lean (Finding 2 regression guard).
+    """
+    import json
+    from pathlib import Path
+
+    res_u = pythagorean_unitary_2x2(3, 4, 5)
+    assert res_u.is_ok
+    u = res_u.value
+
+    f_vec = (GaussianRational.from_parts(5, 0), GaussianRational.from_parts(0, 0))
+    v_vec = (GaussianRational.from_parts(3, 0), GaussianRational.from_parts(4, 0))
+
+    res_orbit = discrete_unitary_orbit(u, f_vec, 1)
+    assert res_orbit.is_ok
+    assert res_orbit.value[1] == v_vec
+
+    res_reach = check_ray_reachability(f_vec, v_vec)
+    assert res_reach.is_ok
+    assert res_reach.value.reachable is True
+    assert res_reach.value.norm_sq_1 == Fraction(25, 1)
+    assert res_reach.value.norm_sq_2 == Fraction(25, 1)
+    assert res_reach.value.ratio_sq == Fraction(1, 1)
+
+    repo_root = Path(__file__).resolve().parents[4]
+    lean_file = repo_root / "lean4" / "WitnessedDifference" / "RationalUnitaryReachability.lean"
+    receipt_file = repo_root / "docs" / "wdp_rational_unitary_reachability_verification.json"
+
+    lean_text = lean_file.read_text(encoding="utf-8")
+    receipt = json.loads(receipt_file.read_text(encoding="utf-8"))
+
+    assert receipt["verified"] is True
+    assert "Classical.choice" not in receipt["allowed_axioms"]
+    for thm in (
+        "gdivide_self",
+        "equal_norm_unitary",
+        "ray_reachable_iff_gaussian_norm",
+        "reachability_from_two_squares",
+        "pythagorean_rotation_maps_5_0_to_3_4",
+    ):
+        assert thm in receipt["dependencies"]
+        assert "Classical.choice" not in receipt["dependencies"][thm]
+
+    assert "RayReachable F f g ↔ ∃ a : GaussianRat, gnorm a = F.form f f / F.form g g" in lean_text
+    assert "RayReachable F f g ↔ RationalNormParity (F.form f f / F.form g g)" in lean_text
+    assert "gnorm (hermitian F (vadd f (vneg v)) f) = 1" not in lean_text
+
+
 def test_entanglement_witness_bell_state():
     # Bell state |phi+> = (|00> + |11>)/sqrt(2)
     half = GaussianRational.from_parts(Fraction(1, 2), 0)

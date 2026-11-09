@@ -5,25 +5,20 @@ Outputs:
   - dag/tripartite_correspondence_audit.json
   - dag/tripartite_correspondence_audit.md
 
-Audits all 97 nodes in dag/derivation_dag.json across three facets:
+Audits all 285 nodes in dag/derivation_dag.json across three facets:
   1. Constructive Lean 4.33.0 formalization (core only, zero sorry, zero Classical.choice)
-  2. Python/Rust mechanization (executable check scripts and tests)
+  2. Python/Rust mechanization (executable check scripts, tests, and source-bound Rust kernel receipt)
   3. Mathematical prose (documentation in docs/, research/, dag/)
-
-Classifies every node into:
-  - PERFECTED (71 nodes): All three facets present, verified, unconditionally derived.
-  - CONDITIONALLY_PERFECTED (3 nodes): All three facets present and verified for simplified models,
-    conditional on open bridge obligations (OWE-07, OWE-08, OWE-12, OWE-13).
-  - NON_PERFECTED (23 nodes): Lacks one or more facets, or admitted substrate premise,
-    unfreezing mechanism choice, open bridge obligation, or planned downstream stage.
 
 Enforces strict Claim Hygiene and zero forbidden words.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 from typing import Any
 
@@ -31,6 +26,47 @@ ROOT = Path(__file__).resolve().parents[1]
 DAG_PATH = ROOT / "dag/derivation_dag.json"
 JSON_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.json"
 MD_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.md"
+
+REQUIRED_RUST_FILES = (
+    "code/rust/Cargo.toml",
+    "code/rust/src/lib.rs",
+    "code/rust/tests/unit/test_kernels_unit.rs",
+    "code/rust/tests/integration/test_wdp_po_integration.rs",
+    "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+    "code/rust/tests/mutation/test_adversarial_mutations.rs",
+)
+
+REQUIRED_RUST_SYMBOLS = (
+    "struct ExactRat",
+    "struct FiniteComplex2D",
+    "struct DualCirculationWitness",
+    "struct FourStateTable",
+    "struct PrimeTriadResidue",
+    "fn replay_admission_ledger",
+)
+
+RUST_RECEIPT_REL = "docs/rust_kernels_verification.json"
+
+RUST_MECHANIZED_LEAN_MODULES = frozenset({
+    "PrimitiveDifference",
+    "MinimalSeparation",
+    "RetentionAndRefusal",
+    "LocalGlobalObstruction",
+    "AdmissionReplay",
+    "WitnessedDifference.GenesisConstruction",
+    "WitnessedDifference.CochainTransport",
+    "WitnessedDifference.Obstruction",
+    "WitnessedDifference.CountingCost",
+    "WitnessedDifference.AdmissionCount",
+    "ProjectionObstruction.DualWitness.WeakDuality",
+    "ProjectionObstruction.DualWitness.ZeroGap",
+    "ProjectionObstruction.GaugeRigidity.CycleQuotient",
+    "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+    "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+    "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+    "ProjectionObstruction.Factorization.ProjectionFactor",
+    "ProjectionObstruction.Presheaf.PrimeTriadRouter",
+})
 
 FORBIDDEN_PHRASES = (
     "proves",
@@ -70,16 +106,107 @@ def check_hygiene(text: str, context: str) -> None:
         )
 
 
-def build_audit() -> tuple[dict[str, Any], str]:
-    data = json.loads(DAG_PATH.read_text(encoding="utf-8"))
+def verify_rust_mechanization(
+    root: Path = ROOT,
+    *,
+    rust_dir: Path | None = None,
+    run_cargo: bool = False,
+    strict: bool = False,
+) -> dict[str, Any]:
+    """Verify Rust crate files, kernel symbols, and source-bound verification receipt."""
+    actual_rust_root = rust_dir if rust_dir is not None else (root / "code/rust")
+    rs_files = (
+        sorted(str(p.relative_to(actual_rust_root)).replace("\\", "/") for p in actual_rust_root.rglob("*.rs") if p.stat().st_size > 0)
+        if actual_rust_root.is_dir()
+        else []
+    )
+
+    errors: list[str] = []
+    computed_shas: dict[str, str] = {}
+    for rel in REQUIRED_RUST_FILES:
+        sub_rel = rel[len("code/rust/"):] if rel.startswith("code/rust/") else rel
+        fpath = actual_rust_root / sub_rel
+        if not fpath.is_file() or fpath.stat().st_size == 0:
+            errors.append(f"Missing or empty Rust file: {rel}")
+        else:
+            computed_shas[rel] = hashlib.sha256(fpath.read_bytes()).hexdigest()
+
+    lib_path = actual_rust_root / "src/lib.rs"
+    if lib_path.is_file() and lib_path.stat().st_size > 0:
+        lib_text = lib_path.read_text(encoding="utf-8", errors="replace")
+        for sym in REQUIRED_RUST_SYMBOLS:
+            if sym not in lib_text:
+                errors.append(f"Missing required Rust kernel symbol '{sym}' in code/rust/src/lib.rs")
+
+    receipt_path = root / RUST_RECEIPT_REL
+    if not receipt_path.is_file():
+        errors.append(f"Missing Rust verification receipt: {RUST_RECEIPT_REL}")
+    else:
+        try:
+            rec = json.loads(receipt_path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            errors.append(f"Malformed JSON in {RUST_RECEIPT_REL}: {exc}")
+            rec = {}
+        if rec.get("verified") is not True or rec.get("authority_effect") != "None":
+            errors.append(f"Rust verification receipt not verified or invalid authority_effect: {RUST_RECEIPT_REL}")
+        if rec.get("debug_tests_passed") is not True or rec.get("release_tests_passed") is not True:
+            errors.append(f"Rust verification receipt missing debug/release test pass flags: {RUST_RECEIPT_REL}")
+        rec_shas = rec.get("file_sha256", {})
+        if not isinstance(rec_shas, dict) or rec_shas != computed_shas:
+            errors.append(f"Rust file SHA-256 digest mismatch against {RUST_RECEIPT_REL}")
+
+    if not errors and run_cargo:
+        manifest = actual_rust_root / "Cargo.toml"
+        for extra_args in ([], ["--release"]):
+            proc = subprocess.run(
+                ["cargo", "test", *extra_args, "--manifest-path", str(manifest)],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+            )
+            if proc.returncode != 0:
+                errors.append(f"cargo test {' '.join(extra_args)} failed: {proc.stderr[:200]}")
+
+    if errors and strict:
+        raise ValueError("Rust mechanization verification failed: " + "; ".join(errors))
+
+    return {
+        "verified": len(errors) == 0,
+        "status": "VERIFIED" if len(errors) == 0 else "MISSING_OR_FAILED",
+        "rs_files_count": len(rs_files),
+        "rs_files": rs_files,
+        "errors": errors,
+        "receipt_file": RUST_RECEIPT_REL,
+    }
+
+
+def build_audit(
+    root: Path = ROOT,
+    *,
+    rust_dir: Path | None = None,
+    run_cargo: bool = False,
+    strict_rust: bool = False,
+) -> tuple[dict[str, Any], str]:
+    dag_file = root / "dag/derivation_dag.json"
+    data = json.loads(dag_file.read_text(encoding="utf-8"))
     nodes = data["nodes"]
     edges = data["edges"]
     lean_inv = {entry["module"]: entry for entry in data["lean_inventory"]}
 
+    rust_info = verify_rust_mechanization(
+        root,
+        rust_dir=rust_dir,
+        run_cargo=run_cargo,
+        strict=strict_rust,
+    )
+    rust_verified = rust_info["verified"]
+
     # Load receipts
     receipts: dict[str, dict[str, Any]] = {}
     for mod, entry in lean_inv.items():
-        rec_path = ROOT / entry["receipt"]
+        rec_path = root / entry["receipt"]
         if not rec_path.is_file():
             raise FileNotFoundError(f"Missing receipt: {entry['receipt']}")
         receipts[mod] = json.loads(rec_path.read_text(encoding="utf-8"))
@@ -103,6 +230,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
         "lean_missing": 0,
         "python_verified": 0,
         "python_missing": 0,
+        "rust_mechanized": 0,
         "prose_documented": 0,
         "prose_missing": 0,
     }
@@ -113,7 +241,6 @@ def build_audit() -> tuple[dict[str, Any], str]:
         bucket = n["bucket"]
         layer = n.get("layer", "")
         title = n.get("title", "")
-        statement = n.get("statement", "")
         status_detail = n.get("status_detail", "")
         arts = n.get("artifacts", {})
 
@@ -124,8 +251,8 @@ def build_audit() -> tuple[dict[str, Any], str]:
         lean_theorems = arts.get("lean_theorems", [])
 
         if lean_file and lean_theorems:
-            l_src_path = ROOT / lean_file
-            l_rec_path = ROOT / receipt_json if receipt_json else None
+            l_src_path = root / lean_file
+            l_rec_path = root / receipt_json if receipt_json else None
             src_ok = l_src_path.is_file()
             rec_ok = l_rec_path.is_file() if l_rec_path else False
             rec_data = receipts.get(lean_module, {})
@@ -172,18 +299,27 @@ def build_audit() -> tuple[dict[str, Any], str]:
 
         # 2. Mechanization Facet (Python / Rust)
         py_checks = arts.get("python_checks", [])
+        node_has_rust_kernel = (
+            bucket == "DERIVED"
+            and rust_verified
+            and lean_module in RUST_MECHANIZED_LEAN_MODULES
+        )
         rust_mech = {
             "cargo_toml": "code/rust/Cargo.toml",
             "lib_rs": "code/rust/src/lib.rs",
+            "receipt_file": RUST_RECEIPT_REL,
             "test_suites": [
                 "code/rust/tests/unit/test_kernels_unit.rs",
                 "code/rust/tests/integration/test_wdp_po_integration.rs",
                 "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
                 "code/rust/tests/mutation/test_adversarial_mutations.rs",
             ],
-        } if bucket == "DERIVED" and (ROOT / "code/rust/Cargo.toml").is_file() else None
+        } if node_has_rust_kernel else None
+        if node_has_rust_kernel:
+            facet_counts["rust_mechanized"] += 1
+
         if py_checks:
-            all_py_exist = all((ROOT / p).is_file() for p in py_checks)
+            all_py_exist = all((root / p).is_file() for p in py_checks)
             if not all_py_exist:
                 raise FileNotFoundError(f"Missing python checks for node {nid}: {py_checks}")
             facet_counts["python_verified"] += 1
@@ -212,7 +348,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
         doc_refs = arts.get("doc_refs", [])
         rm_refs = n.get("research_map_refs", [])
         if doc_refs:
-            all_docs_exist = all((ROOT / d).is_file() for d in doc_refs)
+            all_docs_exist = all((root / d).is_file() for d in doc_refs)
             if not all_docs_exist:
                 raise FileNotFoundError(f"Missing doc_refs for node {nid}: {doc_refs}")
             facet_counts["prose_documented"] += 1
@@ -341,7 +477,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
     total_lean_modules = len(lean_inv_list)
     total_lean_theorems = sum(int(entry.get("theorems_checked", 0)) for entry in lean_inv_list)
 
-    rust_rs_files = sorted(str(p.relative_to(ROOT)).replace("\\", "/") for p in (ROOT / "code/rust").rglob("*.rs")) if (ROOT / "code/rust").is_dir() else []
+    rust_rs_count = rust_info["rs_files_count"] if rust_verified else 0
     derived_total = sum(1 for n in audited_nodes if n["bucket"] == "DERIVED")
     owed_total = sum(1 for n in audited_nodes if n["bucket"] == "OWED")
     imagined_total = sum(1 for n in audited_nodes if n["bucket"] == "IMAGINED")
@@ -364,8 +500,8 @@ def build_audit() -> tuple[dict[str, Any], str]:
             ),
             "narrowest_defensible_claim": (
                 f"All {len(perfected_ids)} perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), "
-                "executable Python check scripts and Rust kernel suites exiting with code 0, dedicated mathematical prose documentation, "
-                "and zero dependencies on open bridge obligations."
+                f"executable Python check scripts (and source-bound Rust kernel suites on {facet_counts['rust_mechanized']} nodes) exiting with code 0, "
+                "dedicated mathematical prose documentation, and zero dependencies on open bridge obligations."
             ),
             "next_test_needed": (
                 "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) "
@@ -386,7 +522,10 @@ def build_audit() -> tuple[dict[str, Any], str]:
             "lean_formalized_total_theorems": total_lean_theorems,
             "lean_formalized_total_modules": total_lean_modules,
             "python_unique_check_scripts": unique_py_count,
-            "rust_files_present": len(rust_rs_files),
+            "python_mechanized_nodes_count": facet_counts["python_verified"],
+            "rust_verified": rust_verified,
+            "rust_files_present": rust_rs_count,
+            "rust_mechanized_nodes_count": facet_counts["rust_mechanized"],
         },
         "perfected_nodes": perfected_ids,
         "conditionally_perfected_nodes": cond_perfected_ids,
@@ -403,7 +542,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w(f"This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all {len(nodes)} nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:")
     w("")
     w(f"1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` ({total_lean_modules} modules, {total_lean_theorems} theorems).")
-    w(f"2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{{unit,integration,e2e,mutation}}/*.py`, `tests/test_*.py`) plus high-performance Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs`; {len(rust_rs_files)} Rust source files), verified with exit code 0.")
+    w(f"2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{{unit,integration,e2e,mutation}}/*.py`, `tests/test_*.py`; {facet_counts['python_verified']} nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs`; {rust_rs_count} Rust source files covering {facet_counts['rust_mechanized']} nodes), verified with exit code 0.")
     w("3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).")
     w("")
     w("## Claim Hygiene Statement")
@@ -433,7 +572,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w("| Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |")
     w("|---|---:|---:|---|")
     w(f"| **Facet 1: Lean 4 Formalization** | {facet_counts['lean_verified']} derived + {facet_counts['lean_partial']} partial | {facet_counts['lean_missing']} missing | {total_lean_theorems} theorems across {total_lean_modules} modules |")
-    w(f"| **Facet 2: Python/Rust Mechanization** | {derived_total} derived + {owed_with_py} owed | {facet_counts['python_missing']} missing | {unique_py_count} Python check scripts + {len(rust_rs_files)} Rust files (all exit code 0) |")
+    w(f"| **Facet 2: Python/Rust Mechanization** | {derived_total} derived + {owed_with_py} owed ({facet_counts['rust_mechanized']} Rust-mechanized) | {facet_counts['python_missing']} missing | {unique_py_count} Python check scripts + {rust_rs_count} Rust files (all exit code 0) |")
     w(f"| **Facet 3: Mathematical Prose** | {len(nodes)} nodes (100%) | 0 missing | Pinned doc references across all nodes |")
     w("")
     w("---")
@@ -596,10 +735,10 @@ def build_audit() -> tuple[dict[str, Any], str]:
     w(f"- **Coverage**: {facet_counts['lean_verified']} of {derived_total} DERIVED nodes bind to verified Lean theorems. {facet_counts['lean_partial']} OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.")
     w("")
     w("### 5.2 Python & Rust Mechanization Facet")
-    w(f"- **Python Check Scripts**: {unique_py_count} distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0.")
-    w(f"- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs` ({len(rust_rs_files)} Rust files total), verified via `cargo test`.")
+    w(f"- **Python Check Scripts**: {unique_py_count} distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across {facet_counts['python_verified']} nodes.")
+    w(f"- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs` ({rust_rs_count} Rust files total, covering {facet_counts['rust_mechanized']} nodes), verified via `{RUST_RECEIPT_REL}` and `cargo test` in debug and release profiles.")
     w("- **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.")
-    w(f"- **Coverage**: {derived_total} of {derived_total} DERIVED nodes possess executable Python check scripts. {owed_with_py} of {owed_total} OWED nodes possess Python check scripts. 0 of {imagined_total} IMAGINED nodes possess mechanization.")
+    w(f"- **Coverage**: {derived_total} of {derived_total} DERIVED nodes possess executable Python check scripts ({facet_counts['rust_mechanized']} also mechanized in Rust). {owed_with_py} of {owed_total} OWED nodes possess Python check scripts. 0 of {imagined_total} IMAGINED nodes possess mechanization.")
     w("")
     w("### 5.3 Mathematical Prose Facet")
     w(f"- **Documentation Coverage**: {len(nodes)} of {len(nodes)} nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.")
@@ -634,7 +773,7 @@ def build_audit() -> tuple[dict[str, Any], str]:
 
 
 def main() -> int:
-    audit_data, md_content = build_audit()
+    audit_data, md_content = build_audit(strict_rust=True)
 
     # Hygiene check
     check_hygiene(json.dumps(audit_data), "tripartite_correspondence_audit.json")

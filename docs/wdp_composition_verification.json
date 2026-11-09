@@ -3,7 +3,7 @@
   "source": "lean4/WitnessedDifference/Composition.lean",
   "source_sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca",
   "direct_imports": {
-    "lean4/WitnessedDifference/ClassicalPackage.lean": "db23d85623f4840db1f62fbb2368e9fb6422fbe3feca50c03d080aa270b648a1",
+    "lean4/WitnessedDifference/ClassicalPackage.lean": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0",
     "lean4/WitnessedDifference/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",

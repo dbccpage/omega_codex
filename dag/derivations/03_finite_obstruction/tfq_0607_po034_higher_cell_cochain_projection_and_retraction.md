@@ -17,7 +17,7 @@ lean_theorems:
   - "ProjectionObstruction.HigherCell.theorem41_idempotence"
 python_oracle: "code/python/src/po/higher_cell.py"
 test_tiers:
-  unit: "code/python/tests/unit/test_po_core_unit.py"
+  unit: "code/python/tests/unit/test_po_higher_cell_unit.py"
   integration: "code/python/tests/integration/test_po_lean_receipt_replay.py"
   e2e: "code/python/tests/e2e/test_tier1_feature_coverage.py"
   mutation: "code/python/tests/mutation/test_adversarial_float_firewall_mutations.py"

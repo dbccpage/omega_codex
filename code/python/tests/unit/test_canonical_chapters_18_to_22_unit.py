@@ -22,16 +22,18 @@ from wdp.chapters import (
     pr_box_missing_global_section,
     pythagorean_phase_no_square_root,
     replay_all_canonical_chapters,
+    signed_cancellation_fixture_rejected,
     signed_shear_breaks_corner,
     sorkin_3path_alternating_sum,
     verify_bridge_obligation_pricing,
+    verify_classical_instrument,
     verify_stochastic_and_permutation_inverse,
 )
-from wdp.core import AuthorityEffect
+from wdp.core import AuthorityEffect, RefusalCode
 
 
 def test_ch18_quantum_reconstruction_and_classical_corner():
-    """Verify stochastic permutations, Gaussian unitaries, and Kochen-Specker uncolorability."""
+    """Verify stochastic permutations, Gaussian unitaries, classical instrument branch nonnegativity, and Kochen-Specker uncolorability."""
     # Identity is permutation
     id2 = ((Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1)))
     stoch, perm = verify_stochastic_and_permutation_inverse(id2)
@@ -47,11 +49,29 @@ def test_ch18_quantum_reconstruction_and_classical_corner():
     assert shear["preserves_column_sums"] is True
     assert shear["exits_nonnegative_cone"] is True
 
+    # Classical instrument branch nonnegativity and signed cancellation fixture rejection
+    valid_inst = verify_classical_instrument(
+        ((Fraction(1, 2), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 2))),
+        ((Fraction(1, 2), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 2))),
+    )
+    assert valid_inst.is_ok
+    cancel_inst = verify_classical_instrument(
+        ((Fraction(2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(2, 1))),
+        ((Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1))),
+    )
+    assert not cancel_inst.is_ok
+    assert cancel_inst.code == RefusalCode.CERTIFICATE_MISMATCH
+    cancel_report = signed_cancellation_fixture_rejected()
+    assert cancel_report["sum_is_stochastic"] is True
+    assert cancel_report["branch_true_has_negative_entry"] is True
+    assert cancel_report["instrument_rejected"] is True
+
     # Kochen-Specker parity contradiction
     assert kochen_specker_18_vectors_uncolorable() is True
 
     res = evaluate_ch18()
     assert res.is_ok
+    assert res.value["signed_cancellation_instrument_rejected"] is True
     assert res.authority_effect == AuthorityEffect.NONE
 
 

@@ -17,10 +17,10 @@ lean_theorems:
   - "WitnessedDifference.ComplexGrowth.sumOver_nonneg"
 python_oracle: "code/python/src/wdp/standalone_calculi/complex_growth.py"
 test_tiers:
-  unit: "code/python/tests/unit/test_quantum_supplements_unit.py"
-  integration: "code/python/tests/integration/test_m5_quantum_supplements_pipeline.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_quantum_state_discrimination.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_float_firewall_mutations.py"
+  unit: "code/python/tests/unit/test_standalone_calculi_unit.py"
+  integration: "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py"
+  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
+  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -93,10 +93,10 @@ Any countermodel on declared finite carriers violating the formal invariants ref
 Perturbed inputs violating the conservation laws trigger explicit typed refusals.
 
 ### 4.3 Test Suite Integration
-- **Unit Test Tier**: `code/python/tests/unit/test_quantum_supplements_unit.py`
-- **Integration Test Tier**: `code/python/tests/integration/test_m5_quantum_supplements_pipeline.py`
-- **E2E Test Tier**: `code/python/tests/e2e/test_e2e_m5_quantum_state_discrimination.py`
-- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_m5_float_firewall_mutations.py`
+- **Unit Test Tier**: `code/python/tests/unit/test_standalone_calculi_unit.py`
+- **Integration Test Tier**: `code/python/tests/integration/test_m5_standalone_calculi_pipeline.py`
+- **E2E Test Tier**: `code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py`
+- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`
 
 ### 4.4 DAG Dependency Linkages
 - **Incoming Parent Nodes**: TFQ-0670

@@ -1,13 +1,13 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/ProjectiveFrameRigidity.lean",
-  "source_sha256": "e31f4bded34d5c35240634741b9e7cab6bfb30a555c45de7e3de76a6909804d0",
+  "source_sha256": "1054a082e588d41fedee929af62279c60118fca7821fdedd81e0779fa5393e4b",
   "direct_imports": {
-    "lean4/WitnessedDifference/RationalUnitaryReachability.lean": "e65cd3201c117e50b213b80c195298c9f53a3e7b1359e9b45ce1c5d88220b648"
+    "lean4/WitnessedDifference/RationalUnitaryReachability.lean": "9d12880cd3b5885b87800de8b72594d1744ba6c60c5d0452527207a12edfe921"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 9,
+  "theorems_checked": 8,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -26,10 +26,6 @@
       "Quot.sound"
     ],
     "inverse_mul": [
-      "propext",
-      "Quot.sound"
-    ],
-    "int_eq_of_pos_mul_eq": [
       "propext",
       "Quot.sound"
     ],
