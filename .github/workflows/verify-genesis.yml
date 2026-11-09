@@ -25,7 +25,7 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Run code/python/tests suite and verify failing test rejection
         run: |
-          python3 -m pip install --quiet pytest
+          python3 -m pip install --quiet pytest numpy
           python3 -m pytest code/python/tests
           python3 - << 'PY'
           from pathlib import Path

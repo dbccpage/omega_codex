@@ -36,10 +36,12 @@
     "second_remainder": [],
     "third_remainder": [],
     "short_time_two_site_defect_lower_bound": [
-      "propext"
+      "propext",
+      "Quot.sound"
     ],
     "short_time_two_site_defect_positive_window": [
-      "propext"
+      "propext",
+      "Quot.sound"
     ],
     "connected_cumulant_steiner_onset_factor": [
       "propext"
