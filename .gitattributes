@@ -11,6 +11,7 @@ lean-toolchain text eol=lf
 research/** -text -whitespace
 lean4/WitnessedDifference/** -text
 lean4/ProjectionObstruction/** -text
+lean4/OmegaCodex/** -text
 
 # Preserve migrated atlas/ and education/ bytes across checkouts.
 atlas/** -text -whitespace

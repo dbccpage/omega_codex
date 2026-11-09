@@ -13121,7 +13121,7 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Po000 Short Time Two Site Defect Lower Bound",
-      "statement": "For Hamiltonian H with interaction norm g, the two-site trace defect satisfies D_e(t) >= nu_e t - 24 g^2 t^2 for small time t.",
+      "statement": "Under the admitted first-order Taylor jet decomposition D_e = nu_e * t + R_2 and second-order remainder envelope -(remainderFactor 1) * g^2 * t^2 <= R_2, the arithmetic identity remainderFactor 1 = 24 yields the conditional algebraic lower bound D_e >= nu_e * t - 24 * g^2 * t^2 (short_time_two_site_defect_lower_bound) and strict positivity D_e > 0 whenever 24 * g^2 * t^2 < nu_e * t (short_time_two_site_defect_positive_window).",
       "research_map_refs": [
         "N08",
         "RT-03"

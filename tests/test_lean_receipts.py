@@ -957,30 +957,25 @@ class CompilableMutationTests(unittest.TestCase):
                     checker.verify_receipt(actual, copy.deepcopy(actual), "WitnessedDifference.TwoMoves")
             (root / "lean4/WitnessedDifference/TwoMoves.lean").write_bytes(orig_tm.encode("utf-8"))
 
-            # 3. ProjectionObstruction.DualWitness.ZeroGap (TFQ-202, 2 theorems)
+            # 3. ProjectionObstruction.DualWitness.ZeroGap (TFQ-202, 5 theorems)
             expected_zg = json.loads(
                 (ROOT / checker.RECEIPTS["ProjectionObstruction.DualWitness.ZeroGap"]).read_text(encoding="utf-8")
             )
             orig_zg = (ROOT / "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean").read_text(encoding="utf-8")
             target_zg = (
-                "/-- Theorem: Certificate optimality uniqueness.\n"
-                "    If dual_val = primal_val and dual_val' <= primal_val for all competitors,\n"
-                "    then the certified value is the exact global optimum. -/\n"
-                "theorem certificate_optimality\n"
-                "    (primal_opt dual_opt : Int)\n"
-                "    (h_gap : primal_opt = dual_opt)\n"
-                "    (h_competitor : forall any_primal : Int, dual_opt <= any_primal) :\n"
-                "    forall any_primal : Int, primal_opt <= any_primal := by\n"
-                "  intro any_primal\n"
-                "  rw [h_gap]\n"
-                "  exact h_competitor any_primal\n"
+                "/-- Recurrence theorem: Applying `certificate_optimality` to `triangleCertificate` certifies that\n"
+                "    no vertex gauge `gamma : Fin 3 -> Int` can reduce the triangle L1 holonomy defect below `1`. -/\n"
+                "theorem triangle_certificate_optimal (gamma : Fin 3 -> Int) :\n"
+                "    triangleSystem.primalObjective triangleCertificate.gammaStar <=\n"
+                "      triangleSystem.primalObjective gamma :=\n"
+                "  certificate_optimality triangleCertificate gamma\n"
             )
             self.assertIn(target_zg, orig_zg)
             zg_variants = {
                 "remove_zg": orig_zg.replace(target_zg, "", 1),
-                "weaken_zg_omega": orig_zg.replace(
+                "weaken_zg_to_true": orig_zg.replace(
                     target_zg,
-                    "theorem certificate_optimality : (0 : Nat) < 1 := by omega\n",
+                    "theorem triangle_certificate_optimal : True := True.intro\n",
                     1,
                 ),
             }
@@ -992,12 +987,12 @@ class CompilableMutationTests(unittest.TestCase):
                     actual = checker.check("ProjectionObstruction.DualWitness.ZeroGap")
                     self.assertEqual(
                         actual["theorems_checked"],
-                        1 if label == "remove_zg" else 2,
+                        4 if label == "remove_zg" else 5,
                     )
-                    if label == "weaken_zg_omega":
+                    if label == "weaken_zg_to_true":
                         self.assertEqual(
-                            actual["dependencies"]["certificate_optimality"],
-                            ["propext", "Quot.sound"],
+                            actual["dependencies"]["triangle_certificate_optimal"],
+                            [],
                         )
                     with self.assertRaises(RuntimeError):
                         checker.verify_receipt(
