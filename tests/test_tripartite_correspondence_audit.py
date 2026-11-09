@@ -57,7 +57,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         self.assertEqual(summary["conditionally_perfected_count"], 4)
         self.assertEqual(summary["non_perfected_count"], 27)
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 267, "OWED": 16, "IMAGINED": 10})
-        self.assertEqual(summary["lean_formalized_total_theorems"], 2852)
+        self.assertEqual(summary["lean_formalized_total_theorems"], 2906)
         self.assertEqual(summary["lean_formalized_total_modules"], 164)
         self.assertEqual(summary["python_unique_check_scripts"], 34)
         self.assertEqual(summary["rust_files_present"], 5)
