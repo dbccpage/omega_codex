@@ -2,15 +2,15 @@
 
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 285 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (156 modules, 2618 theorems).
-2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{unit,integration,e2e,mutation}/*.py`, `tests/test_*.py`) plus high-performance Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 5 Rust source files), verified with exit code 0.
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (156 modules, 2777 theorems).
+2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{unit,integration,e2e,mutation}/*.py`, `tests/test_*.py`; 273 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 5 Rust source files covering 42 nodes), verified with exit code 0.
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
 - **Supports**: A strict, deterministic audit of all 285 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 254 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 254 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts and Rust kernel suites exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Narrowest defensible claim**: All 254 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
 - **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 12 open bridge obligations (OWE-05 through OWE-17).
 
 ---
@@ -32,8 +32,8 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 258 derived + 3 partial | 24 missing | 2618 theorems across 156 modules |
-| **Facet 2: Python/Rust Mechanization** | 259 derived + 14 owed | 12 missing | 24 Python check scripts + 5 Rust files (all exit code 0) |
+| **Facet 1: Lean 4 Formalization** | 258 derived + 3 partial | 24 missing | 2777 theorems across 156 modules |
+| **Facet 2: Python/Rust Mechanization** | 259 derived + 14 owed (42 Rust-mechanized) | 12 missing | 25 Python check scripts + 5 Rust files (all exit code 0) |
 | **Facet 3: Mathematical Prose** | 285 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
@@ -223,15 +223,15 @@ The following 254 nodes possess complete, verified Lean 4 formalizations, execut
 | `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AmplitudeBridge` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AmplitudeBridge` | 48 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0616` | `PGW-WDP-QS02-CAR-RESPONSE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CARResponseWitness` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteHermitianization` | 37 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProjectiveFrameRigidity` | 9 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteStateEffectReadout` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteHermitianization` | 131 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProjectiveFrameRigidity` | 8 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteStateEffectReadout` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0620` | `PGW-WDP-QS06-INTERFERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Interference` | 2 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0621` | `PGW-WDP-QS07-PHASE-BOUNDARY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RationalPhaseBoundary` | 5 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0622` | `PGW-WDP-QS08-TORIC-SYNDROME` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ToricSyndromeCorrespondence` | 9 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RationalUnitaryReachability` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RationalUnitaryReachability` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0624` | `PGW-WDP-QS10-TROTTER-FILTER` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TrotterObservableFiltering` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0625` | `PGW-WDP-QS11-TROTTER-POLY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.TrotterCharPoly` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0626` | `PGW-WDP-GB01-PROPOSAL-BRIDGE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ProposalAdmissionBridge` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
@@ -258,7 +258,7 @@ The following 254 nodes possess complete, verified Lean 4 formalizations, execut
 | `TFQ-0647` | `PGW-WDP-GB22-SELF-REFERENCE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.SelfReferenceBridges` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0648` | `PGW-WDP-SC01-ADDITIVE-TENSOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0649` | `PGW-WDP-SC02-DAGGER-PAIRING` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.DaggerObserverPairing` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteProcessComposition` | 19 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.FiniteProcessComposition` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0651` | `PGW-WDP-SC04-CERTIFIED-PRESERVERS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CertifiedPreservers` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0652` | `PGW-WDP-SC05-CERTIFIED-PROGRESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.CertifiedProgress` | 23 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0653` | `PGW-WDP-SC06-BELIEF-GAME` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.BeliefGameQuotient` | 16 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
@@ -295,7 +295,7 @@ The following 254 nodes possess complete, verified Lean 4 formalizations, execut
 | `TFQ-0684` | `PO-FACTORIZATION-EVAL-AUTH-FACTOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Factorization.EvalAuthFactor` | 10 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0685` | `PO-HIGHER-CELL-THEOREM42-ISOLATION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.HigherCell.Theorem42_Isolation` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0686` | `WDP-CH18-CLASSICAL-CORNER-KERNELS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ClassicalCorner` | 29 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ClassicalPackage` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ClassicalPackage` | 21 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0688` | `WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Composition` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0689` | `WDP-CORE-FINITE-CARRIER-PRIMITIVES` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.Core` | 6 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `TFQ-0690` | `WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.EmpiricalModel` | 23 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
@@ -603,15 +603,15 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ProjectionFactor` | 8 | 2 scripts | `PERFECTED` |
 | `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.ShortTimeJets` | 13 | 2 scripts | `PERFECTED` |
 | `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Presheaf.PrimeTriadRouter` | 3 | 2 scripts | `PERFECTED` |
-| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AmplitudeBridge` | 18 | 2 scripts | `PERFECTED` |
+| `TFQ-0615` | `PGW-WDP-QS01-AMP-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AmplitudeBridge` | 48 | 2 scripts | `PERFECTED` |
 | `TFQ-0616` | `PGW-WDP-QS02-CAR-RESPONSE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CARResponseWitness` | 5 | 2 scripts | `PERFECTED` |
-| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteHermitianization` | 37 | 2 scripts | `PERFECTED` |
-| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProjectiveFrameRigidity` | 9 | 2 scripts | `PERFECTED` |
-| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteStateEffectReadout` | 17 | 2 scripts | `PERFECTED` |
+| `TFQ-0617` | `PGW-WDP-QS03-HERMITIANIZATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteHermitianization` | 131 | 2 scripts | `PERFECTED` |
+| `TFQ-0618` | `PGW-WDP-QS04-FRAME-RIGIDITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProjectiveFrameRigidity` | 8 | 2 scripts | `PERFECTED` |
+| `TFQ-0619` | `PGW-WDP-QS05-EFFECT-READOUT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteStateEffectReadout` | 29 | 2 scripts | `PERFECTED` |
 | `TFQ-0620` | `PGW-WDP-QS06-INTERFERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Interference` | 2 | 2 scripts | `PERFECTED` |
 | `TFQ-0621` | `PGW-WDP-QS07-PHASE-BOUNDARY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RationalPhaseBoundary` | 5 | 2 scripts | `PERFECTED` |
 | `TFQ-0622` | `PGW-WDP-QS08-TORIC-SYNDROME` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ToricSyndromeCorrespondence` | 9 | 2 scripts | `PERFECTED` |
-| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RationalUnitaryReachability` | 10 | 2 scripts | `PERFECTED` |
+| `TFQ-0623` | `PGW-WDP-QS09-UNITARY-REACH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RationalUnitaryReachability` | 25 | 2 scripts | `PERFECTED` |
 | `TFQ-0624` | `PGW-WDP-QS10-TROTTER-FILTER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TrotterObservableFiltering` | 15 | 2 scripts | `PERFECTED` |
 | `TFQ-0625` | `PGW-WDP-QS11-TROTTER-POLY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 2 scripts | `PERFECTED` |
 | `TFQ-0626` | `PGW-WDP-GB01-PROPOSAL-BRIDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProposalAdmissionBridge` | 16 | 2 scripts | `PERFECTED` |
@@ -638,7 +638,7 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0647` | `PGW-WDP-GB22-SELF-REFERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SelfReferenceBridges` | 10 | 2 scripts | `PERFECTED` |
 | `TFQ-0648` | `PGW-WDP-SC01-ADDITIVE-TENSOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdditiveTensorCompletion` | 54 | 2 scripts | `PERFECTED` |
 | `TFQ-0649` | `PGW-WDP-SC02-DAGGER-PAIRING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DaggerObserverPairing` | 16 | 2 scripts | `PERFECTED` |
-| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteProcessComposition` | 19 | 2 scripts | `PERFECTED` |
+| `TFQ-0650` | `PGW-WDP-SC03-PROCESS-COMP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteProcessComposition` | 22 | 2 scripts | `PERFECTED` |
 | `TFQ-0651` | `PGW-WDP-SC04-CERTIFIED-PRESERVERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CertifiedPreservers` | 33 | 2 scripts | `PERFECTED` |
 | `TFQ-0652` | `PGW-WDP-SC05-CERTIFIED-PROGRESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CertifiedProgress` | 23 | 2 scripts | `PERFECTED` |
 | `TFQ-0653` | `PGW-WDP-SC06-BELIEF-GAME` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BeliefGameQuotient` | 16 | 2 scripts | `PERFECTED` |
@@ -675,22 +675,22 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0684` | `PO-FACTORIZATION-EVAL-AUTH-FACTOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Factorization.EvalAuthFactor` | 10 | 2 scripts | `PERFECTED` |
 | `TFQ-0685` | `PO-HIGHER-CELL-THEOREM42-ISOLATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.HigherCell.Theorem42_Isolation` | 6 | 2 scripts | `PERFECTED` |
 | `TFQ-0686` | `WDP-CH18-CLASSICAL-CORNER-KERNELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ClassicalCorner` | 29 | 2 scripts | `PERFECTED` |
-| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ClassicalPackage` | 15 | 2 scripts | `PERFECTED` |
+| `TFQ-0687` | `WDP-CH18-CLASSICAL-PACKAGE-CLOSURE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ClassicalPackage` | 21 | 2 scripts | `PERFECTED` |
 | `TFQ-0688` | `WDP-CH04-COMPOSITION-LOCAL-RECOVERABILITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Composition` | 15 | 2 scripts | `PERFECTED` |
 | `TFQ-0689` | `WDP-CORE-FINITE-CARRIER-PRIMITIVES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Core` | 6 | 2 scripts | `PERFECTED` |
 | `TFQ-0690` | `WDP-CH19-EMPIRICAL-MODEL-CHSH-WITNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.EmpiricalModel` | 23 | 2 scripts | `PERFECTED` |
-| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ExecutableReasoning` | 17 | 2 scripts | `PERFECTED` |
-| `TFQ-0692` | `WDP-STANDALONE-GENESIS-INCIDENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenesisIncidence` | 24 | 2 scripts | `PERFECTED` |
+| `TFQ-0691` | `WDP-STANDALONE-EXECUTABLE-REASONING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ExecutableReasoning` | 17 | 3 scripts | `PERFECTED` |
+| `TFQ-0692` | `WDP-STANDALONE-GENESIS-INCIDENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenesisIncidence` | 24 | 3 scripts | `PERFECTED` |
 | `TFQ-0693` | `WDP-CORE-HISTORY-DECOMPOSITION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.History` | 2 | 2 scripts | `PERFECTED` |
 | `TFQ-0694` | `WDP-CH13-INSTRUMENT-ADAPTER-CALIBRATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.InstrumentAdapter` | 16 | 2 scripts | `PERFECTED` |
 | `TFQ-0695` | `WDP-CORE-QUANTUM-IMPORTS-AUDIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.QuantumImports` | 13 | 2 scripts | `PERFECTED` |
-| `TFQ-0696` | `WDP-STANDALONE-REJECTION-REUSE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RejectionReuse` | 30 | 2 scripts | `PERFECTED` |
-| `TFQ-0697` | `WDP-STANDALONE-RELATION-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelationLaws` | 5 | 2 scripts | `PERFECTED` |
+| `TFQ-0696` | `WDP-STANDALONE-REJECTION-REUSE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RejectionReuse` | 30 | 3 scripts | `PERFECTED` |
+| `TFQ-0697` | `WDP-STANDALONE-RELATION-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelationLaws` | 5 | 3 scripts | `PERFECTED` |
 | `TFQ-0698` | `WDP-CORE-ROUTING-PROFILE-REFUSAL` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Routing` | 2 | 2 scripts | `PERFECTED` |
 | `TFQ-0699` | `WDP-CORE-SEMIRING-TRANSPORT-HOLONOMY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SemiringTransport` | 5 | 2 scripts | `PERFECTED` |
 | `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ToleranceAdapter` | 25 | 2 scripts | `PERFECTED` |
-| `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TransferLaws` | 6 | 2 scripts | `PERFECTED` |
-| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WitnessedReasoning` | 15 | 2 scripts | `PERFECTED` |
+| `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TransferLaws` | 6 | 3 scripts | `PERFECTED` |
+| `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WitnessedReasoning` | 15 | 3 scripts | `PERFECTED` |
 | `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OccurrenceLadder` | 54 | 2 scripts | `PERFECTED` |
 
 ---
@@ -699,16 +699,16 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 
 ### 5.1 Lean 4.33.0 Formalization Facet
 - **Total Modules Bound**: 156 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 2618 theorems checked in constructive core Lean 4.33.0.
+- **Total Theorems Audited**: 2777 theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all 156 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 258 of 259 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
 ### 5.2 Python & Rust Mechanization Facet
-- **Python Check Scripts**: 24 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (5 Rust files total), verified via `cargo test`.
+- **Python Check Scripts**: 25 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 273 nodes.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (5 Rust files total, covering 42 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.
-- **Coverage**: 259 of 259 DERIVED nodes possess executable Python check scripts. 14 of 16 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 259 of 259 DERIVED nodes possess executable Python check scripts (42 also mechanized in Rust). 14 of 16 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
 - **Documentation Coverage**: 285 of 285 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.

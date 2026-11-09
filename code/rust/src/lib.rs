@@ -1,24 +1,58 @@
 //! Hermetic zero-float Rust kernels for the Witnessed Difference Programme (WDP)
 //! and Projection Obstruction (PO) calculus.
 //!
-//! All arithmetic is exact over `i128` and reduced rational pairs `ExactRat`.
+//! All arithmetic is exact over `i128` and reduced rational pairs `ExactRat`,
+//! with 256-bit wide cross-multiplication in `ExactRat::cmp` and checked overflow guards.
 
 use std::collections::BTreeMap;
 use std::fmt;
 
-pub const fn gcd_i128(mut a: i128, mut b: i128) -> i128 {
-    if a < 0 {
-        a = -a;
-    }
-    if b < 0 {
-        b = -b;
-    }
+pub const fn gcd_u128(mut a: u128, mut b: u128) -> u128 {
     while b != 0 {
         let r = a % b;
         a = b;
         b = r;
     }
     if a == 0 { 1 } else { a }
+}
+
+pub const fn gcd_i128(a: i128, b: i128) -> i128 {
+    let g = gcd_u128(a.unsigned_abs(), b.unsigned_abs());
+    g as i128
+}
+
+/// Exact 256-bit unsigned multiplication `(hi, lo)` of two `u128` values.
+pub const fn u128_mul_wide(x: u128, y: u128) -> (u128, u128) {
+    let mask = 0xFFFF_FFFF_FFFF_FFFFu128;
+    let x_lo = x & mask;
+    let x_hi = x >> 64;
+    let y_lo = y & mask;
+    let y_hi = y >> 64;
+
+    let p0 = x_lo * y_lo;
+    let p1 = x_lo * y_hi;
+    let p2 = x_hi * y_lo;
+    let p3 = x_hi * y_hi;
+
+    let mid = (p0 >> 64) + (p1 & mask) + (p2 & mask);
+    let lo = (p0 & mask) | (mid << 64);
+    let hi = p3 + (p1 >> 64) + (p2 >> 64) + (mid >> 64);
+    (hi, lo)
+}
+
+/// Exact 256-bit signed multiplication `(hi, lo)` in two's complement so tuple ordering matches mathematical order.
+pub const fn i128_mul_wide(a: i128, b: i128) -> (i128, u128) {
+    if a == 0 || b == 0 {
+        return (0, 0);
+    }
+    let (u_hi, u_lo) = u128_mul_wide(a.unsigned_abs(), b.unsigned_abs());
+    if (a < 0) == (b < 0) {
+        (u_hi as i128, u_lo)
+    } else {
+        let (neg_lo, borrow) = (!u_lo).overflowing_add(1);
+        let neg_hi = (!u_hi).wrapping_add(if borrow { 1 } else { 0 }) as i128;
+        (neg_hi, neg_lo)
+    }
 }
 
 /// Exact reduced rational number `num / den` with `den > 0`.
@@ -33,9 +67,12 @@ impl ExactRat {
         if den == 0 {
             return Err("zero denominator refused");
         }
-        let sign = if den < 0 { -1 } else { 1 };
-        let n = num * sign;
-        let d = den * sign;
+        if num == i128::MIN || den == i128::MIN {
+            return Err("i128::MIN overflow refused");
+        }
+        let sign: i128 = if den < 0 { -1 } else { 1 };
+        let n = num.checked_mul(sign).ok_or("numerator sign flip overflow refused")?;
+        let d = den.checked_mul(sign).ok_or("denominator sign flip overflow refused")?;
         let g = gcd_i128(n, d);
         Ok(Self {
             num: n / g,
@@ -55,39 +92,91 @@ impl ExactRat {
         Self { num: 1, den: 1 }
     }
 
-    pub fn abs(self) -> Self {
-        Self {
+    pub fn checked_abs(self) -> Result<Self, &'static str> {
+        if self.num == i128::MIN || self.den <= 0 {
+            return Err("rational abs overflow or invalid denominator refused");
+        }
+        Ok(Self {
             num: self.num.abs(),
             den: self.den,
+        })
+    }
+
+    pub fn abs(self) -> Self {
+        self.checked_abs().expect("ExactRat::abs overflow")
+    }
+
+    pub fn checked_add(self, other: Self) -> Result<Self, &'static str> {
+        if self.den <= 0 || other.den <= 0 {
+            return Err("non-positive denominator refused");
         }
+        let g = gcd_i128(self.den, other.den);
+        let d1 = self.den / g;
+        let d2 = other.den / g;
+        let t1 = self.num.checked_mul(d2).ok_or("rational addition overflow refused")?;
+        let t2 = other.num.checked_mul(d1).ok_or("rational addition overflow refused")?;
+        let num = t1.checked_add(t2).ok_or("rational addition overflow refused")?;
+        let den = d1.checked_mul(other.den).ok_or("rational addition overflow refused")?;
+        Self::new(num, den)
     }
 
-    pub fn add(self, other: Self) -> Self {
-        Self::new(
-            self.num * other.den + other.num * self.den,
-            self.den * other.den,
-        )
-        .expect("positive product denominator")
+    pub fn checked_sub(self, other: Self) -> Result<Self, &'static str> {
+        if self.den <= 0 || other.den <= 0 {
+            return Err("non-positive denominator refused");
+        }
+        let g = gcd_i128(self.den, other.den);
+        let d1 = self.den / g;
+        let d2 = other.den / g;
+        let t1 = self.num.checked_mul(d2).ok_or("rational subtraction overflow refused")?;
+        let t2 = other.num.checked_mul(d1).ok_or("rational subtraction overflow refused")?;
+        let num = t1.checked_sub(t2).ok_or("rational subtraction overflow refused")?;
+        let den = d1.checked_mul(other.den).ok_or("rational subtraction overflow refused")?;
+        Self::new(num, den)
     }
 
-    pub fn sub(self, other: Self) -> Self {
-        Self::new(
-            self.num * other.den - other.num * self.den,
-            self.den * other.den,
-        )
-        .expect("positive product denominator")
+    pub fn checked_mul(self, other: Self) -> Result<Self, &'static str> {
+        if self.den <= 0 || other.den <= 0 {
+            return Err("non-positive denominator refused");
+        }
+        if self.num == i128::MIN || other.num == i128::MIN {
+            return Err("i128::MIN overflow refused");
+        }
+        let g1 = gcd_i128(self.num, other.den);
+        let g2 = gcd_i128(other.num, self.den);
+        let n1 = self.num / g1;
+        let d2 = other.den / g1;
+        let n2 = other.num / g2;
+        let d1 = self.den / g2;
+        let num = n1.checked_mul(n2).ok_or("rational multiplication overflow refused")?;
+        let den = d1.checked_mul(d2).ok_or("rational multiplication overflow refused")?;
+        Self::new(num, den)
     }
 
-    pub fn mul(self, other: Self) -> Self {
-        Self::new(self.num * other.num, self.den * other.den)
-            .expect("positive product denominator")
-    }
-
-    pub fn div(self, other: Self) -> Result<Self, &'static str> {
+    pub fn checked_div(self, other: Self) -> Result<Self, &'static str> {
         if other.num == 0 {
             return Err("division by zero rational refused");
         }
-        Self::new(self.num * other.den, self.den * other.num)
+        if other.num == i128::MIN || other.den == i128::MIN {
+            return Err("i128::MIN overflow refused");
+        }
+        let inv = Self::new(other.den, other.num)?;
+        self.checked_mul(inv)
+    }
+
+    pub fn add(self, other: Self) -> Self {
+        self.checked_add(other).expect("rational addition overflow")
+    }
+
+    pub fn sub(self, other: Self) -> Self {
+        self.checked_sub(other).expect("rational subtraction overflow")
+    }
+
+    pub fn mul(self, other: Self) -> Self {
+        self.checked_mul(other).expect("rational multiplication overflow")
+    }
+
+    pub fn div(self, other: Self) -> Result<Self, &'static str> {
+        self.checked_div(other)
     }
 }
 
@@ -99,7 +188,9 @@ impl PartialOrd for ExactRat {
 
 impl Ord for ExactRat {
     fn cmp(&self, other: &Self) -> std::cmp::Ordering {
-        (self.num * other.den).cmp(&(other.num * self.den))
+        let lhs = i128_mul_wide(self.num, other.den);
+        let rhs = i128_mul_wide(other.num, self.den);
+        lhs.cmp(&rhs)
     }
 }
 
@@ -113,7 +204,7 @@ impl fmt::Debug for ExactRat {
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub struct DirectedEdge(pub usize, pub usize);
 
-///Oriented triangle `(u, v, w)` with boundary `(u,v) + (v,w) - (u,w)`.
+/// Oriented triangle `(u, v, w)` with boundary `(u,v) + (v,w) - (u,w)`.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub struct OrientedTriangle(pub usize, pub usize, pub usize);
 
@@ -167,7 +258,7 @@ impl FiniteComplex2D {
         }
         let mut out = BTreeMap::new();
         for &e @ DirectedEdge(u, v) in &self.edges {
-            out.insert(e, f[v].sub(f[u]));
+            out.insert(e, f[v].checked_sub(f[u])?);
         }
         Ok(out)
     }
@@ -191,7 +282,8 @@ impl FiniteComplex2D {
                 .get(&DirectedEdge(u, w))
                 .copied()
                 .ok_or("missing edge (u,w) in 1-cochain")?;
-            out.insert(t, e_uv.add(e_vw).sub(e_uw));
+            let sum_uv_vw = e_uv.checked_add(e_vw)?;
+            out.insert(t, sum_uv_vw.checked_sub(e_uw)?);
         }
         Ok(out)
     }
@@ -212,7 +304,9 @@ impl FiniteComplex2D {
             }
             let om = omega.get(&e).copied().ok_or("missing edge in omega")?;
             let df = d0f.get(&e).copied().unwrap();
-            total = total.add(w.mul(om.sub(df).abs()));
+            let diff_abs = om.checked_sub(df)?.checked_abs()?;
+            let weighted = w.checked_mul(diff_abs)?;
+            total = total.checked_add(weighted)?;
         }
         Ok(total)
     }
@@ -238,13 +332,15 @@ impl DualCirculationWitness {
         for &e @ DirectedEdge(u, v) in &complex.edges {
             let z = self.flow.get(&e).copied().unwrap_or(ExactRat::zero());
             let w = weights.get(&e).copied().unwrap_or(ExactRat::one());
-            if z.abs() > w {
+            let z_abs = z.checked_abs()?;
+            if z_abs > w {
                 return Err("dual flow exceeds edge capacity bound");
             }
-            div[v] = div[v].add(z);
-            div[u] = div[u].sub(z);
+            div[v] = div[v].checked_add(z)?;
+            div[u] = div[u].checked_sub(z)?;
             let om = omega.get(&e).copied().ok_or("missing edge in omega")?;
-            dual_obj = dual_obj.add(z.mul(om));
+            let term = z.checked_mul(om)?;
+            dual_obj = dual_obj.checked_add(term)?;
         }
         for d in div {
             if d != ExactRat::zero() {
@@ -277,16 +373,23 @@ impl FourStateTable {
         self.0[0].add(self.0[3]).sub(self.0[1].add(self.0[2]))
     }
 
+    pub fn checked_project_one_local(&self) -> Result<Self, &'static str> {
+        let pos = self.0[0].checked_add(self.0[3])?;
+        let neg = self.0[1].checked_add(self.0[2])?;
+        let c = pos.checked_sub(neg)?;
+        let quarter_c = c.checked_div(ExactRat::from_int(4))?;
+        Ok(Self([
+            self.0[0].checked_sub(quarter_c)?,
+            self.0[1].checked_add(quarter_c)?,
+            self.0[2].checked_add(quarter_c)?,
+            self.0[3].checked_sub(quarter_c)?,
+        ]))
+    }
+
     /// Projects onto the 1-local tangent space by removing the 2-body parity component `c / 4 * (+1, -1, -1, +1)`.
     pub fn project_one_local(&self) -> Self {
-        let c = self.parity_correlator();
-        let quarter_c = c.div(ExactRat::from_int(4)).unwrap();
-        Self([
-            self.0[0].sub(quarter_c),
-            self.0[1].add(quarter_c),
-            self.0[2].add(quarter_c),
-            self.0[3].sub(quarter_c),
-        ])
+        self.checked_project_one_local()
+            .expect("FourStateTable::project_one_local overflow")
     }
 }
 
@@ -347,7 +450,9 @@ pub fn replay_admission_ledger(events: &[LedgerEvent], budget: u64) -> Result<Re
                 if !marks.contains(&m) {
                     marks.push(m);
                 }
-                retention_cost += 1;
+                retention_cost = retention_cost
+                    .checked_add(1)
+                    .ok_or("ledger cost overflow refused")?;
             }
             LedgerEvent::RetainDifference(a, b) => {
                 if a == b {
@@ -356,18 +461,24 @@ pub fn replay_admission_ledger(events: &[LedgerEvent], budget: u64) -> Result<Re
                 if !marks.contains(&a) || !marks.contains(&b) {
                     return Err("unadmitted mark in difference witness refused");
                 }
-                retention_cost += 2;
+                retention_cost = retention_cost
+                    .checked_add(2)
+                    .ok_or("ledger cost overflow refused")?;
             }
             LedgerEvent::ComposeStep(w) => {
                 if w == 0 {
                     return Err("zero-weight composition step refused");
                 }
-                composition_cost += w;
+                composition_cost = composition_cost
+                    .checked_add(w)
+                    .ok_or("ledger cost overflow refused")?;
             }
         }
     }
 
-    let total_cost = retention_cost + composition_cost;
+    let total_cost = retention_cost
+        .checked_add(composition_cost)
+        .ok_or("ledger cost overflow refused")?;
     Ok(ReplayReceipt {
         accepted: total_cost <= budget,
         distinct_marks: marks.len(),

@@ -159,6 +159,85 @@ def signed_shear_breaks_corner() -> dict[str, Any]:
     }
 
 
+def verify_classical_instrument(
+    step_false: Sequence[Sequence[object]],
+    step_true: Sequence[Sequence[object]],
+) -> Outcome[dict[str, Any]]:
+    """Verify a 2-branch classical instrument (step_false, step_true).
+
+    Enforces:
+    1. Entrywise nonnegativity of both branch matrices (IsNonnegMat(step_false) and IsNonnegMat(step_true)).
+    2. Column-stochasticity of their sum (step_false + step_true).
+    Rejects signed cancellation fixtures such as step_false = 2*I, step_true = -I.
+    """
+    n = len(step_false)
+    if n == 0 or len(step_true) != n:
+        return Refused(
+            code=RefusalCode.INVALID_INPUT,
+            message="Instrument branch matrices must be non-empty and share square dimension",
+        )
+
+    f_mat: list[list[Fraction]] = []
+    t_mat: list[list[Fraction]] = []
+    for r in range(n):
+        if len(step_false[r]) != n or len(step_true[r]) != n:
+            return Refused(
+                code=RefusalCode.INVALID_INPUT,
+                message="Instrument branch matrices must be square",
+            )
+        f_row = [require_fraction(step_false[r][c], f"step_false[{r}][{c}]") for c in range(n)]
+        t_row = [require_fraction(step_true[r][c], f"step_true[{r}][{c}]") for c in range(n)]
+        f_mat.append(f_row)
+        t_mat.append(t_row)
+
+    for r in range(n):
+        for c in range(n):
+            if f_mat[r][c] < 0:
+                return Refused(
+                    code=RefusalCode.CERTIFICATE_MISMATCH,
+                    message=f"Negative entry in step_false[{r}][{c}] = {f_mat[r][c]}",
+                )
+            if t_mat[r][c] < 0:
+                return Refused(
+                    code=RefusalCode.CERTIFICATE_MISMATCH,
+                    message=f"Negative entry in step_true[{r}][{c}] = {t_mat[r][c]}",
+                )
+
+    sum_mat = [[f_mat[r][c] + t_mat[r][c] for c in range(n)] for r in range(n)]
+    is_stoch, _ = verify_stochastic_and_permutation_inverse(sum_mat)
+    if not is_stoch:
+        return Refused(
+            code=RefusalCode.CERTIFICATE_MISMATCH,
+            message="Sum of instrument branches is not column-stochastic",
+        )
+
+    return Accepted({
+        "dimension": n,
+        "nonneg_false": True,
+        "nonneg_true": True,
+        "sum_column_stochastic": True,
+        "authority_effect": AuthorityEffect.NONE,
+    })
+
+
+def signed_cancellation_fixture_rejected() -> dict[str, Any]:
+    """Verify that the signed cancellation fixture T_false = 2*I, T_true = -I is rejected.
+
+    Although T_false + T_true = I is column-stochastic, T_true has negative diagonal entries (-1 < 0),
+    which would assign negative outcome probability -1 to state e_0 on outcome True.
+    """
+    step_false = ((Fraction(2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(2, 1)))
+    step_true = ((Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1)))
+    sum_mat = ((Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1)))
+    sum_stoch, _ = verify_stochastic_and_permutation_inverse(sum_mat)
+    outcome = verify_classical_instrument(step_false, step_true)
+    return {
+        "sum_is_stochastic": sum_stoch,
+        "branch_true_has_negative_entry": step_true[0][0] < 0,
+        "instrument_rejected": not outcome.is_ok,
+    }
+
+
 def kochen_specker_18_vectors_uncolorable() -> bool:
     """Verify Cabello's 18 vectors in 9 orthogonal contexts in Q^4 admit no {0, 1}-coloring.
 
@@ -199,6 +278,14 @@ def evaluate_ch18() -> Outcome[dict[str, Any]]:
             message="Signed shear demonstration failed",
         )
 
+    # Signed cancellation instrument fixture rejection check
+    cancel = signed_cancellation_fixture_rejected()
+    if not (cancel["sum_is_stochastic"] and cancel["instrument_rejected"]):
+        return Refused(
+            code=RefusalCode.CERTIFICATE_MISMATCH,
+            message="Signed cancellation instrument fixture rejection failed",
+        )
+
     # Kochen-Specker parity obstruction
     ks_uncolorable = kochen_specker_18_vectors_uncolorable()
     if not ks_uncolorable:
@@ -213,6 +300,8 @@ def evaluate_ch18() -> Outcome[dict[str, Any]]:
         "gaussian_unitaries_count": census["unitaries_found"],
         "all_gaussian_unitaries_monomial": census["all_unitaries_are_monomial"],
         "signed_shear_breaks_classical_corner": True,
+        "signed_cancellation_instrument_rejected": True,
         "kochen_specker_uncolorable": ks_uncolorable,
         "authority_effect": AuthorityEffect.NONE,
     })
+

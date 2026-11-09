@@ -16,6 +16,8 @@ lean_module: "WitnessedDifference.RationalUnitaryReachability"
 lean_theorems:
   - "WitnessedDifference.RationalUnitaryReachability.equal_norm_unitary"
   - "WitnessedDifference.RationalUnitaryReachability.ray_reachable_iff_gaussian_norm"
+  - "WitnessedDifference.RationalUnitaryReachability.reachability_from_two_squares"
+  - "WitnessedDifference.RationalUnitaryReachability.pythagorean_rotation_maps_5_0_to_3_4"
 python_oracle: "code/python/src/wdp/quantum_supplements/unitary_reach.py"
 test_tiers:
   unit: "code/python/tests/unit/test_quantum_supplements_unit.py"
@@ -66,6 +68,8 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.RationalUnitaryReachability.equal_norm_unitary`
 - `WitnessedDifference.RationalUnitaryReachability.ray_reachable_iff_gaussian_norm`
+- `WitnessedDifference.RationalUnitaryReachability.reachability_from_two_squares`
+- `WitnessedDifference.RationalUnitaryReachability.pythagorean_rotation_maps_5_0_to_3_4`
 
 ### 2.3 Axiom Audit & Proof Tactics
 All theorems in `WitnessedDifference.RationalUnitaryReachability` compile cleanly under constructive foundations without unverified placeholders. Tactics rely on exact rational arithmetic, structural induction, and decidable logic.

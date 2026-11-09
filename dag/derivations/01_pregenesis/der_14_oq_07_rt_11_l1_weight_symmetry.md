@@ -26,12 +26,12 @@ lean_theorems:
   - "oq07_weights_not_forced_without_symmetry"
   - "oq07_transitive_symmetry_forces_equal_weights"
   - "rt11_non_transitive_swap23_allows_unequal_weights"
-python_oracle: "audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py"
+python_oracle: "code/python/src/wdp/obstruction.py"
 test_tiers:
-  unit: "code/python/tests/unit/test_genesis_and_sn_unit.py"
+  unit: "code/python/tests/unit/test_obstruction_unit.py"
   integration: "code/python/tests/integration/test_lean_receipt_replay.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+  e2e: "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
+  mutation: "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -50,13 +50,13 @@ Positive edge weights w_i > 0 on the 3-cycle are forced equal (w1 = w2 = w3) und
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `LocalGlobalObstruction`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `LocalGlobalObstruction` (`lean4/LocalGlobalObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`.
+Establish and check the invariant declarations in `LocalGlobalObstruction` (`lean4/LocalGlobalObstruction.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/obstruction.py`.
 
 ### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `LocalGlobalObstruction` (`4` checked declaration(s)) and the executable checks in `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py` within the declared finite discrete model.
+- **What it supports**: The formal properties established by `LocalGlobalObstruction` (`4` checked declaration(s)) and the executable checks in `code/python/src/wdp/obstruction.py` within the declared finite discrete model.
 - **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
 - **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`.
+- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_boundary_mutations.py`.
 
 ---
 
@@ -81,11 +81,11 @@ All declarations in `LocalGlobalObstruction` are compiled under Lean 4.33.0 core
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Python Oracle / Check Script**: `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`
+- **Primary Python Oracle / Check Script**: `code/python/src/wdp/obstruction.py`
 - **Rust Kernel Workspace**: `code/rust/src/lib.rs`
 
 ### 3.2 Algorithmic Complexity
-Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i64`).
+Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
 Floating-point approximations are excluded from certification paths. Out-of-domain parameters, malformed carrier dimensions, or violated precondition guards trigger explicit refusal or structured exceptions.
@@ -95,16 +95,16 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`, or by a receipt hash mismatch in `docs/local_global_obstruction_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `code/python/src/wdp/obstruction.py`, or by a receipt hash mismatch in `docs/local_global_obstruction_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `code/python/tests/unit/test_genesis_and_sn_unit.py`
+- **Unit Tier**: `code/python/tests/unit/test_obstruction_unit.py`
 - **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
-- **End-to-End Tier**: `code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py`
-- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`
+- **End-to-End Tier**: `code/python/tests/e2e/test_tier4_real_world_scenarios.py`
+- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_boundary_mutations.py`
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-03`, `DER-13`

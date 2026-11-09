@@ -980,3 +980,36 @@ def test_adapter_completeness_unique_factorization():
     res = unique_factorization_iff(domain, codomain_fn)
     assert res.is_ok
     assert res.value == 2
+
+
+def test_ch18_classical_instrument_signed_cancellation_mutation():
+    """Invariant: verify_classical_instrument rejects negative branch entries even when branch sum is stochastic."""
+    from wdp.chapters.ch18_quantum_audit import (
+        signed_cancellation_fixture_rejected,
+        verify_classical_instrument,
+    )
+
+    # Signed cancellation fixture: T_false = 2*I, T_true = -I (sum = I is column-stochastic)
+    t_false = ((Fraction(2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(2, 1)))
+    t_true = ((Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1)))
+    out = verify_classical_instrument(t_false, t_true)
+    assert not out.is_ok
+    assert out.code == RefusalCode.CERTIFICATE_MISMATCH
+    assert "Negative entry in step_true" in out.message
+
+    # Negative entry in step_false also rejected
+    out_false_neg = verify_classical_instrument(t_true, t_false)
+    assert not out_false_neg.is_ok
+    assert out_false_neg.code == RefusalCode.CERTIFICATE_MISMATCH
+    assert "Negative entry in step_false" in out_false_neg.message
+
+    # Non-stochastic sum rejected
+    out_non_stoch = verify_classical_instrument(t_false, t_false)
+    assert not out_non_stoch.is_ok
+    assert out_non_stoch.code == RefusalCode.CERTIFICATE_MISMATCH
+    assert "not column-stochastic" in out_non_stoch.message
+
+    report = signed_cancellation_fixture_rejected()
+    assert report["sum_is_stochastic"] is True
+    assert report["instrument_rejected"] is True
+

@@ -1,20 +1,21 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
-  "source_sha256": "e20d84f901654b36a931cae145f929a010fd470b187c0003273a149ddd9c70b7",
+  "source_sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0",
   "direct_imports": {
-    "lean4/WitnessedDifference/FiniteStateEffectReadout.lean": "d2685750166692519f467efa5a9f8efc89d91e6bcf98a2835145b0678a01da29"
+    "lean4/WitnessedDifference/FiniteStateEffectReadout.lean": "19bc0c3f3e165ea1c8d14ec980ce9ac99bac11347a1a9b225a6a1680a0d1f3bd"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 19,
+  "theorems_checked": 22,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
     "mdagger_involutive": [
-      "propext"
+      "propext",
+      "Quot.sound"
     ],
     "mdagger_mmul": [
       "propext",
@@ -28,7 +29,10 @@
       "propext",
       "Quot.sound"
     ],
-    "gram_zero": [],
+    "gram_zero": [
+      "propext",
+      "Quot.sound"
+    ],
     "madd_zero_right": [
       "propext",
       "Quot.sound"
@@ -45,6 +49,18 @@
       "propext",
       "Quot.sound"
     ],
+    "gmul_zero_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_zero_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "postFactor_zero": [
+      "propext",
+      "Quot.sound"
+    ],
     "unitary_mass_preserving": [
       "propext",
       "Quot.sound"
@@ -53,8 +69,14 @@
       "propext",
       "Quot.sound"
     ],
-    "x_gate_unitary": [],
-    "x_gate_transports_basis_factor": [],
+    "x_gate_unitary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "x_gate_transports_basis_factor": [
+      "propext",
+      "Quot.sound"
+    ],
     "x_gate_round_trip": [
       "propext",
       "Quot.sound"

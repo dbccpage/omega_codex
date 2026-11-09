@@ -1,26 +1,75 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
-  "source_sha256": "d2685750166692519f467efa5a9f8efc89d91e6bcf98a2835145b0678a01da29",
+  "source_sha256": "19bc0c3f3e165ea1c8d14ec980ce9ac99bac11347a1a9b225a6a1680a0d1f3bd",
   "direct_imports": {
-    "lean4/WitnessedDifference/FiniteHermitianization.lean": "b28917421497af283b78cfc52ff8defa212b8470462f8d9dbc392f44e5a6e24a"
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 17,
+  "theorems_checked": 29,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
   ],
   "dependencies": {
     "matrix_ext": [
-      "propext"
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_left_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gadd_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gconj_add": [
+      "propext",
+      "Quot.sound"
     ],
     "mmul_identity_right": [
       "propext",
       "Quot.sound"
     ],
     "trace_mul_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mtrace_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mdagger_involutive_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mdagger_mmul_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mmul_assoc_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gmul_conj_self": [
       "propext",
       "Quot.sound"
     ],
@@ -44,7 +93,10 @@
       "propext",
       "Quot.sound"
     ],
-    "divide_sum_one": [],
+    "divide_sum_one": [
+      "propext",
+      "Quot.sound"
+    ],
     "probability_nonnegative": [
       "propext",
       "Quot.sound"
@@ -65,9 +117,18 @@
       "propext",
       "Quot.sound"
     ],
-    "basis_state_positive": [],
-    "basis_effect_complete": [],
-    "basis_readout_is_sharp": []
+    "basis_state_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "basis_effect_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "basis_readout_is_sharp": [
+      "propext",
+      "Quot.sound"
+    ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

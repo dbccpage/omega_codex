@@ -10,7 +10,7 @@ DERIVATIONS_DIR.mkdir(parents=True, exist_ok=True)
 
 PAPERS = [
     # Wave 3: Quantum Supplements (TFQ-0615 to TFQ-0625)
-    ("TFQ-0615", "tfq_0615_wdp_qs01_amplitude_bridge_and_phase_holonomy.md", "PGW-WDP-QS01-AMP-BRIDGE", "wdp-qs01-amplitude-bridge-and-phase-holonomy", "WitnessedDifference.AmplitudeBridge", ["WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant", "WitnessedDifference.AmplitudeBridge.exponentiation_obstruction"], ["WDP-CH19-P11", "WDP-CH19-P12"], "code/python/src/wdp/quantum_supplements/amplitude_bridge.py", "TFQ-0590", "TFQ-0616"),
+    ("TFQ-0615", "tfq_0615_wdp_qs01_amplitude_bridge_and_phase_holonomy.md", "PGW-WDP-QS01-AMP-BRIDGE", "wdp-qs01-amplitude-bridge-and-phase-holonomy", "WitnessedDifference.AmplitudeBridge", ["WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant", "WitnessedDifference.AmplitudeBridge.phaseU_no_square_root", "WitnessedDifference.AmplitudeBridge.no_rational_exponentiation", "WitnessedDifference.AmplitudeBridge.exponentiation_obstruction"], ["WDP-CH19-P11", "WDP-CH19-P12"], "code/python/src/wdp/quantum_supplements/amplitude_bridge.py", "TFQ-0590", "TFQ-0616"),
     ("TFQ-0616", "tfq_0616_wdp_qs02_car_response_witness_state_discrimination.md", "PGW-WDP-QS02-CAR-RESPONSE", "wdp-qs02-car-response-witness-state-discrimination", "WitnessedDifference.CARResponseWitness", ["WitnessedDifference.CARResponseWitness.eigenvector_equations", "WitnessedDifference.CARResponseWitness.full_orthogonal_basis"], ["GEN-WDP-30", "WDP-CH19-P13"], "code/python/src/wdp/quantum_supplements/car_response.py", "TFQ-0615", "TFQ-0617"),
     ("TFQ-0617", "tfq_0617_wdp_qs03_finite_hermitianization_sesquilinear_pairing.md", "PGW-WDP-QS03-HERMITIANIZATION", "wdp-qs03-finite-hermitianization-sesquilinear-pairing", "WitnessedDifference.FiniteHermitianization", ["WitnessedDifference.FiniteHermitianization.hermitian_conjugate_symmetry", "WitnessedDifference.FiniteHermitianization.hermitian_radical_iff_form_radical"], ["GEN-WDP-62", "GEN-WDP-63"], "code/python/src/wdp/quantum_supplements/hermitianization.py", "TFQ-0616", "TFQ-0618"),
     ("TFQ-0618", "tfq_0618_wdp_qs04_projective_frame_rigidity_spectral_resolution.md", "PGW-WDP-QS04-FRAME-RIGIDITY", "wdp-qs04-projective-frame-rigidity-spectral-resolution", "WitnessedDifference.ProjectiveFrameRigidity", ["WitnessedDifference.ProjectiveFrameRigidity.frame_scalars_equal", "WitnessedDifference.ProjectiveFrameRigidity.mixed_ray_branch_rigidity"], ["WDP-R12-O01", "WDP-CH18-P05"], "code/python/src/wdp/quantum_supplements/frame_rigidity.py", "TFQ-0617", "TFQ-0619"),
@@ -18,7 +18,7 @@ PAPERS = [
     ("TFQ-0620", "tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md", "PGW-WDP-QS06-INTERFERENCE", "wdp-qs06-higher-order-interference-born-rule-difference", "WitnessedDifference.Interference", ["WitnessedDifference.Interference.sorkin_I2_cross", "WitnessedDifference.Interference.sorkin_I3_biadditive"], ["WDP-CH19-P01"], "code/python/src/wdp/quantum_supplements/interference.py", "TFQ-0619", "TFQ-0621"),
     ("TFQ-0621", "tfq_0621_wdp_qs07_rational_phase_boundary_measurement_bounds.md", "PGW-WDP-QS07-PHASE-BOUNDARY", "wdp-qs07-rational-phase-boundary-measurement-bounds", "WitnessedDifference.RationalPhaseBoundary", ["WitnessedDifference.RationalPhaseBoundary.path_coboundary_telescopes", "WitnessedDifference.RationalPhaseBoundary.triangular_holonomy_gauge_invariant"], ["WDP-CH19-O03"], "code/python/src/wdp/quantum_supplements/phase_boundary.py", "TFQ-0620", "TFQ-0622"),
     ("TFQ-0622", "tfq_0622_wdp_qs08_toric_syndrome_uncertainty_correspondence.md", "PGW-WDP-QS08-TORIC-SYNDROME", "wdp-qs08-toric-syndrome-uncertainty-correspondence", "WitnessedDifference.ToricSyndromeCorrespondence", ["WitnessedDifference.ToricSyndromeCorrespondence.commutation_quotient_dimension", "WitnessedDifference.ToricSyndromeCorrespondence.quotient_at_L3"], ["WDP-OUT-10", "GEN-WDP-56"], "code/python/src/wdp/quantum_supplements/toric_syndrome.py", "TFQ-0621", "TFQ-0623"),
-    ("TFQ-0623", "tfq_0623_wdp_qs09_rational_unitary_reachability_two_squares.md", "PGW-WDP-QS09-UNITARY-REACH", "wdp-qs09-rational-unitary-reachability-two-squares", "WitnessedDifference.RationalUnitaryReachability", ["WitnessedDifference.RationalUnitaryReachability.equal_norm_unitary", "WitnessedDifference.RationalUnitaryReachability.ray_reachable_iff_gaussian_norm"], ["WDP-R12-O02", "WDP-R12-P03"], "code/python/src/wdp/quantum_supplements/unitary_reach.py", "TFQ-0622", "TFQ-0624"),
+    ("TFQ-0623", "tfq_0623_wdp_qs09_rational_unitary_reachability_two_squares.md", "PGW-WDP-QS09-UNITARY-REACH", "wdp-qs09-rational-unitary-reachability-two-squares", "WitnessedDifference.RationalUnitaryReachability", ["WitnessedDifference.RationalUnitaryReachability.equal_norm_unitary", "WitnessedDifference.RationalUnitaryReachability.ray_reachable_iff_gaussian_norm", "WitnessedDifference.RationalUnitaryReachability.reachability_from_two_squares", "WitnessedDifference.RationalUnitaryReachability.pythagorean_rotation_maps_5_0_to_3_4"], ["WDP-R12-O02", "WDP-R12-P03"], "code/python/src/wdp/quantum_supplements/unitary_reach.py", "TFQ-0622", "TFQ-0624"),
     ("TFQ-0624", "tfq_0624_wdp_qs10_trotter_observable_filtering_entanglement_witness.md", "PGW-WDP-QS10-TROTTER-FILTER", "wdp-qs10-trotter-observable-filtering-entanglement-witness", "WitnessedDifference.TrotterObservableFiltering", ["WitnessedDifference.TrotterObservableFiltering.paired_bound", "WitnessedDifference.TrotterObservableFiltering.pair_normalization"], ["GEN-WDP-57"], "code/python/src/wdp/quantum_supplements/trotter_filter.py", "TFQ-0623", "TFQ-0625"),
     ("TFQ-0625", "tfq_0625_wdp_qs11_trotter_characteristic_polynomial_capacity_bounds.md", "PGW-WDP-QS11-TROTTER-POLY", "wdp-qs11-trotter-characteristic-polynomial-capacity-bounds", "WitnessedDifference.TrotterCharPoly", ["WitnessedDifference.TrotterCharPoly.m1_dim_eq_8m", "WitnessedDifference.TrotterCharPoly.m1_zero_mode_law"], ["GEN-WDP-31", "GEN-WDP-57"], "code/python/src/wdp/quantum_supplements/trotter_poly.py", "TFQ-0624", "TFQ-0626"),
 
@@ -88,6 +88,22 @@ def render_paper(id_str, filename, code, title, lean_mod, lean_thms, ledger_rows
 
     lean_rel_file = lean_mod.replace(".", "/") + ".lean"
 
+    if "/genesis_bridges/" in oracle:
+        u_test = "code/python/tests/unit/test_genesis_bridges_unit.py"
+        i_test = "code/python/tests/integration/test_m5_genesis_bridges_pipeline.py"
+        e_test = "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
+        m_test = "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+    elif "/standalone_calculi/" in oracle:
+        u_test = "code/python/tests/unit/test_standalone_calculi_unit.py"
+        i_test = "code/python/tests/integration/test_m5_standalone_calculi_pipeline.py"
+        e_test = "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
+        m_test = "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+    else:
+        u_test = "code/python/tests/unit/test_quantum_supplements_unit.py"
+        i_test = "code/python/tests/integration/test_m5_quantum_supplements_pipeline.py"
+        e_test = "code/python/tests/e2e/test_e2e_m5_quantum_state_discrimination.py"
+        m_test = "code/python/tests/mutation/test_adversarial_m5_float_firewall_mutations.py"
+
     content = f"""---
 id: "{id_str}"
 code: "{code}"
@@ -106,10 +122,10 @@ lean_theorems:
 {thms_yaml}
 python_oracle: "{oracle}"
 test_tiers:
-  unit: "code/python/tests/unit/test_quantum_supplements_unit.py"
-  integration: "code/python/tests/integration/test_m5_quantum_supplements_pipeline.py"
-  e2e: "code/python/tests/e2e/test_e2e_m5_quantum_state_discrimination.py"
-  mutation: "code/python/tests/mutation/test_adversarial_m5_float_firewall_mutations.py"
+  unit: "{u_test}"
+  integration: "{i_test}"
+  e2e: "{e_test}"
+  mutation: "{m_test}"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -181,10 +197,10 @@ Any countermodel on declared finite carriers violating the formal invariants ref
 Perturbed inputs violating the conservation laws trigger explicit typed refusals.
 
 ### 4.3 Test Suite Integration
-- **Unit Test Tier**: `code/python/tests/unit/test_quantum_supplements_unit.py`
-- **Integration Test Tier**: `code/python/tests/integration/test_m5_quantum_supplements_pipeline.py`
-- **E2E Test Tier**: `code/python/tests/e2e/test_e2e_m5_quantum_state_discrimination.py`
-- **Mutation Test Tier**: `code/python/tests/mutation/test_adversarial_m5_float_firewall_mutations.py`
+- **Unit Test Tier**: `{u_test}`
+- **Integration Test Tier**: `{i_test}`
+- **E2E Test Tier**: `{e_test}`
+- **Mutation Test Tier**: `{m_test}`
 
 ### 4.4 DAG Dependency Linkages
 - **Incoming Parent Nodes**: {parent}

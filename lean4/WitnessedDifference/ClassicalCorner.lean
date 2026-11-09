@@ -242,8 +242,8 @@ theorem pythagorean_rotation_separates_fibre :
   decide
 
 theorem half_mixer_separates_fibre :
-    let z1 : GaussRat := ⟨1, 0⟩
-    let z2 : GaussRat := ⟨0, 1⟩
+    let z1 : GaussRat := ⟨1, 0, 1, by decide⟩
+    let z2 : GaussRat := ⟨0, 1, 1, by decide⟩
     normSq z1 = normSq z2 ∧ normSq (GaussRat.add z1 z2) = 2 ∧ normSq (GaussRat.add z1 (GaussRat.neg z2)) = 2 := by
   decide
 

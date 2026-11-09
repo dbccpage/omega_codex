@@ -21,6 +21,38 @@ from wdp.standalone_calculi import (
     verify_payload_digest,
     audit_lean_axiom_file,
 )
+from wdp.standalone_calculi.witnessed_reasoning import (
+    HornRule,
+    HornTheory,
+    FiniteRule,
+    FiniteTheory,
+    IndexStep,
+    ProofCertificate,
+    ModelCertificate,
+    compute_derivable_closure,
+    check_model,
+    verify_checked_trace,
+    verify_horn_closure_soundness_and_completeness,
+    verify_report_collision_obstruction,
+    check_step,
+    replay_steps,
+    check_proof_certificate,
+    check_countermodel_certificate,
+    build_graph_theory,
+    d1_boundary,
+    d2_boundary,
+    betti_number,
+    incidence_reading,
+    verify_triangle_incidence_and_betti,
+    encode2,
+    decode2,
+    bare2_cost,
+    guarded2_cost,
+    verify_retraction_tower_and_pullback_reuse,
+    compose_relational_update,
+    verify_coordinate_retention_vs_overwrite,
+    verify_observer_lift_fiber_compatibility,
+)
 
 
 def test_prime_triad_completed_routing():
@@ -292,3 +324,242 @@ def test_verify_lean_receipt_json_rejects_empty_and_unsigned_payloads(tmp_path: 
     assert rep_real.valid is True
     assert rep_real.digest_verified is True
     assert "ProjectionObstruction.DualWitness.triangle_certificate_optimal" in rep_real.theorems_verified
+
+
+def test_verify_lean_receipt_json_rejects_fabricated_proofs_and_authority_laundering(tmp_path: Path):
+    """Finding 3 regression tests:
+    1. 'namespace Fake axiom unsound : False theorem noProof : False := unsound end Fake' -> Refused
+    2. Uncompilable proof body 'namespace Fake theorem bad : True := by nonExistentTactic end Fake' -> Refused
+    3. Forged axiom footprint (theorem uses propext while receipt claims []) -> Refused
+    4. 'authority_effect': 'Execute' on a source-bound receipt -> Refused
+    """
+    # 1. Custom axiom unsound : False
+    fake_axiom_lean = tmp_path / "FakeAxiom.lean"
+    fake_axiom_lean.write_text(
+        "namespace Fake axiom unsound : False theorem noProof : False := unsound end Fake\n",
+        encoding="utf-8",
+    )
+    fake_axiom_sha = hashlib.sha256(fake_axiom_lean.read_bytes()).hexdigest()
+    fake_axiom_rec = tmp_path / "fake_axiom_receipt.json"
+    fake_axiom_rec.write_text(
+        json.dumps({
+            "verified": True,
+            "source": "FakeAxiom.lean",
+            "source_sha256": fake_axiom_sha,
+            "theorems_checked": 1,
+            "allowed_axioms": ["propext"],
+            "dependencies": {"Fake.noProof": []},
+        }),
+        encoding="utf-8",
+    )
+    res_axiom = verify_lean_receipt_json(fake_axiom_rec, repo_root=tmp_path)
+    assert not res_axiom.is_ok
+    assert res_axiom.code in (RefusalCode.SCOPE_VIOLATION, RefusalCode.CERTIFICATE_MISMATCH)
+
+    # 2. Uncompilable proof body
+    bad_body_lean = tmp_path / "BadBody.lean"
+    bad_body_lean.write_text(
+        "namespace Fake theorem bad : True := by nonExistentTactic end Fake\n",
+        encoding="utf-8",
+    )
+    bad_body_sha = hashlib.sha256(bad_body_lean.read_bytes()).hexdigest()
+    bad_body_rec = tmp_path / "bad_body_receipt.json"
+    bad_body_rec.write_text(
+        json.dumps({
+            "verified": True,
+            "source": "BadBody.lean",
+            "source_sha256": bad_body_sha,
+            "theorems_checked": 1,
+            "allowed_axioms": ["propext"],
+            "dependencies": {"Fake.bad": []},
+        }),
+        encoding="utf-8",
+    )
+    res_bad_body = verify_lean_receipt_json(bad_body_rec, repo_root=tmp_path)
+    assert not res_bad_body.is_ok
+    assert res_bad_body.code == RefusalCode.CERTIFICATE_MISMATCH
+
+    # 3. Forged axiom footprint (theorem uses propext while receipt claims [])
+    forged_ax_lean = tmp_path / "ForgedAxiom.lean"
+    forged_ax_lean.write_text(
+        "namespace Fake\ntheorem usesPropext (P Q : Prop) (h : P ↔ Q) : P = Q := propext h\nend Fake\n",
+        encoding="utf-8",
+    )
+    forged_ax_sha = hashlib.sha256(forged_ax_lean.read_bytes()).hexdigest()
+    forged_ax_rec = tmp_path / "forged_ax_receipt.json"
+    forged_ax_rec.write_text(
+        json.dumps({
+            "verified": True,
+            "source": "ForgedAxiom.lean",
+            "source_sha256": forged_ax_sha,
+            "theorems_checked": 1,
+            "allowed_axioms": ["propext"],
+            "dependencies": {"Fake.usesPropext": []},
+        }),
+        encoding="utf-8",
+    )
+    res_forged_ax = verify_lean_receipt_json(forged_ax_rec, repo_root=tmp_path)
+    assert not res_forged_ax.is_ok
+    assert res_forged_ax.code == RefusalCode.CERTIFICATE_MISMATCH
+    assert "Forged axiom footprint" in res_forged_ax.message
+
+    # Verify that honest axiom footprint ['propext'] succeeds through the kernel
+    honest_ax_rec = tmp_path / "honest_ax_receipt.json"
+    honest_ax_rec.write_text(
+        json.dumps({
+            "verified": True,
+            "source": "ForgedAxiom.lean",
+            "source_sha256": forged_ax_sha,
+            "theorems_checked": 1,
+            "allowed_axioms": ["propext"],
+            "dependencies": {"Fake.usesPropext": ["propext"]},
+        }),
+        encoding="utf-8",
+    )
+    res_honest = verify_lean_receipt_json(honest_ax_rec, repo_root=tmp_path)
+    assert res_honest.is_ok
+    assert "Fake.usesPropext" in res_honest.value.theorems_verified
+
+    # 4. authority_effect: Execute on a source-bound receipt -> Refused
+    repo_root = Path(__file__).resolve().parents[4]
+    real_receipt_data = json.loads(
+        (repo_root / "docs" / "primitive_difference_verification.json").read_text(encoding="utf-8")
+    )
+    real_receipt_data["authority_effect"] = "Execute"
+    exec_rec = tmp_path / "exec_source_bound.json"
+    exec_rec.write_text(json.dumps(real_receipt_data), encoding="utf-8")
+    res_exec = verify_lean_receipt_json(exec_rec, repo_root=repo_root)
+    assert not res_exec.is_ok
+    assert res_exec.code == RefusalCode.SCOPE_VIOLATION
+
+
+def test_witnessed_reasoning_horn_closure_trace_and_collision():
+    """Verify WitnessedReasoning (TFQ-0702) Horn closure, trace checker, and report collision."""
+    empty_theory = HornTheory(universe=(0, 1, 2), facts=frozenset(), rules=())
+    res_empty = verify_horn_closure_soundness_and_completeness(empty_theory)
+    assert res_empty.is_ok and res_empty.value == frozenset()
+
+    theory = HornTheory(
+        universe=(0, 1, 2, 3),
+        facts=frozenset({0}),
+        rules=(
+            HornRule(premises=(0,), conclusion=1),
+            HornRule(premises=(0, 1), conclusion=2),
+        ),
+    )
+    res_horn = verify_horn_closure_soundness_and_completeness(theory)
+    assert res_horn.is_ok
+    assert res_horn.value == frozenset({0, 1, 2})
+    assert verify_checked_trace(theory, (0, 1, 2)) is True
+    assert verify_checked_trace(theory, (1, 0, 2)) is False
+    assert verify_checked_trace(theory, (0, 3)) is False
+
+    # Report collision obstruction
+    decodable_collision, pair = verify_report_collision_obstruction(
+        worlds=(0, 1, 2),
+        report_map=lambda w: w % 2,
+        question_map=lambda w: w,
+    )
+    assert decodable_collision is False
+    assert pair == (0, 2)
+
+    # Constant question needs no injective report
+    decodable_const, pair_const = verify_report_collision_obstruction(
+        worlds=(0, 1, 2),
+        report_map=lambda w: 0,
+        question_map=lambda w: 42,
+    )
+    assert decodable_const is True
+    assert pair_const is None
+
+
+def test_executable_reasoning_proof_and_countermodel_exclusivity():
+    """Verify ExecutableReasoning (TFQ-0691) step checking, replay, and verdict exclusivity."""
+    ft = build_graph_theory(("v0", "v1", "v2", "v3"), ((0, 1), (1, 2)), 0)
+    assert ft.is_valid()
+
+    proof_cert = ProofCertificate(
+        theory=ft,
+        goal=2,
+        steps=(
+            IndexStep(conclusion=0, rule=None, premises=()),
+            IndexStep(conclusion=1, rule=0, premises=(0,)),
+            IndexStep(conclusion=2, rule=1, premises=(1,)),
+        ),
+    )
+    assert check_proof_certificate(ft, 2, proof_cert) is True
+    # Countermodel for reachable goal 2 must be rejected
+    bad_model = ModelCertificate(theory=ft, goal=2, values=(True, True, False, False))
+    assert check_countermodel_certificate(ft, 2, bad_model) is False
+
+    # Valid countermodel for unreachable goal 3
+    good_model = ModelCertificate(theory=ft, goal=3, values=(True, True, True, False))
+    assert check_countermodel_certificate(ft, 3, good_model) is True
+    bad_proof = ProofCertificate(
+        theory=ft,
+        goal=3,
+        steps=(
+            IndexStep(conclusion=0, rule=None, premises=()),
+            IndexStep(conclusion=3, rule=0, premises=(0,)),
+        ),
+    )
+    assert check_proof_certificate(ft, 3, bad_proof) is False
+
+
+def test_genesis_incidence_rejection_reuse_relation_and_transfer_laws():
+    """Verify GenesisIncidence (TFQ-0692), RejectionReuse (TFQ-0696),
+    RelationLaws (TFQ-0697), and TransferLaws (TFQ-0701).
+    """
+    res_inc = verify_triangle_incidence_and_betti()
+    assert res_inc.is_ok
+    assert res_inc.value["cycle_betti"] == (1, 1)
+    assert res_inc.value["filled_betti"] == (1, 0, 0)
+
+    res_reuse = verify_retraction_tower_and_pullback_reuse(d_target=2)
+    assert res_reuse.is_ok
+    assert res_reuse.value["c0_cardinality"] == 9
+    assert bare2_cost(1) == 56
+    assert guarded2_cost(1, 8) == 33
+
+    res_rel = verify_coordinate_retention_vs_overwrite()
+    assert res_rel.is_ok
+    assert res_rel.value["retained_decodable"] is True
+    assert res_rel.value["overwritten_decodable"] is False
+
+    z_rel = {(0, 1), (2, 3)}
+    step_rel = {(1, 10), (3, 30)}
+    upd = compose_relational_update(z_rel, step_rel, {10: 7, 30: 8}, observed_report=7)
+    assert upd == {(0, 10)}
+
+    # TransferLaws: unique answer vs shared-report abstention
+    res_unique = verify_observer_lift_fiber_compatibility(
+        states=(0, 1, 2, 3),
+        queries=(0, 1),
+        allowed_reports=lambda x, i: frozenset({(x + i) % 2}),
+        visible_map=lambda x: x // 2,
+        visible_target=0,
+        queried_set=frozenset({0}),
+        observed_partial_report={0: 0},
+        question_map=lambda x: x,
+    )
+    assert res_unique.is_ok
+    assert res_unique.value["compatible_states"] == (0,)
+    assert res_unique.value["verified_answer"] == 0
+    assert res_unique.value["abstain_required"] is False
+
+    res_abstain = verify_observer_lift_fiber_compatibility(
+        states=(0, 1),
+        queries=(0,),
+        allowed_reports=lambda x, i: frozenset({0, 1}),
+        visible_map=lambda x: 0,
+        visible_target=0,
+        queried_set=frozenset({0}),
+        observed_partial_report={0: 0},
+        question_map=lambda x: x,
+    )
+    assert res_abstain.is_ok
+    assert res_abstain.value["compatible_states"] == (0, 1)
+    assert res_abstain.value["verified_answer"] is None
+    assert res_abstain.value["abstain_required"] is True
+
+

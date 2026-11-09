@@ -1,9 +1,9 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/ClassicalCorner.lean",
-  "source_sha256": "3d898416cced8a62db626502c376602f4441ab2067f38cf70704b98c86d9056e",
+  "source_sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
   "direct_imports": {
-    "lean4/WitnessedDifference/AmplitudeBridge.lean": "9104b8d21c174fb2b824990c5247fb6173105f343819144aa7d113ddcefdef1b"
+    "lean4/WitnessedDifference/AmplitudeBridge.lean": "0925467fe417e0fc7280f357c09792d787e0179a61c23fbc534ce05842a9f31b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -83,7 +83,10 @@
     "hadamard_separates_fibre": [],
     "hadamard_not_unitary": [],
     "pythagorean_rotation_separates_fibre": [],
-    "half_mixer_separates_fibre": [],
+    "half_mixer_separates_fibre": [
+      "propext",
+      "Quot.sound"
+    ],
     "classical_corner_ends": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."

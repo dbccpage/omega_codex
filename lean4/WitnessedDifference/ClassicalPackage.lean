@@ -134,9 +134,14 @@ theorem stochastic_updates_are_mixtures_of_functions {T : Mat2Q} (hT : IsKernel 
      funWeight T true false + funWeight T true true = 1) :=
   ⟨funWeight_nonneg hT, sum_funWeight hT⟩
 
+def IsNonnegMat (M : Mat2Q) : Prop :=
+  0 ≤ M.a ∧ 0 ≤ M.b ∧ 0 ≤ M.c ∧ 0 ≤ M.d
+
 structure Instrument where
   stepFalse : Mat2Q
   stepTrue : Mat2Q
+  nonnegFalse : IsNonnegMat stepFalse
+  nonnegTrue : IsNonnegMat stepTrue
   total_kernel : IsKernel (addMat stepFalse stepTrue)
 
 def Instrument.step (I : Instrument) (o : Bool) : Mat2Q :=
@@ -150,14 +155,71 @@ def Instrument.law (I : Instrument) (l : List Bool) (p : Vec2Q) : Int :=
   let q := Instrument.run I l p
   q.x + q.y
 
+theorem Instrument_step_nonneg (I : Instrument) (o : Bool) :
+    IsNonnegMat (I.step o) := by
+  cases o
+  · exact I.nonnegFalse
+  · exact I.nonnegTrue
+
+theorem mulVec_nonneg {M : Mat2Q} (hM : IsNonnegMat M) {p : Vec2Q}
+    (hp : 0 ≤ p.x ∧ 0 ≤ p.y) :
+    0 ≤ (mulVec M p).x ∧ 0 ≤ (mulVec M p).y := by
+  rcases hM with ⟨ha, hb, hc, hd⟩
+  rcases hp with ⟨hx, hy⟩
+  dsimp [mulVec]
+  constructor
+  · have h1 := Int.mul_nonneg ha hx; have h2 := Int.mul_nonneg hb hy; omega
+  · have h1 := Int.mul_nonneg hc hx; have h2 := Int.mul_nonneg hd hy; omega
+
+theorem Instrument_run_nonneg (I : Instrument) (l : List Bool) (p : Vec2Q)
+    (hp : 0 ≤ p.x ∧ 0 ≤ p.y) :
+    0 ≤ (I.run l p).x ∧ 0 ≤ (I.run l p).y := by
+  induction l generalizing p with
+  | nil => exact hp
+  | cons o l ih =>
+    exact ih (mulVec (I.step o) p) (mulVec_nonneg (Instrument_step_nonneg I o) hp)
+
+theorem Instrument_law_nonneg (I : Instrument) (l : List Bool) (p : Vec2Q)
+    (hp : 0 ≤ p.x ∧ 0 ≤ p.y) :
+    0 ≤ I.law l p := by
+  rcases Instrument_run_nonneg I l p hp with ⟨hx, hy⟩
+  dsimp [Instrument.law]
+  omega
+
+theorem Instrument_sum_step (I : Instrument) (p : Vec2Q) :
+    I.law [false] p + I.law [true] p = p.x + p.y := by
+  rcases I.total_kernel with ⟨_, _, _, _, hcol1, hcol2⟩
+  dsimp [addMat] at hcol1 hcol2
+  dsimp [Instrument.law, Instrument.run, Instrument.step, mulVec]
+  calc (I.stepFalse.a * p.x + I.stepFalse.b * p.y + (I.stepFalse.c * p.x + I.stepFalse.d * p.y)) +
+       (I.stepTrue.a * p.x + I.stepTrue.b * p.y + (I.stepTrue.c * p.x + I.stepTrue.d * p.y))
+    _ = ((I.stepFalse.a + I.stepTrue.a) + (I.stepFalse.c + I.stepTrue.c)) * p.x +
+        ((I.stepFalse.b + I.stepTrue.b) + (I.stepFalse.d + I.stepTrue.d)) * p.y := by int_ring
+    _ = 1 * p.x + 1 * p.y := by rw [hcol1, hcol2]
+    _ = p.x + p.y := by omega
+
 theorem Instrument_run_append (I : Instrument) (l1 l2 : List Bool) (p : Vec2Q) :
     Instrument.run I (l1 ++ l2) p = Instrument.run I l2 (Instrument.run I l1 p) := by
   induction l1 generalizing p with
   | nil => rfl
   | cons o l1 ih => exact ih (mulVec (I.step o) p)
 
+theorem signed_cancellation_fixture_rejected :
+    IsKernel (addMat (scaleMat 2 idMat2Q) (scaleMat (-1) idMat2Q)) ∧
+    ¬ IsNonnegMat (scaleMat (-1) idMat2Q) := by
+  constructor
+  · dsimp [IsKernel, IsStochastic, addMat, scaleMat, idMat2Q]; decide
+  · dsimp [IsNonnegMat, scaleMat, idMat2Q]; decide
+
 theorem classical_package_and_sharpness :
-    IsKernel idMat2Q ∧ funMatrix false true = idMat2Q :=
-  ⟨isKernel_one, funMatrix_id⟩
+    IsKernel idMat2Q ∧
+    funMatrix false true = idMat2Q ∧
+    (∀ (I : Instrument) (l : List Bool) (p : Vec2Q),
+      0 ≤ p.x ∧ 0 ≤ p.y → 0 ≤ I.law l p) ∧
+    (∀ (I : Instrument) (p : Vec2Q),
+      I.law [false] p + I.law [true] p = p.x + p.y) ∧
+    ¬ IsNonnegMat (scaleMat (-1) idMat2Q) :=
+  ⟨isKernel_one, funMatrix_id, Instrument_law_nonneg, Instrument_sum_step,
+   signed_cancellation_fixture_rejected.2⟩
 
 end WitnessedDifference.ClassicalPackage

@@ -97,3 +97,15 @@ def test_rop_types() -> None:
     ref = Refused(code=RefusalCode.CERTIFICATE_MISMATCH, message="Tampered")
     assert ref.is_ok is False
     assert ref.code == RefusalCode.CERTIFICATE_MISMATCH
+
+
+def test_po_receipts_verify_lean_receipt_file() -> None:
+    from pathlib import Path
+    from po.receipts import verify_lean_receipt_file
+
+    repo_root = Path(__file__).resolve().parents[4]
+    rec_path = repo_root / "docs" / "po_dual_witness_zero_gap_verification.json"
+    res = verify_lean_receipt_file(rec_path, repo_root)
+    assert res.is_ok is True
+    assert res.value["verified"] is True
+

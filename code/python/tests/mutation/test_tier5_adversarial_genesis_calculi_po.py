@@ -779,6 +779,86 @@ class TestReceiptVerifiersAndAxiomAuditor:
         assert res_sorry.code == RefusalCode.CERTIFICATE_MISMATCH
         assert res_sorry.value.sorries_found == 1 if hasattr(res_sorry, "value") else True
 
+    def test_verify_lean_receipt_json_adversarial_proof_forgery(self, tmp_path: Path):
+        # 1. Custom axiom unsound : False
+        f_ax = tmp_path / "FakeAxiom.lean"
+        f_ax.write_text(
+            "namespace Fake axiom unsound : False theorem noProof : False := unsound end Fake\n",
+            encoding="utf-8",
+        )
+        r_ax = tmp_path / "rec_ax.json"
+        r_ax.write_text(
+            json.dumps({
+                "verified": True,
+                "source": "FakeAxiom.lean",
+                "source_sha256": hashlib.sha256(f_ax.read_bytes()).hexdigest(),
+                "theorems_checked": 1,
+                "allowed_axioms": ["propext"],
+                "dependencies": {"Fake.noProof": []},
+            }),
+            encoding="utf-8",
+        )
+        assert not verify_lean_receipt_json(r_ax, repo_root=tmp_path).is_ok
+
+        # 2. Uncompilable proof body
+        f_bad = tmp_path / "BadBody.lean"
+        f_bad.write_text(
+            "namespace Fake theorem bad : True := by nonExistentTactic end Fake\n",
+            encoding="utf-8",
+        )
+        r_bad = tmp_path / "rec_bad.json"
+        r_bad.write_text(
+            json.dumps({
+                "verified": True,
+                "source": "BadBody.lean",
+                "source_sha256": hashlib.sha256(f_bad.read_bytes()).hexdigest(),
+                "theorems_checked": 1,
+                "allowed_axioms": ["propext"],
+                "dependencies": {"Fake.bad": []},
+            }),
+            encoding="utf-8",
+        )
+        assert not verify_lean_receipt_json(r_bad, repo_root=tmp_path).is_ok
+
+        # 3. Forged axiom footprint (uses propext while receipt claims [])
+        f_forge = tmp_path / "ForgedAxiom.lean"
+        f_forge.write_text(
+            "namespace Fake\ntheorem usesPropext (P Q : Prop) (h : P ↔ Q) : P = Q := propext h\nend Fake\n",
+            encoding="utf-8",
+        )
+        r_forge = tmp_path / "rec_forge.json"
+        r_forge.write_text(
+            json.dumps({
+                "verified": True,
+                "source": "ForgedAxiom.lean",
+                "source_sha256": hashlib.sha256(f_forge.read_bytes()).hexdigest(),
+                "theorems_checked": 1,
+                "allowed_axioms": ["propext"],
+                "dependencies": {"Fake.usesPropext": []},
+            }),
+            encoding="utf-8",
+        )
+        assert not verify_lean_receipt_json(r_forge, repo_root=tmp_path).is_ok
+
+        # 4. Authority laundering on source-bound receipt ('authority_effect': 'Execute')
+        r_exec = tmp_path / "rec_exec.json"
+        r_exec.write_text(
+            json.dumps({
+                "authority_effect": "Execute",
+                "verified": True,
+                "source": "ForgedAxiom.lean",
+                "source_sha256": hashlib.sha256(f_forge.read_bytes()).hexdigest(),
+                "theorems_checked": 1,
+                "allowed_axioms": ["propext"],
+                "dependencies": {"Fake.usesPropext": ["propext"]},
+            }),
+            encoding="utf-8",
+        )
+        res_exec = verify_lean_receipt_json(r_exec, repo_root=tmp_path)
+        assert not res_exec.is_ok
+        assert res_exec.code == RefusalCode.SCOPE_VIOLATION
+
+
 
 # ==============================================================================
 # SECTION 3: PROJECTION OBSTRUCTION & GAUGE SELECTION ADVERSARIAL STRESS

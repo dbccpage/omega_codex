@@ -83,3 +83,21 @@ def test_carrier_cut_genesis_witness():
     w = carrier_cut_genesis_witness()
     assert w["inert_seed_requires_external_supply"] is True
     assert w["admissible_irreflexive_cut_cost_floor"] == 2
+
+
+def test_verify_genesis_record_seed_baseline():
+    """Verify scripts/verify_genesis_record.py seed hash-manifest baseline (DER-20)."""
+    from pathlib import Path
+    import sys
+
+    repo_root = Path(__file__).resolve().parents[4]
+    scripts_dir = str(repo_root / "scripts")
+    if scripts_dir not in sys.path:
+        sys.path.insert(0, scripts_dir)
+    import verify_genesis_record
+
+    summary = verify_genesis_record.verify(repo_root)
+    assert summary["verified"] is True
+    assert summary["answers"] == 25
+    assert summary["conversations"] == 9
+

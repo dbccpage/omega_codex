@@ -8,9 +8,6 @@ Constructive Lean 4.33.0 core formalization (zero Mathlib, zero Classical.choice
 
 namespace WitnessedDifference.InstrumentAdapter
 
-open WitnessedDifference.AmplitudeBridge
-open WitnessedDifference.AmplitudeBridge.GaussRat
-
 set_option linter.unusedSimpArgs false
 
 macro "int_ring" : tactic =>
@@ -19,6 +16,22 @@ macro "int_ring" : tactic =>
     Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
     Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
     Int.add_zero, Int.zero_add]; try omega))
+
+structure GaussRat where
+  re : Int
+  im : Int
+deriving DecidableEq, Repr
+
+namespace GaussRat
+@[ext] theorem ext {z w : GaussRat} (hre : z.re = w.re) (him : z.im = w.im) : z = w := by
+  cases z; cases w; congr
+def add (z w : GaussRat) : GaussRat := ⟨z.re + w.re, z.im + w.im⟩
+def mul (z w : GaussRat) : GaussRat := ⟨z.re * w.re - z.im * w.im, z.re * w.im + z.im * w.re⟩
+def conj (z : GaussRat) : GaussRat := ⟨z.re, -z.im⟩
+def normSq (z : GaussRat) : Int := z.re * z.re + z.im * z.im
+end GaussRat
+
+open GaussRat
 
 def ofRat (q : Int) : GaussRat := ⟨q, 0⟩
 
