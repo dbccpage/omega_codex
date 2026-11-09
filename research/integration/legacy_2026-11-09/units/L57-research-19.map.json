@@ -1,0 +1,699 @@
+{
+ "unit": "L57-research-19",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four genesis-continuation trees: second_inheritance replays inherited receipts and shows a stream without a stake is inert; second_index proves first-demand index uniqueness, wf preservation and conditional existence with countermodels; second_iso proves separability and demand transport across regime isomorphism under uniform stakes and exhibits non-uniform escapes at 8/11 events; second_engine defines an engine, censuses a 144-member declaration class (no initial member), and proves E3/E4 readings carried.",
+ "results": [
+  {
+   "id": "L57-research-19/inh-replay-and-inertia",
+   "statement": "Sealed challenges and closed baselines (L: 4 nodes/3 terminal; F: 20/16) replay byte-identically; up to 8 supplies inert; all-free growth to 5 data is a collapsed chain with no response.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_inheritance/run_inheritance.py; receipts/inheritance.json",
+   "admissions": [
+    "sealed kernel and runner pinned at 7dabce4e",
+    "bounds: 5 data, 8 supplies, 15 rounds"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:rung0_inheritance_replay_and_unbounded_supply_datum_inertia"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves unbounded supply inertia and all-free datum growth collapse on RungRegime; byte replay is custody only."
+  },
+  {
+   "id": "L57-research-19/inh-grammar-census",
+   "statement": "Sealed grammar has six event kinds, exactly one (supply) state-preserving; engine declares two policies; dual declares RequireSame/Retract/Switch; remaining inputs are stake and stream.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_inheritance/inheritance.py",
+   "admissions": [
+    "introspection of pinned sources"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungEvent, DeclaredRemainingInput"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "RungEvent (six kinds) and DeclaredRemainingInput {stake, stream} already in WdpBatch9."
+  },
+  {
+   "id": "L57-research-19/inh-custody-audit",
+   "statement": "standing_commitment and two_sided_commitment were absent at snapshot 7dabce4e (historical OPEN); later replayed byte-for-byte at dd2aba24 (custody_closed, mathematics not certified).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/second_inheritance/STATUS.md:INHERITANCE_PARTLY_ABSENT,LANDED_COMMITMENTS_REPLAY",
+   "admissions": [
+    "pinned blobs"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/sources/continuation.txt"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Provenance record only; atlas continuation summary already lists the tree."
+  },
+  {
+   "id": "L57-research-19/idx-first-demand-unique",
+   "statement": "IsFirstDemand S base h k (prefix k reaches a regime with a demand, no earlier prefix does) is unique, with no decidability hypothesis.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_index/lean/SecondIndex/Index.lean:first_demand_unique",
+   "admissions": [
+    "stake as declared label function",
+    "prefix replay stateAt"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:first_demand_unique"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the same uniqueness for an abstract predicate P on prefix lengths."
+  },
+  {
+   "id": "L57-research-19/idx-inert-successor",
+   "statement": "A successor first count never consumes a demand-inert event last (first_demand_follows_a_changing_event; inert_run_carries_no_index).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_index/lean/SecondIndex/Index.lean:first_demand_follows_a_changing_event",
+   "admissions": [
+    "InertEvent = supply, admitForm, impose"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Abstract form already in Omega; source's concrete InertEvent characterization is the only extra."
+  },
+  {
+   "id": "L57-research-19/idx-countermodels",
+   "statement": "Histories [D,D] and [supply,D,D] reach one regime with first counts 2 and 3 under allApart; a demand ceases when admitInst 0 [0] separates the pair.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_index/lean/SecondIndex/Countermodel.lean:index_is_not_a_function_of_the_reached_regime,demand_can_cease",
+   "admissions": [
+    "allApart stake",
+    "empty base"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:index_is_not_a_function_of_the_reached_regime, demand_can_cease"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same two countermodels by decide in WdpBatch10."
+  },
+  {
+   "id": "L57-research-19/idx-wf-preservation",
+   "statement": "All six event kinds preserve Regime.wf, so every prefix of every history from a well-formed base is well-formed (wf_step_any, wf_replayE, wf_stateAt).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_index/lean/SecondIndex/Index.lean:wf_step_any,wf_replayE,wf_stateAt",
+   "admissions": [
+    "Regime.wf as declared (arity bounds, data bounds, sorted reqs)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's RungRegime has no well-formedness predicate or preservation lemma; needed before any transport or decision result."
+  },
+  {
+   "id": "L57-research-19/idx-no-index-below-two",
+   "statement": "Data count is monotone along replay (data_le_replay); a demand needs two data; so from the empty base no first count is below two, and the free stake has no first count.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_index/lean/SecondIndex/Index.lean:data_le_replay,demand_needs_two_data,no_index_below_two_from_the_empty_base,free_stake_has_no_index",
+   "admissions": [
+    "genesis = empty regime"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replayRung_elems_le (element count only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has element-count monotonicity but not data monotonicity or the index floor of two."
+  },
+  {
+   "id": "L57-research-19/idx-least-witness-existence",
+   "statement": "Constructive bounded search: a decidable predicate with a witness has a least witness; hence a first count exists when demand is decidable and some prefix carries one.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_index/lean/SecondIndex/Index.lean:least_witness_from,least_witness,first_demand_exists_when_a_demand_is_decidable",
+   "admissions": [
+    "DecidablePred for HasDemand supplied as hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:firstDemandIndexOpt (computation, no correctness theorem)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives the existence half Omega lacks; links firstDemandIndexOpt to IsFirstDemandIndex. No Classical.choice."
+  },
+  {
+   "id": "L57-research-19/idx-rectangle",
+   "statement": "3 bases x 7 stakes x <=4 events: 577/3928/14293 sequences; earliest count 2 (0 at readings) for 5 stakes; index set {2,3,4}; 21 colliding regimes; cessation only by AdmitInst/AdmitRuleAll.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_index/index.py; run_index.py; receipts/index.json",
+   "admissions": [
+    "bound 4 events",
+    "seven declared stakes",
+    "sealed Python kernel"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded census of first counts absent from Omega; small enumerator over RungRegime replay."
+  },
+  {
+   "id": "L57-research-19/idx-open-decision",
+   "statement": "X-1 OPEN: a decision procedure for HasDemand at a regime (finite well-formed context enumeration with completeness proof) is not built; existence stays conditional.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_index/STATUS.md:X-1",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Named obligation that discharges the decidability hypothesis; belongs in DAG as OWED."
+  },
+  {
+   "id": "L57-research-19/iso-separable-transport",
+   "statement": "Separability and collapse transport in both directions across the sealed Iso r s (datum/form bijections preserving arity, insts, rules, sorted reqs) by carrying the witnessing context.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_iso/lean/SecondIso/Transport.lean:separable_transport;research/second_iso/lean/SecondIso/IsoKernel.lean:collapsed_transport,derivable_imap,wfCtx_cmap",
+   "admissions": [
+    "Iso structure with explicit inverses",
+    "DecidableEq on contexts"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:Iso4 (Regime4 without rules); lean4/WitnessedDifference/WdpBatch9.lean:profile_equality_renaming_invariant (bijection supplied as hypothesis)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has Iso4 on a 4-field regime and a hypothesis-supplied renaming; no Iso on RungRegime with separability transport."
+  },
+  {
+   "id": "L57-research-19/iso-demand-transport-uniform",
+   "statement": "A demand transports across any Iso preserving the stake's labels; under a Uniform stake HasDemand S r <-> HasDemand S s for every Iso r s.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_iso/lean/SecondIso/Transport.lean:demand_transport,hasDemand_iff_of_uniform",
+   "admissions": [
+    "Uniform: one label on all distinct pairs",
+    "LabelPreserved"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:uniform_stake_transports_demand_pair"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega version assumes pi preserves unarySeparatedBool rather than deriving it from an isomorphism; source result is strictly stronger."
+  },
+  {
+   "id": "L57-research-19/iso-matched-first-count",
+   "statement": "Under a Uniform stake, class-matched histories (prefixes related by Iso at every count) from any two bases have identical first counts.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_iso/lean/SecondIso/Trajectory.lean:first_demand_transport,first_demand_matched_of_uniform",
+   "admissions": [
+    "Matched/Related relation on Option Regime"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No trajectory-level transport of the index exists in Omega."
+  },
+  {
+   "id": "L57-research-19/iso-rename-supply",
+   "statement": "Renaming the token of every supply event by any g leaves replay, every prefix state and every first count unchanged.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_iso/lean/SecondIso/Trajectory.lean:replayE_renameSupply,first_demand_renameSupply",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:replay_supplies_no_op (all-supply lists only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small general lemma; Omega covers only pure supply sequences."
+  },
+  {
+   "id": "L57-research-19/iso-nonuniform-regime-escape",
+   "statement": "Under parity and chain (pr0,pr1: 3 data, one unary form, swap 0<->1) and residueThree (rr0,rr1: 4 data), Iso-related regimes differ: one carries a demand, one none.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_iso/lean/SecondIso/Countermodel.lean:demand_not_class_invariant",
+   "admissions": [
+    "three declared non-uniform stakes",
+    "Boolean checks proved sound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung4_uniform_transport_and_nonuniform_escape"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's escape uses an index-reader stake and exhibits no Iso object; source gives inhabited Iso plus sound checks."
+  },
+  {
+   "id": "L57-research-19/iso-trajectory-escape",
+   "statement": "Class-matched histories P1/P2 (8 events) have first counts none and 8 under parity and chain; Q1/Q2 (11 events) none and 11 under residueThree.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_iso/lean/SecondIso/Countermodel.lean:first_count_not_trajectory_invariant,matched_P,matched_Q",
+   "admissions": [
+    "sound Boolean checks, no converse"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows the <=4-event constancy (J-15) is a bound artefact; absent from Omega."
+  },
+  {
+   "id": "L57-research-19/iso-unary-check-sound",
+   "statement": "If all forms have arity one, contexts have one hole slot, so separability is witnessed by unary contexts (unary_ctx_slots, collapsed_of_unary); sepB/colB/demandCheck/noDemandCheck are sound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_iso/lean/SecondIso/Check.lean:unary_ctx_slots,collapsed_of_unary,sepB_sound,colB_sound,demandCheck_sound,noDemandCheck_sound",
+   "admissions": [
+    "arity-one forms",
+    "soundness only, no converse"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool, honoursLabelBool"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Justifies Omega's unary-separation proxy on unary regimes; currently the proxy is unconnected to context separability."
+  },
+  {
+   "id": "L57-research-19/iso-rectangle-census",
+   "statement": "2316 regimes, 402 classes; aut sizes 1..240; split classes parity 47, chain 61, residue_three 13, uniform 0; 3042 multi-member trajectory classes constant (<=4 events); renamings move nothing.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_iso/iso_index.py; run_iso_index.py; receipts/iso_index.json",
+   "admissions": [
+    "bound 4 events",
+    "sealed iso.py canonical key"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Independent finite cross-check of the Lean transport/escape results; Omega's rung-5 autCountS3 is only S3."
+  },
+  {
+   "id": "L57-research-19/iso-J12-miss",
+   "statement": "Prediction J-12 (largest automorphism group 24) MISSED: actual 240 at two regimes with five unseparated data and two forms of one arity.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/second_iso/STATUS.md:J-12",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honest scoring record; cite only."
+  },
+  {
+   "id": "L57-research-19/iso-open-Y",
+   "statement": "OPEN: Y-1 shortest class-matched witnesses (lengths 5-7, 5-10); Y-2 necessity of uniformity (needs X-1); Y-3 symmetry along history; Y-4 converse of unary checks.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_iso/STATUS.md:Y-1..Y-4",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (partial Y-3)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Y-3 partly covered by Omega rung 5; Y-2/Y-4 are small named obligations for the DAG."
+  },
+  {
+   "id": "L57-research-19/eng-engine-definition",
+   "statement": "Engine = (Demand, Resp, Cont, apply); Step/Run; with no continuation a quiet state has no step; a step at a demand is a response; every run history is named by the declaration.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/Engine.lean:Engine,fixpoint_of_halt,step_at_demand_is_response,run_named",
+   "admissions": [
+    "state, demand, event types supplied",
+    "replay rule supplied as apply"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:EngineDecl (data record only, no dynamics)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Operational specification of an engine missing in Omega, which only enumerates declarations; keeps spec separate from performed runs."
+  },
+  {
+   "id": "L57-research-19/eng-class-census",
+   "statement": "144 declarations (rule x mu2 x strict x growth x switch), 108 seed-literal; count>=6 with 16 at six; literal count>=7 with 32 at seven (16 when growth counts two); no member of count one.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/Census.lean:class_size,literal_size,count_ge_six,count_six_members,literal_count_ge_seven,literal_count_seven_members,literal_count2_seven_members,no_one_declaration",
+   "admissions": [
+    "capability list as declared",
+    "Rule.obs as rung two counts it",
+    "decide +kernel"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial, engineCapCount1_bounds"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has 144/108 and bounds 6..10, but its ruleObsCount gives E8,E9 two observables (source: one), so the 16/32/16 tie counts are absent and would fail."
+  },
+  {
+   "id": "L57-research-19/eng-same-caps",
+   "statement": "Members alike but for E3 vs E4 (also E2 vs E7) declare identical capability lists, so inclusion of declarations cannot distinguish rules that behave differently at step one.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/Census.lean:same_caps_e3_e4",
+   "admissions": [
+    "capability count = observables read"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural limit of the comparison class; a one-line rfl theorem Omega lacks (G-6)."
+  },
+  {
+   "id": "L57-research-19/eng-no-initial",
+   "statement": "No declaration's capability list lies inside every member's (E1 and E2 share no observable); in any sublist holding both measures no member is initial.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/Census.lean:no_initial,no_initial_of_two_measures",
+   "admissions": [
+    "morphisms = inclusions of capability lists only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:engine_not_subset_opposite_measure"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega proves non-inclusion only into the measure-flipped partner under its own order; source statement is the actual initiality refusal."
+  },
+  {
+   "id": "L57-research-19/eng-orbit-carried",
+   "statement": "OneOrbit (some automorphism maps i to j), ReqMember, separability and collapse are carried forward and back by every Iso r s; orbit conjugates via isoTrans.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/Orbit.lean:isoTrans,separable_iso_iff,collapsed_iso_iff,oneOrbit_iso,reqMember_iso",
+   "admissions": [
+    "Iso inhabitants with explicit inverses"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no orbit predicate on RungRegime; required to state E3/E4/E6 readings."
+  },
+  {
+   "id": "L57-research-19/eng-stakes-carried",
+   "statement": "Readings E1, E3, E4, E8 are Carried (invariant under every Iso, both modes); E3.flip = E4; E1 never demands plainly, its flip demands every pair; E8 quiet without reqs.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/Stake.lean:e1_carried,e3_carried,e4_carried,e8_carried,e3_flip_eq_e4,e1_never_demands,e1_flip_demands,e8_quiet_without_reqs",
+   "admissions": [
+    "Reading = (apart, same) predicates",
+    "flip = label exchange"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:readsPairOrbit, checkedInvariantOnRectangle"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Discharges Omega's recorded OPEN transport replay for E3 and E4 (E6 stays OPEN); high value."
+  },
+  {
+   "id": "L57-research-19/eng-genesis-minima-differ",
+   "statement": "At genL = <2,[],[],[],[]>, E4 demands at (0,1) (swap automorphism, collapsed), E3 is quiet and E1.flip demands; so count-minimal E4 and E1 engines differ at step one.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/Genesis.lean:e4_demands_at_genL,e3_quiet_at_genL,e1_flip_demands_at_genL,minima_differ_at_genL",
+   "admissions": [
+    "genesis reading L without the requirement"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial (allApartStake at baseR2L proxy)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega cites minima_differ_at_genL but proves a stake proxy at a different regime (baseR2L has req (0,1))."
+  },
+  {
+   "id": "L57-research-19/eng-probe",
+   "statement": "Level-2 probe: 288 probes, 728 nodes, 608 edges; only E4 demands at plain roots; every demand answered at two items; 64 LIVE, 16 TWO-KINDED; minima classes 3,6[5],2,4,2,2; no member refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_engine/engine_probe.py; run_engine.py; receipts/engine.json",
+   "admissions": [
+    "bounds: 4 data, arity 2, 2 items, 2 levels",
+    "sealed responder and measures mu1/mu2"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:forcedOverLive64Engines (64 LIVE as constant)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega uses 64 LIVE as an unchecked constant; a port would ground it. Shallow probe, weak evidence beyond level one."
+  },
+  {
+   "id": "L57-research-19/eng-census-audit",
+   "statement": "FWDEF census: 67 theorems, 17 reconstructions, 0 CONTENT, 28 THIN, 22 DEFINITION; axioms within {propext, Quot.sound}; 48/50 class predictions hit.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/second_engine/lean/SecondEngine/../../FWDEF_CENSUS.json; receipts/lean_axioms.txt",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Calibrates value: engine package is definitional; import selectively."
+  },
+  {
+   "id": "L57-research-19/eng-open-G",
+   "statement": "OPEN: G-1 run members forward; G-2 streamless grammar carry; G-3 E2,E5,E6,E7,E9 in Lean; G-4 responder in Lean; G-5 simulation morphisms; G-6 finer count; G-8 controls; G-9 orbit cross-check.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_engine/STATUS.md:G-1..G-9",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/SecondRun"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "G-1 handled by second_run (atlas SecondRun); G-3/G-5/G-6 are priced obligations to record as OWED."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Regime isomorphism and uniform-stake index transport",
+   "goal": "Define an Iso on RungRegime, prove separability/collapse transport, demand transport, HasDemand iff under Uniform stakes, matched-history first-count equality and supply-renaming invariance.",
+   "result_ids": [
+    "L57-research-19/iso-separable-transport",
+    "L57-research-19/iso-demand-transport-uniform",
+    "L57-research-19/iso-matched-first-count",
+    "L57-research-19/iso-rename-supply"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GenesisIsoTransport.lean",
+    "docs/wdp_genesis_iso_transport_verification.json"
+   ],
+   "dag_attach": [
+    "DER-72"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.WdpBatch10"
+   ],
+   "est_decls": 28,
+   "value": "high",
+   "why": "Replaces Omega's hypothesis-supplied unary transport with a derived one; every later engine and orbit result needs this Iso."
+  },
+  {
+   "title": "Orbit readings carried: E3/E4 invariance",
+   "goal": "Add OneOrbit, ReqMember, isoTrans, Reading/flip, Carried; prove e1/e3/e4/e8_carried and genL facts, closing Omega's OPEN transport replay for E3 and E4.",
+   "result_ids": [
+    "L57-research-19/eng-orbit-carried",
+    "L57-research-19/eng-stakes-carried",
+    "L57-research-19/eng-genesis-minima-differ"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GenesisStakeOrbit.lean"
+   ],
+   "dag_attach": [
+    "DER-72",
+    "DER-74"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.GenesisIsoTransport (slice 1)"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Turns a recorded OPEN in WdpBatch9 into a proof and replaces the allApart/baseR2L proxy in WdpBatch12 with the source statement."
+  },
+  {
+   "title": "Engine operational spec and corrected capability census",
+   "goal": "Engine structure with Step/Run and halt/response/naming lemmas; capability-list Decl matching source Rule.obs; 144/108, 16/32/16 ties, same_caps_e3_e4, no_initial, no_initial_of_two_measures.",
+   "result_ids": [
+    "L57-research-19/eng-engine-definition",
+    "L57-research-19/eng-class-census",
+    "L57-research-19/eng-same-caps",
+    "L57-research-19/eng-no-initial"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/EngineCensus.lean"
+   ],
+   "dag_attach": [
+    "DER-74"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9"
+   ],
+   "est_decls": 20,
+   "value": "high",
+   "why": "Fixes the E8/E9 observable miscount in WdpBatch12, states the comparison class (inclusion of capability lists) and cost (count) explicitly."
+  },
+  {
+   "title": "Non-uniform stake escapes with exhibited isomorphisms",
+   "goal": "Port parity/chain/residueThree, pr/rr regime pairs with inhabited Iso, sound Boolean checks, and the 8- and 11-event class-matched trajectory countermodels.",
+   "result_ids": [
+    "L57-research-19/iso-nonuniform-regime-escape",
+    "L57-research-19/iso-trajectory-escape",
+    "L57-research-19/iso-unary-check-sound"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GenesisIsoEscape.lean"
+   ],
+   "dag_attach": [
+    "DER-72"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GenesisIsoTransport (slice 1)"
+   ],
+   "est_decls": 30,
+   "value": "medium",
+   "why": "Strengthens Omega rung-4 escape with real Iso objects and shows bounded constancy is an artefact; also grounds the unary-separation proxy."
+  },
+  {
+   "title": "Index well-formedness, floor and constructive existence",
+   "goal": "RungRegime.wf preserved by all six events; data monotone; no first count below two from genesis; least_witness and first-count existence under decidable demand; link to firstDemandIndexOpt.",
+   "result_ids": [
+    "L57-research-19/idx-wf-preservation",
+    "L57-research-19/idx-no-index-below-two",
+    "L57-research-19/idx-least-witness-existence"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FirstDemandExistence.lean"
+   ],
+   "dag_attach": [
+    "DER-72"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch10"
+   ],
+   "est_decls": 18,
+   "value": "medium",
+   "why": "Supplies the existence half and floor missing beside Omega's uniqueness theorem, with the decidability admission explicit."
+  },
+  {
+   "title": "DAG ledger: genesis continuation obligations and stale node text",
+   "goal": "Correct DER-72/DER-74 statements to their actual WdpBatch10/12 content; add OWED rows for X-1 (demand decision), Y-2 (uniformity necessity), Y-4, G-3, G-5, G-6.",
+   "result_ids": [
+    "L57-research-19/idx-open-decision",
+    "L57-research-19/iso-open-Y",
+    "L57-research-19/eng-open-G"
+   ],
+   "kind": "dag_nodes",
+   "target_paths": [
+    "dag/derivation_dag.json",
+    "dag/derivations/06_wdp/"
+   ],
+   "dag_attach": [
+    "DER-72",
+    "DER-74"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "DER-72/74 currently describe content these modules do not contain; open obligations from the source are unrecorded."
+  },
+  {
+   "title": "Bounded iso/index rectangle check",
+   "goal": "Python check replaying <=4-event histories over RungRegime: sequence counts 577/3928/14293, 402 classes, aut sizes up to 240, split-class counts 47/61/13, first-count constancy.",
+   "result_ids": [
+    "L57-research-19/idx-rectangle",
+    "L57-research-19/iso-rectangle-census"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_genesis_iso_rectangle.py"
+   ],
+   "dag_attach": [
+    "DER-72"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9 (RungRegime semantics)"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Independent finite cross-check of slices 1 and 4; needs a canonical-key procedure reimplemented, not copied."
+  },
+  {
+   "title": "Engine probe check grounding LIVE counts",
+   "goal": "Port a level-2 probe of the 144 declarations to ground the 64 LIVE / 16 TWO-KINDED constants used in WdpBatch9.",
+   "result_ids": [
+    "L57-research-19/eng-probe"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_engine_probe.py"
+   ],
+   "dag_attach": [
+    "DER-74"
+   ],
+   "depends_on_omega": [
+    "EngineCensus (slice 3)"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Omega uses these counts as unchecked constants; requires the sealed responder and measures, so larger than it looks."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Omega WdpBatch12.ruleObsCount counts two observables for E8 and E9; source Census.Rule.obs gives E8 [o6], E9 [o5], only E6 two. Count-six members are 16 in source, 12 under Omega's table.",
+  "Omega WdpBatch9.primaryObservable assigns E2 profileEmptiness and E7 classCount, but source Rule.obs gives both [o2] (basis of E2/E7 same-capability pairs, C-9); one misrecords rung two.",
+  "Omega WdpBatch12 docstring cites minima_differ_at_genL but proves allApartStake vs freeStake at baseR2L (which has req (0,1)); source is E4 (OneOrbit) vs E1 at genL with no reqs. Proxy only.",
+  "Omega engine_not_subset_opposite_measure is labelled no_initial but only refutes inclusion into the measure-flipped partner under Omega's own order; source no_initial is over capability lists.",
+  "Omega WdpBatch9 readsPairOrbit says E3,E4 transport replay is OPEN; stale: second_engine e3_carried/e4_carried prove invariance in the Lean mirror. E6 remains OPEN.",
+  "Omega uniform_stake_transports_demand_pair supplies preservation of unarySeparatedBool as a hypothesis, and reads .same as not-unary-separated, equal to collapse only for arity-one forms.",
+  "DAG DER-72 (WdpBatch10) says 'multi-step transport composition, quotient coherence' and DER-74 (WdpBatch12) says 'simplicial Bianchi, Gauss-Bonnet'; both misdescribe the actual content.",
+  "second_iso J-15 (first count constant on every trajectory class) holds only within 4 events; its own Lean countermodels at 8 and 11 events refute the unbounded reading.",
+  "second_engine minima include E1 engines that never demand in plain mode (e1_never_demands), so 'minimal engine exists' is partly witnessed by inert members; source records this but headline does not."
+ ]
+}

@@ -1,0 +1,649 @@
+{
+ "unit": "L57-research-10",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four 19L57G1 research trees: interpreter_verdict (interpreter boundary at quiescence-verdict level: one guard read at genesis, derived apartness VSep, collapse obstruction, alignment countermodel, guard-needed lemma, well-formed accWorld witness); iso_sound (bounded refined-vs-brute canonical-key hunt, 0 falsifiers, CL-ISO-SOUND open); iso_sound_lean (conditional orbit-choice lemmas, byte-identical in Omega atlas); internal_syntax_logic (De Bruijn substitution, linear-logic soundness/consistency, mostly definitional pricing and connective claims).",
+ "results": [
+  {
+   "id": "L57-research-10/quiescent-reads-guard",
+   "statement": "At genesis under require 0 0, quiescentB (interpStep c genesis (.require 0 0)) = c.guardRequire; obstructedB for (0,0) is its negation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:quiescent_reads_guard, obstructed_reads_guard",
+   "admissions": [
+    "sealed World/interpStep/quiescentB",
+    "6-bool ConstitutionDesc code family"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:interpStep, quiescentB, obstructedB (definitions only; theorem absent)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the exact World/interpStep/genesis; this one-guard verdict reading is not stated there and is the base of V2-V11."
+  },
+  {
+   "id": "L57-research-10/interp-not-step",
+   "statement": "For every s : World -> Event -> World some code c makes interpStep c and s disagree on quiescence at (genesis, require 0 0); every coded member d is separated from flipGuard d.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:interp_not_step, coded_member_separated, coded_member_separated_obstructed",
+   "admissions": [
+    "quantifier over step functions is a metatheory schema",
+    "separation is a typing fact made concrete by one guard (README says so)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists (diagonal form, not verdict form)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Verdict-level, one-guard witness strengthens DER-17 diagonal non-exhaustion; small decide-based proof on Omega World."
+  },
+  {
+   "id": "L57-research-10/verdict-entails-supp",
+   "statement": "A quiescence difference between two worlds implies a support difference (supp w != supp w'), so V2 yields support-level separation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:supp_ne_of_quiescent_ne, verdict_entails_supp",
+   "admissions": [
+    "NoOutside.support_quiescent"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:support_determines (contrapositive source)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short corollary of Omega support_determines; ties DER-16 support to DER-17 interpreter separation."
+  },
+  {
+   "id": "L57-research-10/lawful-unique-rstep",
+   "statement": "On RWorld = ConstitutionDesc x World, any g with Interprets g and Quotes g equals rstep pointwise (lawful_unique_at); rstep satisfies both; kernel code runs to the sealed step.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:lawful_unique_at, lawful_unique, rstep_interprets, rstep_quotes, rstep_self_description",
+   "admissions": [
+    "laws Interprets/Quotes are admitted definitions (V3a CONDITIONAL)",
+    "lawful_unique uses funext"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:interp_describe (self-description only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fixes the meaning of the uncoded none by two stated laws instead of a free choice; must carry V3a admission explicitly."
+  },
+  {
+   "id": "L57-research-10/rstep-not-lift",
+   "statement": "liftStep s quotes and never interprets; rstep is the lift of no step function, witnessed by a quiescence verdict at genesis.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:liftStep_quotes, liftStep_not_interprets, rstep_ne_lift, rstep_not_lift",
+   "admissions": [
+    "admitted Interprets/Quotes laws"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "New: reflective step is not a lifted plain step; same module as lawful-unique-rstep."
+  },
+  {
+   "id": "L57-research-10/vsep-apartness",
+   "statement": "VSep x y := meanings of x,y disagree on quiescence at some RWorld/event; VSep is irreflexive, symmetric, cotransitive; VSep (some d) none for every d.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:vsep_irrefl, vsep_symm, vsep_cotrans, vsep_uncoded, vsep_kernel",
+   "admissions": [
+    "carrier Option ConstitutionDesc (65 occurrences)",
+    "Bool decide for cotransitivity"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:Irrefl (definition only; no Cotrans/apartness in Omega lean4)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A derived, not declared, apartness on the boundary carrier; Omega has only Irrefl and evalOpt."
+  },
+  {
+   "id": "L57-research-10/boundary-candidates",
+   "statement": "verdictBoundary (carrier Option ConstitutionDesc, relation VSep) meets PrimitiveCore candidates A, Bs, Bc, D by proof; F only with stores declared VSep; declared relation <= VSep.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:boundary_A, boundary_Bs, boundary_Bc, boundary_D, boundary_F, declared_le_derived",
+   "admissions": [
+    "PrimitiveCore candidate vocabulary (sealed, not in Omega lean4)",
+    "F: stores declared, not derived (V4f CONDITIONAL)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCore.lean (recovered copy, not an Omega module)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Depends on PrimitiveCore candidate taxonomy absent from Omega Lean; record in DER-17 write-up rather than port the taxonomy."
+  },
+  {
+   "id": "L57-research-10/collapse-obstructed",
+   "statement": "Identifying none with any coded member is a fidelity obstruction relative to Irrefl; any reading keeping coded meanings that sends none to a coded member or any lift changes a quiescence verdict.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:collapse_obstructed, identification_changes_quiescence, identification_with_step_changes_quiescence",
+   "admissions": [
+    "PrimDiff.FidelityObstruction / obstruction_under_irrefl (sealed)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne (generic Irrefl lemma only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural obstruction (collapse) stated as a changed accessible verdict; pairs with vsep-apartness."
+  },
+  {
+   "id": "L57-research-10/coded-pair-not-vsep",
+   "statement": "For every d, not VSep (some d) (some (flipDedup d)): VSep is strictly coarser than != on codes (dedupAdmit flip is never verdict-visible).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:quiescent_admitTok, coded_pair_not_vsep",
+   "admissions": [
+    "quiescence is the only verdict read"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:guard_independence_six_countermodels (probe-level, not quiescence-level)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows separation is behavioural not nominal; contrasts with Omega probe uniqueness (DER-16) where dedup is probe-visible."
+  },
+  {
+   "id": "L57-research-10/aligned-no-verdict",
+   "statement": "At an RWorld carrying d, meaning (some d) and meaning none coincide by rfl under every outcome function and every event sequence; VSep (some d) none iff some other code c != d disagrees with d.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:aligned_coded_equals_uncoded, aligned_no_verdict, aligned_trajectory, vsep_uncoded_iff",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Refutes 'irreducible difference survives when the code interpreted is the code run'; key scope limit for any interpreter-boundary claim."
+  },
+  {
+   "id": "L57-research-10/separation-needs-guard",
+   "statement": "If guardsPass w e then interpStep c w e = step w e for every c; so two codes, or none and a coded member, differ on quiescence only where a guard decides; reqOkB true makes guardRequire irrelevant.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:codes_agree_of_guardsPass, require_guard_irrelevant, codes_separated_needs_guard, vsep_uncoded_needs_guard",
+   "admissions": [
+    "guardsPass collects the sealed step's guard tests"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:interp_describe (kernel case only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Every separation certificate names a deciding guard; clean structural lemma over Omega interpStep."
+  },
+  {
+   "id": "L57-research-10/genesis-witness-not-wf",
+   "statement": "reqOkB genesis 0 0 = false; kernel outcome is WF; the guardRequire-off outcome violates Represented.WF; every other guard preserves WF at every event (wf_interpStep).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:genesis_witness_rejected, genesis_witness_kernel_wf, genesis_witness_unguarded_not_wf, wf_of_reqs_data, wf_interpStep",
+   "admissions": [
+    "Represented.WF invariant (not in Omega InternalMetatheory)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exposes that the V1 witness leaves well-formedness; needs a WF predicate added to Omega World."
+  },
+  {
+   "id": "L57-research-10/accwf-separation",
+   "statement": "accWorld (data [0,1], view [0], req (0,1), budget 1) is WF and kernel-reachable in 5 steps; on mark [0] 1 quiescence = c.guardAccept, both outcomes WF; interp separated from every step fn.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:accWorld_reached, accWorld_wf, accWorld_kernel_rejects, quiescent_reads_accept, accWorld_outputs_wf, interp_not_step_wf, vsep_uncoded_wf",
+   "admissions": [
+    "Represented.WF",
+    "concrete 5-event history"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Strongest form: separation at a kernel-reachable WF world with WF outcomes; decide-checkable on Omega World."
+  },
+  {
+   "id": "L57-research-10/nextfamily-two-world",
+   "statement": "At genesis nextFamily under close is empty for every code; at twoWorld (two admissions) it reads the guard and the interpreter is separated from every step function on that verdict.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:nextFamily_blind_at_genesis, twoWorld_reached, family_reads_guard, interp_not_step_family",
+   "admissions": [
+    "sealed nextFamily/close policy (not in Omega)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on sealed closure-family machinery Omega lacks; genesis-character witness, superseded by accWorld."
+  },
+  {
+   "id": "L57-research-10/vsep-locatedness-open",
+   "statement": "Locatedness of VSep on Option ConstitutionDesc (candidate Bl) is neither proved nor refuted; VSep is not != (V6).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/interpreter_verdict/CLAIMS.md:Bl",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as an open cell alongside DER-17; carrier is finite (65) so decidability looks reachable."
+  },
+  {
+   "id": "L57-research-10/iso-hunt-bounded",
+   "statement": "Over well-formed dummy-token regimes n_data<=3, n_forms<=2, arity<=2, |insts|<=3 (56020 regimes) refined canonical-key and brute-force-key partitions agree: 5698 classes each, 0 falsifiers.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/iso_sound/hunt.py:hunt; evidence/hunt.json",
+   "admissions": [
+    "declared bound",
+    "tokens forgotten by iso",
+    "perm_budget 100000"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/code/derivation/iso.py:canonical, canonical_bruteforce (code present; no exhaustive hunt)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded evidence for atlas iso.py canonicalizer; port as stdlib check over Omega's atlas copy."
+  },
+  {
+   "id": "L57-research-10/iso-hunt-deep",
+   "statement": "Enlarged bound n_data<=3, n_forms<=1, arity<=3, |insts|<=4: 338650 regimes, 57266 classes on both sides, 0 falsifiers; plus 10000-sample sweep at n_forms<=2 (4218 classes) agreeing.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/iso_sound/hunt_cl_iso.py; evidence/hunt_deep.json",
+   "admissions": [
+    "declared bound",
+    "seeded sampling (seed 42) is not exhaustive"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same port, optional deep mode; sample sweep must be labelled non-exhaustive."
+  },
+  {
+   "id": "L57-research-10/iso-corpus-agreement",
+   "statement": "The seven mixed regimes from sealed iso tests lie inside the bound and agree pairwise (28 checks) on refined vs brute equality.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/iso_sound/corpus.py:corpus_agreement",
+   "admissions": [
+    "sealed test fixtures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap regression subset of the hunt port."
+  },
+  {
+   "id": "L57-research-10/iso-kernel-facts",
+   "statement": "genesis is the unique regime with data 0 and empty forms/insts/rules/reqs; regimes with equal fields are equal (identity serialization, not refined key).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/iso_sound/lean/IsoSound.lean:genesis_unique, equal_of_fields, genesis_wf",
+   "admissions": [
+    "sealed Derivation.Regime"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Structure eta facts; no content for Omega."
+  },
+  {
+   "id": "L57-research-10/cl-iso-sound-open",
+   "statement": "General refined-key <=> isomorphism for iso.py remains OPEN; Lean records it only as GeneralBridgeOpen := True.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/iso_sound/lean/IsoSound.lean:general_bridge_recorded_open",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (iso_sound row: does not settle general soundness)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega atlas coverage already records this status."
+  },
+  {
+   "id": "L57-research-10/orbit-choice-classification",
+   "statement": "For a lawful S(n) action, InOrbitChoice C gives C r1 = C r2 -> Iso r1 r2 (cl_iso_sound); adding OrbitInvariant gives iff (canonical_classification, minimizer_isomorphism_sound).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/iso_sound_lean/lean/CanonicalMinimizer.lean:cl_iso_sound, cl_iso_complete, canonical_classification, key_soundness, key_classification, minimizer_isomorphism_sound",
+   "admissions": [
+    "hypotheses InOrbitChoice/OrbitInvariant supplied, not shown for iso.py"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/CanonicalMinimizer.lean:cl_iso_sound, canonical_classification, minimizer_isomorphism_sound (byte-identical)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Byte-identical copy already in Omega atlas genesis lean4."
+  },
+  {
+   "id": "L57-research-10/equivariant-search-image",
+   "statement": "An EquivariantSearch S (S (p.r) q <-> S r (q*p)) has the same image set on r and p.r.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/iso_sound_lean/lean/CanonicalMinimizer.lean:equivariant_search_same_image",
+   "admissions": [
+    "abstract search space"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/CanonicalMinimizer.lean:equivariant_search_same_image"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same file already in atlas."
+  },
+  {
+   "id": "L57-research-10/perm-group-and-action",
+   "statement": "Perm n with ext, id/comp/inv group laws; lawful action laws act_inj, act_eq_iff; Iso refl/symm/trans; iso_iff_same_orbit on toy Regime n.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/iso_sound_lean/lean/Permutation.lean, RegimeAction.lean",
+   "admissions": [
+    "Fin n carrier",
+    "toy Regime n"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Permutation.lean, RegimeAction.lean (byte-identical)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Byte-identical in atlas."
+  },
+  {
+   "id": "L57-research-10/witness-inversion-py",
+   "statement": "Given canonical_witness permutations (pi1,phi1),(pi2,phi2) with equal keys, pi = pi2^-1 o pi1, phi = phi2^-1 o phi1 carries r1 onto r2 (verified by rename).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/iso_sound_lean/python/witness_inversion.py:extract_isomorphism_witness",
+   "admissions": [
+    "iso.py canonical_witness"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/code/derivation/iso.py:find_iso (same inversion)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "iso.py find_iso already composes the inverted canonicalizing permutations."
+  },
+  {
+   "id": "L57-research-10/debruijn-subst-laws",
+   "statement": "De Bruijn Term (var/lam/app/const): rename_id, rename_comp, rename_eq_subst, rename_subst, subst_rename, subst_comp, subst_var; renaming preserves size.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Syntax.lean:rename_comp, subst_comp, rename_subst, subst_rename",
+   "admissions": [
+    "Nat-indexed variables",
+    "funext-free pointwise congruence"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard PL metatheory, no tie to Omega objects; cite for IMG-10 self-hosting if that node is pursued."
+  },
+  {
+   "id": "L57-research-10/linear-resource-soundness",
+   "statement": "Every Deriv Gamma C (intuitionistic MALL-style rules plus cut, no bang rules) is sound for the additive Nat resource semantics: evalContext v Gamma r -> evalFormula v C r.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Logic.lean:soundness, evalContext_append",
+   "admissions": [
+    "resource monoid (Nat,+,0)",
+    "bang evaluated as A",
+    "list contexts, no exchange rule"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Genuine but generic phase-style soundness; Omega has no linear logic layer to attach it to."
+  },
+  {
+   "id": "L57-research-10/linear-consistency",
+   "statement": "not Deriv [] bot, obtained from soundness with the valuation v := fun _ _ => True.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Logic.lean:not_derivable_bot",
+   "admissions": [
+    "semantic, via soundness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct and one-line from soundness; cite only."
+  },
+  {
+   "id": "L57-research-10/cut-reduce-not-elimination",
+   "statement": "cut_reduce_tensor and cut_reduce_lolli only re-derive the conclusion by two applications of the cut rule; no cut-elimination or cut-admissibility for CutFreeDeriv is proved.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Logic.lean:cut_reduce_tensor, cut_reduce_lolli, cutFree_to_deriv",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Named as principal cut reductions but are compositions of cut; nothing to integrate."
+  },
+  {
+   "id": "L57-research-10/priced-structural-rules",
+   "statement": "PricedDeriv adds exchange/weakening/contraction with costs from a CostModel; proven facts are only c <= c + k*cost and zero-cost identity.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Pricing.lean:PricedDeriv, exchange_cost_bound, k_contractions_cost",
+   "admissions": [
+    "CostModel chosen (1,1,2)",
+    "no task or comparison class for any minimum"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Cost lemmas are arithmetic tautologies; no theorem about PricedDeriv itself."
+  },
+  {
+   "id": "L57-research-10/address-provenance",
+   "statement": "origin (child p b) = origin p; distinct branches give distinct children; duplicateBang yields two distinct addresses with the parent's origin.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Pricing.lean:separation_preservation, child_distinct_branches, duplicateBang_provenance",
+   "admissions": [
+    "address tree supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Constructor injectivity facts; 'copy-safe bang' is only tagging, bang has no Deriv rules."
+  },
+  {
+   "id": "L57-research-10/connective-universal-props",
+   "statement": "Product/coproduct/internal-hom universal properties for Mor up to MorEquiv.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Connectives.lean:product_universal_unique, coproduct_universal_unique, hom_universal_unique",
+   "admissions": [
+    "beta/eta equations are MorEquiv constructors (postulated)",
+    "no model showing MorEquiv non-trivial"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Universal properties are imposed as generators of MorEquiv, then read back; nothing derived."
+  },
+  {
+   "id": "L57-research-10/refusal-preserves-state",
+   "statement": "A StepOutcome.refusal is neither step nor halted; the match returning s on refusal returns s; refusal_distinct_from_logical_falsity = (exists reason, True) and not Deriv [] bot.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Connectives.lean:refusal_preserves_state, refusal_not_step, refusal_distinct_from_logical_falsity",
+   "admissions": [
+    "state-preservation is built into the match"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:nonreify_data_preserved_on_dup, silent_eq_metaMarker (DER-09)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-09 already proves refusal leaves data state unchanged with real step semantics; this version is tautological."
+  },
+  {
+   "id": "L57-research-10/endogenous-subst-guarantee",
+   "statement": "endogenous_substitution_guarantee: for all t s, exists res, substSingle s t = res.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/internal_syntax_logic/lean/Syntax.lean:endogenous_substitution_guarantee",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial existential witnessed by the term itself; does not express absence of a freshness oracle."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "InterpreterVerdict: verdict-level interpreter boundary on Omega World",
+   "goal": "Reconstruct V1,V2,V2s,V3,V3l,V4,V5,V6,V8,V9 over InternalMetatheory World/interpStep: one-guard verdict, derived apartness VSep, collapse obstruction, alignment countermodel, guard-needed lemma.",
+   "result_ids": [
+    "L57-research-10/quiescent-reads-guard",
+    "L57-research-10/interp-not-step",
+    "L57-research-10/verdict-entails-supp",
+    "L57-research-10/lawful-unique-rstep",
+    "L57-research-10/rstep-not-lift",
+    "L57-research-10/vsep-apartness",
+    "L57-research-10/collapse-obstructed",
+    "L57-research-10/coded-pair-not-vsep",
+    "L57-research-10/aligned-no-verdict",
+    "L57-research-10/separation-needs-guard"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/InterpreterVerdict.lean",
+    "docs/interpreter_verdict_verification.json",
+    "dag: new DER node extending DER-17 (+ admission entry for Interprets/Quotes laws)"
+   ],
+   "dag_attach": [
+    "DER-17",
+    "DER-16"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory",
+    "PrimitiveDifference"
+   ],
+   "est_decls": 35,
+   "value": "high",
+   "why": "Omega has the exact World/interpStep/genesis; turns DER-17's diagonal into a derived, verdict-level apartness with explicit scope (alignment refutation, guard-needed)."
+  },
+  {
+   "title": "Well-formed reachable separation witness (accWorld)",
+   "goal": "Add a WF predicate for InternalMetatheory World, prove wf_interpStep for non-require guards, the genesis witness leaves WF, and accWorld separation with WF outcomes.",
+   "result_ids": [
+    "L57-research-10/genesis-witness-not-wf",
+    "L57-research-10/accwf-separation"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/InterpreterVerdict.lean (section) or lean4/InterpreterVerdictWF.lean"
+   ],
+   "dag_attach": [
+    "DER-17"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 15,
+   "value": "medium",
+   "why": "Shows the separation survives well-formedness at a kernel-reachable world; needs a WF invariant Omega does not yet state."
+  },
+  {
+   "title": "Bounded CL-ISO-SOUND hunt check for atlas iso.py",
+   "goal": "Port the declared-space enumeration and refined-vs-brute partition comparison (56020 regimes, 5698 classes, 0 falsifiers; corpus 28 pairs) as a stdlib check over atlas genesis iso.py.",
+   "result_ids": [
+    "L57-research-10/iso-hunt-bounded",
+    "L57-research-10/iso-hunt-deep",
+    "L57-research-10/iso-corpus-agreement"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/genesis/checks/iso_sound_hunt.py",
+    "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (iso_sound row)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "atlas/finite_obstruction_calculus/genesis/code/derivation/iso.py"
+   ],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Only executable evidence for the canonicalizer in Omega; bounded, labelled not-a-proof; deep mode optional."
+  },
+  {
+   "title": "Interpreter-boundary and iso open cells ledger",
+   "goal": "Record VSep locatedness (Bl) open, boundary candidates A/Bs/Bc/D proved and F conditional, and the iso_sound_lean carrier mismatch in the DER-17 derivation write-up.",
+   "result_ids": [
+    "L57-research-10/vsep-locatedness-open",
+    "L57-research-10/boundary-candidates",
+    "L57-research-10/cl-iso-sound-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/DER-17.md"
+   ],
+   "dag_attach": [
+    "DER-17"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps proved, conditional and open status of the boundary separate without porting the PrimitiveCore taxonomy."
+  }
+ ],
+ "errors_or_overclaims": [
+  "internal_syntax_logic: 'cut_reduce_tensor/lolli' are labelled principal cut reductions but only compose the cut rule twice; no cut elimination or admissibility is proved.",
+  "internal_syntax_logic receipt and README claim '330 verified Lean theorems'; source has about 75 theorem statements, the rest are compiler-generated declarations counted by the inventory.",
+  "internal_syntax_logic: categorical universal properties are postulated as MorEquiv constructors, and MorEquiv non-triviality is never shown; 'universal property' is read back, not derived.",
+  "internal_syntax_logic: 'copy-safe bang' has no Deriv/PricedDeriv rules and evalFormula (bang A) = evalFormula A; cost 'bounds' are c <= c + k*cost tautologies.",
+  "internal_syntax_logic: refusal_preserves_state holds by its own match; endogenous_substitution_guarantee is a trivial existential; neither supports the 'no freshness oracle' or ontological claims.",
+  "iso_sound_lean FINDINGS ledger labels cl_iso_sound 'General soundness CL-ISO-SOUND'; it is conditional on InOrbitChoice and not linked to iso.py (the prose verdict says so).",
+  "iso_sound_lean toy Regime n permutes data only (forms fixed) and keeps tokens inside Iso, whereas iso.py permutes forms too and forgets tokens: Iso there is not iso.py's isomorphism.",
+  "iso_sound: general_bridge_recorded_open has statement True; the name records openness but the theorem carries no content.",
+  "interpreter_verdict: interp_not_step's universal quantifier is a typing fact (a step function takes no code); README says so, so cite the one-guard witness, not the quantifier, as the content."
+ ]
+}

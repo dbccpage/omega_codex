@@ -1,0 +1,19 @@
+{"unit": "L57-textbook-00", "checked": 11,
+ "corrections": [
+  {"id": "L57-textbook-00/swap-offdiag-hyp-unused", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "DUPLICATE", "evidence": "Omega lean4/PrimitiveDifference.lean:no_swap_fixed_participant (no x with counterpart x = x) already gives the unconditional no-fixed-pair fact in one line; only a DER-03 wording note remains."},
+  {"id": "L57-textbook-00/swap-offdiag-hyp-unused", "field": "omega_counterpart", "old": "lean4/TorsorAndOperations.lean:no_swap_fixed_offdiag_pair", "new": "lean4/PrimitiveDifference.lean:no_swap_fixed_participant (stronger, pointwise); TorsorAndOperations.lean:no_swap_fixed_offdiag_pair binds hne unused", "evidence": "Both theorems confirmed in Omega; offdiag proof uses only counterpart_ne on p.1."},
+  {"id": "L57-textbook-00/protected-sub-retained", "field": "source", "old": "textbook/change_lab/lean_cases.py:protected_sub_retained_step,protected_sub_retained", "new": "textbook/change_lab/lean_cases.py (generated Lean text) compiled by textbook/checks/u54_passage_lab_lean.py", "evidence": "Theorem is emitted as a string by build_lean_checks(); the compile check lives in textbook/checks/u54_passage_lab_lean.py. No Omega counterpart (grep prot/wit invariants empty)."},
+  {"id": "L57-textbook-00/represented-unguarded-resources", "field": "statement", "old": "with budget 0 addView is a no-op even when augOk holds", "new": "with budget 0 and augLicensed false, addView is a no-op even when augOk holds", "evidence": "probes/C/represented_probe.lean obsW has budget := 0 and augLicensed := false; the probe does not isolate budget alone."}
+ ],
+ "slice_notes": [
+  {"title": "Import 19L57G1 textbook module audit into the TFQM proof-review ledger", "keep": true, "note": "Target md is free. Status json has 76 genesis/lean4/Derivation entries (all not_yet_proof_reviewed), not 96. 75/75 audited files byte-identical at 217130a HEAD vs Omega atlas."},
+  {"title": "Initial pointed witnessed relation has a two-point carrier", "keep": true, "note": "Paths free; no PtdRel/Initial in Omega core. Legacy d2_initial and initials_iso exist, so this is a near-corollary; must restate PtdRel/Hom admissions in core. TorsorAndOperations dep only if D2 reused."},
+  {"title": "Unconditional swap fixed-pair lemma for DER-03", "keep": false, "note": "Content already in Omega via PrimitiveDifference.no_swap_fixed_participant; no new decl needed. Fold the 'off-diagonality not load-bearing' wording fix for DER-03 into the scope-caution slice."},
+  {"title": "Claim-scope cautions on DAG nodes touched by the audit", "keep": true, "note": "DER-12 and TFQ-0539 do carry closure_failure_iff. Also cover education/3_minimal_symbol_systems/levels/level_00_ground.md (cites collapsed_of_no_insts) and the DER-03 swap note."},
+  {"title": "Passage protection-within-retention invariant", "keep": true, "note": "Paths free and no Omega counterpart. dag_attach DER-70 is wrong (it is admission counting/budget); needs a new node or a passage/retention node. Reduced carrier must be declared as reconstruction, not port."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map cites audit pin 33100245, which is absent from the local 19L57G1 clone; byte identity was verified at 217130a HEAD (75/75 sha256 match Omega atlas), not at 33100245.",
+  "closure-symmetry-existence-only reason quotes Omega DAG wording 'same obstruction data', which does not occur in dag/, lean4/ or docs/; the caution is still valid but the quoted wording is unsupported.",
+  "natural-section-iff-fixed-pair is a duplicate in shape only: legacy uses PresIso.mapPair on NonZeroPair of a DiffObs; Omega DER-15 uses an arbitrary endomorphism sigma and obs-admissible pairs (more general). Legacy source is an anonymous example."
+ ]}

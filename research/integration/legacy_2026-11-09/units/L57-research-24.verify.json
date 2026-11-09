@@ -1,0 +1,22 @@
+{"unit": "L57-research-24", "checked": 42,
+ "corrections": [
+  {"id": "L57-research-24/correspondence-faithful", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Omega FaithfulRepresentation.lean at c38a5ff is System/Sound/Coverage/Transport search completeness; no fiber identity or sharp pullback. Fold sharp_pullback_iff into sharp slice."},
+  {"id": "L57-research-24/correspondence-faithful", "field": "omega_counterpart", "old": "lean_decl lean4/WitnessedDifference/FaithfulRepresentation.lean (DER-41)", "new": "none", "evidence": "DER-41 DAG text (profile quotient injectivity) does not match the file's declarations; no Omega lemma transports sharpness along a correspondence."},
+  {"id": "L57-research-24/observer-cannot-read-resolution", "field": "omega_counterpart", "old": "lean_decl lean4/WitnessedDifference/ObserverDescent.lean (DER-43)", "new": "none", "evidence": "ObserverDescent.lean is constrained pointwise cover gluing (sheaf_iff_existence_and_separated); no cross-fiber collapse/underdetermination lemma."},
+  {"id": "L57-research-24/ub-cost-floor", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Omega cost1_insufficient_general is R2L4-only; source valid_response_len_ge_two_at_genesis/separation_cost_floor hold for every regime. Small Regime4 port, slice 3."},
+  {"id": "L57-research-24/unc-only-by-mention", "field": "omega_counterpart", "old": "MinimalSeparation.lean:collapsed4_fresh_datum_imp, collapsed4_fresh_form_iff (partial)", "new": "add WitnessedDifference/PrimitiveContextFloor.lean:one_instance_separates_iff_touches, unary_witness_only_separates_pairs_touching_its_datum (TFQ-0631, partial)", "evidence": "PrimitiveContextFloor proves one-instance rule-free separation iff the tuple touches the pair: the no-form special case of mention-necessity."}
+ ],
+ "slice_notes": [
+  {"title": "Support-lawful diagonal over InternalMetatheory World", "keep": true, "note": "Deps exist (World, step, supp, genesis, .note). No path collision. Cite the 217130a source and the prior copy at research/recovered_sources/external_sources/19L57G1/.../Diagonal.lean; reconstruct, do not copy."},
+  {"title": "Sharp view-list observers: capacity iff and sufficiency/consistency split", "keep": true, "note": "Omega sepB is identical to source. Fiber-count infra (dedupL/posOf) must be rebuilt, so ~30 decls. Add sharp_pullback_iff. Say representation capacity, not acquisition."},
+  {"title": "Regime4 uncollapse-by-mention and requirement-refused recollapse", "keep": true, "note": "Omega Regime4 has no wf predicate: state it as an explicit admission. Prefer a new file to editing MinimalSeparation. Link TFQ-0631. Add the general genesis cost-2 floor."},
+  {"title": "Question-family knowledge, information price and grounded reports", "keep": true, "note": "30 decls is too big for one small PR: split knowledge/information from grounding/guess. Reuse oq06_history_report_criterion_fin and classCount4. Drop institution/wisdom words."},
+  {"title": "Small-carrier observer and capacity census checks", "keep": true, "note": "scripts/ and tests/ targets do not collide. Mark results VERIFIED_FINITE at the stated bounds. The de Bruijn constructor is evidence at tested (k,d), not a proof of TT-07o."},
+  {"title": "Ledger: k-colour capacity exactness, acquisition cost, refused readings", "keep": true, "note": "research/reconciliations/ does not exist and there are no DER-26 or OWE-07 write-ups under dag/derivations/. Name concrete new files, e.g. under dag/derivations/06_wdp/."}
+ ],
+ "new_errors_or_overclaims": [
+  "Omega DAG DER-41 and DER-43 statements describe profile-quotient injectivity and Quotient.ind descent that FaithfulRepresentation.lean and ObserverDescent.lean at c38a5ff do not contain; the mapper trusted DAG text over the files.",
+  "ub-cost-floor reason ('general genesis form is a minor generalisation') contradicts its DUPLICATE verdict: Omega has only the R2L4 instance.",
+  "TT-07o general exactness follows from classical de Bruijn sequences, but no proof exists in the source or Omega; a ledger entry must record it as external/prose, not DERIVED.",
+  "x300-dpi counterpart KernelLe is a definition, not a theorem; the DPI is immediate from it, but no Omega lemma states post-composition monotonicity by name."
+ ]}

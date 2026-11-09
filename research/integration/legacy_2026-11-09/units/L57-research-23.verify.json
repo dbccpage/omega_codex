@@ -1,0 +1,22 @@
+{"unit": "L57-research-23",
+ "checked": 40,
+ "corrections": [
+  {"id": "L57-research-23/tw-quotient-collapse", "field": "statement", "old": "quotient points distinct iff representatives not TwinRel-related", "new": "In TwinQuotient c = Quot TwinRel, elementary twins map to equal points while their cylinders are disjoint; distinct quotient points have non-TwinRel representatives (one direction only).", "evidence": "QuotientTopology.lean:201 quotient_points_distinct_iff assumes toQuotient t1 != toQuotient t2 and concludes not TwinRel; converse is not proved. Name says iff, statement does not."},
+  {"id": "L57-research-23/tb-chain-nondensity", "field": "statement", "old": "Every realized deterministic tape is a Chain (x_{i+1}=nextOf x_i); [0,1,0,2] is not a Chain for any graph.", "new": "A Chain g nops l (every adjacent pair read from nextOf) is functional (chain_functional); [0,1,0,2] is not a Chain for any g, nops (twist_not_chain).", "evidence": "RationalBounds.lean has no theorem that runner tapes are Chains; chain_functional only shows Chain implies functional. Chain is over Inst/nextOf from the Observe substrate."},
+  {"id": "L57-research-23/sc-commitment-demands", "field": "statement", "old": "Commitment = Bool predicate on ordered data pairs", "new": "Commitment = holds : Nat -> Nat -> Bool with irrefl (holds i i = false); demands C w = filter of pairsOf w.data with C.holds and not satB w; grow w d prepends d to data only.", "evidence": "Commitment.lean:78 structure Commitment has a proof field irrefl; it is a supplied admission the port must carry."},
+  {"id": "L57-research-23/sf-floor-iterated", "field": "omega_counterpart", "old": "none", "new": "doc: docs/zero_equivalence.md:171 and docs/research_map.md:283 (cite SymmetryFloor.lean floor and iteration as comparison only)", "evidence": "Omega already cites the 19L57G1 file (rev 45bb098) for 'equivariance floor and iteration'; no Lean decl, so INTEGRATE_LEAN stands but counterpart is not 'none'."}
+ ],
+ "slice_notes": [
+  {"title": "StandingCommitment: demands read off InternalMetatheory.World under growth", "keep": true, "note": "Sound. No WitnessedDifference module imports a root lib; place as lean4/StandingCommitment.lean (new lean_lib) or add a lakefile root. TFQ-0451 is a derivation doc, not a DAG node id. Carry irrefl as admission."},
+  {"title": "Dyadic thread space and twin quotient", "keep": true, "note": "Paths free. Source is standalone (no import of DyadicPresentation needed). Do not port the 'iff' name; axioms propext/Quot.sound (funext) must be declared. Keep topology, Cantor, Hausdorff out."},
+  {"title": "Memory-depth functionality countermodels", "keep": true, "note": "twist_not_chain needs Inst/nextOf from target-B Observe, so depends_on [] is only true if Chain is restated on plain tapes. Drop 'non-density' wording; 'realized tapes are Chains' is unproved."},
+  {"title": "Symmetry floor converse and price checks", "keep": true, "note": "audit/checks/ does not exist; Omega check scripts live in scripts/check_*.py. Mixes a Lean edit and a script; fine as one small PR. 16.7M-map exhaustion (~2.5 min) should be an optional slow check."},
+  {"title": "Standing-commitment race and thinghood minimum check ports", "keep": true, "note": "Move targets to scripts/check_*.py. Receipt numbers confirmed (total 23 at 24 rounds, backlog 253/1081; 120,640 candidates, min cost 5, 4 raw minima, 2 iso classes). Must ship bounded countermodel with race."},
+  {"title": "Ledger rows: two-sided commitment, twin tariffs, open items", "keep": true, "note": "Target dir research/recovered_sources/external_sources/19L57G1/research exists; new file does not collide. Keep TS-14 as CONJECTURE and tariff sums as declared-tariff arithmetic."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map error 10 overstates: Omega TFQ-0451 already scopes its fixpoint to fixed n presentations and 'no fresh demand ... without external supply'; fixpoint_reopens (growth = external supply) is consistent with it, not a correction.",
+  "twin_pricing quotient_points_distinct_iff is named iff but proves only distinct-quotient -> not TwinRel (contrapositive of Quot.sound).",
+  "target_b RationalBounds header claims 'every deterministic execution tape is a chain' and 'topological non-density'; neither is proved (only chain_functional and twist_not_chain)."
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "unit": "L57-textbook-04",
+ "checked": 73,
+ "corrections": [
+  {
+   "id": "L57-textbook-04/genesis-underivable",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "REFERENCE",
+   "evidence": "Omega no_insts_no_separation4 is about separable4 on Regime4 (no rules field); no stated underivability theorem in lean4/. Archival copy: atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Ine"
+  },
+  {
+   "id": "L57-textbook-04/underivable-of-empty",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "REFERENCE",
+   "evidence": "collapsed4_of_no_insts states collapse, not underivability; Regime4 has no rules, so the two-condition form and its necessity are absent in Omega core."
+  },
+  {
+   "id": "L57-textbook-04/supply-no-op",
+   "field": "omega_counterpart",
+   "old": "lean4/AdmissionReplay.lean:supply_empty",
+   "new": "lean4/AdmissionReplay.lean:presentedStep (.supply _ => some state); supply_empty is only the emptyRegime instance",
+   "evidence": "supply_empty is stated only at emptyRegime; the general r,t form holds definitionally from presentedStep but is not stated. DUPLICATE stands via the definition."
+  },
+  {
+   "id": "L57-textbook-04/no-forced-successor",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "REFERENCE",
+   "evidence": "static_kernel_does_not_determine_terminal is about ResidualQuotient of a Kernel, not the admission grammar. Source is a prose admission; nearest is AdmissionReplay.presentedStep/withRequirement."
+  },
+  {
+   "id": "L57-textbook-04/readmission-designates",
+   "field": "omega_counterpart",
+   "old": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker",
+   "new": "lean4/InternalMetatheory.lean:step (.admitTok: if t in w.data then w); lean4/RetentionAndRefusal.lean:stepRefusal .silent",
+   "evidence": "silent_eq_metaMarker equates two refusal modes; the dedup-on-readmission rule itself is the admitTok clause of InternalMetatheory.step and stepRefusal silent."
+  },
+  {
+   "id": "L57-textbook-04/single-token-bound",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "Cited Omega theorem contrasts untaggedReflStep with dedupSingleStep; no replay bound res.tokens.length <= 1 under single-token histories exists in lean4/. Archival copy atlas/finite_obstruction_calcul"
+  },
+  {
+   "id": "L57-textbook-04/second-token-required",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "DER-45 is the empty-supply admission floor; TorsorAndOperations.second_token_required is a step/readout injectivity lemma. Neither says >=2 data forces an admitDatum tok != t0."
+  },
+  {
+   "id": "L57-textbook-04/fresh-datum-no-power",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "Omega has only collapsed4_fresh_datum_imp (after->before, trivial direction). The no-power direction (before->after, needs range hypothesis hwf) is absent."
+  },
+  {
+   "id": "L57-textbook-04/impose-guard",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "REFERENCE",
+   "evidence": "reqOkB guards i != j, bounds and novelty on World, not i<j and j<data; AdmissionReplay supplies requirements via withRequirement outside the alphabet. Different declared guard."
+  },
+  {
+   "id": "L57-textbook-04/cost1-insufficient",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "Omega cost1_insufficient_general is only R2L4 with one Item4; source is for every regime with forms=[] and insts=[], any i j, delta.length<=1 (incl. empty)."
+  },
+  {
+   "id": "L57-textbook-04/link-and-loop-separate",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "raw_item_cost_ties is rfl on declared itemCost; no BL/BD regime, separability or non-iso in lean4/. Archival copy atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean."
+  },
+  {
+   "id": "L57-textbook-04/mu1-not-unique",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "DER-07 states mu2-style uniqueness under arity weight phi; item-count non-uniqueness (U0 vs BL both valid at cost 2, non-iso) is not in lean4/."
+  },
+  {
+   "id": "L57-textbook-04/irrefl-law-not-entailed",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "bridge_facts_not_law is one fixed stepM state with r = True; source is general: every relation on any inhabited carrier extends to a non-irreflexive one."
+  },
+  {
+   "id": "L57-textbook-04/mention-lemma",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_LEAN",
+   "evidence": "collapsed4_fresh_form_iff is R2 (fresh form). R3 collapsed_append_unmentioning (append insts not mentioning d,d') has no Omega counterpart."
+  },
+  {
+   "id": "L57-textbook-04/refusal-frontier",
+   "field": "status",
+   "old": "python_checked",
+   "new": "lean_proved",
+   "evidence": "Source cores are Lean theorems in lean4/Derivation/RefusalFrontier.lean; only the 44-protocol minimum is bounded search."
+  },
+  {
+   "id": "L57-textbook-04/finite-local-not-clears",
+   "field": "source",
+   "old": "textbook/units/43_...:G1Class.g1_class_exclusion",
+   "new": "lean4/Derivation/LocalStrategy.lean:finite_local_not_clears; lean4/Derivation/G1Class.lean:g1_class_exclusion",
+   "evidence": "finite_local_not_clears, LocalStrategy, FiniteDeclaration are defined in LocalStrategy.lean; G1Class only wraps them."
+  },
+  {
+   "id": "L57-textbook-04/diff-interface",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "REFERENCE",
+   "evidence": "Only zeroRel_equivalence (over Kernel) is in lean4/; DiffInterface active-obstruction, ClosureStep and drive_terminates are absent. Archival copy atlas/finite_obstruction_calculus/genesis/lean4/Deriva"
+  },
+  {
+   "id": "L57-textbook-04/represented-kernel",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "REFERENCE",
+   "evidence": "InternalMetatheory ports support_determines(_replay) only; represented_progress, progress_needs_budget/license, refusal_needs_certificate absent; OWE-12 still owes the Represented bridge."
+  },
+  {
+   "id": "L57-textbook-04/compression-first-match",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "REFERENCE",
+   "evidence": "GenerativeHistoryCompression is a path congruence preserving endpoint-typed questions; no first-match representative or list-order dependence result."
+  },
+  {
+   "id": "L57-textbook-04/common-kernel",
+   "field": "omega_counterpart",
+   "old": "lean4/ZeroEquivalence.lean:nonzero_implies_ne",
+   "new": "lean4/PrimitiveDifference.lean:irrefl_witness_ne",
+   "evidence": "Omega Kernel supplies zero_symm; source supplies no symmetry. irrefl_witness_ne needs only the diagonal-zero (irreflexive nonzero) law, matching the source."
+  },
+  {
+   "id": "L57-textbook-04/trace-algebra",
+   "field": "omega_counterpart",
+   "old": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+   "new": "none (archival: atlas/finite_obstruction_calculus/genesis/lean4/Derivation/TraceAlgebra.lean)",
+   "evidence": "FiniteProcessComposition is Gaussian-rational operator processes on Gram factors; no passage-event idempotence or rewrite system. Unrelated."
+  },
+  {
+   "id": "L57-textbook-04/stale-rule-breaks-mark",
+   "field": "source",
+   "old": "textbook/units/35_a_demand_can_always_be_met.md:stale_rule_breaks_mark",
+   "new": "textbook/checks/u35_lean.py (Lean snippet) + textbook/units/35_a_demand_can_always_be_met.md",
+   "evidence": "No declaration in lean4/Derivation; the lemma exists only in the textbook unit check script."
+  },
+  {
+   "id": "L57-textbook-04/renaming-preserves-collapse",
+   "field": "omega_counterpart",
+   "old": "none",
+   "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/CountTransport.lean (archival copy, not lean4/ core)",
+   "evidence": "19L57G1 lean4/Derivation is byte-identical (75 files, diff -rq empty) in Omega atlas; no core lean4/ counterpart, so INTEGRATE_LEAN stands."
+  },
+  {
+   "id": "L57-textbook-04/transition-transport",
+   "field": "omega_counterpart",
+   "old": "none",
+   "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/TransitionTransport.lean (archival copy, not lean4/ core)",
+   "evidence": "19L57G1 lean4/Derivation is byte-identical (75 files, diff -rq empty) in Omega atlas; no core lean4/ counterpart, so INTEGRATE_LEAN stands."
+  },
+  {
+   "id": "L57-textbook-04/rule1-fixed-kernel",
+   "field": "omega_counterpart",
+   "old": "none",
+   "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Completion.lean (archival copy, not lean4/ core)",
+   "evidence": "19L57G1 lean4/Derivation is byte-identical (75 files, diff -rq empty) in Omega atlas; no core lean4/ counterpart, so INTEGRATE_LEAN stands."
+  },
+  {
+   "id": "L57-textbook-04/passage-gates",
+   "field": "omega_counterpart",
+   "old": "none",
+   "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitivePassage.lean (archival copy, not lean4/ core)",
+   "evidence": "19L57G1 lean4/Derivation is byte-identical (75 files, diff -rq empty) in Omega atlas; no core lean4/ counterpart, so INTEGRATE_LEAN stands."
+  },
+  {
+   "id": "L57-textbook-04/protection-stability",
+   "field": "omega_counterpart",
+   "old": "none",
+   "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/StableContent.lean (archival copy, not lean4/ core)",
+   "evidence": "19L57G1 lean4/Derivation is byte-identical (75 files, diff -rq empty) in Omega atlas; no core lean4/ counterpart, so INTEGRATE_LEAN stands."
+  }
+ ],
+ "slice_notes": [
+  {
+   "title": "Nine readings of one primitive difference (implication/countermodel matrix)",
+   "keep": true,
+   "note": "Paths free; DER-86 is next unused id (max DER-85). OPEN Bl cells hinge on decidability (located_of_decidable), not finiteness. irrefl-law-not-entailed fits here."
+  },
+  {
+   "title": "Passage obstruction gates and what protection buys",
+   "keep": true,
+   "note": "Drop rule1-fixed-kernel: it lives on Completion World/repairFamily, a different state model from PrimitivePassage PState. OWE-07 is related, not discharged."
+  },
+  {
+   "title": "General signed boundary cancellation in every dimension",
+   "keep": true,
+   "note": "Omega already has boundary_cancellation_tet_signed/_unsigned_fails (LocalGlobalObstruction). 'Starts discharging IMG-01' overclaims: IMG-01 is non-abelian presheaf cohomology."
+  },
+  {
+   "title": "Window capacity bound and finite local-strategy exclusion",
+   "keep": true,
+   "note": "Must port LocalStrategy/FiniteDeclaration from LocalStrategy.lean (not G1Class). Keep class-relative wording; do not repeat the 'member fires' overread."
+  },
+  {
+   "title": "Unique-map initiality of the oriented two-point witness",
+   "keep": true,
+   "note": "Confirmed: D2_initial_pointed is existence-only, Bool, needs irreflexivity; d2_initial is unique-map over all pointed objects. No path collision."
+  },
+  {
+   "title": "Regime4 renaming transport, Iso4 laws and selection non-congruence",
+   "keep": true,
+   "note": "Iso4 exists without symm/trans; no rename lemmas in lean4/. DER-15 attachment is loose (least-pair selection is not a natural section)."
+  },
+  {
+   "title": "Regime4 response existence and set-semantics transport",
+   "keep": true,
+   "note": "mark_progress is near-corollary of stepFreshUnary4_strict_transition + applyDelta4_freshUnaryDelta4; est_decls 10 is generous. Keep existence and minimality separate."
+  },
+  {
+   "title": "Textbook-unit crosswalk and audit ledger",
+   "keep": true,
+   "note": "Target path free. Should also record that lean4/Derivation sits byte-identical in atlas genesis, and the DUPLICATE->REFERENCE downgrades here."
+  }
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper did not note that 19L57G1 lean4/Derivation (75 files) is byte-identical at atlas/finite_obstruction_calculus/genesis/lean4/Derivation; INTEGRATE_* 'none' counterparts should cite it as archival, not core.",
+  "12 DUPLICATE verdicts were assigned by analogy to weaker or different Omega statements (e.g. fresh-datum only trivial direction, cost1 only on R2L4, impose guard i!=j vs i<j); downgraded.",
+  "No slice covers the newly INTEGRATE_LEAN Regime4 basics (BL/BD separation, mu1 non-uniqueness, general cost1, R3 mention lemma, fresh-datum converse, single/second token bounds); a small Regime4Basics slice is missing.",
+  "trace-algebra cited FiniteProcessComposition (quantum operator processes) as counterpart; unrelated."
+ ]
+}

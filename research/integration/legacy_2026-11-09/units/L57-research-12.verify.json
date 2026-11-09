@@ -1,0 +1,36 @@
+{
+ "unit": "L57-research-12",
+ "checked": 25,
+ "corrections": [
+  {"id": "L57-research-12/mg-step-replays", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Legacy replays EngineStep (Fire/grow) over the sealed 5-field Regime with replayE/admitDatum; Omega accepted_iff_history is Regime4/Item4 with no engine relation. Different carrier."},
+  {"id": "L57-research-12/mg-restart", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "path_append_iff/path_split/path_cut_unique split state-list paths of EngineStep; Omega GenerativeHistoryCompression has Path.comp/comp_assoc only, no split or cut uniqueness."},
+  {"id": "L57-research-12/nb-path-events", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
+   "evidence": "Composition/event-append duplicated (Path.comp_assoc, transitionEvents_comp), but toSub/ofSub bijection and events_injective have no Omega counterpart; fold small lemma into slice 1."},
+  {"id": "L57-research-12/nb-cycle-core", "field": "omega_counterpart", "old": "none", "new": "lean_decl lean4/InternalMetatheory.lean:strict_measure_no_return,PlusStep (strict special case, DER-18)",
+   "evidence": "Omega already proves strict-measure no-return; cycle_core is the keep-or-grow generalization with core projection, so still INTEGRATE_LEAN but must cite and reuse this."},
+  {"id": "L57-research-12/nb-admission-acyclic", "field": "omega_counterpart", "old": "lean4/AdmissionReplay.lean:accepted_iff_history", "new": "lean4/AdmissionReplay.lean:accepted_iff_history; lean4/InternalMetatheory.lean:regime4Measure,regime4Measure_newDatum_lt,regime4Measure_newForm_lt",
+   "evidence": "Omega has a Regime4 size measure with strict newDatum/newForm lemmas (DER-18); missing only newInst keep-or-grow (idle dup, accepted_idle_not_refusal) and History acyclicity."}
+ ],
+ "slice_notes": [
+  {"title": "Commuting translations: cycle-core lemma, register counterencoding and observation preservation", "keep": true,
+   "note": "Path free. Overclaim: legacy budgetSim/ObsSim/nobs target the sealed passage step; generic version needs a new Omega-local register target. Total f vs Omega Option step needs adapter. Cite strict_measure_no_return."},
+  {"title": "Context changes the minimum on Regime4", "keep": true,
+   "note": "Path free; deps exist. State task (pair 1,2), class (<=2 items, arity<=2) and cost (item count). mg-minima-census is legacy-export performed evidence, keep out of formal claim. Extend DER-07 by note, not rewrite."},
+  {"title": "Admission kernel acyclicity for Regime4 histories", "keep": true,
+   "note": "Missing dep: InternalMetatheory (regime4Measure, PlusStep, strict_measure_no_return); add DER-18 to dag_attach. Prefer new AdmissionAcyclicity.lean (free) over appending to AdmissionReplay.lean."},
+  {"title": "Farkas certificate soundness for finite integer constraint systems", "keep": true,
+   "note": "Paths free. State Int coefficients/Nat weights, soundness only, not Q Farkas lemma. WeakDuality/ZeroGap are also vacuous; DualWitness maps to TFQ-0320/0321/0326, DER-50/51 attach unverified."},
+  {"title": "Depth ladder: order-k window determinism is monotone and strict", "keep": true,
+   "note": "Path free; ladder_monotonic matches functional k -> functional (k+1). Strictness for all k is new proof work (legacy Python k=1..5 only); record as reconstruction. DER-34 link must be stated."},
+  {"title": "Ledger lines: closure failure of path-dependent costs and magnitude degeneracy", "keep": true,
+   "note": "source_coverage.md exists and pins 19L57G1 at f1d56c0; new lines must record 217130a. Keep Target 7 numbers as performed Python checks contingent on depth 3 and pure-square choice."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper slice 1 'Generic, no sealed carrier needed': budgetSim, toggleSim, ObsSim and nobs in Sim.lean/Observe.lean are defined against the sealed PrimitivePassage step (Sim imports Passage).",
+  "Mapper missed lean4/InternalMetatheory.lean Section 4 (PlusStep, strict_measure_no_return, regime4Measure lemmas, DER-18) as the existing counterpart for nb-cycle-core and nb-admission-acyclic.",
+  "Omega ProjectionObstruction/DualWitness/WeakDuality.lean and ZeroGap.lean are hypothesis-restating, like DualWitnessCertificateCore; the Farkas slice must not claim to discharge their receipts.",
+  "Mapper over-marked three results DUPLICATE whose Omega counterparts are on a different carrier (Regime4 vs sealed Regime) or prove only composition, not splitting/injectivity."
+ ]
+}

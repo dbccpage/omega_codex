@@ -1,0 +1,25 @@
+{"unit": "L57-research-04", "checked": 16,
+ "corrections": [
+  {"id": "L57-research-04/supply-inertia-endpoint", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Omega same_endpoint_different_occurrences is on Regime4 with an accepted duplicate inst and cost 3 vs 2; DR uses inert supplyA on a bespoke kernel plus encode distinctness. Same theme, different carrier."},
+  {"id": "L57-research-04/cycle-core-collapse", "field": "source", "old": "Adapter.lean:swap_core; Sim.lean:passage_sim_cycle",
+   "new": "research/native_bridge/lean/ResearchNativeBridge/Sim.lean:lift_cycle_core; Path.lean:cycle_core (generic); swap_core/passage_sim_cycle are passage instances",
+   "evidence": "The host-generic statement (monotone mu, core fixed when mu fixed) is Sim.lift_cycle_core via Path.cycle_core; swap_core and passage_sim_cycle fix the host to PState/step."},
+  {"id": "L57-research-04/dynamics-menu-ties", "field": "omega_counterpart", "old": "lean_decl lean4/MinimalSeparation.lean:mu2_unique_general",
+   "new": "doc audit/2026-11-05_minimal_chain/4_priced_containers.md (rows S2b/S2c: 6 mu1 ties, 2 mu2 ties, Iso needed)",
+   "evidence": "mu2_unique_general proves iso-uniqueness, not the 6/2 tie counts; the counts are recorded in 4_priced_containers.md. WDP ledger P2-NO-KING is marked NOT_CARRIED."}
+ ],
+ "slice_notes": [
+  {"title": "Simulation into a monotone host: cycle core collapse", "keep": true,
+   "note": "No path collision; DER-86 free. Sim/Path/run/trHist/cycle_core from native_bridge are absent in Omega and must be reconstructed; host must be a declared toy with mu/core, counter instance needs one."},
+  {"title": "Generic fixed-point-free diagonal (diagFlip) with Fin c covering miss", "keep": true,
+   "note": "Confirmed: diagonal_non_exhaustion and self_hosting_diagonal_obstruction are diagFlip_ne_row instances; no generic form in Omega. flipFin uses omega only; drop Thread (needs Limits). No collision."},
+  {"title": "Ledger note: described replay bounded refusals and find/check cost table", "keep": true,
+   "note": "research/reconciliations/ does not exist yet in Omega (new dir). Must state task/class/cost for the 12:4 table and record DR source revision 217130a."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper's five-atom overclaim is wrong: with 2 data and 1 form, (0,(0,0)) and (0,(1,1)) are all self-instances, so uncollapsed_holds is exhaustive for that regime; only the +1 rule atom is a declaration.",
+  "described_replay Lean imports Std, not core-only; any port of DR theorems must drop Std.",
+  "dynamics-menu-ties reason cites WDP P2-NO-KING as support, but that ledger row is NOT_CARRIED in Omega.",
+  "Slice 1 depends_on_omega omits that Sim, Path, run and cycle_core are not in Omega; est_decls 14 is likely low once Path machinery is rebuilt."
+ ]}

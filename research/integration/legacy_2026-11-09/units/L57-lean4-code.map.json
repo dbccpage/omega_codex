@@ -1,0 +1,1336 @@
+{
+ "unit": "L57-lean4-code",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "The 19L57G1 Lean library (75 Derivation modules, axiom-report root, ParkedAudit) and its Python mirrors. Topics: primitive difference, apartness, regime minimality, refusal, descent and compression, presentation naturality and fidelity, the internal metatheory, capacity bounds and a G1 no-go for finite-alphabet local strategies, passage, trace algebra, weight profiles, and boundary cancellation in every dimension. Omega vendors all of it. Omega slices 1-6 reconstruct about half; the rest is unmapped.",
+ "results": [
+  {
+   "id": "L57-lean4-code/library-presence",
+   "statement": "The whole unit (75 Derivation modules, root, ParkedAudit, 33 code/derivation mirrors) is already vendored in Omega; only Lean modules slices 1-6 reconstruct parts of it.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "lean4/Derivation.lean; code/derivation/*.py",
+   "admissions": [
+    "presence counted after CRLF normalisation"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/ and genesis/code/derivation/ (77/77 Lean, 33/33 py identical modulo CRLF); research/recovered_sources/external_sources/19L57G1/lean4/Derivation/ (75 files, CRLF copies)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Vendored copies are not integration; a ledger should map each module to its Omega core counterpart or mark it unreconstructed."
+  },
+  {
+   "id": "L57-lean4-code/general-boundary-cancellation",
+   "statement": "For every list sigma and tau over Nat, coeffN tau (pushN (bdN sigma)) = 0 with sgn i = (-1)^i over Int: the composite boundary vanishes at every dimension, by deletion-order pairing.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/BoundaryCancellation.lean:d2_zero_unrestricted,d2_zero_general,d2_zero_renamed",
+   "admissions": [
+    "alternating sign convention declared",
+    "Int coefficients declared",
+    "cells as List Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed; lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_comp_d3_nilpotent,pentachoron_d3_comp_d2_zero (fixed dims only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega proves d∘d=0 only on fixed small complexes; this is the all-dimension chain-level theorem IMG-01 and OWE-10 point toward."
+  },
+  {
+   "id": "L57-lean4-code/boundary-sign-countermodels",
+   "statement": "Signless composite on [0,1,2] has coefficient 2 at each vertex (2 at [0,1] on [0,1,2,3]); pseudo-cell [0,0,1] still cancels but facets collide: ascent matters only for distinctness.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/BoundaryCancellation.lean:signless_countermodel,signless_countermodel_dim3,illformed_countermodel,codim2_distinct,eraseIdx_inj_of_asc",
+   "admissions": [
+    "Int coefficients; char-2 explicitly excluded"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_unsigned_fails (tetrahedron only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows the vanishing is owed to the declared signs, not the filler rule; pairs naturally with the general theorem."
+  },
+  {
+   "id": "L57-lean4-code/uniform-guarded-filler",
+   "statement": "If shellN C k sigma holds, sigma enters (stepN C k sigma).cells k and the step strictly extends C, at any dimension k; the shell guard is load-bearing.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/LadderGeneral.lean:uniform_guarded_filler,shell_refuses_general,d4_guard_load_bearing",
+   "admissions": [
+    "filler rule supplied",
+    "shell guard declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational filler step; not homology. Useful only as context for the boundary slice."
+  },
+  {
+   "id": "L57-lean4-code/higher-structure-boundary-not-forced",
+   "statement": "Two distinct boundary assignments bd2, bd2' on (0,1,2) both have vanishing composite on K4: the boundary is a declaration, not a consequence of the graph; filling is not forced.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/HigherStructure.lean:boundary_not_forced,filling_not_forced,k4_skeleton_from_passage",
+   "admissions": [
+    "K4 skeleton built by supplied passage events"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Separates structural obstruction from declared cell calculus; belongs in the IMG-01 node as an admission note."
+  },
+  {
+   "id": "L57-lean4-code/coloured-capacity-bound",
+   "statement": "If colour x < k for all x, view v is ViewLocal of radius d, and k^(2d+1)+2d+2 <= n, then two distinct deep indices i != j (d<i, i+d<n) have v i = v j.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/CapacityBound.lean:capacity_bound,local_view_blind,encode_inj",
+   "admissions": [
+    "finite colour alphabet k declared",
+    "radius-d locality declared",
+    "chain carrier {0..n}"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:depth_d_obstruction,multi_round_memory_capacity_lower_bound (DER-26, uncoloured / 2^k form)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generalises DER-26 radius-d collision from the bare chain to any finite colouring; not yet in Omega."
+  },
+  {
+   "id": "L57-lean4-code/g1-class-exclusion",
+   "statement": "Every radius-d LocalStrategy with a FiniteDeclaration over k colours Fires but does not Clear, so no such strategy realises a self-sustaining repair cycle without RecurringImport.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/G1Class.lean:g1_class_exclusion,local_strategy_cycle_impossible; LocalStrategy.lean:g1_local_finite_alphabet_class,strategy_capacity_collision",
+   "admissions": [
+    "strategy class (radius d, finite alphabet) declared",
+    "Fires/Clears/RecurringImport defined by the author"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07, OWE-13 (open endogenous acquisition/persistence)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A bounded no-go for one declared comparison class; narrows OWE-07/OWE-13 without discharging them."
+  },
+  {
+   "id": "L57-lean4-code/local-strategy-classification",
+   "statement": "Bare, presence, depth-two strategies are finite, not identity-grade; per-pair and valued strategies clear but are not finite; class nonvacuous; Clears does not imply not Fires.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/LocalStrategy.lean:bare_classification,presence_classification,depthTwo_classification,perPair_not_finite,valued_not_finite,class_nonvacuity; G1Class.lean:clears_does_not_imply_not_fires",
+   "admissions": [
+    "five named strategies supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Nonvacuity witnesses needed so the G1 exclusion is not vacuous; port with it."
+  },
+  {
+   "id": "L57-lean4-code/choice-free-pigeonhole",
+   "statement": "nodup_length_le: a Nodup list whose members are all < m has length <= m, proved without Classical.choice (ReflBEq Nat instance traced and removed via decide).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Pigeonhole.lean:nodup_length_le,pigeonhole",
+   "admissions": [
+    "Nat carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (DER-26)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already has a constructive finite pigeonhole; reuse it in the capacity slice."
+  },
+  {
+   "id": "L57-lean4-code/separation-capacity-depth-d",
+   "statement": "On reflective chain of length n >= 2d+3, profileD is constant on deep balls, giving a colliding pair; radius-one agrees with the sealed depth-2 profile.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/SeparationCapacity.lean:depth_d_obstruction,profileD_deep,depth_d_outrun",
+   "admissions": [
+    "reflective chain supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:depth_d_obstruction,profileD_deep,depth_d_outrun"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same names and content in Omega slice 6 (DER-23/DER-26)."
+  },
+  {
+   "id": "L57-lean4-code/generator-reflective-chain",
+   "statement": "Reflective growth plus pair-separation closure: tags, in/out profiles, depth-1 obstructions are exactly middle pairs; finite valued marks are outrun.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Generator.lean:depth1_obstructions_are_exactly_middle_pairs,finite_marks_outrun,generation_never_dries",
+   "admissions": [
+    "supplied step rules"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:depth1_obstructions_are_exactly_middle_pairs,finite_marks_outrun"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Reconstructed in DER-23."
+  },
+  {
+   "id": "L57-lean4-code/refusal-frontier-T1-T8",
+   "statement": "Silent repetition is inert; distinction needs two constructors; priced bridge closes in 2 steps (min_witnessed_route_closes); bridge facts are not a law; reflective chain growth.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/RefusalFrontier.lean:silent_repetition_inert,distinction_needs_two_constructors,min_witnessed_route_closes,bridge_facts_not_law",
+   "admissions": [
+    "two-constructor item type supplied",
+    "step count as cost"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:min_witnessed_route_closes,bridge_facts_not_law,reflective_chain_growth"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Core of T1-T8 already in DER-23."
+  },
+  {
+   "id": "L57-lean4-code/refusal-five-modes",
+   "statement": "Silent and meta-marker refusal leave state fixed; fact-bit mutates state without carrier growth; untagged reification equals occurrence admission; tags separate reified modes; strict hierarchy.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Refusal.lean:silent_eq_meta,fact_state_changes,reifyUntagged_eq_occurrence,tag_separates",
+   "admissions": [
+    "five disciplines declared",
+    "tag bit supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker,fact_state_changes_on_dup,tag_separates_reified_modes (DER-09)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-09 reconstructs it."
+  },
+  {
+   "id": "L57-lean4-code/primdiff-candidates",
+   "statement": "A1-A5: irreflexive witness implies ne; witness never on a subsingleton; D2 initial among pointed relations; D2 and S2 collapse-equivalent but not pointed-isomorphic; no equivariant classifier for S2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PrimDiff.lean:irrefl_witness_ne,no_witness_on_subsingleton,D2_initial_pointed,D2_not_pointed_iso_S2,symmetric_no_equivariant_classifier",
+   "admissions": [
+    "carrier Bool",
+    "pointed relation structure"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,S2_irrefl; lean4/TorsorAndOperations.lean:D2_initial_pointed,irred_empty_iff_ne,merger_erases"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-01/DER-02 cover these."
+  },
+  {
+   "id": "L57-lean4-code/primitive-cats",
+   "statement": "Pointed witnessed relations: d2, d2Swap initial, isomorphic not identical; s2 has no hom to d2, not weakly initial; no terminal presentation (former OPEN cell closed).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PrimitiveCats.lean:d2_initial,s2_no_hom_to_d2,s2_not_weakly_initial,two_initials_not_identical,no_terminal_pres2",
+   "admissions": [
+    "hom = relation-preserving map",
+    "carrier Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed,D2_automorphism_trivial,S2_automorphism_iff"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Category packaging adds little beyond DER-02; cite only."
+  },
+  {
+   "id": "L57-lean4-code/primitive-core-72-cells",
+   "statement": "One Setting signature, nine readings W..F, 72 ordered implication cells: 17 implications, 51 countermodels, 4 OPEN cells (X -> Bl, locatedness) each with an exact reason.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PrimitiveCore.lean:matrixCells,open_cell_a_bl,open_cell_bs_bl,open_cell_bc_bl,open_cell_f_bl; code/derivation/primitive_core.py",
+   "admissions": [
+    "nine readings chosen by author",
+    "carriers up to 3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "No Omega counterpart for the full reading-implication matrix; a stdlib check reproducing the 17/51/4 tally is cheap."
+  },
+  {
+   "id": "L57-lean4-code/located-decidable",
+   "statement": "Every pointwise-decidable relation is located (located_of_decidable), so no internal countermodel to X -> Bl exists; the 4 OPEN cells are metatheoretic underivability, not false.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PrimitiveCore.lean:located_of_decidable",
+   "admissions": [
+    "DecidableEq / Decidable hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as the reason OPEN cells stay open; prevents later mislabelling as refuted."
+  },
+  {
+   "id": "L57-lean4-code/cotrans-schema-wlem",
+   "statement": "Unconditional cotransitivity of obsApart over all observers is equivalent to WLEM (forall P, not P or not not P); stability of Indist -> ZeroRel over all observers is equivalent to DNE.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/ContactBridge.lean:cotrans_schema_iff_wlem,stability_schema_iff_dne,located_schema_implies_wlem",
+   "admissions": [
+    "DiffObs observer structure",
+    "quantification over Type"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:cotrans_not_forced_by_irrefl_symm (weaker: non-forcing only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives exact logical price of apartness laws; Omega only shows non-forcing."
+  },
+  {
+   "id": "L57-lean4-code/contact-bridge-readings",
+   "statement": "obsApart O is irreflexive, symmetric, stable; readings W, A, Bs, D, E hold outright for the observer complement; Bc and Bl need decidability; C and F fail.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/ContactBridge.lean:obsApart_irrefl,obsSetting_w,obsSetting_a,obsSetting_bs,obsSetting_bc,obsSetting_not_c,obsSetting_not_f",
+   "admissions": [
+    "Decidable zero predicate for Bc/Bl"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on the 72-cell reading grammar; cite with the check slice."
+  },
+  {
+   "id": "L57-lean4-code/contact-kernel",
+   "statement": "WitnessedDiff kernel: none on a subsingleton; one observer yields two distinct kernels (pair choice load-bearing, not unique); no swap-equivariant pair-valued selector on DiffObs Bool Bool.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/ContactKernel.lean:no_kernel_on_subsingleton,two_kernels_from_one_observer,pair_choice_not_unique,no_equivariant_pair_valued_map",
+   "admissions": [
+    "chosen pair supplied",
+    "carrier Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:subsingleton_image_no_irrefl_witness,no_swap_fixed_offdiag_pair"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as Omega's subsingleton and swap-fixed obstructions."
+  },
+  {
+   "id": "L57-lean4-code/contact-kernel-open-cells",
+   "statement": "Round-trip grade without decidability and kernel locatedness without decidability recorded OPEN; with Decidable the round trip is exact.",
+   "kind": "open",
+   "status": "open",
+   "source": "lean4/Derivation/ContactKernel.lean:open_kernel_grade,open_kernel_bl,kernel_located_of_decidable",
+   "admissions": [
+    "Decidable hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Constructive-logic boundaries; not needed for Omega slices."
+  },
+  {
+   "id": "L57-lean4-code/apartness",
+   "statement": "Indist of a positive apartness is an equivalence; irreflexivity alone gives no symmetry; symmetry without cotransitivity breaks transitivity; only id preserves an orientation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Apartness.lean:indist_equivalence,irrefl_alone_breaks_symm,symm_without_cotrans_breaks_trans,orientations_differ,oriented_preserver_unique",
+   "admissions": [
+    "carriers Bool and Tri"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:indist_equivalence,s2_isApart,cotrans_not_forced_by_irrefl_symm"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Core laws reconstructed in DER-02; orientation preservers are cosmetic additions."
+  },
+  {
+   "id": "L57-lean4-code/bridge-provenance",
+   "statement": "Single-token runs keep one token, so an off-diagonal witness needs a second token; no admitForm, no witness; the equivariant witness is S2, not D2; order is erased at object level.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Bridge.lean:single_token_carrier_bound,second_token_required,equivariant_witness_is_S2,no_swap_fixed_offdiag_pair,order_erased_at_object_level",
+   "admissions": [
+    "admission event grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:second_token_required,equivariant_witness_is_S2Bool,no_swap_fixed_offdiag_pair"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same names in Omega slice 1."
+  },
+  {
+   "id": "L57-lean4-code/closure-symmetry-residual",
+   "statement": "On finite D, closure failure of q is equivalent to an internal symmetry break; a current residual closes by losing its generating symmetry and common refinement closes the obstruction.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/ClosureSymmetry.lean:closure_failure_iff_internal_symmetry_break; ResidualClosure.lean:common_refinement_closes_current_obstruction",
+   "admissions": [
+    "finite list D",
+    "transposition symmetry"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:closure_failure_iff_internal_symmetry_break,common_refinement_closes_current_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Reconstructed in Omega slice 3."
+  },
+  {
+   "id": "L57-lean4-code/quotient-retention",
+   "statement": "Under a RelationRefinement fine->coarse, collapseMap is surjective and injective iff reverse refinement; failed identification retains two classes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/QuotientRetention.lean:collapseMap_surjective,collapseMap_injective_iff_reverse_refinement,failed_identification_retains_two_classes",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:collapseMap_surjective,collapseMap_injective_iff_reverse_refinement (DER-21)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same names in DER-21."
+  },
+  {
+   "id": "L57-lean4-code/obs-descent",
+   "statement": "Observer quotient is exact; unary/binary maps descend iff class-constant / delta-constant, uniquely; zero-pair witnesses block descent; Int difference orientation survives zero relation symmetry.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/ObsDescent.lean:obsQuotient_exact,descend_exists_iff,deltaDescend_exists_iff,descend_blocked_of_witness,value_orientation_survives",
+   "admissions": [
+    "Kernel delta/Zero supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff,binary_descends_iff,unary_no_factor_of_witness,deltaFactor_exists_iff_deltaCongruent"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "ZeroEquivalence (DER-05) covers it; audit RT-05 already notes name mismatch."
+  },
+  {
+   "id": "L57-lean4-code/diff-anchor",
+   "statement": "colObs zero relation iff zeroP; colObs quotient equality iff zeroP; colObs is delta-constant (BR-0 anchor, parked).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/DiffAnchor.lean:colObs_quotient_eq_iff_zeroP,colObs_deltaConstant",
+   "admissions": [
+    "declared-observation observer"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:classOf_eq_iff_zeroRel"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Instance of zero-equivalence class lemma."
+  },
+  {
+   "id": "L57-lean4-code/compression",
+   "statement": "Target factors through presentation on D iff fiber-constant, uniquely only on image; signature quotient is coarsest adequate; absolute adequacy iff injective; classes, strict chains <= |D|.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Compression.lean:factors_iff_fiberConstant,factor_not_unique_off_image,pQ_coarsest,absolute_adequacy_iff_injective,refine_bounded,chain_bounded",
+   "admissions": [
+    "finite list D",
+    "Nat-valued presentations"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin,rt10_decodeFin_off_image_eq_default; lean4/MinimalSeparation.lean:classCount4_le"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Factorisation, off-image non-uniqueness and class bounds all present in Omega."
+  },
+  {
+   "id": "L57-lean4-code/presentation-relativity",
+   "statement": "Presentation identity iff equal fiber relations iff empty directional residual; a family-enlargement split refutes relative identity; joint presentation is strict on factorization failure.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PresentationRelativity.lean:presentationIdentity_iff_fiberIdentity,presentationIdentity_iff_residualEmpty,family_enlargement_split_is_strict,jointPresentation_strict_of_factorization_failure",
+   "admissions": [
+    "question families supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization; education/4_genesis_primitives/primitives/lean4/PresentationRelativity.lean (defs only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mostly restates fiber factorisation already in Omega; comparison-forced refinement could be cited in DER-31 notes."
+  },
+  {
+   "id": "L57-lean4-code/presentation-naturality",
+   "statement": "Bijections form PresIso (refl, symm, trans); a natural section forces a fixed pair; negIso has none, so selection is possible, naturality not; heterogeneous naturality separates.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PresentationNaturality.lean:fixed_pair_of_natural_section,no_natural_section_boolEq,selection_is_possible_naturality_is_not,heterogeneous_naturality_separates",
+   "admissions": [
+    "presentations as explicit bijections"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:fixed_pair_of_natural_section,natural_section_exists_iff_fixed_pair,selection_is_possible_naturality_is_not (DER-15)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Reconstructed in Omega slice 4."
+  },
+  {
+   "id": "L57-lean4-code/presentation-descent-round-trip",
+   "statement": "For a totalization u of a translation attempt, a faithful common descent exists iff u is round-trip coherent; incoherence forces index retention.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PresentationDescent.lean:faithful_descent_iff_round_trip_coherent,incoherence_forces_index_retention,translation_gap_refuses_totalization",
+   "admissions": [
+    "translation attempt and totalization supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No round-trip-coherence descent criterion in Omega core; small, self-contained and feeds DER-15 / OWE-14 reciprocity."
+  },
+  {
+   "id": "L57-lean4-code/fidelity-closure",
+   "statement": "Fidelity generated by coherent one-step translations is an equivalence; classes equal iff a coherent path exists; holonomy residual refuses faithful descent, which forces trivial loops.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/FidelityClosure.lean:class_eq_iff_coherent_path,holonomy_residual_refuses_faithful_network_descent,faithful_network_descent_forces_trivial_loops",
+   "admissions": [
+    "translation network supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Headline theorem already in Omega slice 4; remaining lemmas are support."
+  },
+  {
+   "id": "L57-lean4-code/endogenous-fidelity-generator",
+   "statement": "Fidelity is the least equivalence containing admitted steps and refines the indiscrete quotient; with no coherent path, the generated structure retains multiplicity and is a failed erasure.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/EndogenousFidelityGenerator.lean:fidelity_is_least_equivalence_containing_admitted_steps,no_coherent_path_retains_multiplicity,generated_structure_is_failed_erasure",
+   "admissions": [
+    "admitted step relation supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Least-equivalence characterisation absent in Omega; pairs with presentation-descent slice."
+  },
+  {
+   "id": "L57-lean4-code/no-outside-fidelity",
+   "statement": "supp projection has fibers with distinct notes, is not injective, and no support translation is round-trip coherent; notes carry no operational authority.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/NoOutsideFidelity.lean:support_projection_not_injective,support_translation_never_round_trip_coherent,notes_fiber_has_no_operational_authority",
+   "admissions": [
+    "Represented World and supp"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:support_determines,effectual_outside_dichotomy (support only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Applies round-trip criterion to Omega's existing World/supp; small extension of DER-17."
+  },
+  {
+   "id": "L57-lean4-code/selector-common-fixed-point",
+   "statement": "For any action act : Sym -> W -> W, an invariant-and-equivariant selector exists iff some point is fixed by all g; fixed-point-free reflection gives two-cycles; fourBreak is not single-orbit.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Breaking.lean:selector_iff_common_fixed_point,no_orbit_constant_equivariant_selector,two_cycle,fourBreak_not_singleOrbit",
+   "admissions": [
+    "symmetry action supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (specialised form)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General action version of Omega's fixed-pair criterion; a 5-decl lemma worth adding beside DER-15."
+  },
+  {
+   "id": "L57-lean4-code/composing-web",
+   "statement": "Composition as a three-place relation Web is not required to be total, single-valued or associative; each guarantee has a failing instance (noneCompose, nonunique, skew).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Composing.lean:composition_may_fail,composite_may_be_nonunique,skew_not_relAssoc",
+   "admissions": [
+    "Web relation declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Parked module; cautionary countermodels, little load-bearing content."
+  },
+  {
+   "id": "L57-lean4-code/inertia-genesis",
+   "statement": "supply is a no-op; genesis has no derivable judgment; empty instance lists give collapse; admission without expressive increase.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Inertia.lean:supply_no_op,genesis_underivable,collapsed_of_no_insts,admission_without_expressive_increase",
+   "admissions": [
+    "token-erased Regime"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts,no_insts_no_separation4"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Regime4 slice covers these."
+  },
+  {
+   "id": "L57-lean4-code/mention-rulebridge",
+   "statement": "Instances not mentioning a datum cannot change collapse; fresh data and forms are irrelevant; dropping rule items leaves data/forms/insts/reqs unchanged and rule items are never minimal.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Mention.lean:collapsed_append_unmentioning,collapsed_fresh_datum,collapsed_fresh_form; RuleBridge.lean:applyDelta_dropRules,rule_item_never_minimal",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_datum_imp,collapsed4_fresh_form_iff,separableWithRules_implies_separable4 (DER-06)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-06."
+  },
+  {
+   "id": "L57-lean4-code/minimality-mu1-mu2",
+   "statement": "Cost-1 responses never separate; under mu1 the minimum valid response is not unique (U0, BL, BD pairwise non-isomorphic); under mu2 it is unique up to iso, also for reading F.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Minimality.lean:cost1_insufficient_general,mu1_minimum_not_unique,mu2_unique; MinimalityF.lean:mu2_unique_F,genesis_mark_not_separable",
+   "admissions": [
+    "cost measures mu1, mu2 chosen",
+    "comparison class: one-step deltas"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general,mu2_unique_general,mu2_unique_F_general; lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega states task, class and measure already."
+  },
+  {
+   "id": "L57-lean4-code/counting-rounds",
+   "statement": "Requirement count grows by exactly one per round over fixed data; closed runs have nodup well-formed reqs and round count bounded by allPairs length.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Rounds.lean:round_reqs_succ,closedRun_round_bound,closedRun_round_bound_from_empty; Counting.lean:strict_bounded_length,no_supply_round_bound",
+   "admissions": [
+    "fixed datum count"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound,quotient_refinement_bound (DER-08)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Round bounds covered by DER-08."
+  },
+  {
+   "id": "L57-lean4-code/mark-progress",
+   "statement": "Any supplied separation demand on a regime has a valid fresh-mark response (mark_progress); separability is preserved under sub-rule pruning.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Progress.lean:mark_progress,separable_of_subrules",
+   "admissions": [
+    "fresh mark admitted"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:applyDelta4_pair,separableWithRules_implies_separable4"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Existence of a response is implicit in Omega's Regime4 minimality; cite only."
+  },
+  {
+   "id": "L57-lean4-code/quotient-barrier",
+   "statement": "Operations on an identifying quotient cannot separate identified elements (quotient_barrier, quot_barrier, barrier_R2L).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Quot.lean:quotient_barrier,quot_barrier",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:unary_no_factor_of_witness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Contrapositive of Omega descent lemmas."
+  },
+  {
+   "id": "L57-lean4-code/renaming-iso-transport",
+   "statement": "Datum renaming, form renaming and relabelling transport derivability, collapse, collapsed-pair count, separability and responses; non-injective maps do not transport; relabel is an iso.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/CountTransport.lean:collapsedCount_rename,non_injective_does_not_transport; TransitionTransport.lean:separable_renameR,respond_rename; FormTransport.lean:collapsed_renameDataForm; IsoCollapse.lean:collapsed_transport; Ext.lean:separable_ext",
+   "admissions": [
+    "injective renaming supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has permutation invariance on Regime4; remaining transport lemmas are bookkeeping."
+  },
+  {
+   "id": "L57-lean4-code/erasure-simulation",
+   "statement": "Token-aware TRegime replay erases step-for-step to token-erased replay: (replayT h base).map erase = replayE (eraseHistory base h) base.erase.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Erasure.lean:erase_step,erase_replay",
+   "admissions": [
+    "token-aware model supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/primitives/lean4/SupplyErasure.lean; lean4/AdmissionReplay.lean (presentation wrapper)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Justifies token erasure in the legacy model; Omega already works token-erased."
+  },
+  {
+   "id": "L57-lean4-code/constitution-initiality",
+   "statement": "kernelDesc executes to the sealed step (interp_describe); among 64 descriptors it is the unique one passing six guard probes; each guard has an independent countermodel; panel extension retracts.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Constitution.lean:interp_describe; Initiality.lean:unique_compliant,dedup_load_bearing,extension_retract",
+   "admissions": [
+    "64-member descriptor class declared",
+    "six probes chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:interp_describe,d20_unique_compliant,guard_independence_six_countermodels,extension_retract_to_U0 (DER-16)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-16."
+  },
+  {
+   "id": "L57-lean4-code/constitution-driver",
+   "statement": "Policy-driven nextFamily reproduces the tower stream (driver_reproduces_tower); freshName is fresh on the tower but not in general; budget replenishment is represented.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Constitution.lean:driver_reproduces_tower,freshName_not_fresh_generally,budget_replenishment_represented,tower_driver_autonomy",
+   "admissions": [
+    "policy supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Driver autonomy depends on supplied policy; tower_driver_autonomy name overstates (see errors)."
+  },
+  {
+   "id": "L57-lean4-code/no-outside-dichotomy",
+   "statement": "Worlds agreeing on supp replay identically; effectual outside either leaves supp unchanged or grows the view store; panel equivalence; certC ceiling.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/NoOutside.lean:support_replay,effectual_outside_dichotomy,panel_equiv,certC_ceiling",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:support_determines_replay,effectual_outside_dichotomy,panel_equiv (DER-17)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-17."
+  },
+  {
+   "id": "L57-lean4-code/interpreter-boundary",
+   "statement": "Diagonal over any finite code list misses the list (tower_persists); universality within the declared class; refusal code returns none; boundary is A and F; family not extensionally complete.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/InterpreterBoundary.lean:tower_persists,i2_universal_in_class,i3_refusal_code_returns_none,i5_family_not_extensionally_complete",
+   "admissions": [
+    "64 description codes declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:tower_persists,diagonal_non_exhaustion,evalOpt_typed_refusal_and_embedding (DER-17)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-17."
+  },
+  {
+   "id": "L57-lean4-code/represented-progress",
+   "statement": "For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation [i] is licensed and satisfies (i,j); budget and license are each needed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Represented.lean:represented_progress,progress_needs_budget,progress_needs_license,repairFamily_sound,repairFamily_complete",
+   "admissions": [
+    "budget and license fields supplied",
+    "WF invariant"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:World,step,support_determines (kernel only, no progress theorem)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega reuses Represented.World for OWE-12 but lacks the progress theorem and its 8 countermodels."
+  },
+  {
+   "id": "L57-lean4-code/horizon-lawfulness",
+   "statement": "worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins interp_budget_bound across all descriptors.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Horizon.lean:worldAt_spec,worldAt_quiescent,worldAt_wf,interp_budget_bound,budget_saturation_noop",
+   "admissions": [
+    "horizon schedule supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-12 (prose WDP-CH01-D03 vs pinned Represented/Horizon)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "OWE-12 names Horizon explicitly; Omega has no reconstruction of the stagewise lawfulness."
+  },
+  {
+   "id": "L57-lean4-code/completion-stages",
+   "statement": "CommonState transport (D2 oriented, S2 symmetric); witness and separation are independent; Rule 1: repair or extension; refusal recordable, inert, non-absorbing; retraction breaks preservation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Completion.lean:witness_not_separation,separation_not_witness,rule1_repair_or_extension,refusal_non_absorbing,retraction_breaks_preservation",
+   "admissions": [
+    "CommonState fields declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Ultra-closure staging; separations already captured by Omega DER-09/DER-17."
+  },
+  {
+   "id": "L57-lean4-code/diff-interface-tower",
+   "statement": "Bare reflection certifies an active obstruction; closure preserves old distinctions and kills the demand; tower closure terminates under fuel; no Boolean view over the 8-view grammar is closed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/DiffInterface.lean:bare_reflection_certifies_active_obstruction,closure_preserves_old_distinctions,tower_fuel_terminates,bool_grammar_obstruction,no_bool_view_is_closed",
+   "admissions": [
+    "eight Boolean views declared",
+    "fuel bound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Interface plumbing for later rungs; no Omega node needs it now."
+  },
+  {
+   "id": "L57-lean4-code/primitive-passage",
+   "statement": "Passage state with 13 supplied arrows, each given one status; four-condition active obstruction (obst_of_gates/gates_of_obst) with each gate independent; retention requires assertion and persists.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PrimitivePassage.lean:obst_of_gates,gates_of_obst,obst_conditions_independent,retention_requires_assertion,retention_persists",
+   "admissions": [
+    "13 arrows supplied",
+    "PState stores declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Large state machine; only needed as carrier for StableContent/TraceAlgebra if ported."
+  },
+  {
+   "id": "L57-lean4-code/stable-content",
+   "statement": "Protected separation implies trace-stable separation; converse false (halted, unfunded countermodels); quiescence iff all protected witness pairs are protected-separated; live case OPEN.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/StableContent.lean:protSep_trace_stable,halted_stable_not_protected,unfunded_restricted_stable_not_protected,quiescence_is_protected_separation,openExactStabilityCharacterization",
+   "admissions": [
+    "PState from PrimitivePassage",
+    "protection store supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/primitives/lean4/StableContent.lean (definitions only, no theorems)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean sufficiency/non-necessity split that relates retention to stability; Omega core lacks it."
+  },
+  {
+   "id": "L57-lean4-code/trace-algebra",
+   "statement": "step is idempotent per event; terminal state absorbs; license, budget, occurrence events commute under frame conditions; setLicense vs addCol do not commute; confluent rewrite system.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/TraceAlgebra.lean:step_idem,terminal_absorbs,comm_setLicense,comm_setBudget,noncomm_license_extension",
+   "admissions": [
+    "PState/PEvent grammar declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean (commutation on a different 5-gate model)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Commutation facts depend on the legacy passage grammar; Omega has its own guarded-schedule commutation."
+  },
+  {
+   "id": "L57-lean4-code/transition-alphabet",
+   "statement": "Declared one-step codebook: attempted vs accepted transitions; 13 and 12 presentation-relative classes with minimum witnesses by exhaustive search; class signature has non-invariant components.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/TransitionAlphabet.lean:accepted_eq_guardHolds,halted_accepts_nothing; code/derivation/transition_alphabet.py",
+   "admissions": [
+    "codebook declared",
+    "presentation choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Class counts are presentation-relative by the author's own account; no Omega node."
+  },
+  {
+   "id": "L57-lean4-code/weight-profile",
+   "statement": "On positive totals, SameProfile l w v iff exists a,b>0 with a*w p = b*v p for p in l (a projective ray); profile preserves support and order, forgets total.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/WeightProfile.lean:profile_iff_ray,profile_equivalence_positive,profile_support,profile_order,profile_forgets_total",
+   "admissions": [
+    "Nat weights",
+    "positive total"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Normalisation-free ray characterisation fits DER-76/DER-83 counting cost readouts."
+  },
+  {
+   "id": "L57-lean4-code/signed-square-readout",
+   "statement": "Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is false; square readout descends iff a*b = 0.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/WeightProfile.lean:signed_square_presentations_split,claimedReadOutUniqueness_false,descent_iff_subsingleton_support,unsigned_decoration_determined",
+   "admissions": [
+    "Int sign decoration chosen",
+    "readOut a b x y = a*x + b*y"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-80 / DER-85 readout non-uniqueness (different carrier Z[sqrt2])"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Independent integer witness of readout non-selection; strengthens DER-80/DER-85."
+  },
+  {
+   "id": "L57-lean4-code/observer-inventory",
+   "statement": "Nine-slot inventory on Bool: exactly four irreflexive relations (empty, D2, D2rev, S2); transpose D2 = D2rev = pushNot D2 but transpose != pushNot generally; residuals not unique.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/ObserverInventory.lean:bool_irrefl_full_classification,transpose_ne_pushNot,residuals_not_unique; code/derivation/observer_inventory.py",
+   "admissions": [
+    "carrier Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean (two-position relational census, DER-02)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-02 census covers irreflexive relations on Bool."
+  },
+  {
+   "id": "L57-lean4-code/attachment-ladder",
+   "statement": "Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 trees are non-isomorphic though equal size and cost, so cost supplies no law.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/Attachment.lean:up_iff_legal,act_up_comm,path4_star4_not_isomorphic,equal_cost_non_isomorphic_extensions; RenamingStructure.lean:equal_cost_supplies_no_law",
+   "admissions": [
+    "one-edge policy supplied",
+    "occurrence tokens"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/primitives/lean4/AttachmentLadder.lean, RenamingStructure.lean (stubs)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "equal-cost non-isomorphism is a useful admission note for any minimum stated by cost; record it."
+  },
+  {
+   "id": "L57-lean4-code/renaming-group",
+   "statement": "idRen/invRen/compRen satisfy group laws; act is an action; Up transport respects id and composition; collapse is not a renaming.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/RenamingStructure.lean:comp_assoc,inv_comp,act_comp,upFamily_transport_comp,collapse_not_a_renaming",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Routine group/action laws."
+  },
+  {
+   "id": "L57-lean4-code/graph-genesis",
+   "statement": "Internal response family moves only observation and budget, never the four graph stores; growth via upBlock is supplied; proposals confer no execution; growth demand is not an obstruction consequence.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/GraphGenesis.lean:internal_family_cannot_grow_carrier,graph_growth_is_supplied,proposal_confers_no_execution,growth_demand_not_obstruction_consequence",
+   "admissions": [
+    "upBlock supplied externally"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07 / OWE-13 (endogenous growth owed)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Exact statement that carrier growth is imported; cite in OWE-07 as a legacy no-go."
+  },
+  {
+   "id": "L57-lean4-code/controller-category",
+   "statement": "Over 1024 variable event grammars (128 live), two-rule executability holds; each of three rules is needed (dead_without_*); constant simulation refutes initiality of the full controller.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/ControllerCategory.lean:interpK_full,live_census,tworule_executable_of_live,dead_without_addcol,eraseRef_not_id; code/derivation/controller_category.py",
+   "admissions": [
+    "1024-member grammar class declared",
+    "simulation morphisms"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:d20_unique_compliant (64-class initiality, DER-16)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Initiality holds in the 64 class but fails in the 1024 controller class; DER-16 should record that class-relativity."
+  },
+  {
+   "id": "L57-lean4-code/primitive-contact",
+   "statement": "Contact protocol records: native kernel initial, 37-row collision corpus, contact status count; native interface not representable.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "lean4/Derivation/PrimitiveContact.lean:native_kernel_initial,contact_status_count,native_interface_not_representable",
+   "admissions": [
+    "corpus rows authored"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Process records of a legacy protocol, not mathematics Omega needs."
+  },
+  {
+   "id": "L57-lean4-code/parked-audit",
+   "statement": "Twelve modules outside the root import closure get per-theorem axiom reports via a second Lake root, closing an unaudited Classical.choice blind spot.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "lean4/ParkedAudit.lean",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AxiomReport.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already issues axiom reports; the lesson (audit every non-root module) is worth one line in CONTRIBUTING."
+  },
+  {
+   "id": "L57-lean4-code/python-mirrors",
+   "statement": "33 code/derivation modules and 27 run_*.py runners mirror Lean modules by exhaustive finite search and write JSON receipts; engine.py runs challenges 0-3 for readings L and F.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/derivation/*.py; code/run_*.py",
+   "admissions": [
+    "bounds declared per runner"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/code/derivation/ (identical); runners absent, replaced by genesis/code/reproduce.py"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mirrors of Lean results; port only the checks attached to new Lean slices."
+  },
+  {
+   "id": "L57-lean4-code/boundary-cancellation-check",
+   "statement": "Python exhaustive re-check of boundary-coefficient cancellation over declared bounds, deletion-order involution, distinctness and two countermodels.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/derivation/boundary_cancellation.py; code/run_boundary_cancellation.py",
+   "admissions": [
+    "dimension and vertex bounds declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Stdlib companion check for the general boundary slice."
+  },
+  {
+   "id": "L57-lean4-code/g1-receipt-check",
+   "statement": "Deterministic G1 class receipt quoting exact Lean declarations, task and toolchain hashes; local_strategy.py replays colour-ball strategies with chain bound 15.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "code/derivation/g1_class_receipt.py; code/derivation/local_strategy.py; code/run_local_strategy.py",
+   "admissions": [
+    "chain bound 15"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded executable check to accompany the capacity/G1 Lean slice."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "General boundary cancellation at every dimension",
+   "goal": "Reconstruct sgn, bdN, pushN, coeffN and prove coeffN tau (pushN (bdN sigma)) = 0 for all lists, plus signless and pseudo-cell countermodels, in core Lean.",
+   "result_ids": [
+    "L57-lean4-code/general-boundary-cancellation",
+    "L57-lean4-code/boundary-sign-countermodels",
+    "L57-lean4-code/boundary-cancellation-check",
+    "L57-lean4-code/higher-structure-boundary-not-forced"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+    "docs/general_boundary_cancellation_verification.json",
+    "scripts/check_general_boundary_cancellation.py",
+    "dag node DER-86"
+   ],
+   "dag_attach": [
+    "IMG-01",
+    "OWE-10",
+    "DER-30",
+    "DER-55"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 35,
+   "value": "high",
+   "why": "Omega proves d∘d=0 only for Δ2-Δ4; a chain-level all-dimension theorem with explicit sign admission is the missing general step toward IMG-01."
+  },
+  {
+   "title": "Coloured capacity bound and finite-alphabet G1 exclusion",
+   "goal": "Port ViewLocal, colourBall, capacity_bound, LocalStrategy and g1_class_exclusion with nonvacuity witnesses, reusing Omega's constructive pigeonhole.",
+   "result_ids": [
+    "L57-lean4-code/coloured-capacity-bound",
+    "L57-lean4-code/g1-class-exclusion",
+    "L57-lean4-code/local-strategy-classification",
+    "L57-lean4-code/choice-free-pigeonhole",
+    "L57-lean4-code/g1-receipt-check"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/LocalStrategyCapacity.lean",
+    "docs/local_strategy_capacity_verification.json",
+    "dag node DER-87"
+   ],
+   "dag_attach": [
+    "DER-26",
+    "DER-23",
+    "OWE-07",
+    "OWE-13"
+   ],
+   "depends_on_omega": [
+    "ProfilePreorderAndGenerator"
+   ],
+   "est_decls": 45,
+   "value": "high",
+   "why": "Turns the open endogenous-acquisition question into a proved no-go for one declared class (radius d, k colours), stating task, class and cost; narrows OWE-07/OWE-13."
+  },
+  {
+   "title": "Round-trip coherence descent and least fidelity equivalence",
+   "goal": "Port PresentationDescent, EndogenousFidelityGenerator, NoOutsideFidelity on Omega's World/supp, and Breaking.selector_iff_common_fixed_point.",
+   "result_ids": [
+    "L57-lean4-code/presentation-descent-round-trip",
+    "L57-lean4-code/endogenous-fidelity-generator",
+    "L57-lean4-code/no-outside-fidelity",
+    "L57-lean4-code/selector-common-fixed-point"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/PresentationDescent.lean",
+    "docs/presentation_descent_verification.json"
+   ],
+   "dag_attach": [
+    "DER-15",
+    "DER-17",
+    "OWE-14"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction",
+    "InternalMetatheory"
+   ],
+   "est_decls": 30,
+   "value": "medium",
+   "why": "Gives an iff criterion for faithful descent and shows supp translations are never coherent; fills the gap between DER-15 natural sections and DER-17 no-outside."
+  },
+  {
+   "title": "Represented progress and Horizon lawfulness for OWE-12",
+   "goal": "On InternalMetatheory.World prove represented_progress with budget/license countermodels and stagewise worldAt spec/quiescence/WF.",
+   "result_ids": [
+    "L57-lean4-code/represented-progress",
+    "L57-lean4-code/horizon-lawfulness"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/InternalMetatheory.lean (new section) or lean4/RepresentedProgress.lean"
+   ],
+   "dag_attach": [
+    "OWE-12",
+    "DER-28",
+    "DER-19"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 40,
+   "value": "medium",
+   "why": "OWE-12 explicitly names pinned Represented/Horizon; Omega reuses the World but not its progress or horizon theorems."
+  },
+  {
+   "title": "Weight-profile rays and signed-square readout non-uniqueness",
+   "goal": "Port SameProfile, profile_iff_ray, signed_square_presentations_split, claimedReadOutUniqueness_false, descent_iff_subsingleton_support.",
+   "result_ids": [
+    "L57-lean4-code/weight-profile",
+    "L57-lean4-code/signed-square-readout"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WeightProfile.lean"
+   ],
+   "dag_attach": [
+    "DER-80",
+    "DER-85",
+    "OWE-17",
+    "DER-76"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 25,
+   "value": "medium",
+   "why": "Standalone, small; an Int witness of readout non-selection independent of the Z[sqrt2] one."
+  },
+  {
+   "title": "Constructive price of apartness laws",
+   "goal": "Port located_of_decidable, cotrans_schema_iff_wlem, stability_schema_iff_dne, located_schema_implies_wlem over a minimal DiffObs.",
+   "result_ids": [
+    "L57-lean4-code/cotrans-schema-wlem",
+    "L57-lean4-code/located-decidable"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ApartnessPrice.lean"
+   ],
+   "dag_attach": [
+    "DER-02"
+   ],
+   "depends_on_omega": [
+    "TorsorAndOperations"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Upgrades Omega's 'cotransitivity not forced' to an exact equivalence with WLEM; explains why the 4 OPEN cells stay open."
+  },
+  {
+   "title": "Protected separation and trace stability",
+   "goal": "Minimal passage state; prove protSep_trace_stable, halted and unfunded countermodels, quiescence_is_protected_separation; keep live characterization OPEN.",
+   "result_ids": [
+    "L57-lean4-code/stable-content",
+    "L57-lean4-code/primitive-passage"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/StableSeparation.lean"
+   ],
+   "dag_attach": [
+    "DER-35",
+    "DER-09"
+   ],
+   "depends_on_omega": [
+    "RetentionAndRefusal"
+   ],
+   "est_decls": 30,
+   "value": "low",
+   "why": "Clean sufficiency vs non-necessity split, but needs a reduced PState; education stub claims it without theorems."
+  },
+  {
+   "title": "19L57G1 Derivation-library reconciliation ledger",
+   "goal": "One ledger row per Derivation module: Omega counterpart (decl/node) or UNRECONSTRUCTED, source pin, CRLF hash note, class-relative initiality and imported-growth notes.",
+   "result_ids": [
+    "L57-lean4-code/library-presence",
+    "L57-lean4-code/controller-category",
+    "L57-lean4-code/graph-genesis",
+    "L57-lean4-code/attachment-ladder",
+    "L57-lean4-code/located-decidable"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/reconciliations/19L57G1_derivation_ledger.md",
+    "dag notes on DER-16, OWE-07"
+   ],
+   "dag_attach": [
+    "DER-16",
+    "OWE-07",
+    "OWE-13"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Library is vendored twice but never mapped; a ledger stops repeated re-mapping and records three class-relativity notes."
+  },
+  {
+   "title": "PrimitiveCore 72-cell matrix check",
+   "goal": "Stdlib script reproducing the 9-reading implication matrix on carriers <= 3: 17 implications, 51 countermodels, 4 OPEN (Bl) cells.",
+   "result_ids": [
+    "L57-lean4-code/primitive-core-72-cells"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_primitive_core_matrix.py"
+   ],
+   "dag_attach": [
+    "DER-01"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Cheap independent check of a legacy census; useful only if readings are later adopted."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Omega education/4_genesis_primitives/primitives/lean4/StableContent.lean says 'Extracted with full fidelity' from StableContent/Inertia but holds 3 definitions and no theorems.",
+  "Catalog says PrimitiveCats has 'one OPEN cell'; the module closes it (no_terminal_pres2). Description is stale.",
+  "BoundaryCancellation.d2_zero_general takes unused ascB/length hypotheses (_hasc,_hlen); vanishing is unconditional (d2_zero_unrestricted). Citing the 'general' name overstates the hypotheses.",
+  "G1Class.g1_class_exclusion restates LocalStrategy.g1_local_finite_alphabet_class verbatim; it is one theorem, not two results.",
+  "Constitution.tower_driver_autonomy: the driver reproduces the tower only under a supplied policy and freshName_not_fresh_generally; 'autonomy' overstates endogeneity.",
+  "Omega pins 19L57G1 Derivation at 45bb098 (recovered_sources) and f1d56c0 (atlas genesis); content matches 217130a. Recovered copies are CRLF, so their SHA-256 differ from repo bytes.",
+  "PrimitiveCore OPEN cells X -> Bl are not false: located_of_decidable shows no internal countermodel exists; they must not be relabelled as refuted.",
+  "Initiality (64-member class, DER-16) does not survive in the 1024 controller class (constant simulation refutes initiality); DER-16 should state its comparison class."
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "unit": "L57-research-02",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Two research rungs. boundary_seed: a second derivation from the inscription <|> admitting a two-sided boundary under readings U (unnamed) and O (named), with Lean orbit obstructions, count-under-permutation and all-continuation persistence lemmas, Python minima censuses showing non-unique, measure-relative minima, and a bounded null continuation. closed_family: core-Lean proof that closing a declared family of presentation isomorphisms under inverses and composites leaves the natural-section obligation unchanged.",
+ "results": [
+  {
+   "id": "L57-research-02/boundary-world-kernel",
+   "statement": "Regime = reading U|O, one opaque datum, List Bool placement; events supply (no-op) and place(side); replay = foldl step; EventFollows := False.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Basic.lean:Regime/step/replay/EventFollows",
+   "admissions": [
+    "two-sided boundary admitted primitive",
+    "reading U/O declared",
+    "EventFollows declared empty"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/code/rust/src/boundary.rs"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Kernel already ported to atlas Rust (BRegime/step/replay); only needed as carrier for the obstruction slice below."
+  },
+  {
+   "id": "L57-research-02/genesis-U-collapse-O-names",
+   "statement": "At genesis no OnSide judgment holds; under U sides have equal profiles and reflection is permitted; under O SideNamed separates profiles and reflection is not permitted though it fixes [].",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Basic.lean:sides_collapsed_at_genesis_U,sides_distinct_at_genesis_O,reflection_not_permitted_O",
+   "admissions": [
+    "reflectionPermitted defined by reading",
+    "Name near/far supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/code/rust/src/boundary.rs:challenge0_genesis_facts"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Atlas Rust test challenge0_genesis_facts reproduces these genesis facts."
+  },
+  {
+   "id": "L57-research-02/reflection-census",
+   "statement": "Placement classes for 0..4 marks: U 1,1,2,2,3; O 1,2,3,4,5; reflection-fixed up to mark renaming 1,0,2,0,6.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/boundary_seed/receipts/challenge0.json:reflection_census",
+   "admissions": [
+    "bound 0..4 marks",
+    "renaming = side exchange x mark permutation"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/code/rust/src/boundary.rs:reflection_census_matches_the_receipt"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Census table and test already pinned in atlas boundary.rs."
+  },
+  {
+   "id": "L57-research-02/supply-inert",
+   "statement": "step r .supply = r and replay of any supply-only history is the identity; nullSupplyRun n r = r.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Basic.lean:supply_no_op,replay_supply_inert; Continuation2.lean:nullSupplyRun_preserves_state",
+   "admissions": [
+    "supply defined as no-op"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:supply_empty; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean (DER-45)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Supply/admission separation already in Omega AdmissionReplay and DER-45; definitional here."
+  },
+  {
+   "id": "L57-research-02/admission-retention",
+   "statement": "Placing a mark adds exactly one holding OnSide judgment, changes no name judgment/datum/reading, and every later Lean event preserves it (replay_preserves_onSide).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge1.lean:place_new_judgment,replay_preserves_onSide,admitted_sides_differ",
+   "admissions": [
+    "append-only placement"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-35"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Append-only retention; Omega relational retention (DER-35) and history_keeps_separation cover the shape."
+  },
+  {
+   "id": "L57-research-02/reflection-commutes-replay",
+   "statement": "reflect (replay h r) = replay (map reflectEvent h) (reflect r); every continuation of one one-mark candidate is the reflection of a continuation of the other.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge1.lean:reflect_replay,continuation_reflects,other_continuation_is_a_reflection",
+   "admissions": [
+    "Lean grammar supply/place only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Equivariance of replay under a declared side involution; small, reusable carrier law for the obstruction module."
+  },
+  {
+   "id": "L57-research-02/U-candidates-unseparated",
+   "statement": "Under U the two one-mark candidates are related by permitted reflection; any judgment invariant under it (bounded or not) does not separate them; under O OnSide separates them.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge1.lean:invariant_judgment_does_not_separate,candidates_related_U,candidates_not_related_O,onSide_separates_candidates",
+   "admissions": [
+    "reflection permitted iff U"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MirrorNonIdentification.lean:observation_only_outputs_agree"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same shape as DER-04 mirror non-identification: swap-invariant observation cannot tell swapped slots apart."
+  },
+  {
+   "id": "L57-research-02/occurrence-identity-paid",
+   "statement": "Token-keyed admission refuses the caller's <a|>,<|a> history; of two declared identity policies only occurrence identity retains both wholes, at the price of one new admission event.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/boundary_seed/claim_ledger.md:B2-SHARED-MARK-REFUSED,B2-IDENTITY-POLICY",
+   "admissions": [
+    "two-policy declared space",
+    "presentation tokens Python-only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RetentionChoices.lean; DER-33 occurrence pricing"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Occurrence pricing already recorded in DER-33; this is the same price in a boundary carrier."
+  },
+  {
+   "id": "L57-research-02/composite-exchange-obstruction",
+   "statement": "For every P : Regime -> Nat -> Bool invariant under side-exchange∘mark-swap, P (retained rd) 0 = P (retained rd) 1; neither OnSide form satisfies the hypothesis (non-vacuous).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge3.lean:no_invariant_mark_property_separates_retained,mark_form_is_not_invariant_under_the_composite",
+   "admissions": [
+    "composite permitted only under U",
+    "marks indexed by Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Symmetry.lean:no_fully_invariant_point (TFQ-0540)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Arbitrary-property orbit obstruction with non-vacuity countermodel; TFQ-0540 has the point version, not the separation-with-countermodel pair."
+  },
+  {
+   "id": "L57-research-02/unequal-count-obstruction",
+   "statement": "If countOn p false ≠ countOn p true then no q with q ~ map not p (List.Perm) equals p: side exchange is in no automorphism; proved over every permutation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge3.lean:countOn_perm,countOn_map_not,reflect_not_undone_by_renaming,retainedPlus_reflection_is_not_an_automorphism",
+   "admissions": [
+    "countOn is metatheory, not a grammar form"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean core-Lean invariant (count is Perm-invariant, swapped by negation); no Omega counterpart found."
+  },
+  {
+   "id": "L57-research-02/three-tied-minima-U",
+   "statement": "Over the declared 48-point space, U minimum capability count is 1, 4 points, 3 non-isomorphic classes (withdraw reflection; withdraw mark permutations; extra mark); O minimum 0, null alone.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/boundary_seed/receipts/challenge3.json:candidate_space,measures,tally; claim_ledger.md:B3-THREE-MINIMA",
+   "admissions": [
+    "task: internal separability of retained pair",
+    "comparison class: 48-point 5-coordinate space",
+    "cost: capability count"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/code/rust/src/boundary.rs (header §13.8, price list not reproduced)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "A stated-task/class/cost non-unique minimum; Omega atlas notes it but has no DAG node or claim row."
+  },
+  {
+   "id": "L57-research-02/two-measures-differ",
+   "statement": "Capability count and collateral count select the same three minima under U but differ under O (collateral min 0 at 5 points in 3 classes); measures are different functions on the space.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/boundary_seed/claim_ledger.md:B3-TWO-MEASURES; receipts/challenge3.json:measures",
+   "admissions": [
+    "two declared cost measures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete example that minimum depends on declared cost measure; fits CONTRIBUTING minimum rule as a ledger row."
+  },
+  {
+   "id": "L57-research-02/C4-whole-exchange-obstruction",
+   "statement": "For crossRetained (placement [F,T,F,T]) no pair property invariant under the whole exchange (0,1)<->(2,3) separates the wholes, under BOTH readings; firstIsMarkZero is a non-invariant countermodel.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge4.lean:no_invariant_pair_property_separates_the_wholes,firstIsMarkZero_is_not_invariant_under_the_whole_exchange,crossRetained_counts_equal",
+   "admissions": [
+    "regime carries no whole grouping",
+    "admission index is metatheory"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Obstruction that reading O (side names) does not remove; shows names buy side identity, not within-side identity."
+  },
+  {
+   "id": "L57-research-02/C4-survives-every-continuation",
+   "statement": "For every history h of supplies/places, exchangeWholesRegime (replay h (crossRetained rd)) = replay h (crossRetained rd).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge4.lean:replay_placement_append,whole_exchange_survives_every_continuation",
+   "admissions": [
+    "Lean grammar supply/place only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Unbounded (all-history) persistence of an obstruction via prefix-append lemma; stronger than the bounded enumeration."
+  },
+  {
+   "id": "L57-research-02/C4-minima",
+   "statement": "Under U one minimum class (withdraw mark permutations, boundary idle); under O two tied minima (keep labels / withdraw mark permutations); grouping+tag bundle costs 2 and neither half alone suffices.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/boundary_seed/claim_ledger.md:B4-MINIMUM-U,B4-MINIMA-O,B4-GROUPING-BUNDLE",
+   "admissions": [
+    "192 points per reading, 7 coordinates",
+    "cost: capability count"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Second non-unique-minimum instance with explicit space; ledger row only."
+  },
+  {
+   "id": "L57-research-02/C5-nesting-invisible",
+   "statement": "flattenDeep (nestedRetained rd) = flattenDeep (flatRetained rd), so no P : Regime -> Bool separates <<a|>|> from <a|> under a non-recording policy.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge5.lean:flatten_nested_eq_flat,no_flattened_property_separates_the_nesting",
+   "admissions": [
+    "flattening policy declared"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-43"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of kernel/projection collapse (observer descent cross-fiber collapse, DER-43); rfl-level."
+  },
+  {
+   "id": "L57-research-02/C5-inner-side-vs-depth",
+   "statement": "No property invariant under the inner exchange separates the inner sides; innerSideIsZero separates but is not invariant; depth is invariant under exchangeAt.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Challenge5.lean:no_invariant_property_separates_the_inner_sides,innerSideIsZero_is_not_invariant_under_the_inner_exchange,depth_is_invariant_where_the_inner_side_is_not",
+   "admissions": [
+    "address lists as deep state",
+    "recording policy declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates 'available invariant' (depth) from 'separating' (inner side) at depth two; fits as a lemma pair in the obstruction module."
+  },
+  {
+   "id": "L57-research-02/C5-policy-tie",
+   "statement": "Refuse/opaque/discard/record policies cost 0/1/1/2; two one-capability policies tie at the caller's inscription but part elsewhere; collateral count selects discard.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/boundary_seed/claim_ledger.md:B5-POLICY-SPACE,B5-TWO-TIED-MINIMA,B5-MEASURES-PART",
+   "admissions": [
+    "declared policy space",
+    "two cost measures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Another measure-relative tie; ledger row with task/class/cost."
+  },
+  {
+   "id": "L57-research-02/S1-fresh-index-generator",
+   "statement": "firstMissing record bound is never in record and < bound; supply generator never repeats within the finite domain; declared round bound short of the seed bound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Continuation1.lean:firstMissing_not_present,firstMissing_never_repeats,roundBound_is_short_of_the_seed_bound",
+   "admissions": [
+    "finite declared domainSize",
+    "node ceiling declared"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Supplied enumerator, not endogenous rule acquisition; cite against OWE-07/OWE-13 as a non-discharge."
+  },
+  {
+   "id": "L57-research-02/S2-null-minima",
+   "statement": "46 continuation attempts accept 0 augmentations; each executed challenge has unique zero-cost null minimum; U 7 roots/33 nodes, O 5 roots/25 nodes, next supply index 6 pending.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/boundary_seed/receipts/continuation2.json; Continuation2.lean:supplyPrefix_exact_frontier,null_responses_accept_zero",
+   "admissions": [
+    "declared joint generator/response space",
+    "uniqueness of null is Python-only"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/archive/genesis_pre_2026-10-09.md:946"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Already noted in Omega archive ('0 accepted changes across 46 attempts'); Lean part is trivial."
+  },
+  {
+   "id": "L57-research-02/S2-minimum-lemmas",
+   "statement": "IsMinimumResponse valid cost x; a valid zero-cost z is a minimum, every minimum has cost 0, and if z is the only zero-cost point it is the only minimum.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/boundary_seed/lean/BoundarySeed/Continuation2.lean:zero_valid_is_minimum,minimum_has_zero_cost,unique_zero_is_only_minimum",
+   "admissions": [
+    "uniqueness of zero-cost point is a hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Generic Nat-order triviality; not worth a module."
+  },
+  {
+   "id": "L57-research-02/provenance-declared-exposure",
+   "statement": "Run is SOURCE_ISOLATED_WITH_DECLARED_PRIOR_EXPOSURE, not blind; >50 external advisory repairs shaped apparatus.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/boundary_seed/paper.md:§0; claim_ledger.md:B-PROVENANCE",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md:124"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exposure caveat already recorded in atlas source_coverage."
+  },
+  {
+   "id": "L57-research-02/compare-map-open",
+   "statement": "No cost-preserving typed map between the sealed <> derivation and the boundary run exists; cross-tree savings, total price and familiar-structure identification are OPEN.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/boundary_seed/comparison.md:COMPARE-MAP-OPEN,COMPARE-TOTAL-PRICE-OPEN,COMPARE-Q15-OPEN",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Honest open cell bounding what the boundary primitive bought; should sit beside OWE-03 as an unpriced-comparison note."
+  },
+  {
+   "id": "L57-research-02/cf-base-zeroRel",
+   "statement": "ZeroRel of a difference observer is an equivalence; PresIso transports it; Bij/PresIso refl/symm/trans reconstructed verbatim from Derivation/PresentationNaturality.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/closed_family/lean/ClosedFamily/Base.lean:zeroRel_equivalence,zeroRel_transport,mapPair_symm_left",
+   "admissions": [
+    "DiffObs X R supplied",
+    "verbatim pinned reconstruction"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence; research/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Base is a verbatim copy of a source already recovered in Omega; zeroRel_equivalence is DER-05."
+  },
+  {
+   "id": "L57-research-02/cf-closure-paths",
+   "statement": "Path D a b: words of declared arrows forward/backward; comp associative, nil left unit by rfl, right unit by induction; pathIso interprets by refl/symm/trans only.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/closed_family/lean/ClosedFamily/Closure.lean:Path,Path.comp,Path.inv,pathIso,closure,comp_assoc,comp_nil",
+   "admissions": [
+    "family arrows supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Free-path laws exist in Omega (DER-31) for directed paths; the formal-inverse word type is the new ingredient used by the closure theorem."
+  },
+  {
+   "id": "L57-research-02/cf-bundle-laws",
+   "statement": "On transported pair bundle: mapPair_nil (identity), mapPair_comp (concatenation), mapPair_inv (word then reversal returns pair).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/closed_family/lean/ClosedFamily/Closure.lean:mapPair_nil,mapPair_comp,mapPair_inv",
+   "admissions": [
+    "laws on mapPair only, not PresIso record equality"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Needed lemmas for the naturality-invariance theorem; stated on what naturality reads, avoiding funext."
+  },
+  {
+   "id": "L57-research-02/cf-natural-symm",
+   "statement": "If s is natural along declared arrow f then it is natural along f backwards (from mapPair_symm_left); hence natural along every word.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/closed_family/lean/ClosedFamily/Closure.lean:natural_symm,natural_on_path",
+   "admissions": [
+    "IsNatural one-directional by definition"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (DER-15)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "DER-15 treats one endomorphism; this extends naturality to inverses/composites of a family."
+  },
+  {
+   "id": "L57-research-02/cf-obligation-unchanged",
+   "statement": "natural_iff_natural_closure: a section is natural for closure D iff natural for D; has_natural_section_iff; natural_closure_closure; Sec (closure D) = Sec D by rfl; axiom-free (26 reports).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/closed_family/lean/ClosedFamily/Closure.lean:235 natural_iff_natural_closure,has_natural_section_iff,natural_closure_closure,sec_closure_eq",
+   "admissions": [
+    "declared family D",
+    "core Lean, no axioms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows the natural-section obstruction is invariant under closing a family; directly strengthens DER-15 at no axiom cost."
+  },
+  {
+   "id": "L57-research-02/cf-open",
+   "statement": "Record-level PresIso laws, families with relations among arrows, heterogeneous case, and invariance of the fixed-point obstruction's witness data under closing are OPEN.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/closed_family/CLAIM_LEDGER.md:CF-18",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Open cells to carry as OWED notes beside DER-15 if the closure module lands."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Family closure leaves natural-section obligation unchanged",
+   "goal": "Core-Lean module: words with formal inverses over a declared family of presentation isomorphisms; prove natural_iff_natural_closure and has_natural_section_iff on the transported bundle.",
+   "result_ids": [
+    "L57-research-02/cf-bundle-laws",
+    "L57-research-02/cf-natural-symm",
+    "L57-research-02/cf-obligation-unchanged",
+    "L57-research-02/cf-closure-paths",
+    "L57-research-02/cf-open"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+    "docs/family_closure_naturality_verification.json",
+    "dag node DER-86 (new) child of DER-15"
+   ],
+   "dag_attach": [
+    "DER-15",
+    "DER-05"
+   ],
+   "depends_on_omega": [
+    "ZeroEquivalence"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Axiom-free, self-contained; extends DER-15 from one endomorphism to a closed family; records source 19L57G1@217130a research/closed_family; small Base reconstruction."
+  },
+  {
+   "title": "Two-sided boundary orbit obstructions",
+   "goal": "Core-Lean module on a List Bool placement: arbitrary-property orbit obstruction with countermodel, Perm-invariant side-count obstruction, all-history persistence of the whole exchange.",
+   "result_ids": [
+    "L57-research-02/composite-exchange-obstruction",
+    "L57-research-02/unequal-count-obstruction",
+    "L57-research-02/C4-whole-exchange-obstruction",
+    "L57-research-02/C4-survives-every-continuation",
+    "L57-research-02/reflection-commutes-replay",
+    "L57-research-02/C5-inner-side-vs-depth"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/BoundarySideObstruction.lean",
+    "docs/boundary_side_obstruction_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0540",
+    "DER-04",
+    "OWE-03"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Symmetry"
+   ],
+   "est_decls": 26,
+   "value": "medium",
+   "why": "Formal-distinction results (no performed witnessing) with countermodels showing hypotheses are non-vacuous; the count-under-Perm and all-continuation lemmas have no Omega counterpart."
+  },
+  {
+   "title": "Boundary-run measure-relative minima ledger",
+   "goal": "DAG/claim-ledger rows for the non-unique minima at C3, C4, C5 and the two-measure divergence, each stating task, comparison class (declared space) and cost measure, plus COMPARE-MAP-OPEN.",
+   "result_ids": [
+    "L57-research-02/three-tied-minima-U",
+    "L57-research-02/two-measures-differ",
+    "L57-research-02/C4-minima",
+    "L57-research-02/C5-policy-tie",
+    "L57-research-02/compare-map-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/boundary_seed_minima.md",
+    "dag/derivation_dag.json (one REFERENCE-backed node under OWE-03)"
+   ],
+   "dag_attach": [
+    "OWE-03",
+    "DER-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Concrete, receipt-backed counterexamples to minimum uniqueness that satisfy CONTRIBUTING's task/class/cost rule; contrasts DER-07 uniqueness."
+  }
+ ],
+ "errors_or_overclaims": [
+  "paper §9 'no continuation whatever removes the obstruction' holds only for the Lean supply/place grammar; declaration changes (withdraw mark permutations, B4-MINIMUM-U) do remove it.",
+  "C2 receipt attributes O-separation to side names; B3 narrows it to withdrawal of side exchange. Stale attribution kept in frozen receipt (COMPARE-C2-ATTRIBUTION).",
+  "closed_family STATUS.md body still says '21 #print axioms reports' before its dated correction to 26; 5 Base.lean theorems were previously unreported.",
+  "B3 requirement's second reading: the direction from an arbitrary invariant property back to the orbit sense is prose only (definition 33), never computed or proved.",
+  "S2-NULL 'unique zero-cost null minimum' is Python-only; Lean unique_zero_is_only_minimum takes uniqueness as a hypothesis.",
+  "C5-X scored HIT retroactively by continuation 2 in bounded scope; equal outputs across branches do not prove the generator reads no branch input (S1-READS-NOTHING).",
+  "Original 'blind derivation' framing is withdrawn: author reviewed the sealed derivation first; >50 advisory repairs shaped the apparatus.",
+  "BoundarySeed Lean depends on propext (132 reports) and Quot.sound (27); fine for core Lean but not axiom-free like closed_family."
+ ]
+}

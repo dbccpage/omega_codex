@@ -1,0 +1,509 @@
+{
+ "unit": "L57-textbook-03",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "19L57G1 textbook reasoning_lab (lessons 00-67 on functions, quantifiers, hypotheses, evidence scope, induction, and toy applications re-proving P200-P204/X300-X303 research Lean) and search_lab (separation demand, mu1/mu2 prices, tie classes, protection, stop reasons, replay). Mostly teaching wrappers; Omega duplicates the cost floor, mu2 uniqueness and fiber-constancy. New: enumerated first-separation census, two small countermodels, and several source-scope audits.",
+ "results": [
+  {
+   "id": "L57-textbook-03/search-mu1-six-ties-three-classes",
+   "statement": "Reading L, item bound 2, arity bound 2: 14 well-formed two-item plans, 6 valid; mu1 minimum 2 has 6 raw minima in 3 relabeling classes; mu2 keeps 2 raw plans in 1 class.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/search_lab/run_lab.py; recorded_lab.json:cases; SOURCE_MAP.md",
+   "admissions": [
+    "reading L supplied",
+    "bounds max_items=2,max_arity=2",
+    "isomorphism = entry/form renaming, no slot permutation",
+    "mu1/mu2 cost rules supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega counts a supplied literal list of 6; deriving the 14/6/3 population by enumeration over Regime4 would discharge it from the regime."
+  },
+  {
+   "id": "L57-textbook-03/search-population-table",
+   "statement": "Well-formed/valid/mu1-class counts for 2-item plans: L arity1 6/2/1, arity2 14/6/3, arity3 27/14/7; F arity1 7/2/1, arity2 20/10/5, arity3 52/36/18.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/search_lab/SOURCE_MAP.md:Finite populations; run_lab.py",
+   "admissions": [
+    "readings L,F",
+    "item bound 2",
+    "naive replay validity",
+    "brute-force relabeling partition"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Finite census with explicit task, comparison class and cost; Omega has no enumerated count by arity bound."
+  },
+  {
+   "id": "L57-textbook-03/search-cost1-floor",
+   "statement": "No single admitted item separates the seed pair (cost-1 insufficiency) for readings L and F; finite search stops at two items for this reason.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/search_lab/02_count_the_price.md; SOURCE_MAP.md -> lean4/Derivation/Minimality.lean:cost1_insufficient_general",
+   "admissions": [
+    "item grammar of Derivation"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already proved in Omega Regime4."
+  },
+  {
+   "id": "L57-textbook-03/search-mu2-unique",
+   "statement": "Under the finer price mu2 (item count, arity sum) the minimum repair is unique up to isomorphism (mu2_unique, mu2_unique_F).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/search_lab/03_keep_the_ties.md; SOURCE_MAP.md",
+   "admissions": [
+    "arity weight phi with phi 1 < phi k for k>=2"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:mu2_unique_general,mu2_unique_F_general"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the general-phi versions."
+  },
+  {
+   "id": "L57-textbook-03/search-mu1-not-unique-markK",
+   "statement": "mu1 minima are non-unique (mu1_minimum_not_unique, U0_not_iso_BL, BL_not_iso_BD) and markK gives a separable pairwise non-isomorphic unbounded-arity family.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/search_lab/SOURCE_MAP.md -> lean4/Derivation/Minimality.lean",
+   "admissions": [
+    "Derivation iso notion"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean:mu1_minimum_not_unique"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Present only in atlas copy; teaching lab cites it, adds nothing new."
+  },
+  {
+   "id": "L57-textbook-03/search-protection-preserves-old-demands",
+   "statement": "Three-entry ledger with AB,AC protected: marking B or C on the old form is well-formed but breaks an old separation; a new unary form marking B is the cost-2 repair; 10 tied raw minima retained.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "textbook/search_lab/recorded_lab.json:preservation; 04_protect_a_distinction.md",
+   "admissions": [
+    "three-entry ledger supplied",
+    "protected pairs supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same phenomenon as Omega RT-09 re-collapse witness; instance only."
+  },
+  {
+   "id": "L57-textbook-03/search-stop-reasons",
+   "statement": "Search stop reasons are distinct: terminal_all_separated vs frontier_guard; the 40-node pre-expansion guard is not a hard cap (40 edges, 14 frontier_guard nodes at 5 rounds with supply).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "textbook/search_lab/recorded_lab.json:stopping; 05_why_the_search_stopped.md",
+   "admissions": [
+    "engine build_tree policy",
+    "supply on/off"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful halt-vs-limit distinction for an OWED/IMG node on search termination."
+  },
+  {
+   "id": "L57-textbook-03/search-replay-not-price",
+   "statement": "verify_full_export reconstructs all 128 nodes and creation/merge edges but accepts changed price metadata; only the separate full-record recomputation rejects a forged price.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "textbook/search_lab/SOURCE_MAP.md:Replay and source custody; 07_match_the_check.md",
+   "admissions": [
+    "shared admission kernel between search and verifier"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Replay certifies edges, not optimality; claim ledgers must not cite replay as a minimum certificate."
+  },
+  {
+   "id": "L57-textbook-03/individual-without-common",
+   "statement": "On 3 cards with probes blue,triangle: every pair is separated by some probe, but no single probe separates all pairs (individual_without_common); converse common_implies_individual holds generally.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/lean_cases.py:individual_without_common,common_implies_individual",
+   "admissions": [
+    "carrier Fin 3",
+    "two Boolean probes supplied",
+    "decide"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Quantifier-order separation (forall-pair exists-context vs exists-context forall-pair) not found in Omega Lean; tiny core-only countermodel."
+  },
+  {
+   "id": "L57-textbook-03/recovery-preserves-equal",
+   "statement": "If q factors through p on D (FactorsOn D p q) then p a = p b implies q a = q b on D; recovery fails on full card domain, holds on [0,2].",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/lean_cases.py:recovery_preserves_equal,no_recovery_on_full_domain,recover_on_smaller_domain",
+   "admissions": [
+    "Compression.FactorsOn",
+    "Nat-coded cards"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:decode_implies_fiber_const"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-11 has the general fiber-constancy direction and the converse."
+  },
+  {
+   "id": "L57-textbook-03/reasoning-logic-basics",
+   "statement": "Elementary logic lemmas: chain, both_directions, no_automatic_reverse, empty_domain, incompatible_application_bundle; card instances round_blue_direction etc.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/lean_cases.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Core logic boilerplate for teaching."
+  },
+  {
+   "id": "L57-textbook-03/card-table-population",
+   "statement": "Over all 512 Boolean 3x3 tables: row guards match set inclusion (147456 comparisons), common witness iff one injective question (32768), recovery iff no blocking pair (36864).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/reasoning_lab/run_lab.py; SOURCE_MAP.md:Checked finite populations",
+   "admissions": [
+    "three positions, three questions",
+    "rule-free unary encoding; No = non-derivability"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-11"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite instance of results Omega proves generally (DER-11)."
+  },
+  {
+   "id": "L57-textbook-03/induction-toolkit",
+   "statement": "count_formula, preserved_along_run, finite_samples_not_all (agreement up to any cutoff h does not give all n), supplies_hold, no_infinite_strict_bounded.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/induction_lean.py",
+   "admissions": [
+    "Nat recursion",
+    "Derivation.supply_no_op/strict_bounded_length owner"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-18"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Teaching restatements of library Counting/Inertia; strict bounded measure covered by DER-18."
+  },
+  {
+   "id": "L57-textbook-03/countdown-horizon-countermodel",
+   "statement": "For every H, countdowns started at H and H+1 agree on lamp samples k<H and differ at k=H; bounded_step_shift keeps only H shifted comparisons from H+1 samples.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/clocks_lean.py:countdown_horizon_countermodel,bounded_step_shift",
+   "admissions": [
+    "countdown carrier supplied (book apparatus)",
+    "Nat truncated subtraction"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch3.lean:general_horizon_sharp_collision"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Uniform-in-H witness that finite-window agreement does not extend; Omega's sharp collision concerns clipped counts, not readout horizons."
+  },
+  {
+   "id": "L57-textbook-03/p201-future-iff-readout",
+   "statement": "For the P201 Lean transition, FutureEquiv s t iff readout s = readout t; hidden clocks can differ with all readouts equal (hidden_clocks_invisible).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/clocks_lean.py:future_iff_current_readout,hidden_clocks_invisible",
+   "admissions": [
+    "P201 CarrierState and step supplied",
+    "readout selects A/B only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "P201 research not carried by Omega; instance of readout-closed dynamics."
+  },
+  {
+   "id": "L57-textbook-03/p201-calibration",
+   "statement": "Rescaling Quantity keeps positive denominators; cross-multiplication identity under one shared factor; ratio pair not unique; zero divisor gives denominator 0 (no ratio).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/calibration_lean.py",
+   "admissions": [
+    "Nat num/positive den Quantity",
+    "shared rescale factor"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Unit-arithmetic teaching over P201; outside Omega scope."
+  },
+  {
+   "id": "L57-textbook-03/p200-protocol-commutation",
+   "statement": "readout and step on the same target need not commute (readout_same_target_not_commutes) yet overlap can commute; agreement iff equality only under injective probe; relay needs a readout.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/protocols_lean.py",
+   "admissions": [
+    "P200 CarrierState fields supplied",
+    "probes Nat->Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:move_step_commutes"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Commutation from actual dependencies is already Omega's theme (DER-12, GuardedHistoryCoherence); these are toy instances."
+  },
+  {
+   "id": "L57-textbook-03/p203-composites",
+   "statement": "Local A-interventions preserve B projection lists; relay order matters; equal shares do not give equal rows; partial symmetry of readouts with a2 != b2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/composites_lean.py",
+   "admissions": [
+    "NetworkState with 4 Nat fields",
+    "hasMediatingBridge b = b (no graph theorem)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "P203 not carried; no graph derivation formalized."
+  },
+  {
+   "id": "L57-textbook-03/p204-valuations",
+   "statement": "Nat valuations: natural_endpoints, bounded_pairing, common_mass_mixture, corner_weights; square center decomposition equal only up to QVal.eqv, not literally.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/valuations_lean.py",
+   "admissions": [
+    "Nat weights, no [0,1] bound",
+    "QVal not a quotient"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md:CL-P3-02"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega ledger marks P204 claims NOT_CARRIED."
+  },
+  {
+   "id": "L57-textbook-03/x300-channels",
+   "statement": "2x2 Nat row matrices: compose associative, row totals multiply; balanced output equal for keep and flip rows; recovery only on reachable image; reset/flip do not commute.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/channels_lean.py",
+   "admissions": [
+    "BinMat Nat entries without normalization",
+    "Python Fraction vs Lean Nat carriers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "X300 not carried; facts generic."
+  },
+  {
+   "id": "L57-textbook-03/x301-panel-agreement",
+   "statement": "Owner X301 theorems: constructive_lem_fails, panel_agreement_not_truth, grounding_firewall_refuses_panel_illusion, refusal_preserves_state.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/reasoning_lab/semantics_lean.py:SUFFIXES",
+   "admissions": [
+    "Panel length >= 3 only, no independence",
+    "supplied interpretation"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md:CL-P5-08"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already ruled CL-P5-08 NOT_CARRIED (agreement confers nothing, CH14-P01)."
+  },
+  {
+   "id": "L57-textbook-03/x302-retraction-scope",
+   "statement": "retraction_restores_consistency needs a conflict list covering every derivation of contradiction; Python's finite scan of recorded nodes does not establish it; 3456 notebooks checked.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "textbook/reasoning_lab/REVISION_SOURCES.md; revision.py:check_population",
+   "admissions": [
+    "supplied costs 1..3",
+    "cardinality-then-cost order"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md:CL-P5-10"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already withdrew/NOT_CARRIED; audit confirms the coverage hypothesis gap."
+  },
+  {
+   "id": "L57-textbook-03/x303-agency-audit",
+   "statement": "X303: supplied canon_key is trusted without recomputation (wrong cache passes); a mutating callback changes contents before refusal, so state identity does not give content preservation.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "textbook/reasoning_lab/AGENCY_SOURCES.md; agency.py",
+   "admissions": [
+    "supplied action factories",
+    "default authorizer"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete refusal/caching counterexamples relevant to how Omega phrases refusal-preserves-state claims."
+  },
+  {
+   "id": "L57-textbook-03/evidence-route-scope",
+   "statement": "Model calculation, deduction, finite check and measurement have different evidence requirements; fictional trial logs create no observation (lessons 07-11, 23, 29, 36, 44, 51).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "textbook/reasoning_lab/07_evidence_for_a_claim.md; 08-11; SOURCE_MAP.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Restates Omega's binding separation of formal distinction, operational specification and performed witnessing."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Enumerated first-separation census over Regime4",
+   "goal": "Replace the supplied 6-element list by enumerating all well-formed <=2-item plans on R2L4 (arity<=2), proving 14 well-formed, 6 valid, mu1=2 ties, 2 mu2 minima, by decide.",
+   "result_ids": [
+    "L57-textbook-03/search-mu1-six-ties-three-classes",
+    "L57-textbook-03/search-population-table"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FirstSeparationCensus.lean",
+    "docs/first_separation_census_verification.json"
+   ],
+   "dag_attach": [
+    "DER-07"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation",
+    "AdmissionReplay",
+    "WitnessedDifference.WdpBatch8"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Turns a counted literal into a derived census with stated task (separate seed pair), class (well-formed <=2 items, arity<=2) and cost (mu1, mu2), per AGENTS minimum rule."
+  },
+  {
+   "title": "Quantifier-order and horizon countermodels",
+   "goal": "Core-only module: pairwise separation without a common separator on Fin 3, and uniform-in-H finite-window agreement that fails at the next sample.",
+   "result_ids": [
+    "L57-textbook-03/individual-without-common",
+    "L57-textbook-03/countdown-horizon-countermodel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WitnessScopeCountermodels.lean"
+   ],
+   "dag_attach": [
+    "DER-11",
+    "DER-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Two small exact countermodels Omega lacks; record source revision 217130a and keep them as countermodels, not new primitives."
+  },
+  {
+   "title": "Search-lab census check script",
+   "goal": "Port the L/F x arity 1-3 enumeration (well-formed/valid/mu1 classes) as a python check reproducing the six-row table and tie classes.",
+   "result_ids": [
+    "L57-textbook-03/search-population-table",
+    "L57-textbook-03/search-protection-preserves-old-demands"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "code/python/tests/unit/test_first_separation_census.py"
+   ],
+   "dag_attach": [
+    "DER-07"
+   ],
+   "depends_on_omega": [
+    "code/python/src"
+   ],
+   "est_decls": 4,
+   "value": "medium",
+   "why": "Independent finite cross-check of the Lean census; exposes the arity-bound dependence of tie counts."
+  },
+  {
+   "title": "Ledger note: replay, refusal and clock-ratio scope",
+   "goal": "Add doc-ledger entries: replay is not an optimality certificate; refusal identity is not content preservation (X303); W08 clock ratio holds only for the Lean uniform rule.",
+   "result_ids": [
+    "L57-textbook-03/search-replay-not-price",
+    "L57-textbook-03/search-stop-reasons",
+    "L57-textbook-03/x303-agency-audit",
+    "L57-textbook-03/p201-future-iff-readout"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+    "research/reviews/19L57G1_textbook_scope_notes.md"
+   ],
+   "dag_attach": [
+    "DER-09"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Corrects a stale W08 inventory entry and records audit limits without importing the research trees."
+  }
+ ],
+ "errors_or_overclaims": [
+  "P201 README's constant-rate clock wording is unsupported by its Python pulse: fast:slow is 3:1 over steps 0-3 but 3:2 over 1-4; Lean relational_clock_ratio proves a different uniform rule.",
+  "Omega legacy_observer_inventory.json marks W08 clock ratio done via relational_clock_ratio; that holds only for the Lean uniform rule, not the Python schedule (overreach).",
+  "P201 native rescale API does not check scale against standard sizes: 6 U -> W with scale 1/2 returns 12 W, whose represented magnitude is 48; length/duration mislabels accepted by raw ratio call.",
+  "X302 minimum retraction uses lexicographic (count, then cost) order and the explicit-withdrawal API does not enforce minimality; a 'minimum' without that comparison class/cost stated would overclaim.",
+  "X303 trusts a caller-supplied canon_key and the canonical key drops custom relations/domains, so two notebooks with different marked positions share a key.",
+  "search_lab: export replay accepts forged price metadata; replay success must not be cited as a minimum/optimality certificate.",
+  "Omega WdpBatch8 first_separation_six_mu1_ties... counts a supplied literal list (and a declared 111); the textbook enumerates 14 well-formed/6 valid two-item plans for the same task."
+ ]
+}

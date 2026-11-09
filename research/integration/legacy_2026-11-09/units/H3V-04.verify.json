@@ -1,0 +1,15 @@
+{"unit": "H3V-04", "checked": 26,
+ "corrections": [],
+ "slice_notes": [
+  {"title": "Obstruction readings: local cause vs outcome, refuse vs perform (core Lean)", "keep": true, "note": "All 11 cited decls exist, no sorry. Needs base St/Step/costA from H3V-00 (not in Omega lean4; IdentificationObstruction absent) and a Finset-free core rewrite; Step17 must stay in Type."},
+  {"title": "Term count never falls under one-assertion identification (core Lean)", "keep": true, "note": "PStep/card_ge/oneTerm_unreachable confirmed. Weak (not strict) monotone: sibling of DER-18 strict_measure_no_return, not an instance; InternalMetatheory import optional."},
+  {"title": "Change sequences commute with injective renaming (core Lean)", "keep": true, "note": "rename_identify, Step17.rename, Reach17/ReachAll.rename, loopFree_rename exist; source uses Finset.image_erase, so core port needs own list lemmas. No Omega lean4 counterpart."},
+  {"title": "Two cost measures order results differently (Lean witness + ledger)", "keep": true, "note": "Source proves only Reach givenA oneTerm 2 (upper bound); 'exactly 2' is new work. addedCount is signed size difference, a chosen reading. AdmissionCount dependency unexplained."},
+  {"title": "Ledger: seed perturbations 17-20 and what survives", "keep": true, "note": "Census numbers confirmed (201=20+85+20+76, 1188=105+486+111+486; 137/109/28; letters 13800). Must mark computed-only cells and D1 rfl status."},
+  {"title": "Stdlib check: M1/M2 agreement and refuse/perform census", "keep": true, "note": "scripts/ and tests/ exist, target files do not collide. Small bound only; keep full explorer in atlas."}
+ ],
+ "new_errors_or_overclaims": [
+  "Slice 1 includes perform-breaks-cost-bound, which needs base costA/costB (H3V-00); it cannot land before the H3V-00 fewest-changes slice, though the map marks only cost17-transfer as gated.",
+  "remove_first_eq_perform_first is the base remove_obstruction_first_or_last re-exported unchanged; only its intermediate-has-xrx companions are new to the 17th seed.",
+  "hasxrx-iff-not-legal is labelled kind 'definition' but hasXrx_iff_not_legal is a theorem (LoopFree is an abbrev for Legal)."
+ ]}

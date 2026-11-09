@@ -1,0 +1,22 @@
+{
+ "unit": "L57-research-07",
+ "checked": 22,
+ "corrections": [
+  {"id": "L57-research-07/fc-balance-divisor-sum", "field": "omega_counterpart", "old": "none", "new": "doc: atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md row R-MOBIUS (NOT_CARRIED)", "evidence": "Omega WDP ledger marks the Moebius divisor recurrence NOT_CARRIED: 'Classical number theory; outside the finite obstruction calculus'. INTEGRATE_LEAN must explicitly reverse that scope decision."},
+  {"id": "L57-research-07/fc-menu-search-python", "field": "omega_counterpart", "old": "none", "new": "doc: witnessed_difference_programme_claim_ledger.md rows R-MOBIUS, R-REDHEFFER, R-WINDOW (NOT_CARRIED)", "evidence": "Mertens/Moebius checks already recorded in Omega as NOT_CARRIED, outside scope; REFERENCE verdict stands."},
+  {"id": "L57-research-07/fc-row-certificate-refusal", "field": "omega_counterpart", "old": "none", "new": "atlas_path: atlas/finite_obstruction_calculus/genesis/code/rust/src/certificate.rs:tests::a_zero_total_is_not_a_witness", "evidence": "Omega already checks [2,-1,-1] sums to 0 with no pairing witness, citing fresh_characters. Only the 54/150, 29-refusal census and odd-n pattern are new."}
+ ],
+ "slice_notes": [
+  {"title": "Divisor-recursion balance and reduced fresh representatives", "keep": true, "note": "Names and proofs confirmed, core-only, no imports. Conditional: the PR must record that it reverses the R-MOBIUS NOT_CARRIED scope decision. No path collision; 'DER-xx (new)' needs justification."},
+  {"title": "Layer characters and fresh totals with bounded identities", "keep": true, "note": "Names confirmed; decide +kernel and toolchain v4.33.0 match Omega. Same R-MOBIUS scope condition. Bounded theorems must keep their _to_20/_to_16 bounds in names and claims."},
+  {"title": "Owed general fresh-total identity (reclassify FC-17/FC-19)", "keep": false, "note": "An OWE node for classical number theory (sum of primitive roots = mu(n), Ramanujan sums) conflicts with Omega's NOT_CARRIED ruling. Record it as a known external theorem in a ledger, not as a DAG debt."},
+  {"title": "Cancellation-certificate refusal check", "keep": true, "note": "Trim it: the [2,-1,-1] witness already exists in genesis certificate.rs. Only the brute-force criterion check and the row census are new. sign_slice criterion has no Omega Lean/DAG counterpart."},
+  {"title": "Straight-line branching obstruction", "keep": true, "note": "Names confirmed. Source Obstruction imports Capability, which has an unused 'import Derivation' (sealed 19L57G1); the port must drop it and declare the comparison class (jump-free LinearOp) and fuel."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper said 'Omega has no divisor-recursion balance' without noting Omega's explicit R-MOBIUS/R-REDHEFFER/R-WINDOW NOT_CARRIED rulings; the INTEGRATE verdicts for fc-balance-* and fc-total-* are scope reversals, not gap fills.",
+  "Mapper's 'level_66 stale or wrong citation' overstates it: level_66 attributes signed transport/product cancellation and iid sampling to a separate companion, and cites the fresh_characters ledger only for source signed characters.",
+  "g010 Lean is not core-standalone as shipped: Capability.lean has 'import Derivation' (unused). The mapper's 'small port' should state that the import must be removed.",
+  "fc-row-certificate-refusal reason ('first concrete refusal witness... tiny portable check') ignores that Omega already carries that witness in genesis certificate.rs."
+ ]
+}

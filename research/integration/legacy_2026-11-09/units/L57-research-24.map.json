@@ -1,0 +1,1006 @@
+{
+ "unit": "L57-research-24",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Five 19L57G1 research trees. two_theorems: sharp view-list observers (2^m capacity iff, sufficiency/consistency), question-family knowledge with class-count information, grounded reports, k-colour capacity exactness at six cases, and a support-lawful diagonal. uncollapse: when an admission can undo collapse. unboundedness: cost floors, closed-run bounds, Cantor/ultrametric threads. x300: trivial deterministic DPI/erasure. typed_translation: bounded 128-candidate map census.",
+ "results": [
+  {
+   "id": "L57-research-24/verdict-iff-sigeq",
+   "statement": "An evaluator (list of views) merges x,y (verdictB E x y = false) iff x,y have equal signatures on its view-indicator questions; Boolean functions of the verdict cannot exceed it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Observer.lean:verdictB_false_iff_sigEq, verdict_ceiling",
+   "admissions": [
+    "observer = Genesis Evaluator (finite list of views)",
+    "Nat carrier as List Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:panelSig, PanelEquiv, panel_equiv"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has panel signatures/equivalence but no verdict-iff-signature bridge over sepB; base lemma for the sharp-observer slice."
+  },
+  {
+   "id": "L57-research-24/separation-fact-not-law",
+   "statement": "sepB c i i = false; a separating view of one pair says nothing about a third point.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Observer.lean:sep_irrefl, verdict_irrefl, sep_witness_ne, separation_fact_not_law",
+   "admissions": [
+    "decidable Bool inequality from host"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean (irreflexive witness, DER-01/DER-03)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Irreflexivity of observed separation is a host fact already recorded by DER-01/DER-03; cite only."
+  },
+  {
+   "id": "L57-research-24/resolution-ceiling",
+   "statement": "An m-view observer has signatures below 2^m; among any 2^m+1 points it merges a pair, so it cannot be sharp for an actor with more than 2^m fibers.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Observer.lean:resolution_ceiling, sigCode_lt, not_sharp_of_many_fibers",
+   "admissions": [
+    "Genesis pigeonhole",
+    "binary views"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:multi_round_memory_collision_of_lt_pow2; lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same pigeonhole shape as DER-26/TFQ-0553 but stated for view-list observers on a carrier; small reconstruction."
+  },
+  {
+   "id": "L57-research-24/sharp-observable-iff",
+   "statement": "An actor p on D has a sharp m-view observer iff p has at most 2^m fibers on D; the bit observer of its fiber index is one (representation capacity, not acquisition).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Observer.lean:sharp_observable_iff, bitObserver_sharp",
+   "admissions": [
+    "actor = presentation Nat->Nat supplied",
+    "observer built from actor's own fiber index"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:grammar_resolution_bound"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact two-sided capacity iff; Omega has only the one-sided grammar bound. Headline 'Theorem I' of the tree."
+  },
+  {
+   "id": "L57-research-24/absolute-observer",
+   "statement": "An observer is adequate for every question iff it separates all distinct carrier points; [[0]] is absolute on two points; no m-view observer is absolute on more than 2^m points.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Observer.lean:absolute_observer_iff, no_absolute_observer_of_large_carrier, absolute_observer_two_points",
+   "admissions": [
+    "carrier D supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:finest_iff_injective"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Finest-iff-injective already in Omega (TFQ-0553); the 2^m corollary follows from resolution-ceiling."
+  },
+  {
+   "id": "L57-research-24/sharp-fiber-identity",
+   "statement": "Sharp D E p iff Genesis fiber identity (and presentation identity) between p and the observer's canonical compression pQ.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Observer.lean:sharp_iff_fiberIdentity, sharp_iff_presentationIdentity",
+   "admissions": [
+    "Genesis Compression.pQ, PresentationRelativity"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Compression.lean (pQ, not built in Omega)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on Genesis pQ which Omega does not build; restate via kernels in the sharp-observer slice instead."
+  },
+  {
+   "id": "L57-research-24/sharp-iff-sufficient-consistent",
+   "statement": "Sharp = Sufficient (observer's merges imply actor's) and Consistent (observer's separations imply actor's); independent: [[0]] on 2 points sufficient-not-sharp, and a converse witness.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Sufficiency.lean:sharp_iff_sufficient_and_consistent, sufficient_not_sharp, consistent_not_sufficient, sufficient_consistent_independent",
+   "admissions": [
+    "chosen witnesses on 2 points"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:unique_factorization_iff (kernel inclusion, one direction)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Splits exact observation into two kernel inclusions with independence countermodels; Omega has only adapter kernel inclusion."
+  },
+  {
+   "id": "L57-research-24/sharp-fixes-partition",
+   "statement": "Two actors sharply observed by one observer have the same fibers on D; the exhibited sharp observer depends on the actor only through its partition.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Sufficiency.lean:sharp_fixes_partition, sharpObserver_congr",
+   "admissions": [
+    "fiber index via dedupL/posOf"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clarifies TT-05 is representation capacity; cheap corollary once sharp is defined."
+  },
+  {
+   "id": "L57-research-24/sharp-checks",
+   "statement": "TT-05/06/42/44 checked over every presentation and every 1-2 view observer on 3-4 points (e.g. 24/256 absolute two-view observers on 4 points; 11664 over/under-informative cases).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/two_theorems/model.py:resolution_check, absolute_checks, sharp_fixes_partition_check",
+   "admissions": [
+    "carriers of size 3,4 only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exhaustive small-carrier census worth porting as a regression for the Lean slice."
+  },
+  {
+   "id": "L57-research-24/capacity-exact-six",
+   "statement": "Genesis capacity size k^(2d+1)+2d+2 is exact at (k,d) in {(1,0),(2,0),(3,0),(2,1),(3,1),(2,2)}: forced interior collision at it, an interior-injective d-local view one below (de Bruijn lists, decide).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Capacity.lean:tight_1_0..tight_2_2, exact_threshold",
+   "admissions": [
+    "Genesis CapacityBound.capacity_bound",
+    "explicit colour lists found by Python"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-26 (k=1 radius-d threshold graphProfileD_separates_all_iff)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega lacks the k-colour capacity_bound itself; record as k-colour extension of DER-26, lists checked by script."
+  },
+  {
+   "id": "L57-research-24/capacity-exact-general",
+   "statement": "Exactness of k^(2d+1)+2d+2 for all k>=1,d>=0 (TT-07o OPEN); window-distinct construction checked for k<=4,d<=2 with k^(2d+1)<=1100.",
+   "kind": "open",
+   "status": "python_checked",
+   "source": "research/two_theorems/CLAIMS.md:TT-07o; model.py:tight",
+   "admissions": [
+    "de Bruijn-style construction"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Open cell is true by de Bruijn sequences; port the constructor check, Lean general proof optional."
+  },
+  {
+   "id": "L57-research-24/knows-signature-determination",
+   "statement": "Knows D Q q iff q is constant on Q-signature classes on D; members, actor, constants known; closed under composition/join; monotone in Q; decidable.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Institution.lean:knows_iff_determined, knows_member, knows_actor, knows_comp, knows_join, knows_mono, knowsDecidable",
+   "admissions": [
+    "institution = finite list of Nat->Nat",
+    "carrier list D"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:fiber_const_implies_decodeFin_exact, decode_implies_fiber_const (DER-11)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-11 already proves factor-through iff fiber-constant on finite lists; Knows is that with report = signature."
+  },
+  {
+   "id": "L57-research-24/information-price",
+   "statement": "Adjoining q keeps information (class count) iff q is known, else raises it strictly; ignorance has a witness pair and split; information <= |D| and <= 2^m for m views.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Institution.lean:knows_iff_information_eq, information_lt_of_not_knows, not_knows_iff_witness, information_le_carrier, information_le_resolution",
+   "admissions": [
+    "information = classCount on D (chosen measure)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:quotient_refinement_bound; DER-24 classCount4_strict_mono_of_witness"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact known-iff-no-gain for question families is not in Omega; DER-24 has class-count growth for Regime4 only."
+  },
+  {
+   "id": "L57-research-24/institution-actor-inert",
+   "statement": "Known questions and the institution's own actor add nothing; an institution is an actor with equal information; nested subfamilies are flat; parity/half on 4 points exceed each member.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Institution.lean:known_extension_inert, institution_is_actor, institution_exceeds_members; Reading.lean:nest_inert, participation_collapse",
+   "admissions": [
+    "parity, half chosen on [0,1,2,3]"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small corollaries of information-price; include in the same module."
+  },
+  {
+   "id": "L57-research-24/mutual-knowledge-sharp",
+   "statement": "An observer is sharp for an institution's actor iff each knows the other's questions; a member is fiber-identical to the institution iff it alone knows every member.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Institution.lean:sharp_institution_iff_mutual_knowledge, member_sharp_iff",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Links observer sharpness to knowledge; one-line once both notions exist."
+  },
+  {
+   "id": "L57-research-24/pooled-panel",
+   "statement": "Pooled observer merges iff the panel certifies non-separation; unanimous separation implies pooled separation, not conversely (witness).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Institution.lean:pooled_merges_iff, pooled_merges_iff_certNeg, certPos_imp_pooled, pooled_not_certPos",
+   "admissions": [
+    "pooled = flatten of panel"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:panel_equiv, panel_reentry_preserves_counts (DER-17)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Extends DER-17 panel equivalence with the certification asymmetry; small."
+  },
+  {
+   "id": "L57-research-24/know-or-witness",
+   "statement": "For every q: Knows or a constructive witness pair of ignorance; TT-15 'wisdom' reading withdrawn; Wise holds for every institution.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Institution.lean:know_or_witness, wise_of_represented",
+   "admissions": [
+    "decidable equality on Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Decidable fiber-constancy with witness is DER-11 content; the Wise name is refuted (TT-34)."
+  },
+  {
+   "id": "L57-research-24/wise-refuted",
+   "statement": "Wise D Q does not read wisdom: it holds for every institution on every represented carrier, so it is witness availability (REFUTED reading).",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "research/two_theorems/CLAIMS.md:TT-34",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as a refused reading if the knowledge slice lands, so the name is not reused."
+  },
+  {
+   "id": "L57-research-24/residuals-grounding",
+   "statement": "Residuals (merged pairs q splits) empty iff known; a report is grounded iff it claims no distinction Q cannot make; decidable, monotone in Q; no external certificate (grounded on 2 points, not 3).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Reading.lean:residuals_nil_iff, residual_removed_iff, grounded_iff_no_overclaim, grounded_iff_groundedB, reports_do_not_certify, grounded_here_not_there",
+   "admissions": [
+    "report = Nat->Nat supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Grounding as 'no overclaimed distinction' fits Omega's authority/receipt separation; carrier-relativity witness is valuable."
+  },
+  {
+   "id": "L57-research-24/observer-cannot-read-resolution",
+   "statement": "An observer merging two distinct points cannot read the actor's resolution there: two actors consistent with all its verdicts, one merging and one splitting the pair.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Reading.lean:observer_cannot_read_resolution, markOne_consistent",
+   "admissions": [
+    "Consistent is one-directional"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (cross-fiber collapse obstruction, DER-43)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Underdetermination companion to DER-43; short."
+  },
+  {
+   "id": "L57-research-24/guess-visibility",
+   "statement": "A guess (unknown report) has a witness pair; the guessing actor never locates its own guess; the family locates it iff another member splits the pair; witness: half and parity on 4 points.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Reading.lean:guess_iff_witness, own_guess_invisible, guess_visible_iff, guess_witness",
+   "admissions": [
+    "parity/half witnesses"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Blind-spot statement; compare TFQ-0591 self-reference blind spot. Medium value."
+  },
+  {
+   "id": "L57-research-24/finite-tables",
+   "statement": "An institution encoded as finite tables over D is equivalent for signatures, actor, knowledge and information; quantifiers over questions range over finitely many tables D->D.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/FiniteQuestions.lean:encoding_faithful, knows_decode_encode, information_decode_encode",
+   "admissions": [
+    "table = List (Nat x Nat)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finitization lemma; needed only if the knowledge module quantifies over all questions."
+  },
+  {
+   "id": "L57-research-24/knowledge-checks",
+   "statement": "TT-08..13, 15, 26-33, 41 checked over eleven families of a four-question pool on 3-4 points and all 27 tables on 3 points.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/two_theorems/model.py:knowledge_checks, panel_checks, encoding_checks",
+   "admissions": [
+    "pool of 4 questions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Port alongside the knowledge Lean module as regression."
+  },
+  {
+   "id": "L57-research-24/no-closed-self-interpreter",
+   "statement": "No ev : C -> C -> Bool realises every Boolean function of codes; finite Fin n corollary; a Nat catalogue misses its diagonal; mod catalogue diagonal known to size-3, unknown to size-2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean:no_closed_self_interpreter, diag_not_member, membership_vs_knowledge",
+   "admissions": [
+    "code type supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists_at_every_stage (DER-17)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Cantor diagonal already in Omega; membership-vs-knowledge contrast is a small extra, fold into lawful slice if wanted."
+  },
+  {
+   "id": "L57-research-24/operational-diagonal",
+   "statement": "For every code list there is a world function differing in support from every coded one (opDiag appends a datum under .note).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean:tower_persists_operational",
+   "admissions": [
+    "indexWorld i := data List.range i"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:tower_persists (differs only in notes)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's diagEvent differs only in the inert notes field; the support-level diagonal is the honest version."
+  },
+  {
+   "id": "L57-research-24/lawful-escape-iff",
+   "statement": "A support-lawful f (supp(f w e)=supp(step w e)) escapes a catalogue iff no code is lawful (witness step); one lawful code closes escape; opDiag is not lawful.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean:lawful_escape_iff, lawful_no_escape, opDiag_not_lawful",
+   "admissions": [
+    "Lawful = support agreement with declared step"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Qualifies DER-17's 'interpreter' reading precisely; directly on Omega World/step/supp; ~8 decls."
+  },
+  {
+   "id": "L57-research-24/regime-bridge",
+   "statement": "Relative to an enumeration of well-formed contexts, the regime observer separates admitted data iff Genesis-separable and merges iff collapsed; collapse = signature equality; info <= min(2^n,data).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/RegimeBridge.lean:verdict_regime_iff, collapsed_iff_sigEq, regimeInformation_le",
+   "admissions": [
+    "context enumeration hypothesis (TT-22h open in general)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_iff_all_ctxKernel4_zero, collapsed4_iff_collapsed4Bool (DER-06/DER-24)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's Regime4 kernel bridge and allWfCtxs4 enumeration already cover this for Regime4."
+  },
+  {
+   "id": "L57-research-24/recollapse-changes-views",
+   "statement": "Verdicts monotone in views; a regime that collapses a pair an earlier one separated has lost or altered a view; one rule admission does so on two data.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/RegimeBridge.lean:verdict_mono, recollapse_changes_views, recollapse_witness",
+   "admissions": [
+    "rule admission (Genesis 5-tuple)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness (DER-08)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-collapse witness exists in Omega; view-loss reading cite only."
+  },
+  {
+   "id": "L57-research-24/correspondence-faithful",
+   "statement": "Merged pairs are collapsed under every observer; faithful iff fiber identity with id; sharpness transports along pullback; sharp through f forces f to merge only within fibers.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/two_theorems/lean/ResearchTwoTheorems/Correspondence.lean:faithful_iff_fiberIdentity, sharp_pullback_iff, fiberConstant_of_sharp_pullback",
+   "admissions": [
+    "correspondence map f supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean (DER-41)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Faithful profile representation and descent are DER-41/DER-43 content."
+  },
+  {
+   "id": "L57-research-24/acquisition-open",
+   "statement": "TT-43o: minimal admitted cost for an observer to come to hold an actor's partition under a probe grammar; partly settled elsewhere (n(n-1)/2 lower bound, TT-43r refuted count).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/two_theorems/CLAIMS.md:TT-43o, TT-43a, TT-43r",
+   "admissions": [
+    "probe grammar and unit cost from research/actor_institution"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "States task, class and cost; belongs as an OWED refinement next to OWE-07, not code here."
+  },
+  {
+   "id": "L57-research-24/unc-by-delta",
+   "statement": "R2L collapses 0,1; after the two-item delta deltaU0 the pair is separated.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/uncollapse/lean/ResearchUncollapse.lean:uncollapse_by_delta",
+   "admissions": [
+    "Genesis Regime"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:U0_4, mu2_unique_general (DER-07)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Unary separator of R2L4 already proved in Omega."
+  },
+  {
+   "id": "L57-research-24/unc-rule-monotone",
+   "statement": "Admitting a rule never turns a collapsed pair separated.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/uncollapse/lean/ResearchUncollapse.lean:collapsed_ruleAll",
+   "admissions": [
+    "Genesis 5-tuple with rules"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (DER-06)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega states rules only erase separations."
+  },
+  {
+   "id": "L57-research-24/unc-only-by-mention",
+   "statement": "On a well-formed regime, an item (and a whole delta) uncollapses a pair only if it is an instance mentioning a target datum; mentioning is not sufficient.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/uncollapse/lean/ResearchUncollapse.lean:uncollapse_only_by_mention, uncollapse_only_by_mention_delta, mention_not_sufficient",
+   "admissions": [
+    "Regime.wf hypothesis",
+    "Ignition.applyItem_wf"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_fresh_datum_imp, collapsed4_fresh_form_iff (partial)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega covers fresh datum/form; the instance-mention necessity and its insufficiency witness are new for Regime4."
+  },
+  {
+   "id": "L57-research-24/unc-recollapse-requirement",
+   "statement": "A separated pair can be re-collapsed by an instance (and a rule); a delta separating (1,2) but collapsing imposed requirement (0,1) fails validResponse.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/uncollapse/lean/ResearchUncollapse.lean:recollapse_by_instance, recollapse_by_rule, recollapse_breaks_requirement, recollapse_not_validResponse",
+   "admissions": [
+    "requirement store reqs"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness, validResponse4"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Re-collapse exists in Omega; that validResponse4's requirement clause refuses it is not stated; Regime4 has reqs."
+  },
+  {
+   "id": "L57-research-24/unc-family-reading",
+   "statement": "Over a family collapsing (d,d'), adding r' uncollapses iff r' separates; raw family collapse is index-dependent; with per-member correspondence maps, renamed members never uncollapse.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/uncollapse/lean/ResearchUncollapse.lean:uncollapse_family_sep_iff, family_index_dependence, family_index_repaired, collapsedInR_rename_cons",
+   "admissions": [
+    "Ignition.ctxList",
+    "correspondence maps supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Presentation-dependence of shared indices is a doc-level caution; the iff is near-definitional."
+  },
+  {
+   "id": "L57-research-24/unc-apartness",
+   "statement": "separable r is a constructive apartness and collapsed r its indistinguishability; collapse is an equivalence directly.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/uncollapse/lean/ResearchUncollapse.lean:separable_isApart, collapsed_iff_indist, collapsed_equivalence",
+   "admissions": [
+    "Derivation.Apartness"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_equivalence"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Collapse equivalence already in Omega."
+  },
+  {
+   "id": "L57-research-24/unc-unadmitted",
+   "statement": "separable ranges over bare naturals: separable U0 0 99 holds with 99 unadmitted.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/uncollapse/lean/ResearchUncollapse.lean:separable_unadmitted",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4 (wf ctx restricts slots, not compared data)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same scope gap likely in Omega separable4; add a one-line regression witness."
+  },
+  {
+   "id": "L57-research-24/ub-cost-floor",
+   "statement": "Any valid response to a collapsed pair has length >=1, and >=2 at genesis (forms,insts,rules empty); sharp: mark cost 2, single instance cost 1 post-genesis; mu2: single instance beats fresh mark.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/unboundedness/lean/CostFloor.lean:separation_cost_floor, valid_response_len_ge_two_at_genesis, genesis_mark_cost; Unboundedness.lean:single_inst_beats_fresh_mark",
+   "admissions": [
+    "measures mu1, mu2 (lexicographic, chosen)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general, mu2_unique_general (DER-07)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-07 proves the cost-2 floor at R2L4 with the comparison class; the general genesis form is a minor generalisation."
+  },
+  {
+   "id": "L57-research-24/ub-xstep-unbounded",
+   "statement": "Permissive XStep reaches data >= r.data+n by a prescribed grow-grow-mark block; EngineDriver refines XStep and preserves Good and data monotonicity; unboundedness not transferred to the driver.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/unboundedness/lean/Unboundedness.lean:xstep_unbounded_exists, driver_step_refines_xstep, driver_path_data_mono",
+   "admissions": [
+    "external supply=true",
+    "ignition tree driver"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on ignition/local_reuse trees absent in Omega; the honest split (Lean vs Python) is the useful content."
+  },
+  {
+   "id": "L57-research-24/ub-closed-bound",
+   "statement": "Under supply=false every driver step is a fire step; a ClosedRun satisfies 2(reqs+rounds) <= data(data-1) under Nodup and ordered pairs.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/unboundedness/lean/ClosedFixpoint.lean:closed_driver_is_fire, closed_round_bound",
+   "admissions": [
+    "Nodup, in-range pairs hypotheses"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound (DER-08)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same quadratic pair-demand bound as DER-08."
+  },
+  {
+   "id": "L57-research-24/ub-driver-depth50",
+   "statement": "EngineDriver under mu2 with supply observed to depth 50, data 17, all states distinct, on readings L and F; closed runs halt at depth 1 (L) and 3 (F).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/unboundedness/unboundedness.py:run_driver_trajectory, verify_closed_system_termination",
+   "admissions": [
+    "supply handed in from outside",
+    "depth 50 only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite observation tied to ignition driver; not a theorem; cite only."
+  },
+  {
+   "id": "L57-research-24/ub-thread-diagonal",
+   "statement": "For c>=2 no Nat-indexed family covers Thread c (Nat->Fin c); non-enumerability only, not cardinality 2^aleph0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/unboundedness/lean/Continuum.lean:seq_uncountable, thread_uncountable",
+   "admissions": [
+    "Thread c := Nat -> Fin c (already infinitary)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction; lean4/InternalMetatheory.lean:diagonal_non_exhaustion"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Cantor diagonal on Nat->Bool already in Omega; Fin c version is trivial."
+  },
+  {
+   "id": "L57-research-24/ub-thread-ultrametric",
+   "statement": "Thread agreement-to-scale is an ultrametric with indiscernibles; coherent sequences converge uniquely; functional threads on finite carrier are eventually periodic; eventually periodic threads dense.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/unboundedness/lean/Metric.lean:distLe_ultrametric, limit_unique, functional_thread_is_eventually_periodic, eventually_periodic_dense",
+   "admissions": [
+    "Stage/bond from coherent_process_limits tree"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-10 / DER-67 (dyadic refinement towers)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Prefix ultrametric on sequences; possible input to OWE-10 but needs the absent limits tree; cite."
+  },
+  {
+   "id": "L57-research-24/ub-two-loci-product",
+   "statement": "Thread(c1*c2) is in bijection with Thread c1 x Thread c2 with coordinate-wise bonding.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/unboundedness/lean/TwoLociSystem.lean:threadPack_threadFst_threadSnd, bond_factors_two_loci",
+   "admissions": [
+    "c2>0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Mixed-radix product bookkeeping; no Omega node needs it."
+  },
+  {
+   "id": "L57-research-24/ub-history-reader",
+   "statement": "A reader enabling on [previous,active] gives history-dependent futures for tapes of length >=2; memoryless reader has equal enablements for equal graphs.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/unboundedness/lean/Reader.lean:history_dependent_futures, memoryless_same_enablements",
+   "admissions": [
+    "represented_execution tree State"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Concrete record-reading witness relevant to OWE-07 internal witnessing; depends on absent tree."
+  },
+  {
+   "id": "L57-research-24/x300-dpi-distinctions",
+   "statement": "Deterministic post-processing g cannot create distinctions (Z=g.Y distinguishes => Y does); left-invertible g preserves them; decoders compose.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x300_observer_information/lean/ObserverInformation.lean:dpi_distinguishability, invertible_postprocessing_preserves_distinctions, dpi_decodability",
+   "admissions": [
+    "deterministic channels only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:KernelLe; ObserverAdapterCompleteness.lean:complete_recovery_iff_injective"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Kernel refinement under post-composition and injective recovery are in Omega (TFQ-0553, DER-59)."
+  },
+  {
+   "id": "L57-research-24/x300-erasure",
+   "statement": "Resetting Fin(k+1) to one state collapses states and is not reversible for k>=1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x300_observer_information/lean/ObserverInformation.lean:erasure_strictly_non_reversible, erasure_collapses_states",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:landauer_merger_irreversible"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the 2-to-1 merger irreversibility for IMG-09."
+  },
+  {
+   "id": "L57-research-24/x300-hartley-entropy",
+   "statement": "hartleyCapacity k := k is additive (rfl); 2^(k+m)=2^k*2^m; scaled dyadic entropy of [1,1] and [2,2,2,2]; memory retention monotone under iterated step.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/x300_observer_information/lean/ObserverInformation.lean:hartley_capacity_additive, uniform_2bit_scaled_entropy, memory_retention_monotone",
+   "admissions": [
+    "Hartley capacity defined as identity"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Definitional/rfl content; retention monotonicity is a special case of DPI."
+  },
+  {
+   "id": "L57-research-24/x300-python-channels",
+   "statement": "Exact rational dyadic entropy and KL, Markov channel composition, DPI for mutual information, Landauer bound accounting; rejects unnormalized rows and floats.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/x300_observer_information/information.py; tests/test_information.py",
+   "admissions": [
+    "dyadic distributions",
+    "k_B T ln2 as admitted physics"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-09"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Probabilistic layer is outside Omega's current DERIVED scope; possible IMG-09 input only."
+  },
+  {
+   "id": "L57-research-24/tt-memoryless-obstruction",
+   "statement": "A fixed memoryless rule block cannot satisfy 1+l=1+r and 2+l=1+r; a nonempty side-symmetric image cannot have exactly one admission.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/typed_translation/lean/TypedTranslation/Basic.lean:memoryless_fixed_block_obstruction, symmetric_form_cost_obstruction",
+   "admissions": [
+    "counts encoded as hypotheses by hand"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "omega arithmetic on hand-supplied equations; not connected to the translation model in Lean."
+  },
+  {
+   "id": "L57-research-24/tt-bounded-map-census",
+   "statement": "Of 128 candidate typed maps between two frozen trees, exactly 2 pass at statement price 2 (state inspection + administrative presentation); max distortion mu1=4, mu2=12; 1326-state refusal shell.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/typed_translation/run_translation.py; code/typed_translation/enumerate.py, translation.py; receipts/typed_translation.json",
+   "admissions": [
+    "frozen eight-event history space",
+    "renaming product"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded census over legacy-frozen carriers; OPEN_AT_BOUND beyond; cite as prior art."
+  },
+  {
+   "id": "L57-research-24/tt-removal-scorer",
+   "statement": "Total one-field removal scorer: hand map hits 22 of 37 rows; all 15 misses are mechanically MIXED.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/typed_translation/code/typed_translation/removal.py; FINDINGS.md",
+   "admissions": [
+    "frozen 37-row population"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Audit of legacy claim map; shows hand classifications unreliable; cite only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Support-lawful diagonal over InternalMetatheory World",
+   "goal": "Add Lawful, indexWorld, opDiag, tower_persists_operational, opDiag_not_lawful, lawful_escape_iff, lawful_no_escape, plus a lemma that diagEvent agrees in supp with step at (genesis, note 0).",
+   "result_ids": [
+    "L57-research-24/operational-diagonal",
+    "L57-research-24/lawful-escape-iff",
+    "L57-research-24/no-closed-self-interpreter"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/LawfulDiagonal.lean",
+    "docs/lawful_diagonal_verification.json",
+    "dag node DER-17 extension"
+   ],
+   "dag_attach": [
+    "DER-17",
+    "IMG-10"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 9,
+   "value": "high",
+   "why": "Omega's tower_persists differs only in inert notes; this states exactly what a lawful diagonal can and cannot escape. Same World/step/supp types, core Lean only."
+  },
+  {
+   "title": "Sharp view-list observers: capacity iff and sufficiency/consistency split",
+   "goal": "On InternalMetatheory View/sepB: verdict iff signature equality, 2^m resolution ceiling, sharp_observable_iff, Sharp = Sufficient and Consistent with independence witnesses, sharp fixes partition.",
+   "result_ids": [
+    "L57-research-24/verdict-iff-sigeq",
+    "L57-research-24/resolution-ceiling",
+    "L57-research-24/sharp-observable-iff",
+    "L57-research-24/sharp-iff-sufficient-consistent",
+    "L57-research-24/sharp-fixes-partition"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SharpObserver.lean",
+    "docs/sharp_observer_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0553",
+    "DER-26",
+    "DER-17"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory",
+    "WitnessedDifference.ObserverResolution"
+   ],
+   "est_decls": 24,
+   "value": "high",
+   "why": "Two-sided capacity iff (task: sharp observation; class: m binary views; cost: view count) is absent in Omega; states clearly it is representation, not acquisition."
+  },
+  {
+   "title": "Regime4 uncollapse-by-mention and requirement-refused recollapse",
+   "goal": "Prove on Regime4: one admitted item uncollapses only if it is an instance mentioning a target datum; mention not sufficient; instance recollapse fails validResponse4 via reqs.",
+   "result_ids": [
+    "L57-research-24/unc-only-by-mention",
+    "L57-research-24/unc-recollapse-requirement",
+    "L57-research-24/unc-unadmitted"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse4.lean"
+   ],
+   "dag_attach": [
+    "DER-06",
+    "DER-08"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Completes DER-06 fresh-datum/fresh-form lemmas with the instance case and shows validResponse4's requirement clause refuses erasure."
+  },
+  {
+   "title": "Question-family knowledge, information price and grounded reports",
+   "goal": "Knows via DER-11 fiber constancy; known iff no class-count gain, else strict rise; inert extensions; pooled-panel asymmetry; grounded iff no overclaimed distinction.",
+   "result_ids": [
+    "L57-research-24/information-price",
+    "L57-research-24/institution-actor-inert",
+    "L57-research-24/mutual-knowledge-sharp",
+    "L57-research-24/pooled-panel",
+    "L57-research-24/residuals-grounding",
+    "L57-research-24/observer-cannot-read-resolution",
+    "L57-research-24/guess-visibility"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/QuestionKnowledge.lean"
+   ],
+   "dag_attach": [
+    "DER-11",
+    "DER-24",
+    "DER-17"
+   ],
+   "depends_on_omega": [
+    "RetentionAndRefusal",
+    "InternalMetatheory"
+   ],
+   "est_decls": 30,
+   "value": "medium",
+   "why": "Prices an extension by class count (measure stated); drop 'institution/wisdom' words, keep formal content. Best after the sharp-observer slice."
+  },
+  {
+   "title": "Small-carrier observer and capacity census checks",
+   "goal": "Port model.py checks: sharp/absolute/sufficiency census on 3-4 points and the window-distinct colouring constructor for k<=4,d<=2 as Python regressions.",
+   "result_ids": [
+    "L57-research-24/sharp-checks",
+    "L57-research-24/knowledge-checks",
+    "L57-research-24/capacity-exact-general"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_sharp_observer_census.py",
+    "tests/test_sharp_observer_census.py"
+   ],
+   "dag_attach": [
+    "DER-26"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Independent finite evidence for the Lean slices; capacity constructor shows TT-07o open cell is true at tested sizes."
+  },
+  {
+   "title": "Ledger: k-colour capacity exactness, acquisition cost, refused readings",
+   "goal": "Record TT-07 six exact cases as k-colour extension of DER-26, TT-43 acquisition as OWED refinement near OWE-07 (task/class/cost), and refused readings (Wise, x300).",
+   "result_ids": [
+    "L57-research-24/capacity-exact-six",
+    "L57-research-24/acquisition-open",
+    "L57-research-24/wise-refuted",
+    "L57-research-24/unc-family-reading"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/ (DER-26 and OWE-07 notes)",
+    "research/reconciliations/19L57G1_L57-research-24.md"
+   ],
+   "dag_attach": [
+    "DER-26",
+    "OWE-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps provenance (19L57G1@217130a) and stops overclaims from re-entering without code."
+  }
+ ],
+ "errors_or_overclaims": [
+  "TT-07o is marked OPEN but is true in general: a de Bruijn sequence of order 2d+1 over k letters gives k^(2d+1) distinct interior windows, so tightness holds for all k>=1,d>=0.",
+  "x300 counts 17 'substantive theorems' but hartley_capacity_additive is rfl on hartleyCapacity k := k, channel laws are rfl, entropy theorems are two numerals.",
+  "x300 CLAIMS calls I(X;Z)<=I(X;Y) and Landauer Q>=k_B T ln2 dH supported; Lean has only distinction-level DPI for deterministic maps; MI and thermal bound are Python/prose.",
+  "typed_translation P6 calls the exact-cost obstruction 'theorem-level', but the Lean proofs are omega on hand-written equations not derived from the translation model.",
+  "Omega DER-17 tower_persists: diagEvent changes only the inert notes field (supp equals step's), so 'interpreter diagonal non-exhaustion' overreads it; TT-18L gives the lawful bound.",
+  "TT-35o, TT-39o keep an 'o' (open) suffix while PROVED_THEOREM by another tree (actor_institution AI-07, AI-20); citation by row id can mislead.",
+  "TT-05 'sharp observability' is representation capacity only: the exhibited observer is cut from the actor's own fiber index; nothing proves an observer can acquire it (TT-43o).",
+  "unboundedness CL-UNBOUND-12 lemmas reading_L_max_rounds/reading_F_max_rounds are named for readings but bind only by hypotheses; no lemma shows an EngineDriver path is a ClosedRun.",
+  "uncollapse U3 needs Regime.wf; the counterexample showing it is needed is worked by hand only, not in Lean.",
+  "Uncollapse U10: Genesis separable compares bare naturals (separable U0 0 99 with 99 unadmitted); claims about admitted distinctions need d,d' < r.data added."
+ ]
+}
