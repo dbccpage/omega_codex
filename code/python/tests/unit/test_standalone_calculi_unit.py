@@ -291,4 +291,7 @@ def test_verify_lean_receipt_json_rejects_empty_and_unsigned_payloads(tmp_path: 
     rep_real = res_real.value
     assert rep_real.valid is True
     assert rep_real.digest_verified is True
-    assert "ProjectionObstruction.DualWitness.triangle_certificate_optimal" in rep_real.theorems_verified
+    # Integrity only: a source-hash match is not proof verification.
+    assert rep_real.evidence == "source_integrity"
+    assert rep_real.theorems_verified == ()
+    assert "ProjectionObstruction.DualWitness.triangle_certificate_optimal" in rep_real.declared_theorems

@@ -1,7 +1,7 @@
 # One Way of Seeing: OmegaCodex carrier
 
 This folder records the phase work behind `lean4/OmegaCodex/{Core,Recovery,Bridge}.lean`
-(122 theorems, core only, axioms restricted to `propext` and `Quot.sound`) and its
+(145 theorems after the c38a5ff review repairs, core only, axioms restricted to `propext` and `Quot.sound`) and its
 standard-library check `scripts/check_omega_codex_seam.py`.
 
 Files `01`–`06` and `seam_slices.md` are phase records (audit, glossary, slices, chain,

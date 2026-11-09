@@ -201,9 +201,9 @@ Acyclicity (Derived from the list): every new edge goes from an existing node or
 `lean_inventory` gains three entries:
 
 ```json
-{ "module": "OmegaCodex.Core", "source": "lean4/OmegaCodex/Core.lean", "receipt": "docs/omega_codex_core_verification.json", "theorems_checked": 62, "allowed_axioms": ["Quot.sound", "propext"] },
-{ "module": "OmegaCodex.Recovery", "source": "lean4/OmegaCodex/Recovery.lean", "receipt": "docs/omega_codex_recovery_verification.json", "theorems_checked": 31, "allowed_axioms": ["Quot.sound", "propext"] },
-{ "module": "OmegaCodex.Bridge", "source": "lean4/OmegaCodex/Bridge.lean", "receipt": "docs/omega_codex_bridge_verification.json", "theorems_checked": 29, "allowed_axioms": ["Quot.sound", "propext"] }
+{ "module": "OmegaCodex.Core", "source": "lean4/OmegaCodex/Core.lean", "receipt": "docs/omega_codex_core_verification.json", "theorems_checked": 71, "allowed_axioms": ["Quot.sound", "propext"] },
+{ "module": "OmegaCodex.Recovery", "source": "lean4/OmegaCodex/Recovery.lean", "receipt": "docs/omega_codex_recovery_verification.json", "theorems_checked": 34, "allowed_axioms": ["Quot.sound", "propext"] },
+{ "module": "OmegaCodex.Bridge", "source": "lean4/OmegaCodex/Bridge.lean", "receipt": "docs/omega_codex_bridge_verification.json", "theorems_checked": 40, "allowed_axioms": ["Quot.sound", "propext"] }
 ```
 
 `admissions_catalog` gains three entries:

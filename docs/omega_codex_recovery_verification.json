@@ -1,13 +1,13 @@
 {
   "verified": true,
   "source": "lean4/OmegaCodex/Recovery.lean",
-  "source_sha256": "a6b2f6b161cbf65127a7a36419bf0b23c8fe7ae1ae30cdf177599988706cdd5d",
+  "source_sha256": "b8a5d83d66b31b76c718564b572f16885d066bd9ccae2c78d82f1a2f6de615af",
   "direct_imports": {
-    "lean4/OmegaCodex/Core.lean": "fffab4c20a1e7a626bebf49a1ed12f2c48155bef2404fa2d1c130b31ba9b7c81"
+    "lean4/OmegaCodex/Core.lean": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 31,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 34,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -122,6 +122,18 @@
       "Quot.sound"
     ],
     "chsh_sq_le_eight_of_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_sq_le_eight_scaled_of_bitClause": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bit_clause_scaled_of_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_sq_le_eight_scaled_of_law": [
       "propext",
       "Quot.sound"
     ]

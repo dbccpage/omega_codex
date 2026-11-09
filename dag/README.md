@@ -64,10 +64,10 @@ This directory contains the machine-auditable directed acyclic graph ([`derivati
 | `WitnessedDifference.WdpBatch11` | [`lean4/WitnessedDifference/WdpBatch11.lean`](../lean4/WitnessedDifference/WdpBatch11.lean) | [`docs/wdp_batch11_verification.json`](../docs/wdp_batch11_verification.json) | 12 | `propext`, `Quot.sound` |
 | `WitnessedDifference.WdpBatch12` | [`lean4/WitnessedDifference/WdpBatch12.lean`](../lean4/WitnessedDifference/WdpBatch12.lean) | [`docs/wdp_batch12_verification.json`](../docs/wdp_batch12_verification.json) | 18 | `propext`, `Quot.sound` |
 | `WitnessedDifference.WdpBatch13` | [`lean4/WitnessedDifference/WdpBatch13.lean`](../lean4/WitnessedDifference/WdpBatch13.lean) | [`docs/wdp_batch13_verification.json`](../docs/wdp_batch13_verification.json) | 13 | `propext`, `Quot.sound` |
-| `OmegaCodex.Core` | [`lean4/OmegaCodex/Core.lean`](../lean4/OmegaCodex/Core.lean) | [`docs/omega_codex_core_verification.json`](../docs/omega_codex_core_verification.json) | 62 | `propext`, `Quot.sound` |
-| `OmegaCodex.Recovery` | [`lean4/OmegaCodex/Recovery.lean`](../lean4/OmegaCodex/Recovery.lean) | [`docs/omega_codex_recovery_verification.json`](../docs/omega_codex_recovery_verification.json) | 31 | `propext`, `Quot.sound` |
-| `OmegaCodex.Bridge` | [`lean4/OmegaCodex/Bridge.lean`](../lean4/OmegaCodex/Bridge.lean) | [`docs/omega_codex_bridge_verification.json`](../docs/omega_codex_bridge_verification.json) | 29 | `propext`, `Quot.sound` |
-| **Total** | **57 modules** | **57 receipts** | **1398** | **Constructive core (`zero sorry`, `zero Classical.choice`)** |
+| `OmegaCodex.Core` | [`lean4/OmegaCodex/Core.lean`](../lean4/OmegaCodex/Core.lean) | [`docs/omega_codex_core_verification.json`](../docs/omega_codex_core_verification.json) | 71 | `propext`, `Quot.sound` |
+| `OmegaCodex.Recovery` | [`lean4/OmegaCodex/Recovery.lean`](../lean4/OmegaCodex/Recovery.lean) | [`docs/omega_codex_recovery_verification.json`](../docs/omega_codex_recovery_verification.json) | 34 | `propext`, `Quot.sound` |
+| `OmegaCodex.Bridge` | [`lean4/OmegaCodex/Bridge.lean`](../lean4/OmegaCodex/Bridge.lean) | [`docs/omega_codex_bridge_verification.json`](../docs/omega_codex_bridge_verification.json) | 40 | `propext`, `Quot.sound` |
+| **Total** | **57 modules** | **57 receipts** | **1421** | **Constructive core (`zero sorry`, `zero Classical.choice`)** |
 
 ## Assumption and Obligation Ledger for Conditional & Bridge Nodes
 
