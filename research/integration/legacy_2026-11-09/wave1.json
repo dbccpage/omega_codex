@@ -1,0 +1,269 @@
+[
+ {
+  "id": "S01",
+  "title": "Identification obstruction criterion",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/IdentificationObstruction.lean",
+   "docs/wdp_identification_obstruction_verification.json"
+  ],
+  "sources": [
+   "H3V7N5QF@e38945d:lean4/H3V7N5QF/Basic.lean (image_loop_iff, identification_obstructed_iff, loop_survives_replacement, loop_survives_additions, only_removal_restores)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "TFQ-0537",
+   "DER-02",
+   "new DERIVED node (provisional DER-86)"
+  ],
+  "spec": "Core-only rebuild of the Mathlib source (no Finset, no Classical). Prop relation R : T -> T -> Prop; Legal R := forall x, not R x x; Image q R; merge u v x := if x = v then u else x ([DecidableEq T] is an explicit admission). Prove image_loop_iff (image has a loop iff q merges the ends of some asserted pair), identification_obstructed_iff (for legal R, merging v into u creates a loop iff R u v or R v u), loop_survives_replacement, loop_survives_additions, only_removal_restores restated constructively as: not Legal R -> Legal R' -> exists x y, R x y and not R' x y (no by_contra). Negative fixtures by decide on Fin 3 Bool tables: legal R with R 0 1, merging 1 into 0 gives a loop; legal R with no pair between 0 and 2, merging stays legal. Leave bra-independence out (it is TorsorAndOperations.offdiag_nonempty_iff). Docstring records source revision and that this is formal distinction only. ~10 decls; allowed axioms {propext}. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "lake build WitnessedDifference.IdentificationObstruction succeeds on Lean 4.33.0, no Mathlib import",
+   "python3 scripts/check_primitive_difference.py --module WitnessedDifference.IdentificationObstruction --receipt docs/wdp_identification_obstruction_verification.json then --verify-receipt passes; no Classical.choice, no sorryAx",
+   "both negative fixtures present and decided",
+   "python3 scripts/validate_derivation_dag.py passes"
+  ]
+ },
+ {
+  "id": "S02",
+  "title": "Pair-level exact change minimum n + sum|excess| (seed 22)",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/PairExcessCost.lean",
+   "docs/wdp_pair_excess_cost_verification.json"
+  ],
+  "sources": [
+   "H3V7N5QF@e38945d:lean4_core/Twentysecond/{State,Plain,Same,Cost,Reach}.lean"
+  ],
+  "imports": [
+   "WitnessedDifference.WdpBatch4"
+  ],
+  "dag_attach": [
+   "DER-70",
+   "DER-37",
+   "new DERIVED node (provisional DER-87)"
+  ],
+  "spec": "Reconstruct from the core-only source (toolchain 4.33.1 there, 4.33.0 here): St with n terms and assertions as atom lists up to List.Perm; the four changes; plain/together split; excess G x y : Int; phi G = n + sum|excess|. Prove Step.phi_le (one change moves phi by at most 1), phi parity, reach_plainSt (additions reach phi), fewest_changes, shortest_additions, reach_criterion, first_change_adds_term, empty_never_returned. Docstring of fewest_changes states task (reach a result from empty), comparison class (all finite Step sequences of the four kinds) and cost (number of changes). Bridge lemma: Same G H iff G.n = H.n and WdpBatch4.Same22 (excess G) (excess H); do not define a second Same22. Negative fixtures: adding xry then xsy returns to the start's result (no-return fails), and phi < size on that state. Swap, Rename, Merge, Undo stay for S13. Admissions: reading C-inh, List.Perm quotient. Allowed axioms {propext, Quot.sound}. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "module builds core-only on 4.33.0",
+   "receipt generated and --verify-receipt passes with no Classical.choice",
+   "fewest_changes docstring names task, class and cost",
+   "bridge lemma to WdpBatch4.Same22 proved",
+   "validate_derivation_dag.py passes"
+  ]
+ },
+ {
+  "id": "S03",
+  "title": "Constructive Newman lemma and normal-form quotient",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+   "docs/wdp_local_to_global_confluence_verification.json"
+  ],
+  "sources": [
+   "19L57G1@217130a:research/endogenous_continuum/lean/InternalQuotienting.lean"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "DER-31",
+   "DER-35",
+   "new DERIVED node (provisional DER-88)"
+  ],
+  "spec": "Generic, carrier-free module over Step : C -> C -> Prop. Reconstruct ReflTransStep, Joinable, IsLocallyConfluent, IsConfluent, IsNormalForm, IsTerminating (every x Acc under the converse step), Eqv (equivalence closure). Prove local_to_global_confluence by Acc induction (constructive Newman), normal_form_unique, normal_form_unique_of_terminating, eqv_iff_joinable for confluent Step, canonical_minimizer_elimination. State external_minimizer_subsumption only as an immediate corollary of the selector fields, with a docstring saying so. Negative fixture: a 4-element non-terminating locally confluent step (a<->b, a->c, b->d) that is not confluent, decided on Fin 4, showing termination is needed. Termination and local confluence are hypotheses, named as admissions. ~16 decls; allowed axioms {propext}. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "builds core-only",
+   "receipt verifies; axioms within {propext}",
+   "Kleene-style countermodel proves not IsConfluent while IsLocallyConfluent holds",
+   "validate_derivation_dag.py passes"
+  ]
+ },
+ {
+  "id": "S04",
+  "title": "Logical prices of observer-apartness schemas (WLEM, DNE)",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+   "docs/wdp_apartness_schema_prices_verification.json"
+  ],
+  "sources": [
+   "19L57G1@217130a:lean4/Derivation/ContactBridge.lean (cotrans_schema_iff_wlem, stability_schema_iff_dne, located_schema_implies_wlem)",
+   "19L57G1@217130a:lean4/Derivation/PrimitiveCore.lean (located_of_decidable)",
+   "19L57G1@217130a:lean4/Derivation/DiffInterface.lean (DiffObs)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "DER-05",
+   "DER-01",
+   "new DERIVED node (provisional DER-89)"
+  ],
+  "spec": "Define a minimal DiffObs X R (readout plus zero relation), obsApart, Cotrans, Stable, Located, WLEM := forall P : Prop, not P or not not P, DNE := forall P, not not P -> P. Do not import the legacy ObsDescent/PrimitivePassage stack. Prove cotrans_schema_iff_wlem (cotransitivity for every observer over every Type iff WLEM), stability_schema_iff_dne, located_schema_implies_wlem, located_of_decidable. Docstrings: WLEM/DNE are the price of the schema, not assumptions; the converse of located -> WLEM is OPEN and has no finite countermodel because every decidable relation is located (so the four Bl cells must not be read as independence). Negative fixture: a concrete Bool observer where cotransitivity holds by decide, to show the schema is the costly part. ~12 decls; no Classical anywhere. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "builds core-only",
+   "receipt verifies with axioms within {propext}",
+   "the three schema theorems and located_of_decidable present",
+   "OPEN converse recorded in docstring and DAG node, not as a theorem"
+  ]
+ },
+ {
+  "id": "S05",
+  "title": "Signed boundary cancellation in every dimension",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+   "docs/wdp_general_boundary_cancellation_verification.json"
+  ],
+  "sources": [
+   "19L57G1@217130a:lean4/Derivation/BoundaryCancellation.lean (d2_zero_unrestricted, signless_countermodel, signless_countermodel_dim3, illformed_countermodel)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "DER-13",
+   "DER-30",
+   "new DERIVED node (provisional DER-90)"
+  ],
+  "spec": "Reconstruct sgn i = (-1)^i over Int, facets via eraseIdx, bdN, pushN, coeffN on cells as List Nat, with the sumTo/coeffN list lemmas and eraseIdx_eraseIdx_succ/eraseIdx_swap. Prove d2_zero_unrestricted: for all sigma tau, coeffN tau (pushN (bdN sigma)) = 0. Do not reproduce d2_zero_general (unused hypotheses) or LadderGeneral.d2_zero_dims_2_3_4 (dim-2/3 conjuncts vacuous). Negative fixtures: signless composite on [0,1,2] has coefficient 2 at each vertex; on [0,1,2,3] coefficient 2 at [0,1]; pseudo-cell [0,0,1] cancels but facets collide. Docstring: this is a list-level chain identity; it relates to LocalGlobalObstruction.boundary_cancellation_tet_signed as the general case and does not discharge IMG-01 (non-abelian presheaf cohomology). Drop HigherStructure. ~30 decls; allowed axioms {propext}. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "builds core-only",
+   "receipt verifies",
+   "the three countermodels decide",
+   "DAG node text says it does not discharge IMG-01"
+  ]
+ },
+ {
+  "id": "S06",
+  "title": "Requirement channel on InternalMetatheory.World",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/RequirementChannel.lean",
+   "docs/requirement_channel_verification.json"
+  ],
+  "sources": [
+   "19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean (stepE_reqs_mem, replay_reqs_iff_impose, applyDelta_reqs)"
+  ],
+  "imports": [
+   "InternalMetatheory"
+  ],
+  "dag_attach": [
+   "DER-16",
+   "OWE-04",
+   "new DERIVED node (provisional DER-91)"
+  ],
+  "spec": "Re-model the sealed result on Omega's World (an adaptation: Omega's event is require, the source's is impose). Prove: every non-require event leaves w.reqs unchanged; require i j appends (i,j) exactly when reqOkB holds; replay from genesis gives p in reqs iff some successful require p occurs in the history; corollary: reqs cannot grow without a require. Top-level lean_lib under namespace OmegaCodex.RequirementChannel (no WitnessedDifference module imports a root lib). Negative fixture: a require whose guard fails (index out of range or duplicate) leaves reqs unchanged. Keep the instance channel OPEN: write it in the DAG node, not as a theorem. Do not edit audit/2026-11-05_minimal_chain/10_post_seal_checks.py here; record in the node that suite [5] hardcodes the assert. ~8 decls; allowed {propext, Quot.sound}. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "builds with only InternalMetatheory import",
+   "receipt verifies",
+   "replay iff theorem quantifies over all histories from genesis",
+   "instance channel recorded OPEN"
+  ]
+ },
+ {
+  "id": "S07",
+  "title": "Regime4 admission acyclicity and instance retention",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/AdmissionAcyclicity.lean",
+   "docs/admission_acyclicity_verification.json"
+  ],
+  "sources": [
+   "19L57G1@217130a:research/g012_typed_translation/lean/NativeAdmission.lean",
+   "19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Admission.lean (stepE_keep_or_grow, admission_cycle)",
+   "19L57G1@217130a:research/local_reuse/lean/LocalReuse.lean (replayE_retains_instance, no_admission_reversal)"
+  ],
+  "imports": [
+   "MinimalSeparation",
+   "InternalMetatheory"
+  ],
+  "dag_attach": [
+   "DER-33",
+   "DER-18",
+   "new DERIVED node (provisional DER-92)"
+  ],
+  "spec": "Merged slice (three units). On Omega Regime4/Item4/applyItem4/applyDelta4: prove applyItem4 returns r unchanged or strictly raises regime4Measure; applyDelta4 likewise; any accepted item sequence from r back to r is measure-preserving, so no cycle through two distinct Regime4 states (use InternalMetatheory.strict_measure_no_return); applyDelta4 never removes an instance (via mem_insertNew4_iff); no item sequence maps the left-instance two-datum state to the right-instance one; no left-invertible encode a -> Regime4 carries a 2-cycle a -> b -> a into accepted traces. Docstring: Omega Item4 has only newDatum/newForm/newInst and Regime4 has no rules, so this is a three-move analogue of the sealed six-event theorem, not a port. Negative fixture: repeated newInst of a present instance is the identity. ~12 decls. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "builds; new file, AdmissionReplay.lean and its receipt untouched",
+   "receipt verifies with axioms within {propext, Quot.sound}",
+   "carrier-difference note present",
+   "validate_derivation_dag.py passes"
+  ]
+ },
+ {
+  "id": "S08",
+  "title": "Cabello 18-ray Kochen-Specker parity obstruction",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/CabelloParity.lean",
+   "docs/wdp_cabello_parity_verification.json"
+  ],
+  "sources": [
+   "19L57G1@217130a:research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean (all_contexts_orthogonal, all_rays_degree_two, total_eq_twice_ray_sum, cabello_valuation_obstruction)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "IMG-04",
+   "TFQ-0596",
+   "new DERIVED node (provisional DER-93)"
+  ],
+  "spec": "Supply 18 rays in {-1,0,1}^4 and 9 contexts once, as a single Fin 18 context table, and drop import Lean. Prove by decide: every context is four pairwise orthogonal rays (integer dot product); every ray lies in exactly two contexts. Then, using that same table (fixing the source defect where the parity theorem used separately restated lists), prove total_eq_twice_ray_sum and cabello_valuation_obstruction: no v : Fin 18 -> Nat makes every context sum 1, since 9 = 2 * sum v. Reconcile ray order with atlas WDP quantum.py:H020 in a docstring table. Admissions: ray coordinates and contexts supplied (Cabello 1996); Nat valuations. Scope: a finite combinatorial obstruction, not a Born-rule or Gleason result. Negative fixture: deleting one context breaks the degree-two property (decide). ~8 decls. Registry hunks (append-only, merged serially): lakefile.toml root, MODULES+RECEIPTS entry in scripts/check_primitive_difference.py, lean_inventory entry + one node in dag/derivation_dag.json.",
+  "acceptance": [
+   "builds core-only, no import Lean",
+   "receipt verifies",
+   "orthogonality, degree and parity theorems use one shared table",
+   "H020 index reconciliation present"
+  ]
+ },
+ {
+  "id": "S09",
+  "title": "Correct stale DAG node statements against their Lean modules",
+  "kind": "dag_nodes",
+  "targets": [
+   "dag/derivation_dag.json (existing node text only)",
+   "research/reviews/2026-11-09-dag-node-text-corrections.md"
+  ],
+  "sources": [
+   "19L57G1@217130a and H3V7N5QF@e38945d verifier findings (units H3V-01..06, L57-paper-misc, L57-research-18/19/20/24, L57-textbook-02)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "DER-70",
+   "DER-72",
+   "DER-73",
+   "DER-74",
+   "DER-16",
+   "DER-17",
+   "DER-40",
+   "DER-41",
+   "DER-43"
+  ],
+  "spec": "Edit statement/title text only; no new nodes, no Lean edits. DER-70: drop the budget-conservation claim (AdmissionCount proves potential upper bounds and mass monotonicity; no budget identity). DER-72/73/74: describe what WdpBatch10/11/12 actually prove (stake and first-demand rungs; two-ness/exhaustion rungs 6-10; engine census), and note that WdpBatch11.size_iso assumes sameComponentCounts. DER-16: retitle from initiality to class-relative uniqueness over the 64-descriptor six-probe class, and note the legacy controller-category refutation of initiality. DER-17: tower_persists differs only in the inert notes field outside supp, so it is support-invisible, not semantic incompleteness. DER-40, DER-41, DER-43: remove named theorems that the modules do not declare. Each edited statement must name only declarations that grep finds in its lean_file. Write-up file lists old text, new text and the evidence line per node. Merged first in wave 1.",
+  "acceptance": [
+   "python3 scripts/validate_derivation_dag.py passes",
+   "pytest tests/test_derivation_dag.py tests/test_dag_mutations.py passes",
+   "every theorem name in edited statements greps in the node's lean_file",
+   "no node added or removed"
+  ]
+ },
+ {
+  "id": "S10",
+  "title": "Orbit-count and deciding-set check for seeds 22/23/25",
+  "kind": "check_script",
+  "targets": [
+   "scripts/check_pair_excess_counts.py",
+   "tests/test_pair_excess_counts.py"
+  ],
+  "sources": [
+   "H3V7N5QF@e38945d:paper/{twentysecond,twentythird,twentyfifth}/ closed forms and counts (reconstruct; do not copy explorer code)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "DER-71",
+   "S02 node (provisional DER-87)"
+  ],
+  "spec": "Stdlib-only, deterministic. Independently enumerate two-relation excess tables on t terms up to writing (brute force over small bounds) and compare with Burnside closed forms: two-term counts two(t) = 4t(t^2+2)/3 + [t even]t with two(0) = 1 stated explicitly (the H3V ledger D11 omits it and gives 2 instead of 3 at round 2), and 2t^2+t+1 for the seed-23 one-term family; assert the sum to 100 rounds is 31,391,855. Census of deciding oriented-triple sets up to 5 terms: report 34 triple sets up to writing at 5 terms and that only 3 of the 6 size-six sets decide (fixing the mapper's misreading). Output labelled FINITE_COMPUTATION with the bounds; no claim of a general rank criterion C(n-1,2). Test file runs the script at reduced bounds in under 10 s.",
+  "acceptance": [
+   "python3 scripts/check_pair_excess_counts.py exits 0 and prints bounds",
+   "pytest tests/test_pair_excess_counts.py passes in < 10 s",
+   "two(0)=1 convention asserted",
+   "no third-party imports"
+  ]
+ }
+]

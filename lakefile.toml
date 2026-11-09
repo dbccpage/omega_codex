@@ -14,7 +14,9 @@ defaultTargets = [
   "WitnessedDifference",
   "AdmissionReplay",
   "ProjectionObstruction",
-  "OmegaCodex"
+  "OmegaCodex",
+  "RequirementChannel",
+  "AdmissionAcyclicity"
 ]
 
 [[lean_lib]]
@@ -205,7 +207,14 @@ roots = [
   "WitnessedDifference.EmpiricalModel",
   "WitnessedDifference.Composition",
   "WitnessedDifference.InstrumentAdapter",
-  "WitnessedDifference.ToleranceAdapter"
+  "WitnessedDifference.ToleranceAdapter",
+  # Legacy integration wave 1 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+  "WitnessedDifference.IdentificationObstruction",
+  "WitnessedDifference.PairExcessCost",
+  "WitnessedDifference.LocalToGlobalConfluence",
+  "WitnessedDifference.ApartnessSchemaPrices",
+  "WitnessedDifference.GeneralBoundaryCancellation",
+  "WitnessedDifference.CabelloParity"
 ]
 
 [[lean_lib]]
@@ -255,3 +264,12 @@ roots = [
   "OmegaCodex.Recovery",
   "OmegaCodex.Bridge"
 ]
+
+# Legacy integration wave 1 (19L57G1@217130a); core only, no Mathlib.
+[[lean_lib]]
+name = "RequirementChannel"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "AdmissionAcyclicity"
+srcDir = "lean4"

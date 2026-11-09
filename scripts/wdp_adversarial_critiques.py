@@ -2565,3 +2565,510 @@ for _shared in ("OWE-14", "OWE-15"):
     _OMEGA_CODEX_ADV2.pop(_shared, None)
 ADV1_WDP_CRITIQUES.update(_OMEGA_CODEX_ADV1)
 ADV2_WDP_NODES.update(_OMEGA_CODEX_ADV2)
+
+
+# Legacy integration wave 1 (DER-87 through DER-94).
+_LEGACY_WAVE1_ADV1 = {
+    "DER-87": {
+        "soundness": (
+            "Verified across 13 Lean theorems in WitnessedDifference.IdentificationObstruction under propext only (9 axiom-free). Core-only rebuild of H3V7N5QF@e38945d Basic.lean; only_removal_restores takes a loop witness, and the not-Legal form carries only the double negation, because the source step needs excluded middle."
+        ),
+        "prose_vs_code": (
+            "Node statement names the image-loop criterion, the merge criterion and loop persistence; the Lean module states these for Prop relations with DecidableEq T admitted for merge. The constructive restatement of only_removal_restores differs from the legacy wording and is recorded in the docstring."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: merge u u (identity), relations with no pair between the merged ends, and fixtures on Fin 3 Bool tables only."
+        ),
+        "missing_unit": (
+            "Unit: (1) Python enumeration of all irreflexive relations on Fin 3 checking the merge criterion; (2) Lean fixture with a loop present before merging."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-02 merger_erases and TFQ-0537 irreflexive distinctness to DER-87."
+        ),
+        "missing_e2e": (
+            "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_identification_obstruction_verification.json."
+        ),
+        "missing_mutation": (
+            "Mutation: Replace mutants M3 and M7, which fail on an unbound hypothesis name, with mutants whose proofs still elaborate so the false statement itself is rejected."
+        ),
+    },
+    "DER-88": {
+        "soundness": (
+            "Verified across 94 Lean theorems in WitnessedDifference.PairExcessCost under propext and Quot.sound, no Classical.choice. fewest_changes states task (reach a result from empty), class (finite Step sequences of the four change kinds) and cost (number of changes) for phi = n + sum|excess|."
+        ),
+        "prose_vs_code": (
+            "Statements follow H3V7N5QF@e38945d lean4_core/Twentysecond; Same is taken as the plain-part definition (reading C-J1) and the bridge to WdpBatch4.Same22 is a lemma, not a second definition. Swap, Rename, Merge and Undo are not carried."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: the empty state, states with zero terms, and the two-change return fixture where phi is below size. List.Perm quotient and reading C-inh are admissions."
+        ),
+        "missing_unit": (
+            "Unit: (1) Python random walks over the four changes checking that phi moves by at most 1 per step; (2) Lean parity fixture on a three-term state."
+        ),
+        "missing_integration": (
+            "Integration: Seam test checking that DER-70 aggregate potential agrees with DER-88 phi on states with one relation."
+        ),
+        "missing_e2e": (
+            "End-to-End: Run scripts/check_pair_excess_counts.py and the receipt verification for WitnessedDifference.PairExcessCost in one pipeline."
+        ),
+        "missing_mutation": (
+            "Mutation: Perturb the excess definition by one unit and verify fewest_changes fails to compile."
+        ),
+    },
+    "DER-89": {
+        "soundness": (
+            "Verified across 17 Lean theorems in WitnessedDifference.LocalToGlobalConfluence; 12 generic theorems are axiom-free and 5 Fin 4 fixture theorems use propext. Newman's lemma is reached by Acc induction with termination and local confluence as hypotheses."
+        ),
+        "prose_vs_code": (
+            "Statements follow 19L57G1@217130a InternalQuotienting.lean, generalized to Type u. external_minimizer_subsumption is a corollary of the selector fields and is labelled so."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: non-terminating locally confluent step on Fin 4 (0<->1, 0->2, 1->3) that is not confluent; normal forms on terminating steps only."
+        ),
+        "missing_unit": (
+            "Unit: (1) Python check of confluence on random finite terminating relations; (2) Lean fixture of a terminating non-locally-confluent step."
+        ),
+        "missing_integration": (
+            "Integration: Seam test applying local_to_global_confluence to the DER-31 and DER-35 step relations."
+        ),
+        "missing_e2e": (
+            "End-to-End: Receipt regeneration and DAG validation for docs/wdp_local_to_global_confluence_verification.json."
+        ),
+        "missing_mutation": (
+            "Mutation: Replace mutants M1, M4, M6, M7 and M8, which fail on dropped hypothesis names, with mutants that elaborate and are rejected on the false statement."
+        ),
+    },
+    "DER-90": {
+        "soundness": (
+            "Verified across 8 Lean theorems in WitnessedDifference.ApartnessSchemaPrices with no axioms. Cotransitivity of every observer apartness is equivalent to WLEM, stability to DNE, and locatedness implies WLEM; decidable observers are located."
+        ),
+        "prose_vs_code": (
+            "Statements follow 19L57G1@217130a ContactBridge, PrimitiveCore and DiffInterface; pricing observers are rebuilt as Prop-view observers compared by Iff. The converse of the locatedness price is OPEN and recorded as prose only."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Bool observers (decided), oriented observers (cotransitivity fails by explicit witness), and the single-observer overlap with DER-86 id_readout_on_prop_isApart_iff_wem."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean statement of the single-observer case derived from the schema-level theorem; (2) Python check of cotransitivity on all Bool observers of small carriers."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-86 identity-readout cotransitivity to the DER-90 schema result."
+        ),
+        "missing_e2e": (
+            "End-to-End: Receipt regeneration and DAG validation for docs/wdp_apartness_schema_prices_verification.json."
+        ),
+        "missing_mutation": (
+            "Mutation: Swap WLEM for LEM in the cotransitivity iff and verify the mutant is rejected."
+        ),
+    },
+    "DER-91": {
+        "soundness": (
+            "Verified across 27 Lean theorems in WitnessedDifference.GeneralBoundaryCancellation, 18 under propext and 9 axiom-free; arithmetic avoids omega to keep Quot.sound out."
+        ),
+        "prose_vs_code": (
+            "Statements follow 19L57G1@217130a BoundaryCancellation.lean and LadderGeneral.lean for list-encoded cells; d2_zero_general and d2_zero_dims_2_3_4 are not carried. The module does not discharge IMG-01."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: signless and pseudo-cell countermodels decided by decide; sign convention and cell encoding are declared admissions."
+        ),
+        "missing_unit": (
+            "Unit: (1) Python check of boundary-of-boundary cancellation on random ascending cells up to dimension 5; (2) Lean fixture in dimension 1."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-13 and DER-30 boundary operators to DER-91 coefficients."
+        ),
+        "missing_e2e": (
+            "End-to-End: Receipt regeneration and DAG validation for docs/wdp_general_boundary_cancellation_verification.json."
+        ),
+        "missing_mutation": (
+            "Mutation: Drop the sign factor in coeffN and verify the cancellation theorem is rejected."
+        ),
+    },
+    "DER-92": {
+        "soundness": (
+            "Verified across 10 Lean theorems in RequirementChannel under propext and Quot.sound. The replay iff covers every history from genesis; SuccessfulRequire names the guard because the Omega step is total."
+        ),
+        "prose_vs_code": (
+            "Adapts 19L57G1@217130a EndogenousDemand.lean replay_reqs_iff_impose to InternalMetatheory.World; applyDelta_reqs has no counterpart and is not carried. The instance channel stays OPEN."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: out-of-range, duplicate and diagonal require guards decided in failed_guard_leaves_reqs; bare occurrence without the guard is not sufficient."
+        ),
+        "missing_unit": (
+            "Unit: (1) Python replay of random event lists checking reqs changes only on guarded require; (2) Lean fixture with an empty history."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-16 sealed step to DER-92 replay over the audit suite [5] histories."
+        ),
+        "missing_e2e": (
+            "End-to-End: Receipt regeneration and DAG validation for docs/requirement_channel_verification.json."
+        ),
+        "missing_mutation": (
+            "Mutation: Remove the duplicate guard from SuccessfulRequire and verify the replay iff is rejected."
+        ),
+    },
+    "DER-93": {
+        "soundness": (
+            "Verified across 12 Lean theorems in AdmissionAcyclicity, 4 under propext and 8 under propext and Quot.sound. Every native step keeps the regime or raises its weight, so admission cycles are identities and admitted instances are retained."
+        ),
+        "prose_vs_code": (
+            "Statements follow 19L57G1@217130a sources (stepE_keep_or_grow, admission_cycle, no_admission_reversal) on the Regime4 carrier; the legacy Event kinds are listed in the docstring."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: repeated newInst fixture and no_admission_reversal4 decided by decide; weight is the declared component sum."
+        ),
+        "missing_unit": (
+            "Unit: (1) Python enumeration of short Regime4 traces checking weight monotonicity; (2) Lean fixture with an empty trace cycle."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-06 and DER-18 replay to DER-93 acyclicity and the DER-33 extension."
+        ),
+        "missing_e2e": (
+            "End-to-End: Receipt regeneration and DAG validation for docs/admission_acyclicity_verification.json."
+        ),
+        "missing_mutation": (
+            "Mutation: Replace mutants M3 and M7, which fail on unknown identifiers, with mutants that elaborate and are rejected on the false statement."
+        ),
+    },
+    "DER-94": {
+        "soundness": (
+            "Verified across 16 Lean theorems in WitnessedDifference.CabelloParity, 11 under propext and 5 axiom-free. The parity obstruction goes through double counting on one shared 18-ray, 9-context table."
+        ),
+        "prose_vs_code": (
+            "Ray and context tables match 19L57G1@217130a; the H020 reconciliation map is decided in Lean. Cech and CHSH parts of the source are not carried."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: a dropped context breaks the degree-two property and admits a valuation; the table is a supplied admission (cabello_table_supplied)."
+        ),
+        "missing_unit": (
+            "Unit: (1) Python brute-force search over 0/1 valuations confirming no valid assignment; (2) Lean fixture checking orthogonality of one context numerically."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting TFQ-0596 natural-section reading to DER-94 contexts."
+        ),
+        "missing_e2e": (
+            "End-to-End: Receipt regeneration and DAG validation for docs/wdp_cabello_parity_verification.json."
+        ),
+        "missing_mutation": (
+            "Mutation: Duplicate one ray in a second context and verify cabello_valuation_obstruction is rejected."
+        ),
+    },
+}
+_LEGACY_WAVE1_ADV2 = {
+    "DER-87": {
+        "id": "DER-87",
+        "code": "H3V-IDENTIFICATION-OBSTRUCTION-CRITERION",
+        "layer": "1_MINIMAL_CHAIN_CORE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Identification Obstruction: Merged Ends, Surviving Loops, and Removal-Only Repair",
+        "current_coverage": {
+            "lean_theorems_count": 13,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_identification_obstruction_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests enumerating merges on all legal relations over Fin 3.",
+            "Boundary unit tests for merge u u.",
+            "Property unit tests checking loop persistence under random additions."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-02 merger_erases.",
+            "Receipt integration tests on docs/wdp_identification_obstruction_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against H3V7N5QF Basic.lean statements.",
+            "Full mutation suite execution via tests/test_identification_obstruction_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Mutants that keep proofs elaborating so False statements are rejected.",
+            "Lean theorem removal tests on WitnessedDifference.IdentificationObstruction.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-88": {
+        "id": "DER-88",
+        "code": "WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Seed-22 Pair-Level Exact Change Minimum n + Sum |excess| with Parity and Reachability Obstructions",
+        "current_coverage": {
+            "lean_theorems_count": 94,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_pair_excess_cost_mutations.py",
+                "scripts/check_pair_excess_counts.py",
+                "tests/test_pair_excess_counts.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests checking Step.phi_le on random states.",
+            "Parity unit tests for phi.",
+            "Bridge unit tests for same_iff_same22."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-70 and DER-37.",
+            "Receipt integration tests on docs/wdp_pair_excess_cost_verification.json.",
+            "Integration tests running scripts/check_pair_excess_counts.py against Lean fixtures."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against H3V7N5QF Twentysecond sources.",
+            "Full mutation suite execution via tests/test_pair_excess_cost_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Excess definition perturbation tests.",
+            "Lean theorem removal tests on WitnessedDifference.PairExcessCost.",
+            "Seed-22 total perturbation tests in tests/test_pair_excess_counts.py."
+        ]
+    },
+    "DER-89": {
+        "id": "DER-89",
+        "code": "WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT",
+        "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Constructive Newman Lemma, Equivalence-Joinability Coincidence, and Normal-Form Quotient",
+        "current_coverage": {
+            "lean_theorems_count": 17,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_local_to_global_confluence_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests on random terminating relations.",
+            "Boundary unit tests for empty relations.",
+            "Normal-form uniqueness unit tests."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-31 and DER-35.",
+            "Receipt integration tests on docs/wdp_local_to_global_confluence_verification.json.",
+            "Admission integration tests for M3_step_history_dynamics."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against 19L57G1 InternalQuotienting.lean.",
+            "Full mutation suite execution via tests/test_local_to_global_confluence_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Mutants that keep proofs elaborating so False statements are rejected.",
+            "Lean theorem removal tests on WitnessedDifference.LocalToGlobalConfluence.",
+            "Fixture step perturbation tests on Fin 4."
+        ]
+    },
+    "DER-90": {
+        "id": "DER-90",
+        "code": "APARTNESS-SCHEMA-PRICES-WLEM-DNE",
+        "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Apartness Schema Prices: Cotransitivity is WLEM, Stability is DNE, Locatedness Implies WLEM",
+        "current_coverage": {
+            "lean_theorems_count": 8,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_apartness_schema_prices_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests on Bool observers.",
+            "Oriented-observer unit tests.",
+            "Decidable-observer locatedness unit tests."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-01 and DER-05.",
+            "Receipt integration tests on docs/wdp_apartness_schema_prices_verification.json.",
+            "Overlap integration tests against DER-86."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against 19L57G1 ContactBridge sources.",
+            "Full mutation suite execution via tests/test_apartness_schema_prices_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "WLEM to LEM swap tests.",
+            "Lean theorem removal tests on WitnessedDifference.ApartnessSchemaPrices.",
+            "Observer definition perturbation tests."
+        ]
+    },
+    "DER-91": {
+        "id": "DER-91",
+        "code": "GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Signed Boundary Cancellation on List Cells in Every Dimension, with Signless and Pseudo-Cell Countermodels",
+        "current_coverage": {
+            "lean_theorems_count": 27,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_general_boundary_cancellation_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests on random ascending cells.",
+            "Dimension-one boundary unit tests.",
+            "Sign helper unit tests."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-13 and DER-30.",
+            "Receipt integration tests on docs/wdp_general_boundary_cancellation_verification.json.",
+            "Downstream integration tests toward IMG-01."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against 19L57G1 BoundaryCancellation.lean.",
+            "Full mutation suite execution via tests/test_general_boundary_cancellation_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Sign factor removal tests.",
+            "Lean theorem removal tests on WitnessedDifference.GeneralBoundaryCancellation.",
+            "Countermodel perturbation tests."
+        ]
+    },
+    "DER-92": {
+        "id": "DER-92",
+        "code": "REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD",
+        "layer": "5_INTERNAL_METATHEORY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Requirement Channel: require Is the Unique Guarded Writer of World.reqs",
+        "current_coverage": {
+            "lean_theorems_count": 10,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_requirement_channel_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests replaying random event lists.",
+            "Guard boundary unit tests.",
+            "Empty-history unit tests."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-16.",
+            "Receipt integration tests on docs/requirement_channel_verification.json.",
+            "Audit suite [5] integration tests."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against 19L57G1 EndogenousDemand.lean.",
+            "Full mutation suite execution via tests/test_requirement_channel_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Guard removal tests.",
+            "Lean theorem removal tests on RequirementChannel.",
+            "Event kind perturbation tests."
+        ]
+    },
+    "DER-93": {
+        "id": "DER-93",
+        "code": "OMEGA-REGIME4-ADMISSION-ACYCLICITY",
+        "layer": "5_INTERNAL_METATHEORY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cycle",
+        "current_coverage": {
+            "lean_theorems_count": 12,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_admission_acyclicity_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests enumerating short Regime4 traces.",
+            "Empty-trace cycle unit tests.",
+            "Instance retention unit tests."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-06 and DER-18.",
+            "Receipt integration tests on docs/admission_acyclicity_verification.json.",
+            "Downstream integration tests toward DER-33."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against 19L57G1 sources.",
+            "Full mutation suite execution via tests/test_admission_acyclicity_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Mutants that keep proofs elaborating so False statements are rejected.",
+            "Lean theorem removal tests on AdmissionAcyclicity.",
+            "Weight definition perturbation tests."
+        ]
+    },
+    "DER-94": {
+        "id": "DER-94",
+        "code": "L57-CABELLO-18-RAY-PARITY-OBSTRUCTION",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Cabello 18-Ray Parity Obstruction on One Shared Table",
+        "current_coverage": {
+            "lean_theorems_count": 16,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_cabello_parity_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests searching 0/1 valuations.",
+            "Context orthogonality unit tests.",
+            "Degree-two unit tests."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0596.",
+            "Receipt integration tests on docs/wdp_cabello_parity_verification.json.",
+            "Downstream integration tests toward IMG-04."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against atlas quantum.py tables.",
+            "Full mutation suite execution via tests/test_cabello_parity_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Ray duplication tests.",
+            "Lean theorem removal tests on WitnessedDifference.CabelloParity.",
+            "Context table perturbation tests."
+        ]
+    },
+}
+ADV1_WDP_CRITIQUES.update(_LEGACY_WAVE1_ADV1)
+ADV2_WDP_NODES.update(_LEGACY_WAVE1_ADV2)

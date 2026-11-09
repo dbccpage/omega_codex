@@ -2,33 +2,33 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 285 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 254 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 293 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 262 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 254 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts and Rust kernel suites exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 262 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts and Rust kernel suites exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 12 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 285,
-    "perfected_count": 254,
+    "total_nodes": 293,
+    "perfected_count": 262,
     "conditionally_perfected_count": 4,
     "non_perfected_count": 27,
     "bucket_counts": {
-      "DERIVED": 259,
+      "DERIVED": 267,
       "OWED": 16,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 258,
+      "lean_verified": 266,
       "lean_partial": 3,
       "lean_missing": 24,
-      "python_verified": 273,
+      "python_verified": 281,
       "python_missing": 12,
-      "prose_documented": 285,
+      "prose_documented": 293,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 2618,
-    "lean_formalized_total_modules": 156,
-    "python_unique_check_scripts": 24,
+    "lean_formalized_total_theorems": 2815,
+    "lean_formalized_total_modules": 164,
+    "python_unique_check_scripts": 34,
     "rust_files_present": 5
   },
   "perfected_nodes": [
@@ -285,7 +285,15 @@
     "TFQ-0700",
     "TFQ-0701",
     "TFQ-0702",
-    "DER-86"
+    "DER-86",
+    "DER-87",
+    "DER-88",
+    "DER-89",
+    "DER-90",
+    "DER-91",
+    "DER-92",
+    "DER-93",
+    "DER-94"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -2527,7 +2535,7 @@
       "code": "WDP-CH03-CONSTITUTIONAL-INITIALITY-AND-RETRACT",
       "bucket": "DERIVED",
       "layer": "5_INTERNAL_METATHEORY",
-      "title": "Six-Guard Constitutional Self-Description, Behavioral Initiality, and Conservative Retract",
+      "title": "Six-Guard Constitutional Self-Description, Class-Relative Uniqueness over the 64-Descriptor Six-Probe Class, and Conservative Retract",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -4773,7 +4781,7 @@
       "code": "WDP-CONTEXT-REFLECTION-KERNEL-REFINEMENT",
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Witnessed-Difference Context-Word Kernel Refinement, Pair-Resolution Budget Lower Bounds, and Unconditional Refinement Failure",
+      "title": "Witnessed-Difference Relation-Coarsening Reflection: Congruence Completion Initiality and Reflecting-Unit Obstruction",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -4864,7 +4872,7 @@
       "code": "WDP-FAITHFUL-REPRESENTATION-PROFILE-INJECTIVITY",
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Witnessed-Difference Faithful Profile Representation, Quotient Profile Injectivity, and 3-State Unfaithful Escape Countermodels",
+      "title": "Witnessed-Difference Faithful Representation: Transported Soundness, Coverage-Relative Search Completeness, and Guarded Reentry Budget",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -5052,7 +5060,7 @@
       "code": "WDP-OBSERVER-DESCENT-KERNEL-FACTORS",
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Witnessed-Difference Observer Kernel Descent, Unique Quotient Factorization, and Cross-Fiber Collapse Obstruction",
+      "title": "Witnessed-Difference Constrained Pointwise Observer Descent: Sheaf Condition Split, Unique Union Glue, and Admissibility Countermodel",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -8394,7 +8402,7 @@
       "code": "WDP-ADMISSION-COUNT-AND-SUBSTRATE-BUDGET-ACCOUNTING",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
-      "title": "Exact Admission Event Counting, Monotone Ledger Accumulation, and Budget Conservation Identities",
+      "title": "Exact Aggregate Admission Counting: Per-Step Potential Upper Bound, Mass Monotonicity, and Exact Change Minimum",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -8522,11 +8530,13 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python+rust",
-          "scripts_count": 3,
+          "scripts_count": 5,
           "scripts": [
             "scripts/check_primitive_difference.py",
             "scripts/check_admission_replay.py",
-            "tests/test_wdp_layer6_suites.py"
+            "tests/test_wdp_layer6_suites.py",
+            "scripts/check_pair_excess_counts.py",
+            "tests/test_pair_excess_counts.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -8572,7 +8582,7 @@
       "code": "WDP-BATCH-10-CANONICAL-TRANSPORT-SYNTHESIS",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
-      "title": "WDP Batch 10 Synthesis: Multi-Step Transport Composition and Quotient Coherence",
+      "title": "WDP Batch 10 Synthesis: Complex-Field Dimension Selection, Stake-Declared Labels, First-Demand Index, and Rung Symmetry Step Law",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -8669,7 +8679,7 @@
       "code": "WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
-      "title": "WDP Batch 11 Synthesis: Windowed Obstruction Bounds and Local-Global Glueing Certificates",
+      "title": "WDP Batch 11 Synthesis: Succession Counts, Duration Readings, Element Count Across Component-Count Isomorphism, Two-Ness, and Exhaustion",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -8760,7 +8770,7 @@
       "code": "WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
-      "title": "WDP Batch 12 Synthesis: Simplicial Bianchi Conservation and Curvature-Holonomy Coupling",
+      "title": "WDP Batch 12 Synthesis: Engine Class Census, Scoped Bridge Slices, Uniform-Rule Separation Erasure, and Exact Born Numerator Readout",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "classification": "PERFECTED",
       "is_perfected": true,
@@ -25558,6 +25568,785 @@
           "S1_off_diagonal_pair_witness",
           "S4_retention_state_bit",
           "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-87",
+      "code": "H3V-IDENTIFICATION-OBSTRUCTION-CRITERION",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Identification Obstruction: Merged Ends, Surviving Loops, and Removal-Only Repair",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.IdentificationObstruction",
+          "source_file": "lean4/WitnessedDifference/IdentificationObstruction.lean",
+          "receipt_file": "docs/wdp_identification_obstruction_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 13,
+          "theorems": [
+            "image_loop_iff",
+            "legal_image_iff",
+            "merge_self_left",
+            "merge_self_right",
+            "merge_eq_merge",
+            "identification_obstructed_iff",
+            "identification_legal_iff",
+            "loop_survives_replacement",
+            "loop_survives_additions",
+            "only_removal_restores",
+            "only_removal_restores_not_not",
+            "fixtureA",
+            "fixtureB"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_identification_obstruction_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N08"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-88",
+      "code": "WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Seed-22 Pair-Level Exact Change Minimum n + Sum |excess| with Parity and Reachability Obstructions",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PairExcessCost",
+          "source_file": "lean4/WitnessedDifference/PairExcessCost.lean",
+          "receipt_file": "docs/wdp_pair_excess_cost_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 94,
+          "theorems": [
+            "same_iff_excess",
+            "same_iff_same22",
+            "phi_eq_excess",
+            "Step.phi_le",
+            "Step.phi_parity",
+            "Step.not_same",
+            "reach_plainSt",
+            "fewest_changes",
+            "shortest_additions",
+            "reach_criterion",
+            "first_change_adds_term",
+            "empty_never_returned",
+            "two_changes_return",
+            "fixture_phi_lt_size",
+            "Rel.other_ne",
+            "Atom.partner_ne",
+            "Atom.partner_inj",
+            "Atom.partner_eq_iff",
+            "count_cons_if",
+            "count_cons_same",
+            "count_cons_diff",
+            "mem_of_count_pos",
+            "count_pos_of_mem",
+            "count_eq_zero_of_not_mem",
+            "eq_nil_of_count_zero",
+            "del_cons_self",
+            "del_cons_ne",
+            "count_del_self",
+            "count_del_ne",
+            "mem_of_mem_del",
+            "length_del",
+            "perm_cons_del",
+            "perm_of_count",
+            "Atom.mapT_partner",
+            "glue_lt",
+            "AddStep.step",
+            "AddReach.reach",
+            "Reach.trans",
+            "Reach.single",
+            "AddReach.trans",
+            "Step.wf",
+            "Reach.wf",
+            "empty_wf",
+            "Step.size_step",
+            "Reach.size_le",
+            "Reach.additions",
+            "Step.n_pos",
+            "Reach.n_pos",
+            "eq_empty_of_wf",
+            "plain_cons",
+            "together_cons",
+            "together_together",
+            "perm_split",
+            "Together.count",
+            "Together.even",
+            "Together.map",
+            "count_plain",
+            "count_plain_le",
+            "mem_of_mem_plain",
+            "plain_reduced",
+            "plain_perm",
+            "plain_perm_iff",
+            "plain_append_together",
+            "plain_eq_self",
+            "length_split",
+            "length_plain_le",
+            "plain_plain",
+            "plain_map_perm",
+            "length_plain_map_le",
+            "plain_parity",
+            "Same.refl",
+            "Same.symm",
+            "Same.trans",
+            "same_plainSt",
+            "Same.phi",
+            "phi_empty",
+            "phi_le_size",
+            "size_eq_phi_add_together",
+            "rowSum_congr",
+            "rowSum_add",
+            "rowSum_zero",
+            "rowSum_single",
+            "atom_ite",
+            "cell_cons",
+            "length_eq_gridSum",
+            "cell_plain_eq_natAbs",
+            "length_plain_cons",
+            "Reach.phi_le",
+            "phi_parity_size",
+            "addReach_terms",
+            "addReach_atoms",
+            "reach_clear",
+            "reach_collapse",
+            "reach_grow"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_pair_excess_cost_mutations.py",
+            "scripts/check_pair_excess_counts.py",
+            "tests/test_pair_excess_counts.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "dag/README.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target",
+          "M1_carrier_multiplicity",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-89",
+      "code": "WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Constructive Newman Lemma, Equivalence-Joinability Coincidence, and Normal-Form Quotient",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LocalToGlobalConfluence",
+          "source_file": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+          "receipt_file": "docs/wdp_local_to_global_confluence_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "reflTransStep_single",
+            "reflTransStep_trans",
+            "normal_form_terminal",
+            "normal_form_unique",
+            "local_to_global_confluence",
+            "normal_form_unique_of_terminating",
+            "eqv_of_reflTransStep",
+            "eqv_of_joinable",
+            "joinable_of_eqv",
+            "eqv_iff_joinable",
+            "canonical_minimizer_elimination",
+            "external_minimizer_subsumption",
+            "kleeneReach2_sound",
+            "kleene_locally_confluent",
+            "kleene_not_confluent",
+            "kleene_not_terminating",
+            "termination_hypothesis_needed"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_local_to_global_confluence_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N16",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-90",
+      "code": "APARTNESS-SCHEMA-PRICES-WLEM-DNE",
+      "bucket": "DERIVED",
+      "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+      "title": "Apartness Schema Prices: Cotransitivity is WLEM, Stability is DNE, Locatedness Implies WLEM",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ApartnessSchemaPrices",
+          "source_file": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+          "receipt_file": "docs/wdp_apartness_schema_prices_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "cotrans_schema_iff_wlem",
+            "stability_schema_iff_dne",
+            "located_schema_implies_wlem",
+            "located_of_decidable",
+            "obsApart_cotrans_of_decidable",
+            "boolObs_cotrans",
+            "boolObs_located",
+            "oriented_not_cotrans"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_apartness_schema_prices_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-91",
+      "code": "GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Signed Boundary Cancellation on List Cells in Every Dimension, with Signless and Pseudo-Cell Countermodels",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.GeneralBoundaryCancellation",
+          "source_file": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+          "receipt_file": "docs/wdp_general_boundary_cancellation_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "d2_zero_unrestricted",
+            "signless_countermodel",
+            "signless_countermodel_dim3",
+            "illformed_countermodel",
+            "eraseIdx_swap",
+            "sgn_cancel",
+            "tri_transpose",
+            "coeff_rect",
+            "dterm_cancel",
+            "sumTo_const_zero",
+            "sumTo_congr",
+            "add_add_add_swap",
+            "sumTo_add",
+            "sumTo_split",
+            "sumFrom_shift",
+            "eraseIdx_eraseIdx_succ",
+            "sgn_add_two",
+            "sgn_succ",
+            "foldl_acc",
+            "foldl_sum_append",
+            "coeffN_append",
+            "coeffN_singleton",
+            "coeffN_map_range",
+            "coeffN_flatMap_range",
+            "coeff_push_bd",
+            "ite_pair_cancel",
+            "rect_zero"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_general_boundary_cancellation_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28",
+            "OQ-02"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M1_carrier_multiplicity"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-92",
+      "code": "REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Requirement Channel: require Is the Unique Guarded Writer of World.reqs",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "RequirementChannel",
+          "source_file": "lean4/RequirementChannel.lean",
+          "receipt_file": "docs/requirement_channel_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "step_reqs_of_not_require",
+            "step_require_fails_keeps",
+            "step_require_appends_iff",
+            "step_reqs_mem",
+            "replay_reqs_mem_from",
+            "replay_reqs_iff_successful_require",
+            "replay_reqs_of_no_require",
+            "reqs_cannot_grow_without_require",
+            "failed_guard_leaves_reqs",
+            "occurrence_without_guard_not_required"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_requirement_channel_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S1_off_diagonal_pair_witness",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-93",
+      "code": "OMEGA-REGIME4-ADMISSION-ACYCLICITY",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cycle",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "AdmissionAcyclicity",
+          "source_file": "lean4/AdmissionAcyclicity.lean",
+          "receipt_file": "docs/admission_acyclicity_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "applyItem4_keep_or_grow",
+            "applyDelta4_keep_or_grow",
+            "applyDelta4_cycle_eq",
+            "applyDelta4_return_prefix_fixed",
+            "properStep4_measure_lt",
+            "properStep4_no_return",
+            "applyItem4_retains_instance",
+            "applyDelta4_retains_instance",
+            "no_admission_reversal4",
+            "no_encoded_two_cycle",
+            "newInst_present_identity",
+            "repeated_newInst_fixture"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_admission_acyclicity_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-94",
+      "code": "L57-CABELLO-18-RAY-PARITY-OBSTRUCTION",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cabello 18-Ray Parity Obstruction on One Shared Table",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.CabelloParity",
+          "source_file": "lean4/WitnessedDifference/CabelloParity.lean",
+          "receipt_file": "docs/wdp_cabello_parity_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 16,
+          "theorems": [
+            "contexts_distinct",
+            "all_contexts_orthogonal",
+            "all_rays_degree_two",
+            "finSum_congr",
+            "finSum_add",
+            "finSum_mul_left",
+            "finSum_zero",
+            "finSum_single",
+            "tetrad_sum_eq",
+            "double_count",
+            "total_eq_twice_ray_sum",
+            "cabello_valuation_obstruction",
+            "dropped_context_breaks_degree",
+            "dropped_context_valuation",
+            "h020_reconciliation",
+            "h020Index_injective"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python+rust",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_cabello_parity_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": {
+            "cargo_toml": "code/rust/Cargo.toml",
+            "lib_rs": "code/rust/src/lib.rs",
+            "test_suites": [
+              "code/rust/tests/unit/test_kernels_unit.rs",
+              "code/rust/tests/integration/test_wdp_po_integration.rs",
+              "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+              "code/rust/tests/mutation/test_adversarial_mutations.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
