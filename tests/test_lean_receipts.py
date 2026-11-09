@@ -1179,7 +1179,7 @@ class CompilableMutationTests(unittest.TestCase):
                 root / "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean"
             ).write_bytes(orig_sc.encode("utf-8"))
 
-            # 7. ProjectionObstruction.Factorization.ShortTimeJets (TFQ-0609, 51 theorems)
+            # 7. ProjectionObstruction.Factorization.ShortTimeJets (TFQ-0609, 81 theorems)
             expected_stj = json.loads(
                 (
                     ROOT / checker.RECEIPTS["ProjectionObstruction.Factorization.ShortTimeJets"]
@@ -1217,7 +1217,7 @@ class CompilableMutationTests(unittest.TestCase):
                     actual = checker.check("ProjectionObstruction.Factorization.ShortTimeJets")
                     self.assertEqual(
                         actual["theorems_checked"],
-                        50 if label == "remove_stj" else 51,
+                        80 if label == "remove_stj" else 81,
                     )
                     if label == "weaken_stj_to_true":
                         self.assertEqual(

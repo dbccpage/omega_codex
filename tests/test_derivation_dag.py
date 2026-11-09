@@ -26,7 +26,7 @@ class DerivationDagTests(unittest.TestCase):
         self.assertEqual(summary["requires_admission_edges"], 386)
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 259, "OWED": 16, "IMAGINED": 10})
         self.assertEqual(summary["lean_modules_verified"], 156)
-        self.assertEqual(summary["total_lean_theorems"], 2679)
+        self.assertEqual(summary["total_lean_theorems"], 2709)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
@@ -275,6 +275,15 @@ class DerivationDagTests(unittest.TestCase):
             "correlationDefectOp_kron_unit_trace",
             "concrete_4x4_kronecker_partial_trace_witness",
             "concrete_4x4_hamiltonian_defect_certified",
+            "nSitePartialTraceExceptPair_unit_trace",
+            "nSiteCorrelationDefect_unit_trace",
+            "norm1_partialTraceExceptPair_le",
+            "partialTraceExceptPair_kron3_unit_trace",
+            "edge_degree_eq_vertex_degree_sum_sub_two",
+            "graph_degree_factor_eq_two_mul_deg_sub_two",
+            "multi_edge_adjacent_commutator_degree_factor_bound",
+            "concrete_8x8_multi_edge_partial_trace_and_degree_witness",
+            "concrete_8x8_multi_edge_defect_certified",
         ):
             self.assertIn(thm, node["lean_theorems"])
         self.assertIn("hamiltonian_model_discharges_remainder_envelope", node["statement"])
