@@ -1,0 +1,217 @@
+{
+  "verified": true,
+  "source": "lean4/OmegaCodex/Core.lean",
+  "source_sha256": "fffab4c20a1e7a626bebf49a1ed12f2c48155bef2404fa2d1c130b31ba9b7c81",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 62,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "vadd_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_eq_neg_vsub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_eq_vadd_vneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_vzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_vzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vzero_vadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vzero_vsub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_vneg_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_vsub_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_vadd_vsub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_vadd_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_vadd_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_vsub_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_vsub_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_vadd_vadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_vadd_vadd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vadd_vsub_vsub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsub_vsub_vsub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsmul_zero_cast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsmul_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsmul_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_vzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_head": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decompose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "disjoint_head_rest": [],
+    "supported_rest": [
+      "propext"
+    ],
+    "weightedCount_congr": [],
+    "counting_cost_forced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weight_equal_along_relabeling": [
+      "Quot.sound"
+    ],
+    "sector_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairingOn_le_costOn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_le_countCost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countCost_e1": [],
+    "countCost_e2": [],
+    "countCost_fplus": [],
+    "countCost_fminus": [],
+    "probeBound_fplus": [],
+    "probeBound_fminus": [],
+    "pr_correlators": [],
+    "pr_account_reaches_four": [],
+    "prob4_normalized": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prob4_marginal_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prob4_marginal_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prob4_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "basis_defect_four": [],
+    "comparison_changes_total": [],
+    "countCost_double": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countCapacity_doubling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e1_independent_of_fminus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fminus_not_independent_of_e1": [],
+    "e1_certificate_family": [],
+    "fminus_certificate_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_pairs_self_dual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_pair_splits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "axis_of_unit_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signed_permutation_of_counting_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counting_symmetries_are_signed_permutations": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_of_nonneg": [],
+    "iabs_third_order_sum_zero": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -147,6 +147,34 @@ def audit_papers() -> int:
                     f"{paper_name}: Declared theorem '{thm}' not found in {mod_name} (lean4/{rel_lean_path})"
                 )
 
+        # 6. Python Oracle Existence Check
+        m_py = re.search(r'python_oracle:\s*"([^"]+)"', fm)
+        if not m_py:
+            errors.append(f"{paper_name}: Missing 'python_oracle' in YAML frontmatter")
+        else:
+            py_oracle_rel = m_py.group(1)
+            if not (ROOT / py_oracle_rel).is_file():
+                errors.append(
+                    f"{paper_name}: Declared python_oracle '{py_oracle_rel}' file not found on disk"
+                )
+
+        # 7. 4-Tier Test Existence & Location Check
+        for tier in ("unit", "integration", "e2e", "mutation"):
+            m_tier = re.search(rf'{tier}:\s*"([^"]+)"', fm)
+            if not m_tier:
+                errors.append(f"{paper_name}: Missing test_tiers.{tier} in YAML frontmatter")
+            else:
+                tier_rel = m_tier.group(1)
+                expected_prefix = f"code/python/tests/{tier}/"
+                if not tier_rel.startswith(expected_prefix):
+                    errors.append(
+                        f"{paper_name}: test_tiers.{tier} '{tier_rel}' must reside under '{expected_prefix}'"
+                    )
+                if not (ROOT / tier_rel).is_file():
+                    errors.append(
+                        f"{paper_name}: Declared test_tiers.{tier} '{tier_rel}' file not found on disk"
+                    )
+
     if errors:
         print(f"\nAUDIT FAILED with {len(errors)} error(s):")
         for err in errors:
@@ -157,7 +185,7 @@ def audit_papers() -> int:
     print(f"  - Verified papers: {len(files)}")
     print(f"  - Verified Lean modules: {len(modules_verified)}")
     print(f"  - Verified Lean theorems: {total_theorems_verified}")
-    print("  - All structural sections and Claim Hygiene tokens strictly satisfied.")
+    print("  - All structural sections, Pillar 3 test_tiers, and Claim Hygiene tokens strictly satisfied.")
     return 0
 
 

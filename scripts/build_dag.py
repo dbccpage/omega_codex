@@ -669,8 +669,7 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
     import register_wave2_dag_nodes as r2
 
     ext_inventory: list[dict[str, Any]] = []
-    for mod in list(cpd.MODULES.keys())[59:]:
-        rec_rel = cpd.RECEIPTS[mod]
+    for mod, rec_rel in cpd.RECEIPTS.items():
         rec_data = json.loads((ROOT / rec_rel).read_text(encoding="utf-8"))
         ext_inventory.append(
             {
@@ -1061,6 +1060,104 @@ def _build_wave2_and_po_extension() -> tuple[list[dict[str, Any]], list[dict[str
             }
         )
 
+    # 6. DER-86 OccurrenceLadder node
+    occ_rec_rel = cpd.RECEIPTS["OccurrenceLadder"]
+    occ_rec_data = json.loads((ROOT / occ_rec_rel).read_text(encoding="utf-8"))
+    occ_thms = list(occ_rec_data["dependencies"].keys())
+    ext_nodes.append(
+        {
+            "id": "DER-86",
+            "code": "OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED",
+            "bucket": "DERIVED",
+            "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+            "layer": "1_MINIMAL_CHAIN_CORE",
+            "title": "Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing",
+            "statement": (
+                "In lean4/OccurrenceLadder.lean: separates asserted difference, irreflexive difference, "
+                "readout separation, recorded occurrence, and retained observable consequence across the EvModel "
+                "witness schema, LogState reread dynamics, and ReceiptState event-time receipts. Establishes that "
+                "possible witnessing reduces to irreflexivity via the identity readout (irrefl_iff_possibly_witnessed), "
+                "per-pair weak decidability or locatedness suffices for constructive cotransitivity of readout apartness "
+                "while cotransitivity of the identity readout on Prop is equivalent to weak excluded middle "
+                "(apart_isApart_of_ne_dec, apart_isApart_of_located, id_readout_on_prop_isApart_iff_wem), occurrence is "
+                "not decodable from (W, Q) and readout-only runs record nothing (occurrence_not_decodable_from_W_Q, "
+                "second_occurrence_not_decodable_from_W_Q, readout_only_run_records_nothing), current separation under "
+                "reread persists iff the new readout preserves separation on logged pairs "
+                "(observable_retained_under_reread_iff, guarded_run_retains_observable), and event-time receipts persist "
+                "across all subsequent runs while separating from present-day observability in both directions "
+                "(witnessedAt_persists, observableNow_ne_witnessedAt, witnessedAt_ne_observableNow)."
+            ),
+            "research_map_refs": ["N03", "N04", "N08", "N09", "N12", "RT-09"],
+            "unpriced_inputs_or_admissions": [
+                "S0_lean_core_host",
+                "S1_off_diagonal_pair_witness",
+                "S4_retention_state_bit",
+                "M3_step_history_dynamics",
+            ],
+            "defines_admissions": [],
+            "artifacts": {
+                "lean_file": "lean4/OccurrenceLadder.lean",
+                "lean_module": "OccurrenceLadder",
+                "receipt_json": occ_rec_rel,
+                "lean_theorems": occ_thms,
+                "python_checks": [
+                    "scripts/check_primitive_difference.py",
+                    "tests/test_occurrence_ladder_mutations.py",
+                ],
+                "doc_refs": [
+                    "docs/occurrence_ladder.md",
+                    "docs/research_map.md",
+                ],
+            },
+        }
+    )
+    ext_edges.extend(
+        [
+            {
+                "from": "OWE-01",
+                "to": "DER-86",
+                "kind": "requires_admission",
+                "note": "OccurrenceLadder requires Lean core host S0_lean_core_host.",
+            },
+            {
+                "from": "OWE-02",
+                "to": "DER-86",
+                "kind": "requires_admission",
+                "note": "OccurrenceLadder requires off-diagonal pair witness S1_off_diagonal_pair_witness.",
+            },
+            {
+                "from": "OWE-03",
+                "to": "DER-86",
+                "kind": "requires_admission",
+                "note": "OccurrenceLadder requires retention state bit S4_retention_state_bit.",
+            },
+            {
+                "from": "OWE-04",
+                "to": "DER-86",
+                "kind": "requires_admission",
+                "note": "OccurrenceLadder requires step history dynamics M3_step_history_dynamics.",
+            },
+            {
+                "from": "DER-01",
+                "to": "DER-86",
+                "kind": "derives",
+                "note": "OccurrenceLadder imports PrimitiveDifference.",
+            },
+            {
+                "from": "DER-02",
+                "to": "DER-86",
+                "kind": "derives",
+                "note": "OccurrenceLadder imports TorsorAndOperations (IsApart).",
+            },
+            {
+                "from": "DER-05",
+                "to": "DER-86",
+                "kind": "derives",
+                "note": "OccurrenceLadder extends RetentionAndRefusal log and reread semantics.",
+            },
+        ]
+    )
+
     return ext_inventory, ext_nodes, ext_edges
 
 
@@ -1077,15 +1174,11 @@ def build_dag(dag_path: Path = DAG_PATH) -> dict[str, Any]:
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", SyntaxWarning)
         ext_inventory, ext_nodes, ext_edges = _build_wave2_and_po_extension()
-    all_new_inventory = NEW_LEAN_INVENTORY + ext_inventory
     all_new_nodes = copy.deepcopy(NEW_NODES) + ext_nodes
     all_new_edges = NEW_EDGES + ext_edges
 
-    # 1. Update lean_inventory idempotently
-    new_mod_names = {entry["module"] for entry in all_new_inventory}
-    lean_inv = [e for e in data["lean_inventory"] if e["module"] not in new_mod_names]
-    lean_inv.extend(all_new_inventory)
-    data["lean_inventory"] = lean_inv
+    # 1. Update lean_inventory idempotently from check_primitive_difference.RECEIPTS
+    data["lean_inventory"] = ext_inventory
 
     # 2. Update admissions_catalog idempotently
     data["admissions_catalog"].update(NEW_ADMISSIONS_CATALOG)
@@ -1117,12 +1210,12 @@ def build_dag(dag_path: Path = DAG_PATH) -> dict[str, Any]:
                 node["statement"] = node["statement"].rstrip() + suffix
     nodes.extend(all_new_nodes)
 
-    # Bind DER-01 .. DER-82 to their derivation manuscripts in dag/derivations/
+    # Bind DER-01 .. DER-86 to their derivation manuscripts in dag/derivations/
     for node in nodes:
         nid = node["id"]
         if nid.startswith("DER-"):
             num = int(nid.split("-")[1])
-            stage_dir = "01_pregenesis" if num <= 30 else "06_wdp"
+            stage_dir = "01_pregenesis" if (num <= 30 or num == 86) else "06_wdp"
             title_slug = g_ext.slugify(node["code"])
             der_doc = f"dag/derivations/{stage_dir}/der_{num:02d}_{title_slug}.md"
             doc_refs = node.setdefault("artifacts", {}).setdefault("doc_refs", [])

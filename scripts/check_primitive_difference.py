@@ -10,6 +10,11 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = {
+    "OccurrenceLadder": {
+        "namespace": "OmegaCodex.OccurrenceLadder.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("PrimitiveDifference", "TorsorAndOperations"),
+    },
     "PrimitiveDifference": {
         "namespace": "OmegaCodex.PrimitiveDifference.",
         "allowed_axioms": {"propext"},
@@ -770,10 +775,30 @@ MODULES = {
         "allowed_axioms": {"Quot.sound", "propext"},
         "imports": ("Init",),
     },
+    "OmegaCodex.Core": {
+        "namespace": "OmegaCodex.Core.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "OmegaCodex.Recovery": {
+        "namespace": "OmegaCodex.Recovery.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("OmegaCodex.Core",),
+    },
+    "OmegaCodex.Bridge": {
+        "namespace": "OmegaCodex.Bridge.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (
+            "OmegaCodex.Recovery",
+            "WitnessedDifference.GaussianIntQuantumReadout",
+            "WitnessedDifference.DaggerObserverPairing",
+        ),
+    },
 }
 
 
 RECEIPTS = {
+    "OccurrenceLadder": "docs/occurrence_ladder_verification.json",
     "PrimitiveDifference": "docs/primitive_difference_verification.json",
     "MirrorNonIdentification": "docs/mirror_non_identification_verification.json",
     "ZeroEquivalence": "docs/zero_equivalence_verification.json",
@@ -926,6 +951,9 @@ RECEIPTS = {
     "WitnessedDifference.WdpBatch7": "docs/wdp_batch7_verification.json",
     "WitnessedDifference.WdpBatch8": "docs/wdp_batch8_verification.json",
     "WitnessedDifference.WitnessedReasoning": "docs/wdp_witnessed_reasoning_verification.json",
+    "OmegaCodex.Core": "docs/omega_codex_core_verification.json",
+    "OmegaCodex.Recovery": "docs/omega_codex_recovery_verification.json",
+    "OmegaCodex.Bridge": "docs/omega_codex_bridge_verification.json",
 }
 
 

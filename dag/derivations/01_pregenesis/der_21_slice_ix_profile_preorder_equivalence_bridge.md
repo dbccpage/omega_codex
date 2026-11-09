@@ -46,10 +46,10 @@ lean_theorems:
   - "coarse_zero_coexists_with_fine_nonzero"
 python_oracle: "scripts/profile_preorder_and_generator_models.py"
 test_tiers:
-  unit: "tests/test_derivation_dag.py"
-  integration: "tests/test_tripartite_correspondence_audit.py"
-  e2e: "tests/test_e2e_wdp_suite.py"
-  mutation: "tests/test_dag_mutations.py"
+  unit: "code/python/tests/unit/test_genesis_and_sn_unit.py"
+  integration: "code/python/tests/integration/test_lean_receipt_replay.py"
+  e2e: "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
+  mutation: "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -74,7 +74,7 @@ Establish and check the invariant declarations in `ProfilePreorderAndGenerator` 
 - **What it supports**: The formal properties established by `ProfilePreorderAndGenerator` (`20` checked declaration(s)) and the executable checks in `scripts/profile_preorder_and_generator_models.py` within the declared finite discrete model.
 - **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
 - **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `tests/test_dag_mutations.py`.
+- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`.
 
 ---
 
@@ -135,10 +135,10 @@ This derivation would be falsified by exhibiting a finite carrier instance satis
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
 
 ### 4.3 Test Suite Integration
-- **Unit Tier**: `tests/test_derivation_dag.py`
-- **Integration Tier**: `tests/test_tripartite_correspondence_audit.py`
-- **End-to-End Tier**: `tests/test_e2e_wdp_suite.py`
-- **Mutation Tier**: `tests/test_dag_mutations.py`
+- **Unit Tier**: `code/python/tests/unit/test_genesis_and_sn_unit.py`
+- **Integration Tier**: `code/python/tests/integration/test_lean_receipt_replay.py`
+- **End-to-End Tier**: `code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py`
+- **Mutation Tier**: `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-04`, `DER-03`, `DER-09`

@@ -56,23 +56,53 @@ def parse_adv1_items(text: str, prefix: str) -> list[str]:
 
 
 def load_inputs():
-    sys.path.insert(0, str(ADV1_DIR))
-    import generate_adversarial_handoff as g1
-
     with open(DAG_PATH, "r", encoding="utf-8") as f:
         dag = json.load(f)
 
     with open(AUDIT_PATH, "r", encoding="utf-8") as f:
         audit = json.load(f)
 
-    with open(ADV2_CATALOG_PATH, "r", encoding="utf-8") as f:
-        adv2 = json.load(f)
+    if (ADV1_DIR / "generate_adversarial_handoff.py").is_file() and ADV2_CATALOG_PATH.is_file():
+        sys.path.insert(0, str(ADV1_DIR))
+        import generate_adversarial_handoff as g1
 
-    # Ingest dual-adversary critiques for DER-57 through DER-75
-    adv1_critiques = dict(g1.ALL_CRITIQUES)
+        with open(ADV2_CATALOG_PATH, "r", encoding="utf-8") as f:
+            adv2 = json.load(f)
+
+        adv1_critiques = dict(g1.ALL_CRITIQUES)
+        adv2_nodes = dict(adv2["nodes"])
+    else:
+        with open(OUT_JSON_PATH, "r", encoding="utf-8") as f:
+            existing = json.load(f)
+        adv1_critiques = {}
+        adv2_nodes = {}
+        for nid, entry in existing.get("nodes", {}).items():
+            a1 = entry.get("adversary_1_findings", {})
+            u_a1 = [x.replace("[Adversary 1 - Formal Soundness] ", "") for x in entry.get("missing_unit_tests", []) if "[Adversary 1 - Formal Soundness]" in x]
+            i_a1 = [x.replace("[Adversary 1 - Formal Soundness] ", "") for x in entry.get("missing_integration_tests", []) if "[Adversary 1 - Formal Soundness]" in x]
+            e_a1 = [x.replace("[Adversary 1 - Formal Soundness] ", "") for x in entry.get("missing_end_to_end_tests", []) if "[Adversary 1 - Formal Soundness]" in x]
+            m_a1 = [x.replace("[Adversary 1 - Formal Soundness] ", "") for x in entry.get("missing_mutation_tests", []) if "[Adversary 1 - Formal Soundness]" in x]
+            adv1_critiques[nid] = {
+                "soundness": a1.get("soundness_critique", ""),
+                "prose_vs_code": a1.get("prose_vs_code", ""),
+                "boundaries_assumptions": a1.get("boundaries_and_assumptions", ""),
+                "missing_unit": "Unit: " + "; ".join(f"({idx+1}) {it}" for idx, it in enumerate(u_a1)) if len(u_a1) > 1 else ("Unit: " + u_a1[0] if u_a1 else ""),
+                "missing_integration": "Integration: " + "; ".join(f"({idx+1}) {it}" for idx, it in enumerate(i_a1)) if len(i_a1) > 1 else ("Integration: " + i_a1[0] if i_a1 else ""),
+                "missing_e2e": "End-to-End: " + "; ".join(f"({idx+1}) {it}" for idx, it in enumerate(e_a1)) if len(e_a1) > 1 else ("End-to-End: " + e_a1[0] if e_a1 else ""),
+                "missing_mutation": "Mutation: " + "; ".join(f"({idx+1}) {it}" for idx, it in enumerate(m_a1)) if len(m_a1) > 1 else ("Mutation: " + m_a1[0] if m_a1 else ""),
+            }
+            adv2_nodes[nid] = {
+                "id": nid,
+                "current_coverage": entry.get("current_coverage", {}),
+                "missing_unit_tests": [x.replace("[Adversary 2 - Mechanization] ", "") for x in entry.get("missing_unit_tests", []) if "[Adversary 2 - Mechanization]" in x],
+                "missing_integration_tests": [x.replace("[Adversary 2 - Mechanization] ", "") for x in entry.get("missing_integration_tests", []) if "[Adversary 2 - Mechanization]" in x],
+                "missing_end_to_end_tests": [x.replace("[Adversary 2 - Mechanization] ", "") for x in entry.get("missing_end_to_end_tests", []) if "[Adversary 2 - Mechanization]" in x],
+                "missing_mutation_tests": [x.replace("[Adversary 2 - Mechanization] ", "") for x in entry.get("missing_mutation_tests", []) if "[Adversary 2 - Mechanization]" in x],
+            }
+        adv2 = {"nodes": adv2_nodes}
+
+    # Ingest dual-adversary critiques for the WDP and One Way of Seeing nodes
     adv1_critiques.update(ADV1_WDP_CRITIQUES)
-
-    adv2_nodes = dict(adv2["nodes"])
     adv2_nodes.update(ADV2_WDP_NODES)
     adv2["nodes"] = adv2_nodes
     adv2["total_nodes_audited"] = len(adv2_nodes)

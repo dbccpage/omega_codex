@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 280 Derivation DAG Nodes",
-  "generated_at": "2026-11-09T07:24:06.763335+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 285 Derivation DAG Nodes",
+  "generated_at": "2026-11-09T08:13:44.748922+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 280 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 285 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 280,
-    "perfected_nodes": 250,
+    "total_nodes_audited": 285,
+    "perfected_nodes": 254,
     "conditionally_perfected_nodes": 4,
-    "non_perfected_nodes": 26,
+    "non_perfected_nodes": 27,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 1229,
-    "total_missing_integration_tests": 947,
-    "total_missing_end_to_end_tests": 947,
-    "total_missing_mutation_tests": 1052,
-    "total_missing_test_items": 4175
+    "total_missing_unit_tests": 1255,
+    "total_missing_integration_tests": 967,
+    "total_missing_end_to_end_tests": 967,
+    "total_missing_mutation_tests": 1072,
+    "total_missing_test_items": 4261
   },
   "nodes": {
     "DER-52": {
@@ -6323,6 +6323,257 @@
         "[Adversary 2 - Mechanization] Firewall bypass mutation tests allowing untagged institutional packets to pass software projections.",
         "[Adversary 2 - Mechanization] Boundary respect mutation tests inverting the boolean outcome of RespectsInstitutionalBoundary.",
         "[Adversary 2 - Mechanization] Terminal closure mutation tests marking replay verification successful when intermediate assertions fail."
+      ]
+    },
+    "DER-83": {
+      "id": "DER-83",
+      "code": "OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List",
+      "current_coverage": {
+        "lean_theorems_count": 62,
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py",
+          "tests/test_one_way_of_seeing.py",
+          "scripts/check_primitive_difference.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 4,
+        "outgoing_edge_count": 3
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forced on a declared repeat-free sector list under DisjointAdditive, NonnegHomogeneous, and SignSymmetric, weight_equal_along_relabeling, dual bound pairingOn_le_costOn, the two-sector counting account (e1, e2, fplus, fminus, pr_correlators, pr_account_reaches_four, prob4_*, basis_defect_four, comparison_changes_total), one-way independence (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique), nonneg_pairs_self_dual, counting_symmetries_are_signed_permutations, and iabs_third_order_sum_zero. Vulnerability: Signed-permutation characterization is established for two sectors (Staging Bool); general n-sector signed-permutation characterization remains Supplied.",
+        "prose_vs_code": "Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over Int-valued stagings.",
+        "boundaries_and_assumptions": "Boundary conditions: Repeat-free finite sector list NoRepeat L; two-sector carrier Bool; probe bound |z_i| <= 1. Declared assumptions: DisjointAdditive, NonnegHomogeneous, SignSymmetric, and the readout prescription prob4."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 4, Outgoing edges: 3.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forc...",
+        "Prose vs code gap: Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over In...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Lean theorem extending signed-permutation symmetry characterization from 2 sectors to n sectors",
+        "[Adversary 1 - Formal Soundness] Python unit test checking counting_cost_forced on sector lists of length > 5 with non-uniform weights.",
+        "[Adversary 2 - Mechanization] Property unit tests evaluating counting_cost_forced on randomized repeat-free sector lists of length > 5.",
+        "[Adversary 2 - Mechanization] Boundary unit tests checking two-sector certificate families at higher probe bounds.",
+        "[Adversary 2 - Mechanization] Signed-permutation unit tests on 3-sector and 4-sector counting accounts."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test linking DER-83 two-sector counting account correlators to DER-84 BitClause violation.",
+        "[Adversary 2 - Mechanization] Upstream integration tests verifying that DER-01, DER-14, DER-27, and DER-51 structures align with OmegaCodex.Core.",
+        "[Adversary 2 - Mechanization] Downstream integration tests confirming that OmegaCodex.Core exports feed cleanly into DER-84 Recovery and DER-85 Bridge.",
+        "[Adversary 2 - Mechanization] Admission integration tests checking S0_lean_core_host and S5_additive_cost_target edges on DER-83."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Full execution of scripts/check_omega_codex_seam.py verifying S1, S2, S3, S6, and B1 checks.",
+        "[Adversary 2 - Mechanization] End-to-end verification tracing from sector decomposition to two-sector counting account readout tables in Python and Lean.",
+        "[Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching docs/omega_codex_core_verification.json against live Lean #print axioms output.",
+        "[Adversary 2 - Mechanization] Cross-facet correspondence tests verifying parity between Core.lean theorems and check_omega_codex_seam.py."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Drop NoRepeat L in counting_cost_forced or perturb prob4 by a sign flip; verify checks fail closed.",
+        "[Adversary 2 - Mechanization] Probe bound mutation tests allowing probe coordinates > 1 and verifying pairing_le_countCost fails closed.",
+        "[Adversary 2 - Mechanization] Table entry mutation tests setting e = 2 in prob4 and verifying nonnegativity fails closed.",
+        "[Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Core in tests/test_lean_receipts.py."
+      ]
+    },
+    "DER-84": {
+      "id": "DER-84",
+      "code": "OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity",
+      "current_coverage": {
+        "lean_theorems_count": 31,
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py",
+          "tests/test_one_way_of_seeing.py",
+          "scripts/check_primitive_difference.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 4
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. Formalizes BitClause and chsh_sq_le_eight_of_bitClause, counting_account_violates_bitClause, CapacityConservation, UpperHalf and Doubling (law_of_upper_half), the polarized pairing pol u v = cap(u+v) - cap(u-v) (symmetry, additivity, integer homogeneity without continuity, pol_self, cap_expand), independent_iff_pol_zero, reciprocity_of_law, bit_clause_of_law, and chsh_sq_le_eight_of_law. Vulnerability: Isolation (unique certificate under the law) is left as open gap G1; CapacityConservation and Reciprocity themselves are conditional Props priced as OWE-15 and OWE-14.",
+        "prose_vs_code": "Prose in 02_glossary.md and 03_master_chain.md records Move 1 (reciprocity) and Move 2 (capacity conservation) as conditional recovery moves; Recovery.lean derives their consequences over Int without continuity.",
+        "boundaries_and_assumptions": "Boundary conditions: Staging capacity cap u <= 1; additive probes f, g bounded by f(w)^2 <= cap(w). Declared assumptions: CapacityConservation cap, Nonneg cap, and Doubling cap."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 4.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. Formalizes BitClause and chsh_sq_le_eight_of_bitClause, c...",
+        "Prose vs code gap: Prose in 02_glossary.md and 03_master_chain.md records Move 1 (reciprocity) and Move 2 (capacity conservation) as conditional recovery moves; Recovery.lean deri...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Lean theorem formalizing certificate isolation under CapacityConservation (gap G1)",
+        "[Adversary 1 - Formal Soundness] Python unit test evaluating pol_smul_left and cap_expand across wider integer coefficient grids.",
+        "[Adversary 2 - Mechanization] Boundary unit tests evaluating BitClause and chsh_sq_le_eight_of_bitClause across wider integer correlator grids.",
+        "[Adversary 2 - Mechanization] Polarization unit tests checking pol_add_left and pol_smul_left on multi-sector stagings.",
+        "[Adversary 2 - Mechanization] Independence unit tests checking cleared-denominator independence equivalence with pol = 0."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test connecting DER-84 polarized pairing pol to DER-85 gram_pairing_is_polarization.",
+        "[Adversary 2 - Mechanization] Upstream integration tests checking that DER-83 Core definitions import cleanly into Recovery.lean.",
+        "[Adversary 2 - Mechanization] Downstream integration tests confirming that Recovery.lean theorems supply DER-85 Bridge and support IMG-03.",
+        "[Adversary 2 - Mechanization] Bridge obligation integration tests linking DER-84 conditional theorems to OWE-14 and OWE-15."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Recovery pipeline check from UpperHalf and Doubling through CapacityConservation to S^2 <= 8.",
+        "[Adversary 2 - Mechanization] End-to-end recovery check tracing UpperHalf and Doubling through CapacityConservation to S^2 <= 8.",
+        "[Adversary 2 - Mechanization] Receipt verification end-to-end tests validating docs/omega_codex_recovery_verification.json SHA-256 and import hashes.",
+        "[Adversary 2 - Mechanization] Cross-facet audit tests matching 03_master_chain.md recovery rows against Recovery.lean."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Replace <= 4 with <= 8 in BitClause; verify chsh_sq_le_eight_of_bitClause fails.",
+        "[Adversary 2 - Mechanization] BitClause threshold mutation tests relaxing <= 4 to <= 8 and verifying bound failure.",
+        "[Adversary 2 - Mechanization] Polarization sign mutation tests flipping cap(u+v) - cap(u-v) to cap(u+v) + cap(u-v).",
+        "[Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Recovery in tests/test_lean_receipts.py."
+      ]
+    },
+    "DER-85": {
+      "id": "DER-85",
+      "code": "OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries",
+      "current_coverage": {
+        "lean_theorems_count": 29,
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py",
+          "tests/test_one_way_of_seeing.py",
+          "scripts/check_primitive_difference.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 6,
+        "outgoing_edge_count": 5
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-selection (quartic_rival_not_conserved, conjugate_state_divergence, conjugate_readout_reverses_order), quadratic_readout_conserves, quadratic_readout_sqrt2_homogeneous, 625-pair grid checks (conservation_on_grid, conjugate_sqrt2_homogeneous_on_grid), quadCapacity_conserves, countCapacity_violates_law, gram_pairing_is_polarization, gram_capacity_conserves, no_integer_scalar_squares_to_two, shared_part_has_no_integer_normalizer, pairing_from_law, and finite negative boundaries (counting_third_order_sum_zero, indefinite_capacity_conserves, weak_positivity_does_not_give_pairing, no_counting_symmetry_mixes_sectors). Vulnerability: Native attainment of S^2 = 8 over Rt2 is left as open gap G2.",
+        "prose_vs_code": "Prose in 02_glossary.md, 03_master_chain.md, and 06_upstream_map.md aligns every readout rival, pair-scalar identity, and negative boundary with its theorem in Bridge.lean.",
+        "boundaries_and_assumptions": "Boundary conditions: 25-element Rt2 grid [-2..2]^2 (625 pairs); cleared-denominator comparisons. Declared assumptions: fixed embedding of Rt2 (whether id or conjugation reads the cost order)."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 6, Outgoing edges: 5.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-sel...",
+        "Prose vs code gap: Prose in 02_glossary.md, 03_master_chain.md, and 06_upstream_map.md aligns every readout rival, pair-scalar identity, and negative boundary with its theorem in ...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Lean theorem establishing native cleared-denominator attainment of S^2 = 8 over Rt2 (gap G2)",
+        "[Adversary 1 - Formal Soundness] Python unit test checking three-sector norm conservation additivity.",
+        "[Adversary 2 - Mechanization] Unit tests evaluating Rt2 positivity and ordering at zero and boundary lattice points.",
+        "[Adversary 2 - Mechanization] Readout rival unit tests checking quartic, conjugate, and midpoint readouts outside the [-2..2]^2 grid.",
+        "[Adversary 2 - Mechanization] Negative boundary unit tests checking indefiniteCapacity and third-order counting sums on larger grids."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test verifying that DER-61 observerPairing and DER-62 parseval_two_point_identity compose with DER-84 in Bridge.lean.",
+        "[Adversary 2 - Mechanization] Upstream integration tests verifying that DER-84 Recovery, DER-61 DaggerObserverPairing, and DER-62 GaussianIntQuantumReadout compose into DER-85.",
+        "[Adversary 2 - Mechanization] Downstream integration tests checking that DER-85 supports IMG-03 and IMG-04 while keeping IMG-03 in bucket IMAGINED.",
+        "[Adversary 2 - Mechanization] Glossary recurrence integration tests verifying Q1 vs H1, positive-weight separation, gauge normalization vs re-presentation, and nonnegative counting readout weights."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems.",
+        "[Adversary 2 - Mechanization] End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.",
+        "[Adversary 2 - Mechanization] Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean, Recovery.lean, DaggerObserverPairing.lean, and GaussianIntQuantumReadout.lean into Bridge.lean.",
+        "[Adversary 2 - Mechanization] Cross-facet correspondence tests auditing 02_glossary.md, 03_master_chain.md, and 04_module_map.md against Bridge.lean."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Apply rt2_double once instead of twice in conservation_on_grid; verify conservation check fails closed.",
+        "[Adversary 2 - Mechanization] Conservation scaling mutation tests applying rt2_double once instead of twice and verifying rejection.",
+        "[Adversary 2 - Mechanization] Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.",
+        "[Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py."
+      ]
+    },
+    "OWE-17": {
+      "id": "OWE-17",
+      "code": "OWS-SQRT2-HOMOGENEITY-ADMISSION",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "title": "sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission",
+      "current_coverage": {
+        "lean_theorems_count": 3,
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 0,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_admission) as a priced admission.",
+        "prose_vs_code": "Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstract readout law priced by OWE-17.",
+        "boundaries_and_assumptions": "Boundary conditions: Pair scalar sqrt2 = (0, 1); 25-point Rt2 grid [-2..2]^2."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['sqrt2_homogeneity_admission']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_h...",
+        "Prose vs code gap: Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstra...",
+        "Admissions dependency: Relies on unpriced inputs ['sqrt2_homogeneity_admission']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Lean proof of general gConj sqrt",
+        "[Adversary 1 - Formal Soundness] -homogeneity for all x : Rt2",
+        "[Adversary 1 - Formal Soundness] Python unit test checking non-homogeneous readout rivals under multiplication by sqrt2.",
+        "[Adversary 2 - Mechanization] Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_admission in derivation_dag.json.",
+        "[Adversary 2 - Mechanization] Scalar homogeneity unit tests checking gQuad and gConj under multiplication by sqrt2 = (0, 1).",
+        "[Adversary 2 - Mechanization] Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record OWE-17."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_admission.",
+        "[Adversary 2 - Mechanization] Integration tests verifying gates edge from OWE-17 to IMG-03.",
+        "[Adversary 2 - Mechanization] Catalog integration tests confirming sqrt2_homogeneity_admission maps to OWE-17.",
+        "[Adversary 2 - Mechanization] Audit integration tests checking that OWE-17 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Full claim-hygiene and DAG validation run confirming OWE-17 gates IMG-03.",
+        "[Adversary 2 - Mechanization] End-to-end DAG and claim hygiene validation confirming OWE-17 gates normalized comparison claims.",
+        "[Adversary 2 - Mechanization] Tripartite correspondence end-to-end tests verifying OWE-17 appears in open bridge obligation tables.",
+        "[Adversary 2 - Mechanization] Cross-facet correspondence tests matching Bridge.lean Sqrt2Homogeneous theorems with OWE-17."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Change OWE-17 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed.",
+        "[Adversary 2 - Mechanization] Unearned promotion mutation tests setting OWE-17 bucket to DERIVED and verifying validator failure.",
+        "[Adversary 2 - Mechanization] Catalog removal mutation tests deleting sqrt2_homogeneity_admission.",
+        "[Adversary 2 - Mechanization] Claim hygiene mutation tests injecting forbidden words into OWE-17 statement and verifying rejection."
       ]
     },
     "OWE-14": {
@@ -16976,6 +17227,68 @@
         "[Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/core.py and verify fail-closed refusal.",
         "[Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/core.py for TFQ-0702.",
         "[Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0702 fails closed when WitnessedDifference.WitnessedReasoning source digest is altered."
+      ]
+    },
+    "DER-86": {
+      "id": "DER-86",
+      "code": "OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing",
+      "current_coverage": {
+        "lean_theorems_count": 54,
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_occurrence_ladder_mutations.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 54 Lean theorems in OccurrenceLadder.lean under propext and Quot.sound. Formalizes the finite occurrence ladder across L0 occurrence records, L1 survival, L2 co-occurrence, L3 pattern extraction, L4 self-recording feedback, L5 regime selection, and L6 composition with non-collapse counterexamples.",
+        "prose_vs_code": "Prose derivation manuscript DER-86_OCCURRENCE-LADDER-L0-TO-L6.md aligns with OccurrenceLadder.lean theorems and mutation checks in tests/test_occurrence_ladder_mutations.py.",
+        "boundaries_and_assumptions": "Boundary conditions: Empty trace vs singleton occurrence; threshold 0 vs positive threshold in L1 survival; finite regime transition bounds."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 54 Lean theorems in OccurrenceLadder.lean under propext and Quot.sound. Formalizes the finite occurrence ladder across L0 occurrence records, L1...",
+        "Prose vs code gap: Prose derivation manuscript DER-86_OCCURRENCE-LADDER-L0-TO-L6.md aligns with OccurrenceLadder.lean theorems and mutation checks in tests/test_occurrence_ladder_...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S4_retention_state_bit', 'M3_step_history_dynamics']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] Lean theorem extending L6 composition associativity to arbitrary n-fold trace concatenations",
+        "[Adversary 1 - Formal Soundness] Python unit test checking L0-to-L6 strict separation witnesses across randomized finite traces.",
+        "[Adversary 2 - Mechanization] Unit tests evaluating L0 through L6 ladder separation on randomized finite traces.",
+        "[Adversary 2 - Mechanization] Boundary unit tests checking L1 survival at zero and maximal thresholds.",
+        "[Adversary 2 - Mechanization] Property unit tests checking L6 regime composition associativity."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test connecting DER-01 mark pairs and DER-02 directional asymmetry to DER-86 L0-L6 occurrence ladder.",
+        "[Adversary 2 - Mechanization] Upstream integration tests verifying DER-01 and DER-02 feed into DER-86.",
+        "[Adversary 2 - Mechanization] Receipt integration tests checking docs/occurrence_ladder_verification.json SHA-256 and theorem coverage.",
+        "[Adversary 2 - Mechanization] Admission integration tests verifying S0_lean_core_host and S4_constructor_Ind_Dis_Ref edges."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Full occurrence ladder replay from L0 record admission through L6 regime composition.",
+        "[Adversary 2 - Mechanization] End-to-end occurrence ladder evaluation from L0 record capture through L6 composition.",
+        "[Adversary 2 - Mechanization] Cross-facet correspondence tests matching OccurrenceLadder.lean against DER-86 prose manuscript.",
+        "[Adversary 2 - Mechanization] Full mutation suite execution via tests/test_occurrence_ladder_mutations.py."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Perturb L1 survival threshold or L4 feedback step in test_occurrence_ladder_mutations.py; verify non-collapse checks fail closed.",
+        "[Adversary 2 - Mechanization] Survival threshold mutation tests perturbing L1 filtering rules.",
+        "[Adversary 2 - Mechanization] Feedback loop mutation tests omitting L4 self-recording state updates.",
+        "[Adversary 2 - Mechanization] Lean theorem removal mutation tests on OccurrenceLadder in tests/test_occurrence_ladder_mutations.py."
       ]
     }
   }

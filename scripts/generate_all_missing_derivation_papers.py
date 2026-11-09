@@ -583,12 +583,15 @@ def main() -> int:
 
     generated_count = 0
 
-    # 1. Generate DER-01 .. DER-82 papers
-    for num in range(1, 83):
+    # 1. Generate DER-01 .. DER-86 papers
+    for num in range(1, 87):
         nid = f"DER-{num:02d}"
+        if nid not in nodes_by_id:
+            continue
         node = nodes_by_id[nid]
-        stage = "01_pregenesis" if num <= 30 else "06_wdp"
-        out_dir = PREGEN_DIR if num <= 30 else WDP_DIR
+        is_pregen = num <= 30 or num == 86
+        stage = "01_pregenesis" if is_pregen else "06_wdp"
+        out_dir = PREGEN_DIR if is_pregen else WDP_DIR
         title_slug = slugify(node["code"])
         filename = f"der_{num:02d}_{title_slug}.md"
         out_path = out_dir / filename
@@ -601,6 +604,17 @@ def main() -> int:
             if p not in ("scripts/check_primitive_difference.py", "scripts/check_admission_replay.py"):
                 py_oracle = p
                 break
+
+        if is_pregen:
+            u_test = "code/python/tests/unit/test_genesis_and_sn_unit.py"
+            i_test = "code/python/tests/integration/test_lean_receipt_replay.py"
+            e_test = "code/python/tests/e2e/test_e2e_m5_genesis_to_wdp_boundary.py"
+            m_test = "code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py"
+        else:
+            u_test = "code/python/tests/unit/test_core_unit.py"
+            i_test = "code/python/tests/integration/test_lean_receipt_replay.py"
+            e_test = "code/python/tests/e2e/test_tier4_real_world_scenarios.py"
+            m_test = "code/python/tests/mutation/test_adversarial_boundary_mutations.py"
 
         node_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, f"omega_codex.{nid}"))
         content = render_paper(
@@ -617,10 +631,10 @@ def main() -> int:
             lean_module=lean_mod,
             lean_theorems=lean_thms,
             python_oracle=py_oracle,
-            unit_test="tests/test_derivation_dag.py",
-            integration_test="tests/test_tripartite_correspondence_audit.py",
-            e2e_test="tests/test_e2e_wdp_suite.py",
-            mutation_test="tests/test_dag_mutations.py",
+            unit_test=u_test,
+            integration_test=i_test,
+            e2e_test=e_test,
+            mutation_test=m_test,
             statement=sanitize_hygiene(node["statement"]),
             admissions=list(node.get("unpriced_inputs_or_admissions", ["S0_lean_core_host"])),
         )

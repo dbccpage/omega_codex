@@ -10,11 +10,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 255,
+      "count": 259,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 15,
+      "count": 16,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -24,249 +24,9 @@
   },
   "lean_inventory": [
     {
-      "module": "PrimitiveDifference",
-      "source": "lean4/PrimitiveDifference.lean",
-      "receipt": "docs/primitive_difference_verification.json",
-      "theorems_checked": 26
-    },
-    {
-      "module": "MirrorNonIdentification",
-      "source": "lean4/MirrorNonIdentification.lean",
-      "receipt": "docs/mirror_non_identification_verification.json",
-      "theorems_checked": 19
-    },
-    {
-      "module": "ZeroEquivalence",
-      "source": "lean4/ZeroEquivalence.lean",
-      "receipt": "docs/zero_equivalence_verification.json",
-      "theorems_checked": 62
-    },
-    {
-      "module": "TorsorAndOperations",
-      "source": "lean4/TorsorAndOperations.lean",
-      "receipt": "docs/torsor_and_operations_verification.json",
-      "theorems_checked": 42
-    },
-    {
-      "module": "MinimalSeparation",
-      "source": "lean4/MinimalSeparation.lean",
-      "receipt": "docs/minimal_separation_verification.json",
-      "theorems_checked": 65
-    },
-    {
-      "module": "RetentionAndRefusal",
-      "source": "lean4/RetentionAndRefusal.lean",
-      "receipt": "docs/retention_and_refusal_verification.json",
-      "theorems_checked": 29
-    },
-    {
-      "module": "LocalGlobalObstruction",
-      "source": "lean4/LocalGlobalObstruction.lean",
-      "receipt": "docs/local_global_obstruction_verification.json",
-      "theorems_checked": 36
-    },
-    {
-      "module": "InternalMetatheory",
-      "source": "lean4/InternalMetatheory.lean",
-      "receipt": "docs/internal_metatheory_verification.json",
-      "theorems_checked": 35
-    },
-    {
-      "module": "ProfilePreorderAndGenerator",
-      "source": "lean4/ProfilePreorderAndGenerator.lean",
-      "receipt": "docs/profile_preorder_and_generator_verification.json",
-      "theorems_checked": 84
-    },
-    {
-      "module": "WitnessedDifference.GenerativeHistoryCompression",
-      "source": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
-      "receipt": "docs/wdp_generative_history_compression_verification.json",
-      "theorems_checked": 21
-    },
-    {
-      "module": "WitnessedDifference.GenesisConstruction",
-      "source": "lean4/WitnessedDifference/GenesisConstruction.lean",
-      "receipt": "docs/wdp_genesis_construction_verification.json",
-      "theorems_checked": 7
-    },
-    {
-      "module": "AdmissionReplay",
-      "source": "lean4/AdmissionReplay.lean",
-      "receipt": "docs/admission_replay_verification.json",
-      "theorems_checked": 41
-    },
-    {
-      "module": "WitnessedDifference.FiniteDistinction",
-      "source": "lean4/WitnessedDifference/FiniteDistinction.lean",
-      "receipt": "docs/wdp_finite_distinction_verification.json",
-      "theorems_checked": 34
-    },
-    {
-      "module": "WitnessedDifference.RelationalRetention",
-      "source": "lean4/WitnessedDifference/RelationalRetention.lean",
-      "receipt": "docs/wdp_relational_retention_verification.json",
-      "theorems_checked": 19
-    },
-    {
-      "module": "WitnessedDifference.RetentionChoices",
-      "source": "lean4/WitnessedDifference/RetentionChoices.lean",
-      "receipt": "docs/wdp_retention_choices_verification.json",
-      "theorems_checked": 17
-    },
-    {
-      "module": "WitnessedDifference.Source25PairTransport",
-      "source": "lean4/WitnessedDifference/Source25PairTransport.lean",
-      "receipt": "docs/wdp_source25_pair_transport_verification.json",
-      "theorems_checked": 10
-    },
-    {
-      "module": "WitnessedDifference.CochainTransport",
-      "source": "lean4/WitnessedDifference/CochainTransport.lean",
-      "receipt": "docs/wdp_cochain_transport_verification.json",
-      "theorems_checked": 4
-    },
-    {
-      "module": "WitnessedDifference.BehavioralQuotient",
-      "source": "lean4/WitnessedDifference/BehavioralQuotient.lean",
-      "receipt": "docs/wdp_behavioral_quotient_verification.json",
-      "theorems_checked": 17
-    },
-    {
-      "module": "WitnessedDifference.ContextReflection",
-      "source": "lean4/WitnessedDifference/ContextReflection.lean",
-      "receipt": "docs/wdp_context_reflection_verification.json",
-      "theorems_checked": 14
-    },
-    {
-      "module": "WitnessedDifference.FaithfulRepresentation",
-      "source": "lean4/WitnessedDifference/FaithfulRepresentation.lean",
-      "receipt": "docs/wdp_faithful_representation_verification.json",
-      "theorems_checked": 20
-    },
-    {
-      "module": "WitnessedDifference.GuardedHistoryCoherence",
-      "source": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
-      "receipt": "docs/wdp_guarded_history_coherence_verification.json",
-      "theorems_checked": 11
-    },
-    {
-      "module": "WitnessedDifference.ObserverDescent",
-      "source": "lean4/WitnessedDifference/ObserverDescent.lean",
-      "receipt": "docs/wdp_observer_descent_verification.json",
-      "theorems_checked": 6
-    },
-    {
-      "module": "WitnessedDifference.OriginalGenesisObserver",
-      "source": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
-      "receipt": "docs/wdp_original_genesis_observer_verification.json",
-      "theorems_checked": 18
-    },
-    {
-      "module": "WitnessedDifference.PrimitiveAdmissionFloor",
-      "source": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
-      "receipt": "docs/wdp_primitive_admission_floor_verification.json",
-      "theorems_checked": 8
-    },
-    {
-      "module": "WitnessedDifference.PrimitiveContextFloor",
-      "source": "lean4/WitnessedDifference/PrimitiveContextFloor.lean",
-      "receipt": "docs/wdp_primitive_context_floor_verification.json",
-      "theorems_checked": 11
-    },
-    {
-      "module": "WitnessedDifference.RootGaugeNormalization",
-      "source": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
-      "receipt": "docs/wdp_root_gauge_normalization_verification.json",
-      "theorems_checked": 16
-    },
-    {
-      "module": "WitnessedDifference.SparseChainTransportBounds",
-      "source": "lean4/WitnessedDifference/SparseChainTransportBounds.lean",
-      "receipt": "docs/wdp_sparse_chain_transport_bounds_verification.json",
-      "theorems_checked": 45
-    },
-    {
-      "module": "WitnessedDifference.TrotterCharPoly",
-      "source": "lean4/WitnessedDifference/TrotterCharPoly.lean",
-      "receipt": "docs/wdp_trotter_char_poly_verification.json",
-      "theorems_checked": 33
-    },
-    {
-      "module": "WitnessedDifference.WdpBatch9",
-      "source": "lean4/WitnessedDifference/WdpBatch9.lean",
-      "receipt": "docs/wdp_batch9_verification.json",
-      "theorems_checked": 18
-    },
-    {
-      "module": "WitnessedDifference.Obstruction",
-      "source": "lean4/WitnessedDifference/Obstruction.lean",
-      "receipt": "docs/wdp_obstruction_verification.json",
-      "theorems_checked": 31
-    },
-    {
-      "module": "WitnessedDifference.LocalCompatibility",
-      "source": "lean4/WitnessedDifference/LocalCompatibility.lean",
-      "receipt": "docs/wdp_local_compatibility_verification.json",
-      "theorems_checked": 15
-    },
-    {
-      "module": "WitnessedDifference.DiscreteGaussBonnet",
-      "source": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
-      "receipt": "docs/wdp_discrete_gauss_bonnet_verification.json",
-      "theorems_checked": 15
-    },
-    {
-      "module": "WitnessedDifference.FiniteWindowObstruction",
-      "source": "lean4/WitnessedDifference/FiniteWindowObstruction.lean",
-      "receipt": "docs/wdp_finite_window_obstruction_verification.json",
-      "theorems_checked": 24
-    },
-    {
-      "module": "WitnessedDifference.HigherSimplicialCohomology",
-      "source": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
-      "receipt": "docs/wdp_higher_simplicial_cohomology_verification.json",
-      "theorems_checked": 21
-    },
-    {
-      "module": "WitnessedDifference.BridgeObligationReductions",
-      "source": "lean4/WitnessedDifference/BridgeObligationReductions.lean",
-      "receipt": "docs/wdp_bridge_obligation_reductions_verification.json",
-      "theorems_checked": 38
-    },
-    {
-      "module": "WitnessedDifference.GuardedScheduleTopology",
-      "source": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
-      "receipt": "docs/wdp_guarded_schedule_topology_verification.json",
-      "theorems_checked": 29,
-      "allowed_axioms": [
-        "Quot.sound",
-        "propext"
-      ]
-    },
-    {
-      "module": "WitnessedDifference.FoundationalBridges",
-      "source": "lean4/WitnessedDifference/FoundationalBridges.lean",
-      "receipt": "docs/wdp_foundational_bridges_verification.json",
-      "theorems_checked": 18,
-      "allowed_axioms": [
-        "Quot.sound",
-        "propext"
-      ]
-    },
-    {
-      "module": "WitnessedDifference.ObserverAdapterCompleteness",
-      "source": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
-      "receipt": "docs/wdp_observer_adapter_completeness_verification.json",
-      "theorems_checked": 27,
-      "allowed_axioms": [
-        "Quot.sound",
-        "propext"
-      ]
-    },
-    {
-      "module": "WitnessedDifference.AdditiveTensorCompletion",
-      "source": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
-      "receipt": "docs/wdp_additive_tensor_completion_verification.json",
+      "module": "OccurrenceLadder",
+      "source": "lean4/OccurrenceLadder.lean",
+      "receipt": "docs/occurrence_ladder_verification.json",
       "theorems_checked": 54,
       "allowed_axioms": [
         "Quot.sound",
@@ -274,39 +34,135 @@
       ]
     },
     {
-      "module": "WitnessedDifference.DaggerObserverPairing",
-      "source": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
-      "receipt": "docs/wdp_dagger_observer_pairing_verification.json",
-      "theorems_checked": 16,
+      "module": "PrimitiveDifference",
+      "source": "lean4/PrimitiveDifference.lean",
+      "receipt": "docs/primitive_difference_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "MirrorNonIdentification",
+      "source": "lean4/MirrorNonIdentification.lean",
+      "receipt": "docs/mirror_non_identification_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "ZeroEquivalence",
+      "source": "lean4/ZeroEquivalence.lean",
+      "receipt": "docs/zero_equivalence_verification.json",
+      "theorems_checked": 62,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ]
     },
     {
-      "module": "WitnessedDifference.GaussianIntQuantumReadout",
-      "source": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
-      "receipt": "docs/wdp_gaussian_int_quantum_readout_verification.json",
-      "theorems_checked": 24,
+      "module": "TorsorAndOperations",
+      "source": "lean4/TorsorAndOperations.lean",
+      "receipt": "docs/torsor_and_operations_verification.json",
+      "theorems_checked": 42,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "MinimalSeparation",
+      "source": "lean4/MinimalSeparation.lean",
+      "receipt": "docs/minimal_separation_verification.json",
+      "theorems_checked": 65,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ]
     },
     {
-      "module": "WitnessedDifference.ComplexTensorBalancing",
-      "source": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
-      "receipt": "docs/wdp_complex_tensor_balancing_verification.json",
-      "theorems_checked": 14,
+      "module": "RetentionAndRefusal",
+      "source": "lean4/RetentionAndRefusal.lean",
+      "receipt": "docs/retention_and_refusal_verification.json",
+      "theorems_checked": 29,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ]
     },
     {
-      "module": "WitnessedDifference.MarkedGaugeTransport",
-      "source": "lean4/WitnessedDifference/MarkedGaugeTransport.lean",
-      "receipt": "docs/wdp_marked_gauge_transport_verification.json",
+      "module": "LocalGlobalObstruction",
+      "source": "lean4/LocalGlobalObstruction.lean",
+      "receipt": "docs/local_global_obstruction_verification.json",
+      "theorems_checked": 36,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "InternalMetatheory",
+      "source": "lean4/InternalMetatheory.lean",
+      "receipt": "docs/internal_metatheory_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ProfilePreorderAndGenerator",
+      "source": "lean4/ProfilePreorderAndGenerator.lean",
+      "receipt": "docs/profile_preorder_and_generator_verification.json",
+      "theorems_checked": 84,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GenerativeHistoryCompression",
+      "source": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+      "receipt": "docs/wdp_generative_history_compression_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GenesisConstruction",
+      "source": "lean4/WitnessedDifference/GenesisConstruction.lean",
+      "receipt": "docs/wdp_genesis_construction_verification.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AdmissionReplay",
+      "source": "lean4/AdmissionReplay.lean",
+      "receipt": "docs/admission_replay_verification.json",
+      "theorems_checked": 41,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FiniteDistinction",
+      "source": "lean4/WitnessedDifference/FiniteDistinction.lean",
+      "receipt": "docs/wdp_finite_distinction_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RelationalRetention",
+      "source": "lean4/WitnessedDifference/RelationalRetention.lean",
+      "receipt": "docs/wdp_relational_retention_verification.json",
       "theorems_checked": 19,
       "allowed_axioms": [
         "Quot.sound",
@@ -314,39 +170,19 @@
       ]
     },
     {
-      "module": "WitnessedDifference.MeronThermoLimitConstants",
-      "source": "lean4/WitnessedDifference/MeronThermoLimitConstants.lean",
-      "receipt": "docs/wdp_meron_thermo_limit_constants_verification.json",
-      "theorems_checked": 18,
+      "module": "WitnessedDifference.RetentionChoices",
+      "source": "lean4/WitnessedDifference/RetentionChoices.lean",
+      "receipt": "docs/wdp_retention_choices_verification.json",
+      "theorems_checked": 17,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ]
     },
     {
-      "module": "WitnessedDifference.FiniteConstraintRepresentation",
-      "source": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean",
-      "receipt": "docs/wdp_finite_constraint_representation_verification.json",
-      "theorems_checked": 26,
-      "allowed_axioms": [
-        "Quot.sound",
-        "propext"
-      ]
-    },
-    {
-      "module": "WitnessedDifference.DyadicPresentation",
-      "source": "lean4/WitnessedDifference/DyadicPresentation.lean",
-      "receipt": "docs/wdp_dyadic_presentation_verification.json",
-      "theorems_checked": 15,
-      "allowed_axioms": [
-        "Quot.sound",
-        "propext"
-      ]
-    },
-    {
-      "module": "WitnessedDifference.SelfReferenceBridges",
-      "source": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
-      "receipt": "docs/wdp_self_reference_bridges_verification.json",
+      "module": "WitnessedDifference.Source25PairTransport",
+      "source": "lean4/WitnessedDifference/Source25PairTransport.lean",
+      "receipt": "docs/wdp_source25_pair_transport_verification.json",
       "theorems_checked": 10,
       "allowed_axioms": [
         "Quot.sound",
@@ -354,9 +190,47 @@
       ]
     },
     {
-      "module": "WitnessedDifference.FunctionalClassification",
-      "source": "lean4/WitnessedDifference/FunctionalClassification.lean",
-      "receipt": "docs/wdp_functional_classification_verification.json",
+      "module": "WitnessedDifference.CochainTransport",
+      "source": "lean4/WitnessedDifference/CochainTransport.lean",
+      "receipt": "docs/wdp_cochain_transport_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.BehavioralQuotient",
+      "source": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "receipt": "docs/wdp_behavioral_quotient_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ContextReflection",
+      "source": "lean4/WitnessedDifference/ContextReflection.lean",
+      "receipt": "docs/wdp_context_reflection_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FaithfulRepresentation",
+      "source": "lean4/WitnessedDifference/FaithfulRepresentation.lean",
+      "receipt": "docs/wdp_faithful_representation_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GuardedHistoryCoherence",
+      "source": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
+      "receipt": "docs/wdp_guarded_history_coherence_verification.json",
       "theorems_checked": 11,
       "allowed_axioms": [
         "Quot.sound",
@@ -364,29 +238,156 @@
       ]
     },
     {
-      "module": "WitnessedDifference.AdmissionCount",
-      "source": "lean4/WitnessedDifference/AdmissionCount.lean",
-      "receipt": "docs/wdp_admission_count_verification.json",
-      "theorems_checked": 12,
+      "module": "WitnessedDifference.ObserverDescent",
+      "source": "lean4/WitnessedDifference/ObserverDescent.lean",
+      "receipt": "docs/wdp_observer_descent_verification.json",
+      "theorems_checked": 6,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ]
     },
     {
-      "module": "WitnessedDifference.BalancePreservingEdits",
-      "source": "lean4/WitnessedDifference/BalancePreservingEdits.lean",
-      "receipt": "docs/wdp_balance_preserving_edits_verification.json",
-      "theorems_checked": 10,
+      "module": "WitnessedDifference.OriginalGenesisObserver",
+      "source": "lean4/WitnessedDifference/OriginalGenesisObserver.lean",
+      "receipt": "docs/wdp_original_genesis_observer_verification.json",
+      "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ]
     },
     {
-      "module": "WitnessedDifference.WdpBatch10",
-      "source": "lean4/WitnessedDifference/WdpBatch10.lean",
-      "receipt": "docs/wdp_batch10_verification.json",
+      "module": "WitnessedDifference.PrimitiveAdmissionFloor",
+      "source": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
+      "receipt": "docs/wdp_primitive_admission_floor_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PrimitiveContextFloor",
+      "source": "lean4/WitnessedDifference/PrimitiveContextFloor.lean",
+      "receipt": "docs/wdp_primitive_context_floor_verification.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RootGaugeNormalization",
+      "source": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+      "receipt": "docs/wdp_root_gauge_normalization_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SparseChainTransportBounds",
+      "source": "lean4/WitnessedDifference/SparseChainTransportBounds.lean",
+      "receipt": "docs/wdp_sparse_chain_transport_bounds_verification.json",
+      "theorems_checked": 45,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TrotterCharPoly",
+      "source": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+      "receipt": "docs/wdp_trotter_char_poly_verification.json",
+      "theorems_checked": 33,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WdpBatch9",
+      "source": "lean4/WitnessedDifference/WdpBatch9.lean",
+      "receipt": "docs/wdp_batch9_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.Obstruction",
+      "source": "lean4/WitnessedDifference/Obstruction.lean",
+      "receipt": "docs/wdp_obstruction_verification.json",
+      "theorems_checked": 31,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LocalCompatibility",
+      "source": "lean4/WitnessedDifference/LocalCompatibility.lean",
+      "receipt": "docs/wdp_local_compatibility_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DiscreteGaussBonnet",
+      "source": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+      "receipt": "docs/wdp_discrete_gauss_bonnet_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FiniteWindowObstruction",
+      "source": "lean4/WitnessedDifference/FiniteWindowObstruction.lean",
+      "receipt": "docs/wdp_finite_window_obstruction_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.HigherSimplicialCohomology",
+      "source": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+      "receipt": "docs/wdp_higher_simplicial_cohomology_verification.json",
+      "theorems_checked": 21,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.BridgeObligationReductions",
+      "source": "lean4/WitnessedDifference/BridgeObligationReductions.lean",
+      "receipt": "docs/wdp_bridge_obligation_reductions_verification.json",
+      "theorems_checked": 38,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WdpBatch13",
+      "source": "lean4/WitnessedDifference/WdpBatch13.lean",
+      "receipt": "docs/wdp_batch13_verification.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.WdpBatch12",
+      "source": "lean4/WitnessedDifference/WdpBatch12.lean",
+      "receipt": "docs/wdp_batch12_verification.json",
       "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
@@ -404,9 +405,9 @@
       ]
     },
     {
-      "module": "WitnessedDifference.WdpBatch12",
-      "source": "lean4/WitnessedDifference/WdpBatch12.lean",
-      "receipt": "docs/wdp_batch12_verification.json",
+      "module": "WitnessedDifference.WdpBatch10",
+      "source": "lean4/WitnessedDifference/WdpBatch10.lean",
+      "receipt": "docs/wdp_batch10_verification.json",
       "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
@@ -414,10 +415,150 @@
       ]
     },
     {
-      "module": "WitnessedDifference.WdpBatch13",
-      "source": "lean4/WitnessedDifference/WdpBatch13.lean",
-      "receipt": "docs/wdp_batch13_verification.json",
-      "theorems_checked": 13,
+      "module": "WitnessedDifference.BalancePreservingEdits",
+      "source": "lean4/WitnessedDifference/BalancePreservingEdits.lean",
+      "receipt": "docs/wdp_balance_preserving_edits_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.AdmissionCount",
+      "source": "lean4/WitnessedDifference/AdmissionCount.lean",
+      "receipt": "docs/wdp_admission_count_verification.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FunctionalClassification",
+      "source": "lean4/WitnessedDifference/FunctionalClassification.lean",
+      "receipt": "docs/wdp_functional_classification_verification.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SelfReferenceBridges",
+      "source": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
+      "receipt": "docs/wdp_self_reference_bridges_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DyadicPresentation",
+      "source": "lean4/WitnessedDifference/DyadicPresentation.lean",
+      "receipt": "docs/wdp_dyadic_presentation_verification.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FiniteConstraintRepresentation",
+      "source": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean",
+      "receipt": "docs/wdp_finite_constraint_representation_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MeronThermoLimitConstants",
+      "source": "lean4/WitnessedDifference/MeronThermoLimitConstants.lean",
+      "receipt": "docs/wdp_meron_thermo_limit_constants_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MarkedGaugeTransport",
+      "source": "lean4/WitnessedDifference/MarkedGaugeTransport.lean",
+      "receipt": "docs/wdp_marked_gauge_transport_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ComplexTensorBalancing",
+      "source": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "receipt": "docs/wdp_complex_tensor_balancing_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GaussianIntQuantumReadout",
+      "source": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
+      "receipt": "docs/wdp_gaussian_int_quantum_readout_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DaggerObserverPairing",
+      "source": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "receipt": "docs/wdp_dagger_observer_pairing_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.AdditiveTensorCompletion",
+      "source": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "receipt": "docs/wdp_additive_tensor_completion_verification.json",
+      "theorems_checked": 54,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObserverAdapterCompleteness",
+      "source": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+      "receipt": "docs/wdp_observer_adapter_completeness_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FoundationalBridges",
+      "source": "lean4/WitnessedDifference/FoundationalBridges.lean",
+      "receipt": "docs/wdp_foundational_bridges_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GuardedScheduleTopology",
+      "source": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+      "receipt": "docs/wdp_guarded_schedule_topology_verification.json",
+      "theorems_checked": 29,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1398,6 +1539,36 @@
       "source": "lean4/WitnessedDifference/WitnessedReasoning.lean",
       "receipt": "docs/wdp_witnessed_reasoning_verification.json",
       "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OmegaCodex.Core",
+      "source": "lean4/OmegaCodex/Core.lean",
+      "receipt": "docs/omega_codex_core_verification.json",
+      "theorems_checked": 62,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OmegaCodex.Recovery",
+      "source": "lean4/OmegaCodex/Recovery.lean",
+      "receipt": "docs/omega_codex_recovery_verification.json",
+      "theorems_checked": 31,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "OmegaCodex.Bridge",
+      "source": "lean4/OmegaCodex/Bridge.lean",
+      "receipt": "docs/omega_codex_bridge_verification.json",
+      "theorems_checked": 29,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -4884,7 +5055,7 @@
         "N30",
         "N31"
       ],
-      "statement": "Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies to L2 inner-product amplitudes via discrete Fourier/Parseval duality on finite groupoids. Remains IMAGINED: integer polarization uniqueness (DER-82) requires pricing reciprocity (OWE-14), capacity conservation (OWE-15), and a fixed real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois plurality boundary (DER-80).",
+      "statement": "Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies to L2 inner-product amplitudes via discrete Fourier/Parseval duality on finite groupoids. Remains IMAGINED: integer polarization uniqueness (DER-82) requires pricing reciprocity (OWE-14), capacity conservation (OWE-15), and a fixed real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois plurality boundary (DER-80). OmegaCodex carrier: the pairing exists under capacity conservation (DER-84, DER-85: pairing_from_law); capacity conservation is a priced admission (OWE-15) refuted by the counting capacity (DER-85: countCapacity_violates_law); this node stays IMAGINED.",
       "artifacts": {
         "doc_refs": [
           "docs/research_map.md"
@@ -6153,6 +6324,282 @@
         ]
       },
       "defines_admissions": []
+    },
+    {
+      "id": "DER-83",
+      "code": "OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING",
+      "title": "Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "research_map_refs": [
+        "N05",
+        "N06",
+        "N29",
+        "N30",
+        "OQ-07",
+        "RT-11"
+      ],
+      "statement": "In lean/OmegaCodex/Core.lean: on a declared repeat-free sector list, a cost that is disjoint-support additive, nonnegatively homogeneous, and sign-symmetric equals the counting cost with weights read off single cuts (counting_cost_forced, cost_head, decompose), and weights are equal along any cost-preserving relabeling (weight_equal_along_relabeling); a probe within the declared weights never reads more than the counting cost on a sector list (sector_bound, pairingOn_le_costOn) and on two sectors (pairing_le_countCost); the two-sector counting account with stagings (1, 0), (0, 1) and probes (1, 1), (1, -1) has correlators (1, 1, 1, -1), readout sum 4, basis defect +4, nonnegative normalized tables with both marginals 1/2 (pr_correlators, pr_account_reaches_four, basis_defect_four, prob4_nonneg, prob4_normalized, prob4_marginal_left, prob4_marginal_right), and its comparison changes the total cost pair-dependently (comparison_changes_total); (1, 0) is independent of (1, -1) for every rational multiple while the reverse fails at a = -1, b = 1, (1, 0) is read at full cost by the family (1, s) and (1, -1) by one probe only (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique); nonnegative pairs are self-dual and split with zero pairing (nonneg_pairs_self_dual, nonneg_pair_splits); an additive, sign-respecting, cost-preserving map of the two-sector counting account sends the two unit stagings to one of the eight signed permutation pairs (signed_permutation_of_counting_invariant, counting_symmetries_are_signed_permutations); the counting cost doubles under the double map and the counting capacity scales by 4 (countCost_double, countCapacity_doubling); the third-order sum of iabs vanishes on nonnegative values (iabs_third_order_sum_zero). Declared: the sector list, the three cost laws, the probe bound, the readout prescription prob4.",
+      "artifacts": {
+        "lean_file": "lean4/OmegaCodex/Core.lean",
+        "lean_module": "OmegaCodex.Core",
+        "receipt_json": "docs/omega_codex_core_verification.json",
+        "lean_theorems": [
+          "vadd_comm",
+          "vsub_eq_neg_vsub",
+          "vsub_eq_vadd_vneg",
+          "vadd_vzero",
+          "vsub_vzero",
+          "vzero_vadd",
+          "vzero_vsub",
+          "vadd_self",
+          "vsub_self",
+          "vadd_vneg_self",
+          "vadd_vsub_self",
+          "vsub_vadd_vsub",
+          "vadd_vadd_right",
+          "vsub_vadd_right",
+          "vadd_vsub_right",
+          "vsub_vsub_right",
+          "vadd_vadd_vadd",
+          "vsub_vadd_vadd",
+          "vadd_vsub_vsub",
+          "vsub_vsub_vsub",
+          "vsmul_zero_cast",
+          "vsmul_succ",
+          "vsmul_neg",
+          "four_sq",
+          "cost_vzero",
+          "cost_head",
+          "decompose",
+          "disjoint_head_rest",
+          "supported_rest",
+          "weightedCount_congr",
+          "counting_cost_forced",
+          "weight_equal_along_relabeling",
+          "sector_bound",
+          "pairingOn_le_costOn",
+          "pairing_le_countCost",
+          "countCost_e1",
+          "countCost_e2",
+          "countCost_fplus",
+          "countCost_fminus",
+          "probeBound_fplus",
+          "probeBound_fminus",
+          "pr_correlators",
+          "pr_account_reaches_four",
+          "prob4_normalized",
+          "prob4_marginal_left",
+          "prob4_marginal_right",
+          "prob4_nonneg",
+          "basis_defect_four",
+          "comparison_changes_total",
+          "countCost_double",
+          "countCapacity_doubling",
+          "e1_independent_of_fminus",
+          "fminus_not_independent_of_e1",
+          "e1_certificate_family",
+          "fminus_certificate_unique",
+          "nonneg_pairs_self_dual",
+          "nonneg_pair_splits",
+          "axis_of_unit_cost",
+          "signed_permutation_of_counting_invariant",
+          "counting_symmetries_are_signed_permutations",
+          "iabs_of_nonneg",
+          "iabs_third_order_sum_zero"
+        ],
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py",
+          "tests/test_one_way_of_seeing.py",
+          "scripts/check_primitive_difference.py"
+        ],
+        "doc_refs": [
+          "docs/one_way_of_seeing/02_glossary.md",
+          "docs/one_way_of_seeing/seam_slices.md",
+          "docs/one_way_of_seeing/03_master_chain.md",
+          "docs/one_way_of_seeing/04_module_map.md",
+          "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md"
+        ]
+      },
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": []
+    },
+    {
+      "id": "DER-84",
+      "code": "OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES",
+      "title": "Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "research_map_refs": [
+        "N29",
+        "N30",
+        "N31"
+      ],
+      "statement": "In lean/OmegaCodex/Recovery.lean, over stagings S -> Int with pointwise operations and a capacity map cap : Staging S -> Int (ordered target Int, declared): (p + q)^2 <= 2 (p^2 + q^2) and the bit clause (e00 + e10)^2 + (e01 - e11)^2 <= 4 gives (e00 + e01 + e10 - e11)^2 <= 8 (sq_sum_le_twice, chsh_sq_le_eight_of_bitClause); the counting table (1, 1, 1, -1) violates the clause with value 8 while the all-agree table meets it with 4, and the correlators of the two-sector counting account violate it (counting_table_violates_bitClause, all_agree_table_meets_bitClause, counting_table_capacity_eight, counting_account_violates_bitClause); the upper half of the law with doubling gives the full law (law_of_upper_half); from the law: cap vzero = 0, evenness, doubling (cap_vzero, cap_vneg, cap_double), the polarized pairing pol u v = cap (u + v) - cap (u - v) is symmetric, additive in each argument, integer-homogeneous, and satisfies pol u u = 4 cap u (pol_symm, pol_double_right, pol_add_left, pol_add_right, pol_vzero_left, pol_vneg_left, pol_smul_nat, pol_smul_left, pol_smul_right, pol_self, cap_smul_sq, cap_expand); under the law and nonnegativity, independence with cleared denominators holds iff the polarized pairing vanishes, hence reciprocity (le_mul_of_nonneg_of_one_le, mul_le_neg_of_nonneg_of_le_neg_one, pol_eq_zero_of_independent, independent_of_pol_zero, independent_iff_pol_zero, reciprocity_of_law); for additive probes bounded by the capacity and stagings of capacity at most 1, the law gives the bit clause and S^2 <= 8 (bit_clause_of_law, chsh_sq_le_eight_of_law). No continuity and no ordering beyond Int is used. The law and reciprocity themselves are Props, not derived here (OWE-14, OWE-15).",
+      "artifacts": {
+        "lean_file": "lean4/OmegaCodex/Recovery.lean",
+        "lean_module": "OmegaCodex.Recovery",
+        "receipt_json": "docs/omega_codex_recovery_verification.json",
+        "lean_theorems": [
+          "int_sq_nonneg",
+          "sq_sum_le_twice",
+          "chsh_sq_le_eight_of_bitClause",
+          "counting_table_violates_bitClause",
+          "all_agree_table_meets_bitClause",
+          "counting_table_capacity_eight",
+          "counting_account_violates_bitClause",
+          "law_of_upper_half",
+          "cap_vzero",
+          "cap_vneg",
+          "cap_double",
+          "pol_symm",
+          "pol_double_right",
+          "pol_add_left",
+          "pol_add_right",
+          "pol_vzero_left",
+          "pol_vneg_left",
+          "pol_smul_nat",
+          "pol_smul_left",
+          "pol_smul_right",
+          "pol_self",
+          "cap_smul_sq",
+          "cap_expand",
+          "le_mul_of_nonneg_of_one_le",
+          "mul_le_neg_of_nonneg_of_le_neg_one",
+          "pol_eq_zero_of_independent",
+          "independent_of_pol_zero",
+          "independent_iff_pol_zero",
+          "reciprocity_of_law",
+          "bit_clause_of_law",
+          "chsh_sq_le_eight_of_law"
+        ],
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py",
+          "tests/test_one_way_of_seeing.py",
+          "scripts/check_primitive_difference.py"
+        ],
+        "doc_refs": [
+          "docs/one_way_of_seeing/02_glossary.md",
+          "docs/one_way_of_seeing/seam_slices.md",
+          "docs/one_way_of_seeing/03_master_chain.md",
+          "dag/derivations/06_wdp/der_84_ows_recovery_capacity_bound_and_two_moves.md"
+        ]
+      },
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": []
+    },
+    {
+      "id": "DER-85",
+      "code": "OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM",
+      "title": "Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "research_map_refs": [
+        "N20",
+        "N29",
+        "N30",
+        "N31"
+      ],
+      "statement": "In lean/OmegaCodex/Bridge.lean, with the pair type Rt2 for a + b sqrt 2 (product, conjugation, decidable positivity; sqrt2_squares_to_two, conj_involutive, sqrt2_times, rt2double_add): on (3, 4, 0)/5 the quartic total moves from 337/625 = 1348/2500 to 9608/10000 = 2402/2500 under the two-sector comparison while the quadratic total stays 1 (quartic_rival_not_conserved); on the conjugate state (-(3 + 8 sqrt 2)/17, (12 - 2 sqrt 2)/17) the quadratic, conjugate, and midpoint readouts sum to 1 with sector weights (137 +- 48 sqrt 2)/289 and (152 -+ 48 sqrt 2)/289, the midpoint reads 1 + sqrt 2 to 3 and 3 + 2 sqrt 2 to 17 (conjugate_state_divergence), and the conjugate readout reverses the order declared by the cost on (sqrt 2 - 1, 1) (conjugate_readout_reverses_order); the quadratic readout conserves the comparison total on all pair scalars and is sqrt 2-homogeneous (cross_identity, quadratic_readout_conserves, quadratic_readout_sqrt2_homogeneous, quadratic_readout_conserves_normalized, quadratic_readout_is_sqrt2_homogeneous), and all three readouts conserve on the 625-pair grid (conservation_on_grid, conjugate_sqrt2_homogeneous_on_grid); the two-sector quadratic capacity satisfies the law as DER-62's two-point identity per sector, is nonnegative, and is reciprocal (quadCapacity_conserves, quadCapacity_nonneg, quadCapacity_reciprocity) while the counting capacity violates the law at (e1, e2) (countCapacity_violates_law); DER-61's pairing is the polarization of its own self-pairing and that self-pairing satisfies the law (polarization_identity, sum_sq_identity, gram_pairing_is_polarization, gram_capacity_conserves); no integer scalar squares to 2 and none normalizes the shared part of e1, e2 (no_integer_scalar_squares_to_two via DER-62's int_two_mul_sq_ne_sq, shared_part_has_no_integer_normalizer); under the law the polarized pairing exists with symmetry, additivity, integer homogeneity and pol u u = 4 cap u (pairing_from_law). Finite boundaries: the third-order sum of the counting cost vanishes on nonnegative stagings while the same cost reaches 4 (counting_third_order_sum_zero with DER-83's pr_account_reaches_four); an indefinite capacity satisfies the law and is nonnegative on e1, e2, e1 + e2 but negative on e1 - e2 (indefinite_capacity_conserves, weak_positivity_does_not_give_pairing); no cost-preserving symmetry of the counting account sends e1 to (1, 1) (no_counting_symmetry_mixes_sectors). Declared: the fixed embedding of pair scalars; the continuous statements of the boundaries stay Supplied.",
+      "artifacts": {
+        "lean_file": "lean4/OmegaCodex/Bridge.lean",
+        "lean_module": "OmegaCodex.Bridge",
+        "receipt_json": "docs/omega_codex_bridge_verification.json",
+        "lean_theorems": [
+          "sqrt2_squares_to_two",
+          "conj_involutive",
+          "sqrt2_times",
+          "rt2double_add",
+          "quartic_rival_not_conserved",
+          "conjugate_state_divergence",
+          "conjugate_readout_reverses_order",
+          "cross_identity",
+          "quadratic_readout_conserves",
+          "quadratic_readout_sqrt2_homogeneous",
+          "quadratic_readout_conserves_normalized",
+          "quadratic_readout_is_sqrt2_homogeneous",
+          "conservation_on_grid",
+          "conjugate_sqrt2_homogeneous_on_grid",
+          "quadCapacity_conserves",
+          "quadCapacity_nonneg",
+          "quadCapacity_reciprocity",
+          "countCapacity_violates_law",
+          "polarization_identity",
+          "sum_sq_identity",
+          "gram_pairing_is_polarization",
+          "gram_capacity_conserves",
+          "no_integer_scalar_squares_to_two",
+          "shared_part_has_no_integer_normalizer",
+          "pairing_from_law",
+          "counting_third_order_sum_zero",
+          "indefinite_capacity_conserves",
+          "weak_positivity_does_not_give_pairing",
+          "no_counting_symmetry_mixes_sectors"
+        ],
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py",
+          "tests/test_one_way_of_seeing.py",
+          "scripts/check_primitive_difference.py"
+        ],
+        "doc_refs": [
+          "docs/one_way_of_seeing/02_glossary.md",
+          "docs/one_way_of_seeing/seam_slices.md",
+          "docs/one_way_of_seeing/03_master_chain.md",
+          "docs/one_way_of_seeing/06_upstream_map.md",
+          "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md"
+        ]
+      },
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M1_carrier_multiplicity"
+      ],
+      "defines_admissions": []
+    },
+    {
+      "id": "OWE-17",
+      "code": "OWS-SQRT2-HOMOGENEITY-ADMISSION",
+      "title": "sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "research_map_refs": [
+        "N23",
+        "N31"
+      ],
+      "statement": "OWED: Sqrt2Homogeneous g := forall x, g (sqrt2 * x) = 2 * g x on pair scalars (lean/OmegaCodex/Bridge.lean) enters as an admission for an abstract readout or capacity that satisfies the law. Price: one identity for one scalar; it is needed only where the normalized comparison (division by sqrt 2) is used; it is refuted by any readout failing it. Where it is derived: the quadratic readout (DER-85: quadratic_readout_sqrt2_homogeneous); where it is witnessed: the conjugate readout on the 25-pair grid (DER-85: conjugate_sqrt2_homogeneous_on_grid). The ordering argument that would force it for every law-satisfying readout is not written natively.",
+      "artifacts": {
+        "lean_file": "lean4/OmegaCodex/Bridge.lean",
+        "lean_module": "OmegaCodex.Bridge",
+        "receipt_json": "docs/omega_codex_bridge_verification.json",
+        "lean_theorems": [
+          "quadratic_readout_sqrt2_homogeneous",
+          "quadratic_readout_is_sqrt2_homogeneous",
+          "conjugate_sqrt2_homogeneous_on_grid"
+        ],
+        "python_checks": [
+          "scripts/check_omega_codex_seam.py"
+        ],
+        "doc_refs": [
+          "docs/one_way_of_seeing/02_glossary.md",
+          "docs/one_way_of_seeing/seam_slices.md"
+        ]
+      },
+      "unpriced_inputs_or_admissions": [
+        "sqrt2_homogeneity_admission"
+      ],
+      "defines_admissions": [
+        "sqrt2_homogeneity_admission"
+      ]
     },
     {
       "id": "OWE-14",
@@ -19619,6 +20066,100 @@
           "dag/derivations/06_wdp/tfq_0702_witnessed_reasoning_horn_closure_completeness_and_soundness.md"
         ]
       }
+    },
+    {
+      "id": "DER-86",
+      "code": "OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing",
+      "statement": "In lean4/OccurrenceLadder.lean: separates asserted difference, irreflexive difference, readout separation, recorded occurrence, and retained observable consequence across the EvModel witness schema, LogState reread dynamics, and ReceiptState event-time receipts. Establishes that possible witnessing reduces to irreflexivity via the identity readout (irrefl_iff_possibly_witnessed), per-pair weak decidability or locatedness suffices for constructive cotransitivity of readout apartness while cotransitivity of the identity readout on Prop is equivalent to weak excluded middle (apart_isApart_of_ne_dec, apart_isApart_of_located, id_readout_on_prop_isApart_iff_wem), occurrence is not decodable from (W, Q) and readout-only runs record nothing (occurrence_not_decodable_from_W_Q, second_occurrence_not_decodable_from_W_Q, readout_only_run_records_nothing), current separation under reread persists iff the new readout preserves separation on logged pairs (observable_retained_under_reread_iff, guarded_run_retains_observable), and event-time receipts persist across all subsequent runs while separating from present-day observability in both directions (witnessedAt_persists, observableNow_ne_witnessedAt, witnessedAt_ne_observableNow).",
+      "research_map_refs": [
+        "N03",
+        "N04",
+        "N08",
+        "N09",
+        "N12",
+        "RT-09"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S1_off_diagonal_pair_witness",
+        "S4_retention_state_bit",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/OccurrenceLadder.lean",
+        "lean_module": "OccurrenceLadder",
+        "receipt_json": "docs/occurrence_ladder_verification.json",
+        "lean_theorems": [
+          "irrefl_iff_witnessed_by_id",
+          "witnessed_implies_irrefl",
+          "constant_readout_witnesses_nothing",
+          "irrefl_iff_possibly_witnessed",
+          "no_readout_uniform_criterion",
+          "registerable_iff_ne",
+          "pair_has_separating_boolean_coarsening",
+          "triangle_needs_three",
+          "bit_cuts_incomparable",
+          "bit_register_on_prop_gives_wem",
+          "apart_irrefl",
+          "apart_symm",
+          "oriented_not_a_readout",
+          "gap_not_a_readout",
+          "apart_isApart_of_ne_dec",
+          "apart_isApart_of_decEq",
+          "located_dec",
+          "apart_isApart_of_located",
+          "prop_ne_cotrans_iff_wem",
+          "id_readout_on_prop_isApart_iff_wem",
+          "bit_register_on_prop_gives_isApart",
+          "W_irrefl",
+          "W_witnessed_by_Q",
+          "W_is_truncation",
+          "ne_statable_without_events",
+          "possible_not_witnessed",
+          "occurred_not_witnessed",
+          "occurred_witnessed",
+          "self_event_not_a_difference",
+          "multiplicity_invisible_event",
+          "orientation_lost_in_readout",
+          "forgotten_not_decodable",
+          "occurrence_not_decodable_from_W_Q",
+          "occModel_W",
+          "second_occurrence_not_decodable_from_W_Q",
+          "invariant_run_of_allowed",
+          "invariant_run",
+          "proj_preserved_run",
+          "observableNow_iff_W",
+          "readout_only_run_records_nothing",
+          "record_accepted",
+          "reread_same_inert",
+          "log_mem_persists",
+          "repetition_new_record_same_observable",
+          "observable_retained_under_reread_iff",
+          "record_persists_observable_lost",
+          "guarded_run_retains_observable",
+          "absorbing_stable_retains_nothing",
+          "reread_makes_observable_retroactively",
+          "toLog_step",
+          "witnessedAt_persists",
+          "record_witnessedAt_iff",
+          "observableNow_ne_witnessedAt",
+          "witnessedAt_ne_observableNow"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_occurrence_ladder_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/occurrence_ladder.md",
+          "docs/research_map.md",
+          "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -22221,6 +22762,186 @@
       "note": "DER-75 provides constructive finite model theorems supporting downstream stage IMG-10."
     },
     {
+      "from": "DER-27",
+      "to": "DER-83",
+      "kind": "derives",
+      "note": "Orbit-constant weights in list form (weight_equal_along_relabeling)."
+    },
+    {
+      "from": "DER-14",
+      "to": "DER-83",
+      "kind": "derives",
+      "note": "Signed permutations of sectors preserve the counting cost."
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-83",
+      "kind": "derives",
+      "note": "Dual bound in list form (pairingOn_le_costOn)."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-83",
+      "kind": "derives",
+      "note": "Two positions of the cut supply the two sectors Bool."
+    },
+    {
+      "from": "DER-83",
+      "to": "DER-84",
+      "kind": "derives",
+      "note": "OmegaCodex.Recovery imports OmegaCodex.Core."
+    },
+    {
+      "from": "DER-84",
+      "to": "DER-85",
+      "kind": "derives",
+      "note": "OmegaCodex.Bridge imports OmegaCodex.Recovery."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-85",
+      "kind": "derives",
+      "note": "Bridge imports parseval_two_point_identity and int_two_mul_sq_ne_sq."
+    },
+    {
+      "from": "DER-61",
+      "to": "DER-85",
+      "kind": "derives",
+      "note": "Bridge imports observerPairing, dot, and GroupHom.map_add."
+    },
+    {
+      "from": "DER-60",
+      "to": "DER-85",
+      "kind": "derives",
+      "note": "Signed completion operations through DER-61."
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-85",
+      "kind": "derives",
+      "note": "Receipt and polarized pairing compared in pairing_from_law."
+    },
+    {
+      "from": "DER-50",
+      "to": "DER-85",
+      "kind": "derives",
+      "note": "Sector weights and readout non-determination."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-83",
+      "kind": "requires_admission",
+      "note": "Requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-83",
+      "kind": "requires_admission",
+      "note": "Requires additive cost target S5_additive_cost_target."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-84",
+      "kind": "requires_admission",
+      "note": "Requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-84",
+      "kind": "requires_admission",
+      "note": "Requires additive cost target S5_additive_cost_target."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-85",
+      "kind": "requires_admission",
+      "note": "Requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-85",
+      "kind": "requires_admission",
+      "note": "Requires additive cost target S5_additive_cost_target."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-85",
+      "kind": "requires_admission",
+      "note": "Requires carrier multiplicity M1_carrier_multiplicity."
+    },
+    {
+      "from": "DER-83",
+      "to": "OWE-14",
+      "kind": "motivates_bridge",
+      "note": "Two-sector counting account refutes reciprocity, motivating OWE-14."
+    },
+    {
+      "from": "DER-84",
+      "to": "OWE-14",
+      "kind": "motivates_bridge",
+      "note": "Capacity conservation derives reciprocity (reciprocity_of_law)."
+    },
+    {
+      "from": "DER-84",
+      "to": "OWE-15",
+      "kind": "motivates_bridge",
+      "note": "Upper half and doubling give capacity conservation (law_of_upper_half)."
+    },
+    {
+      "from": "DER-85",
+      "to": "OWE-15",
+      "kind": "motivates_bridge",
+      "note": "Counting capacity violates the law while quadratic capacity satisfies it."
+    },
+    {
+      "from": "DER-85",
+      "to": "OWE-17",
+      "kind": "motivates_bridge",
+      "note": "Quadratic readout satisfies sqrt 2-homogeneity; abstract law requires OWE-17."
+    },
+    {
+      "from": "DER-84",
+      "to": "IMG-03",
+      "kind": "extends_to",
+      "note": "Polarized pairing from capacity conservation."
+    },
+    {
+      "from": "DER-85",
+      "to": "IMG-03",
+      "kind": "extends_to",
+      "note": "Quadratic capacity law and normalizer obstruction."
+    },
+    {
+      "from": "DER-85",
+      "to": "IMG-04",
+      "kind": "extends_to",
+      "note": "Mass partition and bit clause as finite shadows."
+    },
+    {
+      "from": "OWE-14",
+      "to": "IMG-03",
+      "kind": "extends_to",
+      "note": "Priced reciprocity admission supporting downstream pairing."
+    },
+    {
+      "from": "OWE-15",
+      "to": "IMG-03",
+      "kind": "extends_to",
+      "note": "Priced capacity conservation admission supporting downstream pairing."
+    },
+    {
+      "from": "OWE-15",
+      "to": "IMG-04",
+      "kind": "extends_to",
+      "note": "Priced capacity conservation admission supporting downstream readout."
+    },
+    {
+      "from": "OWE-17",
+      "to": "IMG-03",
+      "kind": "extends_to",
+      "note": "Priced sqrt 2-homogeneity admission supporting normalized comparison."
+    },
+    {
       "from": "OWE-01",
       "to": "DER-76",
       "kind": "requires_admission",
@@ -24523,6 +25244,48 @@
       "to": "TFQ-0702",
       "kind": "derives",
       "note": "Canonical progression derives TFQ-0702 from TFQ-0701."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-86",
+      "kind": "requires_admission",
+      "note": "OccurrenceLadder requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-02",
+      "to": "DER-86",
+      "kind": "requires_admission",
+      "note": "OccurrenceLadder requires off-diagonal pair witness S1_off_diagonal_pair_witness."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-86",
+      "kind": "requires_admission",
+      "note": "OccurrenceLadder requires retention state bit S4_retention_state_bit."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-86",
+      "kind": "requires_admission",
+      "note": "OccurrenceLadder requires step history dynamics M3_step_history_dynamics."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-86",
+      "kind": "derives",
+      "note": "OccurrenceLadder imports PrimitiveDifference."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-86",
+      "kind": "derives",
+      "note": "OccurrenceLadder imports TorsorAndOperations (IsApart)."
+    },
+    {
+      "from": "DER-05",
+      "to": "DER-86",
+      "kind": "derives",
+      "note": "OccurrenceLadder extends RetentionAndRefusal log and reread semantics."
     }
   ],
   "admissions_catalog": {
@@ -24555,6 +25318,7 @@
     "internal_syntax_encoding_admission": "IMG-10",
     "reciprocity_admission": "OWE-14",
     "capacity_conservation_admission": "OWE-15",
-    "sqrt2_scalar_action_admission": "OWE-16"
+    "sqrt2_scalar_action_admission": "OWE-16",
+    "sqrt2_homogeneity_admission": "OWE-17"
   }
 }

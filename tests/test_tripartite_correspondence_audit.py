@@ -52,14 +52,15 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
     def test_schema_and_summary_totals(self) -> None:
         self.assertEqual(self.audit["schema_version"], "1.0.0")
         summary = self.audit["summary"]
-        self.assertEqual(summary["total_nodes"], 280)
-        self.assertEqual(summary["perfected_count"], 250)
+        self.assertEqual(summary["total_nodes"], 285)
+        self.assertEqual(summary["perfected_count"], 254)
         self.assertEqual(summary["conditionally_perfected_count"], 4)
-        self.assertEqual(summary["non_perfected_count"], 26)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 255, "OWED": 15, "IMAGINED": 10})
-        self.assertEqual(summary["lean_formalized_total_theorems"], 2442)
-        self.assertEqual(summary["lean_formalized_total_modules"], 152)
-        self.assertEqual(summary["python_unique_check_scripts"], 21)
+        self.assertEqual(summary["non_perfected_count"], 27)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 259, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(summary["lean_formalized_total_theorems"], 2618)
+        self.assertEqual(summary["lean_formalized_total_modules"], 156)
+        self.assertEqual(summary["python_unique_check_scripts"], 24)
+        self.assertEqual(summary["rust_files_present"], 5)
 
     def test_node_set_parity_with_dag(self) -> None:
         dag_ids = {n["id"] for n in self.dag["nodes"]}
@@ -70,9 +71,9 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         cond_perfected = set(self.audit["conditionally_perfected_nodes"])
         non_perfected = set(self.audit["non_perfected_nodes"])
 
-        self.assertEqual(len(perfected), 250)
+        self.assertEqual(len(perfected), 254)
         self.assertEqual(len(cond_perfected), 4)
-        self.assertEqual(len(non_perfected), 26)
+        self.assertEqual(len(non_perfected), 27)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)
         self.assertTrue(perfected.isdisjoint(cond_perfected))
         self.assertTrue(perfected.isdisjoint(non_perfected))

@@ -10,9 +10,11 @@ defaultTargets = [
   "LocalGlobalObstruction",
   "InternalMetatheory",
   "ProfilePreorderAndGenerator",
+  "OccurrenceLadder",
   "WitnessedDifference",
   "AdmissionReplay",
-  "ProjectionObstruction"
+  "ProjectionObstruction",
+  "OmegaCodex"
 ]
 
 [[lean_lib]]
@@ -49,6 +51,10 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "ProfilePreorderAndGenerator"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "OccurrenceLadder"
 srcDir = "lean4"
 
 [[lean_lib]]
@@ -239,3 +245,13 @@ roots = [
   "ProjectionObstruction"
 ]
 
+
+# One Way of Seeing seam, OmegaCodex carrier (DER-83..DER-85); core only, no Mathlib.
+[[lean_lib]]
+name = "OmegaCodex"
+srcDir = "lean4"
+roots = [
+  "OmegaCodex.Core",
+  "OmegaCodex.Recovery",
+  "OmegaCodex.Bridge"
+]
