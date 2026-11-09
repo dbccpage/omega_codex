@@ -10,6 +10,11 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULES = {
+    "OccurrenceLadder": {
+        "namespace": "OmegaCodex.OccurrenceLadder.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("PrimitiveDifference", "TorsorAndOperations"),
+    },
     "PrimitiveDifference": {
         "namespace": "OmegaCodex.PrimitiveDifference.",
         "allowed_axioms": {"propext"},
@@ -468,6 +473,7 @@ MODULES = {
 
 
 RECEIPTS = {
+    "OccurrenceLadder": "docs/occurrence_ladder_verification.json",
     "PrimitiveDifference": "docs/primitive_difference_verification.json",
     "MirrorNonIdentification": "docs/mirror_non_identification_verification.json",
     "ZeroEquivalence": "docs/zero_equivalence_verification.json",
