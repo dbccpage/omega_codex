@@ -1577,7 +1577,7 @@
       "module": "OmegaCodex.Core",
       "source": "lean4/OmegaCodex/Core.lean",
       "receipt": "docs/omega_codex_core_verification.json",
-      "theorems_checked": 62,
+      "theorems_checked": 71,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1587,7 +1587,7 @@
       "module": "OmegaCodex.Recovery",
       "source": "lean4/OmegaCodex/Recovery.lean",
       "receipt": "docs/omega_codex_recovery_verification.json",
-      "theorems_checked": 31,
+      "theorems_checked": 34,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1597,7 +1597,7 @@
       "module": "OmegaCodex.Bridge",
       "source": "lean4/OmegaCodex/Bridge.lean",
       "receipt": "docs/omega_codex_bridge_verification.json",
-      "theorems_checked": 29,
+      "theorems_checked": 40,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -6436,7 +6436,16 @@
           "signed_permutation_of_counting_invariant",
           "counting_symmetries_are_signed_permutations",
           "iabs_of_nonneg",
-          "iabs_third_order_sum_zero"
+          "iabs_third_order_sum_zero",
+          "staging_bool_ext",
+          "nlSwapPair_involutive",
+          "nlSwap_involutive",
+          "nlSwapPair_neg",
+          "nlSwap_vneg",
+          "nlSwapPair_cost",
+          "nlSwap_countCost",
+          "nlSwap_not_additive",
+          "nlSwap_changes_counting_readout"
         ],
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
@@ -6505,7 +6514,10 @@
           "independent_iff_pol_zero",
           "reciprocity_of_law",
           "bit_clause_of_law",
-          "chsh_sq_le_eight_of_law"
+          "chsh_sq_le_eight_of_law",
+          "chsh_sq_le_eight_scaled_of_bitClause",
+          "bit_clause_scaled_of_law",
+          "chsh_sq_le_eight_scaled_of_law"
         ],
         "python_checks": [
           "scripts/check_omega_codex_seam.py",
@@ -6572,7 +6584,18 @@
           "counting_third_order_sum_zero",
           "indefinite_capacity_conserves",
           "weak_positivity_does_not_give_pairing",
-          "no_counting_symmetry_mixes_sectors"
+          "no_counting_symmetry_mixes_sectors",
+          "rt2mul_comm",
+          "rt2conj_mul",
+          "rt2mul_assoc",
+          "gConj_mul",
+          "gMid_not_multiplicative",
+          "ratCap_conserves",
+          "sq_scale",
+          "ratProbe_bound",
+          "ratF_bound",
+          "ratG_bound",
+          "rational_chsh_example_scaled"
         ],
         "python_checks": [
           "scripts/check_omega_codex_seam.py",

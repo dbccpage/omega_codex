@@ -26,7 +26,7 @@
       "prose_documented": 285,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 2632,
+    "lean_formalized_total_theorems": 2655,
     "lean_formalized_total_modules": 156,
     "python_unique_check_scripts": 24,
     "rust_files_present": 5
@@ -8964,7 +8964,7 @@
           "source_file": "lean4/OmegaCodex/Core.lean",
           "receipt_file": "docs/omega_codex_core_verification.json",
           "receipt_verified": true,
-          "theorems_count": 62,
+          "theorems_count": 71,
           "theorems": [
             "vadd_comm",
             "vsub_eq_neg_vsub",
@@ -9027,7 +9027,16 @@
             "signed_permutation_of_counting_invariant",
             "counting_symmetries_are_signed_permutations",
             "iabs_of_nonneg",
-            "iabs_third_order_sum_zero"
+            "iabs_third_order_sum_zero",
+            "staging_bool_ext",
+            "nlSwapPair_involutive",
+            "nlSwap_involutive",
+            "nlSwapPair_neg",
+            "nlSwap_vneg",
+            "nlSwapPair_cost",
+            "nlSwap_countCost",
+            "nlSwap_not_additive",
+            "nlSwap_changes_counting_readout"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -9108,7 +9117,7 @@
           "source_file": "lean4/OmegaCodex/Recovery.lean",
           "receipt_file": "docs/omega_codex_recovery_verification.json",
           "receipt_verified": true,
-          "theorems_count": 31,
+          "theorems_count": 34,
           "theorems": [
             "int_sq_nonneg",
             "sq_sum_le_twice",
@@ -9140,7 +9149,10 @@
             "independent_iff_pol_zero",
             "reciprocity_of_law",
             "bit_clause_of_law",
-            "chsh_sq_le_eight_of_law"
+            "chsh_sq_le_eight_of_law",
+            "chsh_sq_le_eight_scaled_of_bitClause",
+            "bit_clause_scaled_of_law",
+            "chsh_sq_le_eight_scaled_of_law"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -9217,7 +9229,7 @@
           "source_file": "lean4/OmegaCodex/Bridge.lean",
           "receipt_file": "docs/omega_codex_bridge_verification.json",
           "receipt_verified": true,
-          "theorems_count": 29,
+          "theorems_count": 40,
           "theorems": [
             "sqrt2_squares_to_two",
             "conj_involutive",
@@ -9247,7 +9259,18 @@
             "counting_third_order_sum_zero",
             "indefinite_capacity_conserves",
             "weak_positivity_does_not_give_pairing",
-            "no_counting_symmetry_mixes_sectors"
+            "no_counting_symmetry_mixes_sectors",
+            "rt2mul_comm",
+            "rt2conj_mul",
+            "rt2mul_assoc",
+            "gConj_mul",
+            "gMid_not_multiplicative",
+            "ratCap_conserves",
+            "sq_scale",
+            "ratProbe_bound",
+            "ratF_bound",
+            "ratG_bound",
+            "rational_chsh_example_scaled"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -25578,4 +25601,4 @@
       }
     }
   ]
-}
+}

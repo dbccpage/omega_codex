@@ -538,6 +538,123 @@ theorem counting_symmetries_are_signed_permutations (T : Staging Bool → Stagin
   change iabs (T e1 false + -T e2 false) + iabs (T e1 true + -T e2 true) = 2 at h4
   exact signed_permutation_of_counting_invariant _ _ _ _ h1 h2 h3 h4
 
+/-! ### S6 negative control: additivity is not optional
+
+The map below swaps `(2, 0) ↔ (1, 1)` and `(−2, 0) ↔ (−1, −1)` and fixes every other
+staging. It is reversible, respects negation, and preserves the counting cost
+everywhere, yet it is not additive, and it is not the map induced by any signed
+permutation of sectors: it fixes `e1` and `e2` but moves `e1 + e1`. Hence the
+classification `counting_symmetries_are_signed_permutations` needs `hT`. -/
+
+/-- A two-sector staging from its two values (`false` = sector 1). -/
+def mk2 (a b : Int) : Staging Bool := fun i => cond i b a
+
+/-- The pair-level nonlinear involution. -/
+def nlSwapPair (a b : Int) : Int × Int :=
+  if a = 2 ∧ b = 0 then (1, 1)
+  else if a = 1 ∧ b = 1 then (2, 0)
+  else if a = -2 ∧ b = 0 then (-1, -1)
+  else if a = -1 ∧ b = -1 then (-2, 0)
+  else (a, b)
+
+/-- The nonlinear involution on two-sector stagings. -/
+def nlSwap (u : Staging Bool) : Staging Bool :=
+  mk2 (nlSwapPair (u false) (u true)).1 (nlSwapPair (u false) (u true)).2
+
+theorem staging_bool_ext {u v : Staging Bool} (h0 : u false = v false) (h1 : u true = v true) :
+    u = v := by
+  funext i
+  cases i
+  · exact h0
+  · exact h1
+
+theorem nlSwapPair_involutive (a b : Int) :
+    nlSwapPair (nlSwapPair a b).1 (nlSwapPair a b).2 = (a, b) := by
+  unfold nlSwapPair
+  by_cases h1 : a = 2 ∧ b = 0
+  · obtain ⟨rfl, rfl⟩ := h1; decide
+  by_cases h2 : a = 1 ∧ b = 1
+  · obtain ⟨rfl, rfl⟩ := h2; decide
+  by_cases h3 : a = -2 ∧ b = 0
+  · obtain ⟨rfl, rfl⟩ := h3; decide
+  by_cases h4 : a = -1 ∧ b = -1
+  · obtain ⟨rfl, rfl⟩ := h4; decide
+  simp only [if_neg h1, if_neg h2, if_neg h3, if_neg h4]
+
+/-- The negative control is reversible: it is its own inverse. -/
+theorem nlSwap_involutive (u : Staging Bool) : nlSwap (nlSwap u) = u := by
+  have h := nlSwapPair_involutive (u false) (u true)
+  apply staging_bool_ext
+  · show (nlSwapPair (nlSwapPair (u false) (u true)).1 (nlSwapPair (u false) (u true)).2).1 = u false
+    rw [h]
+  · show (nlSwapPair (nlSwapPair (u false) (u true)).1 (nlSwapPair (u false) (u true)).2).2 = u true
+    rw [h]
+
+theorem nlSwapPair_neg (a b : Int) :
+    nlSwapPair (-a) (-b) = (-(nlSwapPair a b).1, -(nlSwapPair a b).2) := by
+  unfold nlSwapPair
+  by_cases h1 : a = 2 ∧ b = 0
+  · obtain ⟨rfl, rfl⟩ := h1; decide
+  by_cases h2 : a = 1 ∧ b = 1
+  · obtain ⟨rfl, rfl⟩ := h2; decide
+  by_cases h3 : a = -2 ∧ b = 0
+  · obtain ⟨rfl, rfl⟩ := h3; decide
+  by_cases h4 : a = -1 ∧ b = -1
+  · obtain ⟨rfl, rfl⟩ := h4; decide
+  have g1 : ¬ (-a = 2 ∧ -b = 0) := fun h => h3 ⟨by omega, by omega⟩
+  have g2 : ¬ (-a = 1 ∧ -b = 1) := fun h => h4 ⟨by omega, by omega⟩
+  have g3 : ¬ (-a = -2 ∧ -b = 0) := fun h => h1 ⟨by omega, by omega⟩
+  have g4 : ¬ (-a = -1 ∧ -b = -1) := fun h => h2 ⟨by omega, by omega⟩
+  simp only [if_neg h1, if_neg h2, if_neg h3, if_neg h4, if_neg g1, if_neg g2, if_neg g3, if_neg g4]
+
+/-- The negative control respects negation. -/
+theorem nlSwap_vneg (u : Staging Bool) : nlSwap (vneg u) = vneg (nlSwap u) := by
+  have h := nlSwapPair_neg (u false) (u true)
+  apply staging_bool_ext
+  · show (nlSwapPair (-u false) (-u true)).1 = -(nlSwapPair (u false) (u true)).1
+    rw [h]
+  · show (nlSwapPair (-u false) (-u true)).2 = -(nlSwapPair (u false) (u true)).2
+    rw [h]
+
+theorem nlSwapPair_cost (a b : Int) :
+    iabs (nlSwapPair a b).1 + iabs (nlSwapPair a b).2 = iabs a + iabs b := by
+  unfold nlSwapPair
+  by_cases h1 : a = 2 ∧ b = 0
+  · obtain ⟨rfl, rfl⟩ := h1; decide
+  by_cases h2 : a = 1 ∧ b = 1
+  · obtain ⟨rfl, rfl⟩ := h2; decide
+  by_cases h3 : a = -2 ∧ b = 0
+  · obtain ⟨rfl, rfl⟩ := h3; decide
+  by_cases h4 : a = -1 ∧ b = -1
+  · obtain ⟨rfl, rfl⟩ := h4; decide
+  simp only [if_neg h1, if_neg h2, if_neg h3, if_neg h4]
+
+/-- The negative control preserves the counting cost on every staging. -/
+theorem nlSwap_countCost (u : Staging Bool) : countCost (nlSwap u) = countCost u :=
+  nlSwapPair_cost (u false) (u true)
+
+/-- The negative control is not additive, fixes both basis stagings, and is therefore
+not the map induced by any signed permutation of sectors. -/
+theorem nlSwap_not_additive :
+    nlSwap e1 = e1 ∧ nlSwap e2 = e2 ∧
+      nlSwap (vadd e1 e1) ≠ vadd (nlSwap e1) (nlSwap e1) ∧
+      nlSwap (vadd e1 e1) ≠ vadd e1 e1 := by
+  refine ⟨staging_bool_ext (by decide) (by decide), staging_bool_ext (by decide) (by decide), ?_, ?_⟩
+  · intro h
+    have := congrFun h false
+    exact absurd this (by decide)
+  · intro h
+    have := congrFun h false
+    exact absurd this (by decide)
+
+/-- The counting readout of `e1 + e1 = (2, 0)` is `(2/2, 0/2)`; after the negative
+control it is `(1/2, 1/2)`, which no permutation of sectors produces from `(1, 0)`. -/
+theorem nlSwap_changes_counting_readout :
+    (iabs ((vadd e1 e1) false), iabs ((vadd e1 e1) true), countCost (vadd e1 e1)) = (2, 0, 2) ∧
+    (iabs ((nlSwap (vadd e1 e1)) false), iabs ((nlSwap (vadd e1 e1)) true),
+      countCost (nlSwap (vadd e1 e1))) = (1, 1, 2) := by
+  decide
+
 /-! ## Boundary B1, one sector: the third-order sum of `iabs` on nonnegative values -/
 
 theorem iabs_of_nonneg {z : Int} (h : 0 ≤ z) : iabs z = z := by

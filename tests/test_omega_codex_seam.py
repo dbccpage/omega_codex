@@ -89,6 +89,16 @@ class TestOneWayOfSeeing(unittest.TestCase):
         self.assertEqual(res["signed_readout_weights"], [[1, 2], [1, 2]])
         self.assertEqual(ows.counting_readout_weights((0, 0)), ((0, 0), (0, 0)))
 
+    def test_review_recurrence_controls(self) -> None:
+        res = ows.check_review_recurrence_controls()
+        self.assertEqual(res["gconj_multiplicative_pairs"], 625)
+        self.assertEqual(res["rational_chsh"], {"d": 10, "bit_numerator": 392, "s_numerator": 28})
+        # Mutation: a nonlinear map passes reversibility, negation, and cost checks yet is
+        # not additive, so the signed-permutation classification must require additivity.
+        u = (1, 0)
+        self.assertNotEqual(ows.nl_swap((u[0] + u[0], u[1] + u[1])),
+                            tuple(2 * x for x in ows.nl_swap(u)))
+
     def test_mutations_rejected(self) -> None:
         # 1. Table entry changed (e = 2) fails nonnegativity at (a=1, b=-1)
         self.assertLess(ows.prob4(2, 1, -1), 0)
