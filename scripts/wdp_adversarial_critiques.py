@@ -1300,3 +1300,426 @@ ADV2_WDP_NODES = {
         ]
     }
 }
+
+
+# --- One Way of Seeing Seam Extension (DER-76..DER-78, OWE-14..OWE-16) ---
+ADV1_WDP_CRITIQUES.update({
+    "DER-76": {
+        "soundness": (
+            "Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. "
+            "Formalizes the two-element mark alphabet Mark2, the four endomorphisms End2, the non-commutative composition table, "
+            "the 4-state lifted phase cycle Phase4, the 2D signed charge lattice Charge2 with Manhattan L1 cost, "
+            "and the two-observer seam condition ObsPair with defect d = b - a. "
+            "Vulnerability: Operates on a fixed two-element carrier Mark2 and 2D integer lattice Charge2; "
+            "higher-rank non-Abelian gauge groups and arbitrary finite carriers are not derived in this module."
+        ),
+        "prose_vs_code": (
+            "Prose in docs/one_way_of_seeing/01_audit.md and 03_master_chain.md situates the mark-to-seam algebra within "
+            "a broader physical unification narrative. Lean formalization restricts strictly to finite decidable types "
+            "(Mark2, End2, Phase4) and 2D integer pairs (Int x Int)."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Zero charge (0,0); unit L1 sphere of size 4; zero seam defect d = 0. "
+            "Unstated assumption: the two-element carrier Mark2 and additive integer charge lattice are supplied host inductive types."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem testing non-commutativity of endomorphism composition on general n-element finite sets; "
+            "(2) Python unit test checking L1 ball cardinalities for radii r > 5."
+        ),
+        "missing_integration": (
+            "Integration: Seam test between DER-76 Charge2 unit-cost axes and DER-77 capacity-relative polarization."
+        ),
+        "missing_e2e": (
+            "End-to-End: Full algebraic trace from Mark2 non-singleton witness through Phase4 lift to ObsPair defect conservation."
+        ),
+        "missing_mutation": (
+            "Mutation: Perturb Phase4 step map so p4step^2 = id; verify that period-four lift tests fail closed."
+        ),
+    },
+    "DER-77": {
+        "soundness": (
+            "Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. "
+            "Formalizes capacity-relative excess max(0, |z| - cap), interaction polarization pol(cap, u, v), "
+            "independent additivity iff pol = 0, exact 2-step holonomy return on Z2 fibers, and observer blind-spot kernel characterization. "
+            "Vulnerability: Capacity-relative excess is piecewise linear over 1D integers; "
+            "smooth Riemannian metric tensors and continuous Hilbert-space inner products are not modeled."
+        ),
+        "prose_vs_code": (
+            "Prose connects capacity-relative polarization and blind-spot kernels to horizon geometry and measurement selection. "
+            "Lean code establishes piecewise-linear integer arithmetic identities and finite map injectivity equivalences."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Zero capacity cap = 0; sub-capacity regime |u| + |v| <= cap; trivial fiber flip. "
+            "Unstated assumption: capacity parameter cap is a fixed non-negative integer supplied externally."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem evaluating polarization sign transitions across multi-dimensional L1 norm thresholds; "
+            "(2) Python unit test sweeping capacity parameter cap across negative and large positive integer values."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-77 polarization additivity with DER-78 CHSH norm admission bounds."
+        ),
+        "missing_e2e": (
+            "End-to-End: Recovery pipeline test tracing sub-capacity additivity breakdown to non-zero polarization defect."
+        ),
+        "missing_mutation": (
+            "Mutation: Drop the max(0, ...) floor in excess(cap, z); verify that sub-capacity vanishing tests fail closed."
+        ),
+    },
+    "DER-78": {
+        "soundness": (
+            "Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. "
+            "Formalizes the 4-branch CHSH sign functional, classical L-infinity bound <= 2, Cauchy-Schwarz L2 bound S^2 <= 8, "
+            "L1/L-infinity duality, 1D chain discrete Gauss-Bonnet sum, exact 2-cocycle coboundary vanishing d1(d0(f)) = 0, "
+            "and the 20-component master seam certificate MasterSeamCertificate. "
+            "Vulnerability: CHSH and Gauss-Bonnet identities are established as finite integer polynomial and telescoping sum identities; "
+            "spatially separated Bell experiment statistics and curved 4D Lorentzian manifolds are not formalized."
+        ),
+        "prose_vs_code": (
+            "Prose frames Bridge.lean as the unified bridge connecting discrete accounting to quantum Tsirelson bounds and topological gravity. "
+            "Lean code establishes algebraic sum-of-squares identities over Z and telescoping coboundaries on 3-vertex / 4-vertex simplices."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Sign variables in {-1, 1}; norm-squared N = 1; flat 0-cochain f = const. "
+            "Unstated assumption: norm-admission switching between L-infinity (N <= 1) and L2 (a^2 + b^2 = 2) is an externally selected regime."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem checking d2(d1(g)) = 0 on 4-simplex 2-cochains; "
+            "(2) Python unit test evaluating CHSH quadratic forms over arbitrary rational unit-circle pairs."
+        ),
+        "missing_integration": (
+            "Integration: Seam test verifying that DER-76 Core and DER-77 Recovery components assemble into DER-78 MasterSeamCertificate."
+        ),
+        "missing_e2e": (
+            "End-to-End: Complete execution of scripts/check_one_way_of_seeing.py verifying all 122 theorems and master seam certificate."
+        ),
+        "missing_mutation": (
+            "Mutation: Flip one sign in the 4-branch CHSH functional (a0*b0 + a0*b1 + a1*b0 + a1*b1); verify classical bound <= 2 fails."
+        ),
+    },
+    "OWE-14": {
+        "soundness": (
+            "Open proof obligation (0 Lean theorems; documented in docs/one_way_of_seeing/05_dag_changes.md and 06_upstream_map.md). "
+            "Tracks the post-inscription syntactic identity gap (G1/G6): Lean pattern matching supplies decidable equality on Mark2 and End2 "
+            "by host meta-admission rather than deriving persistent token re-identification from a single mark."
+        ),
+        "prose_vs_code": (
+            "Prose explicitly isolates OWE-14 as an unclosed foundational debt so DER-76 does not overclaim self-justifying syntax. "
+            "Python check scripts verify that OWE-14 remains in bucket OWED with status OPEN_PROOF_OBLIGATION."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Two-constructor inductive type Mark2; finite function extensionality on Bool. "
+            "Unstated assumption: host type checker decidable equality is sound."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean model of noisy or unlabelled mark comparison where syntactic equality is not decidable; "
+            "(2) Python unit test verifying OWE-14 admission catalog registration."
+        ),
+        "missing_integration": (
+            "Integration: Seam test between DER-76 Mark2 decidability and OWE-14 debt tracking."
+        ),
+        "missing_e2e": (
+            "End-to-End: DAG audit test confirming OWE-14 cannot be promoted to DERIVED without Lean proof discharge."
+        ),
+        "missing_mutation": (
+            "Mutation: Promote OWE-14 bucket to DERIVED in derivation_dag.json; verify validate_derivation_dag.py fails closed."
+        ),
+    },
+    "OWE-15": {
+        "soundness": (
+            "Open proof obligation (0 Lean theorems; documented in docs/one_way_of_seeing/05_dag_changes.md and 06_upstream_map.md). "
+            "Tracks the unique L1 norm forcing gap (G2): Charge2.cost defines the Manhattan L1 norm |p| + |q| by explicit formula "
+            "rather than deriving it as the unique homomorphism from a free monoid quotient."
+        ),
+        "prose_vs_code": (
+            "Prose records that direct definition of L1 cost in Core.lean and Recovery.lean bypasses algebraic quotient uniqueness. "
+            "Python checks verify OWE-15 metadata and DAG edge connectivity."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Unit basis generators (1,0) and (0,1); non-negative integer valuation. "
+            "Unstated assumption: path-length additivity along coordinate axes."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem comparing L1 cost against L-infinity cost on Charge2; "
+            "(2) Python unit test checking alternative subadditive valuations on Z^2."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-77 polarization identity with OWE-15 norm-uniqueness obligation."
+        ),
+        "missing_e2e": (
+            "End-to-End: Audit verification that OWE-15 remains classified as NON_PERFECTED in the tripartite correspondence ledger."
+        ),
+        "missing_mutation": (
+            "Mutation: Remove OWE-15 from admissions_catalog; verify DAG validation fails closed."
+        ),
+    },
+    "OWE-16": {
+        "soundness": (
+            "Open proof obligation (0 Lean theorems; documented in docs/one_way_of_seeing/05_dag_changes.md and 06_upstream_map.md). "
+            "Tracks the norm-admission switching and continuum geometric recovery gap (G3/G4/G5): Bridge.lean establishes CHSH bounds "
+            "under supplied L-infinity vs L2 norm regimes and discrete 1D/2-simplex coboundary identities without deriving "
+            "endogenous norm switching or 4D continuum Lorentzian Einstein-Hilbert geometry."
+        ),
+        "prose_vs_code": (
+            "Prose explicitly separates finite algebraic certificates in Bridge.lean from continuum quantum and relativistic physics via OWE-16. "
+            "Python checks verify OWE-16 obligation tracking."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Classical bound 2 vs Cauchy-Schwarz bound 8; finite 3-vertex and 4-vertex simplices. "
+            "Unstated assumption: continuum limits require external measure-theoretic and topological completions."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean formalization of intermediate Lp norm constraints on 2-tuples; "
+            "(2) Python unit test checking CHSH maximum across rational points on the unit circle."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-78 CHSH/cochain bridge theorems to OWE-16 scope boundaries."
+        ),
+        "missing_e2e": (
+            "End-to-End: Full claim-hygiene and DAG validation run confirming OWE-16 blocks continuum overclaims."
+        ),
+        "missing_mutation": (
+            "Mutation: Change OWE-16 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed."
+        ),
+    },
+})
+
+ADV2_WDP_NODES.update({
+    "DER-76": {
+        "id": "DER-76",
+        "code": "OWS-CORE-MARK-TO-SEAM-ALGEBRA",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "One Way of Seeing Core: Mark2 Non-Singleton Witness, End2 Non-Commutative Monoid, Phase4 Lift, Charge2 Lattice, and Two-Observer Seam Defect",
+        "current_coverage": {
+            "lean_theorems_count": 62,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py",
+                "tests/test_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 4
+        },
+        "missing_unit_tests": [
+            "Property unit tests evaluating End2 composition tables under randomized finite carrier permutations.",
+            "Boundary unit tests checking Charge2 L1 norm and unit sphere enumeration at extreme integer coordinates.",
+            "Seam defect unit tests verifying ObsPair gauge invariance across negative and zero shift parameters."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that DER-27, DER-35, DER-58, and DER-60 structures map cleanly into OmegaCodex.Core.",
+            "Downstream integration tests confirming that Charge2 and ObsPair feed valid inputs into DER-77 Recovery and DER-78 Bridge.",
+            "Debt integration tests checking that OWE-14 and OWE-16 capture all post-inscription syntactic and norm-switching boundaries."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end algebraic verification tracing from Mark2 distinction to ObsPair seam closure in Python and Lean.",
+            "Receipt integrity end-to-end tests matching docs/omega_codex_core_verification.json against live Lean #print axioms output.",
+            "Cross-facet correspondence tests verifying 1-to-1 parity between Core.lean theorems and check_one_way_of_seeing.py."
+        ],
+        "missing_mutation_tests": [
+            "End2 composition mutation tests swapping eConst0 and eConst1 in the composition table.",
+            "Phase4 lift mutation tests altering p4proj so fiber cardinality is unbalanced.",
+            "Charge2 cost mutation tests replacing |p| + |q| with |p| - |q| to verify subadditivity checks fail closed."
+        ]
+    },
+    "DER-77": {
+        "id": "DER-77",
+        "code": "OWS-RECOVERY-CAPACITY-POLARIZATION-HOLONOMY",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "One Way of Seeing Recovery: Capacity-Relative Excess, Polarization Identity, Z2 Fiber Holonomy Return, and Observer Blind-Spot Kernel",
+        "current_coverage": {
+            "lean_theorems_count": 31,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py",
+                "tests/test_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests evaluating excess(cap, z) and pol(cap, u, v) at cap = 0 and at exact saturation |u| + |v| = cap.",
+            "Holonomy unit tests checking 2-step fiber return across odd and even step counts.",
+            "Observer blind-spot unit tests evaluating kernel pairs across constant, injective, and 2-to-1 finite maps."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests checking that DER-76 Core definitions and DER-34/DER-61 pairing invariants align with Recovery.lean.",
+            "Downstream integration tests confirming that Recovery.lean theorems supply all recovery fields of MasterSeamCertificate in DER-78.",
+            "Bridge obligation integration tests linking DER-77 polarization additivity to OWE-15 norm-uniqueness tracking."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end recovery simulation sweeping capacity thresholds and verifying exact correspondence with Lean theorems.",
+            "Receipt verification end-to-end tests validating docs/omega_codex_recovery_verification.json SHA-256 and import hashes.",
+            "Cross-facet audit tests matching 03_master_chain.md recovery claims against Recovery.lean."
+        ],
+        "missing_mutation_tests": [
+            "Polarization sign mutation tests flipping the sign of excess(cap, u) + excess(cap, v) in pol(cap, u, v).",
+            "Holonomy step mutation tests omitting the fiber flip in holStep.",
+            "Blind-spot kernel mutation tests replacing map equality obs x == obs y with inequality."
+        ]
+    },
+    "DER-78": {
+        "id": "DER-78",
+        "code": "OWS-BRIDGE-CHSH-NORM-AND-COCHAIN-MASTER-CERTIFICATE",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "One Way of Seeing Bridge: CHSH Classical vs L2 Cauchy-Schwarz Bounds, L1/L-Infinity Duality, Discrete Gauss-Bonnet Chain, 2-Cocycle Exactness, and Master Seam Certificate",
+        "current_coverage": {
+            "lean_theorems_count": 29,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_one_way_of_seeing.py",
+                "tests/test_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 9,
+            "outgoing_edge_count": 5
+        },
+        "missing_unit_tests": [
+            "Exhaustive unit tests evaluating all 16 sign configurations of the 4-branch CHSH functional.",
+            "Algebraic unit tests verifying the Cauchy-Schwarz sum-of-squares deficit identity across integer 4-tuples.",
+            "Simplicial coboundary unit tests checking d1(d0(f)) = 0 and 4-face tetrahedral Bianchi sum vanishing."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that DER-76 Core, DER-77 Recovery, DER-53 Gauss-Bonnet, DER-62 quantum readout, and DER-74/DER-75 compose into DER-78.",
+            "Downstream integration tests checking that DER-78 connects cleanly to OWE-16 and cosmos roadmap nodes IMG-01, IMG-03, IMG-08, and IMG-10.",
+            "Master certificate integration tests confirming all 20 fields of master_seam_certificate typecheck without Classical.choice."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end execution of scripts/check_one_way_of_seeing.py and tests/test_one_way_of_seeing.py across all 3 OmegaCodex Lean modules.",
+            "Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean and Recovery.lean into Bridge.lean.",
+            "Cross-facet correspondence tests auditing seam_slices.md and 04_module_map.md against Bridge.lean."
+        ],
+        "missing_mutation_tests": [
+            "CHSH bound mutation tests replacing classical bound 2 with 1 or L2 bound 8 with 4.",
+            "Coboundary orientation mutation tests flipping the sign of d01 in d1(d01, d12, d02).",
+            "Master certificate mutation tests corrupting source_sha256 in docs/omega_codex_bridge_verification.json."
+        ]
+    },
+    "OWE-14": {
+        "id": "OWE-14",
+        "code": "OWS-G1-G6-POST-INSCRIPTION-SYNTACTIC-IDENTITY-BRIDGE",
+        "layer": "1_FOUNDATIONAL_LEDGER_AND_FORCING",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Open Bridge Obligation: Endogenous Post-Inscription Syntactic Identity and Self-Justifying Closure without Host Decidable Equality",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+                "scripts/check_one_way_of_seeing.py",
+                "tests/test_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests verifying OWE-14 bucket, status_detail, and defines_admissions in derivation_dag.json.",
+            "Boundary unit tests checking that OWE-14 declares zero Lean theorems while remaining an open obligation.",
+            "Documentation unit tests confirming 01_audit.md and 06_upstream_map.md explicitly record G1 and G6."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying motivates_bridge edges from DER-76 and DER-27 to OWE-14.",
+            "Catalog integration tests confirming ows_post_inscription_syntactic_identity_admission maps to OWE-14 in admissions_catalog.",
+            "Audit integration tests checking that OWE-14 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end DAG validation tests confirming OWE-14 participates in full topological sort and hygiene checks.",
+            "Bridge tracking end-to-end tests verifying all open proof obligations are enumerated in audit summaries.",
+            "Cross-facet correspondence tests matching OWE-14 prose statements with DAG node metadata."
+        ],
+        "missing_mutation_tests": [
+            "Unearned promotion mutation tests setting OWE-14 bucket to DERIVED and verifying validator rejection.",
+            "Admission catalog mutation tests deleting ows_post_inscription_syntactic_identity_admission and checking failure.",
+            "Status mutation tests changing OWE-14 status_detail from OPEN_PROOF_OBLIGATION to SUPPLIED_HOST_ADMISSION."
+        ]
+    },
+    "OWE-15": {
+        "id": "OWE-15",
+        "code": "OWS-G2-UNIQUE-L1-COST-HOMOMORPHISM-FORCING-BRIDGE",
+        "layer": "2_CANONICAL_QUOTIENT_AND_RETENTION",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Open Bridge Obligation: Unique L1 Manhattan Cost Forcing from Free Monoid Quotient initial-algebraic Property",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+                "scripts/check_one_way_of_seeing.py",
+                "tests/test_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests verifying OWE-15 bucket, status_detail, and defines_admissions in derivation_dag.json.",
+            "Comparison unit tests evaluating L1 cost against alternative subadditive norms on 2D integer lattices.",
+            "Documentation unit tests confirming 01_audit.md and 05_dag_changes.md record G2."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying motivates_bridge edges from DER-77 and DER-34 to OWE-15.",
+            "Catalog integration tests confirming ows_unique_l1_norm_forcing_admission maps to OWE-15 in admissions_catalog.",
+            "Audit integration tests checking that OWE-15 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end DAG validation tests confirming OWE-15 passes schema, acyclicity, and hygiene checks.",
+            "Tripartite audit end-to-end tests verifying OWE-15 is listed under Group 3.3 Open Bridge Obligations.",
+            "Cross-facet correspondence tests matching OWE-15 prose descriptions with Recovery.lean scope notes."
+        ],
+        "missing_mutation_tests": [
+            "Unearned promotion mutation tests setting OWE-15 bucket to DERIVED and verifying validator rejection.",
+            "Admission catalog mutation tests mapping ows_unique_l1_norm_forcing_admission to a DERIVED node.",
+            "Dangling reference mutation tests injecting unknown node IDs into OWE-15 statement."
+        ]
+    },
+    "OWE-16": {
+        "id": "OWE-16",
+        "code": "OWS-G3-G4-G5-NORM-SWITCHING-AND-CONTINUUM-GEOMETRY-BRIDGE",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Open Bridge Obligation: Endogenous L-Infinity-to-L2 Norm Switching, Complex Hilbert Amplitudes, and 4D Continuum Lorentzian Metric Recovery",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+                "scripts/check_one_way_of_seeing.py",
+                "tests/test_one_way_of_seeing.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests verifying OWE-16 bucket, status_detail, and defines_admissions in derivation_dag.json.",
+            "Norm comparison unit tests contrasting L-infinity box constraints with L2 circle constraints.",
+            "Documentation unit tests confirming 01_audit.md and 06_upstream_map.md record G3, G4, and G5."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying motivates_bridge edges from DER-76, DER-78, and DER-62 to OWE-16.",
+            "Catalog integration tests confirming ows_norm_switching_and_continuum_bridge_admission maps to OWE-16.",
+            "Audit integration tests checking that OWE-16 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end DAG and claim hygiene validation confirming OWE-16 prevents continuum overclaims.",
+            "Tripartite correspondence end-to-end tests verifying OWE-16 appears in open bridge obligation tables.",
+            "Cross-facet correspondence tests matching Bridge.lean header scope disclaimers with OWE-16."
+        ],
+        "missing_mutation_tests": [
+            "Unearned promotion mutation tests setting OWE-16 bucket to DERIVED and verifying validator failure.",
+            "Catalog removal mutation tests deleting ows_norm_switching_and_continuum_bridge_admission.",
+            "Claim hygiene mutation tests injecting forbidden words into OWE-16 statement and verifying rejection."
+        ]
+    }
+})

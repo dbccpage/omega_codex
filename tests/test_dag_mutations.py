@@ -41,10 +41,10 @@ class DagMutationAndRecoveryBase(unittest.TestCase):
         revert_fn(self.data)
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
-        self.assertEqual(recovered["total_nodes"], 97)
-        self.assertEqual(recovered["total_edges"], 433)
-        self.assertEqual(recovered["requires_admission_edges"], 184)
-        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 75, "OWED": 12, "IMAGINED": 10})
+        self.assertEqual(recovered["total_nodes"], 103)
+        self.assertEqual(recovered["total_edges"], 463)
+        self.assertEqual(recovered["requires_admission_edges"], 191)
+        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 78, "OWED": 15, "IMAGINED": 10})
 
 
 class DagAcyclicityMutationTests(DagMutationAndRecoveryBase):
@@ -395,7 +395,7 @@ class DagBucketAndStatusMutationTests(DagMutationAndRecoveryBase):
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Bucket count mismatch for DERIVED: declared=999, actual=75",
+            r"Bucket count mismatch for DERIVED: declared=999, actual=78",
         )
 
     def test_bridge_obligation_status_revocation_fails_and_recovers(self) -> None:
@@ -534,10 +534,10 @@ class DagJunctionAndBridgeResilienceTests(DagMutationAndRecoveryBase):
     def test_preservation_of_all_184_admission_edges_and_zero_drift(self) -> None:
         """All 184 admission edges exist, map to OWED providers, and match declared admissions."""
         summary = validator.validate_dag_data(self.data, root=ROOT)
-        self.assertEqual(summary["requires_admission_edges"], 184)
+        self.assertEqual(summary["requires_admission_edges"], 191)
 
         adm_edges = [e for e in self.data["edges"] if e.get("kind") == "requires_admission"]
-        self.assertEqual(len(adm_edges), 184)
+        self.assertEqual(len(adm_edges), 191)
 
         node_by_id = {n["id"]: n for n in self.data["nodes"]}
         for edge in adm_edges:
@@ -568,7 +568,7 @@ class DagJunctionAndBridgeResilienceTests(DagMutationAndRecoveryBase):
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Bucket count mismatch for OWED: declared=12, actual=11",
+            r"Bucket count mismatch for OWED: declared=15, actual=14",
         )
 
     def test_substrate_admission_token_removal_fails_and_recovers(self) -> None:

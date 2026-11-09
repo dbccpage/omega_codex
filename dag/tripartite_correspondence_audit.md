@@ -1,16 +1,16 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 97 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 103 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean/*.lean`, `lean/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (54 modules, 1276 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean/*.lean`, `lean/WitnessedDifference/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (57 modules, 1398 theorems).
 2. **Facet 2: Code Mechanization** — Python 3 standard-library check scripts (`scripts/*.py`, `audit/2026-11-05_minimal_chain/*_checks.py`, `tests/test_*.py`), verified with exit code 0. (Rust mechanization count: 0 files in repository).
 3. **Facet 3: Mathematical Prose** — Derivation narratives, research map bindings, and mathematical specifications in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 97 nodes in dag/derivation_dag.json across Lean 4 formalization, Python mechanization, and mathematical prose, classifying 71 nodes as unconditionally perfected, 3 nodes as conditionally perfected, and 23 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 103 nodes in dag/derivation_dag.json across Lean 4 formalization, Python mechanization, and mathematical prose, classifying 74 nodes as unconditionally perfected, 3 nodes as conditionally perfected, and 26 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 71 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Narrowest defensible claim**: All 74 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
 - **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 8 open bridge obligations (OWE-05 through OWE-13).
 
 ---
@@ -19,22 +19,22 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **97** | 100.0% | Complete node population in `derivation_dag.json` |
-| **Perfected Nodes** | **71** | 73.2% | All three facets verified, unconditionally derived, zero open bridge dependencies |
-| **Conditionally Perfected** | **3** | 3.1% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **23** | 23.7% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
+| **Total DAG Nodes** | **103** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Perfected Nodes** | **74** | 71.8% | All three facets verified, unconditionally derived, zero open bridge dependencies |
+| **Conditionally Perfected** | **3** | 2.9% | All three facets verified for stepped models; conditional on open bridge obligations |
+| **Non-Perfected Nodes** | **26** | 25.2% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
 | — *DERIVED (Non-Perfected)* | 1 | 1.0% | `DER-20` (empirical genesis record baseline, Python stdlib check only) |
-| — *OWED (Substrate Admissions)* | 4 | 4.1% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |
-| — *OWED (Open Bridge Obligations)* | 8 | 8.2% | `OWE-05`, `OWE-06`, `OWE-07`, `OWE-08`, `OWE-09`, `OWE-10`, `OWE-12`, `OWE-13` |
-| — *IMAGINED (Planned Stages)* | 10 | 10.3% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
+| — *OWED (Substrate Admissions)* | 4 | 3.9% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |
+| — *OWED (Open Bridge Obligations)* | 8 | 7.8% | `OWE-05`, `OWE-06`, `OWE-07`, `OWE-08`, `OWE-09`, `OWE-10`, `OWE-12`, `OWE-13` |
+| — *IMAGINED (Planned Stages)* | 10 | 9.7% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 74 derived + 2 partial | 21 missing | 1276 theorems across 54 modules |
-| **Facet 2: Python Mechanization** | 75 derived + 10 owed | 12 missing | 19 check scripts (all exit code 0) |
-| **Facet 3: Mathematical Prose** | 97 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 74 derived + 2 partial | 21 missing | 1398 theorems across 57 modules |
+| **Facet 2: Python Mechanization** | 75 derived + 10 owed | 12 missing | 21 check scripts (all exit code 0) |
+| **Facet 3: Mathematical Prose** | 103 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -46,15 +46,15 @@ Each node in the derivation DAG is evaluated under three criteria:
 2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Do the Python check scripts execute cleanly with exit code 0?
 3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?
 
-- **`PERFECTED` (71 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python checks exit code 0, prose is complete, and zero open bridge obligations are required.
+- **`PERFECTED` (74 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python checks exit code 0, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (3 nodes: `DER-12`, `DER-22`, `DER-23`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`).
-- **`NON_PERFECTED` (23 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12`, `OWE-13`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (26 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12`, `OWE-13`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 ---
 
-## Section 1: Perfected Nodes (71 Nodes)
+## Section 1: Perfected Nodes (74 Nodes)
 
-The following 71 nodes possess complete, verified Lean 4 formalizations, executable Python mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:
+The following 74 nodes possess complete, verified Lean 4 formalizations, executable Python mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:
 
 | Node ID | Code | Layer | Lean 4 Module | Theorems | Python Check Script | Primary Prose Reference |
 |---|---|---|---|---:|---|---|
@@ -129,6 +129,9 @@ The following 71 nodes possess complete, verified Lean 4 formalizations, executa
 | `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch11` | 12 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch12` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.WdpBatch13` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-76` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Core` | 62 | `scripts/check_one_way_of_seeing.py` | `docs/one_way_of_seeing/02_glossary.md` |
+| `DER-77` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Recovery` | 31 | `scripts/check_one_way_of_seeing.py` | `docs/one_way_of_seeing/02_glossary.md` |
+| `DER-78` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Bridge` | 29 | `scripts/check_one_way_of_seeing.py` | `docs/one_way_of_seeing/02_glossary.md` |
 
 ---
 
@@ -192,6 +195,9 @@ The 23 non-perfected nodes are categorized into four distinct groups:
 | `OWE-10` | `N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION` | `6_OWED_BRIDGES` | None | `audit/2026-11-05_minimal_chain/5_forcing_checks.py` | Open bridge proof obligation (OWE-10). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-12` | `OQ-08-LEGACY-REPRESENTED-HORIZON-BRIDGE` | `6_OWED_BRIDGES` | None | `audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`, `tests/test_owe12_cost_replay.py` | Open bridge proof obligation (OWE-12). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-13` | `N22-MULTI-ROUND-LAW-AND-REPAIR-PERSISTENCE-BRIDGE` | `6_OWED_BRIDGES` | None | `scripts/profile_preorder_and_generator_models.py` | Open bridge proof obligation (OWE-13). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-14` | `OWS-RECIPROCITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Recovery` (2 thms) | `scripts/check_one_way_of_seeing.py` | Open bridge proof obligation (OWE-14). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-15` | `OWS-CAPACITY-CONSERVATION-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Recovery` (4 thms) | `scripts/check_one_way_of_seeing.py` | Open bridge proof obligation (OWE-15). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-16` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `OmegaCodex.Bridge` (3 thms) | `scripts/check_one_way_of_seeing.py` | Open bridge proof obligation (OWE-16). Awaiting constructive discharge or minimal-premise reduction. |
 
 ### Group 3.4: IMAGINED Planned Downstream Cosmos Extensions (10 Nodes)
 
@@ -210,7 +216,7 @@ The 23 non-perfected nodes are categorized into four distinct groups:
 
 ---
 
-## Section 4: Comprehensive Master Table of All 97 DAG Nodes
+## Section 4: Comprehensive Master Table of All 103 DAG Nodes
 
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Python Checks | Classification |
 |---|---|---|---|---|---:|---|---|
@@ -311,26 +317,32 @@ The 23 non-perfected nodes are categorized into four distinct groups:
 | `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch11` | 12 | 3 scripts | `PERFECTED` |
 | `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch12` | 18 | 3 scripts | `PERFECTED` |
 | `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch13` | 13 | 3 scripts | `PERFECTED` |
+| `DER-76` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Core` | 62 | 3 scripts | `PERFECTED` |
+| `DER-77` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Recovery` | 31 | 3 scripts | `PERFECTED` |
+| `DER-78` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `OmegaCodex.Bridge` | 29 | 3 scripts | `PERFECTED` |
+| `OWE-14` | `OWS-RECIPROCITY-ADMISSION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `OmegaCodex.Recovery` | 2 | 1 scripts | `NON_PERFECTED` |
+| `OWE-15` | `OWS-CAPACITY-CONSERVATION-ADMISSION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `OmegaCodex.Recovery` | 4 | 1 scripts | `NON_PERFECTED` |
+| `OWE-16` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `OmegaCodex.Bridge` | 3 | 1 scripts | `NON_PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 54 Lean modules across `lean/*.lean` and `lean/WitnessedDifference/*.lean`.
-- **Total Theorems Audited**: 1276 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 54 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 57 Lean modules across `lean/*.lean` and `lean/WitnessedDifference/*.lean`.
+- **Total Theorems Audited**: 1398 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 57 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 74 of 75 DERIVED nodes bind to verified Lean theorems. 2 OWED nodes (`OWE-02`, `OWE-09`) bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
 ### 5.2 Python & Rust Mechanization Facet
-- **Python Check Scripts**: 19 distinct Python check scripts and test files in `scripts/`, `audit/`, and `tests/` execute with exit code 0 under Python 3 standard library.
+- **Python Check Scripts**: 21 distinct Python check scripts and test files in `scripts/`, `audit/`, and `tests/` execute with exit code 0 under Python 3 standard library.
 - **Rust Mechanization**: Audited repository root; found exactly 0 Rust source files (`*.rs`) or `Cargo.toml`. Mechanization in this repository is implemented in Python.
 - **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks` and unit test suites.
 - **Coverage**: 75 of 75 DERIVED nodes possess executable Python check scripts. 10 of 12 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 97 of 97 nodes (100%) bind to existing, verified Markdown documentation in `docs/*.md`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 103 of 103 nodes (100%) bind to existing, verified Markdown documentation in `docs/*.md`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---

@@ -116,6 +116,9 @@ jobs:
           python3 scripts/check_primitive_difference.py --module WitnessedDifference.WdpBatch11 --verify-receipt
           python3 scripts/check_primitive_difference.py --module WitnessedDifference.WdpBatch12 --verify-receipt
           python3 scripts/check_primitive_difference.py --module WitnessedDifference.WdpBatch13 --verify-receipt
+          python3 scripts/check_primitive_difference.py --module OmegaCodex.Core --verify-receipt
+          python3 scripts/check_primitive_difference.py --module OmegaCodex.Recovery --verify-receipt
+          python3 scripts/check_primitive_difference.py --module OmegaCodex.Bridge --verify-receipt
       - name: Prove receipt gate rejects compilable theorem removal and weakening
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"

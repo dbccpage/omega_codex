@@ -2,33 +2,33 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 97 nodes in dag/derivation_dag.json across Lean 4 formalization, Python mechanization, and mathematical prose, classifying 71 nodes as unconditionally perfected, 3 nodes as conditionally perfected, and 23 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 103 nodes in dag/derivation_dag.json across Lean 4 formalization, Python mechanization, and mathematical prose, classifying 74 nodes as unconditionally perfected, 3 nodes as conditionally perfected, and 26 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 71 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 74 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 8 open bridge obligations (OWE-05 through OWE-13)."
   },
   "summary": {
-    "total_nodes": 97,
-    "perfected_count": 71,
+    "total_nodes": 103,
+    "perfected_count": 74,
     "conditionally_perfected_count": 3,
-    "non_perfected_count": 23,
+    "non_perfected_count": 26,
     "bucket_counts": {
-      "DERIVED": 75,
-      "OWED": 12,
+      "DERIVED": 78,
+      "OWED": 15,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 74,
-      "lean_partial": 2,
+      "lean_verified": 77,
+      "lean_partial": 5,
       "lean_missing": 21,
-      "python_verified": 85,
+      "python_verified": 91,
       "python_missing": 12,
-      "prose_documented": 97,
+      "prose_documented": 103,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 1276,
-    "lean_formalized_total_modules": 54,
-    "python_unique_check_scripts": 19,
+    "lean_formalized_total_theorems": 1398,
+    "lean_formalized_total_modules": 57,
+    "python_unique_check_scripts": 21,
     "rust_files_present": 0
   },
   "perfected_nodes": [
@@ -102,7 +102,10 @@
     "DER-72",
     "DER-73",
     "DER-74",
-    "DER-75"
+    "DER-75",
+    "DER-76",
+    "DER-77",
+    "DER-78"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -132,7 +135,10 @@
     "IMG-07",
     "IMG-08",
     "IMG-09",
-    "IMG-10"
+    "IMG-10",
+    "OWE-14",
+    "OWE-15",
+    "OWE-16"
   ],
   "nodes": [
     {
@@ -8005,6 +8011,550 @@
           "M1_carrier_multiplicity"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-76",
+      "code": "OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING",
+      "bucket": "DERIVED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "title": "Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.Core",
+          "source_file": "lean/OmegaCodex/Core.lean",
+          "receipt_file": "docs/omega_codex_core_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 62,
+          "theorems": [
+            "vadd_comm",
+            "vsub_eq_neg_vsub",
+            "vsub_eq_vadd_vneg",
+            "vadd_vzero",
+            "vsub_vzero",
+            "vzero_vadd",
+            "vzero_vsub",
+            "vadd_self",
+            "vsub_self",
+            "vadd_vneg_self",
+            "vadd_vsub_self",
+            "vsub_vadd_vsub",
+            "vadd_vadd_right",
+            "vsub_vadd_right",
+            "vadd_vsub_right",
+            "vsub_vsub_right",
+            "vadd_vadd_vadd",
+            "vsub_vadd_vadd",
+            "vadd_vsub_vsub",
+            "vsub_vsub_vsub",
+            "vsmul_zero_cast",
+            "vsmul_succ",
+            "vsmul_neg",
+            "four_sq",
+            "cost_vzero",
+            "cost_head",
+            "decompose",
+            "disjoint_head_rest",
+            "supported_rest",
+            "weightedCount_congr",
+            "counting_cost_forced",
+            "weight_equal_along_relabeling",
+            "sector_bound",
+            "pairingOn_le_costOn",
+            "pairing_le_countCost",
+            "countCost_e1",
+            "countCost_e2",
+            "countCost_fplus",
+            "countCost_fminus",
+            "probeBound_fplus",
+            "probeBound_fminus",
+            "pr_correlators",
+            "pr_account_reaches_four",
+            "prob4_normalized",
+            "prob4_marginal_left",
+            "prob4_marginal_right",
+            "prob4_nonneg",
+            "basis_defect_four",
+            "comparison_changes_total",
+            "countCost_double",
+            "countCapacity_doubling",
+            "e1_independent_of_fminus",
+            "fminus_not_independent_of_e1",
+            "e1_certificate_family",
+            "fminus_certificate_unique",
+            "nonneg_pairs_self_dual",
+            "nonneg_pair_splits",
+            "axis_of_unit_cost",
+            "signed_permutation_of_counting_invariant",
+            "counting_symmetries_are_signed_permutations",
+            "iabs_of_nonneg",
+            "iabs_third_order_sum_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 3,
+          "scripts": [
+            "scripts/check_one_way_of_seeing.py",
+            "tests/test_one_way_of_seeing.py",
+            "scripts/check_primitive_difference.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "docs/one_way_of_seeing/02_glossary.md",
+            "docs/one_way_of_seeing/seam_slices.md",
+            "docs/one_way_of_seeing/03_master_chain.md",
+            "docs/one_way_of_seeing/04_module_map.md"
+          ],
+          "research_map_refs": [
+            "N05",
+            "N06",
+            "N29",
+            "N30",
+            "OQ-07",
+            "RT-11"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-77",
+      "code": "OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES",
+      "bucket": "DERIVED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "title": "Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.Recovery",
+          "source_file": "lean/OmegaCodex/Recovery.lean",
+          "receipt_file": "docs/omega_codex_recovery_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 31,
+          "theorems": [
+            "int_sq_nonneg",
+            "sq_sum_le_twice",
+            "chsh_sq_le_eight_of_bitClause",
+            "counting_table_violates_bitClause",
+            "all_agree_table_meets_bitClause",
+            "counting_table_capacity_eight",
+            "counting_account_violates_bitClause",
+            "law_of_upper_half",
+            "cap_vzero",
+            "cap_vneg",
+            "cap_double",
+            "pol_symm",
+            "pol_double_right",
+            "pol_add_left",
+            "pol_add_right",
+            "pol_vzero_left",
+            "pol_vneg_left",
+            "pol_smul_nat",
+            "pol_smul_left",
+            "pol_smul_right",
+            "pol_self",
+            "cap_smul_sq",
+            "cap_expand",
+            "le_mul_of_nonneg_of_one_le",
+            "mul_le_neg_of_nonneg_of_le_neg_one",
+            "pol_eq_zero_of_independent",
+            "independent_of_pol_zero",
+            "independent_iff_pol_zero",
+            "reciprocity_of_law",
+            "bit_clause_of_law",
+            "chsh_sq_le_eight_of_law"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 3,
+          "scripts": [
+            "scripts/check_one_way_of_seeing.py",
+            "tests/test_one_way_of_seeing.py",
+            "scripts/check_primitive_difference.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "docs/one_way_of_seeing/02_glossary.md",
+            "docs/one_way_of_seeing/seam_slices.md",
+            "docs/one_way_of_seeing/03_master_chain.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-78",
+      "code": "OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM",
+      "bucket": "DERIVED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "title": "Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "OmegaCodex.Bridge",
+          "source_file": "lean/OmegaCodex/Bridge.lean",
+          "receipt_file": "docs/omega_codex_bridge_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 29,
+          "theorems": [
+            "sqrt2_squares_to_two",
+            "conj_involutive",
+            "sqrt2_times",
+            "rt2double_add",
+            "quartic_rival_not_conserved",
+            "conjugate_state_divergence",
+            "conjugate_readout_reverses_order",
+            "cross_identity",
+            "quadratic_readout_conserves",
+            "quadratic_readout_sqrt2_homogeneous",
+            "quadratic_readout_conserves_normalized",
+            "quadratic_readout_is_sqrt2_homogeneous",
+            "conservation_on_grid",
+            "conjugate_sqrt2_homogeneous_on_grid",
+            "quadCapacity_conserves",
+            "quadCapacity_nonneg",
+            "quadCapacity_reciprocity",
+            "countCapacity_violates_law",
+            "polarization_identity",
+            "sum_sq_identity",
+            "gram_pairing_is_polarization",
+            "gram_capacity_conserves",
+            "no_integer_scalar_squares_to_two",
+            "shared_part_has_no_integer_normalizer",
+            "pairing_from_law",
+            "counting_third_order_sum_zero",
+            "indefinite_capacity_conserves",
+            "weak_positivity_does_not_give_pairing",
+            "no_counting_symmetry_mixes_sectors"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 3,
+          "scripts": [
+            "scripts/check_one_way_of_seeing.py",
+            "tests/test_one_way_of_seeing.py",
+            "scripts/check_primitive_difference.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "docs/one_way_of_seeing/02_glossary.md",
+            "docs/one_way_of_seeing/seam_slices.md",
+            "docs/one_way_of_seeing/03_master_chain.md",
+            "docs/one_way_of_seeing/06_upstream_map.md"
+          ],
+          "research_map_refs": [
+            "N20",
+            "N29",
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target",
+          "M1_carrier_multiplicity"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-14",
+      "code": "OWS-RECIPROCITY-ADMISSION",
+      "bucket": "OWED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "title": "Reciprocity of Independence (Move 1) as a Priced Admission",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-14). Awaiting constructive discharge or minimal-premise reduction."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "PARTIAL_PREMISE_THEOREM",
+          "module": "OmegaCodex.Recovery",
+          "source_file": "lean/OmegaCodex/Recovery.lean",
+          "receipt_file": "docs/omega_codex_recovery_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "reciprocity_of_law",
+            "independent_iff_pol_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 1,
+          "scripts": [
+            "scripts/check_one_way_of_seeing.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/one_way_of_seeing/02_glossary.md",
+            "docs/one_way_of_seeing/03_master_chain.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "reciprocity_admission"
+        ],
+        "defines_admissions": [
+          "reciprocity_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-15",
+      "code": "OWS-CAPACITY-CONSERVATION-ADMISSION",
+      "bucket": "OWED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "title": "Capacity Conservation under Re-Presentation (Move 2) as a Priced Admission",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-15). Awaiting constructive discharge or minimal-premise reduction."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "PARTIAL_PREMISE_THEOREM",
+          "module": "OmegaCodex.Recovery",
+          "source_file": "lean/OmegaCodex/Recovery.lean",
+          "receipt_file": "docs/omega_codex_recovery_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "law_of_upper_half",
+            "bit_clause_of_law",
+            "chsh_sq_le_eight_of_law",
+            "reciprocity_of_law"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 1,
+          "scripts": [
+            "scripts/check_one_way_of_seeing.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/one_way_of_seeing/02_glossary.md",
+            "docs/one_way_of_seeing/03_master_chain.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "capacity_conservation_admission"
+        ],
+        "defines_admissions": [
+          "capacity_conservation_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-16",
+      "code": "OWS-SQRT2-HOMOGENEITY-ADMISSION",
+      "bucket": "OWED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "title": "sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-16). Awaiting constructive discharge or minimal-premise reduction."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "PARTIAL_PREMISE_THEOREM",
+          "module": "OmegaCodex.Bridge",
+          "source_file": "lean/OmegaCodex/Bridge.lean",
+          "receipt_file": "docs/omega_codex_bridge_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "quadratic_readout_sqrt2_homogeneous",
+            "quadratic_readout_is_sqrt2_homogeneous",
+            "conjugate_sqrt2_homogeneous_on_grid"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 1,
+          "scripts": [
+            "scripts/check_one_way_of_seeing.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/one_way_of_seeing/02_glossary.md",
+            "docs/one_way_of_seeing/seam_slices.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "sqrt2_homogeneity_admission"
+        ],
+        "defines_admissions": [
+          "sqrt2_homogeneity_admission"
+        ],
         "open_bridge_dependencies": []
       }
     }

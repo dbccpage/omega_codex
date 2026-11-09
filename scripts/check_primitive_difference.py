@@ -280,6 +280,25 @@ MODULES = {
         "allowed_axioms": {"Quot.sound", "propext"},
         "imports": ("WitnessedDifference.GuardedHistoryCoherence",),
     },
+    "OmegaCodex.Core": {
+        "namespace": "OmegaCodex.Core.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "OmegaCodex.Recovery": {
+        "namespace": "OmegaCodex.Recovery.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("OmegaCodex.Core",),
+    },
+    "OmegaCodex.Bridge": {
+        "namespace": "OmegaCodex.Bridge.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (
+            "OmegaCodex.Recovery",
+            "WitnessedDifference.GaussianIntQuantumReadout",
+            "WitnessedDifference.DaggerObserverPairing",
+        ),
+    },
 }
 
 
@@ -338,6 +357,9 @@ RECEIPTS = {
     "WitnessedDifference.ObserverAdapterCompleteness": "docs/wdp_observer_adapter_completeness_verification.json",
     "WitnessedDifference.FoundationalBridges": "docs/wdp_foundational_bridges_verification.json",
     "WitnessedDifference.GuardedScheduleTopology": "docs/wdp_guarded_schedule_topology_verification.json",
+    "OmegaCodex.Core": "docs/omega_codex_core_verification.json",
+    "OmegaCodex.Recovery": "docs/omega_codex_recovery_verification.json",
+    "OmegaCodex.Bridge": "docs/omega_codex_bridge_verification.json",
 }
 
 

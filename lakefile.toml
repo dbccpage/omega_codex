@@ -102,3 +102,13 @@ roots = [
 [[lean_lib]]
 name = "AdmissionReplay"
 srcDir = "lean"
+
+# One Way of Seeing seam modules; core only, no Mathlib.
+[[lean_lib]]
+name = "OmegaCodex"
+srcDir = "lean"
+roots = [
+  "OmegaCodex.Core",
+  "OmegaCodex.Recovery",
+  "OmegaCodex.Bridge"
+]

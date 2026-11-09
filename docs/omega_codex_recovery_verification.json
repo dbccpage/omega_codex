@@ -1,0 +1,130 @@
+{
+  "verified": true,
+  "source": "lean/OmegaCodex/Recovery.lean",
+  "source_sha256": "a6b2f6b161cbf65127a7a36419bf0b23c8fe7ae1ae30cdf177599988706cdd5d",
+  "direct_imports": {
+    "lean/OmegaCodex/Core.lean": "fffab4c20a1e7a626bebf49a1ed12f2c48155bef2404fa2d1c130b31ba9b7c81"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 31,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "int_sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_sum_le_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_sq_le_eight_of_bitClause": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counting_table_violates_bitClause": [],
+    "all_agree_table_meets_bitClause": [],
+    "counting_table_capacity_eight": [],
+    "counting_account_violates_bitClause": [],
+    "law_of_upper_half": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cap_vzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cap_vneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cap_double": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_double_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_add_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_vzero_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_vneg_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_smul_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_smul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_smul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cap_smul_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cap_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_mul_of_nonneg_of_one_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_le_neg_of_nonneg_of_le_neg_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pol_eq_zero_of_independent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "independent_of_pol_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "independent_iff_pol_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reciprocity_of_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bit_clause_of_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_sq_le_eight_of_law": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
