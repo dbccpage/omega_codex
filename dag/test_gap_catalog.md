@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 156 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 160 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 156 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 160 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 156 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 160 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 156 | 100.0% |
-| Unconditionally Perfected Nodes | 126 | 80.8% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 4 | 2.6% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 26 | 16.7% |
+| Total Derivation DAG Nodes Audited | 160 | 100.0% |
+| Unconditionally Perfected Nodes | 129 | 80.6% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 4 | 2.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 27 | 16.9% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 733 | N/A |
-| Total Missing Integration Test Prescriptions | 575 | N/A |
-| Total Missing End-to-End Test Prescriptions | 575 | N/A |
-| Total Missing Mutation Test Prescriptions | 680 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **2563** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 754 | N/A |
+| Total Missing Integration Test Prescriptions | 591 | N/A |
+| Total Missing End-to-End Test Prescriptions | 591 | N/A |
+| Total Missing Mutation Test Prescriptions | 696 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **2632** | **100.0%** |
 
 ## 2. Systemic Vulnerabilities
 
@@ -111,7 +111,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.LocalCompatibility. Formalizes section-backed and quotient-level decoder criteria modulo repair equivale...
 - Prose vs code gap: Prose describes local-global compatibility and frustration in sheaf-theoretic terms. Lean code formalizes this directly as a 3-window parity obstruction....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -120,7 +119,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Compatible overlaps that admit a global section vs frustrated overlaps that do not. Unstated assumption: overlap intersections are non-empty.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -160,7 +159,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.DiscreteGaussBonnet. CRITICAL STRUCTURAL FINDING: Discrete Gauss-Bonnet (theorem discrete_gauss_bonnet_t...
 - Prose vs code gap: Prose invokes differential geometry, Regge calculus, General Relativity, and curvature splits on 2-surfaces and 3-manifolds. The Lean formalization consists of ...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -169,7 +167,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Closed triangular meshes (2E = 3F); equilateral triangles (angle = 60 deg). Unstated assumptions: Surface has no boundary edges; all faces are equilateral triangles.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -210,7 +208,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 24 Lean theorems in WitnessedDifference.FiniteWindowObstruction. Formalizes additive-group cochain windows, repair invariance of closure, three-...
 - Prose vs code gap: Prose presents the diagnostic trichotomy as an operational diagnostic partition. Lean formalization is sound for the abstract Window structure, but unexercised ...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -219,7 +216,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Exact cochain; closed non-exact cochain; active closure failure. Unstated assumption: group carrier addition is commutative.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -259,7 +256,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.HigherSimplicialCohomology. CRITICAL STRUCTURAL FINDING: Euler characteristics are evaluated by `decide`...
 - Prose vs code gap: Prose claims higher simplicial cohomology, hollow-sphere H2 duality, and pentachoron 3-cocycle exactness. Lean formalization establishes this for single concret...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -268,7 +264,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Single tetrahedron Delta3; single octahedron; single pentachoron Delta4. Unstated assumption: simplices are embedded with standard combinatorial orientation.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -549,7 +545,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 4 Lean theorems in WitnessedDifference.CochainTransport. Formalizes naturality of cochain transport under simplicial maps. Vulnerability: Zero d...
 - Prose vs code gap: Prose describes cochain transport naturality as ensuring functorial consistency across reference frames. Lean proofs confirm algebraic functoriality, but runtim...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -558,7 +553,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Identity map; constant map; degenerate simplex collapse. Unstated assumption: simplicial maps preserve vertex order.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 5.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -598,7 +593,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.GuardedHistoryCoherence. Establishes exact boundaries for guarded history coherence. Vulnerability: Zero...
 - Prose vs code gap: Prose describes guarded history coherence as an unassailable boundary protection. Lean formalization establishes coherence for the declared guarded predicate....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -607,7 +601,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Vacuously guarded history; boundary transition violating guard. Unstated assumption: guards cannot be bypassed by asynchronous events.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M3_step_history_dynamics'].
 
@@ -647,7 +641,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 16 Lean theorems in WitnessedDifference.RootGaugeNormalization. Formalizes gauge normalization of integer tables (Table V := V -> V -> Int) rela...
 - Prose vs code gap: Prose claims root gauge normalization fixes gauge freedom on spanning trees. Lean code implements a table potential subtraction e(x, y) - e(x, root) + e(y, root...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -656,7 +649,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Singleton carrier V (normal is 0); empty carrier; root loops (unaffected by gauge). Unstated assumption: root potential is zero.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -697,7 +690,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 45 Lean theorems in WitnessedDifference.SparseChainTransportBounds. Establishes operator norm and transport bounds on sparse chain complexes. Vu...
 - Prose vs code gap: Prose claims rigorous operator norm bounds governing transport along sparse complexes. The absence of Python numerical checks leaves the bound values unexercise...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -706,7 +698,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero operator; identity operator; disconnected chain complex. Unstated assumption: matrices have finite bandwidth.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -746,7 +738,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 33 Lean theorems in WitnessedDifference.TrotterCharPoly. CRITICAL STRUCTURAL FINDING: All 33 theorems in TrotterCharPoly.lean check trivial inte...
 - Prose vs code gap: Prose claims spectral invariance of Trotter characteristic polynomials. Lean formalization only checks arithmetic identities on hardcoded rational constants. Th...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -755,7 +746,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: M = 1 (dim 8); M = 2 (dim 16); M = 3 (dim 24). Unstated assumption: rational root constants imported from external calculations are correct.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S3_endomorphism_composition', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -795,7 +786,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.WdpBatch9. Formalizes primal-dual repair synthesis and L1 gauge optimization. Vulnerability: Zero dedica...
 - Prose vs code gap: Prose describes Batch 9 primal-dual repair synthesis as an algorithmic resolution of gauge defects. Lean proofs confirm optimality for declared witness pairs wi...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -804,7 +794,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero defect (no repair needed); maximal defect. Unstated assumption: primal and dual feasible sets are non-empty.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -844,7 +834,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.Obstruction. Establishes obstruction cohomology, weak duality, and strong duality for 1-cochains and 2-c...
 - Prose vs code gap: Prose presents obstruction cohomology and duality as the definitive mathematical spine of the program. Lean formalization is sound for the declared finite windo...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -853,7 +842,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Closed cochains; exact cochains; non-closed cochains. Unstated assumption: coboundary operators are linear maps over Int.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 8, Outgoing edges: 4.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -895,7 +884,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.BridgeObligationReductions with propext only. Formalizes minimal-premise algebraic reductions for the 5 ...
 - Prose vs code gap: Prose treats DER-56 as isolating the exact minimal premises needed to close the remaining gaps. Lean formalization confirms the mathematical equivalences, but t...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -904,7 +892,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Five-obligation status vector; rank 0 (Open), rank 1 (ControlOnly), rank 2 (Discharged). Unstated assumption: bridge obligations are mutually independent.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 5.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -1234,7 +1222,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Carries 0 Lean 4 theorems. The entire formal framework relies on the constructive dependent type theory of Lean 4.33.0 (inductive types, function types, equalit...
 - Prose vs code gap: Mathematical prose correctly catalogs S0 as an explicit admission, but downstream narratives frequently appeal to type-theoretic naturality without acknowledgin...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -1243,7 +1230,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Assumes the standard Lean 4 core kernel semantics. Implicitly assumes the consistency of constructive type theory with propositional extensionality and quotient computation. Boundary condition: any attempt to formalize omega_codex on a weaker constructive system (e.g., pure intuitionistic logic without quotients) would immediately break all quotient-based residual constructions.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 0, Outgoing edges: 56.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
@@ -1677,7 +1664,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal...
 - Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -1686,7 +1672,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero admissions (complete collapse of distinction); singleton admission sets. Unstated assumption: admissions are discrete propositions.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
@@ -2416,7 +2402,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.GenerativeHistoryCompression. Formalizes compression of history traces into generative equivalence profi...
 - Prose vs code gap: Prose claims optimal history compression preserving all future distinctness. Lean code establishes that generative equivalence profiles refine behavioral congru...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2425,7 +2410,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Empty history trace; cyclic history trace; unbounded linear trace. Unstated assumption: traces are sequences of discrete events.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 4.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S3_endomorphism_composition', 'M3_step_history_dynamics'].
 
@@ -2466,7 +2451,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in WitnessedDifference.GenesisConstruction. Constructs literal root transition from compressed initial history. Vulnerability: Z...
 - Prose vs code gap: Prose presents genesis construction as the foundational instantiation of distinction. Lean code verifies that the literal root satisfies base case inductive def...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2475,7 +2459,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Root node; first transition step. Unstated assumption: root node is unique.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
@@ -2564,7 +2548,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.FiniteDistinction. Constructs minimal quotients on finite distinction horizons. Vulnerability: Zero dedi...
 - Prose vs code gap: Prose claims minimal quotient construction for finite distinction horizons. Lean proofs verify quotient properties on finite structures, but lack dynamic Python...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2573,7 +2556,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Horizon radius 0; radius exceeding graph diameter. Unstated assumption: distinction relations are decidable on the horizon.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -2613,7 +2596,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 19 Lean theorems in WitnessedDifference.RelationalRetention. Establishes bisimulation and acyclic reachability invariants. Vulnerability: Zero d...
 - Prose vs code gap: Prose claims general relational retention and reachability. Lean formalization restricts scope to acyclic directed structures....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2622,7 +2604,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Empty relation; single-edge reachability; cyclic graph input. Unstated assumption: reachability is well-founded.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
@@ -2662,7 +2644,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.RetentionChoices. Formalizes tolerance relations violating transitivity under retention choices. Vulnera...
 - Prose vs code gap: Prose discusses retention choices as introducing non-transitive tolerance. Lean formalization exhibits explicit counterexamples to transitivity....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2671,7 +2652,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Transitive equivalence (special case); total non-transitive tolerance. Unstated assumption: tolerance relation is reflexive and symmetric.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
@@ -2711,7 +2692,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.Source25PairTransport. Formalizes pair transport along paid traces. Vulnerability: Zero dedicated Python...
 - Prose vs code gap: Prose claims rigorous pair transport along paid operational traces. Lean code checks transport invariance under pre-paid hypotheses....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2720,7 +2700,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero-length trace; trace with unpaid hops. Unstated assumption: transport along composition of paths is associative.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -2760,7 +2740,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.BehavioralQuotient. Formalizes behavioral quotients on finite words. Vulnerability: Zero dedicated Pytho...
 - Prose vs code gap: Prose describes behavioral quotients on operational languages. Lean code demonstrates Nerode-style equivalence on finite word lists....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2769,7 +2748,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Empty word; single-letter alphabet; word length exceeding memory bound. Unstated assumption: word concatenation is associative.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
@@ -2809,7 +2788,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.ContextReflection. Formalizes kernel refinement under context reflection. Vulnerability: Zero dedicated ...
 - Prose vs code gap: Prose claims context reflection refines observer kernels. Lean theorems establish kernel inclusion relations under context mapping....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2818,7 +2796,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Trivial context reflection (identity); orthogonal context reflection. Unstated assumption: context maps are endomorphisms.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
@@ -2858,7 +2836,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 20 Lean theorems in WitnessedDifference.FaithfulRepresentation. Establishes profile injectivity for faithful representations. Vulnerability: Zer...
 - Prose vs code gap: Prose claims faithful representation profile injectivity as a general property. Lean formalization establishes injectivity conditionally on representation faith...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2867,7 +2844,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Unfaithful representation (collapses points); minimal faithful representation. Unstated assumption: representation codomain has decidable equality.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -2907,7 +2884,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in WitnessedDifference.ObserverDescent. Formalizes descent of operations through observer kernels. Vulnerability: Zero dedicated...
 - Prose vs code gap: Prose describes observer descent as projecting operations onto observable quotients. Lean theorems establish existence of the factored map via Quotient.lift....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2916,7 +2892,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Discrete observer (every point observable); blind observer (single observation). Unstated assumption: operations commute with observation fibers.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit'].
 
@@ -2956,7 +2932,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.OriginalGenesisObserver. Formalizes the six-field observer signature. Vulnerability: Zero dedicated Pyth...
 - Prose vs code gap: Prose presents the six-field signature as the constitutional observer specification. Lean code defines the structure and demonstrates field preservation across ...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2965,7 +2940,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Initial six-field state; saturated six-field state. Unstated assumption: the six fields are synchronous.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
@@ -3005,7 +2980,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.PrimitiveContextFloor. Establishes primitive context floor separation. Vulnerability: Zero dedicated Pyt...
 - Prose vs code gap: Prose claims an unalterable primitive context floor. Lean code demonstrates that context reductions below the floor fail to separate primitive differences....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3014,7 +2988,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Contexts at the floor vs below the floor. Unstated assumption: contexts are finite collections of tests.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
@@ -7423,6 +7397,197 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+### Layer: 8_ONE_WAY_OF_SEEING_SEAM (4 Nodes)
+
+#### `DER-83` — OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING: Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 62 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forc...
+- Prose vs code gap: Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over In...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forced on a declared repeat-free sector list under DisjointAdditive, NonnegHomogeneous, and SignSymmetric, weight_equal_along_relabeling, dual bound pairingOn_le_costOn, the two-sector counting account (e1, e2, fplus, fminus, pr_correlators, pr_account_reaches_four, prob4_*, basis_defect_four, comparison_changes_total), one-way independence (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique), nonneg_pairs_self_dual, counting_symmetries_are_signed_permutations, and iabs_third_order_sum_zero. Vulnerability: Signed-permutation characterization is established for two sectors (Staging Bool); general n-sector signed-permutation characterization remains Supplied.
+- *Prose vs Code*: Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over Int-valued stagings.
+- *Boundaries & Assumptions*: Boundary conditions: Repeat-free finite sector list NoRepeat L; two-sector carrier Bool; probe bound |z_i| <= 1. Declared assumptions: DisjointAdditive, NonnegHomogeneous, SignSymmetric, and the readout prescription prob4.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 3.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem extending signed-permutation symmetry characterization from 2 sectors to n sectors
+- [Adversary 1 - Formal Soundness] Python unit test checking counting_cost_forced on sector lists of length > 5 with non-uniform weights.
+- [Adversary 2 - Mechanization] Property unit tests evaluating counting_cost_forced on randomized repeat-free sector lists of length > 5.
+- [Adversary 2 - Mechanization] Boundary unit tests checking two-sector certificate families at higher probe bounds.
+- [Adversary 2 - Mechanization] Signed-permutation unit tests on 3-sector and 4-sector counting accounts.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test linking DER-83 two-sector counting account correlators to DER-84 BitClause violation.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that DER-01, DER-14, DER-27, and DER-51 structures align with OmegaCodex.Core.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that OmegaCodex.Core exports feed cleanly into DER-84 Recovery and DER-85 Bridge.
+- [Adversary 2 - Mechanization] Admission integration tests checking S0_lean_core_host and S5_additive_cost_target edges on DER-83.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full execution of scripts/check_omega_codex_seam.py verifying S1, S2, S3, S6, and B1 checks.
+- [Adversary 2 - Mechanization] End-to-end verification tracing from sector decomposition to two-sector counting account readout tables in Python and Lean.
+- [Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching docs/omega_codex_core_verification.json against live Lean #print axioms output.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests verifying parity between Core.lean theorems and check_omega_codex_seam.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Drop NoRepeat L in counting_cost_forced or perturb prob4 by a sign flip; verify checks fail closed.
+- [Adversary 2 - Mechanization] Probe bound mutation tests allowing probe coordinates > 1 and verifying pairing_le_countCost fails closed.
+- [Adversary 2 - Mechanization] Table entry mutation tests setting e = 2 in prob4 and verifying nonnegativity fails closed.
+- [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Core in tests/test_lean_receipts.py.
+
+---
+
+#### `DER-84` — OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES: Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. Formalizes BitClause and chsh_sq_le_eight_of_bitClause, c...
+- Prose vs code gap: Prose in 02_glossary.md and 03_master_chain.md records Move 1 (reciprocity) and Move 2 (capacity conservation) as conditional recovery moves; Recovery.lean deri...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. Formalizes BitClause and chsh_sq_le_eight_of_bitClause, counting_account_violates_bitClause, CapacityConservation, UpperHalf and Doubling (law_of_upper_half), the polarized pairing pol u v = cap(u+v) - cap(u-v) (symmetry, additivity, integer homogeneity without continuity, pol_self, cap_expand), independent_iff_pol_zero, reciprocity_of_law, bit_clause_of_law, and chsh_sq_le_eight_of_law. Vulnerability: Isolation (unique certificate under the law) is left as open gap G1; CapacityConservation and Reciprocity themselves are conditional Props priced as OWE-15 and OWE-14.
+- *Prose vs Code*: Prose in 02_glossary.md and 03_master_chain.md records Move 1 (reciprocity) and Move 2 (capacity conservation) as conditional recovery moves; Recovery.lean derives their consequences over Int without continuity.
+- *Boundaries & Assumptions*: Boundary conditions: Staging capacity cap u <= 1; additive probes f, g bounded by f(w)^2 <= cap(w). Declared assumptions: CapacityConservation cap, Nonneg cap, and Doubling cap.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 4.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem formalizing certificate isolation under CapacityConservation (gap G1)
+- [Adversary 1 - Formal Soundness] Python unit test evaluating pol_smul_left and cap_expand across wider integer coefficient grids.
+- [Adversary 2 - Mechanization] Boundary unit tests evaluating BitClause and chsh_sq_le_eight_of_bitClause across wider integer correlator grids.
+- [Adversary 2 - Mechanization] Polarization unit tests checking pol_add_left and pol_smul_left on multi-sector stagings.
+- [Adversary 2 - Mechanization] Independence unit tests checking cleared-denominator independence equivalence with pol = 0.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-84 polarized pairing pol to DER-85 gram_pairing_is_polarization.
+- [Adversary 2 - Mechanization] Upstream integration tests checking that DER-83 Core definitions import cleanly into Recovery.lean.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that Recovery.lean theorems supply DER-85 Bridge and support IMG-03.
+- [Adversary 2 - Mechanization] Bridge obligation integration tests linking DER-84 conditional theorems to OWE-14 and OWE-15.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Recovery pipeline check from UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
+- [Adversary 2 - Mechanization] End-to-end recovery check tracing UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
+- [Adversary 2 - Mechanization] Receipt verification end-to-end tests validating docs/omega_codex_recovery_verification.json SHA-256 and import hashes.
+- [Adversary 2 - Mechanization] Cross-facet audit tests matching 03_master_chain.md recovery rows against Recovery.lean.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Replace <= 4 with <= 8 in BitClause; verify chsh_sq_le_eight_of_bitClause fails.
+- [Adversary 2 - Mechanization] BitClause threshold mutation tests relaxing <= 4 to <= 8 and verifying bound failure.
+- [Adversary 2 - Mechanization] Polarization sign mutation tests flipping cap(u+v) - cap(u-v) to cap(u+v) + cap(u-v).
+- [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Recovery in tests/test_lean_receipts.py.
+
+---
+
+#### `DER-85` — OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM: Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 29 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-sel...
+- Prose vs code gap: Prose in 02_glossary.md, 03_master_chain.md, and 06_upstream_map.md aligns every readout rival, pair-scalar identity, and negative boundary with its theorem in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-selection (quartic_rival_not_conserved, conjugate_state_divergence, conjugate_readout_reverses_order), quadratic_readout_conserves, quadratic_readout_sqrt2_homogeneous, 625-pair grid checks (conservation_on_grid, conjugate_sqrt2_homogeneous_on_grid), quadCapacity_conserves, countCapacity_violates_law, gram_pairing_is_polarization, gram_capacity_conserves, no_integer_scalar_squares_to_two, shared_part_has_no_integer_normalizer, pairing_from_law, and finite negative boundaries (counting_third_order_sum_zero, indefinite_capacity_conserves, weak_positivity_does_not_give_pairing, no_counting_symmetry_mixes_sectors). Vulnerability: Native attainment of S^2 = 8 over Rt2 is left as open gap G2.
+- *Prose vs Code*: Prose in 02_glossary.md, 03_master_chain.md, and 06_upstream_map.md aligns every readout rival, pair-scalar identity, and negative boundary with its theorem in Bridge.lean.
+- *Boundaries & Assumptions*: Boundary conditions: 25-element Rt2 grid [-2..2]^2 (625 pairs); cleared-denominator comparisons. Declared assumptions: fixed embedding of Rt2 (whether id or conjugation reads the cost order).
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 5.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem establishing native cleared-denominator attainment of S^2 = 8 over Rt2 (gap G2)
+- [Adversary 1 - Formal Soundness] Python unit test checking three-sector norm conservation additivity.
+- [Adversary 2 - Mechanization] Unit tests evaluating Rt2 positivity and ordering at zero and boundary lattice points.
+- [Adversary 2 - Mechanization] Readout rival unit tests checking quartic, conjugate, and midpoint readouts outside the [-2..2]^2 grid.
+- [Adversary 2 - Mechanization] Negative boundary unit tests checking indefiniteCapacity and third-order counting sums on larger grids.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying that DER-61 observerPairing and DER-62 parseval_two_point_identity compose with DER-84 in Bridge.lean.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that DER-84 Recovery, DER-61 DaggerObserverPairing, and DER-62 GaussianIntQuantumReadout compose into DER-85.
+- [Adversary 2 - Mechanization] Downstream integration tests checking that DER-85 supports IMG-03 and IMG-04 while keeping IMG-03 in bucket IMAGINED.
+- [Adversary 2 - Mechanization] Glossary recurrence integration tests verifying Q1 vs H1, positive-weight separation, gauge normalization vs re-presentation, and nonnegative counting readout weights.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems.
+- [Adversary 2 - Mechanization] End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.
+- [Adversary 2 - Mechanization] Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean, Recovery.lean, DaggerObserverPairing.lean, and GaussianIntQuantumReadout.lean into Bridge.lean.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests auditing 02_glossary.md, 03_master_chain.md, and 04_module_map.md against Bridge.lean.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Apply rt2_double once instead of twice in conservation_on_grid; verify conservation check fails closed.
+- [Adversary 2 - Mechanization] Conservation scaling mutation tests applying rt2_double once instead of twice and verifying rejection.
+- [Adversary 2 - Mechanization] Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.
+- [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py.
+
+---
+
+#### `OWE-17` — OWS-SQRT2-HOMOGENEITY-ADMISSION: sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_h...
+- Prose vs code gap: Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstra...
+- Admissions dependency: Relies on unpriced inputs ['sqrt2_homogeneity_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_admission) as a priced admission.
+- *Prose vs Code*: Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstract readout law priced by OWE-17.
+- *Boundaries & Assumptions*: Boundary conditions: Pair scalar sqrt2 = (0, 1); 25-point Rt2 grid [-2..2]^2.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['sqrt2_homogeneity_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean proof of general gConj sqrt
+- [Adversary 1 - Formal Soundness] -homogeneity for all x : Rt2
+- [Adversary 1 - Formal Soundness] Python unit test checking non-homogeneous readout rivals under multiplication by sqrt2.
+- [Adversary 2 - Mechanization] Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_admission in derivation_dag.json.
+- [Adversary 2 - Mechanization] Scalar homogeneity unit tests checking gQuad and gConj under multiplication by sqrt2 = (0, 1).
+- [Adversary 2 - Mechanization] Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record OWE-17.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_admission.
+- [Adversary 2 - Mechanization] Integration tests verifying gates edge from OWE-17 to IMG-03.
+- [Adversary 2 - Mechanization] Catalog integration tests confirming sqrt2_homogeneity_admission maps to OWE-17.
+- [Adversary 2 - Mechanization] Audit integration tests checking that OWE-17 is classified as NON_PERFECTED in tripartite_correspondence_audit.json.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full claim-hygiene and DAG validation run confirming OWE-17 gates IMG-03.
+- [Adversary 2 - Mechanization] End-to-end DAG and claim hygiene validation confirming OWE-17 gates normalized comparison claims.
+- [Adversary 2 - Mechanization] Tripartite correspondence end-to-end tests verifying OWE-17 appears in open bridge obligation tables.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Bridge.lean Sqrt2Homogeneous theorems with OWE-17.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Change OWE-17 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed.
+- [Adversary 2 - Mechanization] Unearned promotion mutation tests setting OWE-17 bucket to DERIVED and verifying validator failure.
+- [Adversary 2 - Mechanization] Catalog removal mutation tests deleting sqrt2_homogeneity_admission.
+- [Adversary 2 - Mechanization] Claim hygiene mutation tests injecting forbidden words into OWE-17 statement and verifying rejection.
+
+---
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -7583,6 +7748,10 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 8 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 10 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 3 | NO | 4 | 3 | 3 | 3 | **13** |
+| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `NON_PERFECTED` | 3 | NO | 6 | 4 | 4 | 4 | **18** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

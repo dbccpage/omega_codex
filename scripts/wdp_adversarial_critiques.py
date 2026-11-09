@@ -2070,3 +2070,430 @@ def _populate_tfq_critiques() -> None:
 
 _populate_tfq_critiques()
 
+
+# --- One Way of Seeing seam, OmegaCodex carrier (DER-83..DER-85, OWE-17) ---
+# OWE-14 and OWE-15 are shared with the WitnessedDifference seam above and keep its critiques.
+_OMEGA_CODEX_ADV1 = {
+    "DER-83": {
+        "soundness": (
+            "Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. "
+            "Formalizes stagings Staging S := S -> Int, counting_cost_forced on a declared repeat-free sector list "
+            "under DisjointAdditive, NonnegHomogeneous, and SignSymmetric, weight_equal_along_relabeling, "
+            "dual bound pairingOn_le_costOn, the two-sector counting account (e1, e2, fplus, fminus, pr_correlators, "
+            "pr_account_reaches_four, prob4_*, basis_defect_four, comparison_changes_total), one-way independence "
+            "(e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique), "
+            "nonneg_pairs_self_dual, counting_symmetries_are_signed_permutations, and iabs_third_order_sum_zero. "
+            "Vulnerability: Signed-permutation characterization is established for two sectors (Staging Bool); "
+            "general n-sector signed-permutation characterization remains Supplied."
+        ),
+        "prose_vs_code": (
+            "Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary "
+            "to explicit Lean declarations in OmegaCodex/Core.lean over Int-valued stagings."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Repeat-free finite sector list NoRepeat L; two-sector carrier Bool; probe bound |z_i| <= 1. "
+            "Declared assumptions: DisjointAdditive, NonnegHomogeneous, SignSymmetric, and the readout prescription prob4."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem extending signed-permutation symmetry characterization from 2 sectors to n sectors; "
+            "(2) Python unit test checking counting_cost_forced on sector lists of length > 5 with non-uniform weights."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-83 two-sector counting account correlators to DER-84 BitClause violation."
+        ),
+        "missing_e2e": (
+            "End-to-End: Full execution of scripts/check_omega_codex_seam.py verifying S1, S2, S3, S6, and B1 checks."
+        ),
+        "missing_mutation": (
+            "Mutation: Drop NoRepeat L in counting_cost_forced or perturb prob4 by a sign flip; verify checks fail closed."
+        ),
+    },
+    "DER-84": {
+        "soundness": (
+            "Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. "
+            "Formalizes BitClause and chsh_sq_le_eight_of_bitClause, counting_account_violates_bitClause, "
+            "CapacityConservation, UpperHalf and Doubling (law_of_upper_half), the polarized pairing pol u v = cap(u+v) - cap(u-v) "
+            "(symmetry, additivity, integer homogeneity without continuity, pol_self, cap_expand), "
+            "independent_iff_pol_zero, reciprocity_of_law, bit_clause_of_law, and chsh_sq_le_eight_of_law. "
+            "Vulnerability: Isolation (unique certificate under the law) is left as open gap G1; "
+            "CapacityConservation and Reciprocity themselves are conditional Props priced as OWE-15 and OWE-14."
+        ),
+        "prose_vs_code": (
+            "Prose in 02_glossary.md and 03_master_chain.md records Move 1 (reciprocity) and Move 2 (capacity conservation) "
+            "as conditional recovery moves; Recovery.lean derives their consequences over Int without continuity."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Staging capacity cap u <= 1; additive probes f, g bounded by f(w)^2 <= cap(w). "
+            "Declared assumptions: CapacityConservation cap, Nonneg cap, and Doubling cap."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem formalizing certificate isolation under CapacityConservation (gap G1); "
+            "(2) Python unit test evaluating pol_smul_left and cap_expand across wider integer coefficient grids."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-84 polarized pairing pol to DER-85 gram_pairing_is_polarization."
+        ),
+        "missing_e2e": (
+            "End-to-End: Recovery pipeline check from UpperHalf and Doubling through CapacityConservation to S^2 <= 8."
+        ),
+        "missing_mutation": (
+            "Mutation: Replace <= 4 with <= 8 in BitClause; verify chsh_sq_le_eight_of_bitClause fails."
+        ),
+    },
+    "DER-85": {
+        "soundness": (
+            "Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. "
+            "Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-selection (quartic_rival_not_conserved, "
+            "conjugate_state_divergence, conjugate_readout_reverses_order), quadratic_readout_conserves, "
+            "quadratic_readout_sqrt2_homogeneous, 625-pair grid checks (conservation_on_grid, conjugate_sqrt2_homogeneous_on_grid), "
+            "quadCapacity_conserves, countCapacity_violates_law, gram_pairing_is_polarization, gram_capacity_conserves, "
+            "no_integer_scalar_squares_to_two, shared_part_has_no_integer_normalizer, pairing_from_law, and finite negative boundaries "
+            "(counting_third_order_sum_zero, indefinite_capacity_conserves, weak_positivity_does_not_give_pairing, no_counting_symmetry_mixes_sectors). "
+            "Vulnerability: Native attainment of S^2 = 8 over Rt2 is left as open gap G2."
+        ),
+        "prose_vs_code": (
+            "Prose in 02_glossary.md, 03_master_chain.md, and 06_upstream_map.md aligns every readout rival, "
+            "pair-scalar identity, and negative boundary with its theorem in Bridge.lean."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: 25-element Rt2 grid [-2..2]^2 (625 pairs); cleared-denominator comparisons. "
+            "Declared assumptions: fixed embedding of Rt2 (whether id or conjugation reads the cost order)."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem establishing native cleared-denominator attainment of S^2 = 8 over Rt2 (gap G2); "
+            "(2) Python unit test checking three-sector norm conservation additivity."
+        ),
+        "missing_integration": (
+            "Integration: Seam test verifying that DER-61 observerPairing and DER-62 parseval_two_point_identity compose with DER-84 in Bridge.lean."
+        ),
+        "missing_e2e": (
+            "End-to-End: Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems."
+        ),
+        "missing_mutation": (
+            "Mutation: Apply rt2_double once instead of twice in conservation_on_grid; verify conservation check fails closed."
+        ),
+    },
+    "OWE-14": {
+        "soundness": (
+            "Open proof obligation (2 boundary/conditional Lean theorems in OmegaCodex/Recovery.lean: reciprocity_of_law, independent_iff_pol_zero). "
+            "Tracks Move 1 (Reciprocity of independence, reciprocity_admission) as an explicit priced admission: "
+            "refuted by the two-sector counting account (e1_independent_of_fminus, fminus_not_independent_of_e1) and derived under CapacityConservation."
+        ),
+        "prose_vs_code": (
+            "Prose in 02_glossary.md and 05_dag_changes.md records reciprocity_admission as OWED when CapacityConservation is not assumed, "
+            "and notes that in two sectors reciprocity does not imply CapacityConservation (the hexagon cost reaches 3)."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Cleared-denominator rational multiples a/b with b > 0; two-sector vs three-or-more-sector regimes."
+        ),
+        "missing_unit": (
+            "Unit: (1) Native Lean formalization of the two-sector hexagon norm counterexample reaching S = 3 under reciprocity; "
+            "(2) Python unit test verifying OWE-14 admission catalog registration."
+        ),
+        "missing_integration": (
+            "Integration: Seam test between DER-83 one-way independence witnesses and OWE-14 reciprocity_admission."
+        ),
+        "missing_e2e": (
+            "End-to-End: DAG audit test confirming OWE-14 gates IMG-03 and remains in bucket OWED."
+        ),
+        "missing_mutation": (
+            "Mutation: Promote OWE-14 bucket to DERIVED in derivation_dag.json; verify validate_derivation_dag.py fails closed."
+        ),
+    },
+    "OWE-15": {
+        "soundness": (
+            "Open proof obligation (4 conditional Lean theorems in OmegaCodex/Recovery.lean: law_of_upper_half, bit_clause_of_law, "
+            "chsh_sq_le_eight_of_law, reciprocity_of_law). Tracks Move 2 (Capacity conservation under comparison, capacity_conservation_admission) "
+            "as an explicit priced admission refuted by the counting capacity at (e1, e2) (countCapacity_violates_law)."
+        ),
+        "prose_vs_code": (
+            "Prose in 02_glossary.md, 03_master_chain.md, and 05_dag_changes.md documents that CapacityConservation is not derived from "
+            "the counting cost or disjoint additivity, keeping IMG-03 in bucket IMAGINED."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Two-sector comparison (u+v, u-v); upper-half inequality with doubling."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean theorem comparing countCapacity defect across arbitrary basis pairs; "
+            "(2) Python unit test checking OWE-15 catalog mapping for capacity_conservation_admission."
+        ),
+        "missing_integration": (
+            "Integration: Seam test connecting DER-84 polarized pairing consequences with OWE-15 admission gating on IMG-03 and IMG-04."
+        ),
+        "missing_e2e": (
+            "End-to-End: Audit verification that OWE-15 remains classified as NON_PERFECTED in the tripartite correspondence ledger."
+        ),
+        "missing_mutation": (
+            "Mutation: Remove capacity_conservation_admission from admissions_catalog; verify DAG validation fails closed."
+        ),
+    },
+    "OWE-17": {
+        "soundness": (
+            "Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, "
+            "quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). "
+            "Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_admission) as a priced admission."
+        ),
+        "prose_vs_code": (
+            "Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid "
+            "homogeneity of gConj from the general abstract readout law priced by OWE-17."
+        ),
+        "boundaries_assumptions": (
+            "Boundary conditions: Pair scalar sqrt2 = (0, 1); 25-point Rt2 grid [-2..2]^2."
+        ),
+        "missing_unit": (
+            "Unit: (1) Lean proof of general gConj sqrt(2)-homogeneity for all x : Rt2; "
+            "(2) Python unit test checking non-homogeneous readout rivals under multiplication by sqrt2."
+        ),
+        "missing_integration": (
+            "Integration: Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_admission."
+        ),
+        "missing_e2e": (
+            "End-to-End: Full claim-hygiene and DAG validation run confirming OWE-17 gates IMG-03."
+        ),
+        "missing_mutation": (
+            "Mutation: Change OWE-17 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed."
+        ),
+    },
+}
+_OMEGA_CODEX_ADV2 = {
+    "DER-83": {
+        "id": "DER-83",
+        "code": "OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING",
+        "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List",
+        "current_coverage": {
+            "lean_theorems_count": 62,
+            "python_checks": [
+                "scripts/check_omega_codex_seam.py",
+                "tests/test_omega_codex_seam.py",
+                "scripts/check_primitive_difference.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 3
+        },
+        "missing_unit_tests": [
+            "Property unit tests evaluating counting_cost_forced on randomized repeat-free sector lists of length > 5.",
+            "Boundary unit tests checking two-sector certificate families at higher probe bounds.",
+            "Signed-permutation unit tests on 3-sector and 4-sector counting accounts."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that DER-01, DER-14, DER-27, and DER-51 structures align with OmegaCodex.Core.",
+            "Downstream integration tests confirming that OmegaCodex.Core exports feed cleanly into DER-84 Recovery and DER-85 Bridge.",
+            "Admission integration tests checking S0_lean_core_host and S5_additive_cost_target edges on DER-83."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end verification tracing from sector decomposition to two-sector counting account readout tables in Python and Lean.",
+            "Receipt integrity end-to-end tests matching docs/omega_codex_core_verification.json against live Lean #print axioms output.",
+            "Cross-facet correspondence tests verifying parity between Core.lean theorems and check_omega_codex_seam.py."
+        ],
+        "missing_mutation_tests": [
+            "Probe bound mutation tests allowing probe coordinates > 1 and verifying pairing_le_countCost fails closed.",
+            "Table entry mutation tests setting e = 2 in prob4 and verifying nonnegativity fails closed.",
+            "Lean theorem removal and weakening mutation tests on OmegaCodex.Core in tests/test_lean_receipts.py."
+        ]
+    },
+    "DER-84": {
+        "id": "DER-84",
+        "code": "OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES",
+        "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity",
+        "current_coverage": {
+            "lean_theorems_count": 31,
+            "python_checks": [
+                "scripts/check_omega_codex_seam.py",
+                "tests/test_omega_codex_seam.py",
+                "scripts/check_primitive_difference.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 4
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests evaluating BitClause and chsh_sq_le_eight_of_bitClause across wider integer correlator grids.",
+            "Polarization unit tests checking pol_add_left and pol_smul_left on multi-sector stagings.",
+            "Independence unit tests checking cleared-denominator independence equivalence with pol = 0."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests checking that DER-83 Core definitions import cleanly into Recovery.lean.",
+            "Downstream integration tests confirming that Recovery.lean theorems supply DER-85 Bridge and support IMG-03.",
+            "Bridge obligation integration tests linking DER-84 conditional theorems to OWE-14 and OWE-15."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end recovery check tracing UpperHalf and Doubling through CapacityConservation to S^2 <= 8.",
+            "Receipt verification end-to-end tests validating docs/omega_codex_recovery_verification.json SHA-256 and import hashes.",
+            "Cross-facet audit tests matching 03_master_chain.md recovery rows against Recovery.lean."
+        ],
+        "missing_mutation_tests": [
+            "BitClause threshold mutation tests relaxing <= 4 to <= 8 and verifying bound failure.",
+            "Polarization sign mutation tests flipping cap(u+v) - cap(u-v) to cap(u+v) + cap(u-v).",
+            "Lean theorem removal and weakening mutation tests on OmegaCodex.Recovery in tests/test_lean_receipts.py."
+        ]
+    },
+    "DER-85": {
+        "id": "DER-85",
+        "code": "OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM",
+        "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries",
+        "current_coverage": {
+            "lean_theorems_count": 29,
+            "python_checks": [
+                "scripts/check_omega_codex_seam.py",
+                "tests/test_omega_codex_seam.py",
+                "scripts/check_primitive_difference.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 5
+        },
+        "missing_unit_tests": [
+            "Unit tests evaluating Rt2 positivity and ordering at zero and boundary lattice points.",
+            "Readout rival unit tests checking quartic, conjugate, and midpoint readouts outside the [-2..2]^2 grid.",
+            "Negative boundary unit tests checking indefiniteCapacity and third-order counting sums on larger grids."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests verifying that DER-84 Recovery, DER-61 DaggerObserverPairing, and DER-62 GaussianIntQuantumReadout compose into DER-85.",
+            "Downstream integration tests checking that DER-85 supports IMG-03 and IMG-04 while keeping IMG-03 in bucket IMAGINED.",
+            "Glossary recurrence integration tests verifying Q1 vs H1, positive-weight separation, gauge normalization vs re-presentation, and nonnegative counting readout weights."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.",
+            "Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean, Recovery.lean, DaggerObserverPairing.lean, and GaussianIntQuantumReadout.lean into Bridge.lean.",
+            "Cross-facet correspondence tests auditing 02_glossary.md, 03_master_chain.md, and 04_module_map.md against Bridge.lean."
+        ],
+        "missing_mutation_tests": [
+            "Conservation scaling mutation tests applying rt2_double once instead of twice and verifying rejection.",
+            "Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.",
+            "Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py."
+        ]
+    },
+    "OWE-14": {
+        "id": "OWE-14",
+        "code": "OWS-RECIPROCITY-ADMISSION",
+        "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Reciprocity of Independence (Move 1) as a Priced Admission",
+        "current_coverage": {
+            "lean_theorems_count": 2,
+            "python_checks": [
+                "scripts/check_omega_codex_seam.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 0,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests verifying OWE-14 bucket, status_detail, and reciprocity_admission in derivation_dag.json.",
+            "Counterexample unit tests evaluating two-sector hexagon norm reciprocity without CapacityConservation.",
+            "Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record Move 1 and its price."
+        ],
+        "missing_integration_tests": [
+            "Integration tests verifying gates edge from OWE-14 to IMG-03.",
+            "Catalog integration tests confirming reciprocity_admission maps to OWE-14 in admissions_catalog.",
+            "Audit integration tests checking that OWE-14 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end DAG validation tests confirming OWE-14 participates in full topological sort and hygiene checks.",
+            "Bridge tracking end-to-end tests verifying all 15 OWED nodes are enumerated in audit summaries.",
+            "Cross-facet correspondence tests matching OWE-14 prose statements with Recovery.lean theorem bindings."
+        ],
+        "missing_mutation_tests": [
+            "Unearned promotion mutation tests setting OWE-14 bucket to DERIVED and verifying validator rejection.",
+            "Admission catalog mutation tests deleting reciprocity_admission and checking failure.",
+            "Status mutation tests changing OWE-14 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED."
+        ]
+    },
+    "OWE-15": {
+        "id": "OWE-15",
+        "code": "OWS-CAPACITY-CONSERVATION-ADMISSION",
+        "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Capacity Conservation under Re-Presentation (Move 2) as a Priced Admission",
+        "current_coverage": {
+            "lean_theorems_count": 4,
+            "python_checks": [
+                "scripts/check_omega_codex_seam.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 0,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests verifying OWE-15 bucket, status_detail, and capacity_conservation_admission in derivation_dag.json.",
+            "Comparison unit tests contrasting countCapacity violation against quadCapacity conservation.",
+            "Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record Move 2 and its price."
+        ],
+        "missing_integration_tests": [
+            "Integration tests verifying gates edges from OWE-15 to IMG-03 and IMG-04.",
+            "Catalog integration tests confirming capacity_conservation_admission maps to OWE-15 in admissions_catalog.",
+            "Audit integration tests checking that OWE-15 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end DAG validation tests confirming OWE-15 passes schema, acyclicity, and hygiene checks.",
+            "Tripartite audit end-to-end tests verifying OWE-15 is listed under Group 3.3 Open Bridge Obligations.",
+            "Cross-facet correspondence tests matching OWE-15 prose descriptions with Recovery.lean and Bridge.lean."
+        ],
+        "missing_mutation_tests": [
+            "Unearned promotion mutation tests setting OWE-15 bucket to DERIVED and verifying validator rejection.",
+            "Admission catalog mutation tests mapping capacity_conservation_admission to a DERIVED node.",
+            "Dangling reference mutation tests injecting unknown node IDs into OWE-15 statement."
+        ]
+    },
+    "OWE-17": {
+        "id": "OWE-17",
+        "code": "OWS-SQRT2-HOMOGENEITY-ADMISSION",
+        "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission",
+        "current_coverage": {
+            "lean_theorems_count": 3,
+            "python_checks": [
+                "scripts/check_omega_codex_seam.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 0,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_admission in derivation_dag.json.",
+            "Scalar homogeneity unit tests checking gQuad and gConj under multiplication by sqrt2 = (0, 1).",
+            "Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record OWE-17."
+        ],
+        "missing_integration_tests": [
+            "Integration tests verifying gates edge from OWE-17 to IMG-03.",
+            "Catalog integration tests confirming sqrt2_homogeneity_admission maps to OWE-17.",
+            "Audit integration tests checking that OWE-17 is classified as NON_PERFECTED in tripartite_correspondence_audit.json."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end DAG and claim hygiene validation confirming OWE-17 gates normalized comparison claims.",
+            "Tripartite correspondence end-to-end tests verifying OWE-17 appears in open bridge obligation tables.",
+            "Cross-facet correspondence tests matching Bridge.lean Sqrt2Homogeneous theorems with OWE-17."
+        ],
+        "missing_mutation_tests": [
+            "Unearned promotion mutation tests setting OWE-17 bucket to DERIVED and verifying validator failure.",
+            "Catalog removal mutation tests deleting sqrt2_homogeneity_admission.",
+            "Claim hygiene mutation tests injecting forbidden words into OWE-17 statement and verifying rejection."
+        ]
+    }
+}
+
+for _shared in ("OWE-14", "OWE-15"):
+    _OMEGA_CODEX_ADV1.pop(_shared, None)
+    _OMEGA_CODEX_ADV2.pop(_shared, None)
+ADV1_WDP_CRITIQUES.update(_OMEGA_CODEX_ADV1)
+ADV2_WDP_NODES.update(_OMEGA_CODEX_ADV2)

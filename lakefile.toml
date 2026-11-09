@@ -225,3 +225,13 @@ roots = [
   "ProjectionObstruction"
 ]
 
+
+# One Way of Seeing seam, OmegaCodex carrier (DER-83..DER-85); core only, no Mathlib.
+[[lean_lib]]
+name = "OmegaCodex"
+srcDir = "lean4"
+roots = [
+  "OmegaCodex.Core",
+  "OmegaCodex.Recovery",
+  "OmegaCodex.Bridge"
+]

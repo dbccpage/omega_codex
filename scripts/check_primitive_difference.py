@@ -445,6 +445,25 @@ MODULES = {
         "allowed_axioms": {"Quot.sound", "propext"},
         "imports": (),
     },
+    "OmegaCodex.Core": {
+        "namespace": "OmegaCodex.Core.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (),
+    },
+    "OmegaCodex.Recovery": {
+        "namespace": "OmegaCodex.Recovery.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("OmegaCodex.Core",),
+    },
+    "OmegaCodex.Bridge": {
+        "namespace": "OmegaCodex.Bridge.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": (
+            "OmegaCodex.Recovery",
+            "WitnessedDifference.GaussianIntQuantumReadout",
+            "WitnessedDifference.DaggerObserverPairing",
+        ),
+    },
 }
 
 
@@ -536,6 +555,9 @@ RECEIPTS = {
     "ProjectionObstruction.Presheaf.PrimeTriadRouter": "docs/po_presheaf_prime_triad_router_verification.json",
     "ProjectionObstruction.Presheaf.SheafContextuality": "docs/po_presheaf_sheaf_contextuality_verification.json",
     "ProjectionObstruction.Presheaf.StrictCompletion": "docs/po_presheaf_strict_completion_verification.json",
+    "OmegaCodex.Core": "docs/omega_codex_core_verification.json",
+    "OmegaCodex.Recovery": "docs/omega_codex_recovery_verification.json",
+    "OmegaCodex.Bridge": "docs/omega_codex_bridge_verification.json",
 }
 
 

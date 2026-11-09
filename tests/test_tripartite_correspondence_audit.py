@@ -52,14 +52,14 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
     def test_schema_and_summary_totals(self) -> None:
         self.assertEqual(self.audit["schema_version"], "1.0.0")
         summary = self.audit["summary"]
-        self.assertEqual(summary["total_nodes"], 156)
-        self.assertEqual(summary["perfected_count"], 126)
+        self.assertEqual(summary["total_nodes"], 160)
+        self.assertEqual(summary["perfected_count"], 129)
         self.assertEqual(summary["conditionally_perfected_count"], 4)
-        self.assertEqual(summary["non_perfected_count"], 26)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 131, "OWED": 15, "IMAGINED": 10})
-        self.assertEqual(summary["lean_formalized_total_theorems"], 1505)
-        self.assertEqual(summary["lean_formalized_total_modules"], 87)
-        self.assertEqual(summary["python_unique_check_scripts"], 21)
+        self.assertEqual(summary["non_perfected_count"], 27)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 134, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(summary["lean_formalized_total_theorems"], 1627)
+        self.assertEqual(summary["lean_formalized_total_modules"], 90)
+        self.assertEqual(summary["python_unique_check_scripts"], 23)
 
     def test_node_set_parity_with_dag(self) -> None:
         dag_ids = {n["id"] for n in self.dag["nodes"]}
@@ -70,9 +70,9 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         cond_perfected = set(self.audit["conditionally_perfected_nodes"])
         non_perfected = set(self.audit["non_perfected_nodes"])
 
-        self.assertEqual(len(perfected), 126)
+        self.assertEqual(len(perfected), 129)
         self.assertEqual(len(cond_perfected), 4)
-        self.assertEqual(len(non_perfected), 26)
+        self.assertEqual(len(non_perfected), 27)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)
         self.assertTrue(perfected.isdisjoint(cond_perfected))
         self.assertTrue(perfected.isdisjoint(non_perfected))
