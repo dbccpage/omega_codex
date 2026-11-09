@@ -1,0 +1,81 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ComponentReports.lean",
+  "source_sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 29,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "decoder_exists_iff_fiber_constant": [],
+    "decoder_unique": [
+      "Quot.sound"
+    ],
+    "not_fiber_constant_iff_collision": [],
+    "decoder_xor_collision": [],
+    "empty_source_has_decoder": [],
+    "refinement_transfers": [],
+    "refinement_converse_fails": [],
+    "fixture_code_fiber_constant": [],
+    "fixture_factorable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "constant_report_collides": [],
+    "decoder_off_image_not_unique": [],
+    "glue_exists_unique": [
+      "Quot.sound"
+    ],
+    "compatible_of_restricts": [],
+    "not_compatible_iff_witness": [],
+    "empty_cover_glues": [
+      "Quot.sound"
+    ],
+    "CoverPresheaf.restriction_matches": [],
+    "existence_failure_zero_extensions": [],
+    "uniqueness_failure_two_extensions": [],
+    "CoverPresheaf.every_matching_extends_iff": [],
+    "Pseudometric.zero_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Pseudometric.descends_of_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Pseudometric.well_defined_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Pseudometric.quotDist_mk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Pseudometric.separated_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indiscrete_quotient_singleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fiber_diameter_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strict_gap_forces_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equality_threshold_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "worked_example_distances": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -85,7 +85,7 @@ def verify_swap_diamond(swap_receipt: dict[str, Any]) -> Outcome[bool]:
 
 
 def check_star_shaped_simple_connectivity(swap_complex: dict[str, Any]) -> Outcome[bool]:
-    """Verify that swap complex is simply connected under star-shaped prefix closure."""
+    """Verify that swap complex is 1-connected (trivial fundamental group) under star-shaped prefix closure."""
     if not isinstance(swap_complex, dict):
         return Refused(RefusalCode.INVALID_INPUT, "Swap complex must be a dict")
 

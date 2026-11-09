@@ -1,0 +1,83 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+  "source_sha256": "e20d84f901654b36a931cae145f929a010fd470b187c0003273a149ddd9c70b7",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteStateEffectReadout.lean": "d2685750166692519f467efa5a9f8efc89d91e6bcf98a2835145b0678a01da29"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mdagger_involutive": [
+      "propext"
+    ],
+    "mdagger_mmul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mmul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frobenius_dagger": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gram_zero": [],
+    "madd_zero_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "post_mass_eq_readout_numerator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "post_mass_partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "postFactor_compose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitary_mass_preserving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitary_reversible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "x_gate_unitary": [],
+    "x_gate_transports_basis_factor": [],
+    "x_gate_round_trip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_mul_sq": [
+      "propext"
+    ],
+    "two_mul_add_one_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_sq_parity_decomp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_two_mul_sq_ne_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_two_mul_sq_ne_sq": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

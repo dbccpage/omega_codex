@@ -48,7 +48,7 @@ Let $c_0 < c_1$ be rational threshold centers and $\varepsilon \ge 0$ an error t
 - **Admitted**: Rational 1D intervals and dyadic subdivision bounds.
 
 ### 1.4 Governing Obligation
-Prove soundness of thickened classification, absence of false verdicts, and dyadic covering bound.
+Establish soundness of thickened classification, absence of false verdicts, and dyadic covering bound.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Soundness of thickened decision boundaries and absence of false positive classifications under measurement noise.

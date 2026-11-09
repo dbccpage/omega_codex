@@ -47,7 +47,7 @@ Under hypotheses H1–H5, the edgewise weighted $\ell^1$ norm $\|x\|_{1,w} = \su
 - **Admitted**: Observer hypotheses H1–H5 and counterexamples CE1–CE5 over rational cochains.
 
 ### 1.4 Governing Obligation
-Prove scaling and additivity of edgewise L1 and verify CE1–CE5 norm refutations.
+Establish scaling and additivity of edgewise L1 and verify CE1–CE5 norm refutations.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Edgewise weighted L1 norm satisfies observer hypotheses H1–H5 and refutes alternatives CE1–CE5.

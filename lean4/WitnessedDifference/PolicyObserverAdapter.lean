@@ -1,8 +1,6 @@
 /- Conditional policy-evaluation laws. AuthorityEffect: None.
    No source authenticity or signed-matrix identities are assumed proved here.
    The executable bridge checks those identities on its exact finite inputs. -/
-import Std
-
 namespace WitnessedDifference.PolicyObserverAdapter
 
 universe u v w

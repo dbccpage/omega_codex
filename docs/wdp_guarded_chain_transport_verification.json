@@ -1,0 +1,153 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/GuardedChainTransport.lean",
+  "source_sha256": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 40,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "subVec_as_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addVec_subVec_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty_vector_eq_zero": [
+      "Quot.sound"
+    ],
+    "embedTail_basis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vector_head_tail": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equal_of_equal_basis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkEqualOnBasis_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkEqualOnBasis_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checker_rejects_identity_as_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checker_accepts_empty_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_is_cycle": [],
+    "zero_is_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycles_subtract": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_lower_group_all_cycles": [
+      "Quot.sound"
+    ],
+    "no_upper_group_bounds_iff_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maps_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maps_boundary": [],
+    "source_cycle_equation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "target_cycle_equation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reconstructed_boundary_equation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounds_iff_report_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "homologous_iff_reports_homologous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "source_roundtrip_homologous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "target_roundtrip_homologous": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_fiber_preserves_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_fiber_cannot_mix_answers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sound_boundary_checker": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_is_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_zero_on_boundary": [],
+    "exact_zero_on_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonzero_pairing_not_boundary": [],
+    "nonzero_pairing_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pullback_closed": [],
+    "pullback_exact": [],
+    "strict_pairing_preserved": [],
+    "pairing_preserved": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_preserved_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transported_obstruction": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

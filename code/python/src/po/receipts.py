@@ -15,8 +15,17 @@ from po.core import Accepted, Outcome, RefusalCode, Refused
 FORBIDDEN_AXIOMS = {"Classical.choice", "sorryAx"}
 
 
-def verify_lean_receipt_file(receipt_path: Path, repo_root: Path) -> Outcome[Dict[str, Any]]:
-    """Verify that a Lean 4 verification receipt is valid and matches current source."""
+def verify_lean_receipt_file(
+    receipt_path: Path,
+    repo_root: Path,
+    *,
+    require_olean: bool = False,
+) -> Outcome[Dict[str, Any]]:
+    """Verify that a Lean 4 verification receipt is valid and matches current source.
+
+    If require_olean is True, additionally verifies that the compiled object file (.olean)
+    exists in .lake/build/ and is at least as new as the source file.
+    """
     if not receipt_path.is_file():
         return Refused(code=RefusalCode.INVALID_INPUT, message=f"Missing receipt file: {receipt_path}")
 
@@ -42,6 +51,25 @@ def verify_lean_receipt_file(receipt_path: Path, repo_root: Path) -> Outcome[Dic
             code=RefusalCode.CERTIFICATE_MISMATCH,
             message=f"Source SHA-256 mismatch: {data.get('source_sha256')} != {actual_sha}",
         )
+
+    # Optional .olean compiled artifact verification
+    if require_olean:
+        src_p = Path(src_rel)
+        rel_under_lean = src_p.relative_to("lean4") if src_p.parts and src_p.parts[0] == "lean4" else src_p
+        cand1 = repo_root / ".lake" / "build" / "lib" / "lean" / rel_under_lean.with_suffix(".olean")
+        cand2 = repo_root / ".lake" / "build" / "lib" / rel_under_lean.with_suffix(".olean")
+        olean_path = cand1 if cand1.is_file() else cand2
+
+        if not olean_path.is_file():
+            return Refused(
+                code=RefusalCode.CERTIFICATE_MISMATCH,
+                message=f"Compiled Lean artifact (.olean) missing for {src_rel}: expected at {cand1.relative_to(repo_root)}",
+            )
+        if olean_path.stat().st_mtime < src_path.stat().st_mtime:
+            return Refused(
+                code=RefusalCode.CERTIFICATE_MISMATCH,
+                message=f"Compiled Lean artifact (.olean) is stale: older than source {src_rel}",
+            )
 
     allowed = set(data.get("allowed_axioms", []))
     if allowed & FORBIDDEN_AXIOMS:

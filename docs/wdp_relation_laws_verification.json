@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RelationLaws.lean",
+  "source_sha256": "9d7d124c24e9a00f1b056ca4b7bcff5dcae76e7526bdec20eb13975920dfec3b",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "original_coordinate_retained": [],
+    "update_twice": [],
+    "decoded_original_and_current": [],
+    "decoder_unique_on_nonempty_relation": [],
+    "same_current_set_need_not_decode_original": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

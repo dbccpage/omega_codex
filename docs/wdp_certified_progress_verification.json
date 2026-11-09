@@ -1,0 +1,74 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/CertifiedProgress.lean",
+  "source_sha256": "2607b08776206d80ffb1b77e09f91f5eea5b39dd85cff05af5790fac75db5b94",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 23,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "reach_target": [],
+    "reach_step": [],
+    "reach_mono": [],
+    "finite_successor_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "winning_fixed_point": [
+      "propext",
+      "Quot.sound"
+    ],
+    "least_closed_region": [],
+    "trap_excludes_reach": [],
+    "trap_excludes_winning": [],
+    "exists_not_of_not_forall": [
+      "propext"
+    ],
+    "losing_complement_is_trap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loss_iff_trap_at_initial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dead_end_is_losing_only_when_not_target": [],
+    "rank_certificate_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checked_partition_characterizes_winning": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_forgets_cost": [],
+    "budget_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optimal_upper_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optimal_lower_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "certificate_exact_optimality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "successful_terminal_cannot_be_stalled_loss": [],
+    "positive_upper_step_decreases_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "terminal_boundary_blocks_constant_shift": [],
+    "operating_savings_do_not_imply_setup_payback": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

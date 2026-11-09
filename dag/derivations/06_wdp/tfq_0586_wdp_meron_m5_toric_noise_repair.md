@@ -48,7 +48,7 @@ On a $2 \times 2$ toric code complex (4 vertices, 8 edges, 4 faces), star syndro
 - **Admitted**: Toric code cell complex on $T^2$ with $\mathbb{Z}_2$ homology.
 
 ### 1.4 Governing Obligation
-Prove star syndrome zero-sum law, tree error injectivity, and homological cycle kernel inclusion.
+Establish star syndrome zero-sum law, tree error injectivity, and homological cycle kernel inclusion.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Homological noise protection: spanning tree errors are syndromes, while cycle errors are logical.

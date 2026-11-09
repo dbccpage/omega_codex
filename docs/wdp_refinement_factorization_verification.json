@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RefinementFactorization.lean",
+  "source_sha256": "247a7b1a104b177010a16b3eb60a5c8e2764b92c7f9033db68393531698ffea3",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "factorization_requires_kernel": [],
+    "section_factorization": [
+      "Quot.sound"
+    ],
+    "surjective_factorization_iff": [
+      "Quot.sound"
+    ],
+    "separated_fiber_refutes_factorization": [],
+    "collapsed_bool_identity_does_not_factor": [],
+    "reflecting_unit_requires_source_congruence": [],
+    "contextual_factorization": [
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

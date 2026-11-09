@@ -1,5 +1,3 @@
-import Lean.Elab.Tactic.Omega
-
 /- AuthorityEffect: None. Lean-distribution core only: no Mathlib, no rational-field axioms.
    Integer path telescoping is proved generally; the native rational-turn owner
    separately implements exact Q/Z arithmetic and cyclotomic evaluation. -/

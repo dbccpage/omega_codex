@@ -46,7 +46,7 @@ Under closed baseline conditions, tree census of readings $L_0, L_1$ and $F_0, F
 - **Admitted**: Finite decision tree models and reading functions $L$ and $F$.
 
 ### 1.4 Governing Obligation
-Perform tree census of branches L and F and prove termination under closed baseline conditions.
+Perform tree census of branches L and F and establish termination under closed baseline conditions.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Finite termination of all process branches under closed baseline conditions.

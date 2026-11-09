@@ -1,0 +1,39 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/InstrumentRepeatability.lean",
+  "source_sha256": "103170dc0d7f82ba39466dfb5ab23ac6490c3d8914271c1c9708eb541a5ed10c",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "normNumerator_eq_zero_iff": [
+      "propext"
+    ],
+    "finite_nonnegative_sum_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matrixNumerator_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_cross_products_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_switching_witness_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exhaustive_zero_criterion_covers_required_products": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

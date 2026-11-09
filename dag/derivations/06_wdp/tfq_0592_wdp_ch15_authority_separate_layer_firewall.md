@@ -36,7 +36,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-Authorization policies and enforcement actions operate in an external layer separated from mathematical verification.
+Authorization policies and enforcement actions operate in an external layer separated from deterministic formal verification.
 
 ### 1.2 Formal Mathematical Statement
 The verification of an epistemic receipt $\mathcal{R}$ depends solely on its internal cryptographic hash and mathematical invariants: $\mathrm{Verify}(\mathcal{R}) \in \{\mathrm{True}, \mathrm{False}\}$. This verification is invariant under changes of jurisdiction, credential, or authority standing.

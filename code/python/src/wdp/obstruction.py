@@ -330,7 +330,7 @@ def exact_quotient_l1(
             dual_y.append(Fraction(0, 1))
 
     # Project/adjust y to ensure d0* y = 0 exactly:
-    # If residual is everywhere nonzero, complementary slackness already guarantees d0* y = 0
+    # If residual is everywhere nonzero, complementary slackness already implies d0* y = 0
     div = d0_adjoint(complex_, dual_y)
     # Check if dual pairs to value
     pair_val = sum(h[e] * dual_y[e] for e in range(n_e))

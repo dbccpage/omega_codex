@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/CARResponseWitness.lean",
+  "source_sha256": "d4e17aaa669f78554438efcb98380a6deaee52d88469698a940326e175a5e231",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "eigenvector_equations": [],
+    "full_orthogonal_basis": [],
+    "negative_energy": [],
+    "normalization_and_negative_value": [],
+    "actual_inertia_counts": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

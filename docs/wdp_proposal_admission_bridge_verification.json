@@ -1,0 +1,38 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean",
+  "source_sha256": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "factorization_iff_fiber_constancy": [],
+    "equal_report_opposite_decision_no_decoder": [],
+    "postprocessing_cannot_restore_decision": [],
+    "joint_report_preserves_permission": [],
+    "joint_report_preserves_evaluation": [],
+    "joint_report_equality_iff": [],
+    "evaluation_does_not_determine_authorization": [],
+    "replay_nil": [],
+    "replay_cons": [],
+    "replay_append": [],
+    "declared_run_replay_sound": [],
+    "replay_has_declared_run": [],
+    "declared_run_iff_replay": [],
+    "invalid_proposal_noop": [
+      "propext"
+    ],
+    "unpermitted_proposal_noop": [
+      "propext"
+    ],
+    "admitted_proposal_transition": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

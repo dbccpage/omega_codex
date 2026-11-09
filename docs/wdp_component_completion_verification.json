@@ -1,0 +1,71 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ComponentCompletion.lean",
+  "source_sha256": "deff4e8226af113cc74649ce8c9f5ff4a09bdee4d04815224b02958f8a4797d6",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 23,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "inv_start": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inv_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inv_iter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "width_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_nested": [
+      "propext",
+      "Quot.sound"
+    ],
+    "width_iter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "root_in_bracket": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mid_close": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negative_endpoint_control": [],
+    "step_of_le": [],
+    "step_of_gt": [],
+    "bracket_eq": [],
+    "table_row1": [],
+    "table_row2": [],
+    "table_row3": [],
+    "table_row4": [],
+    "table_row5": [],
+    "table_row6": [],
+    "table_iter6": [],
+    "start_two": [],
+    "sq_mod_two": [
+      "propext"
+    ],
+    "nat_sq_two_descent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_rational_sqrt_two": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -69,7 +69,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 87, f"Expected 87 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 152, f"Expected 152 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))

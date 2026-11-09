@@ -1,0 +1,54 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RationalUnitaryReachability.lean",
+  "source_sha256": "e65cd3201c117e50b213b80c195298c9f53a3e7b1359e9b45ce1c5d88220b648",
+  "direct_imports": {
+    "lean4/WitnessedDifference/CertifiedPreservers.lean": "da6b3e220465a1cf1758829b82ef9ec43faf222af7f2991e2b8d2e3c7f572b53"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "gdivide_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rankOne_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rankOne_smul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rankOne_preserves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rankOne_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equal_norm_unitary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_reachable_iff_gaussian_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussian_norm_iff_two_rational_squares": [],
+    "gaussian_norm_iff_prime_parity": [
+      "propext"
+    ],
+    "reachability_from_two_squares": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

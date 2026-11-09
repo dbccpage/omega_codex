@@ -48,7 +48,7 @@ For weighted finite complex with positive weights $w \in \mathbb{Q}_{>0}^{|E|}$,
 - **Admitted**: Finite simplicial complex with positive rational edge weights $w > 0$.
 
 ### 1.4 Governing Obligation
-Prove shift invariance and certified zero duality gap for weighted quotient L1 repair.
+Establish shift invariance and certified zero duality gap for weighted quotient L1 repair.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Shift-invariance and exact primal-dual certification of the weighted L1 quotient seminorm.

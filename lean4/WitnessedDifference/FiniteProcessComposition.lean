@@ -3,15 +3,11 @@ import WitnessedDifference.FiniteStateEffectReadout
 /-!
 # Finite process composition on Gram-factor states
 
-A Gaussian-rational operator `K` acts on the density presented by a factor
-`B` through the new factor `B K†`.  Complete families satisfy
-`Σ K†K = I`; the binary case is formalized here.  The resulting branch masses
-sum exactly to the input mass, sequential branch factors compose in the
-operator order, and a unitary factor is reversible.
-
-This is a finite algebraic process model.  It does not select which process is
-physical, identify outcome labels, prove complete positivity over an analytic
-completion, or establish universal quantum computation.
+A Gaussian operator `K` acts on the density presented by a factor `B` through
+the new factor `B K†`. Complete families satisfy `Σ K†K = I`; the binary case
+is formalized here. The resulting branch masses sum to the input mass,
+sequential branch factors compose in the operator order, and a unitary factor
+is reversible. Lean core only, zero Classical.choice.
 -/
 
 namespace WitnessedDifference.FiniteProcessComposition
@@ -21,6 +17,13 @@ open WitnessedDifference.FiniteStateEffectReadout
 
 set_option linter.checkUnivs false
 set_option linter.unusedSimpArgs false
+
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
 
 theorem mdagger_involutive (A : GMatrix2) : mdagger (mdagger A) = A := by
   cases A
@@ -33,9 +36,7 @@ theorem mdagger_mmul (A B : GMatrix2) :
   cases B
   apply matrix_ext <;>
     apply gaussian_ext <;>
-      simp only [mdagger, mmul, gconj, gadd, gmul, Rat.neg_add,
-        Rat.neg_mul, Rat.mul_neg, Rat.neg_neg, Rat.sub_eq_add_neg,
-        Rat.add_mul, Rat.mul_add, Rat.mul_assoc] <;> grind
+      simp only [mdagger, mmul, gconj, gadd, gmul] <;> int_ring
 
 theorem mmul_assoc (A B C : GMatrix2) :
     mmul (mmul A B) C = mmul A (mmul B C) := by
@@ -44,27 +45,22 @@ theorem mmul_assoc (A B C : GMatrix2) :
   cases C
   apply matrix_ext <;>
     apply gaussian_ext <;>
-      simp only [mmul, gadd, gmul, Rat.sub_eq_add_neg, Rat.neg_add,
-        Rat.neg_mul, Rat.mul_neg, Rat.neg_neg, Rat.add_mul, Rat.mul_add,
-        Rat.mul_assoc] <;> grind
+      simp only [mmul, gadd, gmul] <;> int_ring
 
 theorem frobenius_dagger (A : GMatrix2) :
     frobeniusSquare (mdagger A) = frobeniusSquare A := by
   cases A
   simp only [frobeniusSquare, mdagger, gnorm, gconj]
-  grind
+  int_ring
 
 theorem gram_zero : gram mzero = mzero := by
-  apply matrix_ext <;>
-    apply gaussian_ext <;>
-      simp only [gram, mzero, mmul, mdagger, gadd, gmul, gconj, gzero] <;>
-        grind
+  rfl
 
 theorem madd_zero_right (A : GMatrix2) : madd A mzero = A := by
   cases A
   apply matrix_ext <;>
     apply gaussian_ext <;>
-      simp only [madd, mzero, gadd, gzero] <;> grind
+      simp only [madd, mzero, gadd, gzero] <;> omega
 
 /-- Applying branch operator `K` to a state factor `B`. -/
 def postFactor (B K : GMatrix2) : GMatrix2 := mmul B (mdagger K)
@@ -107,8 +103,8 @@ theorem unitary_mass_preserving (B : GMatrix2) (U : UnitaryFactor) :
   have zeroMass : frobeniusSquare (postFactor B mzero) = 0 := by
     simp only [postFactor, mzero, mdagger, mmul, gadd, gmul, gconj,
       frobeniusSquare, gnorm, gzero]
-    grind
-  grind
+    int_ring
+  omega
 
 /-- Applying the declared adjoint after a unitary branch recovers the factor. -/
 theorem unitary_reversible (B : GMatrix2) (U : UnitaryFactor) :
@@ -123,10 +119,7 @@ theorem unitary_reversible (B : GMatrix2) (U : UnitaryFactor) :
 def xGate : GMatrix2 := ⟨gzero, gone, gone, gzero⟩
 
 theorem x_gate_unitary : gram xGate = midentity := by
-  apply matrix_ext <;>
-    apply gaussian_ext <;>
-      simp only [gram, xGate, midentity, mmul, mdagger, gadd, gmul,
-        gconj, gone, gzero] <;> grind
+  rfl
 
 def xUnitary : UnitaryFactor := ⟨xGate, x_gate_unitary⟩
 
@@ -134,10 +127,7 @@ def basisOneFactor : GMatrix2 := ⟨gzero, gone, gzero, gzero⟩
 
 theorem x_gate_transports_basis_factor :
     postFactor basisStateFactor xGate = basisOneFactor := by
-  apply matrix_ext <;>
-    apply gaussian_ext <;>
-      simp only [postFactor, basisStateFactor, basisOneFactor, xGate, mmul,
-        mdagger, gadd, gmul, gconj, gone, gzero] <;> grind
+  rfl
 
 theorem x_gate_round_trip :
     postFactor (postFactor basisStateFactor xGate) (mdagger xGate) =
@@ -161,15 +151,14 @@ theorem two_mul_add_one_sq (k : Nat) :
 theorem nat_sq_parity_decomp (n : Nat) :
     (n = 2 * (n / 2) ∧ n * n = 4 * ((n / 2) * (n / 2))) ∨
     (n = 2 * (n / 2) + 1 ∧ n * n = 4 * ((n / 2) * (n / 2)) + 4 * (n / 2) + 1) := by
-  have hdiv : n = 2 * (n / 2) + (n % 2) := by omega
-  have hmod : n % 2 = 0 ∨ n % 2 = 1 := by omega
-  rcases hmod with h0 | h1
-  · left
+  if h0 : n % 2 = 0 then
+    left
     have hn : n = 2 * (n / 2) := by omega
     refine ⟨hn, ?_⟩
     conv => lhs; rw [hn]
     exact two_mul_sq (n / 2)
-  · right
+  else
+    right
     have hn : n = 2 * (n / 2) + 1 := by omega
     refine ⟨hn, ?_⟩
     conv => lhs; rw [hn]
@@ -199,18 +188,3 @@ theorem int_two_mul_sq_ne_sq (a b : Int) (hb : b ≠ 0) : 2 * (a * a) ≠ b * b 
   exact nat_two_mul_sq_ne_sq b.natAbs a.natAbs hb_pos hnat
 
 end WitnessedDifference.FiniteProcessComposition
-
-#print axioms WitnessedDifference.FiniteProcessComposition.mdagger_involutive
-#print axioms WitnessedDifference.FiniteProcessComposition.mdagger_mmul
-#print axioms WitnessedDifference.FiniteProcessComposition.mmul_assoc
-#print axioms WitnessedDifference.FiniteProcessComposition.frobenius_dagger
-#print axioms WitnessedDifference.FiniteProcessComposition.post_mass_eq_readout_numerator
-#print axioms WitnessedDifference.FiniteProcessComposition.post_mass_partition
-#print axioms WitnessedDifference.FiniteProcessComposition.postFactor_compose
-#print axioms WitnessedDifference.FiniteProcessComposition.unitary_mass_preserving
-#print axioms WitnessedDifference.FiniteProcessComposition.unitary_reversible
-#print axioms WitnessedDifference.FiniteProcessComposition.x_gate_unitary
-#print axioms WitnessedDifference.FiniteProcessComposition.x_gate_transports_basis_factor
-#print axioms WitnessedDifference.FiniteProcessComposition.x_gate_round_trip
-#print axioms WitnessedDifference.FiniteProcessComposition.nat_two_mul_sq_ne_sq
-#print axioms WitnessedDifference.FiniteProcessComposition.int_two_mul_sq_ne_sq

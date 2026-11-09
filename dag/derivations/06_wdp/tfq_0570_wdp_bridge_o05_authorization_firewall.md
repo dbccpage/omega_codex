@@ -37,7 +37,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-Mathematical verification of deterministic witnesses is invariant under external governance jurisdictions.
+Deterministic witness verification is invariant under external governance jurisdictions.
 
 ### 1.2 Formal Mathematical Statement
 A deterministic witness receipt $R$ with cryptographic digest $d = H(\mathrm{payload})$ evaluates identically under proof checkers regardless of declared institutional jurisdiction $J_1, J_2$: $\mathrm{Verify}(R, J_1) = \mathrm{Verify}(R, J_2)$. Institutional authority affects policy enforcement, but does not alter mathematical receipt validity.
@@ -46,7 +46,7 @@ A deterministic witness receipt $R$ with cryptographic digest $d = H(\mathrm{pay
 - **Admitted**: Cryptographic witness receipts and jurisdictional policy metadata.
 
 ### 1.4 Governing Obligation
-Prove mathematical verification independence from institutional jurisdiction flags.
+Establish witness verification independence from institutional jurisdiction flags.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Jurisdiction-independence of cryptographic and formal proof verification.

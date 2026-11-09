@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Composition.lean",
+  "source_sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ClassicalPackage.lean": "db23d85623f4840db1f62fbb2368e9fb6422fbe3feca50c03d080aa270b648a1",
+    "lean4/WitnessedDifference/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "injective_of_locallyRecoverable": [],
+    "locallyRecoverable_of_injective": [],
+    "locallyRecoverable_iff_injective": [],
+    "dumpRight_not_recoverable": [],
+    "noSignalling_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "noSignalling_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "marginal_independent_of_choice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "presentation_commutes_with_marginal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ofJoint_apply": [
+      "propext"
+    ],
+    "jointOf_ofJoint": [
+      "propext"
+    ],
+    "bil_eq_ofJoint": [
+      "propext"
+    ],
+    "isEffect_single": [],
+    "composite_state_iff_joint_distribution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "joint_unique": [
+      "propext"
+    ],
+    "no_signalling_does_not_force_the_local_composite": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

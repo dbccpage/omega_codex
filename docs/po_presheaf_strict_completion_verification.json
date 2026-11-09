@@ -1,11 +1,11 @@
 {
   "verified": true,
   "source": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
-  "source_sha256": "b5ecd9b05996bd1b8fd8f204dbce31110f0f050763d98c736bf98d6a224d8e4f",
+  "source_sha256": "50b4215a20e7b70a11b4c121adbc35100361b32d7203f7a125a8a28d07a1d6f1",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 8,
+  "theorems_checked": 9,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -20,7 +20,8 @@
     "identity": [],
     "chain_law": [],
     "diamond": [],
-    "diamond_from_chain_law": []
+    "diamond_from_chain_law": [],
+    "bool_to_unit_restriction_non_injective": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

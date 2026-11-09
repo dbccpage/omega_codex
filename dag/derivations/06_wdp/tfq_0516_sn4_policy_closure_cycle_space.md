@@ -46,7 +46,7 @@ In the complete graph $K_n$, the 1-cycle space rank satisfies $\dim(Z_1(K_n)) = 
 - **Admitted**: Complete graph $K_n$ incidence matrices and 1-cycle subspaces.
 
 ### 1.4 Governing Obligation
-Prove cycle rank identity $\dim(Z_1(K_n)) = inom{n-1}{2}$ and verify $K_4$ rank 3.
+Establish cycle rank identity $\dim(Z_1(K_n)) = \binom{n-1}{2}$ and verify $K_4$ rank 3.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Exact cycle space dimension $(n-1)(n-2)/2$ for complete graphs.

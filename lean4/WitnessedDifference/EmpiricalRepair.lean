@@ -3,8 +3,6 @@ Core-only finite integer primal/dual weak duality. This is the algebraic
 certificate milestone for the rational native LP, not a Lean simplex or
 measure-theoretic iid theorem. No admitted proofs or custom axioms.
 -/
-import Lean
-
 namespace WitnessedDifference.EmpiricalRepair
 
 def sum (n : Nat) (f : Nat → Int) : Int :=

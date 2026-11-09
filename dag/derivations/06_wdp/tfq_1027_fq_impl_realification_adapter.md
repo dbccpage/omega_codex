@@ -46,7 +46,7 @@ The realification adapter $R : M_2(\mathbb{Q}(i)) \to M_4(\mathbb{Q})$ defined b
 - **Admitted**: $2 	imes 2$ matrices over $\mathbb{Q}(i)$ and $4 	imes 4$ matrices over $\mathbb{Q}$.
 
 ### 1.4 Governing Obligation
-Prove multiplicative homomorphism, transpose-conjugate correspondence, and trace balance.
+Establish multiplicative homomorphism, transpose-conjugate correspondence, and trace balance.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Faithful embedding of $2 	imes 2$ complex matrix mechanics into $4 	imes 4$ real matrix mechanics.

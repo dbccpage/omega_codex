@@ -1,0 +1,25 @@
+[package]
+name = "omega_codex_kernels"
+version = "0.1.0"
+edition = "2021"
+description = "Hermetic zero-float exact rational and integer kernels for Witnessed Difference Programme (WDP) and Projection Obstruction (PO)"
+
+[lib]
+name = "omega_codex_kernels"
+path = "src/lib.rs"
+
+[[test]]
+name = "unit_kernels"
+path = "tests/unit/test_kernels_unit.rs"
+
+[[test]]
+name = "integration_wdp_po"
+path = "tests/integration/test_wdp_po_integration.rs"
+
+[[test]]
+name = "e2e_trimodal_pipeline"
+path = "tests/e2e/test_trimodal_pipeline_e2e.rs"
+
+[[test]]
+name = "mutation_adversarial"
+path = "tests/mutation/test_adversarial_mutations.rs"

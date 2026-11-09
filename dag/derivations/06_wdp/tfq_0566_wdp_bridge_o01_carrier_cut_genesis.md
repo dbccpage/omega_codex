@@ -47,7 +47,7 @@ An irreflexive cut between two distinct presentations requires an admission cost
 - **Admitted**: Genesis presentation model with integer cut admission pricing.
 
 ### 1.4 Governing Obligation
-Prove the cost-two floor for irreflexive cuts and demonstrate inability of inert seeds to generate cuts.
+Establish the cost-two floor for irreflexive cuts and demonstrate inability of inert seeds to generate cuts.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: The cost-two floor for generating distinctions from the inert base.

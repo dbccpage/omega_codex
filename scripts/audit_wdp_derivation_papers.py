@@ -22,22 +22,42 @@ TARGET_DIRS = [
 ]
 LEAN_DIR = ROOT / "lean4"
 
-FORBIDDEN_WORDS = [
+FORBIDDEN_PHRASES = (
     "proves",
+    "prove",
+    "proved",
+    "proving",
     "guarantees",
+    "guarantee",
+    "guaranteed",
+    "guaranteeing",
     "mathematically verifies",
+    "mathematically verify",
+    "mathematically verified",
+    "mathematical verification",
     "fundamentally",
     "true intelligence",
     "impossible",
     "universal",
     "flawless",
+    "flawlessly",
     "perfectly",
     "clearly",
     "obviously",
     "simply",
     "merely",
     "weaponized",
-]
+    "metaphysics",
+    "metaphysical",
+    "ontology",
+    "philosophy",
+    "philosophical",
+)
+
+FORBIDDEN_REGEX = re.compile(
+    r"\b(?:" + "|".join(re.escape(p) for p in FORBIDDEN_PHRASES) + r")\b",
+    re.IGNORECASE,
+)
 
 REQUIRED_SECTIONS = [
     "## §1. Mathematical Statement",
@@ -73,10 +93,10 @@ def audit_papers() -> int:
                 errors.append(f"{paper_name}: Missing required section header '{sec}'")
 
         # 2. Claim Hygiene Forbidden Term Checks
-        for word in FORBIDDEN_WORDS:
-            match = re.search(r"\b" + re.escape(word) + r"\b", content, re.IGNORECASE)
-            if match:
-                errors.append(f"{paper_name}: Forbidden Claim Hygiene term '{word}' found")
+        for match in FORBIDDEN_REGEX.finditer(content):
+            errors.append(
+                f"{paper_name}: Forbidden Claim Hygiene term '{match.group(0)}' found"
+            )
 
         # 3. YAML Frontmatter Parsing
         fm_match = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)

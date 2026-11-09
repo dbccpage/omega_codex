@@ -1,0 +1,46 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LocalObservationCompletion.lean",
+  "source_sha256": "60e65899d16c3e711d33e218b50a03b9c014c82a93b42c701884d3e26395ee91",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "decoder_iff": [],
+    "concrete_binary_decoder": [],
+    "blind_observer_collision": [],
+    "abs_le_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abs_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_readout_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditioning_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_report_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_circulation_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "corrected_triangle_gradient": [],
+    "actual_exchange_product": [],
+    "six_negative_hops_do_not_exchange": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

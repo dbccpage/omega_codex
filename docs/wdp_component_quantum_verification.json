@@ -1,0 +1,80 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ComponentQuantum.lean",
+  "source_sha256": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pauli_relations": [],
+    "single_qubit_minus_x": [],
+    "single_qubit_plus_x": [],
+    "single_qubit_minus_x_not_symmetric": [],
+    "sos_identity": [],
+    "sos_factors_symmetric": [],
+    "chshBs_table": [],
+    "sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bs_quad_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bs_quad_bell": [],
+    "deterministic_chsh": [],
+    "pr_box_not_deterministic": [],
+    "choi_transpose_negative": [],
+    "choi_transpose_tp": [],
+    "leading_minor_trap": [],
+    "kraus_h_orthogonal": [],
+    "three_copies_complete": [],
+    "sq_mod_three": [
+      "propext"
+    ],
+    "three_dvd_of_sq": [
+      "propext"
+    ],
+    "mod_three_descent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coefficient_relax": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coefficient_relax_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coefficient_relax_fails_at_one": [],
+    "half_slope_window": [
+      "propext",
+      "Quot.sound"
+    ],
+    "envelope_monotone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vertex_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "envelope_relax": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_k2": [],
+    "replay_k3": [],
+    "sine_enclosure_comparison": [],
+    "field_control_square": [],
+    "correlated_control_normalization": [],
+    "time_dependent_control": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

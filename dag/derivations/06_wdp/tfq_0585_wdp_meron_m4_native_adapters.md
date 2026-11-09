@@ -47,7 +47,7 @@ On a 1D chain of plaquettes over $\mathbb{Z}_2$, a single bond flip between adja
 - **Admitted**: 1D plaquette lattice with $\mathbb{Z}_2$ boundary syndromes.
 
 ### 1.4 Governing Obligation
-Prove soundness and uniqueness of single-bond recovery from adjacent plaquette syndromes.
+Establish soundness and uniqueness of single-bond recovery from adjacent plaquette syndromes.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Exact inversion of adjacent plaquette syndromes to identify unique single bond errors.

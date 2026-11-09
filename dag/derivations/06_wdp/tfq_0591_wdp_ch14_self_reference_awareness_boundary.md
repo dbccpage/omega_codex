@@ -45,11 +45,11 @@ Let $q : X \to P$ be an observer presentation map and $f : P \to Y$ any subseque
 - **Admitted**: Functional composition on discrete sets and kernel projections.
 
 ### 1.4 Governing Obligation
-Formalize the architectural limit of self-observation without invoking metaphysical selfhood.
+Formalize the architectural limit of self-observation without invoking transcendent selfhood.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Mathematical necessity of presentation blind spots on non-injective observer maps.
-2. **What it does not support**: Subjective consciousness, qualia, or philosophical dualism.
+2. **What it does not support**: Subjective consciousness, qualia, or mind-body dualism.
 3. **The narrowest defensible claim**: Any function factoring through presentation $q$ is constant on every fiber of $q$.
 4. **The next test needed**: Evaluating partial state reconstruction using supplementary external witness channels.
 

@@ -49,7 +49,7 @@ On $n$ presentations, the number of distinct unordered demand pairs is bounded b
 - **Admitted**: Finite presentation carrier sets and pairwise demand registers.
 
 ### 1.4 Governing Obligation
-Prove finite bound $n(n-1)/2$ on total demand and establish termination at zero unresolved demand.
+Establish finite bound $n(n-1)/2$ on total demand and demonstrate termination at zero unresolved demand.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: Definite termination of pairwise demand resolution within $n(n-1)/2$ rounds.

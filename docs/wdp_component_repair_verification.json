@@ -1,0 +1,67 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ComponentRepair.lean",
+  "source_sha256": "423eda7c134a0896f5c0d76279ca46d7757aa4f10f3bfe702467876dc37cf315",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "qabs_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_qabs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_le_qabs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lower_bound_le_raw": [],
+    "quot_le_raw": [],
+    "countermodel_raw": [],
+    "countermodel_quot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countermodel_dual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countermodel_zero_tests": [],
+    "countermodel_values_differ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "colNorm_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "some_column_ge_four_thirds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_column_norm": [],
+    "repaired_example_norm": [],
+    "example_distance_to_R": [
+      "propext",
+      "Quot.sound"
+    ],
+    "example_ratio": [],
+    "planar_control": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,13 +1,13 @@
 {
   "verified": true,
   "source": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
-  "source_sha256": "6354499c4a82f68b90aa39ec0652aadbcf54b5be4ff5bac16089e20f964ded0b",
+  "source_sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
   "direct_imports": {
-    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "9d782b6ebc23efcefedc3375750c8bc725854a04b0a27f1eb983cea89f45421d"
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 2,
+  "theorems_checked": 5,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -16,7 +16,19 @@
     "zero_gap_identity": [
       "propext"
     ],
-    "certificate_optimality": []
+    "certificate_optimality": [],
+    "triangle_witness_is_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_certificate_optimal": [
+      "propext",
+      "Quot.sound"
+    ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }

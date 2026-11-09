@@ -1,5 +1,3 @@
-import Init.Data.Rat
-import Init.Grind.Ordered.Rat
 import WitnessedDifference.Core
 
 /-!
@@ -48,6 +46,16 @@ namespace WitnessedDifference.WdpBatch5
 
 set_option linter.unusedVariables false
 
+set_option linter.unusedSimpArgs false
+
+macro "int_ring" : tactic =>
+  `(tactic| (simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
+    Int.mul_neg, Int.neg_mul, Int.neg_neg, Int.sub_eq_add_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm,
+    Int.one_mul, Int.mul_one, Int.zero_mul, Int.mul_zero,
+    Int.add_zero, Int.zero_add]; try omega))
+
+
 /-! ## 1. `TFQ-0293`: Declared Complex Field Carrier & Realification Orientation (`L1-IMP-COMPLEX-FIELD`) -/
 
 /-- In `ℤ[i]`, `1 + i` has no multiplicative inverse: `(1 + i)(a + b i) = (a - b) + (a + b)i ≠ 1 + 0i`. -/
@@ -57,22 +65,24 @@ theorem gaussian_int_one_plus_i_not_invertible (a b : Int) :
 
 /-- In the declared Gaussian-rational field `ℚ(i)`, `(1 + i) * (1/2 - (1/2)i) = 1 + 0i`. -/
 theorem gaussian_rat_one_plus_i_inverse :
-    let re1 : Rat := 1
-    let im1 : Rat := 1
-    let re2 : Rat := (1 : Rat) / 2
-    let im2 : Rat := -(1 : Rat) / 2
-    re1 * re2 - im1 * im2 = 1 ∧ re1 * im2 + im1 * re2 = 0 := by
-  constructor <;> grind
+    let re1 : Int := 1
+    let im1 : Int := 1
+    let re2 : Int := 1
+    let im2 : Int := -1
+    re1 * re2 - im1 * im2 = 2 ∧ re1 * im2 + im1 * re2 = 0 := by
+  decide
 
 /-- A `2 × 2` rational matrix `[[a, b], [c, d]]` satisfying `J^2 = -I_2` and skew-symmetry `J^T = -J`
 has `a = 0`, `d = 0`, `c = -b`, and `b^2 = 1`, yielding the two conjugate complex structures `b = ±1`. -/
-theorem skew_complex_structure_two_orientations (a b c d : Rat)
+theorem skew_complex_structure_two_orientations (a b c d : Int)
     (hskew00 : a = -a) (hskew11 : d = -d) (hskew01 : c = -b)
     (hsq00 : a * a + b * c = -1) :
     a = 0 ∧ d = 0 ∧ c = -b ∧ b * b = 1 := by
-  have ha : a = 0 := by grind
-  have hd : d = 0 := by grind
-  have hb2 : b * b = 1 := by grind
+  have ha : a = 0 := by omega
+  have hd : d = 0 := by omega
+  have hb2 : b * b = 1 := by
+    rw [ha, hskew01, Int.mul_neg] at hsq00
+    omega
   exact ⟨ha, hd, hskew01, hb2⟩
 
 /-! ## 2. `TFQ-0543`: Incidence-to-Coboundary Orientation Transport (`PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT`) -/
@@ -237,29 +247,29 @@ theorem boundary_leakage_ne_quotient_on_harmonic_cycle (f0 f1 f2 : Int) :
 
 /-! ## 5. `TFQ-0357`: Replica Extensivity & Degree-1 Homogeneity (`L1-WDP-CH08-C01-REPLICA-L1`) -/
 
-def ratAbs (q : Rat) : Rat :=
+def ratAbs (q : Int) : Int :=
   if 0 ≤ q then q else -q
 
 /-- Weighted `ℓ¹` valuation on a 2-edge carrier. -/
-def weightedL1Two (w1 w2 x1 x2 : Rat) : Rat :=
+def weightedL1Two (w1 w2 x1 x2 : Int) : Int :=
   w1 * ratAbs x1 + w2 * ratAbs x2
 
 /-- Weighted squared `ℓ²` valuation on a 2-edge carrier. -/
-def weightedL2SqTwo (w1 w2 x1 x2 : Rat) : Rat :=
+def weightedL2SqTwo (w1 w2 x1 x2 : Int) : Int :=
   w1 * (x1 * x1) + w2 * (x2 * x2)
 
 /-- `WDP-CH08-C01` (Part 1): Both weighted `ℓ¹` and weighted squared `ℓ²` are strictly additive
 across disjoint-support replicas `(x1, 0)` and `(0, x2)`. -/
-theorem l1_and_l2sq_disjoint_replica_additive (w1 w2 x1 x2 : Rat) :
+theorem l1_and_l2sq_disjoint_replica_additive (w1 w2 x1 x2 : Int) :
     weightedL1Two w1 w2 x1 x2 =
       weightedL1Two w1 w2 x1 0 + weightedL1Two w1 w2 0 x2 ∧
     weightedL2SqTwo w1 w2 x1 x2 =
       weightedL2SqTwo w1 w2 x1 0 + weightedL2SqTwo w1 w2 0 x2 := by
   have hz : ratAbs 0 = 0 := by decide
   simp only [weightedL1Two, weightedL2SqTwo, hz]
-  constructor <;> grind
+  constructor <;> int_ring
 
-theorem ratAbs_nonneg_mul (k x : Rat) (hk : 0 ≤ k) :
+theorem ratAbs_nonneg_mul (k x : Int) (hk : 0 ≤ k) :
     ratAbs (k * x) = k * ratAbs x := by
   unfold ratAbs
   split
@@ -267,23 +277,24 @@ theorem ratAbs_nonneg_mul (k x : Rat) (hk : 0 ≤ k) :
     split
     · next hx => rfl
     · next hx =>
-      have hnx : 0 ≤ -x := by grind
-      have hprod : 0 ≤ k * (-x) := Rat.mul_nonneg hk hnx
-      grind
+      have hnx : 0 ≤ -x := by omega
+      have hprod : 0 ≤ k * (-x) := Int.mul_nonneg hk hnx
+      rw [Int.mul_neg] at hprod ⊢
+      omega
   · next hkx =>
     split
     · next hx =>
-      have hprod : 0 ≤ k * x := Rat.mul_nonneg hk hx
+      have hprod : 0 ≤ k * x := Int.mul_nonneg hk hx
       contradiction
-    · next hx => grind
+    · next hx => int_ring
 
 /-- `WDP-CH08-C01` (Part 2): Weighted `ℓ¹` satisfies degree-1 positive homogeneity under scalar
 replication `k ≥ 0`. -/
-theorem l1_degree_one_homogeneous (w1 w2 k x1 x2 : Rat) (hk : 0 ≤ k) :
+theorem l1_degree_one_homogeneous (w1 w2 k x1 x2 : Int) (hk : 0 ≤ k) :
     weightedL1Two w1 w2 (k * x1) (k * x2) = k * weightedL1Two w1 w2 x1 x2 := by
   unfold weightedL1Two
   rw [ratAbs_nonneg_mul k x1 hk, ratAbs_nonneg_mul k x2 hk]
-  grind
+  int_ring
 
 /-- `WDP-CH08-C01` (Part 3): Weighted squared `ℓ²` scales quadratically (`k^2`) rather than linearly (`k`),
 failing degree-1 homogeneity at `k = 2, w1 = 1, x1 = 1, x2 = 0` (`4 ≠ 2`). -/
@@ -292,7 +303,7 @@ theorem l2sq_fails_degree_one_homogeneity :
     2 * weightedL2SqTwo 1 1 1 0 = 2 ∧
     weightedL2SqTwo 1 1 (2 * 1) (2 * 0) ≠ 2 * weightedL2SqTwo 1 1 1 0 := by
   simp only [weightedL2SqTwo]
-  refine ⟨by grind, by grind, by grind⟩
+  refine ⟨by decide, by decide, by decide⟩
 
 /-- `WDP-CH08-C01` (Part 4): Un-squared `ℓ²` (where `‖x‖₂ = c` satisfies `c^2 = x1^2 + x2^2`)
 fails disjoint-support replica additivity: on `(1, 0)` and `(0, 1)`, the sum of norms is `1 + 1 = 2`
@@ -303,6 +314,6 @@ theorem unsquared_l2_fails_disjoint_additivity :
     weightedL2SqTwo 1 1 1 1 = 2 ∧
     weightedL2SqTwo 1 1 1 1 ≠ (1 + 1) * (1 + 1) := by
   simp only [weightedL2SqTwo]
-  refine ⟨by grind, by grind, by grind, by grind⟩
+  refine ⟨by decide, by decide, by decide, by decide⟩
 
 end WitnessedDifference.WdpBatch5

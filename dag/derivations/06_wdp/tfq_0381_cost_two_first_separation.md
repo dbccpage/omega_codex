@@ -47,7 +47,7 @@ Separating the first distinction from the collapsed substrate requires cost at l
 - **Admitted**: Genesis transition profiles and cost metric valuations over integers.
 
 ### 1.4 Governing Obligation
-Prove cost-two floor and enumerate the 6 $\mu_1$ ties and 2 $\mu_2$ unary minima.
+Establish cost-two floor and enumerate the 6 $\mu_1$ ties and 2 $\mu_2$ unary minima.
 
 ### 1.5 Claim Hygiene Scope
 1. **What it supports**: The cost-two floor and exact degenerate multiplicity counts for first separation.

@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LegacyObserverAdapters.lean",
+  "source_sha256": "d2c53b22e1f428264abbde0579005a08d52bc984944981fd3039510762d1d378",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "repair_invariance_iff_annihilates": [],
+    "erased_packets_identical": [],
+    "actual_packets_distinct": [],
+    "no_recovery_after_update_erasure": [],
+    "reaccess_uses_declared_comparison": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
