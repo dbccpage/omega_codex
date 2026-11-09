@@ -1,0 +1,22 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/DualWitness/WeakDuality.lean",
+  "source_sha256": "fdb703f9cd95b1029ed74ca312eefb310633b030cdca2caaafd67dce1bbfa51f",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "9d782b6ebc23efcefedc3375750c8bc725854a04b0a27f1eb983cea89f45421d"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 2,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "weak_duality_bound": [],
+    "duality_gap_nonnegative": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,6 +1,6 @@
 """Forwarding shim for trotter_characteristic_polynomials.
 
-Satisfies Lean module reference in lean/WitnessedDifference/TrotterCharPoly.lean:13:
+Satisfies Lean module reference in lean4/WitnessedDifference/TrotterCharPoly.lean:13:
   'The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.'
 Re-exports canonical implementation from scripts/trotter_characteristic_polynomials.py.
 

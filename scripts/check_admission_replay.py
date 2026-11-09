@@ -26,7 +26,7 @@ def successful(args):
 def source_closure(module):
     found = {}
     def visit(name):
-        path = ROOT / 'lean' / (name.replace('.', '/') + '.lean')
+        path = ROOT / 'lean4' / (name.replace('.', '/') + '.lean')
         rel = path.relative_to(ROOT).as_posix()
         if rel in found:
             return
@@ -55,7 +55,7 @@ def check():
         blob = hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
         require(blob == entry['git_blob_lf'], 'Pinned source blob differs')
     successful(['lake', 'build', 'AdmissionReplay'])
-    source = (ROOT/'lean/AdmissionReplay.lean').read_text(encoding='utf-8')
+    source = (ROOT/'lean4/AdmissionReplay.lean').read_text(encoding='utf-8')
     require(not re.search(r'^\s*(?:axiom|opaque)\s|\b(?:sorry|native_decide)\b', source, re.M),
             'Unverified declaration in adapter')
     names = re.findall(r'^theorem\s+(\w+)', source, re.M)

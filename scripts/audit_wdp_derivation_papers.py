@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Audit WDP Derivation Papers for structural, Claim Hygiene, and Lean formalization integrity.
+
+Enforces:
+1. Exact §1 through §4 section headers.
+2. Complete absence of 14 Claim Hygiene forbidden terms.
+3. YAML frontmatter completeness and validity.
+4. Existence of declared Lean module on disk under lean4/.
+5. Exact existence of every declared Lean theorem in that module's AST/text.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+TARGET_DIRS = [
+    ROOT / "dag" / "derivations" / "06_wdp",
+    ROOT / "dag" / "derivations" / "03_finite_obstruction",
+]
+LEAN_DIR = ROOT / "lean4"
+
+FORBIDDEN_WORDS = [
+    "proves",
+    "guarantees",
+    "mathematically verifies",
+    "fundamentally",
+    "true intelligence",
+    "impossible",
+    "universal",
+    "flawless",
+    "perfectly",
+    "clearly",
+    "obviously",
+    "simply",
+    "merely",
+    "weaponized",
+]
+
+REQUIRED_SECTIONS = [
+    "## §1. Mathematical Statement",
+    "## §2. Formal Proof Correspondence",
+    "## §3. Computational Complexity / Mechanics",
+    "## §4. Falsification Criteria / Negative Controls",
+]
+
+DECL_REGEX = re.compile(
+    r"^(?:protected\s+)?(?:theorem|lemma|def|inductive|structure|class)\s+([a-zA-Z0-9_']+)",
+    re.MULTILINE,
+)
+
+
+def audit_papers() -> int:
+    files = []
+    for d in TARGET_DIRS:
+        if d.is_dir():
+            files.extend(sorted(d.glob("tfq_*.md")))
+    print(f"Auditing {len(files)} derivation papers across {[d.name for d in TARGET_DIRS]}...")
+
+    errors: list[str] = []
+    total_theorems_verified = 0
+    modules_verified: set[str] = set()
+
+    for paper_path in files:
+        paper_name = paper_path.name
+        content = paper_path.read_text(encoding="utf-8")
+
+        # 1. Section Header Checks
+        for sec in REQUIRED_SECTIONS:
+            if sec not in content:
+                errors.append(f"{paper_name}: Missing required section header '{sec}'")
+
+        # 2. Claim Hygiene Forbidden Term Checks
+        for word in FORBIDDEN_WORDS:
+            match = re.search(r"\b" + re.escape(word) + r"\b", content, re.IGNORECASE)
+            if match:
+                errors.append(f"{paper_name}: Forbidden Claim Hygiene term '{word}' found")
+
+        # 3. YAML Frontmatter Parsing
+        fm_match = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)
+        if not fm_match:
+            errors.append(f"{paper_name}: Missing YAML frontmatter")
+            continue
+        fm = fm_match.group(1)
+
+        # 4. Lean Module File Existence Check
+        m_mod = re.search(r'lean_module:\s*"([^"]+)"', fm)
+        if not m_mod:
+            errors.append(f"{paper_name}: Missing 'lean_module' in YAML frontmatter")
+            continue
+        mod_name = m_mod.group(1)
+        rel_lean_path = Path(*mod_name.split(".")).with_suffix(".lean")
+        lean_file = LEAN_DIR / rel_lean_path
+
+        if not lean_file.is_file():
+            errors.append(
+                f"{paper_name}: Declared lean_module '{mod_name}' file not found: lean4/{rel_lean_path}"
+            )
+            continue
+        modules_verified.add(mod_name)
+
+        # 5. Lean Theorem AST/Text Existence Check
+        thms_match = re.findall(r'lean_theorems:\s*\n((?:\s*-\s*"[^"]+"\s*\n)+)', fm)
+        if not thms_match:
+            errors.append(f"{paper_name}: Missing or empty 'lean_theorems' in YAML frontmatter")
+            continue
+        thm_list = [
+            re.search(r'"([^"]+)"', line).group(1)
+            for line in thms_match[0].strip().split("\n")
+            if line.strip()
+        ]
+
+        lean_text = lean_file.read_text(encoding="utf-8")
+        decls = set(DECL_REGEX.findall(lean_text))
+
+        for thm in thm_list:
+            total_theorems_verified += 1
+            short_thm = thm.split(".")[-1]
+            # Check if identifier appears as a declared top-level symbol or token in file
+            if short_thm not in decls and not re.search(
+                r"\b" + re.escape(short_thm) + r"\b", lean_text
+            ):
+                errors.append(
+                    f"{paper_name}: Declared theorem '{thm}' not found in {mod_name} (lean4/{rel_lean_path})"
+                )
+
+    if errors:
+        print(f"\nAUDIT FAILED with {len(errors)} error(s):")
+        for err in errors:
+            print(f"  [ERROR] {err}")
+        return 1
+
+    print("\nAUDIT PASSED:")
+    print(f"  - Verified papers: {len(files)}")
+    print(f"  - Verified Lean modules: {len(modules_verified)}")
+    print(f"  - Verified Lean theorems: {total_theorems_verified}")
+    print("  - All structural sections and Claim Hygiene tokens strictly satisfied.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(audit_papers())

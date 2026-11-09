@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
+  "source_sha256": "91b5f4f41f7d37f511843c2225001128fd5717432a0fac608556e5d67a57defd",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "flat_chain_zero_curvature": [],
+    "curvature_accumulation_monotone": [
+      "propext"
+    ],
+    "early_halting_soundness": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

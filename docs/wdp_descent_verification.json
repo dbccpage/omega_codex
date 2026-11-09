@@ -1,0 +1,46 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Descent.lean",
+  "source_sha256": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "function_descends_iff_fiber_constant": [],
+    "obstruction_empty_iff_fiber_constant": [],
+    "obstruction_empty_iff_factors": [
+      "propext"
+    ],
+    "factor_unique_of_surjective": [
+      "Quot.sound"
+    ],
+    "section_factorization_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "section_factorization_all_sections": [
+      "propext",
+      "Quot.sound"
+    ],
+    "presentation_descent_signature": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retraction_defect_commutes": [],
+    "retraction_defect_comp_eq": [
+      "Quot.sound"
+    ],
+    "ir_idempotent": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

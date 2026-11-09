@@ -17,7 +17,7 @@ under `.lake/` before invoking the checker. See
 [the implementation report](research/route/2026-11-06-admission-replay-report.md).
 
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
-- Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean/`.
+- Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
 - Python: 3.9 or newer; verification uses the standard library only.
 - Local environment: `.venv`, ignored by Git. No project dependency on PFP's environment.
@@ -111,7 +111,7 @@ Requested by the user on 2026-11-09 as one bounded Genesis/PreWitness
 reconciliation with the read-only 19L57G1 `lean4/Derivation` sources at
 `45bb09864f9b52ed5ecf66e977ca81f0ed623de7`. See
 [docs/occurrence_ladder.md](docs/occurrence_ladder.md). It adds
-`lean/OccurrenceLadder.lean` (imports PrimitiveDifference and
+`lean4/OccurrenceLadder.lean` (imports PrimitiveDifference and
 TorsorAndOperations; axioms within `propext`, `Quot.sound`), its receipt, and a
 statement-mutation test. Run `lake build OccurrenceLadder`,
 `python scripts/check_primitive_difference.py --module OccurrenceLadder --verify-receipt`

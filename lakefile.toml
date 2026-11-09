@@ -15,48 +15,48 @@ defaultTargets = [
 
 [[lean_lib]]
 name = "PrimitiveDifference"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "MirrorNonIdentification"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "ZeroEquivalence"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "TorsorAndOperations"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "MinimalSeparation"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "RetentionAndRefusal"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "LocalGlobalObstruction"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "InternalMetatheory"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "ProfilePreorderAndGenerator"
-srcDir = "lean"
+srcDir = "lean4"
 
 # Explicit scoped target; the shared DAG/default build is maintained separately.
 [[lean_lib]]
 name = "OccurrenceLadder"
-srcDir = "lean"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "WitnessedDifference"
-srcDir = "lean"
+srcDir = "lean4"
 roots = [
   "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.GenesisConstruction",
@@ -101,9 +101,142 @@ roots = [
   "WitnessedDifference.FunctionalClassification",
   "WitnessedDifference.AdmissionCount",
   "WitnessedDifference.BalancePreservingEdits",
-  "WitnessedDifference.GaussianIntQuantumReadout"
+  "WitnessedDifference.GaussianIntQuantumReadout",
+  "WitnessedDifference.Core",
+  "WitnessedDifference.Difference",
+  "WitnessedDifference.WdpBatch2",
+  "WitnessedDifference.WdpBatch2Rep",
+  "WitnessedDifference.WdpBatch3",
+  "WitnessedDifference.WdpBatch3Rep",
+  "WitnessedDifference.WdpBatch4",
+  "WitnessedDifference.WdpBatch4Rep",
+  "WitnessedDifference.WdpBatch5",
+  "WitnessedDifference.WdpBatch5Rep",
+  "WitnessedDifference.WdpBatch6",
+  "WitnessedDifference.WdpBatch6Rep",
+  "WitnessedDifference.WdpBatch7",
+  "WitnessedDifference.WdpBatch7Rep",
+  "WitnessedDifference.WdpBatch8",
+  "WitnessedDifference.WdpBatch8Rep",
+  "WitnessedDifference.CountingCost",
+  "WitnessedDifference.CountingFailure",
+  "WitnessedDifference.ReadoutPlurality",
+  "WitnessedDifference.BookkeepingObstruction",
+  "WitnessedDifference.TwoMoves",
+  # Milestone 3: Canonical Chapters 1-22 & Wave 2 Integration
+  "WitnessedDifference.PointedRelation",
+  "WitnessedDifference.Symmetry",
+  "WitnessedDifference.Boundaries",
+  "WitnessedDifference.Succession",
+  "WitnessedDifference.History",
+  "WitnessedDifference.Observer",
+  "WitnessedDifference.Measurement",
+  "WitnessedDifference.ObserverResolution",
+  "WitnessedDifference.Routing",
+  "WitnessedDifference.FiniteRouting",
+  "WitnessedDifference.Descent",
+  "WitnessedDifference.Probability",
+  "WitnessedDifference.Interference",
+  "WitnessedDifference.SemiringTransport",
+  "WitnessedDifference.SemiringCoarseGraining",
+  "WitnessedDifference.QuantumImports",
+  "WitnessedDifference.ReconstructionClassification",
+  "WitnessedDifference.RationalPhaseBoundary",
+  "WitnessedDifference.InstrumentRepeatability",
+  "WitnessedDifference.LegacyObserverAdapters",
+  "WitnessedDifference.PolicyObserverAdapter",
+  "WitnessedDifference.ProposalAdmissionBridge",
+  "WitnessedDifference.RefinementFactorization",
+  "WitnessedDifference.DistinctImageCompletion",
+  "WitnessedDifference.LocalObservationCompletion",
+  "WitnessedDifference.ToricSyndromeCorrespondence",
+  "WitnessedDifference.CARResponseWitness",
+  "WitnessedDifference.FiniteHermitianization",
+  "WitnessedDifference.FiniteStateEffectReadout",
+  "WitnessedDifference.FiniteProcessComposition",
+  "WitnessedDifference.CertifiedPreservers",
+  "WitnessedDifference.RationalUnitaryReachability",
+  "WitnessedDifference.ProjectiveFrameRigidity",
+  "WitnessedDifference.TrotterObservableFiltering",
+  "WitnessedDifference.WdpBatch9Rep",
+  "WitnessedDifference.WdpBatch10Rep",
+  "WitnessedDifference.WdpBatch11Rep",
+  "WitnessedDifference.WdpBatch12Rep",
+  "WitnessedDifference.WdpBatch13Rep",
+  "WitnessedDifference.EmpiricalRepair",
+  "WitnessedDifference.CertifiedProgress",
+  "WitnessedDifference.BeliefGameQuotient",
+  "WitnessedDifference.ExactProgressQuotient",
+  "WitnessedDifference.NativeFutureCompression",
+  "WitnessedDifference.FiniteDerivations",
+  "WitnessedDifference.PacketAdapter",
+  # Milestone 5: Remaining WDP Modules (Quantum Supplements, Genesis Bridges, Standalone Calculi)
+  "WitnessedDifference.AmplitudeBridge",
+  "WitnessedDifference.ComponentCompletion",
+  "WitnessedDifference.ComponentQuantum",
+  "WitnessedDifference.ComponentRepair",
+  "WitnessedDifference.ComponentReports",
+  "WitnessedDifference.ComplexGrowth",
+  "WitnessedDifference.DyadicCompactOpen",
+  "WitnessedDifference.DyadicCompactOpenAxiomReport",
+  "WitnessedDifference.FiniteDistinctionAxiomReport",
+  "WitnessedDifference.GuardedChainTransport",
+  "WitnessedDifference.GuardedChainTransportAxiomReport",
+  "WitnessedDifference.GuardedScheduleTopologyAxiomReport",
+  "WitnessedDifference.PresentationCompletion",
+  "WitnessedDifference.PresentationCompletionAxiomReport",
+  "WitnessedDifference.PresentationDuality",
+  "WitnessedDifference.PresentationDualityAxiomReport",
+  "WitnessedDifference.ProtectedCharacterQuotient",
+  "WitnessedDifference.ProtectedCharacterQuotientAxiomReport",
+  "WitnessedDifference.SparseChainTransportBoundsAxiomReport",
+  "WitnessedDifference.AxiomReport"
 ]
 
 [[lean_lib]]
 name = "AdmissionReplay"
-srcDir = "lean"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "ProjectionObstruction"
+srcDir = "lean4"
+roots = [
+  "ProjectionObstruction.CAQD.Core",
+  "ProjectionObstruction.CAQD.Duhamel",
+  "ProjectionObstruction.CAQD.LocalDecomposition",
+  "ProjectionObstruction.CAQD.ErrorBound",
+  "ProjectionObstruction.CAQD.ShortTimeRate",
+  "ProjectionObstruction.CAQD.AxiomAudit",
+  "ProjectionObstruction.HigherCell.Core",
+  "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
+  "ProjectionObstruction.HigherCell.Theorem42_Isolation",
+  "ProjectionObstruction.HigherCell.AxiomAudit",
+  "ProjectionObstruction.DualWitness.DiscreteLinearSystem",
+  "ProjectionObstruction.DualWitness.WeakDuality",
+  "ProjectionObstruction.DualWitness.ZeroGap",
+  "ProjectionObstruction.Curvature.CurvedDerivation",
+  "ProjectionObstruction.Curvature.ReggeBianchi",
+  "ProjectionObstruction.Curvature.SU2Curvature",
+  "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
+  "ProjectionObstruction.Presheaf.StrictCompletion",
+  "ProjectionObstruction.Presheaf.PrimeTriadRouter",
+  "ProjectionObstruction.Presheaf.SheafContextuality",
+  "ProjectionObstruction.Factorization.AuthorizationBoundary",
+  "ProjectionObstruction.Factorization.ProjectionFactor",
+  "ProjectionObstruction.Factorization.EvalAuthFactor",
+  "ProjectionObstruction.Factorization.ShortTimeJets",
+  "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+  "ProjectionObstruction.GaugeRigidity.CycleQuotient",
+  "ProjectionObstruction"
+]
+
+
+# One Way of Seeing seam, OmegaCodex carrier (DER-83..DER-85); core only, no Mathlib.
+[[lean_lib]]
+name = "OmegaCodex"
+srcDir = "lean4"
+roots = [
+  "OmegaCodex.Core",
+  "OmegaCodex.Recovery",
+  "OmegaCodex.Bridge"
+]

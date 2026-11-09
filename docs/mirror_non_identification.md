@@ -2,7 +2,7 @@
 
 This is the four-part slice approved by the user after the mirror-experiment assessment: construct the two models, establish identical accessible observations, prove the resulting non-identification theorem, and characterize a sufficient additional observation. It supersedes the earlier one-position proposal as the current slice; that proposal remains recorded and deferred.
 
-The [Lean source](../lean/MirrorNonIdentification.lean) imports only the existing PrimitiveDifference module. The [finite code example](../scripts/mirror_models.py) independently enumerates the small observation interfaces and decoders. No source files were imported from the older Genesis repositories, and no historical evidence was modified.
+The [Lean source](../lean4/MirrorNonIdentification.lean) imports only the existing PrimitiveDifference module. The [finite code example](../scripts/mirror_models.py) independently enumerates the small observation interfaces and decoders. No source files were imported from the older Genesis repositories, and no historical evidence was modified.
 
 ## The two models and the observation interface
 

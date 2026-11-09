@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/WdpBatch9.lean",
+  "source": "lean4/WitnessedDifference/WdpBatch9.lean",
   "source_sha256": "c6ba163bf178bc458cb948476bd8f0032164e0b8b94286ea8e37a0cba10c48ba",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

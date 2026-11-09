@@ -22,7 +22,7 @@ The successful response costs two items and one unit of new-form arity under the
 
 ## What the proof establishes
 
-[AdmissionReplay.lean](../../lean/AdmissionReplay.lean) contains 25 checked theorems. The principal statements are:
+[AdmissionReplay.lean](../../lean4/AdmissionReplay.lean) contains 25 checked theorems. The principal statements are:
 
 - `replay_eq_applyDelta`: for every Omega regime and finite item list, WDP partial replay equals Omega's `applyDelta4`.
 - `accepted_iff_history`: execution reaches a specified endpoint exactly when a typed history with precisely that event list exists.

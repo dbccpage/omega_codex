@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SemiringCoarseGraining.lean",
+  "source_sha256": "bd9ecca2c59c61c1dafbefb0ae53df2498019f7cc5fb1d3e5243b3d85610f206",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "powers_intertwine": [
+      "propext"
+    ],
+    "length_one_necessary": [],
+    "all_lengths_iff_length_one": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

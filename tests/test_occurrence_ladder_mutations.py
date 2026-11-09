@@ -12,7 +12,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "lean/OccurrenceLadder.lean"
+SOURCE = ROOT / "lean4/OccurrenceLadder.lean"
 
 MUTATIONS = {
     "M14_retroactive_not_observable": [

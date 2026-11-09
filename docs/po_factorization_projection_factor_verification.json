@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+  "source_sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "retract_idempotent": [],
+    "retract_lands_on_slice": [],
+    "orbit_leaves": [],
+    "projected_identity": [],
+    "leftover_with_still_picture": [],
+    "residual_does_not_entail_authorization": [],
+    "collapse_disagrees_with_legal_engine": [],
+    "residual_not_coboundary_without_adapter": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

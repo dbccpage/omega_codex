@@ -1,0 +1,38 @@
+import WitnessedDifference.AmplitudeBridge
+import WitnessedDifference.ComponentCompletion
+import WitnessedDifference.ComponentQuantum
+import WitnessedDifference.ComponentRepair
+import WitnessedDifference.ComponentReports
+import WitnessedDifference.ComplexGrowth
+import WitnessedDifference.GuardedChainTransport
+import WitnessedDifference.PresentationCompletion
+import WitnessedDifference.PresentationDuality
+import WitnessedDifference.ProtectedCharacterQuotient
+import WitnessedDifference.DyadicCompactOpen
+
+/-!
+# Master Axiom Report for Milestone 5 Modules
+-/
+
+#print axioms WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant
+#print axioms WitnessedDifference.AmplitudeBridge.exponentiation_obstruction
+#print axioms WitnessedDifference.ComponentCompletion.inv_start
+#print axioms WitnessedDifference.ComponentCompletion.inv_step
+#print axioms WitnessedDifference.ComponentRepair.qabs_nonneg
+#print axioms WitnessedDifference.ComponentRepair.le_qabs
+#print axioms WitnessedDifference.ComponentReports.decoder_exists_iff_fiber_constant
+#print axioms WitnessedDifference.ComponentReports.decoder_unique
+#print axioms WitnessedDifference.ComponentQuantum.pauli_relations
+#print axioms WitnessedDifference.ComponentQuantum.single_qubit_minus_x
+#print axioms WitnessedDifference.ComplexGrowth.sumOver_append
+#print axioms WitnessedDifference.ComplexGrowth.sumOver_nonneg
+#print axioms WitnessedDifference.GuardedChainTransport.addVec_subVec_cancel
+#print axioms WitnessedDifference.GuardedChainTransport.empty_vector_eq_zero
+#print axioms WitnessedDifference.PresentationCompletion.relative_control_fiber_constant
+#print axioms WitnessedDifference.PresentationCompletion.imageQuery_agrees
+#print axioms WitnessedDifference.PresentationDuality.character_pc_of_lipschitz
+#print axioms WitnessedDifference.PresentationDuality.unique_character_extension_to_completion
+#print axioms WitnessedDifference.ProtectedCharacterQuotient.subgroup_le_doubleAnnihilator
+#print axioms WitnessedDifference.ProtectedCharacterQuotient.character_vanishes_closure_iff
+#print axioms WitnessedDifference.DyadicCompactOpen.mem_dyadicCircle_iff
+#print axioms WitnessedDifference.DyadicCompactOpen.dyadicPoint_tendsto

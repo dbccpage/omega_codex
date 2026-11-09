@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PointedRelation.lean",
+  "source_sha256": "2d36b5427b54767a391d0760ac563ea300c4e7381809c059610ad592bfa28fa5",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "self_loop_countermodel": [],
+    "empty_two_countermodel": [],
+    "related_not_implies_distinct": [],
+    "distinct_not_implies_related": [],
+    "irreflexive_related_implies_distinct": [],
+    "pointed_relation_independence": [],
+    "pointed_relation_independence_fin": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

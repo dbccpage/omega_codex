@@ -1,6 +1,6 @@
 # Occurrence ladder: possible, occurred, witnessed, retained
 
-Module: [`lean/OccurrenceLadder.lean`](../lean/OccurrenceLadder.lean), namespace
+Module: [`lean4/OccurrenceLadder.lean`](../lean4/OccurrenceLadder.lean), namespace
 `OmegaCodex.OccurrenceLadder`. It imports `PrimitiveDifference` and `TorsorAndOperations` and uses core Lean only.
 Receipt: [`occurrence_ladder_verification.json`](occurrence_ladder_verification.json).
 The module has 91 declarations, 54 of them theorems. The axioms are within `{propext, Quot.sound}`: 37 theorems use none, 14 use `propext` only, and 3 use both. Nothing uses `Classical.choice`.

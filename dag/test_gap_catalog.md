@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 97 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 160 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 97 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 160 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
-3. **Narrowest defensible claim**: The derivation DAG contains 71 unconditionally perfected, 3 conditionally perfected, and 23 non-perfected nodes; 45 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 derived nodes drop transitive admission dependencies.
+3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 97 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 160 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 97 | 100.0% |
-| Unconditionally Perfected Nodes | 71 | 73.2% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 3 | 3.1% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 23 | 23.7% |
+| Total Derivation DAG Nodes Audited | 160 | 100.0% |
+| Unconditionally Perfected Nodes | 129 | 80.6% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 4 | 2.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 27 | 16.9% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 485 | N/A |
-| Total Missing Integration Test Prescriptions | 388 | N/A |
-| Total Missing End-to-End Test Prescriptions | 388 | N/A |
-| Total Missing Mutation Test Prescriptions | 493 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **1754** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 754 | N/A |
+| Total Missing Integration Test Prescriptions | 591 | N/A |
+| Total Missing End-to-End Test Prescriptions | 591 | N/A |
+| Total Missing Mutation Test Prescriptions | 696 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **2632** | **100.0%** |
 
 ## 2. Systemic Vulnerabilities
 
@@ -46,15 +46,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 ### VULN-03: Missing Response Matrix Calculator in Trotter Characteristic Polynomials (DER-49)
 
 - **Severity**: `CRITICAL`
-- **Affected Files**: `lean/WitnessedDifference/TrotterCharPoly.lean, dag/derivation_dag.json`
-- **Description**: The header of lean/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: 'This file does not build the response matrix and does not derive a characteristic polynomial. The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.' However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ directory is completely absent. All 33 theorems in TrotterCharPoly.lean only evaluate constant fraction identities of the form a * num - b * den = 0 via rfl (e.g., evalCleared 21 10 m1_root_pos1 = 0 checks 21*10 - 10*21 = 0).
+- **Affected Files**: `lean4/WitnessedDifference/TrotterCharPoly.lean, dag/derivation_dag.json`
+- **Description**: The header of lean4/WitnessedDifference/TrotterCharPoly.lean (lines 11-14) states: 'This file does not build the response matrix and does not derive a characteristic polynomial. The Python module code/trotter_characteristic_polynomials.py is the calculator for those matrices.' However, code/trotter_characteristic_polynomials.py does not exist in omega_codex, and the code/ directory is completely absent. All 33 theorems in TrotterCharPoly.lean only evaluate constant fraction identities of the form a * num - b * den = 0 via rfl (e.g., evalCleared 21 10 m1_root_pos1 = 0 checks 21*10 - 10*21 = 0).
 - **Epistemic Impact**: DER-49 is cataloged as PERFECTED, but its declared computational calculator was never integrated into omega_codex.
 - **Remediation**: Port code/trotter_characteristic_polynomials.py from reference Repository B into scripts/ or a dedicated package, and bind dedicated unit tests in tests/.
 
 ### VULN-04: Integer Linear Arithmetic Substitutions in Discrete Gauss-Bonnet (DER-53) and Cohomology (DER-55)
 
 - **Severity**: `HIGH`
-- **Affected Files**: `lean/WitnessedDifference/DiscreteGaussBonnet.lean, lean/WitnessedDifference/HigherSimplicialCohomology.lean`
+- **Affected Files**: `lean4/WitnessedDifference/DiscreteGaussBonnet.lean, lean4/WitnessedDifference/HigherSimplicialCohomology.lean`
 - **Description**: In DiscreteGaussBonnet.lean:201-206, discrete_gauss_bonnet_triangulated_surface is a 4-variable integer linear identity 6*V - sumK = 6*(V - E + F) discharged in one step by the integer linear arithmetic tactic omega from hypotheses 2*E = 3*F and sumK = 2*E. There is no triangulated geometric surface, curvature form, or boundary operator. In HigherSimplicialCohomology.lean, Euler characteristics are proven by 'by decide' on static integer arithmetic expressions ((4:Int) - 6 + 4 = 2, (6:Int) - 12 + 8 = 2, (5:Int) - 10 + 10 - 5 = 0) on single Platonic simplices.
 - **Epistemic Impact**: Mathematical prose discusses continuum Regge calculus and General Relativity, whereas formal proofs operate strictly on static integer arithmetic expressions over single small graphs.
 - **Remediation**: Implement generic simplicial mesh data structures and boundary operators in Python and Lean to verify deficit angle sums on non-equilateral and multi-cell meshes.
@@ -62,8 +62,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 ### VULN-05: Memoryless Refusal Register in Primitive Difference (DER-01)
 
 - **Severity**: `MEDIUM`
-- **Affected Files**: `lean/PrimitiveDifference.lean`
-- **Description**: In lean/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.
+- **Affected Files**: `lean4/PrimitiveDifference.lean`
+- **Description**: In lean4/PrimitiveDifference.lean:166-168, def recordRefusal (c : Bool -> Bool) (_previous : Register) : Register := ⟨reject c⟩ discards the _previous register state completely. The refusal register is a stateless boolean wrapper evaluating an instantaneous function equality rather than accumulating operational history or state transitions.
 - **Epistemic Impact**: Downstream prose describes cumulative refusal tracking, whereas the formalized code implements a stateless check.
 - **Remediation**: Formalize stateful refusal registers accumulating historical candidate maps over input sequences, with tests verifying persistence across sequential updates.
 
@@ -86,7 +86,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 ### VULN-08: Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)
 
 - **Severity**: `MEDIUM`
-- **Affected Files**: `lean/AdmissionReplay.lean, lean/WitnessedDifference/GuardedHistoryCoherence.lean, audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`
+- **Affected Files**: `lean4/AdmissionReplay.lean, lean4/WitnessedDifference/GuardedHistoryCoherence.lean, audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`
 - **Description**: Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.
 - **Epistemic Impact**: Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.
 - **Remediation**: Author property-based simulation suites sweeping across non-zero cost vectors and multi-locus configurations.
@@ -94,7 +94,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 ### VULN-09: Scale Divergence between Mathematical Prose and Constructive Formalization
 
 - **Severity**: `MEDIUM`
-- **Affected Files**: `docs/research_map.md, dag/README.md, lean/*`
+- **Affected Files**: `docs/research_map.md, dag/README.md, lean4/*`
 - **Description**: Mathematical prose documents employ terminology from continuous physics, differential geometry, and quantum field theory (e.g., Einstein-Hilbert action, Regge calculus, cosmological horizons, quantum state spaces), whereas formal code implements strictly discrete, finite combinatorial structures (e.g., Bool, Fin 3, single Platonic solids, hardcoded fractions).
 - **Epistemic Impact**: Creates semantic inflation where readers may confuse toy combinatorial models with continuous physical theories.
 - **Remediation**: Align mathematical prose strictly with finite discrete structures and explicitly label all continuum descriptions as non-formalized conjectures.
@@ -111,7 +111,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.LocalCompatibility. Formalizes section-backed and quotient-level decoder criteria modulo repair equivale...
 - Prose vs code gap: Prose describes local-global compatibility and frustration in sheaf-theoretic terms. Lean code formalizes this directly as a 3-window parity obstruction....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -120,7 +119,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Compatible overlaps that admit a global section vs frustrated overlaps that do not. Unstated assumption: overlap intersections are non-empty.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -160,7 +159,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.DiscreteGaussBonnet. CRITICAL STRUCTURAL FINDING: Discrete Gauss-Bonnet (theorem discrete_gauss_bonnet_t...
 - Prose vs code gap: Prose invokes differential geometry, Regge calculus, General Relativity, and curvature splits on 2-surfaces and 3-manifolds. The Lean formalization consists of ...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -169,7 +167,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Closed triangular meshes (2E = 3F); equilateral triangles (angle = 60 deg). Unstated assumptions: Surface has no boundary edges; all faces are equilateral triangles.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -210,7 +208,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 24 Lean theorems in WitnessedDifference.FiniteWindowObstruction. Formalizes additive-group cochain windows, repair invariance of closure, three-...
 - Prose vs code gap: Prose presents the diagnostic trichotomy as an operational diagnostic partition. Lean formalization is sound for the abstract Window structure, but unexercised ...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -219,7 +216,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Exact cochain; closed non-exact cochain; active closure failure. Unstated assumption: group carrier addition is commutative.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -259,7 +256,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.HigherSimplicialCohomology. CRITICAL STRUCTURAL FINDING: Euler characteristics are evaluated by `decide`...
 - Prose vs code gap: Prose claims higher simplicial cohomology, hollow-sphere H2 duality, and pentachoron 3-cocycle exactness. Lean formalization establishes this for single concret...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -268,7 +264,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Single tetrahedron Delta3; single octahedron; single pentachoron Delta4. Unstated assumption: simplices are embedded with standard combinatorial orientation.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -549,7 +545,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 4 Lean theorems in WitnessedDifference.CochainTransport. Formalizes naturality of cochain transport under simplicial maps. Vulnerability: Zero d...
 - Prose vs code gap: Prose describes cochain transport naturality as ensuring functorial consistency across reference frames. Lean proofs confirm algebraic functoriality, but runtim...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -558,7 +553,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Identity map; constant map; degenerate simplex collapse. Unstated assumption: simplicial maps preserve vertex order.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 5.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -598,7 +593,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.GuardedHistoryCoherence. Establishes exact boundaries for guarded history coherence. Vulnerability: Zero...
 - Prose vs code gap: Prose describes guarded history coherence as an unassailable boundary protection. Lean formalization establishes coherence for the declared guarded predicate....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -607,7 +601,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Vacuously guarded history; boundary transition violating guard. Unstated assumption: guards cannot be bypassed by asynchronous events.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M3_step_history_dynamics'].
 
@@ -647,7 +641,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 16 Lean theorems in WitnessedDifference.RootGaugeNormalization. Formalizes gauge normalization of integer tables (Table V := V -> V -> Int) rela...
 - Prose vs code gap: Prose claims root gauge normalization fixes gauge freedom on spanning trees. Lean code implements a table potential subtraction e(x, y) - e(x, root) + e(y, root...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -656,7 +649,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Singleton carrier V (normal is 0); empty carrier; root loops (unaffected by gauge). Unstated assumption: root potential is zero.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -697,7 +690,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 45 Lean theorems in WitnessedDifference.SparseChainTransportBounds. Establishes operator norm and transport bounds on sparse chain complexes. Vu...
 - Prose vs code gap: Prose claims rigorous operator norm bounds governing transport along sparse complexes. The absence of Python numerical checks leaves the bound values unexercise...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -706,7 +698,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero operator; identity operator; disconnected chain complex. Unstated assumption: matrices have finite bandwidth.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -746,7 +738,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 33 Lean theorems in WitnessedDifference.TrotterCharPoly. CRITICAL STRUCTURAL FINDING: All 33 theorems in TrotterCharPoly.lean check trivial inte...
 - Prose vs code gap: Prose claims spectral invariance of Trotter characteristic polynomials. Lean formalization only checks arithmetic identities on hardcoded rational constants. Th...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -755,7 +746,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: M = 1 (dim 8); M = 2 (dim 16); M = 3 (dim 24). Unstated assumption: rational root constants imported from external calculations are correct.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S3_endomorphism_composition', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -795,7 +786,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.WdpBatch9. Formalizes primal-dual repair synthesis and L1 gauge optimization. Vulnerability: Zero dedica...
 - Prose vs code gap: Prose describes Batch 9 primal-dual repair synthesis as an algorithmic resolution of gauge defects. Lean proofs confirm optimality for declared witness pairs wi...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -804,7 +794,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero defect (no repair needed); maximal defect. Unstated assumption: primal and dual feasible sets are non-empty.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -844,7 +834,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.Obstruction. Establishes obstruction cohomology, weak duality, and strong duality for 1-cochains and 2-c...
 - Prose vs code gap: Prose presents obstruction cohomology and duality as the definitive mathematical spine of the program. Lean formalization is sound for the declared finite windo...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -853,7 +842,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Closed cochains; exact cochains; non-closed cochains. Unstated assumption: coboundary operators are linear maps over Int.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 8, Outgoing edges: 4.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
 
@@ -895,7 +884,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.BridgeObligationReductions with propext only. Formalizes minimal-premise algebraic reductions for the 5 ...
 - Prose vs code gap: Prose treats DER-56 as isolating the exact minimal premises needed to close the remaining gaps. Lean formalization confirms the mathematical equivalences, but t...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -904,7 +892,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Five-obligation status vector; rank 0 (Open), rank 1 (ControlOnly), rank 2 (Discharged). Unstated assumption: bridge obligations are mutually independent.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 5.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -1234,7 +1222,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Carries 0 Lean 4 theorems. The entire formal framework relies on the constructive dependent type theory of Lean 4.33.0 (inductive types, function types, equalit...
 - Prose vs code gap: Mathematical prose correctly catalogs S0 as an explicit admission, but downstream narratives frequently appeal to type-theoretic naturality without acknowledgin...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -1243,7 +1230,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Assumes the standard Lean 4 core kernel semantics. Implicitly assumes the consistency of constructive type theory with propositional extensionality and quotient computation. Boundary condition: any attempt to formalize omega_codex on a weaker constructive system (e.g., pure intuitionistic logic without quotients) would immediately break all quotient-based residual constructions.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 0, Outgoing edges: 56.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
@@ -1677,7 +1664,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 8 Lean theorems in WitnessedDifference.PrimitiveAdmissionFloor. Establishes that primitive admissions cannot be eliminated without losing formal...
 - Prose vs code gap: Prose claims a rigorous admission floor preventing phantom reductions. Lean formalization checks specific reduction obstructions, but lack of runtime mechanizat...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -1686,7 +1672,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero admissions (complete collapse of distinction); singleton admission sets. Unstated assumption: admissions are discrete propositions.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S1_off_diagonal_pair_witness', 'S3_endomorphism_composition'].
 
@@ -2416,7 +2402,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.GenerativeHistoryCompression. Formalizes compression of history traces into generative equivalence profi...
 - Prose vs code gap: Prose claims optimal history compression preserving all future distinctness. Lean code establishes that generative equivalence profiles refine behavioral congru...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S3_endomorphism_composition', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2425,7 +2410,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Empty history trace; cyclic history trace; unbounded linear trace. Unstated assumption: traces are sequences of discrete events.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 4, Outgoing edges: 4.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S3_endomorphism_composition', 'M3_step_history_dynamics'].
 
@@ -2466,7 +2451,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 7 Lean theorems in WitnessedDifference.GenesisConstruction. Constructs literal root transition from compressed initial history. Vulnerability: Z...
 - Prose vs code gap: Prose presents genesis construction as the foundational instantiation of distinction. Lean code verifies that the literal root satisfies base case inductive def...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2475,7 +2459,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Root node; first transition step. Unstated assumption: root node is unique.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 3, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
@@ -2564,7 +2548,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.FiniteDistinction. Constructs minimal quotients on finite distinction horizons. Vulnerability: Zero dedi...
 - Prose vs code gap: Prose claims minimal quotient construction for finite distinction horizons. Lean proofs verify quotient properties on finite structures, but lack dynamic Python...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2573,7 +2556,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Horizon radius 0; radius exceeding graph diameter. Unstated assumption: distinction relations are decidable on the horizon.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -2613,7 +2596,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 19 Lean theorems in WitnessedDifference.RelationalRetention. Establishes bisimulation and acyclic reachability invariants. Vulnerability: Zero d...
 - Prose vs code gap: Prose claims general relational retention and reachability. Lean formalization restricts scope to acyclic directed structures....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2622,7 +2604,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Empty relation; single-edge reachability; cyclic graph input. Unstated assumption: reachability is well-founded.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
@@ -2662,7 +2644,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.RetentionChoices. Formalizes tolerance relations violating transitivity under retention choices. Vulnera...
 - Prose vs code gap: Prose discusses retention choices as introducing non-transitive tolerance. Lean formalization exhibits explicit counterexamples to transitivity....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2671,7 +2652,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Transitive equivalence (special case); total non-transitive tolerance. Unstated assumption: tolerance relation is reflexive and symmetric.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
@@ -2711,7 +2692,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 10 Lean theorems in WitnessedDifference.Source25PairTransport. Formalizes pair transport along paid traces. Vulnerability: Zero dedicated Python...
 - Prose vs code gap: Prose claims rigorous pair transport along paid operational traces. Lean code checks transport invariance under pre-paid hypotheses....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2720,7 +2700,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Zero-length trace; trace with unpaid hops. Unstated assumption: transport along composition of paths is associative.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 7, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -2760,7 +2740,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 17 Lean theorems in WitnessedDifference.BehavioralQuotient. Formalizes behavioral quotients on finite words. Vulnerability: Zero dedicated Pytho...
 - Prose vs code gap: Prose describes behavioral quotients on operational languages. Lean code demonstrates Nerode-style equivalence on finite word lists....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2769,7 +2748,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Empty word; single-letter alphabet; word length exceeding memory bound. Unstated assumption: word concatenation is associative.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M3_step_history_dynamics'].
 
@@ -2809,7 +2788,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 14 Lean theorems in WitnessedDifference.ContextReflection. Formalizes kernel refinement under context reflection. Vulnerability: Zero dedicated ...
 - Prose vs code gap: Prose claims context reflection refines observer kernels. Lean theorems establish kernel inclusion relations under context mapping....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2818,7 +2796,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Trivial context reflection (identity); orthogonal context reflection. Unstated assumption: context maps are endomorphisms.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
@@ -2858,7 +2836,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 20 Lean theorems in WitnessedDifference.FaithfulRepresentation. Establishes profile injectivity for faithful representations. Vulnerability: Zer...
 - Prose vs code gap: Prose claims faithful representation profile injectivity as a general property. Lean formalization establishes injectivity conditionally on representation faith...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2867,7 +2844,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Unfaithful representation (collapses points); minimal faithful representation. Unstated assumption: representation codomain has decidable equality.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M1_carrier_multiplicity', 'M3_step_history_dynamics'].
 
@@ -2907,7 +2884,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 6 Lean theorems in WitnessedDifference.ObserverDescent. Formalizes descent of operations through observer kernels. Vulnerability: Zero dedicated...
 - Prose vs code gap: Prose describes observer descent as projecting operations onto observable quotients. Lean theorems establish existence of the factored map via Quotient.lift....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2916,7 +2892,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Discrete observer (every point observable); blind observer (single observation). Unstated assumption: operations commute with observation fibers.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit'].
 
@@ -2956,7 +2932,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.OriginalGenesisObserver. Formalizes the six-field observer signature. Vulnerability: Zero dedicated Pyth...
 - Prose vs code gap: Prose presents the six-field signature as the constitutional observer specification. Lean code defines the structure and demonstrates field preservation across ...
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S4_retention_state_bit', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -2965,7 +2940,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Initial six-field state; saturated six-field state. Unstated assumption: the six fields are synchronous.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S4_retention_state_bit', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
@@ -3005,7 +2980,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 11 Lean theorems in WitnessedDifference.PrimitiveContextFloor. Establishes primitive context floor separation. Vulnerability: Zero dedicated Pyt...
 - Prose vs code gap: Prose claims an unalterable primitive context floor. Lean code demonstrates that context reductions below the floor fail to separate primitive differences....
-- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
@@ -3014,7 +2988,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Boundaries & Assumptions*: Boundary conditions: Contexts at the floor vs below the floor. Unstated assumption: contexts are finite collections of tests.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M2_indexed_context_family', 'M3_step_history_dynamics'].
 
@@ -3046,7 +3020,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 6_OWED_BRIDGES (8 Nodes)
+### Layer: 6_OWED_BRIDGES (11 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -3431,6 +3405,149 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Constant perturbation mutation tests (incrementing/decrementing carrier sizes, dimension bounds, or budget thresholds in OWE-13).
 - [Adversary 2 - Mechanization] Data corruption mutation tests (injecting invalid tokens, cyclic references, or altered hashes into OWE-13 inputs).
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in OWE-13 causes check failure).
+
+---
+
+#### `OWE-14` — WDP-RECIPROCITY-ADMISSION-BRIDGE: Presentation-Observation Reciprocity Admission Bridge (Move 1)
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices presentation-observation reciprocity (Move 1), which fails un...
+- Prose vs code gap: Prose identifies OWE-14 as the first recovery move pricing mutual probe independence symmetry. Code tracks OWE-14 as an open admission edge feeding DER-82....
+- Admissions dependency: Relies on unpriced inputs ['reciprocity_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices presentation-observation reciprocity (Move 1), which fails under bare two-sector counting cost (DER-78). Vulnerability: Reciprocity is introduced as an explicit structural admission rather than derived from bare counting.
+- *Prose vs Code*: Prose identifies OWE-14 as the first recovery move pricing mutual probe independence symmetry. Code tracks OWE-14 as an open admission edge feeding DER-82.
+- *Boundaries & Assumptions*: Boundary conditions: Symmetric zero-perturbation baseline; sign-flipped probe scalings. Unstated assumption: presentation and observation inhabit a common dualizable carrier.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['reciprocity_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem formalizing a concrete counterexample where CapacityConservation fails without Reciprocity
+- [Adversary 1 - Formal Soundness] Python unit test checking reciprocity violation witnesses on asymmetric norms.
+- [Adversary 2 - Mechanization] Python unit tests checking Reciprocity(N): N(u+v) = N(u-v) <-> N(v+u) = N(v-u) across symmetric and asymmetric functionals.
+- [Adversary 2 - Mechanization] Boundary unit tests evaluating reciprocity on zero vectors and sign-inverted probes.
+- [Adversary 2 - Mechanization] Counterexample unit tests verifying that l1 counting cost with asymmetric probe scaling violates reciprocity.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying that DER-78 asymmetry motivates OWE-14 and feeds DER-82.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-14 is registered in admissions_catalog under reciprocity_admission.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-14.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-14 is classified as NON_PERFECTED open bridge obligation.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Admission ledger audit confirming DER-82 remains conditionally perfected while OWE-14 is open.
+- [Adversary 2 - Mechanization] End-to-end admission pricing audit tracing Move 1 from DER-78 asymmetry through OWE-14 to DER-82.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests confirming validate_derivation_dag.py --run-checks executes OWE-14 Python checks.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests verifying IMG-03 cites OWE-14 in its statement.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Reclassify OWE-14 as DERIVED without Lean theorems; verify DAG validation and tripartite audit fail closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting reciprocity_admission and verifying DAG validation fails closed.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing OWE-14 -> DER-82 from requires_admission to derives.
+- [Adversary 2 - Mechanization] Status mutation tests marking OWE-14 as PERFECTED without Lean formalization.
+
+---
+
+#### `OWE-15` — WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE: Witness Capacity Conservation Admission Bridge (Move 2)
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices witness capacity conservation under two-sector re-presentatio...
+- Prose vs code gap: Prose identifies OWE-15 as the parallelogram capacity conservation law required to bound multi-probe readouts. Code binds OWE-15 as an open admission required b...
+- Admissions dependency: Relies on unpriced inputs ['capacity_conservation_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices witness capacity conservation under two-sector re-presentation (Move 2), addressing the +4 counting defect (DER-77) and ceiling-4 violation (DER-79). Vulnerability: Capacity conservation N(u+v) + N(u-v) = 2*(N(u) + N(v)) is admitted as Move 2 rather than derived from l1 counting.
+- *Prose vs Code*: Prose identifies OWE-15 as the parallelogram capacity conservation law required to bound multi-probe readouts. Code binds OWE-15 as an open admission required by DER-82.
+- *Boundaries & Assumptions*: Boundary conditions: Orthogonal sectors; collinear sectors; upper-capacity inequality reduction. Unstated assumption: two-sector sum and difference operations are defined on the carrier.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['capacity_conservation_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem showing that l1 counting cost violates UpperCapacity on (1,1) and (1,-1)
+- [Adversary 1 - Formal Soundness] Python unit test evaluating capacity defect across p-norm candidates.
+- [Adversary 2 - Mechanization] Python unit tests checking UpperCapacity(N) and CapacityConservation(N) across quadratic vs non-quadratic forms.
+- [Adversary 2 - Mechanization] Boundary unit tests evaluating upper_implies_law reduction on doubled vectors 2*u and 2*v.
+- [Adversary 2 - Mechanization] Defect unit tests measuring N(u+v) + N(u-v) - 2*(N(u)+N(v)) across l1, l2, and l4 readouts.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test linking DER-77 and DER-79 capacity defects to OWE-15 and DER-82.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-15 is registered in admissions_catalog under capacity_conservation_admission.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-15.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-15 is classified as NON_PERFECTED open bridge obligation.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Capacity conservation replay verifying upper-to-exact law equivalence across test carriers.
+- [Adversary 2 - Mechanization] End-to-end admission pricing audit tracing Move 2 from DER-77/DER-79 capacity failure through OWE-15 to DER-82.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests confirming validate_derivation_dag.py --run-checks executes OWE-15 Python checks.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests verifying IMG-03 cites OWE-15 in its statement.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Drop OWE-15 from DER-82 unpriced admissions; verify validate_derivation_dag.py fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting capacity_conservation_admission and verifying DAG validation fails closed.
+- [Adversary 2 - Mechanization] Parallelogram coefficient mutation tests changing 2*(N(u)+N(v)) to (N(u)+N(v)) in capacity conservation checks.
+- [Adversary 2 - Mechanization] Status mutation tests marking DER-82 as unconditionally PERFECTED while depending on OWE-15.
+
+---
+
+#### `OWE-16` — WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE: Quadratic-Surd Scalar Action and Fixed Real Embedding Admission Bridge
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices the fixed real-embedded sqrt(2) scalar action needed to cross...
+- Prose vs code gap: Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-1...
+- Admissions dependency: Relies on unpriced inputs ['sqrt2_scalar_action_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open bridge obligation (0 Lean theorems; mechanized in scripts/check_one_way_of_seeing.py). Prices the fixed real-embedded sqrt(2) scalar action needed to cross the Z[sqrt(2)] Galois conjugation boundary (DER-80). Vulnerability: Integer polarization uniqueness (DER-82) establishes Z-homogeneity, leaving the choice between +sqrt(2) and -sqrt(2) embeddings as an explicit admission.
+- *Prose vs Code*: Prose identifies OWE-16 as the scalar embedding admission separating integer polar uniqueness (DER-82) from complex Hilbert readout (IMG-03). Code records OWE-16 in admissions_catalog and wires it to DER-82.
+- *Boundaries & Assumptions*: Boundary conditions: Rational vs quadratic-surd coordinates; Galois involution sigma(sqrt(2)) = -sqrt(2). Unstated assumption: an ordered field embedding selecting the positive root of x^2 = 2 is fixed externally.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['sqrt2_scalar_action_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem showing that polar_int_homogeneous commutes with both Galois embeddings on Z[sqrt
+- [Adversary 1 - Formal Soundness] ]
+- [Adversary 1 - Formal Soundness] Python unit test comparing positive and negative sqrt
+- [Adversary 1 - Formal Soundness] embedding readouts on normalized states.
+- [Adversary 2 - Mechanization] Python unit tests comparing positive (+sqrt(2)) and conjugate (-sqrt(2)) real embeddings on Z[sqrt(2)] state vectors.
+- [Adversary 2 - Mechanization] Boundary unit tests verifying that pure integer vectors (b = 0) yield identical weights under both embeddings.
+- [Adversary 2 - Mechanization] Order-reversal unit tests checking that mixed-surd vectors flip sector preference under Galois conjugation.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-80 readout plurality and OWE-16 to DER-82 and IMG-03.
+- [Adversary 2 - Mechanization] Integration tests verifying that OWE-16 is registered in admissions_catalog under sqrt2_scalar_action_admission.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-82 declares an incoming requires_admission edge from OWE-16.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests checking that OWE-16 is classified as NON_PERFECTED open bridge obligation.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Embedding selection audit verifying that IMG-03 remains IMAGINED until OWE-14, OWE-15, and OWE-16 are discharged.
+- [Adversary 2 - Mechanization] End-to-end admission pricing audit tracing scalar embedding selection from DER-80 through OWE-16 and DER-82 to IMG-03.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests confirming validate_derivation_dag.py --run-checks executes OWE-16 Python checks.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests verifying IMG-03 cites OWE-16 in its statement.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Promote IMG-03 to DERIVED while OWE-16 remains OWED; verify DAG bucket and audit checks fail closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting sqrt2_scalar_action_admission and verifying DAG validation fails closed.
+- [Adversary 2 - Mechanization] Embedding sign mutation tests conflating sigma(sqrt(2)) = -sqrt(2) with +sqrt(2).
+- [Adversary 2 - Mechanization] Bucket mutation tests promoting IMG-03 to DERIVED while OWE-16 remains open.
 
 ---
 
@@ -3926,7 +4043,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (19 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (26 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -4840,6 +4957,2637 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `DER-76` — WDP-COUNTING-COST-FORCED-DECLARED-WINDOW: Bare Counting with Disjoint Additivity Forces an l1 Cost on a Declared Window
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorems in CountingCost.lean under propext and Quot.sound. Establishes that non-negative integer valuation with empty-window zero, disjo...
+- Prose vs code gap: Prose describes bare counting with disjoint additivity forcing an l1 cost on a declared window. Lean code inducts on List alpha with a hypothesized additive fun...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorems in CountingCost.lean under propext and Quot.sound. Establishes that non-negative integer valuation with empty-window zero, disjoint append additivity, and singleton unit assignment reduces to an l1 counting cost over a declared list window. Vulnerability: Disjoint additivity is assumed on finite list concatenation (xs ++ ys) without overlap correction; it does not model subadditive set covers or overlapping observation windows.
+- *Prose vs Code*: Prose describes bare counting with disjoint additivity forcing an l1 cost on a declared window. Lean code inducts on List alpha with a hypothesized additive functional C.
+- *Boundaries & Assumptions*: Boundary conditions: Empty list window; singleton window; negative integer weights prior to iabs. Unstated assumption: list multiplicity equals disjoint event repetition without deduplication.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 4.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem showing failure of list append additivity when deduplication is applied
+- [Adversary 1 - Formal Soundness] Python unit test evaluating weighted counting cost across negative and zero weight assignments.
+- [Adversary 2 - Mechanization] Property-based Python unit tests evaluating counting_cost_forced across randomized integer weight vectors and window lengths.
+- [Adversary 2 - Mechanization] Boundary unit tests verifying empty-window cost zero and singleton-window unit normalization.
+- [Adversary 2 - Mechanization] Equivalence unit tests comparing recursive list cost accumulation against iterative sum(abs(w(x))) evaluation.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-76 declared-window counting cost to DER-77 two-setting defect tables.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that sign-invariant unit normalizations from DER-14 and sector weights from DER-27 feed DER-76.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-76 counting cost feeds DER-77, DER-78, DER-80, and DER-81.
+- [Adversary 2 - Mechanization] Admission integration tests checking S0 and S5 cost target compliance across window concatenations.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Window concatenation replay verifying weighted l1 cost conservation across multi-segment traces.
+- [Adversary 2 - Mechanization] End-to-end window partitioning simulations verifying disjoint additivity across multi-segment observation streams.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Lean counting_cost_forced_weighted with Python check_one_way_of_seeing.py outputs.
+- [Adversary 2 - Mechanization] Refusal end-to-end tests confirming that non-additive window functionals are rejected by the S1 check suite.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Replace iabs(w x) with raw signed w x in weightedCost; verify non-negativity checks fail closed.
+- [Adversary 2 - Mechanization] Absolute value mutation tests replacing iabs(z) with z in weightedCost and verifying negative weight detection.
+- [Adversary 2 - Mechanization] Base case mutation tests setting empty-window cost C([]) = 1 instead of 0.
+- [Adversary 2 - Mechanization] Concatenation mutation tests replacing C(xs) + C(ys) with max(C(xs), C(ys)).
+
+---
+
+#### `DER-77` — WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT: Two-Setting Counting Readout Reaches Algebraic Ceiling 4 with +4 Capacity Defect
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorems in CountingFailure.lean under propext and Quot.sound. Constructs an explicit four-setting integer table over denominator 4 reach...
+- Prose vs code gap: Prose characterizes Slice S2 as showing that two-setting counting readout reaches algebraic ceiling 4 with a +4 defect. Lean formalization evaluates fixed 4-tup...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorems in CountingFailure.lean under propext and Quot.sound. Constructs an explicit four-setting integer table over denominator 4 reaching algebraic readout ceiling 16/4 = 4 alongside the +4 two-sector counting defect. Vulnerability: The four-setting table has no single joint 4-outcome distribution reproducing all four pairwise tables simultaneously; contextuality is exhibited at the level of separate context tables.
+- *Prose vs Code*: Prose characterizes Slice S2 as showing that two-setting counting readout reaches algebraic ceiling 4 with a +4 defect. Lean formalization evaluates fixed 4-tuples of integers and a two-variable linear combination.
+- *Boundaries & Assumptions*: Boundary conditions: Denominator 4 clearing; boundary entries 0 and 2; unit inputs a = 1, b = 1. Unstated assumption: each context table is normalized independently without global joint compatibility.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem showing that no non-negative 16-entry joint table projects to all four context tables
+- [Adversary 1 - Formal Soundness] Python unit test sweeping all binary sign tables to confirm 4 is the maximum normalized score.
+- [Adversary 2 - Mechanization] Exhaustive Python unit tests enumerating all denominator-4 non-negative context tables satisfying marginal parity.
+- [Adversary 2 - Mechanization] Boundary unit tests checking counting_defect_two_sector on zero-defect axis inputs vs maximal-defect unit inputs.
+- [Adversary 2 - Mechanization] Marginal consistency unit tests verifying row and column sums across all four setting pairs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test linking DER-77 ceiling-4 table to DER-79 quadratic witness capacity violation.
+- [Adversary 2 - Mechanization] Upstream integration tests connecting DER-48 dual probe correlators and DER-76 counting cost to DER-77.
+- [Adversary 2 - Mechanization] Downstream integration tests verifying that the ceiling-4 table from DER-77 triggers the capacity violation in DER-79.
+- [Adversary 2 - Mechanization] Admission integration tests checking S0 and S5 compliance on cleared-denominator table arithmetic.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Four-context readout evaluation comparing bare counting ceiling 4 against capacity-bounded tables.
+- [Adversary 2 - Mechanization] End-to-end context table replay computing four-probe correlator totals from raw table entries to score 16/4 = 4.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Lean readout_reaches_four and counting_defect_two_sector with Python checks.
+- [Adversary 2 - Mechanization] Defect comparison end-to-end tests contrasting l1 counting defect (+4) against l2 capacity conservation (0).
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb table entry tbl 3 3 from 2 to 0; verify marginal consistency and ceiling-4 checks fail closed.
+- [Adversary 2 - Mechanization] Sign flip mutation tests changing context (1,1) anti-correlation sign from -c11 to +c11.
+- [Adversary 2 - Mechanization] Normalization mutation tests altering a single table entry so total sum != 4.
+- [Adversary 2 - Mechanization] Marginal mutation tests perturbing tbl 0 on one context to break no-signaling marginal agreement.
+
+---
+
+#### `DER-78` — WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE: Asymmetry of Probe Independence Under Two-Sector Counting Cost
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorems in CountingFailure.lean under propext and Quot.sound. Shows that under two-sector counting cost |x0| + |x1|, presentation [1,0] ...
+- Prose vs code gap: Prose frames Slice S3 as asymmetry of probe independence under bare counting cost. Lean code verifies a general integer inequality for p, q and a concrete count...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorems in CountingFailure.lean under propext and Quot.sound. Shows that under two-sector counting cost |x0| + |x1|, presentation [1,0] is independent of probe [1,-1] across rational scalings, whereas [1,-1] fails reverse independence at t = -1. Vulnerability: Evaluated strictly on the 2D integer lattice Z^2; higher-dimensional sector geometries and non-axis presentations are not parameterized.
+- *Prose vs Code*: Prose frames Slice S3 as asymmetry of probe independence under bare counting cost. Lean code verifies a general integer inequality for p, q and a concrete counterexample at t = -1.
+- *Boundaries & Assumptions*: Boundary conditions: Positive denominator q > 0; probe shift t = -1; axis vector [1,0] vs diagonal [1,-1]. Unstated assumption: probe perturbation acts by additive linear translation along the probe vector.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem characterizing all integer vectors u, v in Z^2 where l1 directional independence holds
+- [Adversary 1 - Formal Soundness] Python unit test scanning rational grid scalings p/q to verify minimum l1 norm attainment.
+- [Adversary 2 - Mechanization] Parameterized Python unit tests checking |q+p| + |-p| >= q across dense grids of integers p and positive q.
+- [Adversary 2 - Mechanization] Boundary unit tests evaluating probe shifts at t = -1, 0, +1 for both presentation-probe orderings.
+- [Adversary 2 - Mechanization] Counterexample unit tests verifying strict cost reduction |1 + (-1)*1| + |-1 + (-1)*0| = 1 < 2.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-78 one-way independence failure to OWE-14 reciprocity admission.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that DER-76 two-sector counting cost supplies the norm used in DER-78.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-78 one-way independence motivates OWE-14 and feeds DER-82.
+- [Adversary 2 - Mechanization] Admission integration tests checking S0 and S5 tracking across rational scaling checks.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Bidirectional probe perturbation audit contrasting l1 asymmetry with l2 reciprocity.
+- [Adversary 2 - Mechanization] End-to-end directional independence audit comparing l1 probe asymmetry against symmetric inner-product orthogonality.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Lean independent_of_probe and independence_not_symmetric with Python outputs.
+- [Adversary 2 - Mechanization] Rational scaling sweep end-to-end tests over denominator bounds q in [1, 100].
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Swap presentation [1,0] and probe [1,-1] in independent_of_probe; verify the symmetry check fails closed.
+- [Adversary 2 - Mechanization] Denominator guard mutation tests allowing q <= 0 in independent_of_probe.
+- [Adversary 2 - Mechanization] Vector coordinate mutation tests replacing probe [1,-1] with [1,0] and checking that asymmetry disappears.
+- [Adversary 2 - Mechanization] Inequality direction mutation tests flipping >= to > at p = 0 where equality holds.
+
+---
+
+#### `DER-79` — WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND: Witness Capacity Violation by Ceiling-4 Table and Integer Capacity Bound
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorems in CountingFailure.lean under propext and Quot.sound. Shows that the ceiling-4 table violates quadratic witness capacity (8 > 4)...
+- Prose vs code gap: Prose presents Slice S4 as witness capacity violation by the ceiling-4 table and the integer capacity bound s^2 <= 8. Lean code checks arithmetic inequalities o...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorems in CountingFailure.lean under propext and Quot.sound. Shows that the ceiling-4 table violates quadratic witness capacity (8 > 4) while the all-agree table respects it (4 <= 4), and derives s^2 <= 8 from (a+b)^2 <= 2*(a^2+b^2). Vulnerability: The integer bound s^2 <= 8 models a simplified two-sector scalar proxy (a+b)^2 rather than the full 4-correlator tensor operator norm.
+- *Prose vs Code*: Prose presents Slice S4 as witness capacity violation by the ceiling-4 table and the integer capacity bound s^2 <= 8. Lean code checks arithmetic inequalities on fixed table sums and two-variable integer squares.
+- *Boundaries & Assumptions*: Boundary conditions: Saturation at a = b = 1 giving s^2 = 8; opposite signs a = -b giving s = 0. Unstated assumption: witness capacity bound is expressed in cleared-denominator integer squares.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem characterizing equality saturation a = b in sum_sq_le_two_mul
+- [Adversary 1 - Formal Soundness] Python unit test checking capacity bounds across exhaustive integer box grids.
+- [Adversary 2 - Mechanization] Python unit tests checking (a+b)^2 + (a-b)^2 = 2*(a^2+b^2) and (a+b)^2 <= 2*(a^2+b^2) across integer grids.
+- [Adversary 2 - Mechanization] Boundary unit tests evaluating capacity bound readout_sq_le_eight at saturation points a^2+b^2 = 4.
+- [Adversary 2 - Mechanization] Table comparison unit tests contrasting ceiling-4 squared sum (8 > 4) with all-agree squared sum (4 <= 4).
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test linking DER-79 quadratic capacity bound to OWE-15 and DER-82 polar Cauchy-Schwarz.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that the ceiling-4 table from DER-77 feeds directly into DER-79.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-79 feeds DER-82 and motivates bridge target IMG-04.
+- [Adversary 2 - Mechanization] Admission integration tests verifying S0 and S5 compliance across quadratic capacity checks.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Capacity filter simulation rejecting super-capacity tables while admitting capacity-respecting tables.
+- [Adversary 2 - Mechanization] End-to-end witness capacity filtering pipeline separating capacity-respecting tables (s^2 <= 8) from ceiling-4 tables (s^2 = 16).
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Lean ceiling_table_violates_capacity and readout_sq_le_eight with Python checks.
+- [Adversary 2 - Mechanization] Saturation trajectory end-to-end tests tracking (a+b)^2 as a^2+b^2 varies up to the capacity threshold.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Relax capacity threshold from 8 to 16 in readout_sq_le_eight; verify bound tightness checks fail closed.
+- [Adversary 2 - Mechanization] Capacity bound mutation tests changing 2*(a^2+b^2) to (a^2+b^2) in sum_sq_le_two_mul.
+- [Adversary 2 - Mechanization] Threshold mutation tests altering a^2+b^2 <= 4 to a^2+b^2 <= 8 while asserting s^2 <= 8.
+- [Adversary 2 - Mechanization] Sign mutation tests replacing (a-b)^2 with -(a-b)^2 in two_point_sq_identity.
+
+---
+
+#### `DER-80` — WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE: Readout Non-Uniqueness: Quartic Conservation Failure and Z[sqrt(2)] Galois Conjugate Plurality
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 10 Lean theorems in ReadoutPlurality.lean under propext and Quot.sound. Demonstrates that quartic power sums fail two-sector conservation on [3,...
+- Prose vs code gap: Prose describes Slice S5 as establishing readout plurality under Galois conjugation and non-uniqueness without a fixed real embedding. Lean code defines QS2 pai...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 10 Lean theorems in ReadoutPlurality.lean under propext and Quot.sound. Demonstrates that quartic power sums fail two-sector conservation on [3,4,0], while over Z[sqrt(2)] both standard and Galois-conjugate quadratic readouts normalize and conserve totals yet diverge with reversed sector ordering. Vulnerability: Operates over the quadratic integer ring Z[sqrt(2)] with cleared denominator 17; general real field extensions and higher cyclotomic rings are not formalized.
+- *Prose vs Code*: Prose describes Slice S5 as establishing readout plurality under Galois conjugation and non-uniqueness without a fixed real embedding. Lean code defines QS2 pairs (a, b) and checks cleared-denominator polynomial identities.
+- *Boundaries & Assumptions*: Boundary conditions: Pythagorean vector [3,4,0]; state 17*c = (-(3+8*sqrt(2)), 12-2*sqrt(2)); d = 2. Unstated assumption: sector weights are evaluated via explicit algebraic norm formulas over Z[sqrt(2)].
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem showing that Galois conjugation is a ring automorphism of QS2
+- [Adversary 1 - Formal Soundness] Python unit test verifying order reversal between standard and conjugate readouts across families of QS2 states.
+- [Adversary 2 - Mechanization] Dedicated Python unit tests implementing QS2 arithmetic (Z[sqrt(2)]), Galois conjugation, and exact cleared-denominator readout weights.
+- [Adversary 2 - Mechanization] Boundary unit tests verifying quartic conservation failure (1348 != 2402) vs quadratic conservation (50 = 50) on [3,4,0].
+- [Adversary 2 - Mechanization] Non-multiplicativity unit tests checking g_half(qs2_sq(1,1)) = 17 != 9 = g_half(1,1)^2.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-80 QS2 Galois plurality to OWE-16 and DER-82 integer homogeneity.
+- [Adversary 2 - Mechanization] Upstream integration tests connecting DER-62 two-point Parseval identities and DER-76 counting totals to DER-80.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-80 readout plurality scopes DER-82 and motivates OWE-16.
+- [Adversary 2 - Mechanization] Carrier multiplicity integration tests verifying M1 admission tracking across multi-sector readouts.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Dual-embedding readout simulation tracking standard vs Galois-conjugate weights under Hadamard steps.
+- [Adversary 2 - Mechanization] End-to-end dual-readout comparison evaluating standard vs Galois-conjugate probability weights on normalized Z[sqrt(2)] states.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Lean qs2_both_readouts_normalise and qs2_order_reversal with Python exact arithmetic.
+- [Adversary 2 - Mechanization] Power-law sweep end-to-end tests checking two-sector Hadamard conservation across exponents k = 1, 2, 4, 6.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Flip the sign of the cross term 2*a*b in qs2_sq; verify two-sector conservation checks fail closed.
+- [Adversary 2 - Mechanization] Galois sign mutation tests replacing -b with +b in qs2_conj and verifying readout divergence collapses.
+- [Adversary 2 - Mechanization] Radicand mutation tests changing d = 2 to d = 3 in qs2_sq.
+- [Adversary 2 - Mechanization] Normalization denominator mutation tests altering 17^2 = 289 to 288 in qs2_both_readouts_normalise.
+
+---
+
+#### `DER-81` — WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION: Self-Dual Nonnegative Cone Reducibility and Order-8 Counting Symmetry Obstruction
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 3 Lean theorems in BookkeepingObstruction.lean under propext and Quot.sound. Shows that the 2D non-negative cone is self-dual, splits into singl...
+- Prose vs code gap: Prose presents Slice S6 as showing self-dual cone reducibility and the order-8 counting symmetry obstruction. Lean code checks non-negative coordinate splitting...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 3 Lean theorems in BookkeepingObstruction.lean under propext and Quot.sound. Shows that the 2D non-negative cone is self-dual, splits into single-sector axes with zero cross-pairing, and admits only 8 cost-preserving integer linear maps. Vulnerability: Cost preservation is restricted to integer 2x2 matrices over Z; rational or real orthogonal transformations outside Z^(2x2) are excluded by the carrier.
+- *Prose vs Code*: Prose presents Slice S6 as showing self-dual cone reducibility and the order-8 counting symmetry obstruction. Lean code checks non-negative coordinate splitting and classifies integer solutions to |a|+|c|=1 and |b|+|d|=1.
+- *Boundaries & Assumptions*: Boundary conditions: Zero vector; basis vectors (1,0) and (0,1); 8 signed permutation matrices. Unstated assumption: linear maps act on Z^2 with integer matrix entries.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem enumerating all 8 signed permutation matrices and verifying group closure
+- [Adversary 1 - Formal Soundness] Python unit test exhaustively scanning [-5,5]^4 integer 2x2 matrices for l1 cost preservation.
+- [Adversary 2 - Mechanization] Python unit tests verifying self-duality of the non-negative orthant (Z>=0)^2 and zero cross-pairing of axis components.
+- [Adversary 2 - Mechanization] Exhaustive unit tests enumerating all 2x2 integer matrices in [-5,5]^4 and confirming 8 preserve l1 cost.
+- [Adversary 2 - Mechanization] Boundary unit tests checking cost preservation on basis vectors (1,0), (0,1) and diagonal (1,1).
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-81 reducible bookkeeping obstruction to DER-82 cross-sector polar pairing.
+- [Adversary 2 - Mechanization] Upstream integration tests connecting DER-55 sector splitting and DER-76 counting cost to DER-81.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that DER-81 bookkeeping reducibility motivates cross-sector polar pairing in DER-82.
+- [Adversary 2 - Mechanization] Admission integration tests verifying S0 and S5 tracking across cone duality and symmetry checks.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Automorphism group audit contrasting the 8-element l1 integer group with two-sector Hadamard mixing.
+- [Adversary 2 - Mechanization] End-to-end cone decomposition and symmetry group audit contrasting reducible l1 bookkeeping with irreducible l2 inner products.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Lean nonneg_pairs_self_dual and cost_preserving_is_signed_permutation with Python checks.
+- [Adversary 2 - Mechanization] Group composition end-to-end tests verifying that the 8 cost-preserving integer matrices form the dihedral group D4.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Admit a shearing matrix [[1,1],[0,1]] as cost-preserving; verify signed-permutation checks fail closed.
+- [Adversary 2 - Mechanization] Cross-pairing mutation tests altering dot2((x0,0), (0,x1)) from 0 to x0*x1.
+- [Adversary 2 - Mechanization] Cone sign mutation tests permitting negative coordinates in nonneg2.
+- [Adversary 2 - Mechanization] Matrix entry mutation tests relaxing |a|+|c|=1 to |a|+|c|<=2 in cost_preserving_is_signed_permutation.
+
+---
+
+#### `DER-82` — WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS: Conditional Closure Under the Two Moves: Polar Bi-Additivity, Integer Homogeneity, Capacity Bound, Reciprocity, and Readout Uniqueness
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `CONDITIONALLY_PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_one_way_of_seeing.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 9 Lean theorems in TwoMoves.lean under propext and Quot.sound. Conditional on reciprocity (OWE-14), capacity conservation (OWE-15), and sqrt(2) ...
+- Prose vs code gap: Prose describes Slices S7-S8 as conditional recovery of the polar pairing and uniqueness under the Two Moves. Lean code axiomatizes N : V -> Int via hypothesis ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'reciprocity_admission', 'capacity_conservation_admission', 'sqrt2_scalar_action_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 9 Lean theorems in TwoMoves.lean under propext and Quot.sound. Conditional on reciprocity (OWE-14), capacity conservation (OWE-15), and sqrt(2) scalar action (OWE-16), derives polar bi-additivity, integer homogeneity, discrete Cauchy-Schwarz polar(u,v)^2 <= 16*N(u)*N(v), reciprocity, and integer readout uniqueness. Vulnerability: Homogeneity is established over integers Z (polar_int_homogeneous); extension to quadratic-surd scalars in Z[sqrt(2)] requires the external admission OWE-16.
+- *Prose vs Code*: Prose describes Slices S7-S8 as conditional recovery of the polar pairing and uniqueness under the Two Moves. Lean code axiomatizes N : V -> Int via hypothesis predicates CapacityConservation and Reciprocity.
+- *Boundaries & Assumptions*: Boundary conditions: Zero vector N(0)=0; negative integer scalars; collinear vectors saturating Cauchy-Schwarz. Unstated assumption: carrier V is an AddCommGroup with integer scalar action.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 12, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'reciprocity_admission', 'capacity_conservation_admission', 'sqrt2_scalar_action_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem instantiating TwoMoves hypotheses on the concrete 2D integer quadratic form N(x,y) = x^2 + y^2
+- [Adversary 1 - Formal Soundness] Python unit test checking polar bi-additivity and Cauchy-Schwarz across random integer vectors.
+- [Adversary 2 - Mechanization] Python unit tests checking polar bi-additivity, integer homogeneity polar(n*u, v) = n*polar(u, v), and four_N_linear_comb.
+- [Adversary 2 - Mechanization] Boundary unit tests evaluating law_implies_capacity_bound at n = 0, negative scalars, and orthogonal vs parallel vectors.
+- [Adversary 2 - Mechanization] Uniqueness unit tests verifying polar_is_the_readout on concrete quadratic forms over Z^2 and Z^4.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying that OWE-14, OWE-15, and OWE-16 admissions bind into DER-82 and block unconditional promotion of IMG-03.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that DER-51, DER-61, DER-62, and DER-78..DER-81 compose into DER-82.
+- [Adversary 2 - Mechanization] Bridge dependency integration tests confirming that OWE-14, OWE-15, and OWE-16 classify DER-82 as CONDITIONALLY_PERFECTED.
+- [Adversary 2 - Mechanization] Downstream integration tests checking that DER-82 motivates IMG-03 while keeping IMG-03 in the IMAGINED bucket.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full S1-to-S8 pipeline run from bare counting cost through failure modes to conditional polar recovery.
+- [Adversary 2 - Mechanization] End-to-end Two-Moves recovery simulation executing UpperCapacity -> CapacityConservation -> polar bi-additivity -> Cauchy-Schwarz.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching all 9 Lean theorems in TwoMoves.lean with Python check_one_way_of_seeing.py.
+- [Adversary 2 - Mechanization] Conditional audit end-to-end tests verifying that discharging OWE-14..OWE-16 is required before unconditional promotion.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Alter the Cauchy-Schwarz factor 16 to 8 in law_implies_capacity_bound; verify counterexample vectors trigger failure.
+- [Adversary 2 - Mechanization] Polar definition mutation tests changing N(u+v) - N(u-v) to N(u+v) + N(u-v) and verifying bi-additivity fails.
+- [Adversary 2 - Mechanization] Homogeneity sign mutation tests dropping negation in polar(-u, v) = -polar(u, v).
+- [Adversary 2 - Mechanization] Discriminant bound mutation tests altering 16*N(u)*N(v) to 4*N(u)*N(v) in law_implies_capacity_bound.
+
+---
+
+### Layer: 6_WDP_CANONICAL_CHAPTER (25 Nodes)
+
+#### `TFQ-0537` — PGW-WDP-POINTED-APARTNESS: Pointed Relation Independence and Local Apartness
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 7 Lean theorem(s) in WitnessedDifference.PointedRelation with zero sorry and zero Classical.choice. Formalizes Pointed Relation Independence and...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0537 (PGW-WDP-POINTED-APARTNESS) aligns with constructive declarations in WitnessedDifference.PointedRelation and executab...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 7 Lean theorem(s) in WitnessedDifference.PointedRelation with zero sorry and zero Classical.choice. Formalizes Pointed Relation Independence and Local Apartness over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0537 (PGW-WDP-POINTED-APARTNESS) aligns with constructive declarations in WitnessedDifference.PointedRelation and executable Python checks in code/python/src/wdp/chapters/ch01_admitted_cut.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PointedRelation
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch01_admitted_cut.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch01_admitted_cut.py for TFQ-0537.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 7 Lean theorem(s) in WitnessedDifference.PointedRelation against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0537 (PGW-WDP-POINTED-APARTNESS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0537 (PGW-WDP-POINTED-APARTNESS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0537.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PointedRelation through code/python/src/wdp/chapters/ch01_admitted_cut.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0537 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0537 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch01_admitted_cut.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch01_admitted_cut.py for TFQ-0537.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0537 fails closed when WitnessedDifference.PointedRelation source digest is altered.
+
+---
+
+#### `TFQ-0538` — PGW-WDP-QUOTIENT-DEFECT-ROOT-P: Root P Defect Parity and Minimal Separation
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in WitnessedDifference.Difference with zero sorry and zero Classical.choice. Formalizes Root P Defect Parity and Minimal Separ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0538 (PGW-WDP-QUOTIENT-DEFECT-ROOT-P) aligns with constructive declarations in WitnessedDifference.Difference and executab...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in WitnessedDifference.Difference with zero sorry and zero Classical.choice. Formalizes Root P Defect Parity and Minimal Separation over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0538 (PGW-WDP-QUOTIENT-DEFECT-ROOT-P) aligns with constructive declarations in WitnessedDifference.Difference and executable Python checks in code/python/src/wdp/chapters/ch01_admitted_cut.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Difference
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch01_admitted_cut.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch01_admitted_cut.py for TFQ-0538.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in WitnessedDifference.Difference against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0538 (PGW-WDP-QUOTIENT-DEFECT-ROOT-P) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0538 (PGW-WDP-QUOTIENT-DEFECT-ROOT-P).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0538.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Difference through code/python/src/wdp/chapters/ch01_admitted_cut.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0538 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0538 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch01_admitted_cut.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch01_admitted_cut.py for TFQ-0538.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0538 fails closed when WitnessedDifference.Difference source digest is altered.
+
+---
+
+#### `TFQ-0539` — PGW-WDP-SEVEN-WITNESS-ROLES: Seven Witness Roles and Retention Refusal Hierarchy
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 29 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 29 Lean theorem(s) in RetentionAndRefusal with zero sorry and zero Classical.choice. Formalizes Seven Witness Roles and Retention Refusal Hierar...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0539 (PGW-WDP-SEVEN-WITNESS-ROLES) aligns with constructive declarations in RetentionAndRefusal and executable Python chec...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 29 Lean theorem(s) in RetentionAndRefusal with zero sorry and zero Classical.choice. Formalizes Seven Witness Roles and Retention Refusal Hierarchy over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0539 (PGW-WDP-SEVEN-WITNESS-ROLES) aligns with constructive declarations in RetentionAndRefusal and executable Python checks in code/python/src/wdp/chapters/ch02_residuals_witness.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for RetentionAndRefusal
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch02_residuals_witness.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch02_residuals_witness.py for TFQ-0539.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 29 Lean theorem(s) in RetentionAndRefusal against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0539 (PGW-WDP-SEVEN-WITNESS-ROLES) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0539 (PGW-WDP-SEVEN-WITNESS-ROLES).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0539.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of RetentionAndRefusal through code/python/src/wdp/chapters/ch02_residuals_witness.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0539 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0539 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch02_residuals_witness.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch02_residuals_witness.py for TFQ-0539.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0539 fails closed when RetentionAndRefusal source digest is altered.
+
+---
+
+#### `TFQ-0540` — PGW-WDP-ASYMMETRY-INJECTION-LEDGER: Asymmetry Injection and Equivariant Selection Obstruction
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in WitnessedDifference.Symmetry with zero sorry and zero Classical.choice. Formalizes Asymmetry Injection and Equivariant Sele...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0540 (PGW-WDP-ASYMMETRY-INJECTION-LEDGER) aligns with constructive declarations in WitnessedDifference.Symmetry and execut...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in WitnessedDifference.Symmetry with zero sorry and zero Classical.choice. Formalizes Asymmetry Injection and Equivariant Selection Obstruction over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0540 (PGW-WDP-ASYMMETRY-INJECTION-LEDGER) aligns with constructive declarations in WitnessedDifference.Symmetry and executable Python checks in code/python/src/wdp/chapters/ch03_symmetry_retention.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Symmetry
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch03_symmetry_retention.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch03_symmetry_retention.py for TFQ-0540.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in WitnessedDifference.Symmetry against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0540 (PGW-WDP-ASYMMETRY-INJECTION-LEDGER) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0540 (PGW-WDP-ASYMMETRY-INJECTION-LEDGER).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0540.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Symmetry through code/python/src/wdp/chapters/ch03_symmetry_retention.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0540 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0540 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch03_symmetry_retention.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch03_symmetry_retention.py for TFQ-0540.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0540 fails closed when WitnessedDifference.Symmetry source digest is altered.
+
+---
+
+#### `TFQ-0541` — PGW-WDP-RETENTION-PACKET: Retention Packet and Greatest Invariant Relation
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 17 Lean theorem(s) in WitnessedDifference.BehavioralQuotient with zero sorry and zero Classical.choice. Formalizes Retention Packet and Greatest...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0541 (PGW-WDP-RETENTION-PACKET) aligns with constructive declarations in WitnessedDifference.BehavioralQuotient and execut...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 17 Lean theorem(s) in WitnessedDifference.BehavioralQuotient with zero sorry and zero Classical.choice. Formalizes Retention Packet and Greatest Invariant Relation over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0541 (PGW-WDP-RETENTION-PACKET) aligns with constructive declarations in WitnessedDifference.BehavioralQuotient and executable Python checks in code/python/src/wdp/chapters/ch03_symmetry_retention.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.BehavioralQuotient
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch03_symmetry_retention.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch03_symmetry_retention.py for TFQ-0541.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 17 Lean theorem(s) in WitnessedDifference.BehavioralQuotient against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0541 (PGW-WDP-RETENTION-PACKET) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0541 (PGW-WDP-RETENTION-PACKET).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0541.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.BehavioralQuotient through code/python/src/wdp/chapters/ch03_symmetry_retention.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0541 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0541 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch03_symmetry_retention.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch03_symmetry_retention.py for TFQ-0541.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0541 fails closed when WitnessedDifference.BehavioralQuotient source digest is altered.
+
+---
+
+#### `TFQ-0542` — PGW-WDP-GRAPH-COCHAIN-HOST: Graph Cochain Host and Well-Defined Boundary Defect
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Graph Cochain Host and Well-Defined ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0542 (PGW-WDP-GRAPH-COCHAIN-HOST) aligns with constructive declarations in WitnessedDifference.Obstruction and executable ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Graph Cochain Host and Well-Defined Boundary Defect over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0542 (PGW-WDP-GRAPH-COCHAIN-HOST) aligns with constructive declarations in WitnessedDifference.Obstruction and executable Python checks in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Obstruction
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0542.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 31 Lean theorem(s) in WitnessedDifference.Obstruction against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0542 (PGW-WDP-GRAPH-COCHAIN-HOST) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0542 (PGW-WDP-GRAPH-COCHAIN-HOST).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0542.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Obstruction through code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0542 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0542 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch04_cochains_quotients.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0542.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0542 fails closed when WitnessedDifference.Obstruction source digest is altered.
+
+---
+
+#### `TFQ-0545` — PGW-WDP-CLOSURE-NEEDS-DEGREE: Closure Requires Degree and Bounded Boundary Ratio
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Closure Requires Degree and Bounded ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0545 (PGW-WDP-CLOSURE-NEEDS-DEGREE) aligns with constructive declarations in WitnessedDifference.Obstruction and executabl...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Closure Requires Degree and Bounded Boundary Ratio over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0545 (PGW-WDP-CLOSURE-NEEDS-DEGREE) aligns with constructive declarations in WitnessedDifference.Obstruction and executable Python checks in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Obstruction
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0545.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 31 Lean theorem(s) in WitnessedDifference.Obstruction against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0545 (PGW-WDP-CLOSURE-NEEDS-DEGREE) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0545 (PGW-WDP-CLOSURE-NEEDS-DEGREE).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0545.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Obstruction through code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0545 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0545 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch04_cochains_quotients.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0545.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0545 fails closed when WitnessedDifference.Obstruction source digest is altered.
+
+---
+
+#### `TFQ-0546` — PGW-WDP-EXACT-SEQUENCE-H1-Q1: Exact Sequence H1 to Q1 and Defect Factorization
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Exact Sequence H1 to Q1 and Defect F...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0546 (PGW-WDP-EXACT-SEQUENCE-H1-Q1) aligns with constructive declarations in WitnessedDifference.Obstruction and executabl...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Exact Sequence H1 to Q1 and Defect Factorization over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0546 (PGW-WDP-EXACT-SEQUENCE-H1-Q1) aligns with constructive declarations in WitnessedDifference.Obstruction and executable Python checks in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Obstruction
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0546.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 31 Lean theorem(s) in WitnessedDifference.Obstruction against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0546 (PGW-WDP-EXACT-SEQUENCE-H1-Q1) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0546 (PGW-WDP-EXACT-SEQUENCE-H1-Q1).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0546.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Obstruction through code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0546 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0546 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch04_cochains_quotients.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0546.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0546 fails closed when WitnessedDifference.Obstruction source digest is altered.
+
+---
+
+#### `TFQ-0548` — PGW-WDP-FILLED-TRIANGLE: Filled Triangle K3 Primal-Dual Circulation Signature
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Filled Triangle K3 Primal-Dual Circu...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0548 (PGW-WDP-FILLED-TRIANGLE) aligns with constructive declarations in WitnessedDifference.Obstruction and executable Pyt...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 31 Lean theorem(s) in WitnessedDifference.Obstruction with zero sorry and zero Classical.choice. Formalizes Filled Triangle K3 Primal-Dual Circulation Signature over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0548 (PGW-WDP-FILLED-TRIANGLE) aligns with constructive declarations in WitnessedDifference.Obstruction and executable Python checks in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Obstruction
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0548.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 31 Lean theorem(s) in WitnessedDifference.Obstruction against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0548 (PGW-WDP-FILLED-TRIANGLE) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0548 (PGW-WDP-FILLED-TRIANGLE).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0548.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Obstruction through code/python/src/wdp/chapters/ch04_cochains_quotients.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0548 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0548 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch04_cochains_quotients.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch04_cochains_quotients.py for TFQ-0548.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0548 fails closed when WitnessedDifference.Obstruction source digest is altered.
+
+---
+
+#### `TFQ-0550` — PGW-WDP-SUCCESSION-STRICT-ORDER: Succession Strict Order and Finite Path Associativity
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 17 Lean theorem(s) in WitnessedDifference.Succession with zero sorry and zero Classical.choice. Formalizes Succession Strict Order and Finite Pa...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0550 (PGW-WDP-SUCCESSION-STRICT-ORDER) aligns with constructive declarations in WitnessedDifference.Succession and executa...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 17 Lean theorem(s) in WitnessedDifference.Succession with zero sorry and zero Classical.choice. Formalizes Succession Strict Order and Finite Path Associativity over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0550 (PGW-WDP-SUCCESSION-STRICT-ORDER) aligns with constructive declarations in WitnessedDifference.Succession and executable Python checks in code/python/src/wdp/chapters/ch06_succession_order.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Succession
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch06_succession_order.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch06_succession_order.py for TFQ-0550.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 17 Lean theorem(s) in WitnessedDifference.Succession against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0550 (PGW-WDP-SUCCESSION-STRICT-ORDER) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0550 (PGW-WDP-SUCCESSION-STRICT-ORDER).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0550.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Succession through code/python/src/wdp/chapters/ch06_succession_order.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0550 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0550 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch06_succession_order.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch06_succession_order.py for TFQ-0550.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0550 fails closed when WitnessedDifference.Succession source digest is altered.
+
+---
+
+#### `TFQ-0551` — PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS: Duration Potential Exactness and Path Independence
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 17 Lean theorem(s) in WitnessedDifference.Succession with zero sorry and zero Classical.choice. Formalizes Duration Potential Exactness and Path...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0551 (PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS) aligns with constructive declarations in WitnessedDifference.Succession a...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 17 Lean theorem(s) in WitnessedDifference.Succession with zero sorry and zero Classical.choice. Formalizes Duration Potential Exactness and Path Independence over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0551 (PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS) aligns with constructive declarations in WitnessedDifference.Succession and executable Python checks in code/python/src/wdp/chapters/ch07_duration_clocks.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Succession
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch07_duration_clocks.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch07_duration_clocks.py for TFQ-0551.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 17 Lean theorem(s) in WitnessedDifference.Succession against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0551 (PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0551 (PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0551.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Succession through code/python/src/wdp/chapters/ch07_duration_clocks.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0551 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0551 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch07_duration_clocks.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch07_duration_clocks.py for TFQ-0551.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0551 fails closed when WitnessedDifference.Succession source digest is altered.
+
+---
+
+#### `TFQ-0552` — PGW-WDP-FINITE-VALUATIONS: Finite Valuations and Normalized Multiplicity Bounds
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorem(s) in WitnessedDifference.Probability with zero sorry and zero Classical.choice. Formalizes Finite Valuations and Normalized Mult...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0552 (PGW-WDP-FINITE-VALUATIONS) aligns with constructive declarations in WitnessedDifference.Probability and executable P...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorem(s) in WitnessedDifference.Probability with zero sorry and zero Classical.choice. Formalizes Finite Valuations and Normalized Multiplicity Bounds over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0552 (PGW-WDP-FINITE-VALUATIONS) aligns with constructive declarations in WitnessedDifference.Probability and executable Python checks in code/python/src/wdp/chapters/ch08_multiplicity_weight.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Probability
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch08_multiplicity_weight.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch08_multiplicity_weight.py for TFQ-0552.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 2 Lean theorem(s) in WitnessedDifference.Probability against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0552 (PGW-WDP-FINITE-VALUATIONS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0552 (PGW-WDP-FINITE-VALUATIONS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0552.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Probability through code/python/src/wdp/chapters/ch08_multiplicity_weight.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0552 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0552 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch08_multiplicity_weight.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch08_multiplicity_weight.py for TFQ-0552.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0552 fails closed when WitnessedDifference.Probability source digest is altered.
+
+---
+
+#### `TFQ-0553` — PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY: Observer Quotient Preorder and Resolution Passivity
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 17 Lean theorem(s) in WitnessedDifference.ObserverResolution with zero sorry and zero Classical.choice. Formalizes Observer Quotient Preorder an...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0553 (PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY) aligns with constructive declarations in WitnessedDifference.ObserverResolution...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 17 Lean theorem(s) in WitnessedDifference.ObserverResolution with zero sorry and zero Classical.choice. Formalizes Observer Quotient Preorder and Resolution Passivity over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0553 (PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY) aligns with constructive declarations in WitnessedDifference.ObserverResolution and executable Python checks in code/python/src/wdp/chapters/ch10_layered_observer.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.ObserverResolution
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch10_layered_observer.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch10_layered_observer.py for TFQ-0553.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 17 Lean theorem(s) in WitnessedDifference.ObserverResolution against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0553 (PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0553 (PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0553.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.ObserverResolution through code/python/src/wdp/chapters/ch10_layered_observer.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0553 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0553 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch10_layered_observer.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch10_layered_observer.py for TFQ-0553.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0553 fails closed when WitnessedDifference.ObserverResolution source digest is altered.
+
+---
+
+#### `TFQ-0588` — PGW-WDP-INTERSUBJECTIVE-DESCENT: Intersubjective Presentation Descent and Parity Frustration
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 15 Lean theorem(s) in WitnessedDifference.LocalCompatibility with zero sorry and zero Classical.choice. Formalizes Intersubjective Presentation ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0588 (PGW-WDP-INTERSUBJECTIVE-DESCENT) aligns with constructive declarations in WitnessedDifference.LocalCompatibility and...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 15 Lean theorem(s) in WitnessedDifference.LocalCompatibility with zero sorry and zero Classical.choice. Formalizes Intersubjective Presentation Descent and Parity Frustration over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0588 (PGW-WDP-INTERSUBJECTIVE-DESCENT) aligns with constructive declarations in WitnessedDifference.LocalCompatibility and executable Python checks in code/python/src/wdp/chapters/ch11_intersubjective_descent.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.LocalCompatibility
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch11_intersubjective_descent.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch11_intersubjective_descent.py for TFQ-0588.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 15 Lean theorem(s) in WitnessedDifference.LocalCompatibility against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0588 (PGW-WDP-INTERSUBJECTIVE-DESCENT) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0588 (PGW-WDP-INTERSUBJECTIVE-DESCENT).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0588.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.LocalCompatibility through code/python/src/wdp/chapters/ch11_intersubjective_descent.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0588 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0588 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch11_intersubjective_descent.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch11_intersubjective_descent.py for TFQ-0588.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0588 fails closed when WitnessedDifference.LocalCompatibility source digest is altered.
+
+---
+
+#### `TFQ-0589` — PGW-WDP-OBSERVATION-LADDER: Observation Ladder Receipts and Non-Authority Evaluator
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in WitnessedDifference.Observer with zero sorry and zero Classical.choice. Formalizes Observation Ladder Receipts and Non-Auth...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0589 (PGW-WDP-OBSERVATION-LADDER) aligns with constructive declarations in WitnessedDifference.Observer and executable Pyt...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in WitnessedDifference.Observer with zero sorry and zero Classical.choice. Formalizes Observation Ladder Receipts and Non-Authority Evaluator over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0589 (PGW-WDP-OBSERVATION-LADDER) aligns with constructive declarations in WitnessedDifference.Observer and executable Python checks in code/python/src/wdp/chapters/ch12_observation_ladder.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Observer
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch12_observation_ladder.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch12_observation_ladder.py for TFQ-0589.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in WitnessedDifference.Observer against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0589 (PGW-WDP-OBSERVATION-LADDER) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0589 (PGW-WDP-OBSERVATION-LADDER).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0589.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Observer through code/python/src/wdp/chapters/ch12_observation_ladder.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0589 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0589 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch12_observation_ladder.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch12_observation_ladder.py for TFQ-0589.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0589 fails closed when WitnessedDifference.Observer source digest is altered.
+
+---
+
+#### `TFQ-0590` — PGW-WDP-MEASUREMENT-CALIBRATION: Measurement Packet Calibration Chain Traceability
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in WitnessedDifference.Measurement with zero sorry and zero Classical.choice. Formalizes Measurement Packet Calibration Chain ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0590 (PGW-WDP-MEASUREMENT-CALIBRATION) aligns with constructive declarations in WitnessedDifference.Measurement and execut...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in WitnessedDifference.Measurement with zero sorry and zero Classical.choice. Formalizes Measurement Packet Calibration Chain Traceability over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0590 (PGW-WDP-MEASUREMENT-CALIBRATION) aligns with constructive declarations in WitnessedDifference.Measurement and executable Python checks in code/python/src/wdp/chapters/ch13_measurement_extension.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Measurement
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch13_measurement_extension.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch13_measurement_extension.py for TFQ-0590.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in WitnessedDifference.Measurement against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0590 (PGW-WDP-MEASUREMENT-CALIBRATION) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0590 (PGW-WDP-MEASUREMENT-CALIBRATION).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0590.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Measurement through code/python/src/wdp/chapters/ch13_measurement_extension.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0590 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0590 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch13_measurement_extension.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch13_measurement_extension.py for TFQ-0590.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0590 fails closed when WitnessedDifference.Measurement source digest is altered.
+
+---
+
+#### `TFQ-0591` — PGW-WDP-SELF-REFERENCE-AWARENESS: Self-Reference Presentation Blind Spot Invariance
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in WitnessedDifference.Observer with zero sorry and zero Classical.choice. Formalizes Self-Reference Presentation Blind Spot I...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0591 (PGW-WDP-SELF-REFERENCE-AWARENESS) aligns with constructive declarations in WitnessedDifference.Observer and executab...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in WitnessedDifference.Observer with zero sorry and zero Classical.choice. Formalizes Self-Reference Presentation Blind Spot Invariance over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0591 (PGW-WDP-SELF-REFERENCE-AWARENESS) aligns with constructive declarations in WitnessedDifference.Observer and executable Python checks in code/python/src/wdp/chapters/ch14_self_reference.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Observer
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch14_self_reference.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch14_self_reference.py for TFQ-0591.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in WitnessedDifference.Observer against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0591 (PGW-WDP-SELF-REFERENCE-AWARENESS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0591 (PGW-WDP-SELF-REFERENCE-AWARENESS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0591.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Observer through code/python/src/wdp/chapters/ch14_self_reference.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0591 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0591 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch14_self_reference.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch14_self_reference.py for TFQ-0591.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0591 fails closed when WitnessedDifference.Observer source digest is altered.
+
+---
+
+#### `TFQ-0592` — PGW-WDP-AUTHORITY-SEPARATION: Authority Isolation Layer and Receipt Independence
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 22 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 22 Lean theorem(s) in WitnessedDifference.WdpBatch6 with zero sorry and zero Classical.choice. Formalizes Authority Isolation Layer and Receipt ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0592 (PGW-WDP-AUTHORITY-SEPARATION) aligns with constructive declarations in WitnessedDifference.WdpBatch6 and executable ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 22 Lean theorem(s) in WitnessedDifference.WdpBatch6 with zero sorry and zero Classical.choice. Formalizes Authority Isolation Layer and Receipt Independence over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0592 (PGW-WDP-AUTHORITY-SEPARATION) aligns with constructive declarations in WitnessedDifference.WdpBatch6 and executable Python checks in code/python/src/wdp/chapters/ch15_authority_isolation.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.WdpBatch6
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch15_authority_isolation.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch15_authority_isolation.py for TFQ-0592.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 22 Lean theorem(s) in WitnessedDifference.WdpBatch6 against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0592 (PGW-WDP-AUTHORITY-SEPARATION) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0592 (PGW-WDP-AUTHORITY-SEPARATION).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0592.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.WdpBatch6 through code/python/src/wdp/chapters/ch15_authority_isolation.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0592 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0592 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch15_authority_isolation.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch15_authority_isolation.py for TFQ-0592.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0592 fails closed when WitnessedDifference.WdpBatch6 source digest is altered.
+
+---
+
+#### `TFQ-0593` — PGW-WDP-SPATIAL-CURVED-COMPLEX: Spatial Curved Complex Fiber Constancy and Descent
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 10 Lean theorem(s) in WitnessedDifference.Descent with zero sorry and zero Classical.choice. Formalizes Spatial Curved Complex Fiber Constancy a...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0593 (PGW-WDP-SPATIAL-CURVED-COMPLEX) aligns with constructive declarations in WitnessedDifference.Descent and executable ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 10 Lean theorem(s) in WitnessedDifference.Descent with zero sorry and zero Classical.choice. Formalizes Spatial Curved Complex Fiber Constancy and Descent over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0593 (PGW-WDP-SPATIAL-CURVED-COMPLEX) aligns with constructive declarations in WitnessedDifference.Descent and executable Python checks in code/python/src/wdp/chapters/ch16_spatial_curvature.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.Descent
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch16_spatial_curvature.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch16_spatial_curvature.py for TFQ-0593.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 10 Lean theorem(s) in WitnessedDifference.Descent against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0593 (PGW-WDP-SPATIAL-CURVED-COMPLEX) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0593 (PGW-WDP-SPATIAL-CURVED-COMPLEX).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0593.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.Descent through code/python/src/wdp/chapters/ch16_spatial_curvature.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0593 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0593 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch16_spatial_curvature.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch16_spatial_curvature.py for TFQ-0593.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0593 fails closed when WitnessedDifference.Descent source digest is altered.
+
+---
+
+#### `TFQ-0594` — PGW-WDP-FINITE-WEIGHTED-HISTORIES: Finite Weighted Histories and Semiring Lumpability
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 3 Lean theorem(s) in WitnessedDifference.SemiringCoarseGraining with zero sorry and zero Classical.choice. Formalizes Finite Weighted Histories ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES) aligns with constructive declarations in WitnessedDifference.SemiringCoarseGraini...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 3 Lean theorem(s) in WitnessedDifference.SemiringCoarseGraining with zero sorry and zero Classical.choice. Formalizes Finite Weighted Histories and Semiring Lumpability over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES) aligns with constructive declarations in WitnessedDifference.SemiringCoarseGraining and executable Python checks in code/python/src/wdp/chapters/ch17_weighted_histories.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.SemiringCoarseGraining
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch17_weighted_histories.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch17_weighted_histories.py for TFQ-0594.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 3 Lean theorem(s) in WitnessedDifference.SemiringCoarseGraining against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0594.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.SemiringCoarseGraining through code/python/src/wdp/chapters/ch17_weighted_histories.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0594 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0594 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch17_weighted_histories.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch17_weighted_histories.py for TFQ-0594.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0594 fails closed when WitnessedDifference.SemiringCoarseGraining source digest is altered.
+
+---
+
+#### `TFQ-0595` — PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT: Quantum Reconstruction Audit and Classical Corner
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 7 Lean theorem(s) in WitnessedDifference.ReconstructionClassification with zero sorry and zero Classical.choice. Formalizes Quantum Reconstructi...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0595 (PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT) aligns with constructive declarations in WitnessedDifference.ReconstructionCla...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 7 Lean theorem(s) in WitnessedDifference.ReconstructionClassification with zero sorry and zero Classical.choice. Formalizes Quantum Reconstruction Audit and Classical Corner over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0595 (PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT) aligns with constructive declarations in WitnessedDifference.ReconstructionClassification and executable Python checks in code/python/src/wdp/chapters/ch18_quantum_audit.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.ReconstructionClassification
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch18_quantum_audit.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch18_quantum_audit.py for TFQ-0595.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 7 Lean theorem(s) in WitnessedDifference.ReconstructionClassification against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0595 (PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0595 (PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0595.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.ReconstructionClassification through code/python/src/wdp/chapters/ch18_quantum_audit.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0595 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0595 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch18_quantum_audit.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch18_quantum_audit.py for TFQ-0595.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0595 fails closed when WitnessedDifference.ReconstructionClassification source digest is altered.
+
+---
+
+#### `TFQ-0596` — PGW-WDP-UNPAID-QUANTUM-INTERFACES: Unpaid Quantum Interfaces and Missing Global Section
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in WitnessedDifference.PacketAdapter with zero sorry and zero Classical.choice. Formalizes Unpaid Quantum Interfaces and Missi...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0596 (PGW-WDP-UNPAID-QUANTUM-INTERFACES) aligns with constructive declarations in WitnessedDifference.PacketAdapter and ex...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in WitnessedDifference.PacketAdapter with zero sorry and zero Classical.choice. Formalizes Unpaid Quantum Interfaces and Missing Global Section over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0596 (PGW-WDP-UNPAID-QUANTUM-INTERFACES) aligns with constructive declarations in WitnessedDifference.PacketAdapter and executable Python checks in code/python/src/wdp/chapters/ch19_unpaid_interfaces.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.PacketAdapter
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch19_unpaid_interfaces.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch19_unpaid_interfaces.py for TFQ-0596.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in WitnessedDifference.PacketAdapter against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0596 (PGW-WDP-UNPAID-QUANTUM-INTERFACES) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0596 (PGW-WDP-UNPAID-QUANTUM-INTERFACES).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0596.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.PacketAdapter through code/python/src/wdp/chapters/ch19_unpaid_interfaces.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0596 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0596 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch19_unpaid_interfaces.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch19_unpaid_interfaces.py for TFQ-0596.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0596 fails closed when WitnessedDifference.PacketAdapter source digest is altered.
+
+---
+
+#### `TFQ-0597` — PGW-WDP-RELATIVE-COMPLETENESS: Relative Completeness and Sound Transport Invariance
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 20 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 20 Lean theorem(s) in WitnessedDifference.FaithfulRepresentation with zero sorry and zero Classical.choice. Formalizes Relative Completeness and...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0597 (PGW-WDP-RELATIVE-COMPLETENESS) aligns with constructive declarations in WitnessedDifference.FaithfulRepresentation a...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 20 Lean theorem(s) in WitnessedDifference.FaithfulRepresentation with zero sorry and zero Classical.choice. Formalizes Relative Completeness and Sound Transport Invariance over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0597 (PGW-WDP-RELATIVE-COMPLETENESS) aligns with constructive declarations in WitnessedDifference.FaithfulRepresentation and executable Python checks in code/python/src/wdp/chapters/ch20_relative_completeness.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.FaithfulRepresentation
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch20_relative_completeness.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch20_relative_completeness.py for TFQ-0597.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 20 Lean theorem(s) in WitnessedDifference.FaithfulRepresentation against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0597 (PGW-WDP-RELATIVE-COMPLETENESS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0597 (PGW-WDP-RELATIVE-COMPLETENESS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0597.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.FaithfulRepresentation through code/python/src/wdp/chapters/ch20_relative_completeness.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0597 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0597 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch20_relative_completeness.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch20_relative_completeness.py for TFQ-0597.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0597 fails closed when WitnessedDifference.FaithfulRepresentation source digest is altered.
+
+---
+
+#### `TFQ-0554` — PGW-WDP-GENESIS-BRIDGES-LEDGER: Genesis Bridges Ledger and Zero Authority Receipts
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 18 Lean theorem(s) in WitnessedDifference.FoundationalBridges with zero sorry and zero Classical.choice. Formalizes Genesis Bridges Ledger and Z...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0554 (PGW-WDP-GENESIS-BRIDGES-LEDGER) aligns with constructive declarations in WitnessedDifference.FoundationalBridges and...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 18 Lean theorem(s) in WitnessedDifference.FoundationalBridges with zero sorry and zero Classical.choice. Formalizes Genesis Bridges Ledger and Zero Authority Receipts over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0554 (PGW-WDP-GENESIS-BRIDGES-LEDGER) aligns with constructive declarations in WitnessedDifference.FoundationalBridges and executable Python checks in code/python/src/wdp/chapters/ch21_open_obligations.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.FoundationalBridges
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch21_open_obligations.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch21_open_obligations.py for TFQ-0554.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 18 Lean theorem(s) in WitnessedDifference.FoundationalBridges against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0554 (PGW-WDP-GENESIS-BRIDGES-LEDGER) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0554 (PGW-WDP-GENESIS-BRIDGES-LEDGER).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0554.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of WitnessedDifference.FoundationalBridges through code/python/src/wdp/chapters/ch21_open_obligations.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0554 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0554 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch21_open_obligations.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch21_open_obligations.py for TFQ-0554.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0554 fails closed when WitnessedDifference.FoundationalBridges source digest is altered.
+
+---
+
+#### `TFQ-0557` — PGW-WDP-SYNTHESIS-TRUNK-TIERS: Synthesis Trunk Tiers and Master Replay Closure
+
+- **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 41 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 41 Lean theorem(s) in AdmissionReplay with zero sorry and zero Classical.choice. Formalizes Synthesis Trunk Tiers and Master Replay Closure over...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0557 (PGW-WDP-SYNTHESIS-TRUNK-TIERS) aligns with constructive declarations in AdmissionReplay and executable Python checks...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 41 Lean theorem(s) in AdmissionReplay with zero sorry and zero Classical.choice. Formalizes Synthesis Trunk Tiers and Master Replay Closure over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0557 (PGW-WDP-SYNTHESIS-TRUNK-TIERS) aligns with constructive declarations in AdmissionReplay and executable Python checks in code/python/src/wdp/chapters/ch22_synthesis_calculus.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for AdmissionReplay
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/chapters/ch22_synthesis_calculus.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/wdp/chapters/ch22_synthesis_calculus.py for TFQ-0557.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 41 Lean theorem(s) in AdmissionReplay against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0557 (PGW-WDP-SYNTHESIS-TRUNK-TIERS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0557 (PGW-WDP-SYNTHESIS-TRUNK-TIERS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0557.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of AdmissionReplay through code/python/src/wdp/chapters/ch22_synthesis_calculus.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0557 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0557 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/wdp/chapters/ch22_synthesis_calculus.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/wdp/chapters/ch22_synthesis_calculus.py for TFQ-0557.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0557 fails closed when AdmissionReplay source digest is altered.
+
+---
+
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (24 Nodes)
+
+#### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap with zero sorry and zero Classical.choice. Formalizes Finite Obstruction Calculus...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0003 (PGW-FO-CARRIER-SIGNATURE) aligns with constructive declarations in ProjectionObstruction.DualWitness.ZeroGap and exe...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap with zero sorry and zero Classical.choice. Formalizes Finite Obstruction Calculus On A Declared Carrier over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0003 (PGW-FO-CARRIER-SIGNATURE) aligns with constructive declarations in ProjectionObstruction.DualWitness.ZeroGap and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.DualWitness.ZeroGap
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0003.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0003 (PGW-FO-CARRIER-SIGNATURE) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0003 (PGW-FO-CARRIER-SIGNATURE).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0003.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.DualWitness.ZeroGap through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0003 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0003 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0003.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0003 fails closed when ProjectionObstruction.DualWitness.ZeroGap source digest is altered.
+
+---
+
+#### `TFQ-0319` — PGW-FO-SEALED-TERM-MAP: Certified Term Map From Sealed Derivation Into Carrier
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Certified T...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0319 (PGW-FO-SEALED-TERM-MAP) aligns with constructive declarations in ProjectionObstruction.Factorization.AuthorizationBo...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Certified Term Map From Sealed Derivation Into Carrier over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0319 (PGW-FO-SEALED-TERM-MAP) aligns with constructive declarations in ProjectionObstruction.Factorization.AuthorizationBoundary and executable Python checks in code/python/src/po/receipts.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.AuthorizationBoundary
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/receipts.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/receipts.py for TFQ-0319.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0319 (PGW-FO-SEALED-TERM-MAP) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0319 (PGW-FO-SEALED-TERM-MAP).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0319.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.AuthorizationBoundary through code/python/src/po/receipts.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0319 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0319 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/receipts.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/receipts.py for TFQ-0319.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0319 fails closed when ProjectionObstruction.Factorization.AuthorizationBoundary source digest is altered.
+
+---
+
+#### `TFQ-0320` — PGW-FO-RAW-DISTINCTION: Raw Distinction Without Treating Two Marks
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap with zero sorry and zero Classical.choice. Formalizes Raw Distinction Without Tre...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0320 (PGW-FO-RAW-DISTINCTION) aligns with constructive declarations in ProjectionObstruction.DualWitness.ZeroGap and execu...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap with zero sorry and zero Classical.choice. Formalizes Raw Distinction Without Treating Two Marks over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0320 (PGW-FO-RAW-DISTINCTION) aligns with constructive declarations in ProjectionObstruction.DualWitness.ZeroGap and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.DualWitness.ZeroGap
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0320.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0320 (PGW-FO-RAW-DISTINCTION) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0320 (PGW-FO-RAW-DISTINCTION).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0320.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.DualWitness.ZeroGap through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0320 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0320 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0320.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0320 fails closed when ProjectionObstruction.DualWitness.ZeroGap source digest is altered.
+
+---
+
+#### `TFQ-0321` — PGW-FO-INDEPENDENT-ZERO-LAWS: Declared Zero Laws Independent Of Raw Mark
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap with zero sorry and zero Classical.choice. Formalizes Declared Zero Laws Independ...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0321 (PGW-FO-INDEPENDENT-ZERO-LAWS) aligns with constructive declarations in ProjectionObstruction.DualWitness.ZeroGap and...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap with zero sorry and zero Classical.choice. Formalizes Declared Zero Laws Independent Of Raw Mark over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0321 (PGW-FO-INDEPENDENT-ZERO-LAWS) aligns with constructive declarations in ProjectionObstruction.DualWitness.ZeroGap and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.DualWitness.ZeroGap
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0321.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 2 Lean theorem(s) in ProjectionObstruction.DualWitness.ZeroGap against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0321 (PGW-FO-INDEPENDENT-ZERO-LAWS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0321 (PGW-FO-INDEPENDENT-ZERO-LAWS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0321.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.DualWitness.ZeroGap through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0321 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0321 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0321.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0321 fails closed when ProjectionObstruction.DualWitness.ZeroGap source digest is altered.
+
+---
+
+#### `TFQ-0322` — PGW-FO-EXTRA-DATA-OBSERVER-GAUGE: Carrier Comparison Residual And Observer Gauge Extra Data
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 with zero sorry and zero Classical.choice. Formalizes Carrier Comp...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0322 (PGW-FO-EXTRA-DATA-OBSERVER-GAUGE) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.Discr...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 with zero sorry and zero Classical.choice. Formalizes Carrier Comparison Residual And Observer Gauge Extra Data over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0322 (PGW-FO-EXTRA-DATA-OBSERVER-GAUGE) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 and executable Python checks in code/python/src/gauge_selection/gs000_coord_additivity.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/gauge_selection/gs000_coord_additivity.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/gauge_selection/gs000_coord_additivity.py for TFQ-0322.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0322 (PGW-FO-EXTRA-DATA-OBSERVER-GAUGE) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0322 (PGW-FO-EXTRA-DATA-OBSERVER-GAUGE).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0322.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 through code/python/src/gauge_selection/gs000_coord_additivity.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0322 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0322 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/gauge_selection/gs000_coord_additivity.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/gauge_selection/gs000_coord_additivity.py for TFQ-0322.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0322 fails closed when ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 source digest is altered.
+
+---
+
+#### `TFQ-0323` — PGW-FO-REPORT-FIBERS-SECTIONS: Declared Report Fibers And Section Separate Data
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Declared Re...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0323 (PGW-FO-REPORT-FIBERS-SECTIONS) aligns with constructive declarations in ProjectionObstruction.Factorization.Authoriz...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Declared Report Fibers And Section Separate Data over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0323 (PGW-FO-REPORT-FIBERS-SECTIONS) aligns with constructive declarations in ProjectionObstruction.Factorization.AuthorizationBoundary and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.AuthorizationBoundary
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0323.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0323 (PGW-FO-REPORT-FIBERS-SECTIONS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0323 (PGW-FO-REPORT-FIBERS-SECTIONS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0323.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.AuthorizationBoundary through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0323 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0323 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0323.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0323 fails closed when ProjectionObstruction.Factorization.AuthorizationBoundary source digest is altered.
+
+---
+
+#### `TFQ-0324` — PGW-FO-FIBER-PRESERVING-MAP: Fiber Preserving Descended Map Vs Selected Representative
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Fiber Prese...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0324 (PGW-FO-FIBER-PRESERVING-MAP) aligns with constructive declarations in ProjectionObstruction.Factorization.Authorizat...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Fiber Preserving Descended Map Vs Selected Representative over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0324 (PGW-FO-FIBER-PRESERVING-MAP) aligns with constructive declarations in ProjectionObstruction.Factorization.AuthorizationBoundary and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.AuthorizationBoundary
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0324.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0324 (PGW-FO-FIBER-PRESERVING-MAP) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0324 (PGW-FO-FIBER-PRESERVING-MAP).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0324.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.AuthorizationBoundary through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0324 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0324 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0324.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0324 fails closed when ProjectionObstruction.Factorization.AuthorizationBoundary source digest is altered.
+
+---
+
+#### `TFQ-0325` — PGW-FO-PD-DISTINCT-FROM-P0: Primitive Difference Walk Distinct From Paper 0
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Primitive D...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0325 (PGW-FO-PD-DISTINCT-FROM-P0) aligns with constructive declarations in ProjectionObstruction.Factorization.Authorizati...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary with zero sorry and zero Classical.choice. Formalizes Primitive Difference Walk Distinct From Paper 0 over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0325 (PGW-FO-PD-DISTINCT-FROM-P0) aligns with constructive declarations in ProjectionObstruction.Factorization.AuthorizationBoundary and executable Python checks in code/python/src/po/receipts.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.AuthorizationBoundary
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/receipts.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/receipts.py for TFQ-0325.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 7 Lean theorem(s) in ProjectionObstruction.Factorization.AuthorizationBoundary against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0325 (PGW-FO-PD-DISTINCT-FROM-P0) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0325 (PGW-FO-PD-DISTINCT-FROM-P0).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0325.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.AuthorizationBoundary through code/python/src/po/receipts.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0325 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0325 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/receipts.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/receipts.py for TFQ-0325.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0325 fails closed when ProjectionObstruction.Factorization.AuthorizationBoundary source digest is altered.
+
+---
+
+#### `TFQ-0326` — PGW-FO-HOST-COCHAIN-QUOTIENT: Import Finite Obstruction Host Only After Cochain Quotient
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.WeakDuality with zero sorry and zero Classical.choice. Formalizes Import Finite Obstructi...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0326 (PGW-FO-HOST-COCHAIN-QUOTIENT) aligns with constructive declarations in ProjectionObstruction.DualWitness.WeakDuality...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorem(s) in ProjectionObstruction.DualWitness.WeakDuality with zero sorry and zero Classical.choice. Formalizes Import Finite Obstruction Host Only After Cochain Quotient over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0326 (PGW-FO-HOST-COCHAIN-QUOTIENT) aligns with constructive declarations in ProjectionObstruction.DualWitness.WeakDuality and executable Python checks in code/python/src/po/simplicial.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.DualWitness.WeakDuality
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/simplicial.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/simplicial.py for TFQ-0326.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 2 Lean theorem(s) in ProjectionObstruction.DualWitness.WeakDuality against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0326 (PGW-FO-HOST-COCHAIN-QUOTIENT) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0326 (PGW-FO-HOST-COCHAIN-QUOTIENT).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0326.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.DualWitness.WeakDuality through code/python/src/po/simplicial.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0326 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0326 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/simplicial.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/simplicial.py for TFQ-0326.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0326 fails closed when ProjectionObstruction.DualWitness.WeakDuality source digest is altered.
+
+---
+
+#### `TFQ-0600` — PGW-PO-000-MASTER-ANCHOR: Po000 Projection Obstruction For Factorized States
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 8 Lean theorem(s) in ProjectionObstruction.Factorization.ProjectionFactor with zero sorry and zero Classical.choice. Formalizes Po000 Projection...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0600 (PGW-PO-000-MASTER-ANCHOR) aligns with constructive declarations in ProjectionObstruction.Factorization.ProjectionFac...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 8 Lean theorem(s) in ProjectionObstruction.Factorization.ProjectionFactor with zero sorry and zero Classical.choice. Formalizes Po000 Projection Obstruction For Factorized States over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0600 (PGW-PO-000-MASTER-ANCHOR) aligns with constructive declarations in ProjectionObstruction.Factorization.ProjectionFactor and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 7.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ProjectionFactor
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0600.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in ProjectionObstruction.Factorization.ProjectionFactor against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0600 (PGW-PO-000-MASTER-ANCHOR) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0600 (PGW-PO-000-MASTER-ANCHOR).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0600.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.ProjectionFactor through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0600 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0600 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0600.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0600 fails closed when ProjectionObstruction.Factorization.ProjectionFactor source digest is altered.
+
+---
+
+#### `TFQ-0601` — PGW-PO-001-COVERING-EDGE: Po001 Covering Edge Descent To Functorial Presheaves
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 8 Lean theorem(s) in ProjectionObstruction.Presheaf.StrictCompletion with zero sorry and zero Classical.choice. Formalizes Po001 Covering Edge D...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0601 (PGW-PO-001-COVERING-EDGE) aligns with constructive declarations in ProjectionObstruction.Presheaf.StrictCompletion a...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 8 Lean theorem(s) in ProjectionObstruction.Presheaf.StrictCompletion with zero sorry and zero Classical.choice. Formalizes Po001 Covering Edge Descent To Functorial Presheaves over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0601 (PGW-PO-001-COVERING-EDGE) aligns with constructive declarations in ProjectionObstruction.Presheaf.StrictCompletion and executable Python checks in code/python/src/po/covering_edge.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Presheaf.StrictCompletion
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/covering_edge.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/covering_edge.py for TFQ-0601.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in ProjectionObstruction.Presheaf.StrictCompletion against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0601 (PGW-PO-001-COVERING-EDGE) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0601 (PGW-PO-001-COVERING-EDGE).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0601.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Presheaf.StrictCompletion through code/python/src/po/covering_edge.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0601 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0601 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/covering_edge.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/covering_edge.py for TFQ-0601.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0601 fails closed when ProjectionObstruction.Presheaf.StrictCompletion source digest is altered.
+
+---
+
+#### `TFQ-0602` — PGW-GS-000-COORD-ADDITIVITY: Gs000 Coordinate Wise Additivity And Local L1 Gauge
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 with zero sorry and zero Classical.choice. Formalizes Gs000 Coordi...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0602 (PGW-GS-000-COORD-ADDITIVITY) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.DiscreteCo...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 with zero sorry and zero Classical.choice. Formalizes Gs000 Coordinate Wise Additivity And Local L1 Gauge over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0602 (PGW-GS-000-COORD-ADDITIVITY) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 and executable Python checks in code/python/src/gauge_selection/gs000_coord_additivity.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/gauge_selection/gs000_coord_additivity.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/gauge_selection/gs000_coord_additivity.py for TFQ-0602.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0602 (PGW-GS-000-COORD-ADDITIVITY) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0602 (PGW-GS-000-COORD-ADDITIVITY).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0602.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 through code/python/src/gauge_selection/gs000_coord_additivity.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0602 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0602 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/gauge_selection/gs000_coord_additivity.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/gauge_selection/gs000_coord_additivity.py for TFQ-0602.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0602 fails closed when ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 source digest is altered.
+
+---
+
+#### `TFQ-0603` — PGW-GS-001-M-COMPATIBLE: Gs001 M Compatible Gauge Classification
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 with zero sorry and zero Classical.choice. Formalizes Gs001 M Comp...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0603 (PGW-GS-001-M-COMPATIBLE) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.DiscreteCoordi...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 with zero sorry and zero Classical.choice. Formalizes Gs001 M Compatible Gauge Classification over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0603 (PGW-GS-001-M-COMPATIBLE) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 and executable Python checks in code/python/src/gauge_selection/gs001_m_compatible.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/gauge_selection/gs001_m_compatible.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/gauge_selection/gs001_m_compatible.py for TFQ-0603.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 6 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0603 (PGW-GS-001-M-COMPATIBLE) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0603 (PGW-GS-001-M-COMPATIBLE).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0603.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 through code/python/src/gauge_selection/gs001_m_compatible.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0603 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0603 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/gauge_selection/gs001_m_compatible.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/gauge_selection/gs001_m_compatible.py for TFQ-0603.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0603 fails closed when ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1 source digest is altered.
+
+---
+
+#### `TFQ-0604` — PGW-GS-002-SO-K-RIGIDITY: Gs002 So K Invariant Gauge Rigidity
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.CycleQuotient with zero sorry and zero Classical.choice. Formalizes Gs002 So K Invarian...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0604 (PGW-GS-002-SO-K-RIGIDITY) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.CycleQuotient...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.CycleQuotient with zero sorry and zero Classical.choice. Formalizes Gs002 So K Invariant Gauge Rigidity over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0604 (PGW-GS-002-SO-K-RIGIDITY) aligns with constructive declarations in ProjectionObstruction.GaugeRigidity.CycleQuotient and executable Python checks in code/python/src/gauge_selection/gs002_so_k.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.GaugeRigidity.CycleQuotient
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/gauge_selection/gs002_so_k.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/gauge_selection/gs002_so_k.py for TFQ-0604.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in ProjectionObstruction.GaugeRigidity.CycleQuotient against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0604 (PGW-GS-002-SO-K-RIGIDITY) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0604 (PGW-GS-002-SO-K-RIGIDITY).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0604.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.GaugeRigidity.CycleQuotient through code/python/src/gauge_selection/gs002_so_k.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0604 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0604 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/gauge_selection/gs002_so_k.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/gauge_selection/gs002_so_k.py for TFQ-0604.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0604 fails closed when ProjectionObstruction.GaugeRigidity.CycleQuotient source digest is altered.
+
+---
+
+#### `TFQ-0605` — PGW-GS-003-OBSERVER-GEOMETRIES: Gs003 Vector And Quantum Observer Geometries
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 14 Lean theorem(s) in ProjectionObstruction.OperatorNorm.SchattenOrthogonal with zero sorry and zero Classical.choice. Formalizes Gs003 Vector A...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0605 (PGW-GS-003-OBSERVER-GEOMETRIES) aligns with constructive declarations in ProjectionObstruction.OperatorNorm.Schatten...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 14 Lean theorem(s) in ProjectionObstruction.OperatorNorm.SchattenOrthogonal with zero sorry and zero Classical.choice. Formalizes Gs003 Vector And Quantum Observer Geometries over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0605 (PGW-GS-003-OBSERVER-GEOMETRIES) aligns with constructive declarations in ProjectionObstruction.OperatorNorm.SchattenOrthogonal and executable Python checks in code/python/src/gauge_selection/gs003_observer_geometries.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.OperatorNorm.SchattenOrthogonal
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/gauge_selection/gs003_observer_geometries.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/gauge_selection/gs003_observer_geometries.py for TFQ-0605.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 14 Lean theorem(s) in ProjectionObstruction.OperatorNorm.SchattenOrthogonal against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0605 (PGW-GS-003-OBSERVER-GEOMETRIES) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0605 (PGW-GS-003-OBSERVER-GEOMETRIES).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0605.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.OperatorNorm.SchattenOrthogonal through code/python/src/gauge_selection/gs003_observer_geometries.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0605 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0605 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/gauge_selection/gs003_observer_geometries.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/gauge_selection/gs003_observer_geometries.py for TFQ-0605.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0605 fails closed when ProjectionObstruction.OperatorNorm.SchattenOrthogonal source digest is altered.
+
+---
+
+#### `TFQ-0606` — PGW-PO-033-CAQD-DYNAMICS: Po033 Certified Adaptive Quantum Dynamics
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorem(s) in ProjectionObstruction.CAQD.Core with zero sorry and zero Classical.choice. Formalizes Po033 Certified Adaptive Quantum Dyna...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0606 (PGW-PO-033-CAQD-DYNAMICS) aligns with constructive declarations in ProjectionObstruction.CAQD.Core and executable Py...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorem(s) in ProjectionObstruction.CAQD.Core with zero sorry and zero Classical.choice. Formalizes Po033 Certified Adaptive Quantum Dynamics over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0606 (PGW-PO-033-CAQD-DYNAMICS) aligns with constructive declarations in ProjectionObstruction.CAQD.Core and executable Python checks in code/python/src/po/caqd.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.CAQD.Core
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/caqd.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/caqd.py for TFQ-0606.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 2 Lean theorem(s) in ProjectionObstruction.CAQD.Core against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0606 (PGW-PO-033-CAQD-DYNAMICS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0606 (PGW-PO-033-CAQD-DYNAMICS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0606.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.CAQD.Core through code/python/src/po/caqd.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0606 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0606 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/caqd.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/caqd.py for TFQ-0606.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0606 fails closed when ProjectionObstruction.CAQD.Core source digest is altered.
+
+---
+
+#### `TFQ-0607` — PGW-PO-034-HIGHER-CELL: Po034 Higher Cell Cochain Projection And Retraction
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorem(s) in ProjectionObstruction.HigherCell.Theorem41_Idempotence with zero sorry and zero Classical.choice. Formalizes Po034 Higher C...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0607 (PGW-PO-034-HIGHER-CELL) aligns with constructive declarations in ProjectionObstruction.HigherCell.Theorem41_Idempote...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorem(s) in ProjectionObstruction.HigherCell.Theorem41_Idempotence with zero sorry and zero Classical.choice. Formalizes Po034 Higher Cell Cochain Projection And Retraction over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0607 (PGW-PO-034-HIGHER-CELL) aligns with constructive declarations in ProjectionObstruction.HigherCell.Theorem41_Idempotence and executable Python checks in code/python/src/po/higher_cell.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.HigherCell.Theorem41_Idempotence
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/higher_cell.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/higher_cell.py for TFQ-0607.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 6 Lean theorem(s) in ProjectionObstruction.HigherCell.Theorem41_Idempotence against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0607 (PGW-PO-034-HIGHER-CELL) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0607 (PGW-PO-034-HIGHER-CELL).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0607.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.HigherCell.Theorem41_Idempotence through code/python/src/po/higher_cell.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0607 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0607 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/higher_cell.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/higher_cell.py for TFQ-0607.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0607 fails closed when ProjectionObstruction.HigherCell.Theorem41_Idempotence source digest is altered.
+
+---
+
+#### `TFQ-0608` — PGW-PO-035-RELATIONAL-SPACETIME: Po035 Zero Container Relational Spacetime And Witness Holonomy
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 1 Lean theorem(s) in ProjectionObstruction.Curvature.CurvedDerivation with zero sorry and zero Classical.choice. Formalizes Po035 Zero Container...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0608 (PGW-PO-035-RELATIONAL-SPACETIME) aligns with constructive declarations in ProjectionObstruction.Curvature.CurvedDeri...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 1 Lean theorem(s) in ProjectionObstruction.Curvature.CurvedDerivation with zero sorry and zero Classical.choice. Formalizes Po035 Zero Container Relational Spacetime And Witness Holonomy over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0608 (PGW-PO-035-RELATIONAL-SPACETIME) aligns with constructive declarations in ProjectionObstruction.Curvature.CurvedDerivation and executable Python checks in code/python/src/po/relational_spacetime.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Curvature.CurvedDerivation
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/relational_spacetime.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/relational_spacetime.py for TFQ-0608.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 1 Lean theorem(s) in ProjectionObstruction.Curvature.CurvedDerivation against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0608 (PGW-PO-035-RELATIONAL-SPACETIME) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0608 (PGW-PO-035-RELATIONAL-SPACETIME).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0608.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Curvature.CurvedDerivation through code/python/src/po/relational_spacetime.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0608 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0608 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/relational_spacetime.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/relational_spacetime.py for TFQ-0608.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0608 fails closed when ProjectionObstruction.Curvature.CurvedDerivation source digest is altered.
+
+---
+
+#### `TFQ-0609` — PGW-PO-000-SHORT-TIME-BOUND: Po000 Short Time Two Site Defect Lower Bound
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 10 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time T...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 10 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Short Time Two Site Defect Lower Bound over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJets and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ShortTimeJets
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0609.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 10 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0609 (PGW-PO-000-SHORT-TIME-BOUND).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0609.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.ShortTimeJets through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0609 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0609 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0609.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0609 fails closed when ProjectionObstruction.Factorization.ShortTimeJets source digest is altered.
+
+---
+
+#### `TFQ-0610` — PGW-PO-000-TDVP-DUHAMEL: Po000 Tdvp Duhamel Lieb Robinson Bound
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 4 Lean theorem(s) in ProjectionObstruction.CAQD.Duhamel with zero sorry and zero Classical.choice. Formalizes Po000 Tdvp Duhamel Lieb Robinson B...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0610 (PGW-PO-000-TDVP-DUHAMEL) aligns with constructive declarations in ProjectionObstruction.CAQD.Duhamel and executable ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 4 Lean theorem(s) in ProjectionObstruction.CAQD.Duhamel with zero sorry and zero Classical.choice. Formalizes Po000 Tdvp Duhamel Lieb Robinson Bound over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0610 (PGW-PO-000-TDVP-DUHAMEL) aligns with constructive declarations in ProjectionObstruction.CAQD.Duhamel and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.CAQD.Duhamel
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0610.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 4 Lean theorem(s) in ProjectionObstruction.CAQD.Duhamel against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0610 (PGW-PO-000-TDVP-DUHAMEL) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0610 (PGW-PO-000-TDVP-DUHAMEL).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0610.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.CAQD.Duhamel through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0610 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0610 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0610.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0610 fails closed when ProjectionObstruction.CAQD.Duhamel source digest is altered.
+
+---
+
+#### `TFQ-0611` — PGW-PO-000-GRAPH-STATE-MINIMAX: Po000 Graph State Minimax Visibility Gap
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 5 Lean theorem(s) in ProjectionObstruction.Presheaf.SheafContextuality with zero sorry and zero Classical.choice. Formalizes Po000 Graph State M...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0611 (PGW-PO-000-GRAPH-STATE-MINIMAX) aligns with constructive declarations in ProjectionObstruction.Presheaf.SheafContext...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 5 Lean theorem(s) in ProjectionObstruction.Presheaf.SheafContextuality with zero sorry and zero Classical.choice. Formalizes Po000 Graph State Minimax Visibility Gap over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0611 (PGW-PO-000-GRAPH-STATE-MINIMAX) aligns with constructive declarations in ProjectionObstruction.Presheaf.SheafContextuality and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Presheaf.SheafContextuality
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0611.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 5 Lean theorem(s) in ProjectionObstruction.Presheaf.SheafContextuality against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0611 (PGW-PO-000-GRAPH-STATE-MINIMAX) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0611 (PGW-PO-000-GRAPH-STATE-MINIMAX).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0611.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Presheaf.SheafContextuality through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0611 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0611 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0611.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0611 fails closed when ProjectionObstruction.Presheaf.SheafContextuality source digest is altered.
+
+---
+
+#### `TFQ-0612` — PGW-PO-000-JORDAN-LIE-GEOMETRY: Po000 Jordan Lie Algebra And Trace Geometry
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 8 Lean theorem(s) in ProjectionObstruction.Factorization.ProjectionFactor with zero sorry and zero Classical.choice. Formalizes Po000 Jordan Lie...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0612 (PGW-PO-000-JORDAN-LIE-GEOMETRY) aligns with constructive declarations in ProjectionObstruction.Factorization.Project...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 8 Lean theorem(s) in ProjectionObstruction.Factorization.ProjectionFactor with zero sorry and zero Classical.choice. Formalizes Po000 Jordan Lie Algebra And Trace Geometry over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0612 (PGW-PO-000-JORDAN-LIE-GEOMETRY) aligns with constructive declarations in ProjectionObstruction.Factorization.ProjectionFactor and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ProjectionFactor
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0612.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 8 Lean theorem(s) in ProjectionObstruction.Factorization.ProjectionFactor against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0612 (PGW-PO-000-JORDAN-LIE-GEOMETRY) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0612 (PGW-PO-000-JORDAN-LIE-GEOMETRY).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0612.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.ProjectionFactor through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0612 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0612 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0612.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0612 fails closed when ProjectionObstruction.Factorization.ProjectionFactor source digest is altered.
+
+---
+
+#### `TFQ-0613` — PGW-PO-000-STEINER-CUMULANTS: Po000 Connected Cumulants Steiner Tree Onset
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 10 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cu...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTime...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 10 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets with zero sorry and zero Classical.choice. Formalizes Po000 Connected Cumulants Steiner Tree Onset over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) aligns with constructive declarations in ProjectionObstruction.Factorization.ShortTimeJets and executable Python checks in code/python/src/po/core.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Factorization.ShortTimeJets
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/core.py for TFQ-0613.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 10 Lean theorem(s) in ProjectionObstruction.Factorization.ShortTimeJets against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0613 (PGW-PO-000-STEINER-CUMULANTS).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0613.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Factorization.ShortTimeJets through code/python/src/po/core.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0613 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0613 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/core.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/core.py for TFQ-0613.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0613 fails closed when ProjectionObstruction.Factorization.ShortTimeJets source digest is altered.
+
+---
+
+#### `TFQ-0614` — PGW-PO-001-PRIME-TRIAD-DUALITY: Po001 Coboundary Curvature Duality Prime Triad
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 3 Lean theorem(s) in ProjectionObstruction.Presheaf.PrimeTriadRouter with zero sorry and zero Classical.choice. Formalizes Po001 Coboundary Curv...
+- Prose vs code gap: Mathematical derivation paper for TFQ-0614 (PGW-PO-001-PRIME-TRIAD-DUALITY) aligns with constructive declarations in ProjectionObstruction.Presheaf.PrimeTriadRo...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 3 Lean theorem(s) in ProjectionObstruction.Presheaf.PrimeTriadRouter with zero sorry and zero Classical.choice. Formalizes Po001 Coboundary Curvature Duality Prime Triad over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.
+- *Prose vs Code*: Mathematical derivation paper for TFQ-0614 (PGW-PO-001-PRIME-TRIAD-DUALITY) aligns with constructive declarations in ProjectionObstruction.Presheaf.PrimeTriadRouter and executable Python checks in code/python/src/po/dual_certifier.py.
+- *Boundaries & Assumptions*: Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean boundary lemma testing degenerate carrier cardinality for ProjectionObstruction.Presheaf.PrimeTriadRouter
+- [Adversary 1 - Formal Soundness] Python unit test sweeping extreme rational and integer inputs in code/python/src/po/dual_certifier.py.
+- [Adversary 2 - Mechanization] Python unit tests exercising boundary and refusal paths in code/python/src/po/dual_certifier.py for TFQ-0614.
+- [Adversary 2 - Mechanization] Cross-check unit tests matching 3 Lean theorem(s) in ProjectionObstruction.Presheaf.PrimeTriadRouter against Python oracle outputs.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying composition between TFQ-0614 (PGW-PO-001-PRIME-TRIAD-DUALITY) and adjacent stage derivations.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying parent node inputs into TFQ-0614 (PGW-PO-001-PRIME-TRIAD-DUALITY).
+- [Adversary 2 - Mechanization] Admission traceability integration tests confirming S0_lean_core_host wiring for TFQ-0614.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full pipeline replay from Lean receipt verification of ProjectionObstruction.Presheaf.PrimeTriadRouter through code/python/src/po/dual_certifier.py.
+- [Adversary 2 - Mechanization] End-to-end verification replaying TFQ-0614 from Lean receipt check to Python oracle evaluation.
+- [Adversary 2 - Mechanization] Tripartite audit end-to-end check confirming TFQ-0614 achieves PERFECTED correspondence.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Perturb invariant coefficients or sign guards in code/python/src/po/dual_certifier.py and verify fail-closed refusal.
+- [Adversary 2 - Mechanization] Oracle mutation tests injecting off-by-one or sign-flip perturbations into code/python/src/po/dual_certifier.py for TFQ-0614.
+- [Adversary 2 - Mechanization] Receipt hash mutation tests verifying TFQ-0614 fails closed when ProjectionObstruction.Presheaf.PrimeTriadRouter source digest is altered.
+
+---
+
+### Layer: 8_ONE_WAY_OF_SEEING_SEAM (4 Nodes)
+
+#### `DER-83` — OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING: Counting Cost Forced on a Declared Sector List, Two-Sector Counting Account Reaching 4, One-Way Independence, Signed-Permutation Bookkeeping, and the Dual Bound on a Sector List
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 62 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forc...
+- Prose vs code gap: Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over In...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forced on a declared repeat-free sector list under DisjointAdditive, NonnegHomogeneous, and SignSymmetric, weight_equal_along_relabeling, dual bound pairingOn_le_costOn, the two-sector counting account (e1, e2, fplus, fminus, pr_correlators, pr_account_reaches_four, prob4_*, basis_defect_four, comparison_changes_total), one-way independence (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique), nonneg_pairs_self_dual, counting_symmetries_are_signed_permutations, and iabs_third_order_sum_zero. Vulnerability: Signed-permutation characterization is established for two sectors (Staging Bool); general n-sector signed-permutation characterization remains Supplied.
+- *Prose vs Code*: Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over Int-valued stagings.
+- *Boundaries & Assumptions*: Boundary conditions: Repeat-free finite sector list NoRepeat L; two-sector carrier Bool; probe bound |z_i| <= 1. Declared assumptions: DisjointAdditive, NonnegHomogeneous, SignSymmetric, and the readout prescription prob4.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 3.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem extending signed-permutation symmetry characterization from 2 sectors to n sectors
+- [Adversary 1 - Formal Soundness] Python unit test checking counting_cost_forced on sector lists of length > 5 with non-uniform weights.
+- [Adversary 2 - Mechanization] Property unit tests evaluating counting_cost_forced on randomized repeat-free sector lists of length > 5.
+- [Adversary 2 - Mechanization] Boundary unit tests checking two-sector certificate families at higher probe bounds.
+- [Adversary 2 - Mechanization] Signed-permutation unit tests on 3-sector and 4-sector counting accounts.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test linking DER-83 two-sector counting account correlators to DER-84 BitClause violation.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that DER-01, DER-14, DER-27, and DER-51 structures align with OmegaCodex.Core.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that OmegaCodex.Core exports feed cleanly into DER-84 Recovery and DER-85 Bridge.
+- [Adversary 2 - Mechanization] Admission integration tests checking S0_lean_core_host and S5_additive_cost_target edges on DER-83.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full execution of scripts/check_omega_codex_seam.py verifying S1, S2, S3, S6, and B1 checks.
+- [Adversary 2 - Mechanization] End-to-end verification tracing from sector decomposition to two-sector counting account readout tables in Python and Lean.
+- [Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching docs/omega_codex_core_verification.json against live Lean #print axioms output.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests verifying parity between Core.lean theorems and check_omega_codex_seam.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Drop NoRepeat L in counting_cost_forced or perturb prob4 by a sign flip; verify checks fail closed.
+- [Adversary 2 - Mechanization] Probe bound mutation tests allowing probe coordinates > 1 and verifying pairing_le_countCost fails closed.
+- [Adversary 2 - Mechanization] Table entry mutation tests setting e = 2 in prob4 and verifying nonnegativity fails closed.
+- [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Core in tests/test_lean_receipts.py.
+
+---
+
+#### `DER-84` — OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES: Capacity Bound as an Integer Inequality and the Two Recovery Moves over Abstract Comparison Data: Upper Half to Law, Law to Bit Clause and S^2 <= 8, Law to Reciprocity, Polarized Pairing without Continuity
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. Formalizes BitClause and chsh_sq_le_eight_of_bitClause, c...
+- Prose vs code gap: Prose in 02_glossary.md and 03_master_chain.md records Move 1 (reciprocity) and Move 2 (capacity conservation) as conditional recovery moves; Recovery.lean deri...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 31 Lean theorems in OmegaCodex/Recovery.lean using core axioms propext and Quot.sound. Formalizes BitClause and chsh_sq_le_eight_of_bitClause, counting_account_violates_bitClause, CapacityConservation, UpperHalf and Doubling (law_of_upper_half), the polarized pairing pol u v = cap(u+v) - cap(u-v) (symmetry, additivity, integer homogeneity without continuity, pol_self, cap_expand), independent_iff_pol_zero, reciprocity_of_law, bit_clause_of_law, and chsh_sq_le_eight_of_law. Vulnerability: Isolation (unique certificate under the law) is left as open gap G1; CapacityConservation and Reciprocity themselves are conditional Props priced as OWE-15 and OWE-14.
+- *Prose vs Code*: Prose in 02_glossary.md and 03_master_chain.md records Move 1 (reciprocity) and Move 2 (capacity conservation) as conditional recovery moves; Recovery.lean derives their consequences over Int without continuity.
+- *Boundaries & Assumptions*: Boundary conditions: Staging capacity cap u <= 1; additive probes f, g bounded by f(w)^2 <= cap(w). Declared assumptions: CapacityConservation cap, Nonneg cap, and Doubling cap.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 4.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem formalizing certificate isolation under CapacityConservation (gap G1)
+- [Adversary 1 - Formal Soundness] Python unit test evaluating pol_smul_left and cap_expand across wider integer coefficient grids.
+- [Adversary 2 - Mechanization] Boundary unit tests evaluating BitClause and chsh_sq_le_eight_of_bitClause across wider integer correlator grids.
+- [Adversary 2 - Mechanization] Polarization unit tests checking pol_add_left and pol_smul_left on multi-sector stagings.
+- [Adversary 2 - Mechanization] Independence unit tests checking cleared-denominator independence equivalence with pol = 0.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-84 polarized pairing pol to DER-85 gram_pairing_is_polarization.
+- [Adversary 2 - Mechanization] Upstream integration tests checking that DER-83 Core definitions import cleanly into Recovery.lean.
+- [Adversary 2 - Mechanization] Downstream integration tests confirming that Recovery.lean theorems supply DER-85 Bridge and support IMG-03.
+- [Adversary 2 - Mechanization] Bridge obligation integration tests linking DER-84 conditional theorems to OWE-14 and OWE-15.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Recovery pipeline check from UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
+- [Adversary 2 - Mechanization] End-to-end recovery check tracing UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
+- [Adversary 2 - Mechanization] Receipt verification end-to-end tests validating docs/omega_codex_recovery_verification.json SHA-256 and import hashes.
+- [Adversary 2 - Mechanization] Cross-facet audit tests matching 03_master_chain.md recovery rows against Recovery.lean.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Replace <= 4 with <= 8 in BitClause; verify chsh_sq_le_eight_of_bitClause fails.
+- [Adversary 2 - Mechanization] BitClause threshold mutation tests relaxing <= 4 to <= 8 and verifying bound failure.
+- [Adversary 2 - Mechanization] Polarization sign mutation tests flipping cap(u+v) - cap(u-v) to cap(u+v) + cap(u-v).
+- [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Recovery in tests/test_lean_receipts.py.
+
+---
+
+#### `DER-85` — OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM: Pair Scalars a + b sqrt 2, Readout Non-Selection (Quartic and Conjugate Rivals, 625-Pair Grid), the Quadratic Capacity Law from the Two-Point Identity, the Gram Pairing as Polarization, the 2-Adic Normalizer Obstruction, and Finite Forms of Three Negative Boundaries
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 29 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py', 'tests/test_one_way_of_seeing.py', 'scripts/check_primitive_difference.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-sel...
+- Prose vs code gap: Prose in 02_glossary.md, 03_master_chain.md, and 06_upstream_map.md aligns every readout rival, pair-scalar identity, and negative boundary with its theorem in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 29 Lean theorems in OmegaCodex/Bridge.lean using core axioms propext and Quot.sound. Formalizes pair scalars Rt2 (a + b sqrt 2), readout non-selection (quartic_rival_not_conserved, conjugate_state_divergence, conjugate_readout_reverses_order), quadratic_readout_conserves, quadratic_readout_sqrt2_homogeneous, 625-pair grid checks (conservation_on_grid, conjugate_sqrt2_homogeneous_on_grid), quadCapacity_conserves, countCapacity_violates_law, gram_pairing_is_polarization, gram_capacity_conserves, no_integer_scalar_squares_to_two, shared_part_has_no_integer_normalizer, pairing_from_law, and finite negative boundaries (counting_third_order_sum_zero, indefinite_capacity_conserves, weak_positivity_does_not_give_pairing, no_counting_symmetry_mixes_sectors). Vulnerability: Native attainment of S^2 = 8 over Rt2 is left as open gap G2.
+- *Prose vs Code*: Prose in 02_glossary.md, 03_master_chain.md, and 06_upstream_map.md aligns every readout rival, pair-scalar identity, and negative boundary with its theorem in Bridge.lean.
+- *Boundaries & Assumptions*: Boundary conditions: 25-element Rt2 grid [-2..2]^2 (625 pairs); cleared-denominator comparisons. Declared assumptions: fixed embedding of Rt2 (whether id or conjugation reads the cost order).
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 5.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target', 'M1_carrier_multiplicity'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean theorem establishing native cleared-denominator attainment of S^2 = 8 over Rt2 (gap G2)
+- [Adversary 1 - Formal Soundness] Python unit test checking three-sector norm conservation additivity.
+- [Adversary 2 - Mechanization] Unit tests evaluating Rt2 positivity and ordering at zero and boundary lattice points.
+- [Adversary 2 - Mechanization] Readout rival unit tests checking quartic, conjugate, and midpoint readouts outside the [-2..2]^2 grid.
+- [Adversary 2 - Mechanization] Negative boundary unit tests checking indefiniteCapacity and third-order counting sums on larger grids.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test verifying that DER-61 observerPairing and DER-62 parseval_two_point_identity compose with DER-84 in Bridge.lean.
+- [Adversary 2 - Mechanization] Upstream integration tests verifying that DER-84 Recovery, DER-61 DaggerObserverPairing, and DER-62 GaussianIntQuantumReadout compose into DER-85.
+- [Adversary 2 - Mechanization] Downstream integration tests checking that DER-85 supports IMG-03 and IMG-04 while keeping IMG-03 in bucket IMAGINED.
+- [Adversary 2 - Mechanization] Glossary recurrence integration tests verifying Q1 vs H1, positive-weight separation, gauge normalization vs re-presentation, and nonnegative counting readout weights.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems.
+- [Adversary 2 - Mechanization] End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.
+- [Adversary 2 - Mechanization] Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean, Recovery.lean, DaggerObserverPairing.lean, and GaussianIntQuantumReadout.lean into Bridge.lean.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests auditing 02_glossary.md, 03_master_chain.md, and 04_module_map.md against Bridge.lean.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Apply rt2_double once instead of twice in conservation_on_grid; verify conservation check fails closed.
+- [Adversary 2 - Mechanization] Conservation scaling mutation tests applying rt2_double once instead of twice and verifying rejection.
+- [Adversary 2 - Mechanization] Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.
+- [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py.
+
+---
+
+#### `OWE-17` — OWS-SQRT2-HOMOGENEITY-ADMISSION: sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission
+
+- **Layer**: `8_ONE_WAY_OF_SEEING_SEAM` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_omega_codex_seam.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_h...
+- Prose vs code gap: Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstra...
+- Admissions dependency: Relies on unpriced inputs ['sqrt2_homogeneity_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open proof obligation (3 Lean theorems in OmegaCodex/Bridge.lean: quadratic_readout_sqrt2_homogeneous, quadratic_readout_is_sqrt2_homogeneous, conjugate_sqrt2_homogeneous_on_grid). Tracks sqrt(2)-homogeneity of an abstract readout on pair scalars (sqrt2_homogeneity_admission) as a priced admission.
+- *Prose vs Code*: Prose in 02_glossary.md and 05_dag_changes.md distinguishes derived sqrt(2)-homogeneity of gQuad and witnessed grid homogeneity of gConj from the general abstract readout law priced by OWE-17.
+- *Boundaries & Assumptions*: Boundary conditions: Pair scalar sqrt2 = (0, 1); 25-point Rt2 grid [-2..2]^2.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['sqrt2_homogeneity_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Lean proof of general gConj sqrt
+- [Adversary 1 - Formal Soundness] -homogeneity for all x : Rt2
+- [Adversary 1 - Formal Soundness] Python unit test checking non-homogeneous readout rivals under multiplication by sqrt2.
+- [Adversary 2 - Mechanization] Unit tests verifying OWE-17 bucket, status_detail, and sqrt2_homogeneity_admission in derivation_dag.json.
+- [Adversary 2 - Mechanization] Scalar homogeneity unit tests checking gQuad and gConj under multiplication by sqrt2 = (0, 1).
+- [Adversary 2 - Mechanization] Documentation unit tests confirming 02_glossary.md and 05_dag_changes.md record OWE-17.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test linking DER-85 normalized comparison theorems to OWE-17 sqrt2_homogeneity_admission.
+- [Adversary 2 - Mechanization] Integration tests verifying gates edge from OWE-17 to IMG-03.
+- [Adversary 2 - Mechanization] Catalog integration tests confirming sqrt2_homogeneity_admission maps to OWE-17.
+- [Adversary 2 - Mechanization] Audit integration tests checking that OWE-17 is classified as NON_PERFECTED in tripartite_correspondence_audit.json.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Full claim-hygiene and DAG validation run confirming OWE-17 gates IMG-03.
+- [Adversary 2 - Mechanization] End-to-end DAG and claim hygiene validation confirming OWE-17 gates normalized comparison claims.
+- [Adversary 2 - Mechanization] Tripartite correspondence end-to-end tests verifying OWE-17 appears in open bridge obligation tables.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests matching Bridge.lean Sqrt2Homogeneous theorems with OWE-17.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Change OWE-17 status_detail from OPEN_PROOF_OBLIGATION to LEAN4_AND_PYTHON_VERIFIED; verify validator fails closed.
+- [Adversary 2 - Mechanization] Unearned promotion mutation tests setting OWE-17 bucket to DERIVED and verifying validator failure.
+- [Adversary 2 - Mechanization] Catalog removal mutation tests deleting sqrt2_homogeneity_admission.
+- [Adversary 2 - Mechanization] Claim hygiene mutation tests injecting forbidden words into OWE-17 statement and verifying rejection.
+
+---
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -4941,6 +7689,69 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-14` | `WDP-RECIPROCITY-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-15` | `WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-16` | `WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 7 | 4 | 4 | 4 | **19** |
+| `DER-76` | `WDP-COUNTING-COST-FORCED-DECLARED-WINDOW` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-77` | `WDP-COUNTING-ACCOUNT-CEILING-FOUR-AND-DEFECT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-78` | `WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-79` | `WDP-WITNESS-CAPACITY-VIOLATION-AND-BOUND` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-80` | `WDP-READOUT-PLURALITY-QUARTIC-AND-QS2-CONJUGATE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-81` | `WDP-REDUCIBLE-BOOKKEEPING-AND-FINITE-SYMMETRY-OBSTRUCTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 3 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-82` | `WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `CONDITIONALLY_PERFECTED` | 9 | NO | 5 | 4 | 4 | 4 | **17** |
+| `TFQ-0537` | `PGW-WDP-POINTED-APARTNESS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 7 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0538` | `PGW-WDP-QUOTIENT-DEFECT-ROOT-P` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0539` | `PGW-WDP-SEVEN-WITNESS-ROLES` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 29 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0540` | `PGW-WDP-ASYMMETRY-INJECTION-LEDGER` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0541` | `PGW-WDP-RETENTION-PACKET` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 17 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0542` | `PGW-WDP-GRAPH-COCHAIN-HOST` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 31 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0545` | `PGW-WDP-CLOSURE-NEEDS-DEGREE` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 31 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0546` | `PGW-WDP-EXACT-SEQUENCE-H1-Q1` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 31 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0548` | `PGW-WDP-FILLED-TRIANGLE` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 31 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0550` | `PGW-WDP-SUCCESSION-STRICT-ORDER` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 17 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0551` | `PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 17 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0552` | `PGW-WDP-FINITE-VALUATIONS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 2 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0553` | `PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 17 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0588` | `PGW-WDP-INTERSUBJECTIVE-DESCENT` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0589` | `PGW-WDP-OBSERVATION-LADDER` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0590` | `PGW-WDP-MEASUREMENT-CALIBRATION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0591` | `PGW-WDP-SELF-REFERENCE-AWARENESS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0592` | `PGW-WDP-AUTHORITY-SEPARATION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 22 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0593` | `PGW-WDP-SPATIAL-CURVED-COMPLEX` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 10 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0594` | `PGW-WDP-FINITE-WEIGHTED-HISTORIES` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 3 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0595` | `PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 7 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0596` | `PGW-WDP-UNPAID-QUANTUM-INTERFACES` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0597` | `PGW-WDP-RELATIVE-COMPLETENESS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 20 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0554` | `PGW-WDP-GENESIS-BRIDGES-LEDGER` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 18 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 41 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0003` | `PGW-FO-CARRIER-SIGNATURE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0319` | `PGW-FO-SEALED-TERM-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0320` | `PGW-FO-RAW-DISTINCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0321` | `PGW-FO-INDEPENDENT-ZERO-LAWS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0322` | `PGW-FO-EXTRA-DATA-OBSERVER-GAUGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 6 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0323` | `PGW-FO-REPORT-FIBERS-SECTIONS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0324` | `PGW-FO-FIBER-PRESERVING-MAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0325` | `PGW-FO-PD-DISTINCT-FROM-P0` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0326` | `PGW-FO-HOST-COCHAIN-QUOTIENT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0600` | `PGW-PO-000-MASTER-ANCHOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 8 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0601` | `PGW-PO-001-COVERING-EDGE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 8 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0602` | `PGW-GS-000-COORD-ADDITIVITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 6 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0603` | `PGW-GS-001-M-COMPATIBLE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 6 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0604` | `PGW-GS-002-SO-K-RIGIDITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0605` | `PGW-GS-003-OBSERVER-GEOMETRIES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 14 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0606` | `PGW-PO-033-CAQD-DYNAMICS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0607` | `PGW-PO-034-HIGHER-CELL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 6 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0608` | `PGW-PO-035-RELATIONAL-SPACETIME` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 1 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0609` | `PGW-PO-000-SHORT-TIME-BOUND` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 10 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0610` | `PGW-PO-000-TDVP-DUHAMEL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 4 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0611` | `PGW-PO-000-GRAPH-STATE-MINIMAX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 5 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0612` | `PGW-PO-000-JORDAN-LIE-GEOMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 8 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0613` | `PGW-PO-000-STEINER-CUMULANTS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 10 | NO | 4 | 3 | 3 | 3 | **13** |
+| `TFQ-0614` | `PGW-PO-001-PRIME-TRIAD-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 3 | NO | 4 | 3 | 3 | 3 | **13** |
+| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `NON_PERFECTED` | 3 | NO | 6 | 4 | 4 | 4 | **18** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

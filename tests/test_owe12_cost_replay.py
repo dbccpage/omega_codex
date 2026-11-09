@@ -1826,14 +1826,14 @@ class TestOwe12MultiLedgerCostSeparation(unittest.TestCase):
     def test_lean_multi_ledger_formalization_receipt_and_axiom_custody(self) -> None:
         """
         Verify that the constructive 4-Pool Multi-Ledger, Multi-Locus Refinement,
-        and Auxiliary Pool Replenishment formalization in lean/AdmissionReplay.lean
+        and Auxiliary Pool Replenishment formalization in lean4/AdmissionReplay.lean
         and its receipt docs/admission_replay_verification.json check all 41 theorems
         under allowed axioms {'propext', 'Quot.sound'}.
         """
         import json
 
         repo_root = Path(__file__).resolve().parent.parent
-        lean_src = (repo_root / "lean" / "AdmissionReplay.lean").read_text(encoding="utf-8")
+        lean_src = (repo_root / "lean4" / "AdmissionReplay.lean").read_text(encoding="utf-8")
         receipt = json.loads(
             (repo_root / "docs" / "admission_replay_verification.json").read_text(encoding="utf-8")
         )

@@ -4,12 +4,13 @@ evidence/seed_audit_2026-11-01/** -text -whitespace
 docs/genesis_discussion.md -text -whitespace
 
 # Keep theorem-source receipt hashes stable across checkouts.
-lean/*.lean text eol=lf
+lean4/*.lean text eol=lf
 lean-toolchain text eol=lf
 
 # Preserve recovered research evidence and verbatim pinned WDP source bytes.
 research/** -text -whitespace
-lean/WitnessedDifference/** -text
+lean4/WitnessedDifference/** -text
+lean4/ProjectionObstruction/** -text
 
 # Preserve migrated atlas/ and education/ bytes across checkouts.
 atlas/** -text -whitespace
