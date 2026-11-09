@@ -1,0 +1,23 @@
+{"unit": "L57-research-09", "checked": 36,
+ "corrections": [
+  {"id": "L57-research-09/hod-observer-capacity", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "eval_lt_capacity just projects the Observer field h_bound (2^depth) plus pow monotonicity; grammar_resolution_bound is a Fin n->Fin m collision/separation bound, not the same statement."},
+  {"id": "L57-research-09/hod-observer-capacity", "field": "omega_counterpart", "old": "lean_decl ObserverResolution.lean:grammar_resolution_bound", "new": "none (closest: ObserverResolution.lean:grammar_resolution_bound, different statement)", "evidence": "No Omega decl states eval < 2^k or bit-flip iso invariance (eval_respects_iso) for this carrier."},
+  {"id": "L57-research-09/ig-idle-lawful", "field": "statement", "old": "replayE (List.replicate n (supply 0)) r = some r", "new": "inert_history: for every h with AllSupply h (every event is supply t, any t) and every r, replayE h r = some r", "evidence": "Ignition.lean:79 quantifies over arbitrary supply tokens; matches Omega replay_supplies_no_op (tokens.map supply). DUPLICATE stands."},
+  {"id": "L57-research-09/ig-idle-and-active", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega counterpart is only an audit doc (10_post_seal_inventory.md [5c]) that cites the legacy theorem and drops it; Omega holds no formal counterpart."},
+  {"id": "L57-research-09/ig-future-factors-endpoint", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega replay_append (ProposalAdmissionBridge.lean:112) is for a total step on State/Proposal; no Option-valued replayRung suffix lemma exists. Trivial corollary; cite only."},
+  {"id": "L57-research-09/ig-future-factors-endpoint", "field": "omega_counterpart", "old": "lean_decl ProposalAdmissionBridge.lean:replay_append", "new": "none (analogue only: ProposalAdmissionBridge.lean:replay_append, different carrier)", "evidence": "grep foldlM_append / replayRung ++ lemma in lean4: none."},
+  {"id": "L57-research-09/ig-demand-residual", "field": "omega_counterpart", "old": "lean_decl ObserverDescent.lean (DER-43)", "new": "lean_decl lean4/WitnessedDifference/WdpBatch7.lean:distinct_indices_can_share_profile / identity_is_index_not_profile_u0f (TFQ-0452)", "evidence": "TFQ-0452 'identity is index not profile' is the direct Omega analogue (single Fin 3 witness); source is the general collapsed-pair version. REFERENCE stands."}
+ ],
+ "slice_notes": [
+  {"title": "Seat-redundancy robustness of joint observation", "keep": true, "note": "Sources verified, no Omega counterpart; WDP §11.3 explicitly asks for such a finite redundancy theorem. Fix: DER-83 already exists (counting cost); use next free id DER-86. Also attach WDP-CH11 §11.3."},
+  {"title": "Growth demand characterization on RungRegime", "keep": true, "note": "Feasible: Omega has collapsedRung/derivableRung in WdpBatch9; needs a Mentioned predicate and separable reconstruction. Target paths free. DER-24 attach is weak; OWE-04 fits."},
+  {"title": "Instance provenance law", "keep": true, "note": "step_insts_mem/new_derivable_is_uniform verified; nothing in Omega (stepRung_elems_le is only a monotone count). Path free. Keep scope: event-level provenance, not 'demand is supplied' in general."},
+  {"title": "Identification-dual and instance-demand ledger rows", "keep": true, "note": "Target paths dag/derivations/DER-07.md, OWE-07.md break convention (dag/derivations/<stage>/tfq_XXXX_*.md). Link TFQ-0381 (cost-two separation) and TFQ-0451; mark all rows FINITE_COMPUTATION with bounds."},
+  {"title": "Ballot compression and exceeding-knowledge loss", "keep": true, "note": "Decls verified (knows_of_known_members, ballot_compression, sincere_known, ballot_loses_exceeding, injective_ballot_keeps). Merge into slice 1 module; low value standalone."},
+  {"title": "Bounded L1 threshold check", "keep": true, "note": "Counts verified (279616 cases, 78932 robust). research/checks/ does not exist; Omega Python lives under code/python/src + code/python/tests, standard library only."}
+ ],
+ "new_errors_or_overclaims": [
+  "Omega TFQ-0451 states 'No fresh demand can be generated endogenously without external supply' in general; 19L57G1 instance_demand proves only scoped no-go (InClass, I1Class) and keeps OB-1 (CL-ID-08) OPEN.",
+  "Mapper slice 1 proposes 'dag node addition DER-83', but DER-83 already exists in dag/derivation_dag.json (Counting Cost Forced on a Declared Sector List); collision.",
+  "Mapper statement for ig-idle-lawful understated inert_history (replicate supply 0 vs any supply history)."
+ ]}

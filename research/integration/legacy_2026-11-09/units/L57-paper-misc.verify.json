@@ -1,0 +1,81 @@
+{
+ "unit": "L57-paper-misc",
+ "checked": 36,
+ "corrections": [
+  {
+   "id": "L57-paper-misc/refusal-frontier-unique-witnessed-minimum",
+   "field": "status",
+   "old": "lean_proved",
+   "new": "python_checked",
+   "evidence": "Lean min_witnessed_route_closes only shows the route closes (decide); the unique minimum over 44 protocols is 'computed only within bounds' (refusal_as_difference.md:69, minimum_table)."
+  },
+  {
+   "id": "L57-paper-misc/declaration-bill",
+   "field": "verdict",
+   "old": "DUPLICATE",
+   "new": "INTEGRATE_DOC",
+   "evidence": "Ledger A18-A22 lists grammar, cost, Iso, closure policy, history; no demand- vs response-selection split, no determinism/invariance tension, and never cites cost_bill.md."
+  },
+  {
+   "id": "L57-paper-misc/representative-selection-open",
+   "field": "omega_counterpart",
+   "old": "OWE-04",
+   "new": "OWE-04; TFQ-0540",
+   "evidence": "TFQ-0540 (Asymmetry Injection and Equivariant Selection Obstruction) already states the Sym(n) no-invariant-point obstruction to equivariant selection."
+  },
+  {
+   "id": "L57-paper-misc/interpreter-I1-notes-diagonal-scope",
+   "field": "omega_counterpart",
+   "old": "lean4/InternalMetatheory.lean:tower_persists (DER-17)",
+   "new": "lean4/InternalMetatheory.lean:tower_persists (DER-17; pointwise form at genesis/.note 0 via diagEvent)",
+   "evidence": "Omega states ev c genesis (.note 0) != diagEvent ...; legacy states exists f, f != ev c. Omega form is pointwise and implies legacy; same notes-length diagonal."
+  }
+ ],
+ "slice_notes": [
+  {
+   "title": "Controller category: initiality refuted, orbit-relative uniqueness",
+   "keep": true,
+   "note": "Targets free. ControllerCategory imports legacy PrimitivePassage (PassageStep/PEvent), not InternalMetatheory: depends_on is understated; 1024-case decide needs maxRecDepth 8192."
+  },
+  {
+   "title": "Coloured capacity bound and G1 class exclusion",
+   "keep": true,
+   "note": "Targets free. g1_class_exclusion wraps LocalStrategy.g1_local_finite_alphabet_class and CapacityBound imports SeparationCapacity+Pigeonhole; those must be ported too, est_decls 18 is low."
+  },
+  {
+   "title": "Logical prices of observer-apartness schemas",
+   "keep": true,
+   "note": "Target free. ContactBridge imports ObsDescent, PrimitiveCore, PrimitiveCats, Apartness, PrimitivePassage; not 'self-contained' on ZeroEquivalence alone. Minimal DiffObs/Cotrans defs needed."
+  },
+  {
+   "title": "PD candidate matrix and pointed-relation initiality",
+   "keep": true,
+   "note": "Target free; deps exist. 40 decls is not one small PR: split matrix (PrimitiveCore) from PtdRel/Pres initiality (PrimitiveCats). imp_a_d/nimp_w_d live in PrimitiveCore."
+  },
+  {
+   "title": "Represented kernel: tie-retaining repair family and panel-bounded certification",
+   "keep": true,
+   "note": "Target free. Theorems are cert_scope/cert_panel_relative in Represented.lean; panel_equiv/support_determines also exist in NoOutside.lean and are already in Omega."
+  },
+  {
+   "title": "Interpreter boundary scope note and vacuity lemma",
+   "keep": true,
+   "note": "Appending to InternalMetatheory.lean is fine (small). Use renamed i5_family_not_extensionally_complete scope; record denotational bridge as OPEN, not derived."
+  },
+  {
+   "title": "Declaration-level axiom census check",
+   "keep": true,
+   "note": "depends_on lean4/AxiomReport.lean does not exist; Omega has lean4/WitnessedDifference/AxiomReport.lean. Script paths free."
+  },
+  {
+   "title": "Doc ledger: diagnostics and audit verdicts",
+   "keep": true,
+   "note": "Paths free; anomalon LggrNonFactorization.lean exists in recovered_sources. Add declaration-bill (now INTEGRATE_DOC) and link representative selection to TFQ-0540."
+  }
+ ],
+ "new_errors_or_overclaims": [
+  "INTEGRATE_LEAN rows give omega_counterpart 'none', but byte copies of every cited legacy Lean file sit in atlas/finite_obstruction_calculus/genesis/lean4/Derivation/; presence there is not integration, but the refs should say so.",
+  "Omega DER-16 statement ('kernelDesc unique descriptor passing all six probes across 64 descriptors') is class-relative compliance, confirming the 'Behavioral Initiality' title overclaim the mapper flagged.",
+  "Map statement for refusal frontier says 'retention + relation rule'; legacy paper names the route 'reification + automatic relation'."
+ ]
+}

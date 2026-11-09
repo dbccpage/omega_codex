@@ -1,0 +1,832 @@
+{
+ "unit": "L57-research-00",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four 19L57G1 research trees: actor_institution (Lean: when a family knows what no member does, assert/demur policy with scoped authorization, determination vs truth, exact n(n-1)/2 adaptive probe lower bound for acquiring a partition); admission_sign_shadow (two-point sign character, occurrence count vs dedup, integer-unit and adapter non-selection, connector open); admit_leftover (one-atom assertWit admission audit, parked); _scaffold (tree generator and tooling).",
+ "results": [
+  {
+   "id": "L57-research-00/exceeds-iff",
+   "statement": "Family Q knows q (q factors through joint signature on D) while no member alone does iff every pair q separates is separated by some member and every member merges some pair q separates.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Institution.lean:exceeds_iff",
+   "admissions": [
+    "carrier D : List Nat",
+    "presentations Nat → Nat",
+    "Knows := FactorsOn D (pQ D Q) q from two_theorems"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:FactorsOn (definition only; no family/exceeds result)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact characterization of joint-over-member knowledge is absent from Omega; FactorsOn exists to build on."
+  },
+  {
+   "id": "L57-research-00/exceeds-minimal-counts",
+   "statement": "A nonempty exceeding family needs >=2 members and >=3 distinct data; none exceeds on 2 points; empty family exceeds exactly on constants; minimum attained on [0,1,2] by [p1,p2], q3 (2,2 vs 3 classes).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Institution.lean:exceeds_three_data, exceeds_three_two_resolution",
+   "admissions": [
+    "task: family knows q no member knows",
+    "comparison class: families of Nat→Nat on List Nat carriers",
+    "cost: #data, #members"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A stated minimum with task, class and measure; small decide witnesses."
+  },
+  {
+   "id": "L57-research-00/exceeding-census",
+   "statement": "Over k<=3 distinct partitions and every claim on n<=4 points, (n,k)=(3,2) is the least nonempty exceeding case.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/actor_institution/model.py:exceeding_census",
+   "admissions": [
+    "bound n<=4, k<=3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded census backing AI-02/03; cheap to port as check script."
+  },
+  {
+   "id": "L57-research-00/correspondence-admission",
+   "statement": "[p1,p2] knows q3 on [0,1,2] but not after swapping data 0,1 inside one member; knowledge invariant under one renaming σ (with σ∘τ=id) applied to all members and claim.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Institution.lean:correspondence_matters, knows_rename",
+   "admissions": [
+    "shared index across members is admitted"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Makes cross-presentation index correspondence an explicit admission; fits Omega admission discipline."
+  },
+  {
+   "id": "L57-research-00/aggregation-degradation",
+   "statement": "Already-known members add no information/knowledge; a member raises information iff the rest do not know it; duplicates inert; information depends on membership only.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Institution.lean:aggregates_inert, essential_iff, duplicate_inert",
+   "admissions": [
+    "information := classCount (proposal for the word)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General class-count monotonicity lemmas for families; no Omega counterpart found."
+  },
+  {
+   "id": "L57-research-00/digest-hides-structure",
+   "statement": "On [0..3], [parity,half] knows id while no member does; its joint digest as a single member does not exceed. On [0,1,2] losing p2 loses q3.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Institution.lean:aggregate_hides_exceeding, consensus_after_loss",
+   "admissions": [
+    "fixed tables on 3-4 points"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small decide countermodels; bundle with exceeds slice."
+  },
+  {
+   "id": "L57-research-00/long-chain-stationary",
+   "statement": "An extension chain of institutions longer than nonempty D has a stationary step; there every later member is already known and nothing new is known (TT-35o).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Chain.lean:long_chain_stationary, stationary_step_inert",
+   "admissions": [
+    "D ≠ []",
+    "chain is metatheory list"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:stabilization_horizon_le_card_sub_b0 (DER-34)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Counting core is DER-34 pigeonhole; only the knows-inert corollary is new and can ride in the institution slice."
+  },
+  {
+   "id": "L57-research-00/chain-bound-tight",
+   "statement": "4000 chains of four institutions on 3 points all have a stationary step; a chain of three without one exists (bound tight).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/actor_institution/model.py:chain_check",
+   "admissions": [
+    "n=3 pool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:sharp_chain_general_witness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Tightness already witnessed in DER-34 sharp chain."
+  },
+  {
+   "id": "L57-research-00/information-without-determination",
+   "statement": "[parity] on [0,1,2,3] has information 2 and does not know half: class count does not give factoring.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Chain.lean:information_without_determination",
+   "admissions": [
+    "fixed tables"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line decide countermodel separating count from determination."
+  },
+  {
+   "id": "L57-research-00/determination-not-truth",
+   "statement": "On nonempty D every institution knows constants 0 and 1, which differ; agreement with target t is a further question; if t ∈ Q, Corr D q t gives Knows and agreement is known.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Chain.lean:determination_not_truth, truth_is_a_further_question, truth_from_admitted_target",
+   "admissions": [
+    "target t admitted",
+    "D ≠ []"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization (related, different statement)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Keeps formal determination distinct from correspondence; Omega has only the evaluation/authorization split."
+  },
+  {
+   "id": "L57-research-00/assert-demur-policy",
+   "statement": "respond asserts iff knowsB D Q s; otherwise demurs with residuals; a demurral carries a pair with equal signatures and unequal claim; each residual removed by its first point's indicator question.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Policy.lean:respond_assert_iff, demur_carries_witness, residual_answerable",
+   "admissions": [
+    "residuals/knowsB from two_theorems",
+    "Policy.Response definition"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Operational specification with retained residual; no Omega counterpart."
+  },
+  {
+   "id": "L57-research-00/evidence-not-digest",
+   "statement": "A question separating a residual pair is not a function of the institution's signature.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Policy.lean:evidence_is_not_a_digest",
+   "admissions": [
+    "digest f : List Nat → Nat metatheory"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as Omega's no-post-processing-decoder result on equal reports."
+  },
+  {
+   "id": "L57-research-00/demurred-claim-known",
+   "statement": "The demurred claim (unsettled points marked 0, rest shifted) is always known by the demurring institution and is total iff the claim is known.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Policy.lean:demurred_known, demurred_total_iff",
+   "admissions": [
+    "0-marking encoding chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Grounded-demurral construction; small and general."
+  },
+  {
+   "id": "L57-research-00/scoped-sound-authorization",
+   "statement": "Under admission ScopedSound A (A authorizes only known claims) no rule authorizes a claim with a residual; knowsB is ScopedSound and every ScopedSound rule is below it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Policy.lean:scoped_sound_refuses_residual, scoped_sound_le_knowsB",
+   "admissions": [
+    "ScopedSound is admitted, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Conditional; greatest-sound-rule result. Keep the admission named."
+  },
+  {
+   "id": "L57-research-00/authorization-not-correctness",
+   "statement": "On nonempty D knowsB authorizes both constants 0 and 1, which do not correspond.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Policy.lean:authorization_not_correctness",
+   "admissions": [
+    "D ≠ []"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Related but distinct direction (authorization vs correctness); one decl alongside determination_not_truth."
+  },
+  {
+   "id": "L57-research-00/pair-claim-outcomes",
+   "statement": "same x y never supported, apart never refuted; supported apart and refuted same persist under extension; same survives all extensions iff x = y; sameRel [] 0 1 holds, sameRel [id] 0 1 fails.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Policy.lean:same_never_supported, established_iff_eq, scoped_identity_not_absolute",
+   "admissions": [
+    "three-valued Outcome type"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean apartness-vs-identity asymmetry; matches Omega witnessed-difference stance."
+  },
+  {
+   "id": "L57-research-00/policy-finite-checks",
+   "statement": "Demurred claim (160 cases) and pair outcomes (2187 checks) on 3 points: no violation.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/actor_institution/model.py:demurred_check, outcome_check",
+   "admissions": [
+    "n=3 pool"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Redundant once Lean theorems are reconstructed."
+  },
+  {
+   "id": "L57-research-00/acquisition-cost-exact",
+   "statement": "Probe grammar (x y ↦ p x = p y, cost 1, adaptive protocol, rule builds evaluator): fewer than n(n-1)/2 probes never acquire every actor on range n; the complete table does.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:acquisition_cost_exact, no_acquisition_below_bound, lower_bound, complete_table_acquires",
+   "admissions": [
+    "probe grammar admitted",
+    "protocol and rule external functions",
+    "task: sharp evaluator for every actor on range n",
+    "cost: number of probes"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:allPairsCount (count only); DER-08 explicit_pair_round_bound (upper, non-adaptive)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Adaptive adversary lower bound with exact match; Omega has only the n(n-1)/2 count/upper bound."
+  },
+  {
+   "id": "L57-research-00/uncovered-pair-constructive",
+   "statement": "A transcript shorter than |allPairs n| leaves some x<y<n unprobed, proved with a constructive Nodup-subset length lemma (avoiding core's Classical.choice).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:uncovered_pair, nodup_subset_length",
+   "admissions": [
+    "DecidableEq"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Choice-free counting lemma reusable across Omega modules."
+  },
+  {
+   "id": "L57-research-00/acquisition-game-values",
+   "statement": "Exact minimax over every adaptive protocol on n<=6: 0,1,3,6,10,15 = n(n-1)/2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/actor_institution/model.py:game_value, acquisition_values",
+   "admissions": [
+    "n<=6"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded exact game value; port as check alongside Lean slice."
+  },
+  {
+   "id": "L57-research-00/log-views-from-transcript",
+   "statement": "From the complete table, acquired n T has the actor's partition and m views computed from it are sharp when the actor has <= 2^m classes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:acquired_kernel, log_views",
+   "admissions": [
+    "Sharp/sharpObserver from two_theorems"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-26 (2^k memory capacity scaling, different setting)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Transcript-computed logarithmic evaluator; needs Sharp reconstructed."
+  },
+  {
+   "id": "L57-research-00/acquires-implies-fixes",
+   "statement": "An evaluator sharp for every actor consistent with a transcript forces all of them to one partition; empty transcript on 2 points fixes nothing.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:acquires_implies_fixes",
+   "admissions": [
+    "Sharp"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Necessity half of TT-43o(iv)."
+  },
+  {
+   "id": "L57-research-00/closure-evaluator-sufficiency",
+   "statement": "Every partition-fixing transcript on n<=5 (59049 at n=5) yields a sharp closure evaluator; Lean proof OPEN (AI-18o).",
+   "kind": "open",
+   "status": "python_checked",
+   "source": "research/actor_institution/model.py:fixes_converse_check",
+   "admissions": [
+    "n<=5",
+    "equivalence closure not formalized"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as OWED obligation; finite evidence only."
+  },
+  {
+   "id": "L57-research-00/exact-N-promise-refuted",
+   "statement": "Count N(N-1)/2+(n-N)(N-1) under 'exactly N classes' fails at n=N=2: zero probes suffice (count says 1); model: fails at every n=N<=6.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:exact_promise_zero_probes_two",
+   "admissions": [
+    "reading 'exactly N' chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small refutation of a reading; pairs with open general count."
+  },
+  {
+   "id": "L57-research-00/at-most-N-count",
+   "statement": "Under 'at most N classes' the game value equals N(N-1)/2+(n-N)(N-1) for 1<=N<=n<=6; general case OPEN (AI-19o).",
+   "kind": "open",
+   "status": "python_checked",
+   "source": "research/actor_institution/model.py:acquisition_values",
+   "admissions": [
+    "n<=6"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "OWED node candidate with bounded evidence."
+  },
+  {
+   "id": "L57-research-00/transcript-silent-below-bound",
+   "statement": "Below n(n-1)/2, two actors (one merging a pair the other separates) have identical transcripts under any protocol (TT-39o).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:transcripts_identical_capabilities_differ",
+   "admissions": [
+    "probe grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Corollary of the lower bound; same module."
+  },
+  {
+   "id": "L57-research-00/fixed-family-cheap",
+   "statement": "For fixed family {id, merge 0 1} on 2 points one probe and a two-case rule acquire both.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:complete_evaluator_for_two",
+   "admissions": [
+    "fixed finite family"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows comparison class matters for the minimum; tiny."
+  },
+  {
+   "id": "L57-research-00/chain-decomposition",
+   "statement": "witnessed difference→observation→information→determination→certificate→authorization is five named links, last one an admission; no arrow authorization→truth without admitted target.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/actor_institution/README.md:The chain",
+   "admissions": [
+    "ScopedSound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Doc-ledger synthesis; cite in a DAG derivation write-up."
+  },
+  {
+   "id": "L57-research-00/two-history-character",
+   "statement": "Two-history exchange is a free involution with one erased endpoint; characters are exactly trivial and sign; laws do not force nontriviality.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean:character_classification, character_laws_do_not_force_nontrivial",
+   "admissions": [
+    "carrier HistoryClass (2 elements)",
+    "exchange supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-02 (C2 torsor, S2Bool automorphism group) ; lean4/PrimitiveDifference.lean:nontrivial_output_action"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Free C2 action on two points is DER-02; character dichotomy is a trivial addition."
+  },
+  {
+   "id": "L57-research-00/conditional-sign",
+   "statement": "If operational nontriviality is supplied, exchange maps uniquely to negative polarity (-1); relative labels unique after basepoint, else up to global negation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean:nontrivial_exchange_is_negative, relative_label_unique_after_basepoint",
+   "admissions": [
+    "operational nontriviality imported",
+    "basepoint chosen",
+    "polarity→Int calibration"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-17 (readout homogeneity as priced admission; analogous pattern)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Admission-pricing pattern already in Omega; record as admission ledger entry, not new Lean."
+  },
+  {
+   "id": "L57-research-00/dedup-forgets-count",
+   "statement": "No function of ordered-deduplicated token list recovers occurrence count; deduplicated endpoint cannot recover retained-trace occurrence count/history.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean:canonical_data_does_not_determine_count; ReplayOccurrence.lean:endpoint_does_not_determine_occurrence_count",
+   "admissions": [
+    "declared occurrence presentation"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07 / DER-23 (untagged allocation vs dedup obstruction)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Dedup-obstruction already in OWE-07 statement; this is a local variant."
+  },
+  {
+   "id": "L57-research-00/occurrence-count-algebra",
+   "statement": "Declared occurrence count: zero on nil, additive on append, permutation-invariant; count-equivalence is an equivalence relation not a quotient of ordered forget.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean:countToken_perm",
+   "admissions": [
+    "occurrence presentation declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70 additive admission counting)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Additive counting over concatenation is DER-70 / List.count_append."
+  },
+  {
+   "id": "L57-research-00/unit-not-selected",
+   "statement": "Zero and additivity do not select an integer unit (every scale works); uniqueness only after encode 1 = 1 is supplied.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/ReplayOccurrence.lean:additive_laws_do_not_select_integer_unit; Core.lean:count_calibration_unique",
+   "admissions": [
+    "unit calibration imported"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-76 (bare counting with disjoint additivity forces l1 cost) / OWE-17"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Fits the DER-76..85 admission ledger: unit is a priced admission; add as note to DER-83."
+  },
+  {
+   "id": "L57-research-00/conditional-mixing-contact",
+   "statement": "Given imported exchange pair, nontriviality, calibration and separating mixer, induced pairs have equal squares, different mixed readouts; flat mixer or trivial character blocks it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean:conditional_mixing_separation",
+   "admissions": [
+    "pair correspondence",
+    "nontriviality",
+    "calibration",
+    "mixer"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Four imported inputs; conclusion carries little beyond its premises."
+  },
+  {
+   "id": "L57-research-00/no-free-three-involution",
+   "statement": "No fixed-point-free involution on the declared 3-element carrier; two retained coordinates do not determine a third.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean:no_free_three_involution, two_coordinates_do_not_determine_third",
+   "admissions": [
+    "carrier Fin 3-like inductive"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-15 (Fin 3 swap3 single fixed point insufficiency)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Parity fact on 3 points; covered in spirit by DER-15 Fin 3 witness, trivial by decide."
+  },
+  {
+   "id": "L57-research-00/section-type-mismatch",
+   "statement": "Neither report-section (right inverse) nor natural choice determines the other: flip family has no natural choice/adapter kernel; empty report has no section.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean:report_section_does_not_determine_natural_choice, natural_choice_does_not_determine_report_section",
+   "admissions": [
+    "local section types"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-15 (natural sections obstructed despite raw selection)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-15 already shows raw admissible selection exists while naturality is obstructed."
+  },
+  {
+   "id": "L57-research-00/actual-section-adapter",
+   "statement": "Kernel (query, report-fibre pairOf, mapPair commutation) produces frozen PresentationNaturality.Sec/IsNatural; bare report section cannot produce it (fixed-point-free family).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/ActualSectionAdapter.lean:Kernel.toSec_isNatural, report_section_does_not_determine_actual_section",
+   "admissions": [
+    "frozen Derivation types",
+    "kernel fields supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean (DER-59 section-backed readout factorization)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tied to frozen 19L57G1 types; Omega DER-59 covers section-backed factorization."
+  },
+  {
+   "id": "L57-research-00/frozen-pair-facts",
+   "statement": "Frozen histories and token-aware endpoints differ while erased endpoints agree; a chosen bijection to local HistoryClass exists, not authorized or unique.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/admission_sign_shadow/lean/AdmissionSignShadow/FrozenPairBridge.lean:frozen_pair_observed_facts",
+   "admissions": [
+    "frozen tree materialized temporarily",
+    "chosen orientation"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (admission_sign_shadow row)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Custody of frozen source; Omega already records the terminal."
+  },
+  {
+   "id": "L57-research-00/connector-open",
+   "statement": "End-to-end zero-import connector OPEN: needs source-authorized nontrivial sign, retained-trace input, integer unit, actual adapter fields.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/admission_sign_shadow/CLAIM_LEDGER.md:ASS-11",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md:116"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already retains BRIDGE_PRODUCERS_PROVED_END_TO_END_OPEN."
+  },
+  {
+   "id": "L57-research-00/admit-leftover-assert",
+   "statement": "Asserted collision pair (0,1) admitted by named assertWit at one atom (mu_leftover_admission); map stays outside; comparison COMPARISON_EXCLUDED; no state change found; admitWit only conditional.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/admit_leftover/admit_leftover.py; receipts/admit_leftover.json",
+   "admissions": [
+    "assertWit choice",
+    "cost measure: one atom per admission, no minimum claimed"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md:265 (parked)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already carded as parked local receipt in Omega."
+  },
+  {
+   "id": "L57-research-00/admit-leftover-s9",
+   "statement": "Supply(\"<>\") leaves all six S9 lines (carrier, occurrences, relation, witness, irreflexivity, orientation) unpaid; assertion is not supply.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/admit_leftover/admit_leftover.py:s9_bridge",
+   "admissions": [
+    "Supply history"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-45 (non-empty token supply requirement)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Consistent with DER-45; cite only."
+  },
+  {
+   "id": "L57-research-00/scaffold-coverage-leak",
+   "statement": "check_coverage.py matched omit dirs by substring (part in path), falsely flagging e.g. clean/ and subtests/; run.py ran verify_sources twice.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/_scaffold/README.md; check_scaffold.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Legacy repo tooling hygiene; not mathematics."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Probe acquisition cost: exact n(n-1)/2 adaptive lower bound",
+   "goal": "Core-only: probe grammar, adaptive run, choice-free uncovered_pair, lower_bound via merge x y adversary, complete-table upper bound, transcript-silence and fixed-family counterexample.",
+   "result_ids": [
+    "L57-research-00/acquisition-cost-exact",
+    "L57-research-00/uncovered-pair-constructive",
+    "L57-research-00/transcript-silent-below-bound",
+    "L57-research-00/fixed-family-cheap",
+    "L57-research-00/exact-N-promise-refuted"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ProbeAcquisitionCost.lean",
+    "docs/probe_acquisition_cost_verification.json",
+    "dag node DER-86"
+   ],
+   "dag_attach": [
+    "DER-08",
+    "DER-40",
+    "OWE-07"
+   ],
+   "depends_on_omega": [
+    "lean4/RetentionAndRefusal.lean (FactorsOn)"
+   ],
+   "est_decls": 35,
+   "value": "high",
+   "why": "Stated minimum with task, comparison class (adaptive protocols) and cost (probes); upgrades DER-08's non-adaptive pair-demand count to an exact adversarial lower bound."
+  },
+  {
+   "title": "Institution knowledge: exceeding families, minimal counts, renaming",
+   "goal": "Define family SigEq, Knows via FactorsOn; prove exceeds_iff, minimal 2 members / 3 data, [0,1,2] witness, correspondence_matters, knows_rename, aggregates_inert, essential_iff, digest countermodels.",
+   "result_ids": [
+    "L57-research-00/exceeds-iff",
+    "L57-research-00/exceeds-minimal-counts",
+    "L57-research-00/correspondence-admission",
+    "L57-research-00/aggregation-degradation",
+    "L57-research-00/digest-hides-structure",
+    "L57-research-00/information-without-determination"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/InstitutionKnowledge.lean",
+    "docs/institution_knowledge_verification.json"
+   ],
+   "dag_attach": [
+    "DER-34",
+    "DER-69"
+   ],
+   "depends_on_omega": [
+    "lean4/RetentionAndRefusal.lean"
+   ],
+   "est_decls": 30,
+   "value": "high",
+   "why": "Exact condition for joint-over-member knowledge with attained minimum; none in Omega; reuses FactorsOn and DER-34 pigeonhole for the chain corollary."
+  },
+  {
+   "title": "Assert/demur policy and scoped authorization",
+   "goal": "respond with retained residuals, demurred claim always known, ScopedSound as named admission with knowsB greatest, authorization/determination not correctness, pair-claim outcome asymmetry.",
+   "result_ids": [
+    "L57-research-00/assert-demur-policy",
+    "L57-research-00/demurred-claim-known",
+    "L57-research-00/scoped-sound-authorization",
+    "L57-research-00/authorization-not-correctness",
+    "L57-research-00/determination-not-truth",
+    "L57-research-00/pair-claim-outcomes"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ScopedAuthorization.lean"
+   ],
+   "dag_attach": [
+    "DER-82"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/InstitutionKnowledge.lean (slice 2)",
+    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean"
+   ],
+   "est_decls": 25,
+   "value": "medium",
+   "why": "Keeps operational specification (policy) separate from formal determination and from correspondence; extends ProposalAdmissionBridge's evaluation/authorization split."
+  },
+  {
+   "title": "OWED nodes for acquisition open cells",
+   "goal": "Add OWED DAG nodes for AI-18o (closure-evaluator sufficiency) and AI-19o (at-most-N count) with bounded Python evidence and the refuted exact-N reading.",
+   "result_ids": [
+    "L57-research-00/closure-evaluator-sufficiency",
+    "L57-research-00/at-most-N-count",
+    "L57-research-00/acquires-implies-fixes",
+    "L57-research-00/acquisition-game-values"
+   ],
+   "kind": "dag_nodes",
+   "target_paths": [
+    "dag/derivation_dag.json (OWE-18, OWE-19)",
+    "dag/derivations/ (write-up)",
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/probe_acquisition_game/"
+   ],
+   "dag_attach": [
+    "OWE-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Records precise open obligations with n<=6 evidence so later work can discharge them; prevents finite checks being read as theorems."
+  },
+  {
+   "title": "Admission ledger note: sign and integer unit are priced admissions",
+   "goal": "Add to DER-83/OWE-17 write-up that character laws do not force the sign and additivity does not select the integer unit, citing 19L57G1@217130a admission_sign_shadow.",
+   "result_ids": [
+    "L57-research-00/conditional-sign",
+    "L57-research-00/unit-not-selected"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/ (DER-83 or OWE-17 write-up)"
+   ],
+   "dag_attach": [
+    "OWE-17",
+    "DER-76",
+    "DER-83"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Same non-selection pattern Omega already prices; a citation suffices, no new Lean."
+  }
+ ],
+ "errors_or_overclaims": [
+  "ActualSectionAdapter.Kernel is called 'the minimal' adapter data with no comparison class or cost measure; only sufficiency and non-derivability from a bare section are proved.",
+  "actor_institution 'TT-35o closed' rests on pigeonhole over classCount <= |D|; this is the DER-34 bound restated, not a new result about institutions; the README says so only for TT-36o.",
+  "actor_institution AI-22 is labelled CONDITIONAL but is a prose decomposition citing other theorems; there is no single Lean statement to be conditional.",
+  "AI-19 'REFUTED' refutes only the 'exactly N' reading; at n=N the promise fixes the discrete partition, so it is trivial; the 'at most N' reading stays OPEN.",
+  "actor_institution Lean depends on research/two_theorems (Knows, Sharp, residuals, knowsB) which is not in this unit and not in Omega; integration must reconstruct those definitions, not import them.",
+  "admit_leftover test file ran zero tests under unittest until 2026-09-24 (plain functions); receipts before that date were not backed by collected tests.",
+  "ASS-08 'conditional finite contact' imports pair, nontriviality, calibration and mixer; its conclusion is close to its premises and is not a derived contact."
+ ]
+}

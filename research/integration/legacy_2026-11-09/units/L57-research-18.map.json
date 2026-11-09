@@ -1,0 +1,759 @@
+{
+ "unit": "L57-research-18",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four legacy trees: s9_obligations (Lean+Python on S9.1-S9.3 of the primitive-difference paper: Horn-clause soundness transfer, initiality of two-element pointed objects over a five-condition morphism menu, witness-token vocabularies), second_class and second_duration (rungs 8 and 7: element count across the sealed regime isomorphism, recurrence as stutter, growth/rest counts and duration gaps), and research/second (run-level freeze-candidate paper, claim ledger, protocol).",
+ "results": [
+  {
+   "id": "L57-research-18/horn-clause-syntax",
+   "statement": "Horn clauses in two variables over one relation: atoms r xx/xy/yx/yy and x=y, head atom or falsum; ClauseSet=List Clause with Holds, Pure, HasFalsumClause, Transfers, TransfersAbovePoint.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:Clause",
+   "admissions": [
+    "two-variable Horn grammar chosen",
+    "identity atom x=y as optional primitive",
+    "carrier \u03b1 : Type"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the semantic soundness law (DER-01); no syntactic axiom grammar exists in lean4/."
+  },
+  {
+   "id": "L57-research-18/transfers-iff-entails-irrefl",
+   "statement": "Transfers phi (every model on every type has r a b -> a != b) iff phi entails Irrefl; definitional identity, so F3 under the default reading cannot fail.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:transfers_iff_entails_irrefl",
+   "admissions": [
+    "TRANSFER_ALL_CARRIERS definition"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:universal_soundness_iff_entails_irrefl"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as Omega's semantic law specialized to clause-set predicates."
+  },
+  {
+   "id": "L57-research-18/transfers-iff-has-falsum-clause",
+   "statement": "On every type: a Horn clause set transfers (equivalently entails irreflexivity) iff it contains a falsum-headed clause; non-falsum sets hold on the full relation on a point.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:transfers_iff_has_falsum_clause,entails_irrefl_iff_has_falsum_clause,non_falsum_clause_set_admits_selfdiff",
+   "admissions": [
+    "Horn grammar",
+    "full relation on Unit as witness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Syntactic counterpart of DER-01 absent in Omega; small, core-only."
+  },
+  {
+   "id": "L57-research-18/atom-head-no-transfer",
+   "statement": "A single clause whose head is an atom (identity atom included) never transfers: the full one-point relation models it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:atom_head_clause_does_not_transfer",
+   "admissions": [
+    "Horn grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Corollary of the falsum characterization; include in same module."
+  },
+  {
+   "id": "L57-research-18/pure-above-point",
+   "statement": "For pure (no x=y) clause sets, transfer above the point (types with two distinct points) iff a falsum clause iff entails Irrefl; via one-point full implies two-point full.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:pure_transfer_above_point_iff_has_falsum_clause,pure_transfers_above_point_iff_entails_irrefl,pure_one_point_full_implies_two_point_full",
+   "admissions": [
+    "TRANSFER_ABOVE_POINT definition",
+    "purity of fragment"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Second transfer reading not in Omega; shows the pure fragment cannot separate the two readings."
+  },
+  {
+   "id": "L57-research-18/f3-countermodel-eq-atom",
+   "statement": "Clause r x x -> x = y transfers above the point yet does not entail Irrefl (one-point full relation): F3 fails once the identity atom is admitted and soundness is weakened.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:reflexive_point_forces_singleton_f3_countermodel_above_point",
+   "admissions": [
+    "identity atom admitted",
+    "TRANSFER_ABOVE_POINT"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Precise admission-dependence countermodel; refutes extended F3 only, not F3 as written."
+  },
+  {
+   "id": "L57-research-18/above-point-W-identification",
+   "statement": "Transfer above the point iff every model is irreflexive wherever two points differ; models of r x x -> x=y transfer; converse needs DecidableEq on carrier.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean:transfers_above_point_iff,transfers_above_point_of_entails_reflexive_point_forces_singleton,transfers_above_point_imp_entails_reflexive_point_forces_singleton",
+   "admissions": [
+    "DecidableEq \u03b1 for the converse"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Records DecidableEq as an explicit admission; first half is unfolding only."
+  },
+  {
+   "id": "L57-research-18/above-point-converse-open",
+   "statement": "Converse of the W identification without decidable identity on the carrier (S9-1-21) is open.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/s9_obligations/CLAIM_LEDGER.md:S9-1-21",
+   "admissions": [
+    "no DecidableEq"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Genuine small open item; candidate OWED node."
+  },
+  {
+   "id": "L57-research-18/extent-lattice-bounded",
+   "statement": "Meet-closure lattice of single-clause extents has 75 (pure)/37 (eq-bearing)/147 (merged) elements over carriers <=4; N=4 closure restricts injectively onto N=3 closure.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/s9_obligations/axiom_lattice.py;receipts/axiom_lattice.json",
+   "admissions": [
+    "carrier bound N<=4",
+    "clause space 112 raw / 62 swap orbits"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded artifact; sizes are not carrier-general facts and carry no Omega node."
+  },
+  {
+   "id": "L57-research-18/lattice-object-open",
+   "statement": "The extent lattice over all carriers as an object, and a syntactic transfer characterization with the identity atom above the point, are open (S9-1-25, S9-1-26).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/s9_obligations/CLAIM_LEDGER.md:S9-1-25,S9-1-26",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Open targets worth listing as IMAGINED nodes if the Horn module lands."
+  },
+  {
+   "id": "L57-research-18/two-element-pointed-map-unique",
+   "statement": "Any point-preserving map from Bool with a0 != b0 into a pointed (\u03b1,a,b) is unique; D2 is initial for {P,E} (existence + uniqueness) over every pointed structure with r a b.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/MorphismClasses.lean:two_element_pointed_map_unique,D2_initial_P_E,FULL2_initial_P_NE",
+   "admissions": [
+    "candidates on Bool",
+    "asserted pair r a b",
+    "pointing a0 b0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's D2_initial_pointed gives only existence of an injective edge map for irreflexive R; no uniqueness or pointedness."
+  },
+  {
+   "id": "L57-research-18/morphism-class-classification",
+   "statement": "Within the five-condition menu {P,E,NE,I,S} (32 classes), classes leaving some two-element object initial are exactly {P},{P,E},{P,NE}; over irreflexive objects add {P,I},{P,E,I},{P,NE,I}.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/MorphismClasses.lean:admits_primary_exactly,admits_secondary_exactly,admits_primary_iff,admits_secondary_iff",
+   "admissions": [
+    "declared five-condition menu",
+    "candidates on Bool with asserted pair"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Carrier-general initiality classification; extends DER-02 with a stated comparison class."
+  },
+  {
+   "id": "L57-research-18/per-class-initial-iff",
+   "statement": "Per-class verdicts: candidate initial for {P} iff a0!=b0; {P,E} and {P,NE} iff stated conditions (decidable candidate); {P,E,NE} never initial.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/MorphismClasses.lean:initial_P_iff,initial_P_E_iff,initial_P_NE_iff,not_initial_P_E_NE",
+   "admissions": [
+    "Decidable r0 for initial_P_NE_iff"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Core lemmas of the classification; reconstruct together."
+  },
+  {
+   "id": "L57-research-18/morphism-class-countermodels",
+   "statement": "Negative cells: no injection Bool->point, no surjection Bool->Fin 3 chain, two copies break uniqueness, extra edge/non-edge objects block D2/point maps; D2 vs S2 not interchangeable under E/NE.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/MorphismClasses.lean:no_injection_into_point,no_surjection_onto_three,two_copies_not_unique,S2_not_P_E_into_D2,D2_not_P_NE_into_S2",
+   "admissions": [
+    "ThreeChain on Fin 3",
+    "Doubled object Bool\u00d7Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Explicit countermodels make the classification falsifiable; small."
+  },
+  {
+   "id": "L57-research-18/irreflexive-initiality",
+   "statement": "Over irreflexive objects pointed maps from Bool are injective; D2 initial for {P,E,I}, S2 for {P,NE} and {P,NE,I}.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/MorphismClasses.lean:pointed_map_injective_of_irrefl,D2_initial_P_E_I_irrefl,S2_initial_P_NE_irrefl,S2_initial_P_NE_I_irrefl",
+   "admissions": [
+    "Irrefl r"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean:D2_initial_pointed"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Strengthens Omega's existence-only D2 lemma to initiality; adds S2 side."
+  },
+  {
+   "id": "L57-research-18/morphism-table-bounded",
+   "statement": "576-cell table (512 primary, 64 secondary) over objects of carrier <=4 (526625/24772 objects); admitting set not an interval; ties retained (8 candidates for {P}; D2,S2 for secondary {P},{P,I}).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/s9_obligations/morphism_classes.py;receipts/morphism_classes.json",
+   "admissions": [
+    "object carrier N<=4",
+    "enumeration order"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Table is a bounded artifact; carrier-general content is already in admits_*_exactly."
+  },
+  {
+   "id": "L57-research-18/token-witness-assignment",
+   "statement": "Proof-relevant witness assignments W : Bool -> Bool -> Fin k -> Bool with presence, count, share questions; vocabularies V1 (22 questions, counts only) and V2_ANON (10, uses token equality).",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/WitnessTypes.lean:Assignment,v1List,v2AnonList,WitnessIso",
+   "admissions": [
+    "TOKEN_DOMAIN Fin k",
+    "TOKEN_EQ decidable token identity",
+    "carrier Bool",
+    "hand-transcribed question lists"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No witness-token vocabulary in Omega; admission must be priced explicitly."
+  },
+  {
+   "id": "L57-research-18/witness-separating-pair",
+   "statement": "W1, W2 are presence- and count-equal, indistinguishable by every V1 question, separated by one V2_ANON share question, and not witness-isomorphic.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/WitnessTypes.lean:S9_3_sep_V1_indistinguishable,S9_3_sep_V2_ANON_separates,S9_3_sep_not_isomorphic",
+   "admissions": [
+    "TOKEN_EQ",
+    "declared vocabularies"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean finite witness that sharing structure is invisible to counts; uses only decide."
+  },
+  {
+   "id": "L57-research-18/witness-invisible-pair",
+   "statement": "W3, W4 (Fin 3 tokens) are indistinguishable by all 28 V1+V2_ANON questions, count-equal, yet not isomorphic (shared-token counts 2 vs 1).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/WitnessTypes.lean:S9_3_inv_V1_V2_ANON_indistinguishable,S9_3_inv_not_isomorphic,invSharedCounts",
+   "admissions": [
+    "TOKEN_EQ",
+    "T=3 tokens"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows V2_ANON is still not complete up to witness iso; pairs with separating pair."
+  },
+  {
+   "id": "L57-research-18/v1-reads-counts-only",
+   "statement": "Two assignments with equal count vectors answer every V1 question identically (carrier Bool, any k); shared-token predicates transport along witness isomorphisms.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/s9_obligations/lean/S9Obligations/WitnessTypes.lean:v1ListReadsCounts,evalReadsCounts,someSharedTransport,twoSharedTransport",
+   "admissions": [
+    "carrier Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General lemma backing the separating pair."
+  },
+  {
+   "id": "L57-research-18/witness-enumeration-bounded",
+   "statement": "Over cells (N,T) in {(2,2),(2,3),(3,2)} separating and invisible pair counts (e.g. 390/6/100140 separating); (3,3) not enumerated; V2_NAMED leaves no invisible pair.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/s9_obligations/witness_types.py;receipts/witness_types.json",
+   "admissions": [
+    "N<=3,T<=3",
+    "2^20 per-cell bound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded census; Lean pair witnesses carry the transferable content."
+  },
+  {
+   "id": "L57-research-18/witness-open-items",
+   "statement": "Open: transcription of Lean lists vs Python vocabulary unchecked; sharing-count vocabulary; multiset store (S9-3-15..17).",
+   "kind": "open",
+   "status": "open",
+   "source": "research/s9_obligations/CLAIM_LEDGER.md:S9-3-15,S9-3-16,S9-3-17",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record alongside any witness-type module."
+  },
+  {
+   "id": "L57-research-18/proposed-s9-text",
+   "statement": "PROPOSED_S9.md: replacement text for S9.1-S9.3 bullets of the primitive-difference paper with residual scope and a separate F3 diff by transfer definition.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/s9_obligations/PROPOSED_S9.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Paper-edit proposal for the legacy paper; cite for scope wording only."
+  },
+  {
+   "id": "L57-research-18/iso-keeps-data-forms",
+   "statement": "Every inhabitant of the sealed regime isomorphism Iso r s has r.data = s.data and equal form counts, with no hypothesis.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_class/lean/SecondClass/Count.lean:iso_data,iso_forms",
+   "admissions": [
+    "sealed Iso structure (dmap/dinv/fmap/finv with arity, insts/rules/reqs fwd/bwd)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:Iso4"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has Iso4 on 4-tuple Regime4 but no count lemmas; RungRegime (5 components) has no iso at all."
+  },
+  {
+   "id": "L57-research-18/components-iso-clean",
+   "statement": "For clean regimes (wf and nodup insts/rules/reqs), Iso r s forces all five component counts equal, hence equal element count (size_iso).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_class/lean/SecondClass/Count.lean:components_iso,size_iso,insts_le,rules_le,reqs_le,length_le_of_nodup_sub",
+   "admissions": [
+    "Clean hypothesis",
+    "DecidableEq on list entries"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:size_iso"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's size_iso takes sameComponentCounts (equal counts) as hypothesis, so it is tautological; the real iso result is missing."
+  },
+  {
+   "id": "L57-research-18/count-hypotheses-needed",
+   "statement": "Neither nodup nor wf can be dropped for insts, rules or reqs: six related pairs with different list lengths.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_class/lean/SecondClass/Counter.lean:insts_need_nodup,insts_need_wf,rules_need_nodup,rules_need_wf,reqs_need_nodup,reqs_need_wf",
+   "admissions": [
+    "idIso construction",
+    "decide"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has one unclean example without an iso; the six iso countermodels are absent."
+  },
+  {
+   "id": "L57-research-18/clean-preserved",
+   "statement": "Every accepted sealed step keeps a regime clean; clean_replay over histories; genesis, R2L, R2F clean.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_class/lean/SecondClass/Clean.lean:nodup_insertNew,clean_step,clean_replay,genesis_clean,R2L_clean,R2F_clean",
+   "admissions": [
+    "sealed step (insertNew)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung8_element_count_across_iso_and_clean_stutter"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega checks cleanness of three named regimes by decide only; no preservation theorem."
+  },
+  {
+   "id": "L57-research-18/no-return-recurrence-stutter",
+   "statement": "Clean base: after a changing event no later regime is iso to the base; a regime iso to an earlier one on the same history equals it; histories to iso regimes share change/growth/rest counts.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_class/lean/SecondClass/Recur.lean:no_return_class,recurrence_is_stutter,counts_of_class,counts_of_class_genesis",
+   "admissions": [
+    "Clean base",
+    "sealed Iso"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:no_return_class_and_recurrence_is_stutter"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega version only concludes equal rungElems under sameComponentCounts; legacy gives equality of regimes under real iso."
+  },
+  {
+   "id": "L57-research-18/counts-not-of-class",
+   "statement": "Across two bases the class does not carry the CHANGING count: R2L with empty history vs genesis with [admitDatum,admitDatum,impose 0 1] reach R2L with counts 0 and 3.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_class/lean/SecondClass/Counter.lean:counts_not_of_class",
+   "admissions": [
+    "Lean reading R2L holds the requirement (differs from Python reading)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Base-dependence countermodel; small, decide-based."
+  },
+  {
+   "id": "L57-research-18/history-counts",
+   "statement": "For every replayed history: growths = data difference, size(reached) = size(base) + growths + rest, changes counted; replay splits over append; zero changes implies still.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_duration/lean/SecondDuration/Rounds.lean:growths_counted,rest_counted;research/second_class/lean/SecondClass/Rounds.lean:changes_counted,replayE_split,still_of_no_changes",
+   "admissions": [
+    "sealed step",
+    "CHANGING reading of a round"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega defines growthCountFromState as data difference and proves an arithmetic identity; it never counts growths along a history."
+  },
+  {
+   "id": "L57-research-18/duration-gaps",
+   "statement": "No function of position, base and regime gives a duration-vector segment; no function of the regime gives the first inter-growth gap even from genesis.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_duration/lean/SecondDuration/Gaps.lean:lead_splits,segment_not_given_base,gap_splits,gap_not_from_genesis",
+   "admissions": [
+    "sealed step",
+    "decide"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega carries the same gap histories ([admitDatum,admitForm 1,admitDatum] vs ...) as concrete instances; legacy adds only the not-exists-F wrapper."
+  },
+  {
+   "id": "L57-research-18/naming-bounds",
+   "statement": "Insts/reqs naming a datum >= t are at most the base's plus rest rounds taken after data exceed t; any history genesis -> <2,[],[],[],[(0,1)]> has one rest round, after the second growth.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_duration/lean/SecondDuration/Rounds.lean:naming_step,naming_bounded,after_le_rest;research/second_duration/lean/SecondDuration/Gaps.lean:tail_forced,pinned_by_requirement",
+   "admissions": [
+    "sealed step"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Positive timing constraint from requirements; absent in Omega."
+  },
+  {
+   "id": "L57-research-18/rung-python-crosschecks",
+   "statement": "Python cross-checks over declared rectangles: envelope of duration vectors (47/260/597 regimes with two vectors) and class counts (no class carries two component counts; all recurrences are stutters).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_duration/duration.py;research/second_class/class_count.py;receipts",
+   "admissions": [
+    "sealed Python kernel code/derivation",
+    "rectangle bounds",
+    "Python readings without the requirement"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depend on sealed Python kernel not present in Omega core; Lean results suffice."
+  },
+  {
+   "id": "L57-research-18/python-lean-carrier-mismatch",
+   "statement": "Python genesis readings L/F stop before the imposed requirement while Lean R2L/R2F hold it; predictions J-12 and P-13 missed on this difference; no refinement proof joins carriers.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/second/claim_ledger.md:SD-RUN-6,SD-08-5",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega baseR2L/baseR2F hold the requirement too; worth a note wherever rung results are cited."
+  },
+  {
+   "id": "L57-research-18/second-run-ledger",
+   "statement": "Run-level ledger of the second derivation (SD-* rows, rungs 1-10, two continuations): two declared inputs, no floor proved (SD-RUN-1); no Lean decision procedure for demand/separability (SD-RUN-5).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/second/claim_ledger.md;research/second/paper.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/paper/second/"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega holds a different 'second' paper under the same path name; this freeze-candidate ledger is only cross-referenced in source_crosswalk.md."
+  },
+  {
+   "id": "L57-research-18/second-protocol-docs",
+   "statement": "MANUAL, PLAN, SEED, change_log: protocol, operator rulings, injection log and known defects of the second derivation run.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/second/MANUAL.md;research/second/change_log.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/source_crosswalk.md"
+   },
+   "verdict": "SKIP",
+   "reason": "Process record, no mathematical content beyond the ledger."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Sealed regime isomorphism carries the five component counts (RungRegime)",
+   "goal": "Define RungIso on WdpBatch9.RungRegime (Iso4 plus rules), Clean, and prove iso_data/forms, components_iso, size_iso, the six need_nodup/need_wf countermodels, clean_step/clean_replay.",
+   "result_ids": [
+    "L57-research-18/iso-keeps-data-forms",
+    "L57-research-18/components-iso-clean",
+    "L57-research-18/count-hypotheses-needed",
+    "L57-research-18/clean-preserved"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RungIsoCount.lean",
+    "docs/rung_iso_count_verification.json",
+    "dag node DER-73 artifact/statement update"
+   ],
+   "dag_attach": [
+    "DER-73",
+    "DER-06"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.WdpBatch11",
+    "MinimalSeparation"
+   ],
+   "est_decls": 28,
+   "value": "high",
+   "why": "Omega's PGW-RUNG8 'across iso' rests on sameComponentCounts, which makes size_iso a tautology; this supplies the real invariance and its necessary hypotheses."
+  },
+  {
+   "title": "History-recursive round counts, recurrence and timing on RungRegime",
+   "goal": "Prove growths/rest/changes_counted, still_of_no_changes, no_return_class, recurrence_is_stutter, counts_of_class, counts_not_of_class, naming_bounded, pinned_by_requirement.",
+   "result_ids": [
+    "L57-research-18/history-counts",
+    "L57-research-18/no-return-recurrence-stutter",
+    "L57-research-18/counts-not-of-class",
+    "L57-research-18/naming-bounds"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RungRoundCounts.lean"
+   ],
+   "dag_attach": [
+    "DER-73"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.RungIsoCount (slice 1)"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Replaces Omega's definitional growthCountFromState identity with counts proved along histories; turns PGW-RUNG7/8 representatives into real theorems."
+  },
+  {
+   "title": "Horn-clause syntax for primitive-difference soundness transfer",
+   "goal": "Two-variable Horn clause grammar; transfers iff falsum clause; atom heads never transfer; pure above-point equivalence; r x x -> x=y countermodel; DecidableEq-scoped W identification.",
+   "result_ids": [
+    "L57-research-18/horn-clause-syntax",
+    "L57-research-18/transfers-iff-has-falsum-clause",
+    "L57-research-18/atom-head-no-transfer",
+    "L57-research-18/pure-above-point",
+    "L57-research-18/f3-countermodel-eq-atom",
+    "L57-research-18/above-point-W-identification"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/HornSoundnessTransfer.lean",
+    "docs/horn_soundness_transfer_verification.json"
+   ],
+   "dag_attach": [
+    "DER-01"
+   ],
+   "depends_on_omega": [
+    "PrimitiveDifference"
+   ],
+   "est_decls": 24,
+   "value": "high",
+   "why": "Gives DER-01's semantic law a syntactic face with an explicit comparison class (Horn grammar) and shows the identity-atom admission changes the answer."
+  },
+  {
+   "title": "Initiality of two-element pointed objects over a declared morphism menu",
+   "goal": "Reconstruct uniqueness of pointed maps from Bool, per-class iff verdicts, admits_primary_exactly/admits_secondary_exactly, and the negative-cell countermodels.",
+   "result_ids": [
+    "L57-research-18/two-element-pointed-map-unique",
+    "L57-research-18/morphism-class-classification",
+    "L57-research-18/per-class-initial-iff",
+    "L57-research-18/morphism-class-countermodels",
+    "L57-research-18/irreflexive-initiality"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoElementInitiality.lean"
+   ],
+   "dag_attach": [
+    "DER-02"
+   ],
+   "depends_on_omega": [
+    "TorsorAndOperations",
+    "PrimitiveDifference"
+   ],
+   "est_decls": 30,
+   "value": "medium",
+   "why": "Omega's D2_initial_pointed is existence-only; this states initiality with a declared comparison class (five-condition menu, Bool candidates)."
+  },
+  {
+   "title": "Witness-token vocabulary boundary (TOKEN_EQ admission)",
+   "goal": "Module with Assignment k, V1/V2_ANON question lists, W1/W2 separating pair, W3/W4 invisible pair, v1ListReadsCounts; new OWED node pricing TOKEN_DOMAIN+TOKEN_EQ.",
+   "result_ids": [
+    "L57-research-18/token-witness-assignment",
+    "L57-research-18/witness-separating-pair",
+    "L57-research-18/witness-invisible-pair",
+    "L57-research-18/v1-reads-counts-only",
+    "L57-research-18/witness-open-items"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WitnessTokenVocabulary.lean",
+    "dag node addition (OWED: token domain + token equality admission)"
+   ],
+   "dag_attach": [
+    "DER-01"
+   ],
+   "depends_on_omega": [
+    "PrimitiveDifference"
+   ],
+   "est_decls": 30,
+   "value": "medium",
+   "why": "Separates performed witnessing (tokens) from formal distinction (presence); admission is explicit. The vocabularies are hand-chosen, so value is bounded."
+  },
+  {
+   "title": "Ledger: repair DER-73 text and record S9/rung open items",
+   "goal": "Fix DER-73 statement to match WdpBatch11 (rungs 6-10); add OWED/IMAGINED rows for S9-1-21, S9-1-25/26, S9-3-15..17 and the Python/Lean reading mismatch (SD-RUN-6).",
+   "result_ids": [
+    "L57-research-18/above-point-converse-open",
+    "L57-research-18/lattice-object-open",
+    "L57-research-18/witness-open-items",
+    "L57-research-18/python-lean-carrier-mismatch"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivation_dag.json (DER-73 statement)",
+    "dag/derivations/"
+   ],
+   "dag_attach": [
+    "DER-73",
+    "DER-01"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stale DER-73 statement misdescribes its module; open items should be visible before any Lean slice lands."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Omega DER-73 statement (finite-window obstruction, local-global overlap, defect subadditivity) does not match lean4/WitnessedDifference/WdpBatch11.lean, which holds PGW-RUNG6..10 rung results.",
+  "Omega WdpBatch11.size_iso and no_return_class_and_recurrence_is_stutter use sameComponentCounts as the 'iso', assuming count invariance; PGW-RUNG8 'across iso' overclaims vs legacy components_iso.",
+  "Omega rung7 representative proves growthCountFromState + restSumFromState = elems difference, an identity of definitions; growths along a history are never counted (legacy growths_counted does).",
+  "Legacy transfers_iff_entails_irrefl is definitional (F3_UNTESTED), so citing it for F3 is circular; the EQ_BEARING above-point 'characterization' transfers_above_point_iff only unfolds the definition.",
+  "S9-2 'not an interval' is labelled bounded by N=4, but it follows directly from carrier-general admits_primary_exactly/admits_secondary_exactly; the bounded label understates it.",
+  "S9.3 'witness structure observable below function spaces' holds only in hand-declared vocabularies, depends on TOKEN_EQ, and the Lean-vs-Python list transcription is unchecked (S9-3-15).",
+  "Rung Lean reading regimes R2L/R2F hold the imposed requirement while the Python readings do not; Python cross-checks and Lean results are different carriers (SD-RUN-6, misses J-12, P-13).",
+  "Omega crosswalk/source_coverage cite these trees at commit f1d56c01, not the mapped revision 217130a; record the revision used by any reconstruction."
+ ]
+}

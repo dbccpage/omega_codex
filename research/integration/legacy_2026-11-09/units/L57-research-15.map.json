@@ -1,0 +1,542 @@
+{
+ "unit": "L57-research-15",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Nine 19L57G1 research trees. Six finite quantum packages (P208b CHSH/Cabello 18-ray KS parity; P208c finite trace obstruction to [Q,P]=cI, tensor locality, MUBs in d=3 over Z[w] and d=4 over Z[i]; P209a discrete Wigner in p=3,5; P209b SL(2,F2) six matrices; P209c stabilizer codes; P209d symplectic tableau tables). Plus partial_decide (grade of bounded minimum responses at C3), path_dependent_cost (additive vs exact costs, commit-early/late non-exact witness), portable_interface (export index of sealed declarations).",
+ "results": [
+  {
+   "id": "L57-research-15/chsh-deterministic-bound",
+   "statement": "For A B : Fin 2 -> Int with values in {1,-1}, S = A0B0+A0B1+A1B0-A1B1 is 2 or -2, hence -2 <= S <= 2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean:bell_chsh_lhv_values, bell_chsh_lhv_bound",
+   "admissions": [
+    "+-1 outcome encoding supplied",
+    "CHSH functional chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:deterministic_chsh; lean4/WitnessedDifference/PacketAdapter.lean:bell_chsh_deterministic_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves the deterministic CHSH value set (Bool form) and bound (TFQ-0596)."
+  },
+  {
+   "id": "L57-research-15/pythagorean-correlator-14-5",
+   "statement": "Correlators (4/5,4/5,3/5,-3/5) give S = 1750/625 = 14/5 with 2 < S < 4 (unreduced num/den record).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean:pythagorean_correlator_num, pythagorean_exceeds_lhv, pythagorean_respects_algebraic_bound",
+   "admissions": [
+    "hand-rolled Q with unreduced fractions",
+    "correlator values supplied, no distribution built in Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:pr_box_violates_classical_bound"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has the stronger PR-box violation (S=4); 14/5 is a rational point exactly on the quantum boundary (arcsin sum = pi), only arithmetic in Lean."
+  },
+  {
+   "id": "L57-research-15/cabello-18ray-incidence",
+   "statement": "18 rays in {-1,0,1}^4 and 9 contexts of 4: every context pairwise orthogonal (integer dot) and every ray lies in exactly 2 contexts.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean:all_contexts_orthogonal, all_rays_degree_two",
+   "admissions": [
+    "ray coordinates and context list supplied (Cabello 1996)",
+    "decide over List Nat indices"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/8_witnessed_difference_programme/levels/level_17_semiring_coarse_graining.md (s2.6, prose only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega states the Cabello configuration only in prose; no Lean check of orthogonality/2-incidence in lean4/."
+  },
+  {
+   "id": "L57-research-15/cabello-ks-parity-obstruction",
+   "statement": "No v : Fin 18 -> Nat has every Cabello context sum equal to 1: summing over contexts gives 9 = 2 * (sum of v), impossible.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean:total_eq_twice_ray_sum, cabello_valuation_obstruction",
+   "admissions": [
+    "contexts C0..C8 restated as Fin 18 lists, not formally tied to the orthogonality-checked List Nat contexts"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/8_witnessed_difference_programme/levels/level_17_semiring_coarse_graining.md (P9 KS row, prose)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Kochen-Specker parity obstruction absent from Omega Lean; small, core-only, natural attachment to IMG-04 frame-function admission and TFQ-0596."
+  },
+  {
+   "id": "L57-research-15/cech-parity-label",
+   "statement": "9 % 2 != (2*M) % 2 for all M, labelled a Cech 1-cochain obstruction in H^1(Z_2).",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean:cech_cochain_obstruction_nonzero",
+   "admissions": [
+    "no cochain complex constructed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Pure arithmetic; the cohomology reading is a name, not a theorem."
+  },
+  {
+   "id": "L57-research-15/finite-ccr-trace-obstruction",
+   "statement": "For all n >= 1, c : Int, c != 0 and Q P : Fin n -> Fin n -> Int: Tr(AB)=Tr(BA), Tr[A,B]=0, Tr(cI)=n*c, so [Q,P] != c*I_n.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208c_commutator_tomography/lean/CommutatorTomography.lean:trace_matMul_comm, trace_commutator_zero, trace_scalar_identity, commutator_trace_obstruction",
+   "admissions": [
+    "Int entries only (no field)",
+    "List.finRange sums"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/MssnFiniteAlgebra.lean:heisenberg_trace_obstruction (2x2 only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the 2x2 case outside lean4/; the all-n version is a clean finite obstruction for IMG-06 canonical pairs."
+  },
+  {
+   "id": "L57-research-15/tensor-locality-2x2",
+   "statement": "Mixed-product law for Kronecker products of n_A x n_B Int matrices; [A (x) I, I (x) B] = 0 for 2x2 A, B.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208c_commutator_tomography/lean/CommutatorTomography.lean:tensor_mixed_product, multi_locus_microcausality_2x2",
+   "admissions": [
+    "product index carrier Fin nA x Fin nB",
+    "identity lemmas proved only for n=2"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-05"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General mixed-product law is reusable tensor infrastructure for IMG-05 composite systems; 'microcausality' is only disjoint-factor commutation."
+  },
+  {
+   "id": "L57-research-15/mub-d3-cyclotomic",
+   "statement": "Standard basis plus three Fourier-type bases in Z[w]^3 (w^2+w+1=0): within-basis |<u,v>|^2 in {0, |u|^2|v|^2}, cross-basis overlap ratio exactly 1/3.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208c_commutator_tomography/lean/CommutatorTomography.lean:Cyclo3.mub0_orthonormal..mub3_orthonormal, mub0_mub1_unbiased..mub2_mub3_unbiased",
+   "admissions": [
+    "unnormalized vectors; overlap read off as normSq ratio",
+    "Z[w] hand-rolled pair encoding"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (qubit MUB(2) only, DER-62)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Complete d+1=4 MUB set in d=3 is new to Omega and is exactly what IMG-05 asks for (prime construction)."
+  },
+  {
+   "id": "L57-research-15/mub-d4-gaussian",
+   "statement": "Five bases in Z[i]^4 (standard scaled by 2): within-basis normSq 16 or 0, all cross-basis normSq 4, i.e. overlap 1/4.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p208c_commutator_tomography/lean/CommutatorTomography.lean:mub4_0_orthonormal..mub4_4_orthonormal, mub4_0_1_unbiased..mub4_3_4_unbiased",
+   "admissions": [
+    "explicit vectors supplied",
+    "Z[i] hand-rolled"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (GaussianInt type exists)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Prime-power (d=4) complete MUB set over Omega's existing GaussianInt; discharges part of IMG-05."
+  },
+  {
+   "id": "L57-research-15/mub-tomography-python",
+   "statement": "Exact Python reconstruction of named density matrices in d=3,4 from MUB projector statistics; no Lean theorem.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/p208c_commutator_tomography/tomography.py",
+   "admissions": [
+    "named test states only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Fixture-level; cite from an IMG-05 node note."
+  },
+  {
+   "id": "L57-research-15/wigner-parity-gross",
+   "statement": "For p in {3,5}: parity P|j>=|-j> has P^2=I, Tr P=1, X^p=I, PXP=X^-1 (and Z for p=3); stabilizer kets are P-eigen; magic ket (|1>-|-1>) has W(0,0)=-1/p.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p209a_wigner_phase_space/lean/WignerPhaseSpace.lean:P3_involution, P5_gross_covariance_X, P3_gross_covariance_Z, magic_state_negativity_witness_3, magic_state_negativity_witness_5",
+   "admissions": [
+    "p fixed to 3 and 5",
+    "Z5 clock and Z-covariance at p=5 not proved",
+    "phase-point completeness/orthogonality Python only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance-level decide facts; no Omega DAG node asks for discrete Wigner; keep as cited source until an IMG node does."
+  },
+  {
+   "id": "L57-research-15/sl2f2-six-matrices",
+   "statement": "Six explicit 2x2 matrices mod 2 preserve the symplectic form, have det 1, are pairwise distinct, have orders 2/3, and are closed under multiplication; GeneratedByHS m implies m among them.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p209b_clifford_symplectic/lean/CliffordSymplectic.lean:symplectic_preservation_H, sp2_mul_closure, order_matSH, GeneratedByHS",
+   "admissions": [
+    "F2 encoded as Bool/Nat mod 2",
+    "no group iso to S3 or Clifford quotient"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but finite table facts (|SL(2,F2)|=6); no Omega consumer."
+  },
+  {
+   "id": "L57-research-15/stabilizer-code-syndromes",
+   "statement": "Pauli-string commutation for [[3,1,1]] bit-flip, [[4,2,2]] and Steane stabilizers; four distinct bit-flip syndromes; all 12 single-qubit Paulis detected by ZZZZ/XXXX; 7 Steane X-error syndromes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p209c_stabilizer_codes/lean/StabilizerCodes.lean:bitflip_xl_anticomm_zl, torus_distance2_detected, syndrome3_dist_0_1",
+   "admissions": [
+    "code generators supplied",
+    "codespace dimension, distance, decoding Python only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (toric code F2 ranks/logicals)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already carries a toric syndrome module; these small-code tables add no new structural claim."
+  },
+  {
+   "id": "L57-research-15/symplectic-tableau-cliffords",
+   "statement": "F2 symplectic forms on F2^2, F2^4 are alternating/symmetric; H, S, CNOT preserve them; canonical destabilizer duality; Bell stabilizers commute.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/p209d_nonclassical_horizons/lean/NonclassicalHorizons.lean:clifford_CNOT_preserves_omega, canonical_pair_duality, bell_stabilizers_commute",
+   "admissions": [
+    "n in {1,2} only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite decide facts; overlap with p209b; no Omega target."
+  },
+  {
+   "id": "L57-research-15/horizon-tables-and-recurrence",
+   "statement": "Two defined d=3 Wigner tables nonnegative, a third -1/3 at origin; declared branch count B(k)=2^k with B(5)>25, B(10)=1024>100.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/p209d_nonclassical_horizons/lean/NonclassicalHorizons.lean:discrete_hudson_boundary_separation, magic_branch_count_pow, gottesman_knill_separation",
+   "admissions": [
+    "tables defined, not derived from states",
+    "recurrence declared, no simulator model"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Named as Hudson/Gottesman-Knill separations but are table evaluations and 2^10 arithmetic."
+  },
+  {
+   "id": "L57-research-15/partial-decide-grade",
+   "statement": "decide(regime,i,j,measure,bounds) returns None iff min_responses is None, else UniqueDelta/UniqueClass/Tie by raw-minimum and iso-class counts; iso-budget exhaustion is an error, never None.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "research/partial_decide/partial_decide.py:decide; CLAIM_LEDGER.md:PD-GRADE-1",
+   "admissions": [
+    "sealed candidate grammar, measures mu1/mu2, iso relation imported",
+    "Bounds(2,2), permutation budget 100000"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/6_genesis_foundations/genesis_19L57G1.md (E161 min_responses)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Four-way grade separating bounded absence, tie, class-unique and literal-unique is a useful claim-ledger vocabulary for minimum statements."
+  },
+  {
+   "id": "L57-research-15/c3-grades",
+   "statement": "At C3 with Bounds(2,2): L/mu1 6 raw minima in 3 classes (Tie), F/mu1 10 in 5 (Tie), L and F mu2 2 raw minima in 1 class (UniqueClass); no UniqueDelta.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/partial_decide/partial_decide_c3.json; CLAIM_LEDGER.md:PD-GRADE-2",
+   "admissions": [
+    "sealed L/F readings and targets",
+    "item-count bounds chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (class counts 3,5,1 as rfl constants)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega records class counts only (WdpBatch7, no DAG node); raw-minimum counts (6,10,2) and 'no UniqueDelta at C3' belong in a claim-ledger note."
+  },
+  {
+   "id": "L57-research-15/panel-boundary",
+   "statement": "Within partial_decide and its pinned imports, no declared correspondence links certNeg/PanelEquiv panel indices to an engine Regime and target (scoped negative).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/partial_decide/CLAIM_LEDGER.md:PD-GRADE-3",
+   "admissions": [
+    "scoped to the tracked package"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Interface boundary statement, not mathematics."
+  },
+  {
+   "id": "L57-research-15/additive-cost-is-edge-weighting",
+   "statement": "Over step : S -> I -> S, a cost c additive along List append (charged at the reached state) has c s [] = 0 and equals sumEdges of its single-move restriction; every sumEdges is additive.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:additive_empty_zero, additive_eq_sumEdges, sumEdges_additive, actList_append",
+   "admissions": [
+    "Int-valued costs",
+    "one-item action supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has vertex-potential telescoping (SemiringTransport.holonomy_telescope) but no characterization of additive costs over an action; fits OWE-03 (S5 additive pricing)."
+  },
+  {
+   "id": "L57-research-15/exact-cost-route-test",
+   "statement": "Exact c (c s d = P(act s d) - P s) gives equal totals on routes with equal endpoints; so two equal-endpoint routes with different totals refute exactness for every P.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:exact_agrees_on_two_routes, not_exact_of_routes_differ",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same idea as Omega's cycle-pairing non-exactness but stated over action routes (not chain windows); short and needed for the commit witness."
+  },
+  {
+   "id": "L57-research-15/directed-closed-walk-stationary",
+   "statement": "If every move is non-decreasing for a reflexive, transitive, antisymmetric le, then act s (p++q) = s implies act s p = s.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:le_actList, closed_directed_walk_is_stationary",
+   "admissions": [
+    "order laws supplied as hypotheses"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Locates where path-dependence can live under monotone admission; small, general, absent in Omega."
+  },
+  {
+   "id": "L57-research-15/commit-span-nonexact",
+   "statement": "On St = Nat x Bool with grow/commit, span (commit costs n) gives commit-early n and commit-late n+1 on equal-endpoint routes: additive, reads state, not exact; unit count sees no difference.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:Commit.routes_agree, span_prices_the_order, span_is_additive, span_is_not_exact, count_cannot_see_the_order",
+   "admissions": [
+    "carrier Nat x Bool and span weighting chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Minimal witness that an additive state-reading cost need not telescope, distinguishing order-pricing from item count; no Omega counterpart."
+  },
+  {
+   "id": "L57-research-15/movegraph-depth3-census",
+   "statement": "Sealed move graph at depth 3: 262 states, 638 moves, 2 components, cycle rank 378 = 232 self-loops + 146 non-self; 770 commuting squares; depth 1 rank 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/path_dependent_cost/receipts/path_dependent_cost.json:graph_by_depth, commuting_squares; movegraph.py",
+   "admissions": [
+    "sealed iter_cost1_items enumerator",
+    "depth 3 rectangle"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Grounds the abstract witness in the sealed estate; portable if Omega's engine replica exposes the cost-1 enumerator."
+  },
+  {
+   "id": "L57-research-15/nine-cost-quadrants",
+   "statement": "Of nine declared costs, rule_span is additive, base-reading, non-exact (both methods), zero on all self-loops, nonzero on 4 non-self basis cycles; reach/context_opening read the base yet telescope.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/path_dependent_cost/exactness.py; costs.py; CLAIM_LEDGER.md:PD-13..PD-20",
+   "admissions": [
+    "nine candidate weightings chosen (FW-TUNED)",
+    "not an exhaustive search"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Shows base-relative and path-dependent are independent axes; record as node evidence rather than port all nine costs."
+  },
+  {
+   "id": "L57-research-15/portable-interface-index",
+   "statement": "Index of 26 sealed declarations (DiffObs, zeroRel_equivalence, Stage, obstP_factors + 4 gate independence countermodels, two_rule, replay_append, selector_iff_common_fixed_point) with import caveats and two WITHDRAWN statements.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/portable_interface/INTERFACE.md; verify_pins.py",
+   "admissions": [
+    "pins against snapshot f4b1dcd3"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/19L57G1/lean4/Derivation/{Breaking,PrimitivePassage,DiffInterface}.lean; lean4/ZeroEquivalence.lean:zeroRel_equivalence"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Declarations are owned by 19L57G1 lean4/Derivation (L57-lean4-code unit); the caveat list is useful citation material for that integration."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Additive vs exact costs over an action, with the commit-order witness",
+   "goal": "Core-only Lean module proving additive costs = edge weightings, the two-route exactness test, monotone closed-walk stationarity, and the Nat x Bool commit-early/late non-exact countermodel.",
+   "result_ids": [
+    "L57-research-15/additive-cost-is-edge-weighting",
+    "L57-research-15/exact-cost-route-test",
+    "L57-research-15/directed-closed-walk-stationary",
+    "L57-research-15/commit-span-nonexact"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PathDependentCost.lean",
+    "docs/path_dependent_cost_verification.json",
+    "dag node DER-xx (new)"
+   ],
+   "dag_attach": [
+    "OWE-03"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/SemiringTransport.lean (cite holonomy_telescope as the vertex-potential special case)"
+   ],
+   "est_decls": 18,
+   "value": "high",
+   "why": "General, small and structural: separates order-pricing from telescoping costs, which no Omega module states; the source is already core-only with an abstract carrier."
+  },
+  {
+   "title": "Cabello 18-ray Kochen-Specker parity obstruction",
+   "goal": "Lean check of 9 orthogonal tetrads and 2-incidence on one shared Fin 18 context list, and the theorem that no Nat valuation has every context sum 1.",
+   "result_ids": [
+    "L57-research-15/cabello-18ray-incidence",
+    "L57-research-15/cabello-ks-parity-obstruction"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CabelloParity.lean",
+    "docs/cabello_parity_verification.json"
+   ],
+   "dag_attach": [
+    "IMG-04",
+    "TFQ-0596"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 8,
+   "value": "high",
+   "why": "Omega's KS row is prose only; this gives a structural obstruction (no global {0,1} frame valuation) and should tie orthogonality and parity to one context list, fixing the source gap."
+  },
+  {
+   "title": "Finite trace obstruction to canonical commutation, all n",
+   "goal": "Prove Tr(AB)=Tr(BA), Tr[A,B]=0 and [Q,P] != c*I_n for n >= 1, c != 0 over Int matrices, generalizing the atlas 2x2 heisenberg_trace_obstruction.",
+   "result_ids": [
+    "L57-research-15/finite-ccr-trace-obstruction"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FiniteCommutatorTrace.lean"
+   ],
+   "dag_attach": [
+    "IMG-06"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "States precisely why finite carriers cannot host the canonical pair IMG-06 names; needs list-sum swap lemmas but no Mathlib."
+  },
+  {
+   "title": "Complete MUB sets in d=3 (Z[w]) and d=4 (Z[i]) plus Kronecker mixed product",
+   "goal": "Reconstruct the 4 MUBs in Z[w]^3 and 5 MUBs over Omega GaussianInt in dimension 4, with tensor_mixed_product, as finite IMG-05 discharges.",
+   "result_ids": [
+    "L57-research-15/mub-d3-cyclotomic",
+    "L57-research-15/mub-d4-gaussian",
+    "L57-research-15/tensor-locality-2x2"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FiniteMUB.lean"
+   ],
+   "dag_attach": [
+    "IMG-05",
+    "DER-62"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean"
+   ],
+   "est_decls": 30,
+   "value": "medium",
+   "why": "Extends DER-62's qubit MUB to prime and prime-power complete sets; the vectors, ring and overlaps stay supplied admissions, not derived."
+  },
+  {
+   "title": "Minimum-response grade vocabulary and C3 raw counts",
+   "goal": "Record the None/Tie/UniqueClass/UniqueDelta grade and the C3 raw-minimum counts (6/3, 10/5, 2/1, 2/1) beside WdpBatch7 clause (d) in the claim ledger.",
+   "result_ids": [
+    "L57-research-15/partial-decide-grade",
+    "L57-research-15/c3-grades",
+    "L57-research-15/nine-cost-quadrants"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "docs/ claim ledger entry for WdpBatch7 sealed_terminal_clauses_a_to_f_bundle",
+    "dag/derivations/ note (no existing node; TFQ-0454 named only in WdpBatch7 comments)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/WdpBatch7.lean"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Makes the minimum statements state task, comparison class and cost measure, as CONTRIBUTING requires, and corrects the mu2 'size 1' wording."
+  }
+ ],
+ "errors_or_overclaims": [
+  "p208b cech_cochain_obstruction_nonzero and the CLAIMS 'parity obstruction in H^1(Z_2)' are only 9%2 != 2M%2; no cochain complex or cohomology is built.",
+  "p208b: cabello_valuation_obstruction uses Fin 18 lists C0..C8 restated by hand; they are not formally identified with the List Nat contexts checked by all_contexts_orthogonal.",
+  "p208b CLAIMS calls 14/5 an 'exact rational non-signaling probability distribution'; Lean only sums four supplied correlator rationals; no distribution or no-signaling check is in Lean.",
+  "p208c CL-P208C-02 says same-locus clock/shift operators fail to commute; no Lean theorem proves this converse; multi_locus_microcausality is 2x2 disjoint-factor commutation only.",
+  "p209d theorem names gottesman_knill_separation and discrete_hudson_boundary_separation describe 2^10 > 100 arithmetic and evaluations of defined tables; no simulation or Hudson theorem.",
+  "p209a CLAIMS state Z^p = I and PZP = Z^-1 for p in {3,5}; Lean has Z3_clock_order and P3_gross_covariance_Z only, nothing for Z at p=5.",
+  "Omega WdpBatch7 docstring says 'unique mu2 isomorphism class of size 1'; partial_decide shows that class holds 2 raw minima (count 1, size 2)."
+ ]
+}

@@ -1,0 +1,18 @@
+{"unit": "L57-research-08", "checked": 20,
+ "corrections": [
+  {"id": "L57-research-08/endpoint-factorization", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega replay_append (ProposalAdmissionBridge) is total-step only; GenerativeHistoryCompression.replay (Option) has no append/future-factorization lemma; endpoint_question is a different statement."},
+  {"id": "L57-research-08/endpoint-factorization", "field": "omega_counterpart", "old": "lean4/AdmissionReplay.lean:endpoint_question; lean4/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append", "new": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append (deterministic total case only); guarded variant absent, trivial corollary", "evidence": "grep for replay append/future/factor in lean4 finds only ProposalAdmissionBridge.replay_append."},
+  {"id": "L57-research-08/three-locus-gluing", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/ObserverDescent.lean:sheaf_iff_existence_and_separated; lean4/LocalGlobalObstruction.lean:equality_constraint_countermodel_no_global", "new": "lean4/WitnessedDifference/ObserverDescent.lean:sheaf_iff_existence_and_separated (and glued_report_unique)", "evidence": "equality_constraint_countermodel_no_global is in WitnessedDifference/ObserverDescent.lean and is a different obstruction (compatible locals + extra global constraint), not overlap disagreement."},
+  {"id": "L57-research-08/genesis-continuation-process-ledger", "field": "omega_counterpart", "old": "lean4/MinimalSeparation.lean:mu2_unique; ...Progress.lean:mark_progress", "new": "lean4/MinimalSeparation.lean:mu2_unique_general (and mu2_unique_F_general); atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Progress.lean:mark_progress", "evidence": "No declaration named mu2_unique exists in lean4/; MinimalSeparation.lean:406 is mu2_unique_general."}
+ ],
+ "slice_notes": [
+  {"title": "Regime4 admission acyclicity and no reversible commuting encoding", "keep": true, "note": "Source verified (NativeAdmission.lean, rev 217130a). Carrier changes: Regime4 has no rules; Item4 has only newDatum/newForm/newInst. Record that; replace 'DER-xx'; path free, deps exist."},
+  {"title": "G1 local-class exclusion and G3/G4 status into OWED nodes", "keep": true, "note": "Atlas decls verified; no OWE-07/13 link exists. dag/derivations/OWE-13.md breaks convention (subdirs, tfq_*.md). Cite atlas Lean as evidence, not DERIVED; relate to DER-23/26 threshold."},
+  {"title": "Overclaim ledger for g012/g013/g015/g018 research trees", "keep": true, "note": "Overclaims confirmed (1459=1459 by rfl, hard-coded 3/2, assumed hasMatchNat, run_budget counter). Doc-only, bounded; low value."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map cites nonexistent path lean4/LocalGlobalObstruction.lean for equality_constraint_countermodel_no_global (actual: lean4/WitnessedDifference/ObserverDescent.lean).",
+  "Map cites nonexistent lean4/MinimalSeparation.lean:mu2_unique; actual names are mu2_unique_general / mu2_unique_F_general.",
+  "Slice 1 goal reads as porting the source theorem, but the source is over sealed Derivation.Regime/stepE (6 events incl. admitRuleAll, impose); an Omega Regime4/applyItem4 version proves a 3-move analogue, and the slice must say so.",
+  "endpoint-factorization DUPLICATE overstated: Omega lacks the guarded (Option) replay append/factorization; only the total-step replay_append exists."
+ ]}

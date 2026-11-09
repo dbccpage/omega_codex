@@ -794,6 +794,46 @@ MODULES = {
             "WitnessedDifference.DaggerObserverPairing",
         ),
     },
+    "WitnessedDifference.IdentificationObstruction": {
+        "namespace": "WitnessedDifference.IdentificationObstruction.",
+        "allowed_axioms": {"propext"},
+        "imports": (),
+    },
+    "WitnessedDifference.PairExcessCost": {
+        "namespace": "WitnessedDifference.PairExcessCost.",
+        "allowed_axioms": {"Quot.sound", "propext"},
+        "imports": ("WitnessedDifference.WdpBatch4",),
+    },
+    "WitnessedDifference.LocalToGlobalConfluence": {
+        "namespace": "WitnessedDifference.LocalToGlobalConfluence.",
+        "allowed_axioms": {"propext"},
+        "imports": (),
+    },
+    "WitnessedDifference.ApartnessSchemaPrices": {
+        "namespace": "WitnessedDifference.ApartnessSchemaPrices.",
+        "allowed_axioms": {"propext"},
+        "imports": (),
+    },
+    "WitnessedDifference.GeneralBoundaryCancellation": {
+        "namespace": "WitnessedDifference.GeneralBoundaryCancellation.",
+        "allowed_axioms": {"propext"},
+        "imports": (),
+    },
+    "RequirementChannel": {
+        "namespace": "OmegaCodex.RequirementChannel.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("InternalMetatheory",),
+    },
+    "AdmissionAcyclicity": {
+        "namespace": "OmegaCodex.AdmissionAcyclicity.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("MinimalSeparation", "InternalMetatheory"),
+    },
+    "WitnessedDifference.CabelloParity": {
+        "namespace": "WitnessedDifference.CabelloParity.",
+        "allowed_axioms": {"propext"},
+        "imports": (),
+    },
 }
 
 
@@ -954,6 +994,14 @@ RECEIPTS = {
     "OmegaCodex.Core": "docs/omega_codex_core_verification.json",
     "OmegaCodex.Recovery": "docs/omega_codex_recovery_verification.json",
     "OmegaCodex.Bridge": "docs/omega_codex_bridge_verification.json",
+    "WitnessedDifference.IdentificationObstruction": "docs/wdp_identification_obstruction_verification.json",
+    "WitnessedDifference.PairExcessCost": "docs/wdp_pair_excess_cost_verification.json",
+    "WitnessedDifference.LocalToGlobalConfluence": "docs/wdp_local_to_global_confluence_verification.json",
+    "WitnessedDifference.ApartnessSchemaPrices": "docs/wdp_apartness_schema_prices_verification.json",
+    "WitnessedDifference.GeneralBoundaryCancellation": "docs/wdp_general_boundary_cancellation_verification.json",
+    "RequirementChannel": "docs/requirement_channel_verification.json",
+    "AdmissionAcyclicity": "docs/admission_acyclicity_verification.json",
+    "WitnessedDifference.CabelloParity": "docs/wdp_cabello_parity_verification.json",
 }
 
 

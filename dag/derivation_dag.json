@@ -10,7 +10,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 259,
+      "count": 267,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -1627,6 +1627,81 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.IdentificationObstruction",
+      "source": "lean4/WitnessedDifference/IdentificationObstruction.lean",
+      "receipt": "docs/wdp_identification_obstruction_verification.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PairExcessCost",
+      "source": "lean4/WitnessedDifference/PairExcessCost.lean",
+      "receipt": "docs/wdp_pair_excess_cost_verification.json",
+      "theorems_checked": 94,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LocalToGlobalConfluence",
+      "source": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+      "receipt": "docs/wdp_local_to_global_confluence_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ApartnessSchemaPrices",
+      "source": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "receipt": "docs/wdp_apartness_schema_prices_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GeneralBoundaryCancellation",
+      "source": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+      "receipt": "docs/wdp_general_boundary_cancellation_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RequirementChannel",
+      "source": "lean4/RequirementChannel.lean",
+      "receipt": "docs/requirement_channel_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "AdmissionAcyclicity",
+      "source": "lean4/AdmissionAcyclicity.lean",
+      "receipt": "docs/admission_acyclicity_verification.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CabelloParity",
+      "source": "lean4/WitnessedDifference/CabelloParity.lean",
+      "receipt": "docs/wdp_cabello_parity_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -2870,7 +2945,7 @@
     {
       "id": "DER-16",
       "code": "WDP-CH03-CONSTITUTIONAL-INITIALITY-AND-RETRACT",
-      "title": "Six-Guard Constitutional Self-Description, Behavioral Initiality, and Conservative Retract",
+      "title": "Six-Guard Constitutional Self-Description, Class-Relative Uniqueness over the 64-Descriptor Six-Probe Class, and Conservative Retract",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
@@ -2879,7 +2954,7 @@
         "N04",
         "N12"
       ],
-      "statement": "Operational support supp determines single-step and multi-step replay; the 6-boolean descriptor kernelDesc executes under the family interpreter interpStep to the exact sealed step function (interp_describe); across all 64 descriptors in allDescs, kernelDesc is the unique descriptor passing all six behavioral probes (dedupAdmit, guardRequire, guardAccept, gateBudget, gateLicense, certRefusal), each guard has an independent countermodel failing only its dedicated probe, and the panel-extended kernel CWorld retracts conservatively to World on base events.",
+      "statement": "Operational support supp determines single-step and multi-step replay; the 6-boolean descriptor kernelDesc executes under the family interpreter interpStep to the exact sealed step function (interp_describe); across all 64 descriptors in allDescs, kernelDesc is the unique descriptor passing all six behavioral probes (dedupAdmit, guardRequire, guardAccept, gateBudget, gateLicense, certRefusal), each guard has an independent countermodel failing only its dedicated probe, and the panel-extended kernel CWorld retracts conservatively to World on base events. The uniqueness (d20_unique_compliant) is relative to the 64-descriptor six-probe class allDescs and is not an initiality theorem; the legacy 19L57G1@217130a ControllerCategory census over 1024 event grammars refutes initiality of the full controller, and that larger class is not modelled here.",
       "artifacts": {
         "lean_file": "lean4/InternalMetatheory.lean",
         "lean_theorems": [
@@ -2922,7 +2997,7 @@
         "N12",
         "N24"
       ],
-      "statement": "Worlds agreeing on operational support replay to identical support and identical violation/quiescence verdicts, whereas panel re-entry grows the represented view store by the re-entered panel size (effectual_outside_dichotomy); panel signature agreement is an equivalence relation; no internal evaluator eval : Code -> Code -> Bool represents its own diagonal negation diagNeg, and for any finite code list cs : List C and evaluator ev : C -> World -> Event -> World, diagEvent cs ev differs from every c in cs at (genesis, note 0), while Option ConstitutionDesc provides a typed refusal extension evalOpt.",
+      "statement": "Worlds agreeing on operational support replay to identical support and identical violation/quiescence verdicts, whereas panel re-entry grows the represented view store by the re-entered panel size (effectual_outside_dichotomy); panel signature agreement is an equivalence relation; no internal evaluator eval : Code -> Code -> Bool represents its own diagonal negation diagNeg, and for any finite code list cs : List C and evaluator ev : C -> World -> Event -> World, diagEvent cs ev differs from every c in cs at (genesis, note 0), while Option ConstitutionDesc provides a typed refusal extension evalOpt. The diagonal world diagEvent cs ev w e changes only the notes field of w, which lies outside supp; tower_persists therefore exhibits a support-invisible difference (in notes length) from every listed code, not a semantic incompleteness of the operational support.",
       "artifacts": {
         "lean_file": "lean4/InternalMetatheory.lean",
         "lean_theorems": [
@@ -4124,8 +4199,8 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Witnessed-Difference Context-Word Kernel Refinement, Pair-Resolution Budget Lower Bounds, and Unconditional Refinement Failure",
-      "statement": "In lean4/WitnessedDifference/ContextReflection.lean, establishes context-word observation kernel properties and append/empty laws (run_empty, run_append, context_kernel_refl, context_kernel_symm, context_kernel_trans, empty_word_kernel_iff_observation), monotone kernel refinement under word-set enlargement and closure under identity/all-words (enlarged_words_refine_kernel, empty_included_refines_observation, all_words_kernel_invariant), pair-resolution counting and horizon budget lower bounds, and explicit countermodels to unconditional strict refinement when contexts are constant or collapsing (constant_context_collapses_pairs, identity_only_no_strict_refinement, single_step_separation_witness, multi_step_horizon_lower_bound, reflection_requires_separating_context).",
+      "title": "Witnessed-Difference Relation-Coarsening Reflection: Congruence Completion Initiality and Reflecting-Unit Obstruction",
+      "statement": "In lean4/WitnessedDifference/ContextReflection.lean, systems with an equivalence relation and a context action form a category with extensional arrows (hom_ext, identity_left, identity_right, composition_associative); the closure reflection is congruent and the unit preserves the closure (reflection_congruent, closure_preserved); for arbitrary carriers the reflection is initial among arrows from S into congruent systems (reflection_initial) and is functorial and natural (reflection_identity, reflection_composition, unit_natural); a profile-reflecting arrow into a congruent system forces S to be congruent already, so a noncongruent system has no reflecting completion (reflecting_unit_requires_congruence, no_reflecting_completion), with an explicit 3-state countermodel (countermodel_noncongruent, countermodel_has_no_reflecting_initial_object).",
       "research_map_refs": [
         "N14",
         "N16",
@@ -4175,8 +4250,8 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Witnessed-Difference Faithful Profile Representation, Quotient Profile Injectivity, and 3-State Unfaithful Escape Countermodels",
-      "statement": "In lean4/WitnessedDifference/FaithfulRepresentation.lean, characterizes faithful state-to-profile representation and injective descent to the profile quotient, establishes when dynamics descend deterministically along a profile map versus when same-profile states escape to distinct successor profiles, and constructs concrete 3-state countermodels separating static profile faithfulness from dynamic update congruence.",
+      "title": "Witnessed-Difference Faithful Representation: Transported Soundness, Coverage-Relative Search Completeness, and Guarded Reentry Budget",
+      "statement": "In lean4/WitnessedDifference/FaithfulRepresentation.lean, soundness transports along every history of witness-system transports (transported_sound, every_history_sound); with soundness and forward coverage a solution exists iff the final system accepts a certificate, and target emptiness reflects back only with coverage (solution_iff_certificate, reflected_exhaustion), while soundness alone can discard the sole solution (soundness_does_not_give_coverage); finite scans are sound and exhaustive (scan_sound, scan_none_iff, finite_exhaustion); fair enumerations test every certificate in a finite prefix and give coverage-relative search completeness (enumeration_prefix_contains, fair_certificate_eventually_tested, fair_finite_prefix_discovery, faithful_fair_search_complete), and interleaving retains proposals within a length bound (interleave_retains, interleave_length_bound); guarded reentry keeps anchor and ceiling, spends one unit per step within the ceiling, refuses changed anchors and cannot reset (reentry_invariants, reentry_budget_bound, changed_anchor_refused, reentry_cannot_reset); a whole-space formal repair need not solve, while a realized zero candidate is sound (whole_space_repair_does_not_solve, realized_repair_is_sound).",
       "research_map_refs": [
         "N14",
         "N15",
@@ -4281,8 +4356,8 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Witnessed-Difference Observer Kernel Descent, Unique Quotient Factorization, and Cross-Fiber Collapse Obstruction",
-      "statement": "In lean4/WitnessedDifference/ObserverDescent.lean, establishes the necessary and sufficient kernel-inclusion condition for an observer readout or update map to descend across a quotient projection, uniqueness of the factored quotient map via Quotient.ind, and explicit obstruction witnesses whenever two states in the same fiber produce distinct target observations.",
+      "title": "Witnessed-Difference Constrained Pointwise Observer Descent: Sheaf Condition Split, Unique Union Glue, and Admissibility Countermodel",
+      "statement": "In lean4/WitnessedDifference/ObserverDescent.lean, the cover sheaf condition is equivalent to existence plus separation of glued sections (sheaf_iff_existence_and_separated); with an explicit owner selector supplying the cover, compatible local sections have a pointwise union that restricts to each section and is the unique glued report (union_restricts, glued_report_unique); a constrained target family admits a glue exactly when that union is admissible (constrained_glue_iff_union_admissible); a Bool countermodel has compatible sections and no global glue satisfying the equality constraint, so compatibility does not force admissibility (equality_constraint_countermodel_compatible, equality_constraint_countermodel_no_global).",
       "research_map_refs": [
         "N09",
         "N15",
@@ -6074,8 +6149,8 @@
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "title": "Exact Admission Event Counting, Monotone Ledger Accumulation, and Budget Conservation Identities",
-      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.AdmissionCount (12 theorems, zero sorry, zero Classical.choice): formalizes additive admission event counting across concatenated trace segments, establishing budget conservation initial_budget = remaining_budget + spent_admissions on accepted runs.",
+      "title": "Exact Aggregate Admission Counting: Per-Step Potential Upper Bound, Mass Monotonicity, and Exact Change Minimum",
+      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.AdmissionCount (12 theorems, zero sorry, zero Classical.choice) on aggregate totals (n, r, s, l) with potential n + r + s + 2l and mass r + s + l: every one of the eight aggregate steps raises the potential by at most 1 (every_step_potential_upper) and never lowers the mass (every_step_mass_monotone); runs compose additively (runs_compose) and inherit both bounds (every_run_potential_upper, every_run_mass_monotone). Exact minimum (potential_is_exact_aggregate_minimum): task = reach a target totals record from empty; comparison class = all finite Run traces of the eight aggregate steps; cost = number of steps; the explicit trace build_target attains the potential and from_empty_lower_bound bounds every run below. No budget identity or budget conservation law is stated in this module.",
       "research_map_refs": [
         "N27",
         "N28",
@@ -6154,7 +6229,9 @@
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_wdp_layer6_suites.py"
+          "tests/test_wdp_layer6_suites.py",
+          "scripts/check_pair_excess_counts.py",
+          "tests/test_pair_excess_counts.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -6170,8 +6247,8 @@
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "title": "WDP Batch 10 Synthesis: Multi-Step Transport Composition and Quotient Coherence",
-      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch10 (18 theorems, zero sorry, zero Classical.choice): extends WdpBatch9 with multi-step transport composition identities, guarded trace concatenation invariants, and quotient coherence lemmas.",
+      "title": "WDP Batch 10 Synthesis: Complex-Field Dimension Selection, Stake-Declared Labels, First-Demand Index, and Rung Symmetry Step Law",
+      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch10 (18 theorems, zero sorry, zero Classical.choice) over the WdpBatch9 rung regime: composite dimension multiplicativity K_d(4) = K_d(2) * K_d(2) selects d = 2 and the Gaussian norm is multiplicative (composite_dimension_multiplicativity_selects_d_eq_two, gratNormSq_mul, l1_imp_complex_field_selection_and_gaussian_standin); the free stake carries no demand and supply preserves demands, while growth without instances generates apart pairs (free_stake_carries_no_demand, supply_preserves_demands, growth_generates_apart_of_no_insts, rung2a_stake_declared_label_and_growth_cases); the first-demand index is unique without decidability, is not a function of the reached regime, and a demand can cease (first_demand_unique, index_is_not_a_function_of_the_reached_regime, demand_can_cease, rung3_first_demand_index_uniqueness_and_countermodels); uniform stakes transport demand pairs along datum bijections while a non-uniform reader escapes (uniform_stake_transports_demand_pair, rung4_uniform_transport_and_nonuniform_escape); every valid step keeps the regime or adds one element (stepRung_eq_or_elems_succ, rung5_symmetry_step_law_and_both_ways_witness).",
       "research_map_refs": [
         "N27",
         "N28",
@@ -6226,8 +6303,8 @@
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "title": "WDP Batch 11 Synthesis: Windowed Obstruction Bounds and Local-Global Glueing Certificates",
-      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch11 (12 theorems, zero sorry, zero Classical.choice): extends WdpBatch10 with finite-window obstruction bounds, local-global overlap compatibility certificates, and additive defect subadditivity.",
+      "title": "WDP Batch 11 Synthesis: Succession Counts, Duration Readings, Element Count Across Component-Count Isomorphism, Two-Ness, and Exhaustion",
+      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch11 (12 theorems, zero sorry, zero Classical.choice) covering rungs 6-10 over the WdpBatch10 rung regime: the change indicator of a valid step equals the element-count difference and the admitting count is at most the every count (stepRung_change_eq_elems_diff, admittingCount_le_everyCount, rung6_succession_element_count_and_countermodels); duration under the CHANGING reading with gap countermodels (rung7_duration_under_changing_and_gap_countermodels); size_iso derives equal rungElems from the hypothesis sameComponentCounts (equal data and equal form, instance, rule and requirement list lengths), which it assumes and does not construct from a regime isomorphism, and no_return_class_and_recurrence_is_stutter excludes return to a component-count class (rung8_element_count_across_iso_and_clean_stutter); observational collapse is an equivalence with explicit two-ness stage bounds (collapsedRung_equivalence, rung9_twoness_observational_classes_and_stage_bounds); a form is exhausted iff it distinguishes no admitted pair and a uniform rule exhausts its form (exhausted_iff_not_distinguishes, uniform_rule_exhausts_form, rung10_exhaustion_and_responder_move_witness).",
       "research_map_refs": [
         "N26",
         "N29",
@@ -6276,8 +6353,8 @@
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
-      "title": "WDP Batch 12 Synthesis: Simplicial Bianchi Conservation and Curvature-Holonomy Coupling",
-      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch12 (18 theorems, zero sorry, zero Classical.choice): extends WdpBatch11 with simplicial Bianchi conservation identities, curvature-holonomy coupling relations, and discrete Gauss-Bonnet invariant checks.",
+      "title": "WDP Batch 12 Synthesis: Engine Class Census, Scoped Bridge Slices, Uniform-Rule Separation Erasure, and Exact Born Numerator Readout",
+      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch12 (18 theorems, zero sorry, zero Classical.choice): the 144-member engine declaration census has capability counts between 6 and 10 and no member is included in its opposite-measure partner, so the class has no initial member (engineCapCount1_bounds, engine_not_subset_opposite_measure, c1_engine_class_144_and_no_initial); a scoped finite bridge slice in which symmetrised pair defect is not a directed-step certificate while identity adjacency is, and diamond schedule totals agree iff the price curl vanishes (bridgePairDefect_false_iff, bridgeIdAdj_is_cert, bridgePairDefect_not_directed_step_cert, diamond_price_curl_zero_iff, pg_wdp_genesis_bridge_scoped_finite_slice); a uniform rule erases separation without return (tfq_0385_uniform_rule_erases_separation_and_no_return); preservation-reflection maps compose and a cost collision refutes preservation-reflection (o02_preservation_reflection_comp, o02_collision_refutes_preservation_reflection, wdp_bridge_o02_scoped_preservation_reflection_characterization); exact Gaussian-integer 2x2 Born Gram-trace numerator identity with a diagonal-readout countermodel (int_sq_nonneg, gintNormSq_nonneg, gmatFrobSq_nonneg, gintMul_conj_left_re, gmat_born_numerator_identity, wdp_bridge_o04_scoped_operational_readout_and_countermodel). No simplicial Bianchi, curvature-holonomy or Gauss-Bonnet statement appears in this module.",
       "research_map_refs": [
         "N26",
         "N29",
@@ -20441,6 +20518,462 @@
           "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md"
         ]
       }
+    },
+    {
+      "id": "DER-87",
+      "code": "H3V-IDENTIFICATION-OBSTRUCTION-CRITERION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Identification Obstruction: Merged Ends, Surviving Loops, and Removal-Only Repair",
+      "statement": "In lean4/WitnessedDifference/IdentificationObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/H3V7N5QF/Basic.lean; formal distinction only): the image of a relation under a replacement q has a loop iff q merges the two ends of an asserted pair (image_loop_iff, legal_image_iff); for a legal (irreflexive) relation, merging v into u creates a loop iff R u v or R v u, and stays legal iff neither holds (identification_obstructed_iff, identification_legal_iff, with DecidableEq T admitted for merge); a loop survives every replacement and every addition (loop_survives_replacement, loop_survives_additions); from a loop witness a legal target misses an assertion of the source, while from not-Legal alone only the double negation of that is carried (only_removal_restores, only_removal_restores_not_not). Negative fixtures on Fin 3 Bool tables are decided (fixtureA, fixtureB).",
+      "research_map_refs": [
+        "N04",
+        "N08"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/IdentificationObstruction.lean",
+        "lean_module": "WitnessedDifference.IdentificationObstruction",
+        "receipt_json": "docs/wdp_identification_obstruction_verification.json",
+        "lean_theorems": [
+          "image_loop_iff",
+          "legal_image_iff",
+          "merge_self_left",
+          "merge_self_right",
+          "merge_eq_merge",
+          "identification_obstructed_iff",
+          "identification_legal_iff",
+          "loop_survives_replacement",
+          "loop_survives_additions",
+          "only_removal_restores",
+          "only_removal_restores_not_not",
+          "fixtureA",
+          "fixtureB"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_identification_obstruction_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-88",
+      "code": "WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Seed-22 Pair-Level Exact Change Minimum n + Sum |excess| with Parity and Reachability Obstructions",
+      "statement": "In lean4/WitnessedDifference/PairExcessCost.lean (core-only rebuild of H3V7N5QF@e38945d:lean4_core/Twentysecond/{State,Plain,Same,Cost,Reach}.lean): states with n terms and assertions as atom lists taken up to List.Perm, the four changes (add term, add assertion, remove assertion, identify two terms), the plain/together split and the integer excess M_r(x,y) - M_s(x,y). States that sameness at a fixed writing is equal term count plus WdpBatch4.Same22 on excess functions (same_iff_excess, same_iff_same22), that phi G = n + plain length equals n + sum over x,y < n of |excess| on well-formed states (phi_eq_excess), that one change raises phi by at most one and flips its parity so no single change returns to its result (Step.phi_le, Step.phi_parity, Step.not_same), that phi additions reach the plain state and phi is the fewest changes from the empty state over all finite Step sequences counted by number of changes (reach_plainSt, fewest_changes), that a shortest sequence is additions only ending with no pair asserted in both relations (shortest_additions), the reachability criterion between results (reach_criterion), that the first change only adds a term and the empty result is never returned to (first_change_adds_term, empty_never_returned), and carries negative fixtures: two changes adding 0r0 then 0s0 return to the start's result, and phi = 1 < 3 = size on that state (two_changes_return, fixture_phi_lt_size).",
+      "research_map_refs": [
+        "N27",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M1_carrier_multiplicity",
+        "M3_step_history_dynamics"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PairExcessCost.lean",
+        "lean_module": "WitnessedDifference.PairExcessCost",
+        "receipt_json": "docs/wdp_pair_excess_cost_verification.json",
+        "lean_theorems": [
+          "same_iff_excess",
+          "same_iff_same22",
+          "phi_eq_excess",
+          "Step.phi_le",
+          "Step.phi_parity",
+          "Step.not_same",
+          "reach_plainSt",
+          "fewest_changes",
+          "shortest_additions",
+          "reach_criterion",
+          "first_change_adds_term",
+          "empty_never_returned",
+          "two_changes_return",
+          "fixture_phi_lt_size",
+          "Rel.other_ne",
+          "Atom.partner_ne",
+          "Atom.partner_inj",
+          "Atom.partner_eq_iff",
+          "count_cons_if",
+          "count_cons_same",
+          "count_cons_diff",
+          "mem_of_count_pos",
+          "count_pos_of_mem",
+          "count_eq_zero_of_not_mem",
+          "eq_nil_of_count_zero",
+          "del_cons_self",
+          "del_cons_ne",
+          "count_del_self",
+          "count_del_ne",
+          "mem_of_mem_del",
+          "length_del",
+          "perm_cons_del",
+          "perm_of_count",
+          "Atom.mapT_partner",
+          "glue_lt",
+          "AddStep.step",
+          "AddReach.reach",
+          "Reach.trans",
+          "Reach.single",
+          "AddReach.trans",
+          "Step.wf",
+          "Reach.wf",
+          "empty_wf",
+          "Step.size_step",
+          "Reach.size_le",
+          "Reach.additions",
+          "Step.n_pos",
+          "Reach.n_pos",
+          "eq_empty_of_wf",
+          "plain_cons",
+          "together_cons",
+          "together_together",
+          "perm_split",
+          "Together.count",
+          "Together.even",
+          "Together.map",
+          "count_plain",
+          "count_plain_le",
+          "mem_of_mem_plain",
+          "plain_reduced",
+          "plain_perm",
+          "plain_perm_iff",
+          "plain_append_together",
+          "plain_eq_self",
+          "length_split",
+          "length_plain_le",
+          "plain_plain",
+          "plain_map_perm",
+          "length_plain_map_le",
+          "plain_parity",
+          "Same.refl",
+          "Same.symm",
+          "Same.trans",
+          "same_plainSt",
+          "Same.phi",
+          "phi_empty",
+          "phi_le_size",
+          "size_eq_phi_add_together",
+          "rowSum_congr",
+          "rowSum_add",
+          "rowSum_zero",
+          "rowSum_single",
+          "atom_ite",
+          "cell_cons",
+          "length_eq_gridSum",
+          "cell_plain_eq_natAbs",
+          "length_plain_cons",
+          "Reach.phi_le",
+          "phi_parity_size",
+          "addReach_terms",
+          "addReach_atoms",
+          "reach_clear",
+          "reach_collapse",
+          "reach_grow"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_pair_excess_cost_mutations.py",
+          "scripts/check_pair_excess_counts.py",
+          "tests/test_pair_excess_counts.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "dag/README.md"
+        ]
+      },
+      "defines_admissions": []
+    },
+    {
+      "id": "DER-89",
+      "code": "WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Constructive Newman Lemma, Equivalence-Joinability Coincidence, and Normal-Form Quotient",
+      "statement": "In lean4/WitnessedDifference/LocalToGlobalConfluence.lean, over an arbitrary declared step relation: states that termination (every state Acc under the converse step) and local confluence give confluence by Acc induction (local_to_global_confluence), that confluence gives unique reachable normal forms (normal_form_terminal, normal_form_unique, normal_form_unique_of_terminating), that for confluent steps the equivalence closure coincides with joinability (eqv_of_reflTransStep, eqv_of_joinable, joinable_of_eqv, eqv_iff_joinable) and two states are equivalent exactly when their reachable normal forms coincide (canonical_minimizer_elimination), with external_minimizer_subsumption carried only as an immediate corollary of the selector fields. A Kleene-style fixture on Fin 4 (0<->1, 0->2, 1->3) is locally confluent, not confluent and not terminating, so the termination hypothesis cannot be dropped (kleene_locally_confluent, kleene_not_confluent, kleene_not_terminating, termination_hypothesis_needed). Termination, local confluence and confluence are supplied hypotheses, not derived.",
+      "research_map_refs": [
+        "N14",
+        "N16",
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+        "lean_module": "WitnessedDifference.LocalToGlobalConfluence",
+        "receipt_json": "docs/wdp_local_to_global_confluence_verification.json",
+        "lean_theorems": [
+          "reflTransStep_single",
+          "reflTransStep_trans",
+          "normal_form_terminal",
+          "normal_form_unique",
+          "local_to_global_confluence",
+          "normal_form_unique_of_terminating",
+          "eqv_of_reflTransStep",
+          "eqv_of_joinable",
+          "joinable_of_eqv",
+          "eqv_iff_joinable",
+          "canonical_minimizer_elimination",
+          "external_minimizer_subsumption",
+          "kleeneReach2_sound",
+          "kleene_locally_confluent",
+          "kleene_not_confluent",
+          "kleene_not_terminating",
+          "termination_hypothesis_needed"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_local_to_global_confluence_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      },
+      "defines_admissions": []
+    },
+    {
+      "id": "DER-90",
+      "code": "APARTNESS-SCHEMA-PRICES-WLEM-DNE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+      "title": "Apartness Schema Prices: Cotransitivity is WLEM, Stability is DNE, Locatedness Implies WLEM",
+      "statement": "In lean4/WitnessedDifference/ApartnessSchemaPrices.lean: states the logical price of observer-apartness schemas quantified over every observer DiffObs X R over every Type. Cotransitivity of every observer apartness is equivalent to WLEM (forall P, not P or not not P) (cotrans_schema_iff_wlem); stability of every observer zero relation is equivalent to DNE (stability_schema_iff_dne); locatedness of every observer apartness implies WLEM (located_schema_implies_wlem). WLEM and DNE are the price of the schema, never hypotheses. Pointwise decidability discharges the laws at a single observer (located_of_decidable, obsApart_cotrans_of_decidable); the concrete Bool fixture boolObs is cotransitive and located by decide, and an oriented one-edge relation on three points is not cotransitive (oriented_not_cotrans), so the cost lies in the unrestricted schema. OPEN: the converse of located_schema_implies_wlem (WLEM to the locatedness schema) is not carried; it would need a function-comprehension principle beyond WLEM, and no finite countermodel can settle it because every decidable relation is located. The four legacy Bl cells (A, Bs, Bc, F into Bl) therefore stay OPEN and must not be read as refuted or as independence results.",
+      "research_map_refs": [
+        "N03",
+        "N04"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+        "lean_module": "WitnessedDifference.ApartnessSchemaPrices",
+        "receipt_json": "docs/wdp_apartness_schema_prices_verification.json",
+        "lean_theorems": [
+          "cotrans_schema_iff_wlem",
+          "stability_schema_iff_dne",
+          "located_schema_implies_wlem",
+          "located_of_decidable",
+          "obsApart_cotrans_of_decidable",
+          "boolObs_cotrans",
+          "boolObs_located",
+          "oriented_not_cotrans"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_apartness_schema_prices_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-91",
+      "code": "GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Signed Boundary Cancellation on List Cells in Every Dimension, with Signless and Pseudo-Cell Countermodels",
+      "statement": "In lean4/WitnessedDifference/GeneralBoundaryCancellation.lean: states the list-level chain identity coeffN tau (pushN (bdN sigma)) = 0 for every sigma, tau : List Nat (d2_zero_unrestricted), with the declared alternating sign sgn i = (-1)^i over Int and facets sigma.eraseIdx i. The argument is the deletion-order pairing: for a < b the ordered pairs (b, a) and (a, b - 1) give the same codimension-two list (eraseIdx_swap) with opposite signs (sgn_cancel), and the triangular reindexing is exact (tri_transpose, coeff_rect, dterm_cancel). No well-formedness hypothesis appears. Negative fixtures, decided: the signless composite on [0, 1, 2] has coefficient 2 at each vertex and on [0, 1, 2, 3] coefficient 2 at [0, 1], while the signed composite is 0 (signless_countermodel, signless_countermodel_dim3), so the vanishing rests on the declared signs; the pseudo-cell [0, 0, 1] still cancels at [0] and [1] while positions 0 and 1 give the same facet and the slot [0] collects 4 ordered terms against 2 for [0, 1, 2] (illformed_countermodel). This is the general case of LocalGlobalObstruction.boundary_cancellation_tet_signed (DER-13). It is a chain identity only: it states no cochain exactness beyond d o d = 0 on list chains and does not discharge IMG-01 (non-abelian presheaf cohomology stays IMAGINED).",
+      "research_map_refs": [
+        "N27",
+        "N28",
+        "OQ-02"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M1_carrier_multiplicity"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+        "lean_module": "WitnessedDifference.GeneralBoundaryCancellation",
+        "receipt_json": "docs/wdp_general_boundary_cancellation_verification.json",
+        "lean_theorems": [
+          "d2_zero_unrestricted",
+          "signless_countermodel",
+          "signless_countermodel_dim3",
+          "illformed_countermodel",
+          "eraseIdx_swap",
+          "sgn_cancel",
+          "tri_transpose",
+          "coeff_rect",
+          "dterm_cancel",
+          "sumTo_const_zero",
+          "sumTo_congr",
+          "add_add_add_swap",
+          "sumTo_add",
+          "sumTo_split",
+          "sumFrom_shift",
+          "eraseIdx_eraseIdx_succ",
+          "sgn_add_two",
+          "sgn_succ",
+          "foldl_acc",
+          "foldl_sum_append",
+          "coeffN_append",
+          "coeffN_singleton",
+          "coeffN_map_range",
+          "coeffN_flatMap_range",
+          "coeff_push_bd",
+          "ite_pair_cancel",
+          "rect_zero"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_general_boundary_cancellation_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-92",
+      "code": "REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Requirement Channel: require Is the Unique Guarded Writer of World.reqs",
+      "statement": "In lean4/RequirementChannel.lean, re-models the sealed reqs-channel result of 19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean on Omega's InternalMetatheory.World (adaptation: Omega's writer event is require with a total step, the source's is impose with a partial step). States that every non-require event leaves w.reqs unchanged (step_reqs_of_not_require), require i j appends (i, j) exactly when reqOkB holds and is a no-op otherwise (step_require_appends_iff, step_require_fails_keeps, step_reqs_mem), and for every history h, p is in (replay h genesis).reqs iff a successful require p occurs in h, i.e. an occurrence reached in a world where reqOkB holds (replay_reqs_iff_successful_require); corollaries: reqs cannot grow at a step that is not a successful require, and a require-free history leaves reqs unchanged (reqs_cannot_grow_without_require, replay_reqs_of_no_require). Fixtures carry that out-of-range, duplicate and diagonal requires leave reqs unchanged and that bare occurrence of require in a history is not enough (failed_guard_leaves_reqs, occurrence_without_guard_not_required). OPEN: the instance channel (requirements read from instance-encoded data that never enter World.reqs) is not covered and stays OPEN; no theorem here addresses it. Audit suite [5] in audit/2026-11-05_minimal_chain/10_post_seal_checks.py hardcodes reqs_after = reqs_before as an assert rather than computing it; that check is not evidence for this node and is left unedited here.",
+      "research_map_refs": [
+        "N03",
+        "N12"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S1_off_diagonal_pair_witness",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/RequirementChannel.lean",
+        "lean_module": "RequirementChannel",
+        "receipt_json": "docs/requirement_channel_verification.json",
+        "lean_theorems": [
+          "step_reqs_of_not_require",
+          "step_require_fails_keeps",
+          "step_require_appends_iff",
+          "step_reqs_mem",
+          "replay_reqs_mem_from",
+          "replay_reqs_iff_successful_require",
+          "replay_reqs_of_no_require",
+          "reqs_cannot_grow_without_require",
+          "failed_guard_leaves_reqs",
+          "occurrence_without_guard_not_required"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_requirement_channel_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-93",
+      "code": "OMEGA-REGIME4-ADMISSION-ACYCLICITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cycle",
+      "statement": "In lean4/AdmissionAcyclicity.lean, states that every accepted Omega Item4 (newDatum/newForm/newInst) and every accepted applyDelta4 trace either returns Regime4 unchanged or strictly raises regime4Measure (applyItem4_keep_or_grow, applyDelta4_keep_or_grow); accepted traces r -> s -> r force s = r and every prefix of a returning trace ends at r (applyDelta4_cycle_eq, applyDelta4_return_prefix_fixed); proper admission steps admit no PlusStep return via InternalMetatheory.strict_measure_no_return (properStep4_measure_lt, properStep4_no_return); accepted traces never remove an instance (applyItem4_retains_instance, applyDelta4_retains_instance), so no trace maps U0_4 to U1_4 (no_admission_reversal4); no left-invertible encode a -> Regime4 carries a two-cycle a -> b -> a between distinct points into accepted traces (no_encoded_two_cycle); negative fixture: re-admitting a present instance is the identity (newInst_present_identity, repeated_newInst_fixture). Three-move analogue of the legacy six-event sealed theorem, not a port: Omega Regime4 has no rule store and Item4 no supply event. Source: 19L57G1@217130a (research/g012_typed_translation/lean/NativeAdmission.lean, research/native_bridge/lean/ResearchNativeBridge/Admission.lean, research/local_reuse/lean/LocalReuse.lean).",
+      "research_map_refs": [
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/AdmissionAcyclicity.lean",
+        "lean_module": "AdmissionAcyclicity",
+        "receipt_json": "docs/admission_acyclicity_verification.json",
+        "lean_theorems": [
+          "applyItem4_keep_or_grow",
+          "applyDelta4_keep_or_grow",
+          "applyDelta4_cycle_eq",
+          "applyDelta4_return_prefix_fixed",
+          "properStep4_measure_lt",
+          "properStep4_no_return",
+          "applyItem4_retains_instance",
+          "applyDelta4_retains_instance",
+          "no_admission_reversal4",
+          "no_encoded_two_cycle",
+          "newInst_present_identity",
+          "repeated_newInst_fixture"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_admission_acyclicity_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      },
+      "defines_admissions": []
+    },
+    {
+      "id": "DER-94",
+      "code": "L57-CABELLO-18-RAY-PARITY-OBSTRUCTION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Cabello 18-Ray Parity Obstruction on One Shared Table",
+      "statement": "In lean4/WitnessedDifference/CabelloParity.lean (core-only reconstruction of 19L57G1@217130a:research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean; structural obstruction over the class of Nat valuations, finite combinatorics only, not a Born-rule or Gleason result): on one supplied table of 18 rays in {-1,0,1}^4 and 9 contexts, every context is four distinct pairwise orthogonal rays under the integer dot product and every ray lies in exactly two contexts (contexts_distinct, all_contexts_orthogonal, all_rays_degree_two, decided); a double-counting identity for any context table (double_count) with degree two gives total context sum = 2 * ray sum (total_eq_twice_ray_sum), so no v : Fin 18 -> Nat gives every context the sum 1 (cabello_valuation_obstruction). The parity step reads the same table the orthogonality and degree checks read, which the source did not. Negative fixtures, decided: deleting context 8 leaves ray 6 at degree 1 (dropped_context_breaks_degree) and admits an explicit valuation with all eight remaining context sums 1 (dropped_context_valuation). Ray indices are reconciled with atlas WDP quantum.py:H020 by the coordinate map (x,y,z,w) -> (w,y,x,z) up to sign (h020_reconciliation, h020Index_injective).",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CabelloParity.lean",
+        "lean_module": "WitnessedDifference.CabelloParity",
+        "receipt_json": "docs/wdp_cabello_parity_verification.json",
+        "lean_theorems": [
+          "contexts_distinct",
+          "all_contexts_orthogonal",
+          "all_rays_degree_two",
+          "finSum_congr",
+          "finSum_add",
+          "finSum_mul_left",
+          "finSum_zero",
+          "finSum_single",
+          "tetrad_sum_eq",
+          "double_count",
+          "total_eq_twice_ray_sum",
+          "cabello_valuation_obstruction",
+          "dropped_context_breaks_degree",
+          "dropped_context_valuation",
+          "h020_reconciliation",
+          "h020Index_injective"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_cabello_parity_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -25567,6 +26100,204 @@
       "to": "DER-86",
       "kind": "derives",
       "note": "OccurrenceLadder extends RetentionAndRefusal log and reread semantics."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-87",
+      "kind": "requires_admission",
+      "note": "IdentificationObstruction requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-87",
+      "kind": "extends_to",
+      "note": "IdentificationObstruction extends the diagonal-merger collapse of TorsorAndOperations (merger_erases) to a criterion for when an identification creates a loop; bra-independence stays in offdiag_nonempty_iff."
+    },
+    {
+      "from": "TFQ-0537",
+      "to": "DER-87",
+      "kind": "extends_to",
+      "note": "Irreflexive related terms are distinct (TFQ-0537); identifying the two ends of an asserted pair is exactly what breaks irreflexivity."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-88",
+      "kind": "requires_admission",
+      "note": "PairExcessCost requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-88",
+      "kind": "requires_admission",
+      "note": "PairExcessCost requires additive cost target S5_additive_cost_target (cost = number of changes)."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-88",
+      "kind": "requires_admission",
+      "note": "PairExcessCost requires carrier multiplicity M1 and step history dynamics M3."
+    },
+    {
+      "from": "TFQ-0391",
+      "to": "DER-88",
+      "kind": "derives",
+      "note": "PairExcessCost imports WdpBatch4 and bridges its Same to WdpBatch4.Same22 (same_iff_same22)."
+    },
+    {
+      "from": "DER-70",
+      "to": "DER-88",
+      "kind": "extends_to",
+      "note": "Aggregate potential minimum of AdmissionCount refined to the pair-level minimum n + sum |excess| with identification and removal changes."
+    },
+    {
+      "from": "DER-37",
+      "to": "DER-88",
+      "kind": "extends_to",
+      "note": "Seed-25 pair transport along term identifications is extended by the seed-22 cost, which counts an identification as one of the four changes priced by phi."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-89",
+      "kind": "requires_admission",
+      "note": "Uses Lean 4 core inductive ReflTransStep, Eqv, Acc, and propext only in the Fin 4 fixture."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-89",
+      "kind": "requires_admission",
+      "note": "Uses M3 step/history dynamics: a declared step relation and its multi-step closure."
+    },
+    {
+      "from": "DER-31",
+      "to": "DER-89",
+      "kind": "derives",
+      "note": "Question-preserving history quotients frame quotients by an equivalence closure; DER-89 supplies the normal-form representative under confluence."
+    },
+    {
+      "from": "DER-35",
+      "to": "DER-89",
+      "kind": "derives",
+      "note": "Step-relation quotients and reachability acyclicity in RelationalRetention frame the termination-plus-local-confluence route to confluence and normal-form classes."
+    },
+    {
+      "from": "DER-05",
+      "to": "DER-90",
+      "kind": "derives",
+      "note": "ApartnessSchemaPrices prices the apartness laws of the complement of an observer zero-equivalence (DER-05 zeroRel_equivalence) when asked of every observer; minimal DiffObs reconstructed, no import."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-90",
+      "kind": "derives",
+      "note": "ApartnessSchemaPrices extends the primitive irreflexive difference to observer apartness and its cotransitivity/locatedness/stability laws; no import."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-91",
+      "kind": "requires_admission",
+      "note": "GeneralBoundaryCancellation requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-91",
+      "kind": "requires_admission",
+      "note": "GeneralBoundaryCancellation requires integer chain coefficients M1_carrier_multiplicity."
+    },
+    {
+      "from": "DER-13",
+      "to": "DER-91",
+      "kind": "extends_to",
+      "note": "boundary_cancellation_tet_signed on the tetrahedron extends to d2_zero_unrestricted on list cells of every dimension; no import, independent reconstruction."
+    },
+    {
+      "from": "DER-30",
+      "to": "DER-91",
+      "kind": "extends_to",
+      "note": "The d o d = 0 premise of the Delta^2/Delta^3 exactness theorems is carried on list chains in every dimension; exactness itself is not extended."
+    },
+    {
+      "from": "DER-91",
+      "to": "IMG-01",
+      "kind": "extends_to",
+      "note": "Supplies the abelian list-level d o d = 0 identity only; does not discharge IMG-01 (non-abelian presheaf cohomology, k-simplex exactness)."
+    },
+    {
+      "from": "DER-16",
+      "to": "DER-92",
+      "kind": "derives",
+      "note": "The requirement channel is stated on the InternalMetatheory World and step whose replay support DER-16 carries."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-92",
+      "kind": "requires_admission",
+      "note": "RequirementChannel requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-02",
+      "to": "DER-92",
+      "kind": "requires_admission",
+      "note": "RequirementChannel requires off-diagonal pair witness S1_off_diagonal_pair_witness (reqOkB i != j guard)."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-92",
+      "kind": "requires_admission",
+      "note": "RequirementChannel requires step/history dynamics M3_step_history_dynamics (replay over event histories)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-93",
+      "kind": "requires_admission",
+      "note": "Uses Lean 4 core types, decide kernel evaluation, and propext/Quot.sound for Regime4 admission acyclicity."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-93",
+      "kind": "requires_admission",
+      "note": "Uses M3 step/history dynamics of applyItem4 and applyDelta4."
+    },
+    {
+      "from": "DER-06",
+      "to": "DER-93",
+      "kind": "derives",
+      "note": "AdmissionAcyclicity imports MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, insertNew4, mem_insertNew4_iff, U0_4, U1_4)."
+    },
+    {
+      "from": "DER-18",
+      "to": "DER-93",
+      "kind": "derives",
+      "note": "properStep4_no_return instantiates strict_measure_no_return with regime4Measure; keep-or-grow reuses regime4Measure_newDatum_lt and regime4Measure_newForm_lt."
+    },
+    {
+      "from": "DER-93",
+      "to": "DER-33",
+      "kind": "extends_to",
+      "note": "Since AdmissionReplay.replay_eq_applyDelta identifies WDP History replay with applyDelta4, the cycle collapse and instance retention apply to those histories; no Lean import links the two modules."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-94",
+      "kind": "requires_admission",
+      "note": "CabelloParity requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "TFQ-0596",
+      "to": "DER-94",
+      "kind": "extends_to",
+      "note": "TFQ-0596 reads contextuality as a missing global table; CabelloParity carries one finite instance: no Nat valuation of the 18 Cabello rays sums to 1 on all nine orthogonal contexts."
+    },
+    {
+      "from": "DER-94",
+      "to": "IMG-04",
+      "kind": "extends_to",
+      "note": "A finite Kochen-Specker parity obstruction on supplied rays; it does not discharge frame_additivity_admission and is not a Born-rule or Gleason result, so IMG-04 stays IMAGINED."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-90",
+      "kind": "requires_admission",
+      "note": "ApartnessSchemaPrices requires the Lean core host S0_lean_core_host."
     }
   ],
   "admissions_catalog": {

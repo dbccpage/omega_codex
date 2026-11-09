@@ -1,0 +1,23 @@
+{
+ "unit": "H3V-01",
+ "checked": 29,
+ "corrections": [
+  {"id": "H3V-01/fifth-step5-def", "field": "omega_counterpart", "old": "none", "new": "lean_decl lean4/WitnessedDifference/Source25PairTransport.lean:stepWith (DER-37)", "evidence": "Omega already has a core-only pair-level counted state (r,s : Nat->Nat->Nat) with addTerm/addAssertion/remove/identify, identify by fiber-sum; reason 'pair-level model absent' is false"},
+  {"id": "H3V-01/seventh-nst-model", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/AdmissionCount.lean:Step", "new": "lean_decl lean4/WitnessedDifference/Source25PairTransport.lean:State/stepWith (DER-37); AdmissionCount.Step is aggregate only", "evidence": "Source25PairTransport.State keeps raw pair multiplicities and sum-identification; nearest pair-level carrier, no cost minimum proved there"},
+  {"id": "H3V-01/eighth-dst-model", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/AdmissionCount.lean:Totals", "new": "lean_decl lean4/WitnessedDifference/Source25PairTransport.lean:State (r and s tables)", "evidence": "DSt (two relations, sum identify on both) matches Source25PairTransport.State minus 'filled'; Totals only stores aggregates"},
+  {"id": "H3V-01/fifth-unchosen-identify", "field": "verdict", "old": "INTEGRATE_DOC", "new": "DUPLICATE", "evidence": "education/6_genesis_foundations/genesis_ongoing.md:528 already records fifth D19 as 'stated in prose only' with its evidence"},
+  {"id": "H3V-01/sixth-unchosen-identify", "field": "verdict", "old": "INTEGRATE_DOC", "new": "DUPLICATE", "evidence": "education/6_genesis_foundations/genesis_ongoing.md:678 already records sixth D19 (prose only, one-step witness a b; arb bra)"}
+ ],
+ "slice_notes": [
+  {"title": "Pair-level change cost from nothing (seventh seed, core Lean)", "keep": true, "note": "Paths free. Reconstruct from source lean4_core/Twentysecond (St7, fewest_changes: propext+Quot.sound, no Mathlib), not Mathlib Seventh; align carrier with Source25PairTransport; attach DER-37; add lakefile root"},
+  {"title": "Given-anchored cost and names-decide reachability (sixth seed)", "keep": true, "note": "Path free. fewest_changes6_A only for targets with a=0, b in {0,1}: state this restriction and given arb as admissions; reach6_of_names is the bulk of the cost; depends on slice 1"},
+  {"title": "Two-term round counts and cost-vs-BFS check", "keep": true, "note": "Paths free; no Omega counterpart. Must declare readings (sum identify, FREE/ANCHORED, bounds) and label results computed, not derived; eighth non-product Lean stays open (O3)"},
+  {"title": "Two-relation cost additivity (eighth seed)", "keep": true, "note": "Low value; Source25PairTransport (DER-37) already carries r and s at pair level, so build on it rather than a new DSt carrier; only after slices 1-2"},
+  {"title": "Seed-ladder ledger for derivations 5-8", "keep": false, "note": "Mostly duplicates education/6_genesis_foundations/genesis_ongoing.md (D10/D11/D14/D17/D19 rows with status). Only O7/O3/O6 are missing; add them there, not a new external_sources dir"}
+ ],
+ "new_errors_or_overclaims": [
+  "Map reason for fifth-step5-def ('pair-level change model absent from Omega') is false: Source25PairTransport (DER-37) is a core-only pair-level counted model with sum-of-fibers identification.",
+  "Slice 1 est_decls=22 omits helper lemmas Seventh imports from Fourth/Fifth/Sixth (e.g. Seed.Fourth.size_addAssertion, Seed.Fifth.size_remove) and Mathlib Finset; source lean4_core/Twentysecond already has a choice-free version.",
+  "Slice 5 overlaps an existing Omega doc (education/6_genesis_foundations/genesis_ongoing.md), which inventories the same claim-ledger rows from an earlier commit (9da2019); provenance must cite e38945d."
+ ]
+}

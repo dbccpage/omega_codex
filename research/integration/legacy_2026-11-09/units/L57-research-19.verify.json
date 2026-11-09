@@ -1,0 +1,23 @@
+{"unit": "L57-research-19", "checked": 31,
+ "corrections": [
+  {"id": "L57-research-19/iso-separable-transport", "field": "omega_counterpart", "old": "lean_decl lean4/MinimalSeparation.lean:Iso4; WdpBatch9.lean:profile_equality_renaming_invariant", "new": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/IsoCollapse.lean:collapsed_transport (+ Minimality.lean:Iso, IsoCanon.lean:Iso.trans)", "evidence": "Atlas genesis Derivation already holds Iso on the same 5-field Regime and collapsed_transport/wfCtx_cmap/derivable_imap verbatim; only separable_transport is new. Verdict stays INTEGRATE_LEAN."},
+  {"id": "L57-research-19/idx-wf-preservation", "field": "omega_counterpart", "old": "none", "new": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Basic.lean:Regime.wf (predicate only)", "evidence": "Regime.wf with the same clauses exists in atlas Derivation; no six-event preservation lemma there or on RungRegime. Reason 'no wf predicate' is wrong; verdict stays."},
+  {"id": "L57-research-19/eng-orbit-carried", "field": "omega_counterpart", "old": "none", "new": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/IsoCanon.lean:Iso.trans (isoTrans only)", "evidence": "Source FWDEF_CENSUS note: isoTrans is the sealed Iso.trans of Derivation/IsoCanon.lean, present in Omega atlas. OneOrbit/ReqMember transport still absent."},
+  {"id": "L57-research-19/eng-census-audit", "field": "status", "old": "lean_proved", "new": "python_checked", "evidence": "FWDEF_CENSUS.json is a classification (DEFINITION 22, RECONSTRUCTION 17, THIN 28) scored by test_census.py; only the axiom receipt comes from Lean."}
+ ],
+ "slice_notes": [
+  {"title": "Regime isomorphism and uniform-stake index transport", "keep": true, "note": "Must cite atlas Derivation Minimality.Iso, IsoCollapse.collapsed_transport, IsoCanon.Iso.trans as the existing reconstruction; port to RungRegime, add only separability/demand/trajectory parts. Iso needs sorted reqs."},
+  {"title": "Orbit readings carried: E3/E4 invariance", "keep": true, "note": "Proves invariance of Lean-mirror readings, not the Python rectangle transport replay; word as discharging the Lean side of the WdpBatch9 OPEN only. E6 stays OPEN. Depends on slice 1."},
+  {"title": "Engine operational spec and corrected capability census", "keep": true, "note": "Verified: source Rule.obs gives E8,E9 one observable; count-six is 16 vs 12 under WdpBatch12.ruleObsCount. Fix must add a new module and a correction note, not silently rewrite verified WdpBatch12."},
+  {"title": "Non-uniform stake escapes with exhibited isomorphisms", "keep": true, "note": "Omega rung4 already uses chainStake at pair (1,2); new value is inhabited Iso, residueThree/parity and the 8/11-event trajectory countermodels. Soundness-only checks must stay labelled."},
+  {"title": "Index well-formedness, floor and constructive existence", "keep": true, "note": "Reuse atlas Regime.wf clauses; decidability of HasDemand stays an explicit hypothesis (X-1 open). No collision at FirstDemandExistence.lean."},
+  {"title": "DAG ledger: genesis continuation obligations and stale node text", "keep": true, "note": "Verified: DER-72 title says multi-step transport/quotient coherence, DER-74 says simplicial Bianchi/Gauss-Bonnet; neither matches the module content. OWED rows for X-1,Y-2,Y-4,G-3,G-5,G-6 are justified."},
+  {"title": "Bounded iso/index rectangle check", "keep": true, "note": "Low value; counts 577/3928/14293 and 402 classes depend on sealed kernel bounds and canonical key, which must be reimplemented and pinned to 19L57G1@217130a, not copied."},
+  {"title": "Engine probe check grounding LIVE counts", "keep": false, "note": "Needs the sealed responder, mu1/mu2 and key procedure that no Omega module or Lean mirror reconstructs; amounts to porting the probe wholesale. Defer until G-4 responder is reconstructed."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper says Omega has no Iso on the 5-field regime; atlas genesis Derivation (Minimality.Iso, IsoCollapse.collapsed_transport, IsoCanon.Iso.trans, Basic.Regime.wf) already has it, though outside lean4/ core.",
+  "Mapper's errors list says e3_carried/e4_carried make WdpBatch9 readsPairOrbit OPEN 'stale'; the OPEN concerns transport replay on the 847-regime Python rectangle, so it is narrowed, not closed.",
+  "inh-grammar-census DUPLICATE is partial: WdpBatch9 holds the six events and {stake, stream}, but not the engine's two policies or the dual's RequireSame/Retract/Switch.",
+  "iso-nonuniform-regime-escape reason omits that Omega rung4 also uses chainStake (a source non-uniform stake) at pair (1,2), not only an index-reader stake."
+ ]}

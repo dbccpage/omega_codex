@@ -1,0 +1,620 @@
+{
+ "unit": "H3V-06",
+ "repo": "H3V7N5QF",
+ "commit": "e38945d",
+ "summary": "H3V7N5QF meta/: fenced review area outside the seal. next_ten: ten one-sentence seed edits, each with a core-Lean Derivation.lean (all ten compile on Lean 4.33) and a bounded census: bare-term removal, cross-relation guard, given first change, written refusal, refusal memory, budget, local readings, record order, two-step leftover, swap as change. immune_system: correspondence and map-square checks. climbing: hash-frozen predictions and their scores. review: custody audit F001-F013.",
+ "results": [
+  {
+   "id": "H3V-06/p01-bare-removal-returns-empty",
+   "statement": "With a fifth change removing a term that names no assertion, oneTermBare=(n=1,M=0) steps to empty: two_step_cycle, empty_returns_in_two_steps (Reach empty empty 2), empty_state_in_degree_positive.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "meta/next_ten/01-remove-bare-term/derivation/Derivation.lean:two_step_cycle, empty_returns_in_two_steps, empty_state_in_degree_positive",
+   "admissions": [
+    "State = (n, M : Nat->Nat->Nat) with WF support bound",
+    "index shift unshift on removal",
+    "identify requires u<v",
+    "core Lean, no imports; compiles on 4.33 (checked)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18, generic no-return under strict measure; related, not this countermodel)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Minimal witness that adding one size-lowering change kills the seventh/ninth no-return law; pairs with DER-18 as the 'measure not strict' boundary."
+  },
+  {
+   "id": "H3V-06/p02-guard-blocks-addition",
+   "statement": "StepG adds q on (x,y) only if the other relation is 0 there; StepG.toStep9 and ReachG.toReach9 embed guarded paths into ninth paths of equal length; s_witness (0r0) blocks 0s0.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "meta/next_ten/02-relation-cross-guard/derivation/Derivation.lean:StepG, StepG.toStep9, ReachG.toReach9, s_witness_blocks_s",
+   "admissions": [
+    "NDSt = (T : List Nat, M : Bool -> Nat x Nat -> Nat)",
+    "guard is a constructor side condition",
+    "core Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Base of the guard-bypass slice; a step restriction with an explicit length-preserving embedding."
+  },
+  {
+   "id": "H3V-06/p02-additions-preserve-disjoint",
+   "statement": "DisjointSupport (no pair in both r and s) holds at empty and is kept by guarded additions (reach_add_preserves_disjoint), so additions never reach an Overlapping state.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/02-relation-cross-guard/derivation/Derivation.lean:reach_add_preserves_disjoint, overlapping_unreachable_by_additions",
+   "admissions": [
+    "ReachG_Add restricted to addTerm/addAssertion",
+    "core Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean invariant-under-a-subsystem statement; the local half of a local/global split."
+  },
+  {
+   "id": "H3V-06/p02-identification-bypasses-guard",
+   "statement": "s_pre = terms {0,1}, 1r1 and 0s0 (disjoint support); identifying 0 with 1 is a legal StepG giving 0r0 and 0s0 together: identification_bypasses_guard.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "meta/next_ten/02-relation-cross-guard/derivation/Derivation.lean:identification_bypasses_guard",
+   "admissions": [
+    "identify merge map chosen",
+    "reachability of s_pre from empty not proved in Lean (prose/python)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/local_green_global_red (local-pass/global-fail theme; no matching decl)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A local guard on one change kind is not an invariant of the full system: identification creates what additions are forbidden to create."
+  },
+  {
+   "id": "H3V-06/p02-round3-divergence",
+   "statement": "Bounded BFS: guarded and ninth result sets agree on rounds 0-2 (1,1,3) and first differ at round 3 (7 vs 8; missing 1::0-0*1|0-0*1).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "meta/next_ten/02-relation-cross-guard/derivation/evidence/differential.json; resolution.md s2",
+   "admissions": [
+    "term bound and round bound of the census",
+    "canonical string encoding"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Small regenerable differential count that would back the Lean slice's DAG node."
+  },
+  {
+   "id": "H3V-06/p03-given-first-change-shift",
+   "statement": "Beginning root03 = one term, nothing asserted: empty is unreachable (empty_not_reachable_from_root03); prose: reach iff n>=1 and cost = size-1, i.e. ninth cost shifted by -1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/03-given-first-change/derivation/Derivation.lean:empty_not_reachable_from_root03, hypothesis_supported_empty_excluded",
+   "admissions": [
+    "Lean proves only the nonemptiness invariant; reach iff n>=1 and cost formula are prose plus bounded census"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Result is the ninth restricted to nonempty states with a uniform -1 round shift; a ledger line, not new Lean."
+  },
+  {
+   "id": "H3V-06/p04-written-refusal-equals-written-closure",
+   "statement": "Making written forms distinct and refusing obstructed changes yields exactly the eighteenth's written closure at every round 0-12, all four configurations (FREE 69 -> 20 classes, ANCHORED 137 -> 109).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "meta/next_ten/04-written-refusal/derivation/resolution.md s2; evidence/summary.json",
+   "admissions": [
+    "bound B=3 terms, 12 rounds",
+    "refusal = identity on state (refusalOutcome s = s)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Hypothesis falsified: refusal adds nothing beyond a quotient of the same closure; worth one ledger row, not code."
+  },
+  {
+   "id": "H3V-06/p04-refusal-invariant",
+   "statement": "Every performed change preserves Legal (no (x,x) asserted): written_step_preserves_legal; so no step reaches an illegal state (refusal_invariant), e.g. identifying the given 0,1 is refused.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/04-written-refusal/derivation/Derivation.lean:written_step_preserves_legal, refusal_invariant, identify_given_refused",
+   "admissions": [
+    "Step constructors already carry the no-loop side conditions",
+    "St with List Nat terms and List (Nat x Nat) assertions"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:silent_eq_metaMarker, nonreify_data_preserved_on_dup (DER-09 silent refusal leaves state unchanged)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Invariant holds by construction of Step; DER-09 already covers state-unchanged refusal."
+  },
+  {
+   "id": "H3V-06/p04-written-witnesses",
+   "statement": "Written equality separates same-shape states: freeW1 ({0,1},0r1) != freeW2 ({0,1},1r0); anchoredW1 != anchoredW2 with equal term and assertion counts and names.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "meta/next_ten/04-written-refusal/derivation/Derivation.lean:free_witness_distinct, anchored_witness_distinct, anchored_witness_same_card",
+   "admissions": [
+    "decide on concrete lists"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial decide witnesses of list inequality."
+  },
+  {
+   "id": "H3V-06/p05-refusal-memory-two-attempts",
+   "statement": "With refused changes remembered and the repeat performed, givenA reaches no loop state in 1 step (rootA_one_step_no_loop) but one in 2 (two_step_reaches_loop): two_attempt_difference.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/05-refusal-memory/derivation/Derivation.lean:two_attempt_difference, rootA_one_step_no_loop, two_step_reaches_loop",
+   "admissions": [
+    "ObstructedM1 (local cause reading) chosen",
+    "StepRM is Type-valued",
+    "performed change clears the refusal list (chosen reading of 'kept with that result')",
+    "givenA = ({0,1},{(0,1)},0,1)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean (DER-09 five-mode refusal; no memory/override mode)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A sixth refusal mode: memory turns refusal into delayed performance, so a recorded refusal changes later reachability; fits H3V-04 ObstructionReadings."
+  },
+  {
+   "id": "H3V-06/p05-census-vs-seventeenth",
+   "statement": "Bound 3, 4 rounds: refusal-memory totals 298/144/303/144 with 57/37/59/31 loop states vs seventeenth A-replace 51/18/48/17 (0 loops) and A-perform 165/63/165/63; oneLoop first at round 2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "meta/next_ten/05-refusal-memory/derivation/evidence/comparison.json; resolution.md s3",
+   "admissions": [
+    "bound 3 terms, 4 rounds",
+    "four bra/sameness configurations"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Regenerable table placing refusal memory strictly between refuse and perform readings."
+  },
+  {
+   "id": "H3V-06/p06-budget-conservation",
+   "statement": "Budgeted states (state, budget) start at budget 4; each step spends one: BStep.budget_eq, BReach.budget_eq (s.budget = t.budget + n), BReach.four_step_max, BStep.not_step_at_zero.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/06-written-budget/derivation/Derivation.lean:BReach.budget_eq, BReach.four_step_max, BStep.not_step_at_zero",
+   "admissions": [
+    "initial budget 4 supplied",
+    "budget 0 attempt changes nothing"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70 budget conservation initial = remaining + spent)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same conservation identity as DER-70 on a different step relation; no new content."
+  },
+  {
+   "id": "H3V-06/p06-budget-characterization",
+   "statement": "BReach.characterization: BReach emptyB t n iff n<=4, t.budget = 4-n and the parent Reach empty t.state n. A state-carried budget only truncates exact-length parent reachability.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/06-written-budget/derivation/Derivation.lean:BReach.characterization, BReach.to_reach, Reach.to_breach",
+   "admissions": [
+    "budget 4 supplied",
+    "parent Step re-modelled on (n, r, s : Nat->Nat->Nat)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Shows a written budget is a cut-off on path length, not new reachability; cite on DER-70 as a boundary row."
+  },
+  {
+   "id": "H3V-06/p06-reading-W-vs-P",
+   "statement": "Budget 1 and 0 reach 9 and 32 states (incl. sizes 1 and 2), matching parent exact-k reach (reading P) but not parent BFS waves 8 and 29 (reading W).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "meta/next_ten/06-written-budget/derivation/resolution.md s3; evidence/budget_census.json",
+   "admissions": [
+    "bound and canonical form of the census"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Falsifier refuted only under the wave reading; under the path reading it holds."
+  },
+  {
+   "id": "H3V-06/p07-local-readings-coarser",
+   "statement": "Set-of-local-records equivalence LocalEquiv is an equivalence (localEquiv_refl/symm/trans) and identifies arb with bra (arb_equiv_bra); bound 3 classes: 8 vs written 69, FREE 20, multiset 14.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/07-two-term-readings/derivation/Derivation.lean:LocalEquiv, arb_equiv_bra; evidence.json",
+   "admissions": [
+    "set (not multiset) of local records chosen",
+    "LState = (n, List (Nat x Nat))",
+    "class counts python_checked at bound 3, 12 rounds"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean (DER-39 behavioral equivalence; no local-record readout)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A readout-induced sameness strictly coarser than both structural ones; small decide-based module."
+  },
+  {
+   "id": "H3V-06/p07-local-equiv-not-step-compatible",
+   "statement": "s_A ({0r1,1r0} on 3) and s_B (adds 0r2,2r0) are LocalEquiv, but removing (1,0) from s_A loses the 'both' record while every removal from s_B keeps it: s_A_next_not_equiv_s_B_rem1..4.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "meta/next_ten/07-two-term-readings/derivation/Derivation.lean:s_A_equiv_s_B, s_A_next_not_equiv_s_B_rem1, s_A_next_not_equiv_s_B_rem4",
+   "admissions": [
+    "only removal-labelled steps compared",
+    "decide"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean (DER-35/DER-39 greatest bisimulation quotient)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Witness that a local-readout sameness is not a congruence for removal, hence not a bisimulation; links readouts to Omega's behavioral quotient."
+  },
+  {
+   "id": "H3V-06/p08-order-not-count",
+   "statement": "Ordered leftover records [(0,0),(0,1)] and [(0,1),(0,0)] have equal counts (witness_count_eq) but admit different pairs under last-recorded admission (witness_different_admissions).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "meta/next_ten/08-record-order/derivation/Derivation.lean:witness_count_eq, witness_different_admissions, falsifier_refuted",
+   "admissions": [
+    "only the most recent leftover admissible (chosen seed sentence)",
+    "records are List (Nat x Nat)",
+    "core Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (count aggregate of the sixteenth; order-free)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Count readout does not determine enabled admissions once order matters: a 2-element unfaithfulness witness for the AdmissionCount aggregate."
+  },
+  {
+   "id": "H3V-06/p09-two-step-equals-one-step",
+   "statement": "On (n,m) count metrics every step changes size by +-1, so two-step restoration of an identification iff one-step: identify_two_step_iff_one_step, leftover_two_step_eq_one_step, falsifier_holds.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/09-two-step-leftover/derivation/Derivation.lean:identify_two_step_iff_one_step, leftover_two_step_eq_one_step",
+   "admissions": [
+    "StateMetrics = (n, m) only; EquivState = equal counts",
+    "non-identify kinds equal by definition (rfl)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Hypothesis refuted by a parity argument on counts only; record as a boundary, Lean proves the abstraction not the structural claim."
+  },
+  {
+   "id": "H3V-06/p10-swap-shortcut",
+   "statement": "Aggregate states (n, r total, s total): size parity is invariant mod 2 along ninth runs (Reach9.size_parity), so s to swap s needs >=2 ninth changes but 1 with swap as a change: swap_cost_reduction.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/10-swap-as-change/derivation/Derivation.lean:Reach9.size_parity, reach9_swap_ge_two, swap_cost_reduction",
+   "admissions": [
+    "aggregate NDSt (n, r, s : Nat), not pair tables",
+    "asymmetric means r total != s total",
+    "core Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Totals, Step (aggregate model without swap or parity lemma)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Parity invariant plus a one-step involution shortcut; drops straight onto Omega's aggregate Totals model."
+  },
+  {
+   "id": "H3V-06/p10-empty-costs-unchanged",
+   "statement": "From empty9 the fewest changes with swap still equal size (fewest_changes10_empty); python: rounds [1,1,3,9,22] and shortest-sequence counts equal ninth's; 220/1024 pairs shortened.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "meta/next_ten/10-swap-as-change/derivation/Derivation.lean:fewest_changes10_empty; evidence/exploration_summary.json",
+   "admissions": [
+    "aggregate model",
+    "census n<=2, m<=2"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same aggregate-minimum shape as Omega's potential_is_exact_aggregate_minimum; only the swap invariance is new (covered above)."
+  },
+  {
+   "id": "H3V-06/immune-map-squares",
+   "statement": "Finite probes over 0-2-term binary states: 6->8->9 vs 6->7->9 (66), 8->7 (1028), 9->7 (516) squares and ofR -| proj_r on ungraded reachability (4959 pairs) show no disagreement.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "meta/immune_system/check_maps.py; meta/immune_system/map_checks.json",
+   "admissions": [
+    "binary multiplicities, <=2 terms",
+    "imports code/seventh, eighth, ninth modules"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Adjunction is computed and written-proof only (no Lean theorem); record as OWED/REFERENCE row, porting needs the whole seed ladder."
+  },
+  {
+   "id": "H3V-06/immune-genesis-alphabet-refuted",
+   "statement": "The 4 local change kinds and 19L57G1's 13 presentation classes differ in definition and size: alphabet isomorphism refuted; a state quotient cannot recover event classes.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "meta/immune_system/genesis_correspondence.md",
+   "admissions": [
+    "19L57G1 pinned at 89fc568",
+    "chosen analogies"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/6_genesis_foundations/genesis_ongoing.md:22"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's genesis_ongoing.md already records the refuted isomorphism with the same pin."
+  },
+  {
+   "id": "H3V-06/immune-open-interfaces",
+   "statement": "Open: Reach17 and PReach lack a Lean trans lemma; seed-edit commutation (17/19, 18/21, 16/21, 4/6) has no joint seeds; no 2-category for all 21 derivations.",
+   "kind": "open",
+   "status": "open",
+   "source": "meta/immune_system/correspondence.md; meta/immune_system/ablation_lattice.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete open items with stated falsifiers; belong in a ledger next to H3V-04's slices."
+  },
+  {
+   "id": "H3V-06/immune-seed-edit-matrix",
+   "statement": "Seed-edit matrix (K/R/D/A per sentence block, derivations 1-21) with parent edges 1..9, 9->10..15, 14->16, 1->17..21; the 6->9 endpoint commutes but intermediate costs differ.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "meta/immune_system/ablation_lattice.md",
+   "admissions": [
+    "labels computed from seed diffs"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/meta/immune_system/ablation_lattice.md (byte copy)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Provenance map for the seed ladder; cite from the integration ledger."
+  },
+  {
+   "id": "H3V-06/climbing-frozen-predictions",
+   "statement": "Hash-frozen predictions graded against runs: H1 cancel 7 HIT/2 PARTIAL/0 MISS, H2 raise 8/2/0, H3A fill one 9/1/0, H3B fill three 8/0/1 (B4 missed: C-I3 keeps degenerate triples).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "meta/climbing/h1_cancellation/score.md; h2_raising/score.md; h3_twin_fills/3a_fill_one/score.md; 3b_fill_three/score.md",
+   "admissions": [
+    "operator-targeted seeds (ruling D1): not independent discovery",
+    "frozen extension class (extension_class.sha256)"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/5_genesis_reading_notes/levels/level_19_round_r1_cancellation.md, level_20_round_r2_state_raising.md, level_21_round_r3_twin_fills.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega education already reads these rungs; the scoring is a process record, graded blind (operator-targeted)."
+  },
+  {
+   "id": "H3V-06/climbing-extension-class",
+   "statement": "Frozen class of 13 one-or-two-sentence seed extensions (cancel, raise, fill one/two/three, compose, divide, stand-for, between, typed and joined, share, orient, fewest build).",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "meta/climbing/extension_class.md; rulings.md",
+   "admissions": [
+    "operator's choice, frozen 2026-09-25"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Candidate source for future Omega seeds; not a result."
+  },
+  {
+   "id": "H3V-06/review-findings",
+   "statement": "Whole-repo review: 782 ledger rows path-audited; F001-F010 axiom-receipt omissions, F011-F013 evidence/ledger custody defects; no false Lean theorem found; repair e5d02dd passed 52/52.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "meta/review/SUMMARY.md; meta/review/findings.md; meta/review/derivation_review.md",
+   "admissions": [
+    "path presence, not statement truth"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Custody audit of the legacy repo; cite when integrating any derivation 2-17 receipt."
+  },
+  {
+   "id": "H3V-06/next-ten-selection",
+   "statement": "28 candidate seed edits scored on a weighted rubric fixed in advance, with +-50% one-weight sensitivity; ten selected (C19, C21, C09, C07, C01, C04, C05, C25, C11, C17).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "meta/next_ten/selection.md; rank.py; ranking.json; candidates.json",
+   "admissions": [
+    "weights chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Selection device, explicitly not a theorem."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Refusal memory and guard bypass: two obstruction-protocol countermodels (core Lean)",
+   "goal": "Port p05 (refusal memory: no loop in 1 step, loop in 2) and p02 (guard kept by additions, broken by identification) as one small module with a DAG node beside DER-09.",
+   "result_ids": [
+    "H3V-06/p05-refusal-memory-two-attempts",
+    "H3V-06/p02-guard-blocks-addition",
+    "H3V-06/p02-additions-preserve-disjoint",
+    "H3V-06/p02-identification-bypasses-guard"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+    "docs/wdp_obstruction_protocol_witnesses_verification.json",
+    "dag node DER-new (obstruction protocol countermodels)"
+   ],
+   "dag_attach": [
+    "DER-09"
+   ],
+   "depends_on_omega": [
+    "none (core Lean only); optionally H3V-04 ObstructionReadings once it lands"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Both are exact, short, core-only proofs that a protocol choice around one change kind changes what is reachable; they extend DER-09's refusal modes and the local/global obstruction theme."
+  },
+  {
+   "title": "Size parity and the swap shortcut on aggregate totals",
+   "goal": "Add a parity lemma for aggregate runs and a swap step to Omega's Totals model: swap is an involution, s to swap s needs >=2 four-kind changes, 1 with swap; costs from empty unchanged.",
+   "result_ids": [
+    "H3V-06/p10-swap-shortcut",
+    "H3V-06/p10-empty-costs-unchanged",
+    "H3V-06/p09-two-step-equals-one-step"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AggregateSwapParity.lean",
+    "docs/wdp_aggregate_swap_parity_verification.json"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.AdmissionCount"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Reuses AdmissionCount.Totals; states task (reach swap s), comparison class (four kinds vs four plus swap) and cost (step count) explicitly, as AGENTS.md requires for a minimum."
+  },
+  {
+   "title": "Readouts that are not congruences: local-record and count witnesses",
+   "goal": "Port p07 (LocalEquiv coarser than written/FREE sameness and not removal-compatible) and p08 (equal counts, different enabled admissions) as decide-level witnesses against Omega's behavioral quotient.",
+   "result_ids": [
+    "H3V-06/p07-local-readings-coarser",
+    "H3V-06/p07-local-equiv-not-step-compatible",
+    "H3V-06/p08-order-not-count"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReadoutNonCongruence.lean",
+    "docs/wdp_readout_non_congruence_verification.json"
+   ],
+   "dag_attach": [
+    "DER-39",
+    "DER-41"
+   ],
+   "depends_on_omega": [
+    "none required; cite WitnessedDifference.BehavioralQuotient"
+   ],
+   "est_decls": 18,
+   "value": "medium",
+   "why": "Two tiny concrete witnesses that a chosen readout identifies states whose next steps differ; keeps readout (operational) separate from structural sameness."
+  },
+  {
+   "title": "Bare-term removal breaks no-return (boundary of DER-18)",
+   "goal": "Port the oneTermBare <-> empty two-step cycle as a countermodel showing that adding a size-lowering kind removes the strict-measure no-return law.",
+   "result_ids": [
+    "H3V-06/p01-bare-removal-returns-empty"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/BareRemovalCycle.lean",
+    "docs/wdp_bare_removal_cycle_verification.json"
+   ],
+   "dag_attach": [
+    "DER-18"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory (strict_measure_no_return, cited)"
+   ],
+   "est_decls": 10,
+   "value": "low",
+   "why": "Small, but makes DER-18's hypothesis visibly necessary; may merge with H3V-02's 'reversal breaks no-return' slice to avoid two modules."
+  },
+  {
+   "title": "Ledger: the ten proposal packages, audits and open interfaces",
+   "goal": "One doc row per next_ten package (hypothesis, verdict, Lean names, admissions, overclaim notes), plus the map-square checks, open commutation items and climbing scores, pinned to e38945d.",
+   "result_ids": [
+    "H3V-06/p03-given-first-change-shift",
+    "H3V-06/p04-written-refusal-equals-written-closure",
+    "H3V-06/p06-budget-characterization",
+    "H3V-06/p06-reading-W-vs-P",
+    "H3V-06/p02-round3-divergence",
+    "H3V-06/p05-census-vs-seventeenth",
+    "H3V-06/immune-map-squares",
+    "H3V-06/immune-open-interfaces",
+    "H3V-06/climbing-frozen-predictions",
+    "H3V-06/review-findings"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/06_wdp/h3v7n5qf_meta_proposals_ledger.md"
+   ],
+   "dag_attach": [
+    "DER-09",
+    "DER-18",
+    "DER-70"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Most of meta/ is bounded checks and audits; one ledger records what is proved, what is computed and where the packages overclaim, without bulk copying."
+  }
+ ],
+ "errors_or_overclaims": [
+  "03-given-first-change: 'falsifier refuted' rests on not aligning rounds; with the -1 shift the system is the ninth restricted to n>=1, so the falsifier holds after alignment.",
+  "03: reach iff n>=1, mutual reachability and cost = size-1 are claimed but Lean proves only the nonemptiness invariant (empty_not_reachable_from_root03).",
+  "09-two-step-leftover: Lean works on (n,m) counts with EquivState = equal counts; non-identify cases are rfl by definition. 'All legal states' overclaims beyond the count abstraction.",
+  "10-swap-as-change: Lean uses aggregate (n, total r, total s); 'asymmetric' there means r total != s total, not r table != s table, so swap_cost_reduction is about aggregates only.",
+  "02: blocked_pair_cannot_add is vacuous (it is hb hg and never mentions StepG); the guard's exclusion holds only by the constructor side condition.",
+  "02: s_pre is not shown reachable from empty in Lean, so identification_bypasses_guard is a one-step witness, not a reachable-state bypass.",
+  "06-written-budget: falsifier 'refuted' only under the BFS-wave reading; BReach.characterization proves budgeted reach = parent exact-n reach truncated at 4, so the hypothesis gets no support.",
+  "05-refusal-memory: StepRM clears the refusal list on every performed change; that is one reading of 'kept with that result', and it is not flagged as chosen in the Lean.",
+  "04-written-refusal: the 'mathematical proof of equivalence' relies on a prose claim about Eighteenth's explore_written expanding only unobstructed changes; no Lean covers it.",
+  "meta/review/SUMMARY.md says no proposal has been run as a full derivation; stale, since next_ten/README.md says they ran in PR #45 and derivation/ folders exist.",
+  "next_ten/*/prompt.md and make_packages.py cite docs/index/topics.md, which never existed (acknowledged in next_ten/README.md).",
+  "Omega atlas copy of meta/climbing (9 files: blindness, launch, rubric, h1/h2/h3 packets and prompts) differs from e38945d; atlas is at older pin 5d94883."
+ ]
+}

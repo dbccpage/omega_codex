@@ -1,0 +1,655 @@
+{
+ "unit": "L57-research-11",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Five 19L57G1 research trees. limit_and_observer: the sealed observation is coverage OR admission, so it cannot see admission where a uniform rule covers the form; priced second observer (mu1=5) and three limit obstructions (refinement, growth, family verdict) in core Lean plus Python censuses. local_reuse: replay cut/restart and response-path lemmas over the legacy Derivation package. m104/m105/m108: small textbook formalizations (equality layers, NNO/Z/Q, free monoid and quotient factorization) whose READMEs overclaim.",
+ "results": [
+  {
+   "id": "L57-research-11/sealed-blind-where-covered",
+   "statement": "With sealedDerivable c a = c || a, separatesAt sealedDerivable true bi bj = false for all bi bj; at coverage=false it separates iff bi != bj.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/limit_and_observer/lean/LimitObserver.lean:sealed_is_blind_where_covered, sealed_reads_admission_where_uncovered",
+   "admissions": [
+    "observation abstracted to a Bool pair (coverage, admission)",
+    "transcription of code/derivation/observe.py:52"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (rules only erase separations; no bit-level blindness lemma)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the one-direction rule-erasure bridge but no exact statement of where rules erase it; state it over derivableWithRules/plug4."
+  },
+  {
+   "id": "L57-research-11/admission-rival-exists",
+   "statement": "At a covered context with admission bits (true,false) the sealed reading identifies the pair while admissionOnly separates it; admissionOnly agrees with sealed wherever coverage is absent.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/limit_and_observer/lean/LimitObserver.lean:rival_separates_where_sealed_identifies, rival_agrees_where_uncovered",
+   "admissions": [
+    "admission-only reading supplied as a new reader primitive"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separableWithRules_implies_separable4 (converse not refuted in Omega)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives the missing countermodel to the converse of separableWithRules_implies_separable4 on a concrete Regime4."
+  },
+  {
+   "id": "L57-research-11/four-behaviours",
+   "statement": "behaviour b = (readsAt b false, readsAt b true); separatesAt b c bi bj = readsAt b c && (bi != bj); readings with equal behaviour separate the same pairs. 16 readings give 4 behaviours.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/limit_and_observer/lean/LimitObserver.lean:separatesAt_eq_readsAt, behaviour_determines_separation, sealed_behaviour, admission_only_behaviour",
+   "admissions": [
+    "coverage constant across data at a fixed context"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small, decidable classification of Boolean readings of the two derivability bits; fits beside the rule-blindness lemma."
+  },
+  {
+   "id": "L57-research-11/sealed-is-uncovered-reader",
+   "statement": "Over all 85 quotiented depth-3 states, the sealed induced-separation relation equals the 'uncovered' reader over every context with aggregation 'at least one' (0 mismatches).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/code/census.py; tests/test_kernel_agreement.py",
+   "admissions": [
+    "depth-3 population",
+    "declared reader grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded census tied to the legacy grammar; the Lean behaviour lemma carries the content."
+  },
+  {
+   "id": "L57-research-11/census-and-monotone-grammar",
+   "statement": "Depth-3 population of 85 states; 1067 one-item moves, 0 context-set monotonicity violations (227 enlarge, 840 unchanged); both sealed Challenge-3 bases have zero contexts.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/FINDINGS.md:sec0; receipts/price.json",
+   "admissions": [
+    "max_arity 2",
+    "depth 3",
+    "two genesis readings L/F"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Legacy-search census; useful provenance only."
+  },
+  {
+   "id": "L57-research-11/lawful-aggregation-counts",
+   "statement": "Of aggregations a: {0..w} -> Bool with a 0 = false, the number whose induced non-separation is transitive on {0,1}^w is 2,3,4,4 at w=1,2,3,4 (4 of 8 at w=3).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/code/readers.py:lawful_aggregations; tests/test_guards.py",
+   "admissions": [
+    "aggregation reads only the separating-context count"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Self-contained finite check on transitivity of count-based readers; cheap to port or decide in Lean."
+  },
+  {
+   "id": "L57-research-11/second-observer-price",
+   "statement": "OBS-3 (admitted reader separating a sealed-identified pair) has minimum mu1 = 5 at both genesis bases (3 sealed items + NewReader + AddContext); none at <=2 sealed items.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/FINDINGS.md:sec3; CLAIM_LEDGER.md:LO-06, LO-07",
+   "admissions": [
+    "task OBS-3",
+    "comparison class: declared 6+2 item alphabet, max_items 8",
+    "cost measure mu1 item count"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-07 (unary separator at cost 2, different task)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "A properly stated minimum (task, class, cost) but on the legacy reader grammar; record as a ledger claim, not code."
+  },
+  {
+   "id": "L57-research-11/obs4-reading-divergence",
+   "statement": "OBS-4 (two non-degenerate coexisting readers) costs mu1 7 in reading L and 6 in reading F; OBS-1/OBS-2 answered at 3 by a blind reader.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/FINDINGS.md:sec2-3; receipts/price.json",
+   "admissions": [
+    "same declared class and mu1 as OBS-3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Legacy enumeration result; prediction P-16 missed by one item."
+  },
+  {
+   "id": "L57-research-11/refinement-chain-bound",
+   "statement": "If 1 <= g 0, g k <= n for k <= m and g k < g (k+1) for k < m, then m < n (chain_bounded); persists under growth n+extra; instance chain_bound_has_an_instance.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/limit_and_observer/lean/LimitObserver.lean:chain_bounded, refinement_demand_unsatisfiable, refinement_obstruction_survives_growth",
+   "admissions": [
+    "block count supplied as Nat -> Nat",
+    "monotone aggregation (only 2 of 4 lawful ones)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:quotient_refinement_from_one, regimeRefinementRun4_round_bound (DER-08, DER-24)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same bound m <= n - 1 from 1 <= c0 and strict growth under a carrier cap, already in Omega via QuotRefRun."
+  },
+  {
+   "id": "L57-research-11/parity-aggregation-nonmonotone",
+   "statement": "Under parity aggregation, adding a context can lower the block count: one arity-2 form, no rule, instance (0,(0,0)); 2 blocks at one context, 1 at two.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/FINDINGS.md:sec4 LIM-R; tests/test_obstructions.py",
+   "admissions": [
+    "parity aggregation as a lawful reader"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ContextReflection.lean (DER-40 unconditional refinement failure countermodels)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Same theme as DER-40 refinement-failure countermodels; note as a scope boundary on block-count monotonicity."
+  },
+  {
+   "id": "L57-research-11/fresh-data-never-separated",
+   "statement": "If admission c i = admission c j = false for all c, every reader signature over any selection agrees, diffCount = 0, so no aggregation with a 0 = false separates i, j.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/limit_and_observer/lean/LimitObserver.lean:fresh_data_are_never_separated, growth_defeats_every_reader",
+   "admissions": [
+    "reader shape reads c && admission c d"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts, no_insts_no_separation4"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves no instances implies collapse for every well-formed context."
+  },
+  {
+   "id": "L57-research-11/signature-capacity-2-pow-w",
+   "statement": "A fixed-selection reader of width w induces at most 2^w non-separation blocks; on a carrier above 2^w some pair is identified for every selection and lawful aggregation. Lean obligation OPEN.",
+   "kind": "open",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/FINDINGS.md:sec4 LIM-G; CLAIM_LEDGER.md:LO-11; lean/LimitObserver.lean header",
+   "admissions": [
+    "w_max 3",
+    "carrier from declared space at most 7"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit, grammar_observer_not_finest"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The OPEN pigeonhole is dischargeable now: encode a length-w Bool signature into Fin (2^w) and apply Omega's pigeonhole_resolution_limit."
+  },
+  {
+   "id": "L57-research-11/width-only-countermodel",
+   "statement": "ceil(log2 n) contexts are necessary for full separation but not sufficient: with no explicit instances all admission signatures coincide, so added contexts separate nothing.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/CLAIM_LEDGER.md:LO-12; tests/test_review_guards.py:test_more_width_cannot_repair_equal_raw_signatures",
+   "admissions": [
+    "no-instance carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4_of_no_insts"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Direct consequence of collapsed4_of_no_insts."
+  },
+  {
+   "id": "L57-research-11/novel-verdict-constant",
+   "statement": "A Bool family verdict differing from every stage verdict forces all stage verdicts equal to !f; no novel verdict on a mixed list; a member of vs is never novel.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/limit_and_observer/lean/LimitObserver.lean:novel_forces_constant, no_novel_verdict_on_a_mixed_sequence, stage_local_verdict_is_not_novel",
+   "admissions": [
+    "verdict is Bool",
+    "stage-locality of every item kind (checked only in Python)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bool triviality; the content (stage-locality of the grammar) is a legacy enumeration property."
+  },
+  {
+   "id": "L57-research-11/lim-searches-open",
+   "statement": "LIM-R, LIM-G, LIM-F minimum-price searches in reading F hit the 4M-candidate guard (CandidateBudgetRefused); escape prices and the decisive price comparison are OPEN.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/limit_and_observer/FINDINGS.md:sec2; CLAIM_LEDGER.md:LO-14, LO-15, LO-16",
+   "admissions": [
+    "4M candidate budget"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honestly recorded open search state; nothing to integrate."
+  },
+  {
+   "id": "L57-research-11/rival-derived-vs-admitted",
+   "statement": "At reading L's minimum rival state (carrier 2) the rival relation is the complement of the sealed one (DERIVED); at reading F's (carrier 3) it is outside the 7-element combination set (ADMITTED).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/limit_and_observer/CLAIM_LEDGER.md:LO-17; code/demands.py:obs5_derivability",
+   "admissions": [
+    "declared seven-element combination set"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Relevant to keeping formal distinction vs admitted reader separate; record as a scoped ledger note."
+  },
+  {
+   "id": "L57-research-11/replay-cut-restart",
+   "statement": "replay (p ++ q) r = (replay p r).bind (replay q) for token-aware and erased replay; restart from the intermediate regime gives the same endpoint; refusal propagates.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/local_reuse/lean/LocalReuse.lean:replayE_suffix, replayT_suffix, replayE_restart, replayT_restart",
+   "admissions": [
+    "legacy Derivation regime/event types"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:replay_eq_applyDelta, composed_events, accepted_iff_history (DER-33); applyDelta4 is List.foldlM"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's applyDelta4 is a monadic left fold with history composition already proved (DER-33)."
+  },
+  {
+   "id": "L57-research-11/response-path-cut",
+   "statement": "TransStep response paths with rounds p ++ q exist iff a unique intermediate state splits them; any finite suffix family shares the prefix and replays.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/local_reuse/lean/LocalReuse.lean:responsePath_append_iff, responsePath_cut_unique, finite_response_fan, responsePath_replays",
+   "admissions": [
+    "legacy TransStep relation"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:composed_events; WitnessedDifference/GenerativeHistoryCompression.lean Path.comp (DER-31)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Path composition/decomposition already in Omega's free path category; no requested-cardinality content."
+  },
+  {
+   "id": "L57-research-11/renaming-transports-paths",
+   "statement": "A full-state datum renaming (with requirement transport and fresh-index padding) transports finite valid response paths and preserves round count.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/local_reuse/lean/LocalReuse.lean:contextPath_transport",
+   "admissions": [
+    "explicit renaming",
+    "well-formed source at every round"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/external_sources/19L57G1/lean4/Derivation (copy of the imported package)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on the legacy Derivation response relation not ported into Omega's built Lean."
+  },
+  {
+   "id": "L57-research-11/no-admission-reversal",
+   "statement": "Replay retains every existing instance; hence no admission history maps the two-datum state with only the left instance to the state with only the right instance.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/local_reuse/lean/LocalReuse.lean:replayE_retains_instance, no_admission_reversal",
+   "admissions": [
+    "actual event grammar (no deletion event)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Regime4 instance-retention or irreversibility lemma in Omega; insertNew4 makes it a short induction."
+  },
+  {
+   "id": "L57-research-11/separated-no-response",
+   "statement": "markedRight, a separated two-datum state, has no positive collapsed-pair response step and no positive response path.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/local_reuse/lean/LocalReuse.lean:difference_can_have_no_response_step, no_positive_path_from_markedRight",
+   "admissions": [
+    "response relation requires a collapsed target"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Definitional consequence of the response relation needing a collapsed target; specific to legacy TransStep."
+  },
+  {
+   "id": "L57-research-11/reexports",
+   "statement": "supplied_target_has_response, fixed_carrier_round_bound, rewrite_not_complete, act_up_comm_*, d2_zero_unrestricted are re-exports of existing Derivation results; no_seven_closed_rounds_on_two_data is a corollary.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "research/local_reuse/CLAIMS.md:LR-04, LR-08, LR-19, LR-20, LR-21",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:regimeRefinementRun4_round_bound; WitnessedDifference/WdpBatch7.lean:closure_round_bound_allPairs"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Round bounds already in Omega; other items are legacy re-exports adding no proof."
+  },
+  {
+   "id": "L57-research-11/driver-portability-countermodels",
+   "statement": "Fresh-root restart is not queue resumption; generated names (w2, g2) can collide and self-merge; fast driver rejects rule-bearing bases; dropping a standing requirement changes acceptance.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/local_reuse/CLAIMS.md:LR-10, LR-12; run.py; tests/test_audit.py",
+   "admissions": [
+    "legacy Python driver at 93853697"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Operational-specification boundaries worth one ledger paragraph; not mathematics."
+  },
+  {
+   "id": "L57-research-11/equality-layers",
+   "statement": "Term 1+2 and 3 are DefEq (equal eval) but not equal; CarrierState (10,100),(10,200) are ObsEq (visible) but unequal; presentation -> DefEq, state eq -> ObsEq.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m104_equality_order/lean/EqualityOrder.lean:defeq_not_implies_presentation, obseq_not_implies_state_eq",
+   "admissions": [
+    "toy Term and CarrierState types"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:presentation_inequality_without_class_inequality; lean4/MirrorNonIdentification.lean:presentation_difference_does_not_descend"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already exhibits presentation difference without class difference on its own carriers."
+  },
+  {
+   "id": "L57-research-11/three-orders",
+   "statement": "Reachable (refl/trans), Refines on observers (refl/trans), CostLeq on traces (refl/trans); reachability_not_cost exhibits traces with cost < and end_st >.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m104_equality_order/lean/EqualityOrder.lean:reach_trans, refines_trans, cost_trans, reachability_not_cost",
+   "admissions": [
+    "toy CanStep on Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:observer_kernel_preorder"
+   },
+   "verdict": "SKIP",
+   "reason": "Observer refinement preorder duplicated; the rest is toy and reachability_not_cost never uses Reachable."
+  },
+  {
+   "id": "L57-research-11/nno-universal",
+   "statement": "FinitarySubstrate.Ordinal with ordinalRec is an NNO: unique pointed homomorphism into any (X, pt, step); any two NNOs isomorphic (nno_unique_iso).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m105_number_tower/lean/NNO.lean:ordinalRec_unique, toTargetHom_unique, nno_unique_iso",
+   "admissions": [
+    "Ordinal from g011_finitary_substrate (a Nat clone)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard Nat recursion on a renamed Nat; Omega uses core Nat; no Omega DAG need."
+  },
+  {
+   "id": "L57-research-11/intz-grothendieck-ring",
+   "statement": "IntZ = (Ordinal x Ordinal)/(a1+b2=a2+b1) with add, neg, mul; comm ring laws proved; embedNatZ is an injective additive/multiplicative map; zeroZ != oneZ.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m105_number_tower/lean/IntZ.lean:addZ_assoc, mulZ_assoc, mulZ_add_distrib, addZ_neg, embedNatZ_inj",
+   "admissions": [
+    "Ordinal substrate",
+    "Quot.sound, propext"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean:grothendieck_extension (DER-60); core Int"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has a general Grothendieck completion with universal property; ring structure on Z is core Int."
+  },
+  {
+   "id": "L57-research-11/ratq-partial-field",
+   "statement": "RatQ = Frac/cross-mult: addQ/mulQ comm, identities, additive inverse, inverse only for (succ k)/(succ d), embeddings injective, leQ only reflexive.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m105_number_tower/lean/RatQ.lean:mulQ_comm, addQ_comm, addQ_neg, rat_inv_mul, embedZRat_inj, leQ_refl",
+   "admissions": [
+    "IntZ",
+    "positive denominators via succ"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "Lean core Rat (used in lean4/WitnessedDifference/AmplitudeBridge.lean)"
+   },
+   "verdict": "SKIP",
+   "reason": "Incomplete reconstruction of Q; Omega uses core Rat."
+  },
+  {
+   "id": "L57-research-11/eval-subst",
+   "statement": "For terms over signature ar : Op -> Nat, evaluating a substituted term equals evaluating under the composed valuation (eval_subst).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m108_internal_algebra/lean/InternalAlgebra.lean:eval_subst",
+   "admissions": [
+    "single-sorted signature"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard substitution lemma; no Omega node needs it."
+  },
+  {
+   "id": "L57-research-11/free-monoid-universal",
+   "statement": "List X with append is a monoid; freeMonoidLift f is a monoid hom with lift [x] = f x and is the unique such hom (freeMonoid_universal_arrow_unique).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m108_internal_algebra/lean/InternalAlgebra.lean:freeMonoidLift_append, freeMonoid_universal_arrow_unique",
+   "admissions": [
+    "locally defined Monoid class"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean:alternativeLift_unique, evalList_append (commutative version)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-commutative analogue of Omega's free commutative monoid lift; no current DAG consumer."
+  },
+  {
+   "id": "L57-research-11/quotient-factorization",
+   "statement": "For a monoid congruence R, Quot R is a monoid; a hom h with R x y -> h x = h y factors uniquely through quotPi (factorMap_commutes, factorHom_unique).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m108_internal_algebra/lean/InternalAlgebra.lean:quotientMonoid, quot_representative_independence, factorHom_unique",
+   "admissions": [
+    "Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:factor_unique_of_surjective (DER-43)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Unique factorization through a surjective presentation already in Omega Descent."
+  },
+  {
+   "id": "L57-research-11/free-module-eval",
+   "statement": "evalSum over List (X x R) into an R-module satisfies nil, eta (single basis element) and append laws; no module structure or uniqueness proved.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/m108_internal_algebra/lean/InternalAlgebra.lean:evalSum_nil, evalSum_eta, evalSum_append",
+   "admissions": [
+    "local CommRing/Module classes",
+    "formal lists not quotiented"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean:evalSigned_add_pair (free abelian group)"
+   },
+   "verdict": "SKIP",
+   "reason": "Fragment of a free-module universal property; Omega's signed completion covers the Z case properly."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Uniform-rule blindness and admission rival on Regime4",
+   "goal": "Prove a rule-covered context identifies every datum pair under derivableWithRules, and give a concrete Regime4 where separable4 holds but rule-separation fails (converse of separableWithRules_implies_separable4 false).",
+   "result_ids": [
+    "L57-research-11/sealed-blind-where-covered",
+    "L57-research-11/admission-rival-exists",
+    "L57-research-11/four-behaviours"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/RuleCoverageBlindness.lean",
+    "docs/rule_coverage_blindness_verification.json",
+    "dag node addition (DERIVED) extending DER-06"
+   ],
+   "dag_attach": [
+    "DER-06",
+    "DER-07"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 9,
+   "value": "high",
+   "why": "Closes the open direction of Omega's existing rule bridge with an exact where-and-why, separating a formal distinction from what the chosen observation reports. Source revision 217130a."
+  },
+  {
+   "title": "Width-w signature capacity bound via pigeonhole",
+   "goal": "Discharge the OPEN 2^w obligation: any reader built from w Boolean context bits on a carrier of size n > 2^w identifies some pair, by encoding signatures into Fin (2^w).",
+   "result_ids": [
+    "L57-research-11/signature-capacity-2-pow-w",
+    "L57-research-11/width-only-countermodel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SignatureCapacity.lean",
+    "docs/signature_capacity_verification.json"
+   ],
+   "dag_attach": [
+    "DER-26",
+    "DER-40"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ObserverResolution"
+   ],
+   "est_decls": 6,
+   "value": "high",
+   "why": "Turns a Python-only claim into a general theorem with Omega's existing pigeonhole_resolution_limit; task: full pair separation, class: width-w Bool readers, cost: width."
+  },
+  {
+   "title": "Instance retention and no admission reversal for Regime4",
+   "goal": "Prove applyDelta4 never removes an instance (membership monotone) and conclude no history maps the left-instance two-datum state to the right-instance one.",
+   "result_ids": [
+    "L57-research-11/no-admission-reversal"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/AdmissionReplay.lean (append section) or lean4/AdmissionIrreversibility.lean"
+   ],
+   "dag_attach": [
+    "DER-33",
+    "DER-18"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation",
+    "AdmissionReplay"
+   ],
+   "est_decls": 4,
+   "value": "medium",
+   "why": "Small missing structural fact (admissions are irreversible) that Omega's replay node uses informally."
+  },
+  {
+   "title": "Lawful count-aggregation census check",
+   "goal": "Port the check that transitive count-based aggregations with a 0 = false number 2,3,4,4 at widths 1..4, as a decide-able Lean lemma or a small Python check with receipt.",
+   "result_ids": [
+    "L57-research-11/lawful-aggregation-counts",
+    "L57-research-11/parity-aggregation-nonmonotone"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/lawful_aggregations.py"
+   ],
+   "dag_attach": [
+    "DER-40"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 2,
+   "value": "low",
+   "why": "Documents which count-based readers are equivalences at all, the precondition that the block-count bound silently needs."
+  },
+  {
+   "title": "Source card ledger for five 19L57G1 trees",
+   "goal": "Add a doc ledger entry recording the OBS-3 price (task, class, cost), driver-portability countermodels, DERIVED/ADMITTED rival split, duplicates and the m104/m105/m108 overclaims.",
+   "result_ids": [
+    "L57-research-11/second-observer-price",
+    "L57-research-11/rival-derived-vs-admitted",
+    "L57-research-11/driver-portability-countermodels",
+    "L57-research-11/ratq-partial-field",
+    "L57-research-11/free-module-eval"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "education/4_genesis_primitives/source_crosswalk.md (rows for these trees)",
+    "research/recovered_sources/19L57G1_research_11_card.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Crosswalk rows exist but carry no exact carrier, admissions or corrections; prevents later reuse of overclaimed READMEs."
+  }
+ ],
+ "errors_or_overclaims": [
+  "m105 README claims ring/field axioms and an Archimedean ordered field for RatQ; Lean has no addQ_assoc, mulQ_assoc or Q distributivity, inverse only for positive (succ k)/(succ d), and leQ only reflexive.",
+  "m105 leQ docstring says r2 = r1 + embedNatZ k/succ d but the definition uses succ k, so the 'Order relation' in the README does not match the code; no transitivity, antisymmetry or totality.",
+  "m108 claims free-module and free-ring universal properties with uniqueness; Lean has only evalSum nil/eta/append, no Module on List (X x R), no uniqueness, no monoid ring; 'multi-sorted' terms are single-sorted.",
+  "m104 claims a strict four-layer equality hierarchy, but propositional equality is defined as DefEq (defeq_implies_propeq_eval := h); there is no witness separating definitional from propositional equality.",
+  "m104 reachability_not_cost never mentions Reachable (it compares end_st with >), and the three orders live on unrelated types, so 'non-conflation' is vacuous.",
+  "limit_and_observer FINDINGS/LO-17 say the rival 'reads strictly less' than the sealed observer, yet admissionOnly separates a strict superset of sealed-separated pairs (behaviour (true,true) vs (true,false)).",
+  "limit_and_observer lists the 2^w growth threshold as an OPEN Lean obligation; Omega's ObserverResolution.pigeonhole_resolution_limit already supplies the needed pigeonhole, so it is OPEN only locally.",
+  "limit_and_observer self-recorded misses: P-1 move counts (243/65/178 vs 1067/227/840) and P-16 OBS-4 prices (8/7 vs 7/6); earlier chain_bounded version was vacuous (withdrawn); one-AddContext LIM-G escape withdrawn.",
+  "local_reuse LR-05b contextPath_transport_length is a List.map length lemma independent of transport (self-labelled); 180 replay decomposition checks are tautological (self-labelled).",
+  "m108 README table states 14 theorems; a compiled census found 58 theorem constants (self-corrected 2026-09-19), so the earlier complete-count claim was stale."
+ ]
+}

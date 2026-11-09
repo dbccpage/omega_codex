@@ -1,0 +1,31 @@
+{
+ "unit": "L57-lean4-code",
+ "checked": 44,
+ "corrections": [
+  {"id": "L57-lean4-code/compression", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
+   "evidence": "Only factors_iff_fiberConstant has an Omega match (Descent.function_descends_iff_fiber_constant). pQ_coarsest, absolute_adequacy_iff_injective, list-general chain_bounded: no Omega decl."},
+  {"id": "L57-lean4-code/compression", "field": "omega_counterpart", "old": "...;lean4/MinimalSeparation.lean:classCount4_le", "new": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant (factorisation part only)",
+   "evidence": "classCount4_le is the fixed 4-slot regime count, not a strict-chain bound over an arbitrary list D. The mapper's reason ('all present in Omega') is wrong."},
+  {"id": "L57-lean4-code/fidelity-closure", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN",
+   "evidence": "Omega faithful_network_descent_forces_trivial_loops has 2 carriers and an explicit e12/e21. No TranslationNetwork, class_eq_iff_coherent_path or HolonomyResidual refusal in Omega."},
+  {"id": "L57-lean4-code/choice-free-pigeonhole", "field": "statement", "old": "nodup_length_le ... (Omega duplicate)", "new": "Same content as Omega pigeonhole_inj_le (injection-bound form). The collision-existence form Pigeonhole.pigeonhole, which capacity_bound needs, has no Omega decl.",
+   "evidence": "Omega states N<=M for injective f. Source pigeonhole states an existing p!=q with f p=f q. Over Nat it is derivable, but it is not stated."}
+ ],
+ "slice_notes": [
+  {"title": "General boundary cancellation at every dimension", "keep": true, "note": "Verified, and the legacy check reruns green. Cite d2_zero_unrestricted (d2_zero_general has unused hyps). HigherStructure is a DAG note, not Lean. A chain-level list complex is only a step toward IMG-01. DER-86 id to be assigned at merge."},
+  {"title": "Coloured capacity bound and finite-alphabet G1 exclusion", "keep": true, "note": "Verified, and the check reruns. Add a collision-existence lemma, since Omega has only the injection bound. State task, class (radius-d ViewLocal, k colours, FiniteDeclaration) and cost. Narrows OWE-07/13; does not close them."},
+  {"title": "Round-trip coherence descent and least fidelity equivalence", "keep": true, "note": "Add fidelity-closure (class_eq_iff_coherent_path, holonomy refusal) after the correction. Check that Omega's World/supp matches the legacy supp before porting NoOutsideFidelity."},
+  {"title": "Represented progress and Horizon lawfulness for OWE-12", "keep": true, "note": "Pick one target: a new lean4/RepresentedProgress.lean, which leaves the receipted InternalMetatheory untouched. Porting the theorems does not by itself give OWE-12's prose-to-source bridge; keep OWE-12 OWED."},
+  {"title": "Weight-profile rays and signed-square readout non-uniqueness", "keep": true, "note": "Standalone, no collision. Present it as an independent Int witness only. The DER-76 attachment is loose, so justify it or drop it."},
+  {"title": "Constructive price of apartness laws", "keep": true, "note": "Verified: cotrans_schema_iff_wlem is an exact schema equivalence over all Types, and Omega has only non-forcing. WLEM is the price, not an assumption. Record the OPEN Bl cells as unrefuted."},
+  {"title": "Protected separation and trace stability", "keep": true, "note": "Needs a reduced passage state (PState), which is an operational spec; label it separately from the formal theorems. Keep openExactStabilityCharacterization OPEN. Low value."},
+  {"title": "19L57G1 Derivation-library reconciliation ledger", "keep": true, "note": "Presence verified: 77/77 Lean identical to atlas genesis modulo CRLF. research/reconciliations/ does not exist; use research/reviews/. Include the compression and fidelity-closure partial-duplicate status."},
+  {"title": "PrimitiveCore 72-cell matrix check", "keep": false, "note": "Re-checks a Lean census in Python with no Omega consumer, and the DER-01 attachment is loose. Defer until the readings are adopted."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper reason for compression ('Factorisation, off-image non-uniqueness and class bounds all present in Omega') is false for the coarsest-adequate and absolute-adequacy-iff-injective results.",
+  "Mapper reason for fidelity-closure ('Headline theorem already in Omega') conflates Omega's two-carrier loop lemma with the general network theorem.",
+  "Several DUPLICATE rows (refusal-frontier, apartness, inertia-genesis, presentation-naturality) have small sub-lemmas with no Omega decl (silent_repetition_inert, orientations_differ, oriented_preserver_unique, genesis_underivable, heterogeneous_naturality_separates). The headline duplicates hold; the ledger should list the residue.",
+  "Slices 1 and 2 claim DER-86/DER-87. These ids are free at c38a5ff but may collide with other units' proposals."
+ ]
+}

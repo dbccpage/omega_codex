@@ -1,0 +1,21 @@
+{"unit": "L57-research-03", "checked": 25,
+ "corrections": [
+  {"id": "L57-research-03/pointwise-parity-blind", "field": "omega_counterpart", "old": "lean_decl lean4/WitnessedDifference/MarkedGaugeTransport.lean:diagnostic_after_shift", "new": "lean_decl lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy", "evidence": "diagnostic_after_shift covers triangles only; coboundary_trivial_holonomy is the closed-walk, any-V telescoping analogue of pointwise_parity_blind (over Int)."},
+  {"id": "L57-research-03/pointwise-parity-blind", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Omega's statement is over Int (subtraction); legacy is Bool/xor (Z/2). Different carrier, no Bool holonomy lemma in Omega. Trivial; ship only with slot-parity-laws."},
+  {"id": "L57-research-03/slot-parity-laws", "field": "omega_counterpart", "old": "lean_decl lean4/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_round_sums", "new": "lean_decl lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope", "evidence": "cycle_parity_sum is a sum over arbitrary walks (List Step); round_sums is 3-cycles only. SemiringTransport.holonomy is the walk-level Int analogue."},
+  {"id": "L57-research-03/reachable-invariant-nogo", "field": "omega_counterpart", "old": "kind lean_decl", "new": "kind doc", "evidence": "Ref is atlas/.../lggr_quantum_observer_presheaf/claim_ledger.md:L035-C3, a ledger row that says CL-13's Lean sources are not on main; not a Lean declaration."},
+  {"id": "L57-research-03/periodicity-tight-census", "field": "verdict", "old": "INTEGRATE_CHECK", "new": "REFERENCE", "evidence": "Census runs over legacy Runner programs (evidence/limits.json: 192 runs, fuel 12). Any n-cycle already shows i+k<=n is tight for the abstract orbit, so a decide example does it."}
+ ],
+ "slice_notes": [
+  {"title": "Discrete Noether ladder over dual numbers", "keep": true, "note": "Verified: evalD_eq, stationary_iff_variation, charge_const, solve_charge_const, aniso/nonstationary/shift countermodels; no Classical in receipt. No Omega counterpart. Fence physics reading per WDP-CH05-N03."},
+  {"title": "Prefix threads and orbit eventual periodicity", "keep": true, "note": "Limits.lean and eventually_periodic verified. Drop fork-relational-compat, twins and topology (doc items; fork needs legacy Control) from the Lean module. DyadicPresentation import not needed. Order the Fin collision as i<j."},
+  {"title": "Footprint-derived commuting squares", "keep": true, "note": "disjoint_commutes plus the two conflict countermodels verified; no Omega footprint lemma. Drop two-locus-one-moves (machine-bound). commuting_swap_preserves_run takes S->E->Option S, so an adapter is needed."},
+  {"title": "Z/2 slot relabelling vs vertex gauge note", "keep": true, "note": "Kind doc_ledger, but it holds INTEGRATE_LEAN items. Attach to SemiringTransport/DER-64, not DER-15 (natural sections). Low value; the cure theorem is trivial (relabelledPar ignores fwd)."},
+  {"title": "Record/process and reachability notes", "keep": true, "note": "Doc-only and fine. The CL-13 tautology finding should cross-reference the L035-C3 ledger row, which cites CL-13 as passage_charge_const."}
+ ],
+ "new_errors_or_overclaims": [
+  "pointwise-parity-blind was marked DUPLICATE of an Int triangle lemma; the legacy result is Z/2 over arbitrary closed walks. Not the same carrier or scope.",
+  "central-weight-instance reason calls the charge 'angular momentum'; Omega WDP-CH05-N03 marks Noether/charge physics readings NONCLAIM, so a port must state it as a finite Int identity only.",
+  "Mapper did not cite education/4_genesis_primitives/source_crosswalk.md, which already has source-card rows for all five trees (at 19L57G1 f1d56c0, not 217130a). Integration should update those rows.",
+  "Prefix-threads and footprint slices mix machine-bound INTEGRATE_DOC results into lean_module scope, which goes against AGENTS.md separation and the no-hosting of the legacy Runner/product machine."
+ ]}

@@ -1,0 +1,629 @@
+{
+ "unit": "L57-research-08",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Eight 19L57G1 research trees: g012 typed-token codec plus a real native-admission acyclicity obstruction; g013 trace category, prices, endpoint factorization, observer congruence; g014 three-locus gluing; g015 toy demand stepping; g018 self-hosting toy simulator and Bool diagonal lemmas; g1_local_class finite-alphabet LocalStrategy exclusion ledger; genesis_continuation claim restatement packet; grammar_fit finite no-endogenous-successor check. Most Lean is definitional or duplicated in Omega; the admission-cycle obstruction is the main new result.",
+ "results": [
+  {
+   "id": "L57-research-08/native-step-identity-or-weight-up",
+   "statement": "For sealed Derivation.stepE, a successful step leaves the Regime unchanged or strictly increases weight = data + |forms|+|insts|+|rules|+|reqs|.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/NativeAdmission.lean:step_identity_or_weight_increases",
+   "admissions": [
+    "imports sealed Derivation.Basic",
+    "insertNew dedup makes repeated admits identity"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:regime4Measure_newDatum_lt (newDatum/newForm only; newInst case absent)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has strict-measure lemmas for two Item4 moves only; identity-or-increase for all moves incl. dedup newInst is new."
+  },
+  {
+   "id": "L57-research-08/native-replay-identity-or-weight-up",
+   "statement": "Any successful finite replayE history returns the start state or strictly increases weight.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/NativeAdmission.lean:replay_identity_or_weight_increases",
+   "admissions": [
+    "sealed replayE semantics"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (needs strict step; not applicable to dedup identity steps)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Replay-level version over Regime4/applyDelta4 not in Omega."
+  },
+  {
+   "id": "L57-research-08/native-trace-cycle-identity",
+   "statement": "If replayE forward r = some s and replayE backward s = some r then s = r: admission traces admit no nontrivial cycle.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/NativeAdmission.lean:trace_cycle_is_identity",
+   "admissions": [
+    "sealed replay"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural irreversibility of admission; feeds IMG-09 irreversibility theme with a proved finite statement."
+  },
+  {
+   "id": "L57-research-08/no-roundtrip-commuting-trace-cycle",
+   "statement": "No left-invertible encode α→Regime maps two distinct states a≠b so that finite native admission traces carry encode a to encode b and back.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/NativeAdmission.lean:no_roundtrip_commuting_trace_cycle",
+   "admissions": [
+    "encode/decode supplied as hypotheses",
+    "roundtrip law supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (prose only, line 108)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean structural obstruction: reversible source dynamics cannot be faithfully encoded into monotone admission; only prose in Omega."
+  },
+  {
+   "id": "L57-research-08/replacement-cycle-python-witness",
+   "statement": "Python: one constant over {a,b} set a->b->a; both codec round trips and encoded steps check, exhibiting removed binding/requirement tokens.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/g012_typed_translation/tests/test_commutation.py:test_replacement_cycle_is_a_nonmonotone_codec_witness",
+   "admissions": [
+    "Python string codec, not identified with Lean codec"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Concrete witness for the Lean obstruction; the Lean theorem already carries the content."
+  },
+  {
+   "id": "L57-research-08/typed-codec-roundtrip",
+   "statement": "decode (encode s) = ok s for TypedStructure, where encode wraps whole field lists into single inductive tokens.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/Codec.lean:decode_encode_inversion",
+   "admissions": [
+    "tokens literally carry the structure",
+    "proof by rfl"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Definitional wrapping; no relational information content; no counterpart needed."
+  },
+  {
+   "id": "L57-research-08/typed-codec-refusal-and-step-commutation",
+   "statement": "Malformed token in data/forms decodes to malformedEncoding; encode(stepOp s op) = stepRelational(encode s)(encodeOp s op) for 4 additive ops.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/Codec.lean:step_commutation",
+   "admissions": [
+    "ops are append-only",
+    "rfl proofs"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:move_step_commutes"
+   },
+   "verdict": "SKIP",
+   "reason": "Definitional; Omega already has the meaningful move/step commutation on Regime4."
+  },
+  {
+   "id": "L57-research-08/signature-renaming-naturality",
+   "statement": "Renaming of sorts/symbols commutes with encode (renaming_naturality) and identity renaming fixes components.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/Naturality.lean:renaming_naturality",
+   "admissions": [
+    "String-named symbols",
+    "renaming as String→String maps"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Naturality over definitional token wrapping; no Omega task uses typed signatures."
+  },
+  {
+   "id": "L57-research-08/rational-distortion-vector",
+   "statement": "computeDistortion gives depth 3/2 constant, marks/max(1,marks)≤1, tokens/max(1,tokens)≤1; lengths invariant under renaming.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/Naturality.lean:distortion_depth_ratio",
+   "admissions": [
+    "constant 3/2 hard-coded",
+    "no cost measure tied to a task"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Ratios are trivially ≤1 or constant; not a minimum or bound with a stated task/comparison class."
+  },
+  {
+   "id": "L57-research-08/historical-specialization-1459",
+   "statement": "Specialization to 8-event binary carrier recovers 1,459 history prefixes, 22 structures, 1,396 commuting steps (Python); Lean states 1459=1459.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/g012_typed_translation/specialization.py:verify_specialization_recovery",
+   "admissions": [
+    "8 frozen events",
+    "historical research/typed_translation census"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Census is Python-only; Lean theorem is a tautology. Cite at most."
+  },
+  {
+   "id": "L57-research-08/memoryless-fixed-block-obstruction",
+   "statement": "No fixed rule block of sizes left,right satisfies both 1+left=1+right and 2+left=1+right; symmetric images with nonempty total have size ≠1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g012_typed_translation/lean/Specialization.lean:memoryless_fixed_block_obstruction",
+   "admissions": [
+    "equations supplied as hypotheses"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "omega-level arithmetic with the modelling done in prose."
+  },
+  {
+   "id": "L57-research-08/trace-1category",
+   "statement": "Typed traces with concat form a category: nil_concat, concat_nil, concat_assoc, length_concat.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g013_trace_calculus/lean/Trace.lean:concat_assoc",
+   "admissions": [
+    "labelled Step type",
+    "String labels"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc (with Path.nil_comp, Path.comp_nil)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's free Path category on a Signature already proves the same laws."
+  },
+  {
+   "id": "L57-research-08/trace-price-additive",
+   "statement": "tracePrice cost (concat p q) = tracePrice p + tracePrice q; diamond prices equal given equal branch sums.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g013_trace_calculus/lean/Price.lean:price_concat_additive",
+   "admissions": [
+    "Nat-valued step cost supplied",
+    "diamond equality assumed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:composed_cost"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "composed_cost proves additivity of event price along composed histories."
+  },
+  {
+   "id": "L57-research-08/higher-cell-syntax",
+   "statement": "Cell2 syntax with refl/symm/trans/unitors/assoc/step_comm/h_comp; EqCell2 with interchange as a generator.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/g013_trace_calculus/lean/HigherCell.lean:middle_four_interchange_equiv",
+   "admissions": [
+    "step_comm relates ANY parallel 2-step routes",
+    "interchange declared not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Interchange is postulated and step_comm trivializes cells; no strict 2-category content."
+  },
+  {
+   "id": "L57-research-08/endpoint-factorization",
+   "statement": "Deterministic and guarded replay: histories reaching the same state agree on every continuation (via replay_append).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g013_trace_calculus/lean/Factorization.lean:future_factors_through_endpoint_guarded",
+   "admissions": [
+    "String-labelled LTS supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:endpoint_question; lean4/WitnessedDifference/ProposalAdmissionBridge.lean:replay_append"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has replay_append and endpoint-question preservation."
+  },
+  {
+   "id": "L57-research-08/observer-trace-congruence",
+   "statement": "ObserverCongruent (all continuations same readout) is an equivalence, step-stable, implies immediate readout equality.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g013_trace_calculus/lean/Congruence.lean:observer_congruent_step",
+   "admissions": [
+    "observer map supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:BehavioralEq (behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's BehavioralEq is the same relation with the stronger greatest-invariant characterization (DER-39)."
+  },
+  {
+   "id": "L57-research-08/three-locus-gluing",
+   "statement": "On 3 loci with observers {L1,L2},{L2,L3}: compatible records glue uniquely preserving both; disagreement on L2 admits no global state.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g014_observer_descent/lean/ObserverDescent.lean:failed_gluing_obstruction",
+   "admissions": [
+    "carrier Nat^3",
+    "two fixed observers"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:sheaf_iff_existence_and_separated; lean4/LocalGlobalObstruction.lean:equality_constraint_countermodel_no_global"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Concrete instance of Omega's general descent/gluing results; research_map already cites it."
+  },
+  {
+   "id": "L57-research-08/swap-transport-and-symmetric-agreement",
+   "statement": "swap13 transports pi12 to pi23; a swap-invariant state has v1=v3; disagreement witnesses asymmetry.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g014_observer_descent/lean/ObserverDescent.lean:natural_transport_commutation",
+   "admissions": [
+    "swap13 chosen frame automorphism"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Symmetry.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Trivial instance; Omega symmetry modules cover the general content."
+  },
+  {
+   "id": "L57-research-08/demand-stepping-toy",
+   "statement": "step_demand on one Demand: none→quiescent, active→refusal unchanged, pending/reopened with budget>0 increments steps and resource by 1; run_budget b adds exactly b.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g015_autonomous_stepping/lean/AutonomousStepping.lean:finite_saturation_steps",
+   "admissions": [
+    "single demand supplied",
+    "run_budget ignores demand state",
+    "budget supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07"
+   },
+   "verdict": "SKIP",
+   "reason": "Demand is supplied input and run_budget is a counter; adds nothing toward OWE-07 endogenous invocation."
+  },
+  {
+   "id": "L57-research-08/first-demand-selection-python",
+   "statement": "Python: pending demands ordered by priority with canonical tie-break; autonomous stepping until quiescence.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/g015_autonomous_stepping/stepping.py",
+   "admissions": [
+    "priority and tie-break order declared",
+    "demands supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Selection rule is declared policy; no Lean counterpart, not endogenous."
+  },
+  {
+   "id": "L57-research-08/bool-diagonal-obstruction",
+   "statement": "No row d of P:Nat→Nat→Bool satisfies ∀x, P d x = !(P x x); variants with assumed self-negating iff.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g018_self_hosting/lean/Obstruction.lean:diagonal_self_evaluation_obstruction",
+   "admissions": [
+    "Bool table supplied",
+    "no evaluator/coding"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement over arbitrary Code in Omega (DER-17)."
+  },
+  {
+   "id": "L57-research-08/reflection-fuel-closed-form",
+   "statement": "reflectionFuelRequired d S 1 1 = S + d; monotone in d; B < S+d gives exhaustion.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g018_self_hosting/lean/ReflectionBoundary.lean:reflection_fuel_closed_form",
+   "admissions": [
+    "overhead and layerCost supplied",
+    "unit-overhead recurrence declared"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-10"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Arithmetic on a declared recurrence; not a tower over Omega's internal metatheory."
+  },
+  {
+   "id": "L57-research-08/carrier-simulator-commutation",
+   "statement": "stepCarrier on record {spec,state,hostFuel} equals stepMachine on the guest when fuels >0 and not halted; identity otherwise.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g018_self_hosting/lean/Simulator.lean:step_simulation_correctness",
+   "admissions": [
+    "simulator stores spec and state directly",
+    "fuel counters supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-10"
+   },
+   "verdict": "SKIP",
+   "reason": "No encoding into carrier data; simulator is the guest step wrapped in a record."
+  },
+  {
+   "id": "L57-research-08/pigeonhole-step",
+   "statement": "If hasMatchNat (f 0) f (k+1) = true then ∃ j∈[1,k+1], f 0 = f j.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g018_self_hosting/lean/ReflectionBoundary.lean:carrier_state_pigeonhole_step",
+   "admissions": [
+    "match existence assumed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean (pigeonhole)"
+   },
+   "verdict": "SKIP",
+   "reason": "Assumes the collision it concludes; Omega already has genuine pigeonhole lemmas."
+  },
+  {
+   "id": "L57-research-08/g1-local-class-exclusion",
+   "statement": "Every fixed-radius d, chain-independent finite-alphabet k LocalStrategy collides at n ≥ k^(2d+1)+2d+2, fails to clear, and cannot satisfy Fires∧Clears∧¬RecurringImport.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g1_local_class/CLAIM_LEDGER.md:G1-LC-EXCLUSION (Lean: Derivation/G1Class.lean:g1_class_exclusion)",
+   "admissions": [
+    "LocalStrategy class declared",
+    "reflective chain rule declared",
+    "ViewLocal as field"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/G1Class.lean:g1_class_exclusion"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Present only in atlas copy; not linked to OWE-07/OWE-13, which state the open endogenous-rule boundary it scopes."
+  },
+  {
+   "id": "L57-research-08/g1-clears-not-imply-not-fires",
+   "statement": "Counterexample: a one-time valued strategy satisfies both Clears and Fires, so G3 (Clears ⇒ ¬Fires) is not derivable.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/g1_local_class/CLAIM_LEDGER.md:G1-LC-G3 (Lean: G1Class.clears_does_not_imply_not_fires)",
+   "admissions": [
+    "post-repair Clears vs pre-repair Fires predicates"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/G1Class.lean:clears_does_not_imply_not_fires"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Records a missing state-transition hypothesis; belongs in an OWED node's blocker list."
+  },
+  {
+   "id": "L57-research-08/radius-one-depth-two-correspondence",
+   "statement": "On interior indices, equality of sealed depth-two profiles iff equality of radius-one structural profiles (T5).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g1_local_class/CLAIM_LEDGER.md:G1-LC-T5",
+   "admissions": [
+    "interior indices",
+    "chain generator declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean (references radius_one_agrees_with_sealed_depth2; atlas Derivation/SeparationCapacity.lean)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already cited/used in Omega's ProfilePreorderAndGenerator (DER-23)."
+  },
+  {
+   "id": "L57-research-08/g4-455-pair-withdrawn",
+   "statement": "Former 455-pair G4 computation withdrawn: loop never passed chain pair to the engine; G4 remains conjecture.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "research/g1_local_class/CLAIM_LEDGER.md:G1-LC-G4",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Audit fact worth a ledger line so nobody re-cites the 455-pair result."
+  },
+  {
+   "id": "L57-research-08/five-strategy-classification",
+   "statement": "bare/presence/depth-two are finite local members failing to clear; per-pair fresh marking recurring and not finite; valued marking one-time, clears, not finite.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/g1_local_class/CLAIM_LEDGER.md:G1-LC-FIVE",
+   "admissions": [
+    "five strategies declared"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/G1Class.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Concrete classification; cite with the class exclusion."
+  },
+  {
+   "id": "L57-research-08/genesis-continuation-process-ledger",
+   "statement": "Restated packet: supply≠admission, min response cost 2, mu1 tie/mu2 unique, mark_progress, OB-1 open, four undeclared declarations (candidate space, measure, iso, challenge source).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/genesis_continuation/claims.md:GC-1..GC-18",
+   "admissions": [
+    "restates sealed CL-* entries"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:mu2_unique; atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Progress.lean:mark_progress"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Every mathematical item restates sealed results already in Omega/atlas; GC-14 declaration list is the only distinct content."
+  },
+  {
+   "id": "L57-research-08/gc14-four-declarations",
+   "statement": "The process is forced only relative to four undeclared inputs: candidate space+bounds, cost measure, isomorphism relation, challenge source.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/genesis_continuation/claims.md:GC-14",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Matches Omega's admissions discipline; cite in existing admissions fields."
+  },
+  {
+   "id": "L57-research-08/grammar-fit-no-endogenous-successor",
+   "statement": "Finite check: on three seated objects no object-derived state-changing event exists; Impose is supplied, Observe labels are no-ops; Supply('<>') leaves six S9 lines unpaid.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/grammar_fit/grammar_fit.py:fit_events",
+   "admissions": [
+    "priced-admissions receipt input",
+    "cost measure mu_fit_oriented_s9",
+    "local reconstructed grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean (DER-45 non-empty supply requirement)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Negative finite search supporting OWE-07 being open; Omega already proves supply-is-not-admission floors."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Regime4 admission acyclicity and no reversible commuting encoding",
+   "goal": "Prove applyItem4/applyDelta4 is identity-or-measure-increasing, accepted traces cannot cycle nontrivially, and no left-invertible encoding carries a 2-cycle into Regime4 histories.",
+   "result_ids": [
+    "L57-research-08/native-step-identity-or-weight-up",
+    "L57-research-08/native-replay-identity-or-weight-up",
+    "L57-research-08/native-trace-cycle-identity",
+    "L57-research-08/no-roundtrip-commuting-trace-cycle"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AdmissionAcyclicity.lean (or section in lean4/InternalMetatheory.lean)",
+    "docs/admission_acyclicity_verification.json",
+    "dag node DER-xx"
+   ],
+   "dag_attach": [
+    "DER-33",
+    "IMG-09"
+   ],
+   "depends_on_omega": [
+    "lean4/MinimalSeparation.lean (Regime4, applyItem4, applyDelta4, insertNew4)",
+    "lean4/InternalMetatheory.lean (regime4Measure)"
+   ],
+   "est_decls": 6,
+   "value": "high",
+   "why": "Genuine structural obstruction (formal distinction vs operational encoding) with a small core-only proof from source rev 217130a; Omega only has two-move strict lemmas and prose."
+  },
+  {
+   "title": "G1 local-class exclusion and G3/G4 status into OWED nodes",
+   "goal": "Add atlas G1Class.g1_class_exclusion, clears_does_not_imply_not_fires and the G4 withdrawal as scoped evidence/blockers on OWE-07 and OWE-13, stating class, threshold and missing hypothesis.",
+   "result_ids": [
+    "L57-research-08/g1-local-class-exclusion",
+    "L57-research-08/g1-clears-not-imply-not-fires",
+    "L57-research-08/g4-455-pair-withdrawn",
+    "L57-research-08/five-strategy-classification"
+   ],
+   "kind": "dag_nodes",
+   "target_paths": [
+    "dag/derivation_dag.json (OWE-07, OWE-13 fields)",
+    "dag/derivations/OWE-13.md"
+   ],
+   "dag_attach": [
+    "OWE-07",
+    "OWE-13",
+    "DER-23"
+   ],
+   "depends_on_omega": [
+    "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/G1Class.lean"
+   ],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Class-relative exclusion bounds what OWE-07/13 can mean; currently unlinked, so open obligations could be re-attempted inside an already excluded class."
+  },
+  {
+   "title": "Overclaim ledger for g012/g013/g015/g018 research trees",
+   "goal": "Record in atlas genesis source_coverage which g0xx theorems are tautological or postulated (1459=1459, constant 3/2, step_comm, assumed pigeonhole) so they are never cited as results.",
+   "result_ids": [
+    "L57-research-08/historical-specialization-1459",
+    "L57-research-08/rational-distortion-vector",
+    "L57-research-08/higher-cell-syntax",
+    "L57-research-08/pigeonhole-step",
+    "L57-research-08/carrier-simulator-commutation",
+    "L57-research-08/demand-stepping-toy"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md"
+   ],
+   "dag_attach": [
+    "IMG-10"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents stale/overclaimed citations; cheap and bounded."
+  }
+ ],
+ "errors_or_overclaims": [
+  "g012 Specialization.lean historical_prefix_census_count is `(1459:Nat)=1459` and historical_event_count `8=8`: the 1,459-prefix census is unproved in Lean though CL-G012-07 lists them as theorems.",
+  "g012 distortion_depth_ratio hard-codes 3/2 while README states 3/(max_arity+1); expansion and mark ratios are x/max(1,x) so ≤1 trivially, contradicting the 'expansion'/'distortion' reading.",
+  "g012 CL-G012-02 says 'mapped bijectively'; only a left inverse decode∘encode=ok is proved, by rfl, because tokens literally contain the field lists.",
+  "g012 terminal TYPED_TRANSLATION_CONSTRUCTIVE_BOUND_UNIFORM: no bound-uniform statement is proved anywhere in the tree.",
+  "g013 Cell2.step_comm relates every pair of parallel 2-step traces and EqCell2.interchange is a generator; C10/C11 'coherence' theorems are x = x. Tree concedes no strict 2-category.",
+  "g013 quotient_zero_residuals just unfolds ObserverCongruent; 'zero unrecorded residuals' adds no content.",
+  "g018 carrier_state_pigeonhole_step assumes hasMatchNat … = true and concludes a match; CL-G018-05's 'k+1 states into k slots collide' is not proved.",
+  "g018 CL-G018-02 'internalized simulation with zero host oracles': stepCarrier stores the guest spec/state verbatim and calls stepMachine; no encoding into carrier lists.",
+  "g015 'first-demand selection' and 'autonomous stepping' are not in Lean: step_demand takes one supplied Option Demand and run_budget ignores demand status entirely.",
+  "g014 CLAIMS claims descent for 'finite coverages' generally; Lean covers one fixed 3-locus, 2-observer cover over Nat.",
+  "genesis_continuation GC-16 README census (24d1bc64: 74 modules, 1506 axiom reports, 481 cases) is dated and self-declared stale-prone; do not reuse as current."
+ ]
+}

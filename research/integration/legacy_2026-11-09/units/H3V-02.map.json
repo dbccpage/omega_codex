@@ -1,0 +1,721 @@
+{
+ "unit": "H3V-02",
+ "repo": "H3V7N5QF",
+ "commit": "e38945d",
+ "summary": "Ninth to twelfth H3V7N5QF blind derivations. Ninth: two relations with multiplicity, nothing given. Every well-formed state is a result, fewest changes = size (terms + both totals), shortest routes use additions only, reachability = has a term, r/s swap symmetry, counts not a product. Tenth/eleventh/twelfth keep that state and add side data (leftover per change, colliding writings, identification records). Main new law: an identification is undone in one change iff one of the terms is bare.",
+ "results": [
+  {
+   "id": "H3V-02/ninth-state-model",
+   "statement": "Two-relation state NDSt: finite term set T and multiplicity M q (x,y) per relation; identify u v erases v and sums merged multiplicities; size = |T| + sum r + sum s.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/State.lean:NDSt, NDSt.identify, NDSt.size, size9_eq",
+   "admissions": [
+    "T : Finset Nat",
+    "Rel = Bool (r=false, s=true)",
+    "sum reading of identification (C5, chosen)",
+    "Mathlib Finset.sum"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4_core/Twentysecond/State.lean:St, St.size (core-only list-of-atoms rewrite)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Base for the cost slice; Omega lean4/ has only the aggregate Totals of AdmissionCount; atlas core rewrite is a template, not integration."
+  },
+  {
+   "id": "H3V-02/first-change-adds-term",
+   "statement": "On the empty state every change is adding a term: Step9 empty9 t implies t = empty9.addTerm x.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Step.lean:first_change_adds_term9",
+   "admissions": [
+    "four change kinds as Step9 constructors"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean (DER-45, empty supply admits no witness; analogous, not same)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line cases proof; concrete instance of the admission floor for change systems."
+  },
+  {
+   "id": "H3V-02/size-step-pm1",
+   "statement": "On a well-formed state every change moves size by exactly one: Step9 s t, s.WF gives t.size = s.size+1 or t.size+1 = s.size; hence parity alternates (Reach9.size_parity).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Cost.lean:Step9.size_step, Reach9.size_le, Reach9.size_parity",
+   "admissions": [
+    "WF hypothesis",
+    "sum reading of identification"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4_core/Twentysecond/State.lean:Step.size_step, Reach.size_le"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pair-level potential law; Omega AdmissionCount.every_step_potential_upper is only the aggregate shadow."
+  },
+  {
+   "id": "H3V-02/fewest-changes-equals-size",
+   "statement": "Task: reach WF g from empty; class: sequences of the four changes; cost: number of changes. Minimum = g.size, attained by additions only.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Cost.lean:fewest_changes9, reach9_by_additions, fewest_changes9_lower",
+   "admissions": [
+    "WF g",
+    "Mathlib Finset induction",
+    "std axioms incl. Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum (aggregate Totals, l=0 shadow only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "States task/class/measure as AGENTS requires; pair-level minimum absent from Omega lean4/; AdmissionCount says pair level is not checked."
+  },
+  {
+   "id": "H3V-02/shortest-are-additions",
+   "statement": "Every shortest sequence from empty (length = size) consists of additions only; no removal or identification occurs on a shortest route.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Cost.lean:shortest_are_additions9, Step9.lowers_or_adds",
+   "admissions": [
+    "WF start"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4_core/Twentysecond/State.lean:Reach.additions"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short corollary of size_step; same slice."
+  },
+  {
+   "id": "H3V-02/cost-not-sum-of-parts",
+   "statement": "size(g) = cost7(r part) + total(s) = cost7(s part) + total(r), and cost7(r)+cost7(s) = size + |T|; one-term state witnesses 1+1 vs 1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Cost.lean:cost_adds_up9, cost_adds_up9_swapped, cost_not_sum_of_parts9, one_term_parts9",
+   "admissions": [
+    "seventh single-relation size as comparison"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shared terms make cost non-additive over relations; 3 decls, pure arithmetic once size is defined."
+  },
+  {
+   "id": "H3V-02/results-are-wf-states",
+   "statement": "A state is reachable from empty iff it is well formed (empty included); results are jointly free: any two WF parts on the same terms pair to a result.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Reach.lean:result9_iff, results_pair9, empty9_is_a_result",
+   "admissions": [
+    "WF",
+    "seventh NSt parts"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact characterisation of the result set; follows from fewest-changes construction."
+  },
+  {
+   "id": "H3V-02/reach-iff-has-term",
+   "statement": "For WF s,g: s reaches g iff (s nonempty -> g nonempty); reachability is mutual among states with a term and total; the empty state is never re-entered.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Reach.lean:reach9_iff, reach9_symm, reach9_total, empty9_never_returned, no_cycle_at_empty9, reach9_empty_iff",
+   "admissions": [
+    "WF",
+    "proof routes through eighth reach8_of_names"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18; contrast, append-only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Contrasts DER-18: with removals/identification no-return fails except at the empty state; the one irreversible change is leaving empty."
+  },
+  {
+   "id": "H3V-02/no-return-fails",
+   "statement": "With a term, cycles exist: Reach9 s s 2 (add then undo), Reach9 s s (2k), unbounded lengths; antisymmetry and unique length fail (oneTerm9 <-> twoTerms9).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Reach.lean:cycle2_9, Reach9.cycles, Reach9.unbounded, no_return_fails9, antisymm_fails9, length_not_unique9",
+   "admissions": [
+    "concrete terms 0,1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Countermodels to DER-18-style laws once reversal is admitted; small decide-level witnesses."
+  },
+  {
+   "id": "H3V-02/exchange-symmetry",
+   "statement": "Swapping r and s carries every change to a change of the same kind and every sequence to one of equal length; results, size and reachability are swap-invariant.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Reach.lean:reach9_swap, result9_swap; Ninth/Step.lean:Step9.swap; Ninth/Compare.lean:exchange_symmetry9",
+   "admissions": [
+    "Rel = Bool, swap = Bool.not"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/TorsorAndOperations.lean (C2 flip on Bool, DER-02; analogous involution)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cheap C2 symmetry of the change system; 4 decls."
+  },
+  {
+   "id": "H3V-02/rename-invariance",
+   "statement": "Changes, sequences, size and WF commute with any permutation of term names (rename9); empty is its own only rewriting.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Rename.lean:Step9.rename, Reach9.rename, size_rename9, wf_rename9, rename9_empty",
+   "admissions": [
+    "Equiv.Perm Nat (Mathlib)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4_core/Twentysecond/Rename.lean:fewest_changes_every_writing"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Needed so fewest-changes holds up to writing; core version uses an injective Nat map."
+  },
+  {
+   "id": "H3V-02/interaction-through-terms",
+   "statement": "An assertion/removal in one relation leaves the other part unchanged; term addition and identification act on both; sequences project to seventh sequences on each part.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Compare.lean:interaction9; Ninth/State.lean:proj9_addAssertion_other, proj9_remove_other, proj9_identify; Ninth/Step.lean:Step9.proj",
+   "admissions": [
+    "definitional projections"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mostly rfl lemmas about the representation; follows from the state model."
+  },
+  {
+   "id": "H3V-02/change-count-formula",
+   "statement": "A result with n terms and d_r+d_s asserted pairs has C(n,2)+d_r+d_s+1+2n^2 distinct changes, 1+2n^2 of them additions.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "paper/ninth/claim_ledger.md:D3; code/ninth/changes.py",
+   "admissions": [
+    "changes counted up to writing",
+    "identification as unordered pair"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Enumeration bookkeeping of the exploration; not structural (O3: not in Lean)."
+  },
+  {
+   "id": "H3V-02/count-not-product",
+   "statement": "Results with n terms (orbits of N^(2n^2) under S_n acting on both relations) exceed the product of single-relation counts for n>=2 (20 vs 16 at n=2, total 2); equal for n<=1.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "code/ninth/orbits.py:count_results, product_count; evidence/ninth/counts.csv; summary.json:count_exceeds_product_for_two_or_more_terms",
+   "admissions": [
+    "Polya cycle-index count imported from eighth.orbits.count_free",
+    "bound n<=5, total<=10"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-04 (M1 multiplicity); DER-29 pair-quotient multiplicity (related, not same)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Shared rewriting couples the relations; a stdlib brute-force check at n<=3 is cheap and auditable."
+  },
+  {
+   "id": "H3V-02/two-term-closed-form",
+   "statement": "Results of round r with <=2 terms: [r=0]+[r>=1]r+[r>=2](C(r+5,7)+[r even]C(r/2+2,3))/2; one-term result with p ara, q asa has C(p+q,p) shortest sequences.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "code/ninth/orbits.py:two_term_round_count, one_term_sequences; summary.json:two_term_rounds_equal_closed_form",
+   "admissions": [
+    "Burnside over the term swap",
+    "paper proof, not Lean (O3)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact closed forms checked on 12 rounds; small enumeration script ports to stdlib."
+  },
+  {
+   "id": "H3V-02/exploration-complete-within-bound",
+   "statement": "Breadth-first exploration within (5 terms,8 rounds),(3,9),(2,12) gives 10416/25965/22021 results, each equal to the independent orbit count; every round equals size.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/ninth/summary.json:runs.*.explored_equals_independent_count; code/ninth/explore.py",
+   "admissions": [
+    "declared bounds C8'",
+    "CPython determinism"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Evidence for D4/D5 at bounded sizes; Lean already proves the general law."
+  },
+  {
+   "id": "H3V-02/reachability-search",
+   "statement": "Within 3 terms/5 rounds, 19461 of 19600 ordered pairs reachable; the 139 unreachable are exactly those into the empty state; matches reach9_iff.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "evidence/ninth/reach_bound3_rounds5.csv; summary.json:reachability",
+   "admissions": [
+    "bounded search"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded confirmation of a Lean-proved criterion."
+  },
+  {
+   "id": "H3V-02/max-reading-identification",
+   "statement": "Reading identification as the larger of the two multiplicities (per relation) instead of the sum yields the same results, reachability and cost.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "paper/ninth/claim_ledger.md:D15; paper/ninth/paper.md section 4",
+   "admissions": [
+    "alternative reading of C5"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Robustness of the minimum to an admission choice; belongs in the ledger with explicit status prose_only."
+  },
+  {
+   "id": "H3V-02/eighth-cost-fails",
+   "statement": "The eighth derivation's cost formula (named given arb) does not survive: one-term state costs 1 here vs costA8 = 5 named.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Ninth/Compare.lean:eighth_cost_fails, costA8_oneTerm9, size_difference_survives9",
+   "admissions": [
+    "eighth DSt model (H3V-01 scope)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Cross-derivation comparison; only meaningful with the eighth model imported."
+  },
+  {
+   "id": "H3V-02/tenth-leftover-classification",
+   "statement": "Leftover recorded on the change (C-L1): additions leave nothing; a removal leaves a leftover cleared by re-adding it; identification classified by one-change restoration up to renaming.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Tenth/Step.lean:leftoverOf, leftover_addTerm, leftover_addAssertion, leftover_remove, clears_remove; Tenth/State.lean:remove_add_of_pos",
+   "admissions": [
+    "'clear' read as ONE later change (C-L1, chosen)",
+    "noncomputable, Classical"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/5_genesis_reading_notes/levels/level_18_leftovers_unboundedness.md (prose only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Operational classification of change reversibility; pairs with the bare criterion in one module."
+  },
+  {
+   "id": "H3V-02/tenth-bare-criterion",
+   "statement": "An identification of u,v on a WF state is restored by one later change (up to renaming) iff u or v is bare (in no assertion of either relation).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "paper/tenth/paper.md:D8; code/tenth/invariants.py:bare_criterion vs code/tenth/leftover.py:restores_in_one",
+   "admissions": [
+    "one-change reading",
+    "up to renaming"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Open in Lean (O1) yet has a short proof: only addTerm raises terms, it adds one bare term, and merging two non-bare terms keeps the bare count."
+  },
+  {
+   "id": "H3V-02/tenth-two-empty-restored",
+   "statement": "Identifying the two terms of the empty two-term state gives oneTerm9, and adding term 1 restores it exactly.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Tenth/Step.lean:identify_twoEmpty_restored, leftover_identify_twoEmpty; Tenth/State.lean:addTerm_identify_twoEmpty",
+   "admissions": [
+    "terms 0,1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Positive instance of the bare criterion; include as example."
+  },
+  {
+   "id": "H3V-02/tenth-other-relation",
+   "statement": "Adding an assertion of relation q' != q leaves M q (x,y) of the removed state unchanged.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Tenth/Compare.lean:other_rel_not_clear",
+   "admissions": [
+    "q' != q"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Corollary of interaction9; adds nothing structural."
+  },
+  {
+   "id": "H3V-02/tenth-tagged-cost",
+   "statement": "Tagging results with the incoming leftover (C-L2) splits oneTerm9 into two results; the clearable one needs 3 changes (Lean: a 3-route; BFS: fewest) against size 1.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "lean4/Tenth/Compare.lean:tagged_one_nothing, tagged_extra, tagged_cost_fails; evidence/tenth/tagged.json:one_term_clearable_cost",
+   "admissions": [
+    "unchosen reading C-L2",
+    "minimality only within bound 2 terms/4 rounds"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential (n+r+s+2l; a leftover in state costs 2, consistent with 1+2=3)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Shows record-in-state changes the minimum; matches Omega's source-16 potential weighting; doc cross-reference."
+  },
+  {
+   "id": "H3V-02/eleventh-determines-fiber-constant",
+   "statement": "A writing w determines relation q iff M q is constant on letter-pair rectangles, i.e. M q factors through w x w on T; injective writings determine.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Eleventh/State.lean:determinesRel, determines; Eleventh/Step.lean:inj_determines",
+   "admissions": [
+    "rectangle reading C-W1 (chosen over term-by-term)",
+    "Writing = Nat -> Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:FiberConstant, function_descends_iff_fiber_constant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of Omega's fiber-constancy/descent with present = w x w; no new structure."
+  },
+  {
+   "id": "H3V-02/eleventh-coarser-antitone",
+   "statement": "If w does not determine s, no coarser writing w' (kernel of w within kernel of w') determines s.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Eleventh/Step.lean:coarser_of_not_determines",
+   "admissions": [
+    "coarser relative to T"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:RespectsKernel (no antitonicity lemma stated)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generic one-lemma fact: fiber constancy is antitone under coarsening; absent from Descent; 1-2 decls."
+  },
+  {
+   "id": "H3V-02/eleventh-collision-per-relation",
+   "statement": "Writing 0,1 with one letter: twoBetween (0 r 1) is undetermined in r but determined in s; writing is not identification (identify drops a term, a writing keeps both).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Eleventh/Step.lean:r_collision_not_s, twoBetween_not_determines_r, twoBetween_determines_s, writing_not_identify, identify_drops_a_term",
+   "admissions": [
+    "carrier {0,1}",
+    "collide = const 0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Small witnesses separating presentation collision from performed identification; doc-level."
+  },
+  {
+   "id": "H3V-02/eleventh-labeled-orbits",
+   "statement": "Under C-W2 (writing tags the result) the two-term empty state is two results (two writing orbits, Burnside-checked); labeled cost stays size.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "code/eleventh/writing.py:writing_orbits; evidence/eleventh/labeled.json; lean4/Eleventh/Compare.lean:labeled_extra, labeled_cost_is_size",
+   "admissions": [
+    "unchosen reading C-W2",
+    "labeled_cost_is_size is rfl"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Count effect of an unchosen reading; cost unaffected by definition."
+  },
+  {
+   "id": "H3V-02/twelfth-record-block",
+   "statement": "Identification record per relation = which of the 2x2 pairs uu,uv,vu,vv are asserted; r-record depends only on M r; r and s records can differ.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/Twelfth/State.lean:recordRel, recordOf, record_determined_by_rel, r_record_not_s",
+   "admissions": [
+    "C-M1: record computed from start and the two terms",
+    "LoopTag 4-element type"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Determination is definitional (ledger D3 admits); Python record also groups other-term pairs (O2)."
+  },
+  {
+   "id": "H3V-02/twelfth-between-not-restored",
+   "statement": "Identifying 0,1 in twoBetween (0 r 1) cannot be undone by one change: not Step9 (twoBetween.identify 0 1) twoBetween; the empty two-term record is undone by addTerm.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Twelfth/Step.lean:nonempty_not_restored, empty_record_restored_by_addTerm, step9_card, step9_M_of_card_succ",
+   "admissions": [
+    "exact equality, not up to renaming"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Special case of the bare criterion (both terms non-bare); fold into that module as an instance."
+  },
+  {
+   "id": "H3V-02/twelfth-recorded-cost",
+   "statement": "Under C-M2 (record tags the result) the one-term state is six results within bound 2/5; the empty-record one costs 3 against size 1.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "evidence/twelfth/recorded.json; lean4/Twelfth/Compare.lean:recorded_extra, recorded_cost_is_size",
+   "admissions": [
+    "unchosen reading C-M2",
+    "BFS bound 2 terms/5 rounds"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Same lesson as tenth tagged cost: a record kept in state raises the minimum; one doc entry for both."
+  },
+  {
+   "id": "H3V-02/side-record-identity-audit",
+   "statement": "Tenth, eleventh and twelfth keep the ninth state and Step9 (abbrev Step10/11/12); their C-*1 results, rounds, counts equal the ninth's by construction; only independent check: ninth orbit count.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "paper/tenth/claim_ledger.md:D10; paper/eleventh/claim_ledger.md:D10; paper/twelfth/claim_ledger.md:D10; lean4/Tenth/Step.lean:Step10",
+   "admissions": [
+    "explorations wrap ninth.explore"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record in the ledger that side records change no state-level result; prevents treating D9-D11 of 10-12 as new derivations."
+  },
+  {
+   "id": "H3V-02/meta-variants",
+   "statement": "Variant experiments: starting from a given one-term state shifts every cost by -1; adding swap as a fifth change leaves depths and sequence counts identical at 2 terms/4 rounds.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "meta/next_ten/03-given-first-change/derivation/evidence/comparison_with_ninth.json; meta/next_ten/10-swap-as-change/derivation/evidence/comparison_with_ninth.json",
+   "admissions": [
+    "bounded runs"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Small robustness probes of the ninth minimum; cite only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Two-relation multiset states: fewest changes equals size (core Lean)",
+   "goal": "Core-only rebuild (H3V7N5QF e38945d, lean4/Ninth): pair-level state, four changes, size_step +/-1, fewest_changes = size (task/class/measure), additions-only shortest routes, cost non-additivity.",
+   "result_ids": [
+    "H3V-02/ninth-state-model",
+    "H3V-02/first-change-adds-term",
+    "H3V-02/size-step-pm1",
+    "H3V-02/fewest-changes-equals-size",
+    "H3V-02/shortest-are-additions",
+    "H3V-02/cost-not-sum-of-parts",
+    "H3V-02/results-are-wf-states"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+    "docs/wdp_two_relation_change_cost_verification.json",
+    "dag node addition (DERIVED) child of DER-70 and DER-18"
+   ],
+   "dag_attach": [
+    "DER-70",
+    "DER-18",
+    "OWE-04"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.AdmissionCount",
+    "InternalMetatheory"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Gives the pair-level minimum that AdmissionCount says it does not check; a forgetful map to Totals (l=0) links it to DER-70. Atlas lean4_core/Twentysecond/State.lean is a core-only template."
+  },
+  {
+   "title": "Identification is undone in one change iff a term is bare",
+   "goal": "Core Lean: leftover classification of each change (C-L1) and the bare-term criterion via the bare-count invariant, with tenth and twelfth instances; discharges tenth O1.",
+   "result_ids": [
+    "H3V-02/tenth-leftover-classification",
+    "H3V-02/tenth-bare-criterion",
+    "H3V-02/tenth-two-empty-restored",
+    "H3V-02/twelfth-between-not-restored"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/IdentificationUndo.lean",
+    "docs/wdp_identification_undo_verification.json",
+    "dag node addition (DERIVED) under IMG-09"
+   ],
+   "dag_attach": [
+    "IMG-09",
+    "DER-02",
+    "DER-18"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.TwoRelationChangeCost (slice 1)"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "Proves an open legacy claim with a short invariant argument; exact one-step reversibility law for merging, feeding IMG-09's admissible vs obstructed transformations and merger erasure."
+  },
+  {
+   "title": "Reachability decided by having a term; reversal breaks no-return",
+   "goal": "Core Lean: reach iff (s nonempty -> g nonempty), mutual reachability among states with a term, empty never re-entered, 2-cycles and antisymmetry countermodels, r/s exchange symmetry.",
+   "result_ids": [
+    "H3V-02/reach-iff-has-term",
+    "H3V-02/no-return-fails",
+    "H3V-02/exchange-symmetry",
+    "H3V-02/rename-invariance"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoRelationReach.lean",
+    "docs/wdp_two_relation_reach_verification.json"
+   ],
+   "dag_attach": [
+    "DER-18",
+    "DER-02"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.TwoRelationChangeCost (slice 1)",
+    "InternalMetatheory"
+   ],
+   "est_decls": 16,
+   "value": "medium",
+   "why": "Bounds DER-18: shows exactly where strict no-return stops holding once removal/identification are admitted (only leaving the empty state is irreversible)."
+  },
+  {
+   "title": "Stdlib check: two-relation result counts and closed forms",
+   "goal": "Python stdlib script: brute-force orbit counts for n<=3, total<=6, non-product (20 vs 16), two-term round closed form, C(p+q,p) one-term sequence count.",
+   "result_ids": [
+    "H3V-02/count-not-product",
+    "H3V-02/two-term-closed-form"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_two_relation_counts.py",
+    "dag node artifacts python_checks entry"
+   ],
+   "dag_attach": [
+    "OWE-04",
+    "DER-29"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Independent of legacy code (which imports eighth.orbits); certifies multiplicity counts relevant to M1 unfreezing without Lean cost."
+  },
+  {
+   "title": "Ledger: side records vs state tags and their cost",
+   "goal": "Doc entry: leftover/writing/record as side data change no state result; as state tags they raise the minimum (3 vs 1), matching AdmissionCount weight 2 per leftover; list readings chosen.",
+   "result_ids": [
+    "H3V-02/tenth-tagged-cost",
+    "H3V-02/twelfth-recorded-cost",
+    "H3V-02/side-record-identity-audit",
+    "H3V-02/max-reading-identification",
+    "H3V-02/eleventh-determines-fiber-constant"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/06_wdp/h3v7n5qf_side_records_ledger.md"
+   ],
+   "dag_attach": [
+    "DER-70",
+    "OWE-04",
+    "IMG-09"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Keeps formal distinction (writing), operational specification (record) and performed change (identify) separate, as AGENTS requires; records which readings were chosen."
+  },
+  {
+   "title": "Fiber constancy is antitone under coarsening",
+   "goal": "Add one generic lemma to Descent: if ker present is inside ker present' and target is fiber constant for present', it is fiber constant for present (eleventh D4).",
+   "result_ids": [
+    "H3V-02/eleventh-coarser-antitone"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/Descent.lean (one lemma)",
+    "docs/wdp_descent_verification.json update"
+   ],
+   "dag_attach": [
+    "DER-41"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Descent"
+   ],
+   "est_decls": 2,
+   "value": "low",
+   "why": "Tiny, generic, axiom-free; the legacy statement is its instance with present = writing."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Tenth C-L1 reads 'a later change can clear' as ONE change; under a finite-sequence reading every change on a state with a term is clearable (reach9_symm), so outcome 3 is empty; unrecorded.",
+  "Tenth D8 (bare criterion) is ledger 'derived' from a paper proof plus Python only (O1); a short invariant proof exists but no Lean.",
+  "Tenth D5 other_rel_not_clear only shows one other-relation addition leaves M q (x,y) unchanged; 'not cleared by a change of the other' for its other change kinds is not in Lean.",
+  "Tenth tagged_cost_fails proves only a 3-change route; minimality of 3 is a breadth-first search within 2 terms/4 rounds (ledger admits). The name suggests more.",
+  "Twelfth nonempty_not_restored states that no Step9 reaches twoBetween exactly, not up to renaming; weaker than D4 prose 'not restored by any one later change'. Still true.",
+  "Twelfth theorem toNDSt (s : NDSt) : s = s := rfl is vacuous; Eleventh collide_keeps_terms is only twoTerms9.T.card = 2 and never mentions a writing (ledger admits).",
+  "Twelfth Lean recordRel records only the 2x2 block, while Python record_rel also groups other-term outgoing/incoming pairs; the Lean and Python records differ (O2).",
+  "Tenth to twelfth D9-D11 are the ninth's by identity (Step10/11/12 are abbrevs of Step9; explorations wrap ninth.explore); 'same results' comparisons agree by construction.",
+  "Ninth D3 change count, D10 completeness/non-product, D11 closed form and binomial: paper plus Python only (O3). D15 (max reading) is prose only, no check.",
+  "All four Lean groups import Mathlib (Finset.sum, Equiv.Perm, simp/omega) and use Classical.choice (leftoverOf noncomputable); none ports verbatim to Omega core-only Lean.",
+  "Omega side: DER-70 statement mentions budget conservation, but lean4/WitnessedDifference/AdmissionCount.lean proves the source-16 potential minimum; re-check the node text when attaching slice 1."
+ ]
+}

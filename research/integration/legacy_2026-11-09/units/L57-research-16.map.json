@@ -1,0 +1,769 @@
+{
+ "unit": "L57-research-16",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Six 19L57G1 research trees: qm_bridge (interference challenge as residual, Z[i] polarization, invariant-readout multiplicity bound N/2+1), reach_measure (base-free cost blindness, base-relative reach mu3 census), reach_additivity (difference costs additive and exact; item count additive but not a difference), primitive_difference_tower (declared lift/descent fixture, swap-residual bridge), priced_admissions (collision, orientation-priced minimum, S9 bill), post_seal_walk (commit map, navigation prose).",
+ "results": [
+  {
+   "id": "L57-research-16/qb-challenge-iff-not-knows",
+   "statement": "InterferenceChallenge D Q0 q (two Q0-signature-equal labels in D with q x != q y) holds iff not Knows D Q0 q; then information D Q0 < information D (Q0++[q]); decidable dichotomy.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/qm_bridge/lean/ResearchQmBridge/Residual.lean:challenge_iff_not_knows,challenge_iff_information_ne,challenge_information_lt,challenge_or_knows",
+   "admissions": [
+    "carrier D : List Nat",
+    "presentations Nat->Nat",
+    "imports research/two_theorems Institution/Knows/information (not in Omega lean4)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/19L57G1/research/two_theorems (source copy only; no Omega Lean decl)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Two-line corollary but identifies interference challenge as a residual; needs a minimal Knows/SigEq restated in core Lean."
+  },
+  {
+   "id": "L57-research-16/qb-gauss-polarization",
+   "statement": "Over Z[i]: norm(a+b) = norm a + norm b + 2*Re(a*conj b); with weights fixed, mix separates two preparations iff cross terms differ (fiber_necessary).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/qm_bridge/lean/ResearchQmBridge/Gauss.lean:polarization,separates_iff_cross,fiber_necessary",
+   "admissions": [
+    "A_amp: amplitudes in Z[i], conjugation, add-then-square readout"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I2_cross (abstract biadditive form); GaussianIntQuantumReadout.GaussianInt"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Abstract I2 cross-term already in Omega; Z[i] instance is a trivial specialization."
+  },
+  {
+   "id": "L57-research-16/qb-sign-and-mu4-witnesses",
+   "statement": "(1,1),(1,-1) share weights with readouts 4,0; (1,1),(1,i),(1,-1) share weights with readouts 4,2,0; mu4 readout conj-invariant with values [4,2,0] on j=0..2.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/qm_bridge/lean/ResearchQmBridge/Gauss.lean:sign_pair,mu4_triple,mu4_readout_invariant,mu4_readout_values",
+   "admissions": [
+    "A_amp",
+    "chosen amplitude pairs"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (Z[i] carrier, no such witnesses)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Concrete decide-level witnesses; small companion to the multiplicity bound."
+  },
+  {
+   "id": "L57-research-16/qb-multiplicity-bound",
+   "statement": "If r : Nat->Int is invariant under j -> (N-j)%N on j<N, any list of indices <N with pairwise distinct r-values has length <= N/2+1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/qm_bridge/lean/ResearchQmBridge/Multiplicity.lean:readout_factors,multiplicity_bound,nodup_le",
+   "admissions": [
+    "cyclic order N as Nat indices with negation involution",
+    "conjugation invariance of readout (A_amp)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Self-contained core-Lean orbit-count bound; no Omega counterpart found; bears on IMG-03 cyclic C2/C4 phase bridge."
+  },
+  {
+   "id": "L57-research-16/qb-realizable-iff",
+   "statement": "For N>=1,k>=1: some invariant readout separates k indices of order N iff 2k-2 <= N; signs (N=2) carry exactly 2; three need order 4; every k realized at N=2k+1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/qm_bridge/lean/ResearchQmBridge/Multiplicity.lean:rep_separates,realizable_iff,signs_iff,three_needs_four,finite_order_suffices",
+   "admissions": [
+    "same as multiplicity bound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact minimum (task: separate k readouts; class: invariant readouts on order-N; cost: N) - fits Omega minimum rule."
+  },
+  {
+   "id": "L57-research-16/qb-cos-injective-conditional",
+   "statement": "Re(zeta_N^j) takes N/2+1 distinct values on class representatives at every N, assuming cosine injective on [0,pi].",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/qm_bridge/CLAIMS.md:QB-11",
+   "admissions": [
+    "A_cos classical import, not proved"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Conditional; record as priced admission, proved only at N=4."
+  },
+  {
+   "id": "L57-research-16/qb-instance",
+   "statement": "Carrier [0,1,2] with amplitudes (1,1),(1,i),(1,-1): weights carry information 1, with readout 3, and do not know the readout.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/qm_bridge/lean/ResearchQmBridge/Instance.lean:instance_information,instance_not_knows,instance_challenge",
+   "admissions": [
+    "two_theorems information",
+    "chosen amplitudes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows the amplitude model meets the challenge; include with challenge slice."
+  },
+  {
+   "id": "L57-research-16/qb-python-model",
+   "statement": "Independent Python model: polarization on box [-3,3]^4, orbit count N/2+1 for N<=40, least order 2k-2 for 2<=k<=21; challenge decided without amplitudes.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/qm_bridge/model.py; research/qm_bridge/tests/test_model.py",
+   "admissions": [
+    "bounds in input.json"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap cross-check of the Lean multiplicity statements."
+  },
+  {
+   "id": "L57-research-16/qb-open-holonomy",
+   "statement": "OPEN: holonomy class of a phase cochain on a finite report graph is its gauge-invariant content; integer excess mod N as native source of mu_N cochains.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/qm_bridge/CLAIMS.md:QB-15o,QB-16o",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-03; DER-64 (fundamental cycle holonomy invariance)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "QB-15o partly addressed by Omega DER-64/DER-47 gauge holonomy work; QB-16o open."
+  },
+  {
+   "id": "L57-research-16/rm-blindness",
+   "statement": "Any G : List Item -> beta equal on equal mu2 gives [inst] and [rule] the same value (mu1, mu2 agree, responses differ); a separating G does not factor through mu2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/reach_measure/lean/ReachMeasure/Blindness.lean:base_free_is_blind,of_mu2_is_blind,separating_is_not_base_free,mu1_agree,mu2_agree,responses_differ",
+   "admissions": [
+    "miniature Item grammar restated (inst, rule, form arity)",
+    "mu1=length, mu2=(length,arity sum)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean (mu1/mu2 on Item4; no blindness theorem)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small, clean factoring no-go about base-free cost measures; complements MinimalSeparation mu2 uniqueness."
+  },
+  {
+   "id": "L57-research-16/rm-gap-model",
+   "statement": "In a declared abstract model ruleReach n a = n^a, instReach = 1: for every k some n gives ruleReach - instReach > k; ruleReach monotone. Not a theorem about Python reach.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/reach_measure/lean/ReachMeasure/Blindness.lean:gap_unbounded,ruleReach_monotone,instReach_eq_one,ruleReach_arity_one",
+   "admissions": [
+    "abstract fresh-plugging model n^a declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Model is declared, not connected to the counted reach; low value."
+  },
+  {
+   "id": "L57-research-16/rm-reach-def",
+   "statement": "REACH(base,delta) = growth in total profile size (derivable context-datum pluggings); mu3 = (reach, item count) lexicographic.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "research/reach_measure/reach.py:profile_size,reach,mu3",
+   "admissions": [
+    "profile semantics of pinned sealed modules",
+    "lexicographic order chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Base-relative cost definition; record with its declared comparison class."
+  },
+  {
+   "id": "L57-research-16/rm-base-dependence",
+   "statement": "rule(form 0) has reach 1 on base g00 and 19 on g13 with mu1=1, mu2=(1,0) on both; on g00 two instances reach 1 vs one rule reach 2 (orders not nested).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/reach_measure/receipts/reach_measure.json:witnesses.base_relative,witnesses.order_inversion",
+   "admissions": [
+    "19 pinned genesis bases",
+    "sealed enumerators"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Concrete witnesses that mu1/mu3 orders differ; portable if a base grammar exists in Omega."
+  },
+  {
+   "id": "L57-research-16/rm-dual-side-census",
+   "statement": "Dual side reading R, 19 bases: 51 demands answered; mu1 ties across kinds 24, mu3 11; mu3 narrows 18, picks inst over rule at 13 of 16 mixed; 3 mixed demands not.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/reach_measure/receipts/reach_measure.json:dual_side",
+   "admissions": [
+    "Retract() event applied (reading R)",
+    "19 pinned states"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Census over a legacy rectangle; cite counts, porting needs the whole dual tree."
+  },
+  {
+   "id": "L57-research-16/rm-sealed-side",
+   "statement": "Sealed Challenge-3: base declares no forms, so a rule item is ill-formed; all minima form+inst; mu1 minima 6 (L)/10 (F), mu2=mu3=2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/reach_measure/sealed_side.py; receipt sealed_side",
+   "admissions": [
+    "sealed Challenge-3 readings L,F"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch8Rep.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima (related six/two counts)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Agrees with Omega's existing first-separation mu1=6 / mu2=2 facts."
+  },
+  {
+   "id": "L57-research-16/rm-rule-not-global",
+   "statement": "A uniform rule is global only when the base leaves it room; at 3 demands rule reach is 1, equal to instance reach (prediction R4 universal clause missed).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/reach_measure/STATUS.md; CLAIM_LEDGER.md:RM-17,RM-18",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful negative: item kind is not a locality claim."
+  },
+  {
+   "id": "L57-research-16/rm-open",
+   "statement": "OPEN: reach on a sealed base with a form, additivity, order type of mu3, renaming invariance, other separating base-relative measures.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/reach_measure/CLAIM_LEDGER.md:RM-22",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Additivity part answered by reach_additivity."
+  },
+  {
+   "id": "L57-research-16/ra-difference-additive",
+   "statement": "For any P : S -> Int and step : S -> I -> S, diff P s (d++e) = diff P s d + diff P (act s d) e; telescoping, path independence, zero circulation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/reach_additivity/lean/ReachAdditivity/Additive.lean:actList_append,diff_additive,pathTotal_eq,path_independent,circulation_zero",
+   "admissions": [
+    "composition declared as list concatenation",
+    "signed Int functional"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same telescoping/zero-holonomy content as Omega vertex-potential holonomy; only the action packaging differs."
+  },
+  {
+   "id": "L57-research-16/ra-count-not-difference",
+   "statement": "Item count is additive under concatenation but is not P(act s d)-P s for any P : Nat -> Int: one absorbing keep move is a closed walk with count 1.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/reach_additivity/lean/ReachAdditivity/Additive.lean:count_additive,Loop.count_is_not_a_difference",
+   "admissions": [
+    "two-token toy action keep/grow on Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (analogous, cochain setting)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates additive costs from exact (potential) costs at item level; corrects prior claim that additivity gives an action."
+  },
+  {
+   "id": "L57-research-16/ra-truncation-countermodel",
+   "statement": "With Nat truncated subtraction the difference cost is not additive (rise then fall); additivity holds under an explicit monotonicity hypothesis.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/reach_additivity/lean/ReachAdditivity/Additive.lean:Unsigned.natDiff_not_additive,natDiff_additive_of_monotone,signed_is_additive_on_the_same_model",
+   "admissions": [
+    "Nat-valued functional",
+    "monotonicity supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small, makes the sign load-bearing; pairs with ra-count-not-difference."
+  },
+  {
+   "id": "L57-research-16/ra-rectangle-survey",
+   "statement": "Over 66376 triples (depth 2, 44 bases) composite and stepwise application give identical event tuples; 16514 have second response ill-formed at base; 0 non-additive for 3 functionals.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/reach_additivity/survey.py; receipts/reach_additivity.json:sequential,additivity",
+   "admissions": [
+    "declared depth-2 rectangle",
+    "sealed enumerators"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite confirmation of a proved identity; needs the legacy grammar."
+  },
+  {
+   "id": "L57-research-16/ra-self-loops",
+   "statement": "18 of 44 bases carry enumerated instance-repeat self-loops; rule repeats self-loop but are never enumerated; datum items never self-loop (fresh numbering); prediction A5 missed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/reach_additivity/receipts/reach_additivity.json:self_loops,circulation",
+   "admissions": [
+    "item-to-event translation numbering"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Shows the closed walk in count_is_not_a_difference is not vacuous on real bases."
+  },
+  {
+   "id": "L57-research-16/ra-open",
+   "statement": "OPEN: a cost additive along composition that is not a state-functional difference and carries an obstruction; renumbering composition; depth > 2.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/reach_additivity/CLAIM_LEDGER.md:RA-23",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-71 (zero-sum cycle conservation)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega cochain/holonomy work is the natural home for the first item."
+  },
+  {
+   "id": "L57-research-16/pdt-imported-countermodels",
+   "statement": "Re-exports: all-collapse Boolean observer has no complement witness; Bool equality/negation has a raw single-pair section but no natural one.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower.lean:no_bool_single_pair_selector,raw_bool_single_pair_selector_exists,collapsed_source_has_no_witness",
+   "admissions": [
+    "imports sealed ContactKernel, PresentationNaturality"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (DER-15)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-15 already proves the Bool raw-vs-natural section obstruction."
+  },
+  {
+   "id": "L57-research-16/pdt-lift-laws",
+   "statement": "On Point n = Fin(n+2): upMap preserves id and composition; fresh point not in up-image; clampedRestriction of upMap f = f; down of a certified lift returns its stored parent (rfl).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower.lean:upMap_id,upMap_comp,fresh_not_in_upPoint_image,clampedRestriction_upMap,clampedRestriction_certified,towerDown_after_towerUp",
+   "admissions": [
+    "carrier Fin(n+2)",
+    "fresh-label convention",
+    "two anchors 0,1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean / DER-67 refinement towers (different carrier)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Declared-fixture lemmas; towerDown_after_towerUp is definitional; low integration value."
+  },
+  {
+   "id": "L57-research-16/pdt-replay-schedule",
+   "statement": "Declared move-counter schema: replay of rounds n reaches level n, closes the active counter after every round, preserves anchors; lift can create active, discharge decreases it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower.lean:replay_rounds_succ,replay_rounds_level,replay_rounds_closed,replay_rounds_preserve_anchor,invariant_is_not_progress",
+   "admissions": [
+    "declared successor grammar, closure rule, replay schedule"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Counter schema not tied to any obstruction predicate; ledger itself says so."
+  },
+  {
+   "id": "L57-research-16/pdt-finite-tower-0-15",
+   "statement": "Stages 0..15: every history replays, old edges retained, each lift/closure lowers active-edge measure, structural descent agrees with certified down, down refuses foreign records.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/primitive_difference_tower/finite_tower.py; receipts/finite_tower_0_15.json",
+   "admissions": [
+    "PDT-3 fixture inputs"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded replay of a declared fixture."
+  },
+  {
+   "id": "L57-research-16/pdt-aggregate-ties",
+   "statement": "Two aggregate candidates tie under the declared cost/status classification and are retained; the two-pair swap rejects a stable singleton choice in that orbit.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/primitive_difference_tower/finite_tower.py:candidate_grammar,retained_ties,symmetric_single_pair_failure",
+   "admissions": [
+    "declared candidate grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Tie retention is a pattern Omega ledgers use; doc-level only."
+  },
+  {
+   "id": "L57-research-16/pdt-bridge-swap-residual",
+   "statement": "Bool x Bool with swap: no member of the orbit of (true,false) is swap-fixed; (true,false) is not in the diagonal image p -> (p,p); an anchored choice keeps an admitted import.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower/SymmetryObstructionBridge.lean:residual_orbit_has_no_fixed_singleton,residual_not_in_declared_boundary_image,anchoredChoice_retains_import",
+   "admissions": [
+    "two-coordinate carrier",
+    "diagonal repair table",
+    "anchor as supplied datum"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:no_swap_fixed_participant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Swap orbit on {(T,F),(F,T)} is Omega's counterpart on Bool; non-membership in diagonal is trivial."
+  },
+  {
+   "id": "L57-research-16/pdt-continuation-trilemma",
+   "statement": "Declared continuation grammar after a non-fixed residual: anchored singleton (named import), retain full orbit, or refuse; nonanchored forms expose no singleton.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower/SymmetryObstructionBridge.lean:continuation_cases,nonanchored_continuations_have_no_singleton; continuation_trilemma.py",
+   "admissions": [
+    "three-mode grammar declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Clean statement of select-by-import / retain / refuse; doc-level response policy."
+  },
+  {
+   "id": "L57-research-16/pdt-open-native",
+   "statement": "OPEN: an arbitrary native stage with no added naming/presentation/successor data uniquely compels the tower construction.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/primitive_difference_tower/CLAIM_LEDGER.md:PDT-8",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-03"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Restates the admission gap Omega already records as supplied admissions."
+  },
+  {
+   "id": "L57-research-16/pa-collision",
+   "statement": "Carrier {0,1}, edge (0,1), identifying map (0,0): pushed relation has a loop, so irreflexivity fails after identification.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/priced_admissions/priced.py:build_collision",
+   "admissions": [
+    "carrier size 2",
+    "chosen map"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:identified_witness_violates_irrefl"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the general Push/irreflexivity collision theorem."
+  },
+  {
+   "id": "L57-research-16/pa-equal-profiles-residual",
+   "statement": "Two data with one unary form and no instances have equal empty profiles; one directed edge has presentations p=(0,0) identifying and q=(0,1) separating.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/priced_admissions/priced.py:build_equal_profiles,build_directional_residual",
+   "admissions": [
+    "chosen forms and presentations"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Concrete toy records; no new mathematics."
+  },
+  {
+   "id": "L57-research-16/pa-event-search",
+   "statement": "Object-derived next events exist only as Observe (2 found); guarded-response family has no candidate at all 3 objects (retained witness/protection/observation missing); Impose kept external.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/priced_admissions/priced.py:event_search_report",
+   "admissions": [
+    "event names reconstructed from sealed grammar, not imported"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful separation of internal vs external events; doc ledger."
+  },
+  {
+   "id": "L57-research-16/pa-orientation-minimum",
+   "statement": "Named space (carrier<=3, <=3 directed edges, 6 laws): un-oriented min bill 7, oriented min 8; oriented minimum retains two classes (irreflexive, asymmetric).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/priced_admissions/priced.py:orientation_report,_minimum; receipts/priced_admissions.json",
+   "admissions": [
+    "finite candidate space",
+    "six named laws",
+    "bill-line cost"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-03 (orientation/symmetry admissions)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Priced minimum with stated class and cost and tie retention; portable as a small check script."
+  },
+  {
+   "id": "L57-research-16/pa-s9-bill",
+   "statement": "S9 six-line bill (carrier, occurrences, relation, witness, irreflexivity, orientation) replayed from Supply('<>') leaves admitted data empty; no line paid by supply alone.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/priced_admissions/priced.py:s9_bill_report",
+   "admissions": [
+    "S9 line list"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean (DER-45: empty supply admits no witness)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as Omega primitive admission floor."
+  },
+  {
+   "id": "L57-research-16/psw-commit-ledger",
+   "statement": "561 commits in 052e657..0e781408 and 565 to dfe64944 are listed by SHA/date and re-verified read-only against git log.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/post_seal_walk/verify.py; commits_shas.tsv",
+   "admissions": [
+    "git history of 19L57G1"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/source_crosswalk.md (row research/post_seal_walk)"
+   },
+   "verdict": "SKIP",
+   "reason": "Repository bookkeeping, no mathematical content."
+  },
+  {
+   "id": "L57-research-16/psw-generator-summary",
+   "statement": "Map claims: Genesis inert; container optional paid primitive; orientation one admitted asymmetric witness; next-state a tied set; two declarations floor; kernel self-interpretation OPEN.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/post_seal_walk/from_scratch.md; thread_sealed_after.md:Direct answer",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Navigation summary of other trees; cite when integrating those trees, not as results."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Cyclic invariant-readout multiplicity bound",
+   "goal": "Core-Lean module proving invariant readouts on order-N indices separate at most N/2+1 values, realizable iff 2k-2<=N, signs carry 2, three need 4, every k finite.",
+   "result_ids": [
+    "L57-research-16/qb-multiplicity-bound",
+    "L57-research-16/qb-realizable-iff",
+    "L57-research-16/qb-sign-and-mu4-witnesses"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+    "docs/phase_multiplicity_verification.json",
+    "dag node addition DER-new under IMG-03"
+   ],
+   "dag_attach": [
+    "IMG-03",
+    "DER-62"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GaussianIntQuantumReadout"
+   ],
+   "est_decls": 18,
+   "value": "high",
+   "why": "New exact minimum (task, class, cost all stated) for how many phases a conjugation-invariant readout forces; directly narrows IMG-03's cyclic C2/C4 to amplitude bridge."
+  },
+  {
+   "title": "Additive cost vs difference cost",
+   "goal": "Prove item count is additive yet not a state-functional difference (closed-walk countermodel) and truncated difference fails additivity without monotonicity.",
+   "result_ids": [
+    "L57-research-16/ra-count-not-difference",
+    "L57-research-16/ra-truncation-countermodel",
+    "L57-research-16/ra-difference-additive"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/DifferenceCost.lean",
+    "docs/difference_cost_verification.json"
+   ],
+   "dag_attach": [
+    "DER-70",
+    "DER-71"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.SemiringTransport",
+    "WitnessedDifference.AdmissionCount"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Reuses Omega telescoping; adds the separation additive-but-not-exact for admission counting, which DER-70 counts but does not classify."
+  },
+  {
+   "title": "Base-free cost blindness",
+   "goal": "Prove any cost factoring through (length, arity sum) cannot separate one instance from one uniform rule; separating costs must read something else.",
+   "result_ids": [
+    "L57-research-16/rm-blindness"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/BaseFreeBlindness.lean"
+   ],
+   "dag_attach": [
+    "DER-07",
+    "OWE-03"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Short factoring no-go stating the comparison class of mu2 explicitly; pairs with mu2_unique_general."
+  },
+  {
+   "title": "Interference challenge as residual",
+   "goal": "Restate minimal SigEq/Knows on a List Nat carrier and prove challenge iff not knows plus the (1,1),(1,i),(1,-1) instance.",
+   "result_ids": [
+    "L57-research-16/qb-challenge-iff-not-knows",
+    "L57-research-16/qb-instance"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/InterferenceChallenge.lean"
+   ],
+   "dag_attach": [
+    "IMG-03"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GaussianIntQuantumReadout",
+    "WitnessedDifference.Interference"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Connects an externally imposed readout challenge to observer residuals without importing two_theorems; must keep challenge as supplied, not derived."
+  },
+  {
+   "title": "Priced orientation minimum check",
+   "goal": "Port the carrier<=3, <=3 edges, six-law search: unoriented min 7, oriented min 8, two tied law-bearing classes retained.",
+   "result_ids": [
+    "L57-research-16/pa-orientation-minimum"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "audit/checks/priced_orientation_minimum.py"
+   ],
+   "dag_attach": [
+    "OWE-03"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Bounded priced minimum with ties retained; prices the orientation admission line of OWE-03."
+  },
+  {
+   "title": "Ledger: reach measure, continuation trilemma, event scope",
+   "goal": "Doc ledger entry citing reach/mu3 definition, rule-not-global finding, continuation grammar, event-search scope, with source revision 217130a.",
+   "result_ids": [
+    "L57-research-16/rm-reach-def",
+    "L57-research-16/rm-rule-not-global",
+    "L57-research-16/pdt-continuation-trilemma",
+    "L57-research-16/pdt-aggregate-ties",
+    "L57-research-16/pa-event-search",
+    "L57-research-16/ra-self-loops",
+    "L57-research-16/qb-cos-injective-conditional"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/reconciliations/19L57G1_research_16_ledger.md"
+   ],
+   "dag_attach": [
+    "OWE-03",
+    "IMG-03"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps the doc-only findings with scopes and admissions without copying code."
+  }
+ ],
+ "errors_or_overclaims": [
+  "reach_measure STATUS PARTITION_RECORDED says of 51 demands 27 rule-only, 16 both, 0 instance-only: sums to 43; 8 demands have only two-item minima (inst+inst/inst+rule/rule+rule) and are unclassified.",
+  "qm_bridge calls r : Nat -> Int with j -> (N-j)%N invariance a readout on a cyclic phase group; no group structure or phase is used, the bound is an involution-orbit count on indices.",
+  "qm_bridge B1(iii) 'the circle is not needed for any finite interference challenge' holds only for this invariant-readout challenge form; README scopes it but CLAIMS QB-10 wording is broader.",
+  "primitive_difference_tower towerDown_after_towerUp holds by rfl (LiftedMap stores its parent); ledger admits this, but STATUS still describes descent as a retraction on lifts.",
+  "reach_measure PROMPT.md/PREDICTIONS.md were amended after freezing (vocabulary substitution); recorded and hash-checked, but the freeze claim is not literal.",
+  "priced_admissions PA-S9 and PA-COLLISION are finite reruns of facts Omega proves generally (PrimitiveAdmissionFloor; PrimitiveDifference.identified_witness_violates_irrefl)."
+ ]
+}

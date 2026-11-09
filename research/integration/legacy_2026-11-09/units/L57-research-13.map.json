@@ -1,0 +1,809 @@
+{
+ "unit": "L57-research-13",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Three 19L57G1 trees. natural_sections: the many-object natural-section criterion (forest generator and holonomy iff) extending the one-object fixed-pair iff, hard-core hop fixtures, chord-square flux and repair-mass price, plus side layers (weighted sums, aggregation, budgets, Q/Z receiver, Moebius balance, sign-repair certificates). native_structure: guarded swap cells, square boundaries, closed-not-exact write count, core descent, renaming symmetry on the sealed passage state. notes: sealed-paper audit and semiotics prose.",
+ "results": [
+  {
+   "id": "L57-research-13/one-object-fixed-pair-iff",
+   "statement": "Over autoFamily O F, a natural section exists iff F.mapPair fixes some admissible (NonZeroPair) pair; equivalently two fixed carrier points the observer distinguishes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections.lean:natural_section_iff_fixed_pair, fixed_pair_iff_two_fixed_points",
+   "admissions": [
+    "sealed DiffObs/PresIso from Derivation.PresentationNaturality"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-15 already proves the one-object iff over obs : α → β, σ : α → α."
+  },
+  {
+   "id": "L57-research-13/fixed-point-not-enough",
+   "statement": "cycIso on card4Obs fixes e1 but no admissible pair, so no natural section; the identity on a one-view observer fixes everything yet has no admissible pair.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections.lean:fixed_point_without_natural_section, identity_fixes_everything_no_section",
+   "admissions": [
+    "carrier Card4",
+    "sealed card4Obs"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:rt07_carrier_fixed_point_insufficient_fin3"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same countermodel shape already in Omega on Fin 3; blind-observer case is trivial."
+  },
+  {
+   "id": "L57-research-13/walk-transport-bijection",
+   "statement": "Transport along a walk of declared arrows (forward/backward) is a bijection on admissible pairs: reverse walk undoes it both ways; a natural section is transported to itself along every walk.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections.lean:Walk.reverse_transport_transport, Walk.transport_reverse_transport, Walk.transport_of_natural",
+   "admissions": [
+    "HFamily arrows declared, no closure",
+    "mapPair_symm_left/right from sealed PresIso"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Needed infrastructure for the many-object criterion; absent in Omega (only one-object and loop-of-two descent)."
+  },
+  {
+   "id": "L57-research-13/forest-generator-iff",
+   "statement": "For any declared forest T (roots and walks as data), a natural section exists iff some base choice p satisfies (T.gen h).transport (p (root a)) = p (root b) for every declared arrow h.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections.lean:natural_section_iff_generators",
+   "admissions": [
+    "forest supplied as data (no choice)",
+    "arrows declared"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-15 (one-object only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact many-object generalisation of DER-15; small, core-only, choice-free."
+  },
+  {
+   "id": "L57-research-13/holonomy-iff",
+   "statement": "With roots constant along arrows, a natural section exists iff some base pair is fixed by every closed walk at its base; specialises to the one-object iff via the trivial forest.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections.lean:natural_section_iff_holonomy, one_object_recovered",
+   "admissions": [
+    "hroot: one base per component, supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops (loop of two only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives Omega the holonomy form of DER-15; Omega only has a two-map loop lemma."
+  },
+  {
+   "id": "L57-research-13/hop-chain-square-star",
+   "statement": "Two hard-core particles, objects = sorted site pairs, carrier Bool, hop flips iff mover passes stayer: chain 0-1-2-3 has a section; square and star (a tree) do not; adjacency alone decides.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/HopFixture.lean:chain_has_natural_section, square_no_natural_section, star_no_natural_section, chain_square_star_separation",
+   "admissions": [
+    "declared hop/flip rule",
+    "carrier Bool",
+    "six objects"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Concrete witness that the obstruction is configuration-space exchange, not site-graph cycles; good regression fixture for the criterion."
+  },
+  {
+   "id": "L57-research-13/hop-census-k2-k4",
+   "statement": "Python census: P2..P6 chains clean; square, 2x3 ladder, star, triangle obstructed by odd-flip closed walks; k=3,4 holonomy groups (square order 3, ladder full S_k); uniform flip is a gauge.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/natural_sections/holonomy_fixture.py, holonomy_group.py, receipts/holonomy_fixture.json, receipts/holonomy_group.json",
+   "admissions": [
+    "graph list fixed",
+    "k<=4"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounded census backing the Lean fixtures; port a minimal version alongside the Lean slice."
+  },
+  {
+   "id": "L57-research-13/k3-k4-fixed-pair-vs-parity",
+   "statement": "k=3 square: holonomy 3-cycle is even yet fixes no index, no section; k=3 star has a section; k=4 square-plus-edge: nontrivial holonomy yet constant pair (2,3) is natural.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/HopFixture3.lean:parity_and_fixed_pair_come_apart, star3_has_natural_section; research/natural_sections/lean/NaturalSections/HopFixture4.lean:nontrivial_holonomy_with_natural_section",
+   "admissions": [
+    "carrier Fin 3 / Fin 4 index labels",
+    "frozen indices encoded by hand in Hop4.family"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates fixed-pair from parity and from trivial holonomy; optional second file in the criterion slice."
+  },
+  {
+   "id": "L57-research-13/phase-flux-iff",
+   "statement": "One-on-each square family with registers in a group G (no finiteness/DecidableEq) and flux Phi on edge 0-1: a natural section exists iff Phi = 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/HopFixturePhase.lean:section_iff_flux_zero, section_iff_flux_zero_fin4",
+   "admissions": [
+    "structure named AbGroup but has no commutativity field",
+    "flux placed on one edge"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pure-phase obstruction as a section criterion; Omega has gauge invariance of holonomy, not the iff."
+  },
+  {
+   "id": "L57-research-13/chord-square-faces-flat",
+   "statement": "Chord square with phases in a group: outer flux = T1 flux + T2 flux (no commutativity); a natural section exists iff both face fluxes vanish; outer flux zero does not suffice.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/TwoComplex.lean:outer_flux_eq_add, section_iff_faces_zero, outer_zero_but_obstructed, fill_transfers",
+   "admissions": [
+    "fixed 4-vertex 5-edge complex",
+    "two declared faces"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-47 / DER-51 (H^1 = C^1/im d0, Int-valued)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Section-existence iff all faces flat, over a non-commutative group; Omega has Int cochain exactness, not section form."
+  },
+  {
+   "id": "L57-research-13/repair-mass-price",
+   "statement": "Chord square: some gauge repair w - d0 theta has support mass 0 iff both face fluxes vanish iff a section exists; mass <=1 iff f1=0 or f2=0 or f2=-f1; mass <=2 always (commutativity declared).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/QuotientMass.lean:repair_mass_zero_iff_section, repair_mass_le_one_iff, repair_mass_le_two, reaches_of_sameClass",
+   "admissions": [
+    "DecidableEq G",
+    "commutativity passed as hypothesis comm for QM2/QM3",
+    "support-mass cost measure"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51 / DER-50 (L1 repair, primal-dual)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A stated minimum: task=repair to exact, class=gauge repairs on chord square, cost=support count. Not in Omega."
+  },
+  {
+   "id": "L57-research-13/faces-repair-census",
+   "statement": "Z_N, N in {2,3,4}: brute-force potential existence agrees with two-face criterion on all N^5 assignments; N^2 gauge classes each of size N^3; support price trichotomy matches.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/natural_sections/two_complex.py, quotient_mass.py, receipts/two_complex.json, receipts/quotient_mass.json",
+   "admissions": [
+    "N<=4"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap exhaustive check pairing with the chord-square Lean slice."
+  },
+  {
+   "id": "L57-research-13/aggregation-forced-sum",
+   "statement": "A diagnostic J additive over list append and calibrated on singletons equals the edge sum of per-edge Nat gauges; max (not additive) and doubled sum (not calibrated) show both axioms are needed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/Aggregation.lean:forced_sum, forced_weighted_sum, max_not_additive, scaled_not_calibrated",
+   "admissions": [
+    "Nat-valued gauges",
+    "list index of edges"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CountingCost.lean:counting_cost_forced"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same additivity-forces-sum pattern as DER-76; only the two-axiom necessity countermodels are new."
+  },
+  {
+   "id": "L57-research-13/weighted-layer",
+   "statement": "A natural section gives twisted ws (s r) = total ws (no ring law); unit Nat weights: equality iff every walk fixes p; integer weights hide the obstruction (any value on square and chain).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/WeightedLayer.lean:twisted_of_natural, count_eq_length_iff, Sq.sum_blind_to_obstruction, value_silent_about_class",
+   "admissions": [
+    "declared walk list ws",
+    "weighting supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Readout-vs-obstruction separation worth recording; the Lean is fixture-heavy."
+  },
+  {
+   "id": "L57-research-13/conj-closed-orbit",
+   "statement": "With ConjClosed weights, twisted sums are constant on holonomy orbits; without the list-closure witness orbit constancy fails (ladder counterexample).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/WeightedLayer.lean:twisted_const_of_conj_closed, twisted_conj_equivariant, Sq.signW_not_conj_closed",
+   "admissions": [
+    "ConjClosed hypothesis",
+    "list closure witness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Narrow refinement of the weighted layer."
+  },
+  {
+   "id": "L57-research-13/re-presentation-invariance",
+   "statement": "Pointwise re-presentation (an isomorphism at each object, transports conjugated) never changes whether a natural section exists.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/Represent.lean:natural_section_iff_repres, square_obstruction_survives",
+   "admissions": [
+    "Repres D supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (holonomy invariance under marked gauge)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short corollary that belongs with the criterion module; Omega's gauge invariance is Int-cochain only."
+  },
+  {
+   "id": "L57-research-13/subdivision-invariance",
+   "statement": "Subdividing an arrow (retention, one-orientation replacement, or edge replacement through a shared midpoint) preserves existence of a natural section; square stays obstructed, chain keeps its section.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/Refinement.lean:natural_section_iff_subdiv, natural_section_iff_repl, natural_section_iff_replE",
+   "admissions": [
+    "midpoint declared",
+    "rev_inverts and ne0 supplied as data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but bookkeeping-heavy; cite unless the criterion slice needs refinement."
+  },
+  {
+   "id": "L57-research-13/cut-and-counts",
+   "statement": "Deleting the two flipping hops makes the square clean; square and its cover have equal closed-walk counts by length yet differ in class. Minimum cut 2 is only finite-computed.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/CutAndCounts.lean:cut_theorem, dynamics_blind_to_class; dynamics_counts.py",
+   "admissions": [
+    "minimality of cut only computed",
+    "cover declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful claim: spectral/count data does not determine the obstruction class; record in a DAG note."
+  },
+  {
+   "id": "L57-research-13/equivariant-bridge",
+   "statement": "An equivariant raw-pair selector on DiffObs Bool Bool induces a natural section of autoFamily boolEqObs negIso, so none exists; this is definitionally the sealed no_equivariant_pair_valued_map.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/EquivariantBridge.lean:no_equivariant_pair_valued_map_via_sections, bridge_statement_is_the_sealed_statement",
+   "admissions": [
+    "sealed ContactKernel",
+    "carrier Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:selection_is_possible_naturality_is_not"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already has the Bool counterpart obstruction; the bridge is to a sealed 19L57G1 statement."
+  },
+  {
+   "id": "L57-research-13/budget-closure",
+   "statement": "Closure of linear budgets under composition and product is polybounded and contains (n+1)^k; PolyBounded iff dominated by it; adding 2^n escapes; n%2 is polybounded but outside it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/Budgets.lean:gen_linear_polyBounded, polyBounded_iff_dominated, generators_decide_the_class, parity_not_gen_linear",
+   "admissions": [
+    "closure operations declared",
+    "generator set declared"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/computation_complexity_pvnp"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Textbook closure facts; useful as a cited caution that the class is a declaration, not a Lean module priority."
+  },
+  {
+   "id": "L57-research-13/budget-meter",
+   "statement": "Instrumented section decider stays within 60(V+E) on 54 instances; sum meter breaches the linear budget at walk length 8.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/natural_sections/budget_meter.py, receipts/budget_meter.json",
+   "admissions": [
+    "declared budget constant 60",
+    "54 instances"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite observation, twice corrected; not a complexity result."
+  },
+  {
+   "id": "L57-research-13/q-one-receiver",
+   "statement": "QOne: pairs (n,k) read n/(k+1) under cross-multiplication is a commutative group, equal to the union of its rotation layers; half+half=0, half != 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/PhaseReceiver.lean:add_comm, add_assoc, add_neg, receiver_is_union, half_add_half",
+   "admissions": [
+    "Quotient (propext, Quot.sound)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicCompactOpen.lean (dyadic circle only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "This is Q/Z built by hand; Omega has dyadic and rational-circle pieces; integrate only if a phase receiver is needed."
+  },
+  {
+   "id": "L57-research-13/fresh-rep-balance",
+   "statement": "Each QOne element is layer k c with c coprime to k+1 for exactly one (k,c); balance (balance 1 = 1, divisor sums vanish) is well defined; its values are Moebius mu, fresh counts Euler phi.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/LayerBalance.lean:fresh_rep_exists, fresh_rep_unique, balance_unique, balance_values, freshCount_values",
+   "admissions": [
+    "fueled recursion"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Unnamed textbook objects (Moebius mu, Euler phi); cite, do not reconstruct."
+  },
+  {
+   "id": "L57-research-13/balance-growth-window",
+   "statement": "For 2 <= n <= 10^6, M(n)^2/n (running balance squared over n) peaks at 4/5 at n=5 and stays below 1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/natural_sections/layer_balance.py, receipts/layer_balance.json:growth",
+   "admissions": [
+    "finite window 10^6"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "This is the Mertens inequality on a window; known false globally, so it carries no growth claim."
+  },
+  {
+   "id": "L57-research-13/slot-exchange",
+   "statement": "Rotation generator admits every Fin (k+1) value, swap admits values with c+c=0; odd integer families vanish on the diagonal and total zero; a declared pairing-plus-residual sums to its residual.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/SlotExchange.lean:repAdd_rot_zero, odd_total_zero, sym_odd_zero, sum_pairs_residual",
+   "admissions": [
+    "two-point carrier",
+    "pairing declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Small character/cancellation lemmas; superseded by the sign-repair iff."
+  },
+  {
+   "id": "L57-research-13/sign-repair-iff",
+   "statement": "A list of integers admits a certificate (perm into exact-opposite pairs plus a single-signed residual) iff per-magnitude domination holds in one orientation; [-2,-2,-1,2,2,2] totals +1 yet has none.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/natural_sections/lean/NaturalSections/SignRepair.lean:certificate_iff_dominated, cert_dominates, dominated_certificate, wedge_no_certificate",
+   "admissions": [
+    "List.Perm, List.count on Int",
+    "fueled descent"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-71 (zero-sum cycle conservation, different)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact, constructive cancellation-certificate criterion; positive total does not buy cancellation. Not in Omega."
+  },
+  {
+   "id": "L57-research-13/sign-repair-census",
+   "statement": "15625 families at bound 2: counting criterion and full pairing search agree with 0 disagreements; 11301 certified vs 4324 not; interacting witness [1,2,-1,-2,1,1] not separable.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/natural_sections/sign_repair.py, receipts/sign_repair.json",
+   "admissions": [
+    "entries bounded by 2",
+    "length 6"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exhaustive cross-check of the Lean iff; port with the Lean slice."
+  },
+  {
+   "id": "L57-research-13/pin-and-build-custody",
+   "statement": "The 12 compiled sealed modules are exactly the import closure of Derivation.PresentationNaturality, pinned by blob hash; a clean build writes nothing outside the tree.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/natural_sections/verify_pins.py, verify_lean.py, test_natural_sections.py",
+   "admissions": [
+    "git blob pins"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Repo-local custody gate; Omega has its own receipt discipline."
+  },
+  {
+   "id": "L57-research-13/ns-cells-sound",
+   "statement": "A swap exchanges two adjacent events only where both orders reach the same state at the actual prefix state; cells (equivalence closure) replay alike, are permutations, whisker and compose.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/Cells.lean:swap_sound, cell_sound, cell_perm, cell_append_right, cell_append_left, cell_hcomp",
+   "admissions": [
+    "sealed PState and step from Derivation.TraceAlgebra"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:startsFirst_perm (permutation of schedules, not state-guarded cells)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "State-dependent trace equivalence over a deterministic step; reconstruct generically, not over sealed PState."
+  },
+  {
+   "id": "L57-research-13/ns-parallel-not-cell",
+   "statement": "Budget loop and license loop both return genesis to genesis, yet no cell relates them: cells are finer than parallelism.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/Cells.lean:parallel_not_cell",
+   "admissions": [
+    "sealed genesisP",
+    "events setBudget/setLicense"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generic toy version (two independent register loops) is cheap and separates cells from endpoint equality."
+  },
+  {
+   "id": "L57-research-13/ns-cell-calculus",
+   "statement": "Proof-relevant cells (swap-position lists) form a strictly unital, associative vertical composition; interchange holds only up to FarRel; two distinct braid cells share endpoints; cell∘inverse ≠ id.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/CellData.lean:CellD.vcomp_assoc, CellD.interchange, braid_cells_differ, vcomp_inv_ne_id",
+   "admissions": [
+    "FarRel declared",
+    "sealed PState"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but tied to sealed state; higher-cell layer is beyond a small Omega slice."
+  },
+  {
+   "id": "L57-research-13/ns-square-boundary",
+   "statement": "dSquare (dEdge phi) u e1 e2 = phi(T_e2 T_e1 u) - phi(T_e1 T_e2 u); it vanishes for all phi iff the square commutes; halt/license square has nonzero boundary.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/Boundary.lean:boundary_boundary, boundary_zero_iff_commutes, terminal_square_boundary",
+   "admissions": [
+    "integer cochains on states"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/levels/level_29_native_structure_separations.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Already taught in Omega Level 29, which notes it is an endpoint difference, not d∘d = 0."
+  },
+  {
+   "id": "L57-research-13/ns-exact-closed-cost",
+   "statement": "Path cost is additive; exact cost telescopes and is closed on commuting squares; closed cost is cell-invariant; a nonzero-cost cycle excludes every potential; budget delta exact.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/Boundary.lean:pathCost_append, exact_pathCost, exact_closed, closed_cell_cost, not_exact_of_cycle, budgetDelta_exact",
+   "admissions": [
+    "cost c : PState → PEvent → Int"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:exact_is_closed, nonzero_pairing_not_exact; lean4/WitnessedDifference/Succession.lean:exact_duration_path_independent"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the abstract chain-window versions; the cell-invariance of closed costs on a step system is new."
+  },
+  {
+   "id": "L57-research-13/ns-writes-closed-not-exact",
+   "statement": "The count of state-changing steps is closed on every commuting square (no event absorbs the other) but not exact: budget loop costs 2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/Closed.lean:writes_closed, writes_closed_not_exact, step_eq_or_upd, absorb_false; Boundary.lean:writes_not_exact",
+   "admissions": [
+    "guarded unconditional-update form of step (step_eq_or_upd)",
+    "sealed events"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/levels/level_29_native_structure_separations.md"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A native closed-not-exact cost; generic version needs the guard/update hypothesis stated as an admission."
+  },
+  {
+   "id": "L57-research-13/ns-finite-squares",
+   "statement": "On 88,338 commuting squares at 240 states (28-event alphabet) budget delta and write count have zero boundary; 2,382 squares do not commute; 70 of 341 four-write histories are nonzero-count loops.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/native_structure/structure.py, evidence/receipt.json",
+   "admissions": [
+    "state ball radius 2 around 12 named states"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Superseded by the NS-10 proof; requires sealed passage model to rerun."
+  },
+  {
+   "id": "L57-research-13/ns-core-descent",
+   "statement": "Every event except refineCol and addCol maps equal-core states to equal-core states; the two funded events have proved non-descent witnesses (budget-only, license-only differences).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/Descent.lean:core_descends, path_descends, refineCol_not_descends, addCol_not_descends",
+   "admissions": [
+    "core = all fields but budget and license",
+    "native_bridge Passage"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (kernel-inclusion descent, DER-43)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of Omega's generic descent criterion on the sealed state; no new general content."
+  },
+  {
+   "id": "L57-research-13/ns-renaming-symmetry",
+   "statement": "Token renaming is an action; an injective renaming commutes with step and replay and transports invariant costs; the constant renaming does not commute.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/native_structure/lean/ResearchNativeStructure/Symmetry.lean:actS_comp, step_equivariant, replayP_act, cost_invariant, needs_injective",
+   "admissions": [
+    "renaming declared, not native",
+    "injectivity"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Declared-symmetry equivariance on the sealed model; the native action stays OPEN (NS-17)."
+  },
+  {
+   "id": "L57-research-13/ns-native-action-open",
+   "statement": "A native (undeclared) action, e.g. from the state's own automorphisms, is open; the charge half is reported settled via conservation_ladder CL-13.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/native_structure/CLAIMS.md:NS-17",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/levels/level_80_scoped_authorization_invariants.md (CL-13)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as an open obligation next to OWE-08-style forcing questions."
+  },
+  {
+   "id": "L57-research-13/notes-paper-problem-ledger",
+   "statement": "2026-09-08 audit of the sealed paper: false identity claim (A-01), supply steps counted as rounds (A-02), overstated transport theorems (A-04), checks called proofs (A-08); all closed.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "research/notes/problems_20260908.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Audit of 19L57G1's own paper; relevant only as provenance when citing that paper."
+  },
+  {
+   "id": "L57-research-13/notes-mark-peirce",
+   "statement": "Prose notes: Mark I (denotation) vs Mark II (the cut as the mark), and Peirce's interpretant as an unpaid third in the seed grammar.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/notes/mark_semantics_note.md, research/notes/peirce_semiotics_note.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Interpretive prose with no checkable statement."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Many-object natural sections: forest and holonomy criterion",
+   "goal": "Reconstruct walks, transport bijection, forest generator iff and holonomy iff over Omega's AdmissiblePair, recover DER-15 as the one-object case, plus the chain/square/star hop fixture.",
+   "result_ids": [
+    "L57-research-13/walk-transport-bijection",
+    "L57-research-13/forest-generator-iff",
+    "L57-research-13/holonomy-iff",
+    "L57-research-13/hop-chain-square-star",
+    "L57-research-13/re-presentation-invariance",
+    "L57-research-13/k3-k4-fixed-pair-vs-parity",
+    "L57-research-13/hop-census-k2-k4"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+    "docs/wdp_natural_section_holonomy_verification.json",
+    "dag node DER-86 (extends DER-15)"
+   ],
+   "dag_attach": [
+    "DER-15",
+    "DER-64",
+    "OWE-08"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction"
+   ],
+   "est_decls": 24,
+   "value": "high",
+   "why": "Strict generalisation of an existing DERIVED node, choice-free, core-only, ~250 lines in source; the hop fixture shows exchangeability, not site cycles, carries the obstruction."
+  },
+  {
+   "title": "Chord square: section iff faces flat, and the exact repair price",
+   "goal": "Port the chord-square group-valued family: outer flux = sum of face fluxes, section iff both faces flat, outer-blind countermodel, and support-mass repair trichotomy (0 / <=1 / <=2).",
+   "result_ids": [
+    "L57-research-13/chord-square-faces-flat",
+    "L57-research-13/repair-mass-price",
+    "L57-research-13/phase-flux-iff",
+    "L57-research-13/faces-repair-census"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+    "scripts or code check for Z_N survey N<=4"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-47",
+    "DER-50"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Obstruction",
+    "WitnessedDifference.RootGaugeNormalization"
+   ],
+   "est_decls": 30,
+   "value": "high",
+   "why": "Gives a properly stated minimum (task, gauge-repair class, support cost) and a non-commutative section criterion; Omega has Int H^1 only."
+  },
+  {
+   "title": "Guarded cells and closed-but-not-exact costs on a step system",
+   "goal": "Generic deterministic step S → E → S: swaps, cells, cell_sound/perm, closed costs are cell-invariant, exact ⇒ closed, cycle ⇒ not exact, plus a two-register toy where write-count is closed not exact.",
+   "result_ids": [
+    "L57-research-13/ns-cells-sound",
+    "L57-research-13/ns-parallel-not-cell",
+    "L57-research-13/ns-exact-closed-cost",
+    "L57-research-13/ns-writes-closed-not-exact"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/StepCellCost.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0551",
+    "DER-42",
+    "DER-57"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Succession"
+   ],
+   "est_decls": 20,
+   "value": "medium",
+   "why": "Separates commutation cells from endpoint parallelism and closed from exact at the step level; must not import the sealed PState, so the toy model is supplied."
+  },
+  {
+   "title": "Cancellation certificate iff per-magnitude domination",
+   "goal": "Port certificate_iff_dominated for Int lists (pairs of opposites plus single-signed residual) with the [-2,-2,-1,2,2,2] countermodel and the bounded census.",
+   "result_ids": [
+    "L57-research-13/sign-repair-iff",
+    "L57-research-13/sign-repair-census"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CancellationCertificate.lean"
+   ],
+   "dag_attach": [
+    "DER-71",
+    "DER-76"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 17,
+   "value": "medium",
+   "why": "Exact constructive criterion showing a positive total does not license signed cancellation; self-contained List/Int lemmas."
+  },
+  {
+   "title": "Natural-sections source card and readout-blindness notes",
+   "goal": "Doc ledger: weighted-sum and closed-walk-count blindness to the class, aggregation vs DER-76, budget-closure caveats, Q/Z, Moebius and Mertens identifications, NS-17 open, NS-28 correction.",
+   "result_ids": [
+    "L57-research-13/weighted-layer",
+    "L57-research-13/cut-and-counts",
+    "L57-research-13/aggregation-forced-sum",
+    "L57-research-13/budget-closure",
+    "L57-research-13/q-one-receiver",
+    "L57-research-13/fresh-rep-balance",
+    "L57-research-13/balance-growth-window",
+    "L57-research-13/ns-native-action-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/06_wdp/<new>_natural_sections_source_card.md",
+    "education/4_genesis_primitives/source_crosswalk.md row update"
+   ],
+   "dag_attach": [
+    "DER-15",
+    "DER-76"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Records the textbook identifications and the finite-window limits so later work does not rediscover or overread them."
+  }
+ ],
+ "errors_or_overclaims": [
+  "NS-28 says the fixed-pair invariant is strictly finer than parity, but NS-26 (k=4 component, odd holonomy, fixed points {2,3}, a pair exists) shows a section with odd parity: the two are incomparable.",
+  "HopFixturePhase/TwoComplex name their structure AbGroup but it has no commutativity field; NS-29 says 'arbitrary abelian group' though the theorem holds for any group (QM2 passes comm separately).",
+  "native_structure boundary_boundary is only the endpoint difference phi(T_f T_e u) - phi(T_e T_f u), not a d∘d = 0 identity of a cochain complex; README calls it 'boundary of a square's boundary'.",
+  "LayerBalance never names its objects: balance is Moebius mu, freshCount Euler phi, QOne is Q/Z; NS-95 is the Mertens bound M(n)^2 < n on n <= 10^6, which fails globally (Odlyzko-te Riele).",
+  "Claim ID namespace collision: native_structure uses NS-1..NS-17 and natural_sections uses NS-01..NS-100 (NS-83..89 skipped), so 'NS-10' is ambiguous across the two trees.",
+  "NS-17 says CL-13 settles the charge half because every all-event-invariant is constant on the reachable set; that only rules out all-event invariants, not charges from a declared action.",
+  "natural_sections STATUS records BC1/BC3 overclaims (Gen Linear called the polynomial class; meter count 36 over four graphs vs 54), reviewer-corrected; ledger rows now carry narrowed forms."
+ ]
+}

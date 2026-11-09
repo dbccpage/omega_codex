@@ -1,0 +1,32 @@
+{
+ "unit": "L57-research-02",
+ "checked": 20,
+ "corrections": [
+  {"id": "L57-research-02/supply-inert", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Omega AdmissionReplay.supply_empty is one supply step on the <> emptyRegime (different carrier); no all-n supply-only replay lemma on a boundary regime. Definitional analogue only."},
+  {"id": "L57-research-02/U-candidates-unseparated", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "observation_only_outputs_agree is rfl over a shared Observation on S2Bool; source is invariance-under-reflection on List Bool regimes. Same shape, different carrier and hypothesis."},
+  {"id": "L57-research-02/cf-base-zeroRel", "field": "omega_counterpart", "old": "lean4/ZeroEquivalence.lean:zeroRel_equivalence; research/recovered_sources/.../PresentationNaturality.lean", "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/DiffInterface.lean:zeroRel_equivalence; .../Derivation/PresentationNaturality.lean:zeroRel_transport,mapPair_symm_left",
+   "evidence": "lean4/ZeroEquivalence is over Kernel a b, not DiffObs X R. The DiffObs/PresIso versions live in atlas genesis lean4 (and recovered copy); DUPLICATE stands but not in lean4 core."},
+  {"id": "L57-research-02/cf-natural-symm", "field": "omega_counterpart", "old": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair (DER-15)", "new": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PresentationNaturality.lean:IsNatural,fixed_pair_of_natural_section (single-arrow Family); DER-15 as DAG parent",
+   "evidence": "DER-15 Lean is obs/sigma/Unit-section on one type; the Family/Sec/IsNatural carrier the closure theorem extends is atlas PresentationNaturality. No closure/Path/natural_symm there. Verdict stays."},
+  {"id": "L57-research-02/unequal-count-obstruction", "field": "omega_counterpart", "old": "none", "new": "lean4/WitnessedDifference/NativeFutureCompression.lean:sumOn_permutation (partial: Perm-invariance of a sum); core List.Perm.count_eq",
+   "evidence": "countOn_perm is an instance of existing Perm-invariance; reflect_not_undone_by_renaming itself has no counterpart, so INTEGRATE_LEAN stands but should reuse, not reprove."},
+  {"id": "L57-research-02/occurrence-identity-paid", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/RetentionChoices.lean; DER-33 occurrence pricing", "new": "DER-33 (occurrence pricing)",
+   "evidence": "RetentionChoices.lean contains no occurrence-identity or occurrence-pricing content (grep 'occurrence' empty); DER-33 title carries Occurrence Pricing."}
+ ],
+ "slice_notes": [
+  {"title": "Family closure leaves natural-section obligation unchanged", "keep": true,
+   "note": "No path collision; DER-86 free (max DER-85). depends_on ZeroEquivalence is wrong carrier: Base (DiffObs/Bij/PresIso/Family/Sec/IsNatural/mapPair) must be reconstructed, citing atlas PresentationNaturality."},
+  {"title": "Two-sided boundary orbit obstructions", "keep": true,
+   "note": "No collision. Symmetry dep is unneeded (Sym(n)/Fintype carrier). Use List.Perm.count_eq for countOn_perm. Source uses propext/Quot.sound only. C5 needs DeepRegime; consider splitting it out."},
+  {"title": "Boundary-run measure-relative minima ledger", "keep": true,
+   "note": "dag/derivations uses stage subdirs (01_pregenesis,03_finite_obstruction,06_wdp); fix path. Minima are Python-only in source: record as SOURCE_RECORD with task/class/cost, not DERIVED, unless check ported."}
+ ],
+ "new_errors_or_overclaims": [
+  "Omega atlas boundary.rs header says O costs 0 'uniquely'; that holds only for capability count. Under collateral count O's minimum 0 is attained by 5 points in 3 classes (B3-TWO-MEASURES).",
+  "Mapper claims count-under-Perm has no Omega counterpart; sumOn_permutation (NativeFutureCompression) and core List.Perm.count_eq already give Perm-invariance of counts.",
+  "Mapper's DER-04/AdmissionReplay DUPLICATE verdicts conflate same-shape results on different carriers; AGENTS.md separation requires citing them as REFERENCE, not as already integrated.",
+  "genesis-U-collapse DUPLICATE rests on an atlas Rust test (operational check), not a Lean proof; the 'no OnSide judgment at genesis' clause is not asserted there."
+ ]
+}

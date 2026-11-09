@@ -1,0 +1,872 @@
+{
+ "unit": "L57-research-20",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Four continuation rungs over the sealed Derivation kernel: second_nofirst (two-sided stake; demands come only from the declared label; supply/impose/form are demand-inert along runs; growth propagates demands, at-most-one bound), second_profile (two-ness, observational classes, iso transport, four-event floor), second_response (form exhaustion, separation needs a mentioning instance), second_run (element-count no-return, 288-run engine census; Lean already copied into atlas genesis). Heavy finite Python receipts.",
+ "results": [
+  {
+   "id": "L57-research-20/sealed-kernel-recon",
+   "statement": "Verbatim reconstruction of sealed Derivation Basic/Inertia kernel slice: Regime, Ctx, plug, derivable, collapsed, separable, six-kind Event, stepE, replayE, supply_no_op, collapsed_of_no_insts.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Kernel.lean",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungRegime/RungEvent/stepRung/replayRung/collapsedRung_of_no_insts"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already reconstructs the same kernel in WdpBatch9; also atlas genesis Derivation/Basic.lean and education SupplyErasure.lean:supply_no_op."
+  },
+  {
+   "id": "L57-research-20/two-sided-stake",
+   "statement": "Two-sided stake: Label apart|same|free on ordered pairs, free on diagonal; honour (apart=separable, same=collapsed, free=True); Demand S r i j := i<j<r.data, labelled, not honoured.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Stake.lean:Stake/honour/Demand",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:StakeLabel/Stake/honoursLabelBool/demandAtPairBool"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has it, but over unary contexts (unarySeparatedBool) not all wf contexts, and Stake is a bare function without diag field."
+  },
+  {
+   "id": "L57-research-20/free-stake-no-demand",
+   "statement": "free_stake_no_demand: under the all-free stake no pair is a demand at any regime, reachable or not (definitional).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Stake.lean:free_stake_no_demand",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:free_stake_carries_no_demand"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement on Omega's Bool carrier."
+  },
+  {
+   "id": "L57-research-20/reconstruction-matches",
+   "statement": "reconstruction_matches: over the pinned one-sided represented World, demandsW (ofCommitment C) w = demands C w as lists, no side hypothesis.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Stake.lean:reconstruction_matches",
+   "admissions": [
+    "pinned standing_commitment World/Commitment carrier",
+    "Bool sepB test over finite view list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bridges two legacy carriers (World vs one-sided demands), neither of which Omega has; ledger itself marks the bridge to the sealed regime OPEN (L-1)."
+  },
+  {
+   "id": "L57-research-20/supplies-preserve",
+   "statement": "supplies_preserve_regime / supply_preserves_demands: replaying any list of supplies returns the regime; demands before and after a supply coincide for every stake.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:supplies_preserve_regime",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:supply_preserves_demands"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Single-step in WdpBatch10; replay form in education/4_genesis_primitives/primitives/lean4/SupplyErasure.lean."
+  },
+  {
+   "id": "L57-research-20/demand-only-via-label",
+   "statement": "demand_needs_label + demand_depends_only_on_the_label: a demand is at an apart/same-labelled pair; S.label i j = S'.label i j implies Demand S r i j iff Demand S' r i j.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:demand_depends_only_on_the_label",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Definitional but load-bearing locality-of-stake statement; absent in Omega; cheap companion to the inertia slice."
+  },
+  {
+   "id": "L57-research-20/grammar-six-kinds",
+   "statement": "grammar_carries_no_stake: every Event is one of six constructors; eventCode total, <6, injective. No constructor has stake-typed field (signature metatheory, not proved).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:grammar_carries_no_stake",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:RungEvent"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Case exhaustion; name overclaims. Omega's RungEvent signature already shows six Nat-field kinds."
+  },
+  {
+   "id": "L57-research-20/no-first-demand-assembly",
+   "statement": "no_first_demand: five-conjunct assembly (label-needed, label-locality, six kinds, supply inertia, free stake no demand); all conjuncts definitional, no run-level or causal conclusion.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:no_first_demand",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as DEFINITION-level design claim in DAG note; must not be cited as a 'no first demand' theorem over runs."
+  },
+  {
+   "id": "L57-research-20/demand-iff-apart-no-insts",
+   "statement": "demand_iff_apart_of_no_insts: at a regime with insts=[], a held pair i<j<data is a demand iff S labels it apart; apart_demand_of_no_forms: with forms=[], every apart-labelled held pair is a demand.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:demand_iff_apart_of_no_insts",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool_false_of_no_insts"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the unary-separation-false lemma; the iff characterisation over full wf contexts is new."
+  },
+  {
+   "id": "L57-research-20/collapsed-of-not-separable",
+   "statement": "collapsed_of_not_separable: not separable implies collapsed constructively (derivability decidable per context); converse not available constructively and refused.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:collapsed_of_not_separable",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small constructive fact needed for Prop-level Demand; note the refused converse (NF-18)."
+  },
+  {
+   "id": "L57-research-20/impose-admitform-inert",
+   "statement": "impose_preserves_demands (Iff.rfl) and admitForm_preserves_demands (r.wf; via new_form_derives_nothing, collapsed/separable_addForm): impose and form admission change no demand.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Inert.lean:admitForm_preserves_demands",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)",
+    "Regime.wf"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has supply inertia only; form-admission inertia over full contexts is real content (NF-20/21)."
+  },
+  {
+   "id": "L57-research-20/three-kinds-inert",
+   "statement": "three_kinds_are_demand_inert: supply, impose, admitForm (wf) each leave every demand of every stake unchanged; datum, instance, rule admissions are not inert (finite witness).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Inert.lean:three_kinds_are_demand_inert",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)",
+    "Regime.wf"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Assembly; integrate with the inertia lemmas. Non-inertia of other three kinds is FINITE_COMPUTATION only (NF-24)."
+  },
+  {
+   "id": "L57-research-20/demands-replay-inert",
+   "statement": "demands_replay_inert: any history of supply/impose/admitForm from a wf base reaches only regimes with exactly the base's demands; corollary no_demand_is_first_under_an_inert_run.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Run.lean:demands_replay_inert",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)",
+    "Regime.wf of base",
+    "InertEvent predicate on history"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the abstract index lemma (P(k+1)->P k) but not its discharge over sealed inert runs; this supplies it."
+  },
+  {
+   "id": "L57-research-20/first-demand-general-open",
+   "statement": "A general first-demand index over arbitrary runs (containing datum/instance/rule admissions) is not proved.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_nofirst/lean/SecondNoFirst/../../CLAIM_LEDGER.md:NF-32d",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:IsFirstDemandIndex/first_demand_unique/firstDemandIndexOpt"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already defines the first-demand index (PGW-RUNG3) with uniqueness; the legacy open item is partly closed there."
+  },
+  {
+   "id": "L57-research-20/growth-generates-apart",
+   "statement": "growth_generates_apart / _of_no_insts: after admitDatum, fresh datum labelled apart from held e, collapsed in grown regime (discharged when insts=[]), is a new demand that was not one before.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Propagate.lean:growth_generates_apart_of_no_insts",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:growth_generates_apart_of_no_insts"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the insts=[] case for pair (0,data) on unary carrier; legacy allows any held e and also the 'not before' half."
+  },
+  {
+   "id": "L57-research-20/growth-generates-same",
+   "statement": "growth_generates_same: if S labels (e, data) same and the grown regime separates them, (e,data) is a demand after admitDatum and was not before.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Propagate.lean:growth_generates_same",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same-direction growth case absent in Omega (Batch10 doc mentions it but proves only apart)."
+  },
+  {
+   "id": "L57-research-20/fresh-profile",
+   "statement": "fresh_profile: at wf r, a wf context of growR r derives plug c r.data iff c.form is in r.rules (fresh datum's profile is the ruled forms).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Propagate.lean:fresh_profile",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "Regime.wf"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean structural lemma on growth; prerequisite for the at-most-one bounds."
+  },
+  {
+   "id": "L57-research-20/apart-at-most-one",
+   "statement": "Under allApart, a demand-free regime has <=1 held datum of empty profile (apart_at_most_one), and one growth step yields <=1 demand in total (apart_at_most_one_demand_after_growth), no wf.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Propagate.lean:apart_at_most_one_demand_after_growth",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)",
+    "allApart stake"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Genuine quantitative propagation bound over the sealed regime; nothing comparable in Omega."
+  },
+  {
+   "id": "L57-research-20/pinned-one-sided-growth",
+   "statement": "Pinned one-sided standing_commitment slice (World, Commitment, demands, growth_generates, fixpoint_reopens) reconstructed verbatim; re-exported as growth_generates_pinned.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_nofirst/lean/SecondNoFirst/Inherited.lean:growth_generates",
+   "admissions": [
+    "pinned standing_commitment carrier World"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Belongs to the standing_commitment unit; here only re-exported with no credit."
+  },
+  {
+   "id": "L57-research-20/nofirst-rectangle",
+   "statement": "Finite check, all <=4-event runs from both genesis readings: free stake no demand; first demand = first dishonoured labelled pair (7 stakes); three inert kinds; two enumerators agree.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_nofirst/nofirst.py; receipts/nofirst.json",
+   "admissions": [
+    "declared alphabet and bound 4",
+    "seven declared stakes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite evidence superseded by the Lean theorems in the inertia slice; port not needed."
+  },
+  {
+   "id": "L57-research-20/nofirst-prediction-miss",
+   "statement": "Frozen prediction N-16 (two inert kinds) MISSED: three kinds (supply, impose, admitForm) are demand-inert; NF-10/NF-12 predicted non-definitional but are definitional.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/second_nofirst/CLAIM_LEDGER.md:NF-36",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful audit note for the DAG write-up of the inertia node."
+  },
+  {
+   "id": "L57-research-20/iso-transport",
+   "statement": "separable_iso / collapsed_iso / derivable_mapCtx: along any sealed Iso r s, separability and collapse of admitted data transfer to images, no wf or dedup hypothesis on either regime.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_profile/lean/SecondProfile/Carry.lean:separable_iso",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "sealed Iso structure (dmap/dinv/fmap/finv with range-bounded inverses)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/IsoCollapse.lean:collapsed_transport"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Collapse transport exists only in a parked atlas module; separable transport and an Omega lean4 version are missing."
+  },
+  {
+   "id": "L57-research-20/collapse-equivalence",
+   "statement": "collapsed_refl/symm/trans: observational collapse is an equivalence relation, so classes are classes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_profile/lean/SecondProfile/Classes.lean:collapsed_trans",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:collapsedRung_equivalence"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same fact in WdpBatch11."
+  },
+  {
+   "id": "L57-research-20/holdstwo-reps",
+   "statement": "HoldsTwo (exists separable admitted pair) and Reps (pairwise-separable cover); holdsTwo_iso, reps_iso (iso invariant), holdsTwo_of_reps, reps_of_no_insts, no_twoness_without_insts.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_profile/lean/SecondProfile/Classes.lean:holdsTwo_iso",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "sealed Iso"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:holdsTwoBool"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only Bool holdsTwo over unary contexts; Prop HoldsTwo with iso invariance and representative lists is new."
+  },
+  {
+   "id": "L57-research-20/class-count-open",
+   "statement": "Whether all representative lists of a regime have one length (class count as a number in Lean) is not proved: no decision procedure for collapse over all contexts.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/second_profile/CLAIM_LEDGER.md:PRF-9 (T-1/X-1)",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as OWED item: needs a finite context reduction (decision procedure) for sealed collapse."
+  },
+  {
+   "id": "L57-research-20/holdstwo-parts",
+   "statement": "holdsTwo_parts: HoldsTwo r implies 2<=data, >=1 form, >=1 instance; step_parts_le/replay_parts_le: each accepted event raises data+|forms|+|insts| by <=1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_profile/lean/SecondProfile/Stage.lean:holdsTwo_parts",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:stepRung_elems_le/replayRung_elems_le"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's elems bound counts all five fields; the parts-of-two-ness lemma is new and gives the floor below."
+  },
+  {
+   "id": "L57-research-20/twoness-floor",
+   "statement": "twoness_needs_four: every genesis history reaching HoldsTwo has >=4 events (>=2 from readings L,F); attained by [admitDatum,admitDatum,admitForm 1,admitInst 0 [0]] (twoness_at_four).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_profile/lean/SecondProfile/Stage.lean:twoness_needs_four",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "task: reach HoldsTwo; class: all sealed histories; cost: event count"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega checks only the one witness history's prefixes by decide; the universal lower bound over all histories is missing. Minimum fully stated."
+  },
+  {
+   "id": "L57-research-20/twoness-keep-lose",
+   "statement": "holdsTwo_step_keep: supply/datum/form/impose keep HoldsTwo on every regime; twoness_lost_by_inst / twoness_lost_by_rule: a wf two-datum regime loses two-ness after admitInst 0 [1] or admitRuleAll 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_profile/lean/SecondProfile/Keep.lean:holdsTwo_step_keep",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the rule-loss witness via decide on unary carrier; the keep theorem and inst-loss over all contexts are new."
+  },
+  {
+   "id": "L57-research-20/profile-rectangle",
+   "statement": "Finite census: 2316 regimes, 402 classes over EMPTY/L/F; least two-ness lengths 4/2/2; max class counts 2/3/4; class-count change per event kind; lumping holds.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_profile/profile_rows.py; receipts/profile.json",
+   "admissions": [
+    "declared rectangle bounds",
+    "three bases"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded census; Lean floor theorem supersedes the key number."
+  },
+  {
+   "id": "L57-research-20/exhausted-distinguishes",
+   "statement": "Exhausted f (every wf context on f reads all admitted data alike) iff not Distinguishes f, constructively; HoldsTwo iff some form distinguishes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_response/lean/SecondResponse/Exhaust.lean:holdsTwo_iff_distinguishes",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:exhausted_iff_not_distinguishes"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's version is Bool/unary and definitional; the Prop version over all contexts and the HoldsTwo link are new."
+  },
+  {
+   "id": "L57-research-20/exhausted-sources",
+   "statement": "exhausted_of_rule, exhausted_of_no_inst, exhausted_of_le_one, fresh_form_exhausted, exhausted_iso (iso invariant), no_exhausted_at_genesis, exhaustion_at_one.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_response/lean/SecondResponse/Exhaust.lean:exhausted_iso",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "sealed Iso"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:uniform_rule_exhausts_form"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Only the rule case is in Omega; the no-inst, <=1-datum, fresh-form and iso cases are new."
+  },
+  {
+   "id": "L57-research-20/exhaustion-step",
+   "statement": "exhausted_step_keep / distinguishes_step_keep: supply/impose/form/rule keep exhaustion; supply/impose/form/datum keep distinguishing; exhibited begin by inst/rule and end by datum/inst.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_response/lean/SecondResponse/ExhaustStep.lean:exhausted_step_keep",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "Regime.wf for exhibits"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega exhibits inst begin/end on one concrete regime; the universal keep theorems are new."
+  },
+  {
+   "id": "L57-research-20/separation-needs-mention",
+   "statement": "separation_needs_mention: from wf r, any accepted history turning collapsed d,d' into separable contains admitInst f args with d or d' in args; collapse_needs_mention_or_rule for the reverse (no wf).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_response/lean/SecondResponse/Move.lean:separation_needs_mention",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "Regime.wf of base"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Strong locality theorem: only an instance mentioning the pair can separate it. Absent from Omega; ties to OWE-07 witness acquisition."
+  },
+  {
+   "id": "L57-research-20/collapsed-step-keep",
+   "statement": "collapsed_step_keep + step_wf: on wf regimes every accepted non-instance event keeps collapsed pairs collapsed; every accepted event preserves wf.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_response/lean/SecondResponse/Move.lean:collapsed_step_keep",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "Regime.wf"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Needed by separation_needs_mention; step_wf is a reusable invariant Omega lacks for RungRegime."
+  },
+  {
+   "id": "L57-research-20/one-inst-moves-two",
+   "statement": "Countermodels: one admitInst on a wf 3-datum collapsed regime separates two pairs at once (one_inst_moves_two_pairs); another separates one pair, collapses another (response_collapses_a_pair).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/second_response/lean/SecondResponse/Move.lean:one_inst_moves_two_pairs",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's rung10 theorem already witnesses the re-collapse by a second instance; the two-pairs-at-once exhibit could ride along in the response slice."
+  },
+  {
+   "id": "L57-research-20/response-rectangle",
+   "statement": "Finite responder census: domains 47/402/1441 regimes; 34/597/2479 demands inside, none refused within two items (frozen refusal prediction MISSED); reach, adjacency, branching, lumping counts.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_response/response_rows.py; receipts/response.json",
+   "admissions": [
+    "declared item bound 2",
+    "measures mu1/mu2",
+    "sealed responder"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded responder statistics; depends on responder machinery not in Omega."
+  },
+  {
+   "id": "L57-research-20/run-elems-monotone",
+   "statement": "stepE_elems_le, no_return, cycle_regime_const: element count never falls on sealed/engine events (switch keeps regime); a changing history never returns; every cycle is switch-only.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/second_run/lean/SecondRun/Run.lean:no_return",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "engine EState with switch marker"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/SecondRun/Run.lean:no_return"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Byte-identical in atlas genesis (cited by paper.md); regime analogue in WdpBatch9 replayRung_elems_le and WdpBatch11 no_return_class_and_recurrence_is_stutter."
+  },
+  {
+   "id": "L57-research-20/run-census",
+   "statement": "288-run forward census over the 144-engine class at readings L,F: quiet vs live engines, closure, refusal shapes, 35 run-iso classes, FORCED/NOT FORCED census rows CEN-1..13.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/second_run/fwd_runs.py; receipts/forward.json",
+   "admissions": [
+    "144 declared engines",
+    "bounds per PREDICTIONS.md",
+    "two readings"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (second_run row); lean4/WitnessedDifference/WdpBatch9.lean:PGW-FORCED-CENSUS-COLUMN"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already recorded in atlas genesis coverage and the WdpBatch9/12 census theorems."
+  },
+  {
+   "id": "L57-research-20/refusal-transitivity-shape",
+   "statement": "All 772 refused apart demands share one shape: a third datum collapsed with both members, both its pairs labelled same, so separating violates same-labels (collapse transitivity).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "research/second_run/CLAIM_LEDGER.md:RUN-9",
+   "admissions": [
+    "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+    "Nat-indexed data",
+    "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Stake-consistency obstruction provable in Lean from collapsed_trans (collapsed_through/not_separable_through already in source); natural add to stake slice."
+  },
+  {
+   "id": "L57-research-20/succession-duration-countermodel",
+   "statement": "Succession of accepted rounds and duration (rest rounds since last datum) are not functions of the state: node 86 of E-one mu1 reached by paths of 4 and 5 rounds.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/second_run/CLAIM_LEDGER.md:CEN-3/CEN-4",
+   "admissions": [
+    "engine E-one mu1 member one switch alone, reading F"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels/rung7_duration_under_changing_and_gap_countermodels"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves analogous succession/duration countermodels in WdpBatch11."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Stake demand inertia over full sealed contexts",
+   "goal": "Prop Demand over WdpBatch9 RungRegime with wf contexts; prove label-locality, supply/impose/admitForm inertia, demands_replay_inert, no first demand under inert runs.",
+   "result_ids": [
+    "L57-research-20/demand-only-via-label",
+    "L57-research-20/collapsed-of-not-separable",
+    "L57-research-20/impose-admitform-inert",
+    "L57-research-20/three-kinds-inert",
+    "L57-research-20/demands-replay-inert",
+    "L57-research-20/demand-iff-apart-no-insts"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/StakeDemandInertia.lean",
+    "docs/wdp_stake_demand_inertia_verification.json",
+    "dag node DER-xx (extends DER-72)"
+   ],
+   "dag_attach": [
+    "DER-72"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.WdpBatch10"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "Discharges Batch10's abstract successor_first_demand_not_inert on real sealed runs; separates the definitional no_first_demand assembly from real inertia content."
+  },
+  {
+   "title": "Two-ness floor and step-keep over all histories",
+   "goal": "Prove HoldsTwo (Prop, wf contexts) needs >=2 data, a form and an instance; every genesis history reaching it has >=4 events (attained); four kinds keep it; inst/rule can lose it.",
+   "result_ids": [
+    "L57-research-20/holdstwo-parts",
+    "L57-research-20/twoness-floor",
+    "L57-research-20/twoness-keep-lose",
+    "L57-research-20/holdstwo-reps"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoNessFloor.lean",
+    "docs/wdp_twoness_floor_verification.json"
+   ],
+   "dag_attach": [
+    "DER-73"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.WdpBatch11"
+   ],
+   "est_decls": 16,
+   "value": "high",
+   "why": "Upgrades Omega's single-witness decide check to a universal minimum with task (reach HoldsTwo), class (all sealed histories) and cost (event count) stated."
+  },
+  {
+   "title": "Separation needs a mentioning instance",
+   "goal": "Prove step_wf, collapsed_step_keep, derivable_inst_unmentioned and separation_needs_mention / collapse_needs_mention_or_rule over RungRegime histories.",
+   "result_ids": [
+    "L57-research-20/separation-needs-mention",
+    "L57-research-20/collapsed-step-keep",
+    "L57-research-20/one-inst-moves-two"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+    "docs/wdp_separation_needs_mention_verification.json"
+   ],
+   "dag_attach": [
+    "OWE-07",
+    "DER-73"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "Structural obstruction: internal separation of a pair requires an admitted instance naming it; directly prices the witness-acquisition obligation OWE-07."
+  },
+  {
+   "title": "Growth propagation bounds for two-sided stakes",
+   "goal": "Prove fresh_profile, growth_generates_same, general growth_generates_apart for any held e, apart_at_most_one_demand_after_growth, and the same-label transitivity refusal shape.",
+   "result_ids": [
+    "L57-research-20/fresh-profile",
+    "L57-research-20/growth-generates-same",
+    "L57-research-20/apart-at-most-one",
+    "L57-research-20/refusal-transitivity-shape"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/StakeGrowthBounds.lean"
+   ],
+   "dag_attach": [
+    "DER-72"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.WdpBatch10"
+   ],
+   "est_decls": 14,
+   "value": "medium",
+   "why": "Completes both label directions of Batch10's growth theorem and adds a quantitative at-most-one bound absent from Omega."
+  },
+  {
+   "title": "Iso transport and exhaustion invariance",
+   "goal": "Port sealed Iso to RungRegime and prove separable_iso, collapsed_iso, holdsTwo_iso, exhausted_iso plus exhaustion sources and step-keep theorems.",
+   "result_ids": [
+    "L57-research-20/iso-transport",
+    "L57-research-20/exhausted-distinguishes",
+    "L57-research-20/exhausted-sources",
+    "L57-research-20/exhaustion-step"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RungIsoExhaustion.lean"
+   ],
+   "dag_attach": [
+    "DER-73"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch9",
+    "WitnessedDifference.WdpBatch11"
+   ],
+   "est_decls": 24,
+   "value": "medium",
+   "why": "Makes Omega's rung9/rung10 observables provably iso-invariant (currently only a parked atlas collapse transport); largest slice, lower priority."
+  },
+  {
+   "title": "Ledger: definitional assemblies, open class count, carrier note",
+   "goal": "DAG/doc note that no_first_demand and grammar_carries_no_stake are DEFINITION-level, class-count-as-number is OWED, and Omega Batch10/11 use unary contexts not sealed wf contexts.",
+   "result_ids": [
+    "L57-research-20/no-first-demand-assembly",
+    "L57-research-20/class-count-open",
+    "L57-research-20/nofirst-prediction-miss",
+    "L57-research-20/grammar-six-kinds"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations/06_wdp/",
+    "dag/derivation_dag.json (new OWED node for class-count decision procedure)"
+   ],
+   "dag_attach": [
+    "DER-72",
+    "DER-73"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents the definitional assembly being read as a run-level theorem and records the carrier gap between Omega's Bool unary readings and the sealed Prop readings."
+  }
+ ],
+ "errors_or_overclaims": [
+  "no_first_demand's name overclaims: all five conjuncts are DEFINITION-level and none mentions runs or first occurrence; the ledger itself withdrew the 'one source of first demand' sentence.",
+  "grammar_carries_no_stake proves only six-way case exhaustion and eventCode injectivity; 'carries no stake' is signature metatheory (NF-13b), not proved by the theorem.",
+  "admitForm_preserves_demands needs Regime.wf; three_kinds_are_demand_inert is not unconditional for the form case.",
+  "Ledger's own early headline counts were stale (64 vs 75 theorems; 'three of five conjuncts'); withdrawn in place, so older quotations of the rung are unreliable.",
+  "second_response frozen prediction of a refusal at L and F MISSED: no demand inside the domain is refused within two items (RSP-15).",
+  "Omega WdpBatch10/11 honour/holdsTwo/exhaustion use unary contexts and collapsedRung drops wfCtx; they match the sealed Prop readings only under extra conditions (e.g. wf), so equating them overstates.",
+  "Omega WdpBatch10 docstring claims growth generates a .same demand 'only when the pair is separated', but the bundled theorem proves only the apart case."
+ ]
+}

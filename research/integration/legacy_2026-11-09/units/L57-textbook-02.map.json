@@ -1,0 +1,1012 @@
+{
+ "unit": "L57-textbook-02",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Textbook teaching routes over sealed Compression and post-seal research trees: institutions units 00-17 (actor_institution family knowledge, equality-probe acquisition cost n(n-1)/2, uncollapse, interpreter verdict), map lab (descent, fiber constancy), path lab (boundaries, exact vs closed path cost), number lab (weight profiles, interference, reversal multiplicity), identification lab (identification_dual matching replies), and wiki media. Mostly teaching restatements; the new mathematics is owned by the research trees.",
+ "results": [
+  {
+   "id": "L57-textbook-02/inst-signature-family",
+   "statement": "A presentation is Nat->Nat, a family is a list; SigEq Q x y iff all members agree; sigEq_iff_sigList equates it with equality of signature lists.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/00_presentations_and_families.md:Compression.sigEq_iff_sigList",
+   "admissions": [
+    "presentation = Nat->Nat function",
+    "family = List",
+    "carrier D : List Nat supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence (kernel of joint presentation)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Admitted vocabulary; Omega kernel/zeroRel already covers joint-presentation equality."
+  },
+  {
+   "id": "L57-textbook-02/inst-pQ-exact",
+   "statement": "First-match representative pQ D Q merges exactly the SigEq inputs on D (Compression.pQ_exact).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/01_representative_exact.md:Compression.pQ_exact",
+   "admissions": [
+    "first-match order on D",
+    "DecidableEq Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:decodeFin (first-match, DER-11); atlas/finite_obstruction_calculus/genesis/lean4/Census.lean"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "First-match choice-free decoding already in Omega DER-11; sealed pQ_exact copy in atlas genesis."
+  },
+  {
+   "id": "L57-textbook-02/inst-knows-iff-determined",
+   "statement": "Knows D Q q (q factors through pQ) iff q is constant on SigEq classes over D (Institution.knows_iff_determined).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/02_knowing_is_factoring.md:Institution.knows_iff_determined",
+   "admissions": [
+    "'knowing' defined as factoring through representative (chosen)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same descent/fiber-constancy statement as Omega Descent.lean and DER-43; only the 'knows' label differs."
+  },
+  {
+   "id": "L57-textbook-02/inst-information-counts",
+   "statement": "information D Q = classCount; adding q keeps information iff Knows D Q q, else strictly increases (knows_iff_information_eq, information_lt_of_not_knows); bounded by |D|.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/03_information_counts_classes.md:Institution.knows_iff_information_eq",
+   "admissions": [
+    "information = number of signature classes, not bits"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-24"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has class-count growth bounds (DER-24) but no 'refinement is strict iff q not determined' characterization for families."
+  },
+  {
+   "id": "L57-textbook-02/inst-exceeds-iff",
+   "statement": "Exceeds D Q q iff Q separates every q-distinct pair yet each member p merges some q-distinct pair; a nonempty exceeding family needs >=3 data (exceeds_iff, exceeds_three_data).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/04_family_knows_more.md:Inst.exceeds_iff",
+   "admissions": [
+    "shared carrier D",
+    "family nonempty"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Omega statement that a family determines what no member does; small decidable Lean, core-only."
+  },
+  {
+   "id": "L57-textbook-02/inst-exceeds-example",
+   "statement": "On D=[0,1,2], p1,p2 jointly know q3 though neither member does (exceeds_three_two_resolution); three data and two members suffice.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/04_family_knows_more.md:exceeds_three_two_resolution",
+   "admissions": [
+    "carrier [0,1,2]",
+    "chosen p1,p2,q3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Minimal witness for exceeds_iff; task, class (2-member families on 3 data) and cost stated in source."
+  },
+  {
+   "id": "L57-textbook-02/inst-correspondence-matters",
+   "statement": "Knows [0,1,2] [p1,p2] q3 but not after re-indexing p2 by swap01; Knows invariant under simultaneous renaming (correspondence_matters, knows_rename).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/05_correspondence_is_an_admission.md:Inst.correspondence_matters",
+   "admissions": [
+    "input correspondence between members is admitted"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-37"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows shared carrier alignment is extra data; complements Omega transport results but no direct counterpart."
+  },
+  {
+   "id": "L57-textbook-02/inst-aggregate-loss",
+   "statement": "Aggregate [parity,half] on [0..3] has same pQ as identity yet exceeds; dropping a member loses knowledge of q3 (aggregate_hides_exceeding, consensus_after_loss).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/06_degradation_and_loss.md:Inst.aggregate_hides_exceeding",
+   "admissions": [
+    "D=[0,1,2,3]",
+    "parity, half chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decidable countermodels; fit the family-knowledge slice."
+  },
+  {
+   "id": "L57-textbook-02/inst-long-chain-stationary",
+   "statement": "Any extension chain of families longer than |D| on nonempty D has a step where information does not grow (long_chain_stationary).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/07_long_chains_go_stationary.md:Chain.long_chain_stationary",
+   "admissions": [
+    "D nonempty",
+    "chain = list of extending families"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-34"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Pigeonhole stabilization already in Omega (FiniteDistinction stabilization_horizon_le_card_sub_b0, DER-34/DER-08)."
+  },
+  {
+   "id": "L57-textbook-02/inst-determination-not-truth",
+   "statement": "For nonempty D, constants q=0,t=1 are both known by any Q yet disagree; determination does not give agreement with a target (determination_not_truth).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/08_determination_is_not_truth.md:Chain.determination_not_truth",
+   "admissions": [
+    "target t supplied, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Two-line Lean; keeps formal distinction vs truth separate, matching AGENTS rule; no Omega theorem."
+  },
+  {
+   "id": "L57-textbook-02/inst-residual-demur",
+   "statement": "A residual pair (SigEq under Q, q-distinct) is removed by adding the indicator of x (residual_answerable); demurred claims are always known.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/09_assert_or_demur.md:Policy.residual_answerable",
+   "admissions": [
+    "indicator presentation admitted",
+    "Wise reading interpretive"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small, fits family-knowledge slice; interpretive 'wisdom' prose should not be imported."
+  },
+  {
+   "id": "L57-textbook-02/inst-authorization-not-correctness",
+   "statement": "knowsB is the largest scoped-sound authorization rule; it approves both constants 0 and 1 which disagree (scoped_sound_le_knowsB, authorization_not_correctness).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/10_scoped_authorization.md:Policy.authorization_not_correctness",
+   "admissions": [
+    "ScopedSound rule definition chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0592"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Formal analogue of Omega's authority-firewall prose (TFQ-0570/0592), which has no such Lean theorem."
+  },
+  {
+   "id": "L57-textbook-02/inst-same-never-established",
+   "statement": "For x!=y any family extends to one refuting sameness of x,y; sameRel [] 0 1 but not under [id] (same_never_established, scoped_identity_not_absolute).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/11_same_and_apart_outcomes.md:Policy.same_never_established",
+   "admissions": [
+    "extension by indicator admitted"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:identity_is_index_not_profile_u0f"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Related to Omega's identity-is-index result but different (family-scoped refutability); cheap to add."
+  },
+  {
+   "id": "L57-textbook-02/inst-run-congr",
+   "statement": "Equality-probe transcripts depend only on the actor's equality pattern on queried pairs (run_congr); finite table encoding preserves signatures and knowledge.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/12_probing_an_actor.md:Acquisition.run_congr",
+   "admissions": [
+    "probe grammar: adaptive equality queries only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Prerequisite for the probe lower bound; not in Omega."
+  },
+  {
+   "id": "L57-textbook-02/inst-probe-lower-bound",
+   "statement": "Any adaptive equality-probe protocol with 2k < n(n-1) leaves some actor p not sharply acquired on range n (no_acquisition_below_half_square), via merge adversary.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/13_the_probe_lower_bound.md:Acquisition.no_acquisition_below_half_square",
+   "admissions": [
+    "task: sharp evaluator for unknown partition",
+    "class: equality-probe protocols",
+    "cost: number of probes"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-40"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Genuine minimum with task/class/cost; DER-40 claims pair-resolution budget lower bounds but lists no such theorem."
+  },
+  {
+   "id": "L57-textbook-02/inst-acquisition-cost-exact",
+   "statement": "Exact worst-case cost: fewer than |allPairs n| probes fail for some p; the scripted complete table of n(n-1)/2 probes is sharp for every p (acquisition_cost_exact).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/14_the_complete_table_acquires.md:Acquisition.acquisition_cost_exact",
+   "admissions": [
+    "same as probe lower bound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:allPairsCount (arithmetic only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Matching upper+lower bound; Omega only has the n(n-1)/2 count as a definition."
+  },
+  {
+   "id": "L57-textbook-02/inst-sharp-observable-log",
+   "statement": "An acquired partition with k classes is represented by m views iff k <= 2^m (sharp_observable_iff, log_views).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/14_the_complete_table_acquires.md:Acquisition.log_views",
+   "admissions": [
+    "Boolean views"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Representation size after acquisition, not acquisition cost; low priority."
+  },
+  {
+   "id": "L57-textbook-02/inst-tt43o-ii-refuted",
+   "statement": "Under 'exactly N classes', N(N-1)/2+(n-N)(N-1) gives 1 at n=N=2 but 0 probes suffice (proposal_count_two, exact_promise_zero_probes_two).",
+   "kind": "countermodel",
+   "status": "refuted",
+   "source": "textbook/institutions/units/15_fixing_a_partition_and_the_promised_count_refutation.md:Acquisition.exact_promise_zero_probes_two",
+   "admissions": [
+    "'exactly N' promise reading",
+    "carrier [0,1]"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record refutation of proposal TT-43o(ii) in a claim ledger; scope is one point under one reading."
+  },
+  {
+   "id": "L57-textbook-02/inst-acquires-implies-fixes",
+   "statement": "An evaluator sharp for all actors consistent with T forces T to fix the partition (acquires_implies_fixes); empty transcript fixes nothing on [0,1].",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/15_fixing_a_partition_and_the_promised_count_refutation.md:Acquisition.acquires_implies_fixes",
+   "admissions": [
+    "consistency of transcript"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short; belongs with acquisition slice."
+  },
+  {
+   "id": "L57-textbook-02/inst-open-ai18-ai19",
+   "statement": "Open: AI-18o constructive converse of acquires_implies_fixes; AI-19o the count formula under 'at most N classes'.",
+   "kind": "open",
+   "status": "open",
+   "source": "textbook/institutions/units/15_fixing_a_partition_and_the_promised_count_refutation.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Candidate OWED entries if acquisition slice lands."
+  },
+  {
+   "id": "L57-textbook-02/inst-uncollapse-family",
+   "statement": "Adding regime r' to a family uncollapses d,d' iff r' separates them (uncollapse_family_sep_iff); single-regime delta uncollapses only via newInst mentioning d or d'.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/16_uncollapse_and_recollapse.md:ResearchUncollapse.uncollapse_family_sep_iff",
+   "admissions": [
+    "regime grammar",
+    "well-formedness"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has recollapse witness and Delta monotonicity (DER-06/08), not the mention criterion or family iff."
+  },
+  {
+   "id": "L57-textbook-02/inst-family-index-dependence",
+   "statement": "Raw indices across regimes depend on presentation: renamed A3=B3 yet collapsedIn [A3,B3] 1 2 fails; carrying correspondences repairs it (family_index_dependence).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/16_uncollapse_and_recollapse.md:ResearchUncollapse.family_index_dependence",
+   "admissions": [
+    "swap01 renaming"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same lesson as correspondence_matters at regime level; bundle with uncollapse slice."
+  },
+  {
+   "id": "L57-textbook-02/inst-interpreter-verdict",
+   "statement": "Aligned coded and uncoded runs give the same verdict (V11 aligned_coded_equals_uncoded); opDiag not lawful; denotational bridge TT-18o open.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/institutions/units/17_the_interpreter_boundary_at_verdict_level.md:aligned_coded_equals_uncoded",
+   "admissions": [
+    "6-guard ConstitutionDesc coding",
+    "accWorld"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-17"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega DER-17 InternalMetatheory covers diagonal non-exhaustion; opDiag_not_lawful only in recovered_sources copy."
+  },
+  {
+   "id": "L57-textbook-02/inst-python-census",
+   "statement": "Python checks i00-i17 enumerate small carriers (n<=4, 64 codes, 2187 outcomes, game_value n(n-1)/2 for n=1..4) matching the Lean.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/institutions/checks/i13_lower_bound.py",
+   "admissions": [
+    "bounded n<=4"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Illustrations of Lean-proved claims; port only if Lean slice lands without decide-level checks."
+  },
+  {
+   "id": "L57-textbook-02/map-factors-fiberconstant",
+   "statement": "q factors through p on declared domain D iff q is fiber-constant on D (Compression.factors_iff_fiberConstant).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/map_lab/SOURCE_MAP.md:Compression.factors_iff_fiberConstant",
+   "admissions": [
+    "finite domain D supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Also TFQ-0324 and DER-11."
+  },
+  {
+   "id": "L57-textbook-02/map-pair-descends",
+   "statement": "Paired view (phi,psi) is class-constant iff both components are (ObsDescent.classConstant_pair_iff).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/map_lab/04_pair_the_questions.md:ObsDescent.classConstant_pair_iff",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:pair_descends_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exact counterpart in Omega."
+  },
+  {
+   "id": "L57-textbook-02/map-finite-vs-global",
+   "statement": "Fiber-constancy on a fixed D does not imply global class-constancy; global equals all finite D (fiberConstant_fixed_D_not_classConstant).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/map_lab/07_finite_and_global.md:ObsDescent.fiberConstant_fixed_D_not_classConstant",
+   "admissions": [
+    "D=[false] style fixed domain"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-11"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-11 RT-05 already proves global vs finite congruence with fixed-list countermodel."
+  },
+  {
+   "id": "L57-textbook-02/map-unique-on-image",
+   "statement": "Factor maps agree on the observed image, may differ off it; quotient descent is unique (factor_unique_on_image, factor_not_unique_off_image, descend_unique).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/map_lab/06_unique_on_the_image.md:Compression.factor_unique_on_image",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:factor_unique_of_surjective"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Plus DER-11 RT-10 off-image default behaviour."
+  },
+  {
+   "id": "L57-textbook-02/map-refine-dup",
+   "statement": "Adding questions refines; duplicating or post-composing answers adds no distinction (enlarge_refines, dup_no_refine, postcompose_no_refine).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/map_lab/05_change_the_right_thing.md:Compression.enlarge_refines",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-40"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Kernel-refinement monotonicity already in Omega (enlarged_words_refine_kernel)."
+  },
+  {
+   "id": "L57-textbook-02/map-native-paths",
+   "statement": "Injective encodings need not preserve a requested observation; labels do not certify steps (read-back rejects mislabelled rows); Path/Sim/ObsSim/budgetSim exhibits.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "textbook/map_lab/native_paths_lean.py:two_flips",
+   "admissions": [
+    "supplied switch and passage machines",
+    "budget 0/1 encoding"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-41"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Faithful vs unfaithful representation covered by DER-41; native_bridge exhibits are teaching instances."
+  },
+  {
+   "id": "L57-textbook-02/map-census",
+   "statement": "Python census over 65536 four-label presentation/binary target/domain cases and 512 recorded map settings agrees with FactorsOn/FiberConstant.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/map_lab/run_lab.py",
+   "admissions": [
+    "four cards, two orders"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Teaching regression for a duplicated theorem."
+  },
+  {
+   "id": "L57-textbook-02/path-endpoint-telescope",
+   "statement": "Signed endpoint counts of a walk cancel at interior vertices, leaving end minus start.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/path_lab/02_signed_endpoint_counts.md",
+   "admissions": [
+    "integer coefficients",
+    "listed edge walks"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.vertexBoundary_telescopes"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-31 has it."
+  },
+  {
+   "id": "L57-textbook-02/path-face-boundary-d2",
+   "statement": "Face ABC boundary +AB+BC-AC; joining ABC,ACD cancels AC; alternating signs give second boundary zero (d2_zero_unrestricted).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/path_lab/05_join_two_faces.md:LadderGeneral.d2_zero_unrestricted",
+   "admissions": [
+    "alternating-sign facet convention",
+    "strict vertex order"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-13"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-13/DER-30 cover signed d^2=0 on triangle/tetrahedron."
+  },
+  {
+   "id": "L57-textbook-02/path-face-guard",
+   "statement": "Face admission needs strict order, present facets, not already present; repeated-vertex list fails guard though cancellation holds.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "textbook/path_lab/06_conventions_and_scope.md:shellN",
+   "admissions": [
+    "admission guard from LadderGeneral"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/BoundaryCancellation.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Sealed source already mirrored in atlas genesis; teaching restatement."
+  },
+  {
+   "id": "L57-textbook-02/path-exact-implies-closed",
+   "statement": "An exact cost (step = potential difference) is closed on every commuting square; pathCost of exact cost telescopes (exact_closed, exact_pathCost).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/path_lab/11_local_agreement_and_global_values.md:ResearchNativeStructure.exact_closed",
+   "admissions": [
+    "passage machine states/events",
+    "integer costs"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:exact_implies_closed"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Abstract cochain version in Omega; also Succession.exact_duration_path_independent (TFQ-0551)."
+  },
+  {
+   "id": "L57-textbook-02/path-writes-closed-not-exact",
+   "statement": "State-change count writes is closed on every commuting square but not exact: budget return loop [setBudget 1,setBudget 0] costs 2 (writes_closed_not_exact).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/path_lab/11_local_agreement_and_global_values.md:ResearchNativeStructure.writes_closed_not_exact",
+   "admissions": [
+    "passage machine",
+    "commuting-square definition of Closed"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/levels/level_29_native_structure_separations.md"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has abstract ClosedResidual but no operational path-cost witness; small finite machine reconstruction."
+  },
+  {
+   "id": "L57-textbook-02/path-cannot-erase-loop",
+   "statement": "Verified swaps (Cell) do not connect the budget return loop to the empty history: not Cell genesisP [setBudget 1,setBudget 0] [] (cannot_erase_loop).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/path_lab/costs_lean.py:cannot_erase_loop",
+   "admissions": [
+    "Cell = adjacent commuting swaps"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Explains why closed-on-squares does not kill loops; same slice as writes_closed_not_exact."
+  },
+  {
+   "id": "L57-textbook-02/path-desk-checks",
+   "statement": "Finite slices: 432 two-event comparisons in 12 states (348 commute); 88,338-square check; 32 edge/face subsets via nreplay decided.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/path_lab/run_lab.py",
+   "admissions": [
+    "twelve-state slice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Illustrations; general claim is the Lean proof."
+  },
+  {
+   "id": "L57-textbook-02/num-sameprofile",
+   "statement": "Cross-multiplied SameProfile; zero-total tables relate to all; transitivity needs positive middle total (zero_middle).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/number_lab/02_check_zero.md:WeightProfile.SameProfile",
+   "admissions": [
+    "Nat count tables"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/WeightProfile.lean"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Sealed WeightProfile already mirrored in atlas genesis."
+  },
+  {
+   "id": "L57-textbook-02/num-equal-weights-diff-readings",
+   "statement": "Equal separate weights x^2+y^2 can give different combined readings (4,2,0); weights do not determine add-then-square readout; information rises 1 to 3.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "textbook/number_lab/06_what_weights_determine.md:ResearchQmBridge.Gauss",
+   "admissions": [
+    "integer pairs, coordinate addition, combined readout admitted (A_amp)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/OmegaCodex/Bridge.lean:polarization_identity"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Interference via polarization already in Omega (Bridge.lean, Interference.lean sorkin_I2_cross)."
+  },
+  {
+   "id": "L57-textbook-02/num-reversal-multiplicity",
+   "statement": "A reversal-invariant readout on Z/N takes at most N/2+1 values (multiplicity_bound); k realizable iff k<=N/2+1; 3 needs order 4 (three_needs_four).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "textbook/number_lab/07_pair_positions.md:ResearchQmBridge.multiplicity_bound",
+   "admissions": [
+    "reversal j -> -j mod N",
+    "integer readouts"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean finite orbit-count minimum (task, class, cost explicit); no Omega counterpart found."
+  },
+  {
+   "id": "L57-textbook-02/num-qm-open",
+   "statement": "QB-11 conditional on priced A_cos; QB-15o, QB-16o open; no physical identification.",
+   "kind": "open",
+   "status": "open",
+   "source": "textbook/number_lab/08_test_the_interpretation.md",
+   "admissions": [
+    "A_cos",
+    "A_amp"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-03"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Consistent with Omega IMG-03 imagined status."
+  },
+  {
+   "id": "L57-textbook-02/num-fractions",
+   "statement": "Fraction identities over QVal: scaling, common-denominator sum, product, divide_cancels, zero divisor refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "textbook/number_lab/fractions_lean.py:divide_cancels",
+   "admissions": [
+    "QVal book type"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Elementary arithmetic teaching."
+  },
+  {
+   "id": "L57-textbook-02/id-two-one-item-replies",
+   "statement": "At g00, exactly two one-item replies match A,B: instance Q(B) or uniform rule Q; the rule also changes C's profile; ties under both measures.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/identification_lab/01_two_small_replies.md",
+   "admissions": [
+    "RequireSame semantics",
+    "item-count price mu1",
+    "bounds (2,2)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Bounded search on identification_dual; record as finite check with price convention, no general claim."
+  },
+  {
+   "id": "L57-textbook-02/id-bounded-refusal-vs-3item",
+   "statement": "With separation promises kept, no <=2-item reply matches A,B, yet an explicit 3-item reply (new form S, arrow rule, S(C)) is valid.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "textbook/identification_lab/03_promises_and_budgets.md",
+   "admissions": [
+    "bounds (2,2)",
+    "promises A!~C, B!~C retained"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Bounded refusal is not impossibility; useful ledger entry distinguishing validity from resource bound."
+  },
+  {
+   "id": "L57-textbook-02/id-shortcut-fails",
+   "statement": "rule_item_never_minimal (dropping uniform rules) is sound for separation, but for matching it discards the only one-item reply; no <=2-item reply remains.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "textbook/identification_lab/05_recheck_the_shortcut.md:RuleBridge.rule_item_never_minimal",
+   "admissions": [
+    "B->B,B->C arrow record",
+    "promises released"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/axiom_report.txt"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small decidable Lean countermodel showing the pruning lemma does not transfer to the dual task."
+  },
+  {
+   "id": "L57-textbook-02/id-continuation-price",
+   "statement": "After matching A,B, continuations to match A,C cost 3 vs 2 items depending on tied first reply; no general optimality.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/identification_lab/04_price_the_next_step.md",
+   "admissions": [
+    "item-count price",
+    "selected two branches"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Selected branches only."
+  },
+  {
+   "id": "L57-textbook-02/id-prediction-failed",
+   "statement": "Prediction that all never-required pairs answer under the retaining setting failed in seven finite binary states, including g05.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "textbook/identification_lab/SOURCE_MAP.md",
+   "admissions": [
+    "retaining (P) setting"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Refuted conjecture worth recording; ID-13 to ID-15 stay open."
+  },
+  {
+   "id": "L57-textbook-02/id-open-bounds",
+   "statement": "ID-13 to ID-15 general identification bounds open; no Lean proof in identification_dual.",
+   "kind": "open",
+   "status": "open",
+   "source": "textbook/identification_lab/06_questions_and_reality.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Open status only."
+  },
+  {
+   "id": "L57-textbook-02/media-guides",
+   "statement": "Wiki guides: mu1 item count, mu2 arity tie-break, tied minima, isomorphism of regimes as bijection pairs, canonical vs brute-force minima.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "textbook/media/wiki_guides/candidates_costs_and_ties.md",
+   "admissions": [
+    "Bounds (2,2)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean (Regime4, DER-06/DER-07)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Glossary of concepts already in Omega."
+  },
+  {
+   "id": "L57-textbook-02/media-infra",
+   "statement": "Wiki, Manim and page-custody scripts and tests.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "textbook/media/build_wiki_textbook.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Publishing infrastructure, no mathematics."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Equality-probe acquisition cost exact n(n-1)/2",
+   "goal": "Core-only Lean: equality-probe protocols, run_congr, merge adversary, no_acquisition_below_half_square and complete-table sufficiency giving acquisition_cost_exact; record task/class/cost.",
+   "result_ids": [
+    "L57-textbook-02/inst-run-congr",
+    "L57-textbook-02/inst-probe-lower-bound",
+    "L57-textbook-02/inst-acquisition-cost-exact",
+    "L57-textbook-02/inst-acquires-implies-fixes",
+    "L57-textbook-02/inst-tt43o-ii-refuted"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ProbeAcquisition.lean",
+    "docs/wdp_probe_acquisition_verification.json",
+    "dag node DER-86 (new)"
+   ],
+   "dag_attach": [
+    "DER-40",
+    "OWE-07"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch7"
+   ],
+   "est_decls": 22,
+   "value": "high",
+   "why": "A genuine minimum with explicit task, comparison class and cost; supplies the pair-resolution lower bound DER-40 claims but lacks. Owner: actor_institution Acquisition.lean @217130a."
+  },
+  {
+   "title": "Family knowledge: exceeds, correspondence, loss",
+   "goal": "Core-only Lean on List Nat carriers: Knows via SigEq, information=classCount, exceeds_iff, exceeds_three_data, correspondence_matters, aggregate_hides_exceeding, consensus_after_loss.",
+   "result_ids": [
+    "L57-textbook-02/inst-information-counts",
+    "L57-textbook-02/inst-exceeds-iff",
+    "L57-textbook-02/inst-exceeds-example",
+    "L57-textbook-02/inst-correspondence-matters",
+    "L57-textbook-02/inst-aggregate-loss",
+    "L57-textbook-02/inst-residual-demur"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FamilyKnowledge.lean",
+    "docs/wdp_family_knowledge_verification.json"
+   ],
+   "dag_attach": [
+    "DER-43",
+    "DER-24"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Descent"
+   ],
+   "est_decls": 18,
+   "value": "high",
+   "why": "Omega has single-presentation descent but nothing on joint families knowing what no member knows, nor on alignment of carriers as an admission."
+  },
+  {
+   "title": "Closed-not-exact operational path cost",
+   "goal": "Small finite passage machine (budget/license writes) in core Lean: exact_closed, budgetDelta exact, writes closed and not exact, cannot_erase_loop.",
+   "result_ids": [
+    "L57-textbook-02/path-writes-closed-not-exact",
+    "L57-textbook-02/path-cannot-erase-loop"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PathCostResidual.lean"
+   ],
+   "dag_attach": [
+    "DER-54",
+    "TFQ-0551"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.FiniteWindowObstruction",
+    "WitnessedDifference.Succession"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Gives an operational witness of Omega's abstract ClosedResidual sector; owner research/native_structure Boundary.lean/Closed.lean @217130a."
+  },
+  {
+   "title": "Determination vs truth vs authorization",
+   "goal": "Lean lemmas determination_not_truth, knowsB largest scoped-sound rule, authorization_not_correctness, same_never_established; link from TFQ-0570/TFQ-0592 firewall prose.",
+   "result_ids": [
+    "L57-textbook-02/inst-determination-not-truth",
+    "L57-textbook-02/inst-authorization-not-correctness",
+    "L57-textbook-02/inst-same-never-established"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FamilyKnowledge.lean (section)",
+    "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md"
+   ],
+   "dag_attach": [
+    "TFQ-0592",
+    "TFQ-0570"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.FamilyKnowledge (slice 2)"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Gives the authority firewall a formal floor: approval by a sound rule does not certify correctness."
+  },
+  {
+   "title": "Family uncollapse criterion on Regime4",
+   "goal": "Port uncollapse_family_sep_iff and the mention-only uncollapse criterion onto Omega's Regime4/applyDelta4, plus family_index_dependence.",
+   "result_ids": [
+    "L57-textbook-02/inst-uncollapse-family",
+    "L57-textbook-02/inst-family-index-dependence"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse.lean"
+   ],
+   "dag_attach": [
+    "DER-06",
+    "DER-08"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Extends DER-06 monotonicity with the exact condition under which admissions uncollapse; owner research/uncollapse @217130a."
+  },
+  {
+   "title": "Reversal multiplicity bound on Z/N",
+   "goal": "Core-only Lean: reversal-invariant readouts on range N take at most N/2+1 values; realizable_iff; three_needs_four.",
+   "result_ids": [
+    "L57-textbook-02/num-reversal-multiplicity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReversalMultiplicity.lean"
+   ],
+   "dag_attach": [
+    "IMG-03"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "low",
+   "why": "Clean finite minimum but peripheral; owner research/qm_bridge Multiplicity.lean @217130a."
+  },
+  {
+   "title": "Identification-dual ledger and pruning countermodel",
+   "goal": "Claim-ledger rows for bounded refusal vs 3-item reply, failed retention prediction, open ID-13..15; optional decidable Lean showing rule-pruning fails for matching.",
+   "result_ids": [
+    "L57-textbook-02/id-two-one-item-replies",
+    "L57-textbook-02/id-bounded-refusal-vs-3item",
+    "L57-textbook-02/id-shortcut-fails",
+    "L57-textbook-02/id-prediction-failed"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md"
+   ],
+   "dag_attach": [
+    "DER-07"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 4,
+   "value": "low",
+   "why": "Records bounded computations with their bounds and keeps the refuted prediction visible; Omega lists identification_dual only as a source card."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Omega DER-40 statement claims 'pair-resolution counting and horizon budget lower bounds' but ContextReflection.lean and its lean_theorems list contain no such theorem; stale claim.",
+  "Unit 15 marks TT-43o(ii) 'refuted', but the witness is a single point n=N=2 under the 'exactly N classes' reading; the 'at most N' reading (AI-19o) stays open.",
+  "Unit 14's ceil(log2 k) views bound is about representing an acquired partition, not acquisition cost; it should not be read as lowering the n(n-1)/2 probe cost.",
+  "Institution labels (knows, wisdom, authorization) are interpretive names for factoring/residual definitions; Unit 09 'Wise refuted as a reading of wisdom' is prose, not a theorem about wisdom.",
+  "Identification lab: the original prediction that never-required pairs answer under the retaining setting failed in seven finite binary states including g05.",
+  "Number lab Lesson 07's 'half N plus one' bound is floor(N/2)+1 for invariant readouts; a specific coordinate formula need not reach it at every order (source map notes this).",
+  "Map lab Python p_quotient fills positions outside D with zero as a teaching extension; this does not agree with Lean pQ off D and should not be ported as semantics."
+ ]
+}

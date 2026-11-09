@@ -1,0 +1,758 @@
+{
+ "unit": "L57-research-05",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Three 19L57G1 research trees plus an e2e test folder. endogenous_continuum: nine finite tracks in core Lean (Newman lemma, dyadic overlap chains, path-potential refusal, dissipative bounds, budget and hypothesis-tree conservation) with Python checks. endogenous_demand: reqs grow only through impose (Outcome B), the instance channel left OPEN, and a renamed round bound. estate_honesty: dated audit of the legacy estate. e2e_tests: test suites for other trees.",
+ "results": [
+  {
+   "id": "L57-research-05/newman-local-to-global",
+   "statement": "If Step is terminating (every x Acc under converse Step) and locally confluent, then Step is confluent (constructive Newman lemma, Acc induction).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/InternalQuotienting.lean:local_to_global_confluence",
+   "admissions": [
+    "termination supplied as Acc hypothesis",
+    "local confluence supplied as hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No confluence/Newman lemma anywhere in Omega lean4 (grep Joinable/LocallyConfluent/Newman: none); core-only, short, reusable for quotients."
+  },
+  {
+   "id": "L57-research-05/normal-form-unique",
+   "statement": "Under confluence, two normal forms reachable from one x are equal; corollary normal_form_unique_of_terminating from termination plus local confluence.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/InternalQuotienting.lean:normal_form_unique,normal_form_unique_of_terminating",
+   "admissions": [
+    "confluence or termination+local confluence supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives a canonical representative without an external selector; absent in Omega."
+  },
+  {
+   "id": "L57-research-05/eqv-iff-joinable",
+   "statement": "For confluent Step, the equivalence closure Eqv Step x y holds iff x and y are joinable; refl/symm/trans of Eqv proved.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/InternalQuotienting.lean:eqv_iff_joinable,joinable_of_eqv,endogenous_equivalence_trans",
+   "admissions": [
+    "confluence supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Church-Rosser property; pairs with Newman slice."
+  },
+  {
+   "id": "L57-research-05/canonical-minimizer-elimination",
+   "statement": "For confluent Step with x->n_x, y->n_y normal forms: Eqv x y iff n_x = n_y; any orbit-invariant selector fixing normal forms equals the normal form (external_minimizer_subsumption).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/InternalQuotienting.lean:canonical_minimizer_elimination,external_minimizer_subsumption",
+   "admissions": [
+    "selector invariance and fixing of normal forms supplied as structure fields"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Formal distinction between internal normal form and external selection; subsumption is immediate from its hypotheses, state it as such."
+  },
+  {
+   "id": "L57-research-05/observer-trace-invariant",
+   "statement": "For CarrierWithObserver, localStep and multiStep preserve TraceInvariant (counter = history length, indexed records, core = replay of history, log = extracted readouts).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/ObserverEnclosure.lean:trace_step_preserves_invariant,trace_multi_step_preserves_invariant",
+   "admissions": [
+    "carrier record shape (data, forms, insts) chosen",
+    "query language chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:replay_eq_applyDelta"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already proves replay/history correspondence for Regime4 (DER-32/33); this is a parallel bookkeeping model, not new mathematics."
+  },
+  {
+   "id": "L57-research-05/no-retrocausal-mutation",
+   "statement": "Forward steps never change earlier history or readout-log entries: (localStep s a).history[i]? = s.history[i]? for i < length; multi-step version.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/ObserverEnclosure.lean:no_retrocausal_mutation,no_retrocausal_readout_mutation,no_retrocausal_mutation_multi",
+   "admissions": [
+    "append-only history by definition (history ++ [rec])"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/History.lean:decomposeAt_reconstruct"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Prefix stability of List append; holds by construction, Omega history modules cover the same fact."
+  },
+  {
+   "id": "L57-research-05/observer-readout-soundness",
+   "statement": "Recorded readouts equal evaluateLocal of the current core; local evaluation independent of history prefix.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/ObserverEnclosure.lean:observer_readout_soundness,local_evaluation_prefix_independent",
+   "admissions": [
+    "readout map evaluateLocal chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Definitional readout soundness; Omega observer layer (DER-43/59) already has stronger factorization results."
+  },
+  {
+   "id": "L57-research-05/projective-prefix-laws",
+   "statement": "Prefix projections pi k m : (Fin m -> Bool) -> (Fin k -> Bool) satisfy identity and composition; every Bool stream gives a coherent thread; projectPath preserves totalMu1/totalMu2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/ProjectiveSystem.lean:projective_composition,stream_thread_coherent,project_totalMu1",
+   "admissions": [
+    "carrier Fin k -> Bool",
+    "costs copied by definition in projectTransition"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:restriction_composition"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-67 already has dyadic restriction composition and fibers; cost preservation holds because costs are copied (CLAIMS admits this)."
+  },
+  {
+   "id": "L57-research-05/dissipative-drop-and-acyclic",
+   "statement": "If Phi strictly drops on each of n steps then Phi(step^n s) <= Phi s - n; such trajectories are injective (no state repeats) and never close.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/DissipativeCycle.lean:dissipative_trajectory_drop,dissipative_trajectory_acyclic,dissipative_trajectory_not_closed",
+   "admissions": [
+    "integer potential Phi supplied",
+    "deterministic step function"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-18 strict_measure_no_return covers no-return under strict Nat measure increase; Int-drop version is the same argument."
+  },
+  {
+   "id": "L57-research-05/dissipative-length-bound",
+   "statement": "If Phi >= B everywhere, every strictly dissipative trajectory from s has length <= (Phi s - B).toNat.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/DissipativeCycle.lean:acyclic_dissipative_terminates",
+   "admissions": [
+    "lower bound B supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean:from_empty_lower_bound"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard potential bound; Omega has comparable potential/run-length bounds (DER-70); low marginal value."
+  },
+  {
+   "id": "L57-research-05/closed-orbit-telescoping",
+   "statement": "Along any closed orbit step^k s = s (k>0) the telescoped potential path_mu1 is 0 and, if mu2 > 0 per step, cumulative activity is > 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/DissipativeCycle.lean:trajectory_cycle_net_potential_zero,conservative_cycle_activity_strictly_positive",
+   "admissions": [
+    "mu2 positivity supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Succession.lean:duration_potential"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Telescoping of a potential difference over a closed path; Omega has duration_potential and exact_duration_path_independent (TFQ-0551)."
+  },
+  {
+   "id": "L57-research-05/periodic-points-survive-pruning",
+   "statement": "States with step^k s = s (k>0) are not transient-acyclic, so pruning transient states keeps every point of every closed orbit.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/DissipativeCycle.lean:attractor_pruning_soundness,attractor_pruning_soundness_cycle",
+   "admissions": [
+    "'attractor' defined as periodic point"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "True by unfolding definitions (Preserved = not transient); not worth a module."
+  },
+  {
+   "id": "L57-research-05/dual-potential-path-bound",
+   "statement": "If y(dst) <= y(src)+mu1 on every edge of path p:u->w then y w <= y u + pathCost p; y w > y u + budget refuses every admissible path within budget; tight path is minimal.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/DualCertificate.lean:dual_path_bound,dual_refusal_soundness,optimal_path_zero_gap",
+   "admissions": [
+    "Nat-valued potential y supplied",
+    "admissibility checked per supplied path, not per graph"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentRepair.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shortest-path weak duality as a refusal certificate; Omega has L1 primal-dual repair duality (DER-50/51) but no path-potential refusal lemma."
+  },
+  {
+   "id": "L57-research-05/hierarchical-refusal",
+   "statement": "Lifted coarse potential y o pi is admissible on a fine edge if its projection is a coarse edge of equal mu1 or collapses; then coarse gap > budget refuses the fine path.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/DualCertificate.lean:coarsening_preserves_admissibility,coarsening_collapse_admissibility,hierarchical_refusal_soundness",
+   "admissions": [
+    "lifted admissibility supplied as hypothesis",
+    "equal projected edge cost required"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean conditional coarse-to-fine soundness; keeps the lift premise explicit, matching Omega's rule against hidden admissions."
+  },
+  {
+   "id": "L57-research-05/raw-coarse-potential-inadmissible",
+   "statement": "For default interval costs mu1 = 2^-k at scales 4,6,8, the raw cross-scale coarse distance is not an admissible fine potential; checked search falls back to exact fine search.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "research/endogenous_continuum/benchmark_hierarchical.py; research/endogenous_continuum/hierarchical_search.py; tests/test_hierarchical_search.py",
+   "admissions": [
+    "exact Fraction costs chosen",
+    "scales {4,6,8} chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Concrete countermodel showing a graph morphism does not give lifted admissibility; small exact check worth porting next to the Lean slice."
+  },
+  {
+   "id": "L57-research-05/exact-shortest-path-potentials",
+   "statement": "Python computes exact shortest-distance potentials on finite movegraphs with validated non-negative Fraction costs and checks y(v)-y(u) <= cost on every edge.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/endogenous_continuum/dual_relaxation.py; tests/test_dual_relaxation.py",
+   "admissions": [
+    "finite graph",
+    "Fraction costs; floats rejected"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Generic Dijkstra-style receipt; only needed as the witness generator for the countermodel check."
+  },
+  {
+   "id": "L57-research-05/dyadic-overlap-chain-connected",
+   "statement": "Dyadic intervals <k,i> = [i/2^k,(i+2)/2^k]; any two same-scale intervals are joined by an explicit overlapping chain; overlap-invariant observables are constant on a scale.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/IntervalDomain.lean:canonical_cover_chain_connected,overlap_invariant_observable_constant",
+   "admissions": [
+    "interval encoding (scale,index) with width 2/2^k chosen",
+    "index unbounded Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "DER-67 has dyadic restriction fibers but no overlapping cover or chain-connectivity; small finite connectivity fact relevant to OWE-10."
+  },
+  {
+   "id": "L57-research-05/discrete-boundary-witness",
+   "statement": "If A 0, B (n+1) and every i <= n+1 is in A or B, then some m <= n has A m and B (m+1); adjacent intervals there overlap (discrete intermediate-value step).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/IntervalDomain.lean:discrete_boundary_witness,partition_boundary_overlap",
+   "admissions": [
+    "Decidable A, B instances"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Finite discrete IVT on a path; no Omega counterpart; useful local-to-global boundary lemma, stated as finite only."
+  },
+  {
+   "id": "L57-research-05/refinement-children-overlap",
+   "statement": "Interval <k,i> refines to three children at k+1 (indices 2i,2i+1,2i+2) that chain-connect and overlap the parent; left-child images stay connected.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/IntervalDomain.lean:refinement_children_chain_connected,refine_child0_overlaps_parent,left_refinement_images_chain_connected",
+   "admissions": [
+    "three-child refinement scheme chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:no_unique_adjacent_extension"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Overlapping three-child refinement differs from DER-67's two-branch fibers; include in the dyadic overlap slice."
+  },
+  {
+   "id": "L57-research-05/interval-contraction-confluent",
+   "statement": "Contraction <k,i+1> -> <k,i> is locally and globally confluent; every interval reduces to <k,0>, so Eqv on same scale is total.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/IntervalDomain.lean:interval_contract_confluent,interval_equivalence_iff_joinable",
+   "admissions": [
+    "contraction rule chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Degenerate: quotient is by scale only, so it carries no information beyond the scale; at most a test instance for the Newman slice."
+  },
+  {
+   "id": "L57-research-05/cover-count-recurrence",
+   "statement": "Defined N(k)=2^k-1 satisfies N(k+1)=2N(k)+1, positivity, strict monotonicity, N(k+1) < 2(N(k)+1); index-halving maps adjacent indices to equal-or-adjacent.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/IntervalMovegraph.lean:coveringNumber_succ,coveringNumber_strict_mono,coarsening_preserves_adjacent_overlap",
+   "admissions": [
+    "N(k) is a definition, not the cardinality of a constructed cover"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Arithmetic on a defined number; no theorem ties it to the cover; nothing to reuse."
+  },
+  {
+   "id": "L57-research-05/traversal-cost-bounds",
+   "statement": "Step count (2^k-1)-1 = 2^k-2 and 2^k-2 < 2^k, named as mu1 and mu2 traversal cost bounds.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/IntervalMovegraph.lean:canonical_step_count_eq,traversal_cost_mu1_bounded,traversal_cost_mu2_numerator_bound",
+   "admissions": [
+    "rational costs only in prose"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Both 'cost' theorems state the identical Nat inequality; the 4^-k cost content is not formalized."
+  },
+  {
+   "id": "L57-research-05/budget-allocation-conservation",
+   "statement": "For BudgetState, total = unallocated + sum allocated is preserved by allocation, reclaim of a refused candidate and two-way redistribution.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/AdaptiveBudget.lean:allocation_preserves_conservation,reclaim_refused_preserves_conservation,redistribute_preserves_conservation",
+   "admissions": [
+    "Nat budgets",
+    "no consumed-budget field in Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AdmissionCount.lean (DER-70)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-70 already proves budget conservation identities; this is omega arithmetic on a record."
+  },
+  {
+   "id": "L57-research-05/finite-exploration-bound",
+   "statement": "From B = steps + remaining, steps <= B; b - cost < b for 1 <= cost <= b.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/AdaptiveBudget.lean:finite_exploration_bound,monotone_budget_consumption",
+   "admissions": [
+    "accounting equation supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial Nat arithmetic from a supplied equation."
+  },
+  {
+   "id": "L57-research-05/hypothesis-tree-prune",
+   "statement": "For HypTree and id k, pruneSubtree k t returns survivor and reclaimed with budget(survivor)+reclaimed = budget t; positive reclaim shrinks; k absent afterwards; absent k leaves t unchanged.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_continuum/lean/HypothesisTree.lean:prune_split,prune_conserves_total,prune_shrinks_of_pos,prune_success,prune_absent_unchanged",
+   "admissions": [
+    "Nat budgets",
+    "no id uniqueness assumed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean mutual-induction conservation for retraction-with-dependents; no Omega tree-pruning counterpart; low priority."
+  },
+  {
+   "id": "L57-research-05/budgeted-coordinators",
+   "statement": "Python BudgetLedger and tree coordinator: exact rational conservation incl. consumed budget, one-shot runs, refusal when fine distance exceeds allocation plus pool, dependents retracted.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/endogenous_continuum/reasoning_agent.py; research/endogenous_continuum/hypothesis_tree.py; tests/test_reasoning_agent.py; tests/test_hypothesis_tree.py",
+   "admissions": [
+    "screening order chosen",
+    "exact Fractions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification of a search agent; Python/Lean correspondence explicitly not proved; outside Omega's mathematical core."
+  },
+  {
+   "id": "L57-research-05/confluence-census-python",
+   "statement": "Python bounded rewrite censuses report critical pairs, joinability and normal forms; fail closed on empty or truncated censuses.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/endogenous_continuum/internal_quotienting.py; tests/test_internal_quotienting.py; tests/test_adversarial.py",
+   "admissions": [
+    "bounded search depth"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Executable companion to the Newman slice; Lean result suffices."
+  },
+  {
+   "id": "L57-research-05/reqs-only-by-impose",
+   "statement": "For a history replaying from genesis, p in reqs iff some event is impose of p; non-impose constructors and applyDelta never write reqs.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_demand/lean/EndogenousDemand.lean:replay_reqs_iff_impose,stepE_reqs_mem,applyDelta_reqs",
+   "admissions": [
+    "sealed Derivation.Regime/Event grammar (6 constructors)",
+    "genesis reqs = []"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md (suite [5]); OWE-04"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega cites it only as prose and a hardcoded Python assert; reconstruct on Omega's InternalMetatheory.World where only .require writes reqs."
+  },
+  {
+   "id": "L57-research-05/e2-unsat-on-creqs",
+   "statement": "E2OnCReqs (non-impose last event yet reqs grew) is unsatisfiable: any new reqs member after one step implies the event was impose.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_demand/lean/EndogenousDemand.lean:e2_on_C_reqs_unsat,no_reqs_extension_without_impose",
+   "admissions": [
+    "class C_reqs = demand is a reqs member",
+    "E2 as written in the brief"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-04"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural obstruction: demand on the reqs channel is always externally supplied (M1); goes in the same requirement-channel module."
+  },
+  {
+   "id": "L57-research-05/instance-channel-open",
+   "statement": "A never-selects reader of admitted instances (I1) returns pair (0,1) while reqs stays empty; it lies outside C_reqs and stays OPEN.",
+   "kind": "open",
+   "status": "python_checked",
+   "source": "research/endogenous_demand/reader.py; research/endogenous_demand/candidates.py:witness_i1; CLAIMS.md:CL-ED-OPEN",
+   "admissions": [
+    "reader scan order fixed",
+    "instance encoding of demand"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-07"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as an explicit open remainder on OWE-07/OWE-04 so the reqs obstruction is not read as 'nothing can be owed'."
+  },
+  {
+   "id": "L57-research-05/candidate-census-c1-c9",
+   "statement": "Candidates C1-C9 each fail a named clause E1/E2/E3; C10 (new Event constructor) is outside the grammar; no row labelled endogenous.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/endogenous_demand/candidates.py; evidence/candidates.json; tests/test_candidates.py",
+   "admissions": [
+    "census is finite and chosen; C7, C8 cited not re-run"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "audit/2026-11-05_minimal_chain/10_post_seal_inventory.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Census of refuted demand generators belongs in the OWE-04 ledger; not a closed comparison class."
+  },
+  {
+   "id": "L57-research-05/endogenous-termination-bound",
+   "statement": "Closed endogenous trace of k rounds on fixed carrier N with nodup well-formed reqs: 2(|reqs|+k) <= N(N-1); from empty, k <= binom(N,2).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/endogenous_demand/lean/EndogenousDemandObstruction.lean:endogenous_termination_bound,endogenous_trace_le_binom2",
+   "admissions": [
+    "minimum-response round discipline (ClosedRun)",
+    "fixed carrier size"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Corollary of sealed closedRun_round_bound; Omega DER-08 explicit_pair_round_bound states 2(q0+m) <= n(n-1)."
+  },
+  {
+   "id": "L57-research-05/termination-permutation-sweep",
+   "statement": "Python sweeps permutations for N = 2..6 confirming closed runs stop within binom(N,2) steps.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/endogenous_demand/verify_termination.py; tests/test_termination.py",
+   "admissions": [
+    "N <= 6",
+    "minimum-response selection"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:explicit_pair_round_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Bounded check of a result Omega already has in Lean."
+  },
+  {
+   "id": "L57-research-05/estate-axiom-census",
+   "statement": "Frozen 2026-09-10 audit: 1530/1530 kernel axiom reports of 19L57G1 within {propext, Quot.sound}; 48 trees, 13 Gate-11, 2 CI-Lean, 28 manual-Lean.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/estate_honesty/ESTATE_AUDIT_REPORT.md; audit_summary.json; axiom_inventory.py",
+   "admissions": [
+    "dated snapshot; live counts differ"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/4_genesis_primitives/source_crosswalk.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Provenance record for the legacy estate; cite when reconstructing 19L57G1 Lean, do not import counts."
+  },
+  {
+   "id": "L57-research-05/estate-drift-reconciliation",
+   "statement": "Root test count drift 481 (README) vs 523 collected; axiom report drift 1314 vs 1530; live auditor rereads workflow and README.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/estate_honesty/audit_estate.py; test_estate_honesty.py; STATUS.md",
+   "admissions": [
+    "frozen literals replaced by parser-health tests"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Legacy repository hygiene; no Omega mathematical content."
+  },
+  {
+   "id": "L57-research-05/e2e-cohort-suites",
+   "statement": "Opaque-box tiers (172 tests) and adversarial cohorts 2-8 (e.g. 24152, 3406, 2004 checks) over 19L57G1 research modules G0xx, M10x, P20x, X300; evidence JSONs record PASS/APPROVE.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/e2e_tests/README.md; TEST_READY.md; adversarial_challenge_cohort*.py; evidence_*.json",
+   "admissions": [
+    "modules under test live outside this unit",
+    "harness reference models"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tests of other legacy trees; any port belongs with those trees' units, not here."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Constructive Newman lemma and normal-form quotients",
+   "goal": "Core-only Lean module: ReflTrans, Joinable, local/global confluence, Acc-terminating Newman lemma, unique normal forms, Eqv iff joinable, normal-form classifier, selector subsumption.",
+   "result_ids": [
+    "L57-research-05/newman-local-to-global",
+    "L57-research-05/normal-form-unique",
+    "L57-research-05/eqv-iff-joinable",
+    "L57-research-05/canonical-minimizer-elimination"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean",
+    "docs/wdp_local_to_global_confluence_verification.json",
+    "dag node addition (new DER) with source 19L57G1@217130a research/endogenous_continuum/lean/InternalQuotienting.lean"
+   ],
+   "dag_attach": [
+    "DER-31",
+    "DER-35"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 16,
+   "value": "high",
+   "why": "Missing general rewriting tool in Omega; supplies canonical representatives internally, separating structural normal form from an externally chosen selector."
+  },
+  {
+   "title": "Requirement channel: only require writes reqs",
+   "goal": "Prove on InternalMetatheory.World that non-require events leave reqs unchanged, replay from genesis gives p in reqs iff a successful require of p occurred, and growth without require is impossible.",
+   "result_ids": [
+    "L57-research-05/reqs-only-by-impose",
+    "L57-research-05/e2-unsat-on-creqs",
+    "L57-research-05/instance-channel-open"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RequirementChannel.lean",
+    "docs/wdp_requirement_channel_verification.json",
+    "audit/2026-11-05_minimal_chain/10_post_seal_checks.py suite [5] (replace hardcoded assert by replay)"
+   ],
+   "dag_attach": [
+    "OWE-04",
+    "OWE-07",
+    "DER-16"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 8,
+   "value": "high",
+   "why": "Omega cites replay_reqs_iff_impose only in prose plus a tautological Python assert; a Lean proof on Omega's own World makes the M1 external-demand obstruction a checked result."
+  },
+  {
+   "title": "Path-potential refusal and conditional coarse-to-fine soundness",
+   "goal": "Lean: admissible potential bounds path cost, refusal and zero-gap optimality, lifted-admissibility lemmas, hierarchical refusal; plus exact check of the raw-coarse-potential countermodel.",
+   "result_ids": [
+    "L57-research-05/dual-potential-path-bound",
+    "L57-research-05/hierarchical-refusal",
+    "L57-research-05/raw-coarse-potential-inadmissible"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PathPotentialRefusal.lean",
+    "scripts/check_coarse_potential_lift.py",
+    "docs/wdp_path_potential_refusal_verification.json"
+   ],
+   "dag_attach": [
+    "DER-50",
+    "TFQ-0551"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Refusal certificates with the lift premise kept explicit; the countermodel shows a graph morphism alone does not license coarse pruning."
+  },
+  {
+   "title": "Dyadic overlap cover connectivity and discrete boundary witness",
+   "goal": "Lean: overlapping dyadic intervals, explicit same-scale overlap chains, overlap-invariant observables constant per scale, finite discrete boundary witness, three-child refinement overlap.",
+   "result_ids": [
+    "L57-research-05/dyadic-overlap-chain-connected",
+    "L57-research-05/discrete-boundary-witness",
+    "L57-research-05/refinement-children-overlap"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/DyadicOverlapCover.lean",
+    "docs/wdp_dyadic_overlap_cover_verification.json"
+   ],
+   "dag_attach": [
+    "DER-67",
+    "OWE-10"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.DyadicPresentation"
+   ],
+   "est_decls": 14,
+   "value": "medium",
+   "why": "Adds the finite overlap-cover layer DER-67 lacks; must be stated as finite graph connectivity, not topological connectedness or a continuum result."
+  },
+  {
+   "title": "Hypothesis-tree pruning conservation",
+   "goal": "Lean: finite Nat-budget hypothesis trees, pruneSubtree with survivor+reclaimed = original, shrink on positive reclaim, removal and absent-id identity.",
+   "result_ids": [
+    "L57-research-05/hypothesis-tree-prune"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/HypothesisTreePruning.lean"
+   ],
+   "dag_attach": [
+    "DER-70"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 12,
+   "value": "low",
+   "why": "Correct, self-contained retraction-with-dependents accounting; useful only if Omega models refusal retraction over dependency trees."
+  },
+  {
+   "title": "Ledger entry for endogenous_continuum, endogenous_demand and estate_honesty",
+   "goal": "Doc ledger recording which results are duplicate (DER-08, DER-18, DER-67, DER-70, TFQ-0551), which are degenerate, the OPEN instance channel, and the overclaims listed here.",
+   "result_ids": [
+    "L57-research-05/candidate-census-c1-c9",
+    "L57-research-05/endogenous-termination-bound",
+    "L57-research-05/interval-contraction-confluent",
+    "L57-research-05/traversal-cost-bounds",
+    "L57-research-05/estate-axiom-census",
+    "L57-research-05/e2e-cohort-suites"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/recovered_sources/external_sources/19L57G1/RECONCILIATION_research_05.md"
+   ],
+   "dag_attach": [
+    "OWE-04",
+    "OWE-07",
+    "OWE-10"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents re-importing duplicates and degenerate results, and records the source revision 217130a for later reconstructions."
+  }
+ ],
+ "errors_or_overclaims": [
+  "DualCertificate.dissipative_length_bounded assumes forall t : MoveTransition V, t.mu2 >= 1; false for any inhabited V (take <v,v,0,0>), so the theorem is vacuous, despite its 'budget B_rep' docstring.",
+  "IntervalMovegraph.traversal_cost_mu1_bounded and traversal_cost_mu2_numerator_bound state the identical inequality 2^k - 2 < 2^k; the claimed 4^-k (mu2) cost bound is not formalized.",
+  "coveringNumber k := 2^k - 1 is a definition; no theorem links it to the cardinality of a constructed cover, so 'cover count N(k)' results are arithmetic on a chosen number.",
+  "IntervalContractStep sends every same-scale interval to index 0, so its 'confluent canonical normal form' quotient identifies all intervals of a scale; the confluence claim is trivial.",
+  "DissipativeCycle.ConservativeCycle has no conservativity hypothesis (only a closed orbit) and 'attractor' means periodic point; net-zero potential is plain telescoping.",
+  "external_minimizer_subsumption is immediate from the selector fields orbit_invariant and normal_form_fixed; 'subsumption of external minimization' overstates it.",
+  "ProjectiveSystem project_totalMu1/Mu2 hold because projectTransition copies costs; the Lean model does not prove transition preservation for movegraphs (README concedes this).",
+  "endogenous_demand STATUS: from 2026-09-10 to 2026-09-24 verify.py failed on main and 17 EndogenousDemandObstruction theorems had no audited axiom report; receipts from that window prove nothing.",
+  "CL-ED-BOUND is a renamed corollary of sealed closedRun_round_bound, not a new obstruction; the 'Obstruction' module name overstates it.",
+  "ESTATE_AUDIT_REPORT section 3.1 says the root README is under blind seal; STATUS.md withdraws this. Frozen counts (48 trees, 523 tests, 1530 axioms) are stale (103 trees at 827bf983).",
+  "Omega audit/2026-11-05_minimal_chain/10_post_seal_checks.py suite [5] hardcodes reqs_after_non_impose = reqs_before; it re-asserts replay_reqs_iff_impose and does not check it.",
+  "e2e evidence_adversarial_cohort3/4.json record 'APPROVE' verdicts by lead architect and critic roles; these are attestations, not checks, and should not be cited as verification."
+ ]
+}

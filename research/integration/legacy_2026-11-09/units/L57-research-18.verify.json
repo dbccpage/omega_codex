@@ -1,0 +1,57 @@
+{
+ "unit": "L57-research-18",
+ "checked": 36,
+ "corrections": [
+  {
+   "id": "L57-research-18/counts-not-of-class",
+   "field": "verdict",
+   "old": "INTEGRATE_LEAN",
+   "new": "DUPLICATE",
+   "evidence": "WdpBatch11 rung6 theorem already proves replayRung [admitDatum,admitDatum,impose 0 1] genesis = some baseR2L, replay [] baseR2L, changingCount 3 vs 0; legacy adds only isoRefl."
+  },
+  {
+   "id": "L57-research-18/counts-not-of-class",
+   "field": "omega_counterpart",
+   "old": "none",
+   "new": "lean_decl lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels",
+   "evidence": "Same two histories, same bases (baseR2L = legacy R2L = <2,[],[],[],[(0,1)]>), same counts 0 and 3."
+  }
+ ],
+ "slice_notes": [
+  {
+   "title": "Sealed regime isomorphism carries the five component counts (RungRegime)",
+   "keep": true,
+   "note": "Confirmed: Omega size_iso assumes sameComponentCounts (tautological); Iso4 lacks rules fields; isCleanRegimeBool lacks wf, so slice must define wf. No path collision; DER-73/DER-06 exist."
+  },
+  {
+   "title": "History-recursive round counts, recurrence and timing on RungRegime",
+   "keep": true,
+   "note": "Drop counts_not_of_class (duplicate of WdpBatch11 rung6 countermodel). Rest absent in Omega. Legacy stepE matches Omega stepRung (insertNew), so reconstruction on RungRegime is faithful."
+  },
+  {
+   "title": "Horn-clause syntax for primitive-difference soundness transfer",
+   "keep": true,
+   "note": "All named theorems exist, no sorry; deps only irrefl_witness_ne (in Omega PrimitiveDifference). Consider lean4/ top level beside PrimitiveDifference rather than WitnessedDifference/."
+  },
+  {
+   "title": "Initiality of two-element pointed objects over a declared morphism menu",
+   "keep": true,
+   "note": "Names confirmed; D2_initial_pointed is existence-only, so not duplicate. Must state the five-condition menu and Bool candidates as the comparison class; est 30 decls is large for one PR."
+  },
+  {
+   "title": "Witness-token vocabulary boundary (TOKEN_EQ admission)",
+   "keep": true,
+   "note": "Lean pairs confirmed (22/10/28 list lengths by rfl). Reword 'why': token assignments are formal objects, not performed witnessing; DER-01 attach is weak, new OWED node preferable."
+  },
+  {
+   "title": "Ledger: repair DER-73 text and record S9/rung open items",
+   "keep": true,
+   "note": "DER-73 statement confirmed stale (describes windowed obstruction bounds; module is rungs 6-10). Ledger open rows S9-1-21/25/26, S9-3-15..17, SD-RUN-6 confirmed."
+  }
+ ],
+ "new_errors_or_overclaims": [
+  "Slice 5 'why' claims the token module separates performed witnessing from formal distinction; Fin k token assignments are formal data, so this conflates formal and performed claims (AGENTS.md).",
+  "Slice 2 includes counts_not_of_class, already proved in WdpBatch11:rung6_succession_element_count_and_countermodels.",
+  "duration-gaps DUPLICATE holds only because Omega's gap pair also refutes the segment_not_given_base wrapper (n=1, base genesis); lead_splits pair itself is absent in Omega (minor)."
+ ]
+}

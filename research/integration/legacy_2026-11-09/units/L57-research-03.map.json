@@ -1,0 +1,812 @@
+{
+ "unit": "L57-research-03",
+ "repo": "19L57G1",
+ "commit": "217130a",
+ "summary": "Five legacy research trees: coherent_process_limits (choice-free prefix inverse system = sequence space, runner observations compatible, orbit eventual periodicity, fork relational compatibility); concurrency (Bernstein footprints imply commuting squares on a 3-locus carrier); conservation_ladder (integer discrete Noether via dual numbers, with countermodels per premise); convention_price (Z/2 slot relabelling parity laws and census price floors); cost_cohomology (cycle rank 378 of a legacy move graph).",
+ "results": [
+  {
+   "id": "L57-research-03/prefix-threads-are-sequences",
+   "statement": "Stage c n = Fin n -> Fin c, bond forgets last entry; compatible families (Thread c) biject with Nat -> Fin c via ofSeq/toSeq (toSeq_ofSeq, ofSeq_toSeq, stable); no axiom for toSeq_ofSeq/stable.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Limits.lean:ofSeq_toSeq",
+   "admissions": [
+    "carrier Fin c",
+    "bonding = restriction (declared)",
+    "propext/Quot.sound via funext/Subtype.ext"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:restriction_composition (dyadic tower only; no thread/sequence bijection)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has dyadic restriction towers (DER-67) but no compatible-family = sequence theorem; small core-only file, feeds OWE-10."
+  },
+  {
+   "id": "L57-research-03/eventual-not-compatible",
+   "statement": "Family over Fin 2 reading 1 at scale 1, 0 elsewhere satisfies bond at every n>=2 (eventual_agrees) but is not Compatible (eventual_not_compatible).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Limits.lean:eventual_not_compatible",
+   "admissions": [
+    "carrier Fin 2"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Boundary countermodel for the thread definition; ship with prefix-threads slice."
+  },
+  {
+   "id": "L57-research-03/even-cofinal-restriction",
+   "statement": "Even-scale subsystem (ebond forgets two) has threads = sequences (etoSeq_eofSeq, eofSeq_etoSeq); restrictEven lands in EThread and equals eofSeq\u2218toSeq (restrictEven_eq).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Limits.lean:restrictEven_eq",
+   "admissions": [
+    "only the even reindexing, not general cofinal"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cofinal-invariance exhibit for one reindexing; cheap companion to the thread bijection."
+  },
+  {
+   "id": "L57-research-03/shift-not-local",
+   "statement": "No phi : List Nat -> List Nat with (t.drop 1).take 2 = phi (t.take 2) for all t; witnesses [0,1,2],[0,1,0].",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Limits.lean:shift_not_local",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean no-axiom negative: a shifted window needs data beyond the boundary; fits local/global obstruction vocabulary."
+  },
+  {
+   "id": "L57-research-03/twins-two-threads",
+   "statement": "Distinct sequences give distinct threads (threads_are_sequences); twinLo/twinHi differ at index 0 hence are two threads; no interval identification declared.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Limits.lean:twins_are_two_threads",
+   "admissions": [
+    "no interval adapter (declared absence)"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-10"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Corollary of the bijection; record in OWE-10 as refusal of a silent continuum quotient rather than separate code."
+  },
+  {
+   "id": "L57-research-03/thread-topology-declared",
+   "statement": "Thread space carries product-of-discrete topology, totally disconnected, not an interval/circle: declared only, not proved.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "research/coherent_process_limits/CLAIMS.md:CL-CP-11",
+   "admissions": [
+    "topology declared"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "OWE-10"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Unproved declaration; belongs as an OWED note on OWE-10, not as a result."
+  },
+  {
+   "id": "L57-research-03/pigeon-constructive",
+   "statement": "Constructive pigeonhole: if f i < n for all i <= n then exists i<j<=n with f i = f j (pigeon, via find_eq), no Classical.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Periodic.lean:pigeon",
+   "admissions": [
+    "Nat-indexed encoding of carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:pigeonhole_resolution_limit"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves pigeonhole for Fin n -> Fin m, m<n; reuse it rather than port pigeon."
+  },
+  {
+   "id": "L57-research-03/orbit-eventually-periodic",
+   "statement": "For g mapping [0,n) into itself and x<n, orbit g x is eventually periodic with 0<k and i+k<=n: orbit(i+k+t)=orbit(i+t) (eventually_periodic, orbit_add, orbit_lt).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Periodic.lean:eventually_periodic",
+   "admissions": [
+    "carrier encoded as Nat below n",
+    "total successor map g"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (Bool only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the 2-state orbit case; the general rho-shape bound i+k<=n is new and generic (no Runner import)."
+  },
+  {
+   "id": "L57-research-03/run-eventually-periodic",
+   "statement": "For every Controlled program, start x<C.F.n, fuel: active datum of the runner is eventually periodic with i+k<=C.F.n within fuel (eventually_periodic_run); tape last entry repeats (obs_last_repeats).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Periodic.lean:eventually_periodic_run",
+   "admissions": [
+    "legacy Control/Runner machine of represented_execution",
+    "fuel bound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of orbit periodicity on a legacy machine Omega does not host; cite, do not port the Runner."
+  },
+  {
+   "id": "L57-research-03/obs-prefix",
+   "statement": "Runner observation after n steps is a prefix of that after n+1 and n+m (obs_prefix, obs_prefix_add); fuel only refuses, never chooses (obs_fuel_indep, obs_fuel_eq).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Steps.lean:obs_prefix_add",
+   "admissions": [
+    "legacy Runner/Control",
+    "deterministic stepDet"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on the legacy represented-execution machine; the abstract content is the thread construction."
+  },
+  {
+   "id": "L57-research-03/lost-fuel",
+   "statement": "forever program from datum 0: fuel 0 and fuel 1 states share tape [0] but step to [0] vs [0,1] (lost_fuel); next datum determined by program+active datum (next_active_det).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Cycle.lean:lost_fuel",
+   "admissions": [
+    "hand-transcribed 3-point program",
+    "fuel as hidden state"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Tape-does-not-determine-future is a retention/hidden-state point; note in a DAG ledger, code is machine-specific."
+  },
+  {
+   "id": "L57-research-03/tape-functional-not-dense",
+   "statement": "Every realized tape is functional (equal entries have equal successors) along the whole run (obs_functional via chain_functional, iter_chain); hence no realized tape extends [0,1,0,2].",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Chain.lean:obs_functional",
+   "admissions": [
+    "legacy Runner",
+    "density witness only computed over 64 programs, fuel 4"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Functionality proved on the legacy machine; non-density for the declared 64-program class is a Python check."
+  },
+  {
+   "id": "L57-research-03/zeros-frequency-bound",
+   "statement": "For tape i -> i%3 of length L: L <= 3*zeros L <= L+2 (zeros_eq, zeros_bound); forever run's observation is that prefix (forever_obs) so bound holds of the run (forever_run_bound).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Cycle.lean:forever_run_bound",
+   "admissions": [
+    "program transcribed by hand into Lean",
+    "readout = count of 0 (chosen)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Explicit finite approximation rule; but tied to a hand-transcribed program; cite as a precision-rule exemplar."
+  },
+  {
+   "id": "L57-research-03/two-locus-one-moves",
+   "statement": "For two-locus product programs under any schedule, consecutive observed entries keep one coordinate fixed (obs_one_locus); the square does not lift: two orders, same datum, different tapes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/TwoLoci.lean:obs_one_locus",
+   "admissions": [
+    "legacy product/schedule machine",
+    "two loci only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Tape totally orders independent events: record vs process distinction; record in DER-12/IMG-02 notes, code is machine-bound."
+  },
+  {
+   "id": "L57-research-03/fork-relational-compat",
+   "statement": "branchStep never empty and only appends; obsSet n tapes each prefix some tape at n+1 (obsSet_prefix, obsSet_prefix_add); on a fork the family has 2 tapes while stepDet freezes and is not a member.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/coherent_process_limits/lean/Fork.lean:obsSet_prefix_add",
+   "admissions": [
+    "legacy Control branching",
+    "no choice function"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Separates relational compatibility (no choice) from a thread (needs choice); valuable as a DAG note on OWE-10 / choice-free discipline."
+  },
+  {
+   "id": "L57-research-03/artifact-ops-order-finding",
+   "statement": "Producer's Setting.json ops field is set-valued (sorted, deduplicated) so it fixes neither the enablement index order nor the op count; repaired upstream by ops_in_index_order.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/coherent_process_limits/limits.py:identify_programs",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Schema finding about a legacy artifact pipeline, already repaired at the producer."
+  },
+  {
+   "id": "L57-research-03/periodicity-tight-census",
+   "statement": "Over all 192 deterministic runs on the recorded 3-point setting, fuel 12: max preperiod 2, max period 3, max sum 3 = carrier size, so i+k<=n is tight there.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/coherent_process_limits/limits.py:periodicity",
+   "admissions": [
+    "recorded 3-point setting",
+    "fuel 12"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "A tightness witness for the orbit bound can be a tiny check script (or a decide example) beside the Lean port."
+  },
+  {
+   "id": "L57-research-03/step-footprint-invariance",
+   "statement": "An edit away from the active datum leaves a step unchanged: read off definitions and tested only; no theorem.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "research/coherent_process_limits/CLAIMS.md:CL-CP-10",
+   "admissions": [
+    "merged fire/enabled definitions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Unproved locality claim on the legacy machine."
+  },
+  {
+   "id": "L57-research-03/product-carrier-pack",
+   "statement": "3-locus carrier State3 (l1,l2,m) with pack3 x = nm*(n2*l1+l2)+m: unpack3_pack3, pack3_lt; coordinate updates preserve the other coordinates and pairwise commute.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/concurrency/lean/Carrier.lean:unpack3_pack3",
+   "admissions": [
+    "capacities (n1,n2,nm) supplied",
+    "Nat coordinates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Mixed-radix packing for a product carrier; small support lemma for the footprint slice (DER-03 has only list-length radix bound)."
+  },
+  {
+   "id": "L57-research-03/footprint-disjoint-commutes",
+   "statement": "For footprints f1,f2 with isDisjoint (Bernstein: no write overlapping the other's read/write) and S1,S2 Respecting them, S1\u2218S2 = S2\u2218S1 on State3 (disjoint_commutes).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/concurrency/lean/CommuteSquare.lean:disjoint_commutes",
+   "admissions": [
+    "footprints supplied as Bool flags, not derived",
+    "fixed 3-locus carrier",
+    "Respects = PreservesUnwritten + reads-only dependence"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (assumes commutation, does not derive it)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega swaps commuting events but never derives commutation from read/write footprints; generalise to an arbitrary locus index."
+  },
+  {
+   "id": "L57-research-03/conflict-fails-commute",
+   "statement": "Write-write (opWrite1/opWrite2 on l1) and read-write (read m write l1 vs inc m) pairs do not commute (write_write_conflict_fails_commute, read_write_conflict_fails_commute).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/concurrency/lean/CommuteSquare.lean:read_write_conflict_fails_commute",
+   "admissions": [
+    "concrete operations on State3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows each Bernstein clause is needed; pair with disjoint_commutes."
+  },
+  {
+   "id": "L57-research-03/interference-symmetric",
+   "statement": "locusInterferes, interferes and isDisjoint are symmetric; fpL1/fpL2/fpM pairwise disjoint.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/concurrency/lean/Footprint.lean:interferes_symm",
+   "admissions": [
+    "Bool footprint encoding"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Needed to make the dependency graph undirected; trivial, ships with the slice."
+  },
+  {
+   "id": "L57-research-03/observer-symmetry-exchange",
+   "statement": "If s.l1=s.l2 then proj1 s = proj2 s (symmetry_agreement); sending l1 into m makes observer 2 diverge (decision_divergence); without it observer 2 is fixed (uncoupled_preserves_receiver).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/concurrency/lean/ObserverExchange.lean:decision_divergence",
+   "admissions": [
+    "projections and exchange round supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-02"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Near-definitional facts; useful only as an illustration under IMG-02, not a module."
+  },
+  {
+   "id": "L57-research-03/pathwise-conservation",
+   "statement": "For any step f and Q with Q(f s e)=Q s, Q is constant along every Path f s t (conserved_path).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/conservation_ladder/lean/ResearchConservationLadder/Native.lean:conserved_path",
+   "admissions": [
+    "step function, Path type from native_bridge"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:rank_increases_on_path (analogous path induction)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line generic lemma; include in the Noether slice rather than separately."
+  },
+  {
+   "id": "L57-research-03/dual-number-derivative",
+   "statement": "evalD of polynomial Expr over dual numbers (eps^2=0) gives the value and, as du, exactly the syntactic directional derivative ddir, linear in the direction (evalD_eq, ddir_zero/add/smul).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/conservation_ladder/lean/ResearchConservationLadder/Dual.lean:evalD_eq",
+   "admissions": [
+    "integer polynomial Expr syntax",
+    "dual numbers supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no exact first-derivative device; core-only, integer, and precisely what IMG-06's variational principle lacks."
+  },
+  {
+   "id": "L57-research-03/stationary-iff-variation",
+   "statement": "Interior k<N: du of the action varied at k by eps*v is D2L(q_{k-1},q_k)v + D1L(q_k,q_{k+1})v; stationary iff all such variations vanish (action_variation, stationary_iff_variation).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/conservation_ladder/lean/ResearchConservationLadder/Action.lean:stationary_iff_variation",
+   "admissions": [
+    "configurations Int x Int",
+    "two-point weight L",
+    "one-point admissible variations"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-06"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Discrete Euler-Lagrange equivalence: directly discharges the variational half of IMG-06 under its stated admission."
+  },
+  {
+   "id": "L57-research-03/noether-charge",
+   "statement": "If L is invariant under generator xi (D1L\u00b7xi(a)+D2L\u00b7xi(b)=0, equiv. du along flow vanishes: invariant_iff_dual) and q is stationary, charge D2L\u00b7xi is constant along q (charge_step, charge_const).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/conservation_ladder/lean/ResearchConservationLadder/Action.lean:charge_const",
+   "admissions": [
+    "symmetry generator xi supplied",
+    "stationarity hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:discrete_noether_charge_conserved (continuity toy only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's IMG-06 placeholder assumes continuity; this derives the charge from a symmetry: genuine discrete Noether theorem."
+  },
+  {
+   "id": "L57-research-03/central-weight-instance",
+   "statement": "Central weight (x1-x0)^2+(y1-y0)^2-c(x0^2+y0^2) is rotation-invariant for every Int c; charge 2(a.x b.y - a.y b.x), nonconstant on edges; q_{k+1}=(2-c)q_k-q_{k-1} stationary with constant charge.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/conservation_ladder/lean/ResearchConservationLadder/Central.lean:solve_charge_const",
+   "admissions": [
+    "weight chosen",
+    "rotation generator chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Worked instance making the Noether theorem non-vacuous (angular momentum); include."
+  },
+  {
+   "id": "L57-research-03/noether-premises-needed",
+   "statement": "Each premise needed: anisotropic weight breaks rotation and charge moves 2->4 on its stationary history; non-stationary (0,0),(1,0),(1,1) moves the free charge; shift (1,0) symmetric for c=0 not c=1.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "research/conservation_ladder/lean/ResearchConservationLadder/Central.lean:aniso_charge_moves",
+   "admissions": [
+    "concrete weights and histories"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Countermodels per hypothesis: exactly the Omega discipline of separating forced from supplied."
+  },
+  {
+   "id": "L57-research-03/reachable-invariant-nogo",
+   "statement": "Any Q preserved by every passage event equals its genesis value on all reachable states (passage_charge_genesis/const); occDistinct is such a Q and fails at dupState, so dupState is unreachable.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/conservation_ladder/lean/ResearchConservationLadder/Reachable.lean:dupState_unreachable",
+   "admissions": [
+    "legacy sealed Passage machine",
+    "single genesis"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md:L035-C3 (cites CL-13)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reachability-from-one-point tautology plus an unreachability witness; record as a DAG note, Passage machine not hosted."
+  },
+  {
+   "id": "L57-research-03/ladder-finite-census",
+   "statement": "Grid 25 points, c in -2..2: 9375 dual evals exact; anisotropic weight fails invariance on 400/625; all 3125 generated 8-point histories keep charge; 1528/2197 arbitrary 3-point histories move it.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/conservation_ladder/ladder.py",
+   "admissions": [
+    "declared grid and coefficient range"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap regression check alongside the Lean Noether module."
+  },
+  {
+   "id": "L57-research-03/smooth-tier-open",
+   "statement": "Real configurations, differentiable weights, one-parameter groups and symplectic specialization: OPEN, needs an analysis library.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/conservation_ladder/CLAIMS.md:CL-14",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-06"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Remaining part of IMG-06 after the integer ladder; record as the residual obligation."
+  },
+  {
+   "id": "L57-research-03/slot-parity-laws",
+   "statement": "Two-label parity model: relabelled = a xor t xor b toggles t iff a != b (slot_toggles_parity); walk holonomy parity = original xor consumed parities (cycle_parity_sum).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/convention_price/lean/ConventionPrice/ParityLaws.lean:cycle_parity_sum",
+   "admissions": [
+    "two labels (Bool parity)",
+    "per-hop slot maps supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_round_sums (Int analogue)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Z/2 version of Omega's Int gauge/round-sum lemmas; small and core-only, clarifies DER-15 twisted holonomy."
+  },
+  {
+   "id": "L57-research-03/pointwise-parity-blind",
+   "statement": "A pointwise (vertex) assignment's consumed parities telescope to zero on closed chains, so cycle holonomy parity is unchanged (pointwise_parity_blind, pointwise_cycle_invariant).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/convention_price/lean/ConventionPrice/ParityLaws.lean:pointwise_cycle_invariant",
+   "admissions": [
+    "vertex labels eps : V -> Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean:diagnostic_after_shift"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Gauge invariance of cycle holonomy is already in Omega over Int (diagnostic_after_shift, normal_preserves_round_sums); parity is a reduction."
+  },
+  {
+   "id": "L57-research-03/slot-group-sections",
+   "statement": "For any hop parities t : H -> Bool, slot assignment (false, t h) per hop makes every walk's relabelled holonomy parity false (slot_group_sections, cure_kills).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "research/convention_price/lean/ConventionPrice/Promotion.lean:slot_group_sections",
+   "admissions": [
+    "independent per-hop slot maps (not a gauge)",
+    "two labels only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Trivial once slots are per-hop free data; its content is that edge-end relabelling is not a gauge. Record that, do not port as a cure."
+  },
+  {
+   "id": "L57-research-03/price-floors-census",
+   "statement": "Full slot-space exhaustion on 7 obstructed two-label members: price square 2, star 1, triangle 1, square+edge 2, pan 1, signed pair 2; pointwise moves nothing; square reproduces 8192/2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/convention_price/promotion.py",
+   "admissions": [
+    "price = least slot distance from pointwise family (declared)",
+    "20-slot bound",
+    "legacy census members"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Price measure and census are legacy-specific; cite. A 'minimum' here does state task, class (slot assignments) and cost (slot distance)."
+  },
+  {
+   "id": "L57-research-03/price-closed-form-conjecture",
+   "statement": "Price = least per-hop disagreement between a flipping consumed class and a pointwise consumed class: agrees with exhaustion on all 7 members; unproved.",
+   "kind": "open",
+   "status": "open",
+   "source": "research/convention_price/CLAIM_LEDGER.md:CP-08",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Conjecture on a legacy census; cite only."
+  },
+  {
+   "id": "L57-research-03/sixlabel-moves",
+   "statement": "Occupancy-3 square, 4 maps per slot on 8 slots (4^8 exhausted): 10965 sectioning assignments, price 1 with 768 ties; no pointwise-shaped assignment moves it.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/convention_price/sixlabel.py",
+   "admissions": [
+    "4-map per slot bound",
+    "declared reading of 'three adjacent exchanges'"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bounded single-member computation under a declared reading of an ambiguous charter."
+  },
+  {
+   "id": "L57-research-03/channels-refused",
+   "statement": "Channel table 11 rows: 10 decided rows 'both', 1 NOT_COVERED_BY_BOUND; separation of slot vs weight channels REFUSED because all walk magnitudes are 1.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "research/convention_price/channels.py",
+   "admissions": [
+    "bound 6 walk enumeration",
+    "cited NaturalSections.SignRepair.certificate_iff_dominated"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honest refusal; no Omega content to attach."
+  },
+  {
+   "id": "L57-research-03/cost-cycle-rank",
+   "statement": "Depth-3 move multigraph of path_dependent_cost: |V|=262, |E|=638, 2 components, cycle rank 378 = 232 self-loops + 146 non-self fundamental cycles.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "research/cost_cohomology/test_cost_cohomology.py",
+   "admissions": [
+    "graph built by research/path_dependent_cost/movegraph.py"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean (fundamental cycle basis, DER-47)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Betti-1 count of a legacy graph; only meaningful with the movegraph tree; cite."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Discrete Noether ladder over dual numbers",
+   "goal": "Core-only integer discrete Noether: dual-number exact derivative, stationarity iff variation, symmetry-to-charge conservation, rotation instance, and one countermodel per premise.",
+   "result_ids": [
+    "L57-research-03/dual-number-derivative",
+    "L57-research-03/stationary-iff-variation",
+    "L57-research-03/noether-charge",
+    "L57-research-03/central-weight-instance",
+    "L57-research-03/noether-premises-needed",
+    "L57-research-03/pathwise-conservation",
+    "L57-research-03/smooth-tier-open"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/DiscreteNoetherLadder.lean",
+    "docs/discrete_noether_ladder_verification.json",
+    "dag node: new DER for integer tier; IMG-06 narrowed to smooth tier"
+   ],
+   "dag_attach": [
+    "IMG-06"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Core (if needed for Int utilities); otherwise none"
+   ],
+   "est_decls": 40,
+   "value": "high",
+   "why": "Turns IMG-06's continuity toy (discrete_noether_charge_conserved) into a symmetry-to-charge theorem, each admission (weight, generator, stationarity) explicit with a countermodel."
+  },
+  {
+   "title": "Prefix threads and orbit eventual periodicity",
+   "goal": "Port Limits.lean (thread=sequence bijection, eventual-not-compatible, even cofinal restriction, shift_not_local) and the generic orbit eventual-periodicity bound i+k<=n reusing Omega's pigeonhole.",
+   "result_ids": [
+    "L57-research-03/prefix-threads-are-sequences",
+    "L57-research-03/eventual-not-compatible",
+    "L57-research-03/even-cofinal-restriction",
+    "L57-research-03/shift-not-local",
+    "L57-research-03/twins-two-threads",
+    "L57-research-03/orbit-eventually-periodic",
+    "L57-research-03/periodicity-tight-census",
+    "L57-research-03/thread-topology-declared",
+    "L57-research-03/fork-relational-compat"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PrefixThreads.lean",
+    "docs/prefix_threads_verification.json",
+    "OWE-10 note: topology declared, fork thread needs choice"
+   ],
+   "dag_attach": [
+    "OWE-10",
+    "DER-67",
+    "DER-34"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ObserverResolution (pigeonhole_resolution_limit)",
+    "WitnessedDifference.DyadicPresentation"
+   ],
+   "est_decls": 28,
+   "value": "medium",
+   "why": "Gives Omega a choice-free inverse-limit (finite-to-continuum) base without the legacy Runner, with its boundary countermodels; orbit bound generalises the 2-state orbit lemma."
+  },
+  {
+   "title": "Footprint-derived commuting squares",
+   "goal": "Derive commutation of two state maps from disjoint read/write footprints (Bernstein) over a locus-indexed carrier, with write-write and read-write countermodels; feed commuting_swap_preserves_run.",
+   "result_ids": [
+    "L57-research-03/footprint-disjoint-commutes",
+    "L57-research-03/conflict-fails-commute",
+    "L57-research-03/interference-symmetric",
+    "L57-research-03/product-carrier-pack",
+    "L57-research-03/two-locus-one-moves"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FootprintCommutation.lean",
+    "docs/footprint_commutation_verification.json"
+   ],
+   "dag_attach": [
+    "DER-12",
+    "IMG-02"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GuardedHistoryCoherence"
+   ],
+   "est_decls": 22,
+   "value": "medium",
+   "why": "Omega assumes commutation when swapping events; this supplies the sufficient condition and shows each clause is needed. Generalise the fixed 3-locus State3 to a locus index."
+  },
+  {
+   "title": "Z/2 slot relabelling vs vertex gauge note",
+   "goal": "Small lemma file or ledger entry: per-hop slot relabelling toggles parity iff slots differ and can trivialise any holonomy, unlike vertex gauge (already in Omega over Int).",
+   "result_ids": [
+    "L57-research-03/slot-parity-laws",
+    "L57-research-03/pointwise-parity-blind",
+    "L57-research-03/slot-group-sections",
+    "L57-research-03/price-floors-census"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations note under DER-15 / DER-64"
+   ],
+   "dag_attach": [
+    "DER-15",
+    "DER-64"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.MarkedGaugeTransport",
+    "WitnessedDifference.RootGaugeNormalization"
+   ],
+   "est_decls": 6,
+   "value": "low",
+   "why": "Clarifies which relabelling class is a gauge; most content duplicates Omega's Int gauge invariance, and the cure theorem is trivial."
+  },
+  {
+   "title": "Record/process and reachability notes",
+   "goal": "Ledger entries: tape totally orders independent events; fuel as hidden state; reachable-invariant no-go is reachability, not symmetry; Noether integer census as check.",
+   "result_ids": [
+    "L57-research-03/lost-fuel",
+    "L57-research-03/reachable-invariant-nogo",
+    "L57-research-03/observer-symmetry-exchange",
+    "L57-research-03/ladder-finite-census"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "dag/derivations notes on DER-12, IMG-02, IMG-06"
+   ],
+   "dag_attach": [
+    "DER-12",
+    "IMG-02",
+    "IMG-06"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps the operational-specification vs witnessing distinctions these trees found, without hosting the legacy machines."
+  }
+ ],
+ "errors_or_overclaims": [
+  "conservation_ladder CL-13 'no action however proposed generates a charge separating reachable states' is a tautology of reachability from one genesis, not a structural no-go about the passage.",
+  "convention_price slot_group_sections is trivial (slots are free per-hop data; cureSlots just cancels each hop); the 'either traversal direction' clause is vacuous since relabelledPar ignores fwd.",
+  "concurrency CL-CC-02 says the dependency graph is 'derived' from footprints; footprints are supplied Bool flags, and 'canonically packed' (CL-CC-01) has no canonicity proof.",
+  "cost_cohomology is named cohomology but computes only cycle rank |E|-|V|+c = 638-262+2 = 378 of a legacy graph; no coboundary or cohomology is computed.",
+  "CL-CP-08: Lean proves the bound for a hand-transcribed program; only Python ties it to the artifact's program, so 'the observation itself' rests on that transcription.",
+  "coherent_process_limits CL-CP-11 thread-space topology (totally disconnected, product of discrete) is declared, not proved; must not be cited as a result.",
+  "convention_price STATUS: charter readings (template blocks, truncated refusal name, 'three adjacent exchanges') were filled by declared guesses; sixlabel result depends on reading 3."
+ ]
+}
