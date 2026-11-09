@@ -24,6 +24,13 @@ lean_theorems:
   - "ProjectionObstruction.Factorization.hamiltonian_trace_defect_positive_window"
   - "ProjectionObstruction.Factorization.concrete_commutators_non_zero"
   - "ProjectionObstruction.Factorization.concrete_hamiltonian_defect_certified"
+  - "ProjectionObstruction.Factorization.Mat4x4.norm1_kron"
+  - "ProjectionObstruction.Factorization.Mat4x4.partialTrace_kron_unit_trace"
+  - "ProjectionObstruction.Factorization.Mat4x4.correlationDefectOp_kron_unit_trace"
+  - "ProjectionObstruction.Factorization.Mat4x4.kron_cross_velocity_norm_bound"
+  - "ProjectionObstruction.Factorization.Mat4x4.kron_marginal_second_deriv_norm_bounds"
+  - "ProjectionObstruction.Factorization.concrete_4x4_kronecker_partial_trace_witness"
+  - "ProjectionObstruction.Factorization.concrete_4x4_hamiltonian_defect_certified"
 python_oracle: "code/python/src/po/caqd.py"
 test_tiers:
   unit: "code/python/tests/unit/test_po_core_unit.py"
@@ -46,22 +53,22 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-Short-time two-site trace defect lower bound, operator-valued Taylor remainder assembly, and concrete finite-dimensional non-commuting Hamiltonian trace-defect model (Theorem 5.1 of Paper PO-000).
+Short-time two-site trace defect lower bound, operator-valued Taylor remainder assembly, and concrete $2\times 2$ and $4\times 4$ two-qubit Kronecker tensor-product ($\rho_a \otimes \rho_b$) and partial-trace ($\mathrm{Tr}_a, \mathrm{Tr}_b$) Hamiltonian trace-defect models (Theorem 5.1 of Paper PO-000).
 
 ### 1.2 Formal Mathematical Statement
-In an operator-valued short-time model (`OperatorTraceNormSpace`, `HamiltonianTraceDefectModel`) with reduced-state commutator derivative bounds $\|\ddot{\rho}_{ab}\|_1 \le 24 g^2$, $\|\ddot{\rho}_a\|_1 \le 8 g^2$, $\|\ddot{\rho}_b\|_1 \le 8 g^2$, and $\|\dot{\rho}_a \otimes \dot{\rho}_b\|_1 \le 4 g^2$, the Leibniz correlation second derivative $F_e'' = \ddot{\rho}_{ab} - (\ddot{\rho}_a + 2 \dot{\rho}_a \otimes \dot{\rho}_b + \ddot{\rho}_b)$ satisfies $\|F_e''\|_1 \le 48 g^2 = 2(\mathrm{remainderFactor}\ 1)g^2$ (`leibniz_correlation_second_deriv_bound`), and the second-order Taylor remainder satisfies $\|R_2(t)\|_1 \le 24 g^2 t^2$ (`hamiltonian_taylor_remainder_norm_bound`). Via the trace-norm reverse triangle inequality on $F_e(t) = t V_1 + R_2(t)$, every `HamiltonianTraceDefectModel` discharges the Taylor remainder envelope premise (`hamiltonian_model_discharges_remainder_envelope`) of `short_time_two_site_defect_lower_bound`, establishing $D_e(t) \ge \nu_e t - 24 g^2 t^2$ (`hamiltonian_trace_defect_lower_bound`) and $D_e(t) > 0$ when $24 g^2 t^2 < \nu_e t$ (`hamiltonian_trace_defect_positive_window`), instantiated on a concrete $2\times 2$ non-commuting Hamiltonian model (`concrete_hamiltonian_defect_certified`).
+In an operator-valued short-time model (`OperatorTraceNormSpace`, `HamiltonianTraceDefectModel`) with reduced-state commutator derivative bounds $\|\ddot{\rho}_{ab}\|_1 \le 24 g^2$, $\|\ddot{\rho}_a\|_1 \le 8 g^2$, $\|\ddot{\rho}_b\|_1 \le 8 g^2$, and $\|\dot{\rho}_a \otimes \dot{\rho}_b\|_1 \le 4 g^2$, the Leibniz correlation second derivative $F_e'' = \ddot{\rho}_{ab} - (\ddot{\rho}_a + 2 \dot{\rho}_a \otimes \dot{\rho}_b + \ddot{\rho}_b)$ satisfies $\|F_e''\|_1 \le 48 g^2 = 2(\mathrm{remainderFactor}\ 1)g^2$ (`leibniz_correlation_second_deriv_bound`), and the second-order Taylor remainder satisfies $\|R_2(t)\|_1 \le 24 g^2 t^2$ (`hamiltonian_taylor_remainder_norm_bound`). Via the trace-norm reverse triangle inequality on $F_e(t) = t V_1 + R_2(t)$, every `HamiltonianTraceDefectModel` discharges the Taylor remainder envelope premise (`hamiltonian_model_discharges_remainder_envelope`) of `short_time_two_site_defect_lower_bound`, establishing $D_e(t) \ge \nu_e t - 24 g^2 t^2$ (`hamiltonian_trace_defect_lower_bound`) and $D_e(t) > 0$ when $24 g^2 t^2 < \nu_e t$ (`hamiltonian_trace_defect_positive_window`). On the explicit $4\times 4$ two-qubit carrier (`Mat4x4`, `mat4x4Space`), the Kronecker product $\rho_a \otimes \rho_b$ (`Mat4x4.kron`) and partial-trace maps $\mathrm{Tr}_a, \mathrm{Tr}_b$ (`partialTraceA`, `partialTraceB`) satisfy norm multiplicativity $\|A \otimes B\|_1 = \|A\|_1 \|B\|_1$ (`norm1_kron`), partial-trace contractivity (`norm1_partialTraceA_le`, `norm1_partialTraceB_le`), unit-trace marginal recovery $\mathrm{Tr}_b(\rho_a \otimes \rho_b) = \rho_a, \mathrm{Tr}_a(\rho_a \otimes \rho_b) = \rho_b$ (`partialTrace_kron_unit_trace`), vanishing initial correlation defect on factorized states (`correlationDefectOp_kron_unit_trace`), and certification of $D_e(1) = 28 \ge 52 - 24 > 0$ on `concrete4x4HamiltonianModel` (`concrete_4x4_hamiltonian_defect_certified`).
 
 ### 1.3 Admitted Structural Imports
-- **Admitted**: Second-order Taylor integral remainder inequality $2\|R_2(t)\|_1 \le \|F_e''\|_1 t^2$ and local $k$-site support commutator bounds ($2kg$ at first order, $4k(k+1)g^2$ at second order) encoded as explicit fields of `HamiltonianTraceDefectModel` and inhabited by `concreteHamiltonianModel`.
+- **Admitted**: Second-order Taylor integral remainder inequality $2\|R_2(t)\|_1 \le \|F_e''\|_1 t^2$ and local $k$-site support commutator bounds ($2kg$ at first order, $4k(k+1)g^2$ at second order) encoded as explicit fields of `HamiltonianTraceDefectModel` and inhabited by `concreteHamiltonianModel` ($2\times 2$) and `concrete4x4HamiltonianModel` ($4\times 4$ Kronecker tensor product).
 
 ### 1.4 Governing Obligation
-Verify the exact jet remainder coefficient $\mathrm{remainderFactor}\ 1 = 24$, the Leibniz second-derivative bound $\|F_e''\|_1 \le 48 g^2$, the discharge of the Taylor remainder envelope premise in `HamiltonianTraceDefectModel`, and the inhabited $2\times 2$ non-commuting matrix instance (`concreteHamiltonianModel`).
+Verify the exact jet remainder coefficient $\mathrm{remainderFactor}\ 1 = 24$, the Leibniz second-derivative bound $\|F_e''\|_1 \le 48 g^2$, the discharge of the Taylor remainder envelope premise in `HamiltonianTraceDefectModel`, and the inhabited $2\times 2$ and $4\times 4$ two-qubit Kronecker + partial-trace instances.
 
 ### 1.5 Claim Hygiene Scope
-1. **What it supports**: Exact arithmetic evaluation $\mathrm{remainderFactor}\ 1 = 24$, Leibniz product-rule assembly $\|F_e''\|_1 \le 48 g^2$, operator-level discharge of the remainder envelope yielding $D_e(t) \ge \nu_e t - 24 g^2 t^2$ in `HamiltonianTraceDefectModel`, and an inhabited $2\times 2$ non-commuting Hamiltonian instance certifying $D_e(1) = 28 \ge 52 - 24 > 0$.
+1. **What it supports**: Exact arithmetic evaluation $\mathrm{remainderFactor}\ 1 = 24$, Leibniz product-rule assembly $\|F_e''\|_1 \le 48 g^2$, operator-level discharge of the remainder envelope yielding $D_e(t) \ge \nu_e t - 24 g^2 t^2$ in `HamiltonianTraceDefectModel`, exact $4\times 4$ Kronecker norm multiplicativity $\|A \otimes B\|_1 = \|A\|_1 \|B\|_1$ and partial-trace identities ($\mathrm{Tr}_a, \mathrm{Tr}_b$), and inhabited $2\times 2$ and $4\times 4$ two-qubit Hamiltonian instances certifying $D_e(1) = 28 \ge 52 - 24 > 0$.
 2. **What it does not support**: Infinite-dimensional unbounded-operator domain theory or asymptotic long-time thermalization rates.
-3. **The narrowest defensible claim**: In `ProjectionObstruction.Factorization.ShortTimeJets`, `hamiltonian_model_discharges_remainder_envelope` and `hamiltonian_trace_defect_lower_bound` discharge the conditional remainder premise of `short_time_two_site_defect_lower_bound` for any `HamiltonianTraceDefectModel`, and `concrete_hamiltonian_defect_certified` checks a concrete $2\times 2$ non-commuting matrix instance.
-4. **The next test needed**: Extend the finite-dimensional matrix model from $2\times 2$ single-edge carriers to multi-edge $4\times 4$ tensor-product Kronecker carriers.
+3. **The narrowest defensible claim**: In `ProjectionObstruction.Factorization.ShortTimeJets` (`51` verified theorems), `hamiltonian_model_discharges_remainder_envelope` and `hamiltonian_trace_defect_lower_bound` discharge the conditional remainder premise of `short_time_two_site_defect_lower_bound`, and `concrete_4x4_hamiltonian_defect_certified` checks an explicit $4\times 4$ two-qubit Kronecker tensor-product and partial-trace model.
+4. **The next test needed**: Extend the two-qubit Kronecker model to 3-site ($8\times 8$) connected cumulant Steiner onset carriers (`TFQ-0613`).
 
 ---
 
@@ -81,8 +88,11 @@ Verify the exact jet remainder coefficient $\mathrm{remainderFactor}\ 1 = 24$, t
 - `ProjectionObstruction.Factorization.hamiltonian_model_discharges_remainder_envelope`
 - `ProjectionObstruction.Factorization.hamiltonian_trace_defect_lower_bound`
 - `ProjectionObstruction.Factorization.hamiltonian_trace_defect_positive_window`
-- `ProjectionObstruction.Factorization.concrete_commutators_non_zero`
-- `ProjectionObstruction.Factorization.concrete_hamiltonian_defect_certified`
+- `ProjectionObstruction.Factorization.Mat4x4.norm1_kron`
+- `ProjectionObstruction.Factorization.Mat4x4.partialTrace_kron_unit_trace`
+- `ProjectionObstruction.Factorization.Mat4x4.correlationDefectOp_kron_unit_trace`
+- `ProjectionObstruction.Factorization.concrete_4x4_kronecker_partial_trace_witness`
+- `ProjectionObstruction.Factorization.concrete_4x4_hamiltonian_defect_certified`
 
 ### 2.3 Axiom Audit & Proof Tactics
 All declarations evaluate under standard Lean 4 foundations (`Quot.sound`, `propext`) with zero unproven placeholders (`sorry`), zero `admit`, and zero `Classical.choice`. Proofs evaluate constructively via `omega`, `decide`, or structural induction.
@@ -96,7 +106,7 @@ All declarations evaluate under standard Lean 4 foundations (`Quot.sound`, `prop
 - **Callable**: `certify_hamiltonian_short_time_defect`
 
 ### 3.2 Algorithmic Complexity
-O(d^3) exact rational matrix commutator and entrywise Schatten-1 norm evaluation.
+O(d^3) exact rational matrix commutator, Kronecker tensor product, partial trace, and entrywise Schatten-1 norm evaluation.
 
 ### 3.3 Exact Arithmetic & Refusal Semantics
 Calculations are executed using exact rational arithmetic (`fractions.Fraction`) and integer combinatorics. Float conversion is rejected by runtime float firewalls (`require_fraction`). Refusal paths are typed using Railway-Oriented Programming (`Outcome[T]`).

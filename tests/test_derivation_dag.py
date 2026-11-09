@@ -26,7 +26,7 @@ class DerivationDagTests(unittest.TestCase):
         self.assertEqual(summary["requires_admission_edges"], 386)
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 259, "OWED": 16, "IMAGINED": 10})
         self.assertEqual(summary["lean_modules_verified"], 156)
-        self.assertEqual(summary["total_lean_theorems"], 2655)
+        self.assertEqual(summary["total_lean_theorems"], 2679)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
@@ -270,11 +270,18 @@ class DerivationDagTests(unittest.TestCase):
             "hamiltonian_trace_defect_positive_window",
             "concrete_commutators_non_zero",
             "concrete_hamiltonian_defect_certified",
+            "norm1_kron",
+            "partialTrace_kron_unit_trace",
+            "correlationDefectOp_kron_unit_trace",
+            "concrete_4x4_kronecker_partial_trace_witness",
+            "concrete_4x4_hamiltonian_defect_certified",
         ):
             self.assertIn(thm, node["lean_theorems"])
         self.assertIn("hamiltonian_model_discharges_remainder_envelope", node["statement"])
         self.assertIn("hamiltonian_trace_defect_lower_bound", node["statement"])
         self.assertIn("concrete_hamiltonian_defect_certified", node["statement"])
+        self.assertIn("partialTrace_kron_unit_trace", node["statement"])
+        self.assertIn("concrete_4x4_hamiltonian_defect_certified", node["statement"])
 
     def test_ci_workflow_runs_code_python_tests_and_rejects_failures(self) -> None:
         import subprocess

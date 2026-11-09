@@ -26,7 +26,7 @@
       "prose_documented": 285,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 2655,
+    "lean_formalized_total_theorems": 2679,
     "lean_formalized_total_modules": 156,
     "python_unique_check_scripts": 24,
     "rust_files_present": 5
@@ -17241,7 +17241,7 @@
           "source_file": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
           "receipt_file": "docs/po_factorization_short_time_jets_verification.json",
           "receipt_verified": true,
-          "theorems_count": 27,
+          "theorems_count": 51,
           "theorems": [
             "one_site_rising",
             "two_site_rising",
@@ -17269,7 +17269,31 @@
             "add_neg_cancel_right",
             "norm1_reverse_triangle",
             "concrete_commutators_non_zero",
-            "concrete_hamiltonian_defect_certified"
+            "concrete_hamiltonian_defect_certified",
+            "intSmul_one",
+            "norm1_intSmul",
+            "trace_intSmul",
+            "natAbs_trace_le_norm1",
+            "add_neg_self",
+            "norm1_4x4_zero",
+            "norm1_4x4_neg",
+            "norm1_4x4_subadditive",
+            "norm1_4x4_smul",
+            "add_neg_4x4_cancel_right",
+            "norm1_4x4_reverse_triangle",
+            "norm1_kron",
+            "trace_partialTraceA",
+            "trace_partialTraceB",
+            "norm1_partialTraceA_le",
+            "norm1_partialTraceB_le",
+            "partialTraceB_kron",
+            "partialTraceA_kron",
+            "partialTrace_kron_unit_trace",
+            "correlationDefectOp_kron_unit_trace",
+            "kron_cross_velocity_norm_bound",
+            "kron_marginal_second_deriv_norm_bounds",
+            "concrete_4x4_kronecker_partial_trace_witness",
+            "concrete_4x4_hamiltonian_defect_certified"
           ],
           "allowed_axioms": [
             "Quot.sound",
@@ -25601,4 +25625,4 @@
       }
     }
   ]
-}
+}

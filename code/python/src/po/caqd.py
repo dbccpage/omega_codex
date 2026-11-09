@@ -80,6 +80,62 @@ def matrix_double_commutator(h: RationalMatrix, x: RationalMatrix) -> RationalMa
     return matrix_commutator(h, matrix_commutator(h, x))
 
 
+def matrix_trace(mat: RationalMatrix) -> Fraction:
+    """Compute exact trace Tr(A) of a square RationalMatrix."""
+    if mat.rows != mat.cols:
+        raise ValueError("Trace requires a square matrix")
+    return sum((mat.data[i][i] for i in range(mat.rows)), Fraction(0))
+
+
+def matrix_kron(a: RationalMatrix, b: RationalMatrix) -> RationalMatrix:
+    """Compute exact Kronecker tensor product A ⊗ B."""
+    rows: list[list[Fraction]] = []
+    for r_a in range(a.rows):
+        for r_b in range(b.rows):
+            row: list[Fraction] = []
+            for c_a in range(a.cols):
+                for c_b in range(b.cols):
+                    row.append(a.data[r_a][c_a] * b.data[r_b][c_b])
+            rows.append(row)
+    return RationalMatrix.from_rows(rows)
+
+
+def partial_trace_a(mat: RationalMatrix) -> RationalMatrix:
+    """Trace out site a of a 4x4 two-qubit operator to return the 2x2 operator on site b:
+    Tr_a(X) = b00 + b11."""
+    if mat.rows != 4 or mat.cols != 4:
+        raise ValueError("partial_trace_a requires a 4x4 two-qubit matrix")
+    return RationalMatrix.from_rows(
+        [
+            [mat.data[0][0] + mat.data[2][2], mat.data[0][1] + mat.data[2][3]],
+            [mat.data[1][0] + mat.data[3][2], mat.data[1][1] + mat.data[3][3]],
+        ]
+    )
+
+
+def partial_trace_b(mat: RationalMatrix) -> RationalMatrix:
+    """Trace out site b of a 4x4 two-qubit operator to return the 2x2 operator on site a:
+    Tr_b(X) = [[Tr(b00), Tr(b01)], [Tr(b10), Tr(b11)]]."""
+    if mat.rows != 4 or mat.cols != 4:
+        raise ValueError("partial_trace_b requires a 4x4 two-qubit matrix")
+    return RationalMatrix.from_rows(
+        [
+            [mat.data[0][0] + mat.data[1][1], mat.data[0][2] + mat.data[1][3]],
+            [mat.data[2][0] + mat.data[3][1], mat.data[2][2] + mat.data[3][3]],
+        ]
+    )
+
+
+def product_retract_4x4(mat: RationalMatrix) -> RationalMatrix:
+    """Product-state retraction Pi(X) = Tr_b(X) ⊗ Tr_a(X) on 4x4 two-qubit operators."""
+    return matrix_kron(partial_trace_b(mat), partial_trace_a(mat))
+
+
+def correlation_defect_op_4x4(mat: RationalMatrix) -> RationalMatrix:
+    """Two-qubit correlation defect operator F_e(X) = X - Tr_b(X) ⊗ Tr_a(X)."""
+    return _matrix_sub(mat, product_retract_4x4(mat))
+
+
 @dataclass(frozen=True)
 class HamiltonianTraceDefectModel:
     """Concrete finite-dimensional two-site Hamiltonian trace-defect model for TFQ-0609."""
@@ -240,6 +296,45 @@ def build_concrete_two_site_hamiltonian_model() -> HamiltonianTraceDefectModel:
         rho_b_ddot=RationalMatrix.from_rows([[0, -4], [-4, 0]]),
         cross_dot_ab=RationalMatrix.from_rows([[0, -2], [-2, 0]]),
         r2_base=RationalMatrix.from_rows([[0, 12], [12, 0]]),
+    )
+
+
+def build_concrete_4x4_two_qubit_hamiltonian_model() -> HamiltonianTraceDefectModel:
+    """Construct the canonical 4x4 two-qubit Kronecker Hamiltonian trace-defect model matching Lean 4."""
+    rho_a0 = RationalMatrix.from_rows([[1, 0], [0, 0]])
+    rho_b0 = RationalMatrix.from_rows([[1, 0], [0, 0]])
+    rho_ab0 = matrix_kron(rho_a0, rho_b0)
+    h_ab = RationalMatrix.from_rows(
+        [
+            [0, 0, 0, 26],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [-26, 0, 0, 0],
+        ]
+    )
+    v1 = matrix_commutator(h_ab, rho_ab0)
+    rho_ab_ddot = RationalMatrix.from_rows(
+        [
+            [0, 0, 0, 12],
+            [0, 0, 0, 0],
+            [0, 0, 0, 0],
+            [12, 0, 0, 0],
+        ]
+    )
+    rho_a_ddot = matrix_kron(RationalMatrix.from_rows([[-4, 0], [0, 4]]), rho_b0)
+    rho_b_ddot = matrix_kron(rho_a0, RationalMatrix.from_rows([[0, -4], [-4, 0]]))
+    cross_dot_ab = matrix_kron(
+        RationalMatrix.from_rows([[0, 2], [0, 0]]),
+        RationalMatrix.from_rows([[0, -2], [0, 0]]),
+    )
+    return HamiltonianTraceDefectModel(
+        g=Fraction(1),
+        v1=v1,
+        rho_ab_ddot=rho_ab_ddot,
+        rho_a_ddot=rho_a_ddot,
+        rho_b_ddot=rho_b_ddot,
+        cross_dot_ab=cross_dot_ab,
+        r2_base=rho_ab_ddot,
     )
 
 
