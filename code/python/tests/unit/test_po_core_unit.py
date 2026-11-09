@@ -5,10 +5,17 @@ from fractions import Fraction
 import pytest
 
 from po.caqd import (
+    build_concrete_4x4_two_qubit_hamiltonian_model,
     build_concrete_two_site_hamiltonian_model,
     certify_hamiltonian_short_time_defect,
+    correlation_defect_op_4x4,
     matrix_commutator,
     matrix_double_commutator,
+    matrix_kron,
+    matrix_trace,
+    partial_trace_a,
+    partial_trace_b,
+    product_retract_4x4,
 )
 from po.core import (
     Accepted,
@@ -147,3 +154,34 @@ def test_hamiltonian_short_time_defect_rejects_violated_bounds() -> None:
     res_r2 = certify_hamiltonian_short_time_defect(bad_r2, t=1)
     assert isinstance(res_r2, Refused)
     assert res_r2.code == RefusalCode.CERTIFICATE_MISMATCH
+
+
+def test_4x4_two_qubit_kronecker_and_partial_trace_model() -> None:
+    rho_a0 = RationalMatrix.from_rows([[1, 0], [0, 0]])
+    rho_b0 = RationalMatrix.from_rows([[1, 0], [0, 0]])
+    rho_ab0 = matrix_kron(rho_a0, rho_b0)
+
+    assert rho_ab0.rows == 4 and rho_ab0.cols == 4
+    assert matrix_trace(rho_a0) == Fraction(1)
+    assert matrix_trace(rho_b0) == Fraction(1)
+    assert matrix_trace(rho_ab0) == Fraction(1)
+    assert partial_trace_b(rho_ab0) == rho_a0
+    assert partial_trace_a(rho_ab0) == rho_b0
+    assert product_retract_4x4(rho_ab0) == rho_ab0
+    assert correlation_defect_op_4x4(rho_ab0) == RationalMatrix.zeros(4, 4)
+
+    model_4x4 = build_concrete_4x4_two_qubit_hamiltonian_model()
+    assert model_4x4.v1 != RationalMatrix.zeros(4, 4)
+    assert partial_trace_a(model_4x4.v1) == RationalMatrix.zeros(2, 2)
+    assert partial_trace_b(model_4x4.v1) == RationalMatrix.zeros(2, 2)
+
+    outcome = certify_hamiltonian_short_time_defect(model_4x4, t=1)
+    assert isinstance(outcome, Accepted)
+    cert = outcome.value
+    assert cert.initial_defect_rate == Fraction(52)
+    assert cert.correlation_second_deriv_norm == Fraction(48)
+    assert cert.remainder_norm == Fraction(24)
+    assert cert.scalar_remainder_shift == Fraction(-24)
+    assert cert.trace_defect == Fraction(28)
+    assert cert.lower_bound == Fraction(28)
+    assert cert.positive_window is True
