@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/LocalCompatibility.lean",
+  "source": "lean4/WitnessedDifference/LocalCompatibility.lean",
   "source_sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

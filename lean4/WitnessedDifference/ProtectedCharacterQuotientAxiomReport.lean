@@ -1,0 +1,4 @@
+import WitnessedDifference.ProtectedCharacterQuotient
+
+#print axioms WitnessedDifference.ProtectedCharacterQuotient.subgroup_le_doubleAnnihilator
+#print axioms WitnessedDifference.ProtectedCharacterQuotient.character_vanishes_closure_iff

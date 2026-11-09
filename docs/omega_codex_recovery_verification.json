@@ -1,9 +1,9 @@
 {
   "verified": true,
-  "source": "lean/OmegaCodex/Recovery.lean",
+  "source": "lean4/OmegaCodex/Recovery.lean",
   "source_sha256": "a6b2f6b161cbf65127a7a36419bf0b23c8fe7ae1ae30cdf177599988706cdd5d",
   "direct_imports": {
-    "lean/OmegaCodex/Core.lean": "fffab4c20a1e7a626bebf49a1ed12f2c48155bef2404fa2d1c130b31ba9b7c81"
+    "lean4/OmegaCodex/Core.lean": "fffab4c20a1e7a626bebf49a1ed12f2c48155bef2404fa2d1c130b31ba9b7c81"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -32,7 +32,7 @@ Status: Phase 3 proposal, stop point 3. Nothing is built yet; every proof below 
 | B2 weak positivity | A capacity satisfying the law, nonnegative on `e1`, `e2`, `e1 + e2`, has `cap (e1 − e2) = −2 < 0`: nonnegativity on events does not give a positive pairing | `Bridge`: `indefinite_capacity_conserves`, `weak_positivity_does_not_give_pairing` | literature boundary (Supplied) | — | finite form Derived; literature claim Supplied |
 | B3 continuous rotation | No additive, sign-respecting, cost-preserving map of the counting account sends `e1` to `(1, 1)`; the cost-preserving symmetries of the two-sector counting account are the eight signed permutations (S6) | `Bridge`: `no_counting_symmetry_mixes_sectors`; `Core`: `counting_symmetries_are_signed_permutations` | the rotation premise of `so2_invariant_norm_sq_eq_euclidean` | — | Derived (two sectors); the continuous statement Supplied |
 
-## 2. `O/lean/OmegaCodex/Core.lean`
+## 2. `O/lean4/OmegaCodex/Core.lean`
 
 ```lean
 /-!
@@ -585,7 +585,7 @@ theorem iabs_third_order_sum_zero (x y z : Int) (hx : 0 ≤ x) (hy : 0 ≤ y) (h
 end OmegaCodex.Core
 ```
 
-## 3. `O/lean/OmegaCodex/Recovery.lean`
+## 3. `O/lean4/OmegaCodex/Recovery.lean`
 
 ```lean
 import OmegaCodex.Core
@@ -887,7 +887,7 @@ theorem chsh_sq_le_eight_of_law {S : Type} {cap : Staging S → Int}
 end OmegaCodex.Recovery
 ```
 
-## 4. `O/lean/OmegaCodex/Bridge.lean`
+## 4. `O/lean4/OmegaCodex/Bridge.lean`
 
 ```lean
 import OmegaCodex.Recovery
@@ -1280,9 +1280,9 @@ Axiom expectation after `#print axioms`: `decide`-only theorems report no axioms
 |---|---|
 | `lakefile.toml` | new `[[lean_lib]] name = "OmegaCodex"`, `srcDir = "lean"`, `roots = ["OmegaCodex.Core", "OmegaCodex.Recovery", "OmegaCodex.Bridge"]`; `Bridge` imports `WitnessedDifference.GaussianIntQuantumReadout` and `WitnessedDifference.DaggerObserverPairing` |
 | Receipts | `docs/omega_codex_core_verification.json`, `docs/omega_codex_recovery_verification.json`, `docs/omega_codex_bridge_verification.json`; axiom policy `propext`, `Quot.sound` |
-| DAG nodes (proposal) | DER-76 (Core: S1, S2, S3, S6, list dual bound, B1 one-sector), DER-77 (Recovery: S4, S7), DER-78 (Bridge: S5, S8, boundaries); OWE-14 `reciprocity_admission`, OWE-15 `capacity_conservation_admission`, OWE-16 `sqrt2_homogeneity_admission`; layer `8_ONE_WAY_OF_SEEING_SEAM`; edges from DER-51, DER-61, DER-62, DER-27, DER-14 to the new DER nodes, and from DER-77/78 and the new OWE nodes to IMG-03, IMG-04; IMG-03 stays IMAGINED with the reason "the law is not derived from the counting cost; `countCapacity_violates_law`" |
-| Python | `scripts/check_one_way_of_seeing.py`: independent integer recomputation of the readout tables, `chsh = 4`, the bit clause on both tables, the quartic numbers (1348/2500, 2402/2500), the conjugate state, the 625-pair grid, the eight signed permutation pairs, and rational-grid independence checks for `(1, 0)` versus `(1, −1)` |
-| Tests | `tests/test_one_way_of_seeing.py` (`unittest`): the same values plus mutation cases (a wrong table entry, a probe outside the bound, a non-conserving readout, a mixing map) must be rejected |
+| DAG nodes (proposal) | DER-83 (Core: S1, S2, S3, S6, list dual bound, B1 one-sector), DER-84 (Recovery: S4, S7), DER-85 (Bridge: S5, S8, boundaries); OWE-14 `reciprocity_admission`, OWE-15 `capacity_conservation_admission`, OWE-17 `sqrt2_homogeneity_admission`; layer `8_ONE_WAY_OF_SEEING_SEAM`; edges from DER-51, DER-61, DER-62, DER-27, DER-14 to the new DER nodes, and from DER-84/78 and the new OWE nodes to IMG-03, IMG-04; IMG-03 stays IMAGINED with the reason "the law is not derived from the counting cost; `countCapacity_violates_law`" |
+| Python | `scripts/check_omega_codex_seam.py`: independent integer recomputation of the readout tables, `chsh = 4`, the bit clause on both tables, the quartic numbers (1348/2500, 2402/2500), the conjugate state, the 625-pair grid, the eight signed permutation pairs, and rational-grid independence checks for `(1, 0)` versus `(1, −1)` |
+| Tests | `tests/test_omega_codex_seam.py` (`unittest`): the same values plus mutation cases (a wrong table entry, a probe outside the bound, a non-conserving readout, a mixing map) must be rejected |
 | Validation | `python scripts/validate_derivation_dag.py --run-checks`; `OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p "test_lean_receipts.py" -v` |
 
 ## 7. Gaps between the brief and this proposal

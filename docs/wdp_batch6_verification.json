@@ -1,0 +1,77 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WdpBatch6.lean",
+  "source_sha256": "2de97f45612f3e678f11561c4ada7a7c11f3484b8f1aac83e0cab2a78b3543b1",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 22,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "thickened_affine_cell_soundness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thickened_affine_boundary_abstains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thickened_affine_no_false_verdict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thickened_fiber_not_singleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thickened_affine_dyadic_covering_bound": [
+      "propext"
+    ],
+    "meron_plaquette_syndrome_adapter_sound": [],
+    "meron_single_bond_exact_recovery": [],
+    "meron_quotient_class_ne_physical_operator": [],
+    "toric_completion_criterion_iff": [],
+    "toric_star_syndrome_sum_zero": [
+      "propext"
+    ],
+    "toric_restricted_tree_error_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toric_cycle_error_in_syndrome_kernel": [
+      "propext"
+    ],
+    "toric_adaptive_transcript_indistinguishable": [],
+    "carrier_cut_challenge_floor_iff": [],
+    "inert_seed_cannot_generate_irreflexive_cut": [
+      "propext"
+    ],
+    "seed_round1_cut_and_residual_collapse": [
+      "propext"
+    ],
+    "guarded_3cube_boundary_d2_d1_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guarded_3cube_all_six_paths_equal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "punctured_2face_holonomy_obstruction": [],
+    "asymmetricStepCost_ne": [
+      "propext"
+    ],
+    "orientation_sensitive_pair_defect_nonreflection": [
+      "propext"
+    ],
+    "receipt_verification_independent_of_jurisdiction": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

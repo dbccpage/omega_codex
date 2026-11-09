@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/SelfReferenceBridges.lean",
+  "source": "lean4/WitnessedDifference/SelfReferenceBridges.lean",
   "source_sha256": "f53be048e4d0f94425dbe47b8eb2461edd1e2ab84333c318054507edb99516d2",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

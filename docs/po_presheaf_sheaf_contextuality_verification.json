@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean",
+  "source_sha256": "f0fefb6ed1ff0720d0392af906d7611dcd3a6ee51fbe2a6994b7f757be727e5e",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "presheaf_marginalization_commutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bell_chsh_deterministic_bound": [],
+    "pr_box_chsh_parameter": [],
+    "pr_box_violates_classical_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pr_box_non_lhv": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

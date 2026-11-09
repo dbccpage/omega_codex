@@ -2,7 +2,7 @@
 
 The symmetric two-position relation supports a distinction while leaving the identities of its participants interchangeable. A swap-invariant binary observation can distinguish a related pair from a self-pair, even though a swap-invariant unary Boolean classifier cannot label the participants differently. Neither theorem supplies a physically executing observer.
 
-The self-contained [Lean module](../lean/PrimitiveDifference.lean) checks these statements using Lean core. It imports neither Regime nor the older Genesis project. Bool presents two positions; its false/true names have no privileged structural role.
+The self-contained [Lean module](../lean4/PrimitiveDifference.lean) checks these statements using Lean core. It imports neither Regime nor the older Genesis project. Bool presents two positions; its false/true names have no privileged structural role.
 
 ## Source and correction
 

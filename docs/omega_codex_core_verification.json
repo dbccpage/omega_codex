@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/OmegaCodex/Core.lean",
+  "source": "lean4/OmegaCodex/Core.lean",
   "source_sha256": "fffab4c20a1e7a626bebf49a1ed12f2c48155bef2404fa2d1c130b31ba9b7c81",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

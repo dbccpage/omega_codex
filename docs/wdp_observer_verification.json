@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Observer.lean",
+  "source_sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Difference.lean": "50af42c7f401381fae86c4edbe3de9efc0678d22489534b678c32b1f01de6653"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 4,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "status_ne_refuse": [
+      "propext"
+    ],
+    "status_ne_reject": [
+      "propext"
+    ],
+    "acceptance_does_not_entail_authority": [
+      "propext"
+    ],
+    "presentation_blind_spot": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

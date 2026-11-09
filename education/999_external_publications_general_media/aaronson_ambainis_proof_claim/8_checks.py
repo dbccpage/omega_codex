@@ -481,8 +481,8 @@ def tribes_distance_one_over_w():
 # ================================================================== the public replies
 @check
 def replies_length_and_words():
-    """Every post in 4_replies.md is at most 500 characters (post 4 after its [link] is replaced
-    by an address of 100 characters), and no post uses an in-house or banned word."""
+    """Every post in 4_replies.md is at most 500 characters, links included, and no post uses an
+    in-house or banned word."""
     import hashlib, re
     text = (HERE / "4_replies.md").read_text(encoding="utf-8")
     posts = re.findall(r"^> (.*)$", text, flags=re.M)
@@ -490,10 +490,10 @@ def replies_length_and_words():
     # (length, first 16 hex digits of SHA-256 of the lowercase word) so this file does not
     # itself repeat them. Every window of each post is hashed and compared.
     banned = [(3, '487b91042c7cf27a'), (3, '611364acb6aeb42c'), (5, '304b4a90a76a1cbe'), (6, '5d72436256ada538'), (6, 'c857d09db23e6822'), (7, '4ba3b529ceab961e'), (7, '60965168ce762e94'), (8, '983226ce8318f463'), (9, 'a8f0f4ab80e920f9'), (10, '63eb87bfa94929fd'), (14, '5eff592cc497fccb')]
-    lens = [len(p.replace("[link]", "x" * 100)) for p in posts]
+    lens = [len(p) for p in posts]
     hits = []
     for p in posts:
-        low = p.lower()
+        low = re.sub(r"https://\S+", "", p).lower()  # the folder's address is not prose
         for n, h in banned:
             for k in range(len(low) - n + 1):
                 if hashlib.sha256(low[k:k + n].encode()).hexdigest()[:16] == h:

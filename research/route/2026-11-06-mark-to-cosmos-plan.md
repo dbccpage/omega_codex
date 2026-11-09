@@ -60,7 +60,7 @@ Finite reasoning/checker machinery can support these slices wherever the source 
 
 **Task:** connect Omega's existing successful and refused `Item4` moves to WDP's existing typed replay, while retaining the literal-root/admission prefix as an explicit source trace.
 
-**Sources:** Omega [MinimalSeparation](../../lean/MinimalSeparation.lean), especially `applyItem4`, `applyDelta4`, `R2L4`, `R2F4`, and the fresh-unary refinement; WDP [GenerativeHistoryCompression][histories] and [GenesisConstruction][construction-lean]. The existing root construction supplies the starting example.
+**Sources:** Omega [MinimalSeparation](../../lean4/MinimalSeparation.lean), especially `applyItem4`, `applyDelta4`, `R2L4`, `R2F4`, and the fresh-unary refinement; WDP [GenerativeHistoryCompression][histories] and [GenesisConstruction][construction-lean]. The existing root construction supplies the starting example.
 
 **Supplied assumptions:** host Lean logic/equality; the existing finite regime fields; positive-arity form grammar; ordered events; the L/F admission choice; the separation requirement; and item/arity price. Source tokens, repeated-admission behavior and rule fields must be accounted for at the interface. `Item4` has no supply or impose constructor: do not silently add one or claim it already generates the whole prefix. Restrict the proven interface to its declared common fragment and show the explicit initialization boundary.
 

@@ -21,12 +21,12 @@ class DerivationDagTests(unittest.TestCase):
     def test_canonical_dag_validates(self) -> None:
         summary = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(summary["valid"])
-        self.assertEqual(summary["total_nodes"], 103)
-        self.assertEqual(summary["total_edges"], 463)
-        self.assertEqual(summary["requires_admission_edges"], 191)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 78, "OWED": 15, "IMAGINED": 10})
-        self.assertEqual(summary["lean_modules_verified"], 57)
-        self.assertEqual(summary["total_lean_theorems"], 1398)
+        self.assertEqual(summary["total_nodes"], 160)
+        self.assertEqual(summary["total_edges"], 599)
+        self.assertEqual(summary["requires_admission_edges"], 258)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 134, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(summary["lean_modules_verified"], 90)
+        self.assertEqual(summary["total_lean_theorems"], 1627)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
@@ -85,7 +85,7 @@ class DerivationDagTests(unittest.TestCase):
 
     def test_missing_artifact_files_fail_closed(self) -> None:
         for field, bad_val in (
-            ("lean_file", "lean/NonExistent.lean"),
+            ("lean_file", "lean4/NonExistent.lean"),
             ("python_checks", ["scripts/nonexistent_check.py"]),
             ("doc_refs", ["docs/nonexistent_doc.md"]),
         ):
@@ -103,7 +103,7 @@ class DerivationDagTests(unittest.TestCase):
         mutated = copy.deepcopy(self.data)
         for node in mutated["nodes"]:
             if node["id"] == "DER-01":
-                node["artifacts"]["lean_file"] = "lean/InternalMetatheory.lean"
+                node["artifacts"]["lean_file"] = "lean4/InternalMetatheory.lean"
                 break
         with self.assertRaisesRegex(ValueError, "Lean source/receipt binding mismatch"):
             validator.validate_dag_data(mutated, root=ROOT)

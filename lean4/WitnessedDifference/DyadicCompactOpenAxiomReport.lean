@@ -1,0 +1,4 @@
+import WitnessedDifference.DyadicCompactOpen
+
+#print axioms WitnessedDifference.DyadicCompactOpen.mem_dyadicCircle_iff
+#print axioms WitnessedDifference.DyadicCompactOpen.dyadicPoint_tendsto

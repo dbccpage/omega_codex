@@ -125,7 +125,7 @@ def validate_dag_data(
         expected_count = entry.get("theorems_checked")
         if not mod or not isinstance(mod, str) or mod in seen_modules:
             raise ValueError(f"Duplicate or empty Lean module in lean_inventory: {mod!r}")
-        expected_src_rel = f"lean/{mod.replace('.', '/')}.lean"
+        expected_src_rel = f"lean4/{mod.replace('.', '/')}.lean"
         if src_rel != expected_src_rel:
             raise ValueError(
                 f"Lean inventory source path mismatch for module {mod!r}: got {src_rel!r}, expected {expected_src_rel!r}"

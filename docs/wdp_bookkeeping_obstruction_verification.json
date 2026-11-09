@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/BookkeepingObstruction.lean",
+  "source_sha256": "fdb8f3ad319a8c2b6d185fcb3a4c70245e4ff6c2a98b43037a1f3785f17d788c",
+  "direct_imports": {
+    "lean4/WitnessedDifference/CountingCost.lean": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "nonneg_pairs_self_dual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_splits_with_zero_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_preserving_is_signed_permutation": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -7,9 +7,9 @@ Status: blueprint; counts are planned from the Phase 3 sources (`seam_slices.md`
 
 | Module | Path | Imports | Slices | Planned theorem count | Receipt | DAG node |
 |---|---|---|---|---|---|---|
-| `OmegaCodex.Core` | `lean/OmegaCodex/Core.lean` | none | S1, S2, S3, S6, list-form dual bound, B1 (one sector) | 62 | `docs/omega_codex_core_verification.json` | DER-76 |
-| `OmegaCodex.Recovery` | `lean/OmegaCodex/Recovery.lean` | `OmegaCodex.Core` | S4, S7 | 31 | `docs/omega_codex_recovery_verification.json` | DER-77 |
-| `OmegaCodex.Bridge` | `lean/OmegaCodex/Bridge.lean` | `OmegaCodex.Recovery`, `WitnessedDifference.GaussianIntQuantumReadout`, `WitnessedDifference.DaggerObserverPairing` | S5, S8, B1, B2, B3 | 29 | `docs/omega_codex_bridge_verification.json` | DER-78 |
+| `OmegaCodex.Core` | `lean4/OmegaCodex/Core.lean` | none | S1, S2, S3, S6, list-form dual bound, B1 (one sector) | 62 | `docs/omega_codex_core_verification.json` | DER-83 |
+| `OmegaCodex.Recovery` | `lean4/OmegaCodex/Recovery.lean` | `OmegaCodex.Core` | S4, S7 | 31 | `docs/omega_codex_recovery_verification.json` | DER-84 |
+| `OmegaCodex.Bridge` | `lean4/OmegaCodex/Bridge.lean` | `OmegaCodex.Recovery`, `WitnessedDifference.GaussianIntQuantumReadout`, `WitnessedDifference.DaggerObserverPairing` | S5, S8, B1, B2, B3 | 29 | `docs/omega_codex_bridge_verification.json` | DER-85 |
 
 Planned totals: 122 new theorems; 1276 + 122 = 1398 theorems across 54 + 3 = 57 modules (Derived from the planned sources; receipts decide).
 
@@ -73,7 +73,7 @@ roots = [
 
 Expected `#print axioms` (Derived from the proof scripts, confirmed by the receipt): theorems proved by `decide` alone report no axioms; theorems using `funext`, `omega`, `simp`, or `split` report `propext` and `Quot.sound`; no theorem reports `Classical.choice` (every case split uses a `Decidable` instance in scope). The three modules are registered in the checker's module table with this policy, the same way the `WitnessedDifference` modules are registered (a listed edit to `scripts/check_primitive_difference.py`; its exact form is read at implementation). CI gains three `--verify-receipt` calls.
 
-## 4. Python check: `scripts/check_one_way_of_seeing.py`
+## 4. Python check: `scripts/check_omega_codex_seam.py`
 
 Standard library only. Every value is recomputed independently of Lean, from the definitions of the glossary. Exit code 0 only if every check passes; `--report PATH` writes the JSON report.
 
@@ -89,7 +89,7 @@ Standard library only. Every value is recomputed independently of Lean, from the
 | `check_polarization()` | the polarization and sum-square identities on `{−5..5}²`; the quadratic capacity law on `{−3..3}⁴`; the counting capacity violates the law at `(e1, e2)` | S8 |
 | `check_boundaries()` | the third-order sum of `iabs` on `{0..6}³` is zero; the indefinite capacity values `1, 1, 6, −2`; the mixing map `T e1 = (1, 1)` is not cost-preserving | B1, B2, B3 |
 
-## 5. Tests: `tests/test_one_way_of_seeing.py`
+## 5. Tests: `tests/test_omega_codex_seam.py`
 
 `unittest`, standard library only; imports the script's functions.
 
@@ -116,8 +116,8 @@ lake build OmegaCodex
 python scripts/check_primitive_difference.py --module OmegaCodex.Core --verify-receipt
 python scripts/check_primitive_difference.py --module OmegaCodex.Recovery --verify-receipt
 python scripts/check_primitive_difference.py --module OmegaCodex.Bridge --verify-receipt
-python scripts/check_one_way_of_seeing.py --report evidence_local/one_way_of_seeing_report.json
-python -m unittest discover -s tests -p "test_one_way_of_seeing.py" -v
+python scripts/check_omega_codex_seam.py --report evidence_local/omega_codex_seam_report.json
+python -m unittest discover -s tests -p "test_omega_codex_seam.py" -v
 python scripts/validate_derivation_dag.py --run-checks
 OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p "test_lean_receipts.py" -v
 ```

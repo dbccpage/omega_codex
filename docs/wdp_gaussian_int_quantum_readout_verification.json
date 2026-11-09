@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
+  "source": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
   "source_sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
   "direct_imports": {},
   "toolchain": "leanprover/lean4:v4.33.0",

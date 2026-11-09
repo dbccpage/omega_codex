@@ -1,11 +1,11 @@
 {
   "verified": true,
-  "source": "lean/OmegaCodex/Bridge.lean",
+  "source": "lean4/OmegaCodex/Bridge.lean",
   "source_sha256": "a90be780e74fa0291376f9eff4295de8a2c84505ee557addebd3870168abc097",
   "direct_imports": {
-    "lean/OmegaCodex/Recovery.lean": "a6b2f6b161cbf65127a7a36419bf0b23c8fe7ae1ae30cdf177599988706cdd5d",
-    "lean/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
-    "lean/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    "lean4/OmegaCodex/Recovery.lean": "a6b2f6b161cbf65127a7a36419bf0b23c8fe7ae1ae30cdf177599988706cdd5d",
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

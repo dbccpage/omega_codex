@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
+  "source_sha256": "a4acbe3b6174807b8ca5ac186852a0a62f1679b6a137359e7a956413ccf9c872",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "no_report_decision": [],
+    "report_decision_if_fiber_constant": [],
+    "negative_fiber": [],
+    "negative_model": [],
+    "positive_fiber_constant": [],
+    "positive_model": [],
+    "extra_recovers_negative": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

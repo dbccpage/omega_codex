@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean",
+  "source_sha256": "ca167cf8a07c5785ecb631cd793f90bd642f6bfc32b1cfdfe2a11ef02e0608c5",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/HigherCell/Core.lean": "c11bec912d9119fa5df15d96159249d1b9fb403885b69a396cf9a02caff5daf4"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "partial_trace_sumTangent_ge": [],
+    "partial_trace_sumTangent_lt": [],
+    "theorem41_marginal_preservation": [],
+    "sumTangent_P_sigma_eq": [],
+    "theorem41_idempotence": [],
+    "theorem41_normal_annihilates_tangent": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
