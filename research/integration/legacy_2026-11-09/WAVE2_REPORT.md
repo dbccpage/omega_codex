@@ -1,6 +1,6 @@
 # Wave 2 integration report
 
-Date: 2026-11-10. Base: origin/main `2362584`. Branch: `claude/project-thread-faj97w`, draft PR #31. Toolchain: Lean 4.33.0, core only, built with `lake`. Legacy sources, read-only: `19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b` and `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Plan: `wave2.json` in this folder.
+Date: 2026-11-10. Base: origin/main `2362584`, the commit the ids were assigned against; main `c1ad09e` was merged into the branch afterwards and adds no DAG node. Branch: `claude/project-thread-faj97w`, PR #31. Toolchain: Lean 4.33.0, core only, built with `lake`. Legacy sources, read-only: `19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b` and `H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Plan: `wave2.json` in this folder.
 
 ## 1. Result
 
@@ -64,8 +64,8 @@ These are differences between what the legacy text says and what compiles here. 
 ## 4. Anything that contradicts prior project results or DAG text
 
 - **DER-50 statement.** The DER-50 statement describes primal-dual cochain repair and holonomy. `WdpBatch9.lean`, the module DER-50 points at, contains the rung regime, its step and the stake-rule census. This change appends one theorem name to DER-50 and does not rewrite its statement; the mismatch is older than this change.
-- **Validator id pattern.** `scripts/validate_derivation_dag.py` checks node references with `(OWE|DER|IMG)-\d{2}`, so a reference to DER-100 or above in a statement or note is not checked. With this wave the DAG has such ids. The script is outside the scope of this change and is left as it is; a private lint was run over the new text instead (section 7).
-- **`DER-99` used as a missing id.** Two tests in `tests/test_dag_mutations.py` used `DER-99` as an id that does not exist. It exists now, so the edge-source test uses `DER-999` and the title test uses `OWE-99` (the validator pattern reads two digits only, and every two-digit DER id is taken).
+- **Validator id pattern.** When the slices were integrated, `scripts/validate_derivation_dag.py` checked node references with `(OWE|DER|IMG)-\d{2}`, so a reference to DER-100 or above in a statement or note was not checked. With this wave the DAG has such ids. The script was outside the scope of the integration, so a private lint was run over the new text instead (section 7). A later commit on this branch by the repository owner (`0d2ef5e`) widens the pattern to `\d{2,}` and adds a test; the validator now checks ids of any length and passes on the final tree.
+- **`DER-99` used as a missing id.** Two tests in `tests/test_dag_mutations.py` used `DER-99` as an id that does not exist. It exists now, so the edge-source test uses `DER-999`. The title test used `OWE-99` while the validator pattern read two digits only; since commit `0d2ef5e` it uses `DER-999` too.
 - **`Same23` of `WdpBatch4` (node TFQ-0391).** Read on whole excess functions, `Same23` is stricter than the seed-23 sameness of states with finitely many terms: pairs with an absent term pin the shift (`same23_needs_window` in S13). The TFQ-0391 statement is not contradicted, but it should not be read as the seed-23 sameness of finite states; S13 bridges to the windowed `MarkedGaugeTransport.SameFixed` instead.
 - **`claim_hygiene_scope` counts** in the DAG were already stale on main and are not edited.
 - **S25** corrects two tables that existing receipts had covered (see section 3). No existing theorem statement changed.
@@ -91,18 +91,18 @@ These are differences between what the legacy text says and what compiles here. 
 
 ## 7. Checks run
 
-All commands were run in a clone with full history, Lean 4.33.0 on the path, on the final tree of this change.
+All commands were run in a clone with full history, Lean 4.33.0 on the path, on the tree at branch head `a381580`. That head contains the integration commit `5a5b784`, main `c1ad09e` merged in (`c06df5d`), and two fixes by the repository owner: `0d2ef5e` (the validator reads node ids of two or more digits, with a test) and `a381580` (the mutation tests decode Lean diagnostics as UTF-8). The only later change is this report.
 
-- `git fetch origin main`: main is still `2362584`, the commit the ids were assigned against.
+- `git fetch origin main`: main is at `5d18164` when this report is written. `c1ad09e` is merged into the branch; the commits after it add files under `research/` only and merge without conflict. Relative to `2362584`, the commit the ids were assigned against, main changes nothing under `dag/`, `lean4/`, `scripts/`, `tests/`, `.github/` or in `lakefile.toml`, so it adds no DAG node.
 - `lake build` (all default targets): success, 232 jobs. No module imports Mathlib.
-- `python3 scripts/check_primitive_difference.py --module <M> --receipt <path>` for the 19 new modules and for `WdpBatch9`, `WdpBatch10`, `WdpBatch12`, `WdpBatch13`, then `--module <M> --verify-receipt` for the same 23: all pass. Every receipt's axiom set is within `propext` and `Quot.sound`; none contains `Classical.choice` or `sorryAx`. The checker also refuses `sorry`, `admit`, `native_decide`, `axiom` and `opaque` in a source file.
-- `python3 scripts/validate_derivation_dag.py`: valid. 312 nodes, 961 edges, 430 requires_admission edges, 183 modules, 4070 theorems.
+- `python3 scripts/check_primitive_difference.py --module <M> --receipt <path>` for the 19 new modules and for `WdpBatch9`, `WdpBatch10`, `WdpBatch12`, `WdpBatch13` at integration, then `--module <M> --verify-receipt` for the same 23 on this tree: all pass. Every receipt's axiom set is within `propext` and `Quot.sound`; none contains `Classical.choice` or `sorryAx`. The checker also refuses `sorry`, `admit`, `native_decide`, `axiom` and `opaque` in a source file.
+- `python3 scripts/validate_derivation_dag.py`: valid. 312 nodes, 961 edges, 430 requires_admission edges, 183 modules, 4070 theorems. With the widened pattern this now covers every reference to DER-100 and above in the new text.
 - `python3 scripts/validate_derivation_dag.py --run-checks`: exit 0, 54 Python checks executed.
-- `python3 -m unittest discover -s tests`: 545 tests pass, 67 skipped (the skips are the tests that need `OMEGA_TEST_LEAN_MUTATIONS=1`). The three `test_verify_genesis_record` failures known from shallow clones do not occur here, because this clone has full history.
+- `python3 -m unittest discover -s tests`: 546 tests pass, 67 skipped (the skips are the tests that need `OMEGA_TEST_LEAN_MUTATIONS=1`). The count was 545 at `5a5b784`; commit `0d2ef5e` adds one test. The three `test_verify_genesis_record` failures known from shallow clones do not occur here, because this clone has full history.
 - `OMEGA_TEST_LEAN_MUTATIONS=1 python3 -m unittest` on the 20 mutation test files of this wave (19 new modules and S25): 41 test cases pass. Each unmutated module compiles and each of the 264 mutants of the new modules, and the 9 of S25, fails to compile.
-- Private lint over the new node and edge text: every `OWE-`, `DER-`, `IMG-` and `TFQ-` reference of any length resolves to a node; none of the words the DAG validator forbids occurs; the retired four-letter project label occurs in no new or changed file.
+- Private lint over the new node and edge text, run at integration when the validator read two-digit ids only: every `OWE-`, `DER-`, `IMG-` and `TFQ-` reference of any length resolves to a node; none of the words the DAG validator forbids occurs; the retired four-letter project label occurs in no new or changed file.
 - Line endings: the files that have CRLF on main still have CRLF (`dag/derivation_dag.json`, `dag/test_gap_catalog.*`, `dag/tripartite_correspondence_audit.md`, five test files); the others are unchanged LF.
-- CI (`verify-genesis.yml`, jobs `offline-verification` and `primitive-difference`) was green on the two earlier pushes of this branch, with 14 and then 18 modules.
+- CI (`verify-genesis.yml`, jobs `offline-verification` and `primitive-difference`) was green on the three pushes made by the integrator, with 14, 18 and then all 19 modules.
 
 Not run: the legacy repositories' own builds (read-only references, by rule), and a further independent review of the fixes made after each slice's last review round. Those fixes passed the mechanical checks above and were re-read by the integrator; section 9 says, per slice, which rounds ran and what was changed afterwards.
 
@@ -110,7 +110,7 @@ Not run: the legacy repositories' own builds (read-only references, by rule), an
 
 Ranked by how much each blocks later work.
 
-1. **Merge and ids.** The PR is a draft and is not merged by this change. Ids DER-95 to DER-113 are assigned against main `2362584`; if main gains a node first, the integration is re-run and the ids move.
+1. **Merge and ids.** The PR is not merged by this change. Ids DER-95 to DER-113 are assigned against main `2362584`. Main `c1ad09e`, merged into the branch since, adds no DAG node, so they stand; if main gains a node before the merge, the integration is re-run and the ids move.
 2. **OWED and OPEN items this wave keeps or creates.**
    - S13: the carrier translation between the shift sum over ordered pairs and Phi_1 on edge cochains (OWED). `FilledMarkCost` in wave 3 builds on S13 and should not assume it.
    - S24: whether a stake condition weaker than Uniform suffices (OPEN); the exhaustion step-keep theorems and the canonical keys are not carried. S41 and S46 will need the former.
@@ -119,7 +119,7 @@ Ranked by how much each blocks later work.
    - S16: OWE-07 and OWE-13 stay OWED; a matching construction for the threshold at general k and d is not carried.
    - S21: the four cells into Bl (OPEN; see section 3 for the reviewer's observation).
    - S34: the converse without `DecidableEq` (OPEN). S26: the smooth tier (OPEN).
-3. **Validator id pattern.** Decide whether to widen `(OWE|DER|IMG)-\d{2}` to read three-digit ids. It is a one-line change outside this change's scope; until then references to DER-100 and above are unchecked by the validator.
+3. **Validator id pattern.** Settled on this branch: commit `0d2ef5e` widens `(OWE|DER|IMG)-\d{2}` to `\d{2,}`, so references to DER-100 and above are checked by the validator. Nothing remains here.
 4. **DER-50 statement.** Rewrite it from what `WdpBatch9.lean` declares, as was done for other nodes in the wave 1 text corrections.
 5. **S28 instances.** Refactor `InternalMetatheory.diagonal_non_exhaustion` and `GaussianIntQuantumReadout.self_hosting_diagonal_obstruction` to import the generic lemma, so the instance relation is checked by Lean and not by matching statements.
 6. **Mutant quality.** Every mutant fails to compile, but in nine slices (S16, S20, S22, S24, S26, S30, S31, S34, S35) reviewers found one or more mutants whose failure came from the reused proof script, or whose mutated statement was still true. These went back with the other low findings and the workers reported them replaced; only S31's replacements were checked by a later independent round. In S13 one mutant (M19) reports its first error in a derivation that stays true; it is still killed by statements it makes false and was left as it is. A wave-wide pass that makes each mutant fail on a decided false statement is still worth doing.
