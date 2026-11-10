@@ -1,0 +1,84 @@
+{
+  "epic_id": "omega-normal-form-contracts-and-canonicalizers",
+  "title": "Distinguish admission contracts from finite quotient normal forms",
+  "status": "proposal_for_user_review_no_reconstruction_implemented",
+  "source": {
+    "repository": "C:/Users/a343o/source/repos/simplex-normal-forms",
+    "revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+    "byte_provenance": "review.json and copy_manifest.json pin current working-tree bytes"
+  },
+  "problem": "Existing draft form contracts often declare anomaly checks without a normalizer, reconstruction theorem, or completeness law. Two newer finite quotient contracts state actual canonicalizer laws, but their referenced implementation and test evidence is absent from this source checkout. Omega already contains historical copies and checked slices, so import and novelty must be assessed by bytes and statements before creating new artifacts.",
+  "source_findings": [
+    {
+      "file": "contracts/nf.derivation.pdnf.yaml",
+      "finding": "The asserted relation, positive witness count and irreflexivity law are declarations. The contract says qualifies_as_true_normal_form=false and does not derive observers, quotients or repairs."
+    },
+    {
+      "file": "contracts/nf.derivation.obnf.yaml",
+      "finding": "A collision is an obstruction only relative to a named protected law. Admissible collisions must remain possible."
+    },
+    {
+      "file": "contracts/nf.derivation.scnf.yaml",
+      "finding": "Minimization depends on a declared measure, grammar, isomorphism relation and reading of admission; tied minimizers must all be reported."
+    },
+    {
+      "file": "contracts/nf.epistemic.odnf.yaml",
+      "finding": "Observer context and equivalence declarations are useful, but verification_status=absent and cochain structure is additional admitted machinery."
+    },
+    {
+      "file": "contracts/nf.change.rational_quotient.yaml",
+      "finding": "Four canonicalizer laws are stated for a fixed exact rational matrix and fixed coordinate order. The chosen representative is not generally an L1 quotient-distance minimizer."
+    },
+    {
+      "file": "contracts/nf.change.sign_switching.yaml",
+      "finding": "Four canonicalizer laws are stated for vertex switching on a fixed labelled ordered finite multigraph, including loops. No arbitrary-unitary or succinct-Hamiltonian claim is made."
+    },
+    {
+      "file": "contracts/_golden_nfs/standard.yaml",
+      "finding": "Separates relational schema qualification from mathematical classification, runtime availability, reconstruction target and decision subject. BudgetUnknown does not establish failure."
+    }
+  ],
+  "slices": [
+    {
+      "id": "NF-01",
+      "title": "Reconcile existing contract inventory and definitions",
+      "approval_required_before_implementation": true,
+      "sources": ["contracts/_golden_nfs/standard.yaml", "contracts/_golden_nfs/normal_form_contract_schema.yaml", "contracts/nf.derivation.pdnf.yaml", "contracts/nf.derivation.obnf.yaml", "contracts/nf.derivation.scnf.yaml", "education/8_witnessed_difference_programme/normal_forms/README.md"],
+      "assumptions": ["An audit of metadata grants no mathematical or operational authority.", "Canonical owner and working-tree byte identity must be explicit; legacy relative paths may be stale."],
+      "intended_result": "One minimal current index distinguishing declaration checks, relational forms and quotient canonicalizers; repair stale counts and provenance only after agreement.",
+      "checks": ["Enumerate actual contract files and IDs; compare claimed counts to actual rows.", "Compare source/copy hashes without rewriting historical copies.", "Check declared verification_status separately from located executable evidence.", "Use stdlib checks or a discussed dependency change; do not silently install PyYAML."],
+      "unresolved_questions": ["Which existing Omega path should own future contracts?", "Which historical copies should remain reference-only?", "Resolve Apache LICENSE versus MIT project metadata before redistribution."]
+    },
+    {
+      "id": "NF-02",
+      "title": "Specify quotient readout descent before canonical representative choice",
+      "approval_required_before_implementation": true,
+      "sources": ["lean4/ZeroEquivalence.lean", "lean4/MirrorNonIdentification.lean", "contracts/nf.epistemic.odnf.yaml", "contracts/nf.derivation.obnf.yaml"],
+      "assumptions": ["A carrier, equivalence relation and readout map are supplied.", "A readout descends exactly when it is constant on equivalence classes; observer structure is not derived from an inscription."],
+      "intended_result": "A candidate readout-descent contract precisely reusing existing checked theorems; add no duplicate theorem or stronger witnessing claim.",
+      "checks": ["Match every proposed contract clause to the actual existing theorem statement and axiom receipt.", "Include a descending readout and a separating readout counterexample.", "State the difference between an equivalence class, a chosen representative and a performed observation."],
+      "unresolved_questions": ["Does a new contract add a useful executable decision or only duplicate current documentation?", "Which finite tasks require representatives rather than quotient values?"]
+    },
+    {
+      "id": "NF-03",
+      "title": "Reconstruct an exact rational quotient section",
+      "approval_required_before_implementation": true,
+      "sources": ["contracts/nf.change.rational_quotient.yaml"],
+      "assumptions": ["A fixed finite ordered ambient Q-vector space and an exact rational d0 are supplied.", "Equivalence is c-c' in im(d0).", "The RREF coordinate convention is a choice, not a coordinate-free or minimum-norm result."],
+      "intended_result": "If existing Omega implementations do not already supply it, reconstruct the smallest stdlib Fraction canonicalizer and a returned exact gauge witness with explicit laws.",
+      "checks": ["Exact soundness replay: c-N(c)=d0*gauge.", "Idempotence, completeness for the supplied equivalence, and deterministic output under fixed coordinate order.", "Zero-rank, singular, empty, disconnected and inconsistent-dimension examples.", "Mutation cases corrupt pivot coordinates, returned gauges and matrix dimensions.", "Keep a separate example where representative L1 norm is not the quotient-distance minimum."],
+      "unresolved_questions": ["Locate and compare any existing Omega rational gauge normalizer before writing code.", "Should the approved result be Python only or include a Lean statement under the pinned core-only toolchain?", "The source's referenced implementation and evidence paths are missing; no upstream test success is inherited."]
+    },
+    {
+      "id": "NF-04",
+      "title": "Reconstruct a binary graph switching section",
+      "approval_required_before_implementation": true,
+      "sources": ["contracts/nf.change.sign_switching.yaml", "contracts/nf.fsp.bssnf.yaml"],
+      "assumptions": ["A fixed labelled ordered finite undirected multigraph including loops is supplied.", "Allowed gauges are vertex bits acting by s'(uv)=s(uv)+a(u)+a(v) mod 2.", "An edge-order forest and least-vertex root convention are admitted."],
+      "intended_result": "If no existing Omega implementation suffices, give the exact orbit representative, replayable vertex gauge and cycle/loop obstruction evidence under only the supplied switching action.",
+      "checks": ["Soundness, idempotence, completeness and determinism for fixed graph/order.", "Finite exhaustive tiny-graph orbit comparison with declared size limits.", "Loops, parallel edges, disconnected components, empty edges and nontrivial cycle parity.", "Mutations of edge parity, loop handling, gauge witness and forest order."],
+      "unresolved_questions": ["What existing Omega root-gauge and sign-problem slices already subsume this contract?", "Should representative invariance under relabelling be explicitly out of scope or separately proposed?", "No result here establishes efficient construction of arbitrary succinct sign graphs or removal of a general fermion sign problem."]
+    }
+  ],
+  "acceptance": "Agree exactly one bounded slice, including source, admissions, checks and limits, then implement only that slice. This epic and reference copies do not authorize new mathematics, execution of legacy projects, publication, commits, pushes or merges."
+}

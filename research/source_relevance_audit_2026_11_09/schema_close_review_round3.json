@@ -1,0 +1,190 @@
+{
+  "reviews": [
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "normal_forms/evaluator.py",
+      "sha256": "9cc277445c0a090f2cba20a3c70881df8b62d9cb85b90cd02075c3e64503e757",
+      "relevant": 0,
+      "review_method": "semantic_complete_file_round3",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 215
+      },
+      "import_decision": "do_not_import",
+      "findings": [
+        {
+          "lines": [
+            12,
+            56
+          ],
+          "finding": "Imports/delegates SQL, sales CDC, quantile and contract handlers; this file adds session plumbing rather than an independent canonicalizer."
+        },
+        {
+          "lines": [
+            59,
+            215
+          ],
+          "finding": "Methods forward to package implementations. Constructor installs database schema; a standalone Omega source slice should target the underlying selected mechanism instead."
+        }
+      ],
+      "validation_limit": "Static source review and logical input traces only; no Pydantic installation or execution.",
+      "omega_overlap": {
+        "files": [
+          "scripts/check_primitive_difference.py",
+          "code/python/src/wdp/core.py"
+        ],
+        "inspection_extent": "receipt verification lines1008-1065; core outcome/numeric input definitions lines1-130",
+        "conclusion": "Existing Omega checks bind source/toolchain/theorem dependencies and exact numeric inputs; metadata schema acceptance is a separate, weaker task."
+      }
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "normal_forms/_golden_nfs/normal_form_definitions.py",
+      "sha256": "0aeea0f13e98910554a9d1c4d8311e3112fef83261191cfe1fb4c479c3ed2310",
+      "relevant": 1,
+      "review_method": "semantic_complete_file_round3",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 186
+      },
+      "import_decision": "reference_only",
+      "findings": [
+        {
+          "lines": [
+            39,
+            45
+          ],
+          "finding": "Validator correctly requires ordered pillar indices I,II,III,IV. This is a document-shape check."
+        },
+        {
+          "lines": [
+            106,
+            120
+          ],
+          "finding": "Necessary/sufficient criterion and reconstruction theorem are arbitrary strings; accepting the model verifies no mathematical relation between them."
+        },
+        {
+          "lines": [
+            178,
+            183
+          ],
+          "finding": "Loader uses yaml.safe_load without a duplicate-key rejecting loader; repeated YAML mapping keys are not checked here."
+        }
+      ],
+      "validation_limit": "Static source review and logical input traces only; no Pydantic installation or execution.",
+      "omega_overlap": {
+        "files": [
+          "scripts/check_primitive_difference.py",
+          "code/python/src/wdp/core.py"
+        ],
+        "inspection_extent": "receipt verification lines1008-1065; core outcome/numeric input definitions lines1-130",
+        "conclusion": "Existing Omega checks bind source/toolchain/theorem dependencies and exact numeric inputs; metadata schema acceptance is a separate, weaker task."
+      },
+      "summary": "Pydantic shape models for the old broad normal-form treatise, with exact ordered pillar-index validation.",
+      "why_relevant": "Useful negative comparison showing that typed strings naming theorems and invariants do not check those statements; do not import this dependency-heavy theory catalog."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "normal_forms/_golden_nfs/normal_form_standard_schema.py",
+      "sha256": "7423de37030af23c5e1d0f79e0f5e86935003e3cf81d6b1e92d70c7d5e6b25ab",
+      "relevant": 1,
+      "review_method": "semantic_complete_file_round3",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 228
+      },
+      "import_decision": "reference_only",
+      "findings": [
+        {
+          "lines": [
+            196,
+            203
+          ],
+          "finding": "Terminal validator checks only that names lie in the allowed set; it does not require uniqueness or a complete enumeration."
+        },
+        {
+          "lines": [
+            205,
+            218
+          ],
+          "finding": "The exactly-four-pillars validator compares a SET of IDs. A five-element list containing all four IDs plus a duplicate passes this code path; list cardinality is not checked."
+        },
+        {
+          "lines": [
+            220,
+            225
+          ],
+          "finding": "YAML duplicate keys can disappear before model validation because the ordinary safe_load loader is used."
+        }
+      ],
+      "validation_limit": "Static source review and logical input traces only; no Pydantic installation or execution.",
+      "omega_overlap": {
+        "files": [
+          "scripts/check_primitive_difference.py",
+          "code/python/src/wdp/core.py"
+        ],
+        "inspection_extent": "receipt verification lines1008-1065; core outcome/numeric input definitions lines1-130",
+        "conclusion": "Existing Omega checks bind source/toolchain/theorem dependencies and exact numeric inputs; metadata schema acceptance is a separate, weaker task."
+      },
+      "summary": "Typed normal-form standard fields and validators for authority flag, terminal membership and pillar IDs.",
+      "why_relevant": "Supplies concrete schema-boundary counterexamples for any future Omega metadata adapter; retain narrower stdlib validation and source-bound evidence checks."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "normal_forms/_golden_nfs/normal_form_contract_schema.py",
+      "sha256": "945a42859ffdecfd7b49a787885911668cc9a1f2d0e60d0752d69f188644bc18",
+      "relevant": 1,
+      "review_method": "semantic_complete_file_round3",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 312
+      },
+      "import_decision": "reference_only",
+      "findings": [
+        {
+          "lines": [
+            202,
+            241
+          ],
+          "finding": "Mapping validator checks canonical codomain and the checklist checks nonempty routes/map; neither compares map keys to terminal_routes. A declared route A and mapping only B->Preserve satisfy these particular checks."
+        },
+        {
+          "lines": [
+            100,
+            107
+          ],
+          "finding": "verification_status machine_checked is an accepted label, not bound here to a theorem, source digest or executed proof checker."
+        },
+        {
+          "lines": [
+            182,
+            200
+          ],
+          "finding": "schema_version is a free string and proof_obligations/evidence_required default empty. No model validator requires mathematical evidence when hierarchy_level claims certified_normal_form."
+        },
+        {
+          "lines": [
+            280,
+            308
+          ],
+          "finding": "Meta-schema section_definitions is an arbitrary dictionary. This validates a meta-schema envelope, not every instance against its required field rules."
+        }
+      ],
+      "validation_limit": "Static source review and logical input traces only; no Pydantic installation or execution.",
+      "omega_overlap": {
+        "files": [
+          "scripts/check_primitive_difference.py",
+          "code/python/src/wdp/core.py"
+        ],
+        "inspection_extent": "receipt verification lines1008-1065; core outcome/numeric input definitions lines1-130",
+        "conclusion": "Existing Omega checks bind source/toolchain/theorem dependencies and exact numeric inputs; metadata schema acceptance is a separate, weaker task."
+      },
+      "summary": "Models individual contract declarations and a meta-schema, with limited anomaly, nonclaim, terminal and authorization checks.",
+      "why_relevant": "Keep its failure cases as acceptance criteria for contract reconciliation. It cannot replace the existing Omega receipt checker or independently verify normal-form laws."
+    }
+  ]
+}

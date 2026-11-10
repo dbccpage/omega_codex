@@ -1,0 +1,140 @@
+{
+  "schema_version": "omega.source_screen_refinement.v1",
+  "reason": "Root requested false-positive audit of representative selections. This is a purposive sample, not a random accuracy estimate.",
+  "changes": [
+    "Do not select Cargo.lock/.toml metadata solely from dependency names.",
+    "Blank source import blocks and provenance lines for matching while preserving line numbers.",
+    "Preserve all substantive source after Origin markers; some real validators occur below those markers.",
+    "Remove bare finite-carrier match and distinguish integer prime factorisation from quotient factorization.",
+    "Ignore filesystem fs::canonicalize calls as normal-form evidence.",
+    "Record explicit semantic non-selections for six inspected files.",
+    "Add AntimorphicInvolution.lean with its actual limited theorem scope."
+  ],
+  "sample_size": 15,
+  "sample_records": [
+    {
+      "path": "omega_general_relativity/src/spectral_triple.rs",
+      "relevant": 1,
+      "review_method": "full_file_semantic_read",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Initial degree/label scaffold followed by an actual integer symmetric Dirac-matrix witness anticommuting with a declared diagonal chirality; shape, signs, symmetry and anticommutation are checked.",
+      "why_relevant": "Potential downstream finite graded-operator example, distinct from a reconstruction of a spectral triple from Genesis. Unlike the initial placeholder, its appended witness has concrete algebraic invariants; tests were not run."
+    },
+    {
+      "path": "omega_contracts/src/contract_descriptors.rs",
+      "relevant": 1,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Primitive mathematical descriptor/binding registry with formulas, domains, codomains, forbidden interpretations and dependency identifiers; declares mathematical_definition_wip and customer claims disabled.",
+      "why_relevant": "Useful claim-schema reference that distinguishes mathematical descriptions from runtime bindings. Registry entries alone are not mathematical witness verification or normalization algorithms."
+    },
+    {
+      "path": "omega_number_theory/src/integer_factorization.rs",
+      "relevant": 0,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Bounded integer prime factorisation is not quotient factorization. No current normal-form reconstruction dependency was established; previous selection was a lexical false positive."
+    },
+    {
+      "path": "omega_linear_algebra/src/exact_field/test_support.rs",
+      "relevant": 0,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Test-only small scalar implementations and deterministic generators. No concrete reuse requirement established for the proposed small standard-library normal-form slice."
+    },
+    {
+      "path": "omega_quantum_physics/src/power_rule_outcomes.rs",
+      "relevant": 1,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Exact rational power-law outcome normalization on supplied orthonormal contexts, with a finite search for context-dependent weights of shared rays and explicit invalid-input refusals.",
+      "why_relevant": "Direct downstream comparator for Born-rule/Parseval bridges; the file explicitly does not prove Gleason and covers real rational contexts rather than complex amplitudes."
+    },
+    {
+      "path": "tests/omega_quantum_physics/channels/support.rs",
+      "relevant": 0,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Channel-test matrix/packet constructors; the cochain term occurs in an imported support type. No independent normal-form algorithm or required reuse link identified."
+    },
+    {
+      "path": "omega_category_theory/src/coend.rs",
+      "relevant": 1,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Declared finite diagonal contributions and dinaturality witness data with union/find identification, input validation and dinaturality checking interfaces.",
+      "why_relevant": "Potential finite quotient-construction reference for category-level extensions. The declaration is about supplied finite data; general coend universality is not established by this audit."
+    },
+    {
+      "path": "omega_engines/src/examples/benchmarks.rs",
+      "relevant": 0,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Synthetic raw-versus-directed-search benchmark over candidate classes. Canonical-representative terminology alone does not establish a mathematical normal-form theorem or a currently needed implementation dependency."
+    },
+    {
+      "path": "omega_mub/src/bin/mub6_smale_sentry.rs",
+      "relevant": 0,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "CLI quartet-system adapter; the previous normal-form hit was filesystem canonicalize, not mathematical canonicalization. No bounded Omega reconstruction dependency established."
+    },
+    {
+      "path": "omega_operads/src/operad_runtime.rs",
+      "relevant": 1,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Bounded planar inventory wire parsing and runtime dispatch through the existing operad kernel normalization, with request schemas and input-permutation support.",
+      "why_relevant": "Potential normalization adapter reference rather than a standalone normalizer; depends on the existing sovereign kernel and supplied operation inventory."
+    },
+    {
+      "path": "omega_solvers/src/cert_phi1_distribution.rs",
+      "relevant": 1,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Exact rational distribution-sensitive ground-state bound certificate with source receipts, resource limits, positive-gap premise and explicit zero-load branch.",
+      "why_relevant": "Useful evidence-binding and premise-audit example for finite obstruction certificates; its supplied alpha is not independently certified as a graph Fiedler eigenvalue."
+    },
+    {
+      "path": "omega_symbol_game/src/foundation/dda.rs",
+      "relevant": 1,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Explicit structure delta and loss records with named projections and invariant checks around admitted difference events.",
+      "why_relevant": "Candidate comparison for loss and retention ledgers; named projection recomputation must stay separate from an endogenous acquired witness."
+    },
+    {
+      "path": "omega_wdp/src/genesis_construction.rs",
+      "relevant": 1,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Literal-seed event replay, bounded construction limits, comparison with a deduplicating Genesis source regime, and a separately requested incidence interpretation using geometry/homology owners.",
+      "why_relevant": "Direct reconciliation source for OccurrenceLadder and construction/replay boundaries; token spelling alone is explicitly insufficient to construct incidence cells."
+    },
+    {
+      "path": "omega_wdp/src/examples/genesis_bell.rs",
+      "relevant": 1,
+      "review_method": "full_file_semantic_read",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Explicit source reading and comparison with Omega module responsibilities; no build or runtime validation.",
+      "summary": "Runs three declared preparation/protocol examples, certifies finite extension feasibility and prints local-extension or Farkas witnesses, prior differences and collision evidence.",
+      "why_relevant": "Relevant concrete downstream finite Bell experiment specification. Source scope is declared protocols and supplied preparation laws, with no quantum-realization claim; it was not executed here."
+    },
+    {
+      "path": "tests/omega_mub/test_target_b1_continuous_chaining.rs",
+      "relevant": 0,
+      "review_method": "selected_sections_and_declaration_inventory",
+      "review_status": "semantic_review_of_stated_extent",
+      "relevance_basis": "Specialized MUB continuation tests and AST float audit. Its imported cochain type alone is insufficient to select this large integration suite for the current bounded normal-form work; no tests executed."
+    }
+  ],
+  "scope_limit": "Automated positives remain candidates; zero is not permission to delete. No claim of corpus-wide semantic accuracy follows from this sample."
+}

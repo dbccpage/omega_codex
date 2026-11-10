@@ -1,0 +1,757 @@
+{
+  "schema_version": "omega.close_source_review.v1",
+  "source_id": "simplex_normal_forms",
+  "source_root": "C:/Users/a343o/source/repos/simplex-normal-forms",
+  "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+  "scope": "Eleven previously unreviewed source files: nine complete files and selected exact ranges of two large files. This round is static semantic review only; no source imports, execution, builds, tests, copies, code changes or new mathematics.",
+  "suggested_epic_changes": [
+    {
+      "change": "Add certificate-input and receipt-binding requirements before any catalog, ledger or operational checker adaptation.",
+      "reason": "A valid SHA-256 checksum of caller-supplied payload is not authentication, event execution evidence or completeness of the supplied erasure accounting. The current legacy reconciliation checker can even accept a ledger with no entries or digest.",
+      "proposed_checks": [
+        "Refuse missing entries and digest when a sealed ledger is required.",
+        "Bind ledger entries to an exact source snapshot and declared transformation; detect omitted rows and fields.",
+        "Keep integrity, provenance, execution, certification and authorization as separate fields."
+      ]
+    },
+    {
+      "change": "Keep finite dependency entailment and executable instance checking separate from general normal-form classification and optimization.",
+      "reason": "The subsumption graph validates acyclicity of declared edges, not their mathematical implications; runtime FD kernels do not check schema BCNF/3NF membership merely because their contract_id names those classes.",
+      "proposed_checks": [
+        "State the actual predicate checked and the finite supported dependency language.",
+        "Use proof or replayable evidence for each semantic implication used to elide a check.",
+        "Compare both decisions and all retained witness/ledger obligations when optimizing checks."
+      ]
+    },
+    {
+      "change": "If relational chase is pursued, require a tri-state decision and strict heading validation throughout every wrapper.",
+      "reason": "The reviewed FD chase has BudgetUnknown, but its Boolean losslessness wrapper collapses it, and the MVD chase has no budget-exhaustion state.",
+      "proposed_checks": [
+        "Budget exhaustion returns unknown, never a negative theorem.",
+        "Reject dependencies referring outside the declared heading rather than deleting those attributes.",
+        "Reject incomplete decomposition covers, including zero/single-component cases."
+      ]
+    },
+    {
+      "change": "Defer SQL lowering to a separate operational slice, if the user actually needs it.",
+      "reason": "It adds SQL scalar semantics, mutable tables, null handling, trigger scope and installation lifecycle; these are additional assumptions beyond current quotient/descent mathematics.",
+      "proposed_checks": [
+        "Specify the supported kernel sublanguage explicitly.",
+        "Check empty-determinant constraints, insert/update/delete lifecycle and batch support-floor semantics.",
+        "Use a fresh disposable namespace or transactional non-destructive installer; never drop an existing target table as a validation step."
+      ]
+    },
+    {
+      "change": "Exclude streaming sales-cache modules from the reconstruction import epic.",
+      "reason": "They maintain a concrete float/SQLite application. The implementation recomputes base aggregates and true medians while reporting incremental-repair counters; it is not evidence of an abstract cochain quotient or a no-base-scan complexity claim."
+    }
+  ],
+  "reviews": [
+    {
+      "file": "normal_forms/bqnf_extrema.py",
+      "relevant": 0,
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "do_not_import",
+      "concrete_findings": [
+        {
+          "lines": [
+            141,
+            234
+          ],
+          "evidence": "Removal mutates an in-memory region_sales cache and either reads first/last rows from region_extremum_cochain or recomputes MIN/MAX from base_sales, recording repair/recompute counts.",
+          "consequence": "This is a concrete SQL cache-maintenance component, not a normalizer for Omega's difference, observational equivalence or gauge tasks."
+        },
+        {
+          "lines": [
+            94,
+            138
+          ],
+          "evidence": "Signed deltas are accumulated using float conversion and application-specific old/new sales fields.",
+          "consequence": "No exact rational, abstract cochain or task-independent reconstruction guarantee follows from the name cochain."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "extent": "Lines1-180 read in round2.",
+          "relationship": "Existing integer-table gauge result has a different task and carrier; this float sales-cache code supplies no missing implementation of that theorem."
+        }
+      ],
+      "recommendation": "Keep with the owning streaming application. Do not copy into the Omega reconstruction.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "248da1a47023c5c6e14b7d8dfc094e6768b0c510ab726b9ff51f85fba0dc6e14",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            287
+          ]
+        ],
+        "total_file_lines": 287,
+        "lines_read": 287,
+        "file_bytes": 8406,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/bqnf_repair.py",
+      "relevant": 0,
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "do_not_import",
+      "concrete_findings": [
+        {
+          "lines": [
+            129,
+            148
+          ],
+          "evidence": "_quantiles computes compute_true_median for every cached region before comparing an estimate, including when track_quantiles is False.",
+          "consequence": "The repair counters do not establish that the batch avoids base-table median computation."
+        },
+        {
+          "lines": [
+            224,
+            249
+          ],
+          "evidence": "_audit recomputes SUM/COUNT/MIN/MAX from base_sales and compares float values under tolerance 1e-7 after every processed batch.",
+          "consequence": "The complete pipeline's work exceeds the incremental extrema update; counters alone cannot substantiate a no-base-scan complexity claim."
+        },
+        {
+          "lines": [
+            281,
+            309
+          ],
+          "evidence": "CDC application branches use truthiness for region names, while accumulate_delta rejects only None.",
+          "counterexample_trace": "An INSERT with new_region='' and a nonnull amount contributes to deltas but skips apply_addition. The function can then persist the unchanged cache and mark the event processed; the later audit reports inconsistency rather than repairing the skipped event.",
+          "consequence": "The accepted input domain and event-application guard disagree. This is static branch analysis, not an executed regression."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "scripts/zero_equivalence_models.py",
+          "extent": "Complete file read in round2.",
+          "relationship": "Current independent exact finite-table checks have no dependency on CDC cache maintenance or approximate medians."
+        }
+      ],
+      "recommendation": "Leave the application module in Simplex. If a future Omega operational repair task is agreed, specify its state and input domain independently rather than inherit these SQL/float semantics.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "43e95dd18e560e48b3dd7f1639e6ddf245c0fa8ad921ab035ab6ee966090a3f5",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            315
+          ]
+        ],
+        "total_file_lines": 315,
+        "lines_read": 315,
+        "file_bytes": 12474,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/schema_totality.py",
+      "relevant": 1,
+      "summary": "Inspects declared SQLite schemas in an in-memory database, checks protected legacy columns/rows and installs INSERT/UPDATE null-totality and selected operation-dependent fences under a savepoint.",
+      "why_relevant": "A useful narrow operational pattern for distinguishing malformed or incomplete representations from mathematical obstructions while preserving existing data.",
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "adapt_after_slice_agreement",
+      "concrete_findings": [
+        {
+          "lines": [
+            80,
+            120
+          ],
+          "evidence": "Installer first checks existing rows and uses SAVEPOINT with rollback on failure; it does not rewrite user data to fit the expected declaration.",
+          "consequence": "This is a better installation pattern than the reviewed lowering installer that drops its target table before opening a savepoint."
+        },
+        {
+          "lines": [
+            39,
+            77
+          ],
+          "evidence": "Beyond general null fences, rules are hard-coded for sales_cdc_log, extrema_repair_log and quantile_repair_log.",
+          "consequence": "The whole module is application-specific; adapt only the declared-schema/transaction pattern if a real SQLite representation task is approved."
+        },
+        {
+          "lines": [
+            33,
+            36
+          ],
+          "evidence": "Single INTEGER PRIMARY KEY is treated as rowid aliasing and excluded from null-totality fences.",
+          "consequence": "The SQLite schema dialect and supported primary-key declaration forms must be part of any new contract; this is not a general carrier nonemptiness or totality theorem."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "education/4_genesis_primitives/primitives/code/trace_algebra.py",
+          "extent": "Complete file read this round, lines1-96.",
+          "relationship": "TRecord.is_well_formed replays a typed state transition and guard, rather than equating record presence with correctness; the same explicit operational-check boundary is useful for schema fences."
+        }
+      ],
+      "recommendation": "Keep the idea of typed representation defects and non-destructive transactional installation. Do not import the sales-specific fences or add a SQLite dependency to a mathematical slice by default.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "a317ae81103cd9d11cc606fd4de4f6790a3273378da1406af2c6c67bd967f147",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            120
+          ]
+        ],
+        "total_file_lines": 120,
+        "lines_read": 120,
+        "file_bytes": 4849,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/ir_lowering.py",
+      "relevant": 1,
+      "summary": "Compiles kernel specs to Python wrappers or SQLite INSERT/UPDATE guards and synthesizes selected baseline/counterexample fixtures. SQL BLOB affinity is chosen to preserve the tested scalar type distinctions.",
+      "why_relevant": "A concrete comparison for how a formal obstruction predicate might be lowered into an operational checker, exposing additional language, state and lifecycle assumptions.",
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        {
+          "lines": [
+            257,
+            288
+          ],
+          "evidence": "The FD trigger branch emits the dependency collision test only if both collapse_fields and protected_law_fields are nonempty.",
+          "counterexample_trace": "A directly supplied NFKernelSpec with collapse_fields=() and protected_law_fields=('v',) denotes the constant dependency emptyset->v in the Python pairwise kernel. Two rows with v=1 and v=2 fail there, while generated SQL only requires v nonnull and emits no collision check.",
+          "consequence": "The public compiler is not semantics-preserving for all accepted NFKernelSpec values. The separate FunctionalDependency frontend forbids empty determinants, so this gap requires an explicit supported-sublanguage restriction or repair."
+        },
+        {
+          "lines": [
+            315,
+            337
+          ],
+          "evidence": "install_and_verify_sqlite_bundle executes DROP TABLE IF EXISTS, CREATE TABLE and trigger DDL before SAVEPOINT nf_bundle_check.",
+          "consequence": "Verification can destroy a pre-existing target table, and a failed insertion rollback does not restore that table. This is unsuitable as a reusable Omega verifier."
+        },
+        {
+          "lines": [
+            298,
+            310
+          ],
+          "evidence": "require_support_floor is metadata on the returned bundle; only the installer checks initial row count.",
+          "consequence": "The persistent SQL bundle does not enforce the support floor after later deletions. The implementation must state whether it certifies an initial batch or a maintained state invariant."
+        },
+        {
+          "lines": [
+            352,
+            448
+          ],
+          "evidence": "Counterexample synthesis assumes its all-distinct baseline is valid and constructs protected-field collisions by modifying one chosen protected field.",
+          "counterexample_trace": "When the chosen protected field also belongs to collapse_fields, changing it breaks the determinant equality just copied; a synthesized 'obstructed_collision' can cease to be an obstruction.",
+          "consequence": "Generated fixture labels must be independently replayed against the actual spec, not treated as certificates by construction."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "lean4/ZeroEquivalence.lean",
+          "extent": "Descent/obstruction declaration lines inspected in round2; proof bodies not reviewed.",
+          "relationship": "Existing mathematical descent predicates could specify a future checker, but do not imply that these SQL wrappers preserve their semantics."
+        }
+      ],
+      "recommendation": "Retain as an implementation comparison and negative-test source. Any later lowering slice needs an explicit supported grammar, non-destructive installer, scalar semantics and end-to-end checker equivalence tests.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "b43ba047153fa1b7a2021c8c06e611f4b1a9aca8b397d5a0cd9b5480641e66fd",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            478
+          ]
+        ],
+        "total_file_lines": 478,
+        "lines_read": 478,
+        "file_bytes": 18990,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/ir_subsumption.py",
+      "relevant": 1,
+      "summary": "Declares a hierarchy of contract-ID edges, computes reachability, checks graph poset properties, uses determinant/dependent inclusion or identical transport specs to decide check elision and records optimized pipeline outcomes.",
+      "why_relevant": "Relevant to comparing admission/normal-form obligations and to preventing repeated operational checks, provided structural graph facts remain distinct from semantic implication.",
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        {
+          "lines": [
+            189,
+            228
+          ],
+          "evidence": "Reflexivity and transitivity are tested on a map already constructed as reflexive-transitive closure; antisymmetry checks cycles in the declared edge graph.",
+          "consequence": "Passing this function validates a graph presentation, not the truth of named implications such as APNF->WDNF or any mathematical lattice property."
+        },
+        {
+          "lines": [
+            244,
+            338
+          ],
+          "evidence": "FD subsumption checks determinant inclusion, dependent inclusion, declaration flags and existence of all weaker required columns in the stronger checked set. Transport subsumption requires matching structural specs.",
+          "consequence": "The explicit finite-field implication check is the useful component. The stronger contract label itself does not prove schema-level BCNF or another named mathematical classification."
+        },
+        {
+          "lines": [
+            341,
+            427
+          ],
+          "evidence": "DCE skips later checks after an admitted earlier check, preserving a record of skipped IDs/reasons; final terminal aggregates Quarantine over Preserve.",
+          "consequence": "Reuse would need an agreed observational equivalence for entire receipts, not only admitted/final_terminal. Skipped witness lists, per-pass loss ledgers and provenance obligations may still be required outputs."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "lean4/ZeroEquivalence.lean",
+          "extent": "Descent/refinement declaration-line search in round2 only.",
+          "relationship": "Omega already studies implication under explicit refinement and readout assumptions. A contract-ID reachability graph is not a substitute for those theorem statements."
+        }
+      ],
+      "recommendation": "Keep determinant/dependent inclusion as a possible small proof obligation for an explicitly approved finite checker task. Do not adopt the declared hierarchy as proved mathematics or call the graph a lattice without meet/join results.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "6953bddaf5d6be2019b660e29535b3fdb85e30b3dc842bb1abcf9d1b4be7a924",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            427
+          ]
+        ],
+        "total_file_lines": 427,
+        "lines_read": 427,
+        "file_bytes": 17274,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/domain/relational.py",
+      "relevant": 1,
+      "summary": "Selected reviewed portions implement FD attribute closure, candidate keys, lower classical normal-form predicates, exact equality-generating chase with BudgetUnknown, minimal covers and decomposition losslessness/dependency preservation.",
+      "why_relevant": "Provides genuine finite dependency and reconstruction algorithms for comparing relational normal forms with Omega's broader form contracts. It is a reference for the task-relative distinction, not a derivation from primitive difference.",
+      "review_method": "agent_semantic_review_of_selected_ranges",
+      "concrete_findings": [
+        {
+          "lines": [
+            557,
+            588
+          ],
+          "evidence": "chase_join_dependency distinguishes a distinguished-row success, a saturated negative tableau and incomplete budget exhaustion; the latter returns is_implied=None and status=BudgetUnknown.",
+          "consequence": "This is the correct useful separation to preserve in any new decision interface."
+        },
+        {
+          "lines": [
+            456,
+            467
+          ],
+          "evidence": "FD determinant attributes are filtered to those in state.heading_set before comparing rows; dependent attributes are also intersected with that heading.",
+          "counterexample_trace": "A malformed dependency Z->A on declared heading {A,B}, with Z outside that heading, is applied as if it had no determinant rather than rejected.",
+          "consequence": "The supported input contract must reject undeclared dependency attributes before chase; silently deleting them changes the entailment problem."
+        },
+        {
+          "lines": [
+            1057,
+            1072
+          ],
+          "evidence": "check_lossless_decomposition returns True immediately for fewer than two component schemas, without checking their union against the original heading; it also turns res.is_implied=None into a False result with a negative message.",
+          "counterexample_trace": "A schema on {A,B} with the sole component {A} is accepted by the short-circuit despite losing B.",
+          "consequence": "The wrapper weakens both coverage validation and the chase's tri-state semantics."
+        },
+        {
+          "lines": [
+            29,
+            33
+          ],
+          "evidence": "FunctionalDependency rejects empty determinants and empty dependents; candidate key enumeration starts at size1.",
+          "consequence": "This is a restricted dependency language, not unrestricted classical FD/key theory. Constant dependencies and degree-zero cases need separate treatment before broad claims."
+        }
+      ],
+      "import_decision": "reference_only",
+      "omega_overlap": [
+        {
+          "file": "scripts/zero_equivalence_models.py",
+          "extent": "Complete file read in round2.",
+          "relationship": "Existing finite quotient/descent checks solve a different task; use the relational algorithms only if a concrete relational schema task is approved, rather than folding them into Genesis prerequisites."
+        }
+      ],
+      "recommendation": "Use the reviewed closure/chase portions as references for a future declared relational task, with strict headings and preserved unknown outcomes. Do not import the 1,112-line multi-form module or infer that unreviewed sections are correct.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "0b16b6672301fedc8c8ad936133a7dca25763b79d7e67df9a759d0d27d4fc429",
+      "extent": {
+        "kind": "selected_ranges",
+        "line_ranges": [
+          [
+            1,
+            261
+          ],
+          [
+            339,
+            608
+          ],
+          [
+            785,
+            849
+          ],
+          [
+            1057,
+            1112
+          ]
+        ],
+        "total_file_lines": 1112,
+        "lines_read": 652,
+        "file_bytes": 40801,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/domain/relational_extensions.py",
+      "relevant": 1,
+      "summary": "MVD/FD tableau chase, supplied-MVD 4NF checks, finite closure/key audits, a scaling wrapper over scalar gap checks and a small oriented simplicial cochain interface.",
+      "why_relevant": "Useful comparison for two possible future domains: dependency chase with explicit incompleteness limits and cochain operator identities with declared carrier/orientation.",
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        {
+          "lines": [
+            222,
+            273
+          ],
+          "evidence": "ChaseMvdResult contains a Boolean is_implied determined only by existence of a distinguished row; reaching max_iterations produces the same False as reaching a fixpoint.",
+          "counterexample_trace": "With max_iterations=0 and an initially nondistinguished tableau, the function returns False without a single FD/MVD step.",
+          "consequence": "Budget exhaustion is conflated with non-implication, unlike the reviewed FD chase's BudgetUnknown contract."
+        },
+        {
+          "lines": [
+            94,
+            125
+          ],
+          "evidence": "The MVD tableau initializer does not check that component headings cover the declared heading, unlike the FD initializer reviewed in relational.py.",
+          "consequence": "Input shape validation is inconsistent across closely named chase entry points."
+        },
+        {
+          "lines": [
+            354,
+            395
+          ],
+          "evidence": "Closure-law audit enumerates all subsets and several triples of subsets, computing laws on this finite supplied heading.",
+          "consequence": "It is an exponential finite consistency check, not a proof of the laws for arbitrary headings or a practical unbounded normalization algorithm."
+        },
+        {
+          "lines": [
+            487,
+            503
+          ],
+          "evidence": "verify_simplicial_dhnf tests d1(d0(potential))=0 and orthogonality of one supplied h to that one exact cochain.",
+          "consequence": "It does not establish h is closed/coclosed or provide a Hodge direct-sum decomposition. The name should not enlarge the checked result."
+        },
+        {
+          "lines": [
+            423,
+            438
+          ],
+          "evidence": "Scaling invariance calls the scalar-only verify_zfnf twice, without feasible vectors or a problem.",
+          "consequence": "It inherits the round2 scalar-optimality overclaim; scaling an unbound pair of numbers does not repair missing optimality evidence."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "extent": "Lines1-180 read in round2.",
+          "relationship": "Existing exact gauge identities are available; a nilpotency test on one finite potential does not replace or extend those generic statements."
+        }
+      ],
+      "recommendation": "Keep as reference and test inspiration only. Any agreed chase or cochain slice should state the exact predicate and require typed unknown outcomes, full carrier validation and operator-bound certificates.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "e1400cd284d4f04942222c05e09acd733c606ef7350fd13adedd1281919a5a76",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            503
+          ]
+        ],
+        "total_file_lines": 503,
+        "lines_read": 503,
+        "file_bytes": 18109,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/domain/reconciliation.py",
+      "relevant": 1,
+      "summary": "Observer-relative lag/scope gates, a claimed observer monotonicity audit, flat JSON loss-ledger digest validation and account/currency reconciliation by comparing aggregates and supplied compensating amounts.",
+      "why_relevant": "Closely related to Omega's existing loss-accounting and named-query transport discussion; it exposes concrete gaps between declared metadata, checksum validity and authenticated execution or authority.",
+      "review_method": "agent_semantic_review_of_complete_file_with_static_counterexample_traces",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        {
+          "lines": [
+            146,
+            186
+          ],
+          "evidence": "verify_loss_ledger_integrity requires digest/count checks only inside the entries-is-not-None branch and accepts a ledger with erased_attributes but no entries when sealed/is_sealed is not True.",
+          "counterexample_trace": "{'erased_attributes':['secret']} passes all shown branches and returns (True,None), with no payload, count or checksum.",
+          "consequence": "A function claiming to verify a cryptographically sealed ledger accepts an unsealed declaration, and quotient reconciliation uses its result."
+        },
+        {
+          "lines": [
+            213,
+            251
+          ],
+          "evidence": "Target verifier acceptance depends on a caller-supplied mapping with outcome='verified'; it does not require executed=True or authenticate a verifier execution record.",
+          "counterexample_trace": "An otherwise empty case with target_verifier={'outcome':'verified'} reaches exact empty reconciliation and returns authorized=True.",
+          "consequence": "The returned authorization is a convention over supplied flags, not evidence of target verification or a grant."
+        },
+        {
+          "lines": [
+            123,
+            143
+          ],
+          "evidence": "verify_observer_lattice_monotonicity checks successive output booleans but never checks is_more_stringent_than between the supplied observers.",
+          "consequence": "An arbitrary list is labelled a poset chain without validation; the function is a one-packet output check, not a functoriality result."
+        },
+        {
+          "lines": [
+            295,
+            301
+          ],
+          "evidence": "Target balances are indexed by an account/currency dict comprehension.",
+          "consequence": "Duplicate target keys silently overwrite earlier balances, so malformed target state can disappear before reconciliation."
+        },
+        {
+          "lines": [
+            287,
+            292
+          ],
+          "evidence": "Composite account/currency keys are concatenated with ':', and numeric amount fields are accepted without exact type/range checks.",
+          "consequence": "Key collisions and unsupported amount types are outside the actual checked input discipline despite homological terminology."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "education/8_witnessed_difference_programme/normal_forms/nf.evidence.loss_ledger.yaml",
+          "extent": "Complete file read this round.",
+          "relationship": "Existing draft already requires nonempty entries when distinctions are erased and distinguishes accounting from preventing loss; this implementation's optional-entry path does not meet that stated condition."
+        },
+        {
+          "file": "education/4_genesis_primitives/normal_forms/nf.epistemic.authority.yaml",
+          "extent": "Complete file read this round.",
+          "relationship": "Existing draft separates availability, validity, certification, authorization and actionability, and requires an explicit authorization witness; returned booleans here must not collapse those gates."
+        }
+      ],
+      "recommendation": "Do not import this verifier as trusted machinery. Keep the counterexamples, and use existing Omega contracts to specify stricter source-bound accounting and separate authorization if an operational task is agreed.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "dd4883daaeac5a4d0f7ed5e97221a0c37a856bb99a2c785350d728f2a37a2513",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            405
+          ]
+        ],
+        "total_file_lines": 405,
+        "lines_read": 405,
+        "file_bytes": 15914,
+        "executed": false
+      }
+    },
+    {
+      "file": "normal_forms/multi_hop_composition.py",
+      "relevant": 1,
+      "summary": "Reviewed portions construct flat hashed erasure ledgers, check FD instances, attempt projection/rejoin reporting and evaluate multi-hop projection/aggregate commutation under caller-supplied verifier flags and float tolerances.",
+      "why_relevant": "Direct comparison with Omega's named-query commuting-square transport and loss-accounting ideas, while showing why a large application pipeline should not be imported as mathematical evidence.",
+      "review_method": "agent_semantic_review_of_selected_ranges",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        {
+          "lines": [
+            65,
+            85
+          ],
+          "evidence": "Composite grouping keys are joined by an unescaped '|' delimiter and decoded by splitting that delimiter; values are string-coerced.",
+          "counterexample_trace": "('a|b','c') and ('a','b|c') produce the same encoded key, and integer1/string'1' are not distinguished after string coercion.",
+          "consequence": "The documented canonical/inverse grouping encoding is not injective over unconstrained scalar inputs."
+        },
+        {
+          "lines": [
+            88,
+            122
+          ],
+          "evidence": "build_sealed_loss_ledger computes one SHA-256 hash over canonical JSON containing supplied entries, erasure attributes, record count and trigger ID.",
+          "consequence": "This is a flat content digest, not a Merkle tree or authenticated execution receipt; input completeness and provenance need separate evidence."
+        },
+        {
+          "lines": [
+            151,
+            179
+          ],
+          "evidence": "project_and_rejoin obtains the losslessness result from evaluate_join_dependency_on_relation but constructs its returned reconstructed list by deduplicating the original rows, not by returning the natural join of the projections.",
+          "consequence": "The returned reconstruction artifact is the source rows even for a lossy decomposition; the separate spurious witness does not make that list an actual rejoin."
+        },
+        {
+          "lines": [
+            1228,
+            1265
+          ],
+          "evidence": "Target verifier gating checks that a dict has executed=True and outcome='verified'. It neither executes a verifier nor binds those flags to an identity, code hash or target snapshot.",
+          "consequence": "The gate is stronger than the earlier reconciliation helper's outcome-only check but remains a declaration check, not authentication."
+        },
+        {
+          "lines": [
+            1320,
+            1397
+          ],
+          "evidence": "Projection uses row.get, arithmetic uses supplied source aggregate deltas and float comparisons at tolerances1e-12/1e-9, with a configurable injected tamper delta.",
+          "consequence": "This is one finite run's approximate aggregate commutation check. It does not establish exact universal commuting-square laws or preservation of all readouts."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "education/8_witnessed_difference_programme/levels/coda/level_05_mur_transport_loss.md",
+          "extent": "Complete file read this round, lines1-76.",
+          "relationship": "Already states a named query transfers through an admitted commuting square, while explicitly excluding injectivity, preservation of every query and authority. Reuse that narrower specification."
+        },
+        {
+          "file": "atlas/finite_obstruction_calculus/witnessed_difference_programme/scripts/verify_sparse_chain_transport.py",
+          "extent": "Lines1-80 read this round; remaining script and native checker not reviewed or executed.",
+          "relationship": "Existing harness separates proposal construction from native checking, records binary/source hashes and exercises hostile certificates. This is a stronger evidence pattern than a supplied executed flag, though no claim this round reran it."
+        }
+      ],
+      "recommendation": "Do not import the 2,798-line pipeline. If needed, reconstruct one exact source-bound commuting-square example using existing Omega specifications; separately define loss accounting, replay evidence and key encoding. Unreviewed pipeline stages remain unassessed.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "38b354fdc9e3ca31157b9c9d7c114ec41403fdeabd49442a8229b9e662572bef",
+      "extent": {
+        "kind": "selected_ranges",
+        "line_ranges": [
+          [
+            1,
+            179
+          ],
+          [
+            1197,
+            1420
+          ]
+        ],
+        "total_file_lines": 2798,
+        "lines_read": 403,
+        "file_bytes": 127386,
+        "executed": false
+      }
+    },
+    {
+      "file": "tests/test_ir_subsumption.py",
+      "relevant": 1,
+      "summary": "Checks the declared edge hierarchy and synthetic cycle detection, compares seeded FD/transport pipelines with and without dead-check elimination, and asserts fixed authority metadata.",
+      "why_relevant": "Useful regression design for any future approved checker optimization, and evidence of the precise bounded outputs the legacy trials compare.",
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        {
+          "lines": [
+            46,
+            92
+          ],
+          "evidence": "Tests confirm declared reachability examples and reject an injected cycle.",
+          "consequence": "They validate graph mechanics, not the mathematical semantic truth of every hierarchy edge."
+        },
+        {
+          "lines": [
+            94,
+            231
+          ],
+          "evidence": "Seeded FD trials compare admitted, certified and final_terminal between optimized and unoptimized pipelines, and count executed/elided passes.",
+          "consequence": "These bounded tests do not compare complete receipt evidence or prove semantic equivalence for all specs/input domains."
+        },
+        {
+          "lines": [
+            233,
+            277
+          ],
+          "evidence": "Transport trials largely duplicate source/target/protected specs under two different contract labels.",
+          "consequence": "This exercises same-spec elision, not independent verification of a split extension/retraction theorem or arbitrary transport subsumption."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "education/4_genesis_primitives/primitives/code/trace_algebra.py",
+          "extent": "Complete file read this round, lines1-96.",
+          "relationship": "Existing trace_commutes checks concrete alternate execution orders on supplied states, keeping finite operational comparison separate from universal claims; that is the appropriate test-level comparison."
+        }
+      ],
+      "recommendation": "Retain the optimized/unoptimized differential-test pattern, but add task-specific negative controls and compare required evidence outputs if a checker-elision slice is approved.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "e07e50cdf48545f0d9f57c2be8a155dc79c38bd6ee2e7fb13a58f2f7faeab396",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            304
+          ]
+        ],
+        "total_file_lines": 304,
+        "lines_read": 304,
+        "file_bytes": 12430,
+        "executed": false
+      }
+    },
+    {
+      "file": "tests/test_lowering_scalar_semantics.py",
+      "relevant": 1,
+      "summary": "Differential tests for Python kernel versus native SQLite FD acceptance over six representative scalar values, missing/null required fields, update guards and numeric/text protected-key distinction.",
+      "why_relevant": "Shows a concrete way to test an operational backend against the declared finite predicate while exposing the need to state the supported scalar domain.",
+      "review_method": "agent_semantic_review_of_complete_file",
+      "import_decision": "adapt_after_slice_agreement",
+      "concrete_findings": [
+        {
+          "lines": [
+            17,
+            25
+          ],
+          "evidence": "The scalar test cross-products1,1.0,True,'1',b'1','other' and computes the expected outcome directly from Python equality before checking the SQL path.",
+          "consequence": "This is a useful independent small scalar corpus, but its scope is36 parameter pairs, not all Python/SQLite values."
+        },
+        {
+          "lines": [
+            28,
+            49
+          ],
+          "evidence": "Missing/null fields and in-place conflicting updates are explicitly tested.",
+          "consequence": "These checks cover failure paths a happy-path trigger demo would miss; they do not address empty determinants, support-floor deletion, malformed identifiers or destructive installation."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "file": "scripts/zero_equivalence_models.py",
+          "extent": "Complete file read in round2.",
+          "relationship": "The same discipline of independently supplied finite expectations is already present in Omega; reuse the approach only for a separately agreed SQL-lowering task."
+        }
+      ],
+      "recommendation": "Adapt the differential-test idea if SQL lowering is approved; do not import a test file whose whole dependency chain would pull in the legacy kernel/package.",
+      "source_id": "simplex_normal_forms",
+      "sha256": "2d1aa81e9dc70d42636dd950f48da7feb523f6c9eb7aad1a7f6771a46e49f698",
+      "extent": {
+        "kind": "complete_file",
+        "line_ranges": [
+          [
+            1,
+            59
+          ]
+        ],
+        "total_file_lines": 59,
+        "lines_read": 59,
+        "file_bytes": 2985,
+        "executed": false
+      }
+    }
+  ]
+}

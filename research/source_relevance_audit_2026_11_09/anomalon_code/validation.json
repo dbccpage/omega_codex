@@ -1,0 +1,18 @@
+{
+  "anomalon_lean4.json": {
+    "records": 1659,
+    "relevant": 57,
+    "semantic_review_records": 9,
+    "semantic_positive_records": 9,
+    "semantic_negative_records": 0,
+    "assertions": "passed"
+  },
+  "anomalon_rust.json": {
+    "records": 3735,
+    "relevant": 1329,
+    "semantic_review_records": 22,
+    "semantic_positive_records": 16,
+    "semantic_negative_records": 6,
+    "assertions": "passed"
+  }
+}

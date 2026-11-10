@@ -1,0 +1,498 @@
+{
+  "schema_version": "omega.source_close_review.v1",
+  "status": "read_only_source_review",
+  "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+  "reviews": [
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_certifiers/src/certificate_boundary.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_certifiers\\src\\certificate_boundary.rs",
+      "sha256": "c514411f743c7fae2186dbb2754741d796ff7ac6d44db13578ddbd3c6d378d51",
+      "bytes": 12171,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 311
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Packet-bound evidence facade: certify_checked_packet delegates to CheckedPacket evidence certification; AuthorityVerdict transcribes terminal, seven guards and replay hash while constructor-produced effect remains None. The file also includes unrelated bounded-count admission records and tests.",
+      "why_relevant": "Relevant to keeping a checked mathematical certificate separate from execution permission or authority, and to preserving packet-bound evidence in normal-form receipts.",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        "The actual arithmetic and packet-binding checks live in CheckedPacket and authority owners; this facade does not itself establish them.",
+        "AuthorityVerdict has public serializable fields, so consumer trust must rest on replay/validation rather than the struct name or a string field.",
+        "Seven supplied guards and replay hashes do not demonstrate acquisition, empirical truth or a performed independent replay.",
+        "The generic capacity-count tests exercise count bounds, not the semantic certificate boundary."
+      ],
+      "current_omega_overlap": [
+        "Current Omega checked-trace and AdmissionReplay machinery already separate supplied premises from performed checks.",
+        "ProjectionObstruction authorization-boundary sources are a comparison target; this audit does not assert complete equivalence."
+      ],
+      "epic_revisions": [
+        "Add an epic acceptance rule that evidence certificates cannot imply execution authority.",
+        "Keep trust in the owning verifier and input bindings, not in copied labels."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_certifiers/src/closure_certificate.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_certifiers\\src\\closure_certificate.rs",
+      "sha256": "20481690a89f9f865a68bdfd921c0c24f34a0174517f80d6e35c5d7e34dcfad1",
+      "bytes": 9686,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 270
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Exact closure certificate serialization and interval diagnostics. Exact zero Gamma2 is Closed; positive Gamma2 is Open. Rational intervals touching zero without being identically zero remain indeterminate, while malformed or negative enclosures are refused.",
+      "why_relevant": "Useful finite exact-zero versus uncertainty distinction for obstruction routes; it avoids interpreting small floating values or a positive midpoint as proof of closure.",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        "The exact constructor consumes the upstream ExactGamma2Result alias; its numerical correctness depends on the owner, not the alias name.",
+        "Interval classification checks endpoint validity and ordering but does not prove that an externally supplied interval encloses the actual Gamma2 value.",
+        "ClosureCertificate fields are public and serde-deserializable, so serialized closure_status is not a sealed verification result by itself.",
+        "Closed means closure defect zero, not exact repair, global gluing, or target preservation."
+      ],
+      "current_omega_overlap": [
+        "WitnessedDifference.Obstruction already separates the repair quotient from the descended closure map and its kernel.",
+        "A zero-closure route must not collapse the closed/nonexact and exact cases already distinguished there."
+      ],
+      "epic_revisions": [
+        "Keep exactness, closure and uncertainty as separate status axes.",
+        "Require interval-enclosure provenance and revalidation at deserialization."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_certifiers/src/meron_certificate.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_certifiers\\src\\meron_certificate.rs",
+      "sha256": "91ddb56708448fe75d8101bdcd824ff7e74533ec291c458bbf772f3dc5f75fa9",
+      "bytes": 33771,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "whole_document_read": false,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 568
+          },
+          {
+            "start_line": 699,
+            "end_line": 822
+          }
+        ],
+        "unread_remainder": "Only the separate automated screen covered text outside these ranges."
+      },
+      "summary": "Finite exact Meron certificate verifier: validates configuration IDs and sector partition, checks nonnegative rational amplitudes and signs, verifies full fixed-point-free involution coverage with equal amplitudes/opposite signs, recomputes partition sums, derives non-meron move classes preserving amplitude/sign, and separately checks observable invariance on cancelling pairs.",
+      "why_relevant": "A concrete sum-preserving reduction and observable-descent gate. It supplies actual arithmetic and coverage checks rather than only an exact-cancellation label or artifact hash.",
+      "import_decision": "adapt_after_slice_agreement",
+      "concrete_findings": [
+        "This is a finite partition identity, explicitly distinct from ExactRepair or authority promotion.",
+        "The verifier allows zero amplitudes and does not require a nonempty zero-meron sector or strictly positive partition sum. That is compatible with its narrower identity check but differs from the Simplex MIC contract requiring positive nonempty survivors.",
+        "Non-meron equivalence classes preserve amplitude and sign; they must not be confused with the sign-reversing cancellation involution.",
+        "Many selected negative/observable tests are marked ignored because the referenced meron_certificate.json fixture is absent; no tests were rerun here.",
+        "Hash verification binds bytes only; it is a separate function from mathematical certificate verification.",
+        "The contract-version helper checks a prefix and a minimum version; it is not an authenticated compatibility or provenance proof."
+      ],
+      "current_omega_overlap": [
+        "Current Omega WdpBatch6 meron syndrome source and WdpBatch13 finite-history names concern related but different tasks.",
+        "The earlier MIC contract review found weak Python gates; prefer a small independently specified comparison to this stronger Rust arithmetic, not bulk import."
+      ],
+      "epic_revisions": [
+        "Add an explicit MIC-versus-Rust scope comparison: identity preservation versus strict positive partition function.",
+        "Include duplicate-ID, full-cancellation, zero-weight, missing-move and observable-numerator cases in a separately agreed fixture.",
+        "Recover or replace required fixtures before relying on ignored tests as evidence."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_quantum_physics/src/phase_blind_quotient.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_quantum_physics\\src\\phase_blind_quotient.rs",
+      "sha256": "a2c0d7450948662c89ffb80f0ebcfa02f1f013179a207d3d24db3421e81e84c6",
+      "bytes": 18049,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 484
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Exact Gaussian-rational amplitude projection to normalized squared magnitudes, equality of projection fibers, declared finite unit-group orbit enumeration, zero-extended linear-map descent classification with explicit cancel/reinforce witnesses, and bounded rational/Gaussian lift construction.",
+      "why_relevant": "A substantive quotient/descent candidate with an explicit observation map, a nontrivial obstruction witness and a proper image subset of the rational simplex. It makes the quadratic readout an admission rather than deriving it.",
+      "import_decision": "adapt_after_slice_agreement",
+      "concrete_findings": [
+        "Equality of normalized squared magnitudes forgets positive overall scale as well as phases. The quotient is not merely global-phase equivalence.",
+        "discrete_fiber enumerates a declared finite group orbit modulo global phase at fixed coordinate magnitudes; it is not the complete projection fiber.",
+        "The is_basis_state comment calling the fiber one point modulo global phase needs a fixed-weight or restricted-orbit condition: one-coordinate amplitudes 1 and 2 have the same projection but are not related by unit global phase.",
+        "relative_phase_dimension is a parameter-count label for nonzero support, not a proof of a manifold structure over Q(i).",
+        "The descent classification uses the extension 0 maps to None; dropping annihilation from the observation changes the claim, as the source itself notes.",
+        "The factorization/lift procedures have explicit budgets and depend on number-theory owners; budget exhaustion is not proof of nonexistence.",
+        "Its local mutation test merely compares generic Ok/Err values and does not exercise the quotient algorithms."
+      ],
+      "current_omega_overlap": [
+        "WitnessedDifference.RationalPhaseBoundary explicitly admits a character/readout and proves integer telescoping plus a finite quadratic/quartic distinction; it is not this general Gaussian-rational quotient.",
+        "BehavioralQuotient and ZeroEquivalence already supply general observation-fiber/descent patterns; any new slice should specialize those rather than claim quotient novelty."
+      ],
+      "epic_revisions": [
+        "Make phase, scale and fixed-weight group-orbit equivalences separate in the epic.",
+        "Propose only one tiny exact 2-coordinate projection/descent fixture initially.",
+        "Require a fresh checker for the explicit obstruction pair and separate non-liftability from budget unknown."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_quantum_physics/src/trace_distance_quotient.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_quantum_physics\\src\\trace_distance_quotient.rs",
+      "sha256": "6d5d5d60c5905f79d67d8a8bc365e337b56a0ffb2270da01f2589b4c1a2620f0",
+      "bytes": 39231,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "whole_document_read": false,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 166
+          },
+          {
+            "start_line": 259,
+            "end_line": 596
+          },
+          {
+            "start_line": 823,
+            "end_line": 850
+          },
+          {
+            "start_line": 971,
+            "end_line": 1007
+          }
+        ],
+        "unread_remainder": "Only the separate automated screen covered text outside these ranges."
+      },
+      "summary": "Primal/dual witness checker for weighted trace-norm quotient defects on finite graphs. It checks Hermitian trace-zero defects, declared trace-zero or all-Hermitian repair spaces, PSD residual splits, dual operator balls and admissible divergence, returning an exact quotient value only when upper and lower bounds match. Diagonal and single-cycle certificate constructors are provided.",
+      "why_relevant": "A meaningful task-relative minimum and quotient-norm candidate: the comparison class is the declared matrix repair space and the objective is a specified weighted half trace norm. Distinct repair spaces have distinct dual feasibility conditions.",
+      "import_decision": "adapt_after_slice_agreement",
+      "concrete_findings": [
+        "The general route verifies supplied certificates; it is not a general spectral or optimization solver.",
+        "TraceZero permits scalar divergence and shifted operator balls; AllHermitian requires zero divergence and zero centers. Interchanging them changes the optimization problem.",
+        "The source advertises a strict separation for some n>=3 multicycle packets; that theorem and its witness were not established in the selected sections.",
+        "PSD, exact matrix arithmetic, graph validation, resource limits and diagonal Phi1 replay depend on owning modules not fully audited here.",
+        "Certificate construction does not replace a fresh call to certify against the intended packet and RepairSpace.",
+        "The local generic Ok/Err mutation test is not algorithm coverage, despite the nearby mutation-accounting comment."
+      ],
+      "current_omega_overlap": [
+        "ProjectionObstruction.DualWitness.ZeroGap already has conditional certificate_optimality and an explicit integer triangle fixture.",
+        "ProjectionObstruction.DualWitness.WeakDuality takes its weak inequality as a hypothesis; that is not a derivation of matrix weak duality.",
+        "WitnessedDifference.Obstruction provides an algebraic repair quotient; it does not by itself identify this trace-norm optimization."
+      ],
+      "epic_revisions": [
+        "Require a named carrier, matrix dimension, coefficient domain, repair space and objective in every minimum claim.",
+        "Add a finite comparison fixture distinguishing repair spaces before a general adapter.",
+        "Separate proposed solver output, independently verified primal/dual bounds and the theorem connecting them to the quotient."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_quantum_physics/src/trace_observer_certificate.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_quantum_physics\\src\\trace_observer_certificate.rs",
+      "sha256": "b4e58a695dc16195731f277202cec5532e6be33ef1b40948b127cd54ad49c51b",
+      "bytes": 16258,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 434
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Operator-valued observer adapter assembling actual channel-comparison defects and the image of a declared traceless-Hermitian vertex repair basis. Witness verification delegates to exact functional owners; additional APIs verify repair-image transport, 2-cell chain closure and edge/face-channel transport.",
+      "why_relevant": "A strong operational-specification source linking concrete data to an algebraic repair image and requiring paid commutation/transport witnesses. It explicitly separates Hermitian perturbations from physical density states.",
+      "import_decision": "adapt_after_slice_agreement",
+      "concrete_findings": [
+        "The supplied repair generators declare the admissible span; completeness of a physically intended repair class is not inferred.",
+        "TraceObserverCertificate contains a public obstruction scalar; validity comes from running the owner verifier on the bound problem/witness, not from constructing that struct.",
+        "Operator2CellComplex::new stores faces but does not certify carriers, chain law or the closure bound; callers must invoke the appropriate verification APIs.",
+        "verify_chain_complex_condition checks declared generators, whereas stronger closure transport uses additional complete-basis conditions in its owner.",
+        "The signed-scalar, equal-face-stalk fragment and fixed index pairing exclude arbitrary reindexings or unrestricted channel diagrams.",
+        "No downstream owner verifier or exact quantum-state/channel constructor was executed or completely audited in this review."
+      ],
+      "current_omega_overlap": [
+        "WitnessedDifference.CochainTransport already makes additivity, commuting squares and retractions explicit.",
+        "WitnessedDifference.ObserverDescent distinguishes compatible local reports from admissible global output.",
+        "The Rust owner demonstrates concrete obligations for a later operator adapter, not a proof that the current Lean assumptions have been acquired."
+      ],
+      "epic_revisions": [
+        "Prioritize a small input-assembly/commutation comparison before copying operator infrastructure.",
+        "Require chain-law and norm-bound checks separately from data construction.",
+        "Retain the repair-versus-state distinction and explicit repair-basis admission."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_types/src/quotient.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_types\\src\\quotient.rs",
+      "sha256": "1a8bc4383cd31be24dd5cb27ef1376761ef52e8abaf77b8e5c4086064342ad90",
+      "bytes": 8357,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 210
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Partition result DTO plus a PartitionWitness constructor checking nonempty classes, in-range unique state membership, complete coverage and agreement of class_map. It also defines generic bounded-count records and source tests.",
+      "why_relevant": "Useful basic certificate for finite partition well-formedness and a clear boundary between a partition table and a semantically adequate quotient.",
+      "import_decision": "reuse_existing",
+      "concrete_findings": [
+        "CongruenceCoreQuotient fields are public and serializable; the names minimal adequate and stabilization index are not validated by PartitionWitness.",
+        "Partition validation receives no action, observation, relation or refinement history, so it cannot establish congruence, behavioral adequacy, coarseness/minimality or stabilization.",
+        "A raw DTO can be constructed or deserialized without any witness.",
+        "Class count is not a minimum unless the task and admissible partitions are fixed and compared."
+      ],
+      "current_omega_overlap": [
+        "WitnessedDifference.BehavioralQuotient already defines equality of all finite-word readouts, greatest invariant relation and conditional stabilization correctness.",
+        "Reuse those semantic obligations and add only a finite partition encoding if later agreed."
+      ],
+      "epic_revisions": [
+        "Epic must separate partition shape checks from semantic congruence/readout checks and minimality evidence.",
+        "Never use a serialized stabilization_index as proof of stabilization."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_types/src/quotient_mass.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_types\\src\\quotient_mass.rs",
+      "sha256": "2ba1c4ab5eda61bd03619684906d39e54f80c63c8172c6df6b9b0e04dbafdb4a",
+      "bytes": 6466,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 183
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Exact nonnegative scalar/interval wrapper carrying quotient and carrier hashes. A constructor consumes VerifiedExactPhi1, while try_new and try_induced only check rational validity and nonnegativity; induced labels are stored as public booleans.",
+      "why_relevant": "Relevant as both an exact-arithmetic admission pattern and a concrete warning that quotient bindings and an induced-norm label are weaker than a replayed quotient-norm certificate.",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        "try_induced accepts any valid nonnegative exact/interval scalar and sets is_induced_norm=true without verifying quotient invariance, norm axioms, optimality or relation to Phi1.",
+        "induced_from_verified_phi1 copies the verified value but accepts externally supplied quotient/carrier hashes; this function itself does not check those hashes describe the certificate inputs.",
+        "Public fields and serde allow construction/deserialization without constructor checks.",
+        "Hash identity does not prove equality of mathematical carriers or authenticated provenance.",
+        "The source correctly retains tiny/huge exact rationals outside f64 range; that numerical robustness does not certify a norm."
+      ],
+      "current_omega_overlap": [
+        "Omega repair-quotient and zero-gap modules already distinguish algebraic quotient data from minimum/dual-certificate evidence.",
+        "Do not add a duplicate mass abstraction whose only additional content is a label."
+      ],
+      "epic_revisions": [
+        "Require verified origin and actual carrier/quotient binding before calling a value induced.",
+        "Treat a nonnegative scalar label as metadata until an independent bound/optimality witness is checked."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_symbol_game/src/measurement_certificate.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_symbol_game\\src\\measurement_certificate.rs",
+      "sha256": "5ebaa823641cc0ed9f6f36253f1b47bd773abee0db3bb5a7d59479f16bde62f6",
+      "bytes": 15038,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 402
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Input-bound finite moment certificate protocol. It validates Pauli support, arity, dimensions and canonical rationals; constructs the declared cycle differential; recomputes product-distance witness arithmetic; hashes the request; and verifies by comparing a recomputed certificate against an independently supplied expected contract.",
+      "why_relevant": "A useful pattern for binding normal-form premises to verifier expectations so rehashing altered data cannot silently change support/error assumptions. It distinguishes finite correlation/product-distance evidence from entanglement and laboratory coverage.",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        "The coverage assumption is checked as nonempty bounded text and returned as declared_assumption_not_verified; no calibration, laboratory sampling or physical coverage is certified.",
+        "Expected contract independence is an API obligation: a caller who supplies the attacker-modified contract as expected has changed the task.",
+        "Product-distance correctness resides in omega_functional::product_distance and Phi1 owners, not in the protocol hash.",
+        "The chosen cyclic repair rule, moment interpretation and Pauli observables are supplied structure, not consequences of Genesis.",
+        "No protocol test or arithmetic owner was executed."
+      ],
+      "current_omega_overlap": [
+        "WitnessedDifference.Measurement already separates measurand, indication, calibration chain, uncertainty and provenance.",
+        "That Lean data model is not this finite Pauli-moment lower-bound protocol; compare the distinct premises rather than claim one certifies the other."
+      ],
+      "epic_revisions": [
+        "Add independent expected-contract binding as a receipt acceptance criterion.",
+        "Keep laboratory coverage and finite arithmetic on separate axes.",
+        "Do not relabel a product-distance result as entanglement or consciousness evidence."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "omega_operad_theory/src/kernel/canonical.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\omega_operad_theory\\src\\kernel\\canonical.rs",
+      "sha256": "fafd9f5ebaff2069c38040a0c79a60fd9317d5b57c0ab880cbb3e3f815b534a4",
+      "bytes": 12401,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 332
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Deterministic JSON-envelope encoding with sorted object keys and preserved array order, ASCII text/domain validation, float refusal and SHA-256 content identifiers. It intentionally narrows Python parity to an admitted ASCII/integer domain rather than approximating Unicode normalization.",
+      "why_relevant": "An actual serialization canonicalizer candidate for normal-form receipts: the equivalence being erased is map insertion order plus declared identifier normalization, not semantic program equivalence.",
+      "import_decision": "adapt_after_slice_agreement",
+      "concrete_findings": [
+        "Non-ASCII strings/keys are refused; Python NFC support is not reproduced on the full Python input domain.",
+        "Accepted integer range depends on serde_json representation/features; Python arbitrary-precision support should not be assumed to match without a pinned domain.",
+        "A hash is an identifier over canonical bytes, not a collision-free complete mathematical invariant or a proof the payload is true.",
+        "The module canonicalizes JSON syntax, not operad associativity, arbitrary graph isomorphism, behavior or quotient classes.",
+        "Pinned encoding policy is necessary because changing a single byte changes stored IDs."
+      ],
+      "current_omega_overlap": [
+        "Existing Omega source-bound receipt checkers already use hashes and pinned schemas; their actual encoding rules must be compared before adopting this separate policy.",
+        "No existing mathematical normal form is superseded by a JSON canonicalizer."
+      ],
+      "epic_revisions": [
+        "If selected, agree one bounded receipt-encoding slice with explicit ASCII/integer policy and array semantics.",
+        "Check canonical-byte idempotence, order invariance and changed-payload distinction; compare bytes before digests.",
+        "Do not import the whole Rust operad crate to obtain a small serialization rule."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "source": "anomalon_rust",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "file": "tests/omega_operad_theory/canonical_parity.rs",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine\\crates_rs\\tests\\omega_operad_theory\\canonical_parity.rs",
+      "sha256": "de63b84b1787466710e7008fa4b251015ebe5f59e28c93983bbd87d176daf7dc",
+      "bytes": 12026,
+      "relevant": 1,
+      "review_method": "semantic_complete_file",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "ranges": [
+          {
+            "start_line": 1,
+            "end_line": 326
+          }
+        ],
+        "unread_remainder": "none"
+      },
+      "summary": "Cross-language regression suite loading Python-generated fixtures and comparing Rust identifiers for operation specs, colours, operand references, raw envelopes and observer declarations; also checks catalog uniqueness and includes unrelated bounded-count tests.",
+      "why_relevant": "Useful parity-check design for a proposed receipt canonicalizer, especially distinguishing encoding agreement from mathematical correctness or global equivalence.",
+      "import_decision": "reference_only",
+      "concrete_findings": [
+        "These are finite generated regression vectors, not a theorem of parity for all inputs.",
+        "The checked fixture currently contains 245 operation cases, 10 colours, 7 raw envelopes and 3 observers with no skipped catalog entries; this is a parsed local snapshot, not executed test evidence.",
+        "A fixture can drift from its generator or current catalog; pin generator, Python owner, fixture and Rust source together.",
+        "Matching hashes proves encoding agreement only for the cases compared; it does not validate operation semantics or observer declarations.",
+        "The generic capacity test is unrelated to canonical encoding coverage."
+      ],
+      "current_omega_overlap": [
+        "Existing Omega receipt and source-hash checks already support provenance validation.",
+        "If a new cross-language canonicalizer is agreed, use these test categories as a checklist while preserving the established receipt format."
+      ],
+      "epic_revisions": [
+        "Require fresh bounded parity evidence only after a concrete encoding change is agreed.",
+        "Include rejection parity for floats, Unicode, duplicate normalized IDs and domain-policy boundaries.",
+        "Do not count copied historical fixture assertions as a fresh run."
+      ],
+      "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying."
+    }
+  ],
+  "supporting_fixture": {
+    "file": "tests/omega_operad_theory/fixtures/canonical_parity.json",
+    "sha256": "50d140b060f055f16d863a56e63f1b2e4027250149a67aab9232e389a883a5fd",
+    "review_method": "structural_json_parse_only",
+    "counts": {
+      "operations": 245,
+      "colours": 10,
+      "envelopes": 7,
+      "observers": 3,
+      "skipped": 0
+    },
+    "tests_executed": false
+  },
+  "scope_limits": [
+    "No new reconstruction or backend adapter implemented.",
+    "Public certificate DTOs, verified constructor results, bytes/hashes, independent arithmetic replay, formal proofs and performed observations remain separate.",
+    "Mutation-accounting comments were read as historical assertions; no mutation experiment was performed.",
+    "All proposed adaptations require a separately agreed small slice."
+  ],
+  "validation": {
+    "record_count": 11,
+    "all_primary_source_hashes_match_initial_inventory": true,
+    "schema_shape_validated": true
+  }
+}

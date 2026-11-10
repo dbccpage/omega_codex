@@ -1,0 +1,175 @@
+{
+  "schema_version": "omega.normal_form_recommendations.v1",
+  "status": "research_proposals_only",
+  "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+  "source_root": "C:\\Users\\a343o\\source\\repos\\anomalon",
+  "validation_performed": "Source content, declarations and selected tests inspected. No Lean elaboration, Rust build, dependency download or runtime execution of legacy sources.",
+  "compatibility": {
+    "legacy_lean_toolchain": "leanprover/lean4:v4.35.0",
+    "omega_pinned_toolchain": "leanprover/lean4:v4.33.0",
+    "implication": "Importing legacy Lean verbatim is not a checked port. Proposals must target Omega's pinned version and report theorem-specific axiom dependencies.",
+    "rust_dependency_boundary": "pair_table_canonical uses linear_algebra BasicMatrix/Semiring/push_forward_square and omega_combinatorics Permutations. Its containing crate also declares external libraries; copying one file would not yield a standalone runnable artifact."
+  },
+  "priority_findings": [
+    {
+      "priority": 1,
+      "path": "omega_engine/crates_rs/omega_linear_algebra/src/pair_table_canonical.rs",
+      "finding": "A precise candidate normal form: joint lexicographic representative of all supplied square tables under one shared vertex permutation, with an optional transported decoration and the witnessing permutation.",
+      "limits": "Full n! enumeration is a declared search budget, not a scalar-work or allocation bound. The appended generic test checks Ok/Err values and cannot substantiate its claimed canonicality mutation coverage.",
+      "companion_paths": [
+        "omega_engine/crates_rs/tests/omega_linear_algebra/pair_table_canonical.rs",
+        "omega_engine/crates_rs/tests/omega_linear_algebra/decorated_pair_orbits.rs"
+      ]
+    },
+    {
+      "priority": 2,
+      "path": "lean4/research_programs/normal_forms/BQNF.lean",
+      "finding": "Finite mean collision, SUM/COUNT extension, integer triangular coboundaries and cycle circulation provide small examples for distinguishing insufficient reports, repair and representational extension.",
+      "limits": "Uses supplied state and availability flags. No claim that algebraic obstruction itself performs a witness or acquires the missing extension."
+    },
+    {
+      "priority": 3,
+      "path": "lean4/NormalFormsCore.lean",
+      "finding": "Scalar max fails transition descent: [10,9] and [10,2] have equal maxima but different maxima after deleting one maximum. An extremum/runner-up pair supports the displayed single-step function.",
+      "limits": "The list-pair equality is not a theorem of arbitrary cohomology, repeated deletion sufficiency or minimal memory. Routing theorems often evaluate Boolean premises."
+    },
+    {
+      "priority": 4,
+      "path": "lean4/ShadowFactorization.lean",
+      "finding": "Shadow collision obstruction, coarsening persistence and augmentation separation criteria align closely with existing Omega mirror/quotient modules.",
+      "limits": "Facade aliases add no mathematical strength. Appending the target value to an observation is explicitly treated as a projection tautology rather than constructive repair. Check overlap before proposing a new theorem."
+    },
+    {
+      "priority": 5,
+      "path": "omega_engine/crates_rs/omega_types/src/observer_quotient.rs",
+      "finding": "Constructor checks show a useful boundary between provenance metadata consistency and verification of an actual observer-induced equivalence relation.",
+      "limits": "Nonzero relation/replay hashes and matching dimensions do not demonstrate that the relation or quotient was computed correctly."
+    },
+    {
+      "priority": 6,
+      "path": "lean4/AntimorphicInvolution.lean",
+      "finding": "Edge reversal is involutive; an indexed path reversal definition and the empty-path concatenation case provide a small symmetry/transport comparison.",
+      "limits": "General reverse-concatenation is explicitly not proved. Protected distinction and stage retraction theorems restate supplied hypotheses; no admissibility procedure or stage lift is constructed."
+    }
+  ],
+  "proposed_slices": [
+    {
+      "id": "NF-JOINT-TABLE-ORBIT",
+      "title": "Joint finite table orbit normal form",
+      "status": "requires_user_slice_agreement_before_implementation",
+      "source": [
+        "omega_engine/crates_rs/omega_linear_algebra/src/pair_table_canonical.rs",
+        "omega_engine/crates_rs/tests/omega_linear_algebra/pair_table_canonical.rs"
+      ],
+      "task": "Produce one deterministic representative of an ordered tuple of square tables under simultaneous relabeling.",
+      "comparison_class": "All n! permutations of a declared finite vertex carrier, applied to every table together.",
+      "cost_measure": "Admitted permutation-enumeration count; scalar work, memory and allocation costs require separate accounting.",
+      "assumptions": [
+        "Finite ordered scalar alphabet or exact rational entries",
+        "Ordered tuple of same-size square tables",
+        "A declared row-major lexicographic ordering",
+        "Complete enumeration or typed refusal before search",
+        "Optional decoration has deterministic transport under the same permutation"
+      ],
+      "intended_result": "Idempotence, invariance under simultaneous relabeling, representative membership with a permutation witness, and separation of distinct finite orbits.",
+      "checks": [
+        "Independent standard-library exhaustive enumeration at n <= 3",
+        "Cases where separately normalizing tables loses their joint relation",
+        "Tie cases, empty carrier and incompatible shape cases",
+        "Mutation that transports decorations or one table by a different permutation",
+        "Pinned Lean theorem/axiom receipt only if a formal module is separately agreed"
+      ],
+      "unresolved_questions": [
+        "Choose scalar alphabet and maximum carrier before fixing executable scope",
+        "Determine whether decorations belong in the first agreed slice",
+        "Determine whether the result is an executable specification or includes a general finite proof"
+      ]
+    },
+    {
+      "id": "NF-TRANSITION-SUFFICIENT-REPORT",
+      "title": "Report sufficiency for one declared transition",
+      "status": "requires_user_slice_agreement_before_implementation",
+      "source": [
+        "lean4/NormalFormsCore.lean",
+        "lean4/research_programs/normal_forms/BQNF.lean"
+      ],
+      "assumptions": [
+        "Finite lists/multisets with declared empty convention",
+        "A single specified update such as delete-one-maximum or insert-one-value",
+        "A report map and post-transition target map"
+      ],
+      "intended_result": "Classify whether that target is constant on report fibers; exhibit the max and mean collisions and a sufficient richer report for the declared step.",
+      "checks": [
+        "Compare with existing ZeroEquivalence and BehavioralQuotient statements before adding theorem aliases",
+        "Enumerate bounded lists including duplicates and empty cases",
+        "Reject a claim that two extrema suffice for arbitrarily many deletions",
+        "Keep routing flags distinct from a constructed repair witness"
+      ],
+      "unresolved_questions": [
+        "Whether to use max deletion or mean insertion as the first example",
+        "Whether normal form should mean canonical representative or merely sufficient statistic in this proposal",
+        "No minimum-memory claim until task, alternative report class and cost are fixed"
+      ]
+    },
+    {
+      "id": "NF-CERTIFICATE-BINDING",
+      "title": "Bind a normal-form receipt to the complete problem",
+      "status": "requires_user_slice_agreement_before_implementation",
+      "source": [
+        "omega_engine/crates_rs/omega_wdp/src/po000_projection_obstruction.rs",
+        "omega_engine/crates_rs/omega_types/src/observer_quotient.rs",
+        "lean4/research_programs/wdp_reasoning/ExecutableReasoning.lean"
+      ],
+      "assumptions": [
+        "Declared finite problem data",
+        "Deterministic checker or recomputation",
+        "Explicit separation of metadata checks from mathematical witness checks"
+      ],
+      "intended_result": "A receipt schema that records source data, result, witness and validation extent; hash consistency alone cannot receive a mathematical verification label.",
+      "checks": [
+        "Change each source-data field while retaining an old receipt",
+        "Supply valid metadata for an invalid relation or permutation witness",
+        "Compare existing AdmissionReplay receipts before introducing new schema",
+        "Reject certificates whose theorem/goal/observer context has changed"
+      ],
+      "unresolved_questions": [
+        "Choose one checker and one certificate kind before implementation",
+        "Decide how much of this is already covered by repository receipts",
+        "No inference from replayability to an endogenous performed witness"
+      ]
+    },
+    {
+      "id": "NF-INTEGER-CHAIN-SMITH",
+      "title": "Integer chain normal form with transformation witnesses",
+      "status": "deferred_candidate_requires_earlier_slice_review",
+      "source": [
+        "omega_engine/crates_rs/omega_homology/src/smith_normal_form.rs"
+      ],
+      "assumptions": [
+        "Finite integer boundary matrices",
+        "Chain condition checked independently",
+        "Declared arithmetic ceiling or unbounded integer implementation",
+        "Unimodular transformation witnesses if certifying Smith form"
+      ],
+      "intended_result": "Preserve integer torsion information discarded by rational-rank reports, with a replayable invariant-factor certificate.",
+      "checks": [
+        "Matrices [2], zero and rectangular cases",
+        "Divisibility chain and unimodularity",
+        "Independent verification of U*A*V = D",
+        "Noninteger entry and overflow refusal cases"
+      ],
+      "unresolved_questions": [
+        "Is integer torsion currently needed by an agreed Omega reconstruction target",
+        "Legacy API returns invariant factors without a full transformation certificate",
+        "Avoid adding dependencies solely to reproduce a named normal form"
+      ]
+    }
+  ],
+  "non_import_rules": [
+    "No source copied or legacy package built in this code audit.",
+    "Automated candidate records require semantic confirmation before import.",
+    "Files marked zero are not deletion recommendations.",
+    "Generated source comments claiming production or mutation counts are recorded as claims, not verification evidence."
+  ],
+  "screening_quality_note": "See refinement_review.json for a purposive 15-file semantic false-positive review and scanner corrections. Automated candidate selection is not an exhaustive semantic audit."
+}

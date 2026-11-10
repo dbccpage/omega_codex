@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "coda_markdown": {
+      "source_root": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine_library\\coda_library\\markdown",
+      "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+      "revision_limit": "Anomalon tracked files clean at audit start; .ana is an unversioned library snapshot, hashes bind content.",
+      "files": 6130,
+      "bytes": 529830673,
+      "positive_candidates": 894,
+      "negative_screen_results": 5236,
+      "unassessed": 0,
+      "human_reviewed": 0,
+      "exclusions": [],
+      "walk_errors": [],
+      "limits": [
+        "Full-content automated screening is not close reading, theorem verification, bibliographic verification, or a definitive negative relevance judgment.",
+        "Full text is scanned; title/abstract/opening evidence controls positive candidate selection. Bibliography-only matches are not enough.",
+        "No source was deleted or copied. Binary numeric relevance is a provisional discovery decision, not a file disposal recommendation."
+      ]
+    },
+    "ana_library": {
+      "source_root": "C:\\.ana\\library",
+      "source_revision": null,
+      "revision_limit": "Anomalon tracked files clean at audit start; .ana is an unversioned library snapshot, hashes bind content.",
+      "files": 9007,
+      "bytes": 780986823,
+      "positive_candidates": 1081,
+      "negative_screen_results": 7926,
+      "unassessed": 0,
+      "human_reviewed": 0,
+      "exclusions": [],
+      "walk_errors": [],
+      "limits": [
+        "Full-content automated screening is not close reading, theorem verification, bibliographic verification, or a definitive negative relevance judgment.",
+        "Full text is scanned; title/abstract/opening evidence controls positive candidate selection. Bibliography-only matches are not enough.",
+        "No source was deleted or copied. Binary numeric relevance is a provisional discovery decision, not a file disposal recommendation."
+      ]
+    }
+  },
+  "distinct_contents": 9007,
+  "duplicate_groups": 6130,
+  "rules": {
+    "normal_forms": {
+      "focus_pattern": "\\b(?:normal forms?|canonical forms?|canonicali[sz]ation|confluen\\w*|term rewriting)\\b",
+      "full_text_probes": [
+        "normal form",
+        "canonical form",
+        "canonicaliz",
+        "canonicalis",
+        "confluen",
+        "term rewriting"
+      ],
+      "rationale": "Compare explicit equivalence relations, representative selection, and termination/confluence obligations for proposed normal forms."
+    },
+    "quotient_observation": {
+      "focus_pattern": "\\b(?:bisimulation|observational equivalence|behavioral equivalence|behavioural equivalence|quotient types?|non.identifiability|identifiability|indistinguishability)\\b",
+      "full_text_probes": [
+        "bisimulation",
+        "observational equivalence",
+        "behavioral equivalence",
+        "behavioural equivalence",
+        "quotient type",
+        "identifiability",
+        "indistinguishability"
+      ],
+      "rationale": "Prior art for observation-relative quotients and non-identification; a bridge to the admitted Omega readout must be specified."
+    },
+    "cochain_obstruction": {
+      "focus_pattern": "\\b(?:discrete hodge|hodge decomposition|cochain complex(?:es)?|cohomological obstructions?|obstruction theory|holonomy|cocycles?)\\b",
+      "full_text_probes": [
+        "discrete hodge",
+        "hodge decomposition",
+        "cochain complex",
+        "cohomological obstruction",
+        "obstruction theory",
+        "holonomy",
+        "cocycle"
+      ],
+      "rationale": "Possible cochain, residual, or cycle-invariant methods for WDP; carrier, maps, coefficients, and norm remain explicit admissions."
+    },
+    "formal_verification": {
+      "focus_pattern": "\\b(?:lean 4|lean4|lean theorem prover|proof assistants?|dependent type theory|homotopy type theory|proof certificates?|proof.carrying|trusted kernel)\\b",
+      "full_text_probes": [
+        "lean 4",
+        "lean4",
+        "lean theorem prover",
+        "proof assistant",
+        "dependent type theory",
+        "homotopy type theory",
+        "proof certificate",
+        "proof-carrying",
+        "trusted kernel"
+      ],
+      "rationale": "Possible methods for small checked slices and evidence receipts; this local transcription is not a checked proof."
+    },
+    "finite_quantum": {
+      "focus_pattern": "\\b(?:mutually unbiased bases|finite quantum|quantum contextuality|bell inequalities|bell inequality|chsh|tsirelson|kochen.specker|sign problem|stoquastic)\\b",
+      "full_text_probes": [
+        "mutually unbiased bases",
+        "finite quantum",
+        "quantum contextuality",
+        "bell inequalit",
+        "chsh",
+        "tsirelson",
+        "kochen",
+        "sign problem",
+        "stoquastic"
+      ],
+      "rationale": "Potential later quantum or sign-obstruction comparison; no derivation from primitive difference follows from topical relevance."
+    },
+    "symmetry_choice": {
+      "focus_pattern": "\\b(?:torsors?|group actions?|equivariant|equivariance|symmetry breaking|choiceless|automorphism groups?)\\b",
+      "full_text_probes": [
+        "torsor",
+        "group action",
+        "equivariant",
+        "equivariance",
+        "symmetry breaking",
+        "choiceless",
+        "automorphism group"
+      ],
+      "rationale": "Potential symmetry/choice comparison for relabeling-invariant constructions; an exact finite comparison task is still required."
+    }
+  }
+}

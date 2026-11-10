@@ -1,0 +1,843 @@
+{
+  "schema_version": "omega.source_close_review.v2",
+  "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+  "status": "close_reading_and_proposals_only",
+  "reviews": [
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_linear_algebra/src/pair_table_canonical.rs",
+      "sha256": "ce453e4683db354f39efed9d27b726b9cdb93596f36cafe1336ea219f296e9f5",
+      "bytes": 4471,
+      "relevant": 1,
+      "summary": "Exact lexicographic minimum of an ordered tuple of square tables under one shared finite vertex permutation; returns a witnessing permutation and examined count, with optional transported decoration.",
+      "why": "Best direct source for the next joint-table normal-form slice. It adds joint incidence and a witness beyond Omega existing single-table orbit census.",
+      "why_relevant": "Best direct source for the next joint-table normal-form slice. It adds joint incidence and a witness beyond Omega existing single-table orbit census.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 111
+          }
+        ],
+        "total_file_lines": 111,
+        "whole_file": true
+      },
+      "import_decision": "adapt_after_slice_agreement",
+      "assumptions": [
+        "Same square dimension for every table; at least one table",
+        "Lawful scalar Semiring and Ord implementations",
+        "Complete n! orbit admitted before search",
+        "Decoration callback is deterministic and obeys the intended transport law; Fn alone does not enforce those semantics"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_algorithm",
+          "lines": [
+            57,
+            93
+          ],
+          "detail": "Checks shapes, constructs full-budget Permutations before calling decoration, pushes every table through the same image and compares concatenated row-major entries before decoration. Strict less-than plus lexicographic iteration retains first witnessing permutation on a tie."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            49,
+            55
+          ],
+          "detail": "Budget measures permutation count, not scalar operations or allocation. Dense incidence matrix multiplication in push_forward_square can cost more than direct table relabeling."
+        },
+        {
+          "kind": "unsupported_verification_claim",
+          "lines": [
+            100,
+            110
+          ],
+          "detail": "The appended mutation test only asserts that literal Ok(1) is Ok and a literal Err is Err. It does not exercise canonicalization or demonstrate six killed normalization mutants."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "scripts/check_pair_excess_counts.py",
+          "lines": [
+            68,
+            74
+          ],
+          "fact": "Already implements simultaneous endpoint relabeling of one integer table."
+        },
+        {
+          "path": "scripts/check_pair_excess_counts.py",
+          "lines": [
+            108,
+            114
+          ],
+          "fact": "Already minimizes each single-table orbit. Reuse that ownership and extend to ordered tuples rather than starting an unrelated normalizer."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "tests/omega_linear_algebra/pair_table_canonical.rs",
+      "sha256": "34abccc4a5f36b94b96d4149873e0907f59d9915ac0f91df23d1391673ebcf2d",
+      "bytes": 7727,
+      "relevant": 1,
+      "summary": "Independent relabeling helper and substantive cases for shared permutations, full three-table orbit minima, a 140-bit entry, witness replay, all six relabeled inputs, malformed shapes, incomplete budgets, empty carrier and ties; then unrelated capacity scaffolding.",
+      "why": "Useful acceptance-case specification for a small independent Omega joint normalizer, preserving the distinction between real algorithm tests and generic appended scaffolding.",
+      "why_relevant": "Useful acceptance-case specification for a small independent Omega joint normalizer, preserving the distinction between real algorithm tests and generic appended scaffolding.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 227
+          }
+        ],
+        "total_file_lines": 227,
+        "whole_file": true
+      },
+      "import_decision": "adapt_after_slice_agreement",
+      "assumptions": [
+        "BigRational exact ordering",
+        "The six displayed n=3 permutations are complete",
+        "Tests specify cases only; they were not run"
+      ],
+      "supported_findings": [
+        {
+          "kind": "strong_test_design",
+          "lines": [
+            44,
+            87
+          ],
+          "detail": "Builds expected orbit using a separate rewrite helper, compares exact minimum, replays returned permutation and checks invariance for each orbit member."
+        },
+        {
+          "kind": "bounded_coverage",
+          "lines": [
+            91,
+            121
+          ],
+          "detail": "Tests invalid shape/empty tuple, n! refusal, n=0 budget one and first-permutation tie. Does not itself prove arbitrary-n invariance or completeness."
+        },
+        {
+          "kind": "separate_scaffolding",
+          "lines": [
+            129,
+            225
+          ],
+          "detail": "Capacity BoundaryRecord test is unrelated to the canonical-table algorithm and should not be imported as normalization evidence."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "scripts/check_pair_excess_counts.py",
+          "lines": [
+            108,
+            114
+          ],
+          "fact": "Existing exhaustive finite orbit style can supply independent expected outputs; add only tuple/witness/budget cases."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "tests/omega_linear_algebra/decorated_pair_orbits.rs",
+      "sha256": "7eababfc13b490516b4694b14703348ed7c6df50bbe5ff9d76f55ee465d2c0a9",
+      "bytes": 6368,
+      "relevant": 1,
+      "summary": "Checks decorations travel under the same witnessing permutation for raw and gauge orbits, target-fixed alignment, budget refusal before callback effects and empty-table decoration; then generic capacity scaffolding.",
+      "why": "Good reference for the later decoration extension; avoid expanding the first joint-table slice before scalar tables and witness semantics are agreed.",
+      "why_relevant": "Good reference for the later decoration extension; avoid expanding the first joint-table slice before scalar tables and witness semantics are agreed.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 174
+          }
+        ],
+        "total_file_lines": 174,
+        "whole_file": true
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "Declared decoration transport under one shared permutation",
+        "Raw and gauge representatives use different equivalences",
+        "Interior mutable Cell is used to observe callback invocation in the refusal test"
+      ],
+      "supported_findings": [
+        {
+          "kind": "strong_test_design",
+          "lines": [
+            54,
+            68
+          ],
+          "detail": "Insufficient orbit budgets must refuse before any decoration callback; Cell verifies zero calls. Successful empty gauge orbit still evaluates its one decoration."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            19,
+            51
+          ],
+          "detail": "Examples test selected marked vertices and fixed target decoration. They do not establish functoriality for arbitrary callback closures."
+        },
+        {
+          "kind": "separate_scaffolding",
+          "lines": [
+            76,
+            171
+          ],
+          "detail": "Generic capacity records do not verify decorated orbit preservation."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "lines": [
+            106,
+            120
+          ],
+          "fact": "Existing pullback/renormalization coherence is a relevant bridge, but is not a decorated-permutation normal-form theorem."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_linear_algebra/src/gauge_pair_table.rs",
+      "sha256": "6c798e8b51dcca0d5156a5b25635eff0f885e4d3a351517ea6b77b56756545b7",
+      "bytes": 9269,
+      "relevant": 1,
+      "summary": "Rational square-table root-column normalization, full permutation-orbit minimization after each relabeling, optional decoration, and fixed-target alignment returning Some witness or complete None.",
+      "why": "Useful source comparison, but Omega already owns formal root normalization and executable orbit enumeration. Reuse those owners and reconcile conventions before any later rational/gauge adapter.",
+      "why_relevant": "Useful source comparison, but Omega already owns formal root normalization and executable orbit enumeration. Reuse those owners and reconcile conventions before any later rational/gauge adapter.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 253
+          }
+        ],
+        "total_file_lines": 253,
+        "whole_file": true
+      },
+      "import_decision": "reuse_existing",
+      "assumptions": [
+        "Square BigRational table",
+        "Root potential at vertex zero is zero even if root loop is nonzero",
+        "Every relabeling is renormalized before comparison",
+        "Lawful deterministic decoration transport"
+      ],
+      "supported_findings": [
+        {
+          "kind": "correct_boundary",
+          "lines": [
+            25,
+            45
+          ],
+          "detail": "Uses e(x,0) only for nonroot potentials, preserving all loops including e(0,0); handles n=0 without selecting a root element."
+        },
+        {
+          "kind": "correct_algorithm_scope",
+          "lines": [
+            73,
+            123
+          ],
+          "detail": "Full-budget enumeration precedes search. Canonicalization normalizes after each writing; alignment stops at first witness but returns None only after the admitted orbit is exhausted."
+        },
+        {
+          "kind": "convention_difference",
+          "lines": [
+            27,
+            45
+          ],
+          "detail": "Do not require byte equality with Omega Python root_gauge_normalize: that implementation uses root-row values, whereas this Rust function and Omega Lean use the root-column chart."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "lines": [
+            17,
+            22
+          ],
+          "fact": "Same column-potential normal formula, over Int rather than BigRational."
+        },
+        {
+          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "lines": [
+            59,
+            90
+          ],
+          "fact": "Already states idempotence, equal-normal iff gradient difference, and zero-normal iff exact gradient."
+        },
+        {
+          "path": "code/python/src/wdp/genesis_bridges/gauge_and_transport.py",
+          "lines": [
+            13,
+            40
+          ],
+          "fact": "Existing Python uses root-row phi[j]=table[0][j] and subtracts phi[j]-phi[i]. Both charts can be gauge-invariant, but are not the same representative."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_combinatorics/src/enumeration.rs",
+      "sha256": "e4f949b648ff0965bc22f2913416a43deb357d20589b9aa576821a05cc28664a",
+      "bytes": 10780,
+      "relevant": 1,
+      "summary": "Exact BigUint factorial with argument ceiling, complete-enumeration budget gate, lexicographic next-permutation and lazy Permutations iterator including one empty permutation.",
+      "why": "Explains the completeness, refusal and tie-order dependencies of the joint normalizer. Omega can use its existing Python itertools rather than import a Rust combinatorics package.",
+      "why_relevant": "Explains the completeness, refusal and tie-order dependencies of the joint normalizer. Omega can use its existing Python itertools rather than import a Rust combinatorics package.",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 130
+          },
+          {
+            "start": 225,
+            "end": 263
+          }
+        ],
+        "total_file_lines": 328,
+        "whole_file": false
+      },
+      "import_decision": "reuse_existing",
+      "assumptions": [
+        "n <= 20000 for factorial",
+        "Caller permutation limit represented by usize",
+        "Factorial computation itself has a separate argument ceiling"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_dependency",
+          "lines": [
+            233,
+            260
+          ],
+          "detail": "Constructor computes exact factorial and checks budget before building the identity vector; iterator starts with identity then walks lexicographically."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            27,
+            63
+          ],
+          "detail": "n! budget bounds output count; the count computation and memory costs are not charged to that budget. Factorial rejects n above 20000 separately."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "scripts/check_pair_excess_counts.py",
+          "lines": [
+            108,
+            114
+          ],
+          "fact": "Already uses itertools.permutations on range(n) with lexicographic ordering."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_linear_algebra/src/semiring_lumpability.rs",
+      "sha256": "c2c159d90e55bb39bdeb4aef2436fac143678e17b3c71a60e2518da160045e04",
+      "bytes": 10722,
+      "relevant": 1,
+      "summary": "Lawful-semiring matrix product and finite square-table push-forward via incidence matrices, validating a total bounded endpoint map; starts nonempty-block partition validation.",
+      "why": "Necessary provenance for how canonicalization transports tables, but direct permutation relabeling already exists in Omega and avoids importing general aggregation machinery.",
+      "why_relevant": "Necessary provenance for how canonicalization transports tables, but direct permutation relabeling already exists in Omega and avoids importing general aggregation machinery.",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 83
+          }
+        ],
+        "total_file_lines": 305,
+        "whole_file": false
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "Semiring laws are an implementer obligation",
+        "Image has source-carrier length and bounded target vertices",
+        "General push-forward may merge fibers, while a permutation does not"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_transport",
+          "lines": [
+            34,
+            59
+          ],
+          "detail": "Constructs target/source incidence H and computes H M H^T. Noninjective maps sum endpoint fibers; the file explicitly says this is not a quotient of a cochain repair space."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            14,
+            31
+          ],
+          "detail": "Matrix multiplication evaluates additions/multiplications, including zero terms; lawful semiring identities are needed to identify permutation push-forward with mere cell copying."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "scripts/check_pair_excess_counts.py",
+          "lines": [
+            68,
+            74
+          ],
+          "fact": "Direct entry relocation implements the exact permutation case without semiring operations."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_homology/src/smith_normal_form.rs",
+      "sha256": "5c7a5e6071affd9bc31e7016bcf94b5585a7378becbaf545538b6532d5d629ac",
+      "bytes": 14388,
+      "relevant": 1,
+      "summary": "An i128 invariant-factor elimination kernel and rational-boundary-to-integer conversion, exposing torsion coefficients in degrees zero and one of a supplied three-term chain complex; includes finite matrix/torsion/refusal tests.",
+      "why": "Relevant as a cautionary source and torsion motivation, but its advertised typed-overflow boundary has concrete unchecked operations; a separate BigInt implementation already exists.",
+      "why_relevant": "Relevant as a cautionary source and torsion motivation, but its advertised typed-overflow boundary has concrete unchecked operations; a separate BigInt implementation already exists.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 378
+          }
+        ],
+        "total_file_lines": 378,
+        "whole_file": true
+      },
+      "import_decision": "do_not_import",
+      "assumptions": [
+        "Incoming matrices are rectangular despite public Vec<Vec<i128>> interface",
+        "All required invariant factors fit positive i128",
+        "ChainComplex construction establishes shape and chain condition for the higher-level API",
+        "Integer lattice, not just rational-rank semantics"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_defect",
+          "priority": "high",
+          "lines": [
+            143,
+            143
+          ],
+          "detail": "Unconditional signed abs cannot represent abs(i128::MIN). Public input [[i128::MIN]] reaches this operation, so it cannot return the promised positive invariant factor or typed OverflowCeiling. Static counterexample; not executed."
+        },
+        {
+          "kind": "supported_defect",
+          "priority": "high",
+          "lines": [
+            184,
+            206
+          ],
+          "detail": "Signed divisions are unchecked. Input [[-1],[i128::MIN]] selects pivot -1 and reaches i128::MIN / -1 in column elimination, which overflows rather than returning the declared checked-arithmetic error. Static counterexample; not executed."
+        },
+        {
+          "kind": "supported_defect",
+          "priority": "medium",
+          "lines": [
+            115,
+            128
+          ],
+          "detail": "Public invariant_factors infers column count from row zero and never rejects ragged rows. [[1],[]] reaches indexing a[1][0] during elimination and can panic. Higher-level BasicMatrix conversion does not repair this public-input boundary."
+        },
+        {
+          "kind": "certificate_gap",
+          "lines": [
+            115,
+            147
+          ],
+          "detail": "Returns invariant factors only, without U/V transformations or replayable unimodularity witnesses."
+        },
+        {
+          "kind": "test_gap",
+          "lines": [
+            280,
+            377
+          ],
+          "detail": "Inspected inline tests cover small ordinary matrices, rank deficiency, empty matrices, Z/2 torsion, noninteger refusal and invalid degree; they do not cover these signed-minimum or jagged-row counterexamples."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean",
+          "fact": "Existing repository discusses bounded torsion examples; no Smith implementation was found by the scoped filename/symbol searches in current lean4/scripts/code/python/src. This is not a full repository absence claim."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_linear_algebra/src/smith_normal_form.rs",
+      "sha256": "bc559d8b1acc5c01f70d8b1b59edf68b79d9ea666a57395972dc3457b40c901d",
+      "bytes": 40750,
+      "relevant": 1,
+      "summary": "BigInt Smith normal form with tracked row/column transformations, positive divisible diagonal invariants, exact U*A*V=D verification, bounded repeated pivot repair, integer conversion and explicitly uncertified sparse gcd heuristic; inspected substantive inline tests.",
+      "why": "Better future integer normal-form owner than the i128 homology kernel. Defer until a reviewed Omega task needs integer torsion or matrix normal forms.",
+      "why_relevant": "Better future integer normal-form owner than the i128 homology kernel. Defer until a reviewed Omega task needs integer torsion or matrix normal forms.",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 800
+          },
+          {
+            "start": 826,
+            "end": 1204
+          }
+        ],
+        "total_file_lines": 1307,
+        "whole_file": false
+      },
+      "import_decision": "adapt_after_slice_agreement",
+      "assumptions": [
+        "BasicMatrix shape/storage invariants",
+        "BigInt arithmetic and matrix multiplication semantics",
+        "Unimodularity follows from constructed elementary transformations",
+        "Default per-pivot limit is 10000; this is a resource policy, not a universal termination proof"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_certificate_construction",
+          "lines": [
+            103,
+            129
+          ],
+          "detail": "Private SmithNormalForm stores diagonal, D, U and V. Row/column elementary transformations are tracked; assembler verifies U*A*V=D before returning."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            73,
+            91
+          ],
+          "detail": "SmithDiagonal::new_checked only verifies positivity/divisibility of a supplied list. It does not bind that list to an input matrix."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            456,
+            512
+          ],
+          "detail": "Product equality is replayed, while U/V unimodularity relies on the internal construction. A future external certificate verifier must check unimodularity independently or replay elementary operations."
+        },
+        {
+          "kind": "correct_refusal_boundary",
+          "lines": [
+            151,
+            164
+          ],
+          "detail": "A default per-pivot iteration ceiling returns IterationLimitExceeded rather than claim universal termination."
+        },
+        {
+          "kind": "strong_test_design",
+          "lines": [
+            934,
+            1204
+          ],
+          "detail": "Tests replay U*A*V on zero, rectangular, diagonal and triangle incidence matrices; explicit positive/zero iteration-limit cases test refusal accounting. Tests were not run."
+        },
+        {
+          "kind": "correct_separation",
+          "lines": [
+            742,
+            791
+          ],
+          "detail": "Sparse column gcd helper explicitly warns that it is not Smith form and is not invariant under unimodular operations."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "scripts/check_pair_excess_counts.py",
+          "fact": "Current finite rational orbit census is a different task; Smith form is not needed for its next joint-table extension."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_lean4",
+      "file": "research_programs/normal_forms/BQNF.lean",
+      "sha256": "655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e",
+      "bytes": 10957,
+      "relevant": 1,
+      "summary": "Irreflexive pair separation, integer edge/triangle coboundary cancellation, additive repairs, cycle circulation obstruction, mean-update insufficiency, supplied SUM/COUNT transitions and a partial routing function.",
+      "why": "Retain the concrete report-insufficiency example and explicit unresolved-repair boundary; reuse existing Omega primitive/quotient/obstruction statements instead of importing the whole parallel formalization.",
+      "why_relevant": "Retain the concrete report-insufficiency example and explicit unresolved-repair boundary; reuse existing Omega primitive/quotient/obstruction statements instead of importing the whole parallel formalization.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 318
+          }
+        ],
+        "total_file_lines": 318,
+        "whole_file": true
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "Supplied carrier/relation and irreflexivity",
+        "Int-valued cochains on all directed Edge pairs",
+        "MeanRatio positive denominator",
+        "SUM/COUNT summaries are supplied; deletion value membership is not represented",
+        "has_defect, circulation and has_extension are supplied inputs"
+      ],
+      "supported_findings": [
+        {
+          "kind": "theorem_scope",
+          "lines": [
+            177,
+            195
+          ],
+          "detail": "No single update_mean 3 9 can be equivalent to both 15/3 and 18/4. This is a specific shared-report collision, not a minimum-memory theorem."
+        },
+        {
+          "kind": "supported_scope_gap",
+          "lines": [
+            198,
+            247
+          ],
+          "detail": "Comments say exact incremental updates for all CDC operations, but soundness theorems displayed are four evaluations. apply_delete only checks count=0 and accepts any supplied value; no membership witness ties subtraction to a real dataset."
+        },
+        {
+          "kind": "correct_partiality",
+          "lines": [
+            255,
+            279
+          ],
+          "detail": "RepairExact constructor exists but route_transition never emits it. Zero circulation routes to UnresolvedResidual; nonzero plus supplied has_extension routes to ExtendedRegime without constructing that extension."
+        },
+        {
+          "kind": "axiom_limit",
+          "lines": [
+            311,
+            316
+          ],
+          "detail": "Source contains selected #print axioms commands, but this audit did not execute them. No theorem dependency receipt is inferred from source inspection."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/PrimitiveDifference.lean",
+          "lines": [
+            16,
+            30
+          ],
+          "fact": "Already proves irreflexivity implies distinct witnessed endpoints and its exact universal characterization."
+        },
+        {
+          "path": "lean4/ZeroEquivalence.lean",
+          "lines": [
+            88,
+            121
+          ],
+          "fact": "Already proves unary descent iff fiber congruence and no-factor collision obstruction."
+        },
+        {
+          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "lines": [
+            272,
+            338
+          ],
+          "fact": "Already contains integer triangle d1*d0 cancellation and explicit dual/residual obstruction results."
+        },
+        {
+          "path": "lean4/WitnessedDifference/CochainTransport.lean",
+          "lines": [
+            6,
+            36
+          ],
+          "fact": "Already owns generic repair transport and reflection under supplied retractions."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    },
+    {
+      "source_id": "anomalon_lean4",
+      "file": "NormalFormsCore.lean",
+      "sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+      "bytes": 27943,
+      "relevant": 1,
+      "summary": "Inspected relational NF tags and BCNF/3NF checkers, Boolean BQNF routing, max-delete report collision, a two-extremum list report, quantile routing and the start of observer freshness/preorder logic.",
+      "why": "Useful worked counterexample and terminology audit; the exact max collision can instantiate existing Omega quotient obstruction without importing unrelated database/freshness governance code.",
+      "why_relevant": "Useful worked counterexample and terminology audit; the exact max collision can instantiate existing Omega quotient obstruction without importing unrelated database/freshness governance code.",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 400
+          }
+        ],
+        "total_file_lines": 603,
+        "whole_file": false
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "Supplied superkey/prime Boolean oracles and nontrivial-FD input precondition",
+        "Lists of Nat with max(empty)=0 and deletion of first maximum occurrence",
+        "Routing/error fields are claims about supplied status, not constructed repair proofs"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_scope_gap",
+          "lines": [
+            15,
+            29
+          ],
+          "detail": "Heading is documented as a finite set of distinct attributes but stores an unrestricted List; CandidateKey stores only a list and does not establish minimality. These are data envelopes, not verified mathematical membership witnesses."
+        },
+        {
+          "kind": "supported_scope_gap",
+          "lines": [
+            77,
+            80
+          ],
+          "detail": "TernaryJoinInstanceWitness has freely supplied cardinalities and an overridable Bool default. No actual body, projections, inclusion or equality proof is stored; equal numbers alone cannot certify an arbitrary join instance."
+        },
+        {
+          "kind": "supported_scope_gap",
+          "lines": [
+            96,
+            120
+          ],
+          "detail": "BQNFState has independent Booleans and routes is_exact_boundary=true to Repair even when coboundary_closed=false. The theorem evaluates those flags; it does not establish d1*d0=0 or a real repair witness."
+        },
+        {
+          "kind": "supported_scope_gap",
+          "lines": [
+            128,
+            159
+          ],
+          "detail": "PriorityQueueCochain has no queue contents. Routing ignores top_is_extremum entirely; has_elements=true is enough to select Repair."
+        },
+        {
+          "kind": "precise_useful_result",
+          "lines": [
+            181,
+            230
+          ],
+          "detail": "[10,9] and [10,2] share maximum but differ after eraseMax. extremum2Cochain adds exactly the next requested output as its second coordinate, making one-step recovery definitional; it does not prove a general quotient theorem, repeated-deletion sufficiency or minimality."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            233,
+            287
+          ],
+          "detail": "Quantile error_bound_scaled is a supplied number, not a proved bound from a concrete sketch. Routing within tolerance is a theorem of that status function."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/ZeroEquivalence.lean",
+          "lines": [
+            101,
+            121
+          ],
+          "fact": "Existing generic collision/descent theorem can host the max example."
+        },
+        {
+          "path": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+          "lines": [
+            28,
+            70
+          ],
+          "fact": "Existing immediate versus finite-word behavioral equivalence explains why one-step sufficient reports need not support repeated deletions."
+        }
+      ],
+      "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed."
+    }
+  ],
+  "revised_epic_priorities": [
+    {
+      "priority": 1,
+      "slice": "Joint raw integer table orbit representative",
+      "decision": "Agree one small extension to existing permute_table/orbit owner: ordered tuple, shared permutation, complete budget refusal and replayable permutation witness. Leave decorations/gauge for later agreement.",
+      "new_checks": [
+        "independent exhaustive n<=3 tuple orbit",
+        "same permutation across every table",
+        "idempotence and orbit invariance",
+        "returned witness reconstruction",
+        "empty carrier, ties, malformed shapes and insufficient n! budget"
+      ],
+      "limits": "No minimum scalar work or allocation claim; no reconstruction from an unadmitted carrier."
+    },
+    {
+      "priority": 2,
+      "slice": "Report sufficiency examples",
+      "decision": "Reuse ZeroEquivalence/BehavioralQuotient; add a narrowly agreed max-deletion or mean-insertion example rather than a parallel BQNF theorem library.",
+      "new_checks": [
+        "duplicates and empty conventions",
+        "two-extrema one-step versus repeated-deletion counterexample",
+        "delete membership premise if using real dataset semantics"
+      ],
+      "limits": "Do not call added target coordinate a constructive general repair or claim minimum memory without comparison class/cost."
+    },
+    {
+      "priority": 3,
+      "slice": "Gauge/rational or F2 variants",
+      "decision": "Conditional later slice only: settle root-row/root-column representative convention and algebraic coefficient domain before adapting gauge canonicalization or other field forms.",
+      "new_checks": [
+        "existing Lean column-chart versus Python row-chart comparison",
+        "root loops retained",
+        "renormalize after permutation",
+        "coherent decoration transport if included"
+      ],
+      "limits": "No byte-identity assumption across distinct valid gauge charts; no automatic coefficient-domain lift."
+    },
+    {
+      "priority": 4,
+      "slice": "Certificate acceptance criterion",
+      "decision": "Require source/problem binding, algorithm-specific witness checks and explicit replay extent as acceptance criteria for each approved slice.",
+      "new_checks": [
+        "mutate each input/result/witness field",
+        "reject independent-table permutations",
+        "do not count generic BoundaryRecord tests as algorithm mutations"
+      ],
+      "limits": "Metadata and generic typed-refusal smoke tests are not mathematical certification."
+    },
+    {
+      "priority": 5,
+      "slice": "Smith integer normal form",
+      "decision": "Deferred. Reject homology i128 kernel for import; if a task needs Smith form, assess the existing linear_algebra BigInt/U-V owner and build an independent unimodularity/product checker in an agreed slice.",
+      "new_checks": [
+        "signed-minimum and jagged-input refusals for any fixed-width front end",
+        "U*A*V=D and det(U),det(V) in {-1,1}",
+        "positive divisibility chain",
+        "rectangular/empty/noninteger/iteration-limit cases"
+      ],
+      "limits": "No current need established for the top joint-table task; no universal termination claim."
+    }
+  ],
+  "validation_scope": {
+    "legacy_builds_run": false,
+    "legacy_code_executed": false,
+    "source_files_copied": false,
+    "source_files_modified": false,
+    "lean_axiom_dependency_checks_run": false,
+    "semantic_reviews": 10
+  },
+  "limitations": [
+    "Selected extents are stated exactly; unlisted sections of those files are not claimed reviewed.",
+    "Supported defects are source-based counterexamples not runtime reproductions.",
+    "Legacy Lean pins v4.35.0 versus Omega v4.33.0; no compatibility claim follows from source reading.",
+    "Source relevance is separate from import disposition; do_not_import can preserve relevant counterexample evidence."
+  ]
+}

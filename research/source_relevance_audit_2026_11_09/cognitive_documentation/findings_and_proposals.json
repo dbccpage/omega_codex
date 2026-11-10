@@ -1,0 +1,74 @@
+{
+  "schema_version": "omega.source_relevance_findings.v1",
+  "status": "source_audit_and_proposals_only",
+  "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+  "source_root": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine_cognitive_operations\\documentation",
+  "findings": [
+    {
+      "id": "COG-01",
+      "source": "difference_and_experience_manifesto.md",
+      "assessment": "The law-relative obstruction and explicit supply/mention/admission/observation distinctions are directly relevant. Independent replay requires a second execution and comparison operator rather than a trace merely calling itself evidence.",
+      "limit": "The source also makes broad philosophical and physical claims; those remain source assertions. Its finite derivation summaries are not newly checked here."
+    },
+    {
+      "id": "COG-02",
+      "source": "cognitive_obstruction_modeling.md",
+      "assessment": "Restriction mismatch and projection of a detectable residual to zero can motivate small finite examples.",
+      "limit": "A set-valued presheaf mismatch does not by itself construct a Cech cohomology class. A coefficient algebra, a complex, cocycle condition, coboundaries and a nontrivial quotient class must be specified. Neither connection curvature nor failure to commute establishes cognition or experience."
+    },
+    {
+      "id": "COG-03",
+      "source": "mutation_bridge/mutation_bridge_report.json",
+      "assessment": "The finite kill-vector carrier is a particularly concrete example of observational equivalence, duplicate tests and cost-minimal separating test selection.",
+      "limit": "The historical report's counts were parsed, not rerun. It concerns the listed mutants and unit-price tests; it does not certify detector adequacy, all program semantics, or a global minimum."
+    },
+    {
+      "id": "COG-04",
+      "source": "basis_unification_chain.jsonl",
+      "assessment": "The triangle/qubit/field chain is useful as an explicit list of gaps to examine, rather than as a derivation.",
+      "limit": "Named morphism edges do not construct maps. Triangle geometry, a Hilbert state space, phases, tensor products and continuum limits are separate admissions."
+    },
+    {
+      "id": "COG-05",
+      "sources": ["basis_mathematics.jsonl", "basis_physics.jsonl"],
+      "assessment": "Keep as discovery indexes only. They mix definitions, truncated fields, repeated identifiers, document excerpts and speculative interpretations.",
+      "limit": "The Godel/consciousness preview is not a mathematical consequence of incompleteness. No external reference or physical claim was independently verified in this local source audit."
+    }
+  ],
+  "proposed_slices": [
+    {
+      "id": "COG-P1",
+      "title": "Declared observational quotient for a finite mutation carrier",
+      "status": "proposed_requires_user_agreement",
+      "sources": ["mutation_bridge/frozen_files_manifest.json", "mutation_bridge/mutation_bridge_report.json"],
+      "assumptions": ["Explicit finite list of original plus mutants", "Explicit finite tests and complete recorded kill vectors", "Two tests equivalent exactly when their result vectors agree on the declared carrier", "Unit cost per selected test unless another cost is explicitly admitted"],
+      "intended_result": "A small contract or finite example giving an observational partition and a minimum-cost separating cover for that exact carrier, with a witness subset and scope-bound lower-bound evidence.",
+      "checks": ["Hash-bind source report and manifest", "Independently reconstruct equal-vector classes", "Verify selected tests separate every stipulated distinguishable mutant pair", "Exhaustively enumerate cheaper subsets for the declared small fixture", "Reject changes to carrier, kill bit or cost without recomputation"],
+      "unresolved_questions": ["Is this a normal form with a canonical representative, or only an observational quotient and cover problem?", "Which small fixture is useful without importing the governance implementation?", "Should only source-reported outcomes be modeled, or should a separately agreed replay be performed?"],
+      "claim_boundary": "No program-equivalence, general mutation-adequacy or global minimum claim; source report inspection remains distinct from fresh executed witnessing."
+    },
+    {
+      "id": "COG-P2",
+      "title": "Typed obstruction versus projected residual loss",
+      "status": "proposed_requires_user_agreement",
+      "sources": ["cognitive_obstruction_modeling.md", "difference_and_experience_manifesto.md"],
+      "assumptions": ["A finite set of local contexts and overlap restriction maps", "A named compatibility law", "An explicit observation/projection map", "A selected task and protected distinction"],
+      "intended_result": "A small countermodel exhibiting incompatible local data whose incompatibility is hidden by projection, with a distinct successful-gluing control.",
+      "checks": ["Check restriction identity and composition before calling the structure a presheaf", "Enumerate overlap compatibility and possible global extensions", "Show the chosen observation identifies a compatible and incompatible case", "Do not introduce cohomology terminology unless the required algebra and complex are constructed"],
+      "unresolved_questions": ["Does existing Omega quotient/descent work already supply this fixture?", "Is a set-valued finite example sufficient, or is a later abelian cochain slice wanted?", "Which declared output task must the projection preserve?"],
+      "claim_boundary": "Structural information loss only; no consciousness, physiology, empirical error-detection or nature-as-premise claims."
+    },
+    {
+      "id": "COG-P3",
+      "title": "Independent replay receipt contract",
+      "status": "proposed_requires_user_agreement",
+      "sources": ["difference_and_experience_manifesto.md", "mutation_bridge/frozen_files_manifest.json"],
+      "assumptions": ["Declared deterministic transition evaluator and pinned initial inputs", "A preserved first trace", "A separately invoked replay operation", "Declared comparison and freshness policy"],
+      "intended_result": "A contract distinguishing specification of replayability, a performed replay, and a matching comparison result; initially prefer adapting existing AdmissionReplay receipts rather than creating a second framework.",
+      "checks": ["Identify and compare current AdmissionReplay coverage before adding anything", "Bind evaluator/input/output hashes", "Make changed initial state, transition, trace and comparison explicit rejected cases", "Record that a source hash does not prove independent acquisition or empirical truth"],
+      "unresolved_questions": ["What independence is actually required: invocation, implementation, evaluator, or source?", "Which existing receipt fields suffice?", "Should missing replay be a typed incomplete state or refusal?"],
+      "claim_boundary": "No source log becomes witnessed evidence merely by self-description; no new implementation authorized by this proposal."
+    }
+  ],
+  "preservation": "No legacy file changed, deleted, executed or copied. No Lean or Rust build performed. No commit, push, PR or merge performed."
+}
