@@ -105,14 +105,14 @@ jobs:
           use-github-cache: "false"
       - name: Check every theorem and its axiom dependencies
         run: |
-          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity LocalStrategyCapacity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer PricedObservation ReportGroundedImprovement
+          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity LocalStrategyCapacity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer PricedObservation InterpreterVerdict ReportGroundedImprovement
           python3 - << 'PY'
           import json
           import sys
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 207, f"Expected 207 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 235, f"Expected 235 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -192,6 +192,40 @@ jobs:
           python3 -m unittest discover -s tests -p test_representative_calibration_mutations.py -v
           python3 -m unittest discover -s tests -p test_po_curvature_cochain_mutations.py -v
           python3 -m unittest discover -s tests -p test_tolerance_holonomy_bound_mutations.py -v
+      - name: Legacy integration wave 3 statement mutations fail to compile
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_probe_acquisition_mutations.py -v
+          python3 -m unittest discover -s tests -p test_scoped_authorization_mutations.py -v
+          python3 -m unittest discover -s tests -p test_regime4_uncollapse_mutations.py -v
+          python3 -m unittest discover -s tests -p test_path_dependent_cost_mutations.py -v
+          python3 -m unittest discover -s tests -p test_prefix_threads_mutations.py -v
+          python3 -m unittest discover -s tests -p test_simulation_cycle_collapse_mutations.py -v
+          python3 -m unittest discover -s tests -p test_footprint_commutation_mutations.py -v
+          python3 -m unittest discover -s tests -p test_cancellation_certificate_mutations.py -v
+          python3 -m unittest discover -s tests -p test_family_closure_naturality_mutations.py -v
+          python3 -m unittest discover -s tests -p test_family_embedding_mutations.py -v
+          python3 -m unittest discover -s tests -p test_natural_section_holonomy_mutations.py -v
+          python3 -m unittest discover -s tests -p test_chord_square_repair_price_mutations.py -v
+          python3 -m unittest discover -s tests -p test_rung_round_counts_mutations.py -v
+          python3 -m unittest discover -s tests -p test_genesis_iso_transport_mutations.py -v
+          python3 -m unittest discover -s tests -p test_stake_demand_inertia_mutations.py -v
+          python3 -m unittest discover -s tests -p test_two_ness_floor_mutations.py -v
+          python3 -m unittest discover -s tests -p test_separation_needs_mention_mutations.py -v
+          python3 -m unittest discover -s tests -p test_rung_succession_count_mutations.py -v
+          python3 -m unittest discover -s tests -p test_binary_visibility_mutations.py -v
+          python3 -m unittest discover -s tests -p test_rung_automorphism_meet_mutations.py -v
+          python3 -m unittest discover -s tests -p test_lawful_diagonal_mutations.py -v
+          python3 -m unittest discover -s tests -p test_interpreter_verdict_mutations.py -v
+          python3 -m unittest discover -s tests -p test_feedback_record_cost_mutations.py -v
+          python3 -m unittest discover -s tests -p test_feedback_record_reach_mutations.py -v
+          python3 -m unittest discover -s tests -p test_identification_undo_mutations.py -v
+          python3 -m unittest discover -s tests -p test_carrying_map_obstruction_mutations.py -v
+          python3 -m unittest discover -s tests -p test_filled_mark_cost_mutations.py -v
+          python3 -m unittest discover -s tests -p test_additive_reach_containment_mutations.py -v
+          python3 scripts/check_certificate_refusal.py
+          python3 -m unittest discover -s tests -p test_check_certificate_refusal.py -v
       - name: LGGR/PFP/CW wave B statement mutations fail to compile
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"

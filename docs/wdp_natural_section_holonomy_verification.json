@@ -1,0 +1,103 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+  "source_sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 49,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "transport_append": [],
+    "transport_reverse_transport": [],
+    "reverse_transport_transport": [],
+    "symm_of_natural": [],
+    "transport_of_natural": [],
+    "Forest.gen_transport": [],
+    "section_iff_generators": [],
+    "transport_of_loopFixed": [],
+    "section_iff_loops_fixed": [],
+    "trivialForest_gen": [],
+    "section_iff_fixed_pair": [],
+    "oneObject_walk_fixed": [],
+    "section_iff_one_object_loops": [],
+    "one_object_holonomy_recovered": [],
+    "Repres.iso_mapPair": [],
+    "section_iff_represent": [],
+    "obstruction_survives_represent": [],
+    "flipFamily_const_natural": [],
+    "chain_hops_keep_order": [],
+    "chainFlip_const_natural": [],
+    "squareWalk_transport": [],
+    "starWalk_transport": [],
+    "squareFlip_no_natural_section": [],
+    "starFlip_no_natural_section": [],
+    "squareFlip_section_without_free": [],
+    "chain2_has_section": [],
+    "square2_no_section": [],
+    "star2_no_section": [],
+    "adjacency_separation_two_labels": [],
+    "square2_obstruction_survives": [],
+    "swapLow_invol": [
+      "propext"
+    ],
+    "fourWalk_moves_pair01": [
+      "propext"
+    ],
+    "constant23_natural": [
+      "propext"
+    ],
+    "loop_moves_pair_yet_section": [
+      "propext"
+    ],
+    "hopPerm_back": [
+      "propext"
+    ],
+    "cyc3_even_no_fixed": [
+      "propext"
+    ],
+    "cyc3Iso_moves": [
+      "propext"
+    ],
+    "cyc3Iso_not_involution": [
+      "propext"
+    ],
+    "star_nonInvolutive_no_section": [
+      "propext"
+    ],
+    "hole3_comp": [
+      "propext"
+    ],
+    "hole3Walk_transport_val": [
+      "propext"
+    ],
+    "hole3Walk_fixes_no_pair": [
+      "propext"
+    ],
+    "square3_no_section": [
+      "propext"
+    ],
+    "even_loop_no_fixed_pair": [
+      "propext"
+    ],
+    "pair_ext3": [],
+    "star3_gen_fixes": [
+      "propext"
+    ],
+    "star3_has_section": [
+      "propext"
+    ],
+    "star3_holonomy_form": [
+      "propext"
+    ],
+    "star3_square3_adjacency_separation": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

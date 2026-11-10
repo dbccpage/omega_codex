@@ -1,16 +1,16 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 335 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 363 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (206 modules, 4673 theorems).
-2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{unit,integration,e2e,mutation}/*.py`, `tests/test_*.py`; 323 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 5 Rust source files covering 42 nodes), verified with exit code 0.
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (234 modules, 5795 theorems).
+2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{unit,integration,e2e,mutation}/*.py`, `tests/test_*.py`; 351 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 5 Rust source files covering 42 nodes), verified with exit code 0.
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 335 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 304 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 363 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 332 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 304 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Narrowest defensible claim**: All 332 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
 - **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 12 open bridge obligations (OWE-05 through OWE-17).
 
 ---
@@ -19,22 +19,22 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **335** | 100.0% | Complete node population in `derivation_dag.json` |
-| **Perfected Nodes** | **304** | 90.7% | All three facets verified, unconditionally derived, zero open bridge dependencies |
-| **Conditionally Perfected** | **4** | 1.2% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **27** | 8.1% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
+| **Total DAG Nodes** | **363** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Perfected Nodes** | **332** | 91.5% | All three facets verified, unconditionally derived, zero open bridge dependencies |
+| **Conditionally Perfected** | **4** | 1.1% | All three facets verified for stepped models; conditional on open bridge obligations |
+| **Non-Perfected Nodes** | **27** | 7.4% | Missing one or more facets, or host substrate admission / open obligation / prospective target |
 | — *DERIVED (Non-Perfected)* | 1 | 0.3% | `DER-20` (empirical genesis record baseline, Python stdlib check only) |
-| — *OWED (Substrate Admissions)* | 4 | 1.2% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |
-| — *OWED (Open Bridge Obligations)* | 12 | 3.6% | `OWE-05`–`OWE-10`, `OWE-12`–`OWE-17` |
-| — *IMAGINED (Planned Stages)* | 10 | 3.0% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
+| — *OWED (Substrate Admissions)* | 4 | 1.1% | `OWE-01`–`OWE-03` (S0–S5 substrate) and `OWE-04` (M1–M3 mechanism choices) |
+| — *OWED (Open Bridge Obligations)* | 12 | 3.3% | `OWE-05`–`OWE-10`, `OWE-12`–`OWE-17` |
+| — *IMAGINED (Planned Stages)* | 10 | 2.8% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 308 derived + 3 partial | 24 missing | 4673 theorems across 206 modules |
-| **Facet 2: Python/Rust Mechanization** | 309 derived + 14 owed (42 Rust-mechanized) | 12 missing | 83 Python check scripts + 5 Rust files (all exit code 0) |
-| **Facet 3: Mathematical Prose** | 335 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 336 derived + 3 partial | 24 missing | 5795 theorems across 234 modules |
+| **Facet 2: Python/Rust Mechanization** | 337 derived + 14 owed (42 Rust-mechanized) | 12 missing | 113 Python check scripts + 5 Rust files (all exit code 0) |
+| **Facet 3: Mathematical Prose** | 363 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -46,15 +46,15 @@ Each node in the derivation DAG is evaluated under three criteria:
 2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Do the Python check scripts and Rust test suites execute cleanly with exit code 0?
 3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?
 
-- **`PERFECTED` (304 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python/Rust checks exit code 0, prose is complete, and zero open bridge obligations are required.
+- **`PERFECTED` (332 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python/Rust checks exit code 0, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (4 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
 - **`NON_PERFECTED` (27 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 ---
 
-## Section 1: Perfected Nodes (304 Nodes)
+## Section 1: Perfected Nodes (332 Nodes)
 
-The following 304 nodes possess complete, verified Lean 4 formalizations, executable Python/Rust mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:
+The following 332 nodes possess complete, verified Lean 4 formalizations, executable Python/Rust mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:
 
 | Node ID | Code | Layer | Lean 4 Module | Theorems | Python Check Script | Primary Prose Reference |
 |---|---|---|---|---:|---|---|
@@ -347,21 +347,49 @@ The following 304 nodes possess complete, verified Lean 4 formalizations, execut
 | `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RepresentativeCalibration` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.Curvature.CurvatureCochain` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ToleranceHolonomyBound` | 18 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-122` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-123` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ObserverCoverage` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-124` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-125` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-126` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `ReportGroundedImprovement` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-127` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SignedGraphBalance` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-128` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.InvolutionCancellation` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-129` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-130` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.KernelJoin` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-131` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-132` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RecordDetermination` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-133` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TseitinParity` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-134` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-135` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-136` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.ProbeAcquisition` | 32 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.ScopedAuthorization` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.Regime4Uncollapse` | 49 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.PathDependentCost` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.PrefixThreads` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SimulationCycleCollapse` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FootprintCommutation` | 52 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.CancellationCertificate` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyClosureNaturality` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.FamilyEmbedding` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.NaturalSectionHolonomy` | 49 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ChordSquareRepairPrice` | 53 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungRoundCounts` | 51 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.GenesisIsoTransport` | 34 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.StakeDemandInertia` | 27 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.TwoNessFloor` | 36 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.SeparationNeedsMention` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungSuccessionCount` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.BinaryVisibility` | 24 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.RungAutomorphismMeet` | 67 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.LawfulDiagonal` | 13 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `5_INTERNAL_METATHEORY` | `InterpreterVerdict` | 46 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FeedbackRecordCost` | 56 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FeedbackRecordReach` | 31 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.IdentificationUndo` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `1_MINIMAL_CHAIN_CORE` | `WitnessedDifference.CarryingMapObstruction` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.FilledMarkCost` | 103 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.AdditiveReachContainment` | 84 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.ObserverCoverage` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `ReportGroundedImprovement` | 14 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.SignedGraphBalance` | 43 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.InvolutionCancellation` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `WitnessedDifference.KernelJoin` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `WitnessedDifference.RecordDetermination` | 15 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.TseitinParity` | 25 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 
 ---
 
@@ -453,7 +481,7 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 
 ---
 
-## Section 4: Comprehensive Master Table of All 335 DAG Nodes
+## Section 4: Comprehensive Master Table of All 363 DAG Nodes
 
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Python Checks | Classification |
 |---|---|---|---|---|---:|---|---|
@@ -777,41 +805,69 @@ The 27 non-perfected nodes are categorized into four distinct groups:
 | `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RepresentativeCalibration` | 28 | 2 scripts | `PERFECTED` |
 | `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.CurvatureCochain` | 18 | 2 scripts | `PERFECTED` |
 | `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ToleranceHolonomyBound` | 18 | 2 scripts | `PERFECTED` |
-| `DER-122` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | 2 scripts | `PERFECTED` |
-| `DER-123` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverCoverage` | 20 | 2 scripts | `PERFECTED` |
-| `DER-124` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | 2 scripts | `PERFECTED` |
-| `DER-125` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | 2 scripts | `PERFECTED` |
-| `DER-126` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ReportGroundedImprovement` | 14 | 2 scripts | `PERFECTED` |
-| `DER-127` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 43 | 2 scripts | `PERFECTED` |
-| `DER-128` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.InvolutionCancellation` | 25 | 2 scripts | `PERFECTED` |
-| `DER-129` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | 2 scripts | `PERFECTED` |
-| `DER-130` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.KernelJoin` | 20 | 2 scripts | `PERFECTED` |
-| `DER-131` | `WDP-ANNULUS-REPAIR-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | 2 scripts | `PERFECTED` |
-| `DER-132` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RecordDetermination` | 15 | 2 scripts | `PERFECTED` |
-| `DER-133` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TseitinParity` | 25 | 2 scripts | `PERFECTED` |
-| `DER-134` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | 2 scripts | `PERFECTED` |
-| `DER-135` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | 2 scripts | `PERFECTED` |
-| `DER-136` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | 2 scripts | `PERFECTED` |
+| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ProbeAcquisition` | 32 | 2 scripts | `PERFECTED` |
+| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ScopedAuthorization` | 35 | 2 scripts | `PERFECTED` |
+| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Regime4Uncollapse` | 49 | 2 scripts | `PERFECTED` |
+| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PathDependentCost` | 35 | 2 scripts | `PERFECTED` |
+| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PrefixThreads` | 43 | 2 scripts | `PERFECTED` |
+| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SimulationCycleCollapse` | 41 | 2 scripts | `PERFECTED` |
+| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FootprintCommutation` | 52 | 2 scripts | `PERFECTED` |
+| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CancellationCertificate` | 28 | 4 scripts | `PERFECTED` |
+| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FamilyClosureNaturality` | 28 | 2 scripts | `PERFECTED` |
+| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FamilyEmbedding` | 13 | 2 scripts | `PERFECTED` |
+| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.NaturalSectionHolonomy` | 49 | 2 scripts | `PERFECTED` |
+| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ChordSquareRepairPrice` | 53 | 2 scripts | `PERFECTED` |
+| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RungRoundCounts` | 51 | 2 scripts | `PERFECTED` |
+| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GenesisIsoTransport` | 34 | 2 scripts | `PERFECTED` |
+| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.StakeDemandInertia` | 27 | 2 scripts | `PERFECTED` |
+| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TwoNessFloor` | 36 | 2 scripts | `PERFECTED` |
+| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SeparationNeedsMention` | 17 | 2 scripts | `PERFECTED` |
+| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RungSuccessionCount` | 17 | 2 scripts | `PERFECTED` |
+| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BinaryVisibility` | 24 | 2 scripts | `PERFECTED` |
+| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RungAutomorphismMeet` | 67 | 2 scripts | `PERFECTED` |
+| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LawfulDiagonal` | 13 | 2 scripts | `PERFECTED` |
+| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `InterpreterVerdict` | 46 | 2 scripts | `PERFECTED` |
+| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FeedbackRecordCost` | 56 | 2 scripts | `PERFECTED` |
+| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FeedbackRecordReach` | 31 | 2 scripts | `PERFECTED` |
+| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.IdentificationUndo` | 33 | 2 scripts | `PERFECTED` |
+| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CarryingMapObstruction` | 25 | 2 scripts | `PERFECTED` |
+| `DER-148` | `H3V-FILLED-MARK-COST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FilledMarkCost` | 103 | 2 scripts | `PERFECTED` |
+| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdditiveReachContainment` | 84 | 2 scripts | `PERFECTED` |
+| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.CertificateCountermodels` | 28 | 2 scripts | `PERFECTED` |
+| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ObserverCoverage` | 20 | 2 scripts | `PERFECTED` |
+| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AdaptiveQueryBudget` | 17 | 2 scripts | `PERFECTED` |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiberMinimaxAcceptor` | 35 | 2 scripts | `PERFECTED` |
+| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ReportGroundedImprovement` | 14 | 2 scripts | `PERFECTED` |
+| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SignedGraphBalance` | 43 | 2 scripts | `PERFECTED` |
+| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.InvolutionCancellation` | 25 | 2 scripts | `PERFECTED` |
+| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DetectorAdmissionLemmas` | 42 | 2 scripts | `PERFECTED` |
+| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.KernelJoin` | 20 | 2 scripts | `PERFECTED` |
+| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.AnnulusRepairMinimum` | 20 | 2 scripts | `PERFECTED` |
+| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RecordDetermination` | 15 | 2 scripts | `PERFECTED` |
+| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TseitinParity` | 25 | 2 scripts | `PERFECTED` |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.EvaluatorGluingDefect` | 56 | 2 scripts | `PERFECTED` |
+| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CompletionRelativeObstruction` | 22 | 2 scripts | `PERFECTED` |
+| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CfNegativeMassFixtures` | 33 | 2 scripts | `PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 206 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 4673 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 206 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 234 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
+- **Total Theorems Audited**: 5795 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 234 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
-- **Coverage**: 308 of 309 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
+- **Coverage**: 336 of 337 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
 ### 5.2 Python & Rust Mechanization Facet
-- **Python Check Scripts**: 83 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 323 nodes.
+- **Python Check Scripts**: 113 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 351 nodes.
 - **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (5 Rust files total, covering 42 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.
-- **Coverage**: 309 of 309 DERIVED nodes possess executable Python check scripts (42 also mechanized in Rust). 14 of 16 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 337 of 337 DERIVED nodes possess executable Python check scripts (42 also mechanized in Rust). 14 of 16 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 335 of 335 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 363 of 363 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `docs/*.md`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---
@@ -824,9 +880,9 @@ The 27 non-perfected nodes are categorized into four distinct groups:
    - Discharge `OWE-07` and `OWE-13` to upgrade `DER-23` to unconditional perfection.
    - Discharge `OWE-14`, `OWE-15`, and `OWE-16` to upgrade `DER-82` to unconditional perfection.
 2. **Formalization of Empirical Baseline**:
-   - Formalize the JSON schema and cryptographic hash-chain verification of `DER-20` in Lean 4 to achieve 309/309 Lean coverage on DERIVED nodes.
+   - Formalize the JSON schema and cryptographic hash-chain verification of `DER-20` in Lean 4 to achieve 337/337 Lean coverage on DERIVED nodes.
 3. **Input to Adversarial Attack (Milestone 4)**:
-   - Provide this catalog of 304 perfected, 4 conditional, and 27 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
+   - Provide this catalog of 332 perfected, 4 conditional, and 27 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 
 ---
 

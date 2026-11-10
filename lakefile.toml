@@ -24,6 +24,8 @@ defaultTargets = [
   "HornSoundnessTransfer",
   # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
   "PricedObservation",
+  # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+  "InterpreterVerdict",
   # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "ReportGroundedImprovement"
 ]
@@ -247,6 +249,34 @@ roots = [
   "WitnessedDifference.UniversalImageDescent",
   "WitnessedDifference.RepresentativeCalibration",
   "WitnessedDifference.ToleranceHolonomyBound",
+  # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+  "WitnessedDifference.ProbeAcquisition",
+  "WitnessedDifference.ScopedAuthorization",
+  "WitnessedDifference.Regime4Uncollapse",
+  "WitnessedDifference.PathDependentCost",
+  "WitnessedDifference.PrefixThreads",
+  "WitnessedDifference.SimulationCycleCollapse",
+  "WitnessedDifference.FootprintCommutation",
+  "WitnessedDifference.CancellationCertificate",
+  "WitnessedDifference.FamilyClosureNaturality",
+  "WitnessedDifference.FamilyEmbedding",
+  "WitnessedDifference.NaturalSectionHolonomy",
+  "WitnessedDifference.ChordSquareRepairPrice",
+  "WitnessedDifference.RungRoundCounts",
+  "WitnessedDifference.GenesisIsoTransport",
+  "WitnessedDifference.StakeDemandInertia",
+  "WitnessedDifference.TwoNessFloor",
+  "WitnessedDifference.SeparationNeedsMention",
+  "WitnessedDifference.RungSuccessionCount",
+  "WitnessedDifference.BinaryVisibility",
+  "WitnessedDifference.RungAutomorphismMeet",
+  "WitnessedDifference.LawfulDiagonal",
+  "WitnessedDifference.FeedbackRecordCost",
+  "WitnessedDifference.FeedbackRecordReach",
+  "WitnessedDifference.IdentificationUndo",
+  "WitnessedDifference.CarryingMapObstruction",
+  "WitnessedDifference.FilledMarkCost",
+  "WitnessedDifference.AdditiveReachContainment",
   # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "WitnessedDifference.ObserverCoverage",
   "WitnessedDifference.AdaptiveQueryBudget",
@@ -345,6 +375,11 @@ srcDir = "lean4"
 # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
 [[lean_lib]]
 name = "PricedObservation"
+srcDir = "lean4"
+
+# Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+[[lean_lib]]
+name = "InterpreterVerdict"
 srcDir = "lean4"
 
 # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.

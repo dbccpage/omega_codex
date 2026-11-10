@@ -1,0 +1,100 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FootprintCommutation.lean",
+  "source_sha256": "09a8d946e247bf18c75f0d179802e7c5a42acd18fea35f15c312561014b062dd",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 52,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "hi_pack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lo_pack": [
+      "propext"
+    ],
+    "pack2_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hi_lt": [
+      "propext"
+    ],
+    "lo_lt": [],
+    "unpack3_pack3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pack3_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unpack3_lt": [
+      "propext"
+    ],
+    "ext": [],
+    "locusInterferes_symm": [],
+    "interferes_symm": [],
+    "isDisjoint_symm": [],
+    "single_pairwise_disjoint": [],
+    "single_self_interferes": [],
+    "bool_three": [],
+    "bool_four": [],
+    "disjoint_at": [],
+    "disjoint_commutes": [],
+    "updAt_respects": [],
+    "updAt_commute": [],
+    "opW1_respects": [],
+    "opW2_respects": [],
+    "write_write_conflict": [],
+    "opCopyM_respects": [],
+    "opIncM_respects": [],
+    "read_write_conflict": [],
+    "lying_footprint_fails": [],
+    "left_right_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flipB_lt": [],
+    "uncoupled_square_holds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_right_needs_range": [],
+    "coupling_breaks_the_square": [],
+    "alt_tape": [],
+    "alt_mirror_tape": [],
+    "square_on_the_outcome": [],
+    "square_fails_on_the_tape": [],
+    "solo_tape": [],
+    "locus1_stutters": [],
+    "locus2_stutters": [],
+    "locus1_is_its_own_run": [],
+    "locus2_is_its_own_run": [],
+    "mirror_locus_runs": [],
+    "guard_after": [],
+    "guarded_pair_commutes": [
+      "propext"
+    ],
+    "footprint_swap_preserves_run": [
+      "propext"
+    ],
+    "opB_respects": [],
+    "fixture_disjoint_pairs": [],
+    "fixture_swap_in_context": [
+      "propext"
+    ],
+    "fixture_refusal_agrees": [],
+    "interfering_events_do_not_commute": [],
+    "opY_respects": [],
+    "guard_reads_needed": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

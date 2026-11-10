@@ -1,0 +1,99 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PathDependentCost.lean",
+  "source_sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 35,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "act_append": [],
+    "edgeSum_additive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "additive_empty_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "additive_eq_edgeSum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_agrees_on_routes": [],
+    "not_exact_of_routes": [],
+    "le_act": [],
+    "closed_walk_stationary": [
+      "propext"
+    ],
+    "closed_walk_instance": [
+      "propext"
+    ],
+    "closed_walk_needs_anti": [],
+    "closed_walk_needs_mono": [],
+    "closed_walk_needs_trans": [
+      "propext"
+    ],
+    "span_reads_state": [],
+    "span_square_commutes": [],
+    "span_early": [
+      "propext",
+      "Quot.sound"
+    ],
+    "span_late": [
+      "propext",
+      "Quot.sound"
+    ],
+    "span_prices_order": [
+      "propext",
+      "Quot.sound"
+    ],
+    "span_additive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "span_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unit_count_blind": [],
+    "writes_closed": [
+      "propext"
+    ],
+    "writes_loop_cost": [],
+    "loop_returns": [],
+    "writes_not_exact": [],
+    "writes_swap_needs_commute": [],
+    "writes_closed_instance": [],
+    "cell_length": [
+      "propext"
+    ],
+    "nonempty_not_erased": [
+      "propext"
+    ],
+    "cell_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cannot_erase_loop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cell_instance": [],
+    "natDiff_additive_of_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natDiff_additive_of_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natDiff_not_additive": [],
+    "natDiff_additive_needs_mono": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

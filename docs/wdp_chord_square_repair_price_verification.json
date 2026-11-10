@@ -1,0 +1,126 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+  "source_sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+  "direct_imports": {
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 53,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "inv_e": [],
+    "inv_inv": [],
+    "cancel_left": [],
+    "eq_of_op_inv_eq_e": [],
+    "eq_inv_of_op_eq_e": [],
+    "op_inv_cancel": [],
+    "eq_inv_of_op_eq_e_right": [],
+    "inv_op_rev": [],
+    "assoc3": [],
+    "tele": [],
+    "tr_back": [],
+    "section_of_potential": [],
+    "flux_of_fixed": [],
+    "outer_flux_eq_sum": [],
+    "compT1_true": [
+      "propext"
+    ],
+    "compT2_true": [
+      "propext"
+    ],
+    "section_fluxes_flat": [
+      "propext"
+    ],
+    "potential_steps": [
+      "propext"
+    ],
+    "section_iff_faces_flat": [
+      "propext"
+    ],
+    "ctr_flux1": [
+      "propext"
+    ],
+    "ctr_fluxOuter": [
+      "propext"
+    ],
+    "outer_zero_but_obstructed": [
+      "propext"
+    ],
+    "ctr_identity_has_section": [
+      "propext"
+    ],
+    "compSq_true": [
+      "propext"
+    ],
+    "square_section_iff_flux_zero": [
+      "propext"
+    ],
+    "flux1_d0": [],
+    "flux2_d0": [],
+    "coboundary_of_flat": [],
+    "ind_zero_iff": [],
+    "ind_le_one": [],
+    "ind_one_of_ne": [],
+    "mass_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mass_congr": [],
+    "repair_mass_zero_iff_faces_flat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repair_mass_zero_iff_section": [
+      "propext",
+      "Quot.sound"
+    ],
+    "resA_e01": [],
+    "resA_e13": [],
+    "resA_e32": [],
+    "resA_e20": [],
+    "resA_e03": [],
+    "resB_e01": [],
+    "resB_e03": [],
+    "resB_e32": [],
+    "resB_e20": [],
+    "repair_mass_le_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "axes_of_small_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repair_mass_le_one_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairRep_flux1": [
+      "propext"
+    ],
+    "pairRep_flux2": [
+      "propext"
+    ],
+    "z3_outer_zero_obstructed": [
+      "propext"
+    ],
+    "z3_price_zero_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z3_price_one_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z3_price_two_exact": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

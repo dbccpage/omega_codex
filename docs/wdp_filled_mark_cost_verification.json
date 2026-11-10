@@ -1,0 +1,368 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FilledMarkCost.lean",
+  "source_sha256": "a7d4de1545d11ab61fe556e74aa757f8819126a0e3bba3d2f95f6a5ccfc5727d",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GaugeCostDistance.lean": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 103,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "idF_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idF_of": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idF_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FReach.trans": [],
+    "FReach.single": [],
+    "FStep.wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FReach.wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bare_wf": [],
+    "FSt.F_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FStep.of_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FReach.of_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FReach.forget": [],
+    "FStep.hasFilled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filled_persists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcount_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcount_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcount_fill": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fc_fill": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fc_addTerm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ite_le_ite": [],
+    "fcount_image_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fc_identify_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FSame.fc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FSame.hasFilled": [],
+    "FStep.pot_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FReach.pot_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gain_none": [
+      "propext"
+    ],
+    "reach_fill_to": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FCost.unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcost_eq_of_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcost_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcost_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcost_bare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fill_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_nothing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairFilled_wf": [],
+    "identify_two_filled_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fill_needs_unfilled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "told_iff": [],
+    "told_not_nothing": [
+      "propext"
+    ],
+    "told_congr": [
+      "propext"
+    ],
+    "never_told_of_loops_zero": [],
+    "told_after_fill": [
+      "propext"
+    ],
+    "not_told_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toldOne_told": [],
+    "awayOne_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_told_cases_needs_hyps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoWayFilled_never_told": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_tells": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aroundFilled_never_told": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_clear_f": [
+      "propext"
+    ],
+    "reach_grow_f": [],
+    "reach_atoms_f": [],
+    "collapse_f": [
+      "propext",
+      "Quot.sound"
+    ],
+    "glue_move": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idF_move": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fill_same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_from_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filled_reach_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seed23_criterion_fails_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneFilled_not_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bad_start_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "badStart_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "i2_unfills": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Tri.norm_least": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Tri.norm_within": [],
+    "Tri.norm_distinct": [],
+    "mem_dedup": [
+      "propext"
+    ],
+    "dedup_nodup": [
+      "propext"
+    ],
+    "length_dedup_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_carry_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_carry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TReach.trans": [
+      "propext"
+    ],
+    "TReach.single": [
+      "propext"
+    ],
+    "carry_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TStep.wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TReach.wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tbare_wf": [],
+    "TStep.of_step": [
+      "propext"
+    ],
+    "TReach.of_reach": [
+      "propext"
+    ],
+    "TReach.forget": [
+      "propext"
+    ],
+    "nothing_filled_of_lt_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TStep.psi_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TReach.psi_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_fill_all": [
+      "propext"
+    ],
+    "reach_build": [
+      "propext",
+      "Quot.sound"
+    ],
+    "build_same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tcost_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tcost_bare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tfill_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triFilled_wf": [
+      "propext"
+    ],
+    "parity_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tfill_needs_new_triple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_tcost_of_bad_triple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triple_clauses_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_clear_t": [
+      "propext"
+    ],
+    "reach_grow_t": [
+      "propext"
+    ],
+    "reach_atoms_t": [
+      "propext"
+    ],
+    "collapse_t": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triple_reach_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty_never_returned_t": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triple_vanishes": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

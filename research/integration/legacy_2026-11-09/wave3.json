@@ -1,0 +1,4222 @@
+[
+ {
+  "id": "S18",
+  "title": "Probe acquisition: exact n(n-1)/2 adaptive lower bound, split into lower bound and sufficiency",
+  "depends_on": "S17 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/ProbeAcquisition.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-00#0",
+    "commit": "217130a",
+    "title": "Probe acquisition cost: exact n(n-1)/2 adaptive lower bound",
+    "goal": "Core-only: probe grammar, adaptive run, choice-free uncovered_pair, lower_bound via merge x y adversary, complete-table upper bound, transcript-silence and fixed-family counterexample.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ProbeAcquisitionCost.lean",
+     "docs/probe_acquisition_cost_verification.json",
+     "dag node DER-86"
+    ],
+    "dag_attach": [
+     "DER-08",
+     "DER-40",
+     "OWE-07"
+    ],
+    "depends_on_omega": [
+     "lean4/RetentionAndRefusal.lean (FactorsOn)"
+    ],
+    "est_decls": 35
+   },
+   {
+    "ref": "L57-textbook-02#0",
+    "commit": "217130a",
+    "title": "Equality-probe acquisition cost exact n(n-1)/2",
+    "goal": "Core-only Lean: equality-probe protocols, run_congr, merge adversary, no_acquisition_below_half_square and complete-table sufficiency giving acquisition_cost_exact; record task/class/cost.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ProbeAcquisition.lean",
+     "docs/wdp_probe_acquisition_verification.json",
+     "dag node DER-86 (new)"
+    ],
+    "dag_attach": [
+     "DER-40",
+     "OWE-07"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch7"
+    ],
+    "est_decls": 22
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-00/acquisition-cost-exact",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:acquisition_cost_exact, no_acquisition_below_bound, lower_bound, complete_table_acquires",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Probe grammar (x y ↦ p x = p y, cost 1, adaptive protocol, rule builds evaluator): fewer than n(n-1)/2 probes never acquire every actor on range n; the complete table does.",
+    "admissions": [
+     "probe grammar admitted",
+     "protocol and rule external functions",
+     "task: sharp evaluator for every actor on range n",
+     "cost: number of probes"
+    ],
+    "omega_counterpart": "add atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Counting.lean:allPairs, allPairs_length",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Acquisition.lean imports Derivation.Counting; allPairs and its length already sit in Omega atlas (not lean4/). Lower bound itself is absent; INTEGRATE_LEAN stands."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-00/uncovered-pair-constructive",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:uncovered_pair, nodup_subset_length",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A transcript shorter than |allPairs n| leaves some x<y<n unprobed, proved with a constructive Nodup-subset length lemma (avoiding core's Classical.choice).",
+    "admissions": [
+     "DecidableEq"
+    ],
+    "omega_counterpart": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean:nodup_subset_length",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega atlas has the same choice-free Nodup-subset length lemma (Nat-specialized). uncovered_pair itself is absent, so INTEGRATE_LEAN stands; reuse the lemma."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-00/transcript-silent-below-bound",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:transcripts_identical_capabilities_differ",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Below n(n-1)/2, two actors (one merging a pair the other separates) have identical transcripts under any protocol (TT-39o).",
+    "admissions": [
+     "probe grammar"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-00/fixed-family-cheap",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:complete_evaluator_for_two",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "For fixed family {id, merge 0 1} on 2 points one probe and a two-case rule acquire both.",
+    "admissions": [
+     "fixed finite family"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-00/exact-N-promise-refuted",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean:exact_promise_zero_probes_two",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Count N(N-1)/2+(n-N)(N-1) under 'exactly N classes' fails at n=N=2: zero probes suffice (count says 1); model: fails at every n=N<=6.",
+    "admissions": [
+     "reading 'exactly N' chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-run-congr",
+    "source": "19L57G1@217130a:textbook/institutions/units/12_probing_an_actor.md:Acquisition.run_congr",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Equality-probe transcripts depend only on the actor's equality pattern on queried pairs (run_congr); finite table encoding preserves signatures and knowledge.",
+    "admissions": [
+     "probe grammar: adaptive equality queries only"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-probe-lower-bound",
+    "source": "19L57G1@217130a:textbook/institutions/units/13_the_probe_lower_bound.md:Acquisition.no_acquisition_below_half_square",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Any adaptive equality-probe protocol with 2k < n(n-1) leaves some actor p not sharply acquired on range n (no_acquisition_below_half_square), via merge adversary.",
+    "admissions": [
+     "task: sharp evaluator for unknown partition",
+     "class: equality-probe protocols",
+     "cost: number of probes"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "DER-40"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-acquisition-cost-exact",
+    "source": "19L57G1@217130a:textbook/institutions/units/14_the_complete_table_acquires.md:Acquisition.acquisition_cost_exact",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Exact worst-case cost: fewer than |allPairs n| probes fail for some p; the scripted complete table of n(n-1)/2 probes is sharp for every p (acquisition_cost_exact).",
+    "admissions": [
+     "same as probe lower bound"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch7.lean:allPairsCount (arithmetic only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-acquires-implies-fixes",
+    "source": "19L57G1@217130a:textbook/institutions/units/15_fixing_a_partition_and_the_promised_count_refutation.md:Acquisition.acquires_implies_fixes",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "An evaluator sharp for all actors consistent with T forces T to fix the partition (acquires_implies_fixes); empty transcript fixes nothing on [0,1].",
+    "admissions": [
+     "consistency of transcript"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-tt43o-ii-refuted",
+    "source": "19L57G1@217130a:textbook/institutions/units/15_fixing_a_partition_and_the_promised_count_refutation.md:Acquisition.exact_promise_zero_probes_two",
+    "kind": "countermodel",
+    "status": "refuted",
+    "statement": "Under 'exactly N classes', N(N-1)/2+(n-N)(N-1) gives 1 at n=N=2 but 0 probes suffice (proposal_count_two, exact_promise_zero_probes_two).",
+    "admissions": [
+     "'exactly N' promise reading",
+     "carrier [0,1]"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-00#0",
+    "keep": true,
+    "note": "Paths/DER-86 free. depends_on_omega wrong: FactorsOn not needed; must reconstruct allPairs, classCount, Sharp (two_theorems/Derivation.Counting, not in lean4/). acquires_implies_fixes belongs here."
+   },
+   {
+    "ref": "L57-textbook-02#0",
+    "keep": true,
+    "note": "Underestimated: Acquisition.lean has 59 decls and imports two_theorems Institution/Observer/Sufficiency (Sharp, Evaluator, classCount). Depends on slice 2, not only WdpBatch7. Split lower bound and sufficiency."
+   }
+  ]
+ },
+ {
+  "id": "S19",
+  "title": "Assert/demur policy and scoped authorization",
+  "depends_on": "S17 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/ScopedAuthorization.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-00#2",
+    "commit": "217130a",
+    "title": "Assert/demur policy and scoped authorization",
+    "goal": "respond with retained residuals, demurred claim always known, ScopedSound as named admission with knowsB greatest, authorization/determination not correctness, pair-claim outcome asymmetry.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ScopedAuthorization.lean"
+    ],
+    "dag_attach": [
+     "DER-82"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/InstitutionKnowledge.lean (slice 2)",
+     "lean4/WitnessedDifference/ProposalAdmissionBridge.lean"
+    ],
+    "est_decls": 25
+   },
+   {
+    "ref": "L57-textbook-02#3",
+    "commit": "217130a",
+    "title": "Determination vs truth vs authorization",
+    "goal": "Lean lemmas determination_not_truth, knowsB largest scoped-sound rule, authorization_not_correctness, same_never_established; link from TFQ-0570/TFQ-0592 firewall prose.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FamilyKnowledge.lean (section)",
+     "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md"
+    ],
+    "dag_attach": [
+     "TFQ-0592",
+     "TFQ-0570"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.FamilyKnowledge (slice 2)"
+    ],
+    "est_decls": 8
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-00/assert-demur-policy",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean:respond_assert_iff, demur_carries_witness, residual_answerable",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "respond asserts iff knowsB D Q s; otherwise demurs with residuals; a demurral carries a pair with equal signatures and unequal claim; each residual removed by its first point's indicator question.",
+    "admissions": [
+     "residuals/knowsB from two_theorems",
+     "Policy.Response definition"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-00/demurred-claim-known",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean:demurred_known, demurred_total_iff",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "The demurred claim (unsettled points marked 0, rest shifted) is always known by the demurring institution and is total iff the claim is known.",
+    "admissions": [
+     "0-marking encoding chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-00/scoped-sound-authorization",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean:scoped_sound_refuses_residual, scoped_sound_le_knowsB",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Under admission ScopedSound A (A authorizes only known claims) no rule authorizes a claim with a residual; knowsB is ScopedSound and every ScopedSound rule is below it.",
+    "admissions": [
+     "ScopedSound is admitted, not derived"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-00/authorization-not-correctness",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean:authorization_not_correctness",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "On nonempty D knowsB authorizes both constants 0 and 1, which do not correspond.",
+    "admissions": [
+     "D ≠ []"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-00/determination-not-truth",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Chain.lean:determination_not_truth, truth_is_a_further_question, truth_from_admitted_target",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On nonempty D every institution knows constants 0 and 1, which differ; agreement with target t is a further question; if t ∈ Q, Corr D q t gives Knows and agreement is known.",
+    "admissions": [
+     "target t admitted",
+     "D ≠ []"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization (related, different statement)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-00/pair-claim-outcomes",
+    "source": "19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean:same_never_supported, established_iff_eq, scoped_identity_not_absolute",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "same x y never supported, apart never refuted; supported apart and refuted same persist under extension; same survives all extensions iff x = y; sameRel [] 0 1 holds, sameRel [id] 0 1 fails.",
+    "admissions": [
+     "three-valued Outcome type"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-determination-not-truth",
+    "source": "19L57G1@217130a:textbook/institutions/units/08_determination_is_not_truth.md:Chain.determination_not_truth",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For nonempty D, constants q=0,t=1 are both known by any Q yet disagree; determination does not give agreement with a target (determination_not_truth).",
+    "admissions": [
+     "target t supplied, not derived"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-authorization-not-correctness",
+    "source": "19L57G1@217130a:textbook/institutions/units/10_scoped_authorization.md:Policy.authorization_not_correctness",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "knowsB is the largest scoped-sound authorization rule; it approves both constants 0 and 1 which disagree (scoped_sound_le_knowsB, authorization_not_correctness).",
+    "admissions": [
+     "ScopedSound rule definition chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "TFQ-0592"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-same-never-established",
+    "source": "19L57G1@217130a:textbook/institutions/units/11_same_and_apart_outcomes.md:Policy.same_never_established",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For x!=y any family extends to one refuting sameness of x,y; sameRel [] 0 1 but not under [id] (same_never_established, scoped_identity_not_absolute).",
+    "admissions": [
+     "extension by indicator admitted"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch7.lean:identity_is_index_not_profile_u0f"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-00#2",
+    "keep": true,
+    "note": "dag_attach DER-82 (TwoMoves polar bi-additivity) is unrelated; attach to TFQ-0626 write-up (ProposalAdmissionBridge). ScopedSound must stay a named admission. Depends on slice 2."
+   },
+   {
+    "ref": "L57-textbook-02#3",
+    "keep": true,
+    "note": "Lemmas are real and small. TFQ-0570 is not a DAG node, only a doc under dag/derivations/06_wdp, so attach to TFQ-0592 only. Keep the 'knows/authorization' labels interpretive."
+   }
+  ]
+ },
+ {
+  "id": "S32",
+  "title": "Regime4 uncollapse-by-mention and requirement-refused recollapse",
+  "depends_on": "S23 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/Regime4Uncollapse.lean (or a new section only if the file is new",
+   "do not edit MinimalSeparation.lean)"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-24#2",
+    "commit": "217130a",
+    "title": "Regime4 uncollapse-by-mention and requirement-refused recollapse",
+    "goal": "Prove on Regime4: one admitted item uncollapses only if it is an instance mentioning a target datum; mention not sufficient; instance recollapse fails validResponse4 via reqs.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse4.lean"
+    ],
+    "dag_attach": [
+     "DER-06",
+     "DER-08"
+    ],
+    "depends_on_omega": [
+     "MinimalSeparation"
+    ],
+    "est_decls": 8
+   },
+   {
+    "ref": "L57-textbook-02#4",
+    "commit": "217130a",
+    "title": "Family uncollapse criterion on Regime4",
+    "goal": "Port uncollapse_family_sep_iff and the mention-only uncollapse criterion onto Omega's Regime4/applyDelta4, plus family_index_dependence.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/MinimalSeparation.lean (new section) or lean4/WitnessedDifference/Uncollapse.lean"
+    ],
+    "dag_attach": [
+     "DER-06",
+     "DER-08"
+    ],
+    "depends_on_omega": [
+     "MinimalSeparation"
+    ],
+    "est_decls": 10
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-24/unc-only-by-mention",
+    "source": "19L57G1@217130a:research/uncollapse/lean/ResearchUncollapse.lean:uncollapse_only_by_mention, uncollapse_only_by_mention_delta, mention_not_sufficient",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On a well-formed regime, an item (and a whole delta) uncollapses a pair only if it is an instance mentioning a target datum; mentioning is not sufficient.",
+    "admissions": [
+     "Regime.wf hypothesis",
+     "Ignition.applyItem_wf"
+    ],
+    "omega_counterpart": "add WitnessedDifference/PrimitiveContextFloor.lean:one_instance_separates_iff_touches, unary_witness_only_separates_pairs_touching_its_datum (TFQ-0631, partial)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "PrimitiveContextFloor proves one-instance rule-free separation iff the tuple touches the pair: the no-form special case of mention-necessity."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-24/unc-recollapse-requirement",
+    "source": "19L57G1@217130a:research/uncollapse/lean/ResearchUncollapse.lean:recollapse_by_instance, recollapse_by_rule, recollapse_breaks_requirement, recollapse_not_validResponse",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A separated pair can be re-collapsed by an instance (and a rule); a delta separating (1,2) but collapsing imposed requirement (0,1) fails validResponse.",
+    "admissions": [
+     "requirement store reqs"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness, validResponse4"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-24/unc-unadmitted",
+    "source": "19L57G1@217130a:research/uncollapse/lean/ResearchUncollapse.lean:separable_unadmitted",
+    "kind": "audit",
+    "status": "lean_proved",
+    "statement": "separable ranges over bare naturals: separable U0 0 99 holds with 99 unadmitted.",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/MinimalSeparation.lean:separable4 (wf ctx restricts slots, not compared data)"
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-uncollapse-family",
+    "source": "19L57G1@217130a:textbook/institutions/units/16_uncollapse_and_recollapse.md:ResearchUncollapse.uncollapse_family_sep_iff",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Adding regime r' to a family uncollapses d,d' iff r' separates them (uncollapse_family_sep_iff); single-regime delta uncollapses only via newInst mentioning d or d'.",
+    "admissions": [
+     "regime grammar",
+     "well-formedness"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/MinimalSeparation.lean:rt09_unrequested_pair_recollapse_witness"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/inst-family-index-dependence",
+    "source": "19L57G1@217130a:textbook/institutions/units/16_uncollapse_and_recollapse.md:ResearchUncollapse.family_index_dependence",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Raw indices across regimes depend on presentation: renamed A3=B3 yet collapsedIn [A3,B3] 1 2 fails; carrying correspondences repairs it (family_index_dependence).",
+    "admissions": [
+     "swap01 renaming"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-24#2",
+    "keep": true,
+    "note": "Omega Regime4 has no wf predicate: state it as an explicit admission. Prefer a new file to editing MinimalSeparation. Link TFQ-0631. Add the general genesis cost-2 floor."
+   },
+   {
+    "ref": "L57-textbook-02#4",
+    "keep": true,
+    "note": "This restates the result on a different carrier, not a port. The source uses the sealed 6-tuple Regime, single-item applyItem and Ignition, while Omega Regime4 uses applyDelta4. Re-prove the mention criterion. No Omega uncollapse counterpart."
+   }
+  ]
+ },
+ {
+  "id": "S33",
+  "title": "Path-dependent cost: additive vs exact costs over an action, commit-order witness",
+  "depends_on": "-",
+  "targets": [
+   "lean4/WitnessedDifference/PathDependentCost.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-15#0",
+    "commit": "217130a",
+    "title": "Additive vs exact costs over an action, with the commit-order witness",
+    "goal": "Core-only Lean module proving additive costs = edge weightings, the two-route exactness test, monotone closed-walk stationarity, and the Nat x Bool commit-early/late non-exact countermodel.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/PathDependentCost.lean",
+     "docs/path_dependent_cost_verification.json",
+     "dag node DER-xx (new)"
+    ],
+    "dag_attach": [
+     "OWE-03"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/SemiringTransport.lean (cite holonomy_telescope as the vertex-potential special case)"
+    ],
+    "est_decls": 18
+   },
+   {
+    "ref": "L57-textbook-02#2",
+    "commit": "217130a",
+    "title": "Closed-not-exact operational path cost",
+    "goal": "Small finite passage machine (budget/license writes) in core Lean: exact_closed, budgetDelta exact, writes closed and not exact, cannot_erase_loop.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/PathCostResidual.lean"
+    ],
+    "dag_attach": [
+     "DER-54",
+     "TFQ-0551"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.FiniteWindowObstruction",
+     "WitnessedDifference.Succession"
+    ],
+    "est_decls": 12
+   },
+   {
+    "ref": "L57-research-16#1",
+    "commit": "217130a",
+    "title": "Additive cost vs difference cost",
+    "goal": "Prove item count is additive yet not a state-functional difference (closed-walk countermodel) and truncated difference fails additivity without monotonicity.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/DifferenceCost.lean",
+     "docs/difference_cost_verification.json"
+    ],
+    "dag_attach": [
+     "DER-70",
+     "DER-71"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.SemiringTransport",
+     "WitnessedDifference.AdmissionCount"
+    ],
+    "est_decls": 10
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-15/additive-cost-is-edge-weighting",
+    "source": "19L57G1@217130a:research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:additive_empty_zero, additive_eq_sumEdges, sumEdges_additive, actList_append",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Over step : S -> I -> S, a cost c additive along List append (charged at the reached state) has c s [] = 0 and equals sumEdges of its single-move restriction; every sumEdges is additive.",
+    "admissions": [
+     "Int-valued costs",
+     "one-item action supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-15/exact-cost-route-test",
+    "source": "19L57G1@217130a:research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:exact_agrees_on_two_routes, not_exact_of_routes_differ",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Exact c (c s d = P(act s d) - P s) gives equal totals on routes with equal endpoints; so two equal-endpoint routes with different totals refute exactness for every P.",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-15/directed-closed-walk-stationary",
+    "source": "19L57G1@217130a:research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:le_actList, closed_directed_walk_is_stationary",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If every move is non-decreasing for a reflexive, transitive, antisymmetric le, then act s (p++q) = s implies act s p = s.",
+    "admissions": [
+     "order laws supplied as hypotheses"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-15/commit-span-nonexact",
+    "source": "19L57G1@217130a:research/path_dependent_cost/lean/PathDependentCost/Cochain.lean:Commit.routes_agree, span_prices_the_order, span_is_additive, span_is_not_exact, count_cannot_see_the_order",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "On St = Nat x Bool with grow/commit, span (commit costs n) gives commit-early n and commit-late n+1 on equal-endpoint routes: additive, reads state, not exact; unit count sees no difference.",
+    "admissions": [
+     "carrier Nat x Bool and span weighting chosen"
+    ],
+    "omega_counterpart": "atlas/.../witnessed_difference_programme_claim_ledger.md:P2-SPAN (NOT_CARRIED)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Ledger row cites span_is_additive/span_is_not_exact/count_cannot_see_the_order from a 'lean4/PaperTwo' and marks NOT_CARRIED; no Lean in Omega. INTEGRATE_LEAN stays."
+     }
+    ]
+   },
+   {
+    "id": "L57-textbook-02/path-writes-closed-not-exact",
+    "source": "19L57G1@217130a:textbook/path_lab/11_local_agreement_and_global_values.md:ResearchNativeStructure.writes_closed_not_exact",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "State-change count writes is closed on every commuting square but not exact: budget return loop [setBudget 1,setBudget 0] costs 2 (writes_closed_not_exact).",
+    "admissions": [
+     "passage machine",
+     "commuting-square definition of Closed"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "education/4_genesis_primitives/levels/level_29_native_structure_separations.md"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-textbook-02/path-cannot-erase-loop",
+    "source": "19L57G1@217130a:textbook/path_lab/costs_lean.py:cannot_erase_loop",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Verified swaps (Cell) do not connect the budget return loop to the empty history: not Cell genesisP [setBudget 1,setBudget 0] [] (cannot_erase_loop).",
+    "admissions": [
+     "Cell = adjacent commuting swaps"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-16/ra-count-not-difference",
+    "source": "19L57G1@217130a:research/reach_additivity/lean/ReachAdditivity/Additive.lean:count_additive,Loop.count_is_not_a_difference",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Item count is additive under concatenation but is not P(act s d)-P s for any P : Nat -> Int: one absorbing keep move is a closed walk with count 1.",
+    "admissions": [
+     "two-token toy action keep/grow on Nat"
+    ],
+    "omega_counterpart": "lean_decl lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; doc atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md s7.4 Unit tally",
+    "verdict": "DUPLICATE",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Contrapositive of SemiringTransport.coboundary_trivial_holonomy on a closed one-step walk; WDP s7.4 'Unit tally' states additive-but-not-exact; ledger P2-COUNT-NOT-DIFF merged into 7.4."
+     },
+     {
+      "field": "omega_counterpart",
+      "evidence": "Both state: a potential difference has zero total on a closed walk; unit count gives 1 on a self-loop."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-16/ra-truncation-countermodel",
+    "source": "19L57G1@217130a:research/reach_additivity/lean/ReachAdditivity/Additive.lean:Unsigned.natDiff_not_additive,natDiff_additive_of_monotone,signed_is_additive_on_the_same_model",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "With Nat truncated subtraction the difference cost is not additive (rise then fall); additivity holds under an explicit monotonicity hypothesis.",
+    "admissions": [
+     "Nat-valued functional",
+     "monotonicity supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-16/ra-difference-additive",
+    "source": "19L57G1@217130a:research/reach_additivity/lean/ReachAdditivity/Additive.lean:actList_append,diff_additive,pathTotal_eq,path_independent,circulation_zero",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For any P : S -> Int and step : S -> I -> S, diff P s (d++e) = diff P s d + diff P (act s d) e; telescoping, path independence, zero circulation.",
+    "admissions": [
+     "composition declared as list concatenation",
+     "signed Int functional"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope,coboundary_trivial_holonomy"
+    },
+    "verdict": "DUPLICATE",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-15#0",
+    "keep": true,
+    "note": "All 4 cited theorems exist in Cochain.lean (257 lines, core-only). Target paths free. Cite ledger P2-SPAN NOT_CARRIED and SemiringTransport.holonomy_telescope; OWE-03 S5 fit ok."
+   },
+   {
+    "ref": "L57-textbook-02#2",
+    "keep": true,
+    "note": "No Omega counterpart. cannot_erase_loop is textbook-generated Lean in costs_lean.py (propext, Quot.sound). The passage machine rests on sealed TraceAlgebra/Cells (66 decls), so est 12 is low. Keep the machine minimal."
+   },
+   {
+    "ref": "L57-research-16#1",
+    "keep": false,
+    "note": "diff_additive and count_is_not_a_difference duplicate SemiringTransport telescoping/coboundary_trivial_holonomy and WDP s7.4; only the trivial Nat truncation countermodel remains. Fold into the doc ledger."
+   }
+  ]
+ },
+ {
+  "id": "S36",
+  "title": "Prefix threads and orbit eventual periodicity",
+  "depends_on": "-",
+  "targets": [
+   "lean4/WitnessedDifference/PrefixThreads.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-03#1",
+    "commit": "217130a",
+    "title": "Prefix threads and orbit eventual periodicity",
+    "goal": "Port Limits.lean (thread=sequence bijection, eventual-not-compatible, even cofinal restriction, shift_not_local) and the generic orbit eventual-periodicity bound i+k<=n reusing Omega's pigeonhole.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/PrefixThreads.lean",
+     "docs/prefix_threads_verification.json",
+     "OWE-10 note: topology declared, fork thread needs choice"
+    ],
+    "dag_attach": [
+     "OWE-10",
+     "DER-67",
+     "DER-34"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.ObserverResolution (pigeonhole_resolution_limit)",
+     "WitnessedDifference.DyadicPresentation"
+    ],
+    "est_decls": 28
+   },
+   {
+    "ref": "L57-research-23#1",
+    "commit": "217130a",
+    "title": "Dyadic thread space and twin quotient",
+    "goal": "Core-Lean Thread c, ofSeq/toSeq bijection, eventual_not_compatible, elementary TwinRel, twin collapse in Quot, cylinder disjointness, distinct-iff, valuation difference 1.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/DyadicTwinQuotient.lean",
+     "docs/dyadic_twin_quotient_verification.json"
+    ],
+    "dag_attach": [
+     "DER-67",
+     "OWE-10"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.DyadicPresentation"
+    ],
+    "est_decls": 22
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-03/prefix-threads-are-sequences",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean:ofSeq_toSeq",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Stage c n = Fin n -> Fin c, bond forgets last entry; compatible families (Thread c) biject with Nat -> Fin c via ofSeq/toSeq (toSeq_ofSeq, ofSeq_toSeq, stable); no axiom for toSeq_ofSeq/stable.",
+    "admissions": [
+     "carrier Fin c",
+     "bonding = restriction (declared)",
+     "propext/Quot.sound via funext/Subtype.ext"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/DyadicPresentation.lean:restriction_composition (dyadic tower only; no thread/sequence bijection)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/eventual-not-compatible",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean:eventual_not_compatible",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Family over Fin 2 reading 1 at scale 1, 0 elsewhere satisfies bond at every n>=2 (eventual_agrees) but is not Compatible (eventual_not_compatible).",
+    "admissions": [
+     "carrier Fin 2"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/even-cofinal-restriction",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean:restrictEven_eq",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Even-scale subsystem (ebond forgets two) has threads = sequences (etoSeq_eofSeq, eofSeq_etoSeq); restrictEven lands in EThread and equals eofSeq∘toSeq (restrictEven_eq).",
+    "admissions": [
+     "only the even reindexing, not general cofinal"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/shift-not-local",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean:shift_not_local",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "No phi : List Nat -> List Nat with (t.drop 1).take 2 = phi (t.take 2) for all t; witnesses [0,1,2],[0,1,0].",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/twins-two-threads",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean:twins_are_two_threads",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Distinct sequences give distinct threads (threads_are_sequences); twinLo/twinHi differ at index 0 hence are two threads; no interval identification declared.",
+    "admissions": [
+     "no interval adapter (declared absence)"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "OWE-10"
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/orbit-eventually-periodic",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/Periodic.lean:eventually_periodic",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For g mapping [0,n) into itself and x<n, orbit g x is eventually periodic with 0<k and i+k<=n: orbit(i+k+t)=orbit(i+t) (eventually_periodic, orbit_add, orbit_lt).",
+    "admissions": [
+     "carrier encoded as Nat below n",
+     "total successor map g"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:two_state_autonomous_orbit_exhausted_by_step_two (Bool only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/periodicity-tight-census",
+    "source": "19L57G1@217130a:research/coherent_process_limits/limits.py:periodicity",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Over all 192 deterministic runs on the recorded 3-point setting, fuel 12: max preperiod 2, max period 3, max sum 3 = carrier size, so i+k<=n is tight there.",
+    "admissions": [
+     "recorded 3-point setting",
+     "fuel 12"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "REFERENCE",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Census runs over legacy Runner programs (evidence/limits.json: 192 runs, fuel 12). Any n-cycle already shows i+k<=n is tight for the abstract orbit, so a decide example does it."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-03/thread-topology-declared",
+    "source": "19L57G1@217130a:research/coherent_process_limits/CLAIMS.md:CL-CP-11",
+    "kind": "claim",
+    "status": "prose_only",
+    "statement": "Thread space carries product-of-discrete topology, totally disconnected, not an interval/circle: declared only, not proved.",
+    "admissions": [
+     "topology declared"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "OWE-10"
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/fork-relational-compat",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/Fork.lean:obsSet_prefix_add",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "branchStep never empty and only appends; obsSet n tapes each prefix some tape at n+1 (obsSet_prefix, obsSet_prefix_add); on a fork the family has 2 tapes while stepDet freezes and is not a member.",
+    "admissions": [
+     "legacy Control branching",
+     "no choice function"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-23/tb-thread-sequence-bijection",
+    "source": "19L57G1@217130a:research/target_b_dynamics/lean/Limits.lean:toSeq_ofSeq, ofSeq_toSeq, eventual_not_compatible, restrictEven_eq, thread_even",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Thread c = compatible families of Stage c n = Fin n -> Fin c under prefix bond; ofSeq/toSeq are mutually inverse; eventual compatibility is not compatibility; even-scale restriction is equivalent.",
+    "admissions": [
+     "alphabet Fin c",
+     "prefix bonding",
+     "funext/Subtype ext"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/DyadicPresentation.lean (dyadic tower, no thread/sequence bijection)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-23/tb-twins-separated",
+    "source": "19L57G1@217130a:research/target_b_dynamics/lean/Limits.lean:twins_differ_at_scale_one, twins_are_two_threads, shift_not_local",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Threads 0111... and 1000... over Fin 2 differ at scale 1 and are distinct threads; shift is not a function of the observed 2-prefix.",
+    "admissions": [
+     "Fin 2 alphabet"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-23/tb-commute-square",
+    "source": "19L57G1@217130a:research/target_b_dynamics/lean/Commute.lean:bond_stepStage_commute, toSeq_stepThread",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For F : Fin c -> Fin c, bond n (stepStage (n+1) F w) = stepStage n F (bond n w) (rfl), lifting to stepThread with toSeq (stepThread F t) = F o toSeq t.",
+    "admissions": [
+     "pointwise F only"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-23/tw-twin-relation",
+    "source": "19L57G1@217130a:research/twin_pricing/lean/TwinRelation.lean:twins_differ_at_scale, twins_are_distinct, twins_are_related, twin_pair_distinct_and_related",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Elementary twins w.a.(c-1)^inf and w.(a+1).0^inf (a+1<c) differ at coord n-1, are distinct threads, and are related by TwinRel (refl/symm/trans closure).",
+    "admissions": [
+     "alphabet c >= 2",
+     "TwinRel as inductive equivalence closure",
+     "Thread from Limits"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-23/tw-quotient-collapse",
+    "source": "19L57G1@217130a:research/twin_pricing/lean/QuotientTopology.lean:twin_collapse_in_quotient, separation_quotient_contrast, cylinders_disjoint, quotient_points_distinct_iff",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "In TwinQuotient c = Quot TwinRel, elementary twins map to equal points while their cylinders are disjoint; distinct quotient points have non-TwinRel representatives (one direction only).",
+    "admissions": [
+     "Quot.sound",
+     "Quot.exact via equivalence closure"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "QuotientTopology.lean:201 quotient_points_distinct_iff assumes toQuotient t1 != toQuotient t2 and concludes not TwinRel; converse is not proved. Name says iff, statement does not."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-23/tw-valuation-difference",
+    "source": "19L57G1@217130a:research/twin_pricing/lean/QuotientTopology.lean:dyadic_valuation_difference_at_depth, dyadic_valuation_integer_difference",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "dyadicValInt of upper and lower twin representations differs by exactly 1 at every depth n+k (integer, unnormalized).",
+    "admissions": [
+     "base 2",
+     "integer valuation of an n-prefix"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/DyadicCompactOpen.lean:dyadicPoint (rational dyadic points, no twin valuation)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-03#1",
+    "keep": true,
+    "note": "Limits.lean and eventually_periodic verified. Drop fork-relational-compat, twins and topology (doc items; fork needs legacy Control) from the Lean module. DyadicPresentation import not needed. Order the Fin collision as i<j."
+   },
+   {
+    "ref": "L57-research-23#1",
+    "keep": true,
+    "note": "Paths free. Source is standalone (no import of DyadicPresentation needed). Do not port the 'iff' name; axioms propext/Quot.sound (funext) must be declared. Keep topology, Cantor, Hausdorff out."
+   }
+  ]
+ },
+ {
+  "id": "S37",
+  "title": "Simulation into a monotone host: cycle core collapse",
+  "depends_on": "-",
+  "targets": [
+   "lean4/WitnessedDifference/SimulationCycleCollapse.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-04#0",
+    "commit": "217130a",
+    "title": "Simulation into a monotone host: cycle core collapse",
+    "goal": "Core-only Lean: Sim (enc, tr, comm), composition, replay square, and a host-generic theorem that a source cycle collapses core under a size-monotone host; instances: faithful counter, Bool swap, Int period-4 step.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+     "docs/simulation_cycle_collapse_verification.json",
+     "dag node addition DER-86 (or next free id)"
+    ],
+    "dag_attach": [
+     "DER-59",
+     "IMG-09"
+    ],
+    "depends_on_omega": [
+     "lean4/InternalMetatheory.lean (strict_measure_no_return, for the cross-reference only)"
+    ],
+    "est_decls": 14
+   },
+   {
+    "ref": "L57-research-12#0",
+    "commit": "217130a",
+    "title": "Commuting translations: cycle-core lemma, register counterencoding and observation preservation",
+    "goal": "Core-only generic module: deterministic-step paths, keep-or-grow cycle_core, Sim lift and acyclicity, register counterencoding, ObsSim constancy on cycles, toggle countermodel.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/CommutingTranslation.lean",
+     "docs/wdp_commuting_translation_verification.json",
+     "dag node DER-new (DERIVED) + note on OWE-12 that tr is supplied"
+    ],
+    "dag_attach": [
+     "DER-31",
+     "DER-41",
+     "OWE-12"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.GenerativeHistoryCompression"
+    ],
+    "est_decls": 24
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-04/sim-compose-replay",
+    "source": "19L57G1@217130a:research/domain_adapters/lean/ResearchDomainAdapters/Adapter.lean:Sim.comp,comp_enc,Adapter.replay_obs",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Sim g f = (enc, tr, comm: run f (tr s e) (enc s) = enc (g s e)); Sim.comp composes; Adapter.replay_obs: lifted path replays to enc t and observation square commutes.",
+    "admissions": [
+     "Sim and Path imported from research/native_bridge (not in Omega)",
+     "observation map supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "DER-59"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-04/cycle-core-collapse",
+    "source": "19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Sim.lean:lift_cycle_core; Path.lean:cycle_core (generic); swap_core/passage_sim_cycle are passage instances",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "swap_core / passage_sim_cycle: for any Sim into a host whose size is step-monotone and whose core is fixed when size is, a source cycle s->t->s gives core(enc s) = core(enc t).",
+    "admissions": [
+     "host monotone size and core_step_of_size_eq supplied by native_bridge",
+     "budget/license fields excluded from core"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "source",
+      "evidence": "The host-generic statement (monotone mu, core fixed when mu fixed) is Sim.lift_cycle_core via Path.cycle_core; swap_core and passage_sim_cycle fix the host to PState/step."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-04/domain-instances",
+    "source": "19L57G1@217130a:research/domain_adapters/lean/ResearchDomainAdapters/Domains.lean:counter_core_injective,no_core_faithful_matrix,matrix_budget_adapter,tick_two_period,mechanics_core_collapse",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "counter_core_injective (faithful monotone counter); no_core_faithful_matrix (matH swaps basis, involution); matrix_budget_adapter (budget-injective); mechanics_core_collapse (tick 2 period 4).",
+    "admissions": [
+     "matH/Vec2 from P209b CliffordSymplectic",
+     "tick from conservation_ladder",
+     "budget field outside core"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-12/nb-cycle-core",
+    "source": "19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Path.lean:cycle_core,core_eq_of_measure_eq; Passage.lean:passage_cycle_budget_license",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If no step lowers measure mu and steps that keep mu keep core, every state on a cycle through s has core s (Path.cycle_core); passage instance: cycles move only budget and license (NB-6).",
+    "admissions": [
+     "keep-or-grow measure supplied",
+     "core projection supplied"
+    ],
+    "omega_counterpart": "lean_decl lean4/InternalMetatheory.lean:strict_measure_no_return,PlusStep (strict special case, DER-18)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega already proves strict-measure no-return; cycle_core is the keep-or-grow generalization with core projection, so still INTEGRATE_LEAN but must cite and reuse this."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-12/nb-sim-lift",
+    "source": "19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Sim.lean:run_trHist,lift_append,acyclic_of_core_injective",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A commuting translation (run f (tr s e) (enc s) = enc (g s e)) lifts paths functorially; if core o enc is injective, no source cycle passes two distinct states (NB-7, NB-8).",
+    "admissions": [
+     "translation event lists supplied (NB-15 open)"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:Transport"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-12/nb-register-counterencoding",
+    "source": "19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Sim.lean:budgetSim,budgetSim_enc_injective,toggleSim,toggle_encoding",
+    "kind": "countermodel",
+    "status": "refuted",
+    "statement": "Refuted: commuting square + injective encoding implies structure reproduction. Any numbered system commutes into the passage by budget writes alone, e.g. the 2-state toggle (budgetSim).",
+    "admissions": [
+     "target has a freely writable register (budget)",
+     "injective numbering code"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "atlas/finite_obstruction_calculus/genesis/docs/source_coverage.md (native_bridge lesson, prose only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-12/nb-observation-sim",
+    "source": "19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Observe.lean:ObsSim.obs_const_on_cycle,budget_obs_const,toggle_no_faithful_obs,idObsSim_faithful",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Target observation factors through core, so an observation-preserving translation is constant on source cycles when obsMap is faithful; the toggle has none, identity has one (NB-16).",
+    "admissions": [
+     "native observation chosen as (zero relation, obstruction, refusals)",
+     "observation map supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-12/nb-open-event-selection",
+    "source": "19L57G1@217130a:research/native_bridge/CLAIMS.md:NB-15,NB-17",
+    "kind": "open",
+    "status": "open",
+    "statement": "Open: no rule selects a translation's target event lists from a source system, and none is shown canonical (NB-15); read-back of X310 carrier and G012 codec (NB-17).",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "OWE-12"
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-04#0",
+    "keep": true,
+    "note": "No path collision; DER-86 free. Sim/Path/run/trHist/cycle_core from native_bridge are absent in Omega and must be reconstructed; host must be a declared toy with mu/core, counter instance needs one."
+   },
+   {
+    "ref": "L57-research-12#0",
+    "keep": true,
+    "note": "Path free. Overclaim: legacy budgetSim/ObsSim/nobs target the sealed passage step; generic version needs a new Omega-local register target. Total f vs Omega Option step needs adapter. Cite strict_measure_no_return."
+   }
+  ]
+ },
+ {
+  "id": "S38",
+  "title": "Footprint-derived commuting squares (adapter to commuting_swap_preserves_run)",
+  "depends_on": "-",
+  "targets": [
+   "lean4/WitnessedDifference/FootprintCommutation.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-03#2",
+    "commit": "217130a",
+    "title": "Footprint-derived commuting squares",
+    "goal": "Derive commutation of two state maps from disjoint read/write footprints (Bernstein) over a locus-indexed carrier, with write-write and read-write countermodels; feed commuting_swap_preserves_run.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FootprintCommutation.lean",
+     "docs/footprint_commutation_verification.json"
+    ],
+    "dag_attach": [
+     "DER-12",
+     "IMG-02"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.GuardedHistoryCoherence"
+    ],
+    "est_decls": 22
+   },
+   {
+    "ref": "L57-research-17#2",
+    "commit": "217130a",
+    "title": "Two-locus commutation square and its failure on the tape",
+    "goal": "Reconstruct pack/fst/snd, left_right_comm, coupling_breaks_the_square, alternating-schedule same outcome / different tapes, destuttered projection equals solo run; carry R-MAZURKIEWICZ.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/LocusCommutation.lean",
+     "claim ledger row R-MAZURKIEWICZ -> carried"
+    ],
+    "dag_attach": [
+     "DER-60",
+     "DER-12"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.Core"
+    ],
+    "est_decls": 18
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-03/footprint-disjoint-commutes",
+    "source": "19L57G1@217130a:research/concurrency/lean/CommuteSquare.lean:disjoint_commutes",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For footprints f1,f2 with isDisjoint (Bernstein: no write overlapping the other's read/write) and S1,S2 Respecting them, S1∘S2 = S2∘S1 on State3 (disjoint_commutes).",
+    "admissions": [
+     "footprints supplied as Bool flags, not derived",
+     "fixed 3-locus carrier",
+     "Respects = PreservesUnwritten + reads-only dependence"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (assumes commutation, does not derive it)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/conflict-fails-commute",
+    "source": "19L57G1@217130a:research/concurrency/lean/CommuteSquare.lean:read_write_conflict_fails_commute",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Write-write (opWrite1/opWrite2 on l1) and read-write (read m write l1 vs inc m) pairs do not commute (write_write_conflict_fails_commute, read_write_conflict_fails_commute).",
+    "admissions": [
+     "concrete operations on State3"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/interference-symmetric",
+    "source": "19L57G1@217130a:research/concurrency/lean/Footprint.lean:interferes_symm",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "locusInterferes, interferes and isDisjoint are symmetric; fpL1/fpL2/fpM pairwise disjoint.",
+    "admissions": [
+     "Bool footprint encoding"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/product-carrier-pack",
+    "source": "19L57G1@217130a:research/concurrency/lean/Carrier.lean:unpack3_pack3",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "3-locus carrier State3 (l1,l2,m) with pack3 x = nm*(n2*l1+l2)+m: unpack3_pack3, pack3_lt; coordinate updates preserve the other coordinates and pairwise commute.",
+    "admissions": [
+     "capacities (n1,n2,nm) supplied",
+     "Nat coordinates"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-03/two-locus-one-moves",
+    "source": "19L57G1@217130a:research/coherent_process_limits/lean/TwoLoci.lean:obs_one_locus",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For two-locus product programs under any schedule, consecutive observed entries keep one coordinate fixed (obs_one_locus); the square does not lift: two orders, same datum, different tapes.",
+    "admissions": [
+     "legacy product/schedule machine",
+     "two loci only"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run"
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-17/locus-commutation-square",
+    "source": "19L57G1@217130a:research/represented_execution/lean/Product.lean:left_right_comm, coupling_breaks_the_square",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "With pack m a b = m*a+b, leftOp and rightOp commute for any f,g (left_right_comm, prod_comm) and are local; a move reading the other locus breaks the square (coupling_breaks_the_square).",
+    "admissions": [
+     "0<m",
+     "product carrier encoding by Nat arithmetic",
+     "fst_lt proved avoiding Classical-dependent Nat lemmas"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md:R-MAZURKIEWICZ (NOT_CARRIED)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-17/square-fails-on-tape",
+    "source": "19L57G1@217130a:research/represented_execution/lean/Schedule.lean:square_fails_on_the_observation, locus1_is_its_own_run",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Alternating schedules from (0,0) reach the same datum (square_on_the_outcome) but record tapes 0,2,3,1,0 vs 0,1,3,2,0 (square_fails_on_the_observation); destuttered per-locus projection equals the solo run.",
+    "admissions": [
+     "schedule as a function of the active datum",
+     "two loci only",
+     "destutter projection chosen as readout"
+    ],
+    "omega_counterpart": "lean_decl lean4/WitnessedDifference/GuardedHistoryCoherence.lean:commuting_swap_preserves_run (partial: outcome-level swap only)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega proves generic swap of commuting events preserves run outcome; covers square_on_the_outcome half, not the tape-order failure or projection. Verdict INTEGRATE_LEAN stands."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-03#2",
+    "keep": true,
+    "note": "disjoint_commutes plus the two conflict countermodels verified; no Omega footprint lemma. Drop two-locus-one-moves (machine-bound). commuting_swap_preserves_run takes S->E->Option S, so an adapter is needed."
+   },
+   {
+    "ref": "L57-research-17#2",
+    "keep": true,
+    "note": "Path free. Build on GuardedHistoryCoherence.commuting_swap_preserves_run. Carrying R-MAZURKIEWICZ must cover only order-on-tape claim; ledger says full trace quotient not supplied."
+   }
+  ]
+ },
+ {
+  "id": "S39",
+  "title": "Cancellation certificate iff per-magnitude domination, plus refusal check",
+  "depends_on": "-",
+  "targets": [
+   "lean4/WitnessedDifference/CancellationCertificate.lean",
+   "scripts/check_certificate_refusal.py"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-13#3",
+    "commit": "217130a",
+    "title": "Cancellation certificate iff per-magnitude domination",
+    "goal": "Port certificate_iff_dominated for Int lists (pairs of opposites plus single-signed residual) with the [-2,-2,-1,2,2,2] countermodel and the bounded census.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/CancellationCertificate.lean"
+    ],
+    "dag_attach": [
+     "DER-71",
+     "DER-76"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 17
+   },
+   {
+    "ref": "L57-research-07#3",
+    "commit": "217130a",
+    "title": "Cancellation-certificate refusal check",
+    "goal": "Stdlib Python check: per-magnitude domination vs brute force on lists over {-2..2} length 5, and refusal witness [2,-1,-1] (row n=3).",
+    "kind": "check_script",
+    "target_paths": [
+     "scripts/check_certificate_refusal.py"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [],
+    "est_decls": 0
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-13/sign-repair-iff",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections/SignRepair.lean:certificate_iff_dominated, cert_dominates, dominated_certificate, wedge_no_certificate",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A list of integers admits a certificate (perm into exact-opposite pairs plus a single-signed residual) iff per-magnitude domination holds in one orientation; [-2,-2,-1,2,2,2] totals +1 yet has none.",
+    "admissions": [
+     "List.Perm, List.count on Int",
+     "fueled descent"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "DER-71 (zero-sum cycle conservation, different)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/sign-repair-census",
+    "source": "19L57G1@217130a:research/natural_sections/sign_repair.py, receipts/sign_repair.json",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "15625 families at bound 2: counting criterion and full pairing search agree with 0 disagreements; 11301 certified vs 4324 not; interacting witness [1,2,-1,-2,1,1] not separable.",
+    "admissions": [
+     "entries bounded by 2",
+     "length 6"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-07/fc-row-certificate-refusal",
+    "source": "19L57G1@217130a:research/fresh_characters/magnitude_census.py;receipts/fresh_characters.json:stage_4_magnitude_census",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Row families (totals over all steps of layer n, n<=60): 54/150 carry >=2 magnitudes; 29 admit no cancellation certificate, smallest n=3 terms [2,-1,-1]; all refusals at odd n.",
+    "admissions": [
+     "pinned certificate_iff_dominated criterion (sign_slice) reconstructed in Python",
+     "rectangle n<=60"
+    ],
+    "omega_counterpart": "atlas_path: atlas/finite_obstruction_calculus/genesis/code/rust/src/certificate.rs:tests::a_zero_total_is_not_a_witness",
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega already checks [2,-1,-1] sums to 0 with no pairing witness, citing fresh_characters. Only the 54/150, 29-refusal census and odd-n pattern are new."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-07/fc-criterion-bruteforce",
+    "source": "19L57G1@217130a:research/fresh_characters/magnitude_census.py:certificate_decision;test_fresh_characters.py:test_the_criterion_matches_a_brute_force_search",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Per-magnitude domination criterion agrees with brute-force search for pairing into exact opposites plus single-signed residual on the rectangle and all length-5 lists over {-2..2}.",
+    "admissions": [
+     "finite enumeration bound"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-13#3",
+    "keep": true,
+    "note": "certificate_iff_dominated and wedge_no_certificate match; no Omega counterpart found. Source needed hand-built constructive erase lemmas to avoid choice; reconstruction must too."
+   },
+   {
+    "ref": "L57-research-07#3",
+    "keep": true,
+    "note": "Trim it: the [2,-1,-1] witness already exists in genesis certificate.rs. Only the brute-force criterion check and the row census are new. sign_slice criterion has no Omega Lean/DAG counterpart."
+   }
+  ]
+ },
+ {
+  "id": "S40a",
+  "title": "Presentation-family base, then family closure naturality",
+  "depends_on": "-",
+  "targets": [
+   "lean4/WitnessedDifference/FamilyClosureNaturality.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-02#0",
+    "commit": "217130a",
+    "title": "Family closure leaves natural-section obligation unchanged",
+    "goal": "Core-Lean module: words with formal inverses over a declared family of presentation isomorphisms; prove natural_iff_natural_closure and has_natural_section_iff on the transported bundle.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+     "docs/family_closure_naturality_verification.json",
+     "dag node DER-86 (new) child of DER-15"
+    ],
+    "dag_attach": [
+     "DER-15",
+     "DER-05"
+    ],
+    "depends_on_omega": [
+     "ZeroEquivalence"
+    ],
+    "est_decls": 22
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-02/cf-bundle-laws",
+    "source": "19L57G1@217130a:research/closed_family/lean/ClosedFamily/Closure.lean:mapPair_nil,mapPair_comp,mapPair_inv",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On transported pair bundle: mapPair_nil (identity), mapPair_comp (concatenation), mapPair_inv (word then reversal returns pair).",
+    "admissions": [
+     "laws on mapPair only, not PresIso record equality"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-02/cf-natural-symm",
+    "source": "19L57G1@217130a:research/closed_family/lean/ClosedFamily/Closure.lean:natural_symm,natural_on_path",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If s is natural along declared arrow f then it is natural along f backwards (from mapPair_symm_left); hence natural along every word.",
+    "admissions": [
+     "IsNatural one-directional by definition"
+    ],
+    "omega_counterpart": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PresentationNaturality.lean:IsNatural,fixed_pair_of_natural_section (single-arrow Family); DER-15 as DAG parent",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "DER-15 Lean is obs/sigma/Unit-section on one type; the Family/Sec/IsNatural carrier the closure theorem extends is atlas PresentationNaturality. No closure/Path/natural_symm there. Verdict stays."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-02/cf-obligation-unchanged",
+    "source": "19L57G1@217130a:research/closed_family/lean/ClosedFamily/Closure.lean:235 natural_iff_natural_closure,has_natural_section_iff,natural_closure_closure,sec_closure_eq",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "natural_iff_natural_closure: a section is natural for closure D iff natural for D; has_natural_section_iff; natural_closure_closure; Sec (closure D) = Sec D by rfl; axiom-free (26 reports).",
+    "admissions": [
+     "declared family D",
+     "core Lean, no axioms"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-02/cf-closure-paths",
+    "source": "19L57G1@217130a:research/closed_family/lean/ClosedFamily/Closure.lean:Path,Path.comp,Path.inv,pathIso,closure,comp_assoc,comp_nil",
+    "kind": "definition",
+    "status": "lean_proved",
+    "statement": "Path D a b: words of declared arrows forward/backward; comp associative, nil left unit by rfl, right unit by induction; pathIso interprets by refl/symm/trans only.",
+    "admissions": [
+     "family arrows supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean:Path.comp_assoc"
+    },
+    "verdict": "REFERENCE",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-02/cf-open",
+    "source": "19L57G1@217130a:research/closed_family/CLAIM_LEDGER.md:CF-18",
+    "kind": "open",
+    "status": "open",
+    "statement": "Record-level PresIso laws, families with relations among arrows, heterogeneous case, and invariance of the fixed-point obstruction's witness data under closing are OPEN.",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-02#0",
+    "keep": true,
+    "note": "No path collision; DER-86 free (max DER-85). depends_on ZeroEquivalence is wrong carrier: Base (DiffObs/Bij/PresIso/Family/Sec/IsNatural/mapPair) must be reconstructed, citing atlas PresentationNaturality."
+   }
+  ]
+ },
+ {
+  "id": "S40b",
+  "title": "Flat family into heterogeneous family: section-existence iff",
+  "depends_on": "S40a",
+  "targets": [
+   "lean4/WitnessedDifference/FamilyEmbedding.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-06#1",
+    "commit": "217130a",
+    "title": "Flat family into heterogeneous family: section-existence iff",
+    "goal": "Reconstruct minimal DiffObs/PresIso/Family/HFamily, prove natural_section_iff_embed with transport lemmas, plus obstructed and clean two-object fixtures.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FamilyEmbedding.lean",
+     "docs/family_embedding_verification.json",
+     "dag node extending DER-15 + OWED residual for heterogeneous carriers"
+    ],
+    "dag_attach": [
+     "DER-15"
+    ],
+    "depends_on_omega": [
+     "LocalGlobalObstruction"
+    ],
+    "est_decls": 35
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-06/fe-natural-section-iff-embed",
+    "source": "19L57G1@217130a:research/family_embedding/lean/FamilyEmbedding.lean:natural_section_iff_embed",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For F : Family X R, (∃ s, IsNatural F s) ↔ (∃ s', HIsNatural (H F) s') where H F has Hom a b = {f : F.Arr // src f = a ∧ tgt f = b}, iso recast by isoAlong; same section both ways.",
+    "admissions": [
+     "Family/HFamily/PresIso/DiffObs from Derivation.PresentationNaturality",
+     "single carrier X for all objects"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "education/4_genesis_primitives/levels/level_22_conservative_family_embedding.md"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-06/fe-transport-lemmas",
+    "source": "19L57G1@217130a:research/family_embedding/lean/FamilyEmbedding.lean:mapPair_along,isoAlong_rfl,embedIso_rfl,hnatural_of_natural,natural_of_hnatural",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "mapPair_along: (isoAlong hO hO' F).mapPair (hO ▸ p) = hO' ▸ F.mapPair p; isoAlong_rfl; embedIso_rfl; hnatural_of_natural; natural_of_hnatural.",
+    "admissions": [
+     "Eq.rec transport on observer equalities"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-06/fe-one-object-recovers",
+    "source": "19L57G1@217130a:research/family_embedding/lean/FamilyEmbedding.lean:one_object_recovers,autoFamily_hom_inhabited",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "At one object, a natural section of H (autoFamily O F) exists iff one of hAutoFamily O F exists (composes the iff with sealed hAuto_iff_auto); Hom () () inhabited.",
+    "admissions": [
+     "sealed hAuto_iff_auto"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/LocalGlobalObstruction.lean:natural_section_exists_iff_fixed_pair"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-06/fe-obstructed-countermodel",
+    "source": "19L57G1@217130a:research/family_embedding/lean/FamilyEmbedding.lean:obstructed_no_section,obstructed_H_no_section,obstructed_hom_inhabited",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Two objects, boolEqObs at both, four arrows (loops = fixed-point-free negIso, crossings = refl): no natural section on flat F nor on H F; all four Hom cells inhabited.",
+    "admissions": [
+     "carrier Bool",
+     "negIso supplied",
+     "boolEqObs observer"
+    ],
+    "omega_counterpart": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PresentationNaturality.lean:twoFamilyNeg_no_section (two-object HFamily, no crossing arrows)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Atlas has two-object HFamily fixtures with Empty cross Homs; legacy fixture adds crossings and the flat side, so still not a duplicate."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-06/fe-clean-fixture",
+    "source": "19L57G1@217130a:research/family_embedding/lean/FamilyEmbedding.lean:clean_natural,clean_has_section,clean_H_has_section,clean_hom_inhabited",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Same two objects/four arrows with refl everywhere: constant boolEqPair is a natural section of both flat F and H F; Hom cells inhabited.",
+    "admissions": [
+     "carrier Bool",
+     "identity isos"
+    ],
+    "omega_counterpart": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PresentationNaturality.lean:twoFamilyPos_has_section (analog, no crossings)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "PresentationNaturality.lean:607-640 positive two-object control; legacy differs by inhabited crossing Homs and flat Family."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-06/fe-heterogeneous-open",
+    "source": "19L57G1@217130a:research/family_embedding/STATUS.md:Non-claims",
+    "kind": "open",
+    "status": "open",
+    "statement": "Open: embedding with heterogeneous crossing carriers (PresentationNaturality §14) is untouched; both fixtures use one carrier.",
+    "admissions": [
+     "single carrier assumption"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-06#1",
+    "keep": true,
+    "note": "depends_on_omega wrong: Family/HFamily/DiffObs/PresIso/hAuto_iff_auto live in atlas genesis PresentationNaturality, not LocalGlobalObstruction. DER-15 iff has a different carrier; needs a bridge."
+   }
+  ]
+ },
+ {
+  "id": "S40c",
+  "title": "Many-object natural sections: forest and holonomy criterion",
+  "depends_on": "S40a",
+  "targets": [
+   "lean4/WitnessedDifference/NaturalSectionHolonomy.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-13#0",
+    "commit": "217130a",
+    "title": "Many-object natural sections: forest and holonomy criterion",
+    "goal": "Reconstruct walks, transport bijection, forest generator iff and holonomy iff over Omega's AdmissiblePair, recover DER-15 as the one-object case, plus the chain/square/star hop fixture.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+     "docs/wdp_natural_section_holonomy_verification.json",
+     "dag node DER-86 (extends DER-15)"
+    ],
+    "dag_attach": [
+     "DER-15",
+     "DER-64",
+     "OWE-08"
+    ],
+    "depends_on_omega": [
+     "LocalGlobalObstruction"
+    ],
+    "est_decls": 24
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-13/walk-transport-bijection",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections.lean:Walk.reverse_transport_transport, Walk.transport_reverse_transport, Walk.transport_of_natural",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Transport along a walk of declared arrows (forward/backward) is a bijection on admissible pairs: reverse walk undoes it both ways; a natural section is transported to itself along every walk.",
+    "admissions": [
+     "HFamily arrows declared, no closure",
+     "mapPair_symm_left/right from sealed PresIso"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/forest-generator-iff",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections.lean:natural_section_iff_generators",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For any declared forest T (roots and walks as data), a natural section exists iff some base choice p satisfies (T.gen h).transport (p (root a)) = p (root b) for every declared arrow h.",
+    "admissions": [
+     "forest supplied as data (no choice)",
+     "arrows declared"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "DER-15 (one-object only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/holonomy-iff",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections.lean:natural_section_iff_holonomy, one_object_recovered",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "With roots constant along arrows, a natural section exists iff some base pair is fixed by every closed walk at its base; specialises to the one-object iff via the trivial forest.",
+    "admissions": [
+     "hroot: one base per component, supplied"
+    ],
+    "omega_counterpart": "LocalGlobalObstruction.lean:faithful_network_descent_forces_trivial_loops, twisted_triangle_pairwise_solvable_no_global (DER-15)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "DER-15 already holds a concrete many-object twisted Bool-triangle obstruction; the general holonomy iff is still absent, so verdict stays."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-13/hop-chain-square-star",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections/HopFixture.lean:chain_has_natural_section, square_no_natural_section, star_no_natural_section, chain_square_star_separation",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Two hard-core particles, objects = sorted site pairs, carrier Bool, hop flips iff mover passes stayer: chain 0-1-2-3 has a section; square and star (a tree) do not; adjacency alone decides.",
+    "admissions": [
+     "declared hop/flip rule",
+     "carrier Bool",
+     "six objects"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/re-presentation-invariance",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections/Represent.lean:natural_section_iff_repres, square_obstruction_survives",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Pointwise re-presentation (an isomorphism at each object, transports conjugated) never changes whether a natural section exists.",
+    "admissions": [
+     "Repres D supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (holonomy invariance under marked gauge)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/k3-k4-fixed-pair-vs-parity",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections/HopFixture3.lean:parity_and_fixed_pair_come_apart, star3_has_natural_section; research/natural_sections/lean/NaturalSections/HopFixture4.lean:nontrivial_holonomy_with_natural_section",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "k=3 square: holonomy 3-cycle is even yet fixes no index, no section; k=3 star has a section; k=4 square-plus-edge: nontrivial holonomy yet constant pair (2,3) is natural.",
+    "admissions": [
+     "carrier Fin 3 / Fin 4 index labels",
+     "frozen indices encoded by hand in Hop4.family"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/hop-census-k2-k4",
+    "source": "19L57G1@217130a:research/natural_sections/holonomy_fixture.py, holonomy_group.py, receipts/holonomy_fixture.json, receipts/holonomy_group.json",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Python census: P2..P6 chains clean; square, 2x3 ladder, star, triangle obstructed by odd-flip closed walks; k=3,4 holonomy groups (square order 3, ladder full S_k); uniform flip is a gauge.",
+    "admissions": [
+     "graph list fixed",
+     "k<=4"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-13#0",
+    "keep": true,
+    "note": "Statements match source exactly. Omega has no PresIso: slice must define its own family with invertible per-arrow maps (admission). 'Forest' carries no tree property; say so. DER-86 is next free id, may collide."
+   }
+  ]
+ },
+ {
+  "id": "S40d",
+  "title": "Chord square: section iff faces flat, and the exact repair price",
+  "depends_on": "S40c",
+  "targets": [
+   "lean4/WitnessedDifference/ChordSquareRepairPrice.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-13#1",
+    "commit": "217130a",
+    "title": "Chord square: section iff faces flat, and the exact repair price",
+    "goal": "Port the chord-square group-valued family: outer flux = sum of face fluxes, section iff both faces flat, outer-blind countermodel, and support-mass repair trichotomy (0 / <=1 / <=2).",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+     "scripts or code check for Z_N survey N<=4"
+    ],
+    "dag_attach": [
+     "DER-51",
+     "DER-47",
+     "DER-50"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.Obstruction",
+     "WitnessedDifference.RootGaugeNormalization"
+    ],
+    "est_decls": 30
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-13/chord-square-faces-flat",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections/TwoComplex.lean:outer_flux_eq_add, section_iff_faces_zero, outer_zero_but_obstructed, fill_transfers",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Chord square with phases in a group: outer flux = T1 flux + T2 flux (no commutativity); a natural section exists iff both face fluxes vanish; outer flux zero does not suffice.",
+    "admissions": [
+     "fixed 4-vertex 5-edge complex",
+     "two declared faces"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "DER-47 / DER-51 (H^1 = C^1/im d0, Int-valued)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/repair-mass-price",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections/QuotientMass.lean:repair_mass_zero_iff_section, repair_mass_le_one_iff, repair_mass_le_two, reaches_of_sameClass",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Chord square: some gauge repair w - d0 theta has support mass 0 iff both face fluxes vanish iff a section exists; mass <=1 iff f1=0 or f2=0 or f2=-f1; mass <=2 always (commutativity declared).",
+    "admissions": [
+     "DecidableEq G",
+     "commutativity passed as hypothesis comm for QM2/QM3",
+     "support-mass cost measure"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "DER-51 / DER-50 (L1 repair, primal-dual)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/phase-flux-iff",
+    "source": "19L57G1@217130a:research/natural_sections/lean/NaturalSections/HopFixturePhase.lean:section_iff_flux_zero, section_iff_flux_zero_fin4",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "One-on-each square family with registers in a group G (no finiteness/DecidableEq) and flux Phi on edge 0-1: a natural section exists iff Phi = 0.",
+    "admissions": [
+     "structure named AbGroup but has no commutativity field",
+     "flux placed on one edge"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-13/faces-repair-census",
+    "source": "19L57G1@217130a:research/natural_sections/two_complex.py, quotient_mass.py, receipts/two_complex.json, receipts/quotient_mass.json",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Z_N, N in {2,3,4}: brute-force potential existence agrees with two-face criterion on all N^5 assignments; N^2 gauge classes each of size N^3; support price trichotomy matches.",
+    "admissions": [
+     "N<=4"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-13#1",
+    "keep": true,
+    "note": "Verified: section_iff_faces_zero commutativity-free; le_one/le_two need comm hypothesis. Omega Int tables (RootGaugeNormalization) are not real deps; minimum = task/gauge class/support mass."
+   }
+  ]
+ },
+ {
+  "id": "S41",
+  "title": "RungRegime history-recursive round counts, recurrence and timing",
+  "depends_on": "S24 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/RungRoundCounts.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-18#1",
+    "commit": "217130a",
+    "title": "History-recursive round counts, recurrence and timing on RungRegime",
+    "goal": "Prove growths/rest/changes_counted, still_of_no_changes, no_return_class, recurrence_is_stutter, counts_of_class, counts_not_of_class, naming_bounded, pinned_by_requirement.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/RungRoundCounts.lean"
+    ],
+    "dag_attach": [
+     "DER-73"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9",
+     "WitnessedDifference.RungIsoCount (slice 1)"
+    ],
+    "est_decls": 22
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-18/history-counts",
+    "source": "19L57G1@217130a:research/second_duration/lean/SecondDuration/Rounds.lean:growths_counted,rest_counted;research/second_class/lean/SecondClass/Rounds.lean:changes_counted,replayE_split,still_of_no_changes",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For every replayed history: growths = data difference, size(reached) = size(base) + growths + rest, changes counted; replay splits over append; zero changes implies still.",
+    "admissions": [
+     "sealed step",
+     "CHANGING reading of a round"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung7_duration_under_changing_and_gap_countermodels"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-18/no-return-recurrence-stutter",
+    "source": "19L57G1@217130a:research/second_class/lean/SecondClass/Recur.lean:no_return_class,recurrence_is_stutter,counts_of_class,counts_of_class_genesis",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Clean base: after a changing event no later regime is iso to the base; a regime iso to an earlier one on the same history equals it; histories to iso regimes share change/growth/rest counts.",
+    "admissions": [
+     "Clean base",
+     "sealed Iso"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:no_return_class_and_recurrence_is_stutter"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-18/counts-not-of-class",
+    "source": "19L57G1@217130a:research/second_class/lean/SecondClass/Counter.lean:counts_not_of_class",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Across two bases the class does not carry the CHANGING count: R2L with empty history vs genesis with [admitDatum,admitDatum,impose 0 1] reach R2L with counts 0 and 3.",
+    "admissions": [
+     "Lean reading R2L holds the requirement (differs from Python reading)"
+    ],
+    "omega_counterpart": "lean_decl lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels",
+    "verdict": "DUPLICATE",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "WdpBatch11 rung6 theorem already proves replayRung [admitDatum,admitDatum,impose 0 1] genesis = some baseR2L, replay [] baseR2L, changingCount 3 vs 0; legacy adds only isoRefl."
+     },
+     {
+      "field": "omega_counterpart",
+      "evidence": "Same two histories, same bases (baseR2L = legacy R2L = <2,[],[],[],[(0,1)]>), same counts 0 and 3."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-18/naming-bounds",
+    "source": "19L57G1@217130a:research/second_duration/lean/SecondDuration/Rounds.lean:naming_step,naming_bounded,after_le_rest;research/second_duration/lean/SecondDuration/Gaps.lean:tail_forced,pinned_by_requirement",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Insts/reqs naming a datum >= t are at most the base's plus rest rounds taken after data exceed t; any history genesis -> <2,[],[],[],[(0,1)]> has one rest round, after the second growth.",
+    "admissions": [
+     "sealed step"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-18#1",
+    "keep": true,
+    "note": "Drop counts_not_of_class (duplicate of WdpBatch11 rung6 countermodel). Rest absent in Omega. Legacy stepE matches Omega stepRung (insertNew), so reconstruction on RungRegime is faithful."
+   }
+  ]
+ },
+ {
+  "id": "S42",
+  "title": "Genesis iso transport: E3/E4 carried on the Lean side (E6 stays OPEN)",
+  "depends_on": "S24 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/GenesisIsoTransport.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-19#1",
+    "commit": "217130a",
+    "title": "Orbit readings carried: E3/E4 invariance",
+    "goal": "Add OneOrbit, ReqMember, isoTrans, Reading/flip, Carried; prove e1/e3/e4/e8_carried and genL facts, closing Omega's OPEN transport replay for E3 and E4.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/GenesisStakeOrbit.lean"
+    ],
+    "dag_attach": [
+     "DER-72",
+     "DER-74"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9",
+     "WitnessedDifference.GenesisIsoTransport (slice 1)"
+    ],
+    "est_decls": 22
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-19/eng-orbit-carried",
+    "source": "19L57G1@217130a:research/second_engine/lean/SecondEngine/Orbit.lean:isoTrans,separable_iso_iff,collapsed_iso_iff,oneOrbit_iso,reqMember_iso",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "OneOrbit (some automorphism maps i to j), ReqMember, separability and collapse are carried forward and back by every Iso r s; orbit conjugates via isoTrans.",
+    "admissions": [
+     "Iso inhabitants with explicit inverses"
+    ],
+    "omega_counterpart": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/IsoCanon.lean:Iso.trans (isoTrans only)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Source FWDEF_CENSUS note: isoTrans is the sealed Iso.trans of Derivation/IsoCanon.lean, present in Omega atlas. OneOrbit/ReqMember transport still absent."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-19/eng-stakes-carried",
+    "source": "19L57G1@217130a:research/second_engine/lean/SecondEngine/Stake.lean:e1_carried,e3_carried,e4_carried,e8_carried,e3_flip_eq_e4,e1_never_demands,e1_flip_demands,e8_quiet_without_reqs",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Readings E1, E3, E4, E8 are Carried (invariant under every Iso, both modes); E3.flip = E4; E1 never demands plainly, its flip demands every pair; E8 quiet without reqs.",
+    "admissions": [
+     "Reading = (apart, same) predicates",
+     "flip = label exchange"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch9.lean:readsPairOrbit, checkedInvariantOnRectangle"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-19/eng-genesis-minima-differ",
+    "source": "19L57G1@217130a:research/second_engine/lean/SecondEngine/Genesis.lean:e4_demands_at_genL,e3_quiet_at_genL,e1_flip_demands_at_genL,minima_differ_at_genL",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "At genL = <2,[],[],[],[]>, E4 demands at (0,1) (swap automorphism, collapsed), E3 is quiet and E1.flip demands; so count-minimal E4 and E1 engines differ at step one.",
+    "admissions": [
+     "genesis reading L without the requirement"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch12.lean:c1_engine_class_144_and_no_initial (allApartStake at baseR2L proxy)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-19#1",
+    "keep": true,
+    "note": "Proves invariance of Lean-mirror readings, not the Python rectangle transport replay; word as discharging the Lean side of the WdpBatch9 OPEN only. E6 stays OPEN. Depends on slice 1."
+   }
+  ]
+ },
+ {
+  "id": "S43",
+  "title": "Stake demand inertia over full sealed contexts",
+  "depends_on": "S24 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/StakeDemandInertia.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-20#0",
+    "commit": "217130a",
+    "title": "Stake demand inertia over full sealed contexts",
+    "goal": "Prop Demand over WdpBatch9 RungRegime with wf contexts; prove label-locality, supply/impose/admitForm inertia, demands_replay_inert, no first demand under inert runs.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/StakeDemandInertia.lean",
+     "docs/wdp_stake_demand_inertia_verification.json",
+     "dag node DER-xx (extends DER-72)"
+    ],
+    "dag_attach": [
+     "DER-72"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9",
+     "WitnessedDifference.WdpBatch10"
+    ],
+    "est_decls": 22
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-20/demand-only-via-label",
+    "source": "19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:demand_depends_only_on_the_label",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "demand_needs_label + demand_depends_only_on_the_label: a demand is at an apart/same-labelled pair; S.label i j = S'.label i j implies Demand S r i j iff Demand S' r i j.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/collapsed-of-not-separable",
+    "source": "19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:collapsed_of_not_separable",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "collapsed_of_not_separable: not separable implies collapsed constructively (derivability decidable per context); converse not available constructively and refused.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/impose-admitform-inert",
+    "source": "19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/Inert.lean:admitForm_preserves_demands",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "impose_preserves_demands (Iff.rfl) and admitForm_preserves_demands (r.wf; via new_form_derives_nothing, collapsed/separable_addForm): impose and form admission change no demand.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)",
+     "Regime.wf"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/three-kinds-inert",
+    "source": "19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/Inert.lean:three_kinds_are_demand_inert",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "three_kinds_are_demand_inert: supply, impose, admitForm (wf) each leave every demand of every stake unchanged; datum, instance, rule admissions are not inert (finite witness).",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)",
+     "Regime.wf"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/demands-replay-inert",
+    "source": "19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/Run.lean:demands_replay_inert",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "demands_replay_inert: any history of supply/impose/admitForm from a wf base reaches only regimes with exactly the base's demands; corollary no_demand_is_first_under_an_inert_run.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)",
+     "Regime.wf of base",
+     "InertEvent predicate on history"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch10.lean:successor_first_demand_not_inert"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/demand-iff-apart-no-insts",
+    "source": "19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/NoFirst.lean:demand_iff_apart_of_no_insts",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "demand_iff_apart_of_no_insts: at a regime with insts=[], a held pair i<j<data is a demand iff S labels it apart; apart_demand_of_no_forms: with forms=[], every apart-labelled held pair is a demand.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "declared two-sided stake Nat->Nat->Label, free on diagonal (supplied, not an event)"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch10.lean:unarySeparatedBool_false_of_no_insts"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-20#0",
+    "keep": true,
+    "note": "lean4 lacks wfCtx/separable/Regime.wf on RungRegime: reconstruct minimally (source atlas Derivation/Basic). Add two-sided-stake def. 'DER-xx' placeholder; atlas Mention.collapsed_fresh_form is prior art."
+   }
+  ]
+ },
+ {
+  "id": "S44",
+  "title": "Two-ness floor and step-keep over all histories",
+  "depends_on": "S24 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/TwoNessFloor.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-20#1",
+    "commit": "217130a",
+    "title": "Two-ness floor and step-keep over all histories",
+    "goal": "Prove HoldsTwo (Prop, wf contexts) needs >=2 data, a form and an instance; every genesis history reaching it has >=4 events (attained); four kinds keep it; inst/rule can lose it.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/TwoNessFloor.lean",
+     "docs/wdp_twoness_floor_verification.json"
+    ],
+    "dag_attach": [
+     "DER-73"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9",
+     "WitnessedDifference.WdpBatch11"
+    ],
+    "est_decls": 16
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-20/holdstwo-parts",
+    "source": "19L57G1@217130a:research/second_profile/lean/SecondProfile/Stage.lean:holdsTwo_parts",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "holdsTwo_parts: HoldsTwo r implies 2<=data, >=1 form, >=1 instance; step_parts_le/replay_parts_le: each accepted event raises data+|forms|+|insts| by <=1.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch9.lean:stepRung_elems_le/replayRung_elems_le"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/twoness-floor",
+    "source": "19L57G1@217130a:research/second_profile/lean/SecondProfile/Stage.lean:twoness_needs_four",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "twoness_needs_four: every genesis history reaching HoldsTwo has >=4 events (>=2 from readings L,F); attained by [admitDatum,admitDatum,admitForm 1,admitInst 0 [0]] (twoness_at_four).",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "task: reach HoldsTwo; class: all sealed histories; cost: event count"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/twoness-keep-lose",
+    "source": "19L57G1@217130a:research/second_profile/lean/SecondProfile/Keep.lean:holdsTwo_step_keep",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "holdsTwo_step_keep: supply/datum/form/impose keep HoldsTwo on every regime; twoness_lost_by_inst / twoness_lost_by_rule: a wf two-datum regime loses two-ness after admitInst 0 [1] or admitRuleAll 0.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung9_twoness_observational_classes_and_stage_bounds"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/holdstwo-reps",
+    "source": "19L57G1@217130a:research/second_profile/lean/SecondProfile/Classes.lean:holdsTwo_iso",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "HoldsTwo (exists separable admitted pair) and Reps (pairwise-separable cover); holdsTwo_iso, reps_iso (iso invariant), holdsTwo_of_reps, reps_of_no_insts, no_twoness_without_insts.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "sealed Iso"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:holdsTwoBool"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-20#1",
+    "keep": true,
+    "note": "Verified twoness_needs_four (Stage.lean:136) is universal over genesis histories; minimum states task/class/cost. No collision. Needs Prop HoldsTwo over wfCtx, absent in lean4."
+   }
+  ]
+ },
+ {
+  "id": "S45",
+  "title": "Separation needs a mentioning instance",
+  "depends_on": "S24 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/SeparationNeedsMention.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-20#2",
+    "commit": "217130a",
+    "title": "Separation needs a mentioning instance",
+    "goal": "Prove step_wf, collapsed_step_keep, derivable_inst_unmentioned and separation_needs_mention / collapse_needs_mention_or_rule over RungRegime histories.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+     "docs/wdp_separation_needs_mention_verification.json"
+    ],
+    "dag_attach": [
+     "OWE-07",
+     "DER-73"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9"
+    ],
+    "est_decls": 14
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-20/separation-needs-mention",
+    "source": "19L57G1@217130a:research/second_response/lean/SecondResponse/Move.lean:separation_needs_mention",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "separation_needs_mention: from wf r, any accepted history turning collapsed d,d' into separable contains admitInst f args with d or d' in args; collapse_needs_mention_or_rule for the reverse (no wf).",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "Regime.wf of base"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/collapsed-step-keep",
+    "source": "19L57G1@217130a:research/second_response/lean/SecondResponse/Move.lean:collapsed_step_keep",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "collapsed_step_keep + step_wf: on wf regimes every accepted non-instance event keeps collapsed pairs collapsed; every accepted event preserves wf.",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data",
+     "Regime.wf"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-20/one-inst-moves-two",
+    "source": "19L57G1@217130a:research/second_response/lean/SecondResponse/Move.lean:one_inst_moves_two_pairs",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Countermodels: one admitInst on a wf 3-datum collapsed regime separates two pairs at once (one_inst_moves_two_pairs); another separates one pair, collapses another (response_collapses_a_pair).",
+    "admissions": [
+     "sealed kernel reconstructed verbatim (Regime, Ctx, wfCtx, derivable = inst-membership or uniform rule)",
+     "Nat-indexed data"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung10_exhaustion_and_responder_move_witness"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Legacy: ONE admitInst on wf 3-datum regime separates two pairs / separates one while collapsing another. Omega rung10 only shows a second instance re-collapsing (0,1) on 2 data."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-20#2",
+    "keep": true,
+    "note": "Cite atlas Derivation/Mention.lean:collapsed_append_unmentioning as existing one-step analogue. Drop 'prices OWE-07': structural obstruction, not operational witness acquisition."
+   }
+  ]
+ },
+ {
+  "id": "S46",
+  "title": "Exact changing-count succession on RungRegime",
+  "depends_on": "S24 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/RungSuccessionCount.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-21#0",
+    "commit": "217130a",
+    "title": "Exact changing-count succession on RungRegime",
+    "goal": "Prove size r = size b + changes b h along replayRung, its path-free/given-base/from-genesis corollaries, changes<=admitting<=length, the three non-definability countermodels and regime no_return.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/RungSuccessionCount.lean",
+     "docs/wdp_rung_succession_count_verification.json"
+    ],
+    "dag_attach": [
+     "DER-73"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9",
+     "WitnessedDifference.WdpBatch10",
+     "WitnessedDifference.WdpBatch11"
+    ],
+    "est_decls": 14
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-21/succ-changes-counted",
+    "source": "19L57G1@217130a:research/second_succession/lean/SecondSuccession/Count.lean:changes_counted,step_grows",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For every base b and history h with replayE h b = some r: size r = size b + changes b h (size = data+forms+insts+rules+reqs, changes = number of regime-changing steps).",
+    "admissions": [
+     "element count counts list entries as listed"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:stepRung_change_eq_elems_diff (one step); WdpBatch9.lean:replayRung_elems_le (inequality only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/succ-changes-given-base",
+    "source": "19L57G1@217130a:research/second_succession/lean/SecondSuccession/Count.lean:changes_path_free,changes_given_base,changes_from_genesis",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Corollaries: changes is path-free (same b,r give same count); changes b h = size r - size b; from genesis changes = size r (no base named).",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/succ-every-admitting-not-given-base",
+    "source": "19L57G1@217130a:research/second_succession/lean/SecondSuccession/Readings.lean:every_not_given_base,admitting_not_given_base",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "No F : Regime->Regime->Nat gives the EVERY count (length) or ADMITTING count (non-supply events) of replayed histories; witnesses [] vs [supply 0], admitForm 1 + admitRuleAll 0 once vs twice.",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels (concrete equalities only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/succ-changing-not-of-regime",
+    "source": "19L57G1@217130a:research/second_succession/lean/SecondSuccession/Readings.lean:changing_not_of_regime,base_matters",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "No F : Regime->Nat gives the CHANGING count across bases: R2L reached from genesis with count 3 and from itself with count 0.",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:rung6_succession_element_count_and_countermodels"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/succ-changes-le-admitting",
+    "source": "19L57G1@217130a:research/second_succession/lean/SecondSuccession/Count.lean:changes_le_admitting,admitting_le_every",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For every base and history (replayed or not) changes b h <= admitting h <= h.length.",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch11.lean:admittingCount_le_everyCount"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/sym-size-step-no-return",
+    "source": "19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/Grow.lean:size_step,size_counts_changes,size_replay_mono,no_return",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Every step keeps the regime or raises size by exactly 1; size is monotone along replay; no history returns to a regime left by a changing event (no_return).",
+    "admissions": [],
+    "omega_counterpart": "WdpBatch10.lean:stepRung_eq_or_elems_succ; WdpBatch9.lean:replayRung_elems_le; WdpBatch11.lean:no_return_class_and_recurrence_is_stutter",
+    "verdict": "DUPLICATE",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Regime-level no_return follows from WdpBatch11's class-level no-return. size_counts_changes (exact count) is not in Omega; it equals succ-changes-counted."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-21#0",
+    "keep": true,
+    "note": "Kernel step matches stepRung exactly. Source changes is Nat (0 on failure); Omega changingCount is Option. Class no-return already exists in WdpBatch11; only the regime-level no_return is new."
+   }
+  ]
+ },
+ {
+  "id": "S47",
+  "title": "Binary-regime separability is row/column visibility",
+  "depends_on": "S24 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/BinaryVisibility.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-21#1",
+    "commit": "217130a",
+    "title": "Binary-regime separability is row/column visibility",
+    "goal": "Define a binary regime with wf contexts, prove separable_iff_visible, collapsed_iff_not_visible, row/column redundancy, and the A-internal / W-collapsed two-point exhibits.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/BinaryVisibility.lean",
+     "docs/wdp_binary_visibility_verification.json"
+    ],
+    "dag_attach": [
+     "DER-24",
+     "DER-73"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9 (RungRegime, RungCtx)",
+     "MinimalSeparation"
+    ],
+    "est_decls": 14
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-21/st-separable-iff-visible",
+    "source": "19L57G1@217130a:research/setting_translation/lean/Visible.lean:wfCtx_binary,separable_iff_visible,collapsed_iff_not_visible,visible_iff_rows_columns",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "In a regime with all forms binary, x,y separable (wf context differing) iff some form's self-instance, row at z or column at z differs; for admitted data the self clause is redundant.",
+    "admissions": [
+     "all forms arity two",
+     "wfCtx of sealed grammar"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/MinimalSeparation.lean:separable4_iff_collapsed4Bool_false (decision by context enumeration only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/st-A-internal-W-not",
+    "source": "19L57G1@217130a:research/setting_translation/lean/Visible.lean:A_separable,A_separable_rev,witness_alone_invisible,everyPair_collapsed,noPair_collapsed",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A (witnessed irreflexive pair) makes the encoded pair separable in both orders via the row context at the second endpoint; the constant relation on two points (W) leaves it collapsed.",
+    "admissions": [
+     "two-point exhibits decided"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-21#1",
+    "keep": true,
+    "note": "Needs new RungRegime wf/wfCtx (collapsedRung ignores wf). DER-06/DER-07 (separable4) fit better than DER-24. Leave the Magnification-dependent engine minima out."
+   }
+  ]
+ },
+ {
+  "id": "S48",
+  "title": "Automorphism fixer meet along sealed events",
+  "depends_on": "S42",
+  "targets": [
+   "lean4/WitnessedDifference/RungAutomorphismMeet.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-21#2",
+    "commit": "217130a",
+    "title": "Automorphism fixer meet along sealed events",
+    "goal": "On RungRegime with an Iso structure, prove supply_keeps, datum_lift, form_lift, inst/rule/req meet theorems and the six loss/gain witnesses.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/RungAutomorphismMeet.lean"
+    ],
+    "dag_attach": [
+     "DER-72"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WdpBatch9",
+     "WitnessedDifference.GenesisIsoTransport (L57-research-19 slice 1)"
+    ],
+    "est_decls": 24
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-21/sym-automorphism-def",
+    "source": "19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/IsoKernel.lean:Iso,isoRefl",
+    "kind": "definition",
+    "status": "lean_proved",
+    "statement": "An automorphism is the sealed Iso r r: datum/form bijections on admitted ranges preserving arities, instances, rules and sortPair-ordered requirements.",
+    "admissions": [
+     "two-sided inverses on List.range",
+     "sortPair ordering of requirements"
+    ],
+    "omega_counterpart": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean:Iso,isoRefl,sortPair",
+    "verdict": "DUPLICATE",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "IsoKernel.lean says it is VERBATIM from sealed Minimality.lean lines 169-224. The atlas Minimality.lean:176 Iso has the same fields."
+     },
+     {
+      "field": "verdict",
+      "evidence": "The definition already exists verbatim in Omega atlas genesis Minimality.lean. Porting it to lean4 is a dependency of the meet slice, not a new result."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-21/sym-datum-form-lift",
+    "source": "19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/Aut.lean:supply_keeps; Grow.lean:datum_lift,form_lift",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Supply keeps every automorphism; for wf r every automorphism extends (fixing the new index) after admitDatum and after admitForm, so these kinds lose none.",
+    "admissions": [
+     "r.wf"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/sym-fixer-meet",
+    "source": "19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/Meet.lean:inst_meet,inst_meet_after,rule_meet,rule_meet_after,req_meet,req_meet_after",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For a new well-formed instance/rule/requirement e: sigma in Aut r survives into Aut(add r e) iff sigma fixes e; with r wf, Aut after restricted to fixers of e descends to Aut before.",
+    "admissions": [
+     "e not already admitted",
+     "r.wf for the after direction"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-21/sym-kinds-move-both-ways",
+    "source": "19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/Witness.lean:kinds_move_both_ways,inst_loss,inst_gain,rule_loss,rule_gain,req_loss,req_gain",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Each adding kind (instance, rule, requirement) has a regime where an automorphism is lost and one where an automorphism is gained (six exhibited Iso witnesses).",
+    "admissions": [
+     "concrete small regimes"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch10.lean:rung5_symmetry_step_law_and_both_ways_witness (admitInst only, S3 count)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-21#2",
+    "keep": true,
+    "note": "Dependency GenesisIsoTransport does not exist; L57-research-19 only proposes it. The Iso source to port is atlas genesis Minimality.lean:Iso. Blocked until that lands."
+   }
+  ]
+ },
+ {
+  "id": "S49a",
+  "title": "Support-lawful diagonal over InternalMetatheory World",
+  "depends_on": "S28 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/LawfulDiagonal.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-24#0",
+    "commit": "217130a",
+    "title": "Support-lawful diagonal over InternalMetatheory World",
+    "goal": "Add Lawful, indexWorld, opDiag, tower_persists_operational, opDiag_not_lawful, lawful_escape_iff, lawful_no_escape, plus a lemma that diagEvent agrees in supp with step at (genesis, note 0).",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/LawfulDiagonal.lean",
+     "docs/lawful_diagonal_verification.json",
+     "dag node DER-17 extension"
+    ],
+    "dag_attach": [
+     "DER-17",
+     "IMG-10"
+    ],
+    "depends_on_omega": [
+     "InternalMetatheory"
+    ],
+    "est_decls": 9
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-24/operational-diagonal",
+    "source": "19L57G1@217130a:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean:tower_persists_operational",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For every code list there is a world function differing in support from every coded one (opDiag appends a datum under .note).",
+    "admissions": [
+     "indexWorld i := data List.range i"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:tower_persists (differs only in notes)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-24/lawful-escape-iff",
+    "source": "19L57G1@217130a:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean:lawful_escape_iff, lawful_no_escape, opDiag_not_lawful",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A support-lawful f (supp(f w e)=supp(step w e)) escapes a catalogue iff no code is lawful (witness step); one lawful code closes escape; opDiag is not lawful.",
+    "admissions": [
+     "Lawful = support agreement with declared step"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-24/no-closed-self-interpreter",
+    "source": "19L57G1@217130a:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean:no_closed_self_interpreter, diag_not_member, membership_vs_knowledge",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "No ev : C -> C -> Bool realises every Boolean function of codes; finite Fin n corollary; a Nat catalogue misses its diagonal; mod catalogue diagonal known to size-3, unknown to size-2.",
+    "admissions": [
+     "code type supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists_at_every_stage (DER-17)"
+    },
+    "verdict": "DUPLICATE",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-24#0",
+    "keep": true,
+    "note": "Deps exist (World, step, supp, genesis, .note). No path collision. Cite the 217130a source and the prior copy at research/recovered_sources/external_sources/19L57G1/.../Diagonal.lean; reconstruct, do not copy."
+   }
+  ]
+ },
+ {
+  "id": "S49b",
+  "title": "InterpreterVerdict: verdict-level interpreter boundary on Omega World, and well-formed reachable separation witness",
+  "depends_on": "S49a",
+  "targets": [
+   "lean4/InterpreterVerdict.lean (root lean_lib)"
+  ],
+  "unit_slices": [
+   {
+    "ref": "L57-research-10#0",
+    "commit": "217130a",
+    "title": "InterpreterVerdict: verdict-level interpreter boundary on Omega World",
+    "goal": "Reconstruct V1,V2,V2s,V3,V3l,V4,V5,V6,V8,V9 over InternalMetatheory World/interpStep: one-guard verdict, derived apartness VSep, collapse obstruction, alignment countermodel, guard-needed lemma.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/InterpreterVerdict.lean",
+     "docs/interpreter_verdict_verification.json",
+     "dag: new DER node extending DER-17 (+ admission entry for Interprets/Quotes laws)"
+    ],
+    "dag_attach": [
+     "DER-17",
+     "DER-16"
+    ],
+    "depends_on_omega": [
+     "InternalMetatheory",
+     "PrimitiveDifference"
+    ],
+    "est_decls": 35
+   },
+   {
+    "ref": "L57-research-10#1",
+    "commit": "217130a",
+    "title": "Well-formed reachable separation witness (accWorld)",
+    "goal": "Add a WF predicate for InternalMetatheory World, prove wf_interpStep for non-require guards, the genesis witness leaves WF, and accWorld separation with WF outcomes.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/InterpreterVerdict.lean (section) or lean4/InterpreterVerdictWF.lean"
+    ],
+    "dag_attach": [
+     "DER-17"
+    ],
+    "depends_on_omega": [
+     "InternalMetatheory"
+    ],
+    "est_decls": 15
+   }
+  ],
+  "results": [
+   {
+    "id": "L57-research-10/quiescent-reads-guard",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:quiescent_reads_guard, obstructed_reads_guard",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "At genesis under require 0 0, quiescentB (interpStep c genesis (.require 0 0)) = c.guardRequire; obstructedB for (0,0) is its negation.",
+    "admissions": [
+     "sealed World/interpStep/quiescentB",
+     "6-bool ConstitutionDesc code family"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:interpStep, quiescentB, obstructedB (definitions only; theorem absent)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/interp-not-step",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:interp_not_step, coded_member_separated, coded_member_separated_obstructed",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For every s : World -> Event -> World some code c makes interpStep c and s disagree on quiescence at (genesis, require 0 0); every coded member d is separated from flipGuard d.",
+    "admissions": [
+     "quantifier over step functions is a metatheory schema",
+     "separation is a typing fact made concrete by one guard (README says so)"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:diagonal_non_exhaustion, tower_persists (diagonal form, not verdict form)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/verdict-entails-supp",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:supp_ne_of_quiescent_ne, verdict_entails_supp",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A quiescence difference between two worlds implies a support difference (supp w != supp w'), so V2 yields support-level separation.",
+    "admissions": [
+     "NoOutside.support_quiescent"
+    ],
+    "omega_counterpart": "lean4/InternalMetatheory.lean:effectual_outside_dichotomy (quiescence conjunct at h=[])",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Source uses NoOutside.support_quiescent (supp eq -> quiescentB eq); Omega's effectual_outside_dichotomy already gives exactly that; support_determines is about step, not quiescence."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-10/lawful-unique-rstep",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:lawful_unique_at, lawful_unique, rstep_interprets, rstep_quotes, rstep_self_description",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On RWorld = ConstitutionDesc x World, any g with Interprets g and Quotes g equals rstep pointwise (lawful_unique_at); rstep satisfies both; kernel code runs to the sealed step.",
+    "admissions": [
+     "laws Interprets/Quotes are admitted definitions (V3a CONDITIONAL)",
+     "lawful_unique uses funext"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:interp_describe (self-description only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/rstep-not-lift",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:liftStep_quotes, liftStep_not_interprets, rstep_ne_lift, rstep_not_lift",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "liftStep s quotes and never interprets; rstep is the lift of no step function, witnessed by a quiescence verdict at genesis.",
+    "admissions": [
+     "admitted Interprets/Quotes laws"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/vsep-apartness",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:vsep_irrefl, vsep_symm, vsep_cotrans, vsep_uncoded, vsep_kernel",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "VSep x y := meanings of x,y disagree on quiescence at some RWorld/event; VSep is irreflexive, symmetric, cotransitive; VSep (some d) none for every d.",
+    "admissions": [
+     "carrier Option ConstitutionDesc (65 occurrences)",
+     "Bool decide for cotransitivity"
+    ],
+    "omega_counterpart": "lean4/PrimitiveDifference.lean:Irrefl; evalOpt is lean4/InternalMetatheory.lean:evalOpt",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "evalOpt lives in InternalMetatheory, not PrimitiveDifference; Cotrans and FidelityObstruction confirmed absent from Omega lean4."
+     }
+    ]
+   },
+   {
+    "id": "L57-research-10/collapse-obstructed",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:collapse_obstructed, identification_changes_quiescence, identification_with_step_changes_quiescence",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Identifying none with any coded member is a fidelity obstruction relative to Irrefl; any reading keeping coded meanings that sends none to a coded member or any lift changes a quiescence verdict.",
+    "admissions": [
+     "PrimDiff.FidelityObstruction / obstruction_under_irrefl (sealed)"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne (generic Irrefl lemma only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/coded-pair-not-vsep",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:quiescent_admitTok, coded_pair_not_vsep",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "For every d, not VSep (some d) (some (flipDedup d)): VSep is strictly coarser than != on codes (dedupAdmit flip is never verdict-visible).",
+    "admissions": [
+     "quiescence is the only verdict read"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:guard_independence_six_countermodels (probe-level, not quiescence-level)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/aligned-no-verdict",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:aligned_coded_equals_uncoded, aligned_no_verdict, aligned_trajectory, vsep_uncoded_iff",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "At an RWorld carrying d, meaning (some d) and meaning none coincide by rfl under every outcome function and every event sequence; VSep (some d) none iff some other code c != d disagrees with d.",
+    "admissions": [],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/separation-needs-guard",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:codes_agree_of_guardsPass, require_guard_irrelevant, codes_separated_needs_guard, vsep_uncoded_needs_guard",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If guardsPass w e then interpStep c w e = step w e for every c; so two codes, or none and a coded member, differ on quiescence only where a guard decides; reqOkB true makes guardRequire irrelevant.",
+    "admissions": [
+     "guardsPass collects the sealed step's guard tests"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:interp_describe (kernel case only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/genesis-witness-not-wf",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:genesis_witness_rejected, genesis_witness_kernel_wf, genesis_witness_unguarded_not_wf, wf_of_reqs_data, wf_interpStep",
+    "kind": "check",
+    "status": "lean_proved",
+    "statement": "reqOkB genesis 0 0 = false; kernel outcome is WF; the guardRequire-off outcome violates Represented.WF; every other guard preserves WF at every event (wf_interpStep).",
+    "admissions": [
+     "Represented.WF invariant (not in Omega InternalMetatheory)"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "L57-research-10/accwf-separation",
+    "source": "19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean:accWorld_reached, accWorld_wf, accWorld_kernel_rejects, quiescent_reads_accept, accWorld_outputs_wf, interp_not_step_wf, vsep_uncoded_wf",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "accWorld (data [0,1], view [0], req (0,1), budget 1) is WF and kernel-reachable in 5 steps; on mark [0] 1 quiescence = c.guardAccept, both outcomes WF; interp separated from every step fn.",
+    "admissions": [
+     "Represented.WF",
+     "concrete 5-event history"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "L57-research-10#0",
+    "keep": true,
+    "note": "World/ConstitutionDesc/interpStep/genesis/supp match Omega verbatim. Must newly define Cotrans, FidelityObstruction, obstruction_under_irrefl (absent); use effectual_outside_dichotomy; state funext and Interprets/Quotes admissions."
+   },
+   {
+    "ref": "L57-research-10#1",
+    "keep": true,
+    "note": "No WF predicate in Omega lean4 (source Represented.WF: reqs distinct and in data range); slice must add WF plus wf_step-style lemma. No path collision."
+   }
+  ]
+ },
+ {
+  "id": "H01",
+  "title": "Pair-level feedback cost: record state projecting onto AdmissionCount (sixteenth seed)",
+  "depends_on": "S15 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/FeedbackRecordCost.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "H3V-03#0",
+    "commit": "e38945d",
+    "title": "Pair-level feedback cost: record state projecting onto AdmissionCount (sixteenth seed, core Lean)",
+    "goal": "Rebuild RSt (core-only token lists), Step16, projection to AdmissionCount.Step, potential +-1, fewest_changes16, no_fall_on_shortest, admission_costs_three, size fails off empty record",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+     "docs/wdp_feedback_record_cost_verification.json",
+     "dag node DER-86 (pair-level refinement of DER-70)"
+    ],
+    "dag_attach": [
+     "DER-70"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.AdmissionCount"
+    ],
+    "est_decls": 26
+   }
+  ],
+  "results": [
+   {
+    "id": "H3V-03/16-rst-step16",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/State.lean:RSt; Step.lean:Step16",
+    "kind": "definition",
+    "status": "lean_proved",
+    "statement": "RSt = ninth state + record L : Nat x Nat -> Nat; Step16: addTerm, addAssertion, remove (raises L(x,y)), admitLeftover q x y (needs L(x,y)!=0, adds xqy, lowers L), identify (sums M and L)",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:Step"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-proj-to-ninth",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Step.lean:Step16.proj, Add9.embed, Step9.embed, Step9.embed_identify",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Step16.proj: every sixteenth change projects to a ninth change on the ninth state (admission to direct addition); Add9/Step9 embed (removal into a state with one leftover)",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-potential-step",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Cost.lean:Step16.potential_step, Reach16.potential_parity; State.lean:potential_addTerm..potential_identify",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "potential = size + 2*record total; every change moves it by exactly 1: +1 for term/direct assertion/removal, -1 for admission/identification (Step16.potential_step); parity of run length",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_step_potential_upper"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-fewest-changes",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Cost.lean:fewest_changes16, fewest_changes16_lower, reach16_by_additions, reach16_record",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "fewest_changes16: WF g is reached from empty16 in g.potential changes and every run has length >= potential (task: reach g from empty; class: Step16 runs; cost: change count)",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:potential_is_exact_aggregate_minimum"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-no-fall-shortest",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Cost.lean:no_fall_on_shortest16, Step16.rise_or_fall, ReachD.potential",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "no_fall_on_shortest16: a run from empty of length = potential contains no admission or identification (Rise16/Fall16 split, ReachD counts falls)",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-admission-costs-three",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Cost.lean:admission_costs_three, leftOne_potential, leftOne_admit",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "admission_costs_three: ara16 is reached from empty in 2 changes and no fewer; a 4-change route via leftOne (term, add, remove, admit) exists; every length-2 run admits nothing. '3 vs 1' is the marginal count after the term",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "Sixteenth/Cost.lean:306 states Reach16 empty16 ara16 2, minimum 2, Reach16 empty16 ara16 4, and d=0 on length-2 ReachD runs; no theorem says 'costs 3'"
+     }
+    ]
+   },
+   {
+    "id": "H3V-03/16-ninth-cost-fails-off-empty",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Cost.lean:fewest_changes16_of_empty_record, ninth_cost_fails_off_empty_record",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Size is the fewest changes exactly on empty-record results (fewest_changes16_of_empty_record); fails off them (ninth_cost_fails_off_empty_record, witness leftOne size 1, cost 3)",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-remove-admit-same",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/State.lean:remove_admit_same, remove_admit_other_ne, remove_admit_other_ne_direct",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "remove_admit_same: remove xqy then admit its leftover into q is the identity on RSt; remove_admit_other_ne(_direct): admitting into the other relation differs from start and from direct addition",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": "doc: education/6_genesis_foundations/genesis_ongoing.md:119 (citation only, not integrated; verdict INTEGRATE_LEAN stands)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "genesis_ongoing.md lists RSt (l.46), Step16 (l.90,118), remove_admit_same (l.119), admit_remove_unbounded (l.289) as cited H3V7N5QF decls; no Omega Lean module"
+     }
+    ]
+   },
+   {
+    "id": "H3V-03/16-exchange",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean:result16_swap; Compare.lean:exchange_symmetry16; State.lean:potential_swap",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Exchange of r and s is a symmetry of Step16, results, potential and mass; record unchanged (Step16.swap, exchange_symmetry16, potential_swap)",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "H3V-03#0",
+    "keep": true,
+    "note": "Paths and DER-86 free. Step16.proj targets Step9, not AdmissionCount.Step: the totals map is new proof needing finite support without Finset. Fix admission_costs_three wording. 26 decls is optimistic"
+   }
+  ]
+ },
+ {
+  "id": "H02",
+  "title": "Feedback irreversibility and non-termination",
+  "depends_on": "H01",
+  "targets": [
+   "lean4/WitnessedDifference/FeedbackRecordReach.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "H3V-03#1",
+    "commit": "e38945d",
+    "title": "Feedback irreversibility and non-termination (sixteenth Reach.lean)",
+    "goal": "On the slice-1 state: mass monotone via projection, one_way16 and has-term criterion failure, two-change cycles and Reach16.unbounded, result16_iff (reachable iff WF)",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+     "docs/wdp_feedback_record_reach_verification.json"
+    ],
+    "dag_attach": [
+     "DER-70"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.AdmissionCount",
+     "WitnessedDifference.FeedbackRecordCost (slice 1)"
+    ],
+    "est_decls": 14
+   }
+  ],
+  "results": [
+   {
+    "id": "H3V-03/16-mass-monotone",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean:Step16.mass_le, Reach16.mass_le; State.lean:mass_*",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "mass = total r + total s + record total never falls along a change (Step16.mass_le, Reach16.mass_le)",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/AdmissionCount.lean:every_run_mass_monotone"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-one-way",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean:has_term_criterion_fails16, one_way16",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "has_term_criterion_fails16 and one_way16: oneTerm reaches ara (one r-loop) in 1 change but ara never reaches oneTerm (mass 1 > 0); ninth's has-a-term reachability criterion fails",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-unbounded-cycles",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean:cycle2_16, cycle2_assert16, Reach16.unbounded, admit_remove_unbounded; State.lean:add_remove_ne, NSt.identify_addTerm",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "2-change cycles at every state with a term (add fresh term, identify it away) or an assertion (remove, admit); so runs are unbounded (Reach16.unbounded); add-then-remove is no cycle",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-03/16-result-iff-wf",
+    "source": "H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean:result16_iff, results_ninth_iff16, results_pair16",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "result16_iff: a state is reachable from empty16 iff WF; results_ninth_iff16: the ninth's results are exactly the empty-record results; results_pair16: jointly free with any record",
+    "admissions": [
+     "NDSt/NSt: terms as Finset Nat, multiplicity maps Nat x Nat -> Nat (Mathlib)",
+     "axioms propext/Classical.choice/Quot.sound",
+     "two relations encoded as Bool",
+     "chosen reading C-R1: record is a per-pair count carried on the state",
+     "admission typed as an assertion addition (fourth kind) with precondition L(x,y)!=0",
+     "sum reading of identification applied to the record"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "H3V-03#1",
+    "keep": true,
+    "note": "Paths free; depends on slice 1. Witnesses check out (ara16 mass 1, oneTerm16 mass 0). State C-R1 and the admission-as-fourth-kind typing as admissions for one_way16"
+   }
+  ]
+ },
+ {
+  "id": "H03",
+  "title": "Identification is undone in one change iff a term is bare",
+  "depends_on": "S15 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/IdentificationUndo.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "H3V-02#1",
+    "commit": "e38945d",
+    "title": "Identification is undone in one change iff a term is bare",
+    "goal": "Core Lean: leftover classification of each change (C-L1) and the bare-term criterion via the bare-count invariant, with tenth and twelfth instances; discharges tenth O1.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/IdentificationUndo.lean",
+     "docs/wdp_identification_undo_verification.json",
+     "dag node addition (DERIVED) under IMG-09"
+    ],
+    "dag_attach": [
+     "IMG-09",
+     "DER-02",
+     "DER-18"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.TwoRelationChangeCost (slice 1)"
+    ],
+    "est_decls": 14
+   }
+  ],
+  "results": [
+   {
+    "id": "H3V-02/tenth-leftover-classification",
+    "source": "H3V7N5QF@e38945d:lean4/Tenth/Step.lean:leftoverOf, leftover_addTerm, leftover_addAssertion, leftover_remove, clears_remove; Tenth/State.lean:remove_add_of_pos",
+    "kind": "definition",
+    "status": "lean_proved",
+    "statement": "Leftover recorded on the change (C-L1): additions leave nothing; a removal leaves a leftover cleared by re-adding it; identification classified by one-change restoration up to renaming.",
+    "admissions": [
+     "'clear' read as ONE later change (C-L1, chosen)",
+     "noncomputable, Classical"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "education/5_genesis_reading_notes/levels/level_18_leftovers_unboundedness.md (prose only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-02/tenth-bare-criterion",
+    "source": "H3V7N5QF@e38945d:paper/tenth/paper.md:D8; code/tenth/invariants.py:bare_criterion vs code/tenth/leftover.py:restores_in_one",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "An identification of u,v on a WF state is restored by one later change (up to renaming) iff u or v is bare (in no assertion of either relation).",
+    "admissions": [
+     "one-change reading",
+     "up to renaming"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-02/tenth-two-empty-restored",
+    "source": "H3V7N5QF@e38945d:lean4/Tenth/Step.lean:identify_twoEmpty_restored, leftover_identify_twoEmpty; Tenth/State.lean:addTerm_identify_twoEmpty",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Identifying the two terms of the empty two-term state gives oneTerm9, and adding term 1 restores it exactly.",
+    "admissions": [
+     "terms 0,1"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-02/twelfth-between-not-restored",
+    "source": "H3V7N5QF@e38945d:lean4/Twelfth/Step.lean:nonempty_not_restored, empty_record_restored_by_addTerm, step9_card, step9_M_of_card_succ",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Identifying 0,1 in twoBetween (0 r 1) cannot be undone by one change: not Step9 (twoBetween.identify 0 1) twoBetween; the empty two-term record is undone by addTerm.",
+    "admissions": [
+     "exact equality, not up to renaming"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "H3V-02#1",
+    "keep": true,
+    "note": "Criterion checked correct: only addTerm raises card; merging two non-bare terms leaves bare count +1 after addTerm. Needs renaming (legacy Equiv.Perm): put core rename in slice 1, not slice 3."
+   }
+  ]
+ },
+ {
+  "id": "H04",
+  "title": "Carrying-map history and colouring-number monotonicity",
+  "depends_on": "S01 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/CarryingMapObstruction.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "H3V-00#2",
+    "commit": "e38945d",
+    "title": "Carrying-map history and colouring-number monotonicity",
+    "goal": "Under identify/add changes, every history yields a relation homomorphism; obstructions persist along sequences; the fewest independent-class split number never decreases.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/CarryingMapObstruction.lean"
+    ],
+    "dag_attach": [
+     "TFQ-0537",
+     "DER-02"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.IdentificationObstruction (slice 1)"
+    ],
+    "est_decls": 10
+   }
+  ],
+  "results": [
+   {
+    "id": "H3V-00/second-carrying-map",
+    "source": "H3V7N5QF@e38945d:lean4/Second/Carry.lean:Step3.carries, Reach3.carries",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Without removal (second seed): every change sequence has a carrying map q (terms to terms, asserted xry to asserted q x r q y, names to names).",
+    "admissions": [
+     "Mathlib Finset/Equiv.Perm carrier",
+     "Step3 = identify / addTerm / addAssertion"
+    ],
+    "omega_counterpart": {
+     "kind": "atlas_path",
+     "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Carry.lean"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-00/second-obstruction-never-cleared",
+    "source": "H3V7N5QF@e38945d:lean4/Second/Carry.lean:Reach3.obstruction_persists, Reach3.identify_images_obstructed; Step.lean:Step3.ne_remove; Answers.lean:removal_answer_outcome_unreachable",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Without removal, if (u,v) asserted then after any sequence the images q u, q v are related, so identifying them stays obstructed; no Step3 equals a removal.",
+    "admissions": [
+     "Mathlib Finset/Equiv.Perm carrier"
+    ],
+    "omega_counterpart": {
+     "kind": "atlas_path",
+     "ref": "atlas/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Carry.lean"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-00/second-split-mono",
+    "source": "H3V7N5QF@e38945d:lean4/Second/Carry.lean:Reach3.split_mono",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "The least k with a k-class split having no related pair in a class never decreases along Reach3.",
+    "admissions": [
+     "Mathlib Finset/Equiv.Perm carrier",
+     "Split t k := colouring of t.T into k classes"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "H3V-00#2",
+    "keep": true,
+    "note": "Reach3.carries/obstruction_persists/split_mono confirmed. Split colours all of ℕ (c : ℕ → Fin k), state that admission. Depends on slice 1."
+   }
+  ]
+ },
+ {
+  "id": "H05",
+  "title": "Filled marks: additive cost, parity failure, identify-dependent reachability (seeds 24/25); must not assume the OWED S13 carrier translation",
+  "depends_on": "S13 (merged)",
+  "targets": [
+   "lean4/WitnessedDifference/FilledMarkCost.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "H3V-05#3",
+    "commit": "e38945d",
+    "title": "Filled marks: additive cost, parity failure and identify-dependent reachability (seeds 24/25)",
+    "goal": "Loop-mark balance/told criterion and not_told_cases; cost = cost3 + #fills for loop and triple fills; parity-failure witnesses; persistence under C-I1 (24) vs vanishing (25) reach criteria",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FilledMarkCost.lean",
+     "docs/wdp_filled_mark_cost_verification.json"
+    ],
+    "dag_attach": [
+     "DER-64",
+     "DER-37"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.GaugeCostDistance (slice 2)",
+     "WitnessedDifference.MarkedGaugeTransport",
+     "WitnessedDifference.Source25PairTransport"
+    ],
+    "est_decls": 16
+   }
+  ],
+  "results": [
+   {
+    "id": "H3V-05/24-filled-balance-told",
+    "source": "H3V7N5QF@e38945d:lean4_core/Twentyfourth/Same.lean:balances_iff, Same24.balances; Tell.lean:told_iff, told_not_nothing, never_told_of_loops_zero",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A filled term balances iff its loop excess is 0, a class invariant; a result is told from nothing (same fills) iff some filled loop has nonzero excess; told implies not nothing",
+    "admissions": [
+     "St: n terms, assertions as atom lists (Rel r/s, x, y) up to List.Perm",
+     "core Lean, axioms propext/Quot.sound",
+     "chosen readings C-inh (ninth's states/changes)",
+     "chosen C-F1: filling marks x and asserts nothing",
+     "FSt with F : Nat -> Bool"
+    ],
+    "omega_counterpart": "partial: lean4/WitnessedDifference/WdpBatch4.lean:same24_balances_iff (balance is a Same24 invariant)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "WdpBatch4 TermBalances24 = F x ∧ e x x = 0, invariant under Same24; told_iff / never_told_of_loops_zero are not in Omega, so verdict stays INTEGRATE_LEAN"
+     }
+    ]
+   },
+   {
+    "id": "H3V-05/24-not-told-cases",
+    "source": "H3V7N5QF@e38945d:lean4_core/Twentyfourth/Tell.lean:not_told_cases, twoWayFilled_never_told, aroundFilled_never_told",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A result neither nothing nor told is one filling away, or has zero loops with a nonzero two-way sum, or only nonzero around sums; in the last two no filling tells",
+    "admissions": [
+     "St: n terms, assertions as atom lists (Rel r/s, x, y) up to List.Perm",
+     "core Lean, axioms propext/Quot.sound",
+     "chosen readings C-inh (ninth's states/changes)",
+     "C-F1"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-05/24-cost-plus-fills",
+    "source": "H3V7N5QF@e38945d:lean4_core/Twentyfourth/Cost.lean:cost24_eq, shortest24, Step24.cost_le, identify_two_filled_even",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Cost of a result = seed-23 cost of its assertions + number of filled terms, every writing; identifying two filled terms moves cost by an even amount (4 to 2)",
+    "admissions": [
+     "St: n terms, assertions as atom lists (Rel r/s, x, y) up to List.Perm",
+     "core Lean, axioms propext/Quot.sound",
+     "chosen readings C-inh (ninth's states/changes)",
+     "C-F1",
+     "C-I1: merged term filled if either was"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-05/24-filled-persist",
+    "source": "H3V7N5QF@e38945d:lean4_core/Twentyfourth/Basic.lean:Reach24.hasFilled; Reach.lean:reach24_criterion, twentythird_criterion_fails",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Under C-I1 a filled term never goes away; reach iff (target has a term or source empty) and (target has a fill or source has none); the seed-23 criterion fails exactly there",
+    "admissions": [
+     "St: n terms, assertions as atom lists (Rel r/s, x, y) up to List.Perm",
+     "core Lean, axioms propext/Quot.sound",
+     "chosen readings C-inh (ninth's states/changes)",
+     "C-I1 (C-I2/C-I3 let fills vanish, witness i2_unfills)"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "source",
+      "evidence": "Reach24.hasFilled defined at Twentyfourth/Basic.lean:278"
+     }
+    ]
+   },
+   {
+    "id": "H3V-05/25-cost-plus-triples",
+    "source": "H3V7N5QF@e38945d:lean4_core/Twentyfifth/Cost.lean:cost25_eq, Step25.cost_le, Step25.not_same, parity_fails, cost_oneFilled",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Cost = seed-23 cost of assertions + number of filled triples; a filling raises cost by 1; parity fails: identifying in a b c filled moves cost 4 to 2",
+    "admissions": [
+     "St: n terms, assertions as atom lists (Rel r/s, x, y) up to List.Perm",
+     "core Lean, axioms propext/Quot.sound",
+     "chosen readings C-inh (ninth's states/changes)",
+     "C-F1",
+     "C-I1 drops degenerate triples, merges duplicates"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-05/25-reach",
+    "source": "H3V7N5QF@e38945d:lean4_core/Twentyfifth/Reach.lean:reach25_criterion, reach25_mutual, empty_never_returned25",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A result reaches another iff the target has a term or the source is empty (filled triples can vanish by identification); the empty result is never returned to",
+    "admissions": [
+     "St: n terms, assertions as atom lists (Rel r/s, x, y) up to List.Perm",
+     "core Lean, axioms propext/Quot.sound",
+     "chosen readings C-inh (ninth's states/changes)",
+     "C-I1"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/Source25PairTransport.lean:sourceStep (steps only, no reachability)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "H3V-05#3",
+    "keep": true,
+    "note": "Do not re-prove balance invariance (WdpBatch4.same24/25_balances_iff exist). Omega Source25PairTransport.carry drops degenerate triples, matching seed-25 C-I1; label C-I1 as an admission."
+   }
+  ]
+ },
+ {
+  "id": "H06",
+  "title": "Additive reachability = containment, unique length, no return",
+  "depends_on": "-",
+  "targets": [
+   "lean4/WitnessedDifference/AdditiveReachContainment.lean"
+  ],
+  "unit_slices": [
+   {
+    "ref": "H3V-00#1",
+    "commit": "e38945d",
+    "title": "Additive reachability = containment, unique length, no return",
+    "goal": "Core-only states: additions-only steps raise size by 1; reach iff containment; unique length; antisymmetry; counted variant with pointwise multiplicity, conservative on simple states.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+     "docs/wdp_additive_reach_containment_verification.json"
+    ],
+    "dag_attach": [
+     "DER-18",
+     "OWE-04"
+    ],
+    "depends_on_omega": [
+     "InternalMetatheory"
+    ],
+    "est_decls": 16
+   }
+  ],
+  "results": [
+   {
+    "id": "H3V-00/third-reach-iff-contains",
+    "source": "H3V7N5QF@e38945d:lean4/Third/Cost.lean:reach2_iff, reach2_of_contains; Rename.lean:reach2_iff_some_writing",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Additions-only seed: g legal WF is reachable from s iff s ⊆ g (terms, assertions, names fixed); up to writing iff some embedding.",
+    "admissions": [
+     "Mathlib Finset/Equiv.Perm carrier",
+     "Contains = subset on T and A with names equal"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-00/third-length-unique-antisymm",
+    "source": "H3V7N5QF@e38945d:lean4/Third/Cost.lean:Step2.size_eq, Reach2.length_unique, Reach2.antisymm, Reach2.no_return",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Each additions-only step raises size by exactly 1, so all sequences s→t have equal length; reach both ways forces n=m=0 and s=t; no return.",
+    "admissions": [
+     "Mathlib Finset/Equiv.Perm carrier",
+     "size = |T|+|A|"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (DER-18, general strict-measure version)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-00/fourth-multiplicity-containment",
+    "source": "H3V7N5QF@e38945d:lean4/Fourth/Cost.lean:reach4_iff, Reach4.length_unique, Reach4.antisymm; Contain.lean:Reach4.mult_le",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Counted seed: reachability = counted containment (terms ⊆, M p ≤ M' p pointwise, names fixed); multiplicities never fall; size = |T|+ΣM rises by 1 per step.",
+    "admissions": [
+     "Mathlib Finset/Equiv.Perm carrier",
+     "MSt.M : ℕ×ℕ → ℕ",
+     "WF hypothesis on source"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "H3V-00/fourth-simple-coincides-third",
+    "source": "H3V7N5QF@e38945d:lean4/Fourth/Compare.lean:reach4_iff_reach2, contains4_iff_contains",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On simple (multiplicity ≤1) WF states, counted reachability equals third-seed reachability of supports in the same number of steps.",
+    "admissions": [
+     "Mathlib Finset/Equiv.Perm carrier",
+     "Simple := ∀p, M p ≤ 1"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "H3V-00#1",
+    "keep": true,
+    "note": "Confirmed; target path free; InternalMetatheory.strict_measure_no_return exists. Must not claim to discharge OWE-04 (M1); a worked example only. reach4_iff needs s.WF."
+   }
+  ]
+ }
+]
