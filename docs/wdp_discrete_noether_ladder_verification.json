@@ -1,0 +1,158 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DiscreteNoetherLadder.lean",
+  "source_sha256": "923c64c9374be8cacee104242ce44fb8d582e64526128613fe0401bce006c831",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 41,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "evalD_eq": [],
+    "ddir_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ddir_smul": [
+      "propext"
+    ],
+    "ddir_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ddir_ite": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ddir_square_fixture": [],
+    "varAction_du": [],
+    "sumTo_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "edge_du": [
+      "propext",
+      "Quot.sound"
+    ],
+    "action_variation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stationary_iff_variation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invariant_iff_dual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charge_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "const_of_succ": [],
+    "charge_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d2_central": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_central": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d2_aniso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d1_aniso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_rot_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_psub_rot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "central_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "central_charge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charge_nonconstant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "solve_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "solve_charge_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conserved_path": [],
+    "charge_tick": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tick_run_charge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tick_run_fixture": [],
+    "aniso_not_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aniso_next_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aniso_charge_moves": [],
+    "nonstationary_charge_moves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonstationary_not_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_not_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_invariant_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_charge_moves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "anisoHist_stationary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charge_const_needs_invariance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charge_const_needs_stationarity": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

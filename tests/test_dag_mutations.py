@@ -41,10 +41,10 @@ class DagMutationAndRecoveryBase(unittest.TestCase):
         revert_fn(self.data)
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
-        self.assertEqual(recovered["total_nodes"], 293)
-        self.assertEqual(recovered["total_edges"], 887)
-        self.assertEqual(recovered["requires_admission_edges"], 401)
-        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 267, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(recovered["total_nodes"], 312)
+        self.assertEqual(recovered["total_edges"], 961)
+        self.assertEqual(recovered["requires_admission_edges"], 430)
+        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 286, "OWED": 16, "IMAGINED": 10})
 
 
 class DagAcyclicityMutationTests(DagMutationAndRecoveryBase):
@@ -281,9 +281,9 @@ class DagAdmissionEdgeMutationTests(DagMutationAndRecoveryBase):
 
 class DagParentReferencingMutationTests(DagMutationAndRecoveryBase):
     def test_nonexistent_parent_node_fails_and_recovers(self) -> None:
-        """Edge with non-existent source node DER-99 fails."""
+        """Edge with non-existent source node DER-999 fails."""
         edge = {
-            "from": "DER-99",
+            "from": "DER-999",
             "to": "DER-01",
             "kind": "derives",
             "note": "Reference to missing parent node.",
@@ -291,7 +291,7 @@ class DagParentReferencingMutationTests(DagMutationAndRecoveryBase):
         self.assert_break_and_recover(
             lambda d: d["edges"].append(edge),
             lambda d: d["edges"].pop(),
-            r"unknown source node 'DER-99'",
+            r"unknown source node 'DER-999'",
         )
 
     def test_nonexistent_child_node_fails_and_recovers(self) -> None:
@@ -327,19 +327,19 @@ class DagParentReferencingMutationTests(DagMutationAndRecoveryBase):
         def mut(d: dict) -> None:
             for n in d["nodes"]:
                 if n["id"] == "DER-01":
-                    n["title"] += " References DER-99 in title."
+                    n["title"] += " References DER-999 in title."
                     break
 
         def rev(d: dict) -> None:
             for n in d["nodes"]:
                 if n["id"] == "DER-01":
-                    n["title"] = n["title"].replace(" References DER-99 in title.", "")
+                    n["title"] = n["title"].replace(" References DER-999 in title.", "")
                     break
 
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Dangling node reference 'DER-99' in node\[DER-01\]\.title",
+            r"Dangling node reference 'DER-999' in node\[DER-01\]\.title",
         )
 
     def test_dangling_node_reference_in_node_statement_fails_and_recovers(self) -> None:
@@ -395,7 +395,7 @@ class DagBucketAndStatusMutationTests(DagMutationAndRecoveryBase):
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Bucket count mismatch for DERIVED: declared=999, actual=267",
+            r"Bucket count mismatch for DERIVED: declared=999, actual=286",
         )
 
     def test_bridge_obligation_status_revocation_fails_and_recovers(self) -> None:
@@ -532,12 +532,12 @@ class DagJunctionAndBridgeResilienceTests(DagMutationAndRecoveryBase):
                 )
 
     def test_preservation_of_all_184_admission_edges_and_zero_drift(self) -> None:
-        """All 401 admission edges exist, map to OWED providers, and match declared admissions."""
+        """All 430 admission edges exist, map to OWED providers, and match declared admissions."""
         summary = validator.validate_dag_data(self.data, root=ROOT)
-        self.assertEqual(summary["requires_admission_edges"], 401)
+        self.assertEqual(summary["requires_admission_edges"], 430)
 
         adm_edges = [e for e in self.data["edges"] if e.get("kind") == "requires_admission"]
-        self.assertEqual(len(adm_edges), 401)
+        self.assertEqual(len(adm_edges), 430)
 
         node_by_id = {n["id"]: n for n in self.data["nodes"]}
         for edge in adm_edges:

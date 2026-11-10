@@ -1,0 +1,649 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/GaugeCostDistance.lean",
+  "source_sha256": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/MarkedGaugeTransport.lean": "8c592eb72e295d8397ad424a34aad4d5da73dfff8c85f36dfd815be8087a5aba"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 181,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "count_map_injOn": [
+      "propext"
+    ],
+    "count_map_inj": [
+      "propext"
+    ],
+    "map_del_injOn": [
+      "propext"
+    ],
+    "mem_of_mem_together": [
+      "propext"
+    ],
+    "plainSt_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_cons": [],
+    "plain_pair_perm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_le_of_reach_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_size_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "plain_map_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gen.closure_le": [],
+    "Gen.same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gen_pair": [],
+    "gen_strip": [
+      "propext"
+    ],
+    "gen_plain": [
+      "propext"
+    ],
+    "gen_iff_same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gen.wf_iff": [
+      "propext"
+    ],
+    "plain_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_swap": [
+      "propext"
+    ],
+    "excess_swap": [
+      "propext"
+    ],
+    "phi_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_swap_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_remove": [
+      "propext"
+    ],
+    "swap_identify": [
+      "propext"
+    ],
+    "step_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "IsRw.id": [],
+    "IsRw.symm": [],
+    "IsRw.inj": [],
+    "mapT_cancel": [],
+    "mapT_inj": [],
+    "plain_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_mapT_injOn": [
+      "propext"
+    ],
+    "excess_rename": [
+      "propext"
+    ],
+    "excess_rename_inv": [
+      "propext"
+    ],
+    "map_eq_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sameW_of_same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes_every_writing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raiseAtoms_same": [],
+    "raiseAtoms_other": [],
+    "count_raiseAtoms_r": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_raiseAtoms_s": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_raise": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raiseN_n": [],
+    "raiseTo_n": [],
+    "excess_raiseN": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ite_lt_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_raiseTo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_raiseTo_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "of_pos_ite": [],
+    "mem_raiseAtoms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raise_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raiseN_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raiseTo_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_raiseAtoms_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_raiseAtoms_gt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_raiseAtoms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raise_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gen3.closure_le": [],
+    "same3_iff_sameFixed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Same3.refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Same3.symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Same3.trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same3_of_same": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same3_raise": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gen3.same3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gen3.wf_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gen3.refl": [],
+    "gen3_raiseN": [],
+    "gen3_raiseTo": [],
+    "lowBound_le": [
+      "propext"
+    ],
+    "lift_eq": [
+      "propext"
+    ],
+    "same_of_window": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gen3_iff_same3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Same3.loop": [
+      "propext"
+    ],
+    "Same3.twoWay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Same3.around": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same3_nothing_iff_obstructionFree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cost3.unique": [],
+    "Cost3.of_same3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cost3.congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reached_at_phi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cost3.le_phi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gridSum_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_of_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_eq_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_of_same3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_raiseTo_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same3_raiseTo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_raiseTo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "state_of_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changes_ge_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_iff_min": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_of_minimiser": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rowSum_le": [],
+    "gridSum_le": [],
+    "gridSum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "masks_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_exchange": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_min_global_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_min_global": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_minimiser_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gridSum_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gridSum_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftSum_two_least": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_ge_around": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_three_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_three_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_three_of_meets": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_of_check": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triTwelve_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triSix_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loops_and_two_way_do_not_fix_the_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gen_size_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gen3.size_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Same3.size_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_not_same3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_parity_same3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cost3.parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_cost3_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_cost3_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nothing_wf": [],
+    "same3_raiseN": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairK_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairK_nothing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "excess_pairK": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adding_a_term_raises_the_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Fewest.plain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_eq_size_of_plain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Fewest.size_le_phi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_cost_step_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_step_cost_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natAbs_add_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_two_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_eq_shift_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_raise_set": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_iff_no_set_lowers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fourWitness_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_single_terms_do_not_find_the_fewest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "IsRw.comp": [],
+    "rename_comp": [
+      "propext"
+    ],
+    "same3_rename": [
+      "propext"
+    ],
+    "same3_rename_back": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Same3.sameW3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SameW3.symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SameW3.trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GenW3.closure_le": [],
+    "GenW3.wf_and_sameW3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GenW3.wf_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genW3_iff_sameW3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_fixed_writing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_every_writing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same3_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost3_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_add_add": [],
+    "two_additions_undo3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_additions_not_undone22": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same23_needs_window": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_two_fixtures": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_cost_without_fewest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_step_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flip01_isRw": [],
+    "rewriting_fixture": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

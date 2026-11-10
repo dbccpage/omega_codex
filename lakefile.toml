@@ -16,7 +16,12 @@ defaultTargets = [
   "ProjectionObstruction",
   "OmegaCodex",
   "RequirementChannel",
-  "AdmissionAcyclicity"
+  "AdmissionAcyclicity",
+  # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+  "LocalStrategyCapacity",
+  "RuleCoverageBlindness",
+  "Regime4Renaming",
+  "HornSoundnessTransfer"
 ]
 
 [[lean_lib]]
@@ -214,7 +219,23 @@ roots = [
   "WitnessedDifference.LocalToGlobalConfluence",
   "WitnessedDifference.ApartnessSchemaPrices",
   "WitnessedDifference.GeneralBoundaryCancellation",
-  "WitnessedDifference.CabelloParity"
+  "WitnessedDifference.CabelloParity",
+  # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+  "WitnessedDifference.ObstructionReadings",
+  "WitnessedDifference.ObstructionProtocolWitnesses",
+  "WitnessedDifference.GaugeCostDistance",
+  "WitnessedDifference.TriangleBlindness",
+  "WitnessedDifference.TwoRelationChangeCost",
+  "WitnessedDifference.FamilyKnowledge",
+  "WitnessedDifference.PointedInitiality",
+  "WitnessedDifference.NineReadings",
+  "WitnessedDifference.RungIso",
+  "WitnessedDifference.DiscreteNoetherLadder",
+  "WitnessedDifference.DiagonalFlip",
+  "WitnessedDifference.ObserverRedundancy",
+  "WitnessedDifference.ObserverVisibility",
+  "WitnessedDifference.PhaseMultiplicity",
+  "WitnessedDifference.FiniteCommutatorTrace"
 ]
 
 [[lean_lib]]
@@ -272,4 +293,21 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "AdmissionAcyclicity"
+srcDir = "lean4"
+
+# Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+[[lean_lib]]
+name = "LocalStrategyCapacity"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "RuleCoverageBlindness"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "Regime4Renaming"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "HornSoundnessTransfer"
 srcDir = "lean4"

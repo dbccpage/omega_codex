@@ -1,0 +1,64 @@
+{
+  "verified": true,
+  "source": "lean4/HornSoundnessTransfer.lean",
+  "source_sha256": "11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5",
+  "direct_imports": {
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "diagonal_atoms": [],
+    "head_true_on_full": [],
+    "full_models_of_no_falsum": [],
+    "xx_clause_holds_iff": [
+      "propext"
+    ],
+    "has_falsum_entails_irrefl": [],
+    "transfers_iff_entails_irrefl": [],
+    "transfers_iff_has_falsum": [],
+    "entails_irrefl_iff_has_falsum": [],
+    "atom_head_does_not_transfer": [
+      "propext"
+    ],
+    "transfer_fixtures": [],
+    "pure_one_point_full_implies_two_point_full": [],
+    "pure_above_point_iff_has_falsum": [],
+    "pure_above_point_iff_entails_irrefl": [],
+    "pure_above_point_fixtures": [
+      "propext"
+    ],
+    "forcesSingleton_holds_iff": [
+      "propext"
+    ],
+    "forces_singleton_irrefl_of_two_points": [],
+    "transfers_above_point_of_entails_forces_singleton": [
+      "propext"
+    ],
+    "forces_singleton_transfers_above_point": [
+      "propext"
+    ],
+    "forces_singleton_not_entails_irrefl": [
+      "propext"
+    ],
+    "forces_singleton_not_pure": [],
+    "forces_singleton_countermodel": [
+      "propext"
+    ],
+    "forcesSingleton_holds_iff_of_decidableEq": [
+      "propext"
+    ],
+    "transfers_above_point_iff": [],
+    "transfers_above_point_imp_entails_forces_singleton": [
+      "propext"
+    ],
+    "bool_converse_fixture": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

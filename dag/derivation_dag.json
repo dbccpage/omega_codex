@@ -10,7 +10,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 267,
+      "count": 286,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -308,7 +308,7 @@
       "module": "WitnessedDifference.WdpBatch9",
       "source": "lean4/WitnessedDifference/WdpBatch9.lean",
       "receipt": "docs/wdp_batch9_verification.json",
-      "theorems_checked": 18,
+      "theorems_checked": 19,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -388,7 +388,7 @@
       "module": "WitnessedDifference.WdpBatch12",
       "source": "lean4/WitnessedDifference/WdpBatch12.lean",
       "receipt": "docs/wdp_batch12_verification.json",
-      "theorems_checked": 18,
+      "theorems_checked": 19,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -1700,6 +1700,194 @@
       "receipt": "docs/wdp_cabello_parity_verification.json",
       "theorems_checked": 16,
       "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObstructionReadings",
+      "source": "lean4/WitnessedDifference/ObstructionReadings.lean",
+      "receipt": "docs/wdp_obstruction_readings_verification.json",
+      "theorems_checked": 83,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObstructionProtocolWitnesses",
+      "source": "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+      "receipt": "docs/wdp_obstruction_protocol_witnesses_verification.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GaugeCostDistance",
+      "source": "lean4/WitnessedDifference/GaugeCostDistance.lean",
+      "receipt": "docs/wdp_gauge_cost_distance_verification.json",
+      "theorems_checked": 181,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TriangleBlindness",
+      "source": "lean4/WitnessedDifference/TriangleBlindness.lean",
+      "receipt": "docs/wdp_triangle_blindness_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TwoRelationChangeCost",
+      "source": "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+      "receipt": "docs/wdp_two_relation_change_cost_verification.json",
+      "theorems_checked": 39,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "LocalStrategyCapacity",
+      "source": "lean4/LocalStrategyCapacity.lean",
+      "receipt": "docs/local_strategy_capacity_verification.json",
+      "theorems_checked": 45,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FamilyKnowledge",
+      "source": "lean4/WitnessedDifference/FamilyKnowledge.lean",
+      "receipt": "docs/wdp_family_knowledge_verification.json",
+      "theorems_checked": 60,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PointedInitiality",
+      "source": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "receipt": "docs/wdp_pointed_initiality_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.NineReadings",
+      "source": "lean4/WitnessedDifference/NineReadings.lean",
+      "receipt": "docs/wdp_nine_readings_verification.json",
+      "theorems_checked": 146,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "RuleCoverageBlindness",
+      "source": "lean4/RuleCoverageBlindness.lean",
+      "receipt": "docs/rule_coverage_blindness_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Regime4Renaming",
+      "source": "lean4/Regime4Renaming.lean",
+      "receipt": "docs/regime4_renaming_verification.json",
+      "theorems_checked": 63,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RungIso",
+      "source": "lean4/WitnessedDifference/RungIso.lean",
+      "receipt": "docs/wdp_rung_iso_verification.json",
+      "theorems_checked": 112,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DiscreteNoetherLadder",
+      "source": "lean4/WitnessedDifference/DiscreteNoetherLadder.lean",
+      "receipt": "docs/wdp_discrete_noether_ladder_verification.json",
+      "theorems_checked": 41,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DiagonalFlip",
+      "source": "lean4/WitnessedDifference/DiagonalFlip.lean",
+      "receipt": "docs/wdp_diagonal_flip_verification.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObserverRedundancy",
+      "source": "lean4/WitnessedDifference/ObserverRedundancy.lean",
+      "receipt": "docs/wdp_observer_redundancy_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ObserverVisibility",
+      "source": "lean4/WitnessedDifference/ObserverVisibility.lean",
+      "receipt": "docs/wdp_observer_visibility_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PhaseMultiplicity",
+      "source": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+      "receipt": "docs/wdp_phase_multiplicity_verification.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "HornSoundnessTransfer",
+      "source": "lean4/HornSoundnessTransfer.lean",
+      "receipt": "docs/horn_soundness_transfer_verification.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FiniteCommutatorTrace",
+      "source": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "receipt": "docs/wdp_finite_commutator_trace_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
         "propext"
       ]
     }
@@ -4794,7 +4982,8 @@
           "sector_weights_sum_to_unweightedL1",
           "unweighted_and_sumsq_do_not_determine_sector_weights",
           "weighted_l1_unique_minimal_mass_concentration",
-          "l1_residual_sector_weights_unweighted_and_weighted_characterization"
+          "l1_residual_sector_weights_unweighted_and_weighted_characterization",
+          "stake_rule_observables_census"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -6354,7 +6543,7 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "WDP Batch 12 Synthesis: Engine Class Census, Scoped Bridge Slices, Uniform-Rule Separation Erasure, and Exact Born Numerator Readout",
-      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch12 (18 theorems, zero sorry, zero Classical.choice): the 144-member engine declaration census has capability counts between 6 and 10 and no member is included in its opposite-measure partner, so the class has no initial member (engineCapCount1_bounds, engine_not_subset_opposite_measure, c1_engine_class_144_and_no_initial); a scoped finite bridge slice in which symmetrised pair defect is not a directed-step certificate while identity adjacency is, and diamond schedule totals agree iff the price curl vanishes (bridgePairDefect_false_iff, bridgeIdAdj_is_cert, bridgePairDefect_not_directed_step_cert, diamond_price_curl_zero_iff, pg_wdp_genesis_bridge_scoped_finite_slice); a uniform rule erases separation without return (tfq_0385_uniform_rule_erases_separation_and_no_return); preservation-reflection maps compose and a cost collision refutes preservation-reflection (o02_preservation_reflection_comp, o02_collision_refutes_preservation_reflection, wdp_bridge_o02_scoped_preservation_reflection_characterization); exact Gaussian-integer 2x2 Born Gram-trace numerator identity with a diagonal-readout countermodel (int_sq_nonneg, gintNormSq_nonneg, gmatFrobSq_nonneg, gintMul_conj_left_re, gmat_born_numerator_identity, wdp_bridge_o04_scoped_operational_readout_and_countermodel). No simplicial Bianchi, curvature-holonomy or Gauss-Bonnet statement appears in this module.",
+      "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch12 (19 theorems, zero sorry, zero Classical.choice): the 144-member engine declaration census has capability counts between 6 and 10 and no member is included in its opposite-measure partner, so the class has no initial member (engineCapCount1_bounds, engine_not_subset_opposite_measure, c1_engine_class_144_and_no_initial), with rule observable counts read from the WdpBatch9 table ruleObservables and the three tie counts 16, 32 and 16 of the census decided (engine_census_tie_counts); a scoped finite bridge slice in which symmetrised pair defect is not a directed-step certificate while identity adjacency is, and diamond schedule totals agree iff the price curl vanishes (bridgePairDefect_false_iff, bridgeIdAdj_is_cert, bridgePairDefect_not_directed_step_cert, diamond_price_curl_zero_iff, pg_wdp_genesis_bridge_scoped_finite_slice); a uniform rule erases separation without return (tfq_0385_uniform_rule_erases_separation_and_no_return); preservation-reflection maps compose and a cost collision refutes preservation-reflection (o02_preservation_reflection_comp, o02_collision_refutes_preservation_reflection, wdp_bridge_o02_scoped_preservation_reflection_characterization); exact Gaussian-integer 2x2 Born Gram-trace numerator identity with a diagonal-readout countermodel (int_sq_nonneg, gintNormSq_nonneg, gmatFrobSq_nonneg, gintMul_conj_left_re, gmat_born_numerator_identity, wdp_bridge_o04_scoped_operational_readout_and_countermodel). No simplicial Bianchi, curvature-holonomy or Gauss-Bonnet statement appears in this module.",
       "research_map_refs": [
         "N26",
         "N29",
@@ -6388,7 +6577,8 @@
           "gmatFrobSq_nonneg",
           "gintMul_conj_left_re",
           "gmat_born_numerator_identity",
-          "wdp_bridge_o04_scoped_operational_readout_and_countermodel"
+          "wdp_bridge_o04_scoped_operational_readout_and_countermodel",
+          "engine_census_tie_counts"
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
@@ -21301,6 +21491,1613 @@
           "docs/research_map.md"
         ]
       }
+    },
+    {
+      "id": "DER-95",
+      "code": "H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Obstruction Readings on a Named One-Relation Change System: Local Cause vs Outcome, Refuse vs Perform, Injective Renaming, and Two Cost Measures",
+      "statement": "In lean4/WitnessedDifference/ObstructionReadings.lean (core-only reconstruction on lists of H3V7N5QF@e38945d:lean4/Seventeenth/State.lean, Step.lean, Perform.lean, Answers.lean, Rename.lean and lean4/Twentieth/Order.lean, with the definitions they need from lean4/H3V7N5QF/Finite.lean and Cost.lean; operational specification of a change system, not a performed witnessing): specifies a state of listed terms, listed asserted pairs and two names a and b, the four kinds of change with no ban on x r x (Step17, a Type), the local-cause reading M1 and the outcome reading M2 of an obstructed change, unobstructed sequences Reach17 and all sequences ReachAll. Readings: M1 implies M2 on every state (m1_imp_m2) and the two agree on loop-free states (m1_iff_m2_of_loopFree; the identification case is DER-87's identification_obstructed_iff through hasXrx_identify_iff); HasXrx iff not LoopFree with no excluded middle (hasXrx_iff_not_loopFree); unobstructed changes keep loop-freeness (Step17.loopFree_out, Reach17.loopFree); every change, obstructed or not, keeps well-formedness, non-empty terms, merged names and repeat-free listings (Step17.wf, Step17.nonempty, Step17.names_stay_merged, Step17.nodup and the ReachAll versions). Refuse and perform on givenA: no unobstructed sequence of any length reaches a state asserting some x r x (no_xrx_unobstructed, refusal_does_not_enter), performing the obstructed identification is one change to oneLoop and two changes to oneTerm (perform_first_givenA), and on loop-free states removing first equals performing first and then removing the loop (remove_first_eq_perform_first). Cost bound: task reach t from givenA (givenB), comparison class Reach17, cost measure number of changes n, bound costA t <= n + 3 (costB t <= n + 4), a lower bound only (cost_lower_bound_A, cost_lower_bound_B); the same inequality over the larger class ReachAll fails at oneLoop after one change with costA 6 and costB 8 (cost_bound_fails_A, cost_bound_fails_B). Reach17.arb_gone holds on unobstructed sequences and arb_not_gone is a ReachAll countermodel to it. Renaming by an injective map commutes with the four changes and carries Step17 with its M1 status, Reach17, ReachAll, HasXrx and LoopFree (rename_commutes, rename_remove, rename_identify, Step17.renamed_obstructedM1, Reach17.rename, ReachAll.rename, hasXrx_rename, loopFree_rename). Two cost measures: task reach the listed state cleared (oneTerm) from givenA, comparison class all Step17 sequences (ReachAll) with the minimum attained inside Reach17; by number of changes the minima are 1 and 2 (fewest_cleared, fewest_oneTerm, merged_needs_two); by the signed size difference addedCount the values are -1 and -2, so the two measures order the two results oppositely (additions_diverge). The fewest-changes values belong to listings: clearedRev, the terms of cleared listed in the other order, is not one change from givenA (fewest_depends_on_listing). Negative fixtures: loopy_disagree (loop-freeness is needed for M2 to M1), perform_first_givenA, remove_first_needs_loopFree, cost_bound_fails_A, cost_bound_fails_B, arb_not_gone, rename_needs_injective, fewest_depends_on_listing. Differences from the source: lists with an own dedup in place of finite sets (membership, no repeats and idempotence stated: mem_dedup, dedup_nodup, dedup_idem); no excluded middle; the cost bound is derived on Reach17 directly because Omega has no base step relation and no base cost bound on this carrier; the lower bounds for the fewest-changes values are added; the failure of the cost bound is stated as the failure of a named inequality on a named class. Admissions outside the catalog: chosen carrier List Nat with states as listings, chosen names a = 0 and b = 1, chosen reading M1 for Reach17, chosen cost formulas costA and costB, chosen reading addedCount, Function.Injective for renamings, LoopFree where stated. Not carried: the base-step embedding (no base Step in Omega on this carrier), attainment of the cost bound for every target (OWED), and the two computed checks order-invariance-20 and named-round-equals-cost-18.",
+      "research_map_refs": [
+        "N04",
+        "N12"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ObstructionReadings.lean",
+        "lean_module": "WitnessedDifference.ObstructionReadings",
+        "receipt_json": "docs/wdp_obstruction_readings_verification.json",
+        "lean_theorems": [
+          "mem_dedup",
+          "dedup_nodup",
+          "dedup_of_nodup",
+          "dedup_idem",
+          "length_dedup_le",
+          "dedup_map",
+          "dedup_filter",
+          "nodup_filter",
+          "hasXrx_iff_any",
+          "hasXrx_iff_not_loopFree",
+          "loopFree_iff_not_hasXrx",
+          "mem_identify",
+          "adding_xrx_obstructed",
+          "hasXrx_identify_iff",
+          "m1_imp_m2",
+          "m1_iff_m2_of_loopFree",
+          "loopy_disagree",
+          "Step17.loopFree_out",
+          "merge_mem_filter",
+          "Step17.wf",
+          "Step17.nonempty",
+          "Step17.names_stay_merged",
+          "Step17.nodup",
+          "Reach17.toReachAll",
+          "Reach17.loopFree",
+          "ReachAll.wf",
+          "ReachAll.nonempty",
+          "ReachAll.names_stay_merged",
+          "ReachAll.nodup",
+          "ReachAll.zero_eq",
+          "ReachAll.one_step",
+          "given_fixture",
+          "no_xrx_unobstructed",
+          "identify_given_eq",
+          "reach_cleared",
+          "reach_oneTerm",
+          "refusal_does_not_enter",
+          "perform_first_givenA",
+          "merge_eq_left_iff",
+          "remove_first_eq_perform_first",
+          "remove_first_needs_loopFree",
+          "miss_le_one",
+          "miss_of_mem",
+          "miss_le_of_subset",
+          "miss_remove_of_ne",
+          "miss_identify",
+          "identify_keeps_apart",
+          "size_remove",
+          "size_identify",
+          "Step17.costA_le",
+          "Step17.costB_le",
+          "Reach17.costA_le",
+          "Reach17.costB_le",
+          "cost_lower_bound_A",
+          "cost_lower_bound_B",
+          "cost_bound_fails_A",
+          "cost_bound_fails_B",
+          "cost_bound_attained",
+          "Reach17.arb_gone",
+          "arb_not_gone",
+          "renamePair_injective",
+          "mem_rename_T",
+          "mem_rename_A",
+          "filter_ne_map",
+          "rename_remove",
+          "merge_rename",
+          "rename_identify",
+          "rename_commutes",
+          "obstructedM1_cast",
+          "Step17.renamed_obstructedM1",
+          "hasXrx_rename",
+          "loopFree_rename",
+          "Reach17.rename",
+          "ReachAll.rename",
+          "rename_needs_injective",
+          "rename_succ_fixture",
+          "Step17.merged_names_has_xrx",
+          "merged_needs_two",
+          "fewest_unique",
+          "fewest_cleared",
+          "fewest_oneTerm",
+          "fewest_depends_on_listing",
+          "additions_diverge"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_obstruction_readings_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-96",
+      "code": "H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Refusal Memory and Cross-Relation Guard: Two Obstruction Protocols and What Each Does Not Keep Out",
+      "statement": "In lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean (core-only reconstruction of H3V7N5QF@e38945d:meta/next_ten/05-refusal-memory/derivation/Derivation.lean and meta/next_ten/02-relation-cross-guard/derivation/Derivation.lean on carriers Omega already has; operational specification of two protocols with countermodels, not a performed witnessing). Refusal memory, on the carrier of the module WitnessedDifference.ObstructionReadings: an attempt performs a written change that is not M1-obstructed, refuses and remembers an obstructed change that is not on the list, and performs any change that is on the list (StepRM, ReachRM; written_spec ties written changes to Step17). From a loop-free state a loop is entered only by performing a remembered change (StepRM.loop_only_by_override), so not in one attempt with an empty list (one_attempt_no_loop); an obstructed change that is not on the list is performed by attempting it twice, with the route stated: the refused step that puts it on the list, then the performed step (second_attempt_performs), and the refused step is there exactly when the change is obstructed and not on the list (refusal_step_iff); every state reached by n changes when obstructed changes are performed is reached under refusal memory in at most 2 n attempts (performed_within_double). Minimum (two_attempt_difference): task reach, from givenA with an empty list, a result that asserts some x r x; comparison class all finite sequences of attempts (ReachRM) over every written change; cost measure number of attempts; value 2; on the same task the refuse reading Reach17 has no sequence of any length and the perform reading ReachAll has one of length 1. Cross-relation guard, on the carrier of DER-88: StepG is DER-88's Step with x q y added only if x q' y is not asserted for the other relation, and guarded sequences are DER-88 sequences of the same length (StepG.toStep, ReachG.toReach); guarded additions and removals keep DisjointSupport (add_keeps_disjoint, StepGEdit.disjoint, ReachGEdit.disjoint), so from empty no guarded sequence without identification reaches an overlapping state (overlapping_unreachable_without_identification); a guarded change from a state with disjoint supports lands disjoint unless it is an identification (StepG.disjoint_or_identify); one identification from sPre (two terms, 0 s 0 and 1 r 1, disjoint supports) is a guarded change whose result is DER-88's pairState, with 0 r 0 and 0 s 0 together (identification_bypasses_guard); sPre is reached from empty by four guarded additions (sPre_reached), so pairState is reached from empty by five guarded changes and by no guarded sequence without identification (overlap_reached_from_empty; 5 is the length of one witness sequence, no minimum is claimed for the guard). Negative fixtures: one_attempt_fixtures (the empty list and loop-freeness are both needed), attempts_exceed_changes (performed_within_double has no converse on listings), idle_attempt (an attempt that changes nothing exists, so a number of attempts alone does not fix the route), guard_blocks_addition (the unguarded addition from a disjoint state to pairState is a Step and no StepG joins the two states). Differences from the source: StepRM is a Prop; identification keeps one copy of each pair; general statements replace the instances at givenA; the two-attempt statement has a lower bound over sequences of every length; the guard is stated on DER-88's carrier and Step in place of the source's own Step9 and multiplicity function; the class kept disjoint also contains removals; blocked_pair_cannot_add (False from a hypothesis and its negation) and the two field read-backs refusal_preserves_state and refusal_accumulates_record are not restated; the reachability of sPre from empty, left to prose in the source, is carried. Admissions outside the catalog: chosen reading M1 for Obstructed, chosen reading that every performed change empties the refusal list, chosen written form of a change, guard as a side-condition of the addition. OPEN: whether refusal memory and the perform reading reach the same states up to repeats in the listings.",
+      "research_map_refs": [
+        "N04",
+        "N12"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S4_retention_state_bit",
+        "M1_carrier_multiplicity",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+        "lean_module": "WitnessedDifference.ObstructionProtocolWitnesses",
+        "receipt_json": "docs/wdp_obstruction_protocol_witnesses_verification.json",
+        "lean_theorems": [
+          "written_spec",
+          "perform_loopFree",
+          "ReachRM.zero_eq",
+          "ReachRM.one_step",
+          "StepRM.loop_only_by_override",
+          "one_attempt_no_loop",
+          "refusal_step_iff",
+          "second_attempt_performs",
+          "performed_within_double",
+          "two_attempt_difference",
+          "two_attempt_add_loop",
+          "one_attempt_fixtures",
+          "attempts_exceed_changes",
+          "idle_attempt",
+          "StepG.toStep",
+          "ReachG.toReach",
+          "StepGEdit.toStepG",
+          "ReachGEdit.toReachG",
+          "disjoint_iff_not_overlapping",
+          "add_keeps_disjoint",
+          "StepGEdit.disjoint",
+          "StepG.disjoint_or_identify",
+          "ReachGEdit.disjoint",
+          "overlapping_unreachable_without_identification",
+          "guard_blocks_addition",
+          "sPre_reached",
+          "identification_bypasses_guard",
+          "overlap_reached_from_empty"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_obstruction_protocol_witnesses_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-97",
+      "code": "H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Seed-23 Exact Change Minimum n + Least Shift Sum over Ordered Pairs, Generated Gradient Sameness, Parity, Fewest-State Criteria, and Seed-22 Exchange and Rewriting",
+      "statement": "In lean4/WitnessedDifference/GaugeCostDistance.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4_core/Twentythird/{Raise,Same,Nothing,Cost,Fewest,Rename}.lean and lean4_core/Twentysecond/{Same,Swap,Rename}.lean on the PairExcessCost carrier of atom lists; operational specification; definitions and theorem statements follow the source, the derivations are written anew except the counts of raised atoms, about 18 percent of code lines equal a source line): states that on well-formed states the sameness generated by rearranging, by pairs asserted together and by raising a term is equal term count plus excess tables differing by g x - g y on the present terms (gen3_iff_same3, with the seed-22 analogue gen_iff_same and the version with rewriting genW3_iff_sameW3); that the fewest changes (task: from the empty state reach some state of the result of a well-formed G; class: every finite sequence of the four PairExcessCost changes; cost: number of changes) is exactly n + min over g : Nat -> Int of the sum over all ordered pairs x,y < n, loops included, of |e(x,y) + g x - g y| (cost3_iff_min, with the lower bound for every sequence changes_ge_shift and attainment by additions for every g shift_attained); that some g attains the least shift sum, so every well-formed state has a cost (shiftSum_minimiser_exists, cost3_exists); and that the cost is the same with the result taken up to rewriting of the terms and after exchanging the two relations (cost3_every_writing, cost3_swap). Closed forms: with two terms the cost is 2 + |e00| + |e11| + |e01 + e10| (cost3_two); with three terms it is at least 3 plus the two absolute sums around the terms (cost3_three_ge, reach_three_ge, phi_ge_around); loops and two-way sums do not fix the cost, 12 against 6 (loops_and_two_way_do_not_fix_the_cost). Parity and rise: no single change returns a well-formed state to its own result and every change moves the cost by an odd amount (step_not_same3, step_cost3_odd, Cost3.parity); one change ends at cost at most phi G + 1, hence at most c + 1 from a well-formed state whose phi is the cost of its result, in particular from a state asserting the fewest (step_cost3_le, phi_cost_step_le, fewest_step_cost_le); adding a term can move the cost from 2 to 3 + 2k (adding_a_term_raises_the_cost). States asserting the fewest: fewest_iff, Fewest.plain, the two-term sign criterion fewest_two_iff, and the criterion by sets of terms raised once (fewest_iff_no_set_lowers, through shiftSum_exchange and local_min_global). Seed 22: exchange and rewriting carry excess, phi, sameness and changes (excess_swap, phi_swap, same_swap_iff, step_swap, excess_rename, phi_rename, same_rename, fewest_changes_every_writing). On two terms two additions return to the seed-23 result and not to the seed-22 result (two_additions_undo3, two_additions_not_undone22). Bridges: Same3 is equal term count plus MarkedGaugeTransport.SameFixed, and the result asserting nothing is RootGaugeNormalization.ObstructionFree of the excess table (same3_iff_sameFixed, same3_nothing_iff_obstructionFree). Negative fixtures: wf_needed (an ill-formed state breaks gen3_iff_same3 and step_not_same3), same23_needs_window (WdpBatch4.Same23 read on whole excess functions fails between two states of one seed-23 result), four_single_terms_do_not_find_the_fewest, fewest_two_fixtures, fewest_step_fixture, phi_cost_without_fewest, rewriting_fixture. Admissions without a catalog key, named in the module: chosen carrier PairExcessCost.St, inherited readings C-inh and C-J1, reading C-H1 for raising, chosen readout (integer excess table and unit-weight shift sum), rewritings given with their inverse. Differences from the source: Step.cost3_le is restated without its unused hypothesis Cost3 G (phi G); the rise of at most one under that hypothesis is phi_cost_step_le, and fewest_step_cost_le is its corollary, in which Fewest G enters only through G.WF and Cost3 G (phi G); cost3_three_ge drops an unused well-formedness hypothesis; cost3_every_writing is an iff; the changes are part of the statements of adding_a_term_raises_the_cost and two_additions_undo3; existence of the minimum and the set criterion have no Lean name in the source. OPEN/OWED: the shift sum runs over ordered pairs with loops of a table that need not be antisymmetric; no equality with Phi_1 of TFQ-0003 on edge cochains is stated and that carrier translation is OWED; not claimed: single-term raisings sufficing with at most three terms, a three-term closed form.",
+      "research_map_refs": [
+        "N27",
+        "N28",
+        "OQ-02"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M1_carrier_multiplicity",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GaugeCostDistance.lean",
+        "lean_module": "WitnessedDifference.GaugeCostDistance",
+        "receipt_json": "docs/wdp_gauge_cost_distance_verification.json",
+        "lean_theorems": [
+          "count_map_injOn",
+          "count_map_inj",
+          "map_del_injOn",
+          "mem_of_mem_together",
+          "plainSt_wf",
+          "wf_cons",
+          "plain_pair_perm",
+          "phi_le_of_reach_empty",
+          "reach_size_parity",
+          "plain_map_inj",
+          "Gen.closure_le",
+          "Gen.same",
+          "gen_pair",
+          "gen_strip",
+          "gen_plain",
+          "gen_iff_same",
+          "Gen.wf_iff",
+          "plain_swap",
+          "swap_swap",
+          "count_swap",
+          "excess_swap",
+          "phi_swap",
+          "same_swap",
+          "same_swap_iff",
+          "swap_wf",
+          "swap_remove",
+          "swap_identify",
+          "step_swap",
+          "reach_swap",
+          "IsRw.id",
+          "IsRw.symm",
+          "IsRw.inj",
+          "mapT_cancel",
+          "mapT_inj",
+          "plain_rename",
+          "rename_wf",
+          "phi_rename",
+          "same_rename",
+          "count_mapT_injOn",
+          "excess_rename",
+          "excess_rename_inv",
+          "map_eq_self",
+          "rename_id",
+          "rename_rename",
+          "sameW_of_same",
+          "fewest_changes_every_writing",
+          "raiseAtoms_same",
+          "raiseAtoms_other",
+          "count_raiseAtoms_r",
+          "count_raiseAtoms_s",
+          "excess_raise",
+          "raiseN_n",
+          "raiseTo_n",
+          "excess_raiseN",
+          "ite_lt_succ",
+          "excess_raiseTo",
+          "excess_raiseTo_all",
+          "of_pos_ite",
+          "mem_raiseAtoms",
+          "raise_wf",
+          "raiseN_wf",
+          "raiseTo_wf",
+          "length_raiseAtoms_le",
+          "length_raiseAtoms_gt",
+          "length_raiseAtoms",
+          "raise_size",
+          "count_out",
+          "excess_out",
+          "Gen3.closure_le",
+          "same3_iff_sameFixed",
+          "Same3.refl",
+          "Same3.symm",
+          "Same3.trans",
+          "same3_of_same",
+          "same3_raise",
+          "Gen3.same3",
+          "Gen3.wf_iff",
+          "Gen3.refl",
+          "gen3_raiseN",
+          "gen3_raiseTo",
+          "lowBound_le",
+          "lift_eq",
+          "same_of_window",
+          "gen3_iff_same3",
+          "Same3.loop",
+          "Same3.twoWay",
+          "Same3.around",
+          "same3_nothing_iff_obstructionFree",
+          "Cost3.unique",
+          "Cost3.of_same3",
+          "Cost3.congr",
+          "reached_at_phi",
+          "Cost3.le_phi",
+          "cost3_iff",
+          "gridSum_congr",
+          "shiftSum_of_diff",
+          "phi_eq_shift",
+          "phi_of_same3",
+          "excess_raiseTo_shift",
+          "same3_raiseTo",
+          "phi_raiseTo",
+          "state_of_shift",
+          "changes_ge_shift",
+          "shift_attained",
+          "cost3_iff_min",
+          "cost3_of_minimiser",
+          "rowSum_le",
+          "gridSum_le",
+          "gridSum_add",
+          "shiftSum_congr",
+          "masks_complete",
+          "shiftSum_exchange",
+          "local_min_global_aux",
+          "local_min_global",
+          "shiftSum_minimiser_exists",
+          "cost3_exists",
+          "gridSum_two",
+          "gridSum_three",
+          "shiftSum_two",
+          "shiftSum_two_least",
+          "cost3_two",
+          "phi_ge_around",
+          "reach_three_ge",
+          "cost3_three_ge",
+          "cost3_three_of_meets",
+          "wf_of_check",
+          "triTwelve_wf",
+          "triSix_wf",
+          "loops_and_two_way_do_not_fix_the_cost",
+          "gen_size_parity",
+          "Gen3.size_parity",
+          "Same3.size_parity",
+          "step_not_same3",
+          "reach_parity_same3",
+          "Cost3.parity",
+          "step_cost3_odd",
+          "step_cost3_le",
+          "nothing_wf",
+          "same3_raiseN",
+          "pairK_wf",
+          "pairK_nothing",
+          "excess_pairK",
+          "adding_a_term_raises_the_cost",
+          "Fewest.plain",
+          "phi_eq_size_of_plain",
+          "Fewest.size_le_phi",
+          "fewest_iff",
+          "phi_cost_step_le",
+          "fewest_step_cost_le",
+          "natAbs_add_eq_iff",
+          "fewest_two_iff",
+          "phi_eq_shift_zero",
+          "phi_raise_set",
+          "fewest_iff_no_set_lowers",
+          "fourWitness_wf",
+          "four_single_terms_do_not_find_the_fewest",
+          "IsRw.comp",
+          "rename_comp",
+          "same3_rename",
+          "same3_rename_back",
+          "Same3.sameW3",
+          "SameW3.symm",
+          "SameW3.trans",
+          "GenW3.closure_le",
+          "GenW3.wf_and_sameW3",
+          "GenW3.wf_iff",
+          "genW3_iff_sameW3",
+          "reach_fixed_writing",
+          "cost3_every_writing",
+          "same3_swap",
+          "cost3_swap",
+          "reach_add_add",
+          "two_additions_undo3",
+          "two_additions_not_undone22",
+          "wf_needed",
+          "same23_needs_window",
+          "fewest_two_fixtures",
+          "phi_cost_without_fewest",
+          "fewest_step_fixture",
+          "flip01_isRw",
+          "rewriting_fixture"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_gauge_cost_distance_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-98",
+      "code": "H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Triangle Blindness of Integer Tables and Cone Deciding Sets",
+      "statement": "In lean4/WitnessedDifference/TriangleBlindness.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4_core/Twentyfifth/Blind.lean and Balance.lean; structural obstruction over the class of integer tables on n terms, finite and formal only): a table is blind when every sum around three different terms, both orientations, is zero, and is nothing when every loop, two-way sum and sum around a triple is zero. For three terms, blind holds exactly when the sum around (0,1,2) is zero and the three two-way sums total zero (blind_three_iff, via blind_triangle); for four terms a blind table has equal two-way sums on the two pairs of each split, the three values totalling zero (blind_four, forward only, converse not carried); for five or more terms a blind table with zero loops is nothing (blind_five, three_others); with zero loops and zero two-way sums, vanishing sums around all oriented triples through one term c force nothing (cone_decides, gradient_is_nothing; the legacy hypothesis c < n is dropped, a strengthening). Negative fixtures, decided: blind_three_not_nothing, arc_not_blind, one_way_not_blind (each conjunct of blind_three_iff is needed), blind_four_not_nothing (five terms are needed), blind_four_conclusion_not_blind (the blind_four conclusion alone does not give blindness), blind_loops_not_nothing (zero loops are needed), cone_needs_two_way, cone_needs_loops, two_triples_do_not_decide (two of the three triples through one term at four terms do not decide). Differences from the source: states are integer tables, nothing is defined by the criterion all loops, two-way sums and sums around triples zero, and carried as equivalent to being an exact gradient on the n terms (nothing_iff_gradient), the source notion being sameness with the empty assertion list; blind_three_iff is stated for all ordered triples. OPEN/OWED: the state-change sameness and filled-triple machinery, the four-term converse, the root-normalization reading of cone_decides.",
+      "research_map_refs": [
+        "N26",
+        "OQ-02"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TriangleBlindness.lean",
+        "lean_module": "WitnessedDifference.TriangleBlindness",
+        "receipt_json": "docs/wdp_triangle_blindness_verification.json",
+        "lean_theorems": [
+          "nothing_iff_gradient",
+          "blind_triangle",
+          "blind_three_iff",
+          "blind_three_not_nothing",
+          "arc_not_blind",
+          "one_way_not_blind",
+          "blind_four",
+          "blind_four_not_nothing",
+          "blind_four_conclusion_not_blind",
+          "three_others_small",
+          "three_others",
+          "around_repeat",
+          "blind_five",
+          "blind_loops_not_nothing",
+          "cone_decides",
+          "gradient_is_nothing",
+          "cone_needs_two_way",
+          "cone_needs_loops",
+          "two_triples_do_not_decide"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_triangle_blindness_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-99",
+      "code": "H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Two-Relation Exact Change Minimum Equals Size, Parity Alternation, Cost Additivity over Parts and Part-Decided Reachability",
+      "statement": "In lean4/WitnessedDifference/TwoRelationChangeCost.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Ninth/{State,Step,Cost,Reach}.lean with the additivity shape of lean4/Eighth/{Cost,Reach}.lean; operational specification, built on the PairExcessCost carrier of atom lists with the sum reading of identification): states that a sequence of additions raises the size by its length and a sequence of changes is additions only exactly when it does (addReach_size, addReach_iff_size), that every change flips the parity of the size (step_parity, reach_parity), that the fewest changes (task: reach the well-formed state g itself from the empty state; class: every finite sequence of the four changes; cost: number of changes) is size g, attained by additions only, and every sequence of that length is additions only (fewest_changes_size, shortest_attained_by_additions, shortest_are_additions), that the states reachable from the empty state are exactly the well-formed ones (result_iff), that the fewest changes equals the fewest changes to the q-part in the single-relation system plus the atoms of the other relation while the two single-relation minima add up to the two-relation minimum plus the number of terms (part_fewest_changes, part_minimum_same_with_and_without_restriction, cost_adds_up, cost_not_sum_of_parts), the part minimum being the same with and without the restriction of added atoms to relation q, and that reaching a state from a state is decided by having a term or starting empty, also for the single-relation part (reach_exact_iff, reach_decided_by_part; the hypothesis that every atom of the target satisfies the restriction is needed). Negative fixtures: an atom between absent terms is not reached, the one-term state costs 1 against parts 1 and 1, a length-3 sequence to the one-term state is not additions only, the state with 0r0 and 0s0 added costs 3 to reach itself and 1 to reach its result, an atom of the other relation is not a single-relation change, and the reachability criterion fails without its hypothesis on the target atoms (nonwf_not_a_result, one_term_costs_not_sum, non_shortest_uses_removal, exact_vs_result, restricted_step_class_is_smaller, reach_exact_needs_hp). Differences from the source: list carrier with exact list equality instead of multiplicity functions over a Finset, no well-formedness hypothesis for parity, the seventh seed on a part realised as a restricted change system, additivity stated for minima of sequences. OPEN/OWED: the eighth seed with two given names (costA8_eq, reach8_iff_r) and the relation exchange symmetry are not carried.",
+      "research_map_refs": [
+        "N27",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M1_carrier_multiplicity",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+        "lean_module": "WitnessedDifference.TwoRelationChangeCost",
+        "receipt_json": "docs/wdp_two_relation_change_cost_verification.json",
+        "lean_theorems": [
+          "addStep_size",
+          "addReach_size",
+          "addReach_iff_size",
+          "step_parity",
+          "reach_parity",
+          "isMin_unique",
+          "addReach_state",
+          "size_le_length",
+          "fewest_changes_size",
+          "shortest_attained_by_additions",
+          "shortest_are_additions",
+          "result_iff",
+          "StepOn.step",
+          "ReachOn.reach",
+          "ReachOn.trans",
+          "ReachOn.single",
+          "part_wf",
+          "part_isOn",
+          "total_rs",
+          "size_split",
+          "size_parts",
+          "reachOn_terms",
+          "reachOn_atoms",
+          "part_fewest_changes",
+          "part_minimum_same_with_and_without_restriction",
+          "cost_adds_up",
+          "cost_not_sum_of_parts",
+          "reachOn_clear",
+          "reachOn_collapse",
+          "reachOn_grow",
+          "reach_exact_iff",
+          "reach_decided_by_part",
+          "nonwf_not_a_result",
+          "one_term_costs_not_sum",
+          "non_shortest_uses_removal",
+          "exact_vs_result",
+          "restricted_step_class_is_smaller",
+          "reachOn_isOn_atoms",
+          "reach_exact_needs_hp"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_two_relation_change_cost_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-100",
+      "code": "L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Coloured Radius-d Window Capacity Bound, Finite-Alphabet Local Strategy Class Exclusion and 2^w Signature Capacity (N21-N22)",
+      "statement": "In lean4/LocalStrategyCapacity.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/{Pigeonhole,CapacityBound,LocalStrategy,G1Class}.lean and of the 2 ^ w obligation recorded in research/limit_and_observer/CLAIM_LEDGER.md row LO-11, importing ProfilePreorderAndGenerator; structural obstruction over a declared comparison class): (1) Collision form of the pigeonhole on Nat: a map of the indices below N into values below M with M < N takes one value at two indices p < q < N (collision_of_lt), and M < N is the exact condition (collision_forced_iff, identity map as countermodel at N <= M). (2) Window capacity. Task: separate every pair of distinct deep indices d < i, i + d < n of the reflective chain carrier {0, ..., n}. Comparison class: views that on the deep interior factor through the radius-d colour window (ViewLocal v colour d n) of a colouring with values below k on the carrier. Cost measure: alphabet size k at fixed radius d. Bound: once k ^ (2 * d + 1) + 2 * d + 2 <= n two deep indices have equal windows (colour_window_collision) and equal views (capacity_bound), through the base-k window code (digit_split, encode_lt, encode_inj, colourBall_length, colourBall_bounded, local_view_blind) and the symmetric deep window lying on the chain (mem_ball_iff, window_on_chain). (3) Strategy class. LocalStrategy d (for each chain length a colouring and a view that is window-local of radius d) with FiniteDeclaration k (one k for every chain length). Task ClearsOn S n: different view values on every pair of distinct chain points with equal profile1 (reflState n) (BaseObstructed; by baseObstructed_iff these are the pairs of distinct middle points, and such a pair exists exactly when 3 <= n, inherited_obstruction_iff). For a member of the class: an inherited obstructed pair with equal views at every chain length from the threshold on (strategy_capacity_collision), the cost form n < k ^ (2 * d + 1) + 2 * d + 2 for clearing chain length n (clearing_alphabet_lower_bound), not Clears (finite_local_not_clears), and these together with not IdentityGrade (g1_class_exclusion, identityGrade_implies_clears). Five supplied strategies are classified with exact clearing ranges: bare (8 colours, clears exactly n < 3; structuralColour_lt_eight, bare_clearsOn_iff, bare_classification), presence (16 colours, identifies the same pairs as bare; presence_same_kernel, presence_classification), depthTwo (radius 1, 8 colours, clears exactly n <= 4; depthTwo_clearsOn_iff, depthTwo_classification), stagewiseFreshMark (n - 1 colours at stage n, clears, not identity-grade, no bound valid at all n; stagewise_classification) and valued d (point code, identity-grade at every radius, no finite declaration; point_code_local, valued_classification). A sixth supplied member, radiusTwoMember (radius 2, 2 colours, colouring radiusTwoColour, window code as view on the deep interior), clears exactly the chain lengths n < 2 ^ 5 + 6 = 38, so at k = 2, d = 2 the bound is attained by a member whose colouring and view are not constant (radiusTwo_classification, with the table radiusTwoCentre checked by evaluation). At radius 0 a k-colour member clearing chain length n exists exactly when n < k + 2 (radius_zero_minimum_alphabet). The class is inhabited at every radius and every k >= 1 by a constant member, and members at radius 1 (chain length 4) and radius 2 (chain length 37) clear a chain length that has an inherited obstruction (class_nonvacuity, clearsOn_of_lt_three); for radius d >= 3 no member with a view that is not constant is exhibited. A clearing strategy separates a pair that is still an inherited obstruction (clears_does_not_imply_not_fires). (4) Signature capacity. Task: pairwise distinct signatures on n indices; comparison class: maps into Bool lists of length w; cost measure: the width w. With 2 ^ w < n two indices p < q < n share a signature (signature_capacity) and 2 ^ w < n is the exact condition (signature_capacity_exact, bits_length, bits_inj). Negative fixtures: colour_bound_needed (threshold reached, window-local view, colouring not bounded by k, no deep collision); locality_needed (threshold reached, one colour, view not window-local, no deep collision); local_view_can_separate (radius 0, every k >= 1: a deep collision exists exactly when k + 2 <= n; mod_separates); radius_one_separates_below_threshold (k = 2, d = 1, n = 11 with deBruijnColour, one below the threshold); all_index_locality_collapses with ball_left_clipped (locality demanded at every index gives v 1 = v 2 at radius >= 2 with no alphabet hypothesis). Differences from the source: ViewLocal is asked on the deep interior only, because the source all-index form over the left-clipped window makes its exclusion hold at radius >= 2 with the finite-alphabet hypothesis idle; the colour bound is relative to the carrier; the source import label field, RecurringImport, OneTimeIdentity and Fires (which does not read the strategy) are not carried, so no sentence here says that a member of the class fires; the exclusion is failure to clear from the threshold on, not Clears and not IdentityGrade; the source perPairFreshMark (colour and view of valued) is restated as stagewiseFreshMark; presence carries an explicit presence bit; the source below-threshold witness (k = 2, d = 0, n = 3) is restated as an exact criterion at radius 0; the 2 ^ w bound had no source Lean statement and is stated for abstract width-w signatures; encode is written as one fold with the values of the source recursion, and encode_lt and encode_inj keep the source statements with new derivations; radiusTwoMember has no source counterpart. The bound holds for the whole class and is not the failure point of a given member (depthTwo stops clearing at n = 5, far below 8 ^ 3 + 4); the threshold is attained at radius 0 for every k >= 1 and, for k = 2, at radii 1 and 2, and a matching construction at other k and d is not carried. Reuses pigeonhole_inj_le (DER-26) and reflState, profile1, ball, profileD, depth_d_outrun, depth1_obstructions_are_exactly_middle_pairs (DER-23). OWED: narrows OWE-07 and OWE-13 by excluding one declared class and leaves both OWED; strategies with a growing or unbounded alphabet (stagewiseFreshMark, valued) and views that are not window-local are outside the class and are not excluded, and no acquisition, invocation or persistence of a rule is derived. Admissions: S0_lean_core_host; M2_indexed_context_family and M3_step_history_dynamics through reflState and profile1; chosen carrier Nat with stage carrier {0, ..., n}; colours and strategy views in Nat; chosen window ball i d; chosen cost measures k and w; supplied strategies, deBruijnColour, radiusTwoColour and radiusTwoCentre; Decidable equality and order on Nat for the bounded search.",
+      "research_map_refs": [
+        "N21",
+        "N22"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/LocalStrategyCapacity.lean",
+        "lean_module": "LocalStrategyCapacity",
+        "receipt_json": "docs/local_strategy_capacity_verification.json",
+        "lean_theorems": [
+          "collision_of_lt",
+          "collision_forced_iff",
+          "digit_split",
+          "encode_lt",
+          "encode_inj",
+          "mem_ball_iff",
+          "ball_left_clipped",
+          "window_on_chain",
+          "colourBall_length",
+          "colourBall_bounded",
+          "local_view_blind",
+          "colour_window_collision",
+          "capacity_bound",
+          "point_code_local",
+          "colour_bound_needed",
+          "locality_needed",
+          "mod_separates",
+          "local_view_can_separate",
+          "radius_one_separates_below_threshold",
+          "baseObstructed_iff",
+          "inherited_obstruction_iff",
+          "all_index_locality_collapses",
+          "clearsOn_of_lt_three",
+          "identityGrade_implies_clears",
+          "strategy_capacity_collision",
+          "clearing_alphabet_lower_bound",
+          "finite_local_not_clears",
+          "g1_class_exclusion",
+          "structuralColour_lt_eight",
+          "bare_clearsOn_iff",
+          "presence_same_kernel",
+          "depthTwo_clearsOn_iff",
+          "bare_classification",
+          "presence_classification",
+          "depthTwo_classification",
+          "stagewise_classification",
+          "valued_classification",
+          "radius_zero_minimum_alphabet",
+          "radiusTwo_classification",
+          "class_nonvacuity",
+          "clears_does_not_imply_not_fires",
+          "bits_length",
+          "bits_inj",
+          "signature_capacity",
+          "signature_capacity_exact"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_local_strategy_capacity_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-101",
+      "code": "L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Family Knowledge: Exact Exceeding Condition, Minimal Counts, Correspondence, Aggregation Loss and Ballot Compression",
+      "statement": "In lean4/WitnessedDifference/FamilyKnowledge.lean (core-only reconstruction of 19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/{Institution,Chain,Policy}.lean and research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean; formal distinction over families of presentations Nat -> Nat on a List Nat carrier, not a model of any institution or voting procedure): Knows D Q q is determination of q by the joint signature of the family Q on D (SigEq), with knows_iff_factorsOn linking it to factoring through the joint signature and knows_iff_classRep to factoring through the first-datum representative map that the source's joint presentation computes, and information is the number of distinct joint signatures on D (a class count, not bits; information_le_carrier). Adding q to Q leaves information unchanged iff Q knows q and otherwise strictly raises it (information_append_of_knows, information_lt_of_not_knows, knows_iff_information_eq). exceeds_iff states the exact condition for a family to know q while no member does: every q-separated pair is separated by some member and every member merges some q-separated pair. For a nonempty exceeding family, at least 2 members and 3 pairwise distinct data are needed (exceeds_pair, exceeds_member_count, exceeds_three_data, no_exceeding_on_two_points, no_exceeding_single_member), attained by [p1, p2] on [0,1,2] with q3 (exceeds_three_two, exceeds_three_two_resolution, exceeds_minimum; task: family knows q while no member does; comparison class: families of Nat -> Nat on List Nat carriers; cost measures: number of members and number of pairwise distinct data). The shared datum index is an admission: re-indexing one member destroys the knowledge (correspondence_matters) while one renaming applied everywhere preserves it (knows_rename). Members already known add nothing (aggregates_inert, aggregates_inert_knows); a member is essential iff the rest do not know it (essential_iff); duplicates are inert (duplicate_inert); on [0,1,2,3] the family [parity, half] and the single member id induce one partition though only the family exceeds (aggregate_hides_exceeding, same_partition_knows); dropping p2 turns the verdict on the pair (0,2) from separated to merged and loses q3 (consensus_after_loss); [parity] has information 2 and does not know half (information_without_determination); adjoining the indicator of x removes the residual pair (x,y) (residual_answerable). Ballots: what composed members know the family knows (knows_of_known_members, ballot_compression, sincere_known), and the converse fails on four points while an injective ballot map keeps the knowledge (ballot_loses_exceeding, injective_ballot_keeps). Negative fixtures, decided: empty_family_exceeds_constant, knows_rename_needs_inverse, unknown_member_adds, constant_member_keeps_residual. Differences from the source: proof scripts rewritten from the statements (statements, tables and decided fixtures follow the source closely), Knows is defined by determination and linked to factoring, information uses a local deduplication count, the aggregate result states equal partitions instead of equal sealed presentations, residuals are a relation, and the source remark that the witness admits no cheaper resolution is not carried. OPEN/OWED: no bound on information beyond |D|, no link to the Regime4 class-count lemmas, the root-library FactorsOn is not identified with the local one, and the Chain.lean and Policy.lean results other than the two named are not carried.",
+      "research_map_refs": [
+        "N15",
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FamilyKnowledge.lean",
+        "lean_module": "WitnessedDifference.FamilyKnowledge",
+        "receipt_json": "docs/wdp_family_knowledge_verification.json",
+        "lean_theorems": [
+          "sigEq_iff_sig",
+          "factors_of_determined",
+          "knows_iff_factorsOn",
+          "knows_member",
+          "knows_mono",
+          "knows_comp",
+          "same_partition_knows",
+          "not_knows_iff_witness",
+          "mem_dd",
+          "nodup_dd",
+          "mem_del_of_ne",
+          "length_del_of_mem",
+          "nodup_length_le",
+          "valueCount_le",
+          "valueCount_lt",
+          "information_le_carrier",
+          "information_le_of_sigEq",
+          "information_mono",
+          "information_congr_mem",
+          "sig_append",
+          "information_append_of_knows",
+          "information_lt_of_not_knows",
+          "knows_iff_information_eq",
+          "sigEq_single",
+          "exists_separator_of_not_sigEq",
+          "not_knows_single_iff",
+          "exceeds_iff",
+          "exceeds_nil_iff",
+          "empty_family_exceeds_constant",
+          "exceeds_pair",
+          "exceeds_member_count",
+          "exceeds_three_data",
+          "no_exceeding_on_two_points",
+          "no_exceeding_single_member",
+          "exceeds_three_two",
+          "exceeds_three_two_resolution",
+          "exceeds_minimum",
+          "correspondence_matters",
+          "knows_rename",
+          "knows_rename_needs_inverse",
+          "sigEq_append_of_known",
+          "aggregates_inert_knows",
+          "aggregates_inert",
+          "unknown_member_adds",
+          "essential_iff",
+          "duplicate_inert",
+          "aggregate_hides_exceeding",
+          "consensus_after_loss",
+          "information_without_determination",
+          "residual_answerable",
+          "constant_member_keeps_residual",
+          "knows_of_known_members",
+          "ballot_known",
+          "ballot_compression",
+          "settled_transfer",
+          "sincere_known",
+          "ballot_loses_exceeding",
+          "injective_ballot_keeps",
+          "classRep_sig",
+          "knows_iff_classRep"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_family_knowledge_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-102",
+      "code": "L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Pointed Initiality: Unique Maps from the Oriented Two-Point Witness",
+      "statement": "In lean4/WitnessedDifference/PointedInitiality.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCats.lean and textbook/audit/probes/D/cats_probe.lean; formal distinction, not an obstruction, operational specification or performed witnessing): objects are pointed witnessed relations (carrier, relation, two designated points, one asserted edge between them; named admitted signature) and morphisms preserve both points and the relation. The oriented two-point object d2 has exactly one morphism into every object, existence and uniqueness, with no irreflexivity assumed (d2_initial, d2_unique_endo); with irreflexivity the unique map is injective (d2_map_injective) and without it the one-point reflexive target collapses it (d2_map_not_injective_into_loop). The symmetric two-point object has no morphism to d2 and is not weakly initial (s2_no_hom_to_d2, s2_not_initial); wideObj (n+1) on Fin (n+3) has two distinct morphisms to d2 and is not initial (wideHomA_ne_wideHomB, larger_not_initial, wideObj_succ_two_distinct); the only endomorphism of d2 or of s2 is the identity, and the Bool swap preserves S2 but is not a morphism (pointed_rigid, swap_preserves_s2, swap_not_hom_s2). New relative to the source: the carrier of any initial object is in bijection with Bool by explicit inverse maps taken from the unique morphisms to and from d2, matching the designated points, with no choice (initial_carrier_bool, initial_unique_endo, initial_a_ne_b, initial_edge_iff, initial_toBool_unique). Correction to the legacy paper sentence that every structure from ptd_on_every_larger_carrier admits two distinct morphisms out: wideObj 0 on the two-point carrier Fin 2 is initial, so the sentence fails at n = 0, and wideObj n is initial exactly when n = 0 (wideObj_zero_initial, wideObj_zero_morphisms_equal, wideObj_initial_iff, wideObj_irrefl, ptd_on_every_larger_carrier). Differs from D2_initial_pointed in lean4/TorsorAndOperations.lean, which is existence only, on Bool relation tables, and needs R x x = false. Task for the cardinality statement: map uniquely into every object; comparison class: all pointed witnessed relations on Type; no cost measure. Left out: faithful-presentation category of bigObj3, irreflexive and symmetric full subcategories, d2Swap_initial.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PointedInitiality.lean",
+        "lean_module": "WitnessedDifference.PointedInitiality",
+        "receipt_json": "docs/wdp_pointed_initiality_verification.json",
+        "lean_theorems": [
+          "hom_ext",
+          "d2_initial",
+          "initial_unique",
+          "initial_unique_endo",
+          "d2_unique_endo",
+          "d2_map_not_injective_into_loop",
+          "d2_map_injective",
+          "s2_no_hom_to_d2",
+          "s2_not_initial",
+          "wideHomA_ne_wideHomB",
+          "larger_not_initial",
+          "wideObj_succ_two_distinct",
+          "pointed_rigid",
+          "swap_preserves_s2",
+          "swap_not_hom_s2",
+          "initial_carrier_bool",
+          "initial_toBool_unique",
+          "initial_a_ne_b",
+          "initial_edge_iff",
+          "wideObj_zero_initial",
+          "wideObj_zero_morphisms_equal",
+          "wideObj_initial_iff",
+          "wideObj_irrefl",
+          "ptd_on_every_larger_carrier"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_pointed_initiality_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-103",
+      "code": "L57-NINE-READINGS-MATRIX",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Nine Readings of One Primitive Difference: Implication Matrix with Four OPEN Located Cells",
+      "statement": "In lean4/WitnessedDifference/NineReadings.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCore.lean and PrimDiff.lean; formal distinction, not an obstruction or a witnessing): one signature Setting (carrier, asserted relation, endpoints, retention store, protected-demand store, admitted operation family) carries nine readings W, A, Bs, Bc, Bl, C, D, E, F. Reading D is endpoint inequality (D_iff_ne, from factors_through_point_iff: a selection of a, b factors through the one-point carrier iff a = b). All 72 off-diagonal cells are carried and checked by cell_sound over the status table kind, tallied in kind_tally: 17 implications over every Setting (imp_<p>_<q>), 51 countermodels (nimp_<p>_<q>) on carriers Fin 1, Fin 2, Fin 3 with decided relations, and 4 cells OPEN. OPEN, not refuted, not independent, not closed: A to Bl, Bs to Bl, Bc to Bl, F to Bl. The reason is located_of_decidable (reused from ApartnessSchemaPrices): every pointwise-decidable relation is located, so Bl and A coincide on decidable relations (bl_iff_a_of_decidable) and no decidable setting, hence no finite decided countermodel, exists for these cells (no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl); the four implications into Bl are not derived here; no countermodel can be exhibited in Lean at all since each implication holds under excluded middle; their status in core logic without excluded middle is left OPEN and is not settled by this module. Negative fixtures: d2_not_symm, tri_not_cotrans, triSym_not_cotrans, the merger (merger_erases) for E, and bl_nonvacuous. Differences from the source: carriers Fin 1/2/3 instead of Unit/Bool/Fin 3; the string table matrixCells and string constants open_cell_* are replaced by the checked table (Reading, kind, cell_sound, kind_tally); f_ops_irrelevant (Iff.rfl) and bool_class are not carried; the minimum-carrier-size remarks are carried only at relation level (cotrans_auto_on_two, no_witness_on_subsingleton). Admissions: the Setting signature, chosen finite carriers, locatedness as separate data.",
+      "research_map_refs": [
+        "N03",
+        "N04"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/NineReadings.lean",
+        "lean_module": "WitnessedDifference.NineReadings",
+        "receipt_json": "docs/wdp_nine_readings_verification.json",
+        "lean_theorems": [
+          "factors_through_point_iff",
+          "D_iff_ne",
+          "irrefl_witness_ne",
+          "no_witness_on_subsingleton",
+          "cotrans_auto_on_two",
+          "bl_iff_a_of_decidable",
+          "no_dec_cm_a_bl",
+          "no_dec_cm_bs_bl",
+          "no_dec_cm_bc_bl",
+          "no_dec_cm_f_bl",
+          "not_bs_of_not_a",
+          "not_bc_of_not_a",
+          "not_bl_of_not_a",
+          "not_f_of_not_a",
+          "clos_empty_id",
+          "irred_empty_iff_ne",
+          "merger_erases",
+          "d2_edge",
+          "d2_irrefl",
+          "d2_not_symm",
+          "s2_irrefl",
+          "s2_symm",
+          "triR_edge",
+          "triR_irrefl",
+          "tri_not_cotrans",
+          "triSym_edge",
+          "triSym_irrefl",
+          "triSym_symm",
+          "triSym_not_cotrans",
+          "merger_two",
+          "unitBare_w",
+          "unitBare_not_a",
+          "unitBare_not_c",
+          "unitBare_not_d",
+          "unitBare_not_e",
+          "unitFull_c",
+          "unitFull_not_a",
+          "unitFull_not_d",
+          "unitFull_not_e",
+          "d2Bare_a",
+          "d2Merged_a",
+          "d2Protected_f",
+          "d2ProtectedMerged_f",
+          "d2Bare_not_bs",
+          "d2Protected_not_bs",
+          "d2Bare_bc",
+          "d2Merged_bc",
+          "d2Bare_bl",
+          "d2Merged_bl",
+          "d2Bare_not_c",
+          "d2Bare_not_f",
+          "d2Merged_not_e",
+          "d2ProtectedMerged_not_e",
+          "s2Bare_bs",
+          "s2Merged_bs",
+          "s2Bare_not_c",
+          "s2Bare_not_f",
+          "s2Merged_not_e",
+          "tri_a",
+          "tri_bl",
+          "tri_not_bc",
+          "triProtected_f",
+          "triProtected_not_bc",
+          "triSym_bs",
+          "triSym_not_bc",
+          "boolEmpty_not_w",
+          "boolEmpty_not_a",
+          "boolEmpty_not_c",
+          "boolEmpty_d",
+          "boolEmpty_e",
+          "boolEmptyMerged_d",
+          "boolEmptyMerged_not_e",
+          "bl_nonvacuous",
+          "imp_a_w",
+          "imp_a_d",
+          "imp_bs_w",
+          "imp_bs_a",
+          "imp_bs_d",
+          "imp_bc_w",
+          "imp_bc_a",
+          "imp_bc_d",
+          "imp_bl_w",
+          "imp_bl_a",
+          "imp_bl_d",
+          "imp_c_w",
+          "imp_e_d",
+          "imp_f_w",
+          "imp_f_a",
+          "imp_f_c",
+          "imp_f_d",
+          "nimp_w_a",
+          "nimp_w_bs",
+          "nimp_w_bc",
+          "nimp_w_bl",
+          "nimp_w_c",
+          "nimp_w_d",
+          "nimp_w_e",
+          "nimp_w_f",
+          "nimp_a_bs",
+          "nimp_a_bc",
+          "nimp_a_c",
+          "nimp_a_e",
+          "nimp_a_f",
+          "nimp_bs_bc",
+          "nimp_bs_c",
+          "nimp_bs_e",
+          "nimp_bs_f",
+          "nimp_bc_bs",
+          "nimp_bc_c",
+          "nimp_bc_e",
+          "nimp_bc_f",
+          "nimp_bl_bs",
+          "nimp_bl_bc",
+          "nimp_bl_c",
+          "nimp_bl_e",
+          "nimp_bl_f",
+          "nimp_c_a",
+          "nimp_c_bs",
+          "nimp_c_bc",
+          "nimp_c_bl",
+          "nimp_c_d",
+          "nimp_c_e",
+          "nimp_c_f",
+          "nimp_d_w",
+          "nimp_d_a",
+          "nimp_d_bs",
+          "nimp_d_bc",
+          "nimp_d_bl",
+          "nimp_d_c",
+          "nimp_d_e",
+          "nimp_d_f",
+          "nimp_e_w",
+          "nimp_e_a",
+          "nimp_e_bs",
+          "nimp_e_bc",
+          "nimp_e_bl",
+          "nimp_e_c",
+          "nimp_e_f",
+          "nimp_f_bs",
+          "nimp_f_bc",
+          "nimp_f_e",
+          "e_empty_iff_d",
+          "prot_not_from_witness",
+          "ret_not_from_witness",
+          "cell_sound",
+          "kind_tally"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_nine_readings_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-104",
+      "code": "L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Rule Coverage Blindness on Regime4 and the Failed Converse of Rule-Separation Implies separable4",
+      "statement": "In lean4/RuleCoverageBlindness.lean: (core-only reconstruction of 19L57G1@217130a:research/limit_and_observer/lean/LimitObserver.lean; formal distinction): states that a context whose form is in the rule list identifies every pair of data under derivableWithRules, that full form coverage removes all rule-separation (covered_context_identifies, full_coverage_no_rule_separation), and that the converse of separableWithRules_implies_separable4 is false, with the explicit regime coveredRegime = (2 data, forms [1], insts [(0,[0])]) where separable4 holds for (0,1) and the rule list [0] separates no pair (countermodel_explicit, covered_separable4, covered_not_rule_separated, rule_separation_converse_false). Negative fixtures: no_rules_separates and uncovered_rule_still_separates (empty or non-covering rule list still separates). Bool-level facts, labelled as not regime results: sealedDerivable c a = c || a is blind where covered and reads admission where uncovered, the admission-only rival separates where sealed identifies and agrees where coverage is absent, behaviour determines separation, and the 16 enumerated truth tables give exactly 4 behaviours with 4 preimages each (decide). Differences from the source: the regime-level statements have no legacy counterpart; the Bool-level readout (coverage, admission) is a chosen abstraction. OPEN: a characterisation of all separable4-but-not-rule-separated triples is not given; no minimum is claimed.",
+      "research_map_refs": [
+        "N12",
+        "N17"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/RuleCoverageBlindness.lean",
+        "lean_module": "RuleCoverageBlindness",
+        "receipt_json": "docs/rule_coverage_blindness_verification.json",
+        "lean_theorems": [
+          "covered_context_identifies",
+          "full_coverage_no_rule_separation",
+          "countermodel_explicit",
+          "covered_separable4",
+          "covered_not_rule_separated",
+          "rule_separation_converse_false",
+          "no_rules_separates",
+          "uncovered_rule_still_separates",
+          "sealed_blind_where_covered_bool",
+          "sealed_reads_admission_bool",
+          "rival_exists_bool",
+          "rival_agrees_bool",
+          "separatesAt_eq_readsAt_bool",
+          "behaviour_determines_separation_bool",
+          "sealed_behaviour_bool",
+          "admission_only_behaviour_bool",
+          "reading4_complete",
+          "tables_complete_bool",
+          "sixteen_readings_four_behaviours_bool"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_rule_coverage_blindness_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-105",
+      "code": "L57-REGIME4-RENAMING-ISO4-TRANSPORT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Regime4 Renaming, Iso4 Symmetry and Transitivity, and Collapse and Separability Transport",
+      "statement": "In lean4/Regime4Renaming.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/CountTransport.lean, FormTransport.lean, IsoCanon.lean, IsoCollapse.lean, TransitionTransport.lean; formal distinction on the Regime4 of lean4/MinimalSeparation.lean, finite and formal only): carries symmetry and transitivity of Iso4 (iso4Symm, iso4Trans, no ordering hypothesis); transport of collapsed4 and separable4 along any Iso4 for admitted data, in both directions (collapsed4_iso4, separable4_iso4); preservation of collapsed4 and separable4 under a bijective datum renaming that keeps the admitted range (collapsed4_mapData, separable4_mapData, count corollary collapsedCount4_mapData), under a bijective form renaming (collapsed4_renameForms, separable4_renameForms) and under their combination (collapsed4_relabel4, separable4_relabel4); relabel4Iso, a regime is Iso4 to its relabelling when its requirements are ordered; and the response half only of the legacy transition step (a partial relation: no requirement insertion, no i<j orientation) carried along the padded renaming (respondStep4_rename_fwd, respondStep4_image_total, respondStep4_rename_fwd_wf). Negative fixtures, decided or closed: non_injective_does_not_transport (bijectivity is needed), unordered_reqs_no_self_iso4 and relabel4Iso_needs_ordered (ordered requirements are needed for Iso4, while collapse_transport_without_ordered_reqs shows collapse transport does not need them), image_total_iff_fails (no iff for image totality over an arbitrary child), collapsed4_iso4_bound_needed (the range bound on collapsed4_iso4 is needed), least_pair_selection_not_congruent (the collapse relation transports but the index-least pair selection does not commute with a renaming). Differences from the source: names are iso4Symm, iso4Trans and so on because Iso4 lives in another namespace; Regime4 has no rules field; collapse transport carries no ordering hypothesis; the count corollary uses collapsed4Bool as decider; the step transport is response half only, without orientation i<j and without the legacy imposition into the requirement store, and the iff over an arbitrary child is not stated. OPEN/OWED: the imposition half of TransStep, necessity of the range fields of Ren4, canonical keys and orbits.",
+      "research_map_refs": [
+        "N12",
+        "N17"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Regime4Renaming.lean",
+        "lean_module": "Regime4Renaming",
+        "receipt_json": "docs/regime4_renaming_verification.json",
+        "lean_theorems": [
+          "sortPair4_ordered",
+          "sortPair4_swap",
+          "sortPair4_comp",
+          "sortPair4_of_le",
+          "plug4_iso4Cmap",
+          "wfCtx4_iso4Cmap",
+          "plug4_args_lt",
+          "derivable4_iso4Imap",
+          "collapsed4_iso4Fwd",
+          "separable4_iff_not_collapsed4",
+          "collapsed4_symm",
+          "separable4_symm",
+          "collapsed4_iso4",
+          "separable4_iso4",
+          "Ren4.f_inj",
+          "list_map_inj4",
+          "mapInst4_inj",
+          "plug4_mapCtx4",
+          "derivable4_mapData",
+          "wfCtx4_mapData",
+          "mapCtx4_f_g",
+          "collapsed4_mapData",
+          "separable4_mapData",
+          "collapsedCount4_mapData",
+          "permForms4_length",
+          "permForms4_getD",
+          "mapInstForm4_inj",
+          "derivable4_renameForms",
+          "wfCtx4_renameForms",
+          "mapCtxForm4_f_g",
+          "collapsed4_renameForms",
+          "separable4_renameForms",
+          "collapsed4_relabel4",
+          "separable4_relabel4",
+          "padF4_lt",
+          "padF4_ge",
+          "padF4_lt_iff",
+          "mapItem4_inv",
+          "insertNew4_map",
+          "applyItem4_mapData",
+          "applyItem4_data_le",
+          "applyDelta4_cons",
+          "applyDelta4_data_le",
+          "applyDelta4_mapData",
+          "respondStep4_validResponse4",
+          "separable4_sortPair4",
+          "respondStep4_rename_fwd",
+          "respondStep4_image_total",
+          "mapData4_pad_eq",
+          "respondStep4_rename_fwd_wf",
+          "iso4_reqs_fwd_ordered",
+          "iso4_reqs_bwd_ordered",
+          "unordered_reqs_no_self_iso4",
+          "relabel4Iso_needs_ordered",
+          "collapse_transport_without_ordered_reqs",
+          "non_injective_does_not_transport",
+          "least_pair_selection_not_congruent",
+          "iso4_transport_example",
+          "iso4_symm_trans_example",
+          "respondStep4_example",
+          "respondStep4_rename_example",
+          "image_total_iff_fails",
+          "collapsed4_iso4_bound_needed"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_regime4_renaming_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-106",
+      "code": "L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "RungRegime Isomorphism with Rules and Sorted Requirements: Component Counts on Clean Regimes, Separability, Demand and Exhaustion Transport, and Matched-History First Counts",
+      "statement": "In lean4/WitnessedDifference/RungIso.lean: (core-only reconstruction of 19L57G1@217130a:research/second_class/lean/SecondClass/{Count,Counter,Clean,Rounds}.lean, research/second_iso/lean/SecondIso/{IsoKernel,Transport,Trajectory}.lean, research/second_profile/lean/SecondProfile/{Carry,Classes}.lean, research/second_response/lean/SecondResponse/Exhaust.lean; formal distinction): on the carrier WdpBatch9.RungRegime it defines wf, wfCtx, separable, collapsed and the structure Iso r s (datum and form maps with explicit inverses on the admitted ranges, arity kept, instances, rules and sorted requirement pairs carried forward and backward as list membership), with Iso.refl for ordered requirement pairs, Iso.symm and Iso.trans (iso_equivalence); reqs_carried_unordered exhibits the exchange of the two data of baseR2L as an Iso. States: collapse over well-formed contexts is the negation of separability and agrees with collapsedRung on well-formed regimes, and separable data are different (collapsed_iff_not_separable, collapsed_iff_collapsedRung, separable_ne); every Iso keeps the datum count and the form count with no hypothesis on either regime (iso_data, iso_forms); for Clean regimes (wf and no repeated instance, rule or requirement) an Iso yields WdpBatch11.sameComponentCounts and equal rungElems (insts_le, rules_le, reqs_le, components_iso, size_iso), so the hypothesis of WdpBatch11.size_iso is derived from the isomorphism; with no wf and no duplicate-freeness hypothesis, well-formed contexts, derivability, separability and collapse transport in both directions on admitted data (wfCtx_cmap, derivable_cmap, separable_iso, collapsed_iso); a demand transports along a label-preserving Iso to the sorted image pair, and under a uniform stake HasDemand, hasDemandBool and the first counts of class-matched histories agree (demand_transport, hasDemand_fwd, hasDemand_iso_of_uniform, hasDemandBool_iso_of_uniform, first_demand_matched_of_uniform, matched_first_counts_equal); HoldsTwo, Distinguishes, Exhausted and the Boolean unary readings of WdpBatch10 and WdpBatch11 are kept (holdsTwo_iso, distinguishes_iso, exhausted_iso, unarySeparated_iso, holdsTwoBool_iso, formExhaustedBool_iso), with unarySeparated_separable relating the two readings on well-formed regimes; accepted steps keep wf, duplicate-freeness and ordered requirement pairs, hence Clean along replay (wf_step, dupfree_step, reqs_sorted_step, clean_step, clean_replay, base_regimes_clean); no_return_to_class feeds components_iso into WdpBatch11.no_return_class_and_recurrence_is_stutter; renaming supply tokens leaves replay and first counts unchanged (replay_renameSupply, first_demand_renameSupply, firstDemandIndexOpt_renameSupply). Negative fixtures: collapsed_differs_off_wf, refl_needs_sorted_reqs, insts_need_nodup, insts_need_wf, rules_need_nodup, rules_need_wf, reqs_need_nodup, reqs_need_wf (related pairs where only the named hypothesis fails and the source list is strictly longer), bool_cleanness_lacks_wf (isCleanRegimeBool holds on a related pair with different element counts), transport_needs_admitted, uniform_needed (a non-uniform stake with a demand at one of two related regimes and none at the other, in both readings), first_count_needs_uniform (two class-matched histories whose first counts under the non-uniform same12Stake are 6 and 5, in both readings), unary_reading_differs, matched_refl_needs_sorted_reqs, only_supply_tokens_inert. Stated minima are first counts: swap_histories_first_count gives 2 (task: reach a regime carrying a demand under allApartStake; comparison class: the prefixes of isoHistoryA and of isoHistoryB from genesisRegime of length at most 5; cost measure: prefix length) and first_count_needs_uniform gives 6 and 5 (same task under same12Stake; prefixes of lateHistoryA and of lateHistoryB of length at most 6; prefix length). Admissions without a catalog key, named in the module: chosen carrier RungRegime, chosen readout derivableRung, supplied Iso datum (no Iso is constructed from two regimes), DecidableEq on list entries, declared stake. Provenance: reconstructed on Omega's carrier, not bulk-copied; 408 of 1470 code lines (27.8 percent) coincide exactly with a line of the cited source files, 164 of 1028 (16.0 percent) among lines of 25 or more characters; the structure Iso with Iso.refl, Iso.symm, Iso.trans, the nine fixture regimes of section 4 with idIso, and the counting lemmas follow the source closely. Differences from the source: Omega's carrier in place of a per-package kernel; ranges written d < r.data; the countermodels name their regimes and state strict inequalities; Demand has no separate labelled conjunct; demand_transport names the image pair; first counts use WdpBatch10.IsFirstDemandIndex with its bound k <= n; the Boolean-reading transports and the bridges to collapsedRung and unarySeparatedBool are additions. OPEN/OWED: whether a stake condition weaker than Uniform suffices is OPEN; the exhaustion step-keep theorems, fresh_form_exhausted, no_exhausted_at_genesis, exhaustion_at_one and the canonical-key relabelling of IsoCanon.lean are not carried; nothing here concerns the WdpBatch9 stake-menu transport replay, the E6 cell stays OPEN and nothing is claimed for E3 or E4.",
+      "research_map_refs": [
+        "N12",
+        "N30",
+        "N32"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RungIso.lean",
+        "lean_module": "WitnessedDifference.RungIso",
+        "receipt_json": "docs/wdp_rung_iso_verification.json",
+        "lean_theorems": [
+          "collapsed_iff_not_separable",
+          "separable_ne",
+          "plug_args_lt",
+          "plug_eq_of_no_hole",
+          "wfCtx_of_plug_mem",
+          "collapsed_iff_collapsedRung",
+          "collapsed_differs_off_wf",
+          "sortPair_sorted",
+          "sortPair_map",
+          "reqs_carried_unordered",
+          "wf_reqs_sorted",
+          "iso_equivalence",
+          "refl_needs_sorted_reqs",
+          "dmap_inj",
+          "fmap_inj",
+          "nodup_map_of_inv",
+          "remove_one",
+          "length_le_of_nodup_sub",
+          "count_le_of_inv",
+          "range_nodup",
+          "data_le",
+          "forms_le",
+          "iso_data",
+          "iso_forms",
+          "map_inv",
+          "insts_le",
+          "rules_le",
+          "reqs_le",
+          "components_iso",
+          "size_iso",
+          "insts_need_nodup",
+          "insts_need_wf",
+          "rules_need_nodup",
+          "rules_need_wf",
+          "reqs_need_nodup",
+          "reqs_need_wf",
+          "bool_cleanness_lacks_wf",
+          "plug_cmap",
+          "wfCtx_cmap",
+          "cmap_symm_cmap",
+          "derivable_fwd",
+          "derivable_imap",
+          "derivable_cmap",
+          "separable_fwd",
+          "separable_iso",
+          "collapsed_iso",
+          "separable_symm",
+          "collapsed_symm",
+          "demand_label_ne_free",
+          "honour_symm",
+          "honour_iso",
+          "uniform_preserved",
+          "demand_transport",
+          "hasDemand_fwd",
+          "hasDemand_iso_of_uniform",
+          "uniform_inhabited",
+          "no_demand_below_two",
+          "demand_instances",
+          "swap_pair_clean",
+          "ctx_of_single_unary",
+          "uniform_needed",
+          "any_range_of_inv",
+          "unary_derivable_iso",
+          "unarySeparated_iso",
+          "holdsTwoBool_iso",
+          "formExhaustedBool_iso",
+          "demandAtPair_iso_of_uniform",
+          "hasDemandBool_iso_of_uniform",
+          "holdsTwo_iso",
+          "exhausted_iff_not_distinguishes",
+          "holdsTwo_iff_distinguishes",
+          "distinguishes_fwd",
+          "distinguishes_iso",
+          "exhausted_iso",
+          "exhausted_of_rule",
+          "exhausted_of_no_inst",
+          "exhausted_of_le_one",
+          "transport_needs_admitted",
+          "exhaustion_instances",
+          "unarySeparated_separable",
+          "unary_reading_differs",
+          "step_cases",
+          "mem_insertNew",
+          "nodup_insertNew",
+          "getD_append_lt",
+          "wf_step",
+          "dupfree_step",
+          "reqs_sorted_step",
+          "clean_step",
+          "replay_invariant",
+          "wf_replay",
+          "clean_replay",
+          "no_return_to_class",
+          "base_regimes_clean",
+          "replay_append",
+          "related_symm",
+          "matched_symm",
+          "related_of_sorted",
+          "matched_refl",
+          "matched_refl_needs_sorted_reqs",
+          "demandAt_fwd",
+          "demandAt_matched",
+          "first_demand_matched_of_uniform",
+          "matched_first_counts_equal",
+          "swap_histories_matched",
+          "swap_histories_first_count",
+          "first_count_needs_uniform",
+          "replay_renameSupply",
+          "stateAt_renameSupply",
+          "first_demand_renameSupply",
+          "firstDemandIndexOpt_renameSupply",
+          "only_supply_tokens_inert"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_rung_iso_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-107",
+      "code": "L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Discrete Noether Ladder over Int Dual Numbers (Finite Identity Only)",
+      "statement": "In lean4/WitnessedDifference/DiscreteNoetherLadder.lean (core-only reconstruction of 19L57G1@217130a:research/conservation_ladder/lean/ResearchConservationLadder/{Dual,Action,Central,Native}.lean; formal distinction, a finite Int identity with no physics reading): states that dual-number evaluation of an integer polynomial Expr returns the value and exactly the syntactic directional derivative, linear in the direction (evalD_eq, ddir_zero, ddir_add, ddir_smul); that for a two-point weight on Int x Int configurations the first-order part of the action varied at an interior point k is D2L(q_{k-1},q_k)v + D1L(q_k,q_{k+1})v and stationarity at k holds iff every such variation vanishes (action_variation, stationary_iff_variation); that invariance under a supplied generator is the vanishing dual-flow derivative (invariant_iff_dual) and that, with invariance and stationarity at every interior point, the charge D2L.xi is constant along the history (charge_step, charge_const); the central-weight instance with the rotation generator, charge 2(a.x b.y - a.y b.x), and the recurrence q_{k+1}=(2-c)q_k-q_{k-1} being stationary with constant charge for every integer c (central_invariant, central_charge, charge_nonconstant, solve_stationary, solve_charge_const); and conservation along a step function path (conserved_path, tick_run_charge, tick_run_fixture). Negative fixtures, one per premise: an anisotropic weight that breaks the rotation symmetry and whose charge moves 2 to 4 along its own stationary step (aniso_not_invariant, aniso_next_stationary, aniso_charge_moves); a non-stationary history with a moving charge (nonstationary_charge_moves, nonstationary_not_stationary); a second failure of the symmetry premise, a shift generator that is a symmetry for c=0 but not c=1, with its charge moving 2 to 0 along a stationary history (shift_invariant_free, shift_not_invariant, shift_charge_moves); decided fixtures that charge_const fails without the invariance hypothesis and without the stationarity hypothesis (charge_const_needs_invariance, charge_const_needs_stationarity). Differences from the source: own definitions layout and proofs (tangent-per-edge variation, dot/psub closed forms, two-step recursion); Run is a local inductive in place of the legacy native_bridge path, and the legacy passage_conserved_blind statement is not carried. Angular momentum, energy and any physical reading are non-claims. OPEN: the smooth tier (real configurations, differentiable weights, one-parameter groups, symplectic structure) needs an analysis library and is not stated.",
+      "research_map_refs": [
+        "N29",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DiscreteNoetherLadder.lean",
+        "lean_module": "WitnessedDifference.DiscreteNoetherLadder",
+        "receipt_json": "docs/wdp_discrete_noether_ladder_verification.json",
+        "lean_theorems": [
+          "evalD_eq",
+          "ddir_add",
+          "ddir_smul",
+          "ddir_zero",
+          "ddir_ite",
+          "ddir_square_fixture",
+          "varAction_du",
+          "sumTo_two",
+          "edge_du",
+          "action_variation",
+          "stationary_iff_variation",
+          "invariant_iff_dual",
+          "charge_step",
+          "const_of_succ",
+          "charge_const",
+          "d2_central",
+          "d1_central",
+          "d2_aniso",
+          "d1_aniso",
+          "dot_rot_self",
+          "dot_psub_rot",
+          "central_invariant",
+          "central_charge",
+          "charge_nonconstant",
+          "solve_stationary",
+          "solve_charge_const",
+          "conserved_path",
+          "charge_tick",
+          "tick_run_charge",
+          "tick_run_fixture",
+          "aniso_not_invariant",
+          "aniso_next_stationary",
+          "aniso_charge_moves",
+          "nonstationary_charge_moves",
+          "nonstationary_not_stationary",
+          "shift_not_invariant",
+          "shift_invariant_free",
+          "shift_charge_moves",
+          "anisoHist_stationary",
+          "charge_const_needs_invariance",
+          "charge_const_needs_stationarity"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_discrete_noether_ladder_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-108",
+      "code": "L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Generic Fixed-Point-Free Diagonal (diagFlip) with Bool and Fin c Non-Surjectivity",
+      "statement": "In lean4/WitnessedDifference/DiagonalFlip.lean (core-only reconstruction of 19L57G1@217130a:research/diagonal_identity/lean/DiagonalIdentity/Combinator.lean and Covering.lean; structural obstruction): states that for diagFlip flip F i := flip (F i i) over any index and value types, a flip with no fixed point makes the diagonal differ from every row (diagFlip_ne_row), hence no family F : I -> I -> V is onto the functions I -> V (no_onto_family). Instances: Bool with not (not_fixed_point_free, bool_family_not_onto, and self_hosting_shape, the shape of GaussianIntQuantumReadout.self_hosting_diagonal_obstruction; diagonal_non_exhaustion_instance restates the exact proposition of OmegaCodex.InternalMetatheory.diagonal_non_exhaustion for Code : Type u and derives it from the generic lemma, which is universe-polymorphic; the two existing theorems are not rewritten to import this module) and Fin c for c >= 2 with the explicit flipFin (flipFin_ne, fin_family_not_onto, and the legacy witness form seq_uncountable). Negative fixtures: the one-point value type and Fin 1 admit onto constant families (unit_family_onto, fin_one_family_onto) and the identity flip on Bool leaves a row equal to its diagonal (identity_flip_row_eq_diagonal). Differences from the source: the rfl identities diagBool_is_diagFlip and diagSeq_is_diagFlip are definitional notes, not carried; the Thread c analogue needs the sealed Limits file and is not carried; the Omega Bool instances are not rewritten to import this module. OPEN/OWED: a single common lemma covering obstruction_under_irrefl and seq_uncountable, and a share-bridge instantiating diagFlip at PrimDiff binders.",
+      "research_map_refs": [
+        "N12",
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DiagonalFlip.lean",
+        "lean_module": "WitnessedDifference.DiagonalFlip",
+        "receipt_json": "docs/wdp_diagonal_flip_verification.json",
+        "lean_theorems": [
+          "diagFlip_ne_row",
+          "no_onto_family",
+          "not_fixed_point_free",
+          "bool_family_not_onto",
+          "self_hosting_shape",
+          "diagonal_non_exhaustion_instance",
+          "flipFin_ne",
+          "fin_family_not_onto",
+          "seq_uncountable",
+          "unit_family_onto",
+          "fin_one_family_onto",
+          "identity_flip_row_eq_diagonal"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_diagonal_flip_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-109",
+      "code": "L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Seat Redundancy Thresholds: Knowledge as a Separating-Seat Count, Replacement and Deletion Robustness at k+1, Removal, Extension and Relabel Witnesses",
+      "statement": "In lean4/WitnessedDifference/ObserverRedundancy.lean (core-only reconstruction of 19L57G1@217130a:research/institution_forces/lean/ResearchInstitutionForces/{Joint,Robust,Staleness}.lean; formal distinction): on the carrier List Nat with seats as positions of a list of presentations Nat -> Nat, the redundancy of a pair (number of seats separating it) is additive over append, symmetric and at most the number of seats (redundancy_append, redundancy_symm, redundancy_le_length); knowledge holds iff every q-separated pair of the carrier has positive redundancy (knows_iff_redundancy, with knows_iff_factors tying the local determination reading to factoring through the joint answer list); under the replacement grammar Repl (at most k seats replaced by any presentation) and the deletion grammar Del (at most k seats deleted), with the count k as the only cost, every reachable family still knows q iff every q-separated pair has at least k+1 separating seats (robust_iff, deletion_robust_iff); the kept seats K of K ++ R know q iff each separated pair has more separating seats in K ++ R than in R (removal_iff); given knowledge on D, knowledge on D ++ [x] holds iff q is constant on the class of x (extension_iff). Negative fixtures: [parity, half] knows the identity on [0..3] with threshold 0 and its duplicate with threshold 1 (robust_parity_half, deletion_parity_half, parity_replaced_breaks), removal count not necessary (removal_count_not_necessary), extension breaks (extension_breaks), and the bijections swap02 (keeps) and swap12 (breaks) on the parity seat, so bijective relabelling is not decided by counts (relabel_can_be_harmless, relabel_can_break, relabel_not_decided_by_counts). Threshold task: keep Knows D q; comparison class: Repl k or Del k families; cost: number of seats changed or deleted. Differences from the source: Knows is defined by determination (not FactorsOn of the legacy joint presentation); the Boolean robustB, target admission, seat corruption and ballot results are not carried; local SigEq and Knows overlap with the sibling module FamilyKnowledge and are not imported from it. OPEN/OWED: no cost model other than the seat count, no correlated-failure model.",
+      "research_map_refs": [
+        "N14",
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ObserverRedundancy.lean",
+        "lean_module": "WitnessedDifference.ObserverRedundancy",
+        "receipt_json": "docs/wdp_observer_redundancy_verification.json",
+        "lean_theorems": [
+          "sigEq_iff_sigList",
+          "knows_iff_factors",
+          "sepCount_le_one",
+          "sepCount_eq_zero",
+          "sepCount_eq_one",
+          "redundancy_cons",
+          "redundancy_append",
+          "redundancy_le_length",
+          "redundancy_symm",
+          "redundancy_pos_iff",
+          "redundancy_pos_iff_not_sigEq",
+          "knows_iff_redundancy",
+          "duplicate_counts_twice",
+          "duplicate_knows_inert",
+          "repl_mono",
+          "redundancy_le_repl",
+          "repl_blunt",
+          "sigEq_blunt",
+          "robust_iff",
+          "del_mono",
+          "redundancy_le_del",
+          "del_agreeing",
+          "sigEq_agreeing",
+          "deletion_robust_iff",
+          "removal_iff",
+          "sigEq_symm",
+          "extension_iff",
+          "robust_parity_half",
+          "parity_replaced_breaks",
+          "deletion_parity_half",
+          "removal_count_not_necessary",
+          "extension_breaks",
+          "relabel_can_be_harmless",
+          "relabel_can_break",
+          "relabel_not_decided_by_counts"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_observer_redundancy_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-110",
+      "code": "L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Observer Visibility: Passivity, Joint-Kernel Cover, and an Unbounded All-Green Mass Gap on the Three-Patch Family",
+      "statement": "In lean4/WitnessedDifference/ObserverVisibility.lean (core-only reconstruction of 19L57G1@217130a:research/observer_visibility/lean/ObserverVisibility.lean; structural obstruction over a supplied abelian group with a Nat-valued gauge and supplied contractive watchers, finite lists only; counterparts written over the external math library are cited in the module docstring): for any list of optional watchers the read mass J is at most the mass I (jobs_le_mass, jwatch_le_mass; this is the supplied contraction field summed over the list), and I = 0 forces every listed observer's J = 0 (i_zero_forces_every_j_zero); mass 0 holds iff every element is the group zero (sumNu_zero_iff); All-Green holds iff every coboundary lies in the joint watcher kernel (allGreen_iff_joint_kernel; a reformulation, a binder swap between two definitions, with no further content); on Int x Int with the l1 gauge, the chosen six-edge list and the first-coordinate watcher, every edge coboundary is (0,-1), the watcher reads zero everywhere, and the mass is 6 (three_patch_cob, three_patch_all_green, three_patch_mass); the scaled family has mass 6*|lam|, stays All-Green with the watcher's J equal to 0 (scaled_mass, scaled_all_green, scaled_j_zero), so for every bound B some All-Green section has mass above B (unbounded_all_green_gap) and no f : Nat -> Nat satisfies I <= f(J) on the family (no_recovery_modulus); a watcher with trivial kernel that reads zero forces mass 0 for any supplied gauge (trivial_kernel_sound), instantiated on the identity watcher (identity_all_green_mass_zero); the gap split I - maxJ = (I - obs) + (obs - maxJ) and j1 + j2 - max = min are Nat truncated-subtraction arithmetic (gap_split_nat, disjoint_fragment_nat), with passivity as the only structural input (gap_split_instance). Negative fixtures, decided or closed by witnesses: a non-contractive doubling map has J = 2 > 1 = I (non_contractive_breaks_passivity), J < I can be strict (unwatched_slot_strict), the joint kernel shrinks when a second watcher is added (joint_kernel_depends_on_watchers), the first-coordinate watcher has a nonzero kernel element and the three-patch list is All-Green with mass 6 (trivial_kernel_needed), each side condition of the gap split is needed (gap_split_needs_observed_le_mass, gap_split_needs_max_le_observed). Differences from the source: the length of the edge list is not carried as a coverage claim; the no-recovery statement computes the single watcher's J (fixed to 0 by the family) and does not compute a maximum over observers; the trivial-kernel statement is for any gauge, not only Int x Int. Admissions named in the module: contraction bound supplied as a watcher field, a pointed Nat gauge supplied (unused legacy group, additivity, triangle and negation laws dropped), chosen carrier, gauge, readout and edge list. OPEN/OWED: the soundness iff im(D) meet product of kernels is zero over arbitrary edge lists, the dual-coefficient bound, and any statement about which cover an edge list is.",
+      "research_map_refs": [
+        "N28",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ObserverVisibility.lean",
+        "lean_module": "WitnessedDifference.ObserverVisibility",
+        "receipt_json": "docs/wdp_observer_visibility_verification.json",
+        "lean_theorems": [
+          "jobs_le_mass",
+          "i_zero_forces_every_j_zero",
+          "sumNu_zero_iff",
+          "allGreen_iff_joint_kernel",
+          "jwatch_le_mass",
+          "jwatch_zero_of_green",
+          "unwatched_slot_strict",
+          "non_contractive_breaks_passivity",
+          "joint_kernel_depends_on_watchers",
+          "three_patch_cob",
+          "three_patch_all_green",
+          "three_patch_mass",
+          "scaled_cob",
+          "scaled_mass",
+          "scaled_all_green",
+          "scaled_j_zero",
+          "unbounded_all_green_gap",
+          "no_recovery_modulus",
+          "trivial_kernel_sound",
+          "identity_all_green_mass_zero",
+          "trivial_kernel_needed",
+          "gap_split_nat",
+          "disjoint_fragment_nat",
+          "gap_split_instance",
+          "gap_split_needs_observed_le_mass",
+          "gap_split_needs_max_le_observed"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_observer_visibility_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-111",
+      "code": "L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Reversal-Invariant Readouts Separate At Most N/2+1 Values: An Involution Orbit Count",
+      "statement": "In lean4/WitnessedDifference/PhaseMultiplicity.lean (core-only reconstruction of 19L57G1@217130a:research/qm_bridge/lean/ResearchQmBridge/Multiplicity.lean and Gauss.lean; formal distinction, a standalone finite counting node that is an involution-orbit count and not progress on any amplitude or quantum bridge): task: give k chosen indices pairwise different readout values; comparison class: integer readouts r : Nat -> Int invariant under j -> (N - j) % N on indices below N; cost measure: the order N (or the number k of separated values). States that reversal is an involution whose orbits are identified exactly by rep and number N/2+1 (neg_neg, rep_eq_iff, and orbit_count, one statement that the representative takes exactly the values 0..N/2, each attained, with the reversal orbits as fibres), that an invariant readout factors through rep (readout_factors), that indices below N with pairwise distinct invariant-readout values number at most N/2+1 (multiplicity_bound), and that for N >= 1 some invariant readout separates k indices iff 2k-2 <= N (realizable_iff); instances: order 2 carries exactly 2 (signs_iff), three values need order at least 4 for every N including 0 (three_needs_four), every k is realized at order 2k+1 (finite_order_suffices), order 4 separates 3 and not 4 (order_four_boundary). Gaussian-integer witnesses built on GaussianIntQuantumReadout: equal weights with readouts 4,0 and 4,2,0 (sign_pair, mu4_triple), readout j -> |1+i^j|^2 invariant at order 4 with values 4,2,0 (mu4_readout_invariant, mu4_readout_values) and an explicit witness of Realizable 4 3 (mu4_realizes_three). Negative fixtures, decided: the identity readout is not invariant and separates 4 > 3 indices at N=4 (invariance_needed); at N=2 the identity readout separates 0,1,2 but 2 is not below 2 (index_bound_needed). Differences from the source: three_needs_four is stated as an iff for all N instead of three instances; orbit theorems added; realizable_iff and signs_iff drop 1 <= k and three_needs_four drops 0 < N; proofs rewritten from the statements rather than copied; GaussianInt of the existing module replaces the source GI; Gauss.lean polarization lemmas not carried. OPEN/OWED: injectivity of the real part on orbit representatives for general N (only N=4 over Z[i]) is not carried.",
+      "research_map_refs": [
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+        "lean_module": "WitnessedDifference.PhaseMultiplicity",
+        "receipt_json": "docs/wdp_phase_multiplicity_verification.json",
+        "lean_theorems": [
+          "neg_lt",
+          "neg_cases",
+          "neg_neg",
+          "rep_le",
+          "rep_eq_self",
+          "rep_cases",
+          "rep_eq_iff",
+          "orbit_count",
+          "rep_invariant",
+          "readout_factors",
+          "distinct_below_card",
+          "mem_idx",
+          "length_idx",
+          "idx_pairwise",
+          "multiplicity_bound",
+          "rep_separates",
+          "realizable_iff",
+          "signs_iff",
+          "three_needs_four",
+          "finite_order_suffices",
+          "invariance_needed",
+          "index_bound_needed",
+          "order_four_boundary",
+          "sign_pair",
+          "mu4_triple",
+          "mu4_readout_invariant",
+          "mu4_readout_values",
+          "mu4_realizes_three"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_phase_multiplicity_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-112",
+      "code": "L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Horn-Clause Soundness Transfer: Falsum Criterion and Identity-Atom Countermodel",
+      "statement": "In lean4/HornSoundnessTransfer.lean (core-only reconstruction of 19L57G1@217130a:research/s9_obligations/lean/S9Obligations/AxiomLattice.lean; structural obstruction over one chosen two-variable Horn grammar with atoms r x x, r x y, r y x, r y y and an optional identity atom x = y, clause sets as lists): a clause set transfers (every model on every type relates only non-identical points) iff it entails irreflexivity iff it contains a falsum-headed clause (transfers_iff_entails_irrefl, transfers_iff_has_falsum, entails_irrefl_iff_has_falsum), with the full relation on a one-point type as countermodel for sets without a falsum clause (full_models_of_no_falsum) and no single atom-headed clause transferring (atom_head_does_not_transfer). For pure sets (no identity atom), transfer above the point (types with two distinct points) iff a falsum clause iff entails irreflexivity, through one-point full implies two-point full (pure_one_point_full_implies_two_point_full, pure_above_point_iff_has_falsum, pure_above_point_iff_entails_irrefl). Negative fixtures, decided: transfer_fixtures, pure_above_point_fixtures; the clause r x x -> x = y transfers above the point yet has a reflexive one-point model, so it neither entails irreflexivity nor transfers on all types and is not pure (forces_singleton_countermodel), so the pure hypothesis cannot be dropped. Above-point identification: sets whose models all satisfy r x x -> x = y transfer above the point (transfers_above_point_of_entails_forces_singleton); the converse is carried only with an explicit DecidableEq instance on the carrier (transfers_above_point_imp_entails_forces_singleton, bool_converse_fixture), named as an admission and not refuted without it. Differences from the source: transfers is stated as a separate definition whose equivalence with entailing irreflexivity is carried by irrefl_witness_ne; dotted legacy predicates become plain functions; the finite sweep table over carriers 1 to 4 is not carried. OPEN: the converse without DecidableEq; grammars beyond two variables.",
+      "research_map_refs": [
+        "N03"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/HornSoundnessTransfer.lean",
+        "lean_module": "HornSoundnessTransfer",
+        "receipt_json": "docs/horn_soundness_transfer_verification.json",
+        "lean_theorems": [
+          "diagonal_atoms",
+          "head_true_on_full",
+          "full_models_of_no_falsum",
+          "xx_clause_holds_iff",
+          "has_falsum_entails_irrefl",
+          "transfers_iff_entails_irrefl",
+          "transfers_iff_has_falsum",
+          "entails_irrefl_iff_has_falsum",
+          "atom_head_does_not_transfer",
+          "transfer_fixtures",
+          "pure_one_point_full_implies_two_point_full",
+          "pure_above_point_iff_has_falsum",
+          "pure_above_point_iff_entails_irrefl",
+          "pure_above_point_fixtures",
+          "forcesSingleton_holds_iff",
+          "forces_singleton_irrefl_of_two_points",
+          "transfers_above_point_of_entails_forces_singleton",
+          "forces_singleton_transfers_above_point",
+          "forces_singleton_not_entails_irrefl",
+          "forces_singleton_not_pure",
+          "forces_singleton_countermodel",
+          "forcesSingleton_holds_iff_of_decidableEq",
+          "transfers_above_point_iff",
+          "transfers_above_point_imp_entails_forces_singleton",
+          "bool_converse_fixture"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_horn_soundness_transfer_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-113",
+      "code": "L57-FINITE-COMMUTATOR-TRACE-ALL-N",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite Commutator Trace Obstruction for All Dimensions over Int",
+      "statement": "In lean4/WitnessedDifference/FiniteCommutatorTrace.lean (core-only reconstruction of 19L57G1@217130a:research/p208c_commutator_tomography/lean/CommutatorTomography.lean; structural obstruction over the class of n x n Int matrices, a trace identity only, not a statement about quantum mechanics): for every n and all Int matrices, Tr(AB) = Tr(BA) (trace_mul_comm), Tr(AB - BA) = 0 (trace_commutator) and Tr(c I_n) = n * c (trace_scalar), from list-sum lemmas over List.finRange (lsum_congr, lsum_add, lsum_sub, lsum_const, lsum_swap); hence for n >= 1 and c != 0 there are no Q, P with QP - PQ = c I_n (no_ccr). Generalizes the 2 x 2 atlas instance heisenberg_trace_obstruction in atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/MssnFiniteAlgebra.lean. Negative fixtures: at n = 0 the equation holds with c = 1 (ccr_dim_zero) and at c = 0 every matrix commutes with itself (ccr_c_zero, commuting_pair_two); the commutator is nonzero in general (commutator_nonzero_two); decided 2 x 2 checks that mul and trace are the usual product and trace (product_two with a non-symmetric second factor, trace_product_two, trace_swap_two, scalarId_two pinning the off-diagonal entries of c I_n). Differences from the source: scalarId defines c I_n directly; the obstruction is entrywise, so no decidable equality on matrices. Admissions: Int entries only (no field), sums over List.finRange through the module's own lsum. OPEN/OWED: infinite-dimensional carriers; the source file's microcausality and MUB content are other slices.",
+      "research_map_refs": [
+        "N29",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+        "lean_module": "WitnessedDifference.FiniteCommutatorTrace",
+        "receipt_json": "docs/wdp_finite_commutator_trace_verification.json",
+        "lean_theorems": [
+          "lsum_congr",
+          "lsum_add",
+          "lsum_sub",
+          "lsum_const",
+          "lsum_swap",
+          "trace_mul_comm",
+          "trace_commutator",
+          "trace_scalar",
+          "no_ccr",
+          "ccr_dim_zero",
+          "ccr_c_zero",
+          "product_two",
+          "trace_product_two",
+          "trace_swap_two",
+          "commuting_pair_two",
+          "scalarId_two",
+          "commutator_nonzero_two"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_finite_commutator_trace_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -26625,6 +28422,450 @@
       "to": "DER-90",
       "kind": "requires_admission",
       "note": "ApartnessSchemaPrices requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-95",
+      "kind": "requires_admission",
+      "note": "ObstructionReadings requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-95",
+      "kind": "requires_admission",
+      "note": "ObstructionReadings requires the additive cost target S5_additive_cost_target: the cost of a sequence is its number of changes, and costA, costB and addedCount are additive in listed terms and pairs."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-95",
+      "kind": "requires_admission",
+      "note": "ObstructionReadings requires step history dynamics M3_step_history_dynamics: Reach17 and ReachAll index states by sequences of changes."
+    },
+    {
+      "from": "DER-87",
+      "to": "DER-95",
+      "kind": "derives",
+      "note": "ObstructionReadings imports IdentificationObstruction: LoopFree is its Legal read on the asserted pairs, St.identify uses its merge, and the identification case of m1_iff_m2_of_loopFree is its identification_obstructed_iff (merge_eq_merge, merge_self_left, merge_self_right are used as stated there)."
+    },
+    {
+      "from": "TFQ-0537",
+      "to": "DER-95",
+      "kind": "extends_to",
+      "note": "PointedRelation is not imported. Its point of contact is that an asserted pair of a loop-free state has two different ends, used inline; loopy_disagree gives a state with a loop on which the two obstruction readings part."
+    },
+    {
+      "from": "DER-09",
+      "to": "DER-95",
+      "kind": "extends_to",
+      "note": "DER-09 separates refusal modes that leave a data state unchanged from modes that change it. ObstructionReadings compares refusing with performing an obstructed change on a different, specified change system (no_xrx_unobstructed against perform_first_givenA). RetentionAndRefusal is not imported."
+    },
+    {
+      "from": "DER-70",
+      "to": "DER-95",
+      "kind": "extends_to",
+      "note": "AdmissionCount bounds a potential per step and sums it along a run. ObstructionReadings uses the same shape on a named one-relation state (Step17.costA_le, Reach17.costA_le) and shows that the resulting bound holds for unobstructed sequences and fails once obstructed changes are performed (cost_bound_fails_A). AdmissionCount is not imported."
+    },
+    {
+      "from": "DER-18",
+      "to": "DER-95",
+      "kind": "extends_to",
+      "note": "Boundary case for the strict no-return law of DER-18: the change system here has removals and identifications that lower St.size (size_remove, size_identify), so St.size is not a strictly increasing measure, and the second cost measure addedCount is negative on both listed results. Nothing is imported from the module of DER-18."
+    },
+    {
+      "from": "DER-95",
+      "to": "IMG-09",
+      "kind": "extends_to",
+      "note": "ObstructionReadings specifies obstructed and unobstructed changes of a finite state and compares refusing with performing. The finite constructor tasks of IMG-09, with admissible and obstructed transformations, would read such a specification. No physical or thermodynamic reading is made in the module."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-96",
+      "kind": "requires_admission",
+      "note": "ObstructionProtocolWitnesses requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-96",
+      "kind": "requires_admission",
+      "note": "ObstructionProtocolWitnesses requires the retention admission S4_retention_state_bit: a result carries the list of the changes refused there."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-96",
+      "kind": "requires_admission",
+      "note": "ObstructionProtocolWitnesses requires step history dynamics M3_step_history_dynamics (ReachRM, ReachG, ReachGEdit) and inherits carrier multiplicity M1_carrier_multiplicity with the atom-list carrier of PairExcessCost."
+    },
+    {
+      "from": "DER-88",
+      "to": "DER-96",
+      "kind": "derives",
+      "note": "ObstructionProtocolWitnesses imports PairExcessCost: its St, Step, Reach, Atom.partner, empty, oneTerm and pairState carry the cross-relation guard, with Atom.partner_ne, Atom.partner_eq_iff and mem_of_mem_del in the arguments. Neither its cost statements nor its relation Same are used."
+    },
+    {
+      "from": "DER-09",
+      "to": "DER-96",
+      "kind": "extends_to",
+      "note": "DER-09's refusal modes have no mode in which a refused input is remembered and performed when attempted again. ObstructionProtocolWitnesses specifies such a mode on a different carrier and shows that it delays and does not keep out (two_attempt_difference, performed_within_double). RetentionAndRefusal is not imported."
+    },
+    {
+      "from": "DER-95",
+      "to": "DER-96",
+      "kind": "derives",
+      "note": "ObstructionProtocolWitnesses imports ObstructionReadings: its St, changes, LoopFree, HasXrx, givenA, oneLoop, Step17, Reach17 and ReachAll carry the refusal-memory part, with hasXrx_identify_iff, loopFree_iff_not_hasXrx, no_xrx_unobstructed, perform_first_givenA, given_fixture, adding_xrx_obstructed and ReachAll.nodup in the arguments."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-97",
+      "kind": "requires_admission",
+      "note": "GaugeCostDistance requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-97",
+      "kind": "requires_admission",
+      "note": "GaugeCostDistance requires additive cost target S5_additive_cost_target (cost = number of changes along a sequence)."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-97",
+      "kind": "requires_admission",
+      "note": "GaugeCostDistance requires carrier multiplicity M1 (atom lists counted with multiplicity) and step history dynamics M3 (sequences of changes)."
+    },
+    {
+      "from": "DER-88",
+      "to": "DER-97",
+      "kind": "derives",
+      "note": "GaugeCostDistance imports the PairExcessCost carrier, Step, Reach, AddReach, plain, excess, phi, gridSum, phi_eq_excess, fewest_changes and reach_plainSt, and states the seed-23 minimum as the least seed-22 cost phi over the well-formed states of a result (cost3_iff)."
+    },
+    {
+      "from": "DER-64",
+      "to": "DER-97",
+      "kind": "derives",
+      "note": "GaugeCostDistance imports MarkedGaugeTransport and uses same_fixed_iff_gradient to state Same3 as equal term count plus SameFixed on the present terms (same3_iff_sameFixed)."
+    },
+    {
+      "from": "DER-47",
+      "to": "DER-97",
+      "kind": "derives",
+      "note": "GaugeCostDistance uses finite_obstruction_certificate_complete and finite_zero_normal_iff_exact_gradient of RootGaugeNormalization to state the result asserting nothing as ObstructionFree of the excess table (same3_nothing_iff_obstructionFree)."
+    },
+    {
+      "from": "TFQ-0391",
+      "to": "DER-97",
+      "kind": "derives",
+      "note": "GaugeCostDistance uses the definition WdpBatch4.Same23 in the negative fixture same23_needs_window: read on whole excess functions it fails between two states of one seed-23 result, so the sameness is stated on the present terms."
+    },
+    {
+      "from": "DER-97",
+      "to": "TFQ-0003",
+      "kind": "extends_to",
+      "note": "No equality with Phi_1 is stated and no Lean import links the two modules. The shift sum is a unit-weight sum over all ordered pairs of present terms, loops included, of an integer table that need not be antisymmetric; Phi_1 in ZeroGap is an L1 minimum over potentials on edge cochains of a declared complex. The carrier translation is OWED."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-98",
+      "kind": "requires_admission",
+      "note": "TriangleBlindness requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "DER-47",
+      "to": "DER-98",
+      "kind": "derives",
+      "note": "Same table-level reading of normalization at a root as the cone sums; DER-47 is not imported and its theorems are not used in the proofs."
+    },
+    {
+      "from": "DER-71",
+      "to": "DER-98",
+      "kind": "derives",
+      "note": "Same sums around triples as the balance-preserving edits of DER-71; DER-71 is not imported and its theorems are not used in the proofs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-99",
+      "kind": "requires_admission",
+      "note": "TwoRelationChangeCost requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-99",
+      "kind": "requires_admission",
+      "note": "TwoRelationChangeCost requires additive cost target S5_additive_cost_target (cost = number of changes)."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-99",
+      "kind": "requires_admission",
+      "note": "TwoRelationChangeCost requires carrier multiplicity M1 (atom lists counted with multiplicity) and step history dynamics M3 (sequences of changes)."
+    },
+    {
+      "from": "DER-88",
+      "to": "DER-99",
+      "kind": "derives",
+      "note": "TwoRelationChangeCost imports the PairExcessCost carrier, Step, Reach, AddReach, size_step, size_le and additions, and states the exact-state minimum equal to size beside its result-level minimum phi."
+    },
+    {
+      "from": "DER-70",
+      "to": "DER-99",
+      "kind": "extends_to",
+      "note": "The aggregate potential minimum of AdmissionCount is refined to the exact change minimum equal to size on atom-list states with removal and identification as changes."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-100",
+      "kind": "requires_admission",
+      "note": "LocalStrategyCapacity requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-100",
+      "kind": "requires_admission",
+      "note": "LocalStrategyCapacity reads the Nat-indexed chain reflState and its readout profile1 (M2_indexed_context_family, M3_step_history_dynamics) in BaseObstructed, structuralColour and window_on_chain."
+    },
+    {
+      "from": "DER-26",
+      "to": "DER-100",
+      "kind": "derives",
+      "note": "collision_of_lt is the collision form of pigeonhole_inj_le, obtained by a bounded search; the window bound, the strategy class exclusion and the 2 ^ w signature bound all pass through it."
+    },
+    {
+      "from": "DER-23",
+      "to": "DER-100",
+      "kind": "derives",
+      "note": "Reuses reflState, profile1, ball, ball_length, profileD, depth_d_outrun and depth1_obstructions_are_exactly_middle_pairs; the inherited obstruction is equality of profile1 (reflState n) and depthTwo colours by the radius-one profile."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-101",
+      "kind": "requires_admission",
+      "note": "FamilyKnowledge requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "DER-43",
+      "to": "DER-101",
+      "kind": "derives",
+      "note": "FamilyKnowledge states knowledge of a question by a finite family as determination on a carrier, the pointwise-descent reading that DER-43 carries for observers; no Lean import."
+    },
+    {
+      "from": "DER-24",
+      "to": "DER-101",
+      "kind": "derives",
+      "note": "FamilyKnowledge counts distinct joint signatures and states strict growth when an unknown question is adjoined, the family-level analogue of the class-count growth bridge in DER-24; no Lean import."
+    },
+    {
+      "from": "DER-34",
+      "to": "DER-101",
+      "kind": "derives",
+      "note": "FamilyKnowledge states that adjoining a known member leaves the signature count fixed, the stationary-step reading beside the stabilization bound in DER-34; the chain corollary is not restated here."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-102",
+      "kind": "requires_admission",
+      "note": "PointedInitiality requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-102",
+      "kind": "derives",
+      "note": "DER-02 carries D2_initial_pointed (existence only, Bool tables, irreflexive targets); PointedInitiality restates the oriented two-point initiality as a unique map into all pointed witnessed relations without irreflexivity, standalone and without importing TorsorAndOperations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-103",
+      "kind": "requires_admission",
+      "note": "NineReadings requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-103",
+      "kind": "derives",
+      "note": "NineReadings carries the primitive difference readings over irreflexivity and endpoint inequality that PrimitiveDifference introduces."
+    },
+    {
+      "from": "TFQ-0537",
+      "to": "DER-103",
+      "kind": "derives",
+      "note": "NineReadings extends the pointed relation countermodels on Fin 1 and Fin 2 to a nine-reading implication matrix."
+    },
+    {
+      "from": "DER-90",
+      "to": "DER-103",
+      "kind": "derives",
+      "note": "NineReadings imports Located, Cotrans and located_of_decidable from ApartnessSchemaPrices to explain why the four Bl cells stay OPEN."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-104",
+      "kind": "requires_admission",
+      "note": "Lean core host admission S0 for the core-only module."
+    },
+    {
+      "from": "DER-06",
+      "to": "DER-104",
+      "kind": "derives",
+      "note": "Builds on Regime4, separable4 and derivableWithRules from MinimalSeparation."
+    },
+    {
+      "from": "DER-07",
+      "to": "DER-104",
+      "kind": "derives",
+      "note": "Attached by the slice spec; shares the MinimalSeparation Regime4 setting."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-105",
+      "kind": "requires_admission",
+      "note": "Regime4Renaming requires the Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "DER-06",
+      "to": "DER-105",
+      "kind": "derives",
+      "note": "Builds on Regime4, Iso4, collapsed4 and separable4 of MinimalSeparation, which the module imports and uses in its proofs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-106",
+      "kind": "requires_admission",
+      "note": "Lean core host admission S0 for the core-only module."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-106",
+      "kind": "requires_admission",
+      "note": "M2 indexed context family (wfCtx selects the contexts a regime reads) and M3 step-history dynamics (stepRung, replayRung in sections 7 and 8)."
+    },
+    {
+      "from": "DER-50",
+      "to": "DER-106",
+      "kind": "derives",
+      "note": "Imports WdpBatch9: RungRegime, RungCtx, plugCtx, derivableRung, collapsedRung, stepRung, replayRung, insertNew, rungElems, genesisRegime, baseR2L, baseR2F."
+    },
+    {
+      "from": "DER-72",
+      "to": "DER-106",
+      "kind": "derives",
+      "note": "Imports WdpBatch10: Stake, IsUniformStake, IsFirstDemandIndex, first_demand_unique, unarySeparatedBool, demandAtPairBool, hasDemandBool, firstDemandIndexOpt, the fixture stakes and isoHistoryA, isoHistoryB."
+    },
+    {
+      "from": "DER-73",
+      "to": "DER-106",
+      "kind": "derives",
+      "note": "Imports WdpBatch11: sameComponentCounts and size_iso (whose hypothesis components_iso supplies), no_return_class_and_recurrence_is_stutter, isCleanRegimeBool, holdsTwoBool, formExhaustedBool."
+    },
+    {
+      "from": "DER-06",
+      "to": "DER-106",
+      "kind": "extends_to",
+      "note": "The Iso4 notion of MinimalSeparation on the Regime4 carrier is extended to the RungRegime carrier with rule fields and sorted requirement pairs added. MinimalSeparation is not imported, so no statement of this node depends on DER-06."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-107",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core host logic is the only logical input of this finite identity module."
+    },
+    {
+      "from": "DER-107",
+      "to": "IMG-06",
+      "kind": "extends_to",
+      "note": "Supplies the finite Int dual-number action, variation, charge and countermodel layer; the smooth tier of the staged discrete action and conservation program stays open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-108",
+      "kind": "requires_admission",
+      "note": "DiagonalFlip requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "DER-17",
+      "to": "DER-108",
+      "kind": "derives",
+      "note": "The Bool instance restates the diagonal non-exhaustion shape of DER-17 in generic form; no Lean import links them."
+    },
+    {
+      "from": "DER-108",
+      "to": "IMG-10",
+      "kind": "extends_to",
+      "note": "The generic fixed-point-free diagonal covers the evaluator obstruction used toward self-hosting; reflective closure is not addressed."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-109",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core as host logic."
+    },
+    {
+      "from": "DER-43",
+      "to": "DER-109",
+      "kind": "derives",
+      "note": "Same observer-family vocabulary: reports determined by family answers; here counted by separating seats."
+    },
+    {
+      "from": "DER-59",
+      "to": "DER-109",
+      "kind": "derives",
+      "note": "Joint-report kernel and fiber-constancy reading of knowledge, restated locally as determination by seat answers."
+    },
+    {
+      "from": "TFQ-0553",
+      "to": "DER-109",
+      "kind": "derives",
+      "note": "Observer resolution kernels; seat counts refine which pairs a family separates."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-110",
+      "kind": "requires_admission",
+      "note": "Uses the Lean 4 core host logic with propext and Quot.sound only."
+    },
+    {
+      "from": "DER-43",
+      "to": "DER-110",
+      "kind": "derives",
+      "note": "Same observer-kernel vocabulary: a watcher reading zero is a kernel membership statement; no Lean import."
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-110",
+      "kind": "derives",
+      "note": "Same obstruction vocabulary: coboundary mass and watcher passivity; no Lean import."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-111",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-111",
+      "kind": "derives",
+      "note": "The order-4 witnesses reuse the Gaussian-integer carrier and norm of GaussianIntQuantumReadout (imported, used in sign_pair, mu4_triple, mu4_readout_invariant, mu4_readout_values, mu4_realizes_three)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-112",
+      "kind": "requires_admission",
+      "note": "Lean 4 core host for the module."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-112",
+      "kind": "derives",
+      "note": "Uses irrefl_witness_ne of the semantic soundness law to relate transfer to entailed irreflexivity."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-113",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core host logic carries the Int sums and decided fixtures."
+    },
+    {
+      "from": "DER-113",
+      "to": "IMG-06",
+      "kind": "extends_to",
+      "note": "Carries only the finite Int trace identity and the absence of Q, P with QP - PQ = c I_n for n >= 1, c != 0; does not carry discrete variational principles, Noether currents, the stationarity admission, or any physical reading of canonical pairs."
     }
   ],
   "admissions_catalog": {

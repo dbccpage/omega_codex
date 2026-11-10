@@ -282,7 +282,29 @@ inductive StakeObservable where
 def allStakeMenuRules : List StakeMenuRule :=
   [.E1, .E2, .E3, .E4, .E5, .E6, .E7, .E8, .E9]
 
-/-- Primary observable read by each menu rule. -/
+/-- The observables each menu rule reads, as the source menu declares them
+    (19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b:
+    `research/second_stake/rules.py` `MENU`, `research/second_stake/PREDICTIONS.md`, and
+    `research/second_engine/lean/SecondEngine/Census.lean` `Rule.obs`, with
+    `O1 .. O6` = profile equality, profile emptiness, profile size, pair-orbit membership,
+    class count, requirement pattern). `E6` is the only rule that reads two observables.
+    This is a declared table, not a derived one. -/
+def ruleObservables : StakeMenuRule → List StakeObservable
+  | .E1 => [.profileEquality]
+  | .E2 => [.profileEmptiness]
+  | .E3 => [.pairOrbitMembership]
+  | .E4 => [.pairOrbitMembership]
+  | .E5 => [.profileSize]
+  | .E6 => [.profileSize, .pairOrbitMembership]
+  | .E7 => [.profileEmptiness]
+  | .E8 => [.requirementPattern]
+  | .E9 => [.classCount]
+
+/-- One observable per menu rule; for `E6`, which also reads profile size, the pair-orbit one.
+    Corrected on 2026-11-10 (legacy integration wave 2, slice S25): this table had `E7` reading
+    class count and `E9` reading profile equality; the source has `E7` reading profile emptiness
+    and `E9` reading class count. See
+    `research/reviews/2026-11-10-wdpbatch9-12-observable-corrections.md`. -/
 def primaryObservable : StakeMenuRule → StakeObservable
   | .E1 => .profileEquality
   | .E2 => .profileEmptiness
@@ -290,9 +312,9 @@ def primaryObservable : StakeMenuRule → StakeObservable
   | .E4 => .pairOrbitMembership
   | .E5 => .profileSize
   | .E6 => .pairOrbitMembership
-  | .E7 => .classCount
+  | .E7 => .profileEmptiness
   | .E8 => .requirementPattern
-  | .E9 => .profileEquality
+  | .E9 => .classCount
 
 /-- Whether a rule reads pair-orbit membership (`E3, E4, E6`), leaving transport replay OPEN. -/
 def readsPairOrbit : StakeMenuRule → Bool
@@ -335,6 +357,39 @@ theorem rung2b_stake_menu_no_member_both_invariant_and_two_kinded :
   refine ⟨by decide, by decide, by decide, by decide, ?_⟩
   intro r
   cases r <;> decide
+
+/-- Consistency of the declared observable tables of the nine menu rules (finite facts about
+    declared tables, decided; no invariance is derived here):
+    1. each rule's `primaryObservable` is one of its `ruleObservables`;
+    2. `readsPairOrbit r` holds exactly when pair-orbit membership is among `ruleObservables r`;
+    3. `E6` is the only rule that reads two observables, every other rule reads one;
+    4. `E2` and `E7` read the same observables, and so do `E3` and `E4`, so the observables
+       read do not tell those rules apart;
+    5. class count is read by `E9` alone and the requirement pattern by `E8` alone;
+    6. each of the six observables is read by some rule. -/
+theorem stake_rule_observables_census :
+    (∀ r : StakeMenuRule, primaryObservable r ∈ ruleObservables r) ∧
+    (∀ r : StakeMenuRule,
+      readsPairOrbit r = true ↔ StakeObservable.pairOrbitMembership ∈ ruleObservables r) ∧
+    allStakeMenuRules.map (fun r => (ruleObservables r).length) = [1, 1, 1, 1, 1, 2, 1, 1, 1] ∧
+    ruleObservables .E2 = ruleObservables .E7 ∧
+    ruleObservables .E3 = ruleObservables .E4 ∧
+    allStakeMenuRules.filter (fun r => (ruleObservables r).contains .classCount) = [.E9] ∧
+    allStakeMenuRules.filter (fun r => (ruleObservables r).contains .requirementPattern) = [.E8] ∧
+    (∀ o : StakeObservable, ∃ r : StakeMenuRule, o ∈ ruleObservables r) := by
+  refine ⟨?_, ?_, by decide, by decide, by decide, by decide, by decide, ?_⟩
+  · intro r
+    cases r <;> decide
+  · intro r
+    cases r <;> decide
+  · intro o
+    cases o
+    · exact ⟨.E1, by decide⟩
+    · exact ⟨.E2, by decide⟩
+    · exact ⟨.E5, by decide⟩
+    · exact ⟨.E3, by decide⟩
+    · exact ⟨.E9, by decide⟩
+    · exact ⟨.E8, by decide⟩
 
 /-! ## 4. PGW-FORCED-CENSUS-COLUMN (GENESIS) -/
 

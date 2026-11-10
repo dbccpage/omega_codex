@@ -1,0 +1,108 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+  "source_sha256": "435e09b93c63e7005fef2705e371748196d8a7394a124ba45940f7d42e56f631",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ObstructionReadings.lean": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 28,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "written_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "perform_loopFree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachRM.zero_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachRM.one_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "StepRM.loop_only_by_override": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_attempt_no_loop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refusal_step_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "second_attempt_performs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "performed_within_double": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_attempt_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_attempt_add_loop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_attempt_fixtures": [
+      "propext",
+      "Quot.sound"
+    ],
+    "attempts_exceed_changes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idle_attempt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "StepG.toStep": [],
+    "ReachG.toReach": [],
+    "StepGEdit.toStepG": [],
+    "ReachGEdit.toReachG": [],
+    "disjoint_iff_not_overlapping": [],
+    "add_keeps_disjoint": [
+      "propext"
+    ],
+    "StepGEdit.disjoint": [
+      "propext"
+    ],
+    "StepG.disjoint_or_identify": [
+      "propext"
+    ],
+    "ReachGEdit.disjoint": [
+      "propext"
+    ],
+    "overlapping_unreachable_without_identification": [
+      "propext"
+    ],
+    "guard_blocks_addition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sPre_reached": [
+      "propext"
+    ],
+    "identification_bypasses_guard": [
+      "propext"
+    ],
+    "overlap_reached_from_empty": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

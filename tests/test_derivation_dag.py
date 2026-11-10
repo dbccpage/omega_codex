@@ -21,12 +21,12 @@ class DerivationDagTests(unittest.TestCase):
     def test_canonical_dag_validates(self) -> None:
         summary = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(summary["valid"])
-        self.assertEqual(summary["total_nodes"], 293)
-        self.assertEqual(summary["total_edges"], 887)
-        self.assertEqual(summary["requires_admission_edges"], 401)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 267, "OWED": 16, "IMAGINED": 10})
-        self.assertEqual(summary["lean_modules_verified"], 164)
-        self.assertEqual(summary["total_lean_theorems"], 3065)
+        self.assertEqual(summary["total_nodes"], 312)
+        self.assertEqual(summary["total_edges"], 961)
+        self.assertEqual(summary["requires_admission_edges"], 430)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 286, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(summary["lean_modules_verified"], 183)
+        self.assertEqual(summary["total_lean_theorems"], 4070)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (
@@ -55,6 +55,15 @@ class DerivationDagTests(unittest.TestCase):
                 break
         with self.assertRaisesRegex(ValueError, "Dangling node reference 'OWE-11'"):
             validator.validate_dag_data(mutated, root=ROOT)
+
+    def test_three_digit_node_references_are_validated(self) -> None:
+        valid_ids = {node["id"] for node in self.data["nodes"]}
+        validator.check_node_id_references("Uses DER-100 and DER-113.", valid_ids, "fixture")
+        for ref in ("DER-999", "OWE-100", "IMG-100", "DER-1000"):
+            with self.subTest(ref=ref):
+                with self.assertRaisesRegex(ValueError, "Dangling node reference"):
+                    validator.check_node_id_references(f"Uses {ref}.", valid_ids, "fixture")
+        validator.check_node_id_references("formerly DER-999", valid_ids, "fixture")
 
     def test_missing_theorem_in_receipt_fails_closed(self) -> None:
         mutated = copy.deepcopy(self.data)

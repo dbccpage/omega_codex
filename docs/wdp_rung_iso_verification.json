@@ -1,0 +1,426 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RungIso.lean",
+  "source_sha256": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
+  "direct_imports": {
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "lean4/WitnessedDifference/WdpBatch11.lean": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 112,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "collapsed_iff_not_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable_ne": [
+      "propext"
+    ],
+    "plug_args_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "plug_eq_of_no_hole": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx_of_plug_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed_iff_collapsedRung": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed_differs_off_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sortPair_sorted": [],
+    "sortPair_map": [],
+    "reqs_carried_unordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_reqs_sorted": [
+      "propext"
+    ],
+    "iso_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refl_needs_sorted_reqs": [
+      "propext"
+    ],
+    "dmap_inj": [
+      "propext"
+    ],
+    "fmap_inj": [
+      "propext"
+    ],
+    "nodup_map_of_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remove_one": [
+      "propext"
+    ],
+    "length_le_of_nodup_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_le_of_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "range_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "data_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forms_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso_data": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso_forms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_inv": [],
+    "insts_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rules_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reqs_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "components_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "insts_need_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "insts_need_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rules_need_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rules_need_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reqs_need_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reqs_need_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bool_cleanness_lacks_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "plug_cmap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx_cmap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmap_symm_cmap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "derivable_fwd": [
+      "propext"
+    ],
+    "derivable_imap": [
+      "propext"
+    ],
+    "derivable_cmap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable_fwd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable_symm": [
+      "propext"
+    ],
+    "collapsed_symm": [
+      "propext"
+    ],
+    "demand_label_ne_free": [
+      "propext"
+    ],
+    "honour_symm": [
+      "propext"
+    ],
+    "honour_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_preserved": [
+      "propext"
+    ],
+    "demand_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasDemand_fwd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasDemand_iso_of_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_inhabited": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_demand_below_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demand_instances": [
+      "propext"
+    ],
+    "swap_pair_clean": [
+      "propext"
+    ],
+    "ctx_of_single_unary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "any_range_of_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unary_derivable_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unarySeparated_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holdsTwoBool_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "formExhaustedBool_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demandAtPair_iso_of_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasDemandBool_iso_of_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holdsTwo_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exhausted_iff_not_distinguishes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holdsTwo_iff_distinguishes": [
+      "propext"
+    ],
+    "distinguishes_fwd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinguishes_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exhausted_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exhausted_of_rule": [
+      "propext"
+    ],
+    "exhausted_of_no_inst": [
+      "propext"
+    ],
+    "exhausted_of_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transport_needs_admitted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exhaustion_instances": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unarySeparated_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unary_reading_differs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_cases": [
+      "propext"
+    ],
+    "mem_insertNew": [
+      "propext"
+    ],
+    "nodup_insertNew": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_append_lt": [
+      "propext"
+    ],
+    "wf_step": [
+      "propext"
+    ],
+    "dupfree_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reqs_sorted_step": [
+      "propext"
+    ],
+    "clean_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_invariant": [
+      "propext"
+    ],
+    "wf_replay": [
+      "propext"
+    ],
+    "clean_replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_return_to_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "base_regimes_clean": [
+      "propext"
+    ],
+    "replay_append": [
+      "propext"
+    ],
+    "related_symm": [
+      "propext"
+    ],
+    "matched_symm": [
+      "propext"
+    ],
+    "related_of_sorted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matched_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matched_refl_needs_sorted_reqs": [
+      "propext"
+    ],
+    "demandAt_fwd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demandAt_matched": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_demand_matched_of_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matched_first_counts_equal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_histories_matched": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_histories_first_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_count_needs_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_renameSupply": [
+      "propext"
+    ],
+    "stateAt_renameSupply": [
+      "propext"
+    ],
+    "first_demand_renameSupply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstDemandIndexOpt_renameSupply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "only_supply_tokens_inert": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

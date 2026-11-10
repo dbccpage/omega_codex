@@ -1,0 +1,103 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+  "source_sha256": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 28,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "neg_lt": [],
+    "neg_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_eq_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orbit_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readout_factors": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinct_below_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_idx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_idx": [],
+    "idx_pairwise": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multiplicity_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rep_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "realizable_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signs_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_needs_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_order_suffices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invariance_needed": [],
+    "index_bound_needed": [],
+    "order_four_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_pair": [],
+    "mu4_triple": [],
+    "mu4_readout_invariant": [],
+    "mu4_readout_values": [],
+    "mu4_realizes_three": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,328 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ObstructionReadings.lean",
+  "source_sha256": "38f1b37b11be948736e9204ca43793f08713a7feb332eef1fa0c0b2491a0716d",
+  "direct_imports": {
+    "lean4/WitnessedDifference/IdentificationObstruction.lean": "36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 83,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mem_dedup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dedup_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dedup_of_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dedup_idem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_dedup_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dedup_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dedup_filter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_filter": [
+      "propext"
+    ],
+    "hasXrx_iff_any": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasXrx_iff_not_loopFree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loopFree_iff_not_hasXrx": [],
+    "mem_identify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adding_xrx_obstructed": [],
+    "hasXrx_identify_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "m1_imp_m2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "m1_iff_m2_of_loopFree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loopy_disagree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.loopFree_out": [
+      "propext",
+      "Quot.sound"
+    ],
+    "merge_mem_filter": [
+      "propext"
+    ],
+    "Step17.wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.nonempty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.names_stay_merged": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach17.toReachAll": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach17.loopFree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachAll.wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachAll.nonempty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachAll.names_stay_merged": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachAll.nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachAll.zero_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachAll.one_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "given_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_xrx_unobstructed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_given_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_cleared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_oneTerm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refusal_does_not_enter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "perform_first_givenA": [
+      "propext",
+      "Quot.sound"
+    ],
+    "merge_eq_left_iff": [],
+    "remove_first_eq_perform_first": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remove_first_needs_loopFree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "miss_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "miss_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "miss_le_of_subset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "miss_remove_of_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "miss_identify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_keeps_apart": [],
+    "size_remove": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_identify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.costA_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.costB_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach17.costA_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach17.costB_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_lower_bound_A": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_lower_bound_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_bound_fails_A": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_bound_fails_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_bound_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach17.arb_gone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "arb_not_gone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "renamePair_injective": [],
+    "mem_rename_T": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_rename_A": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_ne_map": [
+      "propext"
+    ],
+    "rename_remove": [
+      "propext"
+    ],
+    "merge_rename": [],
+    "rename_identify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_commutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obstructedM1_cast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.renamed_obstructedM1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hasXrx_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loopFree_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Reach17.rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachAll.rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_needs_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rename_succ_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Step17.merged_names_has_xrx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "merged_needs_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_cleared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_oneTerm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_depends_on_listing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "additions_diverge": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

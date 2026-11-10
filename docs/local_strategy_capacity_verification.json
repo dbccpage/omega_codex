@@ -1,0 +1,191 @@
+{
+  "verified": true,
+  "source": "lean4/LocalStrategyCapacity.lean",
+  "source_sha256": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+  "direct_imports": {
+    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 45,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "collision_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collision_forced_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digit_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encode_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encode_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_ball_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ball_left_clipped": [
+      "propext",
+      "Quot.sound"
+    ],
+    "window_on_chain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "colourBall_length": [
+      "propext"
+    ],
+    "colourBall_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_view_blind": [],
+    "colour_window_collision": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capacity_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "point_code_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "colour_bound_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "locality_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mod_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_view_can_separate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "radius_one_separates_below_threshold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "baseObstructed_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inherited_obstruction_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_index_locality_collapses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clearsOn_of_lt_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identityGrade_implies_clears": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strategy_capacity_collision": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clearing_alphabet_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_local_not_clears": [
+      "propext",
+      "Quot.sound"
+    ],
+    "g1_class_exclusion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "structuralColour_lt_eight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bare_clearsOn_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "presence_same_kernel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "depthTwo_clearsOn_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bare_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "presence_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "depthTwo_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stagewise_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "valued_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "radius_zero_minimum_alphabet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "radiusTwo_classification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "class_nonvacuity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clears_does_not_imply_not_fires": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bits_length": [],
+    "bits_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signature_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signature_capacity_exact": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
