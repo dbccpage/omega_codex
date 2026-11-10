@@ -391,47 +391,108 @@ def exact_quotient_l1(
     return Accepted(cert)
 
 
+def _certificate_vector(
+    vals: object, expected_len: int, role: str
+) -> tuple[Fraction, ...] | Refused:
+    """Admit one certificate vector: a list or tuple of exact rationals of the declared length.
+
+    A wrong container or a float/bool/other entry is INVALID_INPUT; a wrong length is
+    CERTIFICATE_MISMATCH. Over-long vectors are refused, never truncated.
+    """
+    if not isinstance(vals, (tuple, list)):
+        return Refused(
+            RefusalCode.INVALID_INPUT,
+            f"Certificate field '{role}' must be a tuple or list, got {type(vals).__name__}",
+        )
+    if len(vals) != expected_len:
+        return Refused(
+            RefusalCode.CERTIFICATE_MISMATCH,
+            f"Certificate field '{role}' has length {len(vals)}, expected {expected_len}",
+        )
+    try:
+        return require_vector(vals, role)
+    except TypeError as exc:
+        return Refused(RefusalCode.INVALID_INPUT, str(exc))
+
+
 def verify_quotient_certificate(cert: QuotientCertificate) -> Outcome[QuotientCertificate]:
-    """Verify that a quotient certificate satisfies strict primal-dual optimality."""
+    """Verify that a quotient certificate satisfies strict primal-dual optimality.
+
+    Input firewall first: every vector must have its declared length (potential: n_v;
+    cochain, weights, residual, dual: n_e) and every entry, including the scalar value,
+    must be an exact rational (int or Fraction, never float or bool). Weights must be
+    strictly positive, matching the solver's input domain. Malformed certificates return
+    a typed Refused and never raise.
+    """
     if not isinstance(cert, QuotientCertificate):
         return Refused(RefusalCode.INVALID_INPUT, f"Expected QuotientCertificate, got {type(cert)}")
+    if not isinstance(cert.complex_, FiniteComplex):
+        return Refused(
+            RefusalCode.INVALID_INPUT,
+            f"Expected FiniteComplex, got {type(cert.complex_).__name__}",
+        )
 
-    h = cert.cochain
-    w = cert.weights
     n_e = len(cert.complex_.edges)
     n_v = len(cert.complex_.vertices)
 
-    if len(h) != n_e or len(w) != n_e or len(cert.residual) != n_e:
-        return Refused(RefusalCode.CERTIFICATE_MISMATCH, "Dimension mismatch in certificate vectors")
+    admitted: dict[str, tuple[Fraction, ...]] = {}
+    for role, vals, expected_len in (
+        ("cochain", cert.cochain, n_e),
+        ("weights", cert.weights, n_e),
+        ("potential", cert.potential, n_v),
+        ("residual", cert.residual, n_e),
+        ("dual", cert.dual, n_e),
+    ):
+        vec = _certificate_vector(vals, expected_len, role)
+        if isinstance(vec, Refused):
+            return vec
+        admitted[role] = vec
+    try:
+        value = require_fraction(cert.value, "value")
+    except TypeError as exc:
+        return Refused(RefusalCode.INVALID_INPUT, str(exc))
+
+    h = admitted["cochain"]
+    w = admitted["weights"]
+    potential = admitted["potential"]
+    residual = admitted["residual"]
+    dual = admitted["dual"]
+
+    for e, weight in enumerate(w):
+        if weight <= 0:
+            return Refused(
+                RefusalCode.INVALID_INPUT,
+                f"Weights must be strictly positive: weights[{e}] = {weight}",
+            )
 
     # Primal feasibility: residual = h - d0 f
     d0 = d0_matrix(cert.complex_)
     for e in range(n_e):
-        d0_f = sum(d0[e][k] * cert.potential[k] for k in range(n_v))
-        if cert.residual[e] != h[e] - d0_f:
+        d0_f = sum(d0[e][k] * potential[k] for k in range(n_v))
+        if residual[e] != h[e] - d0_f:
             return Refused(
                 RefusalCode.CERTIFICATE_MISMATCH,
-                f"Residual mismatch at edge {e}: {cert.residual[e]} != {h[e]} - {d0_f}",
+                f"Residual mismatch at edge {e}: {residual[e]} != {h[e]} - {d0_f}",
             )
 
     # Primal value
-    primal_val = sum(w[e] * abs(cert.residual[e]) for e in range(n_e))
-    if primal_val != cert.value:
+    primal_val = sum(w[e] * abs(residual[e]) for e in range(n_e))
+    if primal_val != value:
         return Refused(
             RefusalCode.CERTIFICATE_MISMATCH,
-            f"Primal cost mismatch: {primal_val} != certificate value {cert.value}",
+            f"Primal cost mismatch: {primal_val} != certificate value {value}",
         )
 
     # Dual feasibility: |y_e| <= w_e
     for e in range(n_e):
-        if abs(cert.dual[e]) > w[e]:
+        if abs(dual[e]) > w[e]:
             return Refused(
                 RefusalCode.CERTIFICATE_MISMATCH,
-                f"Dual bound violated at edge {e}: |{cert.dual[e]}| > {w[e]}",
+                f"Dual bound violated at edge {e}: |{dual[e]}| > {w[e]}",
             )
 
     # Dual circulation: d0* y = 0
-    div = d0_adjoint(cert.complex_, cert.dual)
+    div = d0_adjoint(cert.complex_, dual)
     for v_i, d in enumerate(div):
         if d != 0:
             return Refused(
@@ -440,14 +501,22 @@ def verify_quotient_certificate(cert: QuotientCertificate) -> Outcome[QuotientCe
             )
 
     # Zero duality gap: sum h_e y_e == value
-    dual_val = sum(h[e] * cert.dual[e] for e in range(n_e))
-    if dual_val != cert.value:
+    dual_val = sum(h[e] * dual[e] for e in range(n_e))
+    if dual_val != value:
         return Refused(
             RefusalCode.CERTIFICATE_MISMATCH,
-            f"Duality gap non-zero: dual {dual_val} != primal {cert.value}",
+            f"Duality gap non-zero: dual {dual_val} != primal {value}",
         )
 
-    return Accepted(cert)
+    return Accepted(QuotientCertificate(
+        complex_=cert.complex_,
+        cochain=h,
+        weights=w,
+        potential=potential,
+        residual=residual,
+        value=value,
+        dual=dual,
+    ))
 
 
 def classify_signature(phi: object, gamma: object) -> DiagnosticClass:
