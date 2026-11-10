@@ -37,7 +37,7 @@ class CfNegativeMassTests(unittest.TestCase):
     # -- the script as a whole ------------------------------------------------
     def test_script_exits_zero(self) -> None:
         start = time.monotonic()
-        proc = subprocess.run([sys.executable, str(SCRIPT)], capture_output=True, text=True,
+        proc = subprocess.run([sys.executable, str(SCRIPT)], capture_output=True, text=True, encoding="utf-8",
                               timeout=120, cwd=str(ROOT))
         self.assertLess(time.monotonic() - start, 60.0)
         self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
@@ -250,14 +250,15 @@ class CfNegativeMassTests(unittest.TestCase):
             out = Path(d) / "fixture.json"
             rc = cf.main(["--write-fixture", "--fixture", str(out)])
             self.assertEqual(rc, 0)
-            self.assertEqual(out.read_bytes(), FIXTURE.read_bytes())
-        raw = FIXTURE.read_bytes()
-        self.assertTrue(raw.endswith(b"\n"))
-        self.assertNotIn(b"\r", raw)
+            fresh = out.read_bytes()
+        # The script writes LF; a checkout that converts line endings may hold CRLF.
+        self.assertNotIn(b"\r", fresh)
+        self.assertTrue(fresh.endswith(b"\n"))
+        self.assertEqual(fresh, FIXTURE.read_bytes().replace(b"\r\n", b"\n"))
 
     # -- source hygiene -------------------------------------------------------
     def test_imports_only_stdlib_and_wdp(self) -> None:
-        tree = ast.parse(SCRIPT.read_text())
+        tree = ast.parse(SCRIPT.read_text(encoding="utf-8"))
         mods = set()
         for node in ast.walk(tree):
             if isinstance(node, ast.Import):
@@ -269,7 +270,7 @@ class CfNegativeMassTests(unittest.TestCase):
         self.assertIn("wdp", mods)
 
     def test_no_inexact_arithmetic_in_script(self) -> None:
-        text = SCRIPT.read_text()
+        text = SCRIPT.read_text(encoding="utf-8")
         self.assertNotIn("float", text)
         self.assertNotIn("math.", text)
         self.assertNotIn("import math", text)
