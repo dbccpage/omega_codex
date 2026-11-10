@@ -1,0 +1,80 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+  "source_sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 20,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "allEdges_complete": [
+      "propext"
+    ],
+    "tri_faces_consistent": [
+      "propext"
+    ],
+    "d1_d0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_closed": [],
+    "circulation_delta": [],
+    "circulation_d0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dual_annihilates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dual_bounded": [],
+    "dual_pairing": [],
+    "residual_at_primal": [
+      "propext"
+    ],
+    "residual_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual_at_zero": [
+      "propext"
+    ],
+    "residual_minimum_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "box_pairing_le_nine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repair_not_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "perturbed_dual_fails_annihilation": [
+      "propext"
+    ],
+    "nonannihilating_dual_overshoots": [
+      "propext"
+    ],
+    "scaled_dual_leaves_box": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

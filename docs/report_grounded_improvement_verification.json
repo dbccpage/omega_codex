@@ -1,0 +1,74 @@
+{
+  "verified": true,
+  "source": "lean4/ReportGroundedImprovement.lean",
+  "source_sha256": "86de237fb9a65ffacd5c62256b0a2d4b6c8c91462bc2fd7f23a686051c938d14",
+  "direct_imports": {
+    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "chain_dominates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_collision": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_carrier_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_carrier_bound_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capDom_grounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capDom_irrefl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capDom_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_carrier_bound_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_horizon": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charged_horizon": [
+      "propext",
+      "Quot.sound"
+    ],
+    "charged_horizon_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "carrier_binding_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_binding_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grounding_necessary": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

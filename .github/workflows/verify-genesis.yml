@@ -69,7 +69,7 @@ jobs:
 
   primitive-difference:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
     steps:
       - name: Check out the theorem source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -105,14 +105,14 @@ jobs:
           use-github-cache: "false"
       - name: Check every theorem and its axiom dependencies
         run: |
-          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity LocalStrategyCapacity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer PricedObservation InterpreterVerdict
+          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity LocalStrategyCapacity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer PricedObservation InterpreterVerdict ReportGroundedImprovement
           python3 - << 'PY'
           import json
           import sys
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 220, f"Expected 220 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 235, f"Expected 235 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -226,6 +226,27 @@ jobs:
           python3 -m unittest discover -s tests -p test_additive_reach_containment_mutations.py -v
           python3 scripts/check_certificate_refusal.py
           python3 -m unittest discover -s tests -p test_check_certificate_refusal.py -v
+      - name: LGGR/PFP/CW wave B statement mutations fail to compile
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_po_dual_witness_certificate_countermodels_mutations.py -v
+          python3 -m unittest discover -s tests -p test_observer_coverage_mutations.py -v
+          python3 -m unittest discover -s tests -p test_adaptive_query_budget_mutations.py -v
+          python3 -m unittest discover -s tests -p test_fiber_minimax_acceptor_mutations.py -v
+          python3 -m unittest discover -s tests -p test_report_grounded_improvement_mutations.py -v
+          python3 -m unittest discover -s tests -p test_signed_graph_balance_mutations.py -v
+          python3 -m unittest discover -s tests -p test_involution_cancellation_mutations.py -v
+          python3 -m unittest discover -s tests -p test_detector_admission_lemmas_mutations.py -v
+          python3 -m unittest discover -s tests -p test_kernel_join_mutations.py -v
+          python3 -m unittest discover -s tests -p test_annulus_repair_minimum_mutations.py -v
+          python3 -m unittest discover -s tests -p test_record_determination_mutations.py -v
+          python3 -m unittest discover -s tests -p test_tseitin_parity_mutations.py -v
+          python3 -m unittest discover -s tests -p test_evaluator_gluing_defect_mutations.py -v
+          python3 -m unittest discover -s tests -p test_completion_relative_obstruction_mutations.py -v
+          python3 -m unittest discover -s tests -p test_cf_negative_mass_fixtures_mutations.py -v
+          python3 -m unittest discover -s tests -p test_l1_cochain_classifier.py -v
+          python3 -m unittest discover -s tests -p test_cycle_balance_phi1.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py

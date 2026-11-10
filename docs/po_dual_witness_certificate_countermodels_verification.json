@@ -1,0 +1,107 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+  "source_sha256": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 28,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "box_and_zero_gap_do_not_certify": [],
+    "zero_gap_without_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "only_zero_gap_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "only_box_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cocycle_forces_zero_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "integrality_no_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "integrality_primal_ge_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "integrality_primal_at_zero": [
+      "propext"
+    ],
+    "doubled_defect_exact": [
+      "propext"
+    ],
+    "triSys_gap_at_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triSys_dual_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triSys_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triSys_value_at_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triSys_needs_nonneg": [],
+    "triangle_111_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_coboundary_0_1_2": [],
+    "triangle_exact_claims_zero": [],
+    "triangle_111_repair_attained": [],
+    "diamond_dual_is_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_chord_only": [],
+    "triangle_211_optimum_not_divergence_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_300_same_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "overlap_c1_is_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "overlap_c2_is_cocycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "overlap_holonomies": [],
+    "overlap_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "overlap_normalised_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

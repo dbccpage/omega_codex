@@ -25,7 +25,9 @@ defaultTargets = [
   # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
   "PricedObservation",
   # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
-  "InterpreterVerdict"
+  "InterpreterVerdict",
+  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "ReportGroundedImprovement"
 ]
 
 [[lean_lib]]
@@ -274,7 +276,21 @@ roots = [
   "WitnessedDifference.IdentificationUndo",
   "WitnessedDifference.CarryingMapObstruction",
   "WitnessedDifference.FilledMarkCost",
-  "WitnessedDifference.AdditiveReachContainment"
+  "WitnessedDifference.AdditiveReachContainment",
+  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "WitnessedDifference.ObserverCoverage",
+  "WitnessedDifference.AdaptiveQueryBudget",
+  "WitnessedDifference.FiberMinimaxAcceptor",
+  "WitnessedDifference.SignedGraphBalance",
+  "WitnessedDifference.InvolutionCancellation",
+  "WitnessedDifference.DetectorAdmissionLemmas",
+  "WitnessedDifference.KernelJoin",
+  "WitnessedDifference.AnnulusRepairMinimum",
+  "WitnessedDifference.RecordDetermination",
+  "WitnessedDifference.TseitinParity",
+  "WitnessedDifference.EvaluatorGluingDefect",
+  "WitnessedDifference.CompletionRelativeObstruction",
+  "WitnessedDifference.CfNegativeMassFixtures"
 ]
 
 [[lean_lib]]
@@ -314,7 +330,9 @@ roots = [
   "ProjectionObstruction",
   # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "ProjectionObstruction.DualWitness.GeneralCertificate",
-  "ProjectionObstruction.Curvature.CurvatureCochain"
+  "ProjectionObstruction.Curvature.CurvatureCochain",
+  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "ProjectionObstruction.DualWitness.CertificateCountermodels"
 ]
 
 
@@ -362,4 +380,9 @@ srcDir = "lean4"
 # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
 [[lean_lib]]
 name = "InterpreterVerdict"
+srcDir = "lean4"
+
+# LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+[[lean_lib]]
+name = "ReportGroundedImprovement"
 srcDir = "lean4"

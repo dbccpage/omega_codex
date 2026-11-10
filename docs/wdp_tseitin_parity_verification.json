@@ -1,0 +1,111 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/TseitinParity.lean",
+  "source_sha256": "11ba825beedf118109cbbf9b871912adf6339e45521187335fb23193c45cea86",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ContextParityCertificates.lean": "61f34bc10109db9e7475776faa61485613ca0e8bb073d075e9e601d06976e57a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "val_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_indicator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "head_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "incidence_allEven": [
+      "propext",
+      "Quot.sound"
+    ],
+    "handshake_total_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xor_step": [
+      "propext"
+    ],
+    "xor_eq_sum_mod": [
+      "propext"
+    ],
+    "handshake_xor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_mod_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tseitin_odd_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tseitin_c3_even_sat": [
+      "propext"
+    ],
+    "tseitin_c3_odd_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tseitin_c4_even_sat": [
+      "propext"
+    ],
+    "tseitin_c4_odd_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tseitin_k4_even_sat": [
+      "propext"
+    ],
+    "tseitin_k4_odd_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tseitin_c5_even_sat": [
+      "propext"
+    ],
+    "tseitin_c5_odd_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "out_of_range_edge_sat": [
+      "propext"
+    ],
+    "disconnected_even_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "self_loop_odd_unsat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_edge_odd_unsat": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

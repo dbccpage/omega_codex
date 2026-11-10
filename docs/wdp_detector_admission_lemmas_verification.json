@@ -1,0 +1,112 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DetectorAdmissionLemmas.lean",
+  "source_sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 42,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sound_all_iff": [
+      "propext"
+    ],
+    "never_rejects_all_iff": [
+      "propext"
+    ],
+    "both_all_iff": [
+      "propext"
+    ],
+    "admitBool_iff": [
+      "propext"
+    ],
+    "self_panel_zero_false_positives": [],
+    "zero_false_positives_iff_admitted": [
+      "propext"
+    ],
+    "self_panel_sound": [
+      "propext"
+    ],
+    "name_screen_admits": [],
+    "name_screen_fires_once": [],
+    "name_screen_not_sound": [],
+    "name_screen_violates_implication": [],
+    "tables_differ_iff": [],
+    "tables_agree_off_cell": [],
+    "tables_differ_example": [],
+    "derived_decision_zero": [],
+    "derived_decision_pos": [],
+    "lemma_a_reach_baseline": [],
+    "lemma_a_reach_current": [],
+    "lemma_a_two_outcomes_current": [],
+    "lemma_a_two_outcomes_baseline": [],
+    "hill_iff_difference": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_half_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_zero_threshold": [],
+    "hill_one_threshold_never": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_le_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_monotone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_one_sensor_every_threshold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_one_sensor_suffices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_le_posCount_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_bounded_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_half_bounded_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_half_count_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replicate_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replicate_posCount": [],
+    "hill_half_count_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hill_iff_needs_p_le_q": [],
+    "hill_half_needs_positive_exponent": [],
+    "bounded_count_needs_cap": [],
+    "bounded_count_one_fewer_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_count_two_reach": [],
+    "zero_padding_separates_counts": [],
+    "hill_one_needs_positive_K": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
