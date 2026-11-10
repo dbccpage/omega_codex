@@ -1,0 +1,92 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ActionSufficiency.lean",
+  "source_sha256": "e8e2775d30dc62805810c129b74e3d71fb59aa247f2f611fe46d547a51800a6e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "fiberOK_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "policy_listed": [
+      "propext"
+    ],
+    "policy_fiber_ok": [
+      "propext",
+      "Quot.sound"
+    ],
+    "policy_iff_fibers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "policy_iff_fibers_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty_fiber_condition_vacuous": [],
+    "empty_action_no_policy": [],
+    "query_policy_iff_fiberConstant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "helly_pairwise_share": [
+      "propext"
+    ],
+    "helly_no_common_action": [
+      "propext"
+    ],
+    "helly_no_constant_policy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allTrees_length": [],
+    "nr_nil_tree_stop": [
+      "propext"
+    ],
+    "nr_one_tree": [
+      "propext"
+    ],
+    "allTrees_complete": [
+      "propext"
+    ],
+    "allTrees_nonrepeating": [],
+    "act_min_cost": [
+      "propext"
+    ],
+    "identify_min_cost": [
+      "propext"
+    ],
+    "act_min_cost_class": [
+      "propext"
+    ],
+    "identify_min_cost_class": [
+      "propext"
+    ],
+    "stop_not_acting": [
+      "propext"
+    ],
+    "t2_alone_acting": [
+      "propext"
+    ],
+    "t1_alone_not_identifying": [
+      "propext"
+    ],
+    "t2_alone_not_identifying": [
+      "propext"
+    ],
+    "full_signature_policy": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,67 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
+  "source_sha256": "822d40024d7cef5708c612342b1b30762f5d7e89d650df2f3f3002eaeda856c4",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "natAbs_sgn_mul": [
+      "propext"
+    ],
+    "sgn_mul_self": [
+      "propext"
+    ],
+    "holonomy_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hol_sharpField": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sharp_field_green": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sharp_field_attains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hol_uniformField": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hol_zeroField": [
+      "propext"
+    ],
+    "zero_field_green": [
+      "propext",
+      "Quot.sound"
+    ],
+    "local_green_global_red": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_green_fields_differ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hexagon_values": [],
+    "hexagon_zero_tolerance_no_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witness_needs_edge": [],
+    "witness_needs_positive_m": [],
+    "bound_fails_without_green": [],
+    "mixed_sign_constant_field": [],
+    "mixed_sign_signed_field": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

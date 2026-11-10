@@ -1,0 +1,78 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+  "source_sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e",
+    "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean": "36e3d49bf73c14792c33530a4a7562c4b02a2706f562fe76bf677cf33ee3db1c"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "respectsSub_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respectsSub_sub_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triple_d1_d0_eq_curvature": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triple_d1_d0_vanishes_iff_flat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_additive_rBA_not_respectsSub": [
+      "propext"
+    ],
+    "non_additive_triple_countermodel": [],
+    "quad_delta2_curvature_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quad_delta2_curvature_general": [
+      "propext",
+      "Quot.sound"
+    ],
+    "legacy_rBA_respectsSub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quad_general_nonzero_fixture": [],
+    "delta2_delta1_eq_commutator_of_additive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_hypothesis_of_additive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta2_delta1_eq_commutator_core_of_additive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta2_delta1_flat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_additive_rBA_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_additive_tBA_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "legacy_fixture_delta2_delta1_value": [],
+    "legacy_fixture_not_flat_not_zero": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

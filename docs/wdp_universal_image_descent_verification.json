@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+  "source_sha256": "d89cfd97c463fef9b4598b8c647618adfefb9da322ab1413c5e397ab7e495034",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "allAlong_adjunction": [],
+    "allAlong_sound": [],
+    "allAlong_maximal": [],
+    "allAlong_greatest_sound": [],
+    "allAlong_exact_iff": [],
+    "propFiberConstant_iff_descent": [],
+    "allAlong_comp": [],
+    "allAlong_and": [],
+    "allAlong_off_image": [],
+    "offImage_vacuous": [],
+    "mixed_fiber_exact_fails": [],
+    "disjunction_not_distributed": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

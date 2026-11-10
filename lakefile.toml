@@ -235,7 +235,14 @@ roots = [
   "WitnessedDifference.ObserverRedundancy",
   "WitnessedDifference.ObserverVisibility",
   "WitnessedDifference.PhaseMultiplicity",
-  "WitnessedDifference.FiniteCommutatorTrace"
+  "WitnessedDifference.FiniteCommutatorTrace",
+  # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "WitnessedDifference.CycleL1Minimum",
+  "WitnessedDifference.ContextParityCertificates",
+  "WitnessedDifference.ActionSufficiency",
+  "WitnessedDifference.UniversalImageDescent",
+  "WitnessedDifference.RepresentativeCalibration",
+  "WitnessedDifference.ToleranceHolonomyBound"
 ]
 
 [[lean_lib]]
@@ -272,7 +279,10 @@ roots = [
   "ProjectionObstruction.Factorization.ShortTimeJets",
   "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
   "ProjectionObstruction.GaugeRigidity.CycleQuotient",
-  "ProjectionObstruction"
+  "ProjectionObstruction",
+  # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "ProjectionObstruction.DualWitness.GeneralCertificate",
+  "ProjectionObstruction.Curvature.CurvatureCochain"
 ]
 
 

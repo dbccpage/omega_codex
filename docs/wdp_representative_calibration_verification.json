@@ -1,0 +1,111 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RepresentativeCalibration.lean",
+  "source_sha256": "642d64d41ab2e25eb270d575cafa93d1ef10ae8f2699714761d0ed6f77eb9b17",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 28,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mem_del": [
+      "propext"
+    ],
+    "length_del": [
+      "propext",
+      "Quot.sound"
+    ],
+    "calibration_complete": [],
+    "calibration_converse": [],
+    "disj_apart": [
+      "propext"
+    ],
+    "flip_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flip_agree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flip_differs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sharpness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "valid_of_meets": [],
+    "meets_of_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "valid_iff_meets": [
+      "propext",
+      "Quot.sound"
+    ],
+    "meets_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "headD_mem": [
+      "propext"
+    ],
+    "heads_length": [
+      "propext"
+    ],
+    "heads_meets": [
+      "propext"
+    ],
+    "min_probes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "overlap_flip_not_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "overlap_valid_not_meets": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repeated_legacy_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repeated_not_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repeated_one_probe": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonconstant_det_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_det_differs": [],
+    "fixture_hypotheses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_min": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
