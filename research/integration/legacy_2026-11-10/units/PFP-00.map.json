@@ -1,0 +1,592 @@
+{
+ "unit": "PFP-00",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Education curriculum for PFP/Symbol Game. Track 000 (beginners): mark/bracket grammar, the u0/d1 lift, directed cycles, circulation, coboundary gauge invariance, section defect vs Phi_1, triangle dual certificate, filled faces, Regge deficit / Gauss-Bonnet, plus four system-integration notebooks. Track 100 (novices): LLM-control engineering (codecs, SHA-256 envelopes, token frontier retained mass, zero-mass refusal, typed operad composition), mostly templated pages with vacuous checks.",
+ "results": [
+  {
+   "id": "PFP-00/cycle-telescoping",
+   "statement": "For any vertex potential phi on a directed closed cycle, the sum of d0 phi over the cycle edges is 0, so c and c + d0 phi have equal circulation.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_15_cheating_is_impossible.md:38",
+   "admissions": [
+    "directed n-cycle carrier",
+    "rational edge values"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero, cycle_circulation_gauge_invariance; lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves telescoping for n-cycles and lists (registry L57-research-16/ra-difference-additive reuses SemiringTransport)."
+  },
+  {
+   "id": "PFP-00/triangle-holonomy-invariant",
+   "statement": "On the directed triangle (0,1),(1,2),(2,0) the cycle sum c01+c12+c20 is invariant under every vertex shift f; fixture c=(2,-1,0) has circulation 1.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_14_the_mismatched_loop_phi_1.md",
+   "admissions": [
+    "carrier Fin 3 triangle",
+    "chosen fixture c=(2,-1,0)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exact integer statement already in WdpBatch4."
+  },
+  {
+   "id": "PFP-00/elevator-move-edge-effect",
+   "statement": "Raising one vertex v by delta adds +delta to each incoming edge and -delta to each outgoing edge; along a cycle through v the two changes cancel.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_16_the_elevator_move_cut.md:30",
+   "admissions": [
+    "single-vertex move as the admitted move class"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Special case of coboundary shift invariance already proved."
+  },
+  {
+   "id": "PFP-00/unit-triangle-phi1-equals-abs-circ",
+   "statement": "For the unit-weight triangle, Phi_1([c]) = min_s sum |c_e - (s(v)-s(u))| = |circ(c)|: lower bound by triangle inequality, attained by concentrating residual on one edge.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_14_the_mismatched_loop_phi_1.md:54",
+   "admissions": [
+    "unit weights",
+    "single 3-cycle carrier",
+    "integer/rational values"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves both bound and attainment for every integer 1-cochain on the triangle (TFQ-0003 framing)."
+  },
+  {
+   "id": "PFP-00/unit-cycle-phi1-scope",
+   "statement": "Claimed scope: Phi_1 = |circulation| holds for any single unit-weight cycle (any length); on multi-cycle or weighted graphs Phi_1 is an LP optimum, not a cycle sum.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_14_the_mismatched_loop_phi_1.md:56",
+   "admissions": [
+    "unit weights",
+    "single simple cycle of length n"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the n=3 case (LocalGlobalObstruction) and n-cycle telescoping (CycleQuotient) but no n-cycle L1 min = |circ| theorem."
+  },
+  {
+   "id": "PFP-00/triangle-dual-certificate",
+   "statement": "Cycle witness z=(1,1,1), ||z||_inf=1, gives ||c+d psi||_1 >= 1 for all psi; c'=(1,0,0) attains 1; zero duality gap certifies minimality.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_19_the_survivor_witness.md:33",
+   "admissions": [
+    "unit-weight triangle",
+    "fixture residual (1,0,0)",
+    "vertex moves as comparison class"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_weak_duality, triangle_certificate_optimal, triangle_witness_is_cocycle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same certificate (Y=(1,1,1), K=(1,0,0)) is already inhabited in ZeroGap."
+  },
+  {
+   "id": "PFP-00/section-defect-vs-phi1",
+   "statement": "Section defect D_c(s)=sum w_e|c_e-(s(v)-s(u))| depends on s; Phi_1([c])=min_s D_c(s) is gauge-invariant; vertex CUTs change D only, relational repairs c->c' change Phi_1.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_17_flattening_the_slope.md:40",
+   "admissions": [
+    "weights w",
+    "rational potentials"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Representative vs class distinction matches DER-51 repair quotient C^1/im(d0); no new mathematics."
+  },
+  {
+   "id": "PFP-00/triangle-cut-fixture",
+   "statement": "On c=(2,-1,0): s=(0,0,0) gives D=3; s=(0,1,0) gives D=1; s=(1,2,1) gives D=1 (stationary); s=(0,-1,0) gives D=5 (refused). Phi_1 stays 1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_17_flattening_the_slope.md:53",
+   "admissions": [
+    "fixture c",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Arithmetic verified correct; a fixture illustration of DUPLICATE results, not worth a separate port."
+  },
+  {
+   "id": "PFP-00/governor-non-increase-policy",
+   "statement": "Host admission: a section move is admitted if D_new <= D_old (strict descent or IdempotentStationary), refused with DEFECT_INCREASE otherwise.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_20_playing_the_symbol_game.md:38",
+   "admissions": [
+    "policy chosen, not derived",
+    "no well-founded rank over Q"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "An operational policy; lesson 000.25 itself says it does not give termination over Q. Keep it apart from structural obstruction."
+  },
+  {
+   "id": "PFP-00/nonexact-iff-nonzero-circulation",
+   "statement": "On a 1-skeleton graph every 1-cochain is a cocycle; a nonzero circulation on some cycle implies c is not exact (c != d0 phi).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_18_the_stubborn_cycle.md:47",
+   "admissions": [
+    "graph with no 2-cells"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Contrapositive of coboundary_trivial_holonomy; registry L57-research-22/sc-presentation-quotient-obstruction maps here."
+  },
+  {
+   "id": "PFP-00/filled-face-not-cocycle",
+   "statement": "After attaching face F with boundary z, d1 c(F) = <c,z>; nonzero circulation makes c a non-cocycle, so it has no H^1 class on the filled triangle.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_18_the_stubborn_cycle.md:57",
+   "admissions": [
+    "single filled 2-simplex"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already models d1 on the triangle and its gauge invariance (DER-54 degree-1 window trichotomy)."
+  },
+  {
+   "id": "PFP-00/boundary-squared-zero",
+   "statement": "For the 2-simplex, d2[v0,v1,v2]=[v1,v2]-[v0,v2]+[v0,v1] and d1 o d2 = 0.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_21_filling_the_triangle.md:37",
+   "admissions": [
+    "single 2-simplex"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Dual (cochain) form already proved; registry L57-research-12/m109-square-nilpotency."
+  },
+  {
+   "id": "PFP-00/glued-face-flux-additivity",
+   "statement": "Two triangles sharing edge (0,1) with opposite orientations: d2(F1+F2) drops the shared edge, so d1 c(F1)+d1 c(F2) equals circulation on the outer 4-cycle.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_22_gluing_triangles_together.md:53",
+   "admissions": [
+    "two named 2-cells",
+    "opposite orientation on shared edge"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has the closed-surface (tetrahedral) cancellation; two-face gluing is a trivial special case, not worth a module."
+  },
+  {
+   "id": "PFP-00/regge-deficit-gauss-bonnet",
+   "statement": "Vertex deficit eps(v)=2pi-sum theta; regular tetrahedron has eps=pi at each of 4 vertices, sum 4pi = 2pi chi(S^2); in turns sum eps = chi.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_23_the_deficit_angle.md:48",
+   "admissions": [
+    "equilateral angles supplied",
+    "closed triangulated surface"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the combinatorial Gauss-Bonnet in sixth-turn units (DER-53)."
+  },
+  {
+   "id": "PFP-00/packet-grammar",
+   "statement": "Grammar 000: packet = <> | <word> | op<packet...packet>; parse/serialize round-trip; '', '<', '<0><1>', 'op<<0>' are refused with GrammarError.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/system_integration/01_marks_and_packets.ipynb",
+   "admissions": [
+    "alphabet of word characters",
+    "single-root packet"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No bracket-grammar round-trip or unique-readability theorem in Omega core; small and self-contained, but off the main line."
+  },
+  {
+   "id": "PFP-00/ll1-maximal-recognition",
+   "statement": "Parser decides by one lookahead: 'op<' starts an App, '<' starts Atom/Diff; '<op>' is Atom(op), 'op<>' is the empty App; children are self-delimiting.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_09_reading_with_one_eye_open.md:38",
+   "admissions": [
+    "reserved prefix op<"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct (first char 'o' vs '<' decides); belongs in the grammar slice if taken, not separately."
+  },
+  {
+   "id": "PFP-00/syntactic-vs-semantic-crossing",
+   "statement": "Law of Crossing (double negation is the identity) is a semantic rewrite; the parser keeps nested App layers op<op<<>>> intact, with no automatic cancellation.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_03_the_law_of_crossing.md",
+   "admissions": [
+    "Spencer-Brown reading supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct separation of syntax and semantics; pedagogical only."
+  },
+  {
+   "id": "PFP-00/updown-section-nondescent",
+   "statement": "Declared embedding u0: MSS-0 -> MSS-1 with d1(u0(x))=x; d1 of an object outside the image returns a typed NonDescentReceipt carrying the original, not a default <>.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/system_integration/02_lifts_and_non_descent.ipynb",
+   "admissions": [
+    "u0 and d1 are chosen maps",
+    "level-0 carrier {<>}"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image, rt10_decodeFin_off_image_eq_default"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's rt10 decodes off-image to a default; PFP instead returns a typed refusal. Note the design contrast in a doc; no new theorem."
+  },
+  {
+   "id": "PFP-00/stage-gate",
+   "statement": "A packet can parse yet be inactive at a level: is_active_at_level(p,n) is a gate separate from syntax (e.g. <1> refused at level 0).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_10_the_stage_gatekeeper.md:31",
+   "admissions": [
+    "level schedule chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification of a tower; no Omega counterpart needed."
+  },
+  {
+   "id": "PFP-00/parallel-cells",
+   "statement": "Arrows a,b are parallel iff source(a)=source(b) and target(a)=target(b); a 2-cell is well-formed only on parallel arrows; parse success does not imply endpoint match.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/system_integration/03_edges_and_parallel_cells.ipynb",
+   "admissions": [
+    "packet encoding op<<1011>...> of cells"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Globular well-formedness for one fixture; mentioned for completeness."
+  },
+  {
+   "id": "PFP-00/cost-measure-changes-winner",
+   "statement": "argmin under constructor count can be a tied set; ranking by description length can pick a different winner; ties are kept, not broken silently.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/system_integration/04_costs_and_ties.ipynb",
+   "admissions": [
+    "candidate list tower_policies.CANDIDATES",
+    "two declared cost measures"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (a minimum must state task, comparison class and cost measure); lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's rule and its six mu1 ties already state this; registry H3V-04/additions-not-round-20 cites AGENTS.md the same way."
+  },
+  {
+   "id": "PFP-00/canonical-envelope-fixture",
+   "statement": "A four-field envelope hashed as SHA-256 of selected-Python JSON bytes; matches a trusted reference copy; not production admission or authorship.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_24_the_canonical_envelope.md:60",
+   "admissions": [
+    "Python json encoder",
+    "trusted reference copy"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Byte commitment engineering; the lesson itself says it is an illustration."
+  },
+  {
+   "id": "PFP-00/retained-mass-conditioning",
+   "statement": "Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) summing to 1; singleton support conditions to 1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/100_novices/system_integration/02_token_frontier.ipynb",
+   "admissions": [
+    "weights are declared fixtures, not logits",
+    "weights read as unnormalised probabilities"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/TokenFrontier.lean (archival; proves no normalisation)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The recovered Lean admits it never links mass to a finite sum or proves normalisation; a small Nat/Int cleared-denominator proof fills that gap."
+  },
+  {
+   "id": "PFP-00/zero-mass-refusal",
+   "statement": "Empty support or support of zero total weight yields a typed refusal (REFUSED_ZERO_RETAINED_MASS), never an unmasked fallback; out-of-range index is an error.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/100_novices/system_integration/02_token_frontier.ipynb",
+   "admissions": [
+    "refusal code supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/TokenFrontier.lean:zero_retained_mass_triggers_refusal (projection only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Archival theorem is a hypothesis projection; a real statement (mass 0 iff every support weight 0, so conditioning undefined) goes with the slice above."
+  },
+  {
+   "id": "PFP-00/cycle-repair-concentrates",
+   "statement": "Triangle with h=(1/3,1/3,1/3), potential (0,1/3,2/3): repair d0 sums to 0, residual has one entry 1, cycle sum 1, L1 mass 1; a constant shift of 7/5 leaves d0 unchanged.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/100_novices/system_integration/04_cycle_repair.ipynb",
+   "admissions": [
+    "rational fixture",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same attainment pattern; Omega's is over Int, so the Q fixture is a scaled instance."
+  },
+  {
+   "id": "PFP-00/typed-operad-composition",
+   "statement": "Coloured operad: repair o_0 audit : Code -> Code composes; audit o audit and slot 1 fail; agent license is checked separately from typing.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/100_novices/system_integration/03_typed_agent_composition.ipynb",
+   "admissions": [
+    "colours Code/Audit supplied",
+    "AgentSlice permissions supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Keeps type and license failures apart, as Omega does with formal vs operational checks; engineering, not a result."
+  },
+  {
+   "id": "PFP-00/dag-codec-tamper",
+   "statement": "Four codecs (compact, postfix, tagged JSON, DAG) round-trip a tree; changing a DAG node's content while keeping its SHA-256 key is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/100_novices/system_integration/01_codecs_and_tamper_evidence.ipynb",
+   "admissions": [
+    "restricted sorted-JSON form, not RFC 8785",
+    "SHA-256"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Serialisation and tamper evidence; not mathematical content for Omega."
+  },
+  {
+   "id": "PFP-00/novice-concept-templates",
+   "statement": "Novice concept lessons 100.01-100.25 (concepts and notebooks) are templated pages whose hidden solutions are 'assert True  # Invariant holds'.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "education/004_oepfp/curriculum/100_novices/concepts/lesson_100_23_multi_turn_retraction_loop.md:60",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "46 files run vacuous checks; no content to integrate."
+  },
+  {
+   "id": "PFP-00/curriculum-meta-metrics",
+   "statement": "Pedagogy metrics (attention half-life 4 min, P_diag >= 0.90, E_teach formula, claim-hygiene score).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/000_beginners/CURRICULUM_25_BEGINNERS.md:12",
+   "admissions": [
+    "unsourced empirical constants"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Teaching design with unsourced numbers; not relevant to Omega."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Unit-weight n-cycle L1 obstruction equals |circulation|",
+   "goal": "For a directed n-cycle with Int edge claims: every potential has L1 residual >= |sum c|, and one potential puts the whole residual on one edge, so the minimum is |sum c|.",
+   "result_ids": [
+    "PFP-00/unit-cycle-phi1-scope",
+    "PFP-00/unit-triangle-phi1-equals-abs-circ",
+    "PFP-00/triangle-dual-certificate"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/UnitCycleL1Obstruction.lean",
+    "docs/unit_cycle_l1_obstruction_verification.json",
+    "dag node addition (DER-next) extending DER-51"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-50",
+    "TFQ-0003"
+   ],
+   "depends_on_omega": [
+    "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean (sumDiff, sumDiff_telescope)",
+    "lean4/LocalGlobalObstruction.lean (triangle case, for a consistency corollary)"
+   ],
+   "est_decls": 7,
+   "value": "high",
+   "why": "Takes Omega's n=3 primal-dual result to every cycle length via its telescoping lemma. Comparison class: vertex potentials; cost: unweighted L1 on one simple cycle."
+  },
+  {
+   "title": "Retained-mass normalisation and zero-mass refusal",
+   "goal": "Core-Lean, cleared denominators: mass = sum of support weights; conditioned numerators sum to the mass; mass = 0 iff every support weight is 0; then conditioning is refused.",
+   "result_ids": [
+    "PFP-00/retained-mass-conditioning",
+    "PFP-00/zero-mass-refusal"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RetainedMassConditioning.lean",
+    "docs/retained_mass_conditioning_verification.json"
+   ],
+   "dag_attach": [
+    "DER-45"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Replaces the archival TokenFrontier.lean, which proves no normalisation. It stays an operational specification and must not be presented as a result about language models."
+  },
+  {
+   "title": "Ledger note: PFP beginner curriculum counterparts and errors",
+   "goal": "Record which PFP Track 000 lesson results map to existing Omega declarations, the rt10 default vs typed NonDescentReceipt contrast, and the curriculum-table errors, citing commit 8050c66.",
+   "result_ids": [
+    "PFP-00/cycle-telescoping",
+    "PFP-00/section-defect-vs-phi1",
+    "PFP-00/updown-section-nondescent",
+    "PFP-00/cost-measure-changes-winner",
+    "PFP-00/regge-deficit-gauss-bonnet",
+    "PFP-00/novice-concept-templates"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/pfp_education_curriculum_map.md"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-53"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops later passes from re-integrating duplicates and keeps the errors on record. No code."
+  },
+  {
+   "title": "Grammar 000 packet round-trip and unique readability",
+   "goal": "Inductive Packet (diff | atom w | app ps) with serialize/parse over List Char; prove parse (serialize p) = some p and that serialize is prefix-free (self-delimiting).",
+   "result_ids": [
+    "PFP-00/packet-grammar",
+    "PFP-00/ll1-maximal-recognition"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/MarkPacketGrammar.lean"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 8,
+   "value": "low",
+   "why": "Self-contained and checkable, but no DAG node needs it. Take it only if Omega formalises a mark syntax."
+  }
+ ],
+ "errors_or_overclaims": [
+  "CURRICULUM_25_BEGINNERS.md:76 calls the Law of Crossing an 'idempotent crossing'. Crossing is an involution; calling is the idempotent law, as lesson 000.03 itself states.",
+  "CURRICULUM_25_BEGINNERS.md:114 says 'A legal CUT must strictly reduce Phi_1'. Lesson 000.17 shows vertex CUTs cannot change Phi_1: they lower section defect D, and stationary moves are admitted.",
+  "CURRICULUM_25_BEGINNERS.md:103 writes Phi_1 = ||delta^0 f - c||_1 with no min over f. That is the section defect D_c(f); Phi_1 is its minimum over potentials.",
+  "CURRICULUM_25_BEGINNERS.md row 000.19 uses 'Gamma_2 > 0', which no lesson defines. Lesson 18 also notes c has no H^1 class once the face is filled, so 'class in H^1' holds only on the hollow graph.",
+  "Lesson 100.23 states 'iterative proposal and rejection descending until Phi_1 = 0'. Vertex-move retraction cannot reach Phi_1 = 0 when the circulation is nonzero; only relational repairs change Phi_1.",
+  "46 novice files (concept .md and notebooks for 100.01-100.25) have hidden solutions that are 'assert True  # Invariant holds'. These are vacuous checks presented as verification.",
+  "CURRICULUM_25_BEGINNERS.md:130 and lesson 000.25 claim 'spacetime and physics emerge' via a 'holographic discrete-to-continuum limit'. This contradicts the lesson's own Claim Hygiene table.",
+  "CURRICULUM_25_BEGINNERS.md:12 presents a 'measured' 2026 attention half-life of 4.0 minutes with no source.",
+  "Stale paths: the curriculum header names education/the_symbol_game/lessons/000_beginners, and the notebook source routes link symbol_game/..., while the code imports from pfp.domain.",
+  "The novice syllabus anchors 'TokenFrontier' as if formalised, but the archival TokenFrontier.lean (Omega recovered_sources) proves no normalisation or refusal. Only the Python notebook checks them."
+ ]
+}

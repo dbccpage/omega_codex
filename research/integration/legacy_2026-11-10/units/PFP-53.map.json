@@ -1,0 +1,538 @@
+{
+ "unit": "PFP-53",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "WF11 dual-certificate challenges C051-C055 (exact LP with dual/Farkas/ray, max-flow/min-cut, Bareiss inversion, linear systems with left-null witnesses, assignment with potentials/Hall violators): sealed checkers, reference solvers, generated case and mutation JSON. Also WF12 rank-difference potential pilots (propagation, cycle witnesses, weighted-L1 cycle repair), a Tao S6 cross-ratio prompt, and WF13-17 proposal READMEs. The math is standard duality certificates; most of the value is Lean soundness lemmas Omega lacks, plus checker audit findings.",
+ "results": [
+  {
+   "id": "PFP-53/c051-lp-optimal-certificate",
+   "statement": "For max c.x s.t. Ax<=b, x>=0 over Q: x>=0, Ax<=b, y>=0, A^T y>=c and c.x=b.y=value certifies x optimal (inequality-form weak duality plus zero gap).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:check_solution",
+   "admissions": [
+    "Fraction arithmetic",
+    "canonical reduced rational strings",
+    "checker re-derives nothing; certificate supplied by solver"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality (equality-form Ax=b only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has equality-form Int weak duality and matching_certificate_optimal; the inequality form (y>=0 pairs with Ax<=b) is missing and reuses transpose_pairing."
+  },
+  {
+   "id": "PFP-53/c051-farkas-infeasibility",
+   "statement": "y>=0, A^T y>=0, b.y<0 implies no x>=0 with Ax<=b (Farkas certificate soundness for inequality form).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:check_solution (INFEASIBLE)",
+   "admissions": [
+    "Q coefficients; Lean port would clear denominators to Int"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same content as pending L57-research-12/m114-farkas-soundness (INTEGRATE_LEAN, no Omega counterpart yet); implement once, cite both sources."
+  },
+  {
+   "id": "PFP-53/c051-unbounded-ray",
+   "statement": "Feasible x>=0 with Ax<=b plus ray d>=0, Ad<=0, c.d>0 certifies the LP unbounded: x+t d is feasible for all t>=0 and c.(x+t d) grows without bound.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:check_solution (UNBOUNDED)",
+   "admissions": [
+    "Q coefficients",
+    "t ranges over Nat in a Lean port"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short corollary of linearity of the row sums; fits the same module as the Farkas and weak-duality lemmas."
+  },
+  {
+   "id": "PFP-53/c051-exact-simplex-reference",
+   "statement": "Two-phase exact rational simplex with Bland's rule returns OPTIMAL (x,y), INFEASIBLE (Farkas y) or UNBOUNDED (x,ray); package self-check reports 64/64 hidden cases and 48/48 mutations rejected.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/reference_solver/simplex.py:solve_lp_exact",
+   "admissions": [
+    "self-check run in one process by commit_reveal_c051.py",
+    "generator-defined case families"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "code/python/src/po/dual_certifier.py:solve_exact_l1_lp (L1 special case only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Witness generator only; Omega needs the certificate checks, not a general simplex."
+  },
+  {
+   "id": "PFP-53/c052-maxflow-mincut-certificate",
+   "statement": "Integer flow 0<=f<=cap, conserved off {s,t}, net out of s = value, plus S (s in S, t not) with forward cut arcs saturated, backward zero and cap(S)=value certifies max flow and min cut.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c052_maxflow_mincut_certificates/judge_packet/exact_checker.py",
+   "admissions": [
+    "integer capacities",
+    "arc list indexing",
+    "complementary slackness checked edgewise, redundant given cap(S)=value"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Flow value <= cut capacity is weak duality for flows; no flow/cut lemma exists in Omega Lean (grep max.?flow/min.?cut empty)."
+  },
+  {
+   "id": "PFP-53/c052-independent-residual-checker",
+   "statement": "Second C052 checker re-verifies optimality by residual reachability from s and cut partition, written without importing the reference solver or first checker.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c052_maxflow_mincut_certificates/judge_packet/independent_checker.py",
+   "admissions": [
+    "audit of 2026-09-28 judged the separation sound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Implementation hygiene for a two-checker design; nothing new mathematically."
+  },
+  {
+   "id": "PFP-53/c053-adjugate-inverse-certificate",
+   "statement": "INVERTIBLE: det pinned by Bareiss, A adj=det I, adj A=det I, A inv=I, inv=adj/det; SINGULAR: det=0 and nonzero v with Av=0. Bareiss keeps intermediates integral after LCD row scaling.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c053_bareiss_fraction_free_matrix_inversion/judge_packet/exact_checker.py:check_solution,bareiss_determinant",
+   "admissions": [
+    "rows scaled by their LCD before elimination",
+    "n<=30"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook exact linear algebra; no Omega obligation needs determinant/adjugate certificates."
+  },
+  {
+   "id": "PFP-53/c053-unpinned-det-countermodel",
+   "statement": "Before the 2026-09-29 fix, A=I with det 5, adjugate 5I and inverse I passed: A adj=d I and inv=adj/d hold for any scalar d, so these identities do not determine det(A).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c053_bareiss_fraction_free_matrix_inversion/judge_packet/exact_checker.py (module docstring); tests/test_c053_canonical_rationals_and_det_pin.py",
+   "admissions": [
+    "repair recomputes det inside the checker, so the det field is checked, not certified"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Clean instance of a certificate with a scaling gauge (d,adj)->(kd,k adj); one ledger line on certificate identifiability."
+  },
+  {
+   "id": "PFP-53/c054-left-null-inconsistency",
+   "statement": "y with y^T A=0 and y^T b!=0 proves Ax=b has no solution over Q.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c054_exact_linear_systems/judge_packet/exact_checker.py:check_solution (INCONSISTENT)",
+   "admissions": [
+    "Q coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same argument: a cycle z (down z=0) with f(z)!=0 forbids f exact. Omega states it over Int linear maps; Q needs only denominator clearing."
+  },
+  {
+   "id": "PFP-53/c054-rank-nullity-certificate",
+   "statement": "CONSISTENT: Ax=b, nonzero r x r minor A[R,K], n-r vectors N with AN=0 and nonzero (n-r) minor N[J,:]; together rank A = r exactly and N is a kernel basis.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c054_exact_linear_systems/judge_packet/exact_checker.py:check_solution (CONSISTENT)",
+   "admissions": [
+    "Q coefficients",
+    "index lists typed as int"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Sound two-sided rank certificate, but no Omega node consumes rank-over-Q receipts; cite if a Betti/rank receipt is later needed."
+  },
+  {
+   "id": "PFP-53/c055-assignment-potentials",
+   "statement": "Min assignment: permutation sigma on allowed pairs with integer u,v, u_i+v_j<=c_ij on every allowed (i,j) and sum u+sum v=cost(sigma) certifies sigma optimal.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c055_assignment_with_potentials/judge_packet/exact_checker.py:check_exact (OPTIMAL)",
+   "admissions": [
+    "null marks forbidden pairs",
+    "integer costs up to 1e18"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Direct proof: for any allowed tau, sum_i(u_i+v_tau(i))=sum u+sum v<=cost(tau). Small, core-only, absent in Omega."
+  },
+  {
+   "id": "PFP-53/c055-hall-violator",
+   "statement": "Row set S with |N(S)|<|S| (N(S)=columns allowed to some row of S) proves no perfect assignment exists.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c055_assignment_with_potentials/judge_packet/exact_checker.py:check_exact (NO_PERFECT_ASSIGNMENT)",
+   "admissions": [
+    "rows and columns Fin n"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Pigeonhole: a perfect assignment injects S into N(S). Pairs with the potentials lemma as the matching analogue of Farkas."
+  },
+  {
+   "id": "PFP-53/c055-max-sense-zero-value-false-reject",
+   "statement": "With sense max and value 0, both checkers test only the negated dual; C=[[1,0],[0,-1]], sigma=id, u=(1,0), v=(0,-1) (valid: u+v>=C, sum 0) is rejected by both.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c055_assignment_with_potentials/judge_packet/exact_checker.py:check_exact lines 167-195; independent_checker.py:independent_check",
+   "admissions": [
+    "rerun here against the committed checkers: both return False; u=(-1,0), v=(0,1) passes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Completeness defect (sound but rejects a valid certificate) when value=-value; record in the checker audit ledger."
+  },
+  {
+   "id": "PFP-53/c053-c055-checker-type-repairs",
+   "statement": "2026-09-29 repairs: canonical-rational parser refuses 4/1, 0/1, whitespace; Boolean or float permutations and unknown sense rejected; JSON-array replies typed-rejected instead of crashing.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c054_exact_linear_systems/tests/test_c054_typed_rejections.py; workflows/wf11_dual_certificate_synthesis/pilots/c055_assignment_with_potentials/tests/test_c055_typed_certificates.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Input-hygiene repairs with regression tests; no mathematical content."
+  },
+  {
+   "id": "PFP-53/wf11-commit-reveal-self-check",
+   "statement": "commit_reveal_c05x.py hashes the reference solver and evaluates the judge cases in the same process; PASS_TO_MASTER and hidden/mutation figures describe the reference solver, not any model.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/docs/c051_space_bunny_and_lp_findings.md (Notice); same in c052-c055 findings",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Example of operational specification mistaken for performed witnessing; one ledger line keeps the distinction AGENTS.md requires."
+  },
+  {
+   "id": "PFP-53/c051-runner-refusal-escape",
+   "statement": "participant_packet/runner.py accepted any OUT_OF_SCOPE reply, so an always-refusing solver scored 14/14 on public examples (repaired 2026-09-29).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/tests/test_c051_refusal_and_input_crash.py",
+   "admissions": [
+    "test imports private omega_engine_adversary package; not runnable in this checkout"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Harness defect, already repaired and tested upstream; cite in the audit ledger only."
+  },
+  {
+   "id": "PFP-53/wf11-model-sweeps",
+   "statement": "Space Bunny / LLaMA 10-case sweeps (C051 7/10, 3/10, 4/10; C052-C055 similar) are exploratory: stealth model, case IDs leak expected verdicts, prompts not stored.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c05x_*/docs/c05x_space_bunny_and_*_findings.md",
+   "admissions": [
+    "one sample per case at temperature 0",
+    "hand-picked cases"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Model-performance records with leaked labels; nothing for Omega's formal or obstruction layers."
+  },
+  {
+   "id": "PFP-53/c059-cross-family-skeleton",
+   "statement": "Planned C059: one frozen certificate-solver skeleton (parse, status envelope, self-check) transferred to LP, max-flow and commuting-Pauli families with hash-frozen skeleton and from-scratch controls.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "workflows/wf11_dual_certificate_synthesis/pilots/c059_sql_null_total_query_synthesis/docs/c059_cross_family_transfer_skeleton.md",
+   "admissions": [
+    "planned, no run"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Experiment design about LLM transfer; no mathematical result."
+  },
+  {
+   "id": "PFP-53/wf12-potential-propagation-decision",
+   "statement": "Integer rank-difference system is consistent iff BFS potential propagation finds no conflict; a conflict yields a cycle with nonzero signed claim sum, which forbids any potential.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf12_mechanism_control_arms/pilots/c001_attention_distractor_mask/solver.py:PotentialSolver.solve_verdict; workflows/wf12_mechanism_control_arms/pilots/consistency_teaching/host.py:host_verdict; workflows/wf12_mechanism_control_arms/pilots/c005_hosted_decode_controls/checkers.py:verify_consistency_certificate",
+   "admissions": [
+    "integer or Fraction claims",
+    "positive weights",
+    "no parallel or antiparallel duplicate relations"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/WitnessedDifference/RootGaugeNormalization.lean (DER-47)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has zero holonomy of coboundaries and the spanning-tree gauge normal form with chord holonomies; propagation is their algorithm."
+  },
+  {
+   "id": "PFP-53/c005-single-cycle-weighted-l1-minimum",
+   "statement": "On one cycle with integer claims c_i and positive weights w_i, min sum w_i|c_i-c'_i| over integer c' with sum c'=0 equals |sum c_i| * min w_i, attained on a min-weight edge.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/wf12_mechanism_control_arms/pilots/c005_hosted_decode_controls/checkers.py:verify_cycle_repair",
+   "admissions": [
+    "edges oriented along the cycle",
+    "checker asserts the minimum as a formula; it is not proved there",
+    "task: zero the cycle sum; class: all integer c'; cost: weighted L1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle); WdpBatch4.lean:weighted_l1_weak_duality_triangle (triangle)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega proves the triangle and 4-cycle cases only; the arbitrary-length list version with stated task, class and cost is a short general lemma."
+  },
+  {
+   "id": "PFP-53/c001-single-edge-repair",
+   "statement": "solve_single_repair: for each edge, if the system without it is consistent and its endpoints stay connected, replacing its claim by phi(v)-phi(u) makes the whole system consistent.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf12_mechanism_control_arms/pilots/c001_attention_distractor_mask/solver.py:solve_single_repair",
+   "admissions": [
+    "one perturbed edge planted by the generator",
+    "any edge in series accepted"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but elementary consequence of the propagation decision; no Omega node needs it."
+  },
+  {
+   "id": "PFP-53/c001-mutation-and-bout-audits",
+   "statement": "C001 test suites: 100% kill of seven checker mutations, hash-chained action log, witness dominance, refusals when a mutation survives or a cycle witness is missing.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf12_mechanism_control_arms/pilots/c001_attention_distractor_mask/test_m1_adversarial_challenge.py; test_m3_adversary_bout.py; test_bout_refusals.py",
+   "admissions": [
+    "needs private adversary runtime",
+    "tests not runnable in this repository per pilots/README.md"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Harness tests for an LLM pilot; not reproducible here and no mathematical content beyond the propagation check."
+  },
+  {
+   "id": "PFP-53/wf12-attention-mask-arms",
+   "statement": "C001/C005/C006: compare attention-mask, decoding-control and scratch-space arms on rank-difference tasks via McNemar on host-verified accuracy; planned or exploratory.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "workflows/wf12_mechanism_control_arms/pilots/c001_attention_distractor_mask/CHALLENGE.md; workflows/wf12_mechanism_control_arms/pilots/c005_hosted_decode_controls/TASK.md; workflows/wf12_mechanism_control_arms/pilots/planned/c006_host_scratch_space_vs_cot.md",
+   "admissions": [
+    "needs local model with attention hooks or hosted models"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "LLM mechanism experiments; outside Omega's scope."
+  },
+  {
+   "id": "PFP-53/pilot035-tao-s6-cross-ratios",
+   "statement": "Tao S6 phase table (Z3 phases): 225 pairs (i<j,k<l); exponents 8*(phase cross-difference mod 3) are {0,8,16} (45/93/87); all cube roots of unity, none equal -1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf14_immune_failure_classification/pilots/pilot035/task.json",
+   "admissions": [
+    "rerun here; table also checked unitary-Hadamard numerically",
+    "explicit table only: says nothing about all CHM(6) or MUB(6)"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/wdp_21_16_mub6/derivation.md (same phaseTable, Eisenstein norm 9)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's atlas already records this table with its scope limits; cross-ratio counts add a finite fact, no obligation."
+  },
+  {
+   "id": "PFP-53/wf11-norm-family-claim",
+   "statement": "WF11 README: among p=1 simplex, p=2 Hodge, p=inf Chebyshev, interior p and Schatten-1, only p in {1,2,inf} were certified exactly; mutation suites C011/C012/C022/C031 had 150-188 mutants all rejected.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/wf11_dual_certificate_synthesis/README.md (Recorded variations)",
+   "admissions": [
+    "sources P002, P003, P021 not in this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's DER-51 already covers L1/Linf duality; the interior-p negative is a remark without a proof here."
+  },
+  {
+   "id": "PFP-53/wf13-17-proposals",
+   "statement": "WF13/15/16/17 READMEs: proposals naming host checks (symplectic commutation, anomaly sums, bisimulation, Fenchel-Rockafellar, Cech gluing); no runner, no run.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "workflows/wf13_exact_domain_capsule_battery/README.md; wf15_adversary_tribunal/README.md; wf16_substrate_crosswalk/README.md; wf17_witnessed_difference_programme/README.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Workflow designs only; each check named is standard and states no new result."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Inequality-form LP certificate soundness (weak duality, Farkas, ray)",
+   "goal": "Core-only Int lemmas: x>=0,Ax<=b,y>=0,A^T y>=c => c.x<=b.y; zero gap => optimal; y>=0,A^T y>=0,b.y<0 => infeasible; feasible x plus ray => unbounded.",
+   "result_ids": [
+    "PFP-53/c051-lp-optimal-certificate",
+    "PFP-53/c051-farkas-infeasibility",
+    "PFP-53/c051-unbounded-ray"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/InequalityLPCertificates.lean",
+    "docs/inequality_lp_certificates_verification.json",
+    "dag node NEW-A01"
+   ],
+   "dag_attach": [
+    "TFQ-0667",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.EmpiricalRepair (sum, sum_le, transpose_pairing)"
+   ],
+   "est_decls": 9,
+   "value": "high",
+   "why": "Fills the gap L57-research-12/m114-farkas-soundness flagged and gives Omega's dual-witness layer real infeasibility and unboundedness certificates. Reuses existing sum lemmas."
+  },
+  {
+   "title": "Single-cycle weighted L1 repair minimum on lists",
+   "goal": "For claims c and positive weights w on a k-cycle: every c' with sum c'=0 costs >= |sum c|*min w, attained by changing one min-weight edge. Task, class and cost stated.",
+   "result_ids": [
+    "PFP-53/c005-single-cycle-weighted-l1-minimum"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CycleRepairMinimum.lean",
+    "docs/cycle_repair_minimum_verification.json",
+    "dag node NEW-A02"
+   ],
+   "dag_attach": [
+    "DER-50",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.EmpiricalRepair (sum)"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Generalizes the triangle (WdpBatch4) and 4-cycle (WdpBatch9) minima to any cycle length, with an exact minimum meeting CONTRIBUTING's task/class/cost rule."
+  },
+  {
+   "title": "Combinatorial dual certificates: flow-cut, assignment potentials, Hall violator",
+   "goal": "Core-only Lean on Fin n: flow value <= capacity of any s-t cut; potentials with u_i+v_j<=c_ij and zero gap make sigma min-cost; |N(S)|<|S| forbids a perfect assignment.",
+   "result_ids": [
+    "PFP-53/c052-maxflow-mincut-certificate",
+    "PFP-53/c055-assignment-potentials",
+    "PFP-53/c055-hall-violator"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CombinatorialDualCertificates.lean",
+    "docs/combinatorial_dual_certificates_verification.json",
+    "dag node NEW-A03"
+   ],
+   "dag_attach": [
+    "NEW-A01"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.EmpiricalRepair (sum lemmas)"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Network and matching versions of the LP certificates. The Hall pigeonhole is the most expensive part in core Lean; it can be split off if the PR grows."
+  },
+  {
+   "title": "WF11 certificate-checker audit ledger",
+   "goal": "Record checker findings at 8050c66: unpinned det scaling gauge, max-sense value-0 false rejection, refusal escape, commit-reveal as reference self-check (not performed witnessing).",
+   "result_ids": [
+    "PFP-53/c053-unpinned-det-countermodel",
+    "PFP-53/c055-max-sense-zero-value-false-reject",
+    "PFP-53/wf11-commit-reveal-self-check",
+    "PFP-53/c051-runner-refusal-escape"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/pfp_wf11_checker_audit.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps the specification/witnessing distinction explicit and preserves two reusable countermodels on certificate identifiability and checker completeness."
+  }
+ ],
+ "errors_or_overclaims": [
+  "C055 max-sense checkers (exact and independent) falsely reject a valid standard dual when value=0: C=[[1,0],[0,-1]], sigma=id, u=(1,0), v=(0,-1). Still unrepaired at 8050c66.",
+  "Every 'commit-reveal' PASS_TO_MASTER verdict (C051-C055) is a same-process self-check of the reference solver. It does not show cases or checkers were fixed before model runs.",
+  "C054 48/48 mutation kill rate is unreliable: the shared gate counts an empty mutation suite as fully killed, and the recorded gate run reportedly passed with 0 of 0. The gate is not repaired.",
+  "C051 findings count a provider API error as a model failure (7/10 should be 7/9 answered). No results file or runner was retained, so none of the C051 model numbers can be checked.",
+  "C052-C055 sweep case IDs name the expected verdict (*_singular_*, *_hall_infeasible_*), so pass counts are upper bounds; C054/C055 'reasoning model' conflicts with 0 reasoning tokens.",
+  "C053 findings misdescribe cases: m01 is 3I, not I; m07 is [[1/3,2/5],[1/2,3/4]] (det 1/20); m09 det is 10, not 8. Before the fix the C053 checker also did not pin det (A=I, det 5, adj 5I passed).",
+  "C001 'minimal directed contradiction cycle' is the BFS fundamental cycle of the first conflicting chord (signed). Minimality is unshown; '(d_1 omega)(sigma)' mislabels 1-cochain holonomy.",
+  "WF11 README says c.x=b.y is 'weak duality closes the gap'. Weak duality gives only c.x<=b.y; the equality is the zero-gap certificate supplied by the solver."
+ ]
+}

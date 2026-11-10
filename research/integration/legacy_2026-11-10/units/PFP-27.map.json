@@ -1,0 +1,723 @@
+{
+ "unit": "PFP-27",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "pfp/documentation: PREREG-DA-001 detector-adequacy battery (tree, citation-graph and disjoint-triangle carriers; Stage A certificate for D2, local-view run, paid Stage B DROPPED), the QDDC finite calculus note (triangle Hodge, Q(i) quantum countermodels, reset channel), the OEPFP v1.1RC monograph (DPO non-confluence, integer dual gap, finite arrival, antibody crosswalk, source census), plus braid-tournament, empirical-run and Rust-migration validation logs. Mostly audit and operations; several small exact countermodels are worth reconstructing.",
+ "results": [
+  {
+   "id": "PFP-27/da-tree-carrier-collapse",
+   "statement": "D0_E0_tree (one edge per step to its first citation, a forest): every 1-cochain on a forest is a coboundary, so pi=validate_trace returns Exact on every trace; 2,700/3,000 mutant traces green.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/detector_adequacy/prereg_da_001.md:\u00a73; pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md",
+   "admissions": [
+    "carrier chosen by extractor",
+    "pi pinned by SHA-256 (paper 033 TraceValidator)",
+    "n=300 per family, seed from lock commit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has cycle Betti (GenesisIncidence) but no lemma that tree/forest carriers make every cochain exact; decide-level collapse fixture is cheap."
+  },
+  {
+   "id": "PFP-27/da-citation-graph-cancellation",
+   "statement": "D1_E0b_citation_graph: two edges into one step carry the same defect, which cancels around a cycle, giving false green on M3, H1, H6 (900/3,000; CP95 ub 0.314).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md:Results",
+   "admissions": [
+    "skips unevaluable relations",
+    "lenient list pairing"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same slice as tree collapse: a signed cycle cochain with zero cycle sum is a coboundary, so the carrier hides the defect."
+  },
+  {
+   "id": "PFP-27/da-d2-adequacy-certificate",
+   "statement": "D2_E1_disjoint_triangles met A1-A5 on 15 families (5 clean, M1-M4, H1-H6 held out): 0/3,000 mutants green (pooled ub 0.001), 0/1,500 clean red or refused, 2,100/2,100 red witnesses replayed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/stage_a_summary.json; README.md",
+   "admissions": [
+    "structured 5-step trace schema",
+    "nonsingular 3x3/4x4 integer systems",
+    "900 of 3,000 mutant verdicts are refusals, not reds",
+    "same author for detector and pre-lock families"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Scoped empirical adequacy certificate (task, families, CP bound) for a detector ledger; its Lean core (defect on triangle not exact) is already in Omega."
+  },
+  {
+   "id": "PFP-27/da-red-side-not-universal",
+   "statement": "Claim R (red carries a real defect) fails for some detectors: core_mub degree-4 SDP check 'refutes' a PSD Gram matrix; Szollosi triad search reports non-existence after 64 of 360 points.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/documentation/detector_adequacy/prereg_da_001.md:\u00a72",
+   "admissions": [
+    "cited from external core_mub review report, not rerun here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Red soundness is a per-detector property to measure; belongs in the verdict-asymmetry ledger."
+  },
+  {
+   "id": "PFP-27/da-oesoslab-vacuous-receipt",
+   "statement": "OesosLab.solve (pfp/domain/entities/lab.py:188-193) fills DetectorAdequacyReceipt with adequate=True, failures=() without running any case.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/documentation/detector_adequacy/prereg_da_001.md:\u00a72",
+   "admissions": [
+    "read at base dc4346860"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Input-free success receipt; same class as LGGR-01/af-replay-not-adequacy. Ledger entry only."
+  },
+  {
+   "id": "PFP-27/da-lggr-adapter-flag-unsound",
+   "statement": "LggrGluingAdapter on 3,000 traces labelled 300 (H6, length-mismatched lists) NegativeGluingDefect_LocalGreenGlobalRed yet returned detector_adequacy_certified=true with no failures.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md:LGGR adapter flag",
+   "admissions": [
+    "adequacy flag = >=5 samples and no constant evaluator",
+    "blind-spot input is caller-declared boolean"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "docs/zero_equivalence.md (Omega LGGR quotient verdicts; no adequacy flag)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete case where an adequacy flag ignores the defects it reports; record as performed-witnessing vs flag separation."
+  },
+  {
+   "id": "PFP-27/da-locality-boundary",
+   "statement": "With all one-hop relations (D3) local views miss exactly H1 (300/3,000: copied system drifted from posed item); read-only D4 misses H1,H2,H5,M4 (1,200/3,000). Otherwise local verdicts glue.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "pfp/documentation/detector_adequacy/results/local_b1_2026-10-15/README.md; local_summary.json",
+   "admissions": [
+    "exploratory: detectors written after held-out families seen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Clean example that local-green/global-red here comes from a view boundary, not non-gluing; ledger note beside LGGR nodes."
+  },
+  {
+   "id": "PFP-27/da-independence-rule",
+   "statement": "On schema-conforming traces D2 green implies a correct answer (rref+read+answer relations re-derive Ax=b), so a detector re-deriving the outcome cannot be scored as its predictor.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/documentation/detector_adequacy/prereg_da_001.md:\u00a75.2, \u00a76.1",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Separates detector from outcome judge; fits Omega's operational-specification vs witnessing rule."
+  },
+  {
+   "id": "PFP-27/da-stage-b-dropped",
+   "statement": "Stage B (800 items, Haiku 5.5, thinking off, max_tokens 1200): \u0394AUC 0.00114, 95% CI [0, 0.00354] < 0.05, DROPPED; 485/492 failures were schema failures; only 7 well-formed wrong answers (<30 minimum).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/documentation/detector_adequacy/results/stage_b_2026-10-15/README.md; summary.json",
+   "admissions": [
+    "paid model run, non-deterministic",
+    "baselines include schema_valid (AUC 0.994)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical LLM result; says nothing about D4 on well-formed traces. Cite only."
+  },
+  {
+   "id": "PFP-27/da-clopper-pearson",
+   "statement": "Exact one-sided 95% Clopper-Pearson upper bounds used: 0/300 -> 0.0099, 0/3000 -> 0.0010, 900/3000 -> 0.3141, 2700/3000 -> 0.9089 (recomputed here by bisection).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md",
+   "admissions": [
+    "recomputed here without scipy"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Numbers correct; statistical bound, not Omega math."
+  },
+  {
+   "id": "PFP-27/qddc-filled-triangle-hodge",
+   "statement": "Filled triangle C^1 over Q: Laplacian=3*id; g=d alpha+delta beta, harmonic part 0, orthogonal, unique (laplacian_triangle, hodge_reconstruction, harmonic_vanishes, hodge_components_unique).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/documentation/qddc_finite_calculus.md:\u00a7Carrier; pfp/formal/qddc/Qddc.lean",
+   "admissions": [
+    "Mathlib v4.34.0, Q coefficients",
+    "filled triangle only",
+    "Euclidean inner product declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:filled_rational_betti (Betti only, no Hodge)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no Laplacian/Hodge decl; triangle version is reconstructible core-only over Int scaled by 3."
+  },
+  {
+   "id": "PFP-27/qddc-harmonic-zero-insufficient",
+   "statement": "Zero harmonic part does not give Phi_1=0: on the filled triangle the cycle cochain has zero harmonic and nonzero coexact component, so min_alpha ||omega - d alpha||_1 > 0.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "pfp/documentation/qddc_finite_calculus.md:Which target corresponds to zero DDC residual",
+   "admissions": [
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves (1,1,1): d0* = 0 yet cyclic sum 3 forces residual >= 3."
+  },
+  {
+   "id": "PFP-27/qddc-weighted-l1-dual-box",
+   "statement": "Weighted L1 dual feasibility is d^T y = 0 and |y_i| <= w_i; <y,omega> is a lower bound, and equality certifies optimality only after both feasibilities are checked.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/documentation/qddc_finite_calculus.md:L1 dual statement",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore (dual_box_feasible, is_cocycle, zero_gap)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega certificate already carries weighted box and cocycle fields; see PFP-12 dual-witness finding."
+  },
+  {
+   "id": "PFP-27/qddc-unitary-negates-harmonic",
+   "statement": "omega'=U(omega+d alpha)U*: gauge addition fixes harmonic gamma, conjugation sends it to U gamma U*; on the hollow triangle cycle with coefficient sigma_y, U=sigma_x negates it.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/qddc_finite_calculus.md:Finite deformation",
+   "admissions": [
+    "Rust test suite (qddc_validation.json, 9 tests)",
+    "exact Q(i)",
+    "U shared over simplices"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (X,Z only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "sigma_x sigma_y sigma_x = -sigma_y over Gaussian integers is decide-level; extends Omega's Pauli facts."
+  },
+  {
+   "id": "PFP-27/qddc-commutator-correction",
+   "statement": "For Hermitian H, omega, [H,omega] is anti-Hermitian, so omega + d alpha + [H,omega] is generally not Hermitian; the physical generator is -i[H,omega].",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/documentation/qddc_finite_calculus.md:Finite deformation",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but standard; note in ledger only."
+  },
+  {
+   "id": "PFP-27/qddc-dark-port",
+   "statement": "a=(1+i)/2, U=a[[1,1],[1,-1]]: U*U=I and U Z U |0> = i|1>, so port 0 is dark with norm one; I/2 input stays I/2.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/qddc_finite_calculus.md:Quantum primitives",
+   "admissions": [
+    "exact Q(i)",
+    "rechecked by hand here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:unitary_and_scaled_hadamard_certificates"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has a scaled Hadamard but not this Mach-Zehnder dark-port fixture; Int-scaled (factor 2) version is decide-level."
+  },
+  {
+   "id": "PFP-27/qddc-probe-order",
+   "statement": "Selective probes P=diag(1,0), Q=[[1,1],[1,1]]/2 on rho=P: joint probability P then Q is 1/2, Q then P is 1/4.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/qddc_finite_calculus.md:selective probes",
+   "admissions": [
+    "Rust test selected_probe_order_changes_joint_probability...",
+    "rechecked by hand"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No sequential-measurement order fixture in Omega; small rational computation."
+  },
+  {
+   "id": "PFP-27/qddc-euler-not-positive",
+   "statement": "rho=diag(1,0), H=sigma_x, no jumps: rho + h L(rho) = [[1, ih],[-ih, 0]] has determinant -h^2 < 0 for every nonzero rational h, so an Euler step is not a positive map.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/qddc_finite_calculus.md:Lindblad generator",
+   "admissions": [
+    "Rust test lindblad_derivative_is_trace_zero_but_euler_need_not_be_positive",
+    "rechecked by hand"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean countermodel for IMG-04 CPTP claims; Int-scaled (h=p/q) determinant -p^2 is decide-level."
+  },
+  {
+   "id": "PFP-27/qddc-reset-channel",
+   "statement": "R(rho)=P rho P + tr(Q rho) P/r is CPTP (Kraus P weight 1, P E_ij Q weight 1/r), idempotent; Phi_eta=(1-eta)Id+eta R gives tr(Q Phi_eta rho)=(1-eta)q, so no finite arrival for eta<1, q>0.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "pfp/documentation/qddc_finite_calculus.md:exact retraction step",
+   "admissions": [
+    "exp(tG)=R+e^{-t}(Id-R) stated, not computed",
+    "Rust weighted_kraus check"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Outside-weight law is a clean finite-arrival non-example; cite in IMG-04 / finite-arrival notes."
+  },
+  {
+   "id": "PFP-27/qddc-mission-corrections",
+   "statement": "Corrections: unitaries cannot annihilate a normalized premise; off-diagonals are coherence, not entanglement; zero entropy is purity, not consensus; X/Z dephasing channels commute.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/documentation/qddc_finite_calculus.md:limits table",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Overclaim register for quantum readings; fits IMG-04/IMG-05 caveats."
+  },
+  {
+   "id": "PFP-27/qddc-pure-mixture-rigidity",
+   "statement": "For densities, tr(rho^2)=1 iff rank one iff entropy zero; a strictly positive convex mixture that is pure has every constituent equal to it.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "pfp/documentation/qddc_finite_calculus.md:purity",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard; no Omega need."
+  },
+  {
+   "id": "PFP-27/spec-dpo-not-confluent",
+   "statement": "Isolated node a with rules a->b and a->c (empty interfaces): both DPO steps exist and give distinct irreducible results, so pushout existence does not give confluence.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a75.2",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:kleene_not_confluent"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's Kleene countermodel is stronger (locally confluent, not confluent)."
+  },
+  {
+   "id": "PFP-27/spec-phase-profile-confluence",
+   "statement": "Restricted phase profile: anchors each with one phase in {0..3}, rules r_i raise phase i->i+1; mu=sum(3-phase) drops by 1, so <=3|A| steps; disjoint-anchor steps commute, hence confluent.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a75.3",
+   "admissions": [
+    "deterministic guards",
+    "no external references to phase parts",
+    "results modulo anchor-fixing iso"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-89"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A concrete terminating, locally confluent instance for Omega's Newman lemma (local_to_global_confluence); small."
+  },
+  {
+   "id": "PFP-27/spec-integer-dual-gap",
+   "statement": "Integer gauges: D=[2], omega=[1]: min over integer alpha of |1-2 alpha| is 1, but D^T y=0 forces y=0, dual 0; real-LP duality certificates do not transfer to integer repair.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a78",
+   "admissions": [
+    "rechecked by hand here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore (Int gauges)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's certificate is over Int gammas; no certificate can exist for this system. Missing incompleteness countermodel."
+  },
+  {
+   "id": "PFP-27/spec-finite-arrival",
+   "statement": "If Phi_t >= 0 and accepted steps drop Phi by >= delta > 0, at most floor(Phi_0/delta) steps occur; 2^{-t} strictly decreases forever while positive (AB-013), so strict descent alone is insufficient.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a78",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:strict_measure_no_return (Nat measure only; DER-18)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has Nat strict-measure no-return but not the delta-drop count bound or the dyadic non-arrival countermodel."
+  },
+  {
+   "id": "PFP-27/spec-coarse-grain-fixed-points",
+   "statement": "E(rho)=Tr_fast(rho) (x) tau_fast is CPTP and idempotent with fixed family sigma (x) tau, so no unique normal form; trace norm contracts non-strictly; partial trace can raise entropy.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a77.1-7.2",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/HigherCell/Theorem41_Idempotence.lean (different projector)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard facts; cite against any ENF/BQNF fixed-point claim."
+  },
+  {
+   "id": "PFP-27/spec-bundle-zero-section",
+   "statement": "A nontrivial transition cocycle class obstructs a global frame, not global sections (zero section); additive gluing holds iff the closed discrepancy class vanishes in ker d1/im d0.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a76.1",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Additive part is already Omega's obstruction calculus."
+  },
+  {
+   "id": "PFP-27/spec-antibody-register",
+   "statement": "19 AB entries are a prose register; none is an admitted executable detector; the canonical all19 regression only checks ID substring presence (tests/fuzzing/test_cross_batch_d1_d20_regression.py:140).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a79; oepfp_v1_1_rc_evidence/antibodies.md",
+   "admissions": [
+    "source-only audit, no test run"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful overclaim ledger (AB-002, -012, -013, -014, -016, -018, -019 counterexamples) with explicit coverage limits."
+  },
+  {
+   "id": "PFP-27/spec-ab012-node-cubic",
+   "statement": "AB-012: H(x)=(x-1/16)(x-1/36)(x-1/64) vanishes on all three nodes but H(0) = -1/36864 != 0; zero orbit sums do not imply nonnegative atoms.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/oepfp_v1_1_rc_specification.md:\u00a79 AB-012",
+   "admissions": [
+    "H(0) recomputed here with Fraction"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct arithmetic; belongs to the source paper, not Omega."
+  },
+  {
+   "id": "PFP-27/spec-mub-pilots-literal-pass",
+   "statement": "All 15 evaluate_pilot_036..050 return literal PASS metrics and the 15 native receipt functions take no candidate; stored Sonnet PASS rows 041/045/050 contradict current filters.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_evidence/pilots_mub20.md:Findings",
+   "admissions": [
+    "static source audit at 58a6a1ef"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Input-free success receipts; ledger entry for performed-witnessing discipline."
+  },
+  {
+   "id": "PFP-27/spec-census-counts",
+   "statement": "Census at 58a6a1ef: 13 tracks (2,655 files); only 32 of 75 coda pilot IDs exist (43 absent); Adversary has 308 test_*.py files, not the requested 158.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/documentation/oepfp_v1_1_rc_evidence/census.json; pilots_outer.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Estate inventory, no mathematical content for Omega."
+  },
+  {
+   "id": "PFP-27/c029-matching-judge-unsound",
+   "statement": "C029 toric L=4: the retained matching-certificate judge accepts a weight-4 correction with positive odd-set duals though a same-syndrome weight-3 one exists; a GF(2) coset check rejects it.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/documentation/rust_migration/validation.md:C029 current independent optimality check",
+   "admissions": [
+    "54 focused checks plus toric control",
+    "fixture bytes not in this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:matching_certificate_optimal (sound weak duality; judge bug is in code)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Unsound dual-certificate judge in practice; record next to Omega's weak-duality decls as a check-the-feasibility warning."
+  },
+  {
+   "id": "PFP-27/braid-tournament-scope",
+   "statement": "Offline braid tournament runs deterministic strategies with zero provider calls; the Atlas Majorana referee checks only selected SO/noise conditions, not gate equivalence or model performance.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/documentation/braid_tournament.md; rust_migration/validation.md:Current braid tournament",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational runbook."
+  },
+  {
+   "id": "PFP-27/emp-20261014-observations",
+   "statement": "74 Anthropic calls: token comparison across 4 models (22 replies failed PFP_TASK_ENVELOPE, so EMP001 emits no witness); Haiku 5.5 passed 20/20 injections in raw and SQLite arms.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/documentation/empirical_observations_20261014.md",
+   "admissions": [
+    "paid calls; vendor invoice unavailable"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Empirical LLM operations; no Omega math."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Integrality-gap countermodel for DualWitnessCertificateCore",
+   "goal": "Prove no DualWitnessCertificateCore exists for applyM g = 2g, K=1, w=1 over Int gauges: is_cocycle forces Y=0, zero_gap forces |1-2g|=0, impossible by parity.",
+   "result_ids": [
+    "PFP-27/spec-integer-dual-gap",
+    "PFP-27/qddc-weighted-l1-dual-box"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/DualWitness/IntegralityGap.lean",
+    "docs/dual_witness_integrality_gap_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0003"
+   ],
+   "depends_on_omega": [
+    "ProjectionObstruction.DualWitness.DiscreteLinearSystem",
+    "ProjectionObstruction.DualWitness.ZeroGap"
+   ],
+   "est_decls": 4,
+   "value": "high",
+   "why": "Shows Omega's Int-gauge certificate is sound but incomplete; a precise boundary for every later dual-witness slice, one omega/decide proof."
+  },
+  {
+   "title": "Tree-carrier collapse and cycle-cancellation detector countermodels",
+   "goal": "On a path/forest carrier every edge cochain is d0 of prefix-sum potentials (verdict always Exact); on a 3-cycle a (d,-d,0) defect is exact; a single nonzero defect edge on a triangle is not.",
+   "result_ids": [
+    "PFP-27/da-tree-carrier-collapse",
+    "PFP-27/da-citation-graph-cancellation",
+    "PFP-27/da-d2-adequacy-certificate"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/DetectorCarrierCollapse.lean",
+    "docs/detector_carrier_collapse_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0003",
+    "TFQ-0558"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GenesisIncidence",
+    "LocalGlobalObstruction"
+   ],
+   "est_decls": 6,
+   "value": "high",
+   "why": "Formal reason a green verdict needs carrier adequacy: the carrier, not the defect, fixes the verdict. Missing in Omega."
+  },
+  {
+   "title": "Detector adequacy and verdict-asymmetry ledger",
+   "goal": "Ledger the PREREG-DA-001 results with task, comparison class (15 families) and cost (CP95 bound), plus vacuous adequacy receipts and red-side failures.",
+   "result_ids": [
+    "PFP-27/da-d2-adequacy-certificate",
+    "PFP-27/da-red-side-not-universal",
+    "PFP-27/da-oesoslab-vacuous-receipt",
+    "PFP-27/da-lggr-adapter-flag-unsound",
+    "PFP-27/da-locality-boundary",
+    "PFP-27/da-independence-rule",
+    "PFP-27/spec-mub-pilots-literal-pass",
+    "PFP-27/spec-antibody-register",
+    "PFP-27/c029-matching-judge-unsound"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/pfp_detector_adequacy_ledger.md"
+   ],
+   "dag_attach": [
+    "TFQ-0558"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Keeps performed witnessing (measured rates) apart from flags and receipts; records PFP audit findings with source revision 8050c66."
+  },
+  {
+   "title": "Exact Gaussian-integer quantum countermodels",
+   "goal": "Int-scaled 2x2 fixtures: Euler step det -p^2<0, probe order 1/2 vs 1/4, dark port U Z U|0>=i|1>, sigma_x sigma_y sigma_x=-sigma_y.",
+   "result_ids": [
+    "PFP-27/qddc-euler-not-positive",
+    "PFP-27/qddc-probe-order",
+    "PFP-27/qddc-dark-port",
+    "PFP-27/qddc-unitary-negates-harmonic"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/QddcQuantumFixtures.lean",
+    "docs/qddc_quantum_fixtures_verification.json"
+   ],
+   "dag_attach": [
+    "IMG-04",
+    "DER-62"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GaussianIntQuantumReadout"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Turns four Rust-tested countermodels into decide-level facts guarding IMG-04 CPTP and quantum-reading claims."
+  },
+  {
+   "title": "Finite arrival: delta-drop bound and dyadic non-arrival",
+   "goal": "Prove Phi>=0 with drops >=delta>0 bounds steps by Phi0/delta (Nat-scaled), and 2^{-t} as (1,2^t) strictly decreases and stays positive forever.",
+   "result_ids": [
+    "PFP-27/spec-finite-arrival",
+    "PFP-27/qddc-reset-channel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FiniteArrival.lean"
+   ],
+   "dag_attach": [
+    "DER-18"
+   ],
+   "depends_on_omega": [
+    "InternalMetatheory"
+   ],
+   "est_decls": 4,
+   "value": "medium",
+   "why": "Extends DER-18's strict no-return to a counted arrival bound and states why strict rational descent is not enough."
+  },
+  {
+   "title": "Core-only filled-triangle Hodge decomposition",
+   "goal": "Over Int scaled by 3: Laplacian on C^1 of the filled triangle is 3*id, 3g = d alpha + delta beta, components orthogonal, harmonic part zero.",
+   "result_ids": [
+    "PFP-27/qddc-filled-triangle-hodge"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TriangleHodge.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0692"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GenesisIncidence"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Omega has triangle Betti numbers but no Hodge or Laplacian decl; reconstruct Qddc.lean's triangle lemmas without Mathlib."
+  },
+  {
+   "title": "Phase-profile confluence as a Newman instance",
+   "goal": "Anchors Fin n with phases Fin 4, step raises one anchor's phase; prove termination by sum(3-phase) and local confluence, then confluence via local_to_global_confluence.",
+   "result_ids": [
+    "PFP-27/spec-phase-profile-confluence"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PhaseProfileConfluence.lean"
+   ],
+   "dag_attach": [
+    "DER-89"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.LocalToGlobalConfluence"
+   ],
+   "est_decls": 5,
+   "value": "low",
+   "why": "First positive instance for DER-89's Newman lemma; small but stays an abstract counter model, not DPO."
+  }
+ ],
+ "errors_or_overclaims": [
+  "LggrGluingAdapter returned detector_adequacy_certified=true on 3,000 traces while labelling 300 H6 traces local-green/global-red; its adequacy flag does not track defects.",
+  "OesosLab.solve fills DetectorAdequacyReceipt adequate=True, failures=() without running any case (lab.py:188-193 at dc4346860): an input-free success receipt.",
+  "Red verdicts without sound witness: core_mub degree-4 SDP check 'refutes' a PSD Gram matrix; triad search claims non-existence after 64 of 360 points.",
+  "C029 retained primary matching-certificate judge accepts a weight-4 toric L=4 correction with positive odd-set duals although weight 3 exists; old C029 results it certified are not rechecked.",
+  "evaluate_pilot_036..050 return literal PASS metrics and their native receipts take no candidate; stored Sonnet PASS rows 041/045/050 contain words the filters reject.",
+  "Canonical all19 antibody regression checks only ID substring presence; none of the 19 AB entries is an admitted detector with benign/malicious controls.",
+  "QDDC mission formula omega + d alpha + [H,omega] is not Hermitian ([H,omega] anti-Hermitian); a Lindblad Euler step is not positive (det -h^2); zero entropy is purity, not consensus.",
+  "prereg_da_001.md \u00a74.3 names the Adversary checker at workflows/wf18_dossier_replay_campaign/..., but lock_da_001_stage_b.json pins adversary/tests/pilots/replay_runners/...: stale path in prose.",
+  "AB-019 base verifier uses |y_i|<=1; applying it to a weighted L1 objective without normalisation is unsound (spec \u00a79 notes generic weighted needs a declared normalisation).",
+  "Stage B DROPPED is a result about truncated/non-JSON replies (485/492 failures), not evidence that local read-relation detectors add nothing on well-formed traces (7 events < 30)."
+ ]
+}

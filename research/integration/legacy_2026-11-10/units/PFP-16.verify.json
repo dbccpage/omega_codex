@@ -1,0 +1,38 @@
+{
+ "unit": "PFP-16",
+ "checked": 27,
+ "corrections": [
+  {"id": "PFP-16/cost-ge-phi-exactness", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "isPhi_zero_iff takes J d0 : Int -> Int (one Int coordinate), not weighted l1 on Q^E edge vectors; same argument, different carrier. Positive-weight definiteness of l1 unproved."},
+  {"id": "PFP-16/cost-ge-phi-exactness", "field": "status", "old": "python_checked", "new": "prose_only",
+   "evidence": "Exactness iff is a prose proof (paper 001 Sec 2); test_review_regressions.py has no exactness or zero-weight test."},
+  {"id": "PFP-16/phi-coboundary-invariance", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "isPhi_shift is stated for d0 : Int -> Int scalar carrier only; no edge-vector Phi invariance in Omega Lean (kappa_well_defined is closure charge, not Phi)."},
+  {"id": "PFP-16/phi-coboundary-invariance", "field": "status", "old": "python_checked", "new": "prose_only",
+   "evidence": "Ledger PFP001-02 says test_regression_3 checks the section-update case only; Phi(c+Bh)=Phi(c) for reports is prose."},
+  {"id": "PFP-16/involution-cancellation-certificate", "field": "status", "old": "prose_only", "new": "python_checked",
+   "evidence": "001 code/certificate_gate.py verify_sign_free checks the four laws; test_review_regressions.py::test_failed_pairing_laws_refused covers each failed law. +2,-1,-1 stays prose."},
+  {"id": "PFP-16/lean-pair-cancellation", "field": "omega_counterpart", "old": "GeneralBoundaryCancellation.lean:ite_pair_cancel", "new": "GeneralBoundaryCancellation.lean:ite_pair_cancel; education/3_minimal_symbol_systems/lean4/MssnFiniteAlgebra.lean:involution_pair_sum_cancels (single pair, education only)",
+   "evidence": "MssnFiniteAlgebra proves the same one-pair cancellation (sign'=-sign); not in lean4/ core, so INTEGRATE_LEAN of the whole-sum version still stands."}
+ ],
+ "slice_notes": [
+  {"title": "Signed-graph Z2 balance: gauge iff every closed walk is even", "keep": true,
+   "note": "Confirmed new: SemiringTransport has only necessity (Int); RootGaugeNormalization/MarkedGaugeTransport use complete Int tables. Path free. Merge with PFP-19 fixtures slice, same target."},
+  {"title": "Two-signal gate collapse and Hill threshold as sum threshold", "keep": true,
+   "note": "Lemmas A/B verified vs 003 A.2-A.3. Same target TwoSignalGate.lean as PFP-23 slice: do once. Nat form covers integer n only; repo default n=5/2 must stay a prose claim."},
+  {"title": "Sign-reversing involution cancellation on a finite signed sum", "keep": true,
+   "note": "No whole-sum involution lemma in Omega (rect_zero is a fixed transposition). Attach DER-91 rather than DER-01. Shares file with PFP-19 partial-involution slice."},
+  {"title": "Weighted null-space property implies unique l1 optimum in its coset", "keep": true,
+   "note": "Overlaps PFP-17 'Weighted NSP margin bound' and PFP-23 nsp slice; archival SparseLandingGeneral proves dirDeriv_pos, not uniqueness. Fold into one slice."},
+  {"title": "Ledger rows for PFP 000-003: duplicates, audits and scoped claims", "keep": true,
+   "note": "Reclassify exactness and invariance as REFERENCE (scalar-Int isPhi carrier); record PFP001-02 test gap as admitted by the ledger, not hidden."},
+  {"title": "Exact-rational Fock path-gap check", "keep": true,
+   "note": "Bounds re-derived (1/6144 < e^-1/384 < e^-1/2/384; < e^-3/2/32); test passes. research/checks/ does not exist yet; Omega Python lives under code/python/. Keep scope: one carrier."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map marks exactness and coboundary invariance python_checked; both are prose proofs, and Omega's isPhi lemmas are on a scalar Int carrier, so 'duplicate' overstates coverage.",
+  "Map error item on PFP001-02 is not a hidden overclaim: the source ledger itself states the test checks the section-update case only.",
+  "directed-cycle-minimum statement omits h != 0 for the uniform-weight (n-1)-simplex of optima (at h=0 the optimum is the single zero residual).",
+  "Involution pairing certificate is executable in 001 (certificate_gate.py) though the map lists it prose_only from 002 Sec 5."
+ ]
+}

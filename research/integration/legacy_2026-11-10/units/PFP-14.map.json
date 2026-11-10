@@ -1,0 +1,960 @@
+{
+ "unit": "PFP-14",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP papers/non_pfp 006-014: proposal selection on finite L1 obstruction graphs, constraint and observer regulation policies, reasoning-trace validation, and five authority-firewall papers. Real math is small: continuation-stable equivalence (duplicates DER-39), finite calibration completeness with sharpness (new), maximal sound predicate descent along a map (new), and an observer-coverage raw-norm bound with countermodels. Most authority theorems are constructor disjointness or rfl routing tables. Archival copies sit in research/recovered_sources but are not integrated.",
+ "results": [
+  {
+   "id": "PFP-14/contEq-greatest-invariant",
+   "statement": "ContEq D Fam x y := every finite Fam-word W gives D(W x)=D(W y); it is an equivalence inside ker D, stable under Fam, and contains every ker-D-contained Fam-stable relation R.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:contEq_refl,contEq_symm,contEq_trans,contEq_in_kernel,contEq_stable,contEq_maximal",
+   "admissions": [
+    "state type X, readout D, operator family Fam supplied",
+    "words applied head-first (applyAll)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:BehavioralEq, behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement as DER-39; Omega's greatest_invariant_relation also takes an arbitrary relation and adds the quotient and comparison maps."
+  },
+  {
+   "id": "PFP-14/translation-splits-kernel",
+   "statement": "On Int^3 with phiTri(w)=|w1+w2+w3| and T(w)=w+(1,0,0): phi(1,0,0)=phi(-1,0,0)=1 but phi(T(1,0,0))=2, phi(T(-1,0,0))=0, so the pair is not ContEq.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel",
+   "admissions": [
+    "carrier Int x Int x Int",
+    "single translation operator",
+    "readout chosen as cycle-sum magnitude"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word"
+   },
+   "verdict": "REFERENCE",
+   "reason": "A concrete instance of the general distinguishing-word theorem. It adds no new structure, so cite it in the DER-39 write-up at most."
+  },
+  {
+   "id": "PFP-14/triangle-cycle-sum-gauge",
+   "statement": "sum3(f1-f0,f2-f1,f0-f2)=0 and the cycle sum of w-d0 f equals that of w (gauge invariance of triangle holonomy over Int).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:triangle_coboundary_sums_zero,gamma_independent_of_potential",
+   "admissions": [
+    "oriented triangle hard-coded as three Int arguments"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant; lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has triangle and general-cycle gauge invariance."
+  },
+  {
+   "id": "PFP-14/phi-zero-gamma-zero-tautology",
+   "statement": "phi_zero_implies_gamma_zero is proved by `h` because gammaAllOnes and phiCycle are the same definition |a+b+c|; it does not relate a face closure to the quotient residual.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:phiCycle,gammaAllOnes,phi_zero_implies_gamma_zero",
+   "admissions": [
+    "Gamma defined to equal Phi"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi"
+   },
+   "verdict": "REFERENCE",
+   "reason": "The genuine Gamma<=||D||Phi bound is already in Omega (TFQ-0545). This row only records that the PFP sentence is definitional."
+  },
+  {
+   "id": "PFP-14/triangle-phi-equals-abs-cycle-sum",
+   "statement": "On a cyclically oriented triangle Phi(w)=min_f||w-Bf||_1=|w1+w2+w3|; exact iff cycle sum zero; rational primal-dual witness (B^T phi=0, ||phi||_inf<=1, phi.w=||h||_1) certifies optimality.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:Theorem 2.1; code/mod_operator_proposal_core.py:verify_primal_dual_witness",
+   "admissions": [
+    "unit weights",
+    "exact rationals in checker; simplex solver supplies candidate"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the triangle duality and a general certificate lower bound. Unlike PFP-12's validator, the PFP checker here does check B^T z=0."
+  },
+  {
+   "id": "PFP-14/self-loop-zero-incidence",
+   "statement": "A self-loop column of B is zero, so the loop is a cycle: field 2 on loop (0,0) with phi=0, z=1 certifies Phi=2; divergence adds and subtracts z at the same vertex.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/code/tests/test_self_loop_incidence.py",
+   "admissions": [
+    "Fraction arithmetic",
+    "single vertex, single loop edge"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "The correct loop convention is the opposite of the PFP-12 fallback Betti bug. It can serve as a regression note only."
+  },
+  {
+   "id": "PFP-14/label-erasure-path-invariance",
+   "statement": "pathOk (steps.map erase) = pathOk steps: replacing every step name by \"Dummy\" leaves the strict-descent and endpoint-bridge path check unchanged.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:stepOk_erase,bridgeOk_erase,pathOk_erase,both_paths_accept",
+   "admissions": [
+    "Step carries Int before/after values supplied by caller",
+    "pathOk never reads the name field"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:presentation_blind_spot"
+   },
+   "verdict": "REFERENCE",
+   "reason": "True only because the predicate never reads the label. The paper itself says this is no state compression under continuations (the translation example)."
+  },
+  {
+   "id": "PFP-14/lex-policy-label-blind",
+   "statement": "Prop 4.1: the lexicographic strict-descent decision on d=(Phi,Gamma,X) with R_eps ceiling depends only on diagnostics; equal diagnostics give equal decisions; 1/n descent never terminates.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:Proposition 4.1",
+   "admissions": [
+    "auxiliary X declared, default 0",
+    "diagnostics caller-supplied unless recomputed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Fiber constancy of a decision through its argument tuple, which TFQ-0626 already covers."
+  },
+  {
+   "id": "PFP-14/tolerance-ratio-policy-gap",
+   "statement": "R_eps policy: Phi<=eps and Gamma<=eps gives ratio 0; at Phi=1/4000, Gamma=1/2000, eps=1/1000 the policy ratio is 0 while the exact Gamma/Phi=2, so passing a policy ceiling <2 gives no exact ceiling.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 3; papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:sec 3",
+   "admissions": [
+    "eps, Rmax chosen",
+    "rationals"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_ratio_signature (exact ratio only; no tolerance-branch countermodel)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A small cleared-denominator decide countermodel separating the policy ratio from the exact closure ratio fits beside TFQ-0545."
+  },
+  {
+   "id": "PFP-14/local-path-exact-global-not",
+   "statement": "Directed triangle w=(1,0,0): both two-edge path restrictions are exact (trees), they agree on shared edges and glue to w, yet Phi(w)=1.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:chart1_is_coboundary,chart2_is_coboundary,global_cycle_obstructed",
+   "admissions": [
+    "charts are hard-coded integer differences"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already has the local-solvable, global-obstructed triangle."
+  },
+  {
+   "id": "PFP-14/periodic-orbit-no-selection",
+   "statement": "Cyclic shifts of (1,0,0) keep Phi=1, so no step of the period-3 orbit satisfies strict descent (global_step_not_descent, cyclic_shift_preserves_cycle_sum).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:global_step_not_descent,cyclic_shift_preserves_cycle_sum",
+   "admissions": [
+    "D=0, X=0 declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Decide-level facts about three integers; follows from cycle-sum invariance."
+  },
+  {
+   "id": "PFP-14/skew-commutator-closure",
+   "statement": "For A^T=-A, B^T=-B, [A,B]^T=-[A,B]; vector-valued Phi_g with norm g on R^k is zero iff exact (coordinatewise path sums).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/non_pfp/006_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 7",
+   "admissions": [
+    "real matrices",
+    "norm g chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Standard linear algebra, unused by the Omega spine."
+  },
+  {
+   "id": "PFP-14/closure-le-opnorm-phi",
+   "statement": "Prop 2.1: for C0-B->C1-D->C2 with DB=0, Gamma(w)=||Dw||_1 <= ||D||_{1->1} Phi(w); hence Phi=0 implies Gamma=0; on a filled triangle Phi=Gamma=|w1+w2+w3|.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/constraint_regulation.md:Proposition 2.1",
+   "admissions": [
+    "finite real coordinates",
+    "l1 on C1 and C2",
+    "attainment by closedness of im B"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_charge_le_opnorm_mul_phi, closure_ratio_bound_of_infimum"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "TFQ-0545 already has the cleared-denominator infimum form. 007's Lean does not prove it (stated in its sec 5)."
+  },
+  {
+   "id": "PFP-14/ratio-guard-cases",
+   "statement": "ratioAdmits g c r over Rat: g=0,c>0 rejects; g=c=0 passes; g>0 admits iff c<=r*g; passesGuards adds descent cand<=cur; tearing after descent rejects.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:ratio_infinite_rejects,collapsed_pair_passes,ratio_positive_rejects,ratio_positive_admits,descent_rejects,tearing_after_descent",
+   "admissions": [
+    "Rat with core decidable order; axiom report shows Classical.choice, Quot.sound, propext",
+    "Rmax>0 supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:closure_ratio_signature"
+   },
+   "verdict": "REFERENCE",
+   "reason": "These are unfoldings of a policy definition. Omega's choice-free cleared-denominator ratio already states the ceiling."
+  },
+  {
+   "id": "PFP-14/deletion-passes-ratio-guard",
+   "statement": "Counterexample 3.1: deleting an edge and its face from a filled triangle leaves a path; Phi'=Gamma'=0 so passesGuards 3 0 0 r = true. Descent+ratio guards do not detect constraint deletion.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes; constraint_regulation.md:Counterexample 3.1",
+   "admissions": [
+    "Lean checks only the numbers (3,0,0); the carrier change is prose",
+    "Rat"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:whole_space_repair_does_not_solve (nearest; not the same)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Worth a carrier-level Lean countermodel: residual-only guards cannot see a carrier change without an explicit carrier-preservation premise."
+  },
+  {
+   "id": "PFP-14/expansion-lift-condition",
+   "statement": "liftAdmitted dG dS pen = (pen < dG + S/2): a declared policy for representation expansion; lift_rejects/lift_accepts are its two branches.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:liftAdmitted,lift_rejects,lift_accepts",
+   "admissions": [
+    "coefficient 1/2 and penalty c_dim chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "An arbitrary policy weight with no mathematical content."
+  },
+  {
+   "id": "PFP-14/tolerance-band-selection",
+   "statement": "Prop 4.1: the eps-band rule (score band, alignment band, then name) picks o with F_o<=F_min+eps, X_o<=X_min+eps, not a minimizer; eps=1/10, (0,1/2) vs (1/20,0) picks the second.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:select2,outside_eps_loses,lower_xi_in_score_tie,name_orders_exact_tie; constraint_regulation.md:Proposition 4.1",
+   "admissions": [
+    "Lean covers two candidates only; the n-candidate band rule is prose",
+    "weights 1,1/2,1/5,1/10 chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "A selection policy with no Omega analogue. It does not rise to a 'minimum' in the AGENTS sense, since no task, comparison class or cost is fixed."
+  },
+  {
+   "id": "PFP-14/refusal-tag-classification",
+   "statement": "classify: empty list -> RefusedStalled; all InvalidInput -> InvalidInput; after stripping InvalidInput, uniform Tearing or Descent -> that tag; any mixture -> RefusedStalled.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:classify,classify_all_tearing,classify_all_descent,classify_all_invalid,mixed_stalls",
+   "admissions": [
+    "String tags"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational routing over strings."
+  },
+  {
+   "id": "PFP-14/weighted-coordinate-bound",
+   "statement": "Prop 4.3: with JointlyAdequate bundle m and BundleAdmissible c->c' (N_o(c')<=N_o(c)+tol_o), each k<m has an observer with w>0 and w|c'_k|<=N_o(c)+tol_o; w>=1 bounds |c'_k|.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean:bundle_relative_non_tearing,bundle_non_tearing_unit_bound; lean4/ObserverRobustControlCore.lean:coord_le_weightedNorm,observer_bounds_coordinate",
+   "admissions": [
+    "List Nat weights, List Int cochains",
+    "raw input norm, no quotient minimization",
+    "weightedNorm truncates to the shorter list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no finite-observer coverage bound. A core-only port with the blind-mode and quotient countermodels is a bounded observer-adequacy slice."
+  },
+  {
+   "id": "PFP-14/blind-mode-transfer",
+   "statement": "Bundle [O1,O2] with weights [1,0,0],[0,1,0], tol 0 admits [1,1,0]->[0,0,K] for every K; adding O3=[0,0,1] makes it jointly adequate and rejects every K>=1.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean:blind_transfer_admitted,adequate_bundle_rejects_transfer,adequateBundle_is_jointly_adequate,blindBundle_unmonitored_coord2",
+   "admissions": [
+    "three raw coordinates",
+    "zero tolerances"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FunctionalClassification.lean:BlindSpot, linked_blind_spot (single observer only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A multi-observer coverage countermodel. Omega's BlindSpot is single-report. This goes in the same slice as the coordinate bound."
+  },
+  {
+   "id": "PFP-14/quotient-seminorm-no-raw-bound",
+   "statement": "Counterexample 4.2: one edge, B=(-1,1), full coverage, weight 1: w_t=(t)=B(0,t) has Phi=Gamma=0, so 0->w_t is admitted for all t though |w_t|=|t|; a quotient residual cannot bound raw coordinates.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:Counterexample 4.2; code/tests/test_coordinate_scope.py:test_exact_one_edge_counterexample_to_raw_coordinate_bound",
+   "admissions": [
+    "exact Fraction residual check; LP observer is illustrative float"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It fixes the scope of the weighted bound: raw norm versus quotient seminorm. A decide-level Int statement is about 2 declarations."
+  },
+  {
+   "id": "PFP-14/ceiling-and-empty-bundle",
+   "statement": "worstPhi bundle c = max_o N_o(c); CeilingAdmitted bounds every observer by M (ceiling_bounds_each), excess rejects; an empty bundle is not jointly adequate for m>0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean:worstPhi_ge_mem,ceiling_bounds_each,excess_not_ceiling,empty_not_jointly_adequate",
+   "admissions": [
+    "Nat-valued norms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small companion lemmas for the observer-coverage slice."
+  },
+  {
+   "id": "PFP-14/covered-transfer-and-drift",
+   "statement": "Full coverage does not forbid moving defect between observed coordinates (weights (2,1): (1,0)->(0,1) lowers norm 2->1); T steps with tolerance give Phi_T<=Phi_0+sum eps_t, no uniform bound.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:sec 3, sec 5",
+   "admissions": [
+    "weights chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record it as a scope fence on the coverage slice: coverage bounds magnitude, not location, and drift grows with T."
+  },
+  {
+   "id": "PFP-14/trace-exact-repair-and-dual-cert",
+   "statement": "TraceValidator: BFS over a spanning forest decides d0 alpha=w exactly over Q; certify_dual accepts phi only if |phi_e|<=1 and divergence 0, returns <w,phi>; triangle (0,0,1) gives Phi=1, path gives 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/non_pfp/009_reasoning_trace_validation_via_l1_obstruction_geometry/code/mod_reasoning_trace_validation_core.py:TraceValidator.exact_repair,certify_dual,validate_trace",
+   "admissions": [
+    "scipy float LP proposes; Fraction certifies",
+    "carrier graph declared by caller"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the root-gauge exactness decision and the dual certificate. The Python checks dual feasibility correctly."
+  },
+  {
+   "id": "PFP-14/collapsing-detector-all-exact",
+   "statement": "DetectorAdequacy (C12): an extractor pi0 with C^1=0 makes Phi=Gamma=0, so every trace is Exact, deterministically and replayably; replayability does not imply adequacy. Marked OPEN.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "papers/non_pfp/009_reasoning_trace_validation_via_l1_obstruction_geometry/reasoning_trace_validation_via_l1_obstruction_geometry_claim_ledger.md:C12",
+   "admissions": [
+    "realization functor pi supplied by caller"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FunctionalClassification.lean:linked_blind_spot; lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
+   },
+   "verdict": "REFERENCE",
+   "reason": "The collapse countermodel is the constant-report instance of Omega's blind-spot results. The adequacy obligation itself has no route."
+  },
+  {
+   "id": "PFP-14/trace-d1d0-not-derivable",
+   "statement": "C10a: d1 o d0=0 cannot be derived for extractors over Text; the complex condition is an admitted obligation on pi, not a theorem.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "papers/non_pfp/009_reasoning_trace_validation_via_l1_obstruction_geometry/reasoning_trace_validation_via_l1_obstruction_geometry_claim_ledger.md:C10a",
+   "admissions": [
+    "Text admission channel"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:kappa_descends_iff (DER-54 countermodels when d1 o d0 != 0)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already prices the d1 d0=0 premise (DER-54)."
+  },
+  {
+   "id": "PFP-14/coproduct-residual-not-auth",
+   "statement": "In Terminal=AuthEvidence+ResidualOutcome, Sum.inr r is never Sum.inl e; with a residual witness, forall r, IsAuth (inr r) is empty; diagnostic and guarded routes have disjoint images.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/010_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:residual_not_auth,nat_residual_auth_empty,authExtractor_empty,diagnostic_not_guarded_auth,bridge_mutual_exclusion,bridge_diagnostic_carries_no_authority",
+   "admissions": [
+    "authority defined as membership in the left summand",
+    "String payload records"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Constructor disjointness, the same content as Omega's AuthorityEffect.None vs External injection."
+  },
+  {
+   "id": "PFP-14/seven-guard-factorization",
+   "statement": "IsAuth_S t (inl e with all seven Bool guards true) implies IsGuardedAuth t; any GuardedAuthEvidence satisfies IsAuth_S since it carries guards_pass.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/010_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:is_auth_s_factors_through_is_auth,guarded_evidence_satisfies_is_auth_s",
+   "admissions": [
+    "seven guards are uninterpreted Bool fields"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Projection out of a conjunction, with no content beyond its definitions."
+  },
+  {
+   "id": "PFP-14/obstruction-fails-truthful-delta-guard",
+   "statement": "If c is not a coboundary (IsObstruction) and the deltaZero guard is assumed truthful (deltaZero=true -> IsCoboundary c), the seven guards cannot all pass.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/010_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards",
+   "admissions": [
+    "truthfulness of the guard is a hypothesis, not checked",
+    "C1 E := E -> Int, d0 from src/tgt"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound (certified nonexactness)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Modus tollens on an assumed guard-truth premise. Omega certifies nonexactness by an actual dual witness."
+  },
+  {
+   "id": "PFP-14/finite-calibration-completeness",
+   "statement": "If spec and det are constant on each class of a finite list partition and reps hits every class, then spec=det on reps iff spec=det on the whole carrier.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/011_authority_firewall_and_verification_limits/lean4/Calibration.lean:calibration_from_representatives,representatives_from_calibration,mem_carrier",
+   "admissions": [
+    "classes as List (List Nat)",
+    "Bool-valued spec and detector",
+    "no axiom report shipped in this folder"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no representative-test-suite completeness theorem. It is a clean finite statement about when a finite test certifies a detector, and is core-only."
+  },
+  {
+   "id": "PFP-14/calibration-sharpness",
+   "statement": "With pairwise disjoint classes, if reps misses class miss containing witness, flipOn miss spec is class-constant, agrees on reps, differs at witness; e.g. [[0],[1,2],[3,4]], reps [0,1].",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/011_authority_firewall_and_verification_limits/lean4/Calibration.lean:sharpness,example_sharpness,example_complete",
+   "admissions": [
+    "disjointness hypothesis needed for flip constancy",
+    "DecidableEq Nat membership"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The matching lower bound: every class needs a representative (task: certify det=spec; class: class-constant Bool maps; cost: tested points)."
+  },
+  {
+   "id": "PFP-14/four-case-calibration-record",
+   "statement": "MinimumCalibrationRecord: positive, negative, collision and metamorphic cases reject the constant terminalizer T_collapse(x)=ExactRepair; four cases do not establish adequacy over an unbounded class.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/non_pfp/011_authority_firewall_and_verification_limits/code/mod_verification_limits_core.py:MinimumCalibrationRecord; authority_firewall_and_verification_limits_claim_ledger.md:AVF-030-C02,C03,C07",
+   "admissions": [
+    "case suite chosen by author"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "A test-suite design. The theorem behind it is calibration completeness."
+  },
+  {
+   "id": "PFP-14/capability-non-constructibility",
+   "statement": "AuthorityCapability cannot be constructed by untrusted RuntimeResult; fabricated/unbound/tampered witnesses and object() bypasses route to RefusalDefect; HMAC sovereign witness.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/non_pfp/011_authority_firewall_and_verification_limits/code/mod_verification_limits_core.py:AuthorityCapability,StructuralVerificationGate.evaluate_result,SovereignDescentVerifier",
+   "admissions": [
+    "Python has no enforced object-capability boundary; ledger fences this",
+    "HMAC key supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational security code, outside Omega's mathematical scope."
+  },
+  {
+   "id": "PFP-14/role-failure-bijection",
+   "statement": "Six Roles and six FailureModes with roleToFailure/failureToRole mutually inverse; collapseOutcome r false = some (roleToFailure r) and the failure identifies the removed role.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean:roleToFailure,failureToRole,roleToFailure_injective,collapse_failure_identifies_removed_role",
+   "admissions": [
+    "the correspondence is a hand-written table",
+    "collapseOutcome defined to return that table entry"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "The bijection is stipulated by two match tables. Nothing about role collapse is derived."
+  },
+  {
+   "id": "PFP-14/payload-quotient-no-role-classifier",
+   "statement": "f on TypedPacket factors through the payload quotient iff it is payload-fiber-constant; packetFailureClassifier is not, given an inhabited payload and two distinct roles.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean:payload_classifier_factors_iff,role_failure_not_factor_through_payload_quotient,role_failure_no_quotient_factor,payload_green_role_failure_red",
+   "admissions": [
+    "Quotient via Quot.sound",
+    "payload type inhabited"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; lean4/ZeroEquivalence.lean:unary_descends_iff, unary_no_factor_of_witness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Fiber-constancy factorization and witness non-factorization already exist in Omega."
+  },
+  {
+   "id": "PFP-14/forall-along-map-maximal-descent",
+   "statement": "all_q q A y := forall x, q x=y -> A x; pullback q B <= A iff B <= all_q q A; all_q is sound and maximal; exact iff A fiber-constant; mixed fiber blocks any B; composes and distributes over and.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean:lawvere_adjunction,descent_soundness,descent_maximality,exact_preservation_iff_fiber_constant,mixed_fiber_obstruction,descent_composition,descent_conjunction",
+   "admissions": [
+    "Prop-valued predicates, arbitrary types X Y",
+    "no axioms per report"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:FiberConstant (function descent only; no predicate right adjoint)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has function descent but not the largest sound predicate on the presentation (one-sided guard descent). About 8 core-only declarations."
+  },
+  {
+   "id": "PFP-14/terminal-auth-disjointness",
+   "statement": "Terminal has five constructors; isAuthority/isResidual/isRefusal are pairwise disjoint; Auth p pipe needs pipe p = authority tok with matching id, replayable, nonempty verifier and digest.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean:authority_not_residual,residual_output_not_auth,refusal_output_not_auth,budget_unknown_not_auth,unreplayed_token_invalid",
+   "admissions": [
+    "validity contract defined by four field checks"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Constructor disjointness. Omega's acceptance/authority separation is the substantive version."
+  },
+  {
+   "id": "PFP-14/residual-three-class-honesty",
+   "statement": "classifyResidual exact closed in {resolvedExact, closedResidual, openResidual}; a non-exact input is never resolvedExact. F2 fixture d0(a)=(a,0,0), d1(x,y,z)=z gives (0,1,0) closed non-exact.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/AuthorityResidual.lean:classifyResidual,non_exact_residual_not_resolved; code/cochain_example.py:d0,d1,evaluate_cochain",
+   "admissions": [
+    "exactness and closure supplied as Bool inputs in Lean",
+    "F2 complex declared in Python"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega derives the trichotomy from cochain data (DER-54). PFP's Lean takes the two bits as inputs."
+  },
+  {
+   "id": "PFP-14/refusal-monad-short-circuit",
+   "statement": "RefusalM (success|refusal String) satisfies the monad laws, refusal is a left zero for bind, and a 5-stage bind chain returns the first stage refusal.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/ExceptionPipeline.lean:bind_pure,bindR_refusal_left_zero,bind_right_id,bindR_assoc,pipeline5_*_refusal_propagates",
+   "admissions": [
+    "isomorphic to Except String"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Lean core's Except already gives this."
+  },
+  {
+   "id": "PFP-14/adversarial-benchmark-self-scored",
+   "statement": "adversarial_benchmark builds an author-chosen attack suite and reports that the fenced pipeline blocks all of it while an unfenced baseline does not.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/non_pfp/012_role_non_impersonation_and_authority_preservation/code/adversarial_benchmark.py:build_benchmark_suite,evaluate_pipeline_benchmark,evaluate_unfenced_baseline",
+   "admissions": [
+    "suite and defense stages written together"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Circular evidence: the suite is designed for the defense. It says nothing about adequacy."
+  },
+  {
+   "id": "PFP-14/hidden-bit-gluing-census",
+   "statement": "Hand-listed GluingEval rows: hiddenBit has 4 locally green, 2 global-red (ratio 1/2); alwaysGlobalRed ratio 1; restrictedAcceptance has 0 defects with 1 accepted.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/013_the_authority_gap/lean4/AuthorityGap.lean:hidden_bit_counts,hidden_bit_half,local_green_does_not_imply_global,unconditional_red_ratio,restricted_acceptance_zero_defect",
+   "admissions": [
+    "Bool pairs typed in by hand, not computed from the hidden-bit model"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's local-green global-red obstruction is the structural version. These rows count stipulated booleans."
+  },
+  {
+   "id": "PFP-14/constant-boundary-no-factor",
+   "statement": "No f : Unit -> Bool satisfies f () = !h for all h : Bool: a varying global verdict cannot factor through a constant boundary, even when accepted trials are sound.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/013_the_authority_gap/lean4/AuthorityGap.lean:global_evaluation_does_not_factor",
+   "admissions": [
+    "carrier Bool, boundary Unit"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization; lean4/WitnessedDifference/RefinementFactorization.lean:collapsed_bool_identity_does_not_factor"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The same Bool-through-Unit non-factorization already exists in Omega."
+  },
+  {
+   "id": "PFP-14/zero-ngd-iff-as-soundness",
+   "statement": "Prop 3.1: NGD = P(global reject | local accept); NGD=0 iff acceptance is almost surely sound, given positive accepted mass; zero NGD does not need boundary factorization (Ex 3.4).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/non_pfp/013_the_authority_gap/the_authority_gap_claim_ledger.md:CLM-005-008,CLM-005-015,CLM-005-016",
+   "admissions": [
+    "probability on trials declared",
+    "undefined when nothing is locally accepted"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "A conditional-rate definition. In a ledger it can separate a zero conditional defect from factorization, without new code."
+  },
+  {
+   "id": "PFP-14/backlog-growth-nat",
+   "statement": "backlog rG rV t = (rG-rV)*t over Nat is positive when rV<rG and t>0; share identity 3t*10=(7t+3t)*3.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/013_the_authority_gap/lean4/AuthorityGap.lean:backlog,backlog_positive,verified_share",
+   "admissions": [
+    "Nat truncated subtraction hides rV>rG",
+    "constant rates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Elementary rate arithmetic, outside Omega's scope."
+  },
+  {
+   "id": "PFP-14/cycle-primal-dual-certificates",
+   "statement": "On the 3-edge cycle d0, delta=(1,1,-2) with alpha=(0,1,2) is exact (optimum 0); delta=(1,1,1) with dual (1,1,1), d0^T y=0, ||y||<=1, has optimum 3; rerun here: both PASS.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/non_pfp/013_the_authority_gap/code/verify_witnesses.py; docs/witnesses/cycle_certificates.json",
+   "admissions": [
+    "Fraction arithmetic",
+    "C2=0 so Gamma=0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality; lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves triangle primal-dual optimality in Lean."
+  },
+  {
+   "id": "PFP-14/exactness-fraud-bool",
+   "statement": "exactnessFraud = authorized && (!descentExecuted || (claimsExact && !residualExact)); missing descent or nonzero residual is refuted; a scoped claim (claimsExact=false) is not.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/013_the_authority_gap/lean4/AuthorityGap.lean:exactnessFraud,missing_descent_is_refuted,nonzero_residual_is_refuted,scoped_residual_is_outside_this_rule",
+   "admissions": [
+    "four Bool fields supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "A Boolean policy formula checked by decide."
+  },
+  {
+   "id": "PFP-14/lggr-global-split",
+   "statement": "On index n, if localOk (color constant on related pairs) and not jointOk (color and verdict), some related i,j<n share color and differ in verdict; two-point true, three-point false.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/014_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:lggr_has_global_split,two_point_lggr,three_point_not_lggr",
+   "admissions": [
+    "relation from bounded Warshall closure on Nat",
+    "Bool checks over rangePairs n"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the setoid form, witness pair to no joint descent. PFP gives the decidable converse over a bounded index, which Omega's form makes routine."
+  },
+  {
+   "id": "PFP-14/refinement-class-increase",
+   "statement": "For nonempty fibers, refinedSize = #fibers + sum(distinct_i - 1); demo [[0,1,0],[2,2]] gives 3 = 2 + 1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/014_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:increase_formula,distinct_pos,sum_sub_one,demo_formula",
+   "admissions": [
+    "distinct count by list scan"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-24"
+   },
+   "verdict": "REFERENCE",
+   "reason": "A counting identity. Omega's DER-24 strict-refinement class counting is stronger."
+  },
+  {
+   "id": "PFP-14/halt-status-tables",
+   "statement": "evalHalt/evalCounterfeit: no gates -> nonAuthorityHalt; gates, no witness -> checklistCertified; gates+witness -> authority; positive residual -> refusal; unhalted -> proposalOnly.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/014_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:evalHalt,evalCounterfeit,halt_alone_not_authority,gates_and_witness_authority,residual_surface_counterfeit",
+   "admissions": [
+    "every theorem is rfl on a lookup table",
+    "'authority' is a constructor returned when two Bools are true"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+   },
+   "verdict": "REFERENCE",
+   "reason": "A routing table only. The ledger already withdraws gate sufficiency (FA-D3C) and leaves gate minimality OPEN (FA-D4)."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Finite calibration completeness and sharpness",
+   "goal": "Prove that a class-constant detector agrees with a class-constant spec on a finite partition iff it agrees on a hitting representative set, and that omitting a class admits a flipped counterexample.",
+   "result_ids": [
+    "PFP-14/finite-calibration-completeness",
+    "PFP-14/calibration-sharpness"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RepresentativeCalibration.lean",
+    "docs/representative_calibration_verification.json",
+    "dag node DER-95 (new) + dag/derivations entry"
+   ],
+   "dag_attach": [
+    "DER-69",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 14,
+   "value": "high",
+   "why": "New to Omega: a finite test certifies a detector exactly under class-constancy, with a matching lower bound. Task, comparison class and cost are explicit. Source PFP@8050c66 011 Calibration.lean."
+  },
+  {
+   "title": "Maximal sound descent of a predicate along a map",
+   "goal": "Add all_q (forall along q) with pullback adjunction, soundness, maximality, exactness iff fiber constancy, mixed-fiber obstruction, composition and conjunction.",
+   "result_ids": [
+    "PFP-14/forall-along-map-maximal-descent"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PredicateDescent.lean"
+   ],
+   "dag_attach": [
+    "DER-43",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Descent"
+   ],
+   "est_decls": 9,
+   "value": "medium",
+   "why": "It is the one-sided, guard-safe partner of Omega's function descent. It shows exactly what an admission predicate keeps when pushed to a coarser report. Source PFP@8050c66 012 AuthorityDescent.lean."
+  },
+  {
+   "title": "Observer-bundle coverage bound and its countermodels",
+   "goal": "Prove the weighted raw-norm coordinate bound under joint adequacy, the blind-mode transfer countermodel, the ceiling lemmas, and that a quotient residual gives no raw bound (one-edge exact shift).",
+   "result_ids": [
+    "PFP-14/weighted-coordinate-bound",
+    "PFP-14/blind-mode-transfer",
+    "PFP-14/ceiling-and-empty-bundle",
+    "PFP-14/quotient-seminorm-no-raw-bound",
+    "PFP-14/covered-transfer-and-drift"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ObserverCoverage.lean"
+   ],
+   "dag_attach": [
+    "DER-69"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.FunctionalClassification"
+   ],
+   "est_decls": 16,
+   "value": "medium",
+   "why": "Omega's blind-spot results cover one report. This adds a multi-observer coverage theorem with a quotient-vs-raw scope fence and rejects the 'non-tearing' naming. Source PFP@8050c66 008 Lean."
+  },
+  {
+   "title": "Residual-only guards miss tolerance gaps and carrier deletion",
+   "goal": "Decide-level Int countermodels: eps-policy ratio 0 vs exact ratio 2, and a filled-triangle deletion passing descent and ratio guards; then restate the guard with a carrier-preservation premise.",
+   "result_ids": [
+    "PFP-14/tolerance-ratio-policy-gap",
+    "PFP-14/deletion-passes-ratio-guard"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/Obstruction.lean (append) or lean4/WitnessedDifference/GuardScope.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0545"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Obstruction"
+   ],
+   "est_decls": 6,
+   "value": "low",
+   "why": "These countermodels fence the existing closure-ratio bound, keeping specification and performed witnessing separate. Rebuild over cleared-denominator Int to avoid 007's Classical.choice via Rat."
+  },
+  {
+   "title": "Ledger of PFP 006-014 authority and proposal rows",
+   "goal": "Map each PFP non_pfp 006-014 claim to its Omega duplicate or mark it reference/skip, and record the definitional or tautological Lean rows and stale ledger entries listed here.",
+   "result_ids": [
+    "PFP-14/contEq-greatest-invariant",
+    "PFP-14/coproduct-residual-not-auth",
+    "PFP-14/payload-quotient-no-role-classifier",
+    "PFP-14/lggr-global-split",
+    "PFP-14/zero-ngd-iff-as-soundness",
+    "PFP-14/role-failure-bijection",
+    "PFP-14/phi-zero-gamma-zero-tautology",
+    "PFP-14/halt-status-tables"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP-14 rows)"
+   ],
+   "dag_attach": [
+    "DER-39",
+    "DER-54",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "This stops later waves from re-importing constructor-disjointness 'authority' theorems as new results. Every row cites PFP@8050c66."
+  }
+ ],
+ "errors_or_overclaims": [
+  "006 Proposal.lean phi_zero_implies_gamma_zero is proved by `h` because gammaAllOnes is defined as the same |a+b+c| as phiCycle; it is not a closure-vs-residual result.",
+  "006 manuscript sec 8 says the Lean finite path example uses natural-number before/after values; Step.beforePhi/afterPhi are Int (stale).",
+  "006 pathOk_erase ('label erasure preserves path acceptance') holds only because pathOk never reads the name field; it is not a compression or invariance result.",
+  "008 names bundle_relative_non_tearing and calls the blind model a '3-cycle disjoint classes' counterexample; the Lean bounds raw input coordinates only, with no cycle or quotient.",
+  "008 weightedNorm silently truncates to the shorter of weights/cochain, so extra cochain coordinates are unmonitored unless JointlyAdequate covers them; m is not tied to the cochain length.",
+  "009 claim ledger C14 says the protocol is 'unimplemented' (no Rust), yet code/mod_reasoning_trace_validation_core.py implements exact repair and dual certification in Python (stale).",
+  "010 title 'machine-checked separation of evidence from authority': the theorems are Sum.inl/Sum.inr constructor disjointness; obstruction_cannot_pass_truthful_guards assumes guard truthfulness.",
+  "010 Lean uses namespace OmegaCore.ResidualClosureLayer, which could be mistaken for Omega Codex code; it has no relation to Omega's modules and must not be imported under that name.",
+  "011 ledger says R verifies D=A 'iff R covers every class'; Lean proves coverage gives (reps agree iff global) and a flipped counterexample when a class is missed. D=A can hold uncovered.",
+  "011 folder ships Calibration.lean without an axiom report or Census, unlike its siblings, so its lean_proved status is unreplayed here.",
+  "012 RoleFailure: the six-role/six-failure 'correspondence' and collapse_failure_identifies_removed_role are a stipulated match table and its inverse, not a derived law.",
+  "012 adversarial benchmark reports full defense against an attack suite written alongside the defense; this is not evidence of adequacy.",
+  "013 hidden-bit 'census' rows (local green, global red) are typed by hand as Bool pairs, not computed from the hidden-bit/action model they describe.",
+  "013 backlog over Nat uses truncated subtraction, so backlog is 0 whenever rV>=rG; this hides negative backlog rather than modelling it.",
+  "014 evalHalt/evalCounterfeit 'authority' theorems are rfl lookups; the ledger rightly withdraws gate sufficiency (FA-D3C) but section 6 prose still reads as a characterization.",
+  "007 Regulate.lean depends on Classical.choice via core Rat; porting it to Omega needs a cleared-denominator Int form to stay choice-free like TFQ-0545."
+ ]
+}

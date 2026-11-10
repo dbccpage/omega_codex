@@ -1,0 +1,447 @@
+{
+ "unit": "PFP-45",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Six PFP certified-challenge packets (C018-C023): signed-graph frustration index with packing and exhaustive lower bounds, degree-2 extension or obstruction with Phi2 L1 duality and mod-m torsion, F2 double-complex spectral-sequence pages, the commuting-Pauli ground-state solver (Q40-R), stabilizer code distance, and Clifford tableau synthesis. Each packet has a reference solver, dual Python checkers, mutation suites and generated judge cases. All 537 tests pass. The specs overstate what was built: LRAT, septa and the stated scale are missing.",
+ "results": [
+  {
+   "id": "PFP-45/frustration-index-switching-min",
+   "statement": "Signed graph: l(S) = min edges deleted to reach balance = min over switchings s of #edges with s_u*sigma_e*s_v=-1 = min Hamming weight of sigma+delta s in H^1(G;Z/2) (Harary).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c018_signed_graph_frustration_index/CHALLENGE.md:§2-3; judge_packet/checkers/frustration_checker.py:_exhaustive_optimum",
+   "admissions": [
+    "simple graph, signs in {+1,-1} supplied",
+    "switching s and -s identified",
+    "equality is cited (Harary 1953), not proved; only exhaustive replay for |V|<=20"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No signed-graph/switching result in Omega; Z/2 coboundary min-weight extends DER-13 and the parity frustration of TFQ-0588 to a priced minimum."
+  },
+  {
+   "id": "PFP-45/k4-all-negative-l2-packing-gap",
+   "statement": "All-negative K4: l = 6 - maxcut(K4) = 2, yet every two triangles share an edge and 4-cycles are even, so the negative-cycle packing bound gives only 1.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c018_signed_graph_frustration_index/CHALLENGE.md:§3 (known small value); participant_packet/examples",
+   "admissions": [
+    "carrier K4 with all signs -1",
+    "comparison class: all 2^3 switchings modulo global flip",
+    "cost: count of deleted edges"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates structural obstruction (class nonzero, l>=1) from the cost minimum (l=2); finite decide-sized in core Lean."
+  },
+  {
+   "id": "PFP-45/odd-walk-packing-lower-bound",
+   "statement": "k pairwise edge-disjoint closed walks, each traversing negative edges an odd number of times (with multiplicity), certify l >= k; parity on a closed walk is switching-invariant.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c018_signed_graph_frustration_index/judge_packet/checkers/frustration_checker.py:_verify_packing",
+   "admissions": [
+    "odd-multiplicity edges of a walk form an even subgraph containing a negative cycle (argued in docstring)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (k=1, 3-cycle only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the single odd triangle; switching-invariance of walk parity and additivity over disjoint walks are new."
+  },
+  {
+   "id": "PFP-45/all-negative-maxcut-hardness",
+   "statement": "For all-negative signed graphs l = |E| - maxcut(G), so computing the frustration index decides MAX-CUT and is NP-hard.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c018_signed_graph_frustration_index/CHALLENGE.md:§2",
+   "admissions": [
+    "reduction cited (Karp 1972), not checked"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard textbook reduction; Omega's complexity atlas need only cite it."
+  },
+  {
+   "id": "PFP-45/block-additivity",
+   "statement": "l(S) is the sum of l over 2-connected blocks since every cycle lies in one block; reference solver decomposes by blocks.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c018_signed_graph_frustration_index/CHALLENGE.md:§3 item 4; reference_solver/graph_blocks.py",
+   "admissions": [
+    "block decomposition supplied by solver code; checker does not accept a per-block certificate"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard graph fact; not used by the judge checker."
+  },
+  {
+   "id": "PFP-45/c018-unknown-admission-rule",
+   "statement": "Checker admits UNKNOWN only for |V|>20, with upper = negatives of a 1-flip-locally-optimal switching, lower = a maximal odd-walk packing, and lower < upper.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c018_signed_graph_frustration_index/judge_packet/checkers/frustration_checker.py:check_frustration_certificate",
+   "admissions": [
+    "|V|<=20 cutoff for exhaustive replay (2^(|V|-1) switchings)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Protocol rule for honest refusal; 27 tests pass; nothing for Omega Lean beyond the packing bound."
+  },
+  {
+   "id": "PFP-45/h2-extension-obstruction-dichotomy",
+   "statement": "On an oriented 2-complex over Q exactly one holds: B = d1 A, or some 2-cycle Z (d2 Z = 0) has <B,Z> != 0, since (im d1)^perp = ker d2 = H_2(K;Q).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c019_h2_obstruction_extension/CHALLENGE.md:§3 Mode Q; judge_packet/checkers/h2_obstruction_checker.py",
+   "admissions": [
+    "integer boundary maps with d1 d2 = 0 supplied",
+    "exact Fraction arithmetic"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_exact_2cochain_iff_bianchi_zero"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the b2=1 hollow-tetrahedron instance (DER-55); the general statement is linear algebra."
+  },
+  {
+   "id": "PFP-45/phi2-l1-lp-duality",
+   "statement": "Phi2(B) = min_A sum w_f|B_f-(d1A)_f| = max{<B,y> : d2 y = 0, |y_f| <= w_f}; hollow tetrahedron B=(1/4,-1/4,1/4,-1/4) gives Phi2 = 1, y = (1,-1,1,-1).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c019_h2_obstruction_extension/CHALLENGE.md:§3; participant_packet/examples/ex01.json",
+   "admissions": [
+    "positive rational face weights supplied",
+    "LP duality cited, checked only by primal = dual replay"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as DER-55 primal-dual L1 on the hollow tetrahedron (unit weights)."
+  },
+  {
+   "id": "PFP-45/integral-torsion-mod-m-certificate",
+   "statement": "Mode Z: an integer chain Z with d2 Z = 0 mod m and <B,Z> != 0 mod m certifies no integral A with d1 A = B; RP2 gives H^2(RP2;Z) = Z/2 though B extends over Q.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c019_h2_obstruction_extension/CHALLENGE.md:§3 Mode Z; judge_packet/cases/base_z_rp2_obstructed_01.json",
+   "admissions": [
+    "6-vertex RP2 triangulation supplied",
+    "modulus m chosen by solver"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same RP2 mod-2 certificate as TFQ-0549; the general mod-m soundness is a one-line pairing argument."
+  },
+  {
+   "id": "PFP-45/cancelling-flux-still-obstructed",
+   "statement": "Two disjoint hollow tetrahedra with shell pairings +4 and -4: total flux 0, yet B is obstructed (each shell's 2-cycle pairs nonzero); a total-flux test misclassifies it.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c019_h2_obstruction_extension/judge_packet/cases/poison_cancelling_flux_01.json",
+   "admissions": [
+    "carrier: disjoint union of two hollow tetrahedra",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "b2=2 two-cavity countermodel extends DER-55; Omega has only the single-cavity Bianchi charge."
+  },
+  {
+   "id": "PFP-45/c020-worked-example-pages",
+   "statement": "F2 double complex a in C20, c in C10, e in C11, f in C01 (dh a=c, dv e=c, dh e=f): column filtration E2 at (2,0),(0,1), d2 a = f via zig-zag, Einf=0; row E2=0; H(Tot)=0.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c020_spectral_sequence_double_complex/CHALLENGE.md:§3 worked example; participant_packet/examples/c020_ex01_worked_columns.json, c020_ex02_worked_rows.json",
+   "admissions": [
+    "coefficients F2 (commuting = anticommuting)",
+    "first-quadrant bounds 0<=p,q<=5 supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Hand-checked and re-verified here; the two filtrations having different E2 with same abutment is a crisp finite witness; Omega has no spectral sequence."
+  },
+  {
+   "id": "PFP-45/ss-page-recursion-abutment",
+   "statement": "dim E^{r+1}_{p,q} = dim E^r_{p,q} - rank d_r out - rank d_r in; d_r has bidegree (-r, r-1); E6 = Einf for p<=5; sum_{p+q=n} dim Einf = dim H_n(Tot); Euler char constant.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c020_spectral_sequence_double_complex/CHALLENGE.md:§3; judge_packet/checkers/exact_checker.py; judge_packet/checkers/independent_checker.py",
+   "admissions": [
+    "textbook convergence (McCleary, Weibel) cited",
+    "checked on 32 base + controls by two Python checkers (11 tests pass)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "General convergence is textbook; record as a cited fact if the worked-example module lands."
+  },
+  {
+   "id": "PFP-45/q40-commuting-pauli-ground-energy",
+   "statement": "Commuting H = sum w_i(I - s_i P_i)/2 with P_i = sigma_i prod G_j^{e_ij}: E0 = min_b sum w_i(1 - s_i sigma_i prod b_j^{e_ij})/2, ground dim = |argmin| * 2^(n-k).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c021_q40_r/CHALLENGE.md:§3; reference_solver/solver.py; judge_packet/checkers/algebraic_checker.py, spectral_checker.py",
+   "admissions": [
+    "n<=8, M<=24 bounds",
+    "independent commuting generator set extracted over F2 with Y = iXZ phase tracking"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gottesman stabilizer formalism; 320 tests pass. Omega has no stabilizer-Hamiltonian consumer."
+  },
+  {
+   "id": "PFP-45/q40-opposing-sign-frustration",
+   "statement": "The same Pauli word with opposite target signs (weights w1,w2) cannot both be satisfied: E0 = min(w1,w2) > 0 (irreducible frustration), including via a product with sign -1.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c021_q40_r/participant_packet/examples/ex04_solved_opposing_signs_frustration.json",
+   "admissions": [
+    "exact rational weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Quantum restatement of a finite unsatisfiable constraint already shown in Omega; no new structure."
+  },
+  {
+   "id": "PFP-45/q40-synthesis-untested-not-refuted",
+   "statement": "Audit: the first Q40 run had an agent-written solver, public cases and two non-converging 3-turn trajectories, so end-to-end 70B synthesis is untested, not refuted.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c021_q40_r/CHALLENGE.md:§2",
+   "admissions": [
+    "relies on external 00_q40_review.md"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Protocol-history finding about model evaluation, not mathematics."
+  },
+  {
+   "id": "PFP-45/stabilizer-distance-reference-codes",
+   "statement": "d = min wt over N(S)\\S; judge-checked values [[5,1,3]], [[7,1,3]], degenerate Shor [[9,1,3]] (weight-2 stabilizers excluded), toric [[8,2,2]].",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c022_stabilizer_code_distance/CHALLENGE.md:§3; judge_packet/checkers/exact_checker.py, independent_checker.py; participant_packet/examples/c022_ex0[1-4]*.json",
+   "admissions": [
+    "generators supplied",
+    "lower bound by exhaustive enumeration of weight < d Paulis (budget sum C(n,w)3^w <= 1e6)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:logical_z1_weight (L=3 logical, weight 3 upper bound only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Five-qubit d=3 needs only 105 weight<=2 Paulis: decide-sized lower bound Omega lacks; 94 tests pass."
+  },
+  {
+   "id": "PFP-45/stabilizer-lower-bound-by-enumeration",
+   "statement": "Lower-bound certification switched from LRAT refutation to judge-side exhaustive enumeration; supported only when sum_{w<d} C(n,w)3^w <= 1e6 (all n<=20 with d<=5).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c022_stabilizer_code_distance/participant_packet/TASK.md:§Lower Bound; reference_solver/sat_engine.py (DPLL, no proof)",
+   "admissions": [
+    "enumeration budget 1e6 chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Records that no proof object is produced; methodology note only."
+  },
+  {
+   "id": "PFP-45/clifford-tableau-sign-check",
+   "statement": "A Clifford is fixed up to phase by its signed tableau; circuit check is F2 simulation with signs under H (X<->Z, Y->-Y), S (X->Y, Y->-X), CNOT; |Sp(2n,F2)| = 2^(n^2) prod(2^(2j)-1).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c023_clifford_tableau_synthesis/CHALLENGE.md:§3,§5; reference_solver/tableau.py; judge_packet/checkers/exact_checker.py",
+   "admissions": [
+    "gate set H,S,CNOT",
+    "left-to-right circuit convention",
+    "gate budget from pinned reference synthesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Aaronson-Gottesman standard; same ground as claim L57-research-15/symplectic-tableau-cliffords (REFERENCE, n<=2); 62 tests pass."
+  },
+  {
+   "id": "PFP-45/clifford-sign-only-poison",
+   "statement": "Poison class: tableaux whose F2 part matches a valid Clifford but with one or all signs flipped; a circuit correct on F2 only is rejected by sign tracking.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c023_clifford_tableau_synthesis/generate_mutations.py; judge_packet/cases/c023_base_*_pauli.json",
+   "admissions": [
+    "Pauli composition raises budget by 6n"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Checker-robustness test with no mathematical content beyond sign bookkeeping."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Signed-graph frustration index as a priced Z/2 minimum",
+   "goal": "Core-Lean module: switching preserves negative parity on closed walks; disjoint odd walks bound l from below; all-negative K3 l=1 and K4 l=2 by decide, with K4 packing bound only 1.",
+   "result_ids": [
+    "PFP-45/frustration-index-switching-min",
+    "PFP-45/k4-all-negative-l2-packing-gap",
+    "PFP-45/odd-walk-packing-lower-bound"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SignedGraphFrustration.lean",
+    "docs/signed_graph_frustration_verification.json",
+    "dag node addition DER-95 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-13",
+    "TFQ-0588"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "high",
+   "why": "States a minimum with task (delete edges to balance), comparison class (all switchings of K4) and cost (edge count), and shows obstruction (l>=1) is weaker than the minimum (l=2)."
+  },
+  {
+   "title": "Two-cavity cancelling-flux obstruction",
+   "goal": "Extend the hollow-tetrahedron module to a disjoint pair of shells: total flux 0 yet each shell pairing nonzero, so B is not exact, with Phi2 equal to the sum of per-shell charges.",
+   "result_ids": [
+    "PFP-45/cancelling-flux-still-obstructed",
+    "PFP-45/h2-extension-obstruction-dichotomy",
+    "PFP-45/phi2-l1-lp-duality"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoCavityObstruction.lean",
+    "docs/two_cavity_obstruction_verification.json"
+   ],
+   "dag_attach": [
+    "DER-55",
+    "TFQ-0549"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.HigherSimplicialCohomology"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Smallest b2=2 witness that a single global flux test is insufficient; reuses bianchiCharge and the L1 duality theorems, so it is short."
+  },
+  {
+   "title": "F2 double-complex spectral sequence worked example",
+   "goal": "Core-Lean decide proofs for the 4-generator F2 double complex: dh^2=dv^2=0, commutation, D invertible so H(Tot)=0, column E2 has two classes killed by d2, row E2 = 0.",
+   "result_ids": [
+    "PFP-45/c020-worked-example-pages",
+    "PFP-45/ss-page-recursion-abutment"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/DoubleComplexWorkedExample.lean",
+    "dag node addition (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-13"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Omega has no spectral-sequence content; the example is a finite witness that two filtrations give different E2 pages with the same abutment. Keep general convergence as a cited fact."
+  },
+  {
+   "title": "Correct the RP2 integral-cohomology docstring",
+   "goal": "Fix WdpBatch2.lean: rp2_delta1_double_right_inverse gives a right inverse over Q, not Int; H^2(RP2;Z)=Z/2, as the same file's mod-2 lemmas and C019 mode Z show. Cite C019 in the TFQ-0549 ledger.",
+   "result_ids": [
+    "PFP-45/integral-torsion-mod-m-certificate"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "lean4/WitnessedDifference/WdpBatch2.lean (docstring only)",
+    "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md"
+   ],
+   "dag_attach": [
+    "TFQ-0549"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch2"
+   ],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "The docstring says every integral 2-cochain on RP2 is exact, which the lemma below it refutes. This is a one-line doc fix with no proof changes."
+  },
+  {
+   "title": "Five-qubit code distance 3 by bounded enumeration",
+   "goal": "Core-Lean: the [[5,1,3]] stabilizers commute, a weight-3 logical lies in N(S) outside span S, and no Pauli of weight 1 or 2 (105 cases) is in N(S) outside S, all by decide.",
+   "result_ids": [
+    "PFP-45/stabilizer-distance-reference-codes"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FiveQubitCodeDistance.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0611"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ToricSyndromeCorrespondence"
+   ],
+   "est_decls": 7,
+   "value": "low",
+   "why": "It supplies a matching lower bound where Omega's toric module has only an upper bound. The quantum-code sector has few Omega consumers, so the value is low."
+  }
+ ],
+ "errors_or_overclaims": [
+  "C022 CHALLENGE.md still requires an LRAT refutation via a pinned CaDiCaL sat_solve, but TASK.md withdrew it (no LRAT checker was ever run) and sat_engine.py emits no proof; the spec is stale.",
+  "C022 promises hidden d up to 7 on n<=20, but the judge's enumeration budget (sum C(n,w)3^w <= 1e6) covers only d<=5 at n=20; d=6,7 cases there cannot be certified as specified.",
+  "C022 TEST_READY.md lists 69 tests incl. LRAT-refutation tests and tests/test_governance_and_commit_reveal.py; that file is absent and the actual suite is 94 tests with no LRAT.",
+  "C021 TEST_READY.md reports 141 passing tests in tests/test_e2e_challenge.py, which does not exist in the repo; the present suite (other files) has 320 passing tests.",
+  "C018 CHALLENGE.md accepts UNSAT/DRAT and per-block lower bounds and an operator-gap rule for UNKNOWN; the checker accepts only exhaustive (|V|<=20) and odd-walk packing, with UNKNOWN only for |V|>20.",
+  "C018 judge set has 28 base/15 control/9 poisoned cases (spec 40/16/12), max |V| = 32 against a stated bound of 200.",
+  "C019 promises b2 up to 32, |F| up to 5,000, shared septa and nested shells; the judge set is disjoint unions of <=16 hollow tetrahedra (<=64 faces) plus one RP2, no septum or nesting.",
+  "C019 CHALLENGE.md says the public examples include both Demo 6 dossiers; no 7-face fused-tetrahedra (b2=2 septum) example exists, and the 8-face examples are two disjoint tetrahedra.",
+  "Omega WdpBatch2.lean rp2_delta1_double_right_inverse docstring says H^2(RP2; Int) = 0 and every Int 2-cochain is exact. False: H^2(RP2;Z)=Z/2; the right inverse is (1/2)*table, i.e. over Q."
+ ]
+}

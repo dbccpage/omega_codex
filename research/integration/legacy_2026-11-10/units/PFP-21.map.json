@@ -1,0 +1,502 @@
+{
+ "unit": "PFP-21",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Docs of PFP shelf 021 (stored as 011): an archive audit recreating Symbol Game demos. Inventories 60 challenges, 25 Genesis tasks, 13 aggregate families; replays retained checkers and native Rust Phi2/3/4, MUB and graph certificates with custody receipts. Math is small: a triangle repair of cost 3, hollow-simplex Phi values, finite graph and category facts. Main value is the falsifiers: an always-true verifier, a checker that accepts INCONSISTENT on an exact cochain, false topology and terminal claims.",
+ "results": [
+  {
+   "id": "PFP-21/c004-triangle-cycle-repair-cost3",
+   "statement": "Directed 3-cycle, unit weights, claims (1,1,1): min L1 repair to a coboundary is 3, attained by candidate (1,1,-2); dual Y=(1,1,1) gives <Y,K>=3, zero gap.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/mechanism_recreation_design.md:C004",
+   "admissions": [
+    "carrier: one oriented 3-cycle",
+    "unit weights",
+    "checked by native Rust certificate engine, not Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangleSystem (K=(1,0,0) only; min 1)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the triangle certificate only for K=(1,0,0); the K=(1,1,1) instance with nonunit optimum 3 is a cheap second DualWitnessCertificateCore."
+  },
+  {
+   "id": "PFP-21/c005-checker-accepts-inconsistent-on-exact",
+   "statement": "Retained C005 consistency checker accepts a schema-valid INCONSISTENT verdict on (1,1,-2), which is exact: (1,1,-2)=d0(0,1,2), so phi1=0; no obstruction witness is demanded.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/mechanism_recreation_design.md:C005",
+   "admissions": [
+    "retained C005 checker and schema",
+    "native graph evaluator returns phi1=0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangleCoboundary, triangle_witness_is_cocycle"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decide-level: triangleCoboundary (0,1,2)=(1,1,-2), so an INCONSISTENT label without a nonzero-holonomy witness is refuted. Pairs with c004."
+  },
+  {
+   "id": "PFP-21/c011-min-l1-coboundary-cases",
+   "statement": "C011 reference cases (trees, ladders): exact potential and feasible dual circulation certify min weighted L1 repair; 46 accepted outputs, 40/40 mutants dual-rejected.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/full_v2/C011/evaluations.jsonl",
+   "admissions": [
+    "retained source checkers VALID_CIRCULATION/VALID_POTENTIAL_CERTIFICATE",
+    "rational strings"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:certificate_optimality"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Generic certificate theorem already in Omega; case replays are instances of it."
+  },
+  {
+   "id": "PFP-21/phi2-hollow-tet-and-fused",
+   "statement": "Native verify_phi2: hollow tetrahedron (4,6,4 cells) Phi2=1, fused tetrahedra (5,9,7) Phi2=2, both zero rational gap; 8 source near-misses refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/native_phi2_composition_scope.md",
+   "admissions": [
+    "declared carriers",
+    "Rust verify_phi2 binary by SHA-256",
+    "betti_2 literals are metadata, not computed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Hollow-tetrahedron Phi2=1 is the strong duality min=|bianchiCharge| at unit face; fused case is a finite instance only."
+  },
+  {
+   "id": "PFP-21/phi3-hollow-4simplex-and-torsion",
+   "statement": "verify_phi3: hollow 4-simplex (C2=10,C3=5) Phi3=1 gap 0; torsion/Bianchi complex (C2=4,C3=1) Phi3=0 gap 0; source Bianchi defects exact-flux 0, monopole 2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/native_phi3_phi4_composition_scope.md",
+   "admissions": [
+    "Rust verify_phi3",
+    "declared carriers"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_3cocycle_exact_iff (full Delta4 only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-05/higher-phi-k-sphere-duals, which already proposes the boundary-of-Delta4 Phi3=1 slice; do not duplicate."
+  },
+  {
+   "id": "PFP-21/phi4-hollow-5simplex",
+   "statement": "verify_phi4: hollow 5-simplex (C3=15,C4=6) Phi4=1 gap 0; declared 'Pontryagin/Chern' carrier (C3=2,C4=1) Phi4=2 gap 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/native_phi3_phi4_composition_scope.md",
+   "admissions": [
+    "Rust verify_phi4",
+    "declared carriers",
+    "characteristic-class reading is not checked"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Next member of the hollow-sphere family (dB on boundary of Delta5); Omega stops at Delta4. Low priority, bundle with PFP-05 slice."
+  },
+  {
+   "id": "PFP-21/demo9-declared-topology-mismatch",
+   "statement": "Demo 9 carrier: computed rational Betti (1,0,1,2,1) vs declared (1,0,2,0,1); source refuses REFUSED_DECLARED_TOPOLOGY_MISMATCH; cup pairing UNSUPPORTED_MISSING_CUP_PRODUCT_CARRIER.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/native_phi3_phi4_composition_scope.md",
+   "admissions": [
+    "rational Betti from retained topology audit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete case where a valid Phi4 certificate coexists with a false topology claim; belongs in the claim ledger as a refuted legacy claim."
+  },
+  {
+   "id": "PFP-21/live-ast-zero-metric-active-defects",
+   "statement": "Original live-AST stages 2 and 3: native Phi1=Gamma2=0 while 2 and 1 source defects remain active; only stage 4 is exact. Zero metric does not certify repair.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:original live-AST table",
+   "admissions": [
+    "city dependency-complex builder as readout",
+    "carrier changes per stage"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Operational witness for keeping structural zero separate from performed repair; ledger entry, no Lean needed."
+  },
+  {
+   "id": "PFP-21/ast-false-terminal-pass",
+   "statement": "Historical AST sessions declare EXACT_REPAIR/PASS_TO_MASTER at nonzero score (4,1,4) by loop position; all 120 dialogue texts reproduce from source assignments with synthetic scores.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:EIGHT_BEAT_DIALOGUE",
+   "admissions": [
+    "source template replay, no native matrices"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Legacy narrative defect; cite in overclaim ledger only."
+  },
+  {
+   "id": "PFP-21/topology-fixtures-k4-w4-k5",
+   "statement": "Original weighted K4 (cycle rank 3), W4 (4), K5 (6): Phi1 21,16,27 repaired to 0 with declared edges preserved; no optimal edit-cost claim.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:original topology extension",
+   "admissions": [
+    "supplied repair claims",
+    "external exact potential checker"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite consistency replays; cycle ranks E-V+1 correct; no minimum stated so no Omega minimum result."
+  },
+  {
+   "id": "PFP-21/k4-zero-fill-readout-policy",
+   "statement": "Same 8 raw K4 traces under strict vs historical zero-fill policy: Llama baseline terminal Phi1 8 vs 5; Llama scratchpad zero state preserves vs loses shared edges.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:K4 table",
+   "admissions": [
+    "readout policy chosen (zero-fill of omitted edges)",
+    "singleton cells"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Shows the readout policy is an admission that changes the reported value; record as a readout-admission example."
+  },
+  {
+   "id": "PFP-21/aggregate-v1-passed-true-default",
+   "statement": "First aggregate run labelled observations with no expected value passed=true; review reassigns passed=null and requires explicit expected-value controls.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md",
+   "admissions": [
+    "final_v1 receipt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Harness defect in legacy tooling; cite only."
+  },
+  {
+   "id": "PFP-21/checker-family-disagreements",
+   "statement": "Coverage matrix v7: 15 of 87 rows have mutants on which the two retained checkers disagree (e.g. C049 31/48, C021 30/51, C013 24/47); no row has both-accept.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/coverage_matrix_v7.json:rows[].mutation_outcomes",
+   "admissions": [
+    "two retained checkers per challenge share provenance"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Rules out a checker-soundness claim for those families; Omega imports none of these checkers."
+  },
+  {
+   "id": "PFP-21/mutation-suites-c011-c012-c022-c031",
+   "statement": "C011/C012/C022/C031: 205 accepted outputs (6 typed refusals), 188/188 mutants dual-rejected; agreement gives no independence evidence.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:CHALLENGE_MUTATION_SUITES",
+   "admissions": [
+    "retained checkers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tooling evidence only."
+  },
+  {
+   "id": "PFP-21/c024-local-complementation",
+   "statement": "Graph 01,02,13,23: local complementation at 0,2,3 yields 03,12,23; both retained simulators PASS; 38 solved, 2 scope refusals, 39 mutants rejected.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/representative_fresh_results.md",
+   "admissions": [
+    "rechecked here by direct simulation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct finite fact (verified); outside Omega scope."
+  },
+  {
+   "id": "PFP-21/c041-lean-panel",
+   "statement": "C041 panel under Lean 4.34.1: 64 cases give 36 proofs, 22 refutations, 4 warranted refusals, 2 heartbeat abstentions; supplements: (39,39) refutes a,b<40 -> a+b<70; k<=49 -> k^2<2600.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/c041_original_and_supplemental_scope.md",
+   "admissions": [
+    "Lean 4.34.1 kernel via shared wrapper",
+    "agent-authored supplements"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Trivial arithmetic targets; panel accounting is tooling, not Omega content."
+  },
+  {
+   "id": "PFP-21/c042-refusal-contract",
+   "statement": "C042 gate accepts PHP encodings with pigeons=-1 or 0 (p cnf 0 0) and an unchecked DIMACS header (p cnf 2 5 with one clause); solver refuses them, so 3 residuals.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/c042_refusal_contract_audit.md",
+   "admissions": [
+    "retained solver/judge"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Inconsistent boundary definitions in legacy package; also triangle 2-colouring DRAT refutation checked (c042_base_02)."
+  },
+  {
+   "id": "PFP-21/c049-product-poset",
+   "statement": "Category 0->1->2: product of 1 and 2 is apex 1 with legs id1, f12; both checkers accept; only 17/48 mutants dual-rejected, 31 disagreements.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/representative_fresh_results.md",
+   "admissions": [
+    "finite category data"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct finite fact; checker pair unsound under mutation."
+  },
+  {
+   "id": "PFP-21/mub-native-catalog",
+   "statement": "Native MUB catalog: 7 fixed exact triples, 21 transition matrices match original report; Fourier control 0 vs Tao S6 20 gamma-one sign-pattern failures.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/native_mub_replay.md",
+   "admissions": [
+    "one output-path adaptation",
+    "Rust core_mub",
+    "20 counts are sign patterns, not phase points (N07)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite catalog only; no Conjecture 2 or MUB(6) bound. Omega has no d=6 MUB material."
+  },
+  {
+   "id": "PFP-21/genesis-verifier-always-true",
+   "statement": "Historical Genesis artifact verifier always returned verified: 75 false accepts over G01-G25; none of 11 CHECKED Lean claims compiled (6 timeout, 2 fail, 3 absent).",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/findings_demo_inventory.md:N03",
+   "admissions": [
+    "historical harness replay (history_recovery, PFP-20)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Falsifier of legacy labels; detailed in PFP-20 history_recovery; cite in overclaim ledger."
+  },
+  {
+   "id": "PFP-21/g02-guarded-cut-census",
+   "statement": "Claimed general formula: guarded cut census over distinct in-range pairs, 2<=n<=12, equals 2^(n-2); 1,014 source/native pair cases agree.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/rechecked_results.md:Preserved implementation",
+   "admissions": [
+    "crate core_paper011_results not in tree",
+    "n bounded to 12"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No proof or code on this shelf; the G02 record belongs to PFP-20."
+  },
+  {
+   "id": "PFP-21/c005-historical-counts",
+   "statement": "C005 historical reports: three-arm 25/50, 36/50, 19/50; hybrid 38/50, 4/50; the often-cited 37/50 is a midpoint, not a retained run.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:C005",
+   "admissions": [
+    "report transcriptions, not rescored"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Model-study bookkeeping; outside Omega."
+  },
+  {
+   "id": "PFP-21/fsp-blind-cluster-912",
+   "statement": "FSP oracle: 256 graphs, 1,296 configurations; both partition calculations and transfer trace equal 912; 22 response observations are reconstructed, not raw.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:FSP_BLIND_CLUSTER_RECOVERY",
+   "admissions": [
+    "pinned SQL/orbit oracle"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite count, no Omega counterpart; model claims unsupported."
+  },
+  {
+   "id": "PFP-21/mechanism-fixtures-c001-c010",
+   "statement": "Tensor fixtures for attention masking, steering, patching, KV eviction etc. (float64 PyTorch); all empirical gates false.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/mechanism_recreation_design.md",
+   "admissions": [
+    "synthetic tensors",
+    "torch 2.6.0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Neural-mechanism tooling, not mathematics."
+  },
+  {
+   "id": "PFP-21/bulk-run-receipts",
+   "statement": "~610 run files (full_v2, pilot_v1, affected_v3, final_bindings_v4, ...) from code/recreate_demos.py; coverage matrices v4-v7; all_recreations_completed=false.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/coverage_matrix_v7.json",
+   "admissions": [
+    "sampled C011, coverage v7; generator code not in this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Generated custody receipts; no bulk copy per AGENTS.md."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Triangle K=(1,1,1) certificate and exact (1,1,-2) countermodel",
+   "goal": "Add a second triangle DualWitnessCertificateCore with K=(1,1,1), optimum 3, and a decide lemma that (1,1,-2)=triangleCoboundary (0,1,2), refuting INCONSISTENT without a witness.",
+   "result_ids": [
+    "PFP-21/c004-triangle-cycle-repair-cost3",
+    "PFP-21/c005-checker-accepts-inconsistent-on-exact"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/DualWitness/TriangleUnitHolonomy.lean",
+    "docs/triangle_unit_holonomy_verification.json"
+   ],
+   "dag_attach": [
+    "DER-55",
+    "TFQ-0003"
+   ],
+   "depends_on_omega": [
+    "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Small, decide-level; shows nonunit minimum (task: L1 repair to coboundary, class: vertex gauges Fin 3 -> Int, cost: unit-weight L1) and a verdict-without-witness refutation."
+  },
+  {
+   "title": "Ledger: PFP shelf 021 refuted claims and readout admissions",
+   "goal": "Log Demo 9 Betti mismatch, live-AST zero metric with live defects, K4 zero-fill readout dependence, AST false terminal, Genesis 75 false accepts as refuted claims at PFP 8050c66.",
+   "result_ids": [
+    "PFP-21/demo9-declared-topology-mismatch",
+    "PFP-21/live-ast-zero-metric-active-defects",
+    "PFP-21/k4-zero-fill-readout-policy",
+    "PFP-21/ast-false-terminal-pass",
+    "PFP-21/genesis-verifier-always-true"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (append PFP entries)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Keeps performed witnessing and structural zero separate with concrete legacy failures; no code."
+  },
+  {
+   "title": "Hollow boundary-of-Delta5 Phi4=1 duality",
+   "goal": "Extend the hollow-sphere L1 duality to boundary of Delta5: min ||F - d omega||_1 = |alternating sum| over 3-cochains, Phi4=1 at a unit cell; build after the PFP-05 boundary-of-Delta4 slice.",
+   "result_ids": [
+    "PFP-21/phi4-hollow-5simplex"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/HollowFiveSimplexDuality.lean"
+   ],
+   "dag_attach": [
+    "DER-55"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+   ],
+   "est_decls": 8,
+   "value": "low",
+   "why": "Pattern continuation; only worthwhile once the Delta4 case lands, otherwise duplicate effort."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Demo 9 'Pontryagin/Chern' carrier: declared Betti (1,0,2,0,1) but computed (1,0,1,2,1); the Phi4=2 certificate does not support the manifold/characteristic-class reading.",
+  "Retained C005 checker accepts INCONSISTENT for (1,1,-2), which is exact (d0 of (0,1,2)); schema validity was treated as a contradiction verdict.",
+  "Historical AST sessions declare EXACT_REPAIR/PASS_TO_MASTER at nonzero (4,1,4) by loop position; all PASS_TO_MASTER labels are reference self-scores (N01).",
+  "Genesis artifact verifier returned verified unconditionally: 75 false accepts; 11 CHECKED Lean claims never compiled (N03).",
+  "Aggregate final_v1 labelled observations with no expected value as passed=true.",
+  "15/87 coverage rows show checker disagreement on mutants (C049 31/48, C021 30/51): the two retained checkers cannot jointly support soundness.",
+  "rechecked_results.md lists positive G05, G06, G08, G09, G11, G20, G21 rechecks whose evidence files were not admitted; and the G02 crate guarded_cut_census is absent from the tree.",
+  "MUB6 '20' counts are sign patterns of a displayed affine ansatz, not phase points; earlier full-Karlsson claim is overclaimed (N07).",
+  "README shelf note: directory named 011 is shelf 021 and titled 'The Broken Referee'; references to 'Paper 011' throughout are stale naming."
+ ]
+}

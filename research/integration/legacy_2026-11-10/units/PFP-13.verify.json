@@ -1,0 +1,25 @@
+{
+ "unit": "PFP-13",
+ "checked": 31,
+ "corrections": [
+  {"id": "PFP-13/ced-operator-cocycle", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "DUPLICATE", "evidence": "Omega ReggeBianchi.regge_bianchi_identity_unconditional proves r10 K123 - K023 + K013 - K012(r32 x) = 0 given r10 additive: same identity as delta2_operator_curvature_identically_zero (DCBA=3210)."},
+  {"id": "PFP-13/ced-operator-cocycle", "field": "omega_counterpart", "old": "dag_node TFQ-0601 (statement claims delta_2 K = 0; cited module does not prove it)", "new": "lean_decl lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682; Int carrier vs PFP AddCommGroup)", "evidence": "TFQ-0682 lean_module ProjectionObstruction.Curvature.ReggeBianchi; mapper's own ced-standalone row already lists ReggeBianchi as DUPLICATE."},
+  {"id": "PFP-13/ced-h2-not-generic", "field": "status", "old": "prose_only", "new": "python_checked", "evidence": "Ledger PO001-C12 cites code/tests/test_cohomology_quotient.py::test_nonflat_delta2_delta1_has_curvature_residual; test_curved_bicomplex.py documents K=6, delta2 delta1 T=6. No Lean."},
+  {"id": "PFP-13/ced-curved-derivation", "field": "statement", "old": "delta2(delta1 t) = [K,t] on a quadruple for operator 1-cochains, proved from additivity of restrictions.", "new": "delta2(delta1 t) = [K,t] on a quadruple for operator 1-cochains, given rBA additive (rBA_add), rBA_sub, and the 1-cochain component tBA subtractive (tBA_sub).", "evidence": "CurvedDerivation.lean:46 hypotheses rBA_add, tBA_sub plus structure field rBA_sub; rCA additivity is not assumed."}
+ ],
+ "slice_notes": [
+  {"title": "General list l1 certificate discharges DualWitnessCertificateCore.weak_duality", "keep": true, "note": "Confirmed: source is Init-only, no Omega general counterpart (WdpBatch4 is 3-edge; weak_duality is a field). Mind sign: Omega residual is K - M gamma. Name receipt docs/po_dual_witness_*."},
+  {"title": "Coboundary-curvature identity d1 d0 = K and unconditional delta2 K = 0", "keep": true, "note": "Drop operator cocycle (already TFQ-0682 ReggeBianchi); attach TFQ-0682. Core lacks AddCommGroup/abel: fix Int carrier or declare minimal additive structure. Add a no-h_cancel theorem, do not change existing signature."},
+  {"title": "C3 degree separation: undefined Gamma2 without a 2-cell", "keep": true, "note": "Target path free; ZeroEquivalence exists and is core. Sign collision differs from WdpBatch9 sumsq/sector result. degree1 instance is a corollary of pair_obstruction; state it as such."},
+  {"title": "l1 certificate countermodels: non-divergence-free optimum and holonomy overcount", "keep": true, "note": "Python tests verified (Fraction exact). (2,1,1) and (3,0,0) are different omegas (holonomy 4 vs 3); state per-omega. Can depend on DiscreteLinearSystem alone."},
+  {"title": "Strict-chain incidence DGA and abstract Bianchi D_a F_a = 0", "keep": false, "note": "Not one small PR: ~25 decls rebuilding noncomm_ring/Module algebra in core-only Lean. Defer; abstract ParityDGA bianchi alone (few decls over a declared ring structure) could be split out."},
+  {"title": "Ledger rows for refuted and fenced PFP l1/curvature claims", "keep": true, "note": "claim_registry.json is the 19L57G1/H3V7N5QF registry; put PFP rows in a PFP-sourced registry or tag with PFP@8050c66. TFQ-0601 fix is wiring to TFQ-0682, not an absent proof."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper error row on TFQ-0601 says delta_2 K = 0 is unproved in Omega; it is proved (Int carrier) in ProjectionObstruction.Curvature.ReggeBianchi (TFQ-0682). The real gap is that TFQ-0601 does not cite it.",
+  "Map is internally inconsistent: ced-standalone marks ReggeBianchiStandalone DUPLICATE while ced-operator-cocycle claims the same identity is absent from Omega.",
+  "Slice 2 title/why present 'unconditional delta2 K = 0' as new Omega content; only the AddCommGroup generalisation and the free-sc d2 formula (ced-d2-curvature-boundary) are new.",
+  "Slice 2 proposes editing CurvedDerivation.lean to remove h_cancel; TFQ-0608 and docs/po_curvature_curved_derivation_verification.json cite the current declaration, so add a new theorem and re-receipt instead.",
+  "ced-curved-derivation admissions list 'additive rBA, rCA'; source assumes rBA additive and tBA subtractive, not rCA."
+ ]
+}

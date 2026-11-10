@@ -1,0 +1,727 @@
+{
+ "unit": "PFP-28",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP Python domain layer (pfp/domain, a few CLI entrypoints): exact arithmetic, cochain and d1 d0 receipts, l1 primal-dual certificates, GF(2) coset decoding check, MSS-N tower grammar with up/down maps, a quantifier-order countermodel and policy disagreement, calculus receipts with host re-derivation, three-role provenance gate, immune/Hill gates, normal-form checkers and prompt representations. Mostly duplicates or references; new items are the receipt ladder, holonomy basis dependence and the quantifier swap.",
+ "results": [
+  {
+   "id": "PFP-28/quantifier-order-countermodel",
+   "statement": "P:=(x3=x2)&(x5=x4)&(x1=0) on {0,1}: Ex1 Ax2 Ex3 Ax4 Ex5 P is true; Ex1 Ex3 Ax2 Ax4 Ex5 P is false. Moving Ex3 ahead of Ax2 changes truth (Skolem f3(x2)=x2).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/alternation.py:four_vs_five_predicate,evaluate_full_five_alternation,evaluate_naive_four_collapse",
+   "admissions": [
+    "domain {0,1} (any size >= 2)",
+    "declared predicate",
+    "brute-force evaluator"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No quantifier-order countermodel in Omega Lean; a Bool instance closes by decide. Only the swap is shown; alternation irreducibility is not."
+  },
+  {
+   "id": "PFP-28/bounded-alternation-cost",
+   "statement": "Brute-force prenex evaluation over a finite domain D with k alternating quantifiers visits at most |D|^k argument tuples.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/alternation.py:evaluate_alternating_formula,domain_size_cost",
+   "admissions": [
+    "finite domain",
+    "strictly alternating prefix"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_14_bounded_quantifier_grammar.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard finite-model fact; Omega level 14 already describes bounded alternation."
+  },
+  {
+   "id": "PFP-28/geography-termination",
+   "statement": "Edge-geography on a finite digraph with no edge reuse terminates within |E| moves; the player to move with no legal move loses.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/alternation.py:GeographyGame.play_and_confirm_termination",
+   "admissions": [
+    "finite edge set",
+    "normal-play convention"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook termination by a strictly shrinking edge set; teaching example."
+  },
+  {
+   "id": "PFP-28/p1-p2-policy-disagreement",
+   "statement": "Declared lift candidates parity_tag (1 ctor,1 rule,20 bits) and length_schema (1,2,11): P1 (ctors then rules) picks parity_tag, P2 (MDL bits) picks length_schema.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/tower_policies.py:rank_by_fewest_constructors_then_rules,rank_by_description_length",
+   "admissions": [
+    "cost numbers declared to make policies disagree, not derived",
+    "MDL bits are not computed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima (nearest)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already makes minima relative to a stated cost measure; this instance uses chosen numbers, so it shows only that rankings can differ."
+  },
+  {
+   "id": "PFP-28/survivor-birth-death",
+   "statement": "Lift step: S'=(S minus D) union B with D a subset of S and B disjoint from S minus D; then |S'|=|S|-|D|+|B|; bad D or B is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/tower_policies.py:apply_birth_death_step",
+   "admissions": [
+    "toy survivor sets"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-01/survivor-birth-death (REFERENCE); finite set arithmetic."
+  },
+  {
+   "id": "PFP-28/updown-u0-d1",
+   "statement": "u_0 embeds level-0 packets into MSS-1 unchanged; d_1 is the identity on level-0-active packets, so d_1(u_0 x)=x, and returns NonDescentReceipt on new MSS-1 structure.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/updown_maps.py:u_0,d_1",
+   "admissions": [
+    "MSS-N grammar levels",
+    "is_active_at_level predicate"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:rt10_decodeFin_order_and_default_invariant_on_image, rt10_decodeFin_off_image_eq_default"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-00/updown-section-nondescent: section with typed off-image refusal; Omega has the decode-on-image pattern."
+  },
+  {
+   "id": "PFP-28/lift-exhaustion-carrier-size",
+   "statement": "Enumerating all 2^(|X|^2) relations: none on |X|=1 has a pair x!=y; none on |X|=2 has a 3-distinct path or 3-cycle; outcomes sealed by pinned SHA-256 digests.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/tower_lift/models.py:BinaryRelation,PINNED_EXHAUSTION_DIGESTS",
+   "admissions": [
+    "carrier sizes 1 and 2",
+    "goal predicates chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:PrimitiveDifference (field apart)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Lift 'necessity' is pigeonhole on carrier size; Omega's apart field already requires two distinct endpoints."
+  },
+  {
+   "id": "PFP-28/parallel-cells",
+   "statement": "A two-cell packet is admitted only when its source and target one-cells are parallel (same source and same target).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/cells.py",
+   "admissions": [
+    "MSS-N opcode 1011 cell encoding"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-00/parallel-cells (REFERENCE)."
+  },
+  {
+   "id": "PFP-28/orbit-table-primitive-flag",
+   "statement": "Orbit-table checker for the full shift B(k,1): each orbit must be its minimal rotation, unique, in-alphabet, with primitive flag = no proper period d|n.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/checks.py:check_orbit_table",
+   "admissions": [
+    "block length 1 only",
+    "binary wire encoding"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Primitive-orbit counts already mapped in PFP-05 (zeta of B(2,1)); this is a wire-format validator."
+  },
+  {
+   "id": "PFP-28/l1-primal-dual-certificate",
+   "statement": "For residual r=c-d0 p and circulation y with |y_e|<=w_e and div y=0: sum w|r| = c.y certifies the weighted-l1 optimum (C011 checker, dual-witness model, check_l1_cycle).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/cohomology/certificate_checker.py:_check_c011; pfp/domain/dual_witness/models.py:is_valid_dual_certificate; pfp/domain/tower/checks.py:check_l1_cycle",
+   "admissions": [
+    "exact Fraction inputs",
+    "positive weights (only check_l1_cycle enforces w>0)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Weak duality plus equal objectives is already proved in Omega (DER-51)."
+  },
+  {
+   "id": "PFP-28/c011-scope-c012-c020-unverified",
+   "statement": "Certificate checker passes only C011 SOLVED with exact witnesses and OUT_OF_SCOPE only with a defect actually found in the input; C012-C020 SOLVED always fail.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/domain/cohomology/certificate_checker.py:check_certificate,_check_out_of_scope",
+   "admissions": [
+    "challenge ids c011-c020"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Routing.lean:outside_profile_ne_refuted"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Fail-closed scope routing; Omega's Routing keeps outsideProfile separate from refuted."
+  },
+  {
+   "id": "PFP-28/c029-gf2-coset-optimality",
+   "statement": "Given Hz, weights in 1..5 and a correction with matching syndrome, enumerate correction+ker(Hz) by branch and bound (unavoidable-cost lower bound) to decide min weight; kernel dim <= 26.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/quantum/c029_coset.py:_kernel,_minimum_weight,verify_independent_coset",
+   "admissions": [
+    "rotated d in {3,5,7}, toric d in {3,4,5}",
+    "integer weights 1..5",
+    "kernel dimension cap 26"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank, logical_z1_in_face_kernel (related, no coset minimum)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega has toric rank and logical facts but no independent minimum-weight coset checker; the pruning bound is sound for positive weights."
+  },
+  {
+   "id": "PFP-28/toric-odd-syndrome-refusal",
+   "statement": "On the toric code every qubit lies in exactly two Z-checks, so XOR of all Hz rows is 0 and any syndrome of odd weight is unattainable; checker verifies the dependency.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/quantum/c029_coset.py:verify_independent_coset (odd_parity_on_torus)",
+   "admissions": [
+    "toric layout of Hz"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank (faceRows rank 8 of 9)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has face_rank=8 for 9 rows; the explicit all-row XOR = 0 and odd-syndrome refusal is a one-decide addition."
+  },
+  {
+   "id": "PFP-28/pauli-symplectic",
+   "statement": "Pauli strings over F2: P,Q commute iff the symplectic form x.z'+z.x' = 0 mod 2; single-qubit products tracked with exact phase.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/domain/quantum/pauli.py",
+   "admissions": [
+    "n <= 8 qubits"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (related syndrome algebra)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-05/stabilizer-symplectic (REFERENCE)."
+  },
+  {
+   "id": "PFP-28/stabilizer-hamiltonian-model",
+   "statement": "H = sum w_i (I - s_i P_i)/2 with positive rational weights, 1-8 qubits, <= 24 terms; a value model for the stabilizer challenge, solving delegated to Rust.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "pfp/domain/quantum/hamiltonian.py",
+   "admissions": [
+    "bounds 8 qubits, 24 terms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Input schema only; the math is in the out-of-scope Rust solver."
+  },
+  {
+   "id": "PFP-28/bssnf-gauge-or-odd-cycle",
+   "statement": "Symmetric rational H: BFS sign propagation gives a diagonal +-1 gauge making off-diagonals nonpositive, or an odd frustrated cycle witness; floats and asymmetry refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/normal_forms/quantum_forms.py:verify_bssnf",
+   "admissions": [
+    "exact symmetric matrix",
+    "sign convention: stoquastic = off-diagonal <= 0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (one instance)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-16/harary-balance and stoquastic-diagonal-sign-reduction, already slated there."
+  },
+  {
+   "id": "PFP-28/hill-gate-sum-of-signals",
+   "statement": "H(theta)=theta^n/(Kd^n+theta^n) exact; with n=4,Kd=2: H(1)=1/17, H(2)=1/2, H(3)=81/97. biochem gate sums signals into theta, so one strong inspector alone can activate.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/immune/allostery.py:AllostericQuorumGate; pfp/domain/biochem/allostery.py:AllostericConsensusGate.evaluate_signals",
+   "admissions": [
+    "n in {2,4} (biochem) or n>=1 (immune)",
+    "Kd=2",
+    "thresholds 1/4,3/4 or 7/10"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-16/lemma-b-hill-sum-threshold (INTEGRATE_LEAN there); 'quorum' is a sum threshold, not a count of agreeing sensors."
+  },
+  {
+   "id": "PFP-28/d1-d0-nilpotency-receipts",
+   "statement": "d1 o d0 = 0 receipts over Q (DDC) and for import-graph faces u->v->w with u->w, d1 = e_uv + e_vw - e_uw (AST complex, numpy float tolerance 1e-9).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/ddc/coboundary.py; pfp/domain/ast_cochain/ast_dependency_complex.py:_boundary_matrices; pfp/domain/ast_cochain/ast_metrics_evaluator.py:verify_exactness",
+   "admissions": [
+    "transitive triangles as 2-cells",
+    "float tolerance in AST path"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Nilpotency on triangles is already proved; same as PFP-03/triangle-d1-d0-nilpotency."
+  },
+  {
+   "id": "PFP-28/holonomy-sum-basis-dependent",
+   "statement": "Sum of |holonomy| over a chosen fundamental cycle basis is 0 iff the 1-cochain is exact, but its positive values depend on the basis, so it is not Phi_1.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/domain/solvers/simplicial_cochain.py:cycle_holonomy_sum (module docstring)",
+   "admissions": [
+    "chosen spanning tree and basis"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, finite_obstruction_certificate_complete (zero case)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Zero case duplicates DER-47; the basis-dependence countermodel (K4, unit on edge 12: star tree gives 1, path tree gives 3) is not in Omega."
+  },
+  {
+   "id": "PFP-28/calculus-receipt-terminal-ladder",
+   "statement": "Receipt terminal: missing declared rows, CONTRADICTED or REFUSED -> REFUSE; any UNCHECKABLE or no rows -> OPEN_RESIDUAL; all REDERIVED with producer carrier -> SELF_CONSISTENT_ONLY; else PASS.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/domain/calculus_receipt.py:CalculusReceipt.terminal",
+   "admissions": [
+    "four row outcomes",
+    "carrier authorship flag declared by caller"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Routing.lean:route (nearest; no receipt ladder)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small decidable ladder with checkable laws (PASS needs host carrier and all rows rederived); not in Omega, which has only relative-status routing."
+  },
+  {
+   "id": "PFP-28/receipt-surplus-rows",
+   "statement": "unaccounted_rows = max(0, declared - len(rows)): a receipt with more rows than declared (or declared_row_count 0 or negative) is not refused and can reach PASS.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/domain/calculus_receipt.py:CalculusReceipt.unaccounted_rows,over",
+   "admissions": [
+    "read from source; no test exercised"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Row-accounting hole; the Lean slice should require declared = len(rows) for any positive terminal."
+  },
+  {
+   "id": "PFP-28/presentation-pin-resolution",
+   "statement": "A LAND row naming presentation_ref is decided only against the host's own pin of that name; an unpinned name gives UNCHECKABLE with the blind spot named, never a guess.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/presentation_pins.py; pfp/domain/row_rederivation.py",
+   "admissions": [
+    "host pin set",
+    "three decidable forms REDUCE/PROVE/LAND"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same design as PFP-16/presentation-key-full-match (REFERENCE); operational host policy."
+  },
+  {
+   "id": "PFP-28/three-role-gate",
+   "statement": "Provenance gate admits for authorization only if proposer, evaluator and authorizer bind pairwise distinct principals (not just ids), scope matches and root is admitted; never promotes.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/provenance/three_role_gate.py:ThreeRoleGate.evaluate; pfp/domain/fixtures/three_role_provenance_fixtures.json",
+   "admissions": [
+    "role policy declared by regime",
+    "principal names supplied, independence not checked"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (nearest)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational policy; distinct principals still do not prove independent actors, as the module states."
+  },
+  {
+   "id": "PFP-28/bqnf-average-insufficiency",
+   "statement": "Incremental AVG cannot be maintained from the scalar mean alone; with auxiliary (sum,count) each insert/delete/update is an exact repair.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "pfp/domain/normal_forms/bqnf_validator.py:_evaluate_average",
+   "admissions": [
+    "CDC events INSERT/DELETE/UPDATE",
+    "group key from boundary"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of descent/fiber constancy; code uses float sums and ignores group-key changes, so it is not an exact check."
+  },
+  {
+   "id": "PFP-28/relational-normal-forms",
+   "statement": "Attribute closure, minimal cover and BCNF/3NF/2NF/EKNF checkers, plus MVDs and decomposition, over declared FDs.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/normal_forms/relational.py; relational_advanced.py; relational_extensions.py",
+   "admissions": [
+    "declared FDs",
+    "textbook schemas"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/sql_normal_form_presentation.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Classical database theory; same as PFP-11/bcnf-implies-3nf."
+  },
+  {
+   "id": "PFP-28/tsnf-integral-homology",
+   "statement": "Smith normal form of integer boundary matrices gives Betti numbers and torsion; TSNF checks d o d = 0, invariant-factor divisibility and Euler-Poincare consistency.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/normal_forms/topology.py:compute_smith_normal_form,verify_tsnf",
+   "admissions": [
+    "simplices up to dimension 3",
+    "canonical vertex order"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean (RP2 2-torsion, TFQ-0549); lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has the specific torsion and Euler facts; a general SNF routine is tooling, not a result."
+  },
+  {
+   "id": "PFP-28/exact-arithmetic-kernel",
+   "statement": "Exact Q, Q(i), Q[x] with Sturm root counting, real algebraic numbers by isolating intervals, Bareiss determinant/rank; floats refused.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/domain/exact/q.py; qi.py; poly.py; alg.py; linalg.py; wire.py",
+   "admissions": [
+    "Python Fraction"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-11 exact-arithmetic result; infrastructure."
+  },
+  {
+   "id": "PFP-28/polygraph-critical-pairs",
+   "statement": "Tarski 2-polygraph: critical pairs must join to a confluent 2-cell; a divergent join is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/decoding/polygraph.py",
+   "admissions": [
+    "finite rewrite system"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:local_to_global_confluence"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Newman-style confluence already in Omega (DER-89); same as PFP-05/newman-polygraph."
+  },
+  {
+   "id": "PFP-28/dda-lyapunov-nonincrease",
+   "statement": "DDA tracker enforces V(t+1) <= V(t) for V = Phi_1 + Gamma_2 on elimination steps E, M, Lambda; documented as 'strict monotonicity'.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/domain/ddc/dda.py:LyapunovTracker",
+   "admissions": [
+    "Phi_1, Gamma_2 supplied by Rust"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "The check is non-increase, not strict descent; non-increase gives no termination (cf. PFP-16 descent countermodel)."
+  },
+  {
+   "id": "PFP-28/retraction-loop-proxy-descent",
+   "statement": "Simplicial retraction loop measures 'descent' with the basis-dependent cycle holonomy sum (named phi), while its docstring claims to extinguish Phi_1.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/domain/solvers/cochain_gradient_hook.py:run_simplicial_retraction_loop",
+   "admissions": [
+    "one fixed fundamental cycle basis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Contradicts the sibling module's own disclaimer that the holonomy sum is not Phi_1; only the zero endpoint is basis-free."
+  },
+  {
+   "id": "PFP-28/immune-gates-policy",
+   "statement": "Thymus purges detectors matching the sealed self panel; proofreading delays quarantine until a finding persists k steps; clonal decay by half-life; two-signal danger gate.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/domain/immune/thymus.py; proofreading.py; clonal_selection.py; danger_gate.py; turn_loop_wiring.py; pfp/domain/biochem/proofreading.py",
+   "admissions": [
+    "self panel of about 6000 fixtures",
+    "delay and half-life constants"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Engineering policies already discussed in PFP-04/PFP-06 (thymus); no mathematical result."
+  },
+  {
+   "id": "PFP-28/finite-dpo-rewriting",
+   "statement": "Bounded double-pushout rewriting on one attributed digraph schema with injective matches and monic interfaces; typed RewriteRefusal on dangling or non-injective cases.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/rewriting/finite_dpo.py",
+   "admissions": [
+    "one fixed schema",
+    "bounded graphs"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard DPO gluing conditions; no new statement."
+  },
+  {
+   "id": "PFP-28/solver-class-size-formula",
+   "statement": "Declared finite candidate classes: class_size_formula (sums of binomials) must equal the enumerated count; minimal witness search prunes by isomorphism within a permutation budget.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/solvers/search.py:class_size_formula,check_count; pfp/domain/solvers/iso.py",
+   "admissions": [
+    "declared resource bound",
+    "permutation budget"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima (counted class, nearest)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Exhaustion bookkeeping for the solver regime; the counted minima are already in Omega."
+  },
+  {
+   "id": "PFP-28/mssn-grammar-wire",
+   "statement": "MSS-N packet grammar (diff|atom|op<packet*>) over Gamma38 with prefix law, golden VALID/INVALID corpus and quarantined opcode registry.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/domain/tower/grammar.py; parser.py; wire.py; golden_corpus.py; registry.py; profile.py",
+   "admissions": [
+    "Gamma38 alphabet",
+    "opcode table"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Grammar slice already proposed under PFP-00/packet-grammar; no separate result here."
+  },
+  {
+   "id": "PFP-28/certified-ladder-hypotheses",
+   "statement": "Pilot ladder H0-H13 lists pre-registered claim/refuted_if/consequence rows evaluated by pure rules; five exact checkers face adversarial mutations, none of which may be ACCEPTED.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/domain/pilots/certified_ladder.py; fail_closed_gate.py; pfp/domain/fixtures/negative_mutation_fixtures.yaml",
+   "admissions": [
+    "pre-registered thresholds",
+    "management ladder seed 12015"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Experimental protocol for LLM pilots; not an Omega result."
+  },
+  {
+   "id": "PFP-28/prompt-representations",
+   "statement": "Seven typed prompt representations (raw, structured, cochain, diagram, e-graph, operadic, relational, symbolic) with pilot validation rates whose evidence is not in the clone.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/domain/prompt_representations/README.md; *_prompt_representation.yaml",
+   "admissions": [
+    "pilot rates cited, not reproducible from clone"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Prompt engineering artefacts; cited evidence absent."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Receipt terminal ladder in core Lean",
+   "goal": "Model row outcomes and the receipt terminal; prove PASS needs a host carrier, declared = len(rows) and all rows rederived, and that one UNCHECKABLE row blocks PASS.",
+   "result_ids": [
+    "PFP-28/calculus-receipt-terminal-ladder",
+    "PFP-28/receipt-surplus-rows"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReceiptTerminalLadder.lean",
+    "docs/receipt_terminal_ladder_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0589"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Routing.lean"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Keeps operational specification (receipt) apart from witnessing; closes the surplus-row hole by construction. Decidable, no new axioms."
+  },
+  {
+   "title": "Holonomy-sum basis dependence countermodel",
+   "goal": "On K4, unit cochain on edge 12: star-tree basis gives |holonomy| sum 1, path-tree basis gives 3, while Phi_1 is basis-free; zero sums coincide with exactness.",
+   "result_ids": [
+    "PFP-28/holonomy-sum-basis-dependent",
+    "PFP-28/retraction-loop-proxy-descent"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/HolonomyBasisDependence.lean"
+   ],
+   "dag_attach": [
+    "DER-47",
+    "TFQ-0632"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/RootGaugeNormalization.lean"
+   ],
+   "est_decls": 5,
+   "value": "medium",
+   "why": "Separates the basis-free zero test (already proved) from a basis-dependent cost; guards against descent proxies being reported as Phi_1."
+  },
+  {
+   "title": "Quantifier-order countermodel",
+   "goal": "Prove on Bool that (forall x2, exists x3, x3 = x2) holds and (exists x3, forall x2, x3 = x2) fails, plus the 5-variable instance, by decide.",
+   "result_ids": [
+    "PFP-28/quantifier-order-countermodel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/QuantifierOrderCountermodel.lean"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Core.lean"
+   ],
+   "est_decls": 4,
+   "value": "low",
+   "why": "Small exact countermodel; must be documented as a quantifier swap, not as alternation-hierarchy irreducibility."
+  },
+  {
+   "title": "GF(2) coset optimality checker",
+   "goal": "Port the independent min-weight coset checker (kernel basis, sound branch-and-bound) and the toric all-rows-XOR odd-syndrome refusal as an exact check script beside ToricSyndromeCorrespondence.",
+   "result_ids": [
+    "PFP-28/c029-gf2-coset-optimality",
+    "PFP-28/toric-odd-syndrome-refusal"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_gf2_coset_optimality.py",
+    "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (add face_rows_xor_zero)"
+   ],
+   "dag_attach": [
+    "TFQ-0622"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean"
+   ],
+   "est_decls": 2,
+   "value": "low",
+   "why": "Gives Omega's toric syndrome node an exact decoding-optimality check; the XOR identity is one decide lemma."
+  },
+  {
+   "title": "PFP domain-layer audit ledger",
+   "goal": "Record the descent-proxy, non-strict Lyapunov, float BQNF, surplus-row and alternation-naming findings in the integration ledger.",
+   "result_ids": [
+    "PFP-28/dda-lyapunov-nonincrease",
+    "PFP-28/retraction-loop-proxy-descent",
+    "PFP-28/bqnf-average-insufficiency",
+    "PFP-28/receipt-surplus-rows",
+    "PFP-28/quantifier-order-countermodel"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/pfp_domain_audit.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops these PFP code-level overclaims from being imported as results."
+  }
+ ],
+ "errors_or_overclaims": [
+  "tower/alternation.py calls Ex1 Ex3 Ax2 Ax4 Ex5 a '4-alternation collapse'; it has 3 blocks. Both are closed sentences on a finite domain, so this shows only that quantifier order matters.",
+  "tower_policies.py: the P1-vs-P2 disagreement uses cost numbers chosen to disagree (the module says so). It shows rankings can differ, not that a unique lift is unforced in a derived sense.",
+  "tower_lift LiftExhaustionReceipt 'proving necessity of lift': the empty results on |X|=1,2 are pigeonhole on carrier size; pinned digests seal the enumeration but add no mathematical content.",
+  "calculus_receipt.py: unaccounted_rows=max(0,declared-len(rows)) never refuses surplus rows or declared_row_count <= 0, so declared=0 with one REDERIVED host row yields PASS.",
+  "solvers/cochain_gradient_hook.py: descent and 'extinguishing Phi_1' are measured by the basis-dependent cycle holonomy sum, which simplicial_cochain.py itself says is not Phi_1.",
+  "ddc/dda.py: LyapunovTracker docstring says 'strict monotonicity' but checks V(t+1) <= V(t). Non-increase does not give termination.",
+  "normal_forms/bqnf_validator.py: 'exact coboundary repairs' use float sum/mean, and an UPDATE that changes the group key credits only the new group; the old group's sum and count are never decremented.",
+  "biochem/allostery.py 'quorum consensus' sums inspector signals into theta, so one strong signal alone can activate (Lemma B, PFP-16). It is not a count of agreeing sensors.",
+  "ast_cochain/ast_metrics_evaluator.py checks d1 d0 = 0 in numpy float with tolerance 1e-9, against the repo's own zero-float rule. The sign pattern is right, but this is not an exact receipt."
+ ]
+}

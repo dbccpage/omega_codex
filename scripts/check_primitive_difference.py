@@ -930,6 +930,47 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f).
+    "WitnessedDifference.CycleL1Minimum": {
+        "namespace": "WitnessedDifference.CycleL1Minimum.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.Obstruction",),
+    },
+    "ProjectionObstruction.DualWitness.GeneralCertificate": {
+        "namespace": "ProjectionObstruction.DualWitness.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("ProjectionObstruction.DualWitness.DiscreteLinearSystem", "ProjectionObstruction.DualWitness.ZeroGap"),
+    },
+    "WitnessedDifference.ContextParityCertificates": {
+        "namespace": "WitnessedDifference.ContextParityCertificates.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.ActionSufficiency": {
+        "namespace": "WitnessedDifference.ActionSufficiency.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ProposalAdmissionBridge",),
+    },
+    "WitnessedDifference.UniversalImageDescent": {
+        "namespace": "WitnessedDifference.UniversalImageDescent.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.Descent",),
+    },
+    "WitnessedDifference.RepresentativeCalibration": {
+        "namespace": "WitnessedDifference.RepresentativeCalibration.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "ProjectionObstruction.Curvature.CurvatureCochain": {
+        "namespace": "ProjectionObstruction.Curvature.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("ProjectionObstruction.Curvature.CurvedDerivation", "ProjectionObstruction.Curvature.ReggeBianchi"),
+    },
+    "WitnessedDifference.ToleranceHolonomyBound": {
+        "namespace": "WitnessedDifference.ToleranceHolonomyBound.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
     # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
     "PricedObservation": {
         "namespace": "OmegaCodex.PricedObservation.",
@@ -1124,6 +1165,15 @@ RECEIPTS = {
     "WitnessedDifference.PhaseMultiplicity": "docs/wdp_phase_multiplicity_verification.json",
     "HornSoundnessTransfer": "docs/horn_soundness_transfer_verification.json",
     "WitnessedDifference.FiniteCommutatorTrace": "docs/wdp_finite_commutator_trace_verification.json",
+    # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f).
+    "WitnessedDifference.CycleL1Minimum": "docs/wdp_cycle_l1_minimum_verification.json",
+    "ProjectionObstruction.DualWitness.GeneralCertificate": "docs/po_dual_witness_general_certificate_verification.json",
+    "WitnessedDifference.ContextParityCertificates": "docs/wdp_context_parity_certificates_verification.json",
+    "WitnessedDifference.ActionSufficiency": "docs/wdp_action_sufficiency_verification.json",
+    "WitnessedDifference.UniversalImageDescent": "docs/wdp_universal_image_descent_verification.json",
+    "WitnessedDifference.RepresentativeCalibration": "docs/wdp_representative_calibration_verification.json",
+    "ProjectionObstruction.Curvature.CurvatureCochain": "docs/po_curvature_curvature_cochain_verification.json",
+    "WitnessedDifference.ToleranceHolonomyBound": "docs/wdp_tolerance_holonomy_bound_verification.json",
     "PricedObservation": "docs/priced_observation_verification.json",
 }
 
@@ -1217,7 +1267,7 @@ def check(module="PrimitiveDifference"):
     (ROOT / ".lake").mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="omega-lean-", dir=ROOT / ".lake") as temporary:
         path = Path(temporary) / (module.replace(".", "_") + "Census.lean")
-        path.write_text(census, encoding="utf-8")
+        path.write_text(census, encoding="utf-8", newline="")
         result = subprocess.run(["lake", "env", "lean", str(path)], cwd=ROOT, capture_output=True,
                                 text=True, encoding="utf-8", errors="replace")
     if result.returncode:

@@ -1,0 +1,684 @@
+{
+ "unit": "PFP-43",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Mixed PFP slice: the Symbol Game Lean kernel (ShadowBoundary shadow-collision/coarsening/encoding/augmentation laws, PrimitiveDifference copy, TowerZeta, Sweeper, fidelity/adequacy, lift and fold records, axiom census), the pfp_lab exact Phi_1 governor port with differential tests and packs, EIS regex antibodies and antiskills, PCIV prompt-civilization docs/tests, and archived WDP review/Meron briefs. Most Lean duplicates Omega descent; coarsening antitonicity and two-stage encoding injectivity are new.",
+ "results": [
+  {
+   "id": "PFP-43/shadow-collision-no-decoder",
+   "statement": "If shadow a = shadow b and value a != value b, no F : Shadow -> Value has F (shadow w) = value w for all w; fiber invariance iff descent to the shadow-kernel quotient.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:no_factor_through_shadow_of_collision,shadow_value_descends_iff_fiber_invariant",
+   "admissions": [
+    "shadow kernel packaged as OmegaCore.PrimitiveDifference World Prop (Quot.sound)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization; Descent.lean:function_descends_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-04/enc-shadow-collision-cluster; Omega states it without the PrimitiveDifference wrapper."
+  },
+  {
+   "id": "PFP-43/typed-packet-collision",
+   "statement": "no_typed_packet_decoder_of_collision and finite_typed_packet_collision_blocks_total_decoder: two Bool-labelled sources mapped to one literal TypedPacket admit no total decoder.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/TypedPacketShadow.lean:no_typed_packet_decoder_of_collision,finite_typed_packet_collision_blocks_total_decoder",
+   "admissions": [
+    "TypedPacket of six String fields plus AuthorityEffect",
+    "two-constructor source type"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:separated_fiber_refutes_factorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Instance of the separated-fiber refutation at a String-record carrier."
+  },
+  {
+   "id": "PFP-43/named-forgetfulness-instances",
+   "statement": "packet_shape_forgetfulness, local_pass_shadow_forgets_global_green, finite_zeta_*, rh_source_name_*: Unit/Bool shadows on 2-point world types cannot decode a Bool target.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:packet_shape_forgetfulness_is_shadow_collision,local_pass_shadow_forgets_global_green,rh_source_name_forgetfulness_is_shadow_collision",
+   "admissions": [
+    "hand-declared 2-constructor world types; target defined by case"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:collapsed_bool_identity_does_not_factor"
+   },
+   "verdict": "SKIP",
+   "reason": "Each is collapsed_bool_identity_does_not_factor under a new name; the zeta/RH names carry no zeta content."
+  },
+  {
+   "id": "PFP-43/coarsening-antitone",
+   "statement": "A factor through coarsen o fine lifts to a factor through fine; hence no factor through fine implies none through any coarsening (also for fiber invariance and quotient descent).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:coarsened_factor_lifts_to_refinement,no_coarsened_factor_if_no_refinement_factor,coarsening_cannot_repair_shadow_collision",
+   "admissions": [
+    "coarsening given as a function FineShadow -> CoarseShadow"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RefinementFactorization.lean:RespectsKernel (no antitone lemma)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as claim H3V-02/eleventh-coarser-antitone (INTEGRATE_LEAN, still absent in Omega); this gives the factor-level form in 2 decls."
+  },
+  {
+   "id": "PFP-43/fiber-equivalent-shadows",
+   "statement": "If shadows A and B have the same kernel (or are mutually decodable via toA,toB), a target factors through A iff it factors through B.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:fiber_equivalent_shadow_invariant_iff,mutually_decodable_factorization_iff,mutually_decodable_no_factorization_iff",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:SameKernel,observer_same_kernel_equivalence"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Corollary of Omega's kernel order plus function_descends_iff_fiber_constant; adds no new content."
+  },
+  {
+   "id": "PFP-43/target-image-injective-composition",
+   "statement": "TargetImageInjective value e := e(value x)=e(value y) -> value x=value y. For e2 o e1: holds iff e1 holds and e2 holds on the e1-image of value.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:target_image_injective_composition_iff,unsafe_first_stage_blocks_composed_target_image_injective",
+   "admissions": [
+    "encodings are plain functions; no Mathlib Set.InjOn"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:KernelLe (no two-stage encoding law)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Two-stage encoding safety is not stated in Omega (PFP-04 deferred it here); small, core-only, 3 decls."
+  },
+  {
+   "id": "PFP-43/target-encoding-transfer",
+   "statement": "An encoding injective on the target image preserves and reflects shadow fiber invariance and quotient descent of the target; a collision of encoded distinct targets forces non-injectivity.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:target_image_injective_shadow_invariant_iff,target_image_injective_quotient_descent_iff,encoded_invariant_on_target_collision_forces_noninjective",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:FiberConstant"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Natural companion of the composition law: encoded-target fiber constancy equals target fiber constancy under image injectivity."
+  },
+  {
+   "id": "PFP-43/pair-encoding-joint",
+   "statement": "Pair encoding (e1,e2) is target-image-injective iff joint injectivity (equal under both -> equal target); either component being safe suffices.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:pair_target_image_injective_iff_joint,left_target_image_injective_implies_joint",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:joint_report_kernel_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Joint-report kernel intersection (DER-59) is the same statement; cf. PFP-04/enc-augmented-joint-separation."
+  },
+  {
+   "id": "PFP-43/augmentation-must-separate",
+   "statement": "With DecidableEq Value: (shadow,extra) is fiber invariant for value iff extra separates every shadow collision with distinct values; any decoder through (shadow,extra) forces extra a != extra b.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:augmented_fiber_invariant_iff_separates_target_collisions,augmentation_must_separate_target_collision,nonseparating_augmentation_cannot_repair_collision",
+   "admissions": [
+    "DecidableEq Value (by_cases) for the iff"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy; Descent.lean:obstruction_empty_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-04/enc-augmented-joint-separation; Omega's obstruction_empty_iff_fiber_constant applied to the pair report."
+  },
+  {
+   "id": "PFP-43/shadow-derived-augmentation-fails",
+   "statement": "An extra field computed from the shadow cannot repair a collision; and a repairing extra is not a function of the shadow on any collision.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:shadow_derived_augmentation_cannot_repair_collision,successful_augmentation_not_shadow_derived_on_collision",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Post-processing of the report cannot restore a decision; the contrapositive form adds nothing (cf. L57-research-24/x300-dpi-distinctions)."
+  },
+  {
+   "id": "PFP-43/target-augmented-trivial",
+   "statement": "Adding the target itself to the shadow always decodes it (F = Prod.snd).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/ShadowBoundary.lean:target_augmented_shadow_carries_value",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:joint_report_preserves_permission"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Identical to joint_report_preserves_permission."
+  },
+  {
+   "id": "PFP-43/primitive-difference-copy",
+   "statement": "PrimitiveDifference.lean (OmegaCore namespace): zeroRel quotient, deltaFactor/invariantFactor exist iff congruence, pair LGGR obstruction, Int renamings.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/PrimitiveDifference.lean",
+   "admissions": [
+    "copied byte for byte from the_symbol_game@0a5567c9a"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent,localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already mapped as LGGR-03/pd-quotient-kernel, pd-pair-lggr-obstruction, pd-setoid-mod-variants."
+  },
+  {
+   "id": "PFP-43/tower-zeta-arithmetic",
+   "statement": "TowerProfile coord k = base + delta*k; positiveDeltaTower i has delta i+1, first coordinate injective in i; TowerZetaFamily carries an arbitrary zetaAt : Nat->Nat->Int tagged AuthorityEffect.none.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/TowerZeta.lean:positive_delta_tower_family_injective_first_coordinate,positive_tower_family_bridge_index_collision_blocks_target_decode",
+   "admissions": [
+    "zetaAt is any function; no zeta function is defined"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Linear-arithmetic facts and a record tag; the decode lemma is again the separated-fiber refutation."
+  },
+  {
+   "id": "PFP-43/sweeper-gates",
+   "statement": "hostTerminalize returns certificate only if all four Bool gates are true (certificate_requires_all_gates); SweepLedger counters monotone; operation outputs never ExtendedColor.authority.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "lean4/Sweeper.lean:certificate_requires_all_gates,append_survived_monotone,operation_output_not_authority",
+   "admissions": [
+    "gate meanings are field names only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Case-split on a 4-Bool conjunction and constructor disjointness; no mathematical content."
+  },
+  {
+   "id": "PFP-43/slevel-licensed-lift",
+   "statement": "LicensedLift source target bundles n+1, budget drop, mass increase; applyLift with a positive-cost nonempty patch produces one (licensed_lift_forces_next_level, applyLift_is_licensed).",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/SLevel.lean:licensed_lift_forces_next_level; lean4/LiftPatchSemantics.lean:applyLift_is_licensed",
+   "admissions": [
+    "lift budget and declared mass are supplied Nat fields"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Projections of the hypotheses stored in the structure; cf. PFP-04/enc-lift-license (definitional)."
+  },
+  {
+   "id": "PFP-43/operation-fold-no-authority",
+   "statement": "foldOperationTree composes AuthorityEffect along a tree; with every admitted op mapped to none the fold effect is none and outputs are non-authority colours.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/OperationTreeFold.lean:internal_operation_tree_effect_closure,internal_operation_tree_outputs_not_authority",
+   "admissions": [
+    "admittedOperationEffect is the constant none function"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Holds because the effect map is defined constant; no closure property is derived."
+  },
+  {
+   "id": "PFP-43/packetization-fidelity",
+   "statement": "PacketizationContract with a soundness field preserves Fidelity and records authorityEffect none; packetShape : PromptWorld -> Unit forgets semanticTruth.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/SLevel.lean:packetization_contract_preserves_fidelity,packet_shape_forgets_semantic_truth",
+   "admissions": [
+    "soundness supplied as a structure field"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Field projection plus a Unit-shadow collision already covered by separated_fiber_refutes_factorization."
+  },
+  {
+   "id": "PFP-43/detector-adequacy-rejects-constant",
+   "statement": "DetectorAdequacy d (positive control passes, negative control fails, protected pairs separated, blind spots recorded) excludes both constant Bool detectors; constant-pass detector has none.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/FidelityAdequacy.lean:detector_adequacy_rejects_constant_detectors,constant_pass_detector_not_adequate",
+   "admissions": [
+    "detector is Case -> Bool",
+    "adequacy is a supplied certificate structure"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful operational rule (a check needs a failing negative control); the Lean is 2-case; belongs in Omega's reporting rules, not a module."
+  },
+  {
+   "id": "PFP-43/fidelity-adequacy-separation",
+   "statement": "finite_bool_fidelity_adequacy_separation: all eight fidelity clauses hold for a literal seed/packet while the constant-pass detector on Bool has no adequacy certificate.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/FidelityAdequacy.lean:finite_bool_fidelity_adequacy_separation,eight_clause_fidelity_does_not_certify_constant_detector",
+   "admissions": [
+    "String literal seed and packet"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "The 'separation' has no dependency between the conjuncts; the second theorem ignores its fidelity hypothesis."
+  },
+  {
+   "id": "PFP-43/axiom-census",
+   "statement": "AxiomCensus.lean walks every constant of nine module roots (1144 constants) and fails on any declared axiom or dependency outside {propext, Classical.choice, Quot.sound}, sorryAx included.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "lean4/AxiomCensus.lean; lean4/axiom_report.txt",
+   "admissions": [
+    "module list hard-coded",
+    "run on Lean 4.35.0, not Omega's 4.33"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "CONTRIBUTING.md (per-module receipts list declared theorems and allowed axioms; no all-constant walk)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Environment-wide walk also catches unused axiom declarations and defs/instances using sorryAx, which theorem-list receipts miss."
+  },
+  {
+   "id": "PFP-43/empty-audit-cannot-pass",
+   "statement": "An axiom audit must be checked against a declared obligation inventory; an audit file with no #print axioms (or one removed) must fail even when lake exits 0.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "eis/antibodies/ab_empty_axiom_audit_cannot_pass.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "scripts/build_dag.py (theorems_checked counts per receipt)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega receipts carry theorems_checked; the rule that the count is bound to the declared inventory should be stated in the reporting rules."
+  },
+  {
+   "id": "PFP-43/checker-outage-not-refutation",
+   "statement": "An unavailable or timed-out checker must yield verification-unavailable or budget refusal, never a certificate-mismatch (refutation) verdict.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "eis/antibodies/ab_checker_outage_is_not_certificate_refutation.json; _ic/darpa/adversary/self_digestion/witnesses/adversary-native-gate-unavailable-then-native-gates-fail.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/PLAN.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Same family as PFP-10/no-vacuous-decisions; one sentence for the reporting rules ledger."
+  },
+  {
+   "id": "PFP-43/pfp-lab-phi1-spanning-forest",
+   "statement": "Phi_1(c)=min_s sum_e w_e|c_e-(s(v)-s(u))| is computed exactly over Q as the minimum over the zero potential and all spanning-tree potentials, per connected component, with a step budget.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp_lab/core/obstruction.py:obstruction,_component_minimum,_spanning_trees",
+   "admissions": [
+    "weights integers 1..1000",
+    "bounded vertex/edge counts",
+    "budget 10^6 steps"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "code/python/src/wdp/obstruction.py:exact_quotient_l1 (simplex with dual certificate)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Independent algorithm (TU basic solutions = spanning-tree potentials) usable as a differential oracle for Omega's simplex Phi_1."
+  },
+  {
+   "id": "PFP-43/pfp-lab-projection-idempotent",
+   "statement": "P_S(s)=s+f*, f* the first minimiser of the residual defect; D(P_S s)=Phi_1 and P_S(P_S s)=P_S s, hypothesis-tested on random graphs.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp_lab/core/obstruction.py:project; pfp_lab/tests/test_obstruction.py:test_projection_is_idempotent_and_optimal",
+   "admissions": [
+    "tie-break: zero potential tried first"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same claim as PFP-02/l1-projection-idempotence (INTEGRATE_LEAN there); idempotence here rests on the zero-first tie-break, not on optimality alone."
+  },
+  {
+   "id": "PFP-43/pfp-lab-governor",
+   "statement": "Governor moves ASSERT/CUT/VERIFY/RETRACT: section CUT admitted iff D does not rise; claims CUT must give every edge and is admitted iff Phi_1 does not rise, then section is projected.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp_lab/core/governor.py:_cut_section,_cut_claims,_claims_problem",
+   "admissions": [
+    "exact Fraction values",
+    "proposer has no authority; host recomputes"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Port of the Paper 005 governor already mapped as PFP-00/governor-non-increase-policy and PFP-23/cut-completeness."
+  },
+  {
+   "id": "PFP-43/pfp-lab-differential-oracle",
+   "statement": "test_differential loads the unmodified Paper 005 governor by path and checks every verdict, defect and final state agree on random graphs and move sequences.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp_lab/tests/test_differential.py; pfp_lab/core/PROVENANCE.md",
+   "admissions": [
+    "source SHA-256 7e2eb545... recorded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Good provenance practice (recorded source digest plus differential test); method to cite, not code to port."
+  },
+  {
+   "id": "PFP-43/pack-ledger-min-weight",
+   "statement": "ledger-reconciliation pack: on one cycle Phi_1 = |circulation| x least edge weight, and a CUT editing only that edge reaches zero.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp_lab/core/packs/ledger-reconciliation.json; pfp_lab/core/packs/IDEA_PACKS.md",
+   "admissions": [
+    "single declared cycle",
+    "positive integer weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same statement as PFP-16/directed-cycle-minimum (INTEGRATE_LEAN there)."
+  },
+  {
+   "id": "PFP-43/pack-every-edge-not-all",
+   "statement": "every-edge-not-all pack: on the unit triangle with claims (1,1,1) each edge claim alone is satisfiable but no section meets all three.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp_lab/core/packs/every-edge-not-all.json",
+   "admissions": [
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Local-green global-red triangle, already in Omega (cf. PFP-02/lggr-refusal-gate)."
+  },
+  {
+   "id": "PFP-43/cochain-profile-phi1-misnomer",
+   "statement": "pciv cochain_profile admits (d0,d1) iff d1 o d0 = 0 exactly and calls the l1 mass of the residual d1 o d0 'Phi1'.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pciv/profile/cochain_profile.py:verify_cochain_complex",
+   "admissions": [
+    "exact integer/rational matrices"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+   },
+   "verdict": "SKIP",
+   "reason": "d1 d0 = 0 check is in Omega; the Phi1 label is a misnomer (see errors)."
+  },
+  {
+   "id": "PFP-43/rejection-rule-transfer-brief",
+   "statement": "GLM brief: total alpha:Y->X transfers every source rejection iff alpha(G_T) subset G_S; partial maps need domain conditions; worked D^2 chain with image carriers and out-of-image control (1,0).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "_ic/nara/historical/oewas007/research/briefs/2026-10-06_glm53_recursive_reentry.md",
+   "admissions": [
+    "fixed carriers D={-1,0,1}, d in {-1..2}"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RejectionReuse.lean (TFQ-0574, TFQ-0696)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's RejectionReuse module and TFQ-0574/0696 already prove image-inclusion transfer and pullback soundness."
+  },
+  {
+   "id": "PFP-43/calibrated-recovery-reviews",
+   "statement": "Review rounds on the WDP calibrated-recovery chapter: two-state correlated example needs a constant free report (else costs are 0); Fraction() exponent parsing DoS repaired in r2.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "_ic/nara/historical/oewas007/research/wdp_calibrated_recovery/reviews/r1_math.json,r1_code.json,r2_code.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:17423"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's atlas text already states 'with constant free report'; findings are closed."
+  },
+  {
+   "id": "PFP-43/meron-briefs",
+   "statement": "Meron row-sum covariance: unique volume limit for 0<=theta<=1/192 conditional on imported Kotecky-Preiss; strict positivity of nonzero modes only on 0<theta<=~2.53e-8, open above.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "_ic/nara/historical/oewas007/research/briefs/meron_r3_stage3.json,meron_r3_stage6_critic.json,meron_r5_stage5_checks.json",
+   "admissions": [
+    "Kotecky-Preiss criterion imported",
+    "finite-L exact checks only L=4,6,8"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Statistical-mechanics cluster expansion outside Omega's finite programme; no Lean or DAG anchor."
+  },
+  {
+   "id": "PFP-43/eis-math-antibodies",
+   "statement": "Regex 'antibodies' reject stated fallacies: symmetric 1-cochains, MUB(6) promotion from partial tables, Groebner truncation, float leaks in Krawczyk, Tao S6=F3(x)F2 counterexample to Conjecture 2.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "eis/antibodies/ab_*.json; eis/antibodies/anti_*.yaml; eis/antibodies/specs/*.yaml",
+   "admissions": [
+    "lexical target_pattern regexes",
+    "pilot-run evidence digests"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Lexical guards, not checks; the MUB/Hadamard claims they encode are unverified here and outside Omega's scope."
+  },
+  {
+   "id": "PFP-43/eis-truth-boundary-antiskills",
+   "statement": "Antiskill specs refuse MODEL_SELF_CERTIFICATION (producer = verifier), bounded-as-unrestricted claims and proposal-authority collapse, with fixture banks and evaluation receipts.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "eis/antiskills/ooutwire/truth_boundary_v2/*.spec.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (operational specification vs performed witnessing kept separate)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega AGENTS.md already carries these separation rules."
+  },
+  {
+   "id": "PFP-43/eis-allostery-quorum",
+   "statement": "Hill gate H(S)=S^n/(K^n+S^n)>=t is a sum threshold S^n(1-t)>=tK^n; with per-sensor cap c no fewer than the least m with H(mc)>=t positive sensors can activate.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "eis/domain/allostery.py:minimal_quorum; eis/tests/unit/test_allostery_exact.py",
+   "admissions": [
+    "integer n, 0<t<1, cap c"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Correct elementary monotonicity, unrelated to Omega's derivation DAG."
+  },
+  {
+   "id": "PFP-43/pciv-prompt-civilization",
+   "statement": "PCIV levels 00-10, lessons 420.07-10 and falsifier tests: lineage DAG, Lamarckian receipts with (1/2)^d influence, Pareto selection, inverse lineage PageRank, taint, event log.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pciv/documentation/levels/*.md; pciv/domain/lamarckian.py; pciv/tests/falsifiers/*.py",
+   "admissions": [
+    "design constants (1/2)^d, d<=10"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Agent-population governance engineering with no mathematical obligation for Omega."
+  },
+  {
+   "id": "PFP-43/pfp-lab-schemas-receipts",
+   "statement": "Scenario and receipt JSON schemas v1; receipts seal the run by SHA-256 of canonical JSON and verify_receipt replays and compares every verdict.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "contracts/schema/receipt.v1.schema.json; pfp_lab/core/session.py:verify_receipt",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Product plumbing (CLI, RPC, web, contract score files)."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Encoding and coarsening laws for descent",
+   "goal": "Add core-only lemmas: factor through a coarsening lifts to the refinement (antitone), two-stage target-image-injectivity iff, and encoded-target fiber constancy iff under image injectivity.",
+   "result_ids": [
+    "PFP-43/coarsening-antitone",
+    "PFP-43/target-image-injective-composition",
+    "PFP-43/target-encoding-transfer"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/EncodingDescent.lean",
+    "docs/wdp_encoding_descent_verification.json"
+   ],
+   "dag_attach": [
+    "DER-59"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Descent",
+    "WitnessedDifference.RefinementFactorization"
+   ],
+   "est_decls": 9,
+   "value": "medium",
+   "why": "Discharges claim H3V-02/eleventh-coarser-antitone and PFP-04's deferred image-injectivity card in one small module; reconstruct, citing PFP@8050c66 lean4/ShadowBoundary.lean."
+  },
+  {
+   "title": "Environment-wide axiom census",
+   "goal": "Port the AxiomCensus walk to Lean 4.33: every constant of each Omega module root, fail on any declared axiom or any dependency outside the module's allowed set, sorryAx included.",
+   "result_ids": [
+    "PFP-43/axiom-census",
+    "PFP-43/empty-audit-cannot-pass"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "lean4/AxiomCensus.lean",
+    "scripts/check_axiom_census.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "all lean4 module roots"
+   ],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Theorem-list receipts miss unused axiom declarations and sorry in defs/instances; the census must also fail when its module list is empty or shorter than the declared inventory."
+  },
+  {
+   "title": "Spanning-forest Phi_1 differential oracle",
+   "goal": "Add a test that computes Phi_1 by enumerating spanning-tree potentials per component (zero potential first) and checks it equals wdp.obstruction.exact_quotient_l1 on random small weighted graphs.",
+   "result_ids": [
+    "PFP-43/pfp-lab-phi1-spanning-forest",
+    "PFP-43/pfp-lab-projection-idempotent"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "code/python/tests/integration/test_phi1_spanning_forest_oracle.py"
+   ],
+   "dag_attach": [
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "code/python/src/wdp/obstruction.py"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Independent algorithm cross-checks Omega's simplex solver; bounded by graph size; no new claim."
+  },
+  {
+   "title": "Reporting rules: controls and outages",
+   "goal": "Record three rules in the claim ledger: a check needs a failing negative control; checker outage is never refutation; an audit is bound to a declared obligation inventory.",
+   "result_ids": [
+    "PFP-43/detector-adequacy-rejects-constant",
+    "PFP-43/checker-outage-not-refutation",
+    "PFP-43/empty-audit-cannot-pass"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/reporting_rules.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Operational rules that keep performed witnessing separate from specification; fold into the ledger PFP-07/PFP-10 proposed."
+  }
+ ],
+ "errors_or_overclaims": [
+  "FidelityAdequacy.finite_bool_fidelity_adequacy_separation is a conjunction of two independent facts; eight_clause_fidelity_does_not_certify_constant_detector never uses its fidelity hypothesis.",
+  "TowerZeta/ShadowBoundary names (finite_zeta_*, rh_source_name_forgetfulness, rh_delta_bridge) carry no zeta or RH content: zetaAt is an arbitrary Nat->Nat->Int and worlds are 2-constructor enums.",
+  "OperationTreeFold.internal_operation_tree_effect_closure holds only because admittedOperationEffect is defined as the constant none; it is not a closure result.",
+  "ShadowBoundary routes simple descent through OmegaCore.PrimitiveDifference quotients, adding Quot.sound to statements Omega proves axiom-free (Descent.function_descends_iff_fiber_constant).",
+  "pciv/profile/cochain_profile.py calls the l1 mass of d1 o d0 'Phi1'; in Omega Phi_1 is min_u ||w - d0 u||_1. The quantity is a complex-condition residual, not the obstruction.",
+  "pfp_lab P_S idempotence depends on the zero-potential-first tie-break; with another minimiser order project(project(s)) can move along a tied face, so the invariant is not optimality alone.",
+  "pfp_lab relational CUT is admitted whenever Phi_1 does not rise, so replacing all claims by 0 is admitted as ExactRepair: the governor checks non-increase, not fidelity to observations (cf. PFP-05).",
+  "lean4/README says toolchain v4.35.0; Omega is pinned to Lean 4.33, so the axiom_report.txt receipt does not transfer and any port must be rebuilt."
+ ]
+}

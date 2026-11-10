@@ -112,7 +112,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 184, f"Expected 184 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 192, f"Expected 192 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -180,6 +180,18 @@ jobs:
           python3 -m unittest discover -s tests -p test_priced_observation_mutations.py -v
           python3 scripts/priced_observation_digests.py --check
           python3 -m unittest discover -s tests -p test_wdp_batch9_12_observables_mutations.py -v
+      - name: LGGR/PFP/CW wave A statement mutations fail to compile
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_cycle_l1_minimum_mutations.py -v
+          python3 -m unittest discover -s tests -p test_po_dual_witness_general_certificate_mutations.py -v
+          python3 -m unittest discover -s tests -p test_context_parity_certificates_mutations.py -v
+          python3 -m unittest discover -s tests -p test_action_sufficiency_mutations.py -v
+          python3 -m unittest discover -s tests -p test_universal_image_descent_mutations.py -v
+          python3 -m unittest discover -s tests -p test_representative_calibration_mutations.py -v
+          python3 -m unittest discover -s tests -p test_po_curvature_cochain_mutations.py -v
+          python3 -m unittest discover -s tests -p test_tolerance_holonomy_bound_mutations.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py

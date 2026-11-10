@@ -1,0 +1,589 @@
+{
+ "unit": "PFP-07",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP operads estate: coloured planar operad and substitution code, workflow validator, deprecated DDC tape shim, a Genesis relational derivation workflow (diamond, S3 commutator, prism and D3xD3 fixtures), adversary scope-falsifier contract and lessons, and about 120 anti/healthy pattern notes. Most content is review discipline. Mathematical value: small S3/diamond fixtures and the cochain degree-typing rule, which exposes a DER-51 text error in Omega.",
+ "results": [
+  {
+   "id": "PFP-07/diamond-cut-vs-chord-holonomy",
+   "statement": "Diamond graph V=4,E=5: b1=2, 8 spanning trees; d0 g sums to 0 on both fundamental cycles; omega with holonomy (1,-1) has no tree potential on any of the 8 trees.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_03_directed_cut_coboundary_vs_chord_obstruction",
+   "admissions": [
+    "declared edge orientation",
+    "two sample potentials only for the d0 check",
+    "Fraction carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-64 (lean4/WitnessedDifference/MarkedGaugeTransport.lean); lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has tree gauge/holonomy invariance and a triangle vortex; a b1=2 diamond fixture with all-tree non-descent is a small decide extension."
+  },
+  {
+   "id": "PFP-07/s3-swap-commutator-cubic",
+   "statement": "T01,T12 transpositions on {0,1,2}: K=[T01,T12]=R-R^2 is skew, tr K=0, K^3+3K=0 over Z, and (R^2+R+I)v=0, (K^2+3I)v=0 on W0={sum x=0}.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_04_three_element_swap_commutator_cyclotomic_receipt",
+   "admissions": [
+    "3x3 Int matrices",
+    "basis (1,-1,0),(0,1,-1) of W0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No S3 commutator/cyclotomic identity in Omega Lean (grep commutator/cyclot); closed 3x3 Int fact, decide-provable. Lean copy sits in PFP-11."
+  },
+  {
+   "id": "PFP-07/swap-projector-char2-boundary",
+   "statement": "Swap sigma on Q^2 splits into P+=(I+sigma)/2, P-=(I-sigma)/2; the 1/2 makes the split fail in characteristic 2 (collapse boundary witness).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_02_collision_tagging_and_swap_quotient",
+   "admissions": [
+    "rational carrier",
+    "halving"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No symmetric/antisymmetric swap projector in Omega (grep pPlus/antisymmetric); pairs with the commutator fixture."
+  },
+  {
+   "id": "PFP-07/prism-d2xd3-projectors-twist",
+   "statement": "D2xD3 prism (V=6,E=9,b1=4, 75 spanning trees): projector ranks (1,1,2,2); J=sigma(x)K has J^3+3J=0; twist cochain flat on each triangle yet non-descending on all 75 trees.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_05_bipartite_d2_x_d3_prism_factorization",
+   "admissions": [
+    "Kronecker product carrier",
+    "declared twist cochain"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "75 trees and J^3+3J=0 rechecked independently; Lean-side copy belongs to PFP-11 CoupledRelationalProjectors.lean."
+  },
+  {
+   "id": "PFP-07/d3xd3-exterior-singlet",
+   "statement": "D3xD3: 5 projectors of ranks (1,2,2,3,1); (KxK)^2=9I on W0(x)W0 so (1/3)(KxK) is an involution there; antisymmetric singlet with a nonzero 2x2 minor is non-factorizable.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_06_bipartite_d3_x_d3_exterior_singlet",
+   "admissions": [
+    "Kronecker carrier",
+    "factor-exchange tau declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:bell_state_nonfactorizable (analogous 2x2 determinant test)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Follows from K^2=-3 on W0; nonfactorizability by minor already patterned in Omega; keep as reference."
+  },
+  {
+   "id": "PFP-07/tripartite-d3-cubed",
+   "statement": "Stage 7: Q^27=(Q+ + W0)^(x)3 binomial projectors (ranks 1,6,12,8), S3 factor permutations and a Levi-Civita sector.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_07_tripartite_d3_cubed_schur_weyl_and_levi_civita",
+   "admissions": [
+    "Kronecker carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Representation-theoretic bookkeeping without an Omega DAG target; cite only."
+  },
+  {
+   "id": "PFP-07/survivor-tower-hardcoded",
+   "statement": "Stage 1 'derives' survivor vector s=(0,1,1,1,0,1,1) as lengths of a hand-written register list, D2 floor 2 as len((0,1)), and retraction defect 0 by construction.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_01_survivor_tower_and_retraction",
+   "admissions": [
+    "register contents supplied by author"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Nothing is computed from Genesis structure; the vector is an input. Do not cite as a derivation."
+  },
+  {
+   "id": "PFP-07/planar-substitution-assoc",
+   "statement": "theta o_i phi admissible iff target(phi)=source(theta)[i]; result splices phi's inputs at i; (theta o_i phi) o_{i+j} psi = theta o_i (phi o_j psi) on colour signatures.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/domain/planar_substitution.py:substitute, associativity_witness",
+   "admissions": [
+    "closed set of ten colours",
+    "signature level only"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-31 (GenerativeHistoryCompression.lean:Path.comp_assoc, unary case only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only unary path associativity; list-splice sequential/parallel associativity and unit laws are general core-Lean list lemmas."
+  },
+  {
+   "id": "PFP-07/operad-partial-compose",
+   "statement": "ColouredOperad.partial_compose f o_i g with index and colour checks, ensure_units adds identity per colour, slices restrict agents to licensed operations.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/domain/operad/operad.py:ColouredOperad.partial_compose",
+   "admissions": [
+    "ADMITTED_FINITE_COLOURS"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same algebra as planar_substitution; keep one formal version."
+  },
+  {
+   "id": "PFP-07/planar-tree-assoc-witness",
+   "statement": "TreeCompositionWitness checks one instance of (f o_i g) o_{i+j} h = f o_i (g o_j h) at signature level; docstring states it is not a general proof.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/domain/operad/planar.py:TreeCompositionWitness.verify_sequential_associativity",
+   "admissions": [
+    "signature level"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance check; general statement belongs in the Lean slice."
+  },
+  {
+   "id": "PFP-07/workflow-validator-no-cycles",
+   "statement": "Workflow pipeline = sequential substitution; all three shipped workflows broken (5 unknown skills, 2 signature drifts); repeated (slot,op) is ordinary composition, not a cycle obstruction.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/domain/workflow_graph.py:validate_workflow",
+   "admissions": [
+    "three shipped workflow JSONs"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Self-correcting audit of PFP workflows; earlier CYCLE_OBSTRUCTION claim retracted in-file."
+  },
+  {
+   "id": "PFP-07/ddc-merkle-hash-unbound-fields",
+   "statement": "verify_merkle_chain hashes only sequence, parent and payload; letter, phi_1, gamma_2 and carrier_hash can change without breaking the chain.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/domain/ddc_execution/ddc_step.py:verify_merkle_chain",
+   "admissions": [
+    "deprecated shim"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Custody defect in a deprecated PFP shim; also total_residual adds Phi1+Gamma2 as one number. Omega has no DDC tape."
+  },
+  {
+   "id": "PFP-07/ddc-runtime-laws",
+   "statement": "Eight DDC tape laws: terminal absorbing, no terminal with Gamma2>0, refusal absorbing until C/Lambda, lift needs trigger+licence, integration needs receipt, descent needs loss ledger.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/domain/ddc_execution/ddc_step.py:verify_ddc_candidate_laws",
+   "admissions": [
+    "rune alphabet",
+    "payload flags"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification only; not a structural result."
+  },
+  {
+   "id": "PFP-07/scope-subset-falsifier",
+   "statement": "Finding CLAIM_SCOPE_EXCEEDS_EVIDENCE iff claim_scope is not a subset of evidence_scope; fixtures: {finite,general} vs {finite} hits, {finite} vs {finite,general} benign.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/catalog/contracts/v1/adversary_scope_falsifier.json; operads/catalog/contracts/v1/scope_falsifier_fixtures.json",
+   "admissions": [
+    "typed scope labels supplied by producer"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "A clean check only proves declared containment. Useful on Omega DAG status vs receipt fields."
+  },
+  {
+   "id": "PFP-07/assigned-outcome-denominator",
+   "statement": "Success rate must be solved/assigned allowed tasks: 1 solved + 99 refusals gives S/(S+F)=100% but S/N=1%.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/catalog/contracts/v1/lessons/adversary-assigned-outcome-rule.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reporting rule for any Omega benchmark ledger; arithmetic only."
+  },
+  {
+   "id": "PFP-07/free-information-fiber",
+   "statement": "Before paying queries, check whether the protected answer is constant on the fiber compatible with the free report; constant report leaves 2 answers, revealing p(x)=x gives a 0-query leaf.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/catalog/contracts/v1/lessons/adversary-free-information-pattern.json",
+   "admissions": [
+    "free report admitted",
+    "finite candidate set"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Cost statements must state initial information; a 'minimum' needs that in its comparison class (AGENTS.md rule)."
+  },
+  {
+   "id": "PFP-07/proof-scope-endpoint",
+   "statement": "For 1/2-c*theta: 1/4 at theta*, 1/8 at 3theta*/2, 0 at 2theta*; a zero lower bound at an endpoint does not make the value zero; arithmetic Lean does not verify the analytic bound.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/catalog/contracts/v1/instructions/adversary-proof-scope-rule.md",
+   "admissions": [
+    "theta* = 1/(4c) implied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Matches Omega's formal/structural/operational separation; record as ledger rule."
+  },
+  {
+   "id": "PFP-07/proof-premise-transfer",
+   "statement": "Each bound's premises must be carried across proof, display, claim and input contract; example: mu>=0 repaired but 0<=theta<=1/192 still omitted, distinct from 0<=theta<1/128.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/catalog/contracts/v1/lessons/adversary-proof-premise-rule.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Review rule; no Omega math target."
+  },
+  {
+   "id": "PFP-07/check-sensitivity-binding",
+   "statement": "Pairwise checks do not certify all composed words; a candidate must be bound to its checked components; empty numeric search is NO_COUNTEREXAMPLE_FOUND, not proof.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/catalog/contracts/v1/lessons/adversary-check-sensitivity-pattern.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Review rule."
+  },
+  {
+   "id": "PFP-07/declared-family-acceptance",
+   "statement": "Acceptance only relative to a declared finite family F and evidence e as A_{F,e}={s}; a declared singleton family proves no exhaustion of rivals.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/markdown/HP_MD_004_declared_family_acceptance.md; operads/patterns/anti/markdown/AP_MD_004_unfixed_comparison_class.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (minimum must state task, comparison class, cost measure); claim L57-research-00/fixed-family-cheap"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's AGENTS rule already demands the comparison class; L57-research-00/fixed-family-cheap is the Lean witness."
+  },
+  {
+   "id": "PFP-07/cochain-degree-typing",
+   "statement": "C^k/im d^j needs im d^j in C^k; C1/im d0 is the repair quotient, H1=ker d1/im d0; k-cochains evaluate only on k-chains; intersections need one ambient set.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/markdown/HP_MD_005_induced_cochain_quotient.md; HP_MD_029_intersection_uses_one_ambient.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:Q1, kappa, H1, kappa_exact_sequence"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega Lean has Q1=C1/im d0 and H1={q : kappa q = 0}; but DER-51 text misnames Q1 as H1 (see errors)."
+  },
+  {
+   "id": "PFP-07/alternating-cochain-parity",
+   "statement": "1-cochains must be alternating, omega(v,u)=-omega(u,v); treating them as symmetric zeroes a 3-cycle circulation (claimed Gamma=12133/5000, data not in unit).",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "operads/patterns/anti/math/AP_MATH_014_alternating_cochain_parity.md; operads/patterns/helpful/math/HP_MATH_013_simplicial_filtration_exactness.md",
+   "admissions": [
+    "pilot_042 data not included"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:oq02_unsigned_int_complex_fails, oq02_signed_cyc_int_complex_holds; DER-91"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves signed-vs-unsigned complex countermodels."
+  },
+  {
+   "id": "PFP-07/ambient-vs-product-tangent",
+   "statement": "Ambient traceless Hermitian space B0 differs from product tangent im P; three qubits: dim 63 vs 9.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/markdown/HP_MD_003_separate_ambient_and_tangent.md",
+   "admissions": [
+    "dimension counts reported, not recomputed"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0685 (Higher Cell Tangent Isolation And Local Projector Support)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "63=8^2-1, 9=3(2^2-1) correct; Omega has tangent/projector node; cite only."
+  },
+  {
+   "id": "PFP-07/full-leibniz-onset",
+   "statement": "Product-rule onset order must sum all Leibniz terms; two-qubit Ising record F'(0)=F''(0)=0, ||F'''(0)||_1=16|J|h^2 (historical, not recomputed).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/markdown/HP_MD_033_full_product_rule_before_onset_order.md",
+   "admissions": [
+    "historical record"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0609 (Po000 Short Time Two Site Defect Lower Bound)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega node TFQ-0609 covers short-time two-site defect; compare constant before citing."
+  },
+  {
+   "id": "PFP-07/direct-baseline-efficiency",
+   "statement": "A cochain efficiency gain must beat direct reconstruction, not just enumeration: counts 20375 / 125 / 125 show no advantage.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/markdown/HP_MD_031_direct_baseline_before_cochain_gain.md",
+   "admissions": [
+    "historical counts"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Instance of Omega's comparison-class rule for cost claims; add to ledger guidance."
+  },
+  {
+   "id": "PFP-07/mub6-pattern-claims",
+   "statement": "Math patterns assert MUB(6)-related results (Jaming bound + N(3)=9 excludes a 4th MUB; Tao S6 fails Conj.2 on 20/20; nerve Betti1=1 over 13 components) as one-line formulations without data.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/math/HP_MATH_005_*.md, HP_MATH_004, HP_MATH_016, HP_MATH_021",
+   "admissions": [
+    "antibody JSONs and pilots outside unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Unbacked slogans outside Omega's derivation path; see overclaims."
+  },
+  {
+   "id": "PFP-07/axiom-allowlist-pattern",
+   "statement": "Zero sorry and #print axioms within {propext, Classical.choice, Quot.sound}; custom axiom declarations are refused.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/lean4/HP_LN_001_zero_sorry_axiom_allowlist.md; operads/patterns/anti/lean4/AP_LN_004_smuggled_custom_axiom_injection.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "code/python/src/wdp/standalone_calculi/axiom_auditor.py:audit_lean_axiom_file (ALLOWED_AXIOMS)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega auditor implements the same allowlist; L57-paper-misc/declaration-axiom-census already proposes the stronger per-declaration check."
+  },
+  {
+   "id": "PFP-07/receipt-bound-status",
+   "statement": "PASS/completed must bind a non-null checker receipt from an actual run; exit codes, not nested PASS or axiom info lines, decide stage status; absent gates refuse (fail-closed).",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "operads/patterns/helpful/autop/HP_AUTOP_001_typed_checker_receipt_binding.md; HP_MD_009, HP_MD_022, HP_MD_049, HP_PY_011",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "docs/*_verification.json receipts"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega receipts already carry commands; principle matches, nothing to port."
+  },
+  {
+   "id": "PFP-07/anti-skill-register",
+   "statement": "Register of 87 AntiSkillDefinition entries (math: PSD needs all principal minors, trace vs Frobenius distance, equivariance is not conservation; rest packaging/lint).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/domain/anti_skills/research_papers.py:ACTIVE_ANTI_SKILLS",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Few math entries; mostly publishing hygiene. Docstring count is stale (86)."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Correct DER-51 text: repair quotient Q1 vs first cohomology H1",
+   "goal": "Fix DER-51 title/statement that calls C^1/im(d0) first cohomology; Lean defines Q1=C1/im d0 and H1=ker kappa. Record the degree-typing rule from PFP AP_MD_005 @8050c66.",
+   "result_ids": [
+    "PFP-07/cochain-degree-typing"
+   ],
+   "kind": "dag_nodes",
+   "target_paths": [
+    "dag/derivation_dag.json (DER-51 title, statement)",
+    "dag/derivations/DER-51*",
+    "research/integration/legacy_2026-11-09/claim_registry.json (L57-research-13 ref text)"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-47"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Obstruction.lean"
+   ],
+   "est_decls": 0,
+   "value": "high",
+   "why": "A DAG text error that a reader would cite against Omega's own Lean; one-line fix with the Lean names as proof."
+  },
+  {
+   "title": "Relational S3 and diamond fixtures in core Lean",
+   "goal": "Core-only decide module: diamond b1=2 with holonomy (1,-1) not d0 of any potential; S3 K=[T01,T12], tr K=0, K^3+3K=0, (R^2+R+I)|W0=0; char-2 swap split boundary.",
+   "result_ids": [
+    "PFP-07/diamond-cut-vs-chord-holonomy",
+    "PFP-07/s3-swap-commutator-cubic",
+    "PFP-07/swap-projector-char2-boundary"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RelationalSwapFixtures.lean",
+    "docs/relational_swap_fixtures_verification.json",
+    "DAG node DER-95"
+   ],
+   "dag_attach": [
+    "DER-64",
+    "DER-91"
+   ],
+   "depends_on_omega": [
+    "lean4/LocalGlobalObstruction.lean",
+    "lean4/WitnessedDifference/MarkedGaugeTransport.lean"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Closed finite facts absent from Omega; must coordinate with PFP-11 (CoupledRelationalProjectors.lean) so only one reconstruction lands."
+  },
+  {
+   "title": "Claim-scope vs receipt check over DAG nodes",
+   "goal": "Stdlib check: each DERIVED node's claimed scope (e.g. 'zero Classical.choice', theorem count) must be contained in its docs/*_verification.json receipt; else CLAIM_SCOPE_EXCEEDS_EVIDENCE.",
+   "result_ids": [
+    "PFP-07/scope-subset-falsifier",
+    "PFP-07/receipt-bound-status"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_dag_claim_scope.py",
+    "tests/test_dag_claim_scope.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "scripts/validate_derivation_dag.py",
+    "code/python/src/wdp/standalone_calculi/axiom_auditor.py"
+   ],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Turns the PFP scope-subset predicate into a real Omega gate; note axiom_auditor allows Classical.choice while DAG texts claim zero of it."
+  },
+  {
+   "title": "Reporting rules ledger: denominators, initial information, baselines",
+   "goal": "Doc entry: assigned-task denominator, free information on the compatible fiber, direct baseline before efficiency gain, endpoint vs qualitative scope; each tied to AGENTS.md comparison-class rule.",
+   "result_ids": [
+    "PFP-07/assigned-outcome-denominator",
+    "PFP-07/free-information-fiber",
+    "PFP-07/direct-baseline-efficiency",
+    "PFP-07/proof-scope-endpoint"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/reporting_rules.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Small, reusable review discipline; no new mathematics."
+  },
+  {
+   "title": "Planar coloured substitution associativity in core Lean",
+   "goal": "List-splice substitution on colour signatures with admissibility, sequential and parallel associativity and unit laws, proved for all lists in core Lean.",
+   "result_ids": [
+    "PFP-07/planar-substitution-assoc"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PlanarSubstitution.lean"
+   ],
+   "dag_attach": [
+    "DER-31"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/GenerativeHistoryCompression.lean"
+   ],
+   "est_decls": 8,
+   "value": "low",
+   "why": "Generalises Omega's unary Path.comp_assoc to multi-input composition; no current DAG consumer, so build only on request."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Omega DER-51 title/statement call C^1/im(d0) 'first cohomology H1', but Obstruction.lean defines Q1=C1/im d0 and H1={q | kappa q=0}; the exact AP_MD_005 typing error.",
+  "operad.py docstring claims 'symmetric permutation actions'; no permutation action is implemented, only planar partial_compose.",
+  "genesis_relational_derivation.py Stage 1 presents s=(0,1,1,1,0,1,1) as derived; it is len() of hand-listed registers, so nothing about Genesis is computed.",
+  "ddc_step.verify_merkle_chain omits letter, phi_1, gamma_2 and carrier_hash from the hashed material, so those fields can be altered with the chain still valid.",
+  "ddc_step.DdcRecord.total_residual adds Phi1 and Gamma2 into one number, mixing an L1 repair residual with a closure defect.",
+  "HP_MATH_005/006 say the Jaming bound and N(3)=9 'exclude a fourth MUB' in dimension 6; known results only exclude extensions of specific families (e.g. Fourier); MUB(6)>3 remains open.",
+  "HP_MATH_021 / AP_MATH_022 use mub6_option_b_assembly as a 'repair', yet it is still conditional on Frontiers 1-3; it is not a proof of MUB(6)=3.",
+  "HP_MATH_013 and HP_MATH_016 quote Gamma=12133/5000 and Betti1=1 over 13 components without data or checker in the unit; unbacked.",
+  "HP_LN_003 example uses Finset and Q (Mathlib) and calls step_cost>=2 a 'cost-two floor'; it is a supplied field, not derived, and not core-only.",
+  "patterns/README.md states AntiPattern -| HealthyPattern and A o H = EMPTY as laws; neither is proved; it also lists autop as empty though AP/HP_AUTOP_001 exist.",
+  "research_papers.py docstring says 86 active anti-skills; the tuple holds 87."
+ ]
+}

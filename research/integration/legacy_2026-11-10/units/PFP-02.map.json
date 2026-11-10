@@ -1,0 +1,671 @@
+{
+ "unit": "PFP-02",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Superseded PFP education tracks 400 (researchers), 700 (math), 800 (grammar), 900 (packets), 950 (theory). Mostly templated lessons with one-line rational checks under ambitious titles (density matrices, sign problem, Godel, swarms). Substantive math: d1∘d0=0, triangle/weighted 3-cycle Phi1, Betti count, LGGR countermodel, TUM minors, L1 projection idempotence claim; plus PFP host operational checks (selection gates, detector, digests) and empirical Paper 032 LLM receipts.",
+ "results": [
+  {
+   "id": "PFP-02/graded-cochain-nilpotency",
+   "statement": "On the 2-truncated complex K3 (and basis audit on K4 with 4 faces), d1(d0 f)=0 for rational f, with d1 h(u,v,w)=h(v,w)-h(u,w)+h(u,v).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/700_math/notebooks/lesson_700_01_section_1_simplicial_complexes_graded_cochain.ipynb",
+   "admissions": [
+    "pfp.domain.ddc SimplicialComplex.complete_graph",
+    "rational coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0; lean4/LocalGlobalObstruction.lean:boundary_cancellation_tet_signed"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves triangle d1∘d0=0 for any additive group and signed tetrahedral cancellation; PFP-00/boundary-squared-zero already maps this."
+  },
+  {
+   "id": "PFP-02/chorded-triangle-phi1",
+   "statement": "Unit-weight triangle A->B, B->C, A->C: claims (1,2,0) have Phi1=3 (frustrated), claims (1,2,3) have Phi1=0 (cycle-consistent).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/700_math/notebooks/lesson_700_06_1_simplicial_cochains_coboundary_operators.ipynb (also 700.04, 700.07, 700.08)",
+   "admissions": [
+    "unit weights",
+    "native compute_graph_phi1 / GovernorAdapter.project_l1_exact solver"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves triangle Phi1 = |circulation| by weak/strong duality; chord orientation only flips a sign; same as PFP-00/unit-triangle-phi1-equals-abs-circ."
+  },
+  {
+   "id": "PFP-02/weighted-3cycle-phi1",
+   "statement": "Directed 3-cycle a->b->c->a with weights (1,2,2) and claims (1,1,1): Phi1 = 3 = min weight x |circulation|; changing c(c->a) to -2 gives circulation 0 and Phi1 = 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/700_math/concepts/lesson_700_09_directed_3_cycle_play_demo.md:Track A",
+   "admissions": [
+    "weights (1,2,2) declared",
+    "play_demo.py compute_phi1 solver"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals); lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the 4-cycle concentration identity and generic certificates but no n-cycle theorem Phi1 = (min_e w_e)|circ|; extends PFP-00 unit-cycle slice."
+  },
+  {
+   "id": "PFP-02/l1-projection-idempotence",
+   "statement": "Claim: P_S(c) = c - d0 f* (f* an L1-optimal potential) satisfies P_S(P_S(c)) = P_S(c).",
+   "kind": "claim",
+   "status": "open",
+   "source": "education/004_oepfp/curriculum/700_math/concepts/lesson_700_07_2_idempotent_discrete_l1_projection.md",
+   "admissions": [
+    "argmin selector unspecified (L1 minimizers are not unique)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Holds only if the selector returns f=0 when 0 is optimal; kernel: optimal residual r has ||r|| = Phi1(r). Not Omega's L2 rayProjection."
+  },
+  {
+   "id": "PFP-02/triangle-harmonic-count",
+   "statement": "Triangle graph (no 2-cell): |E| - rank_Q(incidence) = 3 - 2 = 1; open path on 3 vertices gives 2 - 2 = 0. Labelled as Hodge Delta_1 nullity = b1, but no Laplacian is formed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_09_harmonic_density_and_betti_numbers.ipynb (also 400.20)",
+   "admissions": [
+    "exact Fraction rank elimination",
+    "no 2-cells"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti, filled_rational_betti, d1_rank_nullity"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves rational Betti numbers (1,1) for the cycle and filled cases via rank-nullity."
+  },
+  {
+   "id": "PFP-02/triangle-circ3-not-coboundary",
+   "statement": "Edge cochain (1,1,1) on an oriented triangle has circulation 3 and is not d0 of any vertex potential.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_12_merons_as_cohomological_obstructions.ipynb (also 400.20, 400.25)",
+   "admissions": [
+    "Int/rational carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, oq02_vortex_l1_defect_pos"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exact Omega counterpart (vortex1 = (1,1,1)). Meron framing in the title is not checked."
+  },
+  {
+   "id": "PFP-02/nonzero-cycle-sum-no-potential",
+   "statement": "On the cycle a->b->c->a, targets (1,1,0) (cycle sum 2) or (1,1,1) admit no exact potential; (1,1,-2) is matched exactly by potential (0,1,2).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/950_theory/concepts/lesson_950_12_6_your_turn_change_one_declared_input.md (also 950.09, 950.11)",
+   "admissions": [
+    "Fraction carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Contrapositive of Omega's coboundary-has-trivial-holonomy theorem; same as PFP-00/nonexact-iff-nonzero-circulation."
+  },
+  {
+   "id": "PFP-02/lggr-refusal-gate",
+   "statement": "All local patches GREEN plus global gluing RED yields REFUSED; local green never certifies global consistency (holonomy can live on a boundary cycle).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_21_the_lggr_paradox.ipynb; 950_theory/notebooks/lesson_950_01_section_4_local_green_global_red_lggr_boundary.ipynb",
+   "admissions": [
+    "verdict strings hard-coded in 400.21",
+    "native compute_graph_phi1 in 950.01"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves pairwise-solvable/no-global countermodel; LGGR-00/rep-false-green covers the tolerance version."
+  },
+  {
+   "id": "PFP-02/asymmetric-verdict-law",
+   "statement": "RED with a nonzero-holonomy witness is sound; GREEN without detector adequacy is not admitted; status ceiling Unchecked<LocalGreenEvaluated<GreenNumericallySupported<BoundaryChecked.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/concepts/lesson_400_22_detector_adequacy_and_asymmetric_verdict.md; 950_theory/concepts/lesson_950_01_section_4_local_green_global_red_lggr_boundary.md",
+   "admissions": [
+    "detector adequacy assumed not derived",
+    "ceiling ladder declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy (RED soundness)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "RED half is Omega-proved; GREEN-needs-adequacy and ceiling ladder belong with LGGR-01/af-replay-not-adequacy in a doc ledger (operational spec, not theorem)."
+  },
+  {
+   "id": "PFP-02/carrier-mask-full-mass",
+   "statement": "Removing off-carrier scores before normalisation leaves carrier mass exactly 1 (e.g. carrier scores (1,3)).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_02_carrier_projection_at_decode_time.ipynb",
+   "admissions": [
+    "rational nonneg scores, not softmax",
+    "carrier = tokens starting '<'"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/TokenFrontier.lean (archival)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same content as PFP-00/retained-mass-conditioning, whose slice already targets RetainedMassConditioning.lean."
+  },
+  {
+   "id": "PFP-02/rational-normalisation-toys",
+   "statement": "Rational normalisation s_i/sum s on (1,2,3) gives 1/3 to score 2; (1,1,5) gives 5/7; trace of diag(1/2,1/2) is 1; squared norm of (1,2,2) minus last coord is 5.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_01_inspecting_the_decode_simplex.ipynb (also 400.03-400.06)",
+   "admissions": [
+    "linear normalisation substituted for softmax"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Arithmetic one-liners; they do not test the decode-simplex, attention or KV-compression claims in the titles."
+  },
+  {
+   "id": "PFP-02/h1-density-ray-projector",
+   "statement": "rho(h) = h h^T/<h,h> for a circulation vector h; only the diagonal is computed: (1,1,1) -> (1/3,1/3,1/3), (1,0,0) -> pure.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_08_the_h_1_to_density_bridge.ipynb",
+   "admissions": [
+    "diagonal only",
+    "no link to H^1 class (h is any vector)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:rayProjection, projection_idempotent, projection_selfadjoint"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already has exact rank-one ray projectors; the H^1 bridge is not class-invariant (rho depends on representative), so no new result."
+  },
+  {
+   "id": "PFP-02/diagonal-purity-and-quantum-toys",
+   "statement": "Purity sum p_i^2 of diagonal states (1/2 for (1/2,1/2), 1/3 uniform on 3); Luders weights 9/25+16/25=1; 2-qubit Schmidt rank via det of coefficient matrix; depolarising (1,0),p=1/2 -> (3/4,1/4).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_07_purity_von_neumann_entropy_coherence.ipynb (also 400.06, 400.10)",
+   "admissions": [
+    "diagonal states only",
+    "von Neumann entropy not computed",
+    "Q(i) amplitudes"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (related exact readout)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard finite facts; LGGR-04 notes Omega has no density-operator module; not worth a slice from these toys."
+  },
+  {
+   "id": "PFP-02/chsh-bucket-classifier",
+   "statement": "Classifies S^2 <= 4 as classical, <= 8 as Tsirelson-bounded, else supra-quantum (PR box S^2=16).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_07_purity_von_neumann_entropy_coherence.ipynb:gate 3",
+   "admissions": [
+    "S^2 values supplied, not derived from correlators"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:bell_chsh_deterministic_bound, pr_box_violates_classical_bound"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega proves the classical bound and PR-box violation; the notebook only buckets given numbers and does not prove Tsirelson."
+  },
+  {
+   "id": "PFP-02/sign-problem-toys",
+   "statement": "Average sign of {+1,-1} is 0; +1+(-1)=0; one of {+1,-1} is positive; 8 sign patterns of length 3.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_11_physics_of_the_fermion_sign_problem.ipynb (also 400.13-400.15)",
+   "admissions": [
+    "two-term sets"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0585"
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial; nothing about fermion sign problem, meron cancellation or Troyer-Wiese hardness is checked."
+  },
+  {
+   "id": "PFP-02/quantifier-swap-finite",
+   "statement": "On R={(0,0),(1,0)} over {0,1}: exists y forall x R(x,y) holds, hence forall x exists y; a one-row relation fails forall x exists y.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_16_bounded_quantifier_alternation.ipynb",
+   "admissions": [
+    "2-element domains"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Elementary logic; no Delta_0 classification or bounded-alternation theorem is stated or checked."
+  },
+  {
+   "id": "PFP-02/governor-gimmicks",
+   "statement": "Bounded counter halts at its limit; string 'CANNOT_PROVE_SELF' dispatches to REFUSED_GODEL_BOUNDARY; G1-G4 repair predicates with G4 = zero circulation; locked framing {0,1} excludes 2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/notebooks/lesson_400_17_non_turing_completeness_as_safety.ipynb (also 400.18, 400.19, 400.24)",
+   "admissions": [
+    "hard-coded fixtures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Fixtures do not touch non-Turing-completeness, Godel, autopoietic cohomology or gauge-break claims named in titles."
+  },
+  {
+   "id": "PFP-02/unpriced-rewrite-density",
+   "statement": "delta_unpriced = (# steps without cited rule)/(# steps); the contract admits only delta = 0 (e.g. 3/10 fails; one unpriced rewrite refuses the batch).",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/700_math/concepts/lesson_700_13_2_empirical_50_task_benchmark_results.md:Exercise 08.1 (also 400.23)",
+   "admissions": [
+    "'cites approved rule' predicate supplied by host"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification metric; no mathematical content to port."
+  },
+  {
+   "id": "PFP-02/governed-selection-gates",
+   "statement": "Admissible = schema AND canary AND every held-out check; minimise declared token cost only within admissible set; ties survive; forged 'verified' candidate excluded even at cost 1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/system_integration/03_governed_prompt_evolution.ipynb",
+   "admissions": [
+    "declared cost measure: token cost",
+    "authored population, no live model"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (a minimum must state task, comparison class and cost measure)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Clean instance of Omega's rule that a minimum names its comparison class and cost; operational, not formal."
+  },
+  {
+   "id": "PFP-02/host-field-detector",
+   "statement": "Bounded detector reports exact JSON paths of host-owned fields (verified, authority_effect, receipt_hash), ignores the word in prose, never mutates or authorises; benign controls unflagged.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/system_integration/02_immune_boundary_and_negative_selection.ipynb",
+   "admissions": [
+    "fixed host-field list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "PFP host engineering; keeps detection separate from authority, consistent with Omega's operational/witnessing split."
+  },
+  {
+   "id": "PFP-02/coverage-vs-licensed-depth",
+   "statement": "101 registry stages with per-stage obligations and counterexamples are distinct from accepted lift records (0 in fixture); indexed level != licensed derivation depth.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/system_integration/01_coverage_and_licensed_depth.ipynb",
+   "admissions": [
+    "pfp.domain.tower registry",
+    "accepted_lift_records declared empty"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "PFP-internal tower bookkeeping."
+  },
+  {
+   "id": "PFP-02/source-digest-invalidation",
+   "statement": "Inventory partitions files into lab-backed/reading-only/historical/open with SHA-256; altering source bytes changes the digest and voids the old execution claim.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/400_researchers/system_integration/04_source_bound_research_audit.ipynb (also 400.25)",
+   "admissions": [
+    "research_inventory.json"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "CONTRIBUTING.md (recorded source revision)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Provenance hygiene Omega already requires via recorded revisions and verification receipts."
+  },
+  {
+   "id": "PFP-02/cech-gluing-prose",
+   "statement": "Prose: Cech class [omega] in H^1(U;F) vanishes iff local sections glue; Abramsky-Brandenburger contextuality iff nonvanishing holonomy on non-contractible cycles.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/700_math/concepts/lesson_700_03_section_3_sheaf_cohomology_obstruction_classes.md",
+   "admissions": [
+    "Hansen-Ghrist cellular sheaves cited"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:presheaf_marginalization_commutes, pr_box_non_lhv"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Background only; the iff is overstated (see errors)."
+  },
+  {
+   "id": "PFP-02/tum-finite-instances",
+   "statement": "Directed incidence matrices of the oriented 3-cycle and of K_{2,3} have every square minor in {-1,0,1}; each column sums to 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/700_math/notebooks/lesson_700_05_section_6_research_exercises.ipynb (also 700.10, 700.11)",
+   "admissions": [
+    "numpy float det rounded",
+    "finite instances only",
+    "Hoffman-Kruskal background"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega has no TUM fact; an exact-integer minor check (or decide-able Lean instance) would support the integral dual certificates of DER-51. Low value."
+  },
+  {
+   "id": "PFP-02/void-wire-roundtrip",
+   "statement": "Grammar 1 level-0 wire '<>' parses to Diff and serialises back to '<>'; empty string is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/800_grammar/notebooks/lesson_800_01_two_byte_wire_mark.ipynb",
+   "admissions": [
+    "pfp.domain.tower.grammar parser"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenesisConstruction.lean:literalRoot"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega uses '<>' as literal root; packet grammar slice already proposed in PFP-00/packet-grammar."
+  },
+  {
+   "id": "PFP-02/diagonal-excision",
+   "statement": "Self-loop edges (a,a) are refused; n carriers admit n^2 - n irreflexive ordered pairs (6 for n=3).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/800_grammar/notebooks/lesson_800_02_1_historical_roots_mss_0_genesis_distinction.ipynb (also 800.03)",
+   "admissions": [
+    "Edge constructor raises on u=v"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/OccurrenceLadder.lean (asserted -> irreflexive difference, DER-86)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's occurrence ladder already treats irreflexive difference; counting is trivial."
+  },
+  {
+   "id": "PFP-02/termination-and-normal-forms",
+   "statement": "Nat-valued strictly decreasing measure forces termination within mu(x0) steps; confluent rules give unique normal forms (one diamond S->A,B->C checked); hash-chained states never revisit.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/800_grammar/concepts/lesson_800_05_2_redex_keying_normal_forms.md (also 800.04)",
+   "admissions": [
+    "single fixtures"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-05/normal-form-unique; dag DER-18"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Unique normal forms under confluence already registered (L57-research-05); no-return law is DER-18."
+  },
+  {
+   "id": "PFP-02/historical-4field-packet",
+   "statement": "Superseded 4-field packet (contract, task, payload, parent_hash) sealed by SHA-256 of canonical JSON; FW-CARRIER/FW-MOVE/FW-REPLAY refuse SPECULATE, NUL char and digest mismatch.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/900_packets/notebooks/lesson_900_01_1_4_field_packet_envelope.ipynb (also 900.02, 900.03)",
+   "admissions": [
+    "GovernorAdapter",
+    "marked superseded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Marked historical by PFP itself; same as PFP-00/canonical-envelope-fixture."
+  },
+  {
+   "id": "PFP-02/three-layer-softmax-leak",
+   "statement": "With finite additive logit bias, softmax gives every off-carrier token positive probability; only -inf masking or host verification removes it.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/950_theory/concepts/lesson_950_03_2_why_layer_2_logit_masking_is_leaky.md (also 950.02)",
+   "admissions": [
+    "real exponentials"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "True but elementary (exp > 0); notebooks use a mock client."
+  },
+  {
+   "id": "PFP-02/llm-empirical-receipts",
+   "statement": "Paper 032 receipts: carrier attention 0.0021->0.0066 (3.14x), mean KV norm 6.8984 vs 6.9156, kv_cache_energy_reduction -37.53%, 50-task rho 2.58x, fluff 299->0, Topology-50 governed 50 / ungoverned 0.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/950_theory/concepts/lesson_950_05_1_what_happens_inside_transformer.md (also 950.06, 700.04, 700.12, 700.13, 400.02-400.05)",
+   "admissions": [
+    "checked-in receipts only; models and Lean not re-run",
+    "mock fluff client"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical LLM claims outside Omega's formal scope; cite only."
+  },
+  {
+   "id": "PFP-02/hott-path-algebra",
+   "statement": "Witness paths with inverse and composition (composition requires matching endpoints); claimed Lean symm_involution and trans_assoc.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/950_theory/notebooks/lesson_950_04_hott_identity_paths.ipynb",
+   "admissions": [
+    "string witnesses"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial in Lean core (Eq.symm_symm); cited theorem names do not exist (see errors)."
+  },
+  {
+   "id": "PFP-02/evidence-card-grades",
+   "statement": "Evidence card needs carrier, source, checker, ceiling; datum G0 vs '<','>' display G1 vs admitted boundary interpretation G2 (atlas convention).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/950_theory/concepts/lesson_950_08_2_keep_datum_distinct_from_its_display.md (also 950.07)",
+   "admissions": [
+    "labels declared"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (formal distinction vs operational specification vs performed witnessing)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mirrors Omega's layer separation; no new mathematics."
+  },
+  {
+   "id": "PFP-02/retired-fixed-section-phi1",
+   "statement": "PFP retired its fixed-section phi1 scorer as not the quotient minimum; notebooks 950.09-950.12 now raise NativeFunctionalUnavailable on every phi1 call; only cycle sums/residuals remain checkable.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/950_theory/concepts/lesson_950_09_3_compute_finite_cycle_with_exact_fractions.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Confirms PFP-00/section-defect-vs-phi1: the quotient minimum (DER-51) is the right Phi1; record retirement in the ledger."
+  },
+  {
+   "id": "PFP-02/toy-host-nonincrease",
+   "statement": "Toy host recomputes defect from its own targets, ignores proposer 'verified' flags, refuses defect increase and retains state; equal-defect step admitted as ADMITTED_LOCAL.",
+   "kind": "check",
+   "status": "open",
+   "source": "education/004_oepfp/curriculum/950_theory/notebooks/lesson_950_10_4_submit_proposal_toy_host.ipynb (also 950.11)",
+   "admissions": [
+    "depends on retired phi1 (cells now raise)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same policy as PFP-00/governor-non-increase-policy; currently non-executable."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Weighted n-cycle L1 obstruction equals min weight times |circulation|",
+   "goal": "Prove on a directed n-cycle with positive Int weights w that min over potentials of sum w_e|c_e - d0 f| = (min_e w_e)|circ c|, via constant dual certificate and single-edge residual.",
+   "result_ids": [
+    "PFP-02/weighted-3cycle-phi1",
+    "PFP-02/chorded-triangle-phi1"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WeightedCycleL1Obstruction.lean (or extend PFP-00 slice UnitCycleL1Obstruction.lean)",
+    "docs/weighted_cycle_l1_obstruction_verification.json",
+    "dag node addition (DER-next) extending DER-51"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-14"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Obstruction.lean",
+    "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Generalises Omega's 4-cycle concentration identity and PFP-00 unit-cycle slice; fixture (1,2,2),(1,1,1) -> 3 becomes a decide instance. Should be merged with the PFP-00 unit slice in one PR."
+  },
+  {
+   "title": "Ledger: PFP 400-950 curriculum counterparts, retired scorer and stale anchors",
+   "goal": "Append to the PFP education map a table of these results with Omega counterparts, the phi1 scorer retirement, nonexistent Lean names, and overclaimed titles.",
+   "result_ids": [
+    "PFP-02/retired-fixed-section-phi1",
+    "PFP-02/asymmetric-verdict-law",
+    "PFP-02/lggr-refusal-gate",
+    "PFP-02/llm-empirical-receipts",
+    "PFP-02/l1-projection-idempotence",
+    "PFP-02/cech-gluing-prose"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/pfp_education_curriculum_map.md"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "TFQ-0558"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Most of this unit is duplicate or non-mathematical; one ledger entry prevents re-importing overclaims and records PFP's own retirement of the fixed-section Phi1."
+  },
+  {
+   "title": "Optimal L1 residual is its own minimum (selector-relative idempotence)",
+   "goal": "Prove: if f* minimises the weighted L1 defect of c, r = c - d0 f* has defect(r,0) = Phi1(r), so a selector returning 0 when optimal makes P_S idempotent; plus a 2-optimum countermodel.",
+   "result_ids": [
+    "PFP-02/l1-projection-idempotence"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/L1ResidualFixedPoint.lean",
+    "docs/l1_residual_fixed_point_verification.json"
+   ],
+   "dag_attach": [
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Obstruction.lean"
+   ],
+   "est_decls": 5,
+   "value": "low",
+   "why": "Turns an untested, selector-dependent PFP claim into a precise statement with the selector as an explicit admission."
+  },
+  {
+   "title": "Exact TUM minor check for small directed incidence matrices",
+   "goal": "Integer (Bareiss) determinant check that all square minors of the oriented 3-cycle, K_{2,3} and K4 incidence matrices lie in {-1,0,1}, with a non-incidence counterexample.",
+   "result_ids": [
+    "PFP-02/tum-finite-instances"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/tum_incidence_minors.py"
+   ],
+   "dag_attach": [
+    "DER-51"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Supports integrality of Omega's dual certificates; replaces PFP's numpy-float check that violates its own zero-float law."
+  }
+ ],
+ "errors_or_overclaims": [
+  "700.07: idempotence P_S^2=P_S 'verified' by calling project_l1_exact twice on the SAME frustrated input, never on P_S(c): vacuous test; L1 argmin non-uniqueness makes the claim selector-dependent.",
+  "700.11/950.04 cite lean4/TotalUnimodularity incidence_entry_bounds, column_sum_zero and IdentityTypes symm_involution, trans_assoc; absent at 8050c66 (papers/pfp/004 has columnSum_bounded, symm_symm).",
+  "700.09 notebook loads atlas/coda_atlas/F004_papers/015_pfp/... which does not exist at 8050c66 (code is papers/pfp/005_pfp_practitioners_field_manual/code); the pinned play_demo replay cannot run.",
+  "950.09-950.12 notebooks call phi1, which now always raises NativeFunctionalUnavailable; asserted lower bounds and the toy host steps cannot execute, despite the grade table calling them COMPUTED.",
+  "700.03: 'fails to glue iff nonvanishing holonomy' overstates Abramsky-Brandenburger: Cech H^1 obstruction is sufficient, not necessary, for contextuality; omega_ij defined after compatibility.",
+  "700.10: Hoffman-Kruskal gives integral vertices only for integral right-hand sides; general primal=dual claim stated, but only one 3x3 TUM flag is checked.",
+  "950.05: 'proves prompt fences do not destabilize activations' from two mean KV norms; receipt kv_cache_energy_reduction_percentage = -37.53 is an increase, while the exercise claims 70-90% reduction.",
+  "950.06: Topology-50 50/0 is a stored receipt (Lean not re-run); the example tactic 'exact is_closed_compl hX' is a Mathlib name, while Topology50.lean is a Lean-core Set reimplementation.",
+  "400 titles overclaim: 'every meron configuration evaluates to zero' checks 1+(-1)=0; Troyer-Wiese, von Neumann entropy, Hodge Laplacian, Godel point, 71% KV compression are never computed.",
+  "400.03 probe answers 'carrier head support 2' while the hidden solution uses a 4-token carrier head; 400.11 notebook titled fermion sign problem checks interval addition, referential DB and CRDT join.",
+  "400.25: sandbox check uses str.startswith on resolved paths (accepts /workspace/sandbox2/...); 'all stages 0..10' loop checks range(10) = 0..9.",
+  "700.05 TUM check uses numpy float determinants rounded to int, contrary to the lessons' declared zero-float law; 800.05 hash-chain 'cycle prevention' is vacuous since states are cumulative strings.",
+  "700.13 'prompt contracts eliminate fluff' rests on a mock client and one self-authored 50-task receipt; 800.05 'confluent rules give unique normal forms mod S_n' from one diamond."
+ ]
+}

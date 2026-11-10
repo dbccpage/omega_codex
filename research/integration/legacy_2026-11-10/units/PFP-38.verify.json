@@ -1,0 +1,16 @@
+{"unit": "PFP-38", "checked": 12,
+ "corrections": [
+  {"id": "PFP-38/k8-residual-class", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound", "new": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound (soundness, over Int) + lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy, diag_unique (DER-54 classifier)", "evidence": "The open/exact/residual_closed sectors are DER-54's three-class trichotomy; Omega's weak duality is over Int, PFP uses Fraction with unit weights (follows by clearing denominators, not stated)."},
+  {"id": "PFP-38/anti-hollow-probe-battery", "field": "statement", "old": "... lists emptied, all leaves set true ...", "new": "... lists emptied, every non-dict value (lists included) replaced by true ...", "evidence": "targets.py:_flagged recurses only into dicts and returns True for any other value, so a list becomes True rather than a list of trues."},
+  {"id": "PFP-38/four-fixture-rule", "field": "omega_counterpart", "old": "none", "new": "doc (partial): scripts/admission_replay_checks.py:mutation_controls; tests/test_cabello_parity_mutations.py", "evidence": "Omega already has per-check surviving-mutation controls; what is new is the generic per-clause one-edit bite rule. Verdict INTEGRATE_CHECK stands."}
+ ],
+ "slice_notes": [
+  {"title": "MSS reach rows in the level evidence ledger", "keep": true, "note": "Paths are free, but the level_NN.md frontmatter already carries evidence_grades (named/syntax/computed/Lean/gated); extend those, don't run a second ledger. DER-73 attach is wrong (WDP batch 11, not MSS). Same paths as PFP-29 slice."},
+  {"title": "Anti-hollow probe battery for Omega checks", "keep": true, "note": "Path free (checks/ dir does not exist yet). Few Omega checks take JSON payloads; reuse the existing mutation_controls pattern for the bite part; label as operational, not formal."},
+  {"title": "Descent contract note for up/down rules", "keep": false, "note": "Target 'dag/derivations note under OWE-04' is not a path; OWE-04 is about M1-M3 unfreezing, not descent; K9/K10 are never exercised by any receipt. Cite in the reach ledger instead."}
+ ],
+ "new_errors_or_overclaims": [
+  "K8 'exact claimed with Phi1>0' branch only fires when the supplied alpha fails (residual_class returns exact before testing phi); it is then subsumed by the claimed!=recomputed refusal, so it does not itself detect an exact/positive-phi contradiction.",
+  "Proposed slice 1 dag_attach DER-73 (copied from PFP-29) has no MSS-levels content; no DAG node currently references education/3_minimal_symbol_systems/levels.",
+  "E=LEAN is overwritten by GATED when the checker is gated (receipt.py grading), so the 52 LEAN rows are exactly the ungated Lean rows; the grade is not cumulative and the ledger should say so."
+ ]}

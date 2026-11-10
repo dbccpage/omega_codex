@@ -1,0 +1,29 @@
+{
+ "unit": "PFP-01",
+ "checked": 23,
+ "corrections": [
+  {"id": "PFP-01/cm-regular-4simplex", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "Cell calls undefined regge_exact before the Leibniz det; notebook also needs absent education/scripts/*. Nothing runs at 8050c66. Values -5, 5/9216, x4^4 recomputed by verifier: correct."},
+  {"id": "PFP-01/cm-regular-4simplex", "field": "omega_counterpart", "old": "atlas_path wdp_appm_t2/witness.py", "new": "atlas_path wdp_appm_t2/witness.py; also atlas/.../pregenesis_to_minimal_symbol_systems/lean4/MssnSimplicialGauge.lean:regularUnit4Simplex", "evidence": "Atlas archival Lean holds supplied det -5 (and -16 orthogonal, 0 degenerate) sign-only fixtures, explicitly not computed. Not integrated; verdict INTEGRATE_CHECK stands."},
+  {"id": "PFP-01/stage21-governor", "field": "source", "old": "concepts/lesson_200_24_governor_integration_with_lean_4.md:evaluate_stage_021", "new": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_24_governor_integration_with_lean_4.ipynb:evaluate_stage_021", "evidence": "The executed, self-contained evaluator (both refusals plus ADMITTED Rx Rx^-1) is in the notebook; the .md is prose copy."},
+  {"id": "PFP-01/triangle-chain-law", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "system_integration/01 needs education/scripts/build_system_integration.py, absent at 8050c66 (ROOT lookup raises StopIteration). Verdict DUPLICATE unchanged."},
+  {"id": "PFP-01/triangle-lp-certificate", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "Needs absent education/scripts/* and education/curriculum/the_symbol_game/.../checker.py + witness_valid.json; not runnable at 8050c66."},
+  {"id": "PFP-01/spin-triangle-f2", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "Both sources load absent checkers (education/curriculum/... and education/pilots/demo_003/...). Verifier recomputed census 6x1, 2x3 and the two (1,1,0) solutions: correct."},
+  {"id": "PFP-01/triangle-l1-defect", "field": "statement", "old": "...(1,1,1) has circulation 3 so Phi_1 = 3 and it is not a coboundary.", "new": "Phi_1 of (1,0,0) on the oriented triangle equals 1 (grid alpha0=0, alpha in [-3,3]^2); (1,1,1) is stated non-exact by circulation 3 (comment only; Phi_1(1,1,1) not computed).", "evidence": "200_09/200_11 compute only the (1,0,0) grid minimum; (1,1,1) appears in a comment and a self inner product = 3."},
+  {"id": "PFP-01/pentachoron-chain-law", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega pent_d2/pent_d3 cover only C2->C3->C4 on solid Delta^4; no d2 d1 on dDelta^4 (S^3) nor degree-4 law on hollow Delta^5. Prose-only claim, partial overlap."},
+  {"id": "PFP-01/quantifier-order", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "system_integration/03 requires absent education/scripts/build_system_integration.py; pfp/domain/tower/alternation.py exists but the notebook cannot start."},
+  {"id": "PFP-01/transfer-trace-3cycle", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "matmul and _det undefined in the notebook, absent support scripts; marked Not runnable. Facts are elementary and true."},
+  {"id": "PFP-01/intersection-pairing-phi4", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "system_integration/02 (300) requires absent education/scripts/build_system_integration.py; not runnable at 8050c66."},
+  {"id": "PFP-01/survivor-birth-death", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "system_integration/03 (300) requires absent education/scripts/build_system_integration.py; not runnable at 8050c66."}
+ ],
+ "slice_notes": [
+  {"title": "Cayley-Menger and Gram volume control for metric simplices", "keep": true, "note": "Target path free. PFP 4-simplex cells never ran: witness must compute dets itself. Cross-check atlas fixtures -5/-16/0; state Sylvester as admission; IMG-08 is context, not discharged."},
+  {"title": "SO(4) integer commutator: zero exponent sum does not certify hinge closure", "keep": true, "note": "No Omega SO(4) commutator found; path free. Core Lean has no DecidableEq on Fin 4->Fin 4->Int: use a 16-field structure or List rows. U*U_rev=1 is just inverse; host R021 scalar-sum refusal here."},
+  {"title": "PFP 200/300 curriculum audit ledger", "keep": true, "note": "Add: all 8 system_integration notebooks in this unit are unrunnable at 8050c66 (education/scripts/* absent), not only 01 and 04. Correct the Phi_2 reason (orientation-dependent)."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper's Phi_2 error text says (m,m,m,m) has nonzero Bianchi charge and is not a coboundary; under Omega's alternating orientation (bianchiCharge = f0-f1+f2-f3) constants have charge 0 and ARE exact. Real defect: min over a 1-dim line of a 3-dim image, orientation undeclared.",
+  "Mapper's list says only 300 system_integration 01 and 04 are not runnable; in fact all eight system_integration notebooks in this unit need education/scripts/build_system_integration.py and system_integration_support.py, absent at 8050c66.",
+  "Lesson 200.10 spin cells load education/pilots/demo_003/.../checker.py, absent at 8050c66; only its SO(4) cells are self-contained and runnable.",
+  "Pentachoron claim mapped as DUPLICATE overstated Omega coverage: Omega proves exactness only at C2->C3->C4 on solid Delta^4."
+ ]
+}

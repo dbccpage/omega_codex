@@ -1,0 +1,528 @@
+{
+ "unit": "PFP-41",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "pfp fixtures and tests: Mathlib-based Lean Qddc filled-triangle Hodge theorem, GATE11 chord-square Exact/Survivor/Open Phi1 fixtures, a basis-dependent holonomy-sum countermodel, gauge/lift/CHSH/fiber controls duplicating Omega, retired stabilizer solver, GV-invariant task-data audit, and ~150 normal-form, architecture and refusal tests, several tautological.",
+ "results": [
+  {
+   "id": "PFP-41/qddc-filled-triangle-hodge",
+   "statement": "On the filled oriented triangle over Q, Laplacian = 3*id on C1 and g = d0(delta1 g/3) + delta2(d1 g/3) + 0, orthogonal, with unique components (harmonic part vanishes).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/formal/qddc/Qddc.lean:hodge_reconstruction, laplacian_triangle, hodge_orthogonal, harmonic_vanishes, hodge_components_unique",
+   "admissions": [
+    "carrier 3 vertices/3 edges/1 face",
+    "Euclidean star (unit inner product)",
+    "Mathlib tactics abel/ring/linarith"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same result as PFP-27/qddc-filled-triangle-hodge; Omega lean4 has no Hodge/Laplacian decl. Reconstruct once, core-only, Int scaled by 3."
+  },
+  {
+   "id": "PFP-41/qddc-d-squared-zero",
+   "statement": "d1 (d0 f) = 0 and delta1 (delta2 h) = 0 on the triangle for any additive coefficient group.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/formal/qddc/Qddc.lean:d_squared_zero, delta_squared_zero",
+   "admissions": [
+    "AddCommGroup coefficients",
+    "Mathlib abel"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the triangle chain law tri_d1_d0 (Int); the adjoint delta1 delta2 = 0 comes for free in the Hodge slice."
+  },
+  {
+   "id": "PFP-41/gate11-k0-three-class-fixtures",
+   "statement": "Square 0-1-2-3 with chord 0-2 and face 012 (K0): omega=(-1,0,0,1,-1) is d0(1,0,0,0); (0,0,1,1,0) closed, Phi1=2 via dual y=(1,1,1,1,0); (0,0,0,0,1) has Phi1=1, Gamma2=1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/fixtures/gate11_residual_dual.py:frozen_fixtures",
+   "admissions": [
+    "K0 edge order and orientations",
+    "unit L1 weights",
+    "values supplied by native port; re-verified by hand here"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-54"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Hand-checked: primal residuals have L1 0,2,1 and duals annihilate d0 with |y|<=1. Concrete Exact/Survivor/Open witness for DER-54 classifier."
+  },
+  {
+   "id": "PFP-41/gate11-bound-undetermined-not-satisfied",
+   "statement": "contract_bound_holds returns None (not True) when Phi1 is uncertified and tests Gamma2<=Phi1 exactly over Q; an earlier 1e-9 epsilon slack is removed.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/fixtures/gate11_residual_dual.py:contract_bound_holds",
+   "admissions": [
+    "Gamma2<=Phi1 is a stated law, not derived in this file"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Fail-closed discipline; the inequality holds if Gamma2 is L1 distance to ker d1 (im d0 in ker d1), but the definition lives elsewhere."
+  },
+  {
+   "id": "PFP-41/holonomy-basis-sum-not-phi1",
+   "statement": "Square a-b-c-d with chord a-c, no faces, w=(ab=1,ad=1): sum of |holonomy| is 2 on basis {abc,acd} but 1 on {abc,abcd}, so it is basis dependent and not Phi1 (Phi1=1, residual -1 on ac).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/tests/test_cochain_gradient_simplicial_k6.py:test_cycle_holonomy_sum_depends_on_the_basis_and_is_not_named_phi1",
+   "admissions": [
+    "chosen cycle bases",
+    "unit weights",
+    "Phi1=1 computed here, not in the test"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance (single cycle only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean countermodel: holonomy profile is gauge invariant but its basis L1 sum is not the obstruction cost. Lower bound via dual_certificate_lower_bound."
+  },
+  {
+   "id": "PFP-41/odd-triangle-gauge-obstruction",
+   "statement": "Odd sign triangle has no vertex Z2 gauge making all edges positive: exhaustive over 2^3=8 gauges, odd-cycle witness; even triangle is gauge-verified.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/fixtures/gauge_odd_triangle_input.yaml; pfp/tests/test_finite_gauge_workbench.py:test_exact_witness_and_restricted_obstruction_are_distinct",
+   "admissions": [
+    "vertex-diagonal Z2 gauges only",
+    "node budget 8"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the frustrated 3-cycle has no joint assignment."
+  },
+  {
+   "id": "PFP-41/lift-necessity-irreflexive",
+   "statement": "Bare assertion exists a b. R a b holds on a 1-point carrier (R diagonal), so no lift; an irreflexive witnessed relation fails on both relations of Unit and needs 2 points, R={(0,1)}.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/tests/mssn_contracts/test_lift_necessity_certificate.py",
+   "admissions": [
+    "stage = carrier size",
+    "exhaustion over 2^(1*1) relations"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean:no_cut_on_subsingleton"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Both halves are already Omega theorems (asserted does not force irreflexive; no cut on a subsingleton)."
+  },
+  {
+   "id": "PFP-41/stage-toy-arity3",
+   "statement": "Hand-built toy: a two-element claim whose witness needs a ternary relation exhausts at the base stage and is answered by the arity-3 extension; licences refuse forbidden fields.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "pfp/tests/level_engine/test_stage.py",
+   "admissions": [
+    "chosen stage family DATUM/ARITY3",
+    "resource bound 2, budget 3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational stage-change contract on one toy; no minimum stated with task, comparison class and cost, so not a forcing result."
+  },
+  {
+   "id": "PFP-41/retired-stabilizer-ground-energy",
+   "statement": "For commuting H=sum w_i(I-s_i P_i)/2 on <=8 qubits: pick GF(2)-independent generators (k), enumerate 2^k sign assignments; ground dim = #minimisers * 2^(n-k); anticommuting pair -> OUT_OF_SCOPE.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/fixtures/retired_quantum_reference/stabilizer_solver.py.txt:solve",
+   "admissions": [
+    "w_i in Q+",
+    "commuting family",
+    "retired: now Rust only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct method, but retired byte-preserved evidence; math now lives in out-of-scope Rust (cf. PFP-28/stabilizer-hamiltonian-model)."
+  },
+  {
+   "id": "PFP-41/retired-stabilizer-certificate-checker",
+   "statement": "Checker re-verifies stabilizer certificates: GF(2) commutativity, generator bijection, exact phase tracking and minimising assignments, with 40 Q40 benchmark cases.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/fixtures/retired_quantum_reference/certificate_checker.py.txt; test_demo_q40_quantum_solver.py.txt",
+   "admissions": [
+    "retired, not collected by pytest"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Historical evidence only."
+  },
+  {
+   "id": "PFP-41/gv-invariants-audit",
+   "statement": "Recomputed GV invariants: quintic n1..n3=2875, 609250, 317206375 agree; sextic WP(1,1,1,1,2) n3=11900417220 contradicts C036 9299696544; decic n1=231200 contradicts published 168280.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/tests/judge_audit/test_reference_values.py:test_sextic_n3_disagrees_with_the_c036_task_value",
+   "admissions": [
+    "mirror-symmetry recomputation in workflows/wf23 reference_values"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Recomputed values match the standard literature (sextic n3, decic n1); a task-data error audit, outside Omega's finite-obstruction scope."
+  },
+  {
+   "id": "PFP-41/trace-identity-audit",
+   "statement": "trace_identity_check rejects (B,C)=(0,0) style triples for SU(2) fund (tr F^4 would vanish) and accepts adjoint/spinor triples for SU(2),SU(3),SU(6),SO(10),G2.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/tests/judge_audit/test_trace_identity_check (in test_reference_values.py)",
+   "admissions": [
+    "group-theory constants table"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Anomaly trace constants; unrelated to Omega modules."
+  },
+  {
+   "id": "PFP-41/epistemic-no-go-harness",
+   "statement": "Exact enumeration over shared empirical models: no-signalling, global sections, parity cut, nerve H1 as cover invariant, CHSH facets; strategy mixtures always glue, PR box from no population.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/normal_forms/test_epistemic_no_go_harness.py",
+   "admissions": [
+    "fixture from out-of-scope Rust crates",
+    "enumeration cap"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_noncontextual, prBox_stronglyContextual, chsh_prBox"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves the classical CHSH bound for mixtures and PR-box strong contextuality."
+  },
+  {
+   "id": "PFP-41/fiber-lemma-no-decoder",
+   "statement": "Collided worlds with equal available reports but different answers admit no decoder; the lemma needs the collision premise.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "pfp/tests/normal_forms/test_epistemic_no_go_harness.py:FiberLemmaTests",
+   "admissions": [
+    "finite world list"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same fiber no-decoder statement."
+  },
+  {
+   "id": "PFP-41/z2-plaquette-semantic-mutants",
+   "statement": "On a 2x2 Z2 plaquette, rotated and reversed vertex orders give the same holonomy a; translating a gauge by a stays valid; zero potential on the free triangle is consistent but non-minimal.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/judge_audit/test_semantic.py",
+   "admissions": [
+    "abelian Z2",
+    "open boundary"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Checker-repair controls; the invariances are trivial for abelian groups and already covered in Omega."
+  },
+  {
+   "id": "PFP-41/repetition-code-alternative-logical",
+   "statement": "3-qubit repetition code ZZI,IZZ: logical ZII times stabilizers gives IZI (weight 1, valid alternative) and ZZZ (weight 3, overstated distance).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/judge_audit/test_semantic.py:test_c022_products_give_an_alternative_logical_and_an_overstated_distance",
+   "admissions": [
+    "Z-type logicals only"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-15/stabilizer-code-syndromes"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same code family already registered; mutant controls only."
+  },
+  {
+   "id": "PFP-41/c4-filled-square-fixture",
+   "statement": "Square with one face e0+e1+e2-e3: d1 d0 = 0 and cochain (2,-3,5,7) has face defect d1 c = -3, so it is not closed (H^1 = 0 here).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/fixtures/finite_qm_workflow/c4_public_input.json",
+   "admissions": [
+    "edge order and orientation as listed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0 (triangle analogue)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Hand-verified fixture for a workflow; no new statement."
+  },
+  {
+   "id": "PFP-41/cm-4simplex-sign",
+   "statement": "4-simplex Cayley-Menger convention det(CM) = -9216 V4^2 = (-1)^5 2^4 (4!)^2 V^2 < 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/mssn_contracts/test_levels_15_to_21_grammar_ddd.py",
+   "admissions": [
+    "Euclidean embedding"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "integration2 PFP-01/cm-regular-4simplex (proposed check slice)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Constant is correct; same check already proposed as PFP-01/cm-regular-4simplex."
+  },
+  {
+   "id": "PFP-41/tsnf-euler-poincare",
+   "statement": "Random 3-8 vertex and 3-complexes: alternating sum of face counts equals alternating sum of Betti numbers; d1 d2 = 0; RP2 has Z2 torsion via SNF; S2, D2, S3, B3 benchmarks.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/normal_forms/test_tsnf_property_and_euler_poincare.py; test_tsnf_3complex_and_euler_poincare.py",
+   "admissions": [
+    "random seeds",
+    "SNF over Z"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_delta1_delta0_zero; lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already has RP2 torsion and Euler facts (see PFP-28/tsnf-integral-homology)."
+  },
+  {
+   "id": "PFP-41/relational-nf-theory",
+   "statement": "Classical relational NF tests: Heath lossless split, 3NF-not-BCNF street example, Fagin 4NF MVD, Darwen-Date-Fagin keys AB,AC,BC not implying 5NF, chase confluence, Armstrong axioms.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/normal_forms/test_chase_evaluator.py; test_relational_confluence_and_4nf_mvd.py; test_pjnf_5nf_join_dependency_chase.py",
+   "admissions": [
+    "textbook schemas"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Standard database theory; no link to Omega's derivation DAG."
+  },
+  {
+   "id": "PFP-41/bqnf-coboundary-repair",
+   "statement": "BQNF: maintained SUM/COUNT aggregates under CDC insert/update/delete are repaired by exact coboundary cochains; zero-defect states stay zero; scalar mean alone is insufficient.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/normal_forms/test_bqnf_average_maintenance_integration.py; test_bqnf_cdc_property.py",
+   "admissions": [
+    "fixture tables orders_before/cdc_events"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Application of exact repair to view maintenance; operational, not a new obstruction result."
+  },
+  {
+   "id": "PFP-41/tranche-physics-tests-tautological",
+   "statement": "Many tranche tests (10,11,21 ...) assert hard-coded literals, e.g. d_s_uv = 2.0 then assertAlmostEqual(d_s_uv, 2.0); W = 3-1 == 2 for the Witten index; none import product code.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "pfp/tests/normal_forms/test_tranche11_cdt_and_quantum_gravity.py:test_cdt_spectral_dimension_short_scale_running; test_tranche21_susy_witten_and_topological_charge.py",
+   "admissions": [
+    "static reading"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Receipts that mark these tranches PASS certify nothing about CDT, WDW, SUSY or Regge physics."
+  },
+  {
+   "id": "PFP-41/normal-form-receipts",
+   "statement": "About 20 receipt_*.json files record PASS for normal-form tranches (Euler-Poincare, chase, BQNF, signoffs); generated by the test harness and verify_normal_forms.py.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/tests/normal_forms/json/receipt_*.json; pfp/tests/normal_forms/verify_normal_forms.py",
+   "admissions": [
+    "sampled, generator named"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Generated receipts; value only as provenance, and partly hollow (see tautological tranches)."
+  },
+  {
+   "id": "PFP-41/finite-csp-float-violation",
+   "statement": "FiniteConstraint.violation returns float(abs(total - rhs)) for integer constraints, contrary to the zero-float law the other fixtures enforce.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/fixtures/finite_csp.py:FiniteConstraint.violation",
+   "admissions": [
+    "static reading"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Harmless for integer data but inconsistent; the CSP slice itself is packet plumbing."
+  },
+  {
+   "id": "PFP-41/lean-bridge-axiom-audit",
+   "statement": "Lake sandbox adapter: lexer ignores sorry/axiom inside comments and strings, audits axioms against policy {propext, Quot.sound}, typed refusal when the toolchain is missing.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/lean_bridge/test_lake_sandbox_adapter.py; pfp/tests/level_engine/test_lean_layer.py",
+   "admissions": [
+    "axiom policy chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "docs/*_verification.json (Omega receipts)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already records axiom receipts per module."
+  },
+  {
+   "id": "PFP-41/functional-boundary-refusals",
+   "statement": "Legacy Python producers refuse to mint Phi1/Gamma2 (RUST_FUNCTIONAL_REQUIRED); unbound homology/holonomy ports refuse instead of verifying.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/tests/test_functional_boundary.py; test_ddc_functional_boundary.py; test_unbound_solver_ports.py; test_exact_functional_port.py",
+   "admissions": [
+    "native host required"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Architecture boundary controls, no mathematics."
+  },
+  {
+   "id": "PFP-41/governance-schemas-and-benchmarks",
+   "statement": "Coboundary score schema, kill-condition refusal map, benchmark hypotheses H1-H9 and operad metadata (|00><00| density fixtures, partial trace |0><0|) are specifications, not proofs.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/packet_schemas/coboundary_score_v1.schema.json; pfp/packet_schemas/kill_condition_refusal_map_v1.json; pfp/fixtures/benchmarks/benchmark_suite_v001.yaml; pfp/fixtures/operad_specification/",
+   "admissions": [
+    "declared metadata"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational specification; the files themselves state they are not proofs."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Chord-square Phi1 certificates (K0 three-class and basis-sum countermodel)",
+   "goal": "Core-only Lean: on the square with chord (with and without face 012) prove Phi1 values 0,2,1 for the GATE11 fixtures and that the basis |holonomy| sum (2 vs 1) differs from Phi1=1.",
+   "result_ids": [
+    "PFP-41/gate11-k0-three-class-fixtures",
+    "PFP-41/holonomy-basis-sum-not-phi1"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ChordSquarePhi1.lean",
+    "docs/chord_square_phi1_verification.json",
+    "dag node addition under DER-54"
+   ],
+   "dag_attach": [
+    "DER-54",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Obstruction.lean"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Each value is a primal residual plus a dual certificate via dual_certificate_lower_bound; decide-level over Int. Gives DER-54 concrete witnesses for all three classes and a named non-example."
+  },
+  {
+   "title": "Filled-triangle discrete Hodge decomposition, core-only",
+   "goal": "Reconstruct Qddc.lean without Mathlib over Int scaled by 3: Laplacian=3 id, 3g = d0 delta1 g + delta2 d1 g, orthogonality, uniqueness.",
+   "result_ids": [
+    "PFP-41/qddc-filled-triangle-hodge",
+    "PFP-41/qddc-d-squared-zero"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TriangleHodge.lean"
+   ],
+   "dag_attach": [
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Obstruction.lean"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Omega has no Hodge decl; shared with PFP-27/qddc-filled-triangle-hodge, so implement once from either unit with source revision 8050c66."
+  },
+  {
+   "title": "Ledger note: tautological tranche tests and GV task-data errors",
+   "goal": "Record in the PFP claim ledger that tranche 10/11/21 physics tests assert literals, and that C036 sextic n3 and decic n1 published values are wrong.",
+   "result_ids": [
+    "PFP-41/tranche-physics-tests-tautological",
+    "PFP-41/gv-invariants-audit",
+    "PFP-41/finite-csp-float-violation"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP entries)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents later importers from citing hollow PASS receipts as evidence."
+  }
+ ],
+ "errors_or_overclaims": [
+  "pfp/formal/qddc/Qddc.lean imports Mathlib.Tactic.{Abel,Ring,Linarith} and uses Type*; not portable to Omega's core-only Lean as written.",
+  "Tranche normal-form tests (e.g. test_tranche11 CDT spectral dimension, test_tranche21 Witten index) assert hard-coded literals and floats; their PASS receipts certify no physics.",
+  "C036 TASK.md publishes sextic n3=9299696544 and decic n1=168280; standard values (and the repo's recomputation) are 11900417220 and 231200.",
+  "A Python helper formerly named compute_phi1 returned a basis-dependent holonomy sum (2 vs true Phi1=1 on the chorded square); now renamed, but older receipts may carry it as Phi1.",
+  "finite_csp.FiniteConstraint.violation returns a float, against the zero-float law enforced elsewhere in pfp/.",
+  "GATE11 claims Gamma2<=Phi1 as a law without deriving it in this unit; it holds only if Gamma2 is defined as L1 distance to ker d1 (or similar)."
+ ]
+}

@@ -1,0 +1,29 @@
+{"unit": "PFP-51", "checked": 19,
+ "corrections": [
+  {"id": "PFP-51/xor-odd-cycle-no-global", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "three_window_frustrated_parity_obstruction is one odd instance (eq,eq,neq); oq02_vortex_not_in_im_d0 is over Int. The iff over all 8 rhs (even-parity existence half) is not in Omega. Textbook: cite only."},
+  {"id": "PFP-51/xor-min-repair-one-flip", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "oq02_vortex_l1_defect_pos is an Int L1 lower bound (>=1); oq07 is weighted repair on Int Cochain3. Neither states F2 rhs-flip min cost = parity or the census. Different carrier."},
+  {"id": "PFP-51/scalar-integer-vs-rational-lift", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "rp2_no_integral_repair_for_single_triangle is on the 15-edge RP2 complex (boundary sum even), not the scalar map 2:Z->Z. Same 2-torsion phenomenon, different carrier."},
+  {"id": "PFP-51/interference-plus-minus", "field": "omega_counterpart", "old": "ClassicalCorner.lean:hadamard_separates_fibre; GaussianIntQuantumReadout.lean:unitary_and_scaled_hadamard_certificates",
+   "new": "lean4/WitnessedDifference/ClassicalCorner.lean:pythagorean_rotation_separates_fibre",
+   "evidence": "hadamard_separates_fibre only says readout2(1+i,1-i) != (4,0). pythagorean_rotation_separates_fibre: (1,1),(1,-1) equal square readouts, separated after rotation. That is the same claim."},
+  {"id": "PFP-51/lp-certificate-nonunique", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "certificate_optimality is abstract: min over Int gauges with weak_duality supplied as a field of DualWitnessCertificateCore. No rational LP (x>=0, Ax<=b) and no nonuniqueness. Cite only."}
+ ],
+ "slice_notes": [
+  {"title": "Two-hole discrete Hodge split certificate", "keep": true,
+   "note": "Numbers rechecked (p,curl,h,|h|^2=6,b1=2). No core counterpart; target paths free. Replace 'DER-xx' with NEW-A01. b1=2 needs an explicit rank certificate, not decide on rank. State inner product as admission."},
+  {"title": "Terminating non-confluent rewrite and normal-form query loss", "keep": true,
+   "note": "Rules ab->d, bc->e (+dc->e, ae->e) confirmed in run.py. RewriteCriticalPair.lean is free. Only archival prior art: recovered anomalon ConfluenceFlip.lean (Mathlib). Prove termination by length measure."},
+  {"title": "PFP workflows/tasks cite-only ledger", "keep": true,
+   "note": "Path free. Rows for xor, xor-min-repair, scalar-lift and LP must say REFERENCE (not DUPLICATE). Interference row cites pythagorean_rotation_separates_fibre. Record PFP@8050c66."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map slice 1 target_paths uses 'DER-xx', which breaks the DAG id rule; use NEW-A01 placeholders.",
+  "Map reason for interference-plus-minus cites hadamard_separates_fibre, which does not state the +/- interference fact.",
+  "Map reason for lp-certificate-nonunique overstates Omega: ZeroGap.lean has no LP weak-duality proof; weak duality is a supplied certificate field.",
+  "Slice 1 goal 'b1=2 by rank' overclaims what decide gives in core Lean; needs a kernel basis plus image-rank witness.",
+  "Confirmed map errors: test_main_branches calls p.main([]) with absolute OUTPUT_ROOT (chdir does not help), so pilot_0000037/38 are test by-products; READMEs give stale workflows/pilot_output path; scalar_report hard-codes chain_law/target_closed/H0."
+ ]}

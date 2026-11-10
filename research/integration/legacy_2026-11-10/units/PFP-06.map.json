@@ -1,0 +1,484 @@
+{
+ "unit": "PFP-06",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP education hubs 008_oeop (workflow/agent/skill coloured operads), 009_oeeis (epistemic immune system: thymus negative selection, two-signal activation, Treg anergy) and part of 010_oepciv (prompt civilization: Pareto, inverse lineage PageRank, evaporation). Three tiny core-Lean kernels prove only rfl/constructor facts; Python cores are governance heuristics; prose carries correct planar-operad associativity axioms and an internal audit; normal-form YAMLs are draft contracts.",
+ "results": [
+  {
+   "id": "PFP-06/was-identity-unary",
+   "statement": "identityOp c has inputs [c] and output c; identity_is_unary: arity (identityOp c) = 1 and identity_output, both by rfl.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/008_oeop/lean4/WasOperads.lean:identity_is_unary",
+   "admissions": [
+    "Colour enum of 5 tags plus custom String",
+    "id field fixed to 0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Definitional rfl facts; no unit law is stated or proved (no composition exists in the Lean file)."
+  },
+  {
+   "id": "PFP-06/was-planar-tree",
+   "statement": "PlanarTree := leaf Colour | node OperadOp (List PlanarTree) with treeHeight and treeOutput; no well-typedness predicate (child outputs need not match op inputs).",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "education/008_oeop/lean4/WasOperads.lean:PlanarTree",
+   "admissions": [
+    "untyped syntax trees; arity/colour agreement not enforced"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Syntax only; Omega has no operad module. Reconstruct a typed version inside the profile-splicing slice if wanted."
+  },
+  {
+   "id": "PFP-06/was-host-seats",
+   "statement": "estateHostSeatList = [agents, claude, codex, grok] and estateHostSeatList_length : length = 4 (rfl).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/008_oeop/lean4/WasOperads.lean:estateHostSeatList_length",
+   "admissions": [
+    "host seat list supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Repository tooling fact; no mathematical content."
+  },
+  {
+   "id": "PFP-06/was-deliberation-receipt-none",
+   "statement": "deliberation_authority_effect_none: emitDeliberationReceipt ... .authorityEffect = \"None\", true by construction of the factory (string field).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/008_oeop/lean4/WasOperads.lean:deliberation_authority_effect_none",
+   "admissions": [
+    "authority effect is a String literal set by the constructor"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Covered, typed, by FoundationalBridges.no_self_authorization (TFQ-0554) and Observer.acceptance_does_not_entail_authority (TFQ-0589)."
+  },
+  {
+   "id": "PFP-06/eis-thymus-exact-self-match",
+   "statement": "thymus_rejects_exact_self_match: if (ab.pattern == s.invariantText) = true then checkCentralTolerance ab (s :: rest) = autoimmuneDestroyed s (head-of-list case only).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/009_oeeis/lean4/EpistemicImmuneSystem.lean:thymus_rejects_exact_self_match",
+   "admissions": [
+    "exact String equality as binding",
+    "only the head spec case is proved; no statement for matches deeper in the list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Weak special case of PFP-04 Lemma C (ThymusScreening sound_all_iff); integrate Lemma C there, cite this as the EIS source."
+  },
+  {
+   "id": "PFP-06/eis-two-signal-danger",
+   "statement": "full_activation_requires_danger: for non-anergic ab, evaluateActivation s1 false ab != fullyActivated: full activation needs the co-stimulation bit.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/009_oeeis/lean4/EpistemicImmuneSystem.lean:full_activation_requires_danger",
+   "admissions": [
+    "Bool signals supplied",
+    "anergy flag supplied",
+    "not rebuilt here (no Lean toolchain)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Case split on an if-chain; a two-key AND gate. No Omega node about co-stimulated admission; too thin for a module."
+  },
+  {
+   "id": "PFP-06/eis-refusal-receipt-none",
+   "statement": "refusalReceipt_authority_none: emitFailClosedRefusal ag reason ts has authorityEffect = \"None\" (rfl).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/009_oeeis/lean4/EpistemicImmuneSystem.lean:refusalReceipt_authority_none",
+   "admissions": [
+    "String-valued authority field"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:no_self_authorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same constructor-level zero-authority fact as Omega FoundationalBridges.no_self_authorization (TFQ-0554)."
+  },
+  {
+   "id": "PFP-06/eis-pattern-matches-vacuous",
+   "statement": "patternMatches p t := p = t or (p.length <= t.length and p != \"\") holds for every nonempty pattern no longer than the text; it is never used.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "education/009_oeeis/lean4/EpistemicImmuneSystem.lean:patternMatches",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Definition is not a match relation (ignores content); record in ledger as a defect, do not port."
+  },
+  {
+   "id": "PFP-06/pciv-pareto-irreflexive",
+   "statement": "paretoDominates on (latency, tokenCost, correctness) Nat triples is irreflexive (paretoDominates_irreflexive); DecidableRel instance supplied.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/010_oepciv/lean4/PromptCivilization.lean:paretoDominates_irreflexive",
+   "admissions": [
+    "three Nat objectives chosen, correctness maximised"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Same as claim L57-research-25/pareto-strict-order (SKIP: standard product-order fact, unconnected to any Omega node)."
+  },
+  {
+   "id": "PFP-06/pciv-lamarck-update-id",
+   "statement": "lamarckianUpdate_preserves_id: (lamarckianUpdate g p newId).id = newId (rfl); docstring calls it a 'split retraction invariant'.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/010_oepciv/lean4/PromptCivilization.lean:lamarckianUpdate_preserves_id",
+   "admissions": [
+    "String template concatenation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Record-field projection; no retraction or extension-retraction law is stated."
+  },
+  {
+   "id": "PFP-06/pciv-causal-step-claim-receipt",
+   "statement": "isCausalStep (parent.generation < child.generation) and verifyClaimReceipt (Bool equality of 4 fields) are defined; header promises lineage acyclicity and a claim-hygiene theorem, neither is proved.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "education/010_oepciv/lean4/PromptCivilization.lean:isCausalStep",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Defs only; acyclicity would follow from the strict Nat generation order but is not stated. Ledger item."
+  },
+  {
+   "id": "PFP-06/was-partial-compose-profile",
+   "statement": "partial_compose f g i: if 0<=i<arity f and f.inputs[i]=g.output, result has inputs f.inputs[:i]+g.inputs+f.inputs[i+1:], output f.output, arity k+m-1; ANY colour wildcards the check.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/008_oeop/code/was_operad_core.py:ColouredOperad.partial_compose",
+   "admissions": [
+    "Colour.ANY wildcard admits any slot",
+    "composite id = md5 of ids (bracketings get different ids)",
+    "tests not rerun (no pytest here)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Profile-level splicing is a clean core-Lean List lemma set; Omega lean4 has no operad/multicategory (grep operad: none). Drop the ANY wildcard."
+  },
+  {
+   "id": "PFP-06/was-assoc-axioms",
+   "statement": "Level 02 states sequential (theta o_i phi) o_{i+j} psi = theta o_i (phi o_j psi) and parallel (theta o_i phi) o_{j+m-1} psi = (theta o_j psi) o_i phi (i<j) associativity, with correct index shifts.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/008_oeop/levels/level_02_planar_trees_and_operadic_associativity.md:3",
+   "admissions": [
+    "planar (non-symmetric) coloured operad",
+    "stated as axioms, never proved for the implementation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Index arithmetic is correct; provable for profiles (List splice) in core Lean. Pair with partial_compose slice."
+  },
+  {
+   "id": "PFP-06/oeas-assoc-witness-signature-only",
+   "statement": "Internal review OEAS-IMP-009: the associativity witness compares only signatures (profiles), not operadic terms; IMP-010 PlanarTree cannot graft; composite ids differ between bracketings.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/008_oeop/atlas/14_review_applied_workflow_operad.md:OEAS-IMP-009",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Fixes the scope of any port: profile associativity is ShapeOnly evidence, not term equality. Ledger and module docstring."
+  },
+  {
+   "id": "PFP-06/oewas-implementation-census",
+   "statement": "00_index: 8 operad implementations; Oewas.lean is 15 lines with one theorem and no operad laws; 1 of 232 catalogued skills runs end to end; no identity ops in the resolver; no symmetric action.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/008_oeop/00_index.md:38",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Self-audit; supports labelling the whole hub as operational specification, not formal result."
+  },
+  {
+   "id": "PFP-06/ddc-contractivity-not-lipschitz",
+   "statement": "DDCContractivityEngine claims Lipschitz contraction <1 but only multiplies a scalar by lambda; verify_contractivity checks strict decrease while value > 1e-9, so stalls below 1e-9 pass.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/008_oeop/code/was_operad_core.py:DDCContractivityEngine.verify_contractivity",
+   "admissions": [
+    "float tolerance 1e-9 chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Level 06 'contractive' means Delta Phi<0 monotonicity, not a contraction mapping; atlas/23 itself lists the '1e-9 defect'. Ledger only."
+  },
+  {
+   "id": "PFP-06/oewas-operational-components",
+   "statement": "SkillPackage (<=300 lines, <=20KB, frontmatter, dispatch matrix), SwarmWing capability set, Treg rate limit, Dialectic 3-stage pipeline, FourHostParity, DeliberationReceipt sha256 digest.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/008_oeop/code/was_operad_core.py",
+   "admissions": [
+    "thresholds supplied (300 lines, 20KB, rate 10/s)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Tooling/governance code for agent hosts; no mathematical content for Omega."
+  },
+  {
+   "id": "PFP-06/eis-thymus-python-lean-mismatch",
+   "statement": "Python ThymusGate destroys an antibody if its pattern is a substring of a spec or vice versa (case-insensitive); Lean checkCentralTolerance uses exact equality. The two gates disagree.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/009_oeeis/code/eis_core.py:ThymusGate.test_negative_selection",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Lean kernel does not certify the Python gate; note in ledger alongside PFP-04 Lemma C."
+  },
+  {
+   "id": "PFP-06/eis-admission-ignores-thymus",
+   "statement": "ExternalAdmissionBoundary takes a ThymusGate but filter_antigen only runs InnateBarrier (size + forbidden-term blacklist); thymus is never consulted.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/009_oeeis/code/eis_core.py:ExternalAdmissionBoundary.filter_antigen",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Dead dependency: the 'fail-closed boundary' is a byte limit plus substring blacklist. Ledger item."
+  },
+  {
+   "id": "PFP-06/eis-support-policy-not-independence",
+   "statement": "SupportPolicy.check_consensus counts distinct approving channel names >= k (default 3); independence of witnesses is asserted, not checked.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/009_oeeis/code/eis_core.py:SupportPolicy.check_consensus",
+   "admissions": [
+    "k=3 supplied",
+    "channel identity = string label"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Distinct labels are not independent observations; Omega separates performed witnessing from specification. Ledger item."
+  },
+  {
+   "id": "PFP-06/eis-operational-gates",
+   "statement": "RolePartition triad (3 distinct ids), FixtureGate (accuracy 1.0 on pos/neg fixtures, both nonempty), ProvisionalCustody (n evals, 0 false alarms), Treg anergy (FP rate >=0.2 after 5).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/009_oeeis/code/eis_core.py",
+   "admissions": [
+    "all thresholds supplied",
+    "tests not rerun"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Governance heuristics with chosen constants; no derivation to integrate."
+  },
+  {
+   "id": "PFP-06/eis-gap-mut-02-float32",
+   "statement": "GAP-MUT-02 places float32 subnormal behaviour in [-100,-103] nats; float32 subnormals span ln(2^-126)=-87.34 to ln(2^-149)=-103.28; -103.97=ln(2^-150) is below the smallest subnormal.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/009_oeeis/oeeis_anti_skills_and_mutation_gaps.md:GAP-MUT-02",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Numerical range error; ledger item."
+  },
+  {
+   "id": "PFP-06/eis-anti-skill-register",
+   "statement": "Register of ~30 anti-skills (e.g. FINITE-FIXTURE-NOT-GENERAL-THEORY, PLANNED-NOT-EXECUTED) and 5 mutation gaps; Kleene GAP-MUT-05 values (bot and False = False, bot and True = bot) are correct.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/009_oeeis/oeeis_anti_skills_and_mutation_gaps.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Claim-hygiene rules overlap Omega AGENTS.md/CONTRIBUTING.md (formal vs performed separation); no new mathematics."
+  },
+  {
+   "id": "PFP-06/pciv-inverse-lineage-pagerank",
+   "statement": "r_inv = (17/20) P^T r + (3/20) u with P(c,.) = q_c A(c,.) + (1-q_c) u, q_c = passes/(passes+failures) (1/2 if unmeasured), solved by exact rational Gaussian elimination.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/010_oepciv/levels/level_05_inverse_lineage_pagerank.md:2",
+   "admissions": [
+    "damping 17/20 and default 1/2 chosen",
+    "engine in Rust (out of scope)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Well-posed (row-stochastic P, damping<1 gives unique fixed point); retrieval prior only, no Omega node (grep pagerank: none)."
+  },
+  {
+   "id": "PFP-06/pciv-evaporation-weight",
+   "statement": "w(p) = sum over uses of (1/2)^floor((epoch_now - epoch_u)/H); a new use adds 1 and never resets older uses' aging.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/010_oepciv/levels/level_06_precedent_retrieval_and_evaporation.md:3",
+   "admissions": [
+    "half-life H supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Retrieval tie-break heuristic; no mathematical consequence for Omega."
+  },
+  {
+   "id": "PFP-06/normal-form-contracts",
+   "statement": "13 YAML normal-form contracts (DHNF, GBQNF, CODA-MUR, AONF, ENF, ODNF, CDC, Loss Ledger, EFNF, PDNF, RPNF, SCNF, SERNF), all contract_status draft; 6 verification_status absent, 7 'executable'.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/008_oeop/normal_forms/nf.cochain.dhnf.yaml",
+   "admissions": [
+    "schema smplx.nf.contract.v0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Contract shells naming invariants (e.g. Hodge split uniqueness) with no proofs here; Omega has no Hodge module. Cite only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Ledger: PFP 008-010 education hubs (OEOP/OEEIS/OEPCIV) counterparts and overclaims",
+   "goal": "Record that the three Lean kernels are constructor-level rfl facts, map zero-authority receipts to TFQ-0554/TFQ-0589, and log the Python/Lean thymus mismatch, dead thymus, 1e-9 and float32 errors.",
+   "result_ids": [
+    "PFP-06/was-deliberation-receipt-none",
+    "PFP-06/eis-refusal-receipt-none",
+    "PFP-06/pciv-pareto-irreflexive",
+    "PFP-06/eis-pattern-matches-vacuous",
+    "PFP-06/pciv-causal-step-claim-receipt",
+    "PFP-06/oeas-assoc-witness-signature-only",
+    "PFP-06/ddc-contractivity-not-lipschitz",
+    "PFP-06/eis-thymus-python-lean-mismatch",
+    "PFP-06/eis-admission-ignores-thymus",
+    "PFP-06/eis-support-policy-not-independence",
+    "PFP-06/eis-gap-mut-02-float32",
+    "PFP-06/eis-thymus-exact-self-match"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10_pfp/PFP-06_ledger.md",
+    "research/integration/legacy_2026-11-10_pfp/claim_registry.json (PFP-06 rows)"
+   ],
+   "dag_attach": [
+    "TFQ-0554",
+    "TFQ-0589"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Prevents re-import of rfl 'authority' theorems as new results and records concrete defects; the hub is operational specification, not formal distinction."
+  },
+  {
+   "title": "Planar coloured profile splicing: sequential/parallel associativity and unit laws",
+   "goal": "Core-Lean module: profiles (List C, C), partial composition o_i as List splice with colour check, prove arity k+m-1, unit laws, and both associativity laws with the documented index shifts.",
+   "result_ids": [
+    "PFP-06/was-partial-compose-profile",
+    "PFP-06/was-assoc-axioms",
+    "PFP-06/was-planar-tree"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PlanarProfileSplice.lean",
+    "docs/planar_profile_splice_verification.json"
+   ],
+   "dag_attach": [
+    "OWE-03"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "low",
+   "why": "Only genuine algebra in the unit; standard and unconnected to current nodes beyond the S3 composition admission. Must be labelled ShapeOnly (profiles, not terms) per OEAS-IMP-009."
+  }
+ ],
+ "errors_or_overclaims": [
+  "WasOperads.lean header claims partial operadic composition, swarm wing partitioning and mirror parity are formalised; the file defines no composition and proves only rfl facts.",
+  "PromptCivilization.lean header promises lineage acyclicity, split extension-retraction invariants and a claim-hygiene theorem; none is stated; lamarckianUpdate_preserves_id is a field projection.",
+  "EpistemicImmuneSystem.patternMatches holds for any nonempty pattern no longer than the text regardless of content; unused but presented as the match predicate.",
+  "Python ThymusGate (bidirectional case-insensitive substring) and Lean checkCentralTolerance (exact equality, head case only) disagree; the Lean kernel does not certify the Python gate.",
+  "ExternalAdmissionBoundary is documented as fail-closed innate+thymus admission but never calls the thymus gate; only a byte limit and a 4-term blacklist run.",
+  "DDCContractivityEngine is described as Lipschitz contraction; it scales a scalar and verify_contractivity accepts non-decrease below 1e-9. Level 06 'contractive' is only Delta Phi < 0.",
+  "SupportPolicy calls k distinct channel labels 'independent observation'; independence is not checked.",
+  "GAP-MUT-02: float32 subnormals begin at ln(2^-126) = -87.34 nats, not around -100; -103.97 nats is ln(2^-150), below the smallest subnormal ln(2^-149) = -103.28.",
+  "Colour vocabulary inconsistent: docs claim a closed 10-colour set; Lean has 5 tags plus custom String (open), Python 5 plus an ANY wildcard that bypasses colour matching.",
+  "Python partial_compose gives the two associative bracketings different md5 ids, so associativity holds only at the profile level (as the internal OEAS-IMP-009 review states)."
+ ]
+}

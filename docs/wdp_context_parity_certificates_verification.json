@@ -1,0 +1,91 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ContextParityCertificates.lean",
+  "source_sha256": "61f34bc10109db9e7475776faa61485613ca0e8bb073d075e9e601d06976e57a",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sum_flatten": [
+      "propext"
+    ],
+    "sum_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_filter_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_filter_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "double_count_degree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_even_of_even_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_const_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parity_certificate_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ctxSum_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_contexts_of_odd_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_odd_size_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allEven_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_degree_valuation": [],
+    "even_count_valuation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_size_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "double_count_needs_nodup": [],
+    "mermin_peres_no_assignment": [],
+    "mermin_peres_even_control": [],
+    "ghz_no_sign_assignment": [],
+    "ghz_flipped_control": [],
+    "specker_no_global_table": [
+      "propext",
+      "Quot.sound"
+    ],
+    "specker_two_pairs_table": [],
+    "specker_needs_nonneg": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

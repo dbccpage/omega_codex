@@ -67,6 +67,20 @@ class ReceiptTests(unittest.TestCase):
 @unittest.skipUnless(os.environ.get("OMEGA_TEST_LEAN_MUTATIONS") == "1",
                      "Real Lean mutation tests run in the Lean CI job")
 class CompilableMutationTests(unittest.TestCase):
+    def test_crlf_source_census_preserves_theorem_dependencies(self):
+        import hashlib
+
+        source = (ROOT / "lean4/ZeroEquivalence.lean").read_text(encoding="utf-8")
+        expected = json.loads((ROOT / checker.RECEIPTS["ZeroEquivalence"]).read_text(encoding="utf-8"))
+        tmp_ctx, root = self._make_temp_workspace()
+        with tmp_ctx, patch.object(checker, "ROOT", root):
+            raw = source.replace("\n", "\r\n").encode("utf-8")
+            (root / "lean4/ZeroEquivalence.lean").write_bytes(raw)
+            actual = checker.check("ZeroEquivalence")
+            self.assertEqual(actual["source_sha256"], hashlib.sha256(raw).hexdigest())
+            self.assertEqual(actual["theorems_checked"], expected["theorems_checked"])
+            self.assertEqual(checker._dependency_sets(actual), checker._dependency_sets(expected))
+
     @staticmethod
     def _make_temp_workspace():
         base = ROOT / ".lake" / "mutation-tests"

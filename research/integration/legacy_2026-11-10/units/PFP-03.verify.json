@@ -1,0 +1,26 @@
+{
+ "unit": "PFP-03",
+ "checked": 21,
+ "corrections": [
+  {"id": "PFP-03/naked-prompt-3cycle-holonomy", "field": "omega_counterpart", "old": "SemiringTransport.lean:coboundary_trivial_holonomy; LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained", "new": "same + lean4/LocalGlobalObstruction.lean:rt04_cyclic_to_simplicial_intertwines", "evidence": "PFP (1,1,1) is cyclic a->b->c->a (circ 3); Omega triangle duality is simplicial (e01,e12,e02). The RT-04 bridge is needed, as in the PFP-02 verify correction."},
+  {"id": "PFP-03/fourcycle-zero-sum-consistent", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Cited decls only prove coboundary => zero circulation. No Omega lemma gives zero circulation => exact / Phi1=0 on an n-cycle (grep). The converse belongs in the PFP-00 UnitCycleL1Obstruction slice."},
+  {"id": "PFP-03/rooted-gauge-reconstruction", "field": "omega_counterpart", "old": "RootGaugeNormalization.lean:potential_at_root, zero_normal_iff_exact_gradient", "new": "lean4/LocalGlobalObstruction.lean:triangle_int_exact_iff (primTriangleInt basepoint 0) + rt04_cyclic_to_simplicial_intertwines", "evidence": "RootGaugeNormalization works on complete pair tables (potential x = e x root), not 3-cycle claims. Cyclic (5,-2,-3) maps to simplicial (5,-2,3), and prim = (0,5,3). DUPLICATE stays."},
+  {"id": "PFP-03/diagonal-excision", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "PFP-02 verify already corrected PFP-02/diagonal-excision to REFERENCE: OccurrenceLadder proves abstract Irrefl, not (V x V) minus the diagonal. Scene2 is animation only."},
+  {"id": "PFP-03/alpha-supply-admission-events", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "supply_empty/accepted_idle_not_refusal are about Omega's Regime4 replay. The (2 data, 1 form, 6 events) counts come from running the external Alpha interpreter, and the mapper's own reason says so."},
+  {"id": "PFP-03/maintenance-report-vs-state", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "same_endpoint_different_occurrences gives equal states with different histories. Lesson 970.15 claims equal reports need not mean equal states, which is a different (report vs state) statement and is operational Alpha."},
+  {"id": "PFP-03/cut-is-not-l1-projection", "field": "statement", "old": "Under weights (1,2,2) ... Scene 1 labels the CUT 'nearest coboundary'.", "new": "Scene 1 declares no weights. Under (1,2,2) (three_cycle_phi1.PLAY_EDGES) c->a:=-2 costs 6 > Phi1=3. Under unit weights it costs 3 = Phi1, a non-unique nearest repair.", "evidence": "scene1 docstring says only 'declared edge weights'. Refuted only relative to the PLAY_EDGES carrier."},
+  {"id": "PFP-03/filter-interior-operator-algebra", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "REFERENCE", "evidence": "Lean 4.33 core already has List.filter_sublist (decreasing), Sublist.filter (monotone) and filter_filter (conjunction, so commutation and idempotence). Cite those; do not reprove them in Omega."}
+ ],
+ "slice_notes": [
+  {"title": "Finite predicate-filter collapse and carrier-relative refusal", "keep": true, "note": "Shrink to the trichotomy and the 3 decide fixtures (~4 decls); the algebra is core filter_filter/filter_sublist. Paths are free. DER-33 attach is loose. Replace DER-next with NEW-A01."},
+  {"title": "Add CUT-vs-projection fixture to the weighted cycle L1 slice", "keep": true, "note": "Targets are PFP-00/02 proposed (not yet existing) files: land after them. State the cost (weighted L1 claim change) and the carrier (1,2,2). Under unit weights the CUT is a nearest repair."},
+  {"title": "Ledger: PFP 970 track and scenes counterparts and corrections", "keep": true, "note": "Shared ledger path with PFP-00/02 (append). Record this verify's DUPLICATE->REFERENCE changes and the cyclic/simplicial bridge. Cite commit 8050c66. Overclaims verified at the source."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper's CUT-mislabel overclaim is carrier-relative: scene1 never declares (1,2,2). Under unit weights, c(c->a):=-2 costs 3 = Phi1 and is a valid (non-unique) L1-nearest coboundary.",
+  "The REFUSED_EMPTY fixture DEMAND sum==99 is unsatisfiable on U={-2..2}^3 alone (max sum 6), so it shows nothing about interaction with the zero-sum filter. 'Host PROVES' only means U was exhausted.",
+  "Slice 1 est_decls 9 overstates the new content: decreasing, monotone and conjunction-composition are Lean core List lemmas.",
+  "Lesson 970.05 notebook tags executed Python cells '[Proved]' (e.g. '[Proved] Student Exercise Solutions'), the same proof-label overclaim as the 970.03 legend.",
+  "Omega lacks the n-cycle converse (zero circulation implies exact). Two PFP-00/PFP-03 DUPLICATEs that rest on coboundary_trivial_holonomy cover only one direction."
+ ]
+}

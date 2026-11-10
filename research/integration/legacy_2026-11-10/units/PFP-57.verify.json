@@ -1,0 +1,24 @@
+{"unit": "PFP-57", "checked": 21,
+ "corrections": [
+  {"id": "PFP-57/c4-square-certificate", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Arithmetic re-checked (residual (0,0,0,3), w.c=3). But WdpBatch4:certified_primal_dual_optimality and triangle_l1_strong_duality_attained are triangle-only; no C4 or general-cycle Lean in Omega."},
+  {"id": "PFP-57/wdp-path-exact-repair", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "RootGaugeNormalization works on a complete Table V := V->V->Int. The wiki example is a 3-edge path cochain, a different carrier. Same mechanism, so cite only. Arithmetic (2,-3,6) is correct."},
+  {"id": "PFP-57/ddc-eight-letters", "field": "omega_counterpart", "old": "atlas/.../discrete_deformation_calculus_package/lean4/Ddc/Theorems.lean", "new": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/TypedRefusal.lean:M_preserves_state",
+   "evidence": "grep: M_preserves_state is declared in Ddc/TypedRefusal.lean:9, not in Theorems.lean. Still archive-only, with no import from lean4/."}
+ ],
+ "slice_notes": [
+  {"title": "Unit-weight l1 tie and raw-class homotopy countermodels", "keep": true,
+   "note": "Both gaps confirmed: no tie fixture and no Lean raw-class countermodel (prose at primitive_admission_and_transport.md:83). Path free, DAG ids exist. validRepair is fixed at sum=1, so it needs a signed defect-6 predicate."},
+  {"title": "Two-signal gate correction note for PFP-16/PFP-23", "keep": true,
+   "note": "Confirmed against eis/domain/danger_gate.py:1-16,148-162. Wording: Paper 003 calls its table the 'baseline' and points to A.5 for the later correction, so record it as superseded baseline, not error."},
+  {"title": "PFP wiki cite-only ledger", "keep": true,
+   "note": "Cited counterparts exist, including SnOffImage old_image_base'. Fix the DDC path to TypedRefusal.lean. Add c4-square and wdp-path as REFERENCE rows. Doc only, no overclaim."}
+ ],
+ "new_errors_or_overclaims": [
+  "l1 slice: LocalGlobalObstruction.validRepair hard-codes v1+v2+v3=1 (unsigned). Over Int the 2/3 repair needs defect scaled to 6 with signed cycle (1,1,-1); reuse weightedL1 only, not validRepair.",
+  "l1 slice: with unit weights, oq07's basis1/basis2 already tie at cost 1 (implicit, unproved). The new fixture's added value is the sparse-vs-spread tie, which the slice should state.",
+  "Map's error on Paper 003: the A.1 table (paper.md:155-162) is presented as the paper-commit baseline with a pointer to later corrections, so 'stale' overstates it. Slices must still use the current table.",
+  "PFP-57/hill-quorum-cap is REFERENCE but says 'same as PFP-16/lemma-b-hill-sum-threshold', which is INTEGRATE_LEAN and whose slice PFP-16.verify kept. This is consistent only because the PFP-16 slice owns it, so say so.",
+  "PFP-57/lean-kernel-census-readme status lean_proved: it is a reported census run (README:92-94, lean4/README:50), not a theorem, and the mapper did not re-run it. Treat it as reported."
+ ]}

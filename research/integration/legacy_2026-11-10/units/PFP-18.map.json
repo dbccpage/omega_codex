@@ -1,0 +1,613 @@
+{
+ "unit": "PFP-18",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP paper 011 reproduction code: native Lean reconstructions of Genesis tasks G01 (reading-F cost-2 tie classes, unbounded markF family, mu2 uniqueness), G02 (cut census 2^(n-2)), G12 (Prop-lift audit of Type-valued Iso constructions), plus custody replays of G03/G04/G07, pinned copies of 19L57G1 sources, axiom-gate mutation suites, a historical-harness flaw replay, homology dossier audits that refute declared Betti numbers, MUB and ML mechanism demos.",
+ "results": [
+  {
+   "id": "PFP-18/g01-readingF-cost2-pair-noniso",
+   "statement": "On R2F (data 3, req (1,2)) deltaF 1 and deltaF 2 are valid cost-2 responses, no response of length <=1 is valid, and markF 1, markF 2 are not isomorphic (arity).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/ResearchG01.lean:F_1 (target G01Targets.F1)",
+   "admissions": [
+    "sealed Derivation Regime/Iso from 19L57G1 b55fc96a",
+    "reading F base R2F supplied",
+    "item-count cost mu1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:cost1_insufficient_general, U0F_4 (cost floor only; markF 2 non-iso absent)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cost-1 floor is in Omega; the reading-F binary-diagonal tie markF 2 and its non-isomorphism to U0F are not. Ports to Regime4/Iso4."
+  },
+  {
+   "id": "PFP-18/g01-readingF-five-classes",
+   "statement": "On R2F the five cost-2 responses with args [1],[1,1],[1,2],[0,1],[1,0] are valid and pairwise non-isomorphic (arity, diagonal, req-endpoint nonzero).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/ResearchG01.lean:F_5, bounded_pairwise, req_nonzero, binary_diag_noniso",
+   "admissions": [
+    "max_items=2, max_arity=2 declared",
+    "sortPair req preservation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same result as registry L57-research-06/fcd-five-pairwise-noniso (MarkF,DiagF,LinkF,OutF,InF), still INTEGRATE_LEAN with no Omega counterpart."
+  },
+  {
+   "id": "PFP-18/g01-readingF-unbounded-family",
+   "statement": "For every k>=1, deltaF k=[newForm k, newInst 0 (replicate k 1)] is a valid length-2 response on R2F, and markF j, markF k are non-isomorphic for j!=k.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/ResearchG01.lean:F_K, deltaF_valid, markF_pairwise_noniso",
+   "admissions": [
+    "unbounded form arity admitted",
+    "mu1 item count as cost"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean (reading-L markK only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Reading-F analogue of markK (registry L57-textbook-03/search-mu1-not-unique-markK, atlas only); markF appears nowhere in Omega. Infinite mu1 tie family."
+  },
+  {
+   "id": "PFP-18/g01-relabelled-base-transport",
+   "statement": "On relabelledBase (data 3, req (0,2)) the five relabelled cost-2 responses are valid and pairwise non-isomorphic, matching F5 under the datum relabelling.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/ResearchG01.lean:H01_relabelled_F5, relabelling_binding",
+   "admissions": [
+    "explicit relabelling of data 1,2 to 0,2"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Relabelling control for F5; Omega's permutation invariance covers the transport; no separate value."
+  },
+  {
+   "id": "PFP-18/g01-genesis-mark-refuted",
+   "statement": "Marking the genesis datum (delta [0]) is not a valid response on R2F: it does not separate (1,2).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/ResearchG01.lean:H06_genesis_mark_refuted",
+   "admissions": [
+    "reading F"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:genesis_mark_not_separable4"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as genesis_mark_not_separable4 (registry L57-textbook-04/mu2-unique-F)."
+  },
+  {
+   "id": "PFP-18/g01-mu2-unique-F",
+   "statement": "A valid two-item response on R2F with aritySum<=1 yields a regime isomorphic to U0F.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/ResearchG01.lean:H07_mu2_unique_witness (wraps Derivation.mu2_unique_F)",
+   "admissions": [
+    "mu2 = aritySum"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:mu2_unique_F_general"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's general-phi version subsumes it (registry L57-textbook-01/mu2-unique-mark)."
+  },
+  {
+   "id": "PFP-18/g01-reading-identification-H08",
+   "statement": "No R2F response state (data 3) is isomorphic to a reading-L marked regime (data 2): dmap would be an injection of 3 data into 2.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/ResearchG01.lean:H08_reading_identification_refuted",
+   "admissions": [
+    "Iso requires data bijection"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Pure cardinality fact; the name overstates it as refuting reading identification."
+  },
+  {
+   "id": "PFP-18/g01-judge-pin-and-mutations",
+   "statement": "Judge pins 11 targets by isDefEq and whitelists {propext,Quot.sound}; native_decide, Classical.em and h:False candidates are rejected; fabricated axiom, partial, Mathlib, sorry by lexical gate.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/G01Judge.lean; G01Mutation_*.lean; genesis_g01_replay.py:run_mutations",
+   "admissions": [
+    "Lean v4.35.0 toolchain",
+    "raw-token lexical policy",
+    "declared expected gate strings"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "scripts/check_admission_replay.py (lexical regex + decide-mutation kernel controls); scripts/validate_derivation_dag.py (allowed_axioms subset)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega whitelists axioms and mutates decide goals but has no statement pin against a fixed target Prop and no native_decide/em/vacuous-hypothesis controls."
+  },
+  {
+   "id": "PFP-18/g01-lexical-supplement",
+   "statement": "Raw lexical scan rejects sorry/admit/unsafe/partial/axiom tokens including inside line, block and nested comments, and Mathlib imports; three valid sources pass.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/genesis_g01_lexical_supplement.py:violations; tests/test_paper011_genesis_g01_lexical.py",
+   "admissions": [
+    "no comment exception by policy"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "scripts/check_admission_replay.py:59 (axiom|opaque|sorry|native_decide regex)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already runs an equivalent token regex; the supplement is policy, not a kernel check."
+  },
+  {
+   "id": "PFP-18/g02-cut-census-closed-form",
+   "statement": "cutCensus n a b = #{A subset of range n : a in A, b notin A} equals 2^(n-2) whenever a,b<n and a!=b (C3); C2 is the a=0,b=1 case; C1 pins n=5..8.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g02/CutTheorems.lean:C3, C2, C1; CutDefinitions.lean:cutCensus",
+   "admissions": [
+    "list-based subset enumeration subsetsOf",
+    "Nat carrier range n"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/HigherStructure.lean:cutCensus (decide for n=2,3,4 only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Atlas copy only evaluates n<=4 by decide; the general closed form with include/exclude counting lemmas is absent from Omega lean4."
+  },
+  {
+   "id": "PFP-18/g02-cut-census-boundaries",
+   "statement": "cutCensus n a a = 0; =0 if n<=a; =2^(n-1) if a<n<=b; cutCensus 0 a b = 0; poison: cutCensus 3 0 0 != 2^1 and cutCensus 0 0 1 != 2^(0-2) (truncated subtraction).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g02/CutTheorems.lean:equal_pair, first_outside, second_outside, zero_carrier, poison_equal_pair, poison_no_lower_bound",
+   "admissions": [
+    "Nat truncated subtraction"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Hypotheses of C3 are shown necessary; belongs in the same small module."
+  },
+  {
+   "id": "PFP-18/g04-second-index-countermodels",
+   "statement": "First-demand index is not a function of the reached regime ([D,D] vs [supply,D,D]: counts 2 and 3 under allApart) and a demand can cease (admitInst 0 [0]).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g04/original/research/second_index/lean/SecondIndex/Countermodel.lean",
+   "admissions": [
+    "allApart stake",
+    "sealed event grammar"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:index_is_not_a_function_of_the_reached_regime, demand_can_cease"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Registry L57-research-19/idx-countermodels; copy of the 19L57G1 source."
+  },
+  {
+   "id": "PFP-18/g04-first-demand-least-witness",
+   "statement": "IsFirstDemand is unique; with decidable demand and some demanding prefix a least first count exists by bounded search (no Classical.choice).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g04/original/research/second_index/lean/SecondIndex/Index.lean:first_demand_unique, least_witness, first_demand_exists_when_a_demand_is_decidable",
+   "admissions": [
+    "decidability of demand"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:first_demand_unique (uniqueness only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Registry L57-research-19/idx-least-witness-existence already queues the existence half; reuse that slice, not a new one."
+  },
+  {
+   "id": "PFP-18/g04-index-rectangle",
+   "statement": "Finite rectangle over bases EMPTY/L/F, seven stakes, <=4 events: first counts in {2,3,4}; native replay agrees with Python index; endpoint poison refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/genesis_g04_replay.py; genesis_g04_poison.py; native_genesis_g04/original/research/second_index/index.py",
+   "admissions": [
+    "declared rectangle bounds",
+    "seven stake families"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same census as registry L57-research-19/idx-rectangle (INTEGRATE_CHECK); PFP adds custody and a fixed-stake poison only."
+  },
+  {
+   "id": "PFP-18/g04-dual-nofirst-twosided-copies",
+   "statement": "Copies of 19L57G1 identification_dual, second_nofirst and two_sided_commitment Python cross-checks (RequireSame dual, stake demands, two-sided commitment).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g04/original/research/{identification_dual/dual.py, second_nofirst/nofirst.py, two_sided_commitment/two_sided.py}",
+   "admissions": [
+    "sealed grammar",
+    "bounded enumeration"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json (L57-research-09, L57-research-20, L57-research-23)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Already mapped claim by claim in the registry from the 19L57G1 originals."
+  },
+  {
+   "id": "PFP-18/g03-relabel-reversal-invariance",
+   "statement": "Chains n=3..15 (held-out 16..18) with ceil(log2(n-1)) anchors: canonical minimum-response classes are invariant under 3264 token renamings and 3264 chain reversals.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/genesis_g03_adapter.py; genesis_g03_replay.py; genesis_g03_key_bridge.py; tests/test_paper011_genesis_g03.py",
+   "admissions": [
+    "declared anchor adapter (new structure, not the historical map)",
+    "mu1/mu2 measures",
+    "native oracle"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/MinimalSeparation.lean:separable4_perm_invariant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite invariance check of a declared adapter; Omega proves permutation invariance of separability in general."
+  },
+  {
+   "id": "PFP-18/g03-count-preserving-poison",
+   "statement": "A collapse-pair poison that preserves the count of 3 collapse pairs is refused (exit 2) and restoration succeeds; count agreement alone does not certify the target.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/genesis_g03_finalize.py; tests/test_paper011_genesis_g03.py",
+   "admissions": [
+    "retained G03 run"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Good negative-control pattern, but custody-specific; no mathematical content to port."
+  },
+  {
+   "id": "PFP-18/g07-tie-width-open",
+   "statement": "Over 3617 baseline cases (L and F, relabel-invariant histograms, 236/422 expanded ties) the maximum tie width is 11; 'width <= 11' is kept OPEN.",
+   "kind": "open",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/genesis_g07_replay.py; genesis_g07_quiet.py; tests/test_paper011_genesis_g07.py",
+   "admissions": [
+    "bounded tree census",
+    "recovered G07 Python as reference",
+    "35 quiet states"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:closed_baseline_reading_l_and_f_tree_census (TFQ-0449)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega records node and branch counts but not tie widths; a bounded observation to note as OWED, not a theorem."
+  },
+  {
+   "id": "PFP-18/g07-po000-rust-replication",
+   "statement": "PO-000 v6.3 replicated in Rust: 24 dispositions over 51 ledger ids, covering-edge witness I(s)=2 <= 6, H8/H9 by exact rational algebra; review found forged witnesses passing before repair.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g07/pinned_primitives/src/alpha_projection_obstruction/{RECEIPT.txt, REMAINING_WORK.md, REVIEW_20260906.md}",
+   "admissions": [
+    "rational matrices vs Lean real fibers",
+    "i128 arithmetic",
+    "compiled-in reference receipt"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/po000_replay_2026-10-11.json"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega holds the PO-000 replay with H8/H9; Rust is out of scope; the independent-verifier item stays OPEN by the author's own record."
+  },
+  {
+   "id": "PFP-18/g12-type-valued-iso-audit-gap",
+   "statement": "A theorem-only axiom census misses 5 Type-valued Iso constructions (of_components, symm, trans, iso_of_relabel_eq, relabel_iso); Nonempty wrappers with exact pins audit them.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/{PROPOSAL.md, Wrappers.lean, Instances.lean, Audit.lean, controls/false_hypothesis.lean, controls/dropped_hypothesis.lean}",
+   "admissions": [
+    "metaprogram addDecl wrappers",
+    "whitelist {propext,Quot.sound}",
+    "census limited to results headed Derivation.Iso"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega has the same gap: Type-valued defs iso4Refl, iso4U1U0, iso4U2F_U0F are absent from docs/minimal_separation_verification.json."
+  },
+  {
+   "id": "PFP-18/g12-parked-audit-and-ci-gates",
+   "statement": "Parked modules outside the root import closure get axiom reports; CI forbids sorry/admit/axiom/unsafe/partial, whitelists axioms, and checks that no axiom report is lost.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/{lean4/ParkedAudit.lean, ci/check_lean_audit.py, ci/check_axiom_report.py, ci/check_parked_audit.py}; controls/ParkedAudit.lean",
+   "admissions": [
+    "19L57G1 revision b55fc96a"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AxiomReport.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Registry L57-lean4-code/parked-audit (REFERENCE); copy of 19L57G1 CI."
+  },
+  {
+   "id": "PFP-18/g12-derivation-library-copy",
+   "statement": "Byte-pinned copy of the 19L57G1 lean4/Derivation library (about 60 modules, 1530-line axiom report, no Classical.choice) at revision b55fc96a.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4/Derivation.lean; native_genesis_g12/original/artifacts/lean_axioms.txt",
+   "admissions": [
+    "revision differs from Omega's recovered copy"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/external_sources/19L57G1/lean4/Derivation"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Already mapped module by module in the registry (L57-lean4-code); files differ from Omega's recovered copy only by revision."
+  },
+  {
+   "id": "PFP-18/history-harness-checked-without-proof",
+   "statement": "The recovered historical Genesis harness marks wrong-task or nonsense data as verified and lets CHECKED stand with absent, failed or timed-out Lean; replay reproduces each flaw.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/history_recovery.py:replay; tests/test_paper011_history_recovery.py",
+   "admissions": [
+    "historical commit 5e5e64e4",
+    "finite harness replay, no Lean run"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Good provenance warning: historical CHECKED labels for G01-G25 are not proof; one line in the legacy claim ledger."
+  },
+  {
+   "id": "PFP-18/dossier-betti-mismatches",
+   "statement": "Exact boundary ranks refute four declared Betti numbers: planar triangular b1 2 (actual 0), kagome b1 4 (0), Pontryagin-Chern dossier b2 2 (1), b3 0 (2); Bianchi complex H2 has Z/2 torsion.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/replay_dossier_homology.py; replay_dossier_integral.py; tests/test_paper011_dossier_homology.py; tests/test_paper011_dossier_integral.py",
+   "admissions": [
+    "dossier boundary matrices as given",
+    "native Rust rank/Smith owner",
+    "mod-2 UCT cross-check"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (hollow tetrahedron, boundary of 4-simplex only)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Errors in source demo dossiers; Omega should record them so the false Betti claims are never cited. No new theorem."
+  },
+  {
+   "id": "PFP-18/native-mub6-conj2-catalog",
+   "statement": "Retained native MUB6 catalog: 7 triples (canonical and 6 Dita F6 points) x 3 transition matrices all pass the conjecture-2 gamma1/gamma2 checks.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/replay_native_mub.py:validate_report; tests/test_paper011_native_mub.py",
+   "admissions": [
+    "native Rust verifier",
+    "retained catalog inputs",
+    "finite triple list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Catalog custody replay of a native check outside Omega's current DAG; no general MUB claim."
+  },
+  {
+   "id": "PFP-18/mechanism-recreations-c001-c010",
+   "statement": "Bounded ML-mechanism demos (attention mask, head patching, KV retention, grammar-constrained generation) with negative controls; empirical obligations unperformed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/mechanism_recreations.py; tests/test_paper011_mechanisms.py",
+   "admissions": [
+    "torch>=2.13 CPU",
+    "synthetic inputs"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Model-mechanism demonstrations, not mathematics; out of Omega scope."
+  },
+  {
+   "id": "PFP-18/aggregate-and-dialogue-recoveries",
+   "statement": "Offline replay of 13 aggregate findings families and original Demo-2 dialogue recovery: historical recounts with corruption controls; all_original_obligations_completed=false.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/aggregate_recreations.py; aggregate_original_recovery_v1.py; aggregate_original_recovery_progression_v1.py; aggregate_original_recovery_obligations.py; recreate_demos.py",
+   "admissions": [
+    "pinned historical commits",
+    "bounded child processes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Evidence custody for demo history; the mathematical families are mapped in their own PFP units."
+  },
+  {
+   "id": "PFP-18/findings-inventory-coverage",
+   "statement": "Findings inventory covers 20 source notes, C001-C060, G01-G25 and 13 aggregate families exactly, with span bindings; demo catalog lists preserved demo ids.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/audit_findings.py:audit; demo_catalog.py; tests/test_paper011_findings_audit.py",
+   "admissions": [
+    "trusted inventory sha256 pin"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Inventory bookkeeping, no mathematical content."
+  },
+  {
+   "id": "PFP-18/c041-unverified-candidates",
+   "statement": "Two UNVERIFIED proposals for C041: refute forall a b<40, a+b<70 (at 39,39) and prove k<50 implies k*k<2600.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/fixtures/c041_supplemental_candidates.json",
+   "admissions": [
+    "bounded Nat",
+    "decide"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial bounded arithmetic, explicitly unverified."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Reading-F mu1 tie family on Regime4",
+   "goal": "Port F_1, F_5 and F_K: markF k (k>=1) valid cost-2 responses on R2F4, pairwise non-isomorphic, plus the five bounded classes, on Omega Regime4/Iso4.",
+   "result_ids": [
+    "PFP-18/g01-readingF-cost2-pair-noniso",
+    "PFP-18/g01-readingF-five-classes",
+    "PFP-18/g01-readingF-unbounded-family"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReadingFMu1Ties.lean",
+    "docs/reading_f_mu1_ties_verification.json",
+    "dag node addition (DERIVED) extending DER-07"
+   ],
+   "dag_attach": [
+    "DER-07",
+    "TFQ-0381"
+   ],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 24,
+   "value": "high",
+   "why": "Shows mu1 minimum is non-unique with infinitely many classes in reading F, the counterpart to mu2 uniqueness already in Omega; also discharges registry L57-research-06. Source PFP 8050c66."
+  },
+  {
+   "title": "Type-valued definition axiom audit",
+   "goal": "Add Nonempty-wrapper reports for Type-valued Iso4 defs (iso4Refl, iso4U1U0, iso4U2F_U0F) with exact statement pins and false/dropped-hypothesis negative controls.",
+   "result_ids": [
+    "PFP-18/g12-type-valued-iso-audit-gap"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_type_valued_defs.py",
+    "lean4/WitnessedDifference/TypeValuedDefAudit.lean",
+    "docs/minimal_separation_verification.json (new section)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Closes a real blind spot in Omega receipts: defs producing data structures are never axiom-audited by the theorem-only census."
+  },
+  {
+   "title": "Lean gate mutation controls",
+   "goal": "Negative-control suite for Omega's axiom gate: native_decide, Classical.em, fabricated axiom, h:False vacuity and a statement pin against a fixed target Prop, plus one valid control.",
+   "result_ids": [
+    "PFP-18/g01-judge-pin-and-mutations"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_gate_mutations.py",
+    "scripts/gate_mutations/*.lean"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "MinimalSeparation"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Shows the existing whitelist actually rejects each bypass class; statement pinning catches proofs of a weakened goal that pass axiom checks."
+  },
+  {
+   "title": "Cut census closed form",
+   "goal": "Core-only Lean proof that subsets of range n containing a and not b number 2^(n-2) for distinct a,b<n, with boundary cases and the two poison falsifiers.",
+   "result_ids": [
+    "PFP-18/g02-cut-census-closed-form",
+    "PFP-18/g02-cut-census-boundaries"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CutCensus.lean",
+    "docs/cut_census_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 22,
+   "value": "low",
+   "why": "Generalises the atlas HigherStructure decide-checks for n<=4; small, self-contained, but nothing in the DAG uses it yet."
+  },
+  {
+   "title": "PFP 011 audit findings ledger",
+   "goal": "Record the false dossier Betti numbers, the historical CHECKED-without-proof harness flaw, the G07 tie-width-11 OPEN observation and the H08 naming overstatement.",
+   "result_ids": [
+    "PFP-18/dossier-betti-mismatches",
+    "PFP-18/history-harness-checked-without-proof",
+    "PFP-18/g07-tie-width-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10/pfp_claim_ledger.md"
+   ],
+   "dag_attach": [
+    "TFQ-0449"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops false topology claims and historical CHECKED labels from being cited; keeps the bounded width observation as OPEN."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Source dossiers declare wrong Betti numbers: planar triangular b1=2 and kagome b1=4 (actual 0), Pontryagin-Chern dossier b2=2,b3=0 (actual 1,2), per exact boundary ranks in replay_dossier_homology.",
+  "H08_reading_identification_refuted is only a data-count mismatch (3 data cannot inject into 2); the name suggests a substantive refutation of identifying readings L and F.",
+  "M01 '-- sorry' mutation is a valid proof rejected only by the lexical policy; counting it among 'mutations rejected' mixes text policy with kernel defects.",
+  "Historical G01/G02/G04 'CHECKED' labels came from a harness that accepted nonsense or wrong-task data as verified; they are not evidence (history_recovery replay).",
+  "G07 'width <= 11' rests on a bounded 3617-case census; correctly kept OPEN, must not be promoted to a theorem.",
+  "alpha_projection_obstruction: an earlier claim that the independent verifier was complete was withdrawn (REMAINING_WORK); verify_po000 only checks conformance to a compiled-in reference.",
+  "G12 audits only the 5 Type-valued constructions with result head Derivation.Iso; other non-theorem parked definitions stay unaudited (author states this).",
+  "Omega gap, not a PFP error: Omega's docs/minimal_separation_verification.json lists theorems only, so the Type-valued Iso4 defs iso4Refl, iso4U1U0, iso4U2F_U0F have no axiom report.",
+  "c041 fixture proofs are labelled UNVERIFIED_PROPOSALS; status SOLVED inside the candidate rows must not be read as checked."
+ ]
+}

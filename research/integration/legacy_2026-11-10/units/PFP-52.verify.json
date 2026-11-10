@@ -1,0 +1,18 @@
+{"unit": "PFP-52", "checked": 14,
+ "corrections": [
+  {"id": "PFP-52/pilot51-three-patch-observer-visibility", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Only counterpart is the atlas copy (import Mathlib); MAP_BRIEF: atlas presence is not integration. L57 core witness is Int x Int first-coordinate, not this. Slice 4 already integrates it."},
+  {"id": "PFP-52/pilot51-three-patch-observer-visibility", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "pilot_0000051 holds only README/yaml/tests responses; the cited checker code/observer_carriers.py lives in omega_engine_atlas, outside PFP; no .py in the pilot."},
+  {"id": "PFP-52/wf11-wf44-dual-certificates", "field": "statement", "old": "WF11/WF44/WF38: LP optimality and Farkas certificates, max-flow = min-cut, assignment potentials, Bareiss; l1 repair certificate ... (weak duality).", "new": "WF44/WF38: weighted l1 repair certificate B^T z = 0, |z_e| <= w_e, pairing = ||r||_{1,w} (weak duality). LP/Farkas/max-flow/assignment/Bareiss lines (WF11) are named only: REFERENCE.", "evidence": "Obstruction.lean dual_certificate_lower_bound/matching_certificate_is_optimal cover only the l1 certificate; no LP, Farkas, max-flow or Bareiss decl in lean4/."},
+  {"id": "PFP-52/wf10-integer-lift-torsion", "field": "omega_counterpart", "old": "none", "new": "dag_node TFQ-0549 (Wdp Degree K Torsion Balance: RP^2 half-integer vs integer repair gap)", "evidence": "TFQ-0549 records the degree-2 torsion obstruction on RP^2, exactly where the ledger correction should point."}
+ ],
+ "slice_notes": [
+  {"title": "Cycle parity consistency on n-cycles", "keep": true, "note": "No path collision; LocalCompatibility exists; Omega has only 3-cycle obstruction + Int holonomy necessity, no n-cycle iff/constructed potential. Attach DER-52 too. Minimal-repair argmin is out of scope."},
+  {"title": "Linear-query answerability countermodel", "keep": true, "note": "No collision. RetentionAndRefusal is top-level; no WitnessedDifference module imports a top-level module, so place at lean4/QueryAnswerability.lean or stay self-contained. Drop homological-objects id (operational)."},
+  {"title": "PFP workflow-DAG correspondence ledger", "keep": true, "note": "research/integration/legacy_2026-11-10/ does not exist yet; fine as new dir. Add WF44 symbol clash and TFQ-0549 torsion pointer; keep empirical WF6 counts labelled performed, not formal."},
+  {"title": "Three-projector variant in the observer-visibility core slice", "keep": true, "note": "Conditional on the L57-research-14 slice (not on main). TFQ-0611 is graph-state minimax, not three-patch; no DAG node covers observer visibility, so attach to that slice's NEW node."}
+ ],
+ "new_errors_or_overclaims": [
+  "WF44 'r = w + B f, |z_e| <= w_e, w . z = ||r||_1' overloads w as both the edge cochain and the weights; the certificate equality should be r.z = sum_e w_e |r_e|.",
+  "Map's DUPLICATE for pilot 51 contradicts its own slice 4, which exists because Omega core lacks the three-coordinate-deletion witness.",
+  "WF18 DUPLICATE covers only the triangle frustration (frustrated_spin_cycle_no_joint_assignment, Bool encoding of +-1); the negative-cycle duality half has no Omega counterpart and is prose only."
+ ]}

@@ -1,0 +1,27 @@
+{
+ "unit": "PFP-48",
+ "checked": 13,
+ "corrections": [
+  {"id": "PFP-48/sat-tseitin-parity", "field": "status", "old": "python_checked", "new": "prose_only",
+   "evidence": "General 'UNSAT iff odd charge' is only a generator comment; Python checks 8 instances (cases 25-32, n<=5: C3,C4,K4,C5) via SAT/DRAT. Instances python_checked, theorem not."},
+  {"id": "PFP-48/kb-completion-certificate", "field": "source", "old": "c046.../judge_packet/checkers/judge_completion.py", "new": "c046_knuth_bendix_completion/CHALLENGE.md:53-54 (kb_ex_01) for the fixture; judge_completion.py for the format",
+   "evidence": "The slice's {aa->e,bb->e,ba->ab} system is kb_ex_01 in CHALLENGE.md; its example certificate lists only the aaa join, so Lean must enumerate all overlaps itself."}
+ ],
+ "slice_notes": [
+  {"title": "Handshake parity obstruction for Tseitin systems on edge lists", "keep": true,
+   "note": "No Omega counterpart (no tseitin/handshake hit). Reuse CabelloParity.double_count pattern; overlaps PFP-47 ToricCellSurfaces slice (same parents). 'DER-xx' must be NEW-A placeholder."},
+  {"title": "Complete string rewriting fixture for the Newman lemma", "keep": true,
+   "note": "LocalToGlobalConfluence has only the Kleene negative fixture; no positive one. Length-<=L carrier is closed (rules do not lengthen). Check all 4 overlaps by decide, not only aaa."},
+  {"title": "RUP step checker soundness", "keep": true,
+   "note": "Path free. checkStep_sound is Horn derivability, not clause semantics: ExecutableReasoning is a pattern, likely not an import. RAT out of scope is correct; keep claim to RUP only."},
+  {"title": "Minimal Ramsey and van der Waerden thresholds R(3,3)=6, W(2,3)=9", "keep": true,
+   "note": "Re-checked: K5 witness, K6 none (2^15), 00110011, n=9 none. No DAG parent; K6 over Fin 15 -> Bool may exceed decide; needs degree/case split. Low value, fine as is."},
+  {"title": "Certified-challenge c040-c046 claim-hygiene ledger", "keep": true,
+   "note": "Fin 11 label error reproduced (Lean 4.33: <5, by decide>, axioms [propext]; also x=6). Catalog ids confirmed as stored. GAP numbering is recalled, not run: mark as such."}
+ ],
+ "new_errors_or_overclaims": [
+  "Tseitin slice target 'dag node addition DER-xx' breaks the DAG id rule; use NEW-A01-style placeholders (same issue in PFP-47 toric slice).",
+  "sat-php-unsat DUPLICATE is right only at the semantic level: fin_collision_of_lt is about functions; CNF-level UNSAT of PHP needs a choice-of-hole bridge Omega does not have. Blocked PHP(3,3) reduces to 3 pigeons in 1 hole.",
+  "Tseitin and PFP-47 gauss-law slices both generalise toric_star_syndrome_sum_zero; integrate one general edge-list XOR lemma, not two."
+ ]
+}

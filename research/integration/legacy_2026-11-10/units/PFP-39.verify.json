@@ -1,0 +1,29 @@
+{"unit": "PFP-39", "checked": 15,
+ "corrections": [
+  {"id": "PFP-39/cec-active-obstruction", "field": "omega_counterpart",
+   "old": "lean_decl lean4/ZeroEquivalence.lean:ZeroRel; lean4/PrimitiveDifference.lean:identified_witness_violates_irrefl",
+   "new": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/DiffInterface.lean:ActiveObstruction,unretained_not_active,distinguished_not_active; Completion.lean:obstC_conditions_independent (registry L57-paper-misc/diff-interface-zero-rel-pipeline)",
+   "evidence": "Atlas genesis already has retained/protected/zero conjunction with independence countermodels; registry marks it INTEGRATE_LEAN. Keep verdict but integrate once with that claim."},
+  {"id": "PFP-39/cec-terminal-trichotomy", "field": "omega_counterpart",
+   "old": "lean_decl lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (different trichotomy)",
+   "new": "atlas_path atlas/finite_obstruction_calculus/genesis/lean4/Derivation/DiffInterface.lean:closure_preserves_old_distinctions,closure_kills_demanded; Completion.lean:rule1_repair_or_extension,retraction_breaks_preservation",
+   "evidence": "The claimed substantive Lean content (extension preserves old separations, resolves demand; repair-or-extension) exists in atlas genesis copies of 19L57G1, not yet in lean4/."},
+  {"id": "PFP-39/stage-spectral-scope-guards", "field": "statement",
+   "old": "Rows 010/019/069/070/071 refuse moving from a finite determinant polynomial or a root interval to a continuum or analytic claim",
+   "new": "Rows 010/070/071 refuse finite-to-continuum/analytic relabelling; 019 refuses rounding an irrational pole; 069 is unique-root isolation in a rational interval (two-root interval refused).",
+   "evidence": "stage_019/069 Obligation docstrings: 019 negative instance is rational rounding of an irrational pole; 069 is root isolation, not a continuum fence."}
+ ],
+ "slice_notes": [
+  {"title": "Protected active obstruction and orbit-valued demands", "keep": true,
+   "note": "Path free; deps exist. Fix: DAG id must be placeholder NEW-A01, not DER-xx; merge with L57-paper-misc/diff-interface-zero-rel-pipeline (atlas DiffInterface/Completion); OWE-09 attach is weak."},
+  {"title": "Rational-turn Regge deficit check", "keep": true,
+   "note": "scripts/ and tests/ paths free; DER-53 equilateral-only confirmed. Gram countermodel is near ComponentQuantum.lean:leading_minor_trap; cite it. ~80-line exact script is a fair scope."},
+  {"title": "MSS-N 101-row obligation ledger", "keep": true,
+   "note": "Re-verified: 202/202 sha256 match, 1033/1033 fixture codes reproduce. Ledger must record source of record e28f49ab is absent and grade RESEARCH_GRADE_PYTHON; label all rows operational specification."}
+ ],
+ "new_errors_or_overclaims": [
+  "Slice 1 'why' says this is the one formal piece Omega lacks; atlas genesis DiffInterface.lean/Completion.lean already hold ActiveObstruction, independence countermodels and closure-preserves-old-distinctions (unintegrated, registry INTEGRATE_LEAN).",
+  "Slice 1 target_paths uses 'DER-xx', violating the brief's DAG id rule; use NEW-A01 placeholder.",
+  "Slice 1 dag_attach OWE-09 (cross-orbit positive cochain weight ratio selection) is not what orbit-valued demands discharge; at most a related pointer. OWE-10 fits better.",
+  "stage008 DUPLICATE holds for the l1 half only up to carrier: Omega dual_certificate_lower_bound is over Int, PFP over Q (equivalent by clearing denominators); the pointed-set adjunction half has no counterpart (routine)."
+ ]}

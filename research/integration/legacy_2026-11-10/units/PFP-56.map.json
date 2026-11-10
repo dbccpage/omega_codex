@@ -1,0 +1,658 @@
+{
+ "unit": "PFP-56",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP workflows WF21-WF48 (WF49 lies outside this unit). WF21 has offline ACSet/DPO rewriting pilots with an exact Fraction edgewise-gradient judge. WF22 has certified-cost-ladder campaigns, registered hypotheses and evaluator. WF23 is a judge-packet custody and leakage audit, with GV-invariant and trace-identity recomputation. WF24-48 are READMEs citing textbook checks (trichotomy, weak duality, 0-1 principle, calibration lemma). Mostly operational or LLM evidence; small formal gaps are multigraph exactness, curvature repair bound and a calibration lemma.",
+ "results": [
+  {
+   "id": "PFP-56/edgewise-gradient-judge",
+   "statement": "Accept iff vertex potentials and oriented edge multiset (kind,src,tgt) are unchanged and every edge u->v has cochain(e) = p(v)-p(u) exactly over Fraction; a supplied fixed potential, no minimisation.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/checker.py:check_gradient",
+   "admissions": [
+    "potential supplied by the source graph, not solved for",
+    "canonical a/b rational strings only",
+    "edge ids may change"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has exactness via tree normal form on Table V (one value per ordered pair); the checker is the fixed-potential special case."
+  },
+  {
+   "id": "PFP-56/parallel-cancellation-nonexact",
+   "statement": "Two parallel edges u->v carrying +1 and -1: total weight 0, yet no potential gives both, so the cochain is not exact; zero weight sum is not exactness.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/tests/test_acset_cochain_rewriting.py:test_parallel_cancellation_does_not_establish_exactness",
+   "admissions": [
+    "multigraph with two parallel edges",
+    "Fraction weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's Table V cannot hold parallel edges; a digon instance of nonzero_pairing_not_exact (GuardedChainTransport) is a cheap decide countermodel."
+  },
+  {
+   "id": "PFP-56/self-loop-zero",
+   "statement": "A self-loop u->u is exact only with cochain 0 (p(u)-p(u)=0); reversing an edge forces the negated weight.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/tests/test_acset_cochain_rewriting.py:test_self_loop_requires_zero_weight",
+   "admissions": [
+    "fixed potential"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_loops"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Diagonal of Table V is related but multigraph loops and orientation sign belong in the same small multigraph module."
+  },
+  {
+   "id": "PFP-56/gauge-shift-refused",
+   "statement": "The judge refuses a candidate whose potential changed even when its new gradient is exact: acceptance is relative to the frozen potential, not to the exactness class.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/tests/test_acset_cochain_rewriting.py:test_changed_potential_is_refused_even_when_new_gradient_is_exact",
+   "admissions": [
+    "protected-potential policy"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "A design choice (protected bytes) not a mathematical fact; rejection does not imply non-exactness."
+  },
+  {
+   "id": "PFP-56/dpo-injective-match-gluing",
+   "statement": "Finite DPO rewrite L<-K->R on attributed graphs: injective match commuting with src/tgt maps; deletion with an unmatched incident link (dangling) is refused; identity-key interface inclusion required.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf21_structural_prompt_rewriting/pilots/acset_prompt_rewriting/tests/test_acset_prompt_rewriting.py:test_15_identification_is_refused_by_injective_match,test_16_deletion_with_unmatched_incident_link_is_refused",
+   "admissions": [
+    "executor omega_engine_pfp.domain.rewriting.finite_dpo lies outside this unit",
+    "registered rule list",
+    "fuel"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No DPO or pushout-complement module in Omega; dangling+identification conditions are a small finite Lean statement."
+  },
+  {
+   "id": "PFP-56/protected-bytes-invariant",
+   "statement": "WF21: rewrite accepted only if bytes(protected(G')) = bytes(protected(G)); deleting task, constraint or output-contract node is refused before mutation.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/wf21_structural_prompt_rewriting/README.md; pilots/acset_prompt_rewriting/pilot.py",
+   "admissions": [
+    "choice of protected node kinds",
+    "UTF-8 byte budget"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification of prompt custody, not mathematics."
+  },
+  {
+   "id": "PFP-56/dpo-nonclaims",
+   "statement": "Pilot claims neither universal confluence, token savings, better model results nor a physical bridge; all 50 tests are NO_LLM host fixtures with zero sends.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/README.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-89"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Confluence is DER-89's topic (Newman lemma); this pilot proves none, keep it separate."
+  },
+  {
+   "id": "PFP-56/julia-catlab-demo",
+   "statement": "Optional Julia Catlab/AlgebraicRewriting demo performs the same rational edge rewrite and gradient judge.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "workflows/wf21_structural_prompt_rewriting/pilots/optional_rewrite_backends/julia/demo.jl",
+   "admissions": [
+    "external Julia packages"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "External toolchain; duplicates the Python check."
+  },
+  {
+   "id": "PFP-56/cost-ladder-metrics",
+   "statement": "WF22: cost to certified correct C_arm = spend / #accepted; paired discordant counts b,c (McNemar/exact sign test); bluff rate per arm.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "workflows/wf22_certified_cost_ladder/README.md",
+   "admissions": [
+    "pre-registered item bank",
+    "model prices"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Experiment design metrics; a 'minimum cost' would need task, comparison class and cost measure, which only the registration fixes."
+  },
+  {
+   "id": "PFP-56/ladder-campaign-20261016",
+   "statement": "Management ladder v2 completed P0-P4: 45 attempts, 44 settled replies, $0.067134 rated; M5 selected on training; no universal winner established (descriptive only).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/wf22_certified_cost_ladder/pilots/certified_ladder/v2/campaign_20261016/REPORT.md",
+   "admissions": [
+    "rated cost not an invoice",
+    "generated small bank",
+    "provider-default decoding"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical LLM evidence; report itself disclaims any theorem or ranking."
+  },
+  {
+   "id": "PFP-56/m5-campaign-collations",
+   "statement": "M5 campaigns 2026-10-27 (v1..v4): baseline vs typed_witness arms accept 0-2 of 21 per arm; matched pairs differ on single items (C014/C021, C024 vs C005).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/wf22_certified_cost_ladder/pilots/evidence/m5_campaign_2026-10-27_v4_run_g/collation.md",
+   "admissions": [
+    "unknown costs charged at cap"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Too few discordant pairs for any arm effect; keep as evidence pointer only."
+  },
+  {
+   "id": "PFP-56/hypotheses-h0-h13",
+   "statement": "Fourteen registered hypotheses H0-H13 with refutation criteria; H6-H9 restate 'Laws' (LossLedger, licensed lift, curvature refusal, zero-float) as harness counters.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/wf22_certified_cost_ladder/pilots/certified_ladder/hypotheses.yaml",
+   "admissions": [
+    "counters supplied by harness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Harness-design hypotheses; H7 restates closed non-exact class invariance already in sector_trichotomy terms."
+  },
+  {
+   "id": "PFP-56/evaluator-self-test-placeholders",
+   "statement": "run_self_test feeds hard-coded numbers (e.g. acc 0.40 vs 0.65, stage {1:.45,...,8:.72}) to H1-H13; its report checks evaluator plumbing, not the hypotheses.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/wf22_certified_cost_ladder/pilots/certified_ladder/hypothesis_evaluator.py:CertifiedLadderEvaluator.run_self_test",
+   "admissions": [
+    "fabricated control values"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Operational specification must not be read as performed witnessing; one ledger line."
+  },
+  {
+   "id": "PFP-56/p0-gate-controls",
+   "statement": "P0 receipt: 13 items, 11 cheats all rejected, 13/13 two-pass replay agreement, status PASS_TO_MASTER.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf22_certified_cost_ladder/pilots/certified_ladder/receipts/p0_gate_controls_receipt.json",
+   "admissions": [
+    "host-built cheat list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gate self-control; no model result."
+  },
+  {
+   "id": "PFP-56/custody-leakage-audit",
+   "statement": "WF23: recorded SHA-256 must equal hash of executed bytes (LF and CRLF replayed); answer must not appear in nor be a declared function of participant bytes; digests of trivial inputs flagged.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf23_judge_packet_custody_audit/pilots/judge_packet_audit/custody.py; leakage.py; reference_values.py:trivial_digest_pins",
+   "admissions": [
+    "lint patterns for answer-bearing fields"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Harness custody; leakage lint is syntactic and cannot establish non-derivability."
+  },
+  {
+   "id": "PFP-56/trace-identity-check",
+   "statement": "For rep R of SU/Sp/SO/G2: tr_R F^2 = A tr F^2 and tr_R F^4 = B tr F^4 + C (tr F^2)^2 checked from weights at three rational Cartan points.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf23_judge_packet_custody_audit/pilots/judge_packet_audit/reference_values.py:trace_identity_check",
+   "admissions": [
+    "three fixed Cartan points (evaluation, not identity proof)",
+    "weight lists hand-coded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Physics reference values outside Omega's scope; three-point evaluation is a necessary check, not a proof of the polynomial identity."
+  },
+  {
+   "id": "PFP-56/gv-invariants-recompute",
+   "statement": "Genus-zero GV invariants of one-parameter CY hypersurfaces in WP(w) from period, mirror map and Yukawa coupling (CdGP 1991) as exact rational series; integrality flagged.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf23_judge_packet_custody_audit/pilots/judge_packet_audit/reference_values.py:gv_invariants",
+   "admissions": [
+    "truncation degree",
+    "CdGP method"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Enumerative geometry check for a challenge package; unrelated to Omega."
+  },
+  {
+   "id": "PFP-56/semantic-mutants",
+   "statement": "Mutants: C017 rotated/reversed plaquette and left-translated gauge (expect ACCEPT); C022 heavier logical with distance overstated (REJECT); W10 zero potential non-minimal (REJECT).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf23_judge_packet_custody_audit/pilots/judge_packet_audit/semantic.py:MUTANTS",
+   "admissions": [
+    "left-translation validity depends on the package's holonomy convention U(e)=g_s^-1 g_t"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Checker-coverage tooling; the gauge mutant is only valid under one orientation convention."
+  },
+  {
+   "id": "PFP-56/holonomy-flatness-decimation",
+   "statement": "WF24/25: holonomy g <- g*U(e) along a loop compared with identity; flat sub-blocks contribute identity so global flatness reduces to quotient cycle holonomies.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/wf25_hierarchical_decimation/README.md",
+   "admissions": [
+    "group table",
+    "torus lattice"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-64"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Abelian case is DER-47/DER-64 (fundamental chord holonomy); non-abelian reduction stays prose."
+  },
+  {
+   "id": "PFP-56/sector-trichotomy",
+   "statement": "WF40: every 1-cochain is exact, unclosed, or closed non-exact; lift authorised only with Delta > 0.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/wf40_restart_boundary_after_exhausted_repair/README.md",
+   "admissions": [
+    "decidable exactness and closedness"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exactly Omega's sector_trichotomy; lift-authorisation rule is operational."
+  },
+  {
+   "id": "PFP-56/triangle-cycle-obstruction",
+   "statement": "WF42: three-claim cycle with Phi = 1 and dual phi = (1,1,1) is the worked obstruction.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "workflows/wf42_reasoning_trace_validation/README.md",
+   "admissions": [
+    "unit weights",
+    "extractor output taken as given"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangleCertificate, triangle_certificate_optimal"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same triangle system: K=(1,0,0), y=(1,1,1), gamma*=0."
+  },
+  {
+   "id": "PFP-56/weak-duality-preset",
+   "statement": "WF44: r = w + B f, B^T z = 0, |z_e| <= w_e, w.z = ||r||_1 labelled 'weak duality'.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/wf44_exact_certificate_presets/README.md",
+   "admissions": [
+    "weights w_e"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Weak duality is in Omega (and PFP-52/wf11-wf44-dual-certificates); the README states the zero-gap equality, see errors."
+  },
+  {
+   "id": "PFP-56/curvature-bounds-repair",
+   "statement": "WF38: primal-dual witness B^T phi = 0, ||phi||_inf <= 1, phi.c = ||h||_1, and Gamma <= ||D|| Phi (curvature lower-bounds repair cost since d1 d0 = 0).",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/wf38_diagnostic_trace_proposal_selection/README.md",
+   "admissions": [
+    "||D|| = induced l1 operator norm of d1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has d1 d0 = 0 and weak duality but no Gamma <= ||d1|| Phi bound; small finite instance on a filled triangle."
+  },
+  {
+   "id": "PFP-56/calibration-completeness",
+   "statement": "WF41: detector D equals reference A iff they agree on a class-representative set R (sharp: dropping a class's representative admits a disagreeing D).",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/wf41_detector_adequacy_and_two_signal_admission/README.md",
+   "admissions": [
+    "D and A constant on classes (left implicit)",
+    "R meets every class"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-16"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-52/wf45-class-relative-uniqueness; hypothesis of class invariance must be explicit; 3-4 core Lean decls."
+  },
+  {
+   "id": "PFP-56/class-relative-uniqueness",
+   "statement": "WF45: unique acceptance only relative to the declared family; adding indistinguishable candidates must raise the survivor count.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/wf45_finite_terminal_selector_and_plenitude_test/README.md",
+   "admissions": [
+    "declared candidate family"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-16"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-52/wf45-class-relative-uniqueness -> DER-16."
+  },
+  {
+   "id": "PFP-56/reentry-budget",
+   "statement": "WF33: under budget B with per-operation cost >= delta > 0, at most floor(B/delta) operations run; stale parent or fuel reset refused.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/wf33_recursive_re_entry_with_shared_fuel/README.md",
+   "admissions": [
+    "uniform cost lower bound"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-24/reentry-composition-and-budget."
+  },
+  {
+   "id": "PFP-56/future-faithful-compression",
+   "statement": "WF34: compress only via coarsest stable refinement; states equal under every finite continuation.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/wf34_future_faithful_compression_and_bounded_context/README.md",
+   "admissions": [
+    "finite labelled transition system"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-35"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Greatest bisimulation quotient and refinement stabilisation are DER-35 (RelationalRetention.lean)."
+  },
+  {
+   "id": "PFP-56/zero-one-principle",
+   "statement": "WF30: a comparator network sorts all inputs iff it sorts all 2^n binary inputs.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/wf30_constraint_forcing_anti_recitation/README.md",
+   "admissions": [
+    "linear order on values"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mapped as PFP-50/sn-zero-one-principle (INTEGRATE_LEAN there); do not duplicate the slice."
+  },
+  {
+   "id": "PFP-56/ngd-definition",
+   "statement": "WF46: NGD = Pr(global fail | all locals pass), undefined when no run is locally accepted.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "workflows/wf46_boundary_sufficiency_and_gluing_diagnostic/README.md",
+   "admissions": [
+    "run distribution"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-14/zero-ngd-iff-as-soundness; atlas copy only, not integrated."
+  },
+  {
+   "id": "PFP-56/gate-honesty-bare-refusal",
+   "statement": "WF43: a bare refusal passed 10/10 on two challenges before identifiers were neutralised; a gate is honest only if no answer-free reply passes.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/wf43_gate_honesty_and_answer_free_leak_audit/README.md",
+   "admissions": [
+    "finite responder strategy set"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete false-accept finding; belongs in an audit ledger as a warning on checker soundness."
+  },
+  {
+   "id": "PFP-56/commit-reveal-self-scores",
+   "statement": "WF48: C043-C060 reference solvers passed 64/64 and killed 48/48 mutants; these are reference self-scores, not model results.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/wf48_commit_reveal_with_a_hostile_mutation_gate/README.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same distinction as PFP-53/wf11-commit-reveal-self-check."
+  },
+  {
+   "id": "PFP-56/authority-firewall",
+   "statement": "WF39: accept iff AllGuardsPass; a non-zero obstruction class cannot satisfy a truthful zero-defect guard.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/wf39_authority_firewall_gate/README.md",
+   "admissions": [
+    "guard vector definition"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0570"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's authorization-firewall node covers jurisdiction invariance; the guard conjunction is operational."
+  },
+  {
+   "id": "PFP-56/workflow-proposals-misc",
+   "statement": "WF26-29,31,32,35-37,47: antibody dialogue, loop detector, role l1 descent, kill rate, SO(4N) referee, claim receipt, channel invariance, syndrome guard, harness search, frontier search.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/wf26_multi_round_antibody_dialogue/README.md (and siblings)",
+   "admissions": [
+    "LLM runs, several with self-declared errata (leaked prompts, hint = full repair)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Procedure/experiment designs with LLM evidence; no new mathematics beyond results above."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Multigraph edgewise exactness countermodels",
+   "goal": "Core-Lean cochains on a finite multigraph (edge list with src/tgt): digon with +1/-1 is not exact despite zero sum; self-loop exact iff 0; reversal negates.",
+   "result_ids": [
+    "PFP-56/parallel-cancellation-nonexact",
+    "PFP-56/self-loop-zero",
+    "PFP-56/edgewise-gradient-judge"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/MultigraphEdgewiseExactness.lean",
+    "dag node NEW-A01"
+   ],
+   "dag_attach": [
+    "DER-47"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.RootGaugeNormalization"
+   ],
+   "est_decls": 6,
+   "value": "high",
+   "why": "Omega's Table V gauge results cannot express parallel edges; the digon is the minimal case where cancellation and exactness come apart, provable by decide."
+  },
+  {
+   "title": "Class-invariant calibration completeness",
+   "goal": "If D and A are constant on classes of a setoid and R meets every class, D = A iff D and A agree on R; countermodel when R misses a class.",
+   "result_ids": [
+    "PFP-56/calibration-completeness"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CalibrationCompleteness.lean",
+    "dag node NEW-A02"
+   ],
+   "dag_attach": [
+    "DER-16"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 4,
+   "value": "medium",
+   "why": "Makes explicit the class-invariance admission that WF41 and DER-16 leave implicit; tiny and core-only."
+  },
+  {
+   "title": "Curvature lower-bounds repair on a filled triangle",
+   "goal": "For a 1-cochain c on a triangle with one face, |d1 c| <= ||c - d0 f||_1 for every f, so Gamma_2 <= Phi_1 (||d1||=1).",
+   "result_ids": [
+    "PFP-56/curvature-bounds-repair"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CurvatureRepairBound.lean",
+    "dag node NEW-A03"
+   ],
+   "dag_attach": [
+    "DER-50"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch4"
+   ],
+   "est_decls": 4,
+   "value": "medium",
+   "why": "Adds the missing Gamma <= ||D|| Phi inequality as a concrete instance alongside existing weak duality."
+  },
+  {
+   "title": "Finite DPO dangling and identification conditions",
+   "goal": "Finite graphs as Fin-indexed edge lists: an injective match with no dangling edge has a pushout complement; a match deleting a vertex with an unmatched incident edge has none.",
+   "result_ids": [
+    "PFP-56/dpo-injective-match-gluing"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FiniteDpoGluing.lean"
+   ],
+   "dag_attach": [
+    "DER-89"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "low",
+   "why": "Only formal content of WF21; would give later rewriting results an explicit gluing condition. Lower value: no Omega node depends on it yet."
+  },
+  {
+   "title": "WF21-WF48 audit ledger lines",
+   "goal": "Record: stale 'no runner' statuses, undefined H14-H17, self-test placeholder values, WF44 weak-duality mislabel, misaligned collation header, bare refusal false-accept.",
+   "result_ids": [
+    "PFP-56/evaluator-self-test-placeholders",
+    "PFP-56/gate-honesty-bare-refusal",
+    "PFP-56/weak-duality-preset",
+    "PFP-56/m5-campaign-collations"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/ (PFP audit ledger section)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Keeps operational specification and performed witnessing apart as AGENTS.md requires; prevents citing self-tests as evidence."
+  }
+ ],
+ "errors_or_overclaims": [
+  "WF44 README calls 'w.z = ||r||_1' weak duality; weak duality is w.z <= ||r||_1 for feasible z, equality is the zero-gap optimality certificate. It also uses w for both cochain and edge weights.",
+  "hypothesis_evaluator.run_self_test passes invented values (acc 0.40->0.65, stage accuracies, kill counts) to H1-H13; any report from it is plumbing evidence, not a test of the hypotheses.",
+  "design_v2.md says insufficient pairs leave H14-H17 unestablished, but hypotheses.yaml defines only H0-H13; H14-H17 are undefined in the unit.",
+  "WF21, WF22 and WF23 READMEs say 'proposal: no runner and no run yet' while their pilots hold runners, tests and completed campaigns (COMPLETED_BOUNDED, 45 attempts). Stale status.",
+  "m5 collation.md tables: header has 11 columns but rows have 12 (model and arm split), so '21/21' sits under 'accepted'; it is the run count, accepted is 2.",
+  "H9 claims float evaluation causes 'catastrophic rounding drift'; the evaluator only counts float passes credited, which cannot support that claim.",
+  "semantic.py left-translated gauge mutant is valid only if U(e)=g_s^-1 g_t; under U(e)=g_s g_t^-1 it must be right-translated, so expected ACCEPT is convention-dependent.",
+  "trace_identity_check evaluates at three Cartan points; a PASS is a necessary check, not proof of the quartic trace identity for the triple."
+ ]
+}

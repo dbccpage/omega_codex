@@ -1,0 +1,24 @@
+{
+ "unit": "PFP-14",
+ "checked": 26,
+ "corrections": [
+  {"id": "PFP-14/local-path-exact-global-not", "field": "omega_counterpart", "old": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global", "new": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained, triangle_l1_weak_duality_bound; lean4/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes", "evidence": "twisted_triangle is a Bool equality-constraint cover, not an Int 1-cochain; Omega's Int triangle duality gives Phi(1,0,0)=|cycle sum|=1 and path telescoping gives tree exactness."},
+  {"id": "PFP-14/local-path-exact-global-not", "field": "status", "old": "lean_proved", "new": "lean_proved (arithmetic only); exactness and gluing are prose_only", "evidence": "chart1_is_coboundary/chart2_is_coboundary are decide on 1-0=1, 1-1=0, 0-0=0; global_cycle_obstructed is phiCycle 1 0 0 = 1. No restriction, gluing or exactness predicate in Lean."},
+  {"id": "PFP-14/trace-exact-repair-and-dual-cert", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound", "new": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py:solve_potential; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound", "evidence": "RootGaugeNormalization uses Table V := V->V->Int (every ordered pair), not a sparse declared graph; Omega's sparse-graph exact solver with cycle counter-witness is cochains.py:solve_potential."},
+  {"id": "PFP-14/lggr-global-split", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "PFP proves lggr bit -> related split pair over a Bool rel (not assumed an equivalence); Omega's localGreenGlobalRed_pair_obstruction is the converse (witness -> no joint descent) on a Setoid."},
+  {"id": "PFP-14/quotient-seminorm-no-raw-bound", "field": "omega_counterpart", "old": "none", "new": "lean4/WitnessedDifference/DistinctImageCompletion.lean:quotient_row_hides_realizable_defect (same pattern, different carrier)", "evidence": "Omega already has a decide-level quotient readout vanishing on a nonzero raw vector (1,0,0); keep INTEGRATE_LEAN for the observer-bundle scope fence but cite this."}
+ ],
+ "slice_notes": [
+  {"title": "Finite calibration completeness and sharpness", "keep": true, "note": "No Omega counterpart found (grep calibrat/representative/hits). Fix target: 'DER-95 (new)' violates DAG id rule; use NEW-A01. 011 ships no axiom report, so replay before claiming."},
+  {"title": "Maximal sound descent of a predicate along a map", "keep": true, "note": "No all_q/right-adjoint in Omega. PFP FiberConstant (Prop iff) clashes in name with Descent.FiberConstant; rename. mixed_fiber_obstruction overlaps ZeroEquivalence.unary_no_factor_of_witness: cite."},
+  {"title": "Observer-bundle coverage bound and its countermodels", "keep": true, "note": "No JointlyAdequate/weightedNorm in Omega; path free. Drop covered-transfer-and-drift (prose INTEGRATE_DOC) from the Lean module; cite DistinctImageCompletion for the quotient-vs-raw fence."},
+  {"title": "Residual-only guards miss tolerance gaps and carrier deletion", "keep": true, "note": "Both items are new formalizations, not ports: tolerance gap is prose only and deletion_shaped_passes checks only (3,0,0) with Classical.choice via Rat. Prefer a new GuardScope.lean over appending to Obstruction.lean."},
+  {"title": "Ledger of PFP 006-014 authority and proposal rows", "keep": true, "note": "Target claim_registry.json belongs to the 19L57G1/H3V7N5QF wave; put PFP rows in a new legacy-wave registry file. Record lggr-global-split as REFERENCE, not duplicate."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map slice 1 target_paths names 'dag node DER-95 (new)', contradicting the MAP_BRIEF DAG id rule (placeholders NEW-A01.. only; DER-95+ is taken by wave 2).",
+  "local-path-exact-global-not is marked lean_proved, but the Lean only checks integer subtractions and phiCycle 1 0 0 = 1; the local-exact/global-obstructed structure is prose.",
+  "lggr-global-split DUPLICATE claim overstated: the directions differ and PFP's relation is a bounded Bool closure, not a Setoid.",
+  "008 JointDetectorAdequacy.lean header names package 019_observer_robust_control..., a stale number for folder 008."
+ ]
+}

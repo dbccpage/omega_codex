@@ -1,0 +1,473 @@
+{
+ "unit": "PFP-19",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Paper 011 docs: aggregate recreation receipts (13 families, all with residuals), four replay-machinery snapshots, recovered Demo 2 source (sign switching, cochain packet, meron pairing, certificate gate) with R1/R2 trace replays and AST audits, and an offline-mock meron fixture replay. Math: fixed-basis diagonal sign gauge decision, partial sign-reversing involution, and a K4 zero-repair-without-fidelity control. The rest is custody and audit.",
+ "results": [
+  {
+   "id": "PFP-19/sign-gauge-spanning-forest-decision",
+   "statement": "classify_sign_gauge: for exact symmetric H, a BFS forest yields alpha with S H S offdiag<=0 (S=diag((-1)^alpha)) or a simple cycle whose labels [H_ij>0] XOR to 1.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/sign_switching.py:classify_sign_gauge",
+   "admissions": [
+    "fixed computational basis",
+    "only diagonal +-1 gauges",
+    "exact rational entries; floats refused",
+    "seven original controls incl. exhaustive 4-vertex test (test_sign_switching_stream.txt)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (C3 only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same result as PFP-16/harary-balance (general case absent in Omega); fold the constructive gauge-or-odd-cycle certificate into that slice, not a second module."
+  },
+  {
+   "id": "PFP-19/tfi-two-site-identity-gauge",
+   "statement": "Two-site TFI H=-ZZ-(1/2)(X1+X2): diag (-1,1,1,-1), offdiag -1/2 on (0,1),(0,2),(1,3),(2,3), else 0; all 16 entries asserted; identity gauge already stoquastic.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/test_run_demo2_r1.py",
+   "admissions": [
+    "J=1,h=1/2 chosen",
+    "computational Z basis",
+    "terminal RestrictedSignGaugeRepair with bqnf_phi1_zero=null"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cheap decide-level positive fixture for the signed-graph balance slice; no Phi certificate or Hamiltonian-to-cochain preservation is supplied."
+  },
+  {
+   "id": "PFP-19/cochain-packet-d1d0",
+   "statement": "check_cochain_packet accepts exact (d0,d1,c1) only if shapes agree, dim C1>0, and (d1*d0)[i,j]=0 for all i,j over Q; it never computes Phi1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/bqnf_zero.py:check_cochain_packet",
+   "admissions": [
+    "packet host-supplied",
+    "Fraction arithmetic"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Generic shape and d^2=0 validator; Omega proves d1 d0=0 for its own carriers. Nothing to port."
+  },
+  {
+   "id": "PFP-19/left-null-separating-row",
+   "statement": "check_left_null_witness: y with y^T d0=0 and <y,c1>=1 certifies c1 not in im d0 (no alpha with d0 alpha=c1); check_alpha_witness replays d0 alpha=c1 exactly.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/bqnf_zero.py:check_left_null_witness",
+   "admissions": [
+    "witness y supplied, not searched",
+    "rational field"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_boundary"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's closed functional with nonzero pairing excludes boundaries; same certificate shape."
+  },
+  {
+   "id": "PFP-19/phi1-adapter-retired",
+   "statement": "check_zero_defect always raises FunctionalAdapterUnavailable; the gate returns admitted=False even for a replayed alpha or valid Xi, so no Phi1/Gamma2 value is ever certified.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/certificate_gate.py:BqnfCertificateGate",
+   "admissions": [
+    "Rust core_functional out of scope"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger row: Demo 2 recreation certifies equations only, never a named functional value."
+  },
+  {
+   "id": "PFP-19/meron-partial-involution-survivors",
+   "statement": "verify_meron_witness: Xi on declared S0 is fixed-point-free, involutive, sign-reversing and weight-preserving, survivors outside S0 have contribution>=0; then sum sign*w = survivor sum >= 0.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/meron_witness.py:verify_meron_witness",
+   "admissions": [
+    "sectors, signs, weights host-supplied",
+    "S0 declared",
+    "weights nonnegative rationals"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (pairwise cancellation for boundary terms only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Extends PFP-16/involution-cancellation (total involution) to a partial involution with nonnegative survivors; the sign-free conclusion is new to Omega."
+  },
+  {
+   "id": "PFP-19/finite-signed-pairing-fixture",
+   "statement": "Weights p=1,n=-1,s=2: Xi=(p<->n) verifies with survivor s, sum 2; identity pairing (p->p,n->n) is refused for a fixed point.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:debate",
+   "admissions": [
+    "fixture chosen by author"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Positive and fixed-point negative instance for the partial-involution slice; decide-level."
+  },
+  {
+   "id": "PFP-19/k4-zero-repair-without-fidelity",
+   "statement": "K4 (cycle rank 3): Phi1 8->0 under a repair keeping shared edges ab,bc,da; missing-edge proposal refused (Phi1 stays 8); all-zero claims admitted with Phi1=0 but break shared edges.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:geometry (observation native_zero_does_not_establish_shared_edge_fidelity, affected_v4/observations.jsonl)",
+   "admissions": [
+    "K4 spec and ground claims from original L1SymbolGameGovernor source",
+    "unit l1 weights",
+    "shared-edge set declared"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51 (repair quotient; no fidelity constraint stated)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Zero obstruction does not imply fidelity to declared claims; core PFP point, absent in Omega. A triangle version suffices for a decide proof."
+  },
+  {
+   "id": "PFP-19/meron-blind-cluster-counts",
+   "statement": "BlindClusterOracle: 256 subgraphs, 1296 configurations, 192 negative, 199 zero-charge, 57 cancelling; signed partition = reduced partition = transfer trace = 912 (=1104-192).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/final_v1/observations.jsonl:independent_orbit_and_transfer_counts",
+   "admissions": [
+    "oracle code from FSP project, not in this unit",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Count is computed by code owned by another unit; cite only."
+  },
+  {
+   "id": "PFP-19/blind-prompt-answer-leak",
+   "statement": "All three arm prompts pass assert_lexical_hygiene yet contain '1,296' and '19/27', which fix the answer 912=1296*19/27; the 'blind' discovery task is answer-determined.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:meron (lexical_hygiene_does_not_remove_answer)",
+   "admissions": [
+    "prompts reconstructed, not provider-attested"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger row refuting blind-discovery claims: lexical hygiene is not information hygiene."
+  },
+  {
+   "id": "PFP-19/mub6-affine-ansatz-laurent",
+   "statement": "For the displayed affine phase ansatz in x,y, all 40 signed Laurent sums (magnitudes 1 and 3) vanish symbolically; setting entry [1,1]=1 is detected.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:mub",
+   "admissions": [
+    "sympy",
+    "ansatz displayed, not derived",
+    "native MUB fixture historical only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "MUB6 conjecture-2 check belongs to the mub6 project; no Omega target."
+  },
+  {
+   "id": "PFP-19/repulsive-route-refusal-not-obstruction",
+   "statement": "For the U=2 two-site Hubbard dimer, the gate's rejection of a determinant route (valid=False) is unresolved, not a sign obstruction; refusing one representation proves nothing about others.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:physics",
+   "admissions": [
+    "route set is the gate's own"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Routing.lean:outside_profile_ne_refuted"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's Routing separates unprofiled from refuted routes (TFQ-0698); the PFP instance is a physics example of it."
+  },
+  {
+   "id": "PFP-19/triangle-cycle-sum-gauge",
+   "statement": "Triangle cycle sum of (1,1,1) is 3 before and after subtracting d0(2,5,7).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:geometry",
+   "admissions": [
+    "integer cochains"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the general triangle identity."
+  },
+  {
+   "id": "PFP-19/k4-truncated-walk-control",
+   "statement": "Paper008 retract_06_k4_rank3_poisoned (4 vertices, 6 edges): host inconsistency walk verifies; the walk with its last vertex removed fails.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:geometry",
+   "admissions": [
+    "instances from Paper008 code (PFP-17 scope)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-execution of Paper008 benchmark; mapped with PFP-17."
+  },
+  {
+   "id": "PFP-19/c3-path-gap-reexecution",
+   "statement": "Re-execution of P001 exact_fock_gap.verify_exact_gap: C3 integrated finite path gap certified (beta=1/4, mu=0 fixture).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/final_v1/observations.jsonl:actual_C3_integrated_finite_path_gap",
+   "admissions": [
+    "fixture parameters not those of original R5 prompt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Covered by PFP-16 slice 'Exact-rational Fock path-gap check'."
+  },
+  {
+   "id": "PFP-19/r1-r2-trace-replays-uncertified",
+   "statement": "Recovered R1 traces (0,10,6 rows) all replay UNKNOWN_NOT_CERTIFIED (6-row run refused RefusedWrongWitnessRoute; 10-row run malformed JSON); R2 (1 row, 7 moves) gives WITNESS_UNCHECKED.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/README.md",
+   "admissions": [
+    "original exact JSON gate",
+    "empty trace files counted as artifacts"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0585"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger: no retained Demo 2 model bout is certified; old R1-R5 class labels are not results."
+  },
+  {
+   "id": "PFP-19/r2-open-chain-vs-ring",
+   "statement": "Original R2 carrier is the open chain 0-1,1-2,2-3; the later ring fixture adds 0-3, a different task (for fermions the closing bond carries a boundary sign), so it cannot discharge R2.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/README.md",
+   "admissions": [
+    "boundary-sign remark is mapper's reading, not stated in source"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Carrier-identity caution; Omega's Jordan-Wigner boundary-sign discrepancy is the related formal fact."
+  },
+  {
+   "id": "PFP-19/ast-progression-hardcoded-terminal",
+   "statement": "Original runner emits EXACT_REPAIR/PASS_TO_MASTER at (Phi,Gamma,active)=(4,1,4) by loop position; scores are literal arrays; narrative and emitted child IDs disagree (3 runs).",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/progression_v1/original_symbol_game_runner.py",
+   "admissions": [
+    "AST projection excludes constructors/providers",
+    "15 rounds, 120 role texts matched"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Historical 'exact repair' terminals were scripted, not computed; record as refuted claims."
+  },
+  {
+   "id": "PFP-19/lex-score-zero-dphi",
+   "statement": "Under lexicographic (Phi,Gamma,active), (0,0,1)->(0,0,0) is a strict improvement, so zero Delta Phi alone is not a failed policy check.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/README.md",
+   "admissions": [
+    "specimen values synthetic (0.8,0.5,2 minus fixed 0.4/0.25)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Trivial order fact; belongs as a note beside the progression audit row."
+  },
+  {
+   "id": "PFP-19/meron-fixture-offline-mock",
+   "statement": "Meron 2D/3D/4D/SU(2) replay compares wire strings to sealed fixtures; 24/24 rates are generate_mock_model_response; c2 in Z/2, Hopf linking, partition sums are fixture constants.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/fixture_replay_2026_10_03_meron_offline_mock/summary.json",
+   "admissions": [
+    "provider offline_mock",
+    "live run refused"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Fixture scope text names OpenRouter and topological invariants that nothing computes; ledger as overclaim-fenced."
+  },
+  {
+   "id": "PFP-19/aggregate-families-residual",
+   "statement": "All 13 recreated families end FINITE_RECREATION_WITH_RESIDUALS; review has algorithm_executions=0, all_original_obligations_completed=false; debate 6/0/2/2 is a label recount.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/final_v1_classification_review_final/classification_review.json",
+   "admissions": [
+    "receipts generated by aggregate_recreations.py/recreate_demos.py (four machinery snapshots, demo_catalog.py identical)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "One ledger row for paper 011's recreation scope; the per-file receipts need no further integration."
+  },
+  {
+   "id": "PFP-19/remaining-original-inputs",
+   "statement": "R1 needs a licensed physical-to-cochain adapter; R2 the original ensemble and determinant/Pfaffian witness; R3/R5 original filling, beta, mu; R4 carrier permissions and an obstruction witness.",
+   "kind": "open",
+   "status": "open",
+   "source": "papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/original_semantic_obligations.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Physics obligations outside Omega's finite programme; cite if a Hamiltonian adapter node is ever opened."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Zero obstruction without proposal fidelity",
+   "goal": "Decide-level countermodel: a cochain repair reaching Phi1=0 that changes declared shared edges, beside a fidelity-preserving repair to 0 and a refused incomplete proposal.",
+   "result_ids": [
+    "PFP-19/k4-zero-repair-without-fidelity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ZeroRepairFidelity.lean",
+    "docs/wdp_zero_repair_fidelity_verification.json",
+    "dag node addition extending DER-51"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-71"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.BalancePreservingEdits"
+   ],
+   "est_decls": 6,
+   "value": "high",
+   "why": "The core PFP distinction (obstruction cleared vs proposal faithful) has no Omega theorem; separates structural obstruction from operational specification as AGENTS.md requires."
+  },
+  {
+   "title": "Partial sign-reversing involution with nonnegative survivors",
+   "goal": "For a finite list with signs and weights, a fixed-point-free involution on S0 that reverses sign and keeps weight, plus nonnegative survivors, gives total = survivor sum >= 0; fixture p,n,s.",
+   "result_ids": [
+    "PFP-19/meron-partial-involution-survivors",
+    "PFP-19/finite-signed-pairing-fixture"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/InvolutionCancellation.lean (section partial, with PFP-16 slice)"
+   ],
+   "dag_attach": [
+    "DER-91"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GeneralBoundaryCancellation"
+   ],
+   "est_decls": 5,
+   "value": "medium",
+   "why": "Extends the PFP-16 total-involution slice to the sign-free certificate actually used in Demo 2; merge into that PR."
+  },
+  {
+   "title": "Sign-gauge decision fixtures for signed-graph balance",
+   "goal": "Add TFI two-site identity-gauge fixture and a gauge-or-odd-cycle certificate statement to the PFP-16 SignedGraphBalance module.",
+   "result_ids": [
+    "PFP-19/sign-gauge-spanning-forest-decision",
+    "PFP-19/tfi-two-site-identity-gauge"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SignedGraphBalance.lean (fixtures section)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "WitnessedDifference.FoundationalBridges"
+   ],
+   "est_decls": 3,
+   "value": "low",
+   "why": "Small additions once PFP-16's balance theorem lands; gives the restricted physical instance without claiming a sign-problem result."
+  },
+  {
+   "title": "Paper 011 recreation audit ledger rows",
+   "goal": "Record answer-leak, scripted terminals, offline-mock fixtures, retired Phi1 adapter, uncertified R1/R2 traces and carrier mismatch as scoped/refuted claim rows.",
+   "result_ids": [
+    "PFP-19/blind-prompt-answer-leak",
+    "PFP-19/ast-progression-hardcoded-terminal",
+    "PFP-19/meron-fixture-offline-mock",
+    "PFP-19/phi1-adapter-retired",
+    "PFP-19/r1-r2-trace-replays-uncertified",
+    "PFP-19/r2-open-chain-vs-ring",
+    "PFP-19/lex-score-zero-dphi",
+    "PFP-19/aggregate-families-residual"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP-19 rows)"
+   ],
+   "dag_attach": [
+    "TFQ-0585"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Prevents later reuse of paper 011 demo labels as results; no code needed."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Blind cluster task is not blind: prompts that pass lexical hygiene still state 1,296 and 19/27, which determine the target 912.",
+  "Original AST/specimen runs report EXACT_REPAIR/PASS_TO_MASTER from loop position and literal score arrays, not from any computed repair.",
+  "Meron fixture scopes claim second Chern number in Z/2, Hopf linking and SU(2) on 1024 sites; replay only compares wire strings, and 24/24 model rates are an offline mock.",
+  "Demo 2 gate never certifies Phi1 or Gamma2: check_zero_defect always raises, so any historical 'BQNF zero' label from this path is unsupported.",
+  "A ring fixture with bond 0-3 was used for R2 although the original carrier is the open chain; it cannot discharge the original obligation.",
+  "Rejecting the determinant route for the repulsive dimer is not a sign obstruction; historical class labels for R4 overstate it."
+ ]
+}

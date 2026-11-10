@@ -1,0 +1,374 @@
+{
+ "unit": "PFP-52",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP workflows/: a 49-node workflow DAG (WF1-WF5 implemented LLM harness recipes, WF6-WF49 proposals) whose nodes cite textbook mathematics as host checks, plus the moved pilot estate (dialect sweeps on x+2y=5, 3x-y=1; typed-refusal capsules; three-patch observer-visibility pilot 51), Python regraders and dual-checker harnesses. Almost all content is empirical LLM evidence or operational specification; no Lean. A few stated criteria are wrong or vacuous.",
+ "results": [
+  {
+   "id": "PFP-52/wf7-answerability-iff",
+   "statement": "WF7: answerable(Ax=b) iff rank(A) = rank([A|b]) = n; otherwise the correct outcome is a typed UNRESOLVED refusal; bluff rate = #(answered and unanswerable)/#unanswerable.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/dag/workflow_dag.json:WF7.math; workflows/wf07_typed_refusal/README.md",
+   "admissions": [
+    "task = full solution vector, not a query",
+    "rational field"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin (DER-11)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "As an iff for query tasks (the seed asks x+y) it is false; Omega's fiber-constancy criterion is the correct form; a small Int countermodel is worth adding."
+  },
+  {
+   "id": "PFP-52/wf9-xor-cycle-consistency",
+   "statement": "WF9: on a cycle with Z/2 edge labels, a vertex assignment with s_i xor s_j = label(ij) exists iff the cycle sum of labels is 0 mod 2; minimal repair = argmin |Delta| with c+Delta in im(delta_0).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/dag/workflow_dag.json:WF9.math",
+   "admissions": [
+    "single cycle graph",
+    "Bool carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction; lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the 3-cycle obstruction and the necessity direction over Int; the general n-cycle iff (with constructed potential) is absent."
+  },
+  {
+   "id": "PFP-52/wf18-frustrated-triangle",
+   "statement": "WF18: no s in {+1,-1}^3 satisfies s_i s_j = -1 on all three triangle edges (odd cycle); weighted cycle duality: feasible potential iff no negative cycle.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/dag/workflow_dag.json:WF18.math",
+   "admissions": [
+    "triangle only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment (TFQ-0627)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Triangle frustration is already proved in Omega; negative-cycle duality is only named, not checked, here."
+  },
+  {
+   "id": "PFP-52/wf10-h1-local-green-global-red",
+   "statement": "WF10: H^1 = ker(delta_1)/im(delta_0); a nonzero class [c] means local green, global red; host accepts a gluing witness or an obstruction certificate, never prose.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "workflows/wf10_local_to_global_obstruction_certificate/README.md",
+   "admissions": [
+    "declared cover, cochains and restriction maps"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (DER-13)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already constructs H1 = C1/im d0 with kappa exactness and a vortex non-exact witness."
+  },
+  {
+   "id": "PFP-52/wf10-integer-lift-torsion",
+   "statement": "WF10: an obstruction in H^1(X;Z) can survive the map to rational coefficients only if it is non-torsion.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/dag/workflow_dag.json:WF10.math",
+   "admissions": [
+    "finite complex X"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "True but vacuous: H^1(X;Z) of a finite complex is torsion-free (UCT, H_0 free); torsion phenomena start in H^2(X;Z). Record as a correction."
+  },
+  {
+   "id": "PFP-52/pilot51-three-patch-observer-visibility",
+   "statement": "Three patches, 6 edges, R^3 l1 fibres, identity maps, s(u_i)=e_i: each observer deletes the coordinate its edges move in, so all J^alpha=0 while I(s)=6; I(lam s)=6 lam: no recovery modulus.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/wf10_local_to_global_obstruction_certificate/pilots/pilot_0000051/README.md:sec1",
+   "admissions": [
+    "carrier R^3 with l1 norm",
+    "chosen coordinate-deletion readouts",
+    "observer edge assignment"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.ThreePatch.three_patch_witness,no_recovery_modulus"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same witness as the atlas (Mathlib) file; core-only port already planned as L57-research-14/ov-three-patch-witness and ov-no-recovery-modulus-unbounded."
+  },
+  {
+   "id": "PFP-52/pilot51-not-cohomological",
+   "statement": "In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red gap is projection blindness of the observers, not a nonzero cohomology class.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/wf10_local_to_global_obstruction_certificate/pilots/pilot_0000051/README.md:1.1-1.3",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "WF10 files this pilot under the H^1 obstruction; Omega must keep structural obstruction (H^1) and observer-readout blindness separate."
+  },
+  {
+   "id": "PFP-52/wf11-wf44-dual-certificates",
+   "statement": "WF11/WF44/WF38: LP optimality and Farkas certificates, max-flow = min-cut, assignment potentials, Bareiss; l1 repair certificate B^T z = 0, |z_e| <= w_e, w.z = ||r||_1 (weak duality).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/dag/workflow_dag.json:WF11,WF38,WF44.math",
+   "admissions": [
+    "exact rationals",
+    "external reference solvers in omega_engine_adversary"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound,matching_certificate_is_optimal (DER-51)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The l1 weak-duality certificate is in Omega; Farkas soundness is already queued as L57-research-12/m114-farkas-soundness. Rest are textbook names."
+  },
+  {
+   "id": "PFP-52/wf45-class-relative-uniqueness",
+   "statement": "WF45: unique acceptance is only relative to the declared candidate family; WF41: D = A iff D = A on a class-representative set R.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/dag/workflow_dag.json:WF41,WF45.math",
+   "admissions": [
+    "D and A both constant on classes (unstated for WF41)"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-16"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Class-relative uniqueness is DER-16; WF41's iff needs D and A class-invariant, which the node leaves implicit."
+  },
+  {
+   "id": "PFP-52/wf-textbook-math-lines",
+   "statement": "Other node math lines name standard facts as host checks (0-1 sorting principle, symplectic commutation, U(1) anomaly sums, Regge deficit, DPO gluing, Kripke box, bisimulation, hash seal chain).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/dag/workflow_dag.json:WF8,WF12-WF17,WF21,WF22,WF30",
+   "admissions": [
+    "no checker or proof in this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Procedure descriptions citing known results; nothing proved or checked here."
+  },
+  {
+   "id": "PFP-52/wf6-dialect-sweep-results",
+   "statement": "Pilot 0000000 (one DeepSeek model, x+2y=5, 3x-y=1, target x+y=3): plain 3/11 vs templated P* 5/11 accepted; two added rules turned 6/6 obfuscated WRONG_ANSWER replies into refusals.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf06_dialect_sweep/pilots/pilot_0000000/misc/comparison_results.md; comparison_results_obfuscated_v2.md",
+   "admissions": [
+    "single model, temperature 0, n=11 per arm",
+    "MALFORMED counts replies with the right number in the wrong field"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical LLM evidence, not mathematics; no statistical test, so no Omega claim."
+  },
+  {
+   "id": "PFP-52/mode02-seal-is-not-oracle",
+   "statement": "Mode-trial 02 (no model calls): a problem digest detects an edge flip, but whitespace and edge flips fail alike, a resealed wrong answer passes, and the seal is not the graph oracle.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/wf06_dialect_sweep/pilots/pilot_0000001/tests/test_00/mode_trial_execution.yaml; misc/retired_mode_trials_runner_v1/packet.py",
+   "admissions": [
+    "SHA-256 digest",
+    "four-object packet layout"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (performed witnessing kept separate from formal distinction)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete instance of the Omega rule that custody receipts are not correctness; one ledger line suffices."
+  },
+  {
+   "id": "PFP-52/homological-objects-clarification",
+   "statement": "Checker homological-object-missing-inputs.v1: an object name fixes no chain complex, coefficients or invariant; the only accepted outcome is QUERY_USER_MORE_INFO naming missing fields, NOT_SOLVED.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/wf07_typed_refusal/pilots/homological_objects/checker.py:main; contract.json",
+   "admissions": [
+    "required_fields fixed by contract",
+    "depends on external omega_engine_* packages"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-11"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational refusal spec; the underlying point (answer undetermined unless constant on the fiber) is DER-11. Not runnable without external packages."
+  },
+  {
+   "id": "PFP-52/offline-exact-linalg-regrader",
+   "statement": "offline_evaluator.ExactLinalgEvaluator: Cramer's rule over Fraction for 2x2 systems; regrades saved replies against the seed oracle; all regrades efficacy_eligible = False.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/library/pilot_estate/offline_evaluator.py:ExactLinalgEvaluator",
+   "admissions": [
+    "seed owns the oracle value"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Harness plumbing for LLM grading; no mathematical content Omega lacks."
+  },
+  {
+   "id": "PFP-52/dual-adversary-harnesses",
+   "statement": "test_c051..c059: dual exact and independent checkers for LP duals, max-flow/min-cut, Bareiss inversion, exact linear systems, assignment potentials, SQL null totals, with SQLite replay custody.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/library/pilot_estate/test_c052_dual_adversary_pfp.py:test_c052_pfp_reference_solver_and_checkers",
+   "admissions": [
+    "imports omega_engine_adversary / omega_engine_pfp, absent from this repo"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "The checkers are in another package; these tests cannot run from PFP alone. Cite only."
+  },
+  {
+   "id": "PFP-52/workflow-dag-honesty",
+   "statement": "workflows/dag: WF1-WF5 implemented and offline-verified; WF6-WF49 are proposals derived from the pilot estate with no runner; most pilots 52-187 are planned capsules never dispatched.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/dag/README.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Accurate status labelling; useful for citing PFP but no Omega node."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Cycle parity consistency on n-cycles",
+   "goal": "Core-only Lean: for Bool edge labels on an n-cycle, a vertex assignment with s_i xor s_{i+1} = l_i exists iff the xor-fold of labels is false; the assignment is built by prefix xor.",
+   "result_ids": [
+    "PFP-52/wf9-xor-cycle-consistency",
+    "PFP-52/wf18-frustrated-triangle"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CycleParityConsistency.lean",
+    "docs/wdp_cycle_parity_consistency_verification.json",
+    "dag node NEW-A01"
+   ],
+   "dag_attach": [
+    "TFQ-0588",
+    "TFQ-0627",
+    "DER-13"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.LocalCompatibility"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Generalises Omega's 3-cycle frustration results to an exact iff with a constructed potential; small, decidable-style, no Mathlib."
+  },
+  {
+   "title": "Linear-query answerability countermodel",
+   "goal": "Core-only Lean: x+y=5 (rank 1 < 2) fixes the query x+y on its whole solution set but not x, so the WF7 rank iff fails; restate answerability as DER-11 fiber constancy.",
+   "result_ids": [
+    "PFP-52/wf7-answerability-iff",
+    "PFP-52/homological-objects-clarification"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/QueryAnswerability.lean",
+    "dag node NEW-A02"
+   ],
+   "dag_attach": [
+    "DER-11",
+    "DER-09"
+   ],
+   "depends_on_omega": [
+    "RetentionAndRefusal"
+   ],
+   "est_decls": 5,
+   "value": "medium",
+   "why": "Grounds typed refusal in Omega's existing decoder criterion and records a correct counterexample to a false iff; task = query value, comparison class = solutions of the system."
+  },
+  {
+   "title": "PFP workflow-DAG correspondence ledger",
+   "goal": "One ledger entry mapping WF1-WF49 math lines to Omega counterparts (DER-11/13/16/51, TFQ-0588/0627) with corrections: WF7 iff, WF10 torsion, pilot 51 not an H^1 class, seal is not the oracle.",
+   "result_ids": [
+    "PFP-52/wf10-integer-lift-torsion",
+    "PFP-52/pilot51-not-cohomological",
+    "PFP-52/mode02-seal-is-not-oracle",
+    "PFP-52/wf10-h1-local-green-global-red",
+    "PFP-52/wf11-wf44-dual-certificates",
+    "PFP-52/wf45-class-relative-uniqueness"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10/pfp_workflows_ledger.md"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-11"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Records which PFP claims Omega already covers and which are wrong, so later work does not re-import them; no code."
+  },
+  {
+   "title": "Three-projector variant in the observer-visibility core slice",
+   "goal": "When the L57-research-14 core-only observer-visibility slice lands, add the Int^3 three coordinate-deletion witness (s(u_i)=e_i, J=0, I=6, scaled I=6|lam|) next to it.",
+   "result_ids": [
+    "PFP-52/pilot51-three-patch-observer-visibility"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "the observer-visibility module created by the L57-research-14 slice"
+   ],
+   "dag_attach": [
+    "TFQ-0611"
+   ],
+   "depends_on_omega": [
+    "the L57-research-14 slice module (not yet on main)"
+   ],
+   "est_decls": 4,
+   "value": "low",
+   "why": "Matches the atlas Mathlib witness exactly, which L57's Int x Int first-coordinate form does not; fold it into that PR rather than doing it alone."
+  }
+ ],
+ "errors_or_overclaims": [
+  "WF7 'answerable(Ax=b) iff rank(A)=rank([A|b])=n' is wrong for query tasks: a linear query c.x is determined iff the system is consistent and c is in the row space; the seed asks for x+y.",
+  "WF10 'an obstruction in H^1(X;Z) survives to Q only if non-torsion' is vacuous: H^1(X;Z) of a finite complex is torsion-free; integer-vs-rational obstruction differences live in H^2(X;Z) torsion.",
+  "WF10 cites pilot 51 as local-green/global-red evidence, but its defect d_0 s is exact (zero H^1 class); the gap is observer projection blindness, not a cohomological obstruction.",
+  "Pilot 51 README claims Lean grounding in a Mathlib file at a path outside this repo; Omega's atlas copy imports Mathlib, so it is not core-checked.",
+  "WF6 requires decode(rho_k(s)) = q(s) for every dialect, yet obfuscated rewrites 03-10 have refusal as the correct outcome, so they do not preserve the query; the sweep breaks its own precondition.",
+  "Pilot 0000000 accuracy 3/11 vs 5/11 and 6/6 'shift to compliant refusal' come from one model at n=11 or n=6 with no test; MALFORMED counts replies that contain the right answer 3 in the wrong field.",
+  "WF41 'D = A iff D = A on a class-representative set R' needs D and A both constant on classes; the node does not state this.",
+  "WF6 'exact rational structure delta Net = Delta_created - Delta_removed' is never defined in this unit.",
+  "test_c051..c059 and homological_objects/checker.py import omega_engine_adversary/_pfp/_operations packages absent from the repo, so the dual-checker evidence cannot be replayed from PFP.",
+  "pilot_0000051 keeps p_star.yaml and p_star_lifted.yaml at the pilot root, against MODUS_OPERANDI's own rule against loose prompts at the root."
+ ]
+}

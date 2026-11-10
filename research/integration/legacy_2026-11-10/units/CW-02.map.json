@@ -1,0 +1,803 @@
+{
+ "unit": "CW-02",
+ "repo": "CW",
+ "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+ "summary": "Two CW papers. 001 Contextual Prediction and Self-Certification: report-fiber decoders, future equivalence and memory, PR-box support obstruction, exact l1 contextual defect with LP duality and rational certificates, exact simplex, uncertainty radius, fiber minimax radius, adaptive query budgets, hash-chain ledger truncation, authority gate, live memory contract; all Lean is Mathlib-based. 002 Institutions That Can Know: image-decoder recoverability, side-record recovery and the fixed-length side-bit minimum, a triangle constraint obstruction, plus institutional hypotheses.",
+ "results": [
+  {
+   "id": "CW-02/fiber-lemma",
+   "statement": "If E w = E w' and q w != q w', no f : K -> A has f (E x) = q x for all x; corollary: a report with a two-state fiber admits no full-state predictor.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ResultII.lean:fiber_lemma, no_perfect_peer_prediction, private_fiber_blocks_prediction",
+   "admissions": [
+    "arbitrary types W K A",
+    "declared report E and task q"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement as report_collision; also ProposalAdmissionBridge.equal_report_opposite_decision_no_decoder."
+  },
+  {
+   "id": "CW-02/swap-not-intertwined",
+   "statement": "On Bool x Bool with report proj = fst and swap dynamics, proj has a private fiber but no Fbar : Bool -> Bool has proj (swap s) = Fbar (proj s): instantaneous kernel does not give privacy over time.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ResultII.lean:swap_not_intertwined, kernel_does_not_give_privacy_over_time",
+   "admissions": [
+    "carrier Bool x Bool",
+    "report proj = fst",
+    "dynamics swap"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LegacyObserverAdapters.lean:no_recovery_after_update_erasure (analogous update countermodel)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Refutes the source's own v1.0.0 Prop 2.4; Omega already has update/report countermodels of this shape."
+  },
+  {
+   "id": "CW-02/fibers-preserved-iff-words",
+   "statement": "Report fibers are preserved by every word iff by every single step; an intertwining reduced step implies fiber preservation; a future-task collision after a word blocks any report predictor.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/Bridge.lean:fibers_preserved_iff_all_words, intertwining_preserves_fibers, future_task_collision_blocks_prediction",
+   "admissions": [
+    "declared step U -> S -> S",
+    "report S -> B"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:behavioral_eq_action, greatest_invariant_relation"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Word-closure of a step-invariant relation is BehavioralQuotient; collision corollary is WitnessedReasoning.history_collision."
+  },
+  {
+   "id": "CW-02/future-eq-greatest-stable",
+   "statement": "FutureEq (all-word readout equality) is an equivalence, preserves readout, is step-stable, and every readout-respecting step-stable relation refines it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedLimits.lean:future_eq_refl/symm/trans, future_eq_stable, stable_relation_refines_future_eq",
+   "admissions": [
+    "deterministic step X -> A -> X",
+    "declared readout"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:greatest_invariant_relation (DER-39, TFQ-0541)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "BehavioralEq is FutureEq; greatest_invariant_relation is stable_relation_refines_future_eq."
+  },
+  {
+   "id": "CW-02/future-classes-require-memory",
+   "statement": "If memory M with update and decode implements readout and representatives of C are pairwise not FutureEq, then card C <= card M.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedQuantitative.lean:future_classes_require_memory",
+   "admissions": [
+    "Fintype M, Fintype C",
+    "Mathlib (vendored, Lean 4.35)",
+    "implementation equations reads/updates supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:comparison_surjective; ProfilePreorderAndGenerator.lean:multi_round_memory_capacity_lower_bound"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Surjection onto the behavioural quotient plus pigeonhole already gives it; a counting corollary could be added inside a slice but is not new mathematics."
+  },
+  {
+   "id": "CW-02/recoverable-iff-fiber-constant",
+   "statement": "A task f (or q) is recoverable from record r (decoder on the image) iff f is constant on r-fibers; postprocessing cannot separate; a collision excludes an exact decoder.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedLimits.lean:recoverable_iff_fiber_constant; papers/002_institutions_that_can_know/lean4/Core.lean:recoverable_iff_fiber_constant",
+   "admissions": [
+    "decoder on Image C (no nonempty codomain premise in 002)",
+    "Classical in 002"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant; ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Image-decoder iff fiber constancy already in ComponentReports (TFQ-0660) and Descent.function_descends_iff_fiber_constant."
+  },
+  {
+   "id": "CW-02/profile-and-side-recovery",
+   "statement": "A question profile is recoverable iff each question is fiber constant; (C, side) recovers q iff q is constant on joint fibers; distinct answers in one C-fiber need distinct side codes.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/002_institutions_that_can_know/lean4/Core.lean:profile_recoverable_iff, side_recovery_iff, distinct_answers_require_distinct_side_codes",
+   "admissions": [
+    "declared C, side, q on source domain"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:joint_report_equality_iff, factorization_iff_fiber_constancy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Instances of factorization through a product report; joint_report_equality_iff covers the pair case."
+  },
+  {
+   "id": "CW-02/side-bit-minimum",
+   "statement": "Prop 3: with unrestricted deterministic encoder and shared table, exact recovery of every answer profile from C(x) and a b-bit side record holds iff 2^b >= max_y m_y; minimum b = ceil(log2 max_y m_y).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/002_institutions_that_can_know/institutions_that_can_know_monograph.md:Proposition 3; code/institutional_reasoning.py:minimum_fixed_side_bits, side_information_code",
+   "admissions": [
+    "finite nonempty domain",
+    "fixed-length codes",
+    "shared codebook cost excluded",
+    "216 exhaustive Python cases"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Genuine minimum (task: profile recovery; class: fixed-length b-bit side codes; cost: b). Only the separation step is in Lean; full bound absent in Omega."
+  },
+  {
+   "id": "CW-02/relative-non-identification",
+   "statement": "If an admitted relation preserves invariant J and J a != J b, then a and b are not admitted-related.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/002_institutions_that_can_know/lean4/Core.lean:relative_non_identification",
+   "admissions": [
+    "admitted relation and invariant J supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:presentation_blind_spot"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Contrapositive of invariance; Omega's blind-spot and MirrorNonIdentification results already carry this."
+  },
+  {
+   "id": "CW-02/triangle-constraint-obstruction",
+   "statement": "Binary a=b, b=c, c!=a: pairwise-consistent nonempty local sections with no global assignment (Lean proves only a=b -> b=c -> c!=a -> False).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/002_institutions_that_can_know/lean4/Core.lean:joint_constraint_obstruction; docs IK-06",
+   "admissions": [
+    "binary variables",
+    "local consistency checked in Python only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the compatible-locals/no-global countermodel with compatibility proved, which CW does not mechanise."
+  },
+  {
+   "id": "CW-02/joint-action-each-constraint",
+   "statement": "Membership of an action in the intersection of declared acceptability predicates gives each participant's predicate.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "papers/002_institutions_that_can_know/lean4/Core.lean:joint_action_respects_each_constraint",
+   "admissions": [
+    "declared predicates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Restates the hypothesis applied to i; no content beyond definitional unfolding."
+  },
+  {
+   "id": "CW-02/effective-sample-size",
+   "statement": "For n unbiased estimators with variance s^2 and common correlation rho in [-1/(n-1),1], Var(mean) = s^2/n [1+(n-1)rho]; n_eff = n/[1+(n-1)rho] when positive.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/002_institutions_that_can_know/institutions_that_can_know_monograph.md:section 4.4 (IK-09)",
+   "admissions": [
+    "equal variances",
+    "common correlation",
+    "positive denominator"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Textbook variance identity; no witnessed-difference content."
+  },
+  {
+   "id": "CW-02/pr-box-no-global-assignment",
+   "statement": "No Boolean (a0,a1,b0,b1) lies in all four PR supports xor u v = x && y; a Nat-weighted joint into the PR supports has zero mass; a two-point joint gives the classical table.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ResultI.lean:pr_box_no_global_assignment, no_positive_joint_into_pr, mass_zero_into_pr, classical_joint_is_global_section",
+   "admissions": [
+    "carrier Bool^4",
+    "support-level only",
+    "Nat weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual (TFQ-0690)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same support-level strong contextuality in +-1 form; TFQ-0596 also records the missing global section."
+  },
+  {
+   "id": "CW-02/contextual-l1-weak-duality",
+   "statement": "For mixtures of deterministic columns A, any y with |y_i|<=1 and z with y.A_g + z <= 0 gives y.e + z <= sum_i |e_i - (A p)_i| for every probability p (over any ordered field).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ContextualDuality.lean:weak_duality, zero_gap_certificate_optimal",
+   "admissions": [
+    "Mathlib (vendored, Lean 4.35)",
+    "Fintype index sets",
+    "l1 cost on all context entries"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality; WdpBatch4.lean:weighted_l1_weak_duality_triangle"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has integer LP and triangle l1 duality, not the contextual-defect form; core reconstruction over Int/Rat with List sums is small."
+  },
+  {
+   "id": "CW-02/contextual-strong-duality",
+   "statement": "Over the reals the minimal l1 distance to the noncontextual polytope equals the maximal dual value; dual attained; cost zero iff a joint exists, else a positive dual separates.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ContextualDuality.lean:compact_convex_distance_duality, contextuality_strong_duality, joint_or_positive_dual, canonical_dual_attainment",
+   "admissions": [
+    "Mathlib (vendored, Lean 4.35): Hahn-Banach separation, PiLp 1, compactness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Needs analytic separation; not reconstructible in core-only Lean. Cite; rational certificates make it unnecessary for fixed fixtures."
+  },
+  {
+   "id": "CW-02/bell-defect-certificates",
+   "statement": "Exact rational primal/dual certificates: CHSH l1 defect is 0 (classical mixture), 2 (PR box), 4/5 (near-Tsirelson, E=7/10), 1/25000000 (boundary), 2 (triangle 8x12 scenario).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/RationalCertificates.lean:classical/pr/near/boundary/triangle_certificate, *_optimal_over_reals; docs/lp_certificates.json",
+   "admissions": [
+    "16 deterministic assignments x 16 entries",
+    "chosen fixtures",
+    "Mathlib (vendored, Lean 4.35) for real optimality"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Quantitative defect (not just missing section) is absent in Omega; certificates are finite Int/Rat identities checkable by decide."
+  },
+  {
+   "id": "CW-02/exact-simplex-certified",
+   "statement": "Exact-rational two-phase Bland simplex, total for each pivot budget; every accepted optimal/infeasible/unbounded result carries a certificate that is checked sound; budget exhaustion is a refusal.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/Simplex.lean:solve_correct, valid_is_real_optimal; CertifiedOutcomes.lean:solve_certified_correct, infeasible_excludes_real, unbounded_below_real; code/contextuality_lp.py",
+   "admissions": [
+    "Mathlib (vendored, Lean 4.35)",
+    "pivot budget supplied",
+    "no unbudgeted termination claim"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "code/python/src/po/dual_certifier.py:solve_exact_l1_lp (exact Bland simplex, Python only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Solver mechanisation is large and Mathlib-bound; Omega's policy favours checked certificates over verified solvers."
+  },
+  {
+   "id": "CW-02/uncertain-observation-radius",
+   "statement": "An l1 observation radius r on the table lowers a certified defect d to max(0, d - r) (nearest-distance 1-Lipschitz); sampling error 1/100 alone produces a raw positive defect so the evaluator refuses.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ErrorBudget.lean:observation_radius, nearest_distance_lipschitz, uncertainty_adjusted_witness; code/uncertain_observation_example.py",
+   "admissions": [
+    "Mathlib (vendored, Lean 4.35)",
+    "radius supplied, not estimated"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Separates performed witnessing (observed table) from structural obstruction (true table); a ledger note, Lean slice optional."
+  },
+  {
+   "id": "CW-02/error-envelope-correction-window",
+   "statement": "Trajectory error e_{k+1} <= L e_k + eta_k: constant-residual and nonexpansive envelopes, correction and Duhamel waiting windows under a positive rate, a correction-capacity lower bound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ErrorBudget.lean:trajectory_error_bound, constant_residual_envelope, correction_window, duhamel_waiting_window, threshold_missed",
+   "admissions": [
+    "Mathlib (vendored, Lean 4.35)",
+    "Lipschitz constant and residuals supplied",
+    "positive rate premise"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Generic numerical-analysis inequalities; outside Omega's finite witnessing scope."
+  },
+  {
+   "id": "CW-02/fiber-minimax-radius",
+   "statement": "If lo(r x) <= f x <= hi(r x) with half-width <= R and some pair in one fiber has |f x - f y|/2 = R, the midpoint decoder attains error R and every decoder needs error >= R.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedQuantitative.lean:midpoint_error, fiber_pair_lower_bound, midpoint_decoder_attains, attained_fiber_minimax",
+   "admissions": [
+    "real-valued task f",
+    "Mathlib (vendored, Lean 4.35)",
+    "fiber bounds lo/hi supplied",
+    "attaining pair supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only, Int pseudometric)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A stated minimum (task: scalar readout from report; class: all decoders; cost: worst error). Omega has only the 2e diameter half."
+  },
+  {
+   "id": "CW-02/fiber-certificate-31-2",
+   "statement": "finite_limits.fiber_certificate computes per-fiber min/max and scalar minimax radius; the fixture radius is 31/2; checked_extension refuses new views that break earlier observations.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/001_contextual_prediction_and_self_certification/code/finite_limits.py:fiber_certificate, verify_fibers, checked_extension; code/tests/test_finite_limits.py",
+   "admissions": [
+    "Fraction arithmetic",
+    "declared fixture values"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Small exact checker for the minimax radius; pairs with the fiber-minimax Lean slice as its replay."
+  },
+  {
+   "id": "CW-02/whole-fiber-acceptance",
+   "statement": "For report q and correctness predicate, accepting y iff every x with q x = y is correct is sound, and every sound report-only acceptance set is contained in it (greatest).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/MindContracts.lean:whole_fiber_sound, whole_fiber_maximal; EmbeddedLimits.lean:fiber_soundness_is_maximal",
+   "admissions": [
+    "report-only acceptance",
+    "correctness predicate supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean greatest-sound-acceptor statement; Omega has soundness transports but no maximality form. Two core decls."
+  },
+  {
+   "id": "CW-02/score-regret",
+   "statement": "If |value a - score a| <= b for all a and chosen maximises score, regret is <= 2b; with score gap > 2b the chosen action is the unique value maximiser.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/MindContracts.lean:score_regret, score_gap_unique",
+   "admissions": [
+    "Mathlib (vendored, Lean 4.35) reals",
+    "uniform error bound supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:strict_gap_forces_equivalence"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same 2e-gap pattern as strict_gap_forces_equivalence; standard decision-theory bound."
+  },
+  {
+   "id": "CW-02/tv-loss-transfer",
+   "statement": "For equal-mass p,q and loss in [0,1], |E_p loss - E_q loss| <= TV(p,q); stochastic kernels preserve mass and nonnegativity and transfer TV error to loss error.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedQuantitative.lean:bounded_loss_tv, stochastic_simulation_mass, simulation_loss_transfer",
+   "admissions": [
+    "Mathlib (vendored, Lean 4.35)",
+    "real distributions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Standard probability inequality; not on Omega's derivation path."
+  },
+  {
+   "id": "CW-02/query-plan-budget",
+   "statement": "possible n s (recursion over allowed queries) holds iff some adaptive plan valid on s has depth <= n; rejection excludes all plans; leaf belief keeps the true world and meets the leaf bound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:possible_iff_bounded_plan, rejected_budget_excludes_plan, actual_world_retained, checked_leaf_error",
+   "admissions": [
+    "Finset worlds (Mathlib)",
+    "Boolean queries",
+    "done predicate supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_adaptive_transcript_indistinguishable (adaptive non-improvement, different statement)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact minimum adaptive witness acquisition (task: done; class: adaptive plans; cost: depth); relevant to OWE-07; Omega lacks it."
+  },
+  {
+   "id": "CW-02/query-fixture-adaptive-gap",
+   "statement": "On Fin 4 with three Boolean queries: two adaptive queries suffice, one does not, every fixed pair of queries collides on some x != y, all three fixed queries identify; no allowed query refuses.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:fixture_two_queries_suffice, fixture_one_query_insufficient, fixture_every_fixed_pair_collides, fixture_fixed_three_identify",
+   "admissions": [
+    "carrier Fin 4",
+    "queries Fin 3 chosen",
+    "done := card <= 1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Witnesses that adaptive depth 2 < non-adaptive cost 3 for the same task; decidable, core-portable with List worlds."
+  },
+  {
+   "id": "CW-02/query-tree-optimizer",
+   "statement": "finite_limits.optimal_queries computes an optimal adaptive query tree under tolerance and verify_query_tree replays it.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/001_contextual_prediction_and_self_certification/code/finite_limits.py:optimal_queries, verify_query_tree",
+   "admissions": [
+    "Fraction tolerance",
+    "finite world list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Replay checker for the query-budget slice."
+  },
+  {
+   "id": "CW-02/ledger-truncation-invisible",
+   "statement": "Every prefix of a verified hash-chained ledger verifies, so internal checks cannot detect a truncated tail; a pinned external tip separates ledger from truncation; tampering fails.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ResultIII.lean:prefix_verifies, truncation_is_invisible, pinned_tip_separates, tamper_detected, internal_verification_is_not_completeness",
+   "admissions": [
+    "digest h : Nat -> Nat -> Nat a parameter",
+    "toy digest 2*prev+payload+1",
+    "no collision resistance"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean specification vs performed-witness separation (verified != complete); no hash-chain ledger result in Omega. Core-only, decide."
+  },
+  {
+   "id": "CW-02/pinned-tip-collision",
+   "statement": "Without an integrity hypothesis on the digest, the same pinned tip accepts histories of different lengths ([] and [(7,0)] under h = 0).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/Bridge.lean:pinned_tip_can_collide",
+   "admissions": [
+    "digest constantly 0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows the pinned tip is necessary but not sufficient; belongs with the ledger slice."
+  },
+  {
+   "id": "CW-02/invariant-verdict-blind",
+   "statement": "A verdict V with V (g K) = V K for all K cannot separate K from g K; a non-invariant verdict (first token is 0) separates [0] from its 0<->1 relabelling.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ResultIII.lean:invariant_verdict_blind, invariant_export_blind, noninvariant_verdict_separates",
+   "admissions": [
+    "relabelling g supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:presentation_blind_spot (TFQ-0591)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "invariant_verdict_blind restates its hypothesis; Omega's presentation_blind_spot is the non-vacuous form."
+  },
+  {
+   "id": "CW-02/authority-gate",
+   "statement": "Three-role gate: receipts carry effect none; proposer or evaluator alone cannot authorise; pass implies policy; a refused link refuses the composite; a provenance pass can be unsafe.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ResultIV.lean:receipt_carries_no_authority, proposer_cannot_authorize, compose_refused_link; Bridge.lean:provenance_pass_can_be_unsafe",
+   "admissions": [
+    "String principals",
+    "stated simplifications versus Rust gate",
+    "actionSafe := action = 0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already separates acceptance from authority (TFQ-0589, TFQ-0592, TFQ-0554); the CW gate is an implementation model."
+  },
+  {
+   "id": "CW-02/live-memory-consistency",
+   "statement": "Rows are consistent iff equal keys carry equal values; checked update returns only consistent, source-supported rows and retains old ones; refusal preserves state; recall is sound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/LiveMemory.lean:update_sound, update_retains, recall_sound, changed_binding_refuses; code/residual_memory.py",
+   "admissions": [
+    "DecidableEq K V",
+    "source predicate supplied",
+    "SQLite runtime not modelled"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant (consistency = value constant on key fibers)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational memory contract; mathematical content is fiber constancy already in Omega."
+  },
+  {
+   "id": "CW-02/live-memory-trials",
+   "statement": "Three synthetic live-model memory trials (learn, restart recall, reuse) with hashed raw replies, replayed offline; no provider contacted on replay.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/001_contextual_prediction_and_self_certification/docs/live_memory_trials/trial*/*.json (generated by docs/runtime_snapshot/synthetic_memory_experiment.py); tools/replay_live_memory_evidence.py",
+   "admissions": [
+    "synthetic calibration data",
+    "captured replies"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational evidence of a runtime, not mathematics."
+  },
+  {
+   "id": "CW-02/anti-prediction",
+   "statement": "No Boolean predictor equals its own negation at a point, so a universal anti-predictor is impossible (b != !b).",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedLimits.lean:bool_cannot_equal_its_negation, anti_prediction_not_universal",
+   "admissions": [
+    "Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial; diagonal flavour only."
+  },
+  {
+   "id": "CW-02/tarski-lob-imported",
+   "statement": "Result III.c (no internal truth or soundness predicate, Tarski and Loeb under hypothesis H3) is imported, not mechanised.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "papers/001_contextual_prediction_and_self_certification/lean4/ResultIII.lean header; docs/precursor_monograph.md",
+   "admissions": [
+    "hypothesis H3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Imported classical result; Omega should cite, not claim."
+  },
+  {
+   "id": "CW-02/native-numerical-gateway",
+   "statement": "Rust quantum library release run (712 tests) and native gateway/memory tests (24) logs and patches.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/001_contextual_prediction_and_self_certification/docs/native_gateway/*, docs/numerical_completion/* (logs, patches, JSON receipts)",
+   "admissions": [
+    "Rust out of scope"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Rust build/test receipts; out of scope per brief."
+  },
+  {
+   "id": "CW-02/institutional-hypotheses",
+   "statement": "Five institutional capacities, belonging and failed mediation, council protocol improving recovery: proposed framework and empirical hypotheses.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "papers/002_institutions_that_can_know/institutions_that_can_know_claim_ledger.md:IK-10, IK-11, IK-13, IK-16",
+   "admissions": [
+    "construct validation required"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Empirical/social claims without finite mathematics."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Adaptive query budget: exact minimum depth for witness acquisition",
+   "goal": "Core-only reconstruction of possible_iff_bounded_plan over List worlds with leaf soundness, plus the Fin 4 fixture showing adaptive depth 2 vs non-adaptive 3.",
+   "result_ids": [
+    "CW-02/query-plan-budget",
+    "CW-02/query-fixture-adaptive-gap",
+    "CW-02/query-tree-optimizer"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AdaptiveQueryBudget.lean",
+    "docs/wdp_adaptive_query_budget_verification.json",
+    "dag node NEW-A01"
+   ],
+   "dag_attach": [
+    "OWE-07",
+    "TFQ-0592"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch6"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "A real minimum with task (done), comparison class (adaptive plans over allowed queries) and cost (depth); addresses operational witness acquisition, which Omega leaves OWED."
+  },
+  {
+   "title": "Side-record minimum: fixed-length side bits for exact profile recovery",
+   "goal": "Prove 2^b >= max_y m_y iff a b-bit side code with C recovers q, on finite List carriers, using pigeonhole_inj_le; add the 002 exhaustive fixture as decide cases.",
+   "result_ids": [
+    "CW-02/side-bit-minimum",
+    "CW-02/profile-and-side-recovery"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SideRecordMinimum.lean",
+    "docs/wdp_side_record_minimum_verification.json",
+    "dag node NEW-A02"
+   ],
+   "dag_attach": [
+    "DER-26",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge",
+    "ProfilePreorderAndGenerator",
+    "WitnessedDifference.ObserverResolution"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Only the separation step is mechanised anywhere; a full iff minimum with stated cost (bits, codebook excluded) extends the memory-capacity node."
+  },
+  {
+   "title": "Fiber minimax radius and greatest sound report-only acceptor",
+   "goal": "Over Rat or Int: midpoint decoder attains half the fiber width and no decoder does better; whole-fiber acceptance is sound and greatest.",
+   "result_ids": [
+    "CW-02/fiber-minimax-radius",
+    "CW-02/whole-fiber-acceptance",
+    "CW-02/fiber-certificate-31-2"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FiberMinimax.lean",
+    "docs/wdp_fiber_minimax_verification.json",
+    "dag node NEW-A03"
+   ],
+   "dag_attach": [
+    "TFQ-0660"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ComponentReports"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Completes ComponentReports.fiber_diameter_le into an attained minimum; maximal acceptance gives the report-only limit on certification."
+  },
+  {
+   "title": "Contextual l1 defect: weak duality and exact Bell certificates",
+   "goal": "Core-only weak duality for l1 distance to mixtures of deterministic tables, plus Int-scaled primal/dual certificates for defects 0, 2, 4/5 (and 1/25000000) checked by decide.",
+   "result_ids": [
+    "CW-02/contextual-l1-weak-duality",
+    "CW-02/bell-defect-certificates"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ContextualDefect.lean",
+    "docs/wdp_contextual_defect_verification.json",
+    "dag node NEW-A04"
+   ],
+   "dag_attach": [
+    "TFQ-0690",
+    "TFQ-0667",
+    "TFQ-0596"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.EmpiricalModel",
+    "WitnessedDifference.EmpiricalRepair"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Turns Omega's qualitative PR-box obstruction into a certified quantitative defect without Mathlib; strong duality stays cited."
+  },
+  {
+   "title": "Hash-chain ledger: verified is not complete",
+   "goal": "Core-only verifyFrom, prefix_verifies, truncation invisibility, pinned-tip separation, tamper detection and the no-integrity pinned-tip collision.",
+   "result_ids": [
+    "CW-02/ledger-truncation-invisible",
+    "CW-02/pinned-tip-collision"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/LedgerCompleteness.lean",
+    "dag node NEW-A05"
+   ],
+   "dag_attach": [
+    "TFQ-0589",
+    "TFQ-0592"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Observer"
+   ],
+   "est_decls": 9,
+   "value": "medium",
+   "why": "Small, decidable separation of operational specification (internal check) from performed witnessing (external pin); no Omega counterpart."
+  },
+  {
+   "title": "CW-02 duplicate and overclaim ledger",
+   "goal": "Record duplicates (fiber lemma, FutureEq, PR support, authority gate), the uncertain-observation boundary, imported Tarski/Loeb, and vacuity findings in the integration claim registry.",
+   "result_ids": [
+    "CW-02/fiber-lemma",
+    "CW-02/future-eq-greatest-stable",
+    "CW-02/pr-box-no-global-assignment",
+    "CW-02/authority-gate",
+    "CW-02/invariant-verdict-blind",
+    "CW-02/uncertain-observation-radius",
+    "CW-02/tarski-lob-imported",
+    "CW-02/contextual-strong-duality"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (CW-02 rows)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents re-importing duplicates and keeps the Mathlib-only analytic results as citations."
+  }
+ ],
+ "errors_or_overclaims": [
+  "ResultIII.invariant_verdict_blind (and invariant_export_blind) restates its hypothesis hinv K as the conclusion; it is vacuous as a theorem.",
+  "IK-06 is labelled a Lean-backed obstruction, but joint_constraint_obstruction only proves a=b, b=c, c!=a -> False; compatibility of the local sections is Python-only.",
+  "IK-07 joint_action_respects_each_constraint is the hypothesis applied to i; it carries no content about joint acceptability.",
+  "Package is not core-only: every module builds against vendored Mathlib under Lean 4.35, so none of the 161 named theorems can be imported into Omega (Lean 4.33 core) as is.",
+  "Titles 'self-certification' and 'limits of superintelligence' outrun the content: results are fiber/decoder facts, LP certificates and a toy hash chain; Tarski/Loeb (III.c) are imported, not proved.",
+  "ResultIII 'completeness needs a pinned tip' is necessary only: Bridge.pinned_tip_can_collide shows a pin without digest integrity accepts different histories; collision resistance is never modelled.",
+  "README v1.8.3 states the Lean solver is total and successful results optimal, but unbudgeted Bland termination and Python-to-Lean refinement remain open; only 95 fixture replays are compared.",
+  "Proposition 3 (side-bit minimum) is a stated iff with ceil(log2) but only its separation step is mechanised (claim ledger marks it PROSE_PROOF); cite it as unproved in Lean."
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unit": "PFP-19",
+ "checked": 25,
+ "corrections": [
+  {"id": "PFP-19/left-null-separating-row", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "GuardedChainTransport.nonzero_pairing_not_boundary is over IVec = Fin n -> Int (Z-boundaries); PFP excludes rational alpha over Q. Same shape, weaker carrier; nothing to port, cite only."},
+  {"id": "PFP-19/repulsive-route-refusal-not-obstruction", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_DOC",
+   "evidence": "Routing.outside_profile_ne_refuted is a decide on two enum tags; PFP only checks valid=False (NEGATIVE_CONTROL) and adds prose. A ledger row citing TFQ-0698, not a duplicate."},
+  {"id": "PFP-19/ast-progression-hardcoded-terminal", "field": "status", "old": "refuted", "new": "python_checked",
+   "evidence": "The audit finding is AST-checked (progression_v1/receipt.json: literal phi/gamma/active arrays, 120 role comparisons); 'refuted' applies to the historical EXACT_REPAIR claim, not this result."},
+  {"id": "PFP-19/triangle-cycle-sum-gauge", "field": "omega_counterpart", "old": "RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant", "new": "same, plus orientation note",
+   "evidence": "PFP edges (01,12,20), cycle_sum=a+b+c over Fraction; Omega uses (01,12,02) with a+b-c over Int. Equivalent by reorientation (TFQ-0543 transport); verdict DUPLICATE stands."}
+ ],
+ "slice_notes": [
+  {"title": "Zero obstruction without proposal fidelity", "keep": true,
+   "note": "No collision; BalancePreservingEdits exists; DER-51/DER-71 exist. Use NEW-A placeholder for the DAG node. Lean triangle model must not claim to reproduce the K4 L1SymbolGameGovernor."},
+  {"title": "Partial sign-reversing involution with nonnegative survivors", "keep": true,
+   "note": "InvolutionCancellation.lean is a PFP-16 proposed file, not on main: hard dependency on that slice. GeneralBoundaryCancellation import is unneeded (it is d^2=0 on list cells)."},
+  {"title": "Sign-gauge decision fixtures for signed-graph balance", "keep": true,
+   "note": "SignedGraphBalance.lean does not exist yet (PFP-16 slice). A general gauge-or-odd-cycle statement is more than 3 decls; keep only the TFI fixture plus a cited certificate statement."},
+  {"title": "Paper 011 recreation audit ledger rows", "keep": true,
+   "note": "claim_registry.json exists; TFQ-0585 exists. Add the repulsive-route row (TFQ-0698). Mark the r2 boundary-sign remark as the mapper's reading, not the source's."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map treats GuardedChainTransport's Int-carrier pairing lemma as identical to PFP's rational left-null certificate; it is the Z-instance only.",
+  "Map calls an enum-inequality decide (outside_profile_ne_refuted) a duplicate of a physics route audit; the PFP fact is only a valid=False negative control plus prose.",
+  "finite-signed-pairing-fixture cites the P001 certificate_gate (debate family), not the demo_2 verify_meron_witness; the observation records only valid/invalid, 'survivor sum 2' is inferred."
+ ]
+}

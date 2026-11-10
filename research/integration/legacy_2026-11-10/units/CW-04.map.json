@@ -1,0 +1,729 @@
+{
+ "unit": "CW-04",
+ "repo": "CW",
+ "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+ "summary": "CW papers/research records: the 2026-10-22 embedded-limits packet (core-only Lean on record determination, fiber decoders, future equivalence, implemented memory; Python fiber/memory/query checkers), reviewer packets for RSI paper 000 (countermodels, false-certificate and CF findings) and paper 001 (LP review), the Institutions v0.1 supplied packet, the quantum-relational RSI drafts with a Mathlib Core.lean and corrections, and release receipts. Mostly duplicates CW-01/CW-02 content.",
+ "results": [
+  {
+   "id": "CW-04/record-determination-operator",
+   "statement": "Determined r p x := forall y, r y = r x -> p y; proved factive (-> p x), positively introspective, own record determined, and monotone under record refinement.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_22_embedded_limits/EmbeddedLimits.lean:determined_is_true, positive_introspection, own_record_is_determined, refinement_preserves_determination",
+   "admissions": [
+    "record map r and proposition p supplied",
+    "semantic criterion only, no fiber enumeration"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as CW-01/record-determination-factive-introspective; this core-only, axiom-free file is the cleanest source for that CW-01 slice."
+  },
+  {
+   "id": "CW-04/fiber-soundness-maximal",
+   "statement": "If gate (r x) -> safe x for all x, then accepting r x makes safe hold on the whole record fiber of x (report-only acceptance is at most fiber determination).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_22_embedded_limits/EmbeddedLimits.lean:fiber_soundness_is_maximal",
+   "admissions": [
+    "report-only gate O -> Prop",
+    "soundness hypothesis supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-01/fiber-soundness-is-maximal and CW-02 whole-fiber acceptance; integrate in those slices."
+  },
+  {
+   "id": "CW-04/recoverable-iff-fiber-constant",
+   "statement": "With representative : O -> X satisfying r (rep (r x)) = r x, a decoder d with d (r x) = f x exists iff f is constant on r-fibers; collisions exclude decoders; postprocessing cannot split.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_22_embedded_limits/EmbeddedLimits.lean:decoder_implies_fiber_constant, section_constructs_decoder, recoverable_iff_fiber_constant, collision_excludes_exact_decoder, postprocessing_cannot_separate, added_task_requires_refinement",
+   "admissions": [
+    "representative on the reached image supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy, equal_report_opposite_decision_no_decoder, postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the image-section form and collision/postprocessing lemmas; also WitnessedReasoning.report_collision, Descent.function_descends_iff_fiber_constant."
+  },
+  {
+   "id": "CW-04/future-eq-greatest-stable",
+   "statement": "FutureEq (all finite words give equal readout) is an equivalence, implies readout equality, is action-stable, and contains every readout-respecting action-stable relation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_22_embedded_limits/EmbeddedLimits.lean:future_eq_refl/symm/trans, future_eq_preserves_readout, future_eq_stable, stable_relation_refines_future_eq",
+   "admissions": [
+    "deterministic step X -> A -> X",
+    "readout supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:behavioral_eq_observation, behavioral_eq_action, greatest_invariant_relation"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exact match (BehavioralEq); also FiniteDistinction.rInfinity_coarsest_congruence. Matches CW-01/future-eq-coarsest-stable."
+  },
+  {
+   "id": "CW-04/implemented-memory-preserves-future",
+   "statement": "If decode (memory x) = readout x and memory (step x a) = update (memory x) a, then equal memories are future-equivalent.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_22_embedded_limits/EmbeddedLimits.lean:implemented_memory_preserves_future",
+   "admissions": [
+    "encoder, updater and decoder with two commuting equations"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:greatest_invariant_relation (R := kernel of memory)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "One-line instance of greatest_invariant_relation; same as CW-01/implemented-memory-preserves-future."
+  },
+  {
+   "id": "CW-04/bool-anti-prediction",
+   "statement": "For any predict : X -> Bool, predict x != !(predict x): no Boolean predictor matches a response coupled to the negation of its announced bit.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_22_embedded_limits/EmbeddedLimits.lean:bool_cannot_equal_its_negation, anti_prediction_not_universal",
+   "admissions": [
+    "adversarial response coupling assumed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's diagonal obstruction (IMG-10) subsumes this Bool fact; the scoping prose belongs in the CW-01 overclaim ledger."
+  },
+  {
+   "id": "CW-04/scalar-fiber-minimax",
+   "statement": "For finite rational f under absolute loss, inf_d max_x |d(r x) - f x| = (1/2) max over r-collisions |f x - f y|; midpoint decoder attains it.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_22_embedded_limits/finite_limits.py:fiber_certificate, verify_fibers; research_note.md s2",
+   "admissions": [
+    "exact Fraction values",
+    "finite declared domain"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower-bound half only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-02/fiber-minimax-radius (Lean in paper 001); integrate there."
+  },
+  {
+   "id": "CW-04/checked-archive-extension",
+   "statement": "An archive update is committed only if the full prospective comparison class has no new task collision (within cap); otherwise refused, keeping earlier observations.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_22_embedded_limits/finite_limits.py:checked_extension; test_finite_limits.py:test_checked_update_does_not_erase_earlier_observations",
+   "admissions": [
+    "finite immutable archive",
+    "exact task values",
+    "optional cap"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same code as paper 000 copy mapped in CW-01 (Checked archive and guarded invariant slice)."
+  },
+  {
+   "id": "CW-04/future-partition-and-witness-word",
+   "statement": "Partition refinement computes future-equivalence classes on a finite deterministic model; product-state search returns an action word separating inequivalent states.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_22_embedded_limits/finite_limits.py:future_partition, distinguishing_word; test_finite_limits.py:test_all_four_state_binary_one_action_models (65,536 pair comparisons)",
+   "admissions": [
+    "finite states",
+    "declared actions and readout"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has the Lean witness-word statement; Python checker adds nothing a slice needs."
+  },
+  {
+   "id": "CW-04/memory-capacity-ceil-log2",
+   "statement": "k future classes force every exact deterministic memory to have >= k reached states, hence >= ceil(log2 k) fixed-length bits; quotient attains k.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_22_embedded_limits/finite_limits.py:memory_capacity; research_note.md s3",
+   "admissions": [
+    "fixed-length binary encoding",
+    "reached classes only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:comparison_surjective"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-02/future-classes-require-memory; cardinality step via ProfilePreorderAndGenerator.pigeonhole_inj_le."
+  },
+  {
+   "id": "CW-04/action-extension-fixture",
+   "statement": "Fin 4 readout (0,0,1,1): 2 memory classes under identity only; adding permutation (0,2,1,3) forces 4 classes (states 0,1 split after the swap).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_22_embedded_limits/test_finite_limits.py:test_memory_extension_for_new_actions; research_note.md s3",
+   "admissions": [
+    "carrier Fin 4",
+    "chosen readout and permutation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same fixture as CW-01/action-extension-memory-1-to-2-bits (INTEGRATE_LEAN there)."
+  },
+  {
+   "id": "CW-04/adaptive-query-recurrence",
+   "statement": "D_eps(S)=0 if f-range on S <= 2 eps, else 1+min_q max_z D_eps(S cap q^-1 z) over strictly splitting q; example: adaptive 2 queries vs fixed 3 for values 0..3.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_22_embedded_limits/finite_limits.py:optimal_queries, verify_query_tree; test_finite_limits.py:test_adaptive_two_queries_versus_fixed_three",
+   "admissions": [
+    "<=12 worlds, <=16 tests",
+    "non-destructive deterministic tests",
+    "tolerance eps"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-00/witness-acquisition-minimax-recurrence and CW-02/query-fixture-adaptive-gap; integrate via CW-02 query slice."
+  },
+  {
+   "id": "CW-04/all-task-deficiency-programme",
+   "statement": "Proposed: finite Le Cam deficiency LP over stochastic kernels with checked primal/dual bounds and a bounded-loss transfer theorem for memory transformations.",
+   "kind": "open",
+   "status": "open",
+   "source": "papers/research/2026_10_22_embedded_limits/research_note.md s4; extension_plan.md s3",
+   "admissions": [
+    "finite rational experiments",
+    "half-L1 TV normalisation",
+    "loss in [0,1]"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "No implementation or proof in source; could be an OWED node placeholder only if Omega wants an all-task memory target."
+  },
+  {
+   "id": "CW-04/paper000-correction-table",
+   "statement": "Eight corrections: knowing != authorized; finite alphabet is no finite carrier; finite report not always lossy; diagonal does not forbid self-knowledge; no zero MI from evaluator choice.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_22_embedded_limits/research_note.md s10; extension_plan.md s1",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Source of the CW-01 overclaim ledger items; fold into that ledger entry rather than a new one."
+  },
+  {
+   "id": "CW-04/report-collision-horizon-card",
+   "statement": "For report-grounded strict gt (irrefl, trans, invariant under report equality) and report : S -> C with Fintype C, every f : Nat -> S has some k <= card C with not gt (f (k+1)) (f k).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean:report_collision_horizon, chain_dominates, no_dominance_of_report_eq",
+   "admissions": [
+    "Mathlib Fintype and push_neg",
+    "ReportGrounded supplied as hypothesis",
+    "bound k <= card C not sharp (k < card C holds)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fintype-card form of CW-01/finite-carrier-no-infinite-grounded-chain; add as the card-indexed corollary in the same core-only module."
+  },
+  {
+   "id": "CW-04/purification-event-count",
+   "statement": "If B (k+1) <= B k always and pur k -> B (k+1) < B k, then the number of pur steps in range n plus B n is <= B 0; hence at most B 0 purification events in any prefix.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean:lift_budget_invariant, lift_budget_exhaustion",
+   "admissions": [
+    "Nat budget",
+    "DecidablePred pur",
+    "Mathlib Finset.filter"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:strict_refinement_count_lower_bound"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct finite-prefix event count; same content as CW-01/prefix-spending-invariant (interleaved_lift_event_bound); integrate there."
+  },
+  {
+   "id": "CW-04/charged-bounded-horizon",
+   "statement": "If every strict improvement is a pur step and every pur step strictly lowers a Nat budget, some k <= min (card C) (B 0) fails to improve.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean:quantum_rsi_bounded_horizon",
+   "admissions": [
+    "ReportGrounded",
+    "Fintype C",
+    "charging hypothesis hpur supplied",
+    "Mathlib, omega"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Corrected, proved form of the round-4 composite (CW-01 calls the original RSI-31 unprovable); small composite of the two bounds above."
+  },
+  {
+   "id": "CW-04/baker-entropy-transcendence",
+   "statement": "Assuming BakerLinearForms as a hypothesis, -sum p_i log p_i is transcendental for algebraic 0<p_i<1, n>=2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean:entropy_transcendental_of_baker",
+   "admissions": [
+    "Baker's theorem supplied as hypothesis (not axiom)",
+    "Mathlib Real.log, IsAlgebraic",
+    "hlt redundant"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Real-analytic and Mathlib-dependent; outside Omega core-only finite scope."
+  },
+  {
+   "id": "CW-04/gluing-endpoint-predicate",
+   "statement": "gluesAt K rep lat k: on every coverage edge, each report agrees at the two latency endpoints; constancy over the window is sufficient, not necessary (A,B,A).",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean:gluesAt; REVIEW_CORRECTIONS_2026_10_24.md item 1,5",
+   "admissions": [
+    "Finset edge set",
+    "latency function supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Definition only, no theorem; its countermodels go to the doc ledger."
+  },
+  {
+   "id": "CW-04/withdrawn-quantum-round-claims",
+   "statement": "Withdrawn: T_glue <= k0+1 (lag-two A,B,A,B agrees at every endpoint); T-1 authorized-step bound (T=3 admits 3 steps); 'first repeated report step cannot improve' (A,B,A with A>B).",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "papers/research/source_repo_support/quantum_relational_rsi/REVIEW_CORRECTIONS_2026_10_24.md items 2-4",
+   "admissions": [
+    "declared lag/indexing conventions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as refuted draft claims so no Omega node imports them; three tiny countermodels."
+  },
+  {
+   "id": "CW-04/quantum-round-drafts",
+   "statement": "Model-written rounds: POVM report bound k* <= M+1, stabilizer-orbit bound, unital-CPTP purity dissipation, lift budget B0, Cabello/CHSH as L1 holonomy; hand arithmetic, no Lean/solver run.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/research/source_repo_support/quantum_relational_rsi/outputs/*.md; round_1..5_*.md; goal_dag.jsonl",
+   "admissions": [
+    "Holevo, Baker, Landauer imported",
+    "declared lift-budget axiom"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Historical drafts overridden by the corrections file; only Core.lean is checked content."
+  },
+  {
+   "id": "CW-04/ungrounded-trajectory-countermodel",
+   "statement": "Nat.succ is RelationallyAligned for an equality difference and a one-point report, giving an infinite strictly increasing trajectory whose dominance is not report-grounded.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/ReviewCountermodels.lean:succ_is_structurally_aligned, growing_trajectory_is_not_report_grounded",
+   "admissions": [
+    "carrier [()]",
+    "dominance y < x on Nat",
+    "imports RelationalRsiNoGo"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same file as CW-01/ungrounded-trajectory-countermodel (INTEGRATE_LEAN there); this is the reviewer's original copy."
+  },
+  {
+   "id": "CW-04/total-descent-inconsistent",
+   "statement": "forall k, budget (k+1) < budget k (and pairs (k+1)+1 <= pairs k with pairs 0 <= n*n) is contradictory, so the old lemma2b/2c bounds rest on false premises.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/ReviewCountermodels.lean:no_total_budget_satisfies_drop, no_total_refinement_satisfies_drop",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-01/total-descent-hypotheses-inconsistent (INTEGRATE_DOC there)."
+  },
+  {
+   "id": "CW-04/closed-not-exact-false-certificate",
+   "statement": "Shipped solver certified repair cost 0 on a closed non-exact 6-triangle annulus (period 3); checked dual witness gives exact optimum 9; also returned zero potential for exact (1,2,1).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R01; reproduce_findings.py; review_probes.json:closed_is_not_exact, false_primal_certificate",
+   "admissions": [
+    "declared annulus complex",
+    "unit L1 weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-01/closed-nonexact-annulus-l1-cost-9 (INTEGRATE_LEAN slice there)."
+  },
+  {
+   "id": "CW-04/cf-not-half-l1-defect",
+   "statement": "Two disjoint PR-box scenarios: contextual fraction CF=1 but exact unweighted L1 distance to local models is 4, so CF = Phi_w/2 fails; L1 defects add over disjoint covers, CF does not.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09; reproduce_findings.py; review_probes.json:contextual_fraction_normalization_counterexample",
+   "admissions": [
+    "unweighted concatenated-context L1 norm",
+    "each PR component CHSH lower bound 2 with attaining local model"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega has PR-box CHSH=4 (EmpiricalModel.chsh_prBox) but no L1 defect; exact replay pairs with the CW-02 contextual-defect slice."
+  },
+  {
+   "id": "CW-04/contextuality-lp-vs-cochain-lp",
+   "statement": "Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 with d >= 0, sum d = 1; Phi_glue must range over families of local sections.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Keeps formal distinction (cochain defect) separate from the probability-marginal obstruction in any Omega node text."
+  },
+  {
+   "id": "CW-04/zero-mi-counterexample",
+   "statement": "Proposer-selected panel need not give I(verdict; improvement)=0: fair bit X encoded as |X>, proposer chooses Z measurement, verdict V=X, I=1 bit.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R07",
+   "admissions": [
+    "fair prior on X",
+    "ideal Z measurement"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Overclaim ledger: g != v label independence proves a policy rule, not statistical independence or zero information."
+  },
+  {
+   "id": "CW-04/finite-alphabet-not-finite-carrier",
+   "statement": "Messages over a finite alphabet Sigma form Sigma*, infinite even for |Sigma|=1; only a length bound L gives capacity sum_{j<=L} |Sigma|^j.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R08; papers/research/2026_10_22_embedded_limits/test_finite_limits.py:test_finite_alphabet_is_not_a_finite_unbounded_history",
+   "admissions": [
+    "declared report type"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-01/finite-alphabet-unbounded-histories."
+  },
+  {
+   "id": "CW-04/alignment-encodings-differ",
+   "statement": "RelationallyAligned (transformation property) and RelationalAlignment (model with internalEvaluation < N) are not equivalent; the threshold is not invariant under relabelling scores (0,1)->(100,101).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R10, R11",
+   "admissions": [
+    "score units chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Supports CW-01 errors (numeric-rank no-go is a bounded-Nat fact); report-grounded dominance is the only common interface."
+  },
+  {
+   "id": "CW-04/prescribed-defect-fixture",
+   "statement": "Stale-update helper injects Phi_1=1/6 even when emitted and delivered reports are equal (0,0); the 100% 'distribution shift' is a property of the injection rule.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R14; review_probes.json:equal_reports_receive_prescribed_stale_defect",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger note: synthetic defect injection is operational specification, not a derived structural obstruction."
+  },
+  {
+   "id": "CW-04/negative-price-mints-budget",
+   "statement": "Unchecked repair-cost callback returning -1 credits budget: run from budget 1 ends with budget 2 and total expenditure -7.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R13; review_probes.json:negative_repair_cost_mints_budget",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Engineering admission bug (costs must be nonnegative); Omega Nat-valued costs already exclude it."
+  },
+  {
+   "id": "CW-04/rsi-engineering-findings",
+   "statement": "R02-R06: Python/Rust casefold vs ASCII identity mismatch (ss vs sharp-s), parity check does not replay obstruction, two diverging harnesses, wheel missing deps/resources, failing deposit verifier.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R02-R06; verification.md; verification_logs/*",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Packaging and native-parity issues in the legacy release; no mathematical content for Omega."
+  },
+  {
+   "id": "CW-04/rsi-central-theorem-assessment",
+   "statement": "Reviewer: rsi_impossible's content is that a report-grounded strict chain x0<...<xk over q reports needs k+1 <= q; X may be infinite; verifier, sheaf and grammar data are not premises.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:WHAT THE CENTRAL THEOREM ESTABLISHES",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Independent confirmation of the statement CW-01 proposes to reconstruct; cite in that slice's DAG node."
+  },
+  {
+   "id": "CW-04/contextual-review-math-assessment",
+   "statement": "Review of paper 001 v1.6.0: compact convex distance duality, joint-or-positive-dual alternative, rational/real weak duality and certified simplex outcomes judged correct; no fresh Lean build.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_contextual_review/supplied_packet/REVIEW.txt:MATHEMATICAL AND LEAN ASSESSMENT",
+   "admissions": [
+    "source reading only",
+    "Lean 4.35.0 + Mathlib not rebuilt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Supports CW-02 contextuality results; strong duality there is Mathlib-based and stays cited."
+  },
+  {
+   "id": "CW-04/random-lp-crosscheck",
+   "statement": "1,000 random standard-form LPs (seed 20261023): 435 optimal, 269 infeasible, 296 unbounded; all exact witnesses passed separate Fraction checks; statuses agree with HiGHS.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_contextual_review/supplied_packet/independent_review.py; independent_results.json; verification.md",
+   "admissions": [
+    "SciPy/HiGHS reference",
+    "small random instances"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite evidence for the legacy exact simplex; Omega would port a solver check only with CW-02's exact-simplex item."
+  },
+  {
+   "id": "CW-04/contextual-review-engineering",
+   "statement": "Three P2 findings: optimal checker rejected int inputs, census --check rewrote a CRLF-sealed file, later-day release refresh produced a ZIP its validator rejects; repaired in v1.8.3.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_contextual_review/supplied_packet/REVIEW.txt:FINDING 1-3; verification.md; verification_logs/*",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Tooling and custody fixes for the legacy package; nothing to integrate."
+  },
+  {
+   "id": "CW-04/institutions-propositions",
+   "statement": "Institutions v0.1: relative non-identification by invariant J; question recoverability iff fiber-constant; fixed side bits = ceil(log2 max_y m_y); a=b, b=c, c!=a local/global obstruction.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/research/2026_10_23_institutions/supplied_packet/institutions_that_can_know.md:Prop 1-3, Example 1; institutional_reasoning.py; test_institutional_reasoning.py (two 216-case exhaustive checks)",
+   "admissions": [
+    "finite domains",
+    "shared decoding table excluded from cost"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global (triangle)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Supplied v0.1 of the paper mapped in CW-02 (side-bit-minimum INTEGRATE_LEAN, triangle DUPLICATE); no new statement."
+  },
+  {
+   "id": "CW-04/institutions-council-design",
+   "statement": "Council protocol, mandate fixture, comparison statuses (found / no admitted comparison / certified non-equivalent) and pinned Anomalon design notes; proposed, not deployed or evaluated.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_institutions/supplied_packet/anomalon_institutional_reasoning.contract.yaml; pinned_design_sources/*.md; supplied_cover_note.txt",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational/institutional design; the 'failed search is not non-equivalence' point is already Omega policy."
+  },
+  {
+   "id": "CW-04/release-records",
+   "statement": "Release receipts for RSI 000 v1.1.0-1.2.3 and 001 v1.7.0-1.8.3 (test counts, census counts, archive hashes); package index notes for the LGGR->CW move.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/research/2026_10_23_*_release.json; 2026_10_23_numerical_completion_and_projection_release.md; papers/rsi_and_bell_packages.md; papers/rsi_large_archives.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Custody metadata; theorem and test counts are not results."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Charged report-grounded horizon (card and budget)",
+   "goal": "Core-only: report-grounded strict chain over Fintype-like carrier fails by k < card; with every improvement charged to a strictly falling Nat budget, failure by k <= min(card, B0).",
+   "result_ids": [
+    "CW-04/report-collision-horizon-card",
+    "CW-04/charged-bounded-horizon",
+    "CW-04/purification-event-count"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReportGroundedImprovement.lean (extend CW-01 slice)",
+    "docs/wdp_report_grounded_improvement_verification.json",
+    "dag node NEW-A01 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-17",
+    "DER-26"
+   ],
+   "depends_on_omega": [
+    "ProfilePreorderAndGenerator (pigeonhole_inj_le)",
+    "WitnessedDifference.ObserverResolution (fin_collision_of_lt)"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Adds the budget-charged composite (the corrected round-4 statement) to CW-01's grounded-improvement module; minimum stated: task strict improvement, class trajectories, cost steps."
+  },
+  {
+   "title": "RSI and quantum-draft refutation ledger",
+   "goal": "One ledger entry listing refuted or withdrawn claims: CF != Phi_w/2, zero-MI panel, alignment non-equivalence, endpoint-gluing and T-1 bounds, round-1 step 5, prescribed defects, stale goal_dag status.",
+   "result_ids": [
+    "CW-04/withdrawn-quantum-round-claims",
+    "CW-04/cf-not-half-l1-defect",
+    "CW-04/contextuality-lp-vs-cochain-lp",
+    "CW-04/zero-mi-counterexample",
+    "CW-04/alignment-encodings-differ",
+    "CW-04/prescribed-defect-fixture",
+    "CW-04/paper000-correction-table",
+    "CW-04/all-task-deficiency-programme"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (CW entries)",
+    "dag/derivations/ note on the CW RSI sources"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Stops refuted legacy RSI claims being imported later; keeps formal distinction, operational injection and policy separate as AGENTS.md requires."
+  },
+  {
+   "title": "Disjoint PR boxes: L1 defect adds, contextual fraction does not",
+   "goal": "Exact replay: each PR box has L1 distance 2 to local models (primal + dual certificate); disjoint pair has distance 4 while CF stays 1.",
+   "result_ids": [
+    "CW-04/cf-not-half-l1-defect"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "code/python check beside CW-02 ContextualDefect slice, e.g. code/python/checks/check_pr_pair_l1_defect.py",
+    "docs/wdp_contextual_defect_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0690",
+    "TFQ-0596"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.EmpiricalModel"
+   ],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Small exact countermodel that blocks a normalisation error; becomes a Lean decide fixture if CW-02's contextual-defect module lands."
+  }
+ ],
+ "errors_or_overclaims": [
+  "goal_dag.jsonl marks all five quantum rounds 'completed' though REVIEW_CORRECTIONS_2026_10_24 withdraws Q.3.2(c), Q.4(c) T-1 bound and Round 1 proof step 5: status is stale.",
+  "Core.lean report_collision_horizon bound k <= card C is loose by one: card C states already force a collision, so k < card C (q reports allow q-1 strict transitions).",
+  "Paper 000 claim CF(e) = Phi_w(e)/2 is false for the unweighted concatenated norm: two disjoint PR scenarios give CF = 1 but L1 distance 4 (RSI review R09).",
+  "Legacy solver issued is_certified=True with cost 0 on a closed non-exact annulus whose exact optimum is 9; closedness was used as exactness (R01). Repaired in 1.2.3.",
+  "Proposer-selected evaluator implies I(verdict; improvement) = 0 is refuted (Z-measurement gives 1 bit); g != v label inequality is a policy rule, not independence (R07).",
+  "Rust 'independent verification' of obstructions was metadata/digest parity only; a forged OVERLAP_GLUING_REFUSAL receipt passed (R03).",
+  "RSI-review 'distribution shift 100%' outcomes come from a prescribed defect injection (Phi_1 = 1/6 on equal reports), not a derived mechanism (R14).",
+  "README pins Lean 4.35.0 and Core.lean imports Mathlib; neither matches Omega's Lean 4.33 core-only policy, so nothing here can be copied, only reconstructed.",
+  "EmbeddedLimits anti_prediction_not_universal is only b != !b; it gives no self-knowledge limit beyond the adversarially coupled response (the note says so; ledger should too)."
+ ]
+}

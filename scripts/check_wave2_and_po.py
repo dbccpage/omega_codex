@@ -72,7 +72,7 @@ def run_po_and_gs_checks() -> int:
     if l1_res != Fraction(6):
         raise RuntimeError(f"gauge_selection.l1_norm failed: {l1_res!r}")
 
-    # Verify all 22 ProjectionObstruction Lean receipts via po.receipts
+    # Verify all 24 ProjectionObstruction Lean receipts via po.receipts
     po_receipt_count = 0
     for mod, rel in check_primitive_difference.RECEIPTS.items():
         if mod.startswith("ProjectionObstruction."):
@@ -80,8 +80,8 @@ def run_po_and_gs_checks() -> int:
             if not isinstance(rec_outcome, po.Accepted):
                 raise RuntimeError(f"PO receipt verification failed for {rel}: {rec_outcome!r}")
             po_receipt_count += 1
-    if po_receipt_count != 22:
-        raise RuntimeError(f"Expected 22 ProjectionObstruction receipts, found {po_receipt_count}")
+    if po_receipt_count != 24:
+        raise RuntimeError(f"Expected 24 ProjectionObstruction receipts, found {po_receipt_count}")
 
     return po_receipt_count
 

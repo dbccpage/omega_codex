@@ -1,0 +1,453 @@
+{
+ "unit": "PFP-08",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "operads/ slice of PFP: the Python skill operad (coloured planar multicategory with typed partial composition, residual monoid, registry, DDC tape parser, quotient candidates, HoTT-lite and 'cohomology' labels), governance rule stubs, and mutation-tested software receipts and planning snapshots. Mathematical content is small: value-checked planar associativity/interchange/unit laws on toy ops and C3 cochain fixtures already covered by DER-30/DER-13; the rest is operational specification with some exactness overclaims.",
+ "results": [
+  {
+   "id": "PFP-08/planar-sequential-assoc",
+   "statement": "For binary coloured ops A,B,C, substitute(substitute(A,i,B),i+j,C) = substitute(A,i,substitute(B,j,C)) on sources and on values, all i,j in {0,1}.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skill_operad/tests/test_operad_laws_on_values.py:test_nested_slot_reindexing_and_disjoint_interchange_on_values",
+   "admissions": [
+    "single colour Code",
+    "tuple-tagging bodies as value witness",
+    "only arity-2 instances"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no Lean planar operad; WDP O_Bridge (atlas ch.11 WDP-CH11-D03) is prose only. Index-shift associativity is a clean core-Lean theorem."
+  },
+  {
+   "id": "PFP-08/planar-parallel-interchange",
+   "statement": "Disjoint slots commute with reindexing: (A o_0 B) o_2 C = (A o_1 C) o_0 B; countermodel: (A o_1 B) o_0 C differs from A o_1 (B o_0 C).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "operads/skill_operad/tests/test_operad_laws_on_values.py:test_nested_slot_reindexing_and_disjoint_interchange_on_values",
+   "admissions": [
+    "single colour",
+    "tagged-tuple bodies"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Parallel-composition law plus a wrong-index countermodel; pairs with sequential associativity in one small module."
+  },
+  {
+   "id": "PFP-08/planar-identity-structural",
+   "statement": "Unit law holds for the structural identity(c) only; an op named id_Code with a different body is not absorbed (f o fake(3)=7, f o id(3)=4).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skill_operad/tests/test_operad_laws_on_values.py:test_identity_is_structural_not_a_name; domain/planar.py:_is_pure_identity",
+   "admissions": [
+    "private _identity flag marks units"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Unit laws are part of the planar operad slice; names never confer identity."
+  },
+  {
+   "id": "PFP-08/planar-typed-composition",
+   "statement": "ColoredOp.compose and Term require arity equality and inner target = outer source colour per slot, else ArityMismatch/ColorMismatch; composite sources are the concatenated inner sources.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/skill_operad/domain/planar.py:ColoredOp.compose,Term.__post_init__",
+   "admissions": [
+    "colours are strings",
+    "bodies arbitrary Python callables"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Defines the coloured planar multicategory carrier for the Lean slice (signatures as List Colour x Colour)."
+  },
+  {
+   "id": "PFP-08/residual-free-monoid-max",
+   "statement": "Residual = (obligation tuple under concatenation) x (risk under max), unit EMPTY; composition accumulates inner then outer residuals.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/skill_operad/domain/evidence.py:Residual; domain/planar.py:composed_body",
+   "admissions": [
+    "risk is a float >= 0",
+    "noncommutative tuple order"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Ordinary product monoid; associativity is trivial and float risk is a heuristic, not a measured cost."
+  },
+  {
+   "id": "PFP-08/registry-fail-closed-composition",
+   "statement": "ColouredOperad.add_composition refuses unknown ops, slot out of range, ill-typed slot, declared result with wrong composite signature, and rebinding an existing key (COMPOSITION_DRIFT).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skill_operad/coloured_operad.py:add_composition; tests/test_operad_hardening.py",
+   "admissions": [
+    "finite registry of named ops",
+    "composition is a lookup table"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Registry hygiene; makes o_i a partial function but asserts no associativity law."
+  },
+  {
+   "id": "PFP-08/registry-units-by-fiat",
+   "statement": "ensure_units writes K o_i id = K and id o_0 K = K into the table for every op, so left_unit/right_unit then hold by construction, not by evaluation.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/skill_operad/coloured_operad.py:ensure_units,left_unit,right_unit",
+   "admissions": [
+    "unit laws asserted as table rows"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "unit_law_evidence after ensure_units is supplied, not derived; ledger it so it is never cited as a law check."
+  },
+  {
+   "id": "PFP-08/registry-permute-not-action",
+   "statement": "permute(op,perm) mints a fresh op id op_p<perm>; permute(permute(op,(1,0)),(1,0)) yields op_p10_p10, not op, so the declared S_n equivariance is not a group action.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/skill_operad/coloured_operad.py:permute,ensure_symmetric_closure",
+   "admissions": [
+    "equivariant flag declared per op"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Symmetric structure is nominal; SEMANTICS_MAP itself says no equivariance law may be inferred."
+  },
+  {
+   "id": "PFP-08/assoc-open-live-corpus",
+   "statement": "Associativity on the live skill-workflow corpus is OPEN: the former witness used a deleted operation; the composition matrix declares no associativity law and audits refuse zero-of-zero as confirmed.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "operads/skill_operad/_docs/SEMANTICS_MAP.md:Honest limits 5; tests/test_associativity_witness.py",
+   "admissions": [
+    "composition matrix has one declared edge"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct self-limitation; the abstract laws are value-checked only on toy ops (see planar-sequential-assoc)."
+  },
+  {
+   "id": "PFP-08/ddc-residual-classifier",
+   "statement": "DDC tape effect: exact iff terminal Phi1+Gamma2 = 0; residual_contractive iff terminal < initial; else non_contractive; FALSE_EXACTNESS_CLAIM refuses 'exact' registration otherwise.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/skill_operad/ddc_operad_parser.py:_calculate_residuals,compress_to_operad_signature",
+   "admissions": [
+    "Phi1, Gamma2 read from tape payload, not recomputed",
+    "scalar sum of degree-1 and degree-2 quantities"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification over supplied numbers; Omega's exactness results (DER-30, DER-54) are degree-wise."
+  },
+  {
+   "id": "PFP-08/ddc-exact-cancellation",
+   "statement": "The classifier can label a run exact with nonzero obstruction: signed Phi1=-1, Gamma2=1 sum to 0, and a float 1e-7 becomes Fraction 0 via limit_denominator(10^6).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/skill_operad/ddc_operad_parser.py:_canonical_fraction,_calculate_residuals",
+   "admissions": [
+    "no sign or per-degree check",
+    "float inputs approximated"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete defect contradicting the 'exact rational residual' claim; record in ledger."
+  },
+  {
+   "id": "PFP-08/ddc-runtime-laws",
+   "statement": "Tape laws: letters in A_DDC; nothing after T; after M only C/Lambda/T; E never raises Phi1/Gamma2 vs previous step; C on unchanged carrier never lowers residual.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skill_operad/ddc_operad_parser.py:_verify_ddc_laws; tests/test_ddc_operad_parser.py",
+   "admissions": [
+    "8-letter alphabet supplied",
+    "monotonicity checked only against immediately preceding step"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Workflow-tape validation; 'context exposure is not repair' echoes Omega readout/repair separation but is not a mathematical result."
+  },
+  {
+   "id": "PFP-08/c3-nonclosed-cochain-fixture",
+   "statement": "On filled C3 with cochain 1 on each cyclically oriented edge, the face coboundary is 3 != 0, so the bout is BOUNDED_RESIDUAL; zero cochain gives Phi1=Gamma2=0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skill_operad/tests/test_nonzero_obstruction_operad_refusal.py:nonzero_bout_run_dir; tests/test_operad_compression.py",
+   "admissions": [
+    "carrier, orientation and cochain supplied",
+    "measurement done in adversary module outside unit"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-30"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Filled-triangle exactness ker d1 = im d0 is DER-30 (Obstruction.lean:tri_d1_d0, GenesisIncidence.lean:filled_kernel_equals_face_image)."
+  },
+  {
+   "id": "PFP-08/coefficient-sensitive-plan",
+   "statement": "Planned fixture: claims over F2 do not transfer to Q cochains without a coefficient map; record cycle/boundary ranks separately per field. No fixture exists (RESEARCH_HOLD).",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "operads/receipts/oewas007_20261010/planning_default_ic/command_navigation_before/product_planning_office/plans/epics/oerust/epic_oe_oerust_004_coefficient_sensitive_obstructions_plan.md",
+   "admissions": [
+    "finite complex unspecified"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-13"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-13 already gives F2 vs Z triangle/tetrahedron coboundary and orientation intertwiner."
+  },
+  {
+   "id": "PFP-08/epic-plan-snapshots",
+   "statement": "101 oewas007 planning snapshots (epics for meron replay, MUB6 audit, d1 d0 lesson, coherence obligations) are plan custody copies made by product_planning_office prior_art_epic_audit.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/receipts/oewas007_20261010/planning_default_ic/",
+   "admissions": [
+    "plans assert no results"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Planning metadata only; any mathematics they name lives in other units or Omega nodes."
+  },
+  {
+   "id": "PFP-08/local-green-not-global",
+   "statement": "AGT-CORE-0001: LocalGreen never implies GlobalGreen; a global verdict is a separate host-verified record, not an aggregate of local passes.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/registry/rule-core-composition.md:AGT-CORE-0001",
+   "admissions": [
+    "governance rule, no model"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Governance slogan; Omega's formal analogue is the LGGR pair obstruction (finite_localGreenGlobalRed) and DER-89 kleene_locally_confluent/kleene_not_confluent."
+  },
+  {
+   "id": "PFP-08/role-separation",
+   "statement": "AGT-CORE-0004: one host-observed invocation cannot fill two of producer, evaluator, witness; proposal, validation, evaluation, witness and global checks stay separate.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/registry/rule-core-composition.md:AGT-CORE-0004",
+   "admissions": [
+    "invocation identity supplied by host"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Matches Omega's rule separating specification from performed witnessing; nothing to add."
+  },
+  {
+   "id": "PFP-08/meta-operad-cohomology-labels",
+   "statement": "HOMC-v1 'ObstructionCohomology H^0..H^2' assigns integer degree tags to antibody findings; no cochain complex, coboundary or quotient is computed.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/skill_operad/meta_operad.py:CohomologyDegree,ObstructionClass",
+   "admissions": [
+    "degree chosen by code path"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Cohomology vocabulary without cohomology; overclaim, not a result."
+  },
+  {
+   "id": "PFP-08/hott-lite-paths",
+   "statement": "Python Path/transport/Homotopy2Cell objects with inverse and concatenation over operad candidates; 'hallucination obstruction witness' is a labelled failed path.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/skill_operad/domain/hott.py; hott.py",
+   "admissions": [
+    "paths are lists of steps; no identity-type semantics"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Groupoid bookkeeping only; Omega's path categories (DER-31 Path.comp_assoc) are the formal counterpart if ever needed."
+  },
+  {
+   "id": "PFP-08/quotient-candidates-never-merge",
+   "statement": "Symmetric/quotient analysis groups ops by colour signature and scalar residual as merge candidates only; equal signature is necessary, never sufficient, for merging.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "operads/skill_operad/quotient_operad.py; symmetric_quotient.py; execute_operadic_compression.py",
+   "admissions": [
+    "signature equality as proxy",
+    "scalar residual rows"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct caution (github vs 0-oe-commit share [State]->State); no theorem."
+  },
+  {
+   "id": "PFP-08/software-repair-receipts",
+   "statement": "Mutation-tested repairs (workflow BAD_STEP, duplicate JSON/YAML key refusal, canonical-zero digest ineligible, specialization narrowing) record RED, GREEN and restored bytes; AuthorityEffect None.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/receipts/{oewas_002_*,oewas_006_*,oewas_008_*,oewas_native_lifecycle_*,typed_contract*,unique_yaml_20261010,oewas009_20261011}",
+   "admissions": [
+    "host test runs",
+    "hand-sampled; bulk JSON generated by run scripts"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Software-engineering evidence for the PFP estate; no mathematical content for Omega."
+  },
+  {
+   "id": "PFP-08/math-rules-index-stubs",
+   "statement": "rules/math, genesis, papers files are index stubs pointing to rule_details outside this unit; they state titles (Bianchi identities, dual circulation feasibility) but no statements.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/rules/math/rl_cochain_defect_and_guarded_descent_invariants.md",
+   "admissions": [
+    "content lives in skills/techne-documentation-manager/references"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Titles only; map their detail files in the unit that owns skills/."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Lean: coloured planar operad partial composition laws",
+   "goal": "Core-Lean signatures (List C x C) with o_i, unit laws, sequential associativity with index shift, parallel interchange for disjoint slots, and the wrong-index countermodel on a 1-colour instance.",
+   "result_ids": [
+    "PFP-08/planar-sequential-assoc",
+    "PFP-08/planar-parallel-interchange",
+    "PFP-08/planar-identity-structural",
+    "PFP-08/planar-typed-composition"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PlanarOperadComposition.lean",
+    "docs/planar_operad_composition_verification.json",
+    "dag: new DERIVED node citing PFP@8050c66 operads/skill_operad/domain/planar.py"
+   ],
+   "dag_attach": [
+    "TFQ-0550"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 14,
+   "value": "medium",
+   "why": "Omega cites a coloured planar operad (WDP-CH11-D03 O_Bridge) only in prose; this supplies its laws formally with explicit carrier, no Mathlib, and a countermodel."
+  },
+  {
+   "title": "Ledger: PFP-08 skill-operad counterparts and overclaims",
+   "goal": "Record that units and S_n action are asserted not derived, DDC 'exact' can hide cancelled or rounded obstruction, cohomology labels compute nothing, and map C3/F2 fixtures to DER-30/DER-13.",
+   "result_ids": [
+    "PFP-08/registry-units-by-fiat",
+    "PFP-08/registry-permute-not-action",
+    "PFP-08/ddc-exact-cancellation",
+    "PFP-08/meta-operad-cohomology-labels",
+    "PFP-08/c3-nonclosed-cochain-fixture",
+    "PFP-08/coefficient-sensitive-plan",
+    "PFP-08/local-green-not-global",
+    "PFP-08/assoc-open-live-corpus"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10_pfp/PFP-08_ledger.md",
+    "research/integration/legacy_2026-11-10_pfp/claim_registry.json (PFP-08 rows)"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "DER-13",
+    "TFQ-0554"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Prevents importing operational labels (exact, cohomology, equivariant) as formal results and records concrete defects with reproducible inputs."
+  },
+  {
+   "title": "Check: degree-wise exact residual classifier",
+   "goal": "Small Fraction-only script classifying a run exact only if Phi1 = 0 and Gamma2 = 0 separately, rejecting floats; regression cases Phi1=-1,Gamma2=1 and 1e-7.",
+   "result_ids": [
+    "PFP-08/ddc-residual-classifier",
+    "PFP-08/ddc-exact-cancellation"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10_pfp/checks/degree_wise_exactness_check.py"
+   ],
+   "dag_attach": [
+    "DER-54"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Encodes the degree-wise exactness that DER-54 states; only useful if Omega ever consumes tape receipts."
+  }
+ ],
+ "errors_or_overclaims": [
+  "ddc_operad_parser labels a run 'exact' when terminal Phi1+Gamma2 = 0: signed values Phi1=-1, Gamma2=1 cancel, so nonzero obstruction passes as exact.",
+  "_canonical_fraction converts floats with limit_denominator(10^6): residual 1e-7 becomes 0 and is classified exact, contradicting 'exact rational residual receipts'.",
+  "Summing a degree-1 defect and a degree-2 charge into one scalar residual mixes incomparable quantities; 'contractive' (terminal < initial sum) is not a contraction in any norm.",
+  "ColouredOperad.ensure_units inserts unit-law rows by fiat; left_unit/right_unit and unit_law_evidence then report laws that were supplied, not checked.",
+  "permute mints op_p<perm> ids so applying (1,0) twice gives op_p10_p10 not op: the declared symmetric-group action fails the group-action law.",
+  "meta_operad 'ObstructionCohomology H^0-H^2' and hott.py 'hallucination obstruction' are tags on findings; no cochains, coboundaries or homotopies are computed.",
+  "_verify_ddc_laws checks E-monotonicity only against the immediately preceding step, so a later rise after an intervening non-E step is not detected."
+ ]
+}

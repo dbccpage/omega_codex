@@ -1,0 +1,850 @@
+{
+ "unit": "PFP-24",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Author-review bundle (2026-10-23) of PFP papers 009 and 023-029. 009 is a claim-review protocol with a triangle cycle-sum example, an audit of a legacy gate, and copies of SLevel/RuntimeLimits/TriggerNotLicense/Level15 Lean. Papers 023-026 give finite scope, re-entry, gluing and quotient results that Omega mostly has already. Paper 027 adds k-cycle weighted l1 repair, guard-kernel, chord and syndrome results. Papers 028-029 are implementation and methods drafts.",
+ "results": [
+  {
+   "id": "PFP-24/triangle-potential-subtraction-keeps-cycle-sum",
+   "statement": "On triangle (0,1),(1,2),(2,0) with h=(1/3,1/3,1/3), f=(0,1/3,2/3): h-df=(0,0,1), cycle sum stays 1; replacing h by df gives sum 0 (a different input).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/code/triangle_cycle_sum.py:edge_differences,cycle_sum",
+   "admissions": [
+    "oriented triangle edges fixed",
+    "exact Fraction values; floats/bools refused"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-09/coboundary-cycle-sum-zero and PFP-14/triangle-cycle-sum-gauge; 4 package tests pass."
+  },
+  {
+   "id": "PFP-24/adversary-gate-input-replacement-audit",
+   "statement": "At audited commit 30609de2 the Adversary gate AUTHORIZED cochain (1,1,1) (cycle sum 3): Act IV replaced the cochain by zeros and Act VII scored the replacement.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/paper.md:Appendix A.1; 009/docs/historical_evidence/adversary_gate_falsifiers.json:F1",
+   "admissions": [
+    "retained JSON record only; gate not re-run",
+    "default scorer returns l1 mass as Phi1 and Gamma2=0 always"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Clean instance of the laundering pattern 'certify a replaced input'; worth a ledger entry next to Omega's input-identity rules."
+  },
+  {
+   "id": "PFP-24/adversary-gate-keyword-and-phantom-evidence-audit",
+   "statement": "Same gate: a critique blocked iff its text contained DEFECT/FLAW (F2a/F2b); evidence refs were SHA-256 of the run key and witness fields annihilates_coboundary/norm_bounded were constant True (F3).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/paper.md:Appendix A.2-A.3; 009/docs/historical_evidence/adversary_gate_falsifiers.json:F2a,F2b,F3",
+   "admissions": [
+    "retained record; fixes cited to commit a054c8ce1 not in this repo"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's certificate already demands a cocycle field; this is a legacy-engine defect record, cite only."
+  },
+  {
+   "id": "PFP-24/templated-challenge-receipts-audit",
+   "statement": "C012 copy of governance/adversary_gate.py emits narrative '100% concordance' and a 'repaired' step tape for a REFUSE run with 0 cases; hash chain over the template is internally consistent.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/paper.md:Appendix A.4; adversary_gate_falsifiers.json:F4",
+   "admissions": [
+    "36 challenge copies counted by the author, not re-counted here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Shows a consistent digest chain says nothing about content; operational finding about another repo."
+  },
+  {
+   "id": "PFP-24/recorded-bout-confusion-counts",
+   "statement": "Retained 10-trial trace: adversary challenged 6/6 checker-refused and 2/4 not-refused proposals (cells 6,0,2,2); field adversary_caught_am is True in all 10 records.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/code/tests/test_recorded_bout_counts.py; 009/docs/historical_evidence/demo2_r7_adversarial_debate_1790210039.jsonl",
+   "admissions": [
+    "labels are historical checker verdicts, not ground truth",
+    "model identities only in receipt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Descriptive recount of one historical run; withdraws a 10/10 figure. No mathematical content for Omega."
+  },
+  {
+   "id": "PFP-24/terminal-reality-gate-toy",
+   "statement": "evaluate_terminal_reality_gate routes supplied (phi1,gamma2,semiotic_clean,debt) to PASS_TO_MASTER iff both zero and clean, OPEN_RESIDUAL iff phi1>0,gamma2=0,no debt, else REFUSE.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/code/tests/test_009_adversarial_reality_gate.py:evaluate_terminal_reality_gate",
+   "admissions": [
+    "scores and flags supplied, never computed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Supplied-input branch table; the paper itself states it verifies nothing."
+  },
+  {
+   "id": "PFP-24/level15-proposal-non-authority",
+   "statement": "MSSN.Level15.theorem1_proposal_non_authority: StateKind constructors .proposal/.candidateTrace are not .terminalAuthority.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/Level15AuthorityCalculus.lean:theorem1_proposal_non_authority",
+   "admissions": [
+    "five-constructor inductive chosen",
+    "DecidableEq"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0589"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Constructor disjointness only; Omega's evaluation_does_not_determine_authorization is the substantive form."
+  },
+  {
+   "id": "PFP-24/level15-self-critique-non-verification",
+   "statement": "theorem2_self_critique_non_verification: with independence defined as gen.paramHash != ver.paramHash, no AgentState is independent of itself.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/Level15AuthorityCalculus.lean:theorem2_self_critique_non_verification",
+   "admissions": [
+    "independence defined as unequal Nat hash"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Irreflexivity of a defined inequality; no statistical independence content."
+  },
+  {
+   "id": "PFP-24/level15-definitional-kernels",
+   "statement": "theorem4/5/6/9/11/12/15 restate their definitions: refusal kept by identity extension, runBounded fuel instance, mod 997 congruence, dual-primal=0 -> equal, tokens copied, Bool or, if-split.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/Level15AuthorityCalculus.lean:theorem4..theorem15",
+   "admissions": [
+    "each conclusion is built into the defining function"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:zero_gap_identity (theorem9)"
+   },
+   "verdict": "SKIP",
+   "reason": "Tautological wrappers; theorem9 duplicates ZeroGap.zero_gap_identity."
+  },
+  {
+   "id": "PFP-24/licensed-lift-structure-projections",
+   "statement": "SLevel: licensed_lift_forces_next_level, licensed_lift_consumes_budget, licensed_lift_not_silent_on_declared_structure project the three LicensedLift fields.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/SLevel.lean:licensed_lift_*",
+   "admissions": [
+    "LicensedLift is a structure whose fields are the conclusions"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/SLevel.lean (archival copy, not integrated)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Field projections; archival copy already in Omega research/, same as PFP-04/enc-lift-license reasoning."
+  },
+  {
+   "id": "PFP-24/packet-shape-forgets-semantic-truth",
+   "statement": "packet_shape_forgets_semantic_truth: no F : Unit -> Bool recovers semanticTruth from the constant packetShape over PromptWorld {faithful, silentMutation}.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/SLevel.lean:packet_shape_forgets_semantic_truth",
+   "admissions": [
+    "two-world carrier",
+    "readout chosen constant"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder, evaluation_does_not_determine_authorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Instance of Omega's equal-report/opposite-decision non-factorization (TFQ-0626)."
+  },
+  {
+   "id": "PFP-24/packetization-contract-fidelity",
+   "statement": "packetization_contract_preserves_fidelity / _no_authority: a PacketizationContract whose sound field asserts Fidelity and authorityEffect=none yields both for each compiled packet.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/SLevel.lean:packetization_contract_preserves_fidelity",
+   "admissions": [
+    "soundness supplied as a structure field",
+    "fields are Strings"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Projection from an assumed contract; no compiler is constructed."
+  },
+  {
+   "id": "PFP-24/zero-budget-trigger-countermodel",
+   "statement": "PaperER007.exists_populated_zero_budget_trigger_without_license: SLevel n=3 with liftBudget 0 and both trigger flags true admits no LicensedLift target.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/TriggerNotLicense.lean:exists_populated_zero_budget_trigger_without_license",
+   "admissions": [
+    "strict budget drop built into LicensedLift",
+    "Nat budget"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:reentry_budget_bound (analogous budget exhaustion)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Nat.not_lt_zero on a declared field; archival copy in research/; Omega's reentry budget bound covers the idea."
+  },
+  {
+   "id": "PFP-24/same-level-target-not-lift",
+   "statement": "same_level_target_not_licensed_lift and no_budget_drop_blocks_licensed_lift: a target with equal level n or equal liftBudget is never a LicensedLift.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/RuntimeLimits.lean:same_level_target_not_licensed_lift",
+   "admissions": [
+    "definitions of LicensedLift and sameLevelTarget"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Field contradictions; no new mathematics."
+  },
+  {
+   "id": "PFP-24/public-prompt-memory-redaction",
+   "statement": "redacted_prompt_memory_is_public_safe, raw_prompt_blocks_public_memory, append_*_preserves_raw_free: a ledger stays raw-free under appends of redacted events.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/RuntimeLimits.lean:append_safe_prompt_memory_preserves_raw_free",
+   "admissions": [
+    "Bool flags model presence of raw prompt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational privacy bookkeeping, outside Omega scope."
+  },
+  {
+   "id": "PFP-24/refusal-calibration-kernels",
+   "statement": "calibrated_refusal_not_autoimmune_exceeded and zero_false_refusal_budget_forces_zero_false_refusals: le vs lt exclusivity and le 0 -> = 0 on Nat counts.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/RuntimeLimits.lean:calibrated_refusal_not_autoimmune_exceeded",
+   "admissions": [
+    "counts supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Nat order facts with operational names."
+  },
+  {
+   "id": "PFP-24/axiom-census",
+   "statement": "axiom_report.txt: 32 named theorems, 28 axiom-free, 4 use propext/Quot.sound; full census 516 declarations under propext, Quot.sound, Classical.choice (Lean 4.34.0, no Mathlib).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/lean4/axiom_report.txt; 009/lean4/full_axiom_report.txt",
+   "admissions": [
+    "retained report; not rebuilt here",
+    "toolchain 4.34.0 differs from Omega 4.33"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Census of copied modules; nothing here needs porting."
+  },
+  {
+   "id": "PFP-24/terminalizer-policy-not-typechecked",
+   "statement": "Paper 009 records that lean4/TerminalizerPolicy.lean imports Mathlib and carries a warning that its declarations were never typechecked; it must not be cited as a compiled theorem.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/009/paper.md:Section 5; 009/claim_ledger.md:G009-09",
+   "admissions": [
+    "source header read by author at 52cb545"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Stale-claim flag worth carrying into Omega's legacy claim ledger so the file is never cited as proved."
+  },
+  {
+   "id": "PFP-24/task-bound-scope-theorem",
+   "statement": "If each invoked checker satisfies C_j accept -> R_j, a receipt admitting J_checked establishes exactly the conjunction over J_checked; nothing for another task, witness or unchecked index.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/023/paper.md:Section 2",
+   "admissions": [
+    "checker soundness supplied",
+    "task identity (D,R,H) bound in receipt"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Pointwise soundness is Omega's realized_repair_is_sound / Sound (DER-41); the scope limit is the countermodel below."
+  },
+  {
+   "id": "PFP-24/correct-witness-false-universal",
+   "statement": "On D={0,1}^2, R(x,y): x+y=1, witness (1,0) passes, yet 'every solution has x=1' is false since (0,1) also solves; equation receipt cannot certify the sentence.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/023/code/replay.py; 023/paper.md:Section 3",
+   "admissions": [
+    "Bool x Bool carrier",
+    "universal claim chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decide-level countermodel: checked predicate true, unchecked one false. Not in Omega's Lean; 3-4 decls."
+  },
+  {
+   "id": "PFP-24/reentry-composition-and-budget",
+   "statement": "Backward solution maps compose b0..b(n-1); forward coverage maps compose oppositely; if every op costs >= delta>0 under one budget B, at most floor(B/delta) ops run.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/024/paper.md:Section 2",
+   "admissions": [
+    "edge obligations supplied",
+    "rational costs"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:Transport.comp, transported_sound, reentry_budget_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves transport composition, transported soundness and the unit-cost re-entry budget bound (DER-41, TFQ-0655)."
+  },
+  {
+   "id": "PFP-24/soundness-not-coverage",
+   "statement": "Original solution set {0}, target solution set empty: the empty backward map is sound but no forward coverage exists, so a target search fails despite an original solution.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/024/paper.md:Section 3",
+   "admissions": [
+    "two-system carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exact counterpart in Omega on Bool."
+  },
+  {
+   "id": "PFP-24/antibody-transfer-counterexample",
+   "statement": "On {0,1}, rejection r rejects 1; sound for Sol(P)={0} (r w -> w not in Sol). For P' with Sol={1}, r rejects the only solution: source-sound rejection does not transfer.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/024/code/replay.py; 024/paper.md:Section 4",
+   "admissions": [
+    "Bool carrier",
+    "two solution sets chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Absent from Omega; pairs with soundness_does_not_give_coverage as a task-change countermodel."
+  },
+  {
+   "id": "PFP-24/finite-gluing-theorem",
+   "statement": "A locally permitted family glues to a unique assignment on the union of scopes iff all pairs agree on overlaps; if scopes cover V, compatible families biject with global solutions.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/025/paper.md:Section 2",
+   "admissions": [
+    "explicit finite relations",
+    "full-domain unary relations for uncovered variables"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing, restrict_glue"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves gluing for arbitrary covered scopes (DER-66, TFQ-0656)."
+  },
+  {
+   "id": "PFP-24/three-agent-cycle-obstruction",
+   "statement": "Boolean x,y,z with x=y, y=z, z!=x: each local relation has 2 rows but no global assignment; replacing z!=x by z=x gives exactly (0,0,0),(1,1,1).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/025/code/replay.py; 025/paper.md:Section 3",
+   "admissions": [
+    "Bool domain",
+    "three binary scopes"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same frustrated 3-window parity countermodel; also FoundationalBridges.frustrated_spin_cycle_no_joint_assignment."
+  },
+  {
+   "id": "PFP-24/exact-operation-cost-quotient",
+   "statement": "A report q admits an exact quotient preserving action domains, costs, successor fibres and terminal labels iff each fibre agrees on labels, enablement, enabled cost and successor fibre.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/026/paper.md:Section 2",
+   "admissions": [
+    "deterministic partial transitions",
+    "positive rational costs"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ExactProgressQuotient.lean:exact_quotient_exists_iff, exact_preserves_all_budgets"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the iff for nondeterministic games, a superset (TFQ-0654)."
+  },
+  {
+   "id": "PFP-24/coarsest-stable-refinement",
+   "statement": "Splitting blocks by (disabled | exact cost, successor block) from q0 stops after <= |X|-1 splits at the coarsest stable refinement of q0.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/026/paper.md:Section 3",
+   "admissions": [
+    "finite X",
+    "DecidableEq on states and reports"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ExactProgressQuotient.lean:coarsest_reported_refinement; BeliefGameQuotient.lean:coarsest_stable_relation"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the refinement construction and coarsest-stable theorem."
+  },
+  {
+   "id": "PFP-24/output-only-compression-countermodel",
+   "statement": "States a,b both report 0 and both reach the terminal by finish, at cost 1 vs 3: merging them keeps current output but changes future cost; also direct cost 5 vs two-step cost 2.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/026/code/replay.py; 026/paper.md:Section 4",
+   "admissions": [
+    "two-state table",
+    "costs chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small decide-level countermodel to FiberExact.price; the fiber law is in Omega but no concrete cost witness is."
+  },
+  {
+   "id": "PFP-24/channel-independent-soundness",
+   "statement": "If decoder D binds replies to task P and checker C is sound (accept -> R), no message yields an accepted invalid candidate, for every proposal distribution mu; no coverage follows.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 1",
+   "admissions": [
+    "decoder binding supplied",
+    "checker soundness supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Pointwise soundness; the measure-zero clause is immediate. Omega DER-41."
+  },
+  {
+   "id": "PFP-24/k-cycle-weighted-l1-lightest-edge",
+   "statement": "Directed k-cycle, claims c, weights w>0, s=sum c: im d0 = {sum=0} via prefix-sum potential; any repair Delta with sum Delta=-s costs sum w|Delta| >= w_min|s|, attained on a lightest edge.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 2; 027/code/replay.py:verify_cochain_primal_dual",
+   "admissions": [
+    "single k-gon face",
+    "Q coefficients",
+    "w_min supplied as min"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero (im d0 in ker only); WdpBatch4.lean:weighted_l1_weak_duality_triangle (k=3)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has k=3 weighted duality and k-cycle telescoping but not the general-k converse, weighted lower bound, or lightest-edge attainment."
+  },
+  {
+   "id": "PFP-24/partial-guard-false-green-kernel",
+   "statement": "Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection with Z\\{0}; the induced cochain has cycle sum -ds, so Layer 3 refuses it.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 6; 027/code/replay.py:verify_partial_vs_complete_guard_kernel",
+   "admissions": [
+    "integer claims",
+    "lightest edge fixed by w",
+    "4-slot tuple encoding"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Concrete missing-equation countermodel: a local guard is green yet the global sum is red. Fits the k-cycle slice."
+  },
+  {
+   "id": "PFP-24/operad-ideal-absorption",
+   "statement": "Defective prompt trees form a two-sided ideal I of the coloured operad; O/I with NullTree 0 satisfies f o_m 0 = 0 = 0 o_m g, and T!=0 iff every leaf, parameter and graft is well-formed.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 3; 027/code/replay.py:verify_operad_ideal_absorption",
+   "admissions": [
+    "defect predicate hereditary by definition",
+    "operad of prompt trees not formalised"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Ideal property is immediate from hereditary defects; the 'iff' is the definition of I. Cite only."
+  },
+  {
+   "id": "PFP-24/bpe-prefix-mask-viability",
+   "statement": "Masking logits to tokens tau with S||tau in Pref(L_k) (plus eos iff S in L_k) keeps every prefix viable and makes every eos-terminated output parse as k integer slots.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Proposition 4; 027/code/replay.py:verify_bpe_prefix_automaton",
+   "admissions": [
+    "prefix language L_k regular and supplied",
+    "eos not in V"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard constrained-decoding invariant; outside Omega's mathematical scope."
+  },
+  {
+   "id": "PFP-24/guarded-retry-admission-rate",
+   "statement": "With sound-complete stage-1 guard and conditionally independent retries, admission within R attempts is 1-(1-p1)(1-p_retry)^(R-1) and admitted stage-2 precision equals p2(y*|x,z1*).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 5",
+   "admissions": [
+    "conditional independence of retries assumed",
+    "probabilities supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Elementary probability under a strong independence assumption; no Omega target."
+  },
+  {
+   "id": "PFP-24/chord-decoupling-tree-dominant-optimality",
+   "statement": "Chord-cycle incidence on chords is I_b1; setting chords to the tree-potential difference gives an exact coboundary; if w_e >= sum of chord weights through e it is l1,w-optimal with cost sum w_g|r_m|.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 7; 027/code/replay.py:verify_c006_k4_triangular_decoupling_and_visibility_gap",
+   "admissions": [
+    "connected graph",
+    "spanning tree supplied",
+    "tree-dominant weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean (star-tree normalisation on complete tables only)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Optimality is correct via dual z=sum sgn(r_m)w_g gamma_m; worth an exact-rational check on K4/K33 with random tree-dominant weights."
+  },
+  {
+   "id": "PFP-24/two-stage-slot-arity",
+   "statement": "Tree-then-chord staging lowers max slot arity from |V|-1+2b1 to max(|V|-1,b1): (13,17,16,21,21)->(5,7,6,9,7) on K33, Q3, K5, Petersen, W7 (8 vertices).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 8; 027/code/replay.py:verify_c006_higher_betti_2stage_slot_arity_and_decoupling",
+   "admissions": [
+    "prompt slot encoding chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Arithmetic on prompt formats; numbers check (W7 must mean the 8-vertex wheel, b1=7)."
+  },
+  {
+   "id": "PFP-24/fredholm-alternative-fundamental-cycles",
+   "statement": "For connected G with spanning tree T: d in im d0 iff every chord-cycle holonomy r_m = d_g - (p_T(v)-p_T(u)) vanishes; a nonzero r_m names an explicit contradiction cycle.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 9; 027/code/replay.py:verify_c005_dichotomic_fredholm_guard",
+   "admissions": [
+    "connected graph",
+    "integer edge data"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, finite_obstruction_certificate_complete"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has the root-normalisation criterion on complete tables (DER-47); sparse-graph form is standard and covered by DER-64 framing."
+  },
+  {
+   "id": "PFP-24/cohomological-syndrome-decoding",
+   "statement": "r* = S c with ker S = im d0; a single-edge replacement c - delta e_e is exact iff r* = delta S_{.,e}; chord corruptions have unit syndrome support.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 10; 027/code/replay.py:verify_c001_syndrome_decoding_and_path_integrated_guard",
+   "admissions": [
+    "fundamental cycle matrix S from chosen T",
+    "single-edge error model"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Correct linear algebra, but identification is not unique (see errors); record in DAG prose beside DER-47 rather than code."
+  },
+  {
+   "id": "PFP-24/tree-defect-migration",
+   "statement": "One error on tree edge e* shifts potentials on the whole subtree below e* while the edge residual is nonzero only at e*; edge-local retry chases it, B_T^-1 fixes it in one step.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 11",
+   "admissions": [
+    "single error model",
+    "rooted spanning tree"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Diagnostic heuristic for prompt pipelines; not an Omega result."
+  },
+  {
+   "id": "PFP-24/status-label-false-solved-kernel",
+   "statement": "A status-only guard admits infinitely many SOLVED replies with false witnesses; an exact certificate checker empties that set; qwen-2.5-7b landed in it on 10/10 of C011-C020 at attempt 1.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 12; 027/paper.md:Section 6.10",
+   "admissions": [
+    "receipts in pfp/tests/demo_004 not present at 8050c66",
+    "single model run"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Status label vs certificate is Omega's report/decision separation; the 10/10 figure is an unreplayable empirical record."
+  },
+  {
+   "id": "PFP-24/prompt-channel-empirical-trials",
+   "statement": "Sections 6.2-6.10 report Qwen2.5-0.5B, gpt-4o-mini and other runs over C004/C006/C005/C001 boards with exact-repair counts per staging.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/027/paper.md:Section 6",
+   "admissions": [
+    "provider runs; receipts outside the package"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical model behaviour, not mathematics; receipts unavailable at this commit."
+  },
+  {
+   "id": "PFP-24/operadic-ddc-code-repair",
+   "statement": "Paper 028: one provider-free supplied patch passes six source-bound operations on an isolated copy, repairing one branch while a negative control stays failing.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/028/paper.md; 028/docs/observed_execution.json",
+   "admissions": [
+    "single example",
+    "external subsystems (OEOP, Adversary, OEEIS)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Implementation study; the paper itself disclaims any theorem."
+  },
+  {
+   "id": "PFP-24/harness-evolution-protocol",
+   "statement": "Paper 029: harness re-entry with ancestry, isolation, one durable budget, public/private grading split; the $40 campaign was deferred, so no trials or transfer results exist.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/029/paper.md; 029/docs/source_to_claim_map.md",
+   "admissions": [
+    "frozen protocol, not executed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Methods draft with no results; outside Omega's mathematical scope."
+  },
+  {
+   "id": "PFP-24/harness-review-archives",
+   "statement": "Three zip bundles (3486, 41, 50 members) copy omega_engine_atlas/coda_atlas PFP paper trees for author, offline and Windows review.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/pfp_harness_author_review_2026-10-23.zip; offline_followup/*.zip; windows_review/*.zip",
+   "admissions": [
+    "contents sampled by listing names only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Packaging copies of papers mapped elsewhere; no new statements."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "k-cycle weighted l1 repair and false-green guard kernel",
+   "goal": "Prove on Fin k -> Int: zero-sum iff coboundary via prefix potential; sum w|Delta| >= w_min|s| for sum Delta=-s; lightest-edge attainment; partial-guard kernel bijects with nonzero ds.",
+   "result_ids": [
+    "PFP-24/k-cycle-weighted-l1-lightest-edge",
+    "PFP-24/partial-guard-false-green-kernel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/GaugeRigidity/CycleWeightedRepair.lean",
+    "docs/cycle_weighted_repair_verification.json",
+    "dag node DER-95 (proposed)"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "TFQ-0604",
+    "DER-47"
+   ],
+   "depends_on_omega": [
+    "ProjectionObstruction.GaugeRigidity.CycleQuotient"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Generalises Omega's k=3 weighted duality (WdpBatch4) to every k with explicit task (cycle repair), class (all integer edge edits) and cost (weighted l1). Source rev 8050c66 / 52cb545."
+  },
+  {
+   "title": "Task-change and scope countermodels",
+   "goal": "Decide-level Lean countermodels: correct witness with false universal claim (x+y=1 on Bool^2), antibody transfer failure on {0,1}, and output-only compression that changes future cost.",
+   "result_ids": [
+    "PFP-24/correct-witness-false-universal",
+    "PFP-24/antibody-transfer-counterexample",
+    "PFP-24/output-only-compression-countermodel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ScopeTransferCountermodels.lean",
+    "docs/scope_transfer_countermodels_verification.json"
+   ],
+   "dag_attach": [
+    "DER-41",
+    "TFQ-0655",
+    "TFQ-0654"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.FaithfulRepresentation",
+    "WitnessedDifference.ExactProgressQuotient"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Completes Omega's soundness/coverage pair with the missing task-change and cost-witness countermodels, each tied to an existing theorem it shows to be needed."
+  },
+  {
+   "title": "Tree-dominant chord repair optimality check",
+   "goal": "Exact-rational script: on K4, K33, Q3, K5, Petersen with random tree-dominant weights, verify chord-only repair equals LP optimum and the dual z=sum sgn(r_m)w_g gamma_m is feasible with zero gap.",
+   "result_ids": [
+    "PFP-24/chord-decoupling-tree-dominant-optimality",
+    "PFP-24/cohomological-syndrome-decoding"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/tree_dominant_chord_repair.py"
+   ],
+   "dag_attach": [
+    "DER-47",
+    "DER-64"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Checks a correct but unformalised weighted optimality claim with a dual certificate; also records syndrome non-uniqueness on series/bridge tree edges."
+  },
+  {
+   "title": "PFP-IX review audit ledger entries",
+   "goal": "Add ledger rows: Adversary gate input-replacement laundering (F1), constant witness fields (F3), TerminalizerPolicy untypechecked, Level15 tautologies, and 027 stale replay receipt.",
+   "result_ids": [
+    "PFP-24/adversary-gate-input-replacement-audit",
+    "PFP-24/adversary-gate-keyword-and-phantom-evidence-audit",
+    "PFP-24/terminalizer-policy-not-typechecked",
+    "PFP-24/level15-definitional-kernels"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP additions)"
+   ],
+   "dag_attach": [
+    "TFQ-0589",
+    "TFQ-0684"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents later citation of untypechecked or tautological legacy theorems as authority results; separates performed witnessing from operational claims."
+  }
+ ],
+ "errors_or_overclaims": [
+  "027/replay_receipt.json reports PASS, but code/replay.py at 8050c66 raises: verify_committed_c004_and_c006_receipts is False because pfp/tests/demo_004/ is absent from the repo.",
+  "027 abstract states Theorem 8 for b1 in {4,...,8}; the theorem heading and Trial 7 use b1 in {4,...,7} (W7 = 8-vertex wheel, b1=7).",
+  "027 Theorem 8 writes max(|V|-1,b1) <= (|V|-1)+2b1-min-b1; the right side equals the max, so this is an identity, not a bound.",
+  "027 Theorem 10.2 says syndromes 'decode' single-edge errors: tree edges on the same fundamental cycles share columns of S, and bridge errors give zero syndrome, so identification is not unique.",
+  "027 Theorem 6 gives K_false = Z\\{0} with z1 in Z^4, while Theorem 2 takes claims in Q^k; over rational claims the kernel is Q\\{0}. The integer premise is unstated.",
+  "Level15AuthorityCalculus.lean claims 15 theorems but has 9; theorem12 'meet-closure' is Bool || (a join); theorem5 'every evaluation halts' is one fuel instance; 6, 9, 11 are definitional.",
+  "Paper 009 is labelled Version 0.2.0 while its paper_change_log tops at 1.2.1; package versioning is inconsistent.",
+  "009 test_review_counts::test_all_retained_record_digests_and_git_identities fails outside the source checkout (needs git identities), so the 'standalone' claim holds only for the other tests.",
+  "Paper 001's trace field adversary_caught_am is True in all 10 records, including both concurrences, so the historical 10/10 catch rate it supported is invalid (Paper 009 withdraws it)."
+ ]
+}

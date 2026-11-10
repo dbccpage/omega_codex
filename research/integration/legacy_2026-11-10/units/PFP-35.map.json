@@ -1,0 +1,687 @@
+{
+ "unit": "PFP-35",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "tower_research/level_engine/payload is a relocated, Lean-less copy of the first 80 v1 level-engine challenges (answer_keeping..seeded_shrinks): restatements and fixtures byte-identical, spec.py rewired to ops research_engine imports with a 'research-grade adapter' header. Mathematics (Z/2 associator, RP^2 cup square, rated limits, CHSH 14/5, cochain/holonomy checks) is already mapped in PFP-30/31; here every verdict is Python-only.",
+ "results": [
+  {
+   "id": "PFP-35/copy-of-v1-payload",
+   "statement": "The 80 folders answer_keeping..seeded_shrinks equal v1/payload: RESTATEMENT, expect, instance, mutation byte-identical; spec.py differs only by a 2-line header and import paths.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/*/spec.py",
+   "admissions": [
+    "checked by cmp/diff against v1 in the same PFP commit"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration2 PFP-30/PFP-31 maps of v1 payload"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Content already mapped as PFP-30/PFP-31; integrate from v1 (which keeps the Lean certificates), cite this copy only as relocation."
+  },
+  {
+   "id": "PFP-35/no-lean-in-research-copy",
+   "statement": "This copy holds no .lean files (v1 has lean/ for 52 challenges); spec.py still declares LEAN_MODULE/LEAN_CLAUSES, so kernel re-decision is not backed in this folder.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/associator_tables/spec.py:LEAN_MODULE",
+   "admissions": [
+    "Lean generation code in ops/operations/use_cases/level_engine/lean_gen.py, sources absent"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Any Lean claim must be traced to v1 lean/ or Omega's archival level_engine copy, not to this folder."
+  },
+  {
+   "id": "PFP-35/imports-unresolvable-in-place",
+   "statement": "spec.py imports operations.use_cases.level_engine.research_engine.*, which lives under ops/operations/..., not a top-level package; the adapter runs only with ops/ on sys.path.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/answer_keeping/spec.py:imports",
+   "admissions": [
+    "package root ops/ assumed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Packaging detail of the PFP migration; not mathematics."
+  },
+  {
+   "id": "PFP-35/associator-z2-xyz",
+   "statement": "Over Z/2 (self-maps Z/2, trivial action) the 3-table a(x,y,z)=xyz satisfies the pentagon identity at all 16 quadruples and is not a coboundary of any of the 16 two-argument tables.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/associator_tables/spec.py; associator_tables/RESTATEMENT.md",
+   "admissions": [
+    "n=m=2 skeletal table",
+    "trivial action",
+    "exhaustive search over 16 tables",
+    "Lean proof only in v1 AssociatorTables.lean:pos_coherent,pos_class_exact"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-30/associator-z2-xyz; rechecked here in Python (True, not coboundary). Grep found no associator/pentagon in Omega lean4."
+  },
+  {
+   "id": "PFP-35/cup-square-rp2",
+   "statement": "On the 6-corner 10-patch closed surface over F2 the square of a test 1-cocycle has representative-independent class, is natural under a declared self-map, and is not a coboundary.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/class_operations/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here",
+    "one test cocycle and self-map supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2Delta1Table (coboundary tables only; no cup square)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-30/cup-square-rp2."
+  },
+  {
+   "id": "PFP-35/rated-limit-forward-difference",
+   "statement": "For a_n=P(n)/Q(n), |a_n-L|<=C/n for all n>=n0 reduces to two polynomials nonneg from n0, decided via forward differences at n0; positive (n+2)/(3n), L=1/3, C=2/3.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/rated_limits/spec.py; rated_limits/RESTATEMENT.md",
+   "admissions": [
+    "ExactRat.QN.nonneg_from (v1 engine Lean, outside unit)",
+    "Cauchy bound scan in Python harness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-30/rated-limit-forward-difference; forward-difference calculus absent from Omega (PFP-32/forward-difference-nonneg-from)."
+  },
+  {
+   "id": "PFP-35/refined-sums-every-depth",
+   "statement": "Left Riemann sums on 2^k cells of a polynomial on [0,1] satisfy |S_k-I|<=C 2^-k at every depth k>=k0, not only at listed meshes; listed-mesh claims are refused.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/refined_sums/spec.py",
+   "admissions": [
+    "S(h) polynomial of degree <= d assumed (Faulhaber), checked at d+1 nodes",
+    "fixed integrand and C"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_73_continuum_approximation.md"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same as PFP-31/refined-sums-every-depth."
+  },
+  {
+   "id": "PFP-35/chsh-row-margin",
+   "statement": "Unit rows near (1,0),(0,1), far (4/5,3/5),(4/5,-3/5): dot correlations 4/5,4/5,3/5,-3/5, total 14/5; max over 16 deterministic tables is 2; margin 4/5.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/row_margin/spec.py; row_margin/RESTATEMENT.md",
+   "admissions": [
+    "rows in Q^2 supplied",
+    "correlation read as dot product (vector model)",
+    "replayed from p208b research tree"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-15/pythagorean-correlator-14-5"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-31/chsh-pythagorean-rows; deterministic bound is EmpiricalModel.lean:chsh_deterministic_le."
+  },
+  {
+   "id": "PFP-35/far-blind-no-signalling",
+   "statement": "The near party's marginal does not depend on the far party's choice, recomputed from the joint table.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/far_blind/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Composition.lean:noSignalling_right,noSignalling_left"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/far-blind-no-signalling."
+  },
+  {
+   "id": "PFP-35/hinge-deficit-tetrahedron",
+   "statement": "Angle deficits at the corners of a triangulated closed surface are recomputed and sum to the Euler-characteristic total.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/hinge_deficits/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/hinge-deficit-tetrahedron."
+  },
+  {
+   "id": "PFP-35/boundary-squares-zero",
+   "statement": "Declared boundary maps chain degree by degree, are the signed incidences of the listed cells, and consecutive composites vanish (boundary_chain, rim_cochains, chord_square_rim, cell_faces).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/boundary_chain/spec.py; rim_cochains/spec.py; chord_square_rim/spec.py; cell_faces/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:d2_zero_unrestricted"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/boundary-squares-zero; Omega proves d^2=0 generally (DER-91)."
+  },
+  {
+   "id": "PFP-35/cell-orientation-witness",
+   "statement": "Orientation of cells is recomputed from corner order; an orientation claim without a consistent sign witness is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/cell_orientation/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/cell-orientation-witness."
+  },
+  {
+   "id": "PFP-35/rim-exact",
+   "statement": "The rim is exactly the edges with one incident face plus their endpoints; a split-square diagonal declared rim is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/rim_cochains/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_72_finite_element_cochains.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Same as PFP-31/rim-cochains."
+  },
+  {
+   "id": "PFP-35/holonomy-gauge-conjugation",
+   "statement": "Face/walk products of permutation transports (face_products, face_walk_products, closed_faces, loop_products) are recomputed; regauging conjugates the holonomy by the base-point gauge.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/face_products/spec.py; face_walk_products/spec.py; closed_faces/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here",
+    "labels a finite set, transports permutations"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/holonomy-gauge-conjugation."
+  },
+  {
+   "id": "PFP-35/overlap-odd-cycle",
+   "statement": "Pairwise-agreeing local choices on an odd overlap cycle admit no global section (frustrated parity).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/overlap_choices/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/overlap-odd-cycle."
+  },
+  {
+   "id": "PFP-35/glue-sections",
+   "statement": "Patches that agree on overlaps glue to a unique section, recomputed (glued_patches, observer_glue, patched_views).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/glued_patches/spec.py; observer_glue/spec.py; patched_views/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible,glued_report_unique"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/glue-sections."
+  },
+  {
+   "id": "PFP-35/filtered-pages-persistence",
+   "statement": "Persistence pairs of a filtered complex are recomputed by column reduction; each claimed birth/death page must match.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/filtered_pages/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same as PFP-30/filtered-pages-persistence; no persistence code in Omega lean4."
+  },
+  {
+   "id": "PFP-35/isolated-roots-sturm",
+   "statement": "Claimed isolating intervals of a rational polynomial's real roots are checked by Sturm sign-change counts and square-freeness.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/isolated_roots/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same as PFP-30/isolated-roots-sturm; grep found no Sturm in Omega."
+  },
+  {
+   "id": "PFP-35/distance-form-pd",
+   "statement": "The form from declared squared distances of a finite point set must have all leading minors positive; a negative minor with positive determinant is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/distance_form/spec.py; distance_form/RESTATEMENT.md",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here",
+    "positive leading minors read as positive definite (Sylvester assumed)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/distance-form-pd."
+  },
+  {
+   "id": "PFP-35/exact-pair-arithmetic",
+   "statement": "Gaussian-rational rows and frames (mirror_pairs, named_frames, paired_frames, ordered_splits, joint_rank) keep size; tensor place n i + j holds the product; coordinates change by the frame table.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/mirror_pairs/spec.py; named_frames/spec.py; paired_frames/spec.py; ordered_splits/spec.py; joint_rank/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here",
+    "exact pairs a+bi over Q"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:gmul,gconj,gnorm; lean4/WitnessedDifference/RationalUnitaryReachability.lean"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/exact-pair-arithmetic and joint-rank-side-reduction."
+  },
+  {
+   "id": "PFP-35/commuting-checks",
+   "statement": "Pairs of declared check operators commute exactly when their symplectic overlap is even, recomputed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/commuting_checks/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:dot,commutation_quotient_dimension"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/commuting-checks."
+  },
+  {
+   "id": "PFP-35/flow-lp-certificate",
+   "statement": "A claimed max flow is certified by a cut of equal capacity (zero duality gap), both recomputed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/flow_certificate/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean (DER-50)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/flow-lp-certificate."
+  },
+  {
+   "id": "PFP-35/forced-differences-causal",
+   "statement": "Interventional differences on a finite causal table are recomputed; same_background twins share every exogenous value.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/forced_differences/spec.py; same_background/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_38_counterfactuals.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/causal-forced-differences and PFP-31/same-background-twins."
+  },
+  {
+   "id": "PFP-35/numeric-and-error-bounds",
+   "statement": "Outward rounding intervals contain the exact value, scale steps compose losses, composed errors are bounded by sum or by independence under exact weights.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/outward_bounds/spec.py; scale_steps/spec.py; composed_errors/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_32_coarse_graining.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/numeric-bounds and PFP-31/scale-steps-loss-composition."
+  },
+  {
+   "id": "PFP-35/category-coherence-checks",
+   "statement": "Formal inverses, conservative embeddings, reindexed fibres (contravariant), coloured-slot operads, carried reversal (involutive, contravariant) are recomputed on supplied tables.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/formal_inverses/spec.py; conservative_embedding/spec.py; reindexed_fibres/spec.py; coloured_slots/spec.py; carried_reversal/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Composition.lean; lean4/WitnessedDifference/PresentationCompletion.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/category-coherence-checks."
+  },
+  {
+   "id": "PFP-35/simulation-squares",
+   "statement": "Simulation squares commute on every state; both round trips of a translation are identities on the listed fragment.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/register_squares/spec.py; both_round_trips/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RelationalRetention.lean; lean4/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/simulation-squares and PFP-31/squares-on-every-state."
+  },
+  {
+   "id": "PFP-35/observed-blocks-loss",
+   "statement": "Observed blocks partition states by readout; recomputed labels and edge endpoints must be the readout's fibres.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/observed_blocks/spec.py; recomputed_labels/spec.py; edge_endpoints/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:obstruction_empty_iff_fiber_constant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/observed-blocks-loss."
+  },
+  {
+   "id": "PFP-35/positioned-join",
+   "statement": "Locally joinable positioned steps join globally under the declared termination order.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/positioned_join/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:local_to_global_confluence"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/positioned-join (DER-89)."
+  },
+  {
+   "id": "PFP-35/first-separation-minima",
+   "statement": "First response to the first separation adds one form and one instance; item-count minima tie (3 / 5 classes by reading), arity-refined minimum is one class each.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/first_separation/RESTATEMENT.md; first_separation/spec.py",
+   "admissions": [
+    "sealed bounded search re-run at sealed bounds",
+    "two admission readings supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:first_separation_six_mu1_ties_and_two_mu2_unary_minima"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/first-separation-minima; counts differ in form from Omega's."
+  },
+  {
+   "id": "PFP-35/bare-inscription",
+   "statement": "The initial inscription is replayed from literal supply and kept by every later response.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/bare_inscription/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenesisConstruction.lean:literal_supply_replay"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-30/bare-inscription."
+  },
+  {
+   "id": "PFP-35/logic-proof-checks",
+   "statement": "Bound axioms, resolution claims, renamed formulas, bounded masks, covered clauses: derivations use only declared rules, refutations are re-run, quantifier masks recomputed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/bound_axioms/spec.py; resolution_claims/spec.py; renamed_formulas/spec.py; bounded_mask/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/logic-proof-checks."
+  },
+  {
+   "id": "PFP-35/program-run-checks",
+   "statement": "Confirmed, counted, limited runs and compiled branches are replayed under fuel/step bounds; compiled stack code agrees with the source expression on declared inputs.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/confirmed_runs/spec.py; counted_runs/spec.py; limited_runs/spec.py; compiled_branches/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-30/program-run-checks."
+  },
+  {
+   "id": "PFP-35/operational-audit-checks",
+   "statement": "Grants, granted steps, handoffs, budgeted/scoped releases, lineage pins, grounded traces, host-bound verdict, rerun calls, ordered log, merge tables, dual endpoints: receipts recomputed.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/exact_grants/spec.py; narrowing_handoffs/spec.py; lineage_pins/spec.py; host_bound_verdict/spec.py; merge_tables/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0570"
+   },
+   "verdict": "SKIP",
+   "reason": "Operational specification, not mathematics; same grouping as PFP-30 authority-audit/distributed-state."
+  },
+  {
+   "id": "PFP-35/test-discipline-checks",
+   "statement": "Killed mutants, mutant challenges, seeded shrinks, differential pairs, counted trials: test-process audits recomputed from declared runs.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/killed_mutants/spec.py; mutant_challenges/spec.py; seeded_shrinks/spec.py; differential_pairs/spec.py; counted_trials/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Same as PFP-30/test-discipline-checks."
+  },
+  {
+   "id": "PFP-35/game-payoffs-cycle-words",
+   "statement": "joint_payoffs, cycle_words, answer_keeping: payoff tables, cyclic word classes and kept answers recomputed on fixtures.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_research/level_engine/payload/joint_payoffs/spec.py; cycle_words/spec.py; answer_keeping/spec.py",
+   "admissions": [
+    "fixtures (instance/mutation/expect) supplied as JSON",
+    "Python spec only in this copy; no Lean module here"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/computation_complexity_pvnp"
+   },
+   "verdict": "SKIP",
+   "reason": "Same as PFP-30 game-payoffs/cycle-words/answer-keeping; low value."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Coherent non-trivial associator over Z/2",
+   "goal": "Core-Lean module: 3-table xyz on Z/2 satisfies the pentagon at all 16 quadruples and is not a coboundary of any 16 two-argument tables, by decide; cite v1 AssociatorTables.lean at 8050c66.",
+   "result_ids": [
+    "PFP-35/associator-z2-xyz"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AssociatorZ2.lean",
+    "docs/associator_z2_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "high",
+   "why": "Only genuinely new structural countermodel in the range; no associator in Omega. Merge with PFP-30's identical slice, do not do twice."
+  },
+  {
+   "title": "Forward-difference rated-limit certificate",
+   "goal": "Port nonneg_from plus rated_limits positive ((n+2)/(3n), L=1/3, C=2/3) over Omega's rational Q as a for-all-n theorem.",
+   "result_ids": [
+    "PFP-35/rated-limit-forward-difference",
+    "PFP-35/refined-sums-every-depth"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ForwardDifferenceBound.lean"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/FiniteHermitianization.lean"
+   ],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "One for-all statement in the payload; shares PFP-32/33 ExactRat Poly slice, so combine."
+  },
+  {
+   "title": "Level-engine payload copy provenance ledger",
+   "goal": "Doc note: tower_research payload = v1 payload relocated without Lean; record diff evidence and that integration cites v1 lean/ or Omega's archival level_engine copy.",
+   "result_ids": [
+    "PFP-35/copy-of-v1-payload",
+    "PFP-35/no-lean-in-research-copy",
+    "PFP-35/imports-unresolvable-in-place"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/pfp_level_engine_copies.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Prevents double integration and false Lean attribution from the Lean-less copy."
+  },
+  {
+   "title": "Persistence pairing and Sturm isolation checks",
+   "goal": "Port filtered_pages column reduction and isolated_roots Sturm checks as standalone Python checks with frozen fixtures.",
+   "result_ids": [
+    "PFP-35/filtered-pages-persistence",
+    "PFP-35/isolated-roots-sturm"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/level_engine_persistence_sturm.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "No Omega counterpart; same as PFP-30 check slice."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Restatements and spec docstrings in this copy say clauses 'are re-decided by the kernel' (e.g. associator_tables), but the folder has no .lean files; kernel backing exists only in v1/payload/*/lean.",
+  "Header cites 'the Level Engine migration ledger' for source custody; no file of that name was found in the PFP tree (grep 'migration ledger' hits only the header lines themselves).",
+  "distance_form/RESTATEMENT.md: Lean certificates 'wait for the exact rational library' is stale (v1 DistanceForm.lean exists); minors-positive read as positive definite assumes Sylvester.",
+  "row_margin/RESTATEMENT.md: 'weighted mixtures of those tables cannot pass it' is prose; only the 16 deterministic tables are enumerated (true by convexity, unchecked).",
+  "All verdicts other than rated_limits/refined_sums are fixture-level; even in v1 the Lean modules decide literal fixtures, not general theorems."
+ ]
+}

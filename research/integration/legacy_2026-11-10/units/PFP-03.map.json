@@ -1,0 +1,536 @@
+{
+ "unit": "PFP-03",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Superseded PFP 970 Interactive Foundations track (19 lessons on LLM overclaim, three-layer sovereignty, failure detectors, Alpha-to-host adapter) plus curriculum indexes, review, receipts and Manim scenes. Its maths is the 3-cycle holonomy/Phi1, 4-cycle consistency, gauge reconstruction, weighted 3-cycle CUT trace, d1d0=0 and the LGGR triad, all already in Omega. New: a finite predicate-filter collapse algebra (125->19->1 / empty). Also a CUT mislabelled as projection and stale S(n) scene code.",
+ "results": [
+  {
+   "id": "PFP-03/naked-prompt-3cycle-holonomy",
+   "statement": "Directed 3-cycle A->B->C->A with claims (1,1,1): cycle sum 3 != 0, so no vertex potential exists; unit-weight host Phi1 = 3 (CONTRADICTION).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/notebooks/lesson_970_05_4_student_exercises.ipynb; education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_03_naked_prompt_cancellation.md; education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_06_naked_prompt_cycle.md; education/004_oepfp/curriculum/scenes/scene1_symbol_game_state_machine.py",
+   "admissions": [
+    "unit weights",
+    "native compute_graph_phi1 solver",
+    "rational carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves nonzero holonomy excludes a potential and triangle Phi1=|circ|; same as PFP-00/unit-triangle-phi1-equals-abs-circ."
+  },
+  {
+   "id": "PFP-03/fourcycle-zero-sum-consistent",
+   "statement": "4-cycle W->X->Y->Z->W with claims (+2,+3,-1,-4): circulation 0, host Phi1 = 0, verdict CONSISTENT.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/notebooks/lesson_970_05_4_student_exercises.ipynb:Solution 1",
+   "admissions": [
+    "unit weights",
+    "native compute_graph_phi1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:coboundary_trivial_holonomy; lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Zero circulation on a single cycle iff exact is PFP-00/nonexact-iff-nonzero-circulation; fixture adds nothing."
+  },
+  {
+   "id": "PFP-03/rooted-gauge-reconstruction",
+   "statement": "Consistent 3-cycle claims (5,-2,-3) with anchor x_A=0 give unique potentials x_B=5, x_C=3.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/notebooks/lesson_970_05_4_student_exercises.ipynb:Solution 3",
+   "admissions": [
+    "gauge anchor x_A=0 declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:potential_at_root, zero_normal_iff_exact_gradient"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Root-normalised potential reconstruction is proved generally in RootGaugeNormalization."
+  },
+  {
+   "id": "PFP-03/weighted-3cycle-assert-cut-trace",
+   "statement": "Weights (1,2,2), claims (1,1,1) on a->b->c->a: ASSERT trace Phi1 = 1,2,3; a host CUT replacing claims reaches ACCEPTED_ZERO_DEFECT with Phi1 = 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/notebooks/lesson_970_17_5_compare_with_real_nontrivial_host_run.ipynb; education/004_oepfp/curriculum/scenes/three_cycle_phi1.py:PLAY_EDGES",
+   "admissions": [
+    "weights (1,2,2) declared",
+    "Paper 032/033 run_to_terminal governor",
+    "CUT move replaces claims"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle analogue only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same fixture as PFP-02/weighted-3cycle-phi1 (INTEGRATE_LEAN); integrate through that slice, not separately."
+  },
+  {
+   "id": "PFP-03/cut-is-not-l1-projection",
+   "statement": "Under weights (1,2,2), repairing claims (1,1,1) by c(c->a):=-2 costs 2*3=6 > Phi1=3; the weighted-L1 nearest coboundary moves a->b (weight 1) instead. Scene 1 labels the CUT 'nearest coboundary'.",
+   "kind": "countermodel",
+   "status": "refuted",
+   "source": "education/004_oepfp/curriculum/scenes/scene1_symbol_game_state_machine.py:269; education/004_oepfp/curriculum/scenes/narration/scene1_narration.md",
+   "admissions": [
+    "weights (1,2,2) from play_demo carrier",
+    "weighted L1 cost"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-14"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Fixture for the weighted-cycle slice: min-weight-edge concentration vs. a chosen claim replacement; lesson 970.17 correctly calls it a CUT."
+  },
+  {
+   "id": "PFP-03/unit-cycle-last-edge-retraction",
+   "statement": "On a unit-weight k-cycle, p_{k-1} := -sum_{i<k-1} p_i is a retraction onto zero-circulation labelings with L1 cost |sum p| = Phi1; one minimiser among many, not unique.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/scenes/antimorphism.py:land_cycle_witness",
+   "admissions": [
+    "unit weights",
+    "integer labels",
+    "last edge chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Belongs in PFP-00 slice UnitCycleL1Obstruction.lean as the attaining residual; docstring 'nearest' needs 'a nearest' qualifier."
+  },
+  {
+   "id": "PFP-03/filter-interior-operator-algebra",
+   "statement": "For predicates p,q on U, P_p(A)={x in A | p x} is decreasing, monotone, idempotent, and P_p(P_q A)=P_q(P_p A)=P_{p and q}(A); a finite bag of filters has an order-independent core.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/scenes/antimorphism.py:module docstring; education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_09_anti_morphism_hints.md",
+   "admissions": [
+    "finite candidate universe",
+    "decidable predicates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Grep finds no predicate-filter interior-operator lemma in Omega (Observer.retain_idempotent is a different retraction); trivial core-Lean module."
+  },
+  {
+   "id": "PFP-03/collapse-verdict-trichotomy",
+   "statement": "A decreasing chain A_0 >= A_1 >= ... in finite U stabilises; its fixpoint is exactly one of LANDED (|A|=1), REFUSED_EMPTY (A empty), RESIDUAL (|A|>1), relative to the declared carrier U.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/scenes/antimorphism.py:collapse, CollapseResult.verdict",
+   "admissions": [
+    "finite carrier U",
+    "refusal is carrier-relative, not absolute"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:diagnostic_trichotomy_exclusive_exhaustive (different trichotomy)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Omega lemma for carrier-relative empty refusal of a filter fixpoint; pairs with the filter algebra in one module."
+  },
+  {
+   "id": "PFP-03/collapse-125-19-1-fixture",
+   "statement": "On U={-2..2}^3 (125), keeping zero cycle sum leaves 19 (RESIDUAL); DEMAND prefix (1,-1) lands (1,-1,0); DEMAND sum=99 gives REFUSED_EMPTY.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/scenes/collapse_manifold.py:traces; education/004_oepfp/curriculum/scenes/scene4_token_manifold_collapse.py",
+   "admissions": [
+    "carrier {-2..2}^3 declared",
+    "PIN/SHAPE vacuous on this U",
+    "unit-weight cycle Phi1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Three decide instances for the filter-collapse module; 19 = number of zero-sum triples in {-2..2}^3."
+  },
+  {
+   "id": "PFP-03/lggr-three-domain-holonomy",
+   "statement": "Three overlapping domains with pairwise-consistent overlaps but nonzero loop holonomy have no global section; RED is sound, local GREEN cannot certify global coherence.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/scenes/scene5_lggr_boundary_conflicts.py; education/004_oepfp/curriculum/scenes/narration/scene5_narration.md",
+   "admissions": [
+    "declared triad cover",
+    "rendered animation only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-02/lggr-refusal-gate and asymmetric-verdict-law."
+  },
+  {
+   "id": "PFP-03/triangle-d1-d0-nilpotency",
+   "statement": "On a filled triangle, d1(d0 f)=0, so a potential difference has zero face circulation.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/scenes/scene3_coboundary_defect_reduction.py; education/004_oepfp/curriculum/scenes/narration/scene3_narration.md",
+   "admissions": [
+    "filled triangle",
+    "animation only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:Cochain.triangle_d1_d0"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-00/boundary-squared-zero."
+  },
+  {
+   "id": "PFP-03/monotone-descent-termination-claim",
+   "statement": "Scene 3 asserts host-gated steps reduce Phi1 and Gamma2 monotonically and terminate only when all obstructions vanish.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/scenes/narration/scene3_narration.md",
+   "admissions": [
+    "fail-closed non-increase gate"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Refusing increases gives non-increase only; reaching zero needs a repair move such as CUT. See PFP-00/governor-non-increase-policy."
+  },
+  {
+   "id": "PFP-03/sn-stage-index-not-dimension",
+   "statement": "S(n) numbers a derivational stage, not a simplex dimension; stage 0 <> is one opaque whole; supply admits nothing; a simplicial realization cannot create the next stage.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/scenes/narration/scene2_narration.md; education/004_oepfp/curriculum/scenes/narration/scene2_transcript.txt",
+   "admissions": [
+    "opaque inscription reading"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:supply_empty"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Supply-without-admission is proved in Omega; the stage/dimension distinction is a terminology rule for the ledger."
+  },
+  {
+   "id": "PFP-03/diagonal-excision",
+   "statement": "Primitive difference is irreflexive: the admissible relation lives on (V x V) minus the diagonal.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/scenes/scene2_sn_tower_construction.py",
+   "admissions": [
+    "Bool carrier",
+    "animation"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-86"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-02/diagonal-excision (OccurrenceLadder, DER-86)."
+  },
+  {
+   "id": "PFP-03/alpha-supply-admission-events",
+   "statement": "Alpha run: supply is an event with no admission effect, impose records a demand without separating, check is a diagnostic not an event; first.alpha gives 2 data, 1 form, 6 events.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_13_1_run_real_alpha_source.md; education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_18_6_transfer_stress_test_coda_mub6_hosts.md:answer key",
+   "admissions": [
+    "Alpha 0.2 Rust interpreter (external genesis repo)",
+    "examples/first.alpha"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:supply_empty, accepted_idle_not_refusal"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega DER-33 proves supply-vs-admission and idle acceptance for its own admission replay; Alpha counts are external execution only."
+  },
+  {
+   "id": "PFP-03/alpha-arity-refusal-and-missing-witness",
+   "statement": "Mutant giving a binary form one argument refuses on line 4 (arity 2 vs 1); deleting the instance makes the positive derives check fail.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_14_2_falsify_plausible_reading.md",
+   "admissions": [
+    "Alpha CLI",
+    "examples/refused.alpha"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:malformed_refuses"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational Alpha behaviour; Omega has its own malformed-refusal lemma."
+  },
+  {
+   "id": "PFP-03/maintenance-report-vs-state",
+   "statement": "Equal maintenance reports after regeneration need not mean equal states or event histories; an inert checkpoint emits nothing when the requirement is met.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_15_3_maintenance_is_explicit_finite_action.md",
+   "admissions": [
+    "Alpha maintenance example",
+    "eight events"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/AdmissionReplay.lean:same_endpoint_different_occurrences"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves the same endpoint with different occurrence histories."
+  },
+  {
+   "id": "PFP-03/one-edge-bridge-is-board-relative",
+   "statement": "A declared adapter maps Alpha separable=true to edge difference 1; Phi1=0 on a one-edge (acyclic) board says nothing about cycle obstruction; host refuses a self-edge.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_16_4_make_missing_bridge_explicit.md",
+   "admissions": [
+    "declared one-edge map",
+    "source digest and rerun gates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Good discipline (no proved Alpha-to-host semantics); an acyclic board has trivial H^1, nothing new to integrate."
+  },
+  {
+   "id": "PFP-03/three-layer-sovereignty",
+   "statement": "Weights, decoding and an external discrete host are separated; the host that checks must not be the model it checks.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_04_2_three_layer_sovereignty.md",
+   "admissions": [
+    "architecture policy"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification; Omega already separates evaluator verdict from authority."
+  },
+  {
+   "id": "PFP-03/epistemic-failure-classes",
+   "statement": "Twelve deterministic detectors (SelfCertification, FakeReceipt, TheoremNameLaundering, ...) with REFUSE/HOLD/FINDING; detection separate from repair; a clean report only shows named detectors ran.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_08_epistemic_failure_classes.md",
+   "admissions": [
+    "core_prompt_civilization pharmacy.rs (out of scope Rust)"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Policy taxonomy; Omega AGENTS.md already enforces the theorem-name and receipt rules."
+  },
+  {
+   "id": "PFP-03/packet-hygiene-checks",
+   "statement": "Allowlist rejects injected key self_certified; SHA-256 of sorted-key NFC JSON (not RFC 8785) breaks on one-field mutation; NFKC keeps APL alpha U+237A apart from Greek U+03B1, so the pin refuses.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/scenes/seal_packet.py; education/004_oepfp/curriculum/scenes/homoglyph_allowlist.py; education/004_oepfp/curriculum/970_interactive_foundations/notebooks/lesson_970_05_4_student_exercises.ipynb:Solution 2",
+   "admissions": [
+    "pfp.domain.packet_codec",
+    "glyph_calculus Carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Engineering hygiene, not mathematics; no Omega node needs it."
+  },
+  {
+   "id": "PFP-03/schema-conformance-not-truth",
+   "statement": "CODA schema check and MUB6 packet firewall (refuse QED, control char) accept well-formed inputs that can still carry false claims.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/concepts/lesson_970_18_6_transfer_stress_test_coda_mub6_hosts.md",
+   "admissions": [
+    "external CODA and MUB6 trees"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (formal distinction vs operational specification vs performed witnessing)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Restates the AGENTS.md separation; cite only."
+  },
+  {
+   "id": "PFP-03/llm-naked-prompt-receipts",
+   "statement": "gpt-4o-mini via OpenRouter on poisoned 3-item and 8x14 difference instances (direct and CoT), host vs model verdicts recorded.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/scenes/_render/receipt_openrouter_gpt4omini_3cycle.json, receipt_openrouter_gpt4omini_8x14.json, receipt_openrouter_gpt4omini_8x14_cot.json",
+   "admissions": [
+    "single seeds",
+    "one model",
+    "benchmark generator naked_prompt_launder.py"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Three single-seed empirical receipts; same as PFP-02/llm-empirical-receipts; no statistical claim."
+  },
+  {
+   "id": "PFP-03/curriculum-review-findings",
+   "statement": "125-notebook review: constant assertions, answers asserted after assignment, self-compared determinants, hash-length tamper tests, execution labelled proof; DDC face-without-boundary defect fixed.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/curriculum_125_review.md; education/004_oepfp/curriculum/curriculum_125_review.json",
+   "admissions": [
+    "pre-relocation snapshot"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "PFP's own audit confirms most curriculum checks are vacuous; record once in the PFP education ledger to block re-import."
+  },
+  {
+   "id": "PFP-03/headless-execution-receipts",
+   "statement": "Headless receipts: 20/20 integration notebooks and 15/15 beginner notebooks PASS, zero-float, source hashes; level-engine cutover 1 passed.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/headless_receipt.json; education/004_oepfp/curriculum/headless_kernel_receipt.json; education/004_oepfp/curriculum/level_engine_cutover_receipt.json",
+   "admissions": [
+    "PFP generator scripts",
+    "local CPython"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Execution receipts for PFP notebooks; they certify that cells ran, not any mathematical result."
+  },
+  {
+   "id": "PFP-03/syllabi-and-indexes",
+   "statement": "100-lesson and 125-lesson syllabi, notebook plan, manifest, crosswalk and media index: sequencing and anchors only.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/970_interactive_foundations/COURSE_100_SYLLABUS.md; education/004_oepfp/curriculum/curriculum_125_master.md; education/004_oepfp/curriculum/970_interactive_foundations/NOTEBOOK_PLAN.md; education/004_oepfp/curriculum/lesson_manifest.json; education/004_oepfp/curriculum/research_crosswalk.md",
+   "admissions": [
+    "none"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Course planning; the 970 track is itself marked superseded in its README."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Finite predicate-filter collapse and carrier-relative refusal",
+   "goal": "Core-Lean: filters on List/finite U are decreasing, monotone, idempotent and commute as conjunction; stabilised verdict LANDED/REFUSED_EMPTY/RESIDUAL; decide fixtures 125->19->1 and empty.",
+   "result_ids": [
+    "PFP-03/filter-interior-operator-algebra",
+    "PFP-03/collapse-verdict-trichotomy",
+    "PFP-03/collapse-125-19-1-fixture"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FilterCollapse.lean",
+    "docs/filter_collapse_verification.json",
+    "dag node addition (DER-next) under DER-33"
+   ],
+   "dag_attach": [
+    "DER-33",
+    "DER-54"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Difference.lean"
+   ],
+   "est_decls": 9,
+   "value": "low",
+   "why": "Only genuinely new formal content in this unit; tiny and honest (refusal is relative to the declared carrier), but the mathematics is elementary list filtering."
+  },
+  {
+   "title": "Add CUT-vs-projection fixture to the weighted cycle L1 slice",
+   "goal": "In the PFP-02 weighted-cycle module, add decide facts: weights (1,2,2), claims (1,1,1): Phi1=3 attained on edge a->b; replacing c->a by -2 costs 6, so a CUT is not the projection.",
+   "result_ids": [
+    "PFP-03/cut-is-not-l1-projection",
+    "PFP-03/weighted-3cycle-assert-cut-trace",
+    "PFP-03/unit-cycle-last-edge-retraction"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WeightedCycleL1Obstruction.lean (PFP-02 slice)",
+    "lean4/WitnessedDifference/UnitCycleL1Obstruction.lean (PFP-00 slice)"
+   ],
+   "dag_attach": [
+    "DER-14",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Obstruction.lean",
+    "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean"
+   ],
+   "est_decls": 3,
+   "value": "medium",
+   "why": "Corrects a concrete PFP overclaim with a kernel-checked countermodel at almost no cost, inside slices already proposed by PFP-00/PFP-02."
+  },
+  {
+   "title": "Ledger: PFP 970 track and scenes counterparts and corrections",
+   "goal": "Append PFP-03 rows to the PFP education ledger: duplicates with Omega counterparts, the CUT mislabel, stale S(n)-as-dimension scene code, unconditional console pass, vacuous-check review.",
+   "result_ids": [
+    "PFP-03/curriculum-review-findings",
+    "PFP-03/sn-stage-index-not-dimension",
+    "PFP-03/monotone-descent-termination-claim",
+    "PFP-03/naked-prompt-3cycle-holonomy",
+    "PFP-03/lggr-three-domain-holonomy",
+    "PFP-03/alpha-supply-admission-events",
+    "PFP-03/maintenance-report-vs-state"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/pfp_education_curriculum_map.md"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-33",
+    "DER-86"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Nearly everything here duplicates Omega or is LLM-tooling prose; one ledger entry records counterparts and stops the overclaims being re-imported."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Scene 1 calls replacing c(c->a) with -2 the 'nearest coboundary projection'; under its declared weights (1,2,2) that costs 6 > Phi1=3. It is a CUT, not the weighted-L1 projection.",
+  "scene2_sn_tower_construction.py still draws S_0..S_5 as points, pairs, triangles, tetrahedra, contradicting its corrected narration that an S(n) stage index is not a simplex dimension.",
+  "Scene 3 narration claims gated steps reduce Phi1 and Gamma2 monotonically and terminate only at zero defect; a non-increase gate does not guarantee reaching zero.",
+  "Lesson 970.12 widget prints 'Status: 100% Deterministic Layer 3 Replay Passed.' unconditionally, without running any check.",
+  "Lesson 970.03 legend defines [Proved] as 'formally verified by an independent discrete oracle', while every other 970 page says a finite check, not a general proof.",
+  "antimorphism.collapse_adaptive reports RESIDUAL at max_passes or when no demand is proposed: a cap, not a proved fixpoint. PIN and SHAPE are vacuous on the demo carrier.",
+  "land_cycle_witness docstring says 'the nearest zero-holonomy labeling'; on a unit-weight cycle any edge carrying -s is equally L1-nearest, so the minimiser is not unique.",
+  "Lesson 970.03 'narrowest defensible claim' calls the cycle sum a 'topological invariant'. It is a gauge invariant of the edge cochain, not of the space.",
+  "Lesson 970.19 notebook hardcodes a local Windows path for the symgam binary, so the check cannot be replayed elsewhere."
+ ]
+}

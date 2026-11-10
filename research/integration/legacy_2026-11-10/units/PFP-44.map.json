@@ -1,0 +1,477 @@
+{
+ "unit": "PFP-44",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Certified-challenge packets C011-C017 (Symbol Game cohomology tier): min-L1 coboundary repair with circulation duals, cellular sheaf H0/H1, integral homology via Smith normal form, exact Hodge decomposition, F2 persistence, cup products (torus vs wedge), nonabelian plaquette holonomy. Each has a spec, a stdlib Fraction reference solver, two checkers, mutation suites and bulk generated case JSON. All are 'planned'; only C017 has model-arm receipts. The math is textbook; the packets are operational.",
+ "results": [
+  {
+   "id": "PFP-44/c011-diamond-shared-edge-beats-chords",
+   "statement": "Diamond a->b=1,b->c=2,c->a=3,b->d=1,d->a=2, w=c: Phi1=8, phi=(0,-3,-3,-2), dual y=(1,2,2,-1,-1) circulation, |y|<=w, sum c*y=8. Chord-only repair (c->a,d->a) costs 26.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c011_cycle_rank_ladder_coboundary_repair/CHALLENGE.md:3 (worked public example); participant_packet/examples/ex01_solved_diamond.json",
+   "admissions": [
+    "carrier: 4 vertices, 5 directed edges",
+    "weights chosen equal to claims",
+    "Int potentials suffice (integral data)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "nearest: lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal (single 3-cycle, no shared edge)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Rechecked by hand and by reference solver. First b1=2 certificate in Omega where a shared tree edge is strictly cheaper than per-cycle chord repair (8 vs 26)."
+  },
+  {
+   "id": "PFP-44/c011-l1-circulation-duality",
+   "statement": "For a finite directed multigraph, w>0: min_phi sum w_e|c_e-(d phi)_e| = max{sum c_e y_e : y circulation, |y_e|<=w_e}; optimality iff complementary slackness y_e=w_e sign(r_e) where r_e!=0.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "c011_cycle_rank_ladder_coboundary_repair/CHALLENGE.md:3; reference_solver/graph_cohomology.py:ExactSimplexSolver, solve_minimum_l1_repair",
+   "admissions": [
+    "LP strong duality assumed, exact simplex over Fraction",
+    "w_e > 0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality (triangle only); general case is PFP-13 slice general_finite_certificate_optimality"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Weak duality for general lists is already the PFP-13 GeneralCertificate slice; strong duality is LP theory. Cite; do not add a second general module."
+  },
+  {
+   "id": "PFP-44/c011-integral-optimum-tu",
+   "statement": "With integral claims and weights an integral optimal potential exists, because directed incidence matrices are totally unimodular.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "c011_cycle_rank_ladder_coboundary_repair/CHALLENGE.md:3",
+   "admissions": [
+    "TU of incidence matrices cited, not proved"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "same topic as PFP-02 slice 'Exact TUM minor check for small directed incidence matrices'"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard fact; PFP-02 already proposes the small TUM minor check."
+  },
+  {
+   "id": "PFP-44/c011-reference-certificates-46-cases",
+   "statement": "Reference solver SOLVES all 46 judge cases (b1 0..16, |V|<=35, 2 with claims >2^63); my independent Fraction verifier: repair=c-d(phi), y circulation, |y|<=w, sum w|r|=sum c y=phi1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "c011_cycle_rank_ladder_coboundary_repair/reference_solver/solver.py:solve; judge_packet/cases/{base,controls,poisoned}/*.json (generated)",
+   "admissions": [
+    "cases are generated fixtures, not drawn from a stated distribution",
+    "|V|=60 bound never exercised (max 35)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "LGGR-03 slice scripts/check_l1_repair_certificates.py (proposed)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Add the diamond, a b1=16 ladder and one 10^20-claim case as fixtures to the LGGR-03 exact L1 certificate checker rather than a new script."
+  },
+  {
+   "id": "PFP-44/c011-checker-mutation-kill",
+   "statement": "Both c011 checkers reject all 40 mutated certificates: capacity +1/12, vertex imbalance, phi off by one, '1/1', '0.5', chord-only repair with a smaller dual, phantom edges.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "c011_cycle_rank_ladder_coboundary_repair/judge_packet/mutation_suite/test_c011_checker_mutations.py; mutations/mut_01..mut_40",
+   "admissions": [
+    "rerun here: 57 tests pass in the c011 folder"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "LGGR-04 slice 'Adversarial fixtures for the exact L1 certificate checker' (proposed)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Good adversarial fixtures (suboptimal zero-reaching repair; capacity overflow by 1/12). Fold into the LGGR-04 fixture slice."
+  },
+  {
+   "id": "PFP-44/c012-constant-sheaf-and-rank-nullity",
+   "statement": "Cellular sheaf on a graph: H0=ker d, dim H1 = dim C1 - rank d, dim H0 - dim H1 = dim C0 - dim C1; constant sheaf Q^d gives dim H0 = d*components, dim H1 = d*b1.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "c012_cellular_sheaf_h0_h1/CHALLENGE.md:3; reference_solver/sheaf_cohomology.py",
+   "admissions": [
+    "stalk dims <=4, rationals with |num|,|den|<=99",
+    "rerun here: 68 tests pass"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:betti, cycle_rational_betti (rank formula, scalar case)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Rank-nullity bookkeeping; Omega has the scalar Betti rank formula. Nothing new to formalise."
+  },
+  {
+   "id": "PFP-44/c012-line-sheaf-cycle-holonomy",
+   "statement": "Line sheaf on an n-cycle with nonzero scalar restrictions: dim H0 = dim H1 = 1 if the ratio holonomy h = 1, else 0.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "c012_cellular_sheaf_h0_h1/CHALLENGE.md:3; participant_packet/examples/ex03_solved_cycle_c3_trivial_holonomy.json, ex04_solved_cycle_c3_frustrated_holonomy.json",
+   "admissions": [
+    "field Q",
+    "restrictions invertible scalars"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global (Bool sign twist only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generalises Omega's Bool twisted triangle to any Int scalar holonomy on a 3-cycle: nonzero global section iff a*b*c = 1. Small, low value."
+  },
+  {
+   "id": "PFP-44/c012-gluing-or-obstruction-witness",
+   "statement": "For target b in C1: either x with d x = b, or eta with d^T eta = 0 and <eta,b> != 0; eta annihilates im d, so it certifies b not in im d.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "c012_cellular_sheaf_h0_h1/CHALLENGE.md:3; judge_packet/checkers/sheaf_algebraic_checker.py",
+   "admissions": [
+    "Fredholm alternative over Q"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "same witness shape as PFP-40 slice 'Chord-square homology repair' (u closed, <u,z>=1)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard obstruction-certificate form; PFP-40 already ports one instance."
+  },
+  {
+   "id": "PFP-44/c013-integral-homology-snf-families",
+   "statement": "Reference SNF homology on 51 solved cases matches my independent SNF recomputation: RP2 Z/2, Klein Z+Z/2, Moore Z/p (p<=7), lens Z,Z/p,0,Z, suspended RP2 H2=Z/2, RP2+Klein H1=Z+Z/2+Z/2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "c013_integral_homology_torsion/reference_solver/smith_normal_form.py, simplicial_homology.py; judge_packet/cases/*",
+   "admissions": [
+    "triangulations supplied by generated case files",
+    "orientation by increasing vertex label"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_delta1_delta0_zero, rp2_no_integral_repair_for_single_triangle (RP2 only, TFQ-0549)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega certifies only RP2 torsion. A stdlib SNF check over Moore/lens/Klein fixtures extends TFQ-0549 cheaply; reuse PFP-40's SNF routine if it lands."
+  },
+  {
+   "id": "PFP-44/c013-rational-f2-integral-split",
+   "statement": "RP2: rational Betti (1,0,0), F2 Betti (1,1,1), H1(RP2;Z)=Z/2; eliminating over the wrong ring gives a confident wrong answer.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "c013_integral_homology_torsion/CHALLENGE.md:2",
+   "admissions": [
+    "6-vertex RP2 triangulation"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle (TFQ-0549)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega TFQ-0549 already mechanises the RP2 2-torsion obstruction on the same 6-vertex complex."
+  },
+  {
+   "id": "PFP-44/c013-snf-certificate-contract",
+   "statement": "SNF certificate: unimodular U,V (with inverses) and D diagonal, U*d*V=D, d1|d2|...; Betti b_n = dim C_n - rank d_n - rank d_{n+1}, torsion = invariant factors >1 of d_{n+1}.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "c013_integral_homology_torsion/judge_packet/checkers/snf_algebraic_checker.py, snf_elimination_checker.py",
+   "admissions": [
+    "inverses supplied in the certificate so unimodularity is checked by multiplication"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "PFP-40 slice scripts/check_cycle_balance_phi1.py (integer SNF balance test, proposed)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Certificate format only; belongs with the PFP-40 SNF check."
+  },
+  {
+   "id": "PFP-44/c014-weighted-hodge-orthogonality",
+   "statement": "f = d0 phi + W^-1 d1^T psi + h with d1 h = 0, d0^T W h = 0; parts pairwise W-orthogonal since d1 d0 = 0; unique; harmonic dim = |E| - rank d0 - rank d1. Spec algebra correct.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "c014_discrete_hodge_decomposition/CHALLENGE.md:3; reference_solver/discrete_hodge.py",
+   "admissions": [
+    "positive rational edge weights",
+    "rerun here: 42 tests pass"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle (triangle harmonic cycle only)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Textbook (Eckmann 1944). Record in a ledger that exact Hodge exists here as a Fraction reference; the Rust estate copy is float-only."
+  },
+  {
+   "id": "PFP-44/c015-persistence-essential-equals-f2-betti",
+   "statement": "Column reduction R=D V (V unit upper triangular, R reduced) gives pairs (low(j),j); essential count in degree p = F2 Betti b_p. Independently checked on 38 solved cases: 0 mismatches.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "c015_persistent_homology_barcodes/reference_solver/persistence_reduction.py; judge_packet/checkers/f2_algebraic_checker.py",
+   "admissions": [
+    "face-compatible, value-monotone order required, else OUT_OF_SCOPE/UNKNOWN",
+    "pairing independence cited (Cohen-Steiner et al. 2006), not proved"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard persistence; no Omega node needs barcodes. Cite only."
+  },
+  {
+   "id": "PFP-44/c016-cup-product-torus-vs-wedge",
+   "statement": "Alexander-Whitney cup H1 x H1 -> H2 has rank 1 on triangulated T2 and 0 on S1 v S1 v S2 (same Betti 1,2,1); reference returns DISTINGUISHED on 8 torus/wedge pairs, not on torus-torus or wedge-wedge.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "c016_cohomology_ring_cup_products/CHALLENGE.md:2-3; reference_solver/simplicial_cohomology.py; judge_packet/cases/base/base_01..08",
+   "admissions": [
+    "coefficients Q",
+    "vertex order by label",
+    "rerun here: 20 tests pass"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "no cup product in Omega; PFP-13 slice IncidenceDGA proposes cup associativity on strict chains"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "A clean 'Betti numbers do not separate, a product does' witness. Ledger it beside the PFP-13 DGA slice; a Lean torus proof is too large for one PR."
+  },
+  {
+   "id": "PFP-44/c017-q8-commutator-central-plaquette",
+   "statement": "A plaquette with links i,j,i^-1,j^-1 in Q8 has holonomy -1, the central element: nonflat although every link is a unit quaternion.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "c017_nonabelian_lattice_holonomy/CHALLENGE.md:3; reference_solver/groups.py",
+   "admissions": [
+    "Q8 given by full multiplication table"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:commutator_is_neg_one, non_abelian_curvature_defect"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves the i,j commutator loop equals -1 with defect 2."
+  },
+  {
+   "id": "PFP-44/c017-s3-sign-blind-and-order-reversal",
+   "statement": "S3: a plaquette holonomy that is a 3-cycle has sign +1 yet is not e, so a sign/determinant flatness test is unsound; and a*b*c*d=e does not imply d*c*b*a=e (e.g. a=s,b=r,c=e).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "c017_nonabelian_lattice_holonomy/CHALLENGE.md:2-3; judge_packet/cases/poisoned/pois_01 (s3_commutator_trap)",
+   "admissions": [
+    "S3 as Fin 6 multiplication table",
+    "abelian invariant chosen: sign"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "IMG-07 (non-abelian gauge groupoids, IMAGINED)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decidable finite witnesses that abelian readouts and wrong product order miss nonabelian curvature. Gives IMG-07 its first core-Lean S3 step."
+  },
+  {
+   "id": "PFP-44/c017-flat-open-pure-gauge-torus-commute",
+   "statement": "Open L x M lattice: every flat connection is pure gauge (simply connected). Periodic: flat with A or B != e is FLAT_NONTRIVIAL, and A,B commute. My independent verdicts agree on 53 solved cases.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "c017_nonabelian_lattice_holonomy/CHALLENGE.md:3; reference_solver/lattice_holonomy.py:fix_spanning_tree_gauge, compute_torus_global_loops",
+   "admissions": [
+    "groups S3, Q8, SL(2,F3) by table",
+    "2<=L,M<=12"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero (abelian pure gauge only)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Nonabelian version of an abelian Omega fact; record under IMG-07 as the planned statement. A general Lean proof needs spanning-tree machinery."
+  },
+  {
+   "id": "PFP-44/c017-stale-arm-receipts",
+   "statement": "results/*.json predate checker fixes: baseline fails on reversed plaquettes the current checker accepts (tested), and old C2 passed a wrong loop holonomy it now rejects. 0/5, 3/5, 4/5 are stale.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "c017_nonabelian_lattice_holonomy/results/immune_transfer_report.json, receipt*.json; judge_packet/checkers/dual_evaluator.py",
+   "admissions": [
+    "probe here: reversed plaquette with inverted holonomy passes evaluate_dual; wrong hol_a fails both checkers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger so no one cites C017 arm results as capability evidence. Five-case samples, rejected-by-format failures, receipts marked PASS at harness scope."
+  },
+  {
+   "id": "PFP-44/c017-eval-not-replayable",
+   "statement": "eval_arm5/arm6 import c017...eval_epistemic_immune_transfer (absent) and need an adversary/ dir (absent); receipts name model stealth/space-bunny-alpha (size undisclosed, cost 0.0).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "c017_nonabelian_lattice_holonomy/eval_arm5_hybrid.py:imports; results/receipt_arm5_stealth_space_bunny_alpha.json",
+   "admissions": [
+    "checked by listing the clone at 8050c66"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Violates the spec's own <=70B open-weights and pinned-model rule; docstring says LLaMA-3.3-70B. Not replayable at 8050c66."
+  },
+  {
+   "id": "PFP-44/packet-counts-and-test-ready-overclaims",
+   "statement": "Specs promise more than ships: C011 48/24/16 hidden, 24 examples vs 32/8/6, 12; TEST_READY lists 64 tests incl. two absent files (57 run). C013-C017 also short. C016 has no CP2 vs S2vS4 case.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "c011_cycle_rank_ladder_coboundary_repair/TEST_READY.md:1-2; c012_cellular_sheaf_h0_h1/TEST_READY.md:1; c01*/CHALLENGE.md:6; c016_cohomology_ring_cup_products/judge_packet/cases/*",
+   "admissions": [
+    "counts from directory listing; tests rerun in a scratch copy"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "C013's shortfall is a documented duplicate removal; C011/C012 TEST_READY cite absent test_governance_and_commit_reveal.py and test_e2e_challenge.py."
+  },
+  {
+   "id": "PFP-44/symbol-game-protocol-scaffolding",
+   "statement": "Arms A-E, U01-U13 upgrades, DDC hash-chain tracer, OEEIS proofreading and budget gates are protocol design; the named Rust exact checker (core_functional/core_symbol_game) is absent.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "c011_cycle_rank_ladder_coboundary_repair/CHALLENGE.md:6-13; reference_solver/ddc_tracer.py",
+   "admissions": [
+    "Rust out of scope"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Operational benchmark design for model synthesis; no mathematical content for Omega."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Diamond b1=2 L1 certificate: shared edge beats chord-only repair",
+   "goal": "Instantiate DualWitnessCertificateCore for the 5-edge diamond (w=c): Phi1=8 via certificate_optimality, potential (0,-3,-3,-2), dual (1,2,2,-1,-1); chord-only gauge has objective 26 > 8.",
+   "result_ids": [
+    "PFP-44/c011-diamond-shared-edge-beats-chords",
+    "PFP-44/c011-l1-circulation-duality"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/DualWitness/DiamondSharedEdge.lean",
+    "docs/projection_obstruction_diamond_shared_edge_verification.json",
+    "dag: new DER node under TFQ-0544 / DER-51, source PFP@8050c66 c011 CHALLENGE.md"
+   ],
+   "dag_attach": [
+    "TFQ-0544",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "ProjectionObstruction.DualWitness.ZeroGap",
+    "ProjectionObstruction.DualWitness.DiscreteLinearSystem"
+   ],
+   "est_decls": 8,
+   "value": "high",
+   "why": "Omega's L1 certificates are single cycles (triangle, n-cycle). Task: weighted L1 repair; class: Int potentials; cost: sum w|r|. First certified case where per-cycle repair is not minimal."
+  },
+  {
+   "title": "S3 sign-blind plaquette and product-order countermodels",
+   "goal": "Core Lean over an S3 table on Fin 6: a 3-cycle holonomy has sign +1 but is not e; abcd=e with dcba!=e; all by decide. State task (flatness test), class (abelian readouts), cost (none).",
+   "result_ids": [
+    "PFP-44/c017-s3-sign-blind-and-order-reversal"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/Curvature/S3PlaquetteCountermodels.lean",
+    "docs/projection_obstruction_s3_plaquette_verification.json"
+   ],
+   "dag_attach": [
+    "IMG-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Complements SU2Curvature's Q8 commutator (central -1) with a non-central nonabelian witness that an abelian invariant cannot see."
+  },
+  {
+   "title": "Integral homology SNF check on Moore, lens and Klein fixtures",
+   "goal": "Stdlib exact SNF homology check (invariant factors, Betti) over RP2, Klein, Moore Z/p, lens L(p) and suspended RP2 triangulations copied as small fixtures with recorded source revision.",
+   "result_ids": [
+    "PFP-44/c013-integral-homology-snf-families",
+    "PFP-44/c013-snf-certificate-contract"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/check_integral_homology_snf.py",
+    "research/checks/fixtures/integral_homology_snf/*.json (<=8 complexes)"
+   ],
+   "dag_attach": [
+    "TFQ-0549"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "TFQ-0549 has only RP2. Torsion beyond 2 (Z/5, Z/7) and the Klein Z+Z/2 split test the rational-vs-integral distinction. Share the SNF routine with PFP-40's check."
+  },
+  {
+   "title": "Line sheaf on a 3-cycle: global section iff scalar holonomy 1",
+   "goal": "Core Lean over Int: x1=a x0, x2=b x1, x0=c x2 has a nonzero solution iff a*b*c=1 (given a,b,c != 0 and Int units, or stated as x0*(1-abc)=0); generalises the Bool twisted triangle.",
+   "result_ids": [
+    "PFP-44/c012-line-sheaf-cycle-holonomy"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/LineSheafTriangle.lean"
+   ],
+   "dag_attach": [
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction"
+   ],
+   "est_decls": 4,
+   "value": "low",
+   "why": "Connects LocalGlobalObstruction.twisted_triangle_pairwise_solvable_no_global to scalar holonomy; small, but only a light extension."
+  },
+  {
+   "title": "Ledger: certified challenges C011-C017",
+   "goal": "Ledger rows: what each packet certifies, Omega counterparts (TFQ-0549, SU2Curvature, ZeroGap), stale C017 receipts, missing eval modules, undisclosed model, and spec-vs-shipped count gaps.",
+   "result_ids": [
+    "PFP-44/c017-stale-arm-receipts",
+    "PFP-44/c017-eval-not-replayable",
+    "PFP-44/packet-counts-and-test-ready-overclaims",
+    "PFP-44/c014-weighted-hodge-orthogonality",
+    "PFP-44/c016-cup-product-torus-vs-wedge",
+    "PFP-44/c017-flat-open-pure-gauge-torus-commute"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10_pfp/PFP-44_certified_challenges_ledger.md"
+   ],
+   "dag_attach": [
+    "IMG-07",
+    "IMG-01"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Stops arm results and TEST_READY counts from being cited as evidence; records torus-vs-wedge cup and nonabelian pure-gauge as the planned IMG-01/IMG-07 statements."
+  }
+ ],
+ "errors_or_overclaims": [
+  "c011 TEST_READY.md: 64 tests in 6 files, but tests/test_governance_and_commit_reveal.py and tests/test_e2e_challenge.py do not exist; 57 tests run, all pass. c012 TEST_READY cites the same files.",
+  "c011 TEST_READY says 32 mutations killed; 40 mutation files ship. CHALLENGE.md promises 24 examples and 48/24/16 hidden cases; 12 examples and 32/8/6 cases ship. |V|<=60 never tested (max 35).",
+  "c011 README.md is stale: says SOLVED only for connected graphs, b1=|E|-|V|+1, UNKNOWN for disconnected; reference solves disconnected graphs unless require_connected is set.",
+  "c016 CHALLENGE requires CP2 vs S2vS4 (H2xH2->H4) under several triangulations; no CP2 case exists in judge cases or examples. All base pairs are (1,1) torus/wedge or sphere degree-0 cases.",
+  "c017 results/ receipts are stale: baseline failures for a 'not canonical' plaquette now pass the current checker, and an older C2 passed a wrong loop holonomy. 5-case pass rates are not evidence.",
+  "c017 receipts name stealth/space-bunny-alpha (undisclosed size, cost 0.0) though the spec requires a pinned <=70B open model; eval_arm5/arm6 import a missing module and need an absent adversary/ dir.",
+  "c011 CHALLENGE names core_functional Phi1Functional::verify_exact_certificate (via core_symbol_game) as exact checker; engine/ is absent at 8050c66, so only the two Python checkers run.",
+  "c013-c017 ship fewer hidden cases than CHALLENGE.md states (e.g. c013 32/16/6 vs 40/16/12). c013's gap is a documented duplicate removal; the others are undocumented."
+ ]
+}

@@ -1,0 +1,945 @@
+{
+ "unit": "LGGR-03",
+ "repo": "LGGR",
+ "commit": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+ "summary": "Root of the LGGR repo: Lean package (LggrVII report collisions, prefix/endpoint scopes, triangle L1 duality, fiber minimax; LggrVIII ~146 decls, mostly literal benchmark audits; vendored PrimitiveDifference/WorldLGGRWitness), the stdlib Python lggr checker (descent, exact L1 certificates, transport, budget witnesses, 41k-line streaming monitors), lggr_guard merge gate, learn/education/cookbooks, receipts, and live swarm experiments with mostly null results. New for Omega: prefix-vs-endpoint, error floors, Mermin-Peres/Specker, exact L1 checker.",
+ "results": [
+  {
+   "id": "LGGR-03/pd-quotient-kernel",
+   "statement": "ZeroRel of a PrimitiveDifference is an equivalence; ResidualQuotient; deltaFactor exists iff DeltaCongruent, unique; Bool all-zero nonconstant delta has no factor.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/PrimitiveDifference.lean:zeroRel_equivalence,deltaFactor_exists_iff_deltaCongruent,deltaFactor_unique,boolAllZeroNonconstant_no_factorization",
+   "admissions": [
+    "vendored copy from the_symbol_game@ad9dc4e"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:deltaFactor_exists_iff_deltaCongruent"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same API as Omega ZeroEquivalence (Kernel, zeroSetoid, ResidualQuotient, nonconstantAllZero_not_exact_descends); cf. LGGR-01/epk-primitive-difference-copy."
+  },
+  {
+   "id": "LGGR-03/pd-pair-lggr-obstruction",
+   "statement": "If diagnostic is ZeroRel-congruent and some zero-related pair is separated by global, diagnostic descends but (diagnostic,global) does not.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/PrimitiveDifference.lean:localGreenGlobalRed_pair_obstruction,invariantFactor_pair_exists_iff,localGreenGlobalRed_pair_witness_and_obstruction",
+   "admissions": [
+    "ZeroRel supplied by the PrimitiveDifference structure"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Identical statement over Setoid in Omega ZeroEquivalence with pair_descends_iff."
+  },
+  {
+   "id": "LGGR-03/pd-setoid-mod-variants",
+   "statement": "Modulo versions: invariant/delta factor through Quotient S exists iff congruence mod S; product setoid pair factors iff both components do; pair-mod LGGR obstruction.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/PrimitiveDifference.lean:invariantFactorMod_exists_iff_invariantCongruentMod,invariantFactorMod_pair_exists_iff,localGreenGlobalRed_pair_mod_obstruction",
+   "admissions": [
+    "codomain setoids S,T supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mod variant = unary_descends_iff applied to composite x ↦ Quotient.mk S (φ x); no new content beyond Omega's descent API."
+  },
+  {
+   "id": "LGGR-03/pd-context-fingerprint",
+   "statement": "On κ×α with fingerprint φ∘snd, context-free local readout is invariant while a κ-dependent global readout separates a zero-related pair: context LGGR obstruction.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/PrimitiveDifference.lean:localGreenGlobalRed_context_obstruction_of_witness",
+   "admissions": [
+    "context type κ with two distinct elements supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of the pair obstruction; no separate content."
+  },
+  {
+   "id": "LGGR-03/pd-int-renamings",
+   "statement": "interference/product/contextuality/cptp/holonomy/authority/decoherence/threshold/classical 'primitive differences' are Int subtractions; each nonzero lemma is x≠y → x−y≠0.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "lean4/PrimitiveDifference.lean:interference_nonzero_of_delta_nonzero..classical_limit_nonzero_of_unprojected",
+   "admissions": [
+    "defect expressions chosen, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Docstrings themselves admit these are identities on Int; physics names carry no proof content."
+  },
+  {
+   "id": "LGGR-03/pd-int-diff-cocycle",
+   "statement": "diff x y := y−x on Int: diff_self, same_iff_eq, antisymmetry, cocycle diff x y + diff y z = diff x z.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/PrimitiveDifference.lean:PrimitiveDifference.diff_cocycle",
+   "admissions": [
+    "Int carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Coboundary cocycle/telescoping already in Omega SemiringTransport (cf. LGGR-00/rep-walk-telescope)."
+  },
+  {
+   "id": "LGGR-03/wlggr-witness-classes",
+   "statement": "Type classes ExactLGGRWitness/SetoidLGGRWitness package a zero-related pair, local congruence and global separation; exactLGGRFromInstance returns local factor + pair non-factor.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "lean4/WorldLGGRWitness.lean:exactLGGRFromInstance,setoidLGGRFromInstance",
+   "admissions": [
+    "witness pair supplied by instance",
+    "only Bool regression instances"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Proof-carrying wrapper; no search or decision; adds packaging only."
+  },
+  {
+   "id": "LGGR-03/wlggr-classical-dichotomy",
+   "statement": "For congruent diagnostic: either (diagnostic,global) factors through ResidualQuotient or a zero-related pair with equal diagnostic and unequal global exists (classical).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/WorldLGGRWitness.lean:exactPairFactorOrLGGRWitness",
+   "admissions": [
+    "Classical.byContradiction / by_cases on Prop"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_xor_collision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Decoder-xor-collision dichotomy already in Omega ComponentReports; LGGR version is classical."
+  },
+  {
+   "id": "LGGR-03/collision-blocks-decoder",
+   "statement": "A report collision p x = p y, q x ≠ q y refutes any decoder D with D∘p = q; deterministic postprocessing f∘p preserves every collision.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:collision_blocks_factorization,postprocessing_preserves_collision; lean4/LggrVIII.lean:postprocessing_preserves_streaming_collision",
+   "admissions": [
+    "none"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder,postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Matches L57-research-00/evidence-not-digest and L57-research-25 counterparts in claim registry."
+  },
+  {
+   "id": "LGGR-03/verdict-ceiling",
+   "statement": "For a report-only evaluator E : A→B and colliding pair (or trace containing one), E(p x) ≠ q x for some observed x; per pair error count ≥ 1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:verdict_ceiling_on_collision; lean4/LggrVIII.lean:streaming_verdict_ceiling,single_colliding_pair_error_lower_bound",
+   "admissions": [
+    "DecidableEq B"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has collision⇔non-factor, not the per-evaluator error ceiling; seed of a quantitative error floor."
+  },
+  {
+   "id": "LGGR-03/disjoint-pairs-error-floor",
+   "statement": "Two colliding pairs force ≥2 total classification errors for any E∘p, also for any E'∘f∘p; disjointness hypothesis is unused (named _hdisjoint).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:disjoint_colliding_pairs_additive_error_lower_bound",
+   "admissions": [
+    "exactly two pairs",
+    "indicator error in Int"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generalise to k pairwise-disjoint colliding pairs ⇒ errors ≥ k (List form); minimum with task, class (report-only predictors), cost (0/1 errors)."
+  },
+  {
+   "id": "LGGR-03/collision-monotonicity",
+   "statement": "A collision in trace T persists in any T' ⊇ T (membership inclusion): online collision detection is monotone.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:collision_monotonicity",
+   "admissions": [
+    "traces as List X"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line but states the soundness of online fiber monitoring; bundle with verdict ceiling."
+  },
+  {
+   "id": "LGGR-03/fiber-two-point-minimax",
+   "statement": "On a fiber with target values a ≤ b, any integer prediction z has |a−z|+|b−z| ≥ b−a and 2·max error ≥ b−a; midpoint m (a+b=2m) attains it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:observer_fiber_two_point_minimax; lean4/LggrVIII.lean:evidence_preserving_rsi_invariance_bound",
+   "admissions": [
+    "Int targets",
+    "a+b even for attainment"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact minimum: task predict q from report, class report-only Int predictors, cost max abs error; no Omega counterpart."
+  },
+  {
+   "id": "LGGR-03/fiber-spread-monotone",
+   "statement": "Adding an observed target to a fiber updates bounds to min/max; the spread max−min (twice-minimax floor) is non-decreasing.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:streaming_observer_fiber_minimax_monotonicity",
+   "admissions": [
+    "Int targets"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Online companion of the two-point floor; trivial omega proof, bundle with it."
+  },
+  {
+   "id": "LGGR-03/eval-defect-partition",
+   "statement": "Δ_E = [eg] − [e1][e2] ∈ {−1,0,1} and Δ_E = −1 iff (1,1,0); streaming variant Δ = [eg] − [lk] with same NGD characterisation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:evalDefect_partition; lean4/LggrVIII.lean:streaming_evalDefect_partition,boundary_insufficiency_forces_defect",
+   "admissions": [
+    "Bool→Int embedding"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as LGGR-01/epk-delta-trichotomy (INTEGRATE_LEAN there); integrate once via that slice."
+  },
+  {
+   "id": "LGGR-03/gluing-certifies-lggg",
+   "statement": "If eg = e1 && e2 and e1=e2=true then eg = true and Δ_E = 0; two locally passing traces with different global verdicts force Δ_E=−1 on one.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:boundary_sufficient_gluing_certifies_lggg,boundary_insufficiency_forces_defect",
+   "admissions": [
+    "gluing law eg = e1&&e2 supplied as hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Hypothesis is the conclusion; Bool case split. Cite only."
+  },
+  {
+   "id": "LGGR-03/chain-telescoping",
+   "statement": "For x0 and states xs, sum of consecutive differences equals endpoint − x0 (List induction); two/three-step instances.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:streaming_chain_telescoping; lean4/LggrVII.lean:two_step_telescope,three_step_telescope",
+   "admissions": [
+    "Int states"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as LGGR-00/rep-walk-telescope counterpart."
+  },
+  {
+   "id": "LGGR-03/local-steps-not-endpoint",
+   "statement": "History (0,1,2), B=1: both steps |Δ| ≤ 1 but |x2−x0| = 2 > 1; spliced stage deltas 2,2 each ≤3 yet sum 4 > 3.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:local_steps_do_not_imply_endpoint_bound; lean4/LggrVIII.lean:cross_branch_audit_splice_budget_breach",
+   "admissions": [
+    "bound B chosen",
+    "Int states"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean local-green/global-red countermodel for additive budgets; small decide."
+  },
+  {
+   "id": "LGGR-03/prefix-vs-endpoint",
+   "statement": "PrefixBounded B H (all states within B of start) ⇒ EndpointBounded B H for all H; converse fails on [0,1,2,1], B=1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:prefix_implies_endpoint,online_prefix_strictly_stronger_than_endpoint; lean4/LggrVII.lean:every_prefix_strictly_stronger_than_endpoint",
+   "admissions": [
+    "List Int histories",
+    "|·| via custom absInt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General List theorem plus separating countermodel; Omega has no prefix/endpoint scope distinction."
+  },
+  {
+   "id": "LGGR-03/prefix-violation-monotone",
+   "statement": "If PrefixBounded B H fails then PrefixBounded B (H ++ H') fails for every extension H': early stopping on a prefix breach is sound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:prefix_violation_monotonicity",
+   "admissions": [
+    "List Int histories"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Soundness of online stop rule; same module as prefix-vs-endpoint."
+  },
+  {
+   "id": "LGGR-03/unsigned-report-collision",
+   "statement": "Histories [0,1,0] and [0,1,2] have the same unsigned step report [1,1] but differ on endpoint query |x_end−x0| ≤ 1.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:streaming_unsigned_report_collision; lean4/LggrVII.lean:unsigned_report_collision_good_vs_bad",
+   "admissions": [
+    "report = step magnitudes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Concrete report collision linking magnitude reports to endpoint queries; bundle with prefix module."
+  },
+  {
+   "id": "LGGR-03/thresholded-gluing-nonassoc",
+   "statement": "Signed sums and && are associative, but thresholded budget gluing with B=2 on deltas (2,2,−2) passes one grouping and fails the left-prefix grouping.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:multi_stage_gluing_associativity_and_defect_bound",
+   "admissions": [
+    "B=2 chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Grouping-dependent admissibility; fits prefix module as a second countermodel."
+  },
+  {
+   "id": "LGGR-03/triangle-l1-primal-dual",
+   "statement": "For h=(1,1,1) on the 3-cycle, dual z=(1,1,−1) annihilates D0 so ‖h−D0x‖₁ ≥ 1 for all x; potential (0,1,2) attains 1; nonzero circulation forces residual ≥1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:triangle_l1_primal_dual_optimality; lean4/LggrVIII.lean:incremental_cycle_closure_obstruction",
+   "admissions": [
+    "unit weights",
+    "Int potentials"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound,triangle_l1_strong_duality_attained"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the general-h triangle weak/strong duality (DER-13/DER-55)."
+  },
+  {
+   "id": "LGGR-03/filled-vs-unfilled-cochain",
+   "statement": "D1∘D0 = 0 on filled triangle; (1,1,1) has closure 1; (1,1,2) = D0(0,1,2) exact; 4-vertex complex: h closed on filled face but non-exact around unfilled loop.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:filled_triangle_closure_vs_budget_exactness; lean4/LggrVIII.lean:streaming_closed_nonexact_cohomology,open_chain_exactness",
+   "admissions": [
+    "specific complexes"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Closure/exactness on triangle and hollow complexes already in DER-13/DER-30/DER-55."
+  },
+  {
+   "id": "LGGR-03/retraction-reflects-repair",
+   "statement": "If G1∘D_T = D_S∘G0 and G1∘F1 = id, a target repair of F1 h pulls back to a source repair of h; source nonrepairability reflects to target.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:retraction_reflects_repair_and_obstruction; lean4/LggrVIII.lean:streaming_transport_projection_vs_retraction",
+   "admissions": [
+    "commuting square and left inverse supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega TFQ-0673 has the same reflection lemma."
+  },
+  {
+   "id": "LGGR-03/lossy-projection-masks",
+   "statement": "Chord-dropping projection sends frustrated (1,1,1) to repairable (1,1); it collides (1,1,2) and (1,1,1), so no left inverse exists (non-injective ⇒ no retraction).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:streaming_transport_projection_vs_retraction,non_injective_projection_blocks_retraction",
+   "admissions": [
+    "projection chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Countermodel showing the left-inverse hypothesis in Omega's reflection lemma is needed; 2-3 decls."
+  },
+  {
+   "id": "LGGR-03/contextual-fraction-identities",
+   "statement": "Scaled identities U−R = S−(m−1)N and S−Γ ≤ (m−1)N; for CHSH N=S−2·scale, CF=2N ≤ 3N. Pure linear arithmetic on supplied quantities.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:contextual_fraction_packing_mass_identity; lean4/LggrVIII.lean:chsh_local_polytope_bound_and_negative_mass",
+   "admissions": [
+    "U,R,Γ relations supplied as hypotheses",
+    "CF:=2N defined, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No LP or signed-extension model is formalised; omega on hypotheses."
+  },
+  {
+   "id": "LGGR-03/ghz-rnd2-order-reversal",
+   "statement": "Constants 228,75,192,96 over 768: CF(p*)=19/64 > 2N_min=25/128, ≤ 7N_min, and CF/N_min order reverses against Q_{5/8}.",
+   "kind": "claim",
+   "status": "lean_proved",
+   "source": "lean4/LggrVII.lean:ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal",
+   "admissions": [
+    "LP optima 540/768 and 75/768 supplied as literals",
+    "Q_{5/8} values supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "decide on literals only; optimality of packing and N_min is not certified in Lean (see errors)."
+  },
+  {
+   "id": "LGGR-03/chsh-deterministic-bound",
+   "statement": "Every deterministic ±1 assignment gives |CHSH| = 2; PR box (1,1,1,−1) gives 4.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:chsh_local_polytope_bound_and_negative_mass",
+   "admissions": [
+    "±1 values"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_deterministic_le,chsh_prBox"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega TFQ-0690/TFQ-0596 already prove deterministic CHSH bound and PR-box value."
+  },
+  {
+   "id": "LGGR-03/specker-three-cycle",
+   "statement": "For any 8-state table on {0,1}^3, d000+d111 = M−ΣpX+ΣqXY; with M=2, pX=1, qXY=0 this forces d000+d111=−1, so no nonnegative global table exists.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:pairwise_compatible_three_cycle_contextual_obstruction",
+   "admissions": [
+    "Int masses scaled by 2",
+    "marginals chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Specker anti-correlated triangle: general inclusion-exclusion identity + no global section; absent from Omega; pairs with EmpiricalModel."
+  },
+  {
+   "id": "LGGR-03/mermin-peres-parity",
+   "statement": "No x : 3×3 → Int (mod 2 exponents) has all three row sums even, two column sums even and third column sum odd; each context alone is satisfiable.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:mermin_peres_magic_square_parity_obstruction",
+   "admissions": [
+    "±1 encoded as Int exponents mod 2",
+    "target signs chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Parity obstruction on one shared table, sibling of DER-94 Cabello; no Mermin-Peres in Omega."
+  },
+  {
+   "id": "LGGR-03/two-adic-completion-tower",
+   "statement": "x=−1,1,−3,5 solve 3x+1 ≡ 0 mod 2^n (n≤4) compatibly, yet 3x+1 ≠ 0 for all x : Int; also a 3-stage thread (1,1,5).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:completion_relative_obstruction_on_carrier_extension,derived_limit_projective_tower_lifting_obstruction",
+   "admissions": [
+    "finite stages n ≤ 4 only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Finite truncation of LGGR-01/fp-2adic-local-green-global-red (all n); integrate that one instead."
+  },
+  {
+   "id": "LGGR-03/gram-nullspace-signcube",
+   "statement": "Q0(x1,x2)=x1 and H0=(x1,0): H0=0 iff Q0=0; (0,t) invisible to every postprocessor; 2D sign-cube probe sums recover 4·g.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:centered_gram_kernel_nullspace_obstruction",
+   "admissions": [
+    "2D carrier, fixed projection"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of a kernel blind spot; covered by LGGR-02 (LGGR VI) mapping."
+  },
+  {
+   "id": "LGGR-03/path-kernel-four-term",
+   "statement": "Eg·wg = L·wP + (Eg−L)·wP + L·(wg−wP) + (Eg−L)(wg−wP) and two-slice discrepancy = Σ dE·w.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:path_kernel_composition_discrepancy_identity",
+   "admissions": [
+    "Int ring identity"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Ring identity; LGGR I/III content mapped in LGGR-01."
+  },
+  {
+   "id": "LGGR-03/organisational-gluing-laws",
+   "statement": "Weak sufficiency r3=eg gives product sufficiency iff eg=e1·e2; (1,1,0,0) weak sufficiency with defect −1; three −1 defects sum to −3 outside {−1,0,1}.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:boundary_sufficiency_without_quotient_factorization,dashboard_summary_reconstruction_and_collapsing_detector",
+   "admissions": [
+    "Int-coded verdicts"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Duplicates LGGR-01/og-weak-sufficiency-no-factorization and epk-count-gap-identity (REFERENCE there)."
+  },
+  {
+   "id": "LGGR-03/side-info-error-floor",
+   "statement": "4 distinct targets read through a 1-bit symbol and 2 decoder outputs incur ≥ 2 = K−S errors, for every assignment.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:side_information_channel_capacity_and_fiber_error_floor",
+   "admissions": [
+    "K=4,S=2 fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean (WD2-T2 partition pigeonhole)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "K=4,S=2 pigeonhole instance; Omega has the general partition-cardinality pigeonhole bound."
+  },
+  {
+   "id": "LGGR-03/hodge-cup-mv-regge-instances",
+   "statement": "Hodge split of (3,0,0), cup product of two fixed cocycles, Mayer-Vietoris gauge difference, Regge deficit, DFA, Shapley, PoE, k-induction: Int identities or decide on literals.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:discrete_hodge_harmonic_orthogonality_and_decomposition,simplicial_cup_product_and_leibniz_cocycle_identity,mayer_vietoris_local_exactness_gluing_obstruction,discrete_regge_hinge_deficit_and_gauss_bonnet",
+   "admissions": [
+    "literal fixtures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Theorem names exceed content (see errors); nothing general to reconstruct."
+  },
+  {
+   "id": "LGGR-03/codebase-benchmark-audits",
+   "statement": "~95 decls (lines 1594-6458, *_audit, *_vs_*) check literal numbers from live benchmark receipts (EDF, leases, relaxation, ratchet, Jacobian, Gram, etc.).",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "lean4/LggrVIII.lean:closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry..product_retraction_codebase_non_injective_projection_and_section_lift_audit",
+   "admissions": [
+    "benchmark constants copied into Lean"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Arithmetic on receipt literals; operational fixtures, not mathematics. Docstrings of several admit no process is modelled."
+  },
+  {
+   "id": "LGGR-03/py-l1-certificate-checker",
+   "statement": "Exact rational check of supplied (potential, dual) for min Σ w|h−Dx|: |z|≤w, Dᵀz=0 ⇒ z·h lower bound; equal primal ⇒ OPTIMALITY_VERIFIED; positive bound ⇒ nonrepairable.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "lggr/linear.py:verify_l1_certificate; receipts/triangle_l1.json, receipts/higher_genus_l1_benchmark.json",
+   "admissions": [
+    "certificates supplied, not searched",
+    "strictly positive rational weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "General weighted-L1 weak-duality verifier for any D; Omega has Lean triangle/tet cases but no generic exact checker."
+  },
+  {
+   "id": "LGGR-03/py-cochain-classifier",
+   "statement": "classify_cochain: exact Gaussian solve of D0x=h; with D1 checks D1D0=0 and labels EXACT / CLOSURE_FAILURE / CLOSED_NONEXACT (H1 class) ; D1=None makes no H1 claim.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "lggr/linear.py:classify_cochain; receipts/triangle_filled.json, triangle_unfilled.json, budget_exact_cochain.json",
+   "admissions": [
+    "H1 label valid only if D1 lists all 2-cells"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same script as L1 checker; useful exact companion to DER-30 exactness modules."
+  },
+  {
+   "id": "LGGR-03/py-transport-check",
+   "statement": "verify_transport: commuting-square defects F1D_S−D_TF0 and backward G1D_T−D_SG0 over Fractions; checks repair preservation and retraction reflection on supplied maps.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "lggr/transport.py:verify_transport; receipts/faithful_transport.json, lossy_transport.json",
+   "admissions": [
+    "finite rational maps supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Lean counterpart already proven generally; numeric check adds little."
+  },
+  {
+   "id": "LGGR-03/py-descent-decoder",
+   "statement": "analyze_descent on an explicit finite table returns a decoder or a colliding pair; verify_descent_certificate re-checks it; evaluator_defect returns NGD/ZDR/PGD.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "lggr/descent.py:analyze_descent,verify_descent_certificate; receipts/report_collision.json, refined_reports.json",
+   "admissions": [
+    "finite explicit table"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_xor_collision"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Executable form of decoder-xor-collision; Omega Lean covers the math."
+  },
+  {
+   "id": "LGGR-03/py-budget-witness-audit",
+   "statement": "audit_history checks per-step witnesses against a frozen BudgetPolicy; reports endpoint vs every-prefix verdicts, missing endpoints (reports-only) and authority changes.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "lggr/witnesses.py:audit_history; examples/*.json; receipts/good_history.json, bad_history.json, reports_only.json",
+   "admissions": [
+    "supplied state evidence only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification of the prefix/endpoint result; keep separate from the formal slice."
+  },
+  {
+   "id": "LGGR-03/guard-composition-gate",
+   "statement": "compose_check evaluates each change alone and subsets together; NGD when all singles pass and the composition fails; reports minimal failing subsets and drift vs anchor.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "lggr_guard/compose.py:compose_check; lggr_guard/gate.py, ledger.py",
+   "admissions": [
+    "subsets applied in one fixed order",
+    "exhaustive only for n ≤ 5"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Engineering tool (operational specification); see overclaim on minimal subsets for n>5."
+  },
+  {
+   "id": "LGGR-03/streaming-monitors",
+   "statement": "lggr/streaming.py (41k lines, ~60 monitor classes) and lggr/benchmarks.py (17.5k lines, live OpenRouter) wrap the checks above as online monitors.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "lggr/streaming.py; lggr/benchmarks.py; receipts/live_benchmarks/*.json",
+   "admissions": [
+    "live model calls",
+    "hand-chosen fixtures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Runtime/benchmark harness; generator for receipts/live_benchmarks; no new mathematics."
+  },
+  {
+   "id": "LGGR-03/rsi-swarm-selection",
+   "statement": "Pre-registered: host elimination rule with LGGR-directed check selection beats uncertainty reduction by +0.268 correct/instance [0.225,0.309]; as live-agent advice no difference (−0.001).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "experiments/lggr_rsi_swarm/REPORT.md; RESULTS.json; analyze.py",
+   "admissions": [
+    "generated instance families",
+    "claude-haiku controllers",
+    "4-unit budget"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical, not mathematical; honest null for live agents. Cite only if Omega needs an applied note."
+  },
+  {
+   "id": "LGGR-03/swarm-pilots-null",
+   "statement": "Five-agent live and concurrent pilots: LGGR receipts showed no advantage over a strong conventional baseline; checked-memory 40/90 vs 36/90, p=0.29, inconclusive.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "experiments/concurrent_five_agent_swarm/REPORT.md; experiments/live_five_agent_swarm/REPORT.md; learn/guides/04_checked_memory.md",
+   "admissions": [
+    "paired seeds, small n"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Empirical engineering outcomes; outside Omega scope."
+  },
+  {
+   "id": "LGGR-03/education-learn-cookbooks",
+   "statement": "007_oelggr levels 00-09, learn/ lessons, guides, recipes, sidecar and cookbooks 01-04 teach the results above; no new statements.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/007_oelggr/*; learn/*; cookbooks/*",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/local_green_global_red/"
+   },
+   "verdict": "SKIP",
+   "reason": "Pedagogy and harness glue; atlas already indexes LGGR monographs."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Prefix versus endpoint admissibility for signed histories",
+   "goal": "Core-only module: PrefixBounded ⇒ EndpointBounded on List Int, strictness on [0,1,2,1], prefix-breach monotonicity under append, (0,1,2) step-vs-endpoint and unsigned-report collision countermodels.",
+   "result_ids": [
+    "LGGR-03/prefix-vs-endpoint",
+    "LGGR-03/prefix-violation-monotone",
+    "LGGR-03/local-steps-not-endpoint",
+    "LGGR-03/unsigned-report-collision",
+    "LGGR-03/thresholded-gluing-nonassoc"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+    "docs/prefix_endpoint_admissibility_verification.json",
+    "dag: new DER node (layer 4_LOCAL_GLOBAL_AND_L1_GEOMETRY)"
+   ],
+   "dag_attach": [
+    "TFQ-0660",
+    "DER-13"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/ComponentReports.lean"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Absent from Omega; general List theorems (not only literals) separating two scopes of one budget task; records LGGR@0b026fa:lean4/LggrVIII.lean as source."
+  },
+  {
+   "title": "Report-only error floor and fiber minimax",
+   "goal": "Prove: E∘p errs on any colliding pair; k disjoint colliding pairs force ≥k errors; fiber floor 2·max|t−z| ≥ b−a, attained at midpoint; spread and collisions monotone online.",
+   "result_ids": [
+    "LGGR-03/verdict-ceiling",
+    "LGGR-03/disjoint-pairs-error-floor",
+    "LGGR-03/fiber-two-point-minimax",
+    "LGGR-03/fiber-spread-monotone",
+    "LGGR-03/collision-monotonicity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReportErrorFloor.lean",
+    "docs/report_error_floor_verification.json",
+    "dag: new DER node child of TFQ-0660"
+   ],
+   "dag_attach": [
+    "TFQ-0660",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/ComponentReports.lean",
+    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean"
+   ],
+   "est_decls": 9,
+   "value": "high",
+   "why": "Turns Omega's qualitative collision⇔no-decoder into stated minima (task, class of report-only predictors, cost = errors / max abs error); generalises LGGR's 2-pair version."
+  },
+  {
+   "title": "Mermin-Peres and Specker triangle parity obstructions",
+   "goal": "Core-only: no Bool 3×3 table meets row parities even and column parities (even,even,odd); Specker anti-correlated triangle identity and nonexistence of a nonnegative global table.",
+   "result_ids": [
+    "LGGR-03/mermin-peres-parity",
+    "LGGR-03/specker-three-cycle"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/MerminPeresSpecker.lean",
+    "docs/mermin_peres_specker_verification.json",
+    "dag: new DER node beside DER-94"
+   ],
+   "dag_attach": [
+    "DER-94",
+    "TFQ-0690"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/EmpiricalModel.lean"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Two standard finite contextuality obstructions missing from Omega; structural obstruction over all valuations, not a Born-rule claim; small decide/omega proofs."
+  },
+  {
+   "title": "Exact weighted L1 certificate and cochain classifier check",
+   "goal": "Port verify_l1_certificate and classify_cochain (Fractions, stdlib) as scripts/check_l1_repair_certificates.py with triangle, filled/unfilled, K9 and 6x6 torus fixtures.",
+   "result_ids": [
+    "LGGR-03/py-l1-certificate-checker",
+    "LGGR-03/py-cochain-classifier"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_l1_repair_certificates.py",
+    "tests/test_check_l1_repair_certificates.py"
+   ],
+   "dag_attach": [
+    "DER-55",
+    "DER-13",
+    "DER-30"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Omega proves triangle/tet duality in Lean only; a generic exact verifier lets higher-genus claims be checked without floats; check only, certificates supplied."
+  },
+  {
+   "title": "Lossy projection needs the left inverse",
+   "goal": "Add to CochainTransport a countermodel: chord-drop projection maps frustrated (1,1,1) to a repairable cochain and is non-injective, so no retraction exists.",
+   "result_ids": [
+    "LGGR-03/lossy-projection-masks"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CochainTransportCountermodel.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0673"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/CochainTransport.lean",
+    "lean4/LocalGlobalObstruction.lean"
+   ],
+   "est_decls": 3,
+   "value": "low",
+   "why": "Shows the retraction hypothesis of retraction_reflects_repair is not removable; tiny."
+  },
+  {
+   "title": "LGGR VII/VIII Lean ledger",
+   "goal": "Doc ledger mapping LggrVII (15) and LggrVIII (~146) decls to DUPLICATE/REFERENCE/SKIP with Omega counterparts and the name-overclaim notes.",
+   "result_ids": [
+    "LGGR-03/codebase-benchmark-audits",
+    "LGGR-03/hodge-cup-mv-regge-instances",
+    "LGGR-03/ghz-rnd2-order-reversal",
+    "LGGR-03/contextual-fraction-identities",
+    "LGGR-03/pd-int-renamings"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10/lggr_vii_viii_ledger.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents later bulk copy of literal-checking theorems and records why they are not integrated."
+  }
+ ],
+ "errors_or_overclaims": [
+  "LggrVII ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal claims 'exact certification' but decides only arithmetic on supplied literals 540/768, 75/768; LP optimality of CF(p*), N_min unproved.",
+  "LggrVIII names overclaim: mayer_vietoris_..., simplicial_cup_product_..., discrete_hodge_..._decomposition prove ring identities or one fixed instance, not Mayer-Vietoris, cup or Hodge theorems.",
+  "derived_limit_projective_tower_lifting_obstruction is not a lim^1 statement: the 2-adic thread has a limit (−1/3 in Z_2); the obstruction is integrality of the lift, checked only for n ≤ 3.",
+  "disjoint_colliding_pairs_additive_error_lower_bound takes a disjointness hypothesis it never uses (_hdisjoint); the bound holds for any two pairs, so the stated role of disjointness is misleading.",
+  "contextual_fraction_packing_mass_identity / chsh_..._negative_mass assume U=S+N, R=mN, CF=2N as hypotheses or definitions; the 'CF ≤ (m−1)N' law is not derived from any extension model.",
+  "evidence_preserving_rsi_invariance_bound: the 'RSI' content is that any function of p x1 = p x2 agrees on both; no self-improvement process is modelled.",
+  "lean4/README.md inventories only the 15 LggrVII theorems, though lakefile builds LggrVIII (~146 decls) and CheckAxioms prints ~140 of them: README stale. Toolchain 4.35, Omega 4.33.",
+  "lggr_guard/compose.py promises every minimal failing subset, but with >5 changes only singles and the full set run, so none is reported; subsets are applied in one fixed order.",
+  "lggr/linear.py classify_cochain labels CLOSED_NONEXACT as 'represents_nonzero_H1' even when D1 omits some 2-cells of the intended complex; the label is relative to the supplied D1 only.",
+  "PrimitiveDifference.lean 'primitive differences' (interference, CPTP, holonomy, decoherence) are Int subtractions; docstrings admit it, but QM_0xx labels suggest absent physics results."
+ ]
+}

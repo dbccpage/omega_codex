@@ -1,0 +1,929 @@
+{
+ "unit": "CW-01",
+ "repo": "CW",
+ "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+ "summary": "Paper 000 (v1.2.3) 'Relational Reasoning, Memory, and Embedded Knowledge': record-relative determination, fiber-constant recovery, future equivalence, checked memory/gates, finite-prefix budgets, and the older finite-carrier 'RSI impossibility' modules with reviewer countermodels; Python exact checkers (fiber minimax, memory partitions, adaptive queries, exact L1 cochain repair). New for Omega: annulus repair minimum 9, report-grounded improvement collision, determination operator, action-extension memory and adaptive-query fixtures.",
+ "results": [
+  {
+   "id": "CW-01/closed-nonexact-annulus-l1-cost-9",
+   "statement": "6-vertex 6-triangle annulus: delta is closed on every triangle, circulation 3 round the hole, and min over potentials of unit L1 residual |delta - d0 a| is exactly 9 (dual witness y, |y|<=1).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_review_regressions.py:test_closed_nonexact_annulus_has_certified_cost_nine",
+   "admissions": [
+    "declared complex and cochain",
+    "unit edge weights",
+    "rational potentials (integer optimum attained, e.g. a=(0,-2,-1,0,-2,-1))",
+    "HiGHS candidate then exact rational replay"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal (generic; no annulus instance)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Closed-not-exact degree-1 fixture with a certified minimum is absent; Omega's weak-duality lemmas apply directly. Re-checked: primal 9 = dual 9."
+  },
+  {
+   "id": "CW-01/exact-l1-certificate-replay",
+   "statement": "verify_exact_l1_repair accepts only if potential reconstructs the repaired cochain, residual/cost recomputed, dual divergence 0, |y|<=1, primal=dual; every single-field mutation is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/exact_dual_witness_solver.py:verify_exact_l1_repair",
+   "admissions": [
+    "floating LP search supplies candidate",
+    "exact Fraction replay"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "code/python/src/po/dual_certifier.py:verify_dual_witness_certificate"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already has an exact primal-dual certificate verifier; only the annulus fixture is new."
+  },
+  {
+   "id": "CW-01/record-determination-factive-introspective",
+   "statement": "Determined r p x := forall y, r y = r x -> p y. Proved: Determined r p x -> p x; -> Determined r (Determined r p) x; and Determined r (fun y => r y = r x) x.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:determined_is_true, positive_introspection, own_record_is_determined",
+   "admissions": [
+    "record map r supplied",
+    "proposition p supplied",
+    "no algorithm to enumerate fibers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No record-relative determination operator in Omega (grep Determined/Knows/introspect empty); small constructive, axiom-free."
+  },
+  {
+   "id": "CW-01/refinement-preserves-determination",
+   "statement": "If s refines r (s x = s y -> r x = r y) then Determined r p x -> Determined s p x: a more discriminating record keeps every determined proposition.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:refinement_preserves_determination",
+   "admissions": [
+    "refinement relation supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Monotonicity of the record operator; same slice as determination."
+  },
+  {
+   "id": "CW-01/fiber-soundness-is-maximal",
+   "statement": "If a gate on records is sound (gate (r x) -> safe x for all x), then any accepted record determines safety on its whole fiber: gate (r x) -> Determined r safe x.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:fiber_soundness_is_maximal",
+   "admissions": [
+    "gate predicate on records supplied",
+    "safe predicate supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean link between record gates and fibers; keeps permission separate from truth. Same slice."
+  },
+  {
+   "id": "CW-01/recoverable-iff-fiber-constant",
+   "statement": "With a supplied representative section, (exists d, forall x, d (r x) = f x) iff f is constant on r-fibers.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:recoverable_iff_fiber_constant",
+   "admissions": [
+    "representative : O -> X with r (rep (r x)) = r x"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's version factors on the report image (no total decoder); also LocalCompatibility.decoder_iff (DER-52)."
+  },
+  {
+   "id": "CW-01/collision-excludes-decoder",
+   "statement": "Equal records with different task values exclude every exact decoder; postprocessing of the record cannot separate them; any decoder from memory m forces f constant on m-fibers.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:collision_excludes_exact_decoder, postprocessing_cannot_separate, added_task_requires_refinement",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder, postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as the Omega bridge theorems."
+  },
+  {
+   "id": "CW-01/future-eq-coarsest-stable",
+   "statement": "FutureEq x y := forall words w, q (run x w) = q (run y w) is an equivalence, preserves readout, is action-stable, and contains every readout-preserving action-stable relation.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:future_eq_refl/symm/trans, future_eq_preserves_readout, future_eq_stable, stable_relation_refines_future_eq",
+   "admissions": [
+    "deterministic step X -> A -> X",
+    "readout supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:rInfinity_coarsest_congruence, rInfinity_iff_word_kernel"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as registry L57-research-14/p201-future-equiv-congruence; also BehavioralQuotient.greatest_invariant_relation (DER-39)."
+  },
+  {
+   "id": "CW-01/implemented-memory-preserves-future",
+   "statement": "If decode (memory x) = readout x and memory (step x a) = update (memory x) a, then memory x = memory y implies FutureEq x y.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:implemented_memory_preserves_future",
+   "admissions": [
+    "encoder, updater, decoder supplied with two commuting equations"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:rInfinity_coarsest_congruence (instance R := kernel of memory)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Immediate instance of Omega's coarsest-congruence part 3 with R the memory kernel."
+  },
+  {
+   "id": "CW-01/run-updates-commute",
+   "statement": "If memory (step x a) = update (memory x) a for all x a, then memory (runWord step x w) = runWord update (memory x) w for every finite word w.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:run_updates_commute",
+   "admissions": [
+    "memory homomorphism equation supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:minimal_runWord (only the quotient instance)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General Moore-homomorphism run lemma; 3-line induction, useful for the memory-contract fixture."
+  },
+  {
+   "id": "CW-01/pair-swap-memory-fixture",
+   "statement": "On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd slot gives the 1st world bit after every word; storing only the 1st bit fails after one swap.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:pair_memory_commutes, pair_memory_preserves_all_words, first_bit_memory_fails_after_swap",
+   "admissions": [
+    "carrier Bool x Bool",
+    "chosen readout .1",
+    "action set Bool (swap flag)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small decidable witness that an exact memory must keep a distinction the current readout ignores."
+  },
+  {
+   "id": "CW-01/action-extension-memory-1-to-2-bits",
+   "statement": "4 states, readout (0,0,1,1): with identity action future classes = 2 (1 bit); admitting permutation (0,2,1,3) gives 4 classes (2 bits); word [perm] separates states 0 and 1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/finite_limits.py:memory_capacity, future_partition; papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_memory_extension_for_new_actions",
+   "admissions": [
+    "carrier Fin 4",
+    "declared readout",
+    "declared action family",
+    "fixed-length binary storage as cost"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-26 (2^k memory capacity scaling; different chain) / DER-34"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact minimum memory for a stated task and action class; decidable on Fin 4. Task, class (exact memories with commuting updater), cost (states)."
+  },
+  {
+   "id": "CW-01/partition-vs-pair-search-exhaustive",
+   "statement": "On every 4-state binary-readout one-action model, partition refinement classes agree with pair-state distinguishing-word search (65,536 pair cases); words found do separate readouts.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_all_four_state_binary_one_action_models",
+   "admissions": [
+    "enumerated class: 4 states, binary readout, one action"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:shortest_separating_word, no_escape_equivalence"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap exhaustive oracle cross-check of the Lean separating-word results; low priority."
+  },
+  {
+   "id": "CW-01/adaptive-two-vs-fixed-three",
+   "statement": "Worlds 0..3, values 0..3, queries (0,0,1,1),(0,1,0,0),(0,0,0,1): an adaptive tree identifies the value in worst-case 2 queries; every fixed panel of 2 leaves a fiber of radius >0; all 3 needed.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_adaptive_two_queries_versus_fixed_three; papers/000_relational_reasoning_and_rsi_impossibility/code/finite_limits.py:optimal_queries, verify_query_tree",
+   "admissions": [
+    "carrier Fin 4",
+    "three declared deterministic non-destructive queries",
+    "exact identification task",
+    "cost = worst-case query count"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean adaptive-vs-nonadaptive minimum with explicit task, comparison class and cost; decidable fixture. Recurrence itself is in companion paper 001."
+  },
+  {
+   "id": "CW-01/unavailable-query-refuses",
+   "statement": "When no declared query separates two worlds with different values, optimal_queries returns None and the checker certifies no tree of any depth exists; tolerance changes the task.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_unavailable_discriminating_query_refuses, test_tolerance_changes_the_declared_task",
+   "admissions": [
+    "declared panel",
+    "tolerance"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Restatement of collision-excludes-decoder for query panels."
+  },
+  {
+   "id": "CW-01/scalar-fiber-minimax-31-2",
+   "statement": "Values 112 and 143 under one record force uniform error >= 31/2; midpoint 255/2 attains it; separating the records makes the error 0. Optimal error = half the largest fiber diameter.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/finite_limits.py:fiber_certificate, verify_fibers",
+   "admissions": [
+    "exact rationals",
+    "finite scalar task"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Lean proof is the companion paper 001 attained_fiber_minimax (other unit); cite there."
+  },
+  {
+   "id": "CW-01/checked-append-recall",
+   "statement": "appendChecked accepts old++fresh only if equal labels have equal answers; accepted archive is compatible and keeps old rows; recallChecked answers agree; conflicts and stale recall refused.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:accepted_append_compatible, accepted_append_retains, accepted_recall_sound, conflicting_append_refused, stale_recall_refused",
+   "admissions": [
+    "DecidableEq on labels and answers",
+    "archive as List (O x Y)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean (DER-09 refusal leaves state unchanged; related, no archive)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Operational specification of a functional archive with refusal; small, uses propext only."
+  },
+  {
+   "id": "CW-01/live-memory-source-supported",
+   "statement": "LiveMemory adds a decidable source predicate and binding flag: accepted updates are consistent and source-supported and retain old rows; recall refuses on false binding or missing support.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/LiveMemory.lean:update_sound, update_retains, recall_sound, changed_binding_refuses, missing_support_refuses, exact_reload_preserves_recall",
+   "admissions": [
+    "source predicate supplied",
+    "binding Bool supplied",
+    "exact reload assumed as after = before"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same shape as checked-append-recall plus a support filter; exact_reload is rfl. Implementation-bound."
+  },
+  {
+   "id": "CW-01/gated-run-preserves-invariant",
+   "statement": "gated safe step x a runs step only if safe (step x a), else keeps x; from a safe start every finite gated run stays safe. Overwrite to (true,true) is blocked on Bool x Bool.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:gated_preserves, gated_run_preserves, unsafe_overwrite_is_blocked, concrete_gate_preserves_every_word",
+   "admissions": [
+    "decidable invariant supplied",
+    "safe initial state supplied",
+    "gate is part of the transition function"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-92 (unique guarded writer); DER-57 prefixSafe (related, not generic)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generic enforced-invariant lemma; pairs with checked archive as one operational-spec module."
+  },
+  {
+   "id": "CW-01/anti-prediction-bool",
+   "statement": "No Bool equals its negation, so a protocol that negates any announced prediction defeats universal correctness: predict x != !(predict x).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:bool_cannot_equal_its_negation, anti_prediction_not_universal",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:diagNeg_differs_at_self (DER-17)"
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial Bool fact; Omega's diagonal results cover it."
+  },
+  {
+   "id": "CW-01/bool-diagonal-self-evaluator",
+   "statement": "No E : Nat -> Nat -> Bool has a row e with E e x = !(E x x) for all x.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:lemma1b_godel_diagonal_self_reference_obstruction",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Identical statement; also registry L57-research-08/bool-diagonal-obstruction (InternalMetatheory.diagonal_non_exhaustion)."
+  },
+  {
+   "id": "CW-01/report-collision-refutes-grounded-dominance",
+   "statement": "For a trajectory with transitive irreflexive dominance, if report (seq i) = report (seq j) for some i<j, the dominance cannot be invariant under report equality in both arguments.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:lemma1c_goodhart_metric_collapse_on_collision, RsiTrajectory.dom_of_lt",
+   "admissions": [
+    "strict order supplied",
+    "report map supplied",
+    "ReportGroundedDominance supplied as hypothesis"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural core: report-grounded strict improvement must change the report. Absent from Omega (no RSI/dominance results)."
+  },
+  {
+   "id": "CW-01/finite-carrier-no-infinite-grounded-chain",
+   "statement": "If every report lies in a carrier list of length N and strict dominance is report-grounded, no infinite strictly improving trajectory exists; prefix of N+1 reports must repeat.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:rsi_impossible, rsi_trilemma_obstruction, admissible_rsi_pairwise_report_ne",
+   "admissions": [
+    "DecidableEq Report",
+    "carrier : List Report with completeness",
+    "infinite trajectory (finite-prefix form is the useful one)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Reconstruct as finite-prefix bound (L+1 grounded-improving states need L+1 <= N) without the RSI framing; state type may be infinite."
+  },
+  {
+   "id": "CW-01/ungrounded-trajectory-countermodel",
+   "statement": "Nat.succ is structurally RelationallyAligned w.r.t. a one-report carrier and gives an infinite strictly increasing trajectory; its dominance is not report-grounded, so grounding is necessary.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean:succ_is_structurally_aligned, growing_trajectory_is_not_report_grounded",
+   "admissions": [
+    "carrier [()]",
+    "dominance y < x on Nat"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Necessity countermodel for the grounding hypothesis; pairs with the collision theorem."
+  },
+  {
+   "id": "CW-01/nodup-length-le-carrier",
+   "statement": "A duplicate-free list all of whose elements lie in a list of length N has length at most N (generic DecidableEq carrier).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:lemma2a_nodup_length_le",
+   "admissions": [
+    "DecidableEq",
+    "custom NodupL inductive"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le (Nat-indexed form)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as registry L57-lean4-code/choice-free-pigeonhole; generic-list form only if the slice needs it."
+  },
+  {
+   "id": "CW-01/prefix-spending-invariant",
+   "statement": "If budget(k+1)+cost k <= budget k for k<L then spent cost k + budget k <= budget 0 for k<=L; unit-cost refinement/lift bounds L <= n*n, L <= budget 0; interleaved charged lift events bounded.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/PrefixBounds.lean:spending_prefix_invariant, unit_spending, refinement_prefix_bound, lift_prefix_bound, interleaved_lift_event_bound",
+   "admissions": [
+    "Nat-valued budget and cost",
+    "finite horizon L",
+    "refinement/lift bounds use omega -> Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteDistinction.lean:strict_refinement_count_lower_bound, stabilization_horizon_le_card_sub_b0 (unit-cost increasing form)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Weighted finite-prefix charge conservation and event counting are new; unit case duplicates Omega. Must be re-proved choice-free."
+  },
+  {
+   "id": "CW-01/total-descent-hypotheses-inconsistent",
+   "statement": "Hypotheses forall k, budget(k+1) < budget k (and the pairs analogue) are contradictory, so lemma2b/lemma2c and unbounded_budgeted_lifting_impossible conclude bounds from false premises.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean:no_total_budget_satisfies_drop, no_total_refinement_satisfies_drop",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger note: older total-descent 'bounds' are termination contradictions, not certificates of finite executions."
+  },
+  {
+   "id": "CW-01/numeric-rank-rsi-no-go",
+   "statement": "RelationalAlignment includes internalEvaluation < carrierBound, so RelationalRSI.rsi_impossible/rsi_step_impossible reduce to: a strictly increasing Nat sequence below N cannot be infinite.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean:rsi_impossible, rsi_internal_impossible, rsi_step_impossible, rsi_alignment_step_impossible, rsi_decouples_within_carrier_bound",
+   "admissions": [
+    "carrier bound N>0",
+    "alignment defined to bound the score by N",
+    "score units part of the model (not relabel-invariant)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Bound is stipulated in the alignment definition; not a structural obstruction worth reconstructing."
+  },
+  {
+   "id": "CW-01/carrier-lift-budget",
+   "statement": "CarrierLift requires target budget < source budget; zero budget blocks a lift; infinitely many lifts along a weakly decreasing Nat budget are impossible (interleaved form).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean:zero_budget_carrier_lift_impossible, unbounded_carrier_lifting_impossible, interleaved_budgeted_lifting_impossible, interleaved_carrier_lifting_impossible",
+   "admissions": [
+    "budget drop is a field of CarrierLift (supplied, not derived)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Nat well-foundedness under a supplied drop; superseded by PrefixBounds finite-prefix versions."
+  },
+  {
+   "id": "CW-01/product-carrier-pigeonhole",
+   "statement": "Product report carrier has length N_A*N_B; any joint report sequence has no duplicate-free prefix of length N_A*N_B+1; coupled grounded RSI impossible on the product.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:coupled_product_carrier_capacity, coupled_coadaptation_joint_horizon_bound, coupled_rsi_impossible; RsiImpossible.lean:coupled_rsi_impossible",
+   "admissions": [
+    "product carrier as cartesian list"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProfilePreorderAndGenerator.lean:pigeonhole_inj_le"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Pigeonhole applied to a product carrier; no new mathematics beyond the single-carrier theorem."
+  },
+  {
+   "id": "CW-01/async-rewired-corollaries-vacuous",
+   "statement": "Async/non-monotonic/rewired horizon theorems carry tautological premises (k - d <= k, r k = r k) or unused schedules; the conclusion holds for any report sequence. Buffers are not modeled.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:asynchronous_delayed_joint_horizon_bound, non_monotonic_rewired_joint_horizon_bound; RsiImpossible.lean:asynchronous_coupled_rsi_impossible, non_monotonic_rewired_rsi_impossible",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Names overstate content (paper's R11 concedes); nothing to integrate."
+  },
+  {
+   "id": "CW-01/cochain-nonzero-coboundary-not-exact",
+   "statement": "If d1 delta(u,v,w) != 0 and d1 (d0 a)(u,v,w) = 0 then delta != d0 a; degree-2 analogue with d2/d1; per-time-step rewired restatement.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:witness_holonomy_obstruction, higher_cochain_obstruction, dynamic_rewiring_higher_cochain_obstruction",
+   "admissions": [
+    "d1 o d0 = 0 supplied as hypothesis instead of proved",
+    "Int cochains on all vertex tuples"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:triangle_d1_d0; lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0, kappa_exact_sequence (DER-51)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves d1 o d0 = 0 and the exactness obstruction directly."
+  },
+  {
+   "id": "CW-01/private-fiber-invisibility",
+   "statement": "A step staying in the boundary fiber (pi_A x = pi_A (phi x)) leaves tau = iota o kappa o pi_A unchanged, so it cannot strictly improve under tau-grounded dominance.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:lemma3a_private_fiber_channel_invisibility, lemma3a_no_intersubjective_improvement_in_private_fiber",
+   "admissions": [
+    "boundary channel maps supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Congruence plus the collision lemma; no separate integration."
+  },
+  {
+   "id": "CW-01/overlap-conflict-no-glue",
+   "statement": "If contexts i,j both contain x0 and their sections disagree at x0, no global section restricts to both.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:lemma3b_overlap_conflict_refuses_sheaf_descent",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:glue_exists_unique (converse direction)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Trivial necessary condition for gluing; Omega has the sufficiency theorem."
+  },
+  {
+   "id": "CW-01/self-critique-label",
+   "statement": "IsIndependentVerifier g v := g != v, hence not IsIndependentVerifier a a.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:lemma1a_self_critique_non_verification",
+   "admissions": [
+    "independence defined as label inequality"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Definitional; label inequality is not statistical or evidential independence (paper concedes)."
+  },
+  {
+   "id": "CW-01/panel-equiv-equivalence",
+   "statement": "PanelEquiv eval panel x y := forall o in panel, eval o x = eval o y is reflexive, symmetric and transitive.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:panelEquiv_refl, panelEquiv_symm, panelEquiv_trans",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/InternalMetatheory.lean:panel_equiv (DER-17)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has panel signature equivalence."
+  },
+  {
+   "id": "CW-01/finite-alphabet-unbounded-histories",
+   "statement": "A binary alphabet has 127 words of length <= 6 and unboundedly many finite words: a finite report alphabet does not bound histories unless the report includes the whole stored configuration.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_finite_alphabet_is_not_a_finite_unbounded_history",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Scope note for any finite-report obstruction slice: the carrier must cover transcript, verifier state, timestamps."
+  },
+  {
+   "id": "CW-01/semantic-determination-exhaustive",
+   "statement": "Exhaustive check over 4-state records and propositions (16,384 cases) that determination implies truth and is constant on the fiber.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_semantic_self_knowledge_is_not_diagonal_prediction",
+   "admissions": [
+    "carrier of 4 states"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Finite shadow of the general Lean theorem."
+  },
+  {
+   "id": "CW-01/cf-not-half-l1-distance",
+   "statement": "Cochain L1 repair LP (unrestricted potentials) differs from the probability-marginal LP; two disjoint PR boxes have contextual fraction 1 but unweighted L1 distance 4, so CF != distance/2 in general.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md:R09",
+   "admissions": [
+    "Abramsky-Barbosa-Mansfield contextual fraction definition"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Guard against conflating cochain repair cost with contextuality measures in Omega's PO docs."
+  },
+  {
+   "id": "CW-01/live-memory-trials",
+   "statement": "SQLite residual memory with source pins: four-process trial reused a learned synthetic observation exactly; an earlier arithmetic trial failed after correct recall. One model, synthetic.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/docs/live_memory.md; papers/000_relational_reasoning_and_rsi_impossibility/docs/live_memory_trials/; papers/000_relational_reasoning_and_rsi_impossibility/code/residual_memory.py",
+   "admissions": [
+    "one model",
+    "synthetic source",
+    "raw replies retained"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational evidence only; separates memory access from reasoning. Not mathematics."
+  },
+  {
+   "id": "CW-01/eis-metadata-and-native-runs",
+   "statement": "Rust/Python EIS metadata digest parity under ascii-identifiers-v2; historical 712/57/24 native test passes; no obstruction replay or host authentication.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/eis_verifier.py; papers/000_relational_reasoning_and_rsi_impossibility/docs/native_gateway_verification.md; papers/000_relational_reasoning_and_rsi_impossibility/docs/numerical_verification.md",
+   "admissions": [
+    "rustc present",
+    "earlier source snapshot"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Tooling parity and historical native logs; out of scope."
+  },
+  {
+   "id": "CW-01/synthetic-async-defect-distribution",
+   "statement": "higher_cell_async_hypergraph injects residuals from lag/skew/rewiring flags (incl. age penalty for equal content); terminal-reason distributions are properties of that policy.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/code/higher_cell_async_hypergraph.py; papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_higher_cell_async.py",
+   "admissions": [
+    "CONTROLLED_SYNTHETIC_DEFECT_INJECTION policy"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Synthetic simulation, not a derived transport law."
+  },
+  {
+   "id": "CW-01/pre-integration-campaign-claims",
+   "statement": "Historical ledger RSI-16..37 (quantum relational universe, Holevo, Stab_n, purity, CHSH, k* <= min{...}) is unchecked; RSI-28 zero-MI withdrawn; RSI-31 round-4 statement unprovable as written.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/000_relational_reasoning_and_rsi_impossibility/docs/pre_integration_claim_ledger.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Superseded by v1.2.3 scopes; cite only as history."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Closed-not-exact annulus with certified minimum L1 repair 9",
+   "goal": "Instantiate Obstruction weak duality on the 6-triangle annulus: closed on every face, circulation 3, matching primal a and dual y prove min unit L1 repair = 9 over all Int potentials.",
+   "result_ids": [
+    "CW-01/closed-nonexact-annulus-l1-cost-9",
+    "CW-01/exact-l1-certificate-replay"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+    "docs/wdp_annulus_repair_minimum_verification.json",
+    "dag node NEW-A01 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-50",
+    "DER-55"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Obstruction"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "First degree-1 closed-not-exact fixture with an exact minimum stating task (exact repair), class (Int potentials on 6 vertices) and cost (unit L1); reuses existing duality lemmas."
+  },
+  {
+   "title": "Report-grounded improvement must change the report",
+   "goal": "Prove collision lemma, finite-prefix bound (L+1 grounded-improving states over a length-N carrier need L+1 <= N) and the Nat.succ one-report countermodel showing grounding is necessary.",
+   "result_ids": [
+    "CW-01/report-collision-refutes-grounded-dominance",
+    "CW-01/finite-carrier-no-infinite-grounded-chain",
+    "CW-01/ungrounded-trajectory-countermodel",
+    "CW-01/nodup-length-le-carrier",
+    "CW-01/finite-alphabet-unbounded-histories"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReportGroundedImprovement.lean",
+    "docs/wdp_report_grounded_improvement_verification.json",
+    "dag node NEW-A02 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-17",
+    "DER-26"
+   ],
+   "depends_on_omega": [
+    "ProfilePreorderAndGenerator (pigeonhole_inj_le)",
+    "WitnessedDifference.ProposalAdmissionBridge"
+   ],
+   "est_decls": 9,
+   "value": "medium",
+   "why": "The only structural content of the RSI modules, stated as a finite obstruction with the grounding admission explicit and a countermodel for necessity; drops the numeric-rank and vacuous corollaries."
+  },
+  {
+   "title": "Record-relative determination operator",
+   "goal": "Define Determined r p x on record fibers; prove factivity, positive introspection, own-record determination, refinement monotonicity and gate-soundness-implies-fiber-determination.",
+   "result_ids": [
+    "CW-01/record-determination-factive-introspective",
+    "CW-01/refinement-preserves-determination",
+    "CW-01/fiber-soundness-is-maximal"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RecordDetermination.lean",
+    "docs/wdp_record_determination_verification.json",
+    "dag node NEW-A03 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-52",
+    "DER-05"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Gives Omega a formal-distinction reading of fibers (what a record settles) kept separate from permission; axiom-free, tiny, no duplicate found."
+  },
+  {
+   "title": "Memory contract and action-extension fixture",
+   "goal": "Generic run_updates_commute; Bool x Bool pair-swap encoder and first-bit failure; Fin 4 readout (0,0,1,1) has 2 future classes under id and 4 after admitting perm (0,2,1,3).",
+   "result_ids": [
+    "CW-01/run-updates-commute",
+    "CW-01/pair-swap-memory-fixture",
+    "CW-01/action-extension-memory-1-to-2-bits",
+    "CW-01/implemented-memory-preserves-future"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/MemoryContractFixture.lean",
+    "docs/wdp_memory_contract_fixture_verification.json",
+    "dag node NEW-A04 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-34",
+    "DER-39",
+    "DER-26"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.FiniteDistinction"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Concrete witness that the minimal exact memory depends on the admitted action family; task, class and cost (number of future classes) are explicit; builds on RInfinity."
+  },
+  {
+   "title": "Adaptive two versus fixed three queries",
+   "goal": "On Fin 4 with values 0..3 and three declared Bool queries, prove a depth-2 adaptive tree identifies the value and every 2-query fixed panel leaves a collision with different values.",
+   "result_ids": [
+    "CW-01/adaptive-two-vs-fixed-three",
+    "CW-01/unavailable-query-refuses"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AdaptiveQueryFixture.lean",
+    "docs/wdp_adaptive_query_fixture_verification.json",
+    "dag node NEW-A05 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-26"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge (equal_report_opposite_decision_no_decoder)"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Decidable minimum separating adaptive from non-adaptive observation; coordinate with CW-00 action-acquisition slice to avoid two query modules."
+  },
+  {
+   "title": "Checked archive and guarded invariant",
+   "goal": "Port appendChecked/recallChecked soundness, retention and refusal, plus gated_run_preserves, as an operational-specification module (propext only).",
+   "result_ids": [
+    "CW-01/checked-append-recall",
+    "CW-01/gated-run-preserves-invariant",
+    "CW-01/live-memory-source-supported"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CheckedArchive.lean",
+    "docs/wdp_checked_archive_verification.json",
+    "dag node NEW-A06 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-09",
+    "DER-92"
+   ],
+   "depends_on_omega": [
+    "RetentionAndRefusal"
+   ],
+   "est_decls": 9,
+   "value": "low",
+   "why": "Small operational spec linking refusal-preserves-state to a functional archive; keeps operational specification separate from structural results."
+  },
+  {
+   "title": "Finite-prefix charge conservation (choice-free)",
+   "goal": "Re-prove spending_prefix_invariant and interleaved_lift_event_bound without omega-induced Classical.choice; derive unit-cost bounds from Omega's strict_refinement_count_lower_bound.",
+   "result_ids": [
+    "CW-01/prefix-spending-invariant",
+    "CW-01/total-descent-hypotheses-inconsistent"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PrefixCharge.lean",
+    "docs/wdp_prefix_charge_verification.json"
+   ],
+   "dag_attach": [
+    "DER-34",
+    "DER-70"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.FiniteDistinction"
+   ],
+   "est_decls": 5,
+   "value": "low",
+   "why": "Weighted cost form is new but simple; mainly useful if a later slice needs budgeted prefixes."
+  },
+  {
+   "title": "CW paper-000 claim reconciliation and overclaim ledger",
+   "goal": "Record verdicts for the 118-theorem estate: duplicates, vacuous async/rewired corollaries, numeric-rank RSI, inconsistent total-descent premises, CF != distance/2, withdrawn campaign claims.",
+   "result_ids": [
+    "CW-01/numeric-rank-rsi-no-go",
+    "CW-01/async-rewired-corollaries-vacuous",
+    "CW-01/total-descent-hypotheses-inconsistent",
+    "CW-01/cf-not-half-l1-distance",
+    "CW-01/pre-integration-campaign-claims",
+    "CW-01/self-critique-label",
+    "CW-01/live-memory-trials"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/<cw ledger>/claim_registry additions",
+    "research/reviews/<date>-cw-paper000-audit.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents later import of named 'RSI impossible' results as if they carried content beyond pigeonhole on a declared carrier."
+  }
+ ],
+ "errors_or_overclaims": [
+  "RsiImpossible: RelationalAlignment builds internalEvaluation < carrierBound into its definition, so rsi_impossible/rsi_step_impossible say only 'a bounded strictly increasing Nat is finite'.",
+  "RelationalRsiNoGo async/non_monotonic joint_horizon_bound: premises k - d k <= k and rewireTopology k = rewireTopology k are tautologies; delays never enter the conclusion.",
+  "RsiImpossible asynchronous_/non_monotonic_rewired_ theorems use delays only via h_strict; latency, loss and rewiring are not modeled, though docstrings say they 'cannot evade' bounds.",
+  "lemma2b_epistemic_horizon_refinement_bound and lemma2c_licensed_lift_budget_bound assume total strict descent on Nat, a contradiction (ReviewCountermodels); their conclusions are vacuous.",
+  "lemma1a_self_critique_non_verification is not (a != a) for a label-inequality definition of independence; it says nothing about verification or statistical independence.",
+  "witness_holonomy_obstruction/higher_cochain_obstruction take d1(d0 a)=0 and d2(d1 d)=0 as hypotheses although they are identities; the theorems are weaker than stated in the ledger (RSI-01).",
+  "Pre-integration ledger RSI-11 'termination at exact step k <= N+1' is loose: N reports allow at most N-1 grounded strict transitions; N+1 observations repeat by index N.",
+  "Pre-integration RSI-28 (proposer-selected panel gives zero mutual information) withdrawn; RSI-31 round-4 quantum_rsi_bounded_horizon unprovable as written; RSI-16..37 none machine-checked.",
+  "Earlier numerical-completion report claimed an exactness correction the shipped cochain solver lacked (zero-closure shortcut); closed annulus has optimal repair 9, not 0. Fixed in 1.2.3.",
+  "PrefixBounds.refinement_prefix_bound/lift_prefix_bound use Classical.choice (via omega); Omega's policy (propext, Quot.sound) needs choice-free re-proofs. Package pins Lean 4.35.0, Omega 4.33.",
+  "RelationalRsiNoGo header says all theorems are axiom-free; true for that module, but the package census shows 28 of 118 named theorems use propext/Quot.sound/Classical.choice."
+ ]
+}

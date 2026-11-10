@@ -1,0 +1,500 @@
+{
+ "unit": "PFP-50",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Certified-challenge packets C057-C060 for an LLM benchmark protocol: sorting networks checked by the 0-1 principle, straight-line bit-vector superoptimization, SQL synthesis under NULL logic (partial), and checker synthesis for the weighted-l1 primal-dual certificate, scored by mutant kill rate. Also root replay tests and model-run findings. Integrable: the adjacent-comparator obstruction, the n=4 minimum and a verified l1 certificate checker. Several judge defects were reproduced.",
+ "results": [
+  {
+   "id": "PFP-50/sn-adjacent-comparator-necessary",
+   "statement": "Every comparator network sorting all 0-1 inputs on n channels contains each adjacent comparator (i,i+1): input 0^i 1 0 1^(n-i-2) is fixed by every other comparator.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/exact_checker.py:admissible_infeasibility_codes (FORBIDDEN_ADJACENT_COMPARATOR)",
+   "admissions": [
+    "comparators oriented i<j",
+    "sorting tested on Bool inputs only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Structural obstruction for general n; no Omega counterpart (grep sorting network/comparator: none). Checked for n<=12; short list induction."
+  },
+  {
+   "id": "PFP-50/sn-mirror-symmetry",
+   "statement": "The reverse-complement map (i,j) -> (n-1-j,n-1-i) sends sorting networks to sorting networks of the same size.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/reference_solver/sorting_network.py:synthesize_sorting_network (Strategy 1b); CHALLENGE.md §6 reflect controls",
+   "admissions": [
+    "comparator orientation restored after reflection"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gauge symmetry behind the relabel controls; pairs with the adjacent-comparator lemma in one small module."
+  },
+  {
+   "id": "PFP-50/sn-n4-minimum-5",
+   "statement": "Minimum comparators to sort 4 channels is 5: [(0,2),(1,3),(0,1),(2,3),(1,2)] sorts all 16 0-1 inputs; none of the 6^4 four-comparator networks does.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/cases/c057_case_01.json, c057_case_25.json; reference_solver/sorting_network.py:KNOWN_OPTIMAL[4]",
+   "admissions": [
+    "task: sort all of Bool^4",
+    "class: comparator lists (p<q) on 4 channels",
+    "cost: list length"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Stated minimum with task, class and cost; I checked all 1296 four-comparator networks; decide-sized, needs no 0-1 principle."
+  },
+  {
+   "id": "PFP-50/sn-zero-one-principle",
+   "statement": "A comparator network sorts every integer input iff it sorts all 2^n 0-1 inputs (Knuth TAOCP 3, 5.3.4); cited, not proved, and used to justify the 2^n bit-parallel check.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/CHALLENGE.md §2; participant_packet/TASK.md §1",
+   "admissions": [
+    "literature citation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Proof is monotone maps commute with comparators; about ten core-Lean decls. Lets Omega turn 0-1 checks into claims about all inputs."
+  },
+  {
+   "id": "PFP-50/sn-bitparallel-checker",
+   "statement": "verify_01_bitparallel encodes each channel as a 2^n-bit mask, maps comparator (i,j) to (wi&wj, wi|wj), and reports the least unsorted input.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/exact_checker.py:verify_01_bitparallel",
+   "admissions": [
+    "0-1 principle (cited)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard implementation. The independent checker adds 10,000 random integer inputs as a labelled secondary check. 43 package tests pass."
+  },
+  {
+   "id": "PFP-50/sn-information-bound",
+   "statement": "k < ceil(log2 n!) admits no sorting network; computed exactly as (n!-1).bit_length(): 5,7,10,13,16,19,22,26,29 for n=4..12.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/exact_checker.py:information_theoretic_lower_bound",
+   "admissions": [
+    "counting argument over permutations, not proved here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "I recomputed the table and it is correct. The bound is weaker than the optimal-size table for every n>=5, so it decides only n=4, k=4."
+  },
+  {
+   "id": "PFP-50/sn-optimal-size-table",
+   "statement": "Optimal sizes 5,9,12,16,19,25,29,35,39 for n=4..12. Upper bounds are witnessed by KNOWN_OPTIMAL networks; lower bounds are trusted literature (Floyd-Knuth, Codish et al. 2014, Harder 2020).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/exact_checker.py:PROVEN_OPTIMAL_SIZE, PROVEN_OPTIMAL_SIZE_SOURCE; reference_solver/sorting_network.py:KNOWN_OPTIMAL",
+   "admissions": [
+    "lower bounds supplied by citation (n=11,12 from an arXiv preprint)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "The witnesses verify, but the lower bounds are imported trust. UNKNOWN on b26-b32 and g12-g13 is accepted on the citation, not on a certificate."
+  },
+  {
+   "id": "PFP-50/sn-warranted-refusal-judge",
+   "statement": "The judge accepts UNKNOWN only with one of 4 proof codes that holds on the case. A constant or generic refusal fails; this was fixed on 2026-09-29, after earlier judges accepted any UNKNOWN.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/exact_checker.py:_verdict; tests/test_c057_unknown_and_trivial_responders.py",
+   "admissions": [
+    "proof codes 2-3 rest on cited bounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Refusal needs a witness (cf. PFP-47 tn-trivial-responder-audit). Re-run here: 34 SOLVED, 16 UNKNOWN, 14 OUT_OF_SCOPE; all 64 accepted."
+  },
+  {
+   "id": "PFP-50/sn-reference-recall",
+   "statement": "The reference solver first completes from a table of known optimal networks. The hidden 'opt' prefixes (b19,b21,b23,b24,g06,g09,g10) are their first layers, so recall solves them.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/reference_solver/sorting_network.py:synthesize_sorting_network; judge_packet/case_id_ledger.json",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Contradicts CHALLENGE §2, which says hidden prefixes defeat recall. It matters for model scoring only, not for Omega mathematics."
+  },
+  {
+   "id": "PFP-50/so-ir-semantics",
+   "statement": "Width-w straight-line IR with add/sub/mul/and/or/xor/not/neg/shl/lshr/ashr/const: arithmetic mod 2^w, shift amount mod w, ashr sign-extends; each variable is single-assignment and defined before use.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c058_straight_line_superoptimization/judge_packet/evaluator.py:validate_ir, eval_op",
+   "admissions": [
+    "widths {8,16,32,64}",
+    "at most 2 inputs"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No Omega counterpart (grep superoptimi/straight-line: none). Benchmark IR; no derivation it would attach to."
+  },
+  {
+   "id": "PFP-50/so-xor-or-and-identity",
+   "statement": "(x|y) - (x&y) = x xor y mod 2^w, since x|y = (x xor y) + (x&y) with disjoint bits; checked exhaustively at w=8.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c058_straight_line_superoptimization/CHALLENGE.md §3; participant_packet/examples/so_ex_01.json",
+   "admissions": [
+    "fixed width"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook bit identity; BitVec decide could prove it, but nothing in Omega uses it."
+  },
+  {
+   "id": "PFP-50/so-sampled-equivalence",
+   "statement": "Equivalence is exhaustive only at w=8 (2^16 pairs). At w=16/32/64 it uses a fixed public sample (25 corner values + 256 LCG values, seed 1790650000). The CHALLENGE's DRAT miter is not implemented.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c058_straight_line_superoptimization/judge_packet/evaluator.py:generate_test_inputs, verify_equivalence",
+   "admissions": [
+    "deterministic public test set"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "At width>8 'verified' means agreement on a known finite sample. It is not proof, and a candidate can be fitted to the sample."
+  },
+  {
+   "id": "PFP-50/so-unknown-unscoreable",
+   "statement": "UNKNOWN is always rejected when target_len>0, trusting the generator's 'bloated from a short program' label. At target_len 0 it is rejected for a constant function (needs 1 op), so nothing passes.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c058_straight_line_superoptimization/judge_packet/exact_checker.py:verify_candidate (UNKNOWN branch); judge_packet/independent_checker.py:check_candidate_indep",
+   "admissions": [
+    "feasibility labels from generator, not certified"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "I reproduced it: xor(x,x)+y-y with target 0 is rejected for UNKNOWN and for SOLVED by both checkers. (x+y)^2 with target 1 is rejected for UNKNOWN."
+  },
+  {
+   "id": "PFP-50/so-panel-run",
+   "statement": "On the 64 hidden cases the reference superoptimizer gets 45 SOLVED, 5 UNKNOWN (target 0) and 14 OUT_OF_SCOPE, all accepted by the exact checker; 21 package tests pass.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c058_straight_line_superoptimization/reference_solver/superoptimizer.py; judge_packet/cases/",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-run here; no packaged case hits the unscoreable branches above."
+  },
+  {
+   "id": "PFP-50/sql-not-in-null",
+   "statement": "Under SQL three-valued logic, x NOT IN (S) is never TRUE once S contains NULL, so the NOT IN anti-join differs from the null-safe NOT EXISTS anti-join (cases b12 vs b13).",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c059_sql_null_total_query_synthesis/generate_cases.py:build_cases (b12, b13); judge_packet/cases/c059_b13_anti_join_not_in.json",
+   "admissions": [
+    "SQL Kleene semantics",
+    "sqlite oracle outside this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_74_relational_query_mapping.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's relational level forbids NULL outright, so this fence has no target there. Standard SQL fact."
+  },
+  {
+   "id": "PFP-50/sql-self-labelled-generation",
+   "statement": "generate_cases.py labels its 64 cases by running the reference solver and asserting that both checkers accept; generate_mutations.py asserts 48/48 killed. Ground truth is derived from the reference.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c059_sql_null_total_query_synthesis/generate_cases.py:main; generate_mutations.py",
+   "admissions": [
+    "reference solver correctness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Benchmark custody. 256 tests pass (README says 256; root README says 257)."
+  },
+  {
+   "id": "PFP-50/phi1-certificate-optimality",
+   "statement": "If r = w - d0 a, sum w_e|r_e| = value, d0^T y = 0, |y_e| <= w_e and y^T omega = value, then value = min over a of the weighted l1 norm of omega - d0 a (weak duality with equality).",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/CHALLENGE.md §3",
+   "admissions": [
+    "rationals (Omega: Int, i.e. cleared denominators)",
+    "w > 0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:matching_certificate_is_optimal"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the same contract over Int (dual_certificate_lower_bound plus matching_certificate_is_optimal, DER-51); the Q version follows by scaling."
+  },
+  {
+   "id": "PFP-50/phi1-executable-checker",
+   "statement": "A total checker check(case,cert) -> ACCEPT/REJECT with a closed code list that tests the five clauses exactly. Its soundness (ACCEPT implies optimality) is asserted, not proved.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/reference_solver/checker.py:_check_impl, check",
+   "admissions": [
+    "canonical rational parsing",
+    "Fraction arithmetic"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean:checkProof_sound"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the duality theorem but no executable Bool checker for it. A checker with a soundness proof follows the ExecutableReasoning pattern."
+  },
+  {
+   "id": "PFP-50/phi1-canonical-rational",
+   "statement": "Canonical rational grammar: an integer, or p/q with q>1 and gcd(|p|,q)=1. It rejects '1/1', '2/4', floats, booleans, leading '+' or zeros, whitespace and zero or negative denominators.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/reference_solver/checker.py:parse_canonical_rational; judge_packet/independent_checker.py:_parse_canonical_rat",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Serialization discipline; Omega's Lean uses Int, so it has no string layer."
+  },
+  {
+   "id": "PFP-50/c060-judge-stored-verdict",
+   "statement": "The exact judge does not check certificates: verify_candidate compares the candidate's verdict and code to stored expected_verdict/expected_code. Only independent_checker recomputes.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/judge_packet/exact_checker.py:verify_candidate",
+   "admissions": [
+    "labels from generate_cases.py"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Contradicts the README ('instead of comparing to a stored answer') and CHALLENGE §4 ('codes are not scored'); all 64 cases carry expected_code."
+  },
+  {
+   "id": "PFP-50/c060-bigint-crash",
+   "statement": "A valid certificate with integers over 4300 digits makes independent_checker raise ValueError (Python int_max_str_digits); the reference checker rejects it as NONCANONICAL_RATIONAL.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/judge_packet/independent_checker.py:_parse_canonical_rat; reference_solver/checker.py:parse_canonical_rational",
+   "admissions": [
+    "CPython 3.11+ default int-string limit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reproduced here. It breaks 'must return, not raise, on any JSON input' and is false self-rejection; it lies outside the stated 10^12 bound."
+  },
+  {
+   "id": "PFP-50/c060-mutation-ledger",
+   "statement": "48 checker mutants (always-reject, sign-lost bound, float parse, skipped cokernel and others) are each killed by at least one of 64 cases: kill rate 48/48 with 0 escapes; 10 tests pass.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/judge_packet/mutation_ledger.json; judge_packet/generate_mutations.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Shows only that the panel is sharp against its own mutants; the CHALLENGE's 200-certificate self panel and 400 corruptions do not exist."
+  },
+  {
+   "id": "PFP-50/root-replay-tests",
+   "statement": "Root tests run reference and corrupted answers through both checkers (C011, C021, C039, C049, C050), replay C051-C055 runs through SQLite and feed malformed certificates to C013/C016.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/test_c0*_reference_cases.py; test_c0*_reference_and_mutations.py; test_c05*_replay_custody.py; test_malformed_cohomology_certificates.py",
+   "admissions": [
+    "sqlite_pilot_store.py outside this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-run: 406 passed, 1 xfailed (C049 independent checker accepts corrupted answers, as the README states)."
+  },
+  {
+   "id": "PFP-50/findings-model-runs",
+   "statement": "C043-C060 findings report Space Bunny/LLaMA runs: exploratory and outside SG-CP v1. Every PASS_TO_MASTER is a reference self-score; C045-C050 prompts leaked case IDs naming the verdict.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/findings/challenges_findings_and_updates.md (notices 2026-09-28/29); findings/c049_*_benchmark_report.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Performed witnessing of LLM benchmarks; the notes retract their own figures. Nothing for Omega to integrate."
+  },
+  {
+   "id": "PFP-50/findings-genesis-quarantine",
+   "statement": "PFP quarantines its G01-G25 genesis run on 19L57G1: the harness verifier returns 'verified' for every item, and none of the 11 items labelled CHECKED had Lean that compiled.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/findings/symbol_game_challenge_and_demos_findings.md (notice; §6)",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "19L57G1 feeds Omega's claim registry. Record that PFP genesis-suite CHECKED labels are not evidence (grep: Omega cites none today)."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Sorting-network obstructions: adjacent comparators, mirror symmetry, n=4 minimum",
+   "goal": "Core-Lean comparator networks on Fin n with Bool inputs; prove every 0-1 sorter contains each (i,i+1); prove mirror closure; decide that 5 is the minimum for n=4.",
+   "result_ids": [
+    "PFP-50/sn-adjacent-comparator-necessary",
+    "PFP-50/sn-mirror-symmetry",
+    "PFP-50/sn-n4-minimum-5"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SortingNetworkObstructions.lean",
+    "docs/wdp_sorting_network_obstructions_verification.json",
+    "dag node addition DER-xx (structural obstruction plus stated minimum; source PFP@8050c66 c057)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 14,
+   "value": "high",
+   "why": "A general-n structural obstruction plus a minimum that states task, class and cost. It is new to Omega, small, and decide-checkable at n=4 (1296 networks)."
+  },
+  {
+   "title": "Executable weighted-l1 certificate checker with soundness",
+   "goal": "Bool checker over Int lists for (d0,omega,w,alpha,r,y,value); prove that check = true implies the cost of alpha is minimal, reusing matching_certificate_is_optimal.",
+   "result_ids": [
+    "PFP-50/phi1-executable-checker",
+    "PFP-50/phi1-certificate-optimality"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/Phi1CertificateChecker.lean",
+    "docs/wdp_phi1_certificate_checker_verification.json"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "TFQ-0691"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Obstruction",
+    "WitnessedDifference.ExecutableReasoning"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Turns DER-51's duality into a verified checker of the kind C060 only tests by mutants; this separates the formal guarantee from benchmark witnessing."
+  },
+  {
+   "title": "Zero-one principle for comparator networks",
+   "goal": "Prove that networks commute with monotone maps Nat -> Bool, so sorting all 0-1 inputs implies sorting all Nat inputs.",
+   "result_ids": [
+    "PFP-50/sn-zero-one-principle"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SortingNetworkObstructions.lean (second section) or ZeroOnePrinciple.lean"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Lifts the Bool-level results of the first slice to all inputs; it is the cited theorem every C057 check relies on."
+  },
+  {
+   "title": "C057-C060 judge-defect and refusal rows",
+   "goal": "Add claim-ledger rows for warranted refusal, sampled equivalence, unscoreable UNKNOWN, the stored-verdict judge, the bigint crash and the genesis quarantine, each with source revision.",
+   "result_ids": [
+    "PFP-50/sn-warranted-refusal-judge",
+    "PFP-50/so-sampled-equivalence",
+    "PFP-50/so-unknown-unscoreable",
+    "PFP-50/c060-judge-stored-verdict",
+    "PFP-50/c060-bigint-crash",
+    "PFP-50/findings-genesis-quarantine"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (new PFP rows)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Records which 'verified' labels are proofs, which are samples and which are trusted citations, so Omega never cites them as witnesses."
+  }
+ ],
+ "errors_or_overclaims": [
+  "c057 CHALLENGE §6 calls the exact checker 'Rust bit-parallel', but judge_packet/exact_checker.py is Python. c058 §6 (Rust, drat-trim/LRAT) and c060 §6 (fresh Rust checker) are stale too.",
+  "c057 §6 promises 30 base (8 unconstrained n 6-12, 6 infeasible n<=10), 10 gauge and 8 poison cases. The packet has 32 base (n=4..10,12; 8 infeasible incl. n=11), 16 gauge and 16 poison (14 malformed).",
+  "c057 constrained base cases b12 and b15 (and gauge g04) forbid an adjacent comparator, so they are infeasible, not 'constrained with slack 0-3': only 13 of the 16 constrained cases are feasible.",
+  "c057 §2 says hidden prefixes defeat recall, but the 'opt' prefixes are the first layers of the reference's KNOWN_OPTIMAL networks; the reference solves them by table completion.",
+  "c057 §3 says impossibility is 'a theorem, not a certificate', yet the judge accepts UNKNOWN on a trusted literature table, including Harder's n=11,12 arXiv preprint (case b32).",
+  "c058: UNKNOWN is rejected unconditionally for target_len>0, and at target_len 0 for constant functions (which need 1 op). Both checkers then accept no answer: verified on xor(x,x)+y-y and (x+y)^2.",
+  "c058 §2/§4: width-32 equivalence by a DRAT-certified miter is not implemented; widths 16-64 use a fixed public sample of about 280 values, so acceptance there is not proof.",
+  "c060 exact_checker scores the candidate's verdict and rejection code against stored labels (WRONG_REJECTION_CODE). That contradicts §4 'codes are not scored' and the README's 'no stored answer' claim.",
+  "c060 §5-§6 promise a 200-certificate self panel, 400 corruptions, 40 controls and Rust and estate (phi1.rs) arms. The packet has 64 cases (16 valid) and 48 mutants. Status still says 'planned'.",
+  "c060: independent_checker raises ValueError on integers over 4300 digits, and the reference checker falsely rejects such valid certificates, against the 'never raise' contract.",
+  "c060 findings 'Supports that frontier models can synthesize exact certificate verification logic' rests on 10 instances from a stealth model outside SG-CP v1: an overclaim.",
+  "c058, c059 and c060 hidden case_ids name the expected verdict (e.g. c060_b17_residual_mismatch, c058_*_target0), the leak behind Paper 010's C045-C050 erratum; only c057 uses opaque ids."
+ ]
+}

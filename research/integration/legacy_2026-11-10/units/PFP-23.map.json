@@ -1,0 +1,572 @@
+{
+ "unit": "PFP-23",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Author-review mirror (2026-10-23) of PFP III-VI: detector admission with exact Lemmas A-C (derived-signal collapse, Hill gate as sum threshold, panel screening), fuel-bounded host and digest-only receipts; native custody with weighted-cycle L1 minimum and 3-cycle sparse-landing Lean; field manual worked triangle; refusal cemetery hash chain and policy arithmetic. Code, Lean and demos are byte-identical to papers/pfp/003-006 (mapped PFP-16/17); only pandoc papers and ledgers differ.",
+ "results": [
+  {
+   "id": "PFP-23/mirror-of-papers-003-006",
+   "statement": "author_review 003-006 code/, lean4/, demos/, docs/ and quizzes are byte-identical to papers/pfp/003-006; only paper.md/tex (pandoc reflow, inline links) and claim ledgers differ.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/00{3,4,5,6}/ vs papers/pfp/00{3..6}_*/ (diff -rq)",
+   "admissions": [
+    "comparison at commit 8050c66 only"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mirror package; math already mapped as PFP-16 (003) and PFP-17 (004-006). Omega's recovered 004 Lean copy equals these files modulo CRLF."
+  },
+  {
+   "id": "PFP-23/two-signal-table",
+   "statement": "Gate over (Signal 1 match count, Signal 2 severity): S1 alone DIAGNOSTIC_ONLY, S2 low/medium alone diagnostic, S2 high/critical alone refuses, both refuse.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/code/detector_lemmas.py:gate; 003/code/danger_gate.py; 003/code/tests/test_danger_gate.py",
+   "admissions": [
+    "Signal 2 severity scale supplied",
+    "signal truth and provenance supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-16/two-signal-table; carrier of Lemma A. Fold into PFP-16 slice TwoSignalGate.lean."
+  },
+  {
+   "id": "PFP-23/lemma-a-derived-signal-collapse",
+   "statement": "Lemma A: if Signal 2 = g(match count) the decision depends on the count alone; DIAGNOSTIC_ONLY reachable iff some match has no positive derived defect or zero matches give LOW/MEDIUM.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/paper.md:App A.2; 003/code/tests/test_two_signals_one_detector.py:test_derived_signal2_exhaustive_over_every_function_of_the_match_count",
+   "admissions": [
+    "counts 0..3, 13 severity values (28,561 functions) in the check",
+    "proof in prose"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-16/lemma-a; no Omega counterpart (grep two-signal/detector in lean4 empty). Finite and decidable."
+  },
+  {
+   "id": "PFP-23/lemma-b-hill-sum-threshold",
+   "statement": "Lemma B: Hill gate S^n/(K^n+S^n)>=t iff positive sum S>=K(t/(1-t))^(1/n) for 0<t<1; at t=1/2 threshold K for all n; one sensor can fire it; t=0 always, t=1 never.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/paper.md:App A.3; 003/code/detector_lemmas.py:hill_activates,sum_threshold_activates,minimum_contributors",
+   "admissions": [
+    "exact rationals; integer n 1..4 in check (1..6 at t=1/2)",
+    "non-integer n by proof only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-16/lemma-b; t=1/2 case is a clean Nat statement; general n needs real roots (state cleared form only)."
+  },
+  {
+   "id": "PFP-23/lemma-c-panel-screening",
+   "statement": "Lemma C: screening a detector on its screened predicate is sound for every self panel iff executed predicate implies screened; rejects no harmless rule iff the converse holds.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/code/detector_lemmas.py:sound_for_every_panel,rejects_no_harmless_rule; test_screening_is_sound_for_every_panel_iff_executed_implies_screened",
+   "admissions": [
+    "six-element universe, 4,096 predicate pairs, 63 panels in check",
+    "predicates as bitmasks"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-16/lemma-c; a 3-line set-inclusion lemma on Bool predicates, no Omega counterpart."
+  },
+  {
+   "id": "PFP-23/bernoulli-zero-failure-bound",
+   "statement": "Zero failures in n independent Bernoulli trials give a one-sided 95% upper bound 1-0.05^(1/n) on the failure rate; dependence invalidates direct use.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/paper.md:Sec 7; 003/claim_ledger.md:P3-17",
+   "admissions": [
+    "independence and identical rate assumed",
+    "95% level chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Standard Clopper-Pearson fact, correctly scoped; ledger row only. Same as PFP-16/bernoulli-zero-failure-bound."
+  },
+  {
+   "id": "PFP-23/host-fuel-rollback",
+   "statement": "Demo 3 host charges one fuel unit per processed batch, restores covered elements, witness and phase on refusal, never refunds fuel; at zero fuel next batch is FUEL_EXHAUSTED, TERMINAL.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/code/host_engine.py; 003/code/tests/test_demo_3_host.py:test_known_gauge_witness_still_refuses_and_rolls_back",
+   "admissions": [
+    "12 fuel units",
+    "package re-implementation, not canonical host"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Refusal-is-noop already proved abstractly; fuel accounting is operational specification. Same as PFP-16/host-fuel-rollback."
+  },
+  {
+   "id": "PFP-23/no-native-port-refusal",
+   "statement": "Every nonempty declared route returns NO_NATIVE_PORT at baseline 52cb5457, so no witness is certified and Demo 3 success cannot establish witness acceptance or treatment effect.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/claim_ledger.md:P3-02; 003/demos/demo_token_frontier/README.md; 003/demos/demo_antimorphic_reversal/README.md",
+   "admissions": [
+    "source-inspected at external baseline"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational boundary of the external engine; not a mathematical result."
+  },
+  {
+   "id": "PFP-23/receipt-verifier-digest-only",
+   "statement": "Package receipt verifier rejects {}, cert labels and non-recomputed digest edits but accepts an edited receipt with recomputed digests; it checks no fuel or arm script.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/code/host_engine.py:verify_receipt_bytes; 003/claim_ledger.md:P3-07",
+   "admissions": [
+    "unkeyed SHA-256 chain"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Hash-chain consistency is not authentication; one ledger row. Same as PFP-16/receipt-verifier-digest-only."
+  },
+  {
+   "id": "PFP-23/repo-audit-against-lemmas",
+   "statement": "At commit 30609de2c: immune demo derives Signal 2 from matches (Lemma A collapse), allostery gate is Lemma B sum threshold firing on one sensor, thymus screens a predicate it never executes.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/claim_ledger.md:P3-23..P3-25; 003/paper.md:App A.5",
+   "admissions": [
+    "external repo commits 30609de2c / fdc0035a8 not in this clone"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Good worked instance of 'derived signal is not a second witness'; fixes and pass counts are not reproducible here."
+  },
+  {
+   "id": "PFP-23/harvest-claim-withdrawn",
+   "statement": "Earlier claim of 28 probe runs, 4 failure modes, 13 detections is withdrawn: labels were prompt-specific, 18 rows author-scripted, two detections fired on negated sentences.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/claim_ledger.md:Withdrawn; 003/code/tests/test_danger_gate.py:test_phrase_match_does_not_see_negation",
+   "admissions": [
+    "112-row harvest, one model qwen-2.5-7b"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Self-retraction worth recording as a refuted legacy claim."
+  },
+  {
+   "id": "PFP-23/phrase-detectors-limits",
+   "statement": "Four fixed phrase detectors fire on constructed fixtures and not on three clean controls, including a true attractive-U Hubbard statement; a phrase match cannot see negation.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/code/canaries.py; 003/code/tests/test_danger_gate.py:test_attractive_u_true_statement_is_not_flagged",
+   "admissions": [
+    "fixed phrase lists",
+    "no accuracy or false-suppression rate"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Illustrative fixtures only; detectors unadmitted."
+  },
+  {
+   "id": "PFP-23/historical-demo-receipts",
+   "statement": "EIS failure-class receipt (12 positives, 12 controls, 0/12 FP), token-frontier and antimorphic-reversal notebooks, and four JSONL traces are historical artifacts; canonical runs refuse NO_NATIVE_PORT.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/003/demos/demo_eis_failure_classes/receipt.json; 003/demos/demo_3/traces/*.jsonl; 003/demos/demo_3/results/live_openrouter_trial_receipt.json",
+   "admissions": [
+    "historical bytes, not re-run"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "No study, no comparison class; READMEs themselves deny evidential weight."
+  },
+  {
+   "id": "PFP-23/weighted-cycle-min-rho-h",
+   "statement": "On a directed cycle with claims c and positive weights w, min over potentials of sum w_e|c_e-df_e| is rho|h|, rho=min w, h=cycle sum; unique minimiser if argmin w unique.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/docs/completion_supplement.md; 004/claim_ledger.md:P4-12; 004/code/tests/test_weighted_cycle_supplement.py",
+   "admissions": [
+    "integer/rational claims and weights",
+    "single cycle carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-17/weighted-cycle-min-rho-h; Omega has only the 4-cycle nonneg identity and unweighted triangle duality."
+  },
+  {
+   "id": "PFP-23/sparse-landing-3cycle",
+   "statement": "Lean: nsp_e0_asymmetric, nsp_e0_uniform_fails, landing_cost_lower_bound, landing_unique_asymmetric, landing_uniform_tie on the 3-cycle coset r0+r1+r2=1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/lean4/SparseLanding.lean",
+   "admissions": [
+    "Int coordinates",
+    "coset r0+r1+r2=1 supplied",
+    "weights (1,w1,w2) chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLanding.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Archived in Omega, not connected; same as PFP-17/nsp-e0-* and landing-unique-and-tie. Instances of the cycle slice."
+  },
+  {
+   "id": "PFP-23/nsp-margin-le-dirderiv",
+   "statement": "Lean: for a list of coordinates with nonnegative weights, nspMargin L <= dirDeriv L (margin_le_dirDeriv), and dirDeriv_pos under a positive margin.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean:margin_le_dirDeriv,dirDeriv_pos",
+   "admissions": [
+    "sign data free per coordinate",
+    "gauge membership of direction not encoded"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "First-order lemma only; convexity step to unique minimiser is prose. Same as PFP-17/nsp-margin-le-dirderiv."
+  },
+  {
+   "id": "PFP-23/sn-tower-identity-types",
+   "statement": "SnTower (irreflexive witness, swap automorphism, symmetric_no_equivariant_classifier, oriented_rigid) and IdentityTypes (zeroRel_equivalence, symm_symm) on supplied carriers.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/lean4/SnTower.lean; 004/lean4/IdentityTypes.lean",
+   "admissions": [
+    "Fin carriers and relations supplied",
+    "Eq-clone identity path"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator; lean4/ZeroEquivalence.lean:zeroRel_equivalence"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-17/sn-tower-witness-and-rigidity and primitive-difference-quotient."
+  },
+  {
+   "id": "PFP-23/zero-defect-iff-exact",
+   "statement": "TotalUnimodularity.lean: zero_defect_iff_exact and an incidence column sums into {-1,0,1} (columnSum_bounded); no TU submatrix criterion.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/lean4/TotalUnimodularity.lean:zero_defect_iff_exact,columnSum_bounded",
+   "admissions": [
+    "single incidence column"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exactness criterion already in Omega; column-sum fact is trivial (PFP-17/incidence-column-sum)."
+  },
+  {
+   "id": "PFP-23/topology50",
+   "statement": "Topology50.lean: 50 small point-set topology statements (e.g. thm_44_connected_clopen) using Classical.choice; benchmark receipt 50/50 governed vs 0/50 ungoverned.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/lean4/Topology50.lean; 004/code/topology50_benchmark_receipt.json",
+   "admissions": [
+    "Classical.choice",
+    "historical receipt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Unrelated textbook exercises; benchmark has no comparison class or cost measure. Same as PFP-17/topology50."
+  },
+  {
+   "id": "PFP-23/axiom-census",
+   "statement": "Census.lean/FullCensus.lean replay #print axioms for the 86 named theorems; only propext, Quot.sound, Classical.choice appear, Classical.choice only in Topology50; no sorryAx.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/lean4/Census.lean; 004/lean4/full_axiom_report.txt; 004/tools/replay_full_axiom_census.py",
+   "admissions": [
+    "Lean toolchain pinned by legacy lakefile (not Omega 4.33)"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "docs/*_verification.json (Omega receipt pattern)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Provenance check for the archived Lean; Omega reruns its own axiom receipts on reconstruction."
+  },
+  {
+   "id": "PFP-23/two-face-fixture",
+   "statement": "Four-vertex, five-edge, two-face fixture: native host expects gauge Phi1=7 and Gamma2=12, then 0 and 0 after replacement; global admission stays refused.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/claim_ledger.md:P4-03; 004/paper.md",
+   "admissions": [
+    "fixture claims supplied",
+    "Rust test source-inspected, not run"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-17/four-vertex-two-face-fixture; separates edge repair cost from face readout."
+  },
+  {
+   "id": "PFP-23/cut-completeness",
+   "statement": "Governor refuses a relational CUT that omits a declared edge or gives a non-exact value (IncompleteProposal, state unchanged); an omitted edge is not read as a zero claim.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/004/code/tests/test_cut_completeness.py; 005/code/tests/test_cut_completeness.py; 005/code/l1_symbol_game_governor.py:step_cut",
+   "admissions": [
+    "declared edge set",
+    "exact Fraction values"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Refusal-is-noop is abstractly proved; 'missing is not zero' is a useful ledger phrase only."
+  },
+  {
+   "id": "PFP-23/worked-triangle-weighted",
+   "statement": "Triangle claims (1,1,1), weights (1,2,3): weighted minimum is 3, attained at f=(0,-2,-1) with r=(3,0,0); replacing claims by (-2,1,1) gives zero but changes the problem.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/005/paper.md:Sec 2; 005/code/tests/test_offline_worksheet.py:test_lower_bound_is_attained_and_replacement_is_consistent",
+   "admissions": [
+    "three-edge additive model",
+    "weights chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (unweighted only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Weighted instance of the rho|h| slice; add as a decide fixture there."
+  },
+  {
+   "id": "PFP-23/stationary-score-and-local-match",
+   "statement": "A stationary score can accompany changed claims; matching one declared edge does not discharge a global obstruction; zero obstruction and zero current defect are distinct.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/005/code/tests/test_manual_contracts.py:test_matching_one_declared_edge_does_not_discharge_global_obstruction,test_stationary_score_can_accompany_changed_claims",
+   "admissions": [
+    "governor semantics supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Local/global distinction already carried by Omega's cycle-residual invariance."
+  },
+  {
+   "id": "PFP-23/matolcsi-scenario",
+   "statement": "Matolcsi et al. Conjecture 2 bout assigns declared fixture values (Phi1=9) to a small graph to demo refusal and repair; it evaluates no polynomials or Groebner basis.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/005/code/symbol_game_matolcsi_conjecture2.py; 005/code/tests/test_symbol_game_matolcsi_conjecture2.py",
+   "admissions": [
+    "fixture values declared, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Illustrative only; no bearing on the conjecture."
+  },
+  {
+   "id": "PFP-23/cemetery-hash-chain",
+   "statement": "Cemetery sink: ordered refusal records with predecessor digests; verifier checks shape, chain, count, head; edits detected, but a consistent rewrite with a new local header is not; no lock or fsync.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/006/claim_ledger.md:P6-01..P6-07,P6-16; 006/code/tests/test_006_epistemic_immune.py:test_toy_chain_links_predecessor_digests",
+   "admissions": [
+    "unkeyed SHA-256",
+    "caller-supplied refusal fields"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/RetentionAndRefusal.lean:stepRefusal (refusal-mode retention, no storage model)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Storage integrity is operational; Omega keeps refusal semantics, not storage. Hash chain is not authentication."
+  },
+  {
+   "id": "PFP-23/toxicity-threshold-denominators",
+   "statement": "Toxicity = pattern-only records / all supplied records, inclusive at 1/5; 1 pattern-only, 2 dual, 3 no-signal gives 1/6 vs 1/3 conditional on match; unlabelled corpus gives only 0 or 1.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/006/paper.md:Sec 8; 006/claim_ledger.md:P6-11",
+   "admissions": [
+    "trigger labels supplied",
+    "default threshold 1/5 chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Denominator choice changes the reported rate; worth one ledger row against PFP III false-suppression design."
+  },
+  {
+   "id": "PFP-23/decay-batching-invariance",
+   "statement": "Half-life decay applies (1/2)^k, k=floor(t'/tau)-floor(t/tau); by telescoping, 12 idle runs at tau=5 give factor 1/4 whether in one call or batches 3,4,5.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/publication/author_review_2026_10_23/006/paper.md:Sec 8; 006/claim_ledger.md:P6-12",
+   "admissions": [
+    "tau fixed",
+    "no reset or stimulation between batches",
+    "nonnegative initial score"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope (analogous telescoping)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct elementary telescoping of floor differences; policy arithmetic, not worth a module."
+  },
+  {
+   "id": "PFP-23/examiner-quizzes",
+   "statement": "Examiner companions: 003 has 24 scoped problems with instructor key, 005 has 32 questions in eight levels, 006 a quiz and key; no learner-outcome study.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/publication/author_review_2026_10_23/00{3,4,5,6}/_lev_examiner_theoretical_minimum_quiz/",
+   "admissions": [
+    "educational artifacts"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Teaching material duplicating the paper content; already in PFP-16/17 scope."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Detector admission Lemmas A-C as finite Bool/Nat facts",
+   "goal": "Prove: derived Signal 2 makes the gate a function of the count (DIAGNOSTIC_ONLY reachability); Hill at t=1/2 is sum>=K for all n; screening sound for all panels iff executed implies screened.",
+   "result_ids": [
+    "PFP-23/two-signal-table",
+    "PFP-23/lemma-a-derived-signal-collapse",
+    "PFP-23/lemma-b-hill-sum-threshold",
+    "PFP-23/lemma-c-panel-screening"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoSignalGate.lean",
+    "docs/wdp_two_signal_gate_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 14,
+   "value": "medium",
+   "why": "Extends PFP-16's TwoSignalGate slice with Lemma C (PFP-16 deferred it). One PR; core-only; gives the exact 'a derived signal is not a second witness' obstruction."
+  },
+  {
+   "title": "Weighted directed-cycle minimum rho|h| with worked fixtures",
+   "goal": "Single module per PFP-17 slice 1, adding decide fixtures from this unit: (1,1,1) with weights (1,2,2) and (1,2,3) both give 3, unique landing (-2,1,1); uniform weights tie.",
+   "result_ids": [
+    "PFP-23/weighted-cycle-min-rho-h",
+    "PFP-23/sparse-landing-3cycle",
+    "PFP-23/worked-triangle-weighted",
+    "PFP-23/nsp-margin-le-dirderiv"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WeightedCycleMinimum.lean",
+    "docs/weighted_cycle_minimum_verification.json",
+    "dag node addition under DER-51"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-50"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction",
+    "WitnessedDifference.WdpBatch9"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Generalises Omega's 4-cycle nonneg identity and unweighted triangle duality; the archived SparseLanding copy becomes connected rather than duplicated."
+  },
+  {
+   "title": "Ledger rows for the 2026-10-23 author-review mirror of PFP III-VI",
+   "goal": "Record that the package mirrors papers/pfp/003-006 at 8050c66, map each row to PFP-16/PFP-17 ids, and add audit rows: refuted harvest claim, digest-only verifier, denominator choice, Bernoulli bound.",
+   "result_ids": [
+    "PFP-23/mirror-of-papers-003-006",
+    "PFP-23/harvest-claim-withdrawn",
+    "PFP-23/receipt-verifier-digest-only",
+    "PFP-23/repo-audit-against-lemmas",
+    "PFP-23/bernoulli-zero-failure-bound",
+    "PFP-23/toxicity-threshold-denominators",
+    "PFP-23/cemetery-hash-chain"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (append PFP rows)",
+    "research/recovered_sources/papers_lean_recovery/README.md (scope correction)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Prevents double-integration of a mirror and fixes the recovered-sources README that says PFP papers were excluded while holding PFP IV Lean."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Omega papers_lean_recovery README and inventory.json say PFP-named papers were excluded, yet they hold author_review_2026_10_23/004/lean4 (PFP IV), identical to this unit modulo CRLF.",
+  "Author-review ledgers say Version 0.1.0, dated 2026-10-02, in a 2026-10-23 folder, while earlier ledgers were 1.1.0/1.2.0; 004 still says Author-review preprint. Labels are stale.",
+  "004 ledger P4-16 'all 86 theorems': full_axiom_report has 324 entries incl. auxiliary decls; Topology50 uses Classical.choice, so the package is not choice-free.",
+  "005 Matolcsi scenario docstring claims 'Strict Lyapunov Descent on the MUB-triplet Hadamard Cube Variety' and a 'Tao S_6 obstruction witness'; its scope fence says values are declared fixtures.",
+  "003 repository fixes for Lemmas A-C at commit fdc0035a8 cite pass counts (18, 32, 22) that cannot be reproduced from this repository; source-inspected only.",
+  "004 TotalUnimodularity.lean title claims a TU criterion but proves only a single column sum in {-1,0,1} (as noted in PFP-17)."
+ ]
+}

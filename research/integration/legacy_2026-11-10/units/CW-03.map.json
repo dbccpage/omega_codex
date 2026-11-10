@@ -1,0 +1,938 @@
+{
+ "unit": "CW-03",
+ "repo": "CW",
+ "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+ "summary": "Papers 003-008. 003: Bell nonlocality as positive-extension failure: finite Fine theorem, CHSH TV repair floor with uncertainty, LP and negative-mass duality, Tsirelson/Born/trace-norm, contextual fraction vs negative mass (CF<=(m-1)N, CF>2N, CF>4N, CF/N unbounded), fiber minimax; 656 Mathlib theorems plus exact certificates. 007/008: core-Lean observer kernel joins, common invariants, alignment, carrier transport vs acceptance. 004-006: institutional prose, application DAG, CA coarse-graining census.",
+ "results": [
+  {
+   "id": "CW-03/positive-extension-iff-local",
+   "statement": "A finite Bell behavior has a positive (nonnegative, normalized) extension over global response assignments iff it has a finite stochastic local model (finite Fine theorem).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean:positive_extension_iff_local; Averaging.lean:positive_extension_iff_averaged",
+   "admissions": [
+    "finite setting/outcome types",
+    "setting-independent weights",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:isGlobalSection_iff (4-weight CHSH normalisation only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the CHSH 4-weight normalisation; a core Int-scaled CHSH-instance (16 assignments, List mixtures) is a small reconstruction."
+  },
+  {
+   "id": "CW-03/probability-integral-model",
+   "statement": "Positive extension iff a probability-integral local model on an arbitrary measurable hidden-variable carrier; atomic measures give the converse.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Integral.lean:positive_extension_iff_probability_integral, atomicMeasure_integral",
+   "admissions": [
+    "MeasureTheory",
+    "bounded measurable responses",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Measure-theoretic; not reconstructible in core-only Lean. Finite form above suffices for Omega."
+  },
+  {
+   "id": "CW-03/chsh-local-bound",
+   "statement": "Every deterministic CHSH assignment has |K|=2 and every positive local extension has |S|<=2; isotropic p_v has S=4v so v>1/2 excludes a positive extension.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean:deterministic_bound, positive_extension_chsh, stochastic_local_chsh, isotropic_score, isotropic_nonlocal",
+   "admissions": [
+    "canonical CHSH orientation",
+    "+-1 outcomes",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_deterministic_le, chsh_le_two_of_noncontextual; ProjectionObstruction/Presheaf/SheafContextuality.lean:bell_chsh_deterministic_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Deterministic bound is in Omega (TFQ-0690; registry L57-research-15/chsh-deterministic-bound); Omega's mixture lemma is two-component only."
+  },
+  {
+   "id": "CW-03/chsh-tv-repair-floor",
+   "statement": "For any positive local extension l and table p, max(0,|S(p)|-2)/8 <= uniform-setting TV(p,l); signed tables satisfy the same score-Lipschitz bound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean:chsh_repair_lower_bound, score_lipschitz, signed_chsh_bound",
+   "admissions": [
+    "uniform setting weights 1/4",
+    "TV with 1/2 factor (dual norm gives 8)",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToleranceAdapter.lean:l1_repair (Dist4 marginal repair, different object)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Quantitative Bell repair floor absent in Omega; integer-scaled form |S|-2 <= 8*TV is decidable/omega-provable over Int."
+  },
+  {
+   "id": "CW-03/uncertainty-excludes-extension",
+   "statement": "If TV(observed,actual)<=eps and 2+8*eps<|S(observed)|, the actual table has no positive local extension.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean:uncertainty_excludes_extension, uncertain_repair_lower_bound",
+   "admissions": [
+    "supplied TV uncertainty enclosure eps",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cleanly separates performed witnessing (observed table) from structural obstruction (actual table); one-line corollary of the repair floor."
+  },
+  {
+   "id": "CW-03/isotropic-exact-repair",
+   "statement": "Isotropic CHSH family: exact uniform-TV repair cost max(0,(2v-1)/4) with matching rational primal q and dual c (8 max|c|<=1); checked for v in {0,1/4,1/2,3/4,1}.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/code/bell_certificates.py:check, isotropic; code/tests/test_bell_certificates.py",
+   "admissions": [
+    "exact Fraction arithmetic",
+    "chosen visibilities"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Small exact primal/dual checker with forged-witness negative tests; good Omega replay oracle for the repair-floor slice."
+  },
+  {
+   "id": "CW-03/repair-strong-duality",
+   "statement": "Weighted-TV Bell repair LP has attained strong duality with a support (vertex) dual and slack primal; repair=0 iff positive extension (pi>0); repair is 1-Lipschitz.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Repair.lean:bell_strong_duality, bell_support_duality, bell_witness_bound; RepairGeometry.lean:repair_zero_iff, repair_lipschitz",
+   "admissions": [
+    "finite LP over Real",
+    "setting distribution pi",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality, matching_certificate_optimal (weak duality + certificate only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Strong duality needs analytic separation; Omega policy keeps weak duality plus matched certificates (cf. CW-02/contextual-strong-duality)."
+  },
+  {
+   "id": "CW-03/negative-mass-duality",
+   "statement": "Minimum negative mass of signed extensions has an attained dual with -1<=alpha.vertex+beta<=0; signed-spread duality form.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SignedDuality.lean:bell_negative_mass_duality, bell_signed_spread_duality, negative_mass_weak_duality",
+   "admissions": [
+    "existence of a signed normalised extension",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Strong form Mathlib-bound; the weak-duality half is used inside the CF-vs-N check slice."
+  },
+  {
+   "id": "CW-03/tangent-cone-onset",
+   "statement": "Local set is polyhedral (finite Fourier-Motzkin elimination); intrinsic tangent cone gives a positive ray window and supplied quadratic remainder C t^2 transfers to repair error.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Polyhedral.lean:projection_one; RepairGeometry.lean:local_polyhedral, localTangent_intrinsic, bell_explicit_ray_window, bell_quadratic_remainder",
+   "admissions": [
+    "remainder bound supplied, not derived",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Continuous geometry beyond Omega's finite core; cite."
+  },
+  {
+   "id": "CW-03/tsirelson-and-two-qubit",
+   "statement": "Quantum CHSH operator bound 2*sqrt2 for pure, mixed and dichotomic observables; exact two-qubit example attains it and has no positive extension.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Quantum.lean:tsirelson_operator_bound, tsirelson_mixed_state_bound; QuantumExample.lean:tsirelson_attained, bell_behavior_no_positive_extension",
+   "admissions": [
+    "finite complex Hilbert space",
+    "Mathlib inner product",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:bs_quad_bell, deterministic_chsh; ReconstructionClassification.lean notes Tsirelson not mechanised"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega records Tsirelson as unmechanised and quantum MQ as IMG-04 IMAGINED; cite as external formal evidence, do not import."
+  },
+  {
+   "id": "CW-03/born-trace-norm-contraction",
+   "statement": "Finite density/POVM Born tables, tensor lifts, trace-norm measurement TV contraction; separable densities give local models; full state-to-behavior repair bound.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumTrace.lean:born_tv_bound, tensor_tv_bound, state_distance_witness; Separable.lean:separable_positive_extension, full_state_to_behavior_bound",
+   "admissions": [
+    "finite dimensions",
+    "commuting or tensor effects",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Requires matrix analysis; belongs with IMG-04 as cited evidence only."
+  },
+  {
+   "id": "CW-03/dynamical-exit-windows",
+   "statement": "Given rho=sigma+t v+E with traceNorm E<=kappa t^2, oriented CHSH repair >= t b/16 on a half-rate window; uncertainty subtracts 8 eps.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Dynamics.lean:dynamical_witness, oriented_exit, quadratic_exit_window, face_exit_rate",
+   "admissions": [
+    "decomposition and remainder bound supplied",
+    "no equation of motion",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Conditional on supplied remainder; algebraic, not a dynamics theorem."
+  },
+  {
+   "id": "CW-03/ghz-evolution-window",
+   "statement": "cos t|000>-sin t|111> with X/Y settings: CF=2N_min=max(0,2 sin 2t-1); local through t=pi/12 though entangled for t>0; CF=1 at pi/4.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/GHZEvolution.lean:comparison, orbit_born; QuantumWindows.lean; code/quantum_evolution.py",
+   "admissions": [
+    "fixed X/Y measurements",
+    "first rising interval",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Endpoint is prior art (Abramsky et al. 2017 App. B); entangled-but-local window is a clean example for an education/doc note only."
+  },
+  {
+   "id": "CW-03/scalar-fiber-minimax",
+   "statement": "Over finite nonempty histories, inf over report decoders of worst absolute error = (max fiber width)/2, attained by the midpoint rule.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean:scalar_minimax, midpoint_optimal, minimax_lower",
+   "admissions": [
+    "finite nonempty H",
+    "real scalar target",
+    "absolute error",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:fiber_diameter_le (lower half only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same statement as CW-02/fiber-minimax-radius; integrate once via that slice, citing this source as a second witness."
+  },
+  {
+   "id": "CW-03/factors-iff-constant-on-fibers",
+   "statement": "f factors through O iff f is constant on O-fibers.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean:factors_iff_constant_on_fibers",
+   "admissions": [
+    "Real codomain",
+    "Classical choice of representatives"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; ComponentReports.lean:decoder_exists_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has it choice-free (also registry L57-textbook-02/map-factors-fiberconstant)."
+  },
+  {
+   "id": "CW-03/refinement-recursion-floor",
+   "statement": "Refining the report cannot raise the minimax error; any recursion that updates state only from reports (deterministic or randomized) cannot beat maxWidth/2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean:refinement_cannot_increase_minimax, recursion_error_floor, randomized_error_floor",
+   "admissions": [
+    "update reads only the report",
+    "finite output law per report",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision (qualitative form)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Quantitative floor for 'more computation, same evidence'; add two decls to the CW-02 FiberMinimax slice."
+  },
+  {
+   "id": "CW-03/cf-le-m-minus-one-negative-mass",
+   "statement": "If every column of the 0/1 incidence has m ones and q is a signed normalised extension of p, then CF(p) <= (m-1)*negMass(q).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContextualFraction.lean:fraction_le_negative_mass, packing_from_signed, packing_weak_duality",
+   "admissions": [
+    "m = number of contexts",
+    "0/1 incidence with constant column sums",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Constructive packing from positive parts; finite sums over Nat indices fit EmpiricalRepair.sum, so a core-only Int version is feasible."
+  },
+  {
+   "id": "CW-03/family-cf-equals-2n",
+   "statement": "On declared CHSH/Mermin lines: CF=max(0,2v-1) and N_min=max(0,v-1/2) against all real signed extensions, so CF=2N_min there.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean:contextual_fraction_exact, negative_mass_exact",
+   "admissions": [
+    "specified line family",
+    "real parameter v in [0,1]",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Family formula; record in the CF/N ledger node; check script replays the rational points."
+  },
+  {
+   "id": "CW-03/mermin-cf-gt-2n",
+   "statement": "Explicit 3-party no-signalling behavior: CF=19/64 > 2*N_min=50/256, with optimal signed extension; ranking of CF and N reverses against the v=5/8 Mermin point.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean:cf_gt_twice_negative_mass, ranking_reversal; code/contextual_fraction.py (78 certificates)",
+   "admissions": [
+    "no-signalling only; quantum realizability not established",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Rational primal/dual certificates; port as exact Fraction replay."
+  },
+  {
+   "id": "CW-03/chained-3x3-cf-4n",
+   "statement": "Full 3x3 two-qubit Bell table on v in [2/3,1]: CF=4*N_min with optimal signed extension; strict CF>2N for v>2/3 (quantum CF<=2N is false).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedComparison.lean:exact_comparison, strict_separation; ChainedQuantum.lean; code/chained_quantum.py",
+   "admissions": [
+    "Braunstein-Caves chained settings",
+    "Q(sqrt3) Born entries",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact Q(sqrt3) check is portable in Python; Lean form needs Real."
+  },
+  {
+   "id": "CW-03/five-by-five-cf-gt-4n",
+   "statement": "Complete rational 5x5 quantum table: CF=698/925, N_min=167/925 over all real signed extensions; any universal k with CF<=k N needs k>=698/167.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveComparison.lean:exact_counterexample, universal_coefficient; data/five_setting_certificates.json; tools/verify_five_fixture.py",
+   "admissions": [
+    "25 contexts, 1024 global assignments",
+    "rational certificate vectors supplied by SciPy then checked exactly",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Pure rational primal/dual identity; ideal standalone Omega check (Lean decide over 1024x100 is too heavy)."
+  },
+  {
+   "id": "CW-03/cycle-cover-ratio-unbounded",
+   "statement": "Cycle-cover restricted chains: N_min=mass n v and CF=(M_n-2)*mass, so CF/N is unbounded; cycle parity reconstruction and lifting preserve CF and signed budget.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleParity.lean:exact_comparison; CycleLifting.lean:reconstruction_unique, cycle_fraction_equal, cycle_signed_budget",
+   "admissions": [
+    "restricted context set (not complete scenario)",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction (parity analogue)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Parity-cycle mechanism parallels Omega's frustrated parity obstruction; cite in ledger."
+  },
+  {
+   "id": "CW-03/complete-chain-negmass-floor",
+   "statement": "Complete equally spaced planar chains (n>=64): CF<=(160/17)*N_min, i.e. a bounded tail ratio.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FullChainBounds.lean:complete_chain_cap, quantum_grid_bound",
+   "admissions": [
+    "correlations equal to supplied cosines",
+    "CF only assumed <=1",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Content is a negative-mass floor N>=17/160 (see errors); cite only."
+  },
+  {
+   "id": "CW-03/complete-quantum-unbounded",
+   "statement": "For every C there is a complete finite-dimensional quantum Bell table (k^2 settings per party) with attained N_min>0 and CF/N_min>C; ratio >= 3k-4+3/(k+1).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean:quantum_unbounded, ratio_bound; SmoothedFamily.lean; GramQuantum.lean; code/smoothed_gram.py",
+   "admissions": [
+    "smoothed Gram/Clifford construction",
+    "all k^4 contexts",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Separation of two resource measures with an end-to-end Mathlib proof; record as cited result, not Omega derivation."
+  },
+  {
+   "id": "CW-03/scenario-restriction-monotone",
+   "statement": "Restricting a scenario (context map f, coordinate map r) cannot raise CF; signed restriction maps extensions down.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ScenarioRestriction.lean:fraction_monotone, signed_restriction",
+   "admissions": [
+    "BddAbove packing weights",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Uses sSup; finite rational version is trivial once CF is defined; fold into CF slice only if needed."
+  },
+  {
+   "id": "CW-03/continuum-shadow",
+   "statement": "Selected scalar shadow (CF,N_min)->(1,0) with explicit cutoffs, yet the ratio floor has no finite limit; no physical continuum claimed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContinuumShadows.lean:no_finite_ratio_endpoint, shadow_error_bound; CompleteQuantumUnbounded.lean:finite_shadow_error; docs/continuum_shadow_note.md",
+   "admissions": [
+    "chosen real metric on scalar summaries",
+    "Mathlib (vendored), Real, Classical.choice"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_to_continuum"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Illustrates finite-table vs chosen-shadow distinction already policed in finite_to_continuum; cite."
+  },
+  {
+   "id": "CW-03/supplied-review-audit",
+   "statement": "Supplied v0.3 review: A1-A6 verdicts (Fine theorem correct; 8 and 1/8 are dual-norm constants; negative-mass dual closed form) with 39 exact checks and 15 returned certificates.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/projection_retraction_obstruction_notes.md; docs/source_inputs/verify_obstruction.py; docs/review_assimilation.md",
+   "admissions": [
+    "review's own exact simplex, not Lean-verified"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Historical review input; its checks are subsumed by the certificate slice."
+  },
+  {
+   "id": "CW-03/release-history-logs",
+   "statement": "Release records v0.4-v0.13: build, census, test and PDF receipts; three failed runs (long path, disk, interrupted) superseded by passing clean extractions.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/003_bell_positive_extensions_and_projection_residuals/dist/*.log; papers/bell_research_history/*",
+   "admissions": [
+    "Windows host paths",
+    "vendored Mathlib"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Process receipts of the source repo; no mathematical content."
+  },
+  {
+   "id": "CW-03/kerle-iff-translates",
+   "statement": "Kernel inclusion QA<=QB iff a translation T with T(QA s)=QB s exists (classical); list-search gives a computable translator on a listed carrier.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:kerLE_of_translates, translates_of_kerLE_classical, listTranslate_spec",
+   "admissions": [
+    "Inhabited OB",
+    "Classical.choice or a covering list + DecidableEq"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; ComponentReports.lean:decoder_exists_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as registry L57-textbook-02/map-factors-fiberconstant; Omega has the choice-free image form."
+  },
+  {
+   "id": "CW-03/parity-half-mutual-loss",
+   "statement": "On Fin 4, parity and half each lose information the other keeps (neither kernel includes the other) yet jointly are injective.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:parity_half_mutual_loss, parity_half_joint_sharp",
+   "admissions": [
+    "carrier Fin 4",
+    "chosen readouts parity, half"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/OccurrenceLadder.lean:bit_cuts_incomparable"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Incomparable one-bit cuts already in Omega; joint injectivity is a decide one-liner if wanted."
+  },
+  {
+   "id": "CW-03/common-invariant-join",
+   "statement": "Every common invariant of QA,QB is constant on the equivalence join of their kernels; the join quotient is a common invariant, nontrivial iff the join is not total.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:commonInvariant_const_on_join, joinQuot_common, nontrivial_common_of_join_not_total, no_nontrivial_common_of_join_total",
+   "admissions": [
+    "inductive Join (EqvGen-style)",
+    "Quot, Quot.sound"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Greatest shared coarsening of two observers is absent in Omega; core Lean, no Mathlib, short proofs."
+  },
+  {
+   "id": "CW-03/fin3-no-common-invariant",
+   "statement": "On Fin 3, q3A={0,1}|{2} and q3B={0}|{1,2} are nonconstant but their join is total, so every common invariant is constant; on Bool any two nonconstant observers share a kernel.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:fin3_no_common_invariant, bool_nonconstant_same_kernel; code/obs_factor.py",
+   "admissions": [
+    "carrier Fin 3",
+    "chosen partitions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Smallest carrier where two sharp-enough observers share nothing; exhaustive census (6/16 pairs at n=3, 90/196 at n=4) as its replay."
+  },
+  {
+   "id": "CW-03/channel-alignment",
+   "statement": "Pairing QA with QB on the same occurrence recovers QA; the same pair misaligned by the transposition swap12 on Fin 4 does not recover parity.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:aligned_channel_repairs, misaligned_channel_fails",
+   "admissions": [
+    "occurrence alignment supplied",
+    "carrier Fin 4"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Makes occurrence alignment an explicit admission of joint recovery; two decls in the join slice."
+  },
+  {
+   "id": "CW-03/kerle-not-identifiable",
+   "statement": "No function of QA alone, nor of the pair (QA, QB o tau) under an unknown surjective relabelling tau, decides KerLE QA QB on Fin 3 -> Bool; with aligned data decide settles it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:kerLE_not_decidable_from_A_alone, kerLE_not_decidable_misaligned, aligned_decides_pos",
+   "admissions": [
+    "carrier Fin 3",
+    "Bool readouts",
+    "tau surjective"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision (same collision pattern)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Recoverability is not identifiable from one side or from misaligned joint data; collision instance worth one theorem, renamed as non-identifiability."
+  },
+  {
+   "id": "CW-03/observer-census-scripts",
+   "statement": "Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json",
+   "admissions": [
+    "carrier sizes 2-4",
+    "declared architectures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "obs_factor.py is a compact independent replay for the join slice; architectures.py is illustrative only."
+  },
+  {
+   "id": "CW-03/no-carrier-independent-reading",
+   "statement": "One mark with carriers reading it false and true admits no carrier-independent interpretation; selecting a carrier suffices.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/008_carrier_relative_first_contact/lean/WTFATA.lean:no_carrier_independent_interpretation, carrier_selection_suffices, selected_carrier_suffices",
+   "admissions": [
+    "Inscription = Unit",
+    "Meaning = Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Report collision with the carrier as hidden state; no new content."
+  },
+  {
+   "id": "CW-03/acceptance-blocks-transport",
+   "statement": "Identity interpretation transport KHAccept->KAReject exists but no acceptance-preserving lawful one; image-level kernel, op and accept conditions are insufficient (KHOffImage->KANone).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/008_carrier_relative_first_contact/lean/WTFATA.lean:no_transport_accept_reject; lean/CarrierBridge.lean:acceptance_blocks_despite_interp_transport, image_conditions_insufficient",
+   "admissions": [
+    "Unit/Bool carriers",
+    "acceptance quantified over whole Sem, not image"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (analogous separation)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Separates interpretation transport from acceptance transport and refutes the image criterion; small core module."
+  },
+  {
+   "id": "CW-03/interp-transport-iff-kerle",
+   "statement": "For carriers over a common inscription type, interpretation transport iff kernel inclusion; computed on a listed carrier.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/008_carrier_relative_first_contact/lean/CarrierBridge.lean:interpTransport_iff_kerLE, interpTransport_computed",
+   "admissions": [
+    "Inhabited KA.Sem",
+    "Classical in converse"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Specialisation of factorization iff fiber constancy."
+  },
+  {
+   "id": "CW-03/terminalizer-missing-field",
+   "statement": "A terminalizer whose definition requires all four evidence fields for 'contact' never returns contact on evidence with a missing field (raw inscription).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/008_carrier_relative_first_contact/lean/CarrierBridge.lean:missing_field_not_contact, raw_inscription_not_contact",
+   "admissions": [
+    "clause contact_needs_all placed in the structure"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Restates the structure field (erratum moved Thm 9.5 into Def 9.4'); no content beyond unfolding."
+  },
+  {
+   "id": "CW-03/coarse-grain-ca-census",
+   "statement": "Boolean block projections, N=2,3, of 8 elementary CA: a coarse rule exists iff P(F(x)) is constant on coarse fibers; e.g. 146->128,254 at N=3; collision certificates for 30,110,90 under block-OR.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py",
+   "admissions": [
+    "Boolean projections only",
+    "N<=3",
+    "time rescaled by N"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:history_collision (abstract form)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Concrete dynamics instance of the history-collision criterion; low-cost education/check replay."
+  },
+  {
+   "id": "CW-03/institutional-knowledge-proposals",
+   "statement": "Institutional completeness without a universal container (GIK-01..12); 'no unearned containers' discipline; GIK-12 local institutions comparable without global state space.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "papers/004_institutional_knowledge_and_witnessed_difference/README.md",
+   "admissions": [
+    "normative proposals",
+    "no model fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Research proposals, explicitly not theorems; GIK-12 could become an OWED node only once a model is fixed."
+  },
+  {
+   "id": "CW-03/cogwar-application-dag",
+   "statement": "Application DAG (15 nodes) for cognitive-warfare optimisation: preserve correct usable distinctions; dataset UID duplication census (125/1/0 divergent bodies); six vocabulary corrections.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/005_cognitive_warfare_and_optimization/dag.json; README.md; case_contract.md",
+   "admissions": [
+    "synthetic catalogues",
+    "no intent inference"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Application planning outside Omega's derivation scope."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Bell CHSH repair floor with uncertainty margin (core Int)",
+   "goal": "Core-only CHSH over 16 assignments: finite List mixtures stay in [-2,2], |S|-2 <= 8*TV(p,l) for local l, uncertainty exclusion, and the isotropic v=3/4 matched certificate.",
+   "result_ids": [
+    "CW-03/positive-extension-iff-local",
+    "CW-03/chsh-tv-repair-floor",
+    "CW-03/uncertainty-excludes-extension",
+    "CW-03/isotropic-exact-repair"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/BellRepairFloor.lean",
+    "docs/wdp_bell_repair_floor_verification.json",
+    "dag node NEW-A01 (DERIVED)"
+   ],
+   "dag_attach": [
+    "TFQ-0690",
+    "TFQ-0596"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.EmpiricalModel",
+    "WitnessedDifference.EmpiricalRepair"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "Turns Omega's qualitative CHSH separation into a quantitative repair minimum (task: local repair; class: positive extensions; cost: uniform TV) and separates observed from actual tables."
+  },
+  {
+   "title": "Kernel join: common invariants of two observers",
+   "goal": "Join of two kernels, its quotient as greatest common invariant, nontriviality iff join not total, Fin 3 total-join countermodel, alignment repair/failure, non-identifiability of KerLE.",
+   "result_ids": [
+    "CW-03/common-invariant-join",
+    "CW-03/fin3-no-common-invariant",
+    "CW-03/channel-alignment",
+    "CW-03/kerle-not-identifiable"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/KernelJoin.lean",
+    "docs/wdp_kernel_join_verification.json",
+    "dag node NEW-A02 (DERIVED)"
+   ],
+   "dag_attach": [
+    "DER-11"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge",
+    "OccurrenceLadder"
+   ],
+   "est_decls": 12,
+   "value": "high",
+   "why": "New structural obstruction (two observers may share no nontrivial invariant) with explicit occurrence-alignment admission; core Lean already in source, recorded rev 15df75f."
+  },
+  {
+   "title": "Exact CF vs negative-mass certificate replay",
+   "goal": "Standalone Fraction checker: isotropic CHSH repair, Mermin CF=19/64 vs N=25/256, 5x5 CF=698/925 vs N=167/925 primal/dual identities, with forged-certificate negative tests.",
+   "result_ids": [
+    "CW-03/isotropic-exact-repair",
+    "CW-03/mermin-cf-gt-2n",
+    "CW-03/five-by-five-cf-gt-4n",
+    "CW-03/chained-3x3-cf-4n",
+    "CW-03/family-cf-equals-2n"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_bell_cf_negative_mass.py",
+    "tests/test_bell_cf_negative_mass.py",
+    "docs/bell_cf_negative_mass_fixture.json"
+   ],
+   "dag_attach": [
+    "TFQ-0690"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Rational certificates give exact optima without trusting a solver; refutes CF<=2N and CF<=4N with replayable data, independent of the source's Mathlib build."
+  },
+  {
+   "title": "Contextual fraction bounded by (m-1) negative mass",
+   "goal": "Core Int/Nat-indexed proof that a signed normalised extension's positive parts pack into a local subdistribution giving CF <= (m-1)*negMass, plus weak duality for CF.",
+   "result_ids": [
+    "CW-03/cf-le-m-minus-one-negative-mass",
+    "CW-03/family-cf-equals-2n"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ContextualFractionBound.lean",
+    "dag node NEW-A03 (DERIVED)"
+   ],
+   "dag_attach": [
+    "TFQ-0690"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.EmpiricalRepair"
+   ],
+   "est_decls": 9,
+   "value": "medium",
+   "why": "General finite comparison of two contextuality measures; sums over Nat indices fit EmpiricalRepair.sum, avoiding Mathlib."
+  },
+  {
+   "title": "Acceptance transport is not interpretation transport",
+   "goal": "Carriers with op and accept; lawful transport; identity interpretation transport KHAccept->KAReject exists but no lawful one; image-level conditions insufficient countermodel.",
+   "result_ids": [
+    "CW-03/acceptance-blocks-transport",
+    "CW-03/interp-transport-iff-kerle"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CarrierTransport.lean",
+    "dag node NEW-A04 (DERIVED)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "WitnessedDifference.Observer",
+    "WitnessedDifference.ProposalAdmissionBridge"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Keeps formal distinction (interpretation) separate from operational specification (acceptance); refutes an image-only criterion with a two-carrier fixture."
+  },
+  {
+   "title": "Refinement and recursion floors for the fiber minimax",
+   "goal": "Extend the planned CW-02 FiberMinimax module: refining the report cannot raise the minimax; report-driven recursion cannot beat maxWidth/2 (Int-scaled, finite List histories).",
+   "result_ids": [
+    "CW-03/scalar-fiber-minimax",
+    "CW-03/refinement-recursion-floor"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/FiberMinimax.lean (CW-02 slice, additional section)"
+   ],
+   "dag_attach": [
+    "OWE-07"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ComponentReports",
+    "WitnessedDifference.ProposalAdmissionBridge"
+   ],
+   "est_decls": 4,
+   "value": "low",
+   "why": "Quantitative 'more computation, same evidence' floor; only worthwhile merged with the CW-02 fiber-minimax slice to avoid a second module."
+  },
+  {
+   "title": "Bell and quantum cited-results ledger",
+   "goal": "Ledger rows (rev 15df75f) for Mathlib-only results: integral Fine, strong dualities, Tsirelson, Born/trace-norm, GHZ window, unbounded CF/N, continuum shadow; plus overclaim notes.",
+   "result_ids": [
+    "CW-03/probability-integral-model",
+    "CW-03/repair-strong-duality",
+    "CW-03/negative-mass-duality",
+    "CW-03/tsirelson-and-two-qubit",
+    "CW-03/born-trace-norm-contraction",
+    "CW-03/complete-quantum-unbounded",
+    "CW-03/continuum-shadow",
+    "CW-03/ghz-evolution-window",
+    "CW-03/complete-chain-negmass-floor"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/<cw ledger>/claim_registry additions (CW-03 rows)",
+    "dag node NEW-A05 (IMAGINED, cites IMG-04)"
+   ],
+   "dag_attach": [
+    "IMG-04"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Records external formal evidence without importing Mathlib, and fixes the scope of each claim before anyone cites it as an Omega derivation."
+  },
+  {
+   "title": "Coarse-grained CA collision census",
+   "goal": "Port coarse_grain_check.py as an education check: coarse rule exists iff coarse futures constant on fibers; emit collision certificates.",
+   "result_ids": [
+    "CW-03/coarse-grain-ca-census"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "education/8_witnessed_difference_programme/scripts/coarse_grain_ca_census.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Concrete dynamics instance of history_collision; pedagogical, not a derivation."
+  }
+ ],
+ "errors_or_overclaims": [
+  "FullChainBounds.complete_chain_cap: 'CF' is a free real hypothesised <=1, not the contextual fraction; the theorem only shows N_min >= 17/160, so 'bounded tail ratio' is via a negative-mass floor.",
+  "ObserverBridge.kerLE_not_decidable_from_A_alone/_misaligned are non-identifiability results (the decider never sees QB, or sees an ambiguous pair), not undecidability; the names overstate.",
+  "CarrierBridge.missing_field_not_contact is true by the structure field contact_needs_all; the erratum moved Thm 9.5 into Def 9.4', so it carries no content beyond the definition.",
+  "WTFATA no_transport_accept_reject is framed as transport impossibility, but an interpretation transport exists (accept_reject_translates); the obstruction is solely the acceptance-preservation clause.",
+  "README v0.9.0 paragraph says the census 'now covers 656 named theorems in 55 modules'; that is the v0.13.0 count (v0.7.1 had 256 in 20 modules), so the release history line is stale.",
+  "All 656 Bell theorems depend on Classical.choice and vendored Mathlib under Lean 4.35.0; none can be imported into Omega's core-only Lean 4.33 tree, only reconstructed.",
+  "Dynamics/QuantumWindows 'exit windows' assume the decomposition rho=sigma+tv+E and traceNorm E<=kappa t^2; they are not derived from any equation of motion.",
+  "dist/ contains failed clean-extraction runs (v0.13.0 long-path, v0.12.0 interrupted, v0.7.1 disk) on a Windows host; only the later passing runs are evidence.",
+  "006 CA census: empty rows (rules 30, 110) mean no Boolean projection at N<=3, not irreducibility; Israeli-Goldenfeld report coarse-grainings for other rules at larger N."
+ ]
+}

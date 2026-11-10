@@ -1,0 +1,32 @@
+{"unit": "PFP-34", "checked": 15,
+ "corrections": [
+  {"id": "PFP-34/level21-scalar-sum-not-closure", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "DUPLICATE",
+   "evidence": "Omega SU2Curvature.lean has commutatorLoop = qi*qj*conj qi*conj qj = -1, non_abelian_curvature_defect = 2 (TFQ-0683). PFP scalarSum is the literal 1+1-1-1, not computed from the loop."},
+  {"id": "PFP-34/level21-scalar-sum-not-closure", "field": "omega_counterpart", "old": "DER-53 DiscreteGaussBonnet obl_r03_... (abelian split only)",
+   "new": "lean_decl lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:commutatorLoop, commutator_is_neg_one, non_abelian_curvature_defect (TFQ-0683)",
+   "evidence": "Mapper said Omega has no non-commuting loop countermodel; SU2Curvature.lean:93-118 proves non_abelian_witness and a nontrivial commutator holonomy in core Lean."},
+  {"id": "PFP-34/injection-discipline", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Omega requires rejected mutations (CONTRIBUTING.md:13,24) and break-and-recover (tests/test_adversarial_dag_stress.py), but not exact-code refusal; that stronger part is the census result."},
+  {"id": "PFP-34/exact-code-fixture-census", "field": "status", "old": "python_checked", "new": "prose_only",
+   "evidence": "tests/test_reach_receipt.py and test_reach_transport.py are absent at 8050c66; only codes.py (36 RR codes) exists. No junit report covers them."},
+  {"id": "PFP-34/source-injections-I1-I5", "field": "status", "old": "python_checked", "new": "prose_only",
+   "evidence": "One-off run on another branch; the reach test files it names are not in the tree at 8050c66."},
+  {"id": "PFP-34/ruling-d4-apparatus", "field": "status", "old": "python_checked", "new": "prose_only",
+   "evidence": "Apparatus exclusion is implemented in tower_research/reach/ledger.py:20-46, but tests/test_reach_ledger.py is absent at 8050c66."},
+  {"id": "PFP-34/anti-evidence-demo-verifiers", "field": "statement", "old": "48F to 66P (P3), 54F to 120P (P4) and 54F to 167P (P5)",
+   "new": "48F/18P to 66P (P3), 54F/66P to 120P (P4), 54F/113P to 167P (P5)",
+   "evidence": "INJECTIONS.md:169, 228, 323-324 give the passing counts before as well."}
+ ],
+ "slice_notes": [
+  {"title": "Non-commuting loop: zero scalar deficit sum does not certify closure", "keep": false,
+   "note": "Already covered by SU2Curvature.lean commutatorLoop / non_abelian_curvature_defect (TFQ-0683). The scalar sum is a hardcoded literal. At most a one-line provenance note on TFQ-0683."},
+  {"title": "Exact-code mutation census for Omega checkers", "keep": true,
+   "note": "No path collision. Omega check scripts have no named refusal-code registry, so the slice must first define codes per script. Reconstruct from INJECTIONS.md only; the PFP census test is absent."},
+  {"title": "PFP stage-evidence caveat ledger", "keep": true,
+   "note": "Directory exists; no PFP/MSS-N entries there yet. Keep it as a doc ledger only, and mark the cited test evidence as a junit record (reach_target_tests.xml), not as test code in the tree."}
+ ],
+ "new_errors_or_overclaims": [
+  "Most python_checked statuses rest on test files (test_target_checkers.py, test_anti_evidence.py, test_reach_*.py) that are absent at 8050c66. Only a junit report, level_engine/v2/validation/reach_target_tests.xml (1260 tests, 0 failures), exists, and it has no reach_receipt/transport/ledger tests.",
+  "Level21 'scalar deficit sum' is the literal 1+1-1-1 and is not derived from the rotations or hinge angles, so the countermodel's scalar side is supplied, not computed.",
+  "Mapper's '4-declaration decide file' is wrong: Level21DiscreteRegge.lean has 8 defs and 5 theorems."
+ ]}

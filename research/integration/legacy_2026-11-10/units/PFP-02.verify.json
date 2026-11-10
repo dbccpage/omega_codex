@@ -1,0 +1,34 @@
+{
+ "unit": "PFP-02",
+ "checked": 17,
+ "corrections": [
+  {"id": "PFP-02/triangle-circ3-not-coboundary", "field": "omega_counterpart",
+   "old": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, oq02_vortex_l1_defect_pos",
+   "new": "lean4/LocalGlobalObstruction.lean:rt04_cyclic_to_simplicial_intertwines + oq02_signed_cyc_int_complex_holds; lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant",
+   "evidence": "Omega vortex1=(1,1,1) is in simplicial order (e01,e12,e02), d1=1+1-1=1; PFP's (1,1,1) is cyclic a->b->c->a with circ 3 (= simplicial (1,1,-1)). Verdict DUPLICATE stands via cyclic bridge."},
+  {"id": "PFP-02/diagonal-excision", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "OccurrenceLadder.lean proves Irrefl W <-> WitnessedBy W id (abstract); it states neither PFP's u=v Edge-constructor guard nor the n^2-n count. Not the same statement; trivial, cite only."},
+  {"id": "PFP-02/weighted-3cycle-phi1", "field": "status", "old": "python_checked", "new": "prose_only",
+   "evidence": "700.09 notebook loads atlas/coda_atlas/F004_papers/015_pfp/... (absent at 8050c66); Phi1=3 is a [Pinned] receipt only. Math is true; real code at papers/pfp/005_.../l1_symbol_game_governor.py."},
+  {"id": "PFP-02/tum-finite-instances", "field": "omega_counterpart", "old": "none",
+   "new": "atlas_path: research/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/TotalUnimodularity.lean (archival; columnSum_bounded, zero_defect_iff_exact)",
+   "evidence": "Omega holds an archival (unintegrated) copy of PFP 004 TotalUnimodularity.lean plus TUM prose at atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md:256. No TUM minor theorem; INTEGRATE_CHECK stands."}
+ ],
+ "slice_notes": [
+  {"title": "Weighted n-cycle L1 obstruction equals min weight times |circulation|", "keep": true,
+   "note": "No Omega n-cycle min-weight theorem found (CycleQuotient only has circulation invariance). Paths free. Replace 'DER-next' with NEW-A01 placeholder per id rule; merge with PFP-00 unit-cycle slice."},
+  {"title": "Ledger: PFP 400-950 curriculum counterparts, retired scorer and stale anchors", "keep": true,
+   "note": "Target path absent; no collision. Correct the triangle-circ3 counterpart (cyclic vs simplicial vortex) and note Int-only carrier before recording. TFQ-0558 attach is weak; DER-51 suffices."},
+  {"title": "Optimal L1 residual is its own minimum (selector-relative idempotence)", "keep": true,
+   "note": "No Omega L1 idempotence (Theorem41/rayProjection are different). Selector admission explicit, good. Triangle canonical-selector case is a direct corollary of triangle_l1_strong_duality_attained."},
+  {"title": "Exact TUM minor check for small directed incidence matrices", "keep": true,
+   "note": "research/checks/ does not exist; Omega checks live in scripts/ or education/*/code. Cite archival TotalUnimodularity.lean as source. Finite minors do not prove TUM or integrality in general."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper cites oq02_vortex_not_in_im_d0 as 'exact counterpart (vortex1=(1,1,1))' but Omega's vortex1 is in simplicial orientation with d1=1, not the cyclic circulation-3 cochain PFP checks.",
+  "nonzero-cycle-sum-no-potential / chorded-triangle-phi1: Omega counterparts are Int-carrier only (coboundary_trivial_holonomy, triangle_l1_*); PFP uses Fraction potentials. Duplicate in substance, but rational case is not literally proved.",
+  "Slice 1 target 'dag node addition (DER-next)' conflicts with the DAG id rule; must use NEW-A placeholders.",
+  "weighted-3cycle-phi1 marked python_checked although the mapper's own error list says the pinned play_demo replay cannot run.",
+  "tum-finite-instances claims Omega has no TUM fact; an archival PFP TotalUnimodularity.lean is in research/recovered_sources (not integrated, so INTEGRATE_CHECK remains)."
+ ]
+}

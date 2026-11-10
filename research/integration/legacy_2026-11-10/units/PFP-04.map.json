@@ -1,0 +1,610 @@
+{
+ "unit": "PFP-04",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "OEPFP education hub: Symbol Game how-to-play guides (v1 LP forcing, v2 packet iteration, v3 L1 oracle governor, v4 finite-QM operad), stage prompt YAML contracts, a triangle teaching governor with Python tests, EBNF grammars, 95 encyclopedia index cards (Lean lives elsewhere: lean4/ShadowBoundary.lean etc., unit PFP-43), 66 SVG figures, design monographs, and two core-Lean files: CarrierOrigin (trivial) and ThymusScreening (Lemma C panel-screening iff, net new to Omega).",
+ "results": [
+  {
+   "id": "PFP-04/lemma-c-sound-all-iff",
+   "statement": "For P E : U -> Bool, (forall panels S : List U, admits P S -> not fires E S) iff (forall x, E x = true -> P x = true); proved via singleton panels.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/ThymusScreening.lean:Oeeis.Thymus.sound_all_iff",
+   "admissions": [
+    "Bool-valued screened/executed predicates supplied",
+    "panels are Lists (finite, repetition allowed)",
+    "core Lean only; axiom report claimed empty, not rebuilt here (no toolchain)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No panel-screening / detector-admission theorem in Omega lean4 (grep thymus/panel/detector); nearest is FaithfulRepresentation soundness_does_not_give_coverage."
+  },
+  {
+   "id": "PFP-04/lemma-c-never-rejects-iff",
+   "statement": "(forall S, not fires E S -> admits P S) iff (forall x, P x = true -> E x = true): screening never rejects a harmless rule exactly when P implies E pointwise.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/ThymusScreening.lean:Oeeis.Thymus.never_rejects_all_iff",
+   "admissions": [
+    "same as sound_all_iff"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Dual half of Lemma C; reconstruct together with sound_all_iff."
+  },
+  {
+   "id": "PFP-04/lemma-c-both-iff",
+   "statement": "Screening is sound and never rejects harmless rules for every panel iff E = P pointwise on U (both_all_iff).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/ThymusScreening.lean:Oeeis.Thymus.both_all_iff",
+   "admissions": [
+    "Bool case split"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact characterisation: panel-uniform screening is faithful only when the screen tests exactly what executes."
+  },
+  {
+   "id": "PFP-04/self-panel-soundness",
+   "statement": "thymusAdmit d sealed := sealed.all (!d ·); admitted implies falsePositives d sealed = (sealed.filter d).length = 0; thymus_admit_iff equates the Bool gate with admits d sealed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/ThymusScreening.lean:self_panel_soundness, thymus_admit_iff, filter_eq_nil_of_admits",
+   "admissions": [
+    "E = P = d instance",
+    "count numerator only; mean statement needs nonempty panel"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small Bool/Prop bridge and count form; belongs in the same module as Lemma C."
+  },
+  {
+   "id": "PFP-04/screen-name-vs-structure-countermodel",
+   "statement": "Two-record universe: screenedByName = const false, executedNoWitness true on claimWithEvidenceOnly; panel [claimWithEvidenceOnly] is admitted yet has 1 false positive, so not soundFor.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/ThymusScreening.lean:control_admitted, control_fires_count, control_not_sound, control_implication_fails",
+   "admissions": [
+    "carrier Record with 2 constructors, DecidableEq",
+    "decide"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Negative control showing the hypothesis of Lemma C part 1 is needed; cheap and decisive."
+  },
+  {
+   "id": "PFP-04/simplex1-distinct-endpoints",
+   "statement": "Simplex1 V := (src tgt, src != tgt); no_difference_without_distinguishability: if src = tgt no Simplex1 has those endpoints.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/CarrierOrigin.lean:SymbolGame.V02.no_difference_without_distinguishability",
+   "admissions": [
+    "distinctness built into the structure"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:PrimitiveDifference (field apart : left ≠ right)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same structure as Omega PrimitiveDifference; the theorem is immediate from the field."
+  },
+  {
+   "id": "PFP-04/nilpotency-composition-tautology",
+   "statement": "nilpotency_composition: from h : forall x, d1 (d0 x) = 0 conclude d1 (d0 a) = 0 (proof h a).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/CarrierOrigin.lean:SymbolGame.V02.nilpotency_composition",
+   "admissions": [
+    "hypothesis is the conclusion"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Difference.lean:triangle_d1_d0"
+   },
+   "verdict": "SKIP",
+   "reason": "Tautology (instantiation of its hypothesis); Omega proves d1∘d0=0 for concrete complexes instead."
+  },
+  {
+   "id": "PFP-04/protosupport-seven-obligations",
+   "statement": "ProtoSupport: 7-Bool record (support, addressability, distinguishability, orientation, boundary capacity, witnessability, markability); fully supported iff all true.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/lean4/CarrierOrigin.lean:ProtoSupport, ProtoSupport.is_fully_supported, CarrierOriginStatus",
+   "admissions": [
+    "seven obligations chosen by fiat; irreducibility not proved"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Labels only; no theorem relates the obligations or proves irreducibility."
+  },
+  {
+   "id": "PFP-04/triangle-teaching-governor",
+   "statement": "Triangle governor over Q: CUT admitted iff |c01+c12+c20| strictly drops, else atomic rollback; VERIFY accepts iff circulation 0; every call spends fuel; RETRACT restores checkpoints.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/_how_to_play/educational_governor.py:EducationalHostGovernor.execute_move; test_how_to_play_scenarios.py (OK)",
+   "admissions": [
+    "fixed carrier {0,1,2}, edges 0->1,1->2,2->0",
+    "Fraction arithmetic; floats refused",
+    "fuel supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant; lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Phi1=|circulation| on the unit triangle and gauge invariance are Omega results (see PFP-00/unit-triangle-phi1-equals-abs-circ); the governor is pedagogy."
+  },
+  {
+   "id": "PFP-04/examiner-landau-g5",
+   "statement": "sigma=(0 1)(2 3 4) on 5 points first returns to identity at t=6=lcm(2,3) > 5; a 'period = |carrier|' heuristic fails at t=5.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/_how_to_play/test_examiner_theoretical_minimum.py:test_examiner_permutation_order_trap_g5_equals_6",
+   "admissions": [
+    "declared permutation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct elementary fact (Landau g(5)=6); no Omega obligation needs it."
+  },
+  {
+   "id": "PFP-04/examiner-cm-4simplex",
+   "statement": "Regular unit 4-simplex 6x6 Cayley-Menger det = -5, V4^2 = 5/9216 (exact Fraction elimination).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/_how_to_play/test_examiner_theoretical_minimum.py:test_regge_4simplex_cayley_menger_volume_exact",
+   "admissions": [
+    "unit squared lengths"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "integration2 PFP-01/cm-regular-4simplex (proposed check slice)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same check already mapped as PFP-01/cm-regular-4simplex; no second port."
+  },
+  {
+   "id": "PFP-04/examiner-dual-mutants",
+   "statement": "Triangle omega=(1/30,1/30,1/30), phi1=1/10 with dual witness; 48 generated mutants (vertex/edge tamper, d0^T y != 0, |y_e|>w_e, fake phi1) are all rejected by the checker.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/_how_to_play/test_examiner_theoretical_minimum.py:test_48_mutation_checker_kill_rate_100_percent",
+   "admissions": [
+    "mutants generated from 7 distinct corruption patterns, repeated"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_weak_duality, triangle_certificate_optimal"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Dual-certificate checking on the triangle is covered by Omega ZeroGap; the 48 count overstates distinct mutants."
+  },
+  {
+   "id": "PFP-04/lp-forcing-trace",
+   "statement": "max 3x+2y s.t. x+y<=4, x<=2, y<=3, x,y>=0: 2*ub1+ub2 gives 3x+2y<=10 and (2,2) is feasible with value 10, so (2,2) is optimal; local step check vs global boundary check.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "education/004_oepfp/_how_to_play/09_lp_forcing_trace_worked_example.md",
+   "admissions": [
+    "declared LP instance and multipliers (2,1,0)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Arithmetic correct; an instance of Omega's general LP weak duality."
+  },
+  {
+   "id": "PFP-04/c4-native-certificate-controls",
+   "statement": "Finite-QM C4 control: candidate (dual y=(-1,-1,-1,1), phi1=3, gamma2=3) checked natively; dual mutation refused (d0^T y != 0); constant gauge shift gives the same receipt.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/_how_to_play/v4_operad_container_and_p_star_loop/c4_no_llm_control.json",
+   "admissions": [
+    "receipt from Rust native checker (out of scope), not rerun",
+    "task instance not restated in the file"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Receipt only; L1 dual-certificate validity and gauge invariance are DER-51 / DER-64 content."
+  },
+  {
+   "id": "PFP-04/m3-decoy-ablation-ceiling",
+   "statement": "Historical M3 ablation 52/142 vs 134/142 first-attempt passes is contaminated: the renderer supplies evaluated RHS and tells the participant to set d1_d0 = true; shadow numbers derive from node index.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/_how_to_play/v4_operad_container_and_p_star_loop/m3_decoy_ablation_and_empirical_evidence.md",
+   "admissions": [
+    "companion checkout receipts not replayed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful self-audit: scaffolded benchmark passes cannot discharge DAG nodes; record in the legacy ledger as evidence-ceiling precedent."
+  },
+  {
+   "id": "PFP-04/one-turn-auditor-insufficiency",
+   "statement": "An auditor seeing only (s_t, s_{t+1}) cannot certify validity that depends on the carrier or prefix: two traces share the transition but differ in Val, so any verdict errs on one.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/docs/pfp_pciv_eis_llms_deep_research_prompt.md:Proposition C / Theorem 3.1",
+   "admissions": [
+    "Val not a function of one transition (assumed)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Instance of equal-report/opposite-decision no-decoder (TFQ-0626) with report = adjacent transition."
+  },
+  {
+   "id": "PFP-04/firewall-threshold-unsound",
+   "statement": "Lemma D: if some invalid proposal's diagnostic exceeds the promotion threshold, any threshold-on-diagnostic promotion rule promotes it; sound promotion must be a host predicate of artifacts.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/docs/pfp_pciv_eis_llms_deep_research_prompt.md:Lemma D",
+   "admissions": [
+    "hypothesis (b) is the conclusion restated"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (TFQ-0589)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Self-described trivial; Omega already separates acceptance from authority."
+  },
+  {
+   "id": "PFP-04/antibody-ancestry-bound",
+   "statement": "Prop H(3): per-ancestor payload <= rho with weights 2^-d, d <= 10, totals <= rho(1-2^-10) < rho.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/docs/pfp_pciv_eis_llms_deep_research_prompt.md:Proposition H",
+   "admissions": [
+    "d indexed from 1 (from 0 the bound is 2rho(1-2^-11))"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Geometric-sum engineering bound about prompt growth; not Omega mathematics."
+  },
+  {
+   "id": "PFP-04/cec-separation-nonunique",
+   "statement": "With O empty, <a>,<ab>,<aa> are equivalent; g='contains b' and f='length>1' both separate <a>/<ab> but disagree on <aa>: the resolving extension is not unique.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/docs/03_context_extension_calculus_and_foundations.md:3.1a",
+   "admissions": [
+    "observations g, f supplied, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/PrimitiveContextFloor.lean:one_instance_separates_iff_touches (DER-46)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Non-uniqueness of a separating extension is a useful ledger remark under DER-46; no comparison class/cost stated, so no minimum claim."
+  },
+  {
+   "id": "PFP-04/enc-shadow-collision-cluster",
+   "statement": "ENC-0897/0899-0902/0907-0909: shadow collision blocks decoders; descent iff fiber invariance; coarsening cannot repair; shadow-derived extras cannot repair; refinement keeps descent.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0897-shadow-collision-nonfactorization.md (Lean: lean4/ShadowBoundary.lean, unit PFP-43)",
+   "admissions": [
+    "cards are index pointers; proofs live outside this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant; RefinementFactorization.lean:separated_fiber_refutes_factorization; ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as claim L57-textbook-04/presentation-relativity and L57-research-24/x300-dpi-distinctions counterparts."
+  },
+  {
+   "id": "PFP-04/enc-augmented-joint-separation",
+   "statement": "ENC-0903/0910/0919/0920: target descends through (shadow, extra) iff extra separates every target-distinct pair the shadow collapses; product encodings safe iff jointly separating.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0910-augmented-repair-target-collision-separation.md (Lean: lean4/ShadowBoundary.lean:augmented_fiber_invariant_iff_separates_target_collisions, pair_target_image_injective_iff_joint)",
+   "admissions": [
+    "DecidableEq on targets for the iff form"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:faithful_completion_iff_joint_fiber_constancy, joint_report_kernel_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Joint-report fiber constancy is DER-59 content."
+  },
+  {
+   "id": "PFP-04/enc-target-image-injectivity",
+   "statement": "ENC-0911/0913-0918: encode∘value reflects descent iff encode is injective on the target image (= fiber equivalence); a composite is safe iff each stage is safe on its image.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0914-target-image-injectivity-encoding-requirement.md (Lean: lean4/ShadowBoundary.lean:target_image_injective_composition_iff)",
+   "admissions": [
+    "cards are pointers; Lean in unit PFP-43"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:KernelLe (kernel order; no image-injectivity composition theorem)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Possibly new to Omega, but the Lean source is PFP-43's; decide there, not from these cards."
+  },
+  {
+   "id": "PFP-04/enc-zeta-delta-tower-cards",
+   "statement": "ENC-0894-0896/0905/0912/0921-0928: towers coord_d(k)=d*k injective at k=1; zeta/RH-source data evidence-only; RH-name shadow does not fix delta; bridges must declare projections.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0912-delta-indexed-towers-injective.md and siblings",
+   "admissions": [
+    "two-world witnesses chosen by hand",
+    "'RH' is a label, no analytic content"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Shadow-collision instances on labelled toy worlds; the RH naming adds no mathematics and risks overreading."
+  },
+  {
+   "id": "PFP-04/enc-lift-license",
+   "statement": "ENC-0887/0891: a licensed lift advances level by one, strictly decreases budget and changes declared structure; zero budget blocks every licensed lift; a trigger is not a license.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0891-lift-trigger-not-lift-license.md (Lean: lean4/LiftPatchSemantics.lean; papers/pfp/009/lean4/TriggerNotLicense.lean)",
+   "admissions": [
+    "license defined to require these three fields"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Definitional consequences of the license record; owned by the units holding the Lean."
+  },
+  {
+   "id": "PFP-04/enc-terminalizer-preemption",
+   "statement": "ENC-0124/0127/0128: first-match terminalizer is total and deterministic; refusal and repair rows (TiePolicyMissing, Suboptimal, ceiling exceeded, ...) preempt Certificate.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0128-certificate-cannot-bypass-repair-rows.md",
+   "admissions": [
+    "cited PaperER007.* declarations not found in this repo"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean:missing_terminalizer_countermodel"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Table-order facts about a specific runtime; no Omega obligation; Lean binding unverifiable at this commit."
+  },
+  {
+   "id": "PFP-04/enc-verification-schema",
+   "statement": "ENC-0080-0090/0098-0100/0112-0118: verifier = fixed conjunction of clauses with local soundness lemmas is sound; finite grammar gives decidability not soundness; NL fidelity undecidable.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0090-packet-family-soundness-schema.md and siblings",
+   "admissions": [
+    "NOT-STARTED Lean; halting reductions only sketched"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:soundness_does_not_give_coverage, scan_sound (DER-41)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Conjunction-of-sound-clauses is trivial logic; decidable-not-sound is already DER-41's soundness/coverage split."
+  },
+  {
+   "id": "PFP-04/enc-residual-tie-bounded",
+   "statement": "ENC-0135/0136: with all weights > 0 the optimal residual set A_x = {x - d0 a : ||.||_{1,w} = Phi1} is bounded; a nonempty finite optimal set has a unique lexicographic representative.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0136-positive-weights-bounded-residual-ties.md",
+   "admissions": [
+    "finite dimension",
+    "total order on coordinates"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Elementary; residual quotient and L1 minima already in DER-51; tie selection is policy."
+  },
+  {
+   "id": "PFP-04/enc-ct7-ngd-bound",
+   "statement": "ENC-0092 CT-7: NGD = LPR - GPR = mean D_i; one-sided G3 gives NGD = p+ >= 0; under G1+G2 threshold evaluator 0 <= NGD <= Pr[tau < X+Y <= tau1+tau2].",
+   "kind": "open",
+   "status": "open",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0092-ct7-g3-decomposition-structural-bound.md",
+   "admissions": [
+    "source carried [PROVED] with no proof; adjudicated SKETCH"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Unproved probabilistic aggregate bound outside Omega's finite scope."
+  },
+  {
+   "id": "PFP-04/enc-operator-class-words",
+   "statement": "ENC-0101-0104/0133/0134/0138-0140: no {E,I,C,R} rewrite introduces M; distinct-class words normalise to E∘I∘C∘R; I∘E transport needs I(d0 a)=d0 a'.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-0103-normal-form-compression.md and siblings",
+   "admissions": [
+    "operator classes and rewrite table supplied",
+    "CONDITIONAL entries"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-38"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Transport-witness condition is DER-38 coboundary commutation; class-word normal form is unbacked bookkeeping."
+  },
+  {
+   "id": "PFP-04/enc-1209-fixed-alphabet-nesting",
+   "statement": "Repeatedly wrapping a declaration-satisfying FixedAlphabetTerm with an allowed unary operator preserves both declaration predicates at every depth.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/encyclopedia/entries/enc-1209-fixed-alphabet-unary-nesting-preserves-declarations.md (Lean: papers/pfp/007_.../lean4/GrammarDepthCeiling.lean)",
+   "admissions": [
+    "induction on depth"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Owned by the papers/pfp/007 unit; trivial induction."
+  },
+  {
+   "id": "PFP-04/grammars-and-conformance",
+   "statement": "Six EBNF profiles (historical packet, pkt00-k0 cycle repair, quiz, glyph graph, ddc trace, mss boundary) with a recognizer and positive/negative conformance cases; pfp.ebnf envelope retired.",
+   "kind": "check",
+   "status": "refuted",
+   "source": "education/004_oepfp/grammar/check_grammars.py:PROFILES",
+   "admissions": [
+    "development recognizer for a documented EBNF subset"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "integration2 PFP-00/packet-grammar (Grammar 000 round-trip slice)"
+   },
+   "verdict": "SKIP",
+   "reason": "Default run fails: ../python/domain/boundary.ebnf missing at this commit; packet grammar already covered by PFP-00 slice."
+  },
+  {
+   "id": "PFP-04/mss-mu-f2-contract",
+   "statement": "MSS-mu controller: finite terms, contexts and repair edges over F2 with chain condition d1∘d0 = 0; stage contracts classify Ex/Surv/Open with separating-witness requirements.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/004_oepfp/_how_to_play/contracts/support/mode_5_operator/mss_mu_controller.yaml",
+   "admissions": [
+    "LLM prompt contracts; no executable checker here"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-54"
+   },
+   "verdict": "SKIP",
+   "reason": "Prompt YAML; the window trichotomy and d1∘d0=0 descent are DER-54."
+  },
+  {
+   "id": "PFP-04/how-to-play-guides",
+   "statement": "Player/developer guides, three-plus-one game editions, cheat sheets, notebooks and 66 SVG figures restating proposer/host separation, typed refusals and the triangle board.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/_how_to_play/README.md; 01_the_three_game_editions_and_evolution.md; _images/README.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Pedagogy and product design; nothing mathematical beyond items above."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Panel screening Lemma C: sound/never-rejects iff and self-panel count",
+   "goal": "Reconstruct core-only Lean of Lemma C (sound_all_iff, never_rejects_all_iff, both_all_iff), the Bool gate bridge, zero-false-positive count and the 2-record countermodel.",
+   "result_ids": [
+    "PFP-04/lemma-c-sound-all-iff",
+    "PFP-04/lemma-c-never-rejects-iff",
+    "PFP-04/lemma-c-both-iff",
+    "PFP-04/self-panel-soundness",
+    "PFP-04/screen-name-vs-structure-countermodel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PanelScreening.lean",
+    "docs/wdp_panel_screening_verification.json",
+    "dag node addition (new DER, cites PFP @8050c66 education/004_oepfp/lean4/ThymusScreening.lean)"
+   ],
+   "dag_attach": [
+    "DER-41"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 16,
+   "value": "high",
+   "why": "Net-new exact characterisation: panel-uniform screening is sound iff executed implies screened; separates the specified screen from the performed check. Small, core-only, proofs given."
+  },
+  {
+   "title": "Ledger: PFP 004_oepfp hub counterparts, stale Lean bindings and overclaims",
+   "goal": "Record card-to-Omega counterpart map (Descent, RefinementFactorization, ProposalAdmissionBridge, ObserverAdapterCompleteness), the M3 evidence-ceiling audit, CEC remark and errors.",
+   "result_ids": [
+    "PFP-04/enc-shadow-collision-cluster",
+    "PFP-04/enc-augmented-joint-separation",
+    "PFP-04/one-turn-auditor-insufficiency",
+    "PFP-04/m3-decoy-ablation-ceiling",
+    "PFP-04/cec-separation-nonunique",
+    "PFP-04/simplex1-distinct-endpoints",
+    "PFP-04/enc-terminalizer-preemption"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP-04 rows)"
+   ],
+   "dag_attach": [
+    "DER-46",
+    "DER-59",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Prevents re-importing duplicates and stops the stale PaperER007 bindings and benchmark figures from being cited as evidence."
+  }
+ ],
+ "errors_or_overclaims": [
+  "CarrierOrigin.lean nilpotency_composition is a tautology (proof h_nil a) presented as 'Constructive Nilpotency Preservation'; it proves nothing about any d0, d1.",
+  "CarrierOrigin.lean calls the 7 ProtoSupport Bool fields 'irreducible obligations' and resolves a 'trilemma'; no theorem about irreducibility or the trilemma exists.",
+  "Encyclopedia lean_refs cite PaperER007.* names (shadow_collision_blocks_total_decoder, terminalizer_total, refusal_or_repair_preempts_certificate, ...) absent from PFP @8050c66.",
+  "Rules doc: 'every admitted non-terminal turn strictly descends' on (Phi1, Gamma2, defect_count), but code admits ASSERT/RETRACT without descent, checks only Phi1; RETRACT can raise it.",
+  "02_the_rules_of_the_board.md: Phi1 = sum over cycles |holonomy| is not the L1 quotient minimum on multi-cycle graphs; equal only on a single unit-weight cycle (see PFP-00/unit-cycle-phi1-scope).",
+  "VERIFY is documented to emit SHA-256 state hashes and check fuel>0 and beta1 holonomies; educational_governor.py receipt has no hashes and only tests the one triangle circulation.",
+  "Strict descent over Q is not well-founded; termination of the board comes only from supplied fuel, not from the 'Lyapunov' descent the guides credit.",
+  "test_48_mutation_checker_kill_rate_100_percent claims 48 distinct hostile mutations; only 7 distinct corruption patterns are generated, repeated across groups.",
+  "check_grammars.py fails by default (missing ../python/domain/boundary.ebnf); README gives pfp.ebnf as pfp-v0.2/start pfp_packet, file says Version 1/pfp_statement, grammars_readme: retired.",
+  "CEC doc: conservativity 'for every parent sentence' contradicts its own worked example, which must break parent observational equivalence; protected predicates must be declared.",
+  "ENC-0092 CT-7 bound carried a [PROVED] tag in its source with no proof (now SKETCH); downstream citations as proved would be stale.",
+  "Deep-research prompt Prop H(3) bound rho(1-2^-10) holds only if ancestor depth starts at 1; with d=0 included the sum is 2rho(1-2^-11)."
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "unit": "PFP-42",
+ "checked": 11,
+ "corrections": [
+  {"id": "PFP-42/detectors-stale-pi-and-lock", "field": "statement",
+   "old": "PI_RELATIVE_PATH names atlas/coda_atlas/.../033_... (absent; file is papers/non_pfp/009_.../code/). lock_da_001.json: 3 of 4 pinned sha256 no longer match, so battery refuses.",
+   "new": "Pinned pi path atlas/coda_atlas/... never existed in this repo (absent since import f4a9f27f); pi bytes at papers/non_pfp/009_.../code/ still match the lock. detectors.py and witness_replay.py hashes changed in 4203492d; traces.py matches. Lock commit 447a44942 and base dc4346860 are not in repo history, so verify_lock refuses on every file.",
+   "evidence": "sha256 of papers/non_pfp/009/.../mod_reasoning_trace_validation_core.py = 907a7e... = lock; git cat-file 447a4494/dc4346860 fails; f4a9f27f blobs match lock for detectors/witness_replay"},
+  {"id": "PFP-42/e1-disjoint-triangle-soundness", "field": "omega_counterpart",
+   "old": "ZeroGap.lean:triangle_certificate_optimal (K=(1,0,0)); WdpBatch5.lean:l1_and_l2sq_disjoint_replica_additive",
+   "new": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained (DER-30: min L1 = |d1 h| for any h on one triangle); n-fold disjoint sum not stated",
+   "evidence": "ZeroGap fixes K=(1,0,0); WdpBatch5 lemma is 2-scalar weighted L1 only. DER-30 lemmas give arbitrary d per triangle; DUPLICATE kept since the n-triangle sum is routine"},
+  {"id": "PFP-42/e0-tree-carrier-collapse", "field": "omega_counterpart",
+   "old": "none (nearest RootGaugeNormalization.lean:zero_normal_iff_exact_gradient)",
+   "new": "partial: lean4/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes (2-step path); registry L57-research-13/forest-generator-iff (pending). Verdict stays INTEGRATE_LEAN",
+   "evidence": "Matches PFP-27.verify correction for PFP-27/da-tree-carrier-collapse; no forest-exactness lemma in Omega lean4/. Forest also needs citations to point to earlier steps (in-degree <=1, acyclic)"},
+  {"id": "PFP-42/e0b-in-star-cancellation", "field": "statement",
+   "old": "If v has only in-edges, that in-star cochain is d0(d*delta_v)... cancels around every cycle through v. rerun: D1 green 40/40 on M3,H1,H6",
+   "new": "E0b puts defect d_v on every in-edge of v. For a sink v the in-star cochain equals d0(d_v*delta_v). In general omega = sum d_v*in_v is not exact (a non-sink defective v also has out-edges). Why D1 is green on M3/H1/H6 is not shown to be this cancellation.",
+   "evidence": "extract_e0b_citation_graph adds edges (c,sid) for every defective sid, so cited defective steps carry out-edges; PFP-27.verify: M3/H1/H6 greens come from lenient skip, drifted copy, length pairing"}
+ ],
+ "slice_notes": [
+  {"title": "Add in-star exactness lemma to the PFP-27 detector carrier-collapse slice", "keep": true,
+   "note": "Path free; fold into PFP-27 DetectorCarrierCollapse. Sink in-star lemma is correct but trivial and sink-only: drop 'general reason D1 cancels'. Add GenesisIncidence dep as in PFP-27."},
+  {"title": "Ledger: PFP application-layer regressions and exact-by-reference findings", "keep": true,
+   "note": "Facts verified (NameError at detectors.py:321, local_detector.py:121; float(MARGIN_CUSP) at mub6:93). Target is PFP-27's planned ledger, not yet in Omega. Use the corrected pi/lock wording."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper says the pi file moved and its hash no longer matches. The pinned path never existed in this repo, and the pi bytes still match. The real blocker is that lock commit 447a44942 is missing from repo history, so Stage A was never replayable from this repo, even at import f4a9f27f.",
+  "Slice 1 'why' claims the in-star lemma gives the general reason the citation-graph detector cancels. It covers sink vertices only, and the measured D1 false greens come from lenient relation skipping, not cancellation.",
+  "e1 cited ZeroGap (K fixed to (1,0,0)) and a 2-scalar additivity lemma as counterparts. The per-triangle arbitrary-defect result is in LocalGlobalObstruction (DER-30), which the mapper missed."
+ ]
+}

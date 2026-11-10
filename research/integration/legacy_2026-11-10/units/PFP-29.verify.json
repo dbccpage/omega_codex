@@ -1,0 +1,15 @@
+{"unit": "PFP-29", "checked": 15,
+ "corrections": [
+  {"id": "PFP-29/adapters-single-edit-clauses", "field": "statement", "old": "117 adapters map engine fixtures into stage-checker schemas", "new": "108 adapters (99 level L*.py + 9 twin T*.py) map engine fixtures into stage-checker schemas", "evidence": "ls bindings/adapters: 108 files, 99 L*.py + 9 T*.py; no 117."},
+  {"id": "PFP-29/bindings-pins", "field": "statement", "old": "Each of 108+9 bindings pins a stages.tsv row", "new": "Each of 108 bindings (99 levels + 9 research-tree twins) pins a stages.tsv row", "evidence": "bindings/: 99 L*.json + 9 T*.json; grade_table has 108 rows incl. twins. Kernel counts 22/20/13 and 4 checker commits (35/27/26/20) confirmed."},
+  {"id": "PFP-29/stub-non-claims-loss-ledger", "field": "statement", "old": "do not copy 216 stubs (reason)", "new": "do not copy 108 stubs (reach/ also holds 108 .positive.json + axioms.reach.txt)", "evidence": "reach/: 108 .stub.json, 108 .positive.json, 1 axioms file. L050 non_claims and ledger counts PRESERVED 4/WEAKENED 9/DROPPED 2/UNKNOWN 2 confirmed."}
+ ],
+ "slice_notes": [
+  {"title": "record_reading lift minimality check", "keep": true, "note": "Numbers verified (0/64, 0/262144, 2@3, 16@5, 192, 786432, depth 0). Fold with registry L57-research-17/selection-burden (same 4^9=262144 universe). Name a concrete dag/derivations/<subdir> file; none exists for OWE-04."},
+  {"title": "MSS level evidence-ceiling ledger", "keep": true, "note": "Census verified (M98/D9/A1; 52/43/13; 8 blocked). No path collision. Must state EXPECTED = agreement with frozen predictions, not reach; low value, doc only."}
+ ],
+ "new_errors_or_overclaims": [
+  "Unit summary '108 level bindings and 9 research-tree twins' double counts: there are 99 level bindings + 9 twins = 108 bindings and 108 grade rows.",
+  "record_reading 'not licensed' holds only under the carrier's down map; diagnostic_harness_restriction licenses both steps (non_descent passes, 3 and 17 refusals). The slice must say the harness map never enters the verdict.",
+  "The 'minimum' comparison class has 3 members {rung0,rung1,rung2}; tied minima count programs at minimal enablement cost within it. Any port must state that narrow class, not minimality over all extensions."
+ ]}

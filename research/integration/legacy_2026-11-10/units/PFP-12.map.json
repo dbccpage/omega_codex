@@ -1,0 +1,323 @@
+{
+ "unit": "PFP-12",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "ops/ research_papers package: deposit and republication gates (52-point gate, deposit-consistency, Lean and math-claim referee rules), CODA layer/halt-guard/authority types, the DDC rune alphabet with eight trace laws, an exact-rational fallback evaluator and dual-witness validator, a four-class duration-cochain profile adapter, and paper-repair/review pipelines. Mostly operational. Its math is small: duration fixtures and routing, plus referee scope corrections. One real defect: the dual-witness check omits dual feasibility.",
+ "results": [
+  {
+   "id": "PFP-12/dual-witness-validator-omits-cocycle",
+   "statement": "ExactDualWitnessValidator.verify marks optimal iff |primal_cost-dual_value|=0 and all |w_e|<=1; it never checks d0^T w=0 (dual feasibility) nor recomputes either cost from potential/flow.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "ops/research_papers/domain/coda/dual_witness.py:ExactDualWitnessValidator.verify",
+   "admissions": ["primal_cost and dual_value are caller-supplied numbers", "unit weights hard-coded as box bound 1"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore (has is_cocycle and residual_consistent fields)"},
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's certificate already demands the cocycle field; a decide-level countermodel showing box+zero gap without it does not certify optimality is missing and cheap."
+  },
+  {
+   "id": "PFP-12/fallback-sign-dual-self-certifies",
+   "statement": "solve_l1_dual_witness returns phi=0, w=sign(t), cost=sum|t|, dual=<w,t>=sum|t|, so gap is always 0; filled triangle t=(1,2,3) is certified optimal at 6 though t=d0(-3,-2,0) gives min 0.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "ops/research_papers/infrastructure/rust_bridge/fallback_evaluator.py:ExactRationalFallbackEvaluator.solve_l1_dual_witness",
+   "admissions": ["rerun here with Fraction arithmetic: verify(...).is_optimal == True for cost 6", "module marked DEPRECATED but still importable"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal"},
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same slice as the cocycle countermodel. It gives the concrete self-certifying witness; Omega's triangle certificate is the correct counterpart."
+  },
+  {
+   "id": "PFP-12/fallback-betti-self-loop",
+   "statement": "compute_betti_numbers sets b0=|V|-rank d0, b1=|E|-rank d0; a self-loop column becomes -1 (overwrite), so [('a','a')] gives (0,0) not (1,1). 'Bareiss' docstring is plain Fraction Gaussian elimination.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "ops/research_papers/infrastructure/rust_bridge/fallback_evaluator.py:compute_betti_numbers, compute_exact_rank",
+   "admissions": ["vertices inferred from edge list (isolated vertices dropped)", "rerun here"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "REFERENCE",
+   "reason": "Deprecated fallback code with a loop-edge bug; record as an erratum only, there is nothing to port."
+  },
+  {
+   "id": "PFP-12/duration-four-classes",
+   "statement": "A duration 1-cochain tau gets exactly one of Exact, ClosedNonExact, ActiveClosureFailure, ExactnessUndetermined; on valid complexes these map from solver verdicts exact_repair, closed_residual, curvature.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "ops/research_papers/use_cases/paper_iteration/duration_profile.py:DurationClass, classify_verdict",
+   "admissions": ["coefficient domain Q", "verdict supplied by external core_solvers Crucible (not in unit)"],
+   "omega_counterpart": {"kind": "atlas_path", "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/duration.py:classify_duration"},
+   "verdict": "DUPLICATE",
+   "reason": "Omega's atlas duration.py has the same four classes; Lean side is Succession.lean exact_duration_path_independent (TFQ-0551)."
+  },
+  {
+   "id": "PFP-12/duration-invalid-complex-routing",
+   "statement": "If d1 d0 != 0: faces close and potential shown -> Exact; neither -> ActiveClosureFailure; mixed -> ExactnessUndetermined. Audited on d0=[[-1,1],[-1,1]], d1=[[1,1]] with tau (0,0),(1,0),(1,1),(1,-1).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "ops/research_papers/use_cases/paper_iteration/duration_profile.py:_classify_analysis, _invalid_complex_branch_audit",
+   "admissions": ["'potential displayed' = solver returned a primitive witness", "invalid complex licenses no cohomological reading (declared)"],
+   "omega_counterpart": {"kind": "atlas_path", "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/duration.py:classify_duration (no d1d0!=0 branch)"},
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega's classifier assumes a valid complex. The invalid-complex refusal routing, with its 4-case audit on a 2-vertex carrier, is a small, exact addition."
+  },
+  {
+   "id": "PFP-12/duration-fixtures",
+   "statement": "Filled triangle: tau=(1,2,3)=d0(-3,-2,0) Exact; tau=(1,2,4) has (d1 tau)(F)=-1; hollow 3-cycle tau=(1,1,1) has <tau,z>=3 on loop z, so tau is not exact.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "ops/research_papers/use_cases/paper_iteration/duration_profile.py:FIXTURES",
+   "admissions": ["edge orientations and face row d1=(1,1,-1) supplied"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact; DER-30 triangle_int_exact_iff"},
+   "verdict": "DUPLICATE",
+   "reason": "Exactness on the filled triangle and non-exactness via nonzero cycle pairing are already Lean-proved in Omega."
+  },
+  {
+   "id": "PFP-12/duration-bounded-sweep",
+   "statement": "Exhaustive sweep of tau in [-2,2]^3 on the filled triangle, tallying classes. Since ker d1=im d0 there, Exact iff a+b=c: 19 Exact, 106 ActiveClosureFailure (count derived here, not pinned).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "ops/research_papers/use_cases/paper_iteration/duration_profile.py:_bounded_search_record",
+   "admissions": ["declared box only; exhaustion claim scoped to box"],
+   "omega_counterpart": {"kind": "dag_node", "ref": "DER-30"},
+   "verdict": "REFERENCE",
+   "reason": "This is the finite shadow of the triangle exactness theorem that Omega already proves for all tau."
+  },
+  {
+   "id": "PFP-12/closednonexact-condition-misstated",
+   "statement": "PAPER_CONDITIONS asks for z in ker(d1)\\im(d0) with <tau,z>!=0; the witness must be a 1-cycle (z perpendicular to im d0). Hollow triangle: exact tau=(1,-1,0), z=(1,0,0) meets the stated test.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "ops/research_papers/use_cases/paper_iteration/duration_profile.py:PAPER_CONDITIONS[CLOSED_NON_EXACT] and module docstring",
+   "admissions": ["standard dot pairing on C^1", "cyclic d0 rows (-1,1,0),(0,-1,1),(1,0,-1)"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact (requires C.IsCycle z)"},
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Prose condition is wrong (code routes via solver, unaffected); Omega's Lean already states the correct cycle hypothesis. Record erratum."
+  },
+  {
+   "id": "PFP-12/ddc-eight-trace-laws",
+   "statement": "DDC trace validator: every step has a receipt; nothing after T; after M only C/T/Lift; Lift needs phi1>0 and gamma2=0; I needs witness digest; D needs a loss ledger; E is non-increasing; C cannot lower defect.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "ops/research_papers/domain/ddc/runtime_laws.py:DDCRuntimeLawValidator.validate_trace; ddc/trace.py:TransitionStep.preserves_or_decreases_defect",
+   "admissions": ["rune alphabet imported from operads.canon (outside unit)", "phi1, gamma2 are caller-declared Fractions, not recomputed"],
+   "omega_counterpart": {"kind": "doc", "ref": "education/8_witnessed_difference_programme/levels/ddc/README.md (Laws 1-8 per rune)"},
+   "verdict": "DUPLICATE",
+   "reason": "Omega's DDC education levels carry the same eight laws. Law 3 there reads 'identity on state', while PFP allows only C, T or Lift after M."
+  },
+  {
+   "id": "PFP-12/coda-nine-layer-names",
+   "statement": "CODA stack layers 1-9: FOC, MUR, CS, CS_Q, Q (The Continuum), A (Sentinel Register), OR, FDA, GTLA; 'Quantum Enclosure' is a refused alias for layer 5.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/coda/layers.py:CODALayer",
+   "admissions": ["nomenclature only"],
+   "omega_counterpart": {"kind": "doc", "ref": "education/8_witnessed_difference_programme/domains/coda/coda_nine_layer_stack_and_descent_foundations.md"},
+   "verdict": "DUPLICATE",
+   "reason": "Omega already documents the nine-layer stack."
+  },
+  {
+   "id": "PFP-12/fda-seven-halt-guards",
+   "statement": "Promotion requires all of: nonempty carrier id, evidence size>0, dual-witness flag, audited loss ledger, licensed lift, budget>0, and proposer!=authorizer (both nonempty).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "ops/research_papers/domain/coda/halt_guards.py:SevenHaltGuards.evaluate",
+   "admissions": ["guards 3-5 are caller-supplied booleans"],
+   "omega_counterpart": {"kind": "doc", "ref": "education/8_witnessed_difference_programme/levels/coda/level_08_fda_gtla_authority.md (Seven FDA Guards g1..g7, different list)"},
+   "verdict": "REFERENCE",
+   "reason": "This guard list differs from Omega's g1..g7 (accepted, deterministic, zero_residual_mass, ...). Cite the divergence; do not adopt either list."
+  },
+  {
+   "id": "PFP-12/gtla-terminal-trichotomy",
+   "statement": "Terminal outcome: AUTHORIZED iff guards pass and a grant string is present; else RESIDUAL_TRAPPED if a stable residual has a sentinel id; else REFUSED. Passing guards alone never authorizes.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "ops/research_papers/domain/coda/gtla_authority.py:GTLAAuthorityResolver.resolve",
+   "admissions": ["'cryptographic grant' is any non-empty string; no verification"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority; level_08_fda_gtla_authority.md CODA-11/CODA-21"},
+   "verdict": "DUPLICATE",
+   "reason": "Evidence-without-grant separation and the coproduct of terminals are already in Omega's Lean and CODA level 8."
+  },
+  {
+   "id": "PFP-12/scale-bound-premise-vacuous",
+   "statement": "If a <= C*g^2 holds for all g>0 (C fixed), then a <= 0; so a premise demanding a fixed a_e>0 with a_e <= C g^2 for all g>0 is contradictory.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/rules/lean_rules.py:LeanScaleBoundPremiseBindingRule",
+   "admissions": ["ordered field (Q suffices)", "detector is a text regex, not a proof"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A short Rat lemma (g=min(1,a/(2(|C|+1)))) that makes a vacuity audit machine-checked; grep found no Omega counterpart."
+  },
+  {
+   "id": "PFP-12/nonlinear-zero-origin",
+   "statement": "Equating im D intersect Z = {0} with evaluator soundness needs J(0)=0 for every evaluator; the constant evaluator J=1 is a countermodel.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/rules/math_claim_rules.py:NonlinearEvaluatorZeroOriginRule",
+   "admissions": ["referee finding; the target paper's D, Z and J are not in this unit"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "INTEGRATE_DOC",
+   "reason": "This is a scope correction for blind-spot/soundness statements. Record it in the claim ledger; no Omega counterpart found."
+  },
+  {
+   "id": "PFP-12/tree-realizability-invertibility",
+   "statement": "'On a tree every edge cochain is gauge-realizable' needs invertible edge translations; with non-invertible (non-surjective) translations realizability can fail.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/rules/math_claim_rules.py:TreeInvertibilityHypothesisRule",
+   "admissions": ["referee finding, no worked countermodel in source"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "INTEGRATE_DOC",
+   "reason": "This is a hypothesis-scope note for transport and gauge results. Omega Lean has no tree realizability theorem; the only mention is in an LGGR atlas copy."
+  },
+  {
+   "id": "PFP-12/norm-consistent-margin",
+   "statement": "The singular-value margin formula holds only for Euclidean source and report norms; l1 or other polyhedral norms need an LP extreme-point search.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/rules/math_claim_rules.py:NormConsistentMarginRule",
+   "admissions": ["referee finding"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "INTEGRATE_DOC",
+   "reason": "This fixes the cost measure for any margin 'minimum', as AGENTS.md requires. Ledger it beside the L1 duality nodes (DER-30/DER-51)."
+  },
+  {
+   "id": "PFP-12/categorical-no-map-fallacy",
+   "statement": "Disjoint constructor images in a sum type do not imply Nat(F,G) is empty or that remapping is impossible; a constant map into an inhabited constructor exists.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/rules/math_claim_rules.py:CategoricalNoMapFallacyRule",
+   "admissions": [],
+   "omega_counterpart": {"kind": "doc", "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_errata_20261008.md:ARCH-R2-01"},
+   "verdict": "DUPLICATE",
+   "reason": "Omega erratum ARCH-R2-01 states the same correction."
+  },
+  {
+   "id": "PFP-12/diagnostic-and-undetermined-scope",
+   "statement": "Outcome failure E_g=0 does not imply handoff defect I(s)>0; correlated readouts do not imply shared kernels; an unproved soundness is 'undetermined', and unsoundness needs an explicit blind-spot defect.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/rules/math_claim_rules.py:DiagnosticDistinctionRule, AuditUndeterminedReportingRule",
+   "admissions": ["regex detectors only"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/Routing.lean (undetermined verdict constructor)"},
+   "verdict": "REFERENCE",
+   "reason": "This is reporting discipline that Omega's three-way routing already carries. Cite it only."
+  },
+  {
+   "id": "PFP-12/supplement-c01-c17-findings",
+   "statement": "17 referee checks from the projection-obstruction supplement review, e.g. Lambda*=2(g+G) (6Lambda*^2=24(g+G)^2), parent cert = AND of subchecks, observed_J<=watched_raw<=raw_I, d1 d0=0 on admitted complexes.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/rules/supplement/c01_c05.py, c06_c10.py, c11_c17.py; supplement_review_rules.py",
+   "admissions": ["AST/regex code scanners over another package", "constants come from a paper not in this unit"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/WitnessedDifference/Obstruction.lean:observer_passivity_of_infimum (passivity, nearest)"},
+   "verdict": "REFERENCE",
+   "reason": "These are code-hygiene audits of a separate deposit; the passivity chain already exists in Omega Lean. Nothing new to reconstruct."
+  },
+  {
+   "id": "PFP-12/lean-gate-rules",
+   "statement": "Lean gate: lakefile and manifest present, pinned toolchain, no sorry/admit, per-declaration axiom report, Lie brackets over commutative rings flagged as identically zero (vacuous commutator defect).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "ops/research_papers/domain/rules/lean_rules.py",
+   "admissions": ["text scans; no Lean elaboration"],
+   "omega_counterpart": {"kind": "doc", "ref": "scripts/validate_derivation_dag.py and docs/*_verification.json receipts"},
+   "verdict": "REFERENCE",
+   "reason": "Omega already runs its own sorry/axiom receipts. The commutative-ring vacuity note is worth citing in reviews."
+  },
+  {
+   "id": "PFP-12/republication-and-deposit-gates",
+   "statement": "52-point republication gate (27 static + 25 dynamic, channels A-I, exactly 52 items enforced), 9 deposit-consistency checks, 4 preflight invariants, banned-hype lint, Channel E tamper probes.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "ops/research_papers/domain/models/republication_checklist.py; domain/rules/deposit_consistency_rules.py; use_cases/gate_52/*; use_cases/deposit_preflight.py; use_cases/channel_e_verification.py; use_cases/claim_hygiene_auditor.py; use_cases/hand_waving_lint.py",
+   "admissions": ["PASS means only that a named pattern was absent (stated in source)"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "SKIP",
+   "reason": "This is publication tooling for Zenodo deposits and carries no mathematical content for Omega."
+  },
+  {
+   "id": "PFP-12/paper-claim-defect-layer",
+   "statement": "Paper repair acts on a claim-defect layer over a frozen byte carrier (C/E/R/I/M/T ops, hash-pinned tent and independent verifier). It explicitly builds no object cochains and proves no paper mathematics.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "ops/research_papers/use_cases/paper_iteration/paper_obstruction_trace.py; paper_resolution.py; paper_repair_tent_v1.py; paper_repair_tent_verifier_v1.py; paper_replay.py; proof_obligation_bridge.py",
+   "admissions": ["historical fixture SHA and byte spans pinned"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "REFERENCE",
+   "reason": "This is operational specification that keeps the textual layer apart from formal distinction. Cite it as an example of that separation only."
+  },
+  {
+   "id": "PFP-12/swarm-and-pipeline-orchestration",
+   "statement": "Persona swarms, deliberation bouts, 8-stage review, six-step harmonization, paper generation, rip-papers policy, SPK-002 five-stage flow, Rust solver ports/client.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "ops/research_papers/domain/swarms/*; use_cases/swarm_orchestrator.py; paper_review_swarm.py; six_step_harmonization.py; paper_generation_pipeline.py; paper_iteration/{engine,rip_papers_policy,symbol_game_flow}.py; domain/ports/*; infrastructure/rust_bridge/crate_client.py",
+   "admissions": [],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "SKIP",
+   "reason": "This is agent and pipeline plumbing with no mathematical result."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Dual-witness cocycle necessity countermodel",
+   "goal": "Prove in core Lean that box feasibility plus zero gap, without the cocycle field, does not certify L1 optimality: the sign witness on a 1-edge or filled-triangle system gives gap 0 at a non-minimal gauge.",
+   "result_ids": ["PFP-12/dual-witness-validator-omits-cocycle", "PFP-12/fallback-sign-dual-self-certifies"],
+   "kind": "lean_module",
+   "target_paths": ["lean4/ProjectionObstruction/DualWitness/CocycleNecessity.lean", "docs/projection_obstruction_dual_witness_cocycle_necessity_verification.json"],
+   "dag_attach": ["DER-30", "DER-51"],
+   "depends_on_omega": ["ProjectionObstruction.DualWitness.DiscreteLinearSystem", "ProjectionObstruction.DualWitness.ZeroGap"],
+   "est_decls": 6,
+   "value": "high",
+   "why": "It turns a real legacy soundness defect into an exact necessity result for a field Omega already uses, and it is decide-level on Fin 3 (or Fin 1) with Int."
+  },
+  {
+   "title": "Duration classifier invalid-complex routing check",
+   "goal": "Extend Omega's atlas classify_duration check with the d1 d0 != 0 refusal routing and port the 4-case audit on the two-parallel-edge carrier, plus the [-2,2]^3 sweep tally (19/106).",
+   "result_ids": ["PFP-12/duration-invalid-complex-routing", "PFP-12/duration-bounded-sweep"],
+   "kind": "check_script",
+   "target_paths": ["scripts/check_duration_invalid_complex_routing.py"],
+   "dag_attach": ["TFQ-0551", "DER-30"],
+   "depends_on_omega": ["atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/duration.py"],
+   "est_decls": 4,
+   "value": "medium",
+   "why": "Omega's classifier assumes d1 d0 = 0 silently, so this adds explicit refusal routing that never reads 'undetermined' as 'nonexact'."
+  },
+  {
+   "title": "Referee scope-correction ledger rows",
+   "goal": "Add ledger/erratum rows for the ClosedNonExact cycle-witness misstatement, J(0)=0 zero-origin, tree invertibility, Euclidean-only SVD margin, and the divergent FDA guard list, each cited to PFP@8050c66.",
+   "result_ids": ["PFP-12/closednonexact-condition-misstated", "PFP-12/nonlinear-zero-origin", "PFP-12/tree-realizability-invertibility", "PFP-12/norm-consistent-margin", "PFP-12/fda-seven-halt-guards"],
+   "kind": "doc_ledger",
+   "target_paths": ["research/integration/legacy_2026-11-09/claim_registry.json (new PFP rows) or docs/legacy_pfp_scope_corrections.md"],
+   "dag_attach": ["TFQ-0551", "DER-30", "DER-51"],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "These are hypothesis-scope corrections that keep later minima and duality claims honest, and the duration error has a concrete hollow-triangle counterexample."
+  },
+  {
+   "title": "Vacuous scale-bound premise lemma",
+   "goal": "Core-Lean Rat lemma: (forall g > 0, a <= C*g*g) -> a <= 0, with corollary that no a > 0 satisfies the premise; attach as a vacuity-audit tool.",
+   "result_ids": ["PFP-12/scale-bound-premise-vacuous"],
+   "kind": "lean_module",
+   "target_paths": ["lean4/WitnessedDifference/VacuousScaleBound.lean"],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 3,
+   "value": "low",
+   "why": "It is small and exact and makes one audit pattern machine-checked, but it attaches to no existing Omega claim."
+  }
+ ],
+ "errors_or_overclaims": [
+  "dual_witness.py: 'certifies optimality' checks only zero gap and |w|<=1; without d0^T w = 0 and recomputed costs, any sign vector certifies (filled triangle t=(1,2,3): 'optimal' at 6, true min 0).",
+  "fallback_evaluator.solve_l1_dual_witness always returns gap 0 by construction (w=sign t, phi=0), so feeding it to ExactDualWitnessValidator self-certifies; halt guard 3 consumes this as a boolean.",
+  "fallback_evaluator.compute_betti_numbers: self-loop (u,u) gives column -1, so [('a','a')] -> (0,0) instead of (1,1); docstring calls plain Fraction elimination 'Bareiss'.",
+  "duration_profile PAPER_CONDITIONS: ClosedNonExact witness stated as z in ker(d1)\\im(d0); correct is a 1-cycle. Exact tau=(1,-1,0) on hollow triangle with z=(1,0,0) satisfies the stated test.",
+  "duration_profile.py swallows ImportError for core_solvers/core_discrete_deformation_algebra with stub classes, which its own deposit rule 9 forbids; it then fails late with confusing type errors.",
+  "gtla_authority.py claims an 'external cryptographic grant' but accepts any non-empty string; no signature or key check exists.",
+  "halt_guards.py's seven guards differ from Omega's documented FDA g1..g7 (accepted, deterministic, zero_residual_mass, ...); the 'Seven Halt Guards' name is not a stable definition.",
+  "DDC Law 3 here allows only C/T/Lift after M, while Omega's DDC level 07 says refusal is identity on state; Law 1's docstring exemption for unadmitted proposals is not implemented.",
+  "paper_resolution.rank_findings: key has -(span) then +(span); the second is dead, so 'prefer smaller patch if equal' never acts.",
+  "ops/README.md is a stale copy of the root README: it points to pfp/, quickstart.py and engine/crates_rs paths that do not exist under ops/."
+ ]
+}

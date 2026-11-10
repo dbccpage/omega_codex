@@ -1,0 +1,20 @@
+{"unit": "PFP-28", "checked": 14,
+ "corrections": [
+  {"id": "PFP-28/polygraph-critical-pairs", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "polygraph.py validate_confluence checks one supplied join 2-cell; its docstring disclaims any confluence theorem. Omega local_to_global_confluence (Newman) is a different, global statement."},
+  {"id": "PFP-28/polygraph-critical-pairs", "field": "statement", "old": "Tarski 2-polygraph: critical pairs must join to a confluent 2-cell; a divergent join is refused.", "new": "Checks a supplied join for one critical peak: path continuity, both branches end at join_term, every step a registered ground step; no match search, substitution or termination.", "evidence": "pfp/domain/decoding/polygraph.py:TarskiPolygraph.validate_confluence lines 151-185 and class docstring 113-117."},
+  {"id": "PFP-28/quantifier-order-countermodel", "field": "omega_counterpart", "old": "none", "new": "doc: education/2_symmetric_group_presentations/levels/level_14_bounded_quantifier_grammar.md; pending registry claim L57-textbook-03/individual-without-common", "evidence": "level_14 (sym group) states forall-exists vs exists-forall order dependence in prose; claim_registry has the same quantifier-order separation as INTEGRATE_LEAN, not yet in lean4/."},
+  {"id": "PFP-28/l1-primal-dual-certificate", "field": "omega_counterpart", "old": "Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal", "new": "same decls, noting carrier Int (PFP uses exact Q; reduces by clearing denominators)", "evidence": "Obstruction.lean:225,248 take y w delta d0 : Int with annihilates and |y|<=w hypotheses; same weak duality plus equal-objective optimality. Verdict DUPLICATE kept."}
+ ],
+ "slice_notes": [
+  {"title": "Receipt terminal ladder in core Lean", "keep": true, "note": "Ladder order and max(0,declared-len) confirmed in calculus_receipt.py:341-379. No Omega counterpart or path collision. Label it operational specification, not witnessing; TFQ-0589 exists."},
+  {"title": "Holonomy-sum basis dependence countermodel", "keep": true, "note": "Not in Omega (only triangular_holonomy_gauge_invariant). Fix the instance: star at vertex 3 gives 1, path tree 3-1-2-4 gives 3; star at 1 gives 2, path 1-2-3-4 gives 2."},
+  {"title": "Quantifier-order countermodel", "keep": true, "note": "Merge into the pending L57-textbook-03 'Quantifier-order and horizon countermodels' slice instead of a second module. 5-variable truth values confirmed; Core.lean import not needed."},
+  {"title": "GF(2) coset optimality checker", "keep": true, "note": "Branch-and-bound pruning is sound for weights 1..5; odd-syndrome refusal checks the all-row XOR on the input Hz. No coset checker in Omega scripts/. Lean part edits an existing file, L=3 only."},
+  {"title": "PFP domain-layer audit ledger", "keep": true, "note": "Findings confirmed (dda.py:30 '<=', bqnf group key, float sums). Target folder legacy_2026-11-09 is the 19L57G1/H3V7N5QF wave; use a PFP-specific integration folder."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper's K4 holonomy countermodel is underspecified: 'star tree gives 1' fails for a star centred at an endpoint of edge 12 (gives 2); 'path tree gives 3' holds only for path 3-1-2-4.",
+  "Mapper marked polygraph-critical-pairs DUPLICATE of Newman's lemma; the Python checks one supplied peak join and disclaims a confluence theorem, so it is at most an instance of local joinability.",
+  "Mapper missed the pending registry claim L57-textbook-03/individual-without-common (same quantifier-order separation); a separate QuantifierOrderCountermodel.lean would duplicate it.",
+  "solvers/simplicial_cochain.py header still declares 'Governing Invariant: Strict Descent on (Gamma_2, Phi_1, defect_count)' while the module computes the basis-dependent holonomy sum it says is not Phi_1."
+ ]}

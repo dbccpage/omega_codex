@@ -1,0 +1,25 @@
+{
+ "unit": "PFP-45",
+ "checked": 15,
+ "corrections": [
+  {"id": "PFP-45/frustration-index-switching-min", "field": "omega_counterpart", "old": "none", "new": "atlas_path: atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md §4.2 (Phi1^F2(x)=min_s wt(x+d0 s), Prop 4.2 FSP-SWITCHING-NORMAL-FORM)", "evidence": "Atlas defines the frustration index as min-weight switching representative; prose only, no lean4/ module. Verdict INTEGRATE_LEAN stands, but 'no switching result in Omega' is false."},
+  {"id": "PFP-45/all-negative-maxcut-hardness", "field": "verdict", "old": "REFERENCE", "new": "DUPLICATE", "evidence": "atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md Prop 4.3: Phi1(1)=|E|-maxcut(G), same proof, Karp 1972 imported, checked on 200 graphs."},
+  {"id": "PFP-45/h2-extension-obstruction-dichotomy", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega's hollow_tet_exact_2cochain_iff_bianchi_zero is one b2=1 complex over Int; PFP states the general Q dichotomy for any 2-complex. Weaker instance, not the same statement."},
+  {"id": "PFP-45/phi2-l1-lp-duality", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega hollow_tet_l1_*_duality uses TetChain2 over Int with unit weights; PFP's weighted rational LP and B=(1/4,-1/4,1/4,-1/4) cannot be expressed in that carrier."},
+  {"id": "PFP-45/integral-torsion-mod-m-certificate", "field": "omega_counterpart", "old": "WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle", "new": "WdpBatch2.lean:rp2_column_sum_even (mod-2 certificate on rp2Delta1Table) + rp2_delta1_double_right_inverse (Q extension)", "evidence": "rp2_no_integral_repair uses hand-written rp2TotalBoundary, never proved equal to the table's summed boundary; only rp2_column_sum_even is linked to the table."}
+ ],
+ "slice_notes": [
+  {"title": "Signed-graph frustration index as a priced Z/2 minimum", "keep": true, "note": "No path collision; sources verified (K4 l=2, packing 1, walk-parity checker). Fix: 'DER-95' breaks the DAG id rule, use NEW-A01; cite atlas pvnp §4.2 / Prop 4.3 as the prose counterpart."},
+  {"title": "Two-cavity cancelling-flux obstruction", "keep": true, "note": "poison_cancelling_flux_01 verified (pairings +4/-4, Phi2=8 unit weights). Fits Omega's Int TetChain2; dichotomy/LP results are REFERENCE, not reused theorems. Target paths free."},
+  {"title": "F2 double-complex spectral sequence worked example", "keep": true, "note": "Example re-derived: D=[[1,1],[0,1]] invertible, column E2 at (2,0),(0,1), d2 a=f, row E2=0. Paths free. DER-13 attach is loose; respect atlas nonclaim WDP-CH16-N01 (no general SS)."},
+  {"title": "Correct the RP2 integral-cohomology docstring", "keep": true, "note": "Confirmed: docstring at WdpBatch2.lean:407-411 says H^2(RP2;Int)=0; the 2*I right inverse only works over Q. Also note rp2TotalBoundary is not linked to the table."},
+  {"title": "Five-qubit code distance 3 by bounded enumeration", "keep": true, "note": "105 = 15+90 weight<=2 Paulis is correct; path free. dag_attach TFQ-0611 is wrong (graph-state minimax); ToricSyndromeCorrespondence sits under TFQ-0622."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map slice 1 assigns 'DER-95' despite the MAP_BRIEF DAG id rule (wave 2 owns DER-95+); must be a NEW-Axx placeholder.",
+  "Map slice 5 attaches to TFQ-0611 (PO000 graph-state minimax); the toric module it extends is under TFQ-0622.",
+  "Map result frustration-index-switching-min says Omega has no signed-graph/switching result; atlas pvnp §4.2 defines the frustration index and gives the maxcut reduction (prose, not Lean).",
+  "Omega WdpBatch2.lean rp2_no_integral_repair_for_single_triangle proves a fact about a hand-written rp2TotalBoundary; no theorem ties it to rp2Delta1Table, so its docstring 'equals' is unproved.",
+  "All map test counts confirmed by rerun: 27+23+11+320+94+62 = 537 pass; C018 cases 28/15/9 confirmed; sum_{w<6} C(20,w)3^w = 4.19e6 > 1e6, so C022 d=6,7 claim is an overclaim as stated."
+ ]
+}
