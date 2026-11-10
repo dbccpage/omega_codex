@@ -1,0 +1,586 @@
+{
+  "schema_version": "omega.contract_close_review.v1",
+  "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+  "reviews": [
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.cochain.dhnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.cochain.dhnf.yaml",
+      "sha256": "f7f8b00de93a2b48423fdfa82729ce39df9b3097dec7bd9993d8ade1cc039e93",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 121
+      },
+      "summary": "Draft extended-form contract for an exact orthogonal decomposition c=d0(p)+h+d1*(q) on a finite complex with declared positive definite rational inner products. It distinguishes uniqueness of summands from gauge-dependent potentials and treats nonzero harmonic parts as valid output.",
+      "why_relevant": "Useful canonical-decomposition obligations for cochain normal forms, especially reconstruction, orthogonality, closed/coclosed harmonic membership and explicit gauge selection.",
+      "import_decision": "reuse_existing",
+      "decision_rationale_and_defects": [
+        "Existing Omega education copies should be compared and annotated rather than duplicated.",
+        "The source marks verification absent and true relational-normal-form qualification false.",
+        "Available verify_dhnf checks only a supplied reconstruction and Euclidean pairwise dot products; it receives no d0,d1 or metric matrices and cannot certify membership in exact/harmonic/coexact subspaces.",
+        "Its allow_harmonic=False default returns HarmonicObstructionDetected for a nonzero harmonic component, contradicting the contract claim that such a component alone is not an obstruction.",
+        "verify_simplicial_dhnf checks nilpotence for a supplied exact potential and one orthogonality condition; it does not establish the complete Hodge decomposition."
+      ],
+      "linked_implementation_reviews": [
+        {
+          "file": "normal_forms/domain/tower_forms.py",
+          "sha256": "74a846736a710d7f0662ef4cbb276a33e77e538710cd452d96b1678619783b15",
+          "semantic_review_extent": {
+            "start_line": 209,
+            "end_line": 245
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        },
+        {
+          "file": "normal_forms/domain/relational_extensions.py",
+          "sha256": "e1400cd284d4f04942222c05e09acd733c606ef7350fd13adedd1281919a5a76",
+          "semantic_review_extent": {
+            "start_line": 487,
+            "end_line": 503
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        }
+      ],
+      "existing_omega_copies": [
+        {
+          "file": "education/8_witnessed_difference_programme/normal_forms/nf.cochain.dhnf.yaml",
+          "sha256": "618d7e3704087043938fd15857c3a9b42e86038838f0c49921d443b333c12e3a",
+          "byte_identical_to_source": false
+        },
+        {
+          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.cochain.dhnf.yaml",
+          "sha256": "258f8619e7f6b65e18fce87de90b02833a13192e1207973347d82c44ebba4421",
+          "byte_identical_to_source": false
+        },
+        {
+          "file": "education/3_minimal_symbol_systems/normal_forms/nf.cochain.dhnf.yaml",
+          "sha256": "ae963aba774fbf17778bdb45f65d30e50115aade673cc32bdfe73f351565df8f",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/Obstruction.lean: repair quotient Q1, descended kappa and zero-charge H1; not a complete Hodge-split certificate.",
+        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: named finite simplex exactness and duality examples."
+      ],
+      "checks_required_before_adaptation": [
+        "Bind actual d0,d1 and rational Gram matrices.",
+        "Verify image membership, closed/coclosed equations, orthogonality and reconstruction.",
+        "Return a successful harmonic-component route unless a separately declared law forbids it."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.coda.tsnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.coda.tsnf.yaml",
+      "sha256": "258198b224be21d9f13a4b5b1639161553441f11119ab474aeab0b795beccfa6",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 158
+      },
+      "summary": "Draft simplicial homology presentation form: sort simplex vertices relative to an admitted order with orientation signs, reject undeclared degeneracies, verify boundary nilpotence, and attach homology/Smith-basis certificates and Euler data.",
+      "why_relevant": "Relevant to explicit orientation, representation-relative canonicalization and boundary/homology certificate discipline; it prevents calling a vertex order intrinsic.",
+      "import_decision": "reuse_existing",
+      "decision_rationale_and_defects": [
+        "Existing Omega education and legacy-input copies already cover this contract family.",
+        "The contract is a form_contract, explicitly not a relational project-join normal form.",
+        "The available verify_tsnf API covers dimensions at most three, while the contract describes arbitrary finite k.",
+        "The implementation returns invariant factors separately computed from boundary matrices and a flattened torsion list; it does not provide the required compatible P,Q transformations or degree-indexed quotient witnesses.",
+        "The Euler check computes Betti values from the same ranks and thus largely telescopes; it is not independent evidence for correct Smith reduction.",
+        "The machine_checked proof-obligation path is absent from this standalone source tree; no Lean elaboration was performed here."
+      ],
+      "linked_implementation_reviews": [
+        {
+          "file": "normal_forms/domain/topology.py",
+          "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
+          "semantic_review_extent": {
+            "start_line": 1,
+            "end_line": 45
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        },
+        {
+          "file": "normal_forms/domain/topology.py",
+          "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
+          "semantic_review_extent": {
+            "start_line": 215,
+            "end_line": 372
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        }
+      ],
+      "existing_omega_copies": [
+        {
+          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.tsnf.yaml",
+          "sha256": "d446bf4136f2e8b48662da2207597c3673acb076fdd69b96272e2c194c33fdde",
+          "byte_identical_to_source": false
+        },
+        {
+          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.coda.tsnf.yaml",
+          "sha256": "57009f215bd8d0d0ee6ffe52e6ad1f6814b9bc473a5e2247e9d14cba3f7a12b7",
+          "byte_identical_to_source": false
+        },
+        {
+          "file": "education/3_minimal_symbol_systems/normal_forms/nf.coda.tsnf.yaml",
+          "sha256": "95e539f2ad9f3fe7f6fcff9308b82ba404a0fdbca0317fbbb01385e93b794f04",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: explicit tetrahedron, octahedron, hollow tetrahedron and pentachoron results already exist; do not present those as a new import."
+      ],
+      "checks_required_before_adaptation": [
+        "Pin supported dimension and orientation convention.",
+        "Check integral basis transformations and preserve the degree of every homology group.",
+        "Use an independent torsion fixture and altered-basis rejection check."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.coda.eqnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.coda.eqnf.yaml",
+      "sha256": "11c595f44694d4fad182638f632132e261247d6e8c30adf1bc723f7de964175e",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 122
+      },
+      "summary": "Draft claim-envelope policy requiring assumptions, a four-part scope audit, authority separation and retention of tied minima; its quotient language is a metaphor for conditional scope rather than a defined equivalence-class construction.",
+      "why_relevant": "Relevant to attaching assumptions and evidence limits to every proposed normal-form claim and to distinguishing finite test receipts from theorem proofs.",
+      "import_decision": "reuse_existing",
+      "decision_rationale_and_defects": [
+        "Already represented by Omega education copies and current repository contribution rules.",
+        "No mathematical equivalence relation, canonical representative, normalization map or universal quotient property is supplied.",
+        "The forbidden-word check cannot decide whether a theorem is warranted; proving under explicit hypotheses is legitimate mathematical language.",
+        "Required evidence includes both test and Lean logs even though some claims may be documentary or unproved; evidence requirements need claim-kind-specific applicability.",
+        "verification_status executable is a declaration here, not a reproduced checker result."
+      ],
+      "linked_implementation_reviews": [],
+      "existing_omega_copies": [
+        {
+          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.eqnf.yaml",
+          "sha256": "3c3ba1059effab0b4ec861bfe088700ad5af6107e7d82f2212155682e614aed2",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "AGENTS.md and CONTRIBUTING.md: current scope, review and evidence rules.",
+        "lean4/WitnessedDifference/WitnessedReasoning.lean: supplied theories, derivation soundness and checked traces already formalize a separate logical task."
+      ],
+      "checks_required_before_adaptation": [
+        "Prefer semantic scope checks over an unqualified verb blacklist.",
+        "Type evidence by claim kind.",
+        "Do not call the policy a mathematical quotient without a relation and factorization theorem."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.fsp.bssnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.fsp.bssnf.yaml",
+      "sha256": "c58d8d4c63f5cd584f14e8250cf9c8b8df896b1b9e3b7a0fcd35dc03249a4ebb",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 135
+      },
+      "summary": "Draft extended-form diagonal sign-gauge criterion for real symmetric matrices: encode positive off-diagonal signs by one, solve vertex XOR edge equations on a spanning forest, or return a cycle with odd sign-bit parity.",
+      "why_relevant": "A concrete finite exact-repair and obstruction certificate with invertible reconstruction and a declared basis; relevant to an eventual graph-sign adapter.",
+      "import_decision": "reuse_existing",
+      "decision_rationale_and_defects": [
+        "Existing Omega contract copies and a separate sign-switching contract audit make another copy unnecessary.",
+        "The available checker uses exact Fraction input and deterministic vertex-order traversal, but no proof of completeness was rerun.",
+        "Its terminal strings differ from the contract route vocabulary and require an explicit adapter map.",
+        "The substrate sets d1 to cycle sums but places frustrated sign data in H1=ker(d1)/im(d0). An odd-cycle sign assignment is not in ker(d1), so it is not such an H1 class. If all cycles are tested, ker(d1) equals the cut/gradient image.",
+        "Use the repair quotient C1/im(d0) and descended holonomy, or ordinary graph cohomology with its actual differential; do not mix them.",
+        "An odd cycle witness means odd edge-bit parity, not necessarily odd cycle length."
+      ],
+      "linked_implementation_reviews": [
+        {
+          "file": "normal_forms/domain/quantum_forms.py",
+          "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
+          "semantic_review_extent": {
+            "start_line": 1,
+            "end_line": 215
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        }
+      ],
+      "existing_omega_copies": [
+        {
+          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.bssnf.yaml",
+          "sha256": "a4a7aae87b59207bbe3e1a77b68067aa4e5e94801edcd65b267aeb28994927a5",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/RootGaugeNormalization.lean: current integer-table gauge normalization already proves idempotence and equality of normal forms iff gradient difference.",
+        "lean4/WitnessedDifference/Obstruction.lean: current repair quotient and closure map provide the appropriate comparison pattern; they are not the GF(2) matrix-gauge theorem."
+      ],
+      "checks_required_before_adaptation": [
+        "Specify a root/forest rule and connected-component gauge freedom.",
+        "Recheck every edge equation and witness-cycle parity independently.",
+        "Correct quotient/closure types and route mapping before any adapter."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.fsp.micnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.fsp.micnf.yaml",
+      "sha256": "802d583eefe3c46327b60fee38241299223233bdc3c8a0c678ba53677df29cdf",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 144
+      },
+      "summary": "Draft finite sign-cancellation form: a fixed-point-free involution on a cancellation subset reverses signs and preserves positive weights; positive nonempty survivors preserve the total partition sum.",
+      "why_relevant": "A useful exact sum-preserving reduction with explicit witness data and separately stated positivity; it is distinct from observational quotient or graph switching.",
+      "import_decision": "adapt_after_slice_agreement",
+      "decision_rationale_and_defects": [
+        "Existing Omega contract copies should be retained; an implementation adaptation would require agreement on a small finite carrier.",
+        "The contract explicitly does not prove every signed sum has a suitable involution, and observable numerators need separate checks.",
+        "verify_micnf does not reject an empty survivor sector: full opposite-sign cancellation can reach MeronExactCancellation with total zero despite the contract refusing that case.",
+        "The sector parser converts weights to Fraction but never enforces positivity; it overwrites duplicate path_id entries rather than rejecting ambiguous configuration registries.",
+        "Its d0/d1 substrate descriptions are predicates about pairing, not a constructed additive cochain complex with nilpotence; no cohomology inference follows.",
+        "No source code or tests were executed. These are source-inspection findings."
+      ],
+      "linked_implementation_reviews": [
+        {
+          "file": "normal_forms/domain/quantum_forms.py",
+          "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
+          "semantic_review_extent": {
+            "start_line": 230,
+            "end_line": 335
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        }
+      ],
+      "existing_omega_copies": [
+        {
+          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.micnf.yaml",
+          "sha256": "a4dc2755b57e32ad687f64df9ddef388ba662dea599b9394e4c0792445cf5935",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/WdpBatch6.lean contains source-located meron syndrome adapters, but those are not this general weighted involution cancellation gate.",
+        "Existing WDP finite-history and thermodynamic-limit source names do not certify this checker."
+      ],
+      "checks_required_before_adaptation": [
+        "Reject duplicate configuration identities, nonpositive weights and empty survivors.",
+        "Verify that the involution maps the declared subset to itself and is sign-reversing/weight-preserving.",
+        "Independently compare the original signed sum and survivor sum, with a separate numerator obligation if observables are included."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.coda.gbqnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.coda.gbqnf.yaml",
+      "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 132
+      },
+      "summary": "Draft generalized defect/repair envelope: compute a C1 defect from before/after evidence, use Q1=C1/im(d0) for exactness, distinguish closed nonexact residuals from closure failure, and route repair, recomputation or escalation.",
+      "why_relevant": "Directly relevant as an obligation checklist for declared transition, repair and semantic observation maps; it names the stronger runtime bridge that raw cochain exactness alone does not supply.",
+      "import_decision": "reuse_existing",
+      "decision_rationale_and_defects": [
+        "An Omega education copy and existing cochain modules already represent the useful algebra.",
+        "The assertion that every mutation or operad morphism induces a computable defect is not established by naming spaces; an actual encoding and observation-preservation bridge are required per transition class.",
+        "Exactness implies a repair exists in the declared algebra; semantic equivalence requires a soundness theorem connecting that algebra to the implementation.",
+        "A zero closure test is weaker than exactness, and even algebraic exactness does not imply execution permission.",
+        "Referenced normal_forms_core.lean, normal_forms_evaluator.py and sibling nf.change.bqnf.yaml are absent at their stated standalone paths."
+      ],
+      "linked_implementation_reviews": [],
+      "existing_omega_copies": [
+        {
+          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.gbqnf.yaml",
+          "sha256": "dc4e8afbbce38a9ed7b520b161f7dd34a50fca5cc24d85514d96ed0a903b7ad3",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/Obstruction.lean: current Q1/kappa/exact-sequence source supplies repair and closure distinctions.",
+        "lean4/WitnessedDifference/CochainTransport.lean: repair_transport requires additivity and a commuting square; retraction_reflects_repair requires explicit retraction."
+      ],
+      "checks_required_before_adaptation": [
+        "State the carrier and compute the concrete defect from actual evidence.",
+        "Provide the semantic-repair bridge and use exact witnesses rather than a nonzero-closure heuristic.",
+        "Reuse current algebra; add only an agreed transition adapter if a real gap remains."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.cohomology.acnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.cohomology.acnf.yaml",
+      "sha256": "b747a835e0c9a00253e2a393850e1d58806d270f7a62de8d996f73090e929859",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 98
+      },
+      "summary": "Deprecated historical alias for nf.recursion.asrf. It checks declared caller/target hash inequality and call-graph cycles, and expressly computes no cohomology or incompleteness theorem.",
+      "why_relevant": "Relevant as a naming/provenance warning and a pointer to the actual self-reference refusal contract, not as a new cohomology normal form.",
+      "import_decision": "do_not_import",
+      "decision_rationale_and_defects": [
+        "Do not create a new active ACNF contract or cohomology layer from this deprecated alias.",
+        "Different hashes do not establish independent producers, evaluators or acquisition channels.",
+        "The current ASRF code checks target-to-caller reachability as a refused cycle, implicitly adding a caller-to-target certification edge; that edge convention must be stated.",
+        "The ASRF implementation inspects declared strings/graphs, not authenticated causal provenance."
+      ],
+      "linked_implementation_reviews": [
+        {
+          "file": "normal_forms/domain/asrf.py",
+          "sha256": "90933d4c9a1707cbce7f1b6e14da810d0ae6a02e7d8de3b6a0458b42a836d26f",
+          "semantic_review_extent": {
+            "start_line": 1,
+            "end_line": 180
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        }
+      ],
+      "existing_omega_copies": [],
+      "current_omega_comparison": [
+        "Current Omega evidence/receipt policy already separates assertions and performed checks; no cohomology claim should be inferred from identity checks."
+      ],
+      "checks_required_before_adaptation": [
+        "Follow the alias to nf.recursion.asrf if an independence contract is later agreed.",
+        "Require authenticated producer/verifier bindings for stronger independence claims."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.mssn.bqnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.mssn.bqnf.yaml",
+      "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 193
+      },
+      "summary": "Draft finite boundary-repair contract pins four vertices, five edges and one face; checks cycle closure and exactness against declared candidate 2-cells, and keeps parsed qed<exact> receipts unverified until an independent solver replay.",
+      "why_relevant": "A bounded operational example connecting grammar, finite homology repair, restricted extension and replay evidence. The explicit unverified-assertion firewall is especially useful.",
+      "import_decision": "adapt_after_slice_agreement",
+      "decision_rationale_and_defects": [
+        "The contract is not a relational normal form and does not itself prove a canonical representative or comparison minimum.",
+        "The purpose mixes cochain notation d1.d0 with the chain-side validation d1.d2; an adapter must declare the degree/index convention.",
+        "It says integer homology but refers to independent rational replay. Rational solvability alone cannot certify membership in an integer boundary image in the presence of torsion; declare coefficient ring and witness integrality.",
+        "The operator d2_ext must satisfy boundary closure and remain within the pinned extension set; that is a separate obligation from the original d2 nilpotence.",
+        "Referenced legacy wire/grammar/paper paths do not resolve in this standalone source tree."
+      ],
+      "linked_implementation_reviews": [],
+      "existing_omega_copies": [
+        {
+          "file": "education/3_minimal_symbol_systems/normal_forms/nf.mssn.bqnf.yaml",
+          "sha256": "3cfa8c2bf96a78a275e1ac5bbc433002f8e8e6ab659e5dfdf8e26d1ead41b30b",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/Obstruction.lean: current repair/closure structure is reusable.",
+        "lean4/WitnessedDifference/HigherSimplicialCohomology.lean: finite constructive exactness examples already exist.",
+        "Current AdmissionReplay target and checked-trace machinery should be inspected before creating another replay pipeline."
+      ],
+      "checks_required_before_adaptation": [
+        "Agree one finite carrier and coefficient ring.",
+        "Replay exact witnesses and reject an unverified token as evidence.",
+        "Check extension-image membership, integrality and d1.d2_ext=0 explicitly."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/bqnf/nf.change.bqnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\bqnf\\nf.change.bqnf.yaml",
+      "sha256": "f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 233
+      },
+      "summary": "Draft change-stream repair specification for a declared additive SPJA fragment, with sum/count support for averages, explicit before/after evidence and separate recomputation policies for extrema and quantile sketches.",
+      "why_relevant": "Concrete task-relative state-repair ideas and failure routes; useful for distinguishing an algebraic image condition from a functioning cache adapter.",
+      "import_decision": "reference_only",
+      "decision_rationale_and_defects": [
+        "It explicitly disclaims a relational project-join theorem or canonical at-rest representation.",
+        "The standalone schema_ref resolves under contracts/bqnf but no schema file exists there.",
+        "Its optional d1 needs care: an arbitrary defect is not in H1 unless it is closed, while Q1 is defined for all defects.",
+        "Selected BQNF validator code converts average deltas to float, so that path cannot be promoted to exact rational repair without an arithmetic audit.",
+        "The excerpted validator is a specific aggregate implementation, not a proof for arbitrary SPJA joins or all event streams."
+      ],
+      "linked_implementation_reviews": [
+        {
+          "file": "normal_forms/domain/bqnf_validator.py",
+          "sha256": "be24b2462580ef1342417e6aa373bf939b5d90dadda2ca2967302beea6d6e369",
+          "semantic_review_extent": {
+            "start_line": 1,
+            "end_line": 180
+          },
+          "execution": "not_executed",
+          "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
+        }
+      ],
+      "existing_omega_copies": [],
+      "current_omega_comparison": [
+        "Existing Obstruction and CochainTransport can state conditional repair/commutation laws, but no current SQL-cache execution equivalence was established in this review."
+      ],
+      "checks_required_before_adaptation": [
+        "Keep as an application reference.",
+        "If later selected, pin arithmetic, supported operators and independent recomputation semantics.",
+        "Require an explicit bridge from the defect representation to query output equality."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.representation.gnf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.representation.gnf.yaml",
+      "sha256": "c5819062afe18a5cf4551661ba6f0027aaa87755861c0b362f86ad0832589bdc",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 124
+      },
+      "summary": "Draft representation-transport contract distinguishing exact protected-field equivalence from scoped degradation with a loss ledger, with explicit field correspondence and update-commutation evidence. It uses gauge as a serialization metaphor.",
+      "why_relevant": "Useful for preventing byte hashes or loss records from masquerading as semantic equivalence; relevant to Omega quotient/readout preservation and adapter transport.",
+      "import_decision": "reuse_existing",
+      "decision_rationale_and_defects": [
+        "Already present in an Omega education normal-form directory; compare rather than duplicate.",
+        "It supplies no equivalence relation and normalization algorithm with idempotence or completeness.",
+        "A projective schema map is generally lossy; a recorded loss does not turn it into an invertible gauge transformation.",
+        "The failure_modes entry terminal Reject is a canonical route, while local terminal_routes lists GaugeDriftViolation; the route vocabulary should be normalized.",
+        "Verification is marked absent. A semantic correspondence field is an obligation until checked."
+      ],
+      "linked_implementation_reviews": [],
+      "existing_omega_copies": [
+        {
+          "file": "education/3_minimal_symbol_systems/normal_forms/nf.representation.gnf.yaml",
+          "sha256": "7d1d1c078b88c8cf0fff22e6996678c421b4d03ede92cd3336d3a066356699f8",
+          "byte_identical_to_source": false
+        }
+      ],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/CochainTransport.lean: structural transport requires explicit commutation hypotheses.",
+        "lean4/WitnessedDifference/BehavioralQuotient.lean: a task-respecting quotient must preserve the declared readout and action, not merely field hashes."
+      ],
+      "checks_required_before_adaptation": [
+        "Declare protected readouts and actual source/target actions.",
+        "Check a commuting square and strict preservation separately from degradation.",
+        "Do not interpret serialization gauge as a physical gauge theory."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "source": "simplex_normal_forms",
+      "source_revision": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+      "file": "contracts/nf.logic.qanf.yaml",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\contracts\\nf.logic.qanf.yaml",
+      "sha256": "06b0b63ec73f10c17c05434c35066ee1ec422e75c53d34f6cd28e6a411cce9b0",
+      "relevant": 1,
+      "review_method": "semantic_complete_contract_plus_selected_evidence",
+      "semantic_review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 100
+      },
+      "summary": "Draft bounded evaluation envelope recording a prenex prefix, Sigma/Pi alternation bound and step budget, with explicit budget-exhaustion routing.",
+      "why_relevant": "Relevant to bounded decision procedures and typed unknown outcomes; useful for exposing the difference between syntactic normal form and a completed truth evaluation.",
+      "import_decision": "reference_only",
+      "decision_rationale_and_defects": [
+        "An alternation count does not decide unrestricted quantified arithmetic or guarantee useful truth evaluation within a finite budget.",
+        "The evaluator, domain interpretation and soundness/completeness conditions are not specified by this contract.",
+        "The canonical RejectBudgetExceeded to BudgetUnknown mapping is appropriate for inconclusive bounded search, but the preserved-invariant prose should not imply a truth answer merely because execution stops.",
+        "No normalization algorithm, equivalence-preservation proof or alternation-minimality theorem is supplied."
+      ],
+      "linked_implementation_reviews": [],
+      "existing_omega_copies": [],
+      "current_omega_comparison": [
+        "lean4/WitnessedDifference/WitnessedReasoning.lean already separates derivability under a supplied theory and soundness of checked traces; it is not an arithmetic evaluator."
+      ],
+      "checks_required_before_adaptation": [
+        "Specify finite domains or an explicitly partial arithmetic evaluator.",
+        "Separate timeout/unknown from false and from syntactic rejection.",
+        "State prenex conversion assumptions and semantic-equivalence checks before implementing a new normalizer."
+      ],
+      "scope": "Relevance and source/code correspondence review only; no new proof, source execution, build or implementation."
+    }
+  ],
+  "common_reference_check": {
+    "root_relative_paths_checked_and_missing": [
+      "coda_all_universe/mssn_sn_tower/definitions.md",
+      "contracts/normal_form_contract_schema.yaml",
+      "demos/demo_2/sign_switching.py",
+      "demos/demo_2/meron_witness.py",
+      "substrate/default_finite_obstruction_policy.yaml",
+      "contracts/normal_forms_core.lean",
+      "contracts/normal_forms_evaluator.py",
+      "contracts/nf.change.bqnf.yaml"
+    ],
+    "existing_bqnf_contract": "contracts/bqnf/nf.change.bqnf.yaml",
+    "interpretation": "A missing standalone path is a provenance/dependency gap, not proof the upstream theorem or file never existed."
+  },
+  "proposed_implementation_status": "No reconstruction implemented. Every adaptation remains subject to the agreed-slice review loop.",
+  "validation": {
+    "contracts_read_in_full": 11,
+    "source_contract_hashes_match_initial_inventory": true,
+    "summaries_only_for_relevant": true,
+    "legacy_code_executed": false,
+    "new_math_implemented": false
+  }
+}

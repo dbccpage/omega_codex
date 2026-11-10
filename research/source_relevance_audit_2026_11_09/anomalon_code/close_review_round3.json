@@ -1,0 +1,1160 @@
+{
+  "schema_version": "omega.source_close_review.v3",
+  "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
+  "status": "semantic_source_review_and_proposals_only",
+  "reviews": [
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_functional/src/protected_linear_quotient.rs",
+      "sha256": "ec0ff57b719d6992eaa8c84d2fe0f47be057bc7a6d83c2fb32e5ce357971e7d2",
+      "bytes": 6269,
+      "relevant": 1,
+      "summary": "Rational question-row-space report quotient with RREF basis, pivot-coordinate section, decoder, kernel projection and exact operator-descent replay.",
+      "why": "A plausible later normal form for a declared finite family of linear questions, subject to an explicit linear/rank task and comparison class; it does not derive linearity or an observer from primitive difference.",
+      "why_relevant": "A plausible later normal form for a declared finite family of linear questions, subject to an explicit linear/rank task and comparison class; it does not derive linearity or an observer from primitive difference.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 191
+          }
+        ],
+        "total_file_lines": 191,
+        "whole_file": true
+      },
+      "import_decision": "adapt_after_slice_agreement",
+      "assumptions": [
+        "Initial question/operator matrices have nonempty dimensions <=32 and rational numerator/denominator bit sizes <=1024",
+        "Exact RREF owner and lawful rational matrix multiplication",
+        "The admissible report class is rational linear maps; minimality cost is rank, not bytes, acquisition effort or physical substance"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_replay",
+          "lines": [
+            72,
+            86
+          ],
+          "detail": "Checks decoder*report=questions, report*section=I_rank and report*kernel_projection=0."
+        },
+        {
+          "kind": "supported_descent",
+          "lines": [
+            158,
+            172
+          ],
+          "detail": "An operator is refused if target_report*T*source_kernel_projection is nonzero; otherwise computes the report map using the source section and checks its composition with source report."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            89,
+            120
+          ],
+          "detail": "Canonical report is chosen via an RREF owner. This audit did not inspect that owner or prove rank minimality; existing code does not count general encoding or operational costs."
+        },
+        {
+          "kind": "verification_claim_limit",
+          "lines": [
+            180,
+            190
+          ],
+          "detail": "Appended literal Ok/Err smoke test does not establish six killed quotient mutations."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/ZeroEquivalence.lean",
+          "lines": [
+            88,
+            121
+          ],
+          "fact": "Existing factorization iff congruence and collision obstruction supply the abstract descent criterion."
+        },
+        {
+          "path": "lean4/WitnessedDifference/ProtectedCharacterQuotient.lean",
+          "lines": [
+            17,
+            46
+          ],
+          "fact": "Existing character-annihilator statements concern general predicates/maps, not this executable finite rational RREF computation."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_holonomy/src/gauge_quotient.rs",
+      "sha256": "c1f0c0a4a0072383e3124f5279e3bd6b0913b161856696e8a8f15f760a987a03",
+      "bytes": 25357,
+      "relevant": 1,
+      "summary": "Finite rational C1/im(d0) quotient and descended d1, separate H1 quotient, context-bound class coordinates, exact/genuinely closed/nonclosed diagnosis, shift receipts and commuting-map transport receipts.",
+      "why": "Substantive reference for later rational quotient adapters, while Omega already owns the corresponding abstract repair quotient, closure descent and transport claims.",
+      "why_relevant": "Substantive reference for later rational quotient adapters, while Omega already owns the corresponding abstract repair quotient, closure descent and transport claims.",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 225
+          },
+          {
+            "start": 247,
+            "end": 425
+          },
+          {
+            "start": 481,
+            "end": 495
+          },
+          {
+            "start": 528,
+            "end": 540
+          },
+          {
+            "start": 565,
+            "end": 724
+          }
+        ],
+        "total_file_lines": 739,
+        "whole_file": false
+      },
+      "import_decision": "reuse_existing",
+      "assumptions": [
+        "Explicit dimensions each <=256",
+        "Canonical rational input entries",
+        "Supplied source label/digest and fixed cochain matrices",
+        "d1*d0=0 replayed",
+        "Homology/linear-algebra owners construct quotient bases",
+        "OperationLimits bound operations separately, not total BigInt allocation or wall time"
+      ],
+      "supported_findings": [
+        {
+          "kind": "correct_distinction",
+          "lines": [
+            150,
+            177
+          ],
+          "detail": "Constructs all C1 modulo image d0 separately from ker d1 modulo image d0. It does not equate the full quotient with H1."
+        },
+        {
+          "kind": "correct_exactness_boundary",
+          "lines": [
+            354,
+            421
+          ],
+          "detail": "Zero class triggers a separately solved and replayed d0*potential=representative witness; zero curvature with nonzero class is ClosedNonExact rather than automatic repair."
+        },
+        {
+          "kind": "supported_receipt",
+          "lines": [
+            208,
+            222
+          ],
+          "detail": "Context digest commits source label/digest, dimensions and both maps; class operations reject another carrier context."
+        },
+        {
+          "kind": "supported_transport",
+          "lines": [
+            596,
+            682
+          ],
+          "detail": "Both cochain squares are checked, then representative transport, quotient class and curvature transport are replayed."
+        },
+        {
+          "kind": "provenance_limit",
+          "lines": [
+            108,
+            125
+          ],
+          "detail": "GaugeSource::try_new binds an admitted label/digest, not external bytes. from_bytes hashes the supplied bytes, without independently certifying their meaning."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "lines": [
+            19,
+            62
+          ],
+          "fact": "Already owns repair quotient and closure-charge descent under explicit chain-law hypotheses."
+        },
+        {
+          "path": "lean4/WitnessedDifference/CochainTransport.lean",
+          "lines": [
+            6,
+            49
+          ],
+          "fact": "Already proves repair transport/reflection and conditional homotopy agreement."
+        },
+        {
+          "path": "lean4/WitnessedDifference/RootGaugeNormalization.lean",
+          "lines": [
+            71,
+            104
+          ],
+          "fact": "Already characterizes a complete table gradient quotient in a different concrete coordinate presentation."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_solvers/src/solver_hodge_rational_decomp.rs",
+      "sha256": "ff17210aa93a5ffbfb15ea6f048a0e942170b7d5ac233308feaf7ca4ef7c3b37",
+      "bytes": 7667,
+      "relevant": 1,
+      "summary": "Solves exact rational unweighted Euclidean Hodge components by two normal-equation systems, forms harmonic residual and invokes an independent certificate checker on the same caller-owned arithmetic budget.",
+      "why": "Later Hodge certificate/reference candidate, but Omega already contains exact rational and numerical Hodge implementations. Inspect and reconcile the existing owners before proposing any implementation; no new solver is presumed needed.",
+      "why_relevant": "Later Hodge certificate/reference candidate, but Omega already contains exact rational and numerical Hodge implementations. Inspect and reconcile the existing owners before proposing any implementation; no new solver is presumed needed.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 227
+          }
+        ],
+        "total_file_lines": 227,
+        "whole_file": true
+      },
+      "import_decision": "reuse_existing",
+      "assumptions": [
+        "Finite rational cochain maps with d1*d0=0",
+        "Unweighted Euclidean inner product",
+        "Exact Bareiss owner solves singular normal equations with deterministic free-coordinate gauges",
+        "One shared RationalBudget is passed through all helper operations and replay"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_algorithm",
+          "lines": [
+            41,
+            62
+          ],
+          "detail": "Exact component solves d0^T*d0 alpha=d0^T f; coexact solves d1*d1^T beta=d1 f. Components are produced through d0 and d1^T respectively."
+        },
+        {
+          "kind": "supported_independent_replay",
+          "lines": [
+            82,
+            102
+          ],
+          "detail": "Validates problem, constructs all three components and calls check_hodge_certificate before returning VerifiedHodge; budget is not replenished between solves/replay."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            1,
+            7
+          ],
+          "detail": "No weighted Hodge-star operator, L1 minimizer or coefficient-field change is provided."
+        },
+        {
+          "kind": "verification_claim_limit",
+          "lines": [
+            196,
+            225
+          ],
+          "detail": "Appended capacity tests are separate from the substantive Hodge controls in the dedicated test file."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "code/python/src/wdp/obstruction.py",
+          "lines": [
+            235,
+            313
+          ],
+          "fact": "Existing solver minimizes weighted L1 quotient distance; Hodge L2 decomposition is a different declared task, not a replacement."
+        },
+        {
+          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "lines": [
+            225,
+            258
+          ],
+          "fact": "Existing dual certificates and optimality are for the declared weighted L1 residual, not Euclidean orthogonal projection."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 386,
+              "end": 470
+            }
+          ],
+          "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 775,
+              "end": 880
+            }
+          ],
+          "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
+        },
+        {
+          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 69,
+              "end": 106
+            }
+          ],
+          "fact": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_solvers/src/cert_hodge_decomp.rs",
+      "sha256": "754c90875d60c480bda33aea8e81278fa9a9a899f8eba4264f4eb7dd63e4ddde",
+      "bytes": 6341,
+      "relevant": 1,
+      "summary": "Independent exact rational Hodge checker verifies dimensions, chain law, potential-to-component images, full reconstruction, harmonic kernels and pairwise Euclidean orthogonality, returning a private verified token.",
+      "why": "Strong candidate specification for accepting a future Hodge certificate, preserving the distinction between unique components and nonunique potentials.",
+      "why_relevant": "Strong candidate specification for accepting a future Hodge certificate, preserving the distinction between unique components and nonunique potentials.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 199
+          }
+        ],
+        "total_file_lines": 199,
+        "whole_file": true
+      },
+      "import_decision": "adapt_after_slice_agreement",
+      "assumptions": [
+        "Finite rational matrices and supplied flow",
+        "Unweighted Euclidean dot product",
+        "Lawful exact arithmetic owner and budget",
+        "Potentials are only determined modulo map kernels"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_checks",
+          "lines": [
+            71,
+            121
+          ],
+          "detail": "Certificate lengths and problem shape are checked; d1*d0 must be zero before the certificate is accepted, and every certificate scalar is validated through the arithmetic owner."
+        },
+        {
+          "kind": "supported_checks",
+          "lines": [
+            125,
+            165
+          ],
+          "detail": "Recomputes d0 alpha and d1^T beta; verifies exact+coexact+harmonic=flow, d0^T harmonic=0, d1 harmonic=0 and every pairwise dot product zero."
+        },
+        {
+          "kind": "normal_form_scope",
+          "lines": [
+            3,
+            6
+          ],
+          "detail": "Components have the mathematical uniqueness associated with orthogonal decomposition. This checker intentionally does not fix the alpha/beta gauge and should not be described as verifying unique potential representatives."
+        },
+        {
+          "kind": "receipt_scope",
+          "lines": [
+            57,
+            68
+          ],
+          "detail": "VerifiedHodge itself stores a scalar-operation count rather than the problem; use the source-bound packet/result when persisting context-specific evidence."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "code/python/src/wdp/obstruction.py",
+          "lines": [
+            394,
+            450
+          ],
+          "fact": "Existing L1 replay checks a different certificate; reuse its ownership pattern, not its norm semantics."
+        },
+        {
+          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "fact": "Current formal quotient claims do not establish this complete Euclidean Hodge decomposition merely by analogy."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 386,
+              "end": 470
+            }
+          ],
+          "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 775,
+              "end": 880
+            }
+          ],
+          "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
+        },
+        {
+          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 69,
+              "end": 106
+            }
+          ],
+          "fact": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_solvers/src/data_hodge_packet.rs",
+      "sha256": "f00d9221e81752422b4053d0ca1a7eea1619ccd04fec7d9e7e551de68de65d37",
+      "bytes": 17252,
+      "relevant": 1,
+      "summary": "Versioned exact rational Hodge requests/results with explicit question, scalar/quotient/scope premises, canonical wire matrices, resource limits, header equality and recomputed carrier commitment before fresh mathematical replay.",
+      "why": "Useful reference for receipt acceptance and honest provenance boundaries; a future small normal-form receipt should reuse only the requirements it actually needs.",
+      "why_relevant": "Useful reference for receipt acceptance and honest provenance boundaries; a future small normal-form receipt should reuse only the requirements it actually needs.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 483
+          }
+        ],
+        "total_file_lines": 483,
+        "whole_file": true
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "Opaque source_digest is supplied by caller",
+        "Carrier digest commits declared d0,d1 and flow",
+        "Exact Euclidean question only; positivity and composition must be NotApplicable",
+        "Caller-owned budget limits must match header limits"
+      ],
+      "supported_findings": [
+        {
+          "kind": "explicit_provenance_limit",
+          "lines": [
+            3,
+            7
+          ],
+          "detail": "Source digest is not derived from external source bytes. The code binds it into the header while separately recomputing the mathematical carrier digest."
+        },
+        {
+          "kind": "supported_binding",
+          "lines": [
+            329,
+            352
+          ],
+          "detail": "Replay checks exact header equality, parses and validates payload, recomputes carrier digest and calls the Hodge certificate verifier; a valid digest alone is never acceptance."
+        },
+        {
+          "kind": "scope_firewall",
+          "lines": [
+            125,
+            165
+          ],
+          "detail": "Rejects floating-point scalars, undeclared quotient/availability, other questions and claimed positivity/composition rather than infer unsupported capabilities."
+        },
+        {
+          "kind": "normal_form_limit",
+          "lines": [
+            219,
+            224
+          ],
+          "detail": "Result stores a certificate, not a unique-gauge canonical potential. Gauge-equivalent potentials remain acceptable to mathematical replay."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "fact": "Existing source-bound replay discipline is the architectural owner to consult before introducing another receipt schema."
+        },
+        {
+          "path": "docs/zero_equivalence_verification.json",
+          "fact": "Existing theorem-source receipt has a different role from runtime carrier commitment; keep those evidence types distinct."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 386,
+              "end": 470
+            }
+          ],
+          "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 775,
+              "end": 880
+            }
+          ],
+          "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
+        },
+        {
+          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 69,
+              "end": 106
+            }
+          ],
+          "fact": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_solvers/src/solver_cohomology_quotient_phi1.rs",
+      "sha256": "497d05ce463bedae8a5b51db54cdcb64c920ea70f8ff7dd6f80e339efd36d22f",
+      "bytes": 9519,
+      "relevant": 1,
+      "summary": "Bounded rational weighted-L1 quotient solver wrapper independently verified by omega_functional, plus local-absolute-mass collisions whose exact/closed/nonclosed classes are recomputed through supplied cochain data.",
+      "why": "Useful comparator for current Omega L1 solver/checker and local/global examples, but importing it would duplicate existing Python ownership.",
+      "why_relevant": "Useful comparator for current Omega L1 solver/checker and local/global examples, but importing it would duplicate existing Python ownership.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 284
+          }
+        ],
+        "total_file_lines": 284,
+        "whole_file": true
+      },
+      "import_decision": "reuse_existing",
+      "assumptions": [
+        "Explicit c0 and cochain dimensions <=256",
+        "Positive weights, matching shapes and nonzero denominators",
+        "Finite pivot budget bounds search",
+        "Independent functional verifier establishes certificate value; solver status alone does not"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_boundary",
+          "lines": [
+            48,
+            96
+          ],
+          "detail": "Validates dimensions and weights before solving; empty cochains yield a zero witness; every nonempty result is passed to verify_exact_certificate."
+        },
+        {
+          "kind": "task_scope",
+          "lines": [
+            165,
+            185
+          ],
+          "detail": "lggr_cochain_witness first requires coordinatewise equal absolute values, then independently classifies both inputs. It establishes a declared information-loss example, not a general local-to-global equivalence."
+        },
+        {
+          "kind": "strong_test_cases",
+          "lines": [
+            203,
+            281
+          ],
+          "detail": "Tests triangle quotient value, exact zero case, local masses with different classes, malformed weights, exhausted budget, empty axes and zero denominators. No tests were run here."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "code/python/src/wdp/obstruction.py",
+          "lines": [
+            235,
+            450
+          ],
+          "fact": "Already contains exact weighted-L1 quotient solving and independent primal/dual replay."
+        },
+        {
+          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "lines": [
+            225,
+            258
+          ],
+          "fact": "Already gives generic weak-duality certificate lower bounds and matching-witness optimality."
+        },
+        {
+          "path": "lean4/ZeroEquivalence.lean",
+          "lines": [
+            198,
+            216
+          ],
+          "fact": "Existing paired-readout obstruction supports the abstract local/global report-loss explanation."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_solvers/src/solver_lp_phi1_quotient.rs",
+      "sha256": "90097b74d372cecb61e70d5414011699e8cbcb6ba4fe5e499c2156a326d1cf28",
+      "bytes": 54310,
+      "relevant": 1,
+      "summary": "Inspected exact two-phase simplex construction for primal and dual L1 quotient programs with Bland tie rules and functional certificate replay, the curved-verifier orchestration, and ordinary solver regression tests.",
+      "why": "Detailed comparison source for existing exact L1 optimization and the strict separation between flat quotient and curved representative-level problems.",
+      "why_relevant": "Detailed comparison source for existing exact L1 optimization and the strict separation between flat quotient and curved representative-level problems.",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 400
+          },
+          {
+            "start": 832,
+            "end": 884
+          },
+          {
+            "start": 1200,
+            "end": 1351
+          }
+        ],
+        "total_file_lines": 1482,
+        "whole_file": false
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "L1Seminorm owner supplies checked boundary/weights",
+        "Exact BigRational arithmetic",
+        "Standard simplex theory and implementation invariants, not re-proved in this review",
+        "Curved certificate helper bodies outside the exact extents were not reviewed"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_producer_verifier_separation",
+          "lines": [
+            90,
+            126
+          ],
+          "detail": "Solver independently constructs alpha and dual y, then delegates to Phi1Functional::evaluate_exact_witness; it cannot directly construct VerifiedExactPhi1."
+        },
+        {
+          "kind": "resource_limit",
+          "lines": [
+            301,
+            353
+          ],
+          "detail": "The inspected ordinary simplex API has no pivot/fuel argument and loops until Bland optimum/refusal. Mathematical finite termination is not a practical work bound; do not transfer bounded-budget claims from the separate certified_phi1 wrapper to this API."
+        },
+        {
+          "kind": "norm_scope",
+          "lines": [
+            383,
+            400
+          ],
+          "detail": "Nonzero K=d1*d0 makes closure representative-dependent. Documentation explicitly keeps curved constraints outside the flat ExactCochainComplexQ quotient."
+        },
+        {
+          "kind": "strong_test_cases",
+          "lines": [
+            1231,
+            1347
+          ],
+          "detail": "Tests exact triangle value/replay, comparison with spanning-forest enumeration, large integers, degenerate/empty inputs and invalid representatives; not executed."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "code/python/src/wdp/obstruction.py",
+          "lines": [
+            57,
+            125
+          ],
+          "fact": "Existing Python two-phase simplex already has a max_pivots argument; preserving and checking its budget semantics is preferable to importing an unbudgeted parallel path."
+        },
+        {
+          "path": "code/python/src/wdp/obstruction.py",
+          "lines": [
+            235,
+            313
+          ],
+          "fact": "Existing quotient LP has the same L1 objective with a chosen potential gauge."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "tests/omega_solvers/hodge_false_green_kill.rs",
+      "sha256": "6d18c3fb5fa97fffbd919249a4f30990b6da6a520ac7ec6378b7115902b19581",
+      "bytes": 10530,
+      "relevant": 1,
+      "summary": "Substantive exact Hodge regression and forgery cases for filled/unfilled triangles, disconnected gauges, tiny rational perturbations, wrong components, nonharmonic residuals, shared fuel, bad chain/shape/scalars and all-three-components example; appended generic capacity tests.",
+      "why": "Good future Hodge acceptance suite specification, especially to prevent component relabeling and epsilon-based false acceptance.",
+      "why_relevant": "Good future Hodge acceptance suite specification, especially to prevent component relabeling and epsilon-based false acceptance.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 312
+          }
+        ],
+        "total_file_lines": 312,
+        "whole_file": true
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "Exact rational fixtures and unweighted Euclidean decomposition",
+        "Dedicated tests specify expected behavior but were not run"
+      ],
+      "supported_findings": [
+        {
+          "kind": "strong_gauge_test",
+          "lines": [
+            35,
+            80
+          ],
+          "detail": "Checks singular potential gauges and acceptance after a constant alpha shift, demonstrating unique components do not imply unique potentials."
+        },
+        {
+          "kind": "strong_forgery_tests",
+          "lines": [
+            85,
+            114
+          ],
+          "detail": "Swapping exact/coexact, a 1/10^12 perturbation and relabeling exact flow as harmonic are rejected by distinct verifier clauses."
+        },
+        {
+          "kind": "strong_budget_test",
+          "lines": [
+            118,
+            137
+          ],
+          "detail": "Uses the observed full-solve operation count as exact fuel and requires one fewer operation to refuse; covers solve plus independent replay as a shared budget."
+        },
+        {
+          "kind": "verification_scope",
+          "lines": [
+            209,
+            312
+          ],
+          "detail": "Generic capacity scaffolding is not part of the Hodge algorithm mutation evidence."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "tests",
+          "fact": "A separately agreed Hodge slice can adapt these mathematical cases into the existing repository test conventions without importing unrelated capacity scaffolding."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 386,
+              "end": 470
+            }
+          ],
+          "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 775,
+              "end": 880
+            }
+          ],
+          "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
+        },
+        {
+          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 69,
+              "end": 106
+            }
+          ],
+          "fact": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "tests/omega_solvers/hodge_packet_binding.rs",
+      "sha256": "138fc139ee93ebfb8292dffb8e6f1aca4d18cccc7285ac3ecf8cd4b7d777c6a4",
+      "bytes": 10166,
+      "relevant": 1,
+      "summary": "Hodge packet round-trip and replay cases with source/header/carrier mutations, forbidden scalar/scope claims, exact-string wire enforcement, malformed matrix entries, resource limits and unknown availability; appended generic capacity scaffolding.",
+      "why": "Useful acceptance checklist for any later source-bound normal-form certificate wire protocol.",
+      "why_relevant": "Useful acceptance checklist for any later source-bound normal-form certificate wire protocol.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 289
+          }
+        ],
+        "total_file_lines": 289,
+        "whole_file": true
+      },
+      "import_decision": "reference_only",
+      "assumptions": [
+        "Packet version and exact-string rational wire format",
+        "Expected source digest is caller supplied, not derived from source files"
+      ],
+      "supported_findings": [
+        {
+          "kind": "strong_binding_tests",
+          "lines": [
+            82,
+            142
+          ],
+          "detail": "Changed source digest must mismatch header; changed flow must mismatch carrier; unsupported scalar/quotient/positivity/composition/question premises refuse."
+        },
+        {
+          "kind": "strong_wire_tests",
+          "lines": [
+            146,
+            183
+          ],
+          "detail": "JSON numeric entry is rejected where exact rational string is required; zero source commitment, missing entry, insufficient element limit and unknown availability refuse."
+        },
+        {
+          "kind": "verification_scope",
+          "lines": [
+            186,
+            289
+          ],
+          "detail": "Generic capacity test appended to this file is unrelated to packet source binding."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "fact": "Adapt source/claim binding attack patterns only after comparing existing replay obligations; source hashes and carrier hashes have different meanings."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 386,
+              "end": 470
+            }
+          ],
+          "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 775,
+              "end": 880
+            }
+          ],
+          "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
+        },
+        {
+          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 69,
+              "end": 106
+            }
+          ],
+          "fact": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_lean4",
+      "file": "Level17HodgeDecomposition.lean",
+      "sha256": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
+      "bytes": 2891,
+      "relevant": 1,
+      "summary": "Three-coordinate Int cochain model proving one d1*d0 cancellation, exact/harmonic orthogonality and vanishing of exact harmonic edge flows; defines scalar reduced divergence but no coexact map or full decomposition.",
+      "why": "Relevant as a concrete claim-boundary warning and tiny algebraic comparison, not as an available proof of the full Hodge theorem advertised by its header.",
+      "why_relevant": "Relevant as a concrete claim-boundary warning and tiny algebraic comparison, not as an available proof of the full Hodge theorem advertised by its header.",
+      "review_method": "full_file_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 89
+          }
+        ],
+        "total_file_lines": 89,
+        "whole_file": true
+      },
+      "import_decision": "do_not_import",
+      "assumptions": [
+        "Cochain1 coordinates are Int, despite the comment mentioning integers or rationals",
+        "Only the displayed special d0,d1 and scalar d0_star are defined",
+        "No Lean elaboration or axiom outputs observed"
+      ],
+      "supported_findings": [
+        {
+          "kind": "unsupported_header_claim",
+          "lines": [
+            4,
+            10
+          ],
+          "detail": "Header advertises C1=im d0 direct_sum H1 direct_sum im d1*, but source defines no d1* and proves no decomposition existence or uniqueness."
+        },
+        {
+          "kind": "precise_actual_theorems",
+          "lines": [
+            41,
+            83
+          ],
+          "detail": "Only coboundary_nilpotent, exact_harmonic_orthogonal and exact_harmonic_flow_vanishes are declared. Their statements concern the specific integer coordinate model."
+        },
+        {
+          "kind": "coefficient_scope",
+          "lines": [
+            15,
+            20
+          ],
+          "detail": "Integer lattices do not automatically have rational orthogonal projections. A future Euclidean Hodge theorem needs an admitted field/inner product, not an inference from these integer orthogonality lemmas."
+        },
+        {
+          "kind": "adjoint_scope",
+          "lines": [
+            48,
+            51
+          ],
+          "detail": "d0_star is a scalar reduced divergence. It is not the full two-coordinate adjoint of the displayed two-potential d0 map; a comparison must declare the reduction convention."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "lean4/WitnessedDifference/Obstruction.lean",
+          "lines": [
+            272,
+            324
+          ],
+          "fact": "Already provides integer triangle nilpotence and dual annihilation without claiming a full Euclidean Hodge decomposition."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 386,
+              "end": 470
+            }
+          ],
+          "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
+        },
+        {
+          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 775,
+              "end": 880
+            }
+          ],
+          "fact": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation."
+        },
+        {
+          "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+          "line_ranges_inclusive": [
+            {
+              "start": 69,
+              "end": 106
+            }
+          ],
+          "fact": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    },
+    {
+      "source_id": "anomalon_rust",
+      "file": "omega_functional/src/phi1.rs",
+      "sha256": "4c00d34dde9d18d956d570c4074f2ceb1723680a449793927e420a3255b41022",
+      "bytes": 44109,
+      "relevant": 1,
+      "summary": "Inspected private verified L1 certificate type and exact replay path: every scalar denominator and vector/matrix dimension, positive weights, primal residual, dual box/annihilator constraints and matching primal/dual objectives.",
+      "why": "Strong comparator for the existing Omega quotient certificate checker; use its acceptance obligations to identify gaps rather than import another full functional layer.",
+      "why_relevant": "Strong comparator for the existing Omega quotient certificate checker; use its acceptance obligations to identify gaps rather than import another full functional layer.",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 1,
+            "end": 104
+          },
+          {
+            "start": 136,
+            "end": 184
+          },
+          {
+            "start": 280,
+            "end": 411
+          }
+        ],
+        "total_file_lines": 1209,
+        "whole_file": false
+      },
+      "import_decision": "reuse_existing",
+      "assumptions": [
+        "Finite rational declared d0, omega and strictly positive weights",
+        "Weak duality for the stated weighted L1 optimization",
+        "Matching objectives certify one optimum value, not a canonical or unique minimizer",
+        "Input/source custody is separate from certificate mathematical validity"
+      ],
+      "supported_findings": [
+        {
+          "kind": "supported_shape_boundary",
+          "lines": [
+            316,
+            355
+          ],
+          "detail": "Checks residual, dual and weights against omega; every d0 row must match alpha length, and every rational including reported value is checked before arithmetic."
+        },
+        {
+          "kind": "supported_optimality",
+          "lines": [
+            358,
+            408
+          ],
+          "detail": "Replays residual equality, positive weights, dual annihilation/box bounds and exact equality of weighted L1 primal value, dual pairing and reported nonnegative value."
+        },
+        {
+          "kind": "scope_limit",
+          "lines": [
+            12,
+            19
+          ],
+          "detail": "Source explicitly limits the seal to a mathematical quotient-distance value; it confers no authority, lift acceptance or terminal classification."
+        },
+        {
+          "kind": "normal_form_limit",
+          "lines": [
+            53,
+            70
+          ],
+          "detail": "The certificate retains one primal/dual pair. L1 minimizers may be nonunique; this API does not supply a canonical representative rule."
+        }
+      ],
+      "omega_overlap": [
+        {
+          "path": "code/python/src/wdp/obstruction.py",
+          "lines": [
+            394,
+            450
+          ],
+          "fact": "Existing checker owns the same mathematical task."
+        },
+        {
+          "path": "code/python/src/wdp/obstruction.py",
+          "lines": [
+            404,
+            427
+          ],
+          "fact": "Source-based current gap: checks h/w/residual lengths but indexes potential[k] and dual[e] without checking their lengths. A malformed certificate can raise IndexError instead of typed Refused; do not assume this stronger Rust boundary already holds. No execution or repair performed."
+        }
+      ],
+      "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies."
+    }
+  ],
+  "epic_changes": [
+    {
+      "priority": "keep_top_priority",
+      "decision": "Joint raw table orbit remains the next proposed implementation slice; these quotient/Hodge assets do not justify expanding it."
+    },
+    {
+      "priority": "conditional_later_hodge",
+      "decision": "Omega already contains exact Fraction Hodge split and a second exact rational engine in preserved source archives, plus numerical complex SVD Hodge projection in an atlas package. Reconcile those owners and their tests first. Any later agreed slice should be a bounded certificate/adapter/gap repair, not a presumed new solver. Keep rational orthogonal components, L1 quotient residual and RREF report section as distinct tasks."
+    },
+    {
+      "priority": "reuse_l1_ownership",
+      "decision": "Existing Omega obstruction.py already owns weighted L1 solving/replay. Add certificate acceptance/refusal obligations there only under a separately agreed repair/slice; do not add parallel LP owners."
+    },
+    {
+      "priority": "do_not_promote_legacy_lean",
+      "decision": "Do not treat Level17HodgeDecomposition as a full formal Hodge proof; retain actual three theorem statements and defer any general proof."
+    },
+    {
+      "priority": "certificate_acceptance",
+      "decision": "Use full shape/scalar/primal/dual checks, complete request/header/carrier binding, explicit source-digest trust boundary and one shared budget as acceptance criteria. Generic Ok/Err or capacity tests cannot count as algorithm-specific mutation evidence."
+    }
+  ],
+  "validation_scope": {
+    "semantic_reviews": 11,
+    "source_files_modified": false,
+    "source_files_copied": false,
+    "builds_or_tests_run": false,
+    "lean_axiom_dependencies_computed": false
+  },
+  "limits": [
+    "Selected line extents are explicit; unlisted sections and transitive mathematical owners were not audited.",
+    "Source-based findings and test descriptions are not runtime reproductions or passing test receipts.",
+    "Legacy Lean v4.35.0 compatibility with Omega v4.33.0 was not tested.",
+    "Existing Hodge ownership was checked in the owning source, with source hashes and exact extents recorded; archive presence does not establish current build or test success."
+  ],
+  "omega_owning_source_checks": [
+    {
+      "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+      "role": "Existing archived exact-rational Euclidean Hodge solver",
+      "finding": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap.",
+      "sha256": "b1feb7dac81a2db402f8e3aa1dcbb79b27f6e50099e1bf08c452ef5c7e0a39ee",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 386,
+            "end": 470
+          }
+        ]
+      },
+      "preservation": "Existing archived sources left unchanged; no import, execution or build."
+    },
+    {
+      "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+      "role": "Existing archived exact-rational Hodge engine",
+      "finding": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation.",
+      "sha256": "41de42a6a6204a0adda1c5048b3eff2c7f6778eedef16235683ec7e3c5741c44",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 775,
+            "end": 880
+          }
+        ]
+      },
+      "preservation": "Existing archived sources left unchanged; no import, execution or build."
+    },
+    {
+      "path": "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+      "role": "Existing numerical complex Hodge implementation",
+      "finding": "hodge_decomposition uses numpy.linalg.lstsq with relative SVD cutoff to project onto exact/coexact images and forms the harmonic residual. This numerical operation is distinct from exact rational certificate replay.",
+      "sha256": "161dc0d0a69e627be7344aab9f518435c7396c8a52fad55c01ae39bb325fc556",
+      "review_method": "selected_sections_semantic_read",
+      "review_extent": {
+        "line_ranges_inclusive": [
+          {
+            "start": 69,
+            "end": 106
+          }
+        ]
+      },
+      "preservation": "Existing archived sources left unchanged; no import, execution or build."
+    }
+  ],
+  "related_root_evidence": {
+    "artifact_filename": "omega_certificate_length_reproduction.json",
+    "artifact_owner": "root agent audit output",
+    "relationship": "Root reports a bounded probe accepted the well-shaped certificate and reproduced IndexError for empty potential and empty dual. This close-review file itself remains a source-inspection record; consult the separate reproduction artifact for performed evidence."
+  }
+}

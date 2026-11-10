@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-10T02:00:24.980118+00:00",
+  "source_file_hashes_checked": 22077,
+  "bytes_rehashed": 1544477221,
+  "source_read_errors_or_validation_errors": [],
+  "copied_yaml_files_checked": 4,
+  "copied_license_checked": true,
+  "all_six_source_json_records_have_binary_relevance": true,
+  "summary_policy": "Positive has summary and why_relevant; zero has neither.",
+  "external_builds_or_tests_run": false,
+  "current_omega_source_hashes_checked": [
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+    "atlas/projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell/simplicial_complex.py",
+    "code/python/src/wdp/obstruction.py",
+    "code/python/src/wdp/cochains.py",
+    "code/python/src/wdp/core.py"
+  ],
+  "current_omega_probe_artifact": "omega_certificate_length_reproduction.json"
+}

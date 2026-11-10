@@ -1,0 +1,331 @@
+{
+  "schema_version": "omega.claude_handoff_manifest.v1",
+  "scope": "Published audit and review handoff only; self excluded to avoid circular hashing. No legacy-source verification is claimed.",
+  "file_count_including_manifest": 55,
+  "files": [
+    {
+      "path": "anomalon_code/anomalon_lean4.json",
+      "bytes": 1225482,
+      "sha256": "049fd5e197a3d544e96c16963d464c36fee6e0cb1a8eb956590f6403ef0daaf0",
+      "purpose": "Per-file inventory, relevance decisions, and positive summaries."
+    },
+    {
+      "path": "anomalon_code/anomalon_rust.json",
+      "bytes": 4439090,
+      "sha256": "ef3c4d7a9f7586ab273ed858c4b7b3e82541b1607e30061ab8b3fba193a8ea35",
+      "purpose": "Per-file inventory, relevance decisions, and positive summaries."
+    },
+    {
+      "path": "anomalon_code/audit_code.py",
+      "bytes": 25190,
+      "sha256": "4e8efe6bd4a5fd31265751bdff0ca811bbc3cccd7fcb940c7abe314402540039",
+      "purpose": "Audit generation or validation utility; inspect source-root requirements before running."
+    },
+    {
+      "path": "anomalon_code/certificates_close_review_round3.json",
+      "bytes": 33946,
+      "sha256": "d9630561467bf039819e3d9901fe560d6402d76b3142767bc5c931ed7453cfd6",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "anomalon_code/close_review_round2.json",
+      "bytes": 38569,
+      "sha256": "e976d12bb101ef3e7d998cf9395fe45ff894b478ad44ea54ba3d630e879021be",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "anomalon_code/close_review_round3.json",
+      "bytes": 54361,
+      "sha256": "0cef59390e10907d45927523aaa9de221621e467594ac10aefc36ceb7547f5d6",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "anomalon_code/coverage.json",
+      "bytes": 1275,
+      "sha256": "87748e14ae1a6b1561d1053705e64bfd092a288d6f3e3c4c97bfc9f403c6d458",
+      "purpose": "Source coverage and screening totals."
+    },
+    {
+      "path": "anomalon_code/recommendations.json",
+      "bytes": 11003,
+      "sha256": "51816684ee38637bda6a1a5f794167026ed064f7a000446f5ddaf51feffdd172",
+      "purpose": "Supporting audit findings, candidates, or proposals; consult current epic for priority."
+    },
+    {
+      "path": "anomalon_code/refinement_review.json",
+      "bytes": 10552,
+      "sha256": "c79a8083f03fdf37dca1ffab7dd52bd25d8a2a5592632d05411baad3f7e4b718",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "anomalon_code/validation.json",
+      "bytes": 436,
+      "sha256": "f99ffba9f5d7458d8215d034e43e43b95aae1a8e02949058569f5de4c9c817fe",
+      "purpose": "Recorded validation results and their scope."
+    },
+    {
+      "path": "apply_close_reviews.py",
+      "bytes": 5917,
+      "sha256": "8afaf09802aa0e15b632105bb42dc57f9d53909dbad596acf1b75c5d80525608",
+      "purpose": "Audit generation or validation utility; inspect source-root requirements before running."
+    },
+    {
+      "path": "assemble_audit.py",
+      "bytes": 12866,
+      "sha256": "2b2dc19dd8d11dcd8d23f925d808721cb835fb7cde7b3e303fb934de45ada91c",
+      "purpose": "Audit generation or validation utility; inspect source-root requirements before running."
+    },
+    {
+      "path": "audit_index.json",
+      "bytes": 7068,
+      "sha256": "706bc6385aa75abc5656ffd8159a677a469340d6c9ac0ad2e0285a7e54029105",
+      "purpose": "Source coverage, decisions, and artifact index."
+    },
+    {
+      "path": "CLAUDE_REVIEW_HANDOFF.md",
+      "bytes": 22384,
+      "sha256": "6439ff8b312ff905429fd00a7629ce1a4a457676419c599cbfbe457705cee54d",
+      "purpose": "Review brief, findings, limits, and complete file list (this document)."
+    },
+    {
+      "path": "cognitive_documentation/audit_cognitive_documentation.py",
+      "bytes": 12988,
+      "sha256": "0d484a9184c308d36bde535b89e78354eb6aa7ca6850b846d664464a31408516",
+      "purpose": "Audit generation or validation utility; inspect source-root requirements before running."
+    },
+    {
+      "path": "cognitive_documentation/findings_and_proposals.json",
+      "bytes": 7256,
+      "sha256": "2793902d58168986a21c151bbf5503dd740a092d58f3bf13f27670d1dfa27adc",
+      "purpose": "Supporting audit findings, candidates, or proposals; consult current epic for priority."
+    },
+    {
+      "path": "cognitive_documentation/relevant_files.json",
+      "bytes": 26159,
+      "sha256": "db2c0a3e61bb942f9b545df2dbd6c7600980bdf464512e7bc6eec699dbc06bdc",
+      "purpose": "Supporting audit findings, candidates, or proposals; consult current epic for priority."
+    },
+    {
+      "path": "cognitive_documentation/review.json",
+      "bytes": 381071,
+      "sha256": "60879914f7bb96ed0c0cf98bc6a7edf2451c2464eb2889386873b6fdda471fe4",
+      "purpose": "Per-file inventory, relevance decisions, and positive summaries."
+    },
+    {
+      "path": "curated_relevant_files.json",
+      "bytes": 539138,
+      "sha256": "22d419812cce7870a228eedb6e28b6e3750c53e6b099817a85a6eaf2fe956e27",
+      "purpose": "Consolidated positive close-review records."
+    },
+    {
+      "path": "epic.json",
+      "bytes": 49488,
+      "sha256": "1afaa52d489ce43d5738526cc2def8162825f1aec5da1dbf8f11eee8b84100e0",
+      "purpose": "Current proposed work and acceptance conditions; no slice approval."
+    },
+    {
+      "path": "epic_round1.json",
+      "bytes": 26953,
+      "sha256": "82d76a60deb45ba4e62619e08e5e1c1e75533bfd5299ec92fb0700ec0628781c",
+      "purpose": "Preserved first-round epic."
+    },
+    {
+      "path": "epic_round2.json",
+      "bytes": 35385,
+      "sha256": "00a62ec2f34edad742a1d23b04883220c137aa084bf9f3d2c725fcc0f0f2738b",
+      "purpose": "Preserved second-round epic."
+    },
+    {
+      "path": "libraries/ana_library.json",
+      "bytes": 9148884,
+      "sha256": "1fff78d77b2ecc695e615bd4e840bb7c10e2235eefa71bb49dd3f6b4bd359e13",
+      "purpose": "Per-file additional-library inventory and screening."
+    },
+    {
+      "path": "libraries/candidates.json",
+      "bytes": 474431,
+      "sha256": "95e6d03fe3c39251af46345399cc089c373376d62db7fe4ca9c04b800ad0b7ea",
+      "purpose": "Supporting audit findings, candidates, or proposals; consult current epic for priority."
+    },
+    {
+      "path": "libraries/coda_markdown.json",
+      "bytes": 6264896,
+      "sha256": "93c5f9930d09c8f02e2abd4a6fdaf21983a84d94be87f69308b18d610d016c50",
+      "purpose": "Per-file CODA inventory and screening."
+    },
+    {
+      "path": "libraries/duplicates.json",
+      "bytes": 1896965,
+      "sha256": "31895879c58521cb745db2ca17995ef11a8c87de436451d178194e95dc98ad6f",
+      "purpose": "Hash-based duplicate groups, both within and across roots."
+    },
+    {
+      "path": "libraries/screen_libraries.py",
+      "bytes": 10666,
+      "sha256": "a56cbac9e0e96f9a61cda0430bea49a5cc8e306a91825e5c70c20b4fedc7b9d7",
+      "purpose": "Audit generation or validation utility; inspect source-root requirements before running."
+    },
+    {
+      "path": "libraries/screen_summary.json",
+      "bytes": 5635,
+      "sha256": "1ec16eae2857b2e33583e411f23c7fb1f94e739278f36bc3f9e7ef58c259781a",
+      "purpose": "Source coverage and screening totals."
+    },
+    {
+      "path": "libraries/semantic_reviews.json",
+      "bytes": 28914,
+      "sha256": "c73b121010c1ed62bd28feb541d1554846911fa8e922f5c98740c1a180faea1a",
+      "purpose": "Ten library close reviews, separate from original screening."
+    },
+    {
+      "path": "normal_form_standards_close_review_round2.json",
+      "bytes": 5209,
+      "sha256": "709988943f9a91a63c8ca6089f6e6df3e4c93544e34aefd3121821d52e4c8875",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "normal_forms_close_review.json",
+      "bytes": 242425,
+      "sha256": "5bab35107b0ed9ec68b9977752c658a698696b27d280050a98b436015e2bf811",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "normal_forms_close_review_round2.json",
+      "bytes": 111483,
+      "sha256": "9e96a3848e53eda8c85251f56bca8d23c6ed9c53220b894c4f95492e19c64339",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "normal_forms_close_review_round3.json",
+      "bytes": 131134,
+      "sha256": "80bfba37a7a32a030bf2484b138343ebe178c5da8fc02fcf1305b3f88e8c577e",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "omega_certificate_length_reproduction.json",
+      "bytes": 1024,
+      "sha256": "79bd39f3c6602e70880366260090795c1daef92c0753cc2cb4ee74029cc07260",
+      "purpose": "Recorded three-case Omega certificate diagnostic."
+    },
+    {
+      "path": "remaining_review_queue.json",
+      "bytes": 1538192,
+      "sha256": "88c7f9b76d88cc4829000df006145aada726c3e89cb4fae8f594029c0cdddc1f",
+      "purpose": "Positive automated candidates still awaiting close review."
+    },
+    {
+      "path": "reproduce_omega_certificate_lengths.py",
+      "bytes": 2077,
+      "sha256": "a6a139e7e1ca2a8c72fd8a9e7400aec49bd149c7db464a4aa9c7622bed00c199",
+      "purpose": "Executable bounded diagnostic; expects the observed defect."
+    },
+    {
+      "path": "schema_close_review_round3.json",
+      "bytes": 8411,
+      "sha256": "6cc6e33618a9171984bb0d780e8c1847366b34b80584ee21ae0c0e2881623075",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "simplex_normal_forms/audit_simplex.py",
+      "bytes": 12358,
+      "sha256": "f104647628fc2ef39c0e5e2a78637e8833690f995271563f4bc1881286d57888",
+      "purpose": "Audit generation or validation utility; inspect source-root requirements before running."
+    },
+    {
+      "path": "simplex_normal_forms/close_review_round2.json",
+      "bytes": 32465,
+      "sha256": "d48dc57c4043089b6449d20a08cf8cea3ab4e1dfcab0512279294024b58d735b",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "simplex_normal_forms/close_review_round3.json",
+      "bytes": 41186,
+      "sha256": "4057f2479a473ace68e10b3623dba2a8cb423bcb6cff5a05fb35f73b4ea889dd",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "simplex_normal_forms/contracts_close_review_round2.json",
+      "bytes": 37953,
+      "sha256": "9f33b9d784f68526b7bc4cb40c8be51173892cb82dc4cfe0426a815d365e6a7f",
+      "purpose": "Source-level findings, review extent, evidence limits, and dispositions."
+    },
+    {
+      "path": "simplex_normal_forms/copy_manifest.json",
+      "bytes": 2625,
+      "sha256": "6d66938e0d1db730ae424da5e1140a23104344bba6fc4e85cb82a00fa1c02ddc",
+      "purpose": "Provenance and hashes for the four verbatim YAML references and license."
+    },
+    {
+      "path": "simplex_normal_forms/findings.json",
+      "bytes": 4219,
+      "sha256": "9efc1d8cb07164f0f8424265d1e7e3f53fe1ac1c9d14ef05c33b7b998de3daae",
+      "purpose": "Supporting audit findings, candidates, or proposals; consult current epic for priority."
+    },
+    {
+      "path": "simplex_normal_forms/proposed_epic.json",
+      "bytes": 8428,
+      "sha256": "422d11d9ebd4237489239b99a71e2f03a2bdf58bc70dbe4ebcf1ae473d149715",
+      "purpose": "Supporting audit findings, candidates, or proposals; consult current epic for priority."
+    },
+    {
+      "path": "simplex_normal_forms/reference_copies/contracts/_golden_nfs/normal_form_contract_schema.yaml",
+      "bytes": 6697,
+      "sha256": "6d45ad7e0faf0d77c05bfc2d96be26216c943cb94bad2fb7bba830393bced812",
+      "purpose": "Verbatim YAML reference; not an implemented Omega contract."
+    },
+    {
+      "path": "simplex_normal_forms/reference_copies/contracts/_golden_nfs/standard.yaml",
+      "bytes": 15218,
+      "sha256": "21332f4439a05dde3d4e41a0e7df12dc949f849a57bfc5d1a99492c87397c54e",
+      "purpose": "Verbatim YAML reference; not an implemented Omega contract."
+    },
+    {
+      "path": "simplex_normal_forms/reference_copies/contracts/nf.change.rational_quotient.yaml",
+      "bytes": 2585,
+      "sha256": "d6d86273e2156bd4db38e1f3b6a7e0e8125bf7df71c17096106228f5fe668191",
+      "purpose": "Verbatim YAML reference; not an implemented Omega contract."
+    },
+    {
+      "path": "simplex_normal_forms/reference_copies/contracts/nf.change.sign_switching.yaml",
+      "bytes": 2696,
+      "sha256": "669306a959b8c0351e24998f515093fb53a715be7b011ee461e6c76961de969a",
+      "purpose": "Verbatim YAML reference; not an implemented Omega contract."
+    },
+    {
+      "path": "simplex_normal_forms/reference_copies/LICENSE",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "purpose": "Verbatim source license."
+    },
+    {
+      "path": "simplex_normal_forms/review.json",
+      "bytes": 1780112,
+      "sha256": "d740b2790a74c1507afac6965ccab3767eed67e6eccc2fcdbfcaaf372473c6f1",
+      "purpose": "Per-file inventory, relevance decisions, and positive summaries."
+    },
+    {
+      "path": "simplex_normal_forms/validation.json",
+      "bytes": 240,
+      "sha256": "2b1a92b62323702ea7a810f27631d6473133b9ba1901efd4875ccf42c57820e0",
+      "purpose": "Recorded validation results and their scope."
+    },
+    {
+      "path": "simplex_normal_forms/verify_audit.py",
+      "bytes": 1779,
+      "sha256": "33bb0d24989240870cbdf7fae3c93e1310c6181afa14115eaf1ff93dd3e7b0a7",
+      "purpose": "Audit generation or validation utility; inspect source-root requirements before running."
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1190,
+      "sha256": "cbe9010e4ea47df156226063057bd41c3d48116e3a7ac19e420eec32e84190e6",
+      "purpose": "Recorded validation results and their scope."
+    },
+    {
+      "path": "verify_handoff.py",
+      "bytes": 2010,
+      "sha256": "9da13b9feff4d8b202282446e66bce3d6c17f60fe836ad33e7f7a3b5d30a8e94",
+      "purpose": "Portable package hash, JSON, and relevance-shape verifier."
+    }
+  ]
+}

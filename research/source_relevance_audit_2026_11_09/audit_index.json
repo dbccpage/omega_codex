@@ -1,0 +1,148 @@
+{
+  "schema_version": "omega.source_audit_index.v1",
+  "audit_date_local": "2026-11-09",
+  "omega_baseline_revision": "23625844698e11754968b147eaed837790862152",
+  "source_revisions": {
+    "simplex_normal_forms": "e7320e8286ae761a2475ddbdccdfdd98ff9c75f8",
+    "anomalon": "159abc216f9e25d29409569a7c3c2b47da30019e",
+    "ana_library": null
+  },
+  "source_revision_evidence": "Read-only git rev-parse HEAD and git status --porcelain=v1 --untracked-files=no succeeded for both repositories; tracked status empty at audit start. Per-file hashes bind current bytes; untracked cleanliness was not checked.",
+  "agent_execution": {
+    "requested": "20 Opus agents for simplex and 20 Opus agents for remaining sources",
+    "available": "Four concurrent agents including root; Opus is not an exposed model",
+    "performed": "Three subagents plus root; one subagent subsequently reviewed a library shortlist. No friend contacted."
+  },
+  "status": "complete_source_screen_and_selected_semantic_review; exhaustive_semantic_review_not_complete",
+  "decision_semantics": {
+    "1": "Selected for relevance under the stated review method; automated candidates require semantic confirmation.",
+    "0": "Not selected under that screening policy, not a deletion recommendation or proof of mathematical irrelevance.",
+    "summaries": "Descriptions and why_relevant are included only for positive records."
+  },
+  "coverage_limits": [
+    "Dependency, Git metadata and cache directories listed by each source audit were not traversed. No claim to have read those files.",
+    "Binary and generated artifacts were hashed/inventoried, not semantically interpreted.",
+    "Every included text file was read for programmatic content screening; only explicitly marked full-file or section reviews received close agent reading.",
+    "Local literature transcriptions and their publication metadata were not externally verified.",
+    "No legacy project build, Lean proof check, axiom census, Rust test or scientific validation was performed for this source-discovery task."
+  ],
+  "total_file_records": 22077,
+  "sources": [
+    {
+      "source_id": "simplex_normal_forms",
+      "records_file": "simplex_normal_forms/review.json",
+      "file_records": 1151,
+      "positive_candidates": 873,
+      "not_selected": 278,
+      "review_methods": {
+        "automated_full_text_topic_screen": 990,
+        "automated_full_text_topic_screen_with_agent_excerpt_review": 4,
+        "semantic_complete_file_round2": 4,
+        "semantic_complete_contract_plus_selected_evidence": 11,
+        "agent_semantic_review_of_complete_file": 20,
+        "automated_binary_inventory": 112,
+        "semantic_complete_file_round3": 4,
+        "agent_semantic_review_of_complete_file_with_static_counterexample_traces": 4,
+        "agent_semantic_review_of_selected_ranges": 2
+      },
+      "semantically_reviewed_records": 49,
+      "exclusion_details_in": "simplex_normal_forms/review.json"
+    },
+    {
+      "source_id": "anomalon_lean4",
+      "records_file": "anomalon_code/anomalon_lean4.json",
+      "file_records": 1659,
+      "positive_candidates": 57,
+      "not_selected": 1602,
+      "review_methods": {
+        "full_file_semantic_read": 7,
+        "automated_full_content_screen": 163,
+        "selected_sections_semantic_read": 1,
+        "selected_sections_and_declaration_inventory": 2,
+        "build_metadata_identification_and_byte_hash": 6,
+        "generated_artifact_identification_and_byte_hash": 1480
+      },
+      "semantically_reviewed_records": 10,
+      "exclusion_details_in": "anomalon_code/anomalon_lean4.json"
+    },
+    {
+      "source_id": "anomalon_rust",
+      "records_file": "anomalon_code/anomalon_rust.json",
+      "file_records": 3735,
+      "positive_candidates": 1331,
+      "not_selected": 2404,
+      "review_methods": {
+        "build_metadata_identification_and_byte_hash": 58,
+        "automated_full_content_screen": 3584,
+        "selected_sections_and_declaration_inventory": 16,
+        "semantic_complete_file": 9,
+        "semantic_selected_sections": 2,
+        "selected_sections_semantic_read": 6,
+        "full_file_semantic_read": 15,
+        "generated_artifact_identification_and_byte_hash": 45
+      },
+      "semantically_reviewed_records": 48,
+      "exclusion_details_in": "anomalon_code/anomalon_rust.json"
+    },
+    {
+      "source_id": "cognitive_documentation",
+      "records_file": "cognitive_documentation/review.json",
+      "file_records": 395,
+      "positive_candidates": 8,
+      "not_selected": 387,
+      "review_methods": {
+        "automated_full_content_screen": 387,
+        "semantic_selected_jsonl_records": 3,
+        "semantic_document_read": 2,
+        "semantic_selected_sections_and_structural_json_inspection": 2,
+        "semantic_selected_sections": 1
+      },
+      "semantically_reviewed_records": 8,
+      "exclusion_details_in": "cognitive_documentation/review.json"
+    },
+    {
+      "source_id": "coda_markdown",
+      "records_file": "libraries/coda_markdown.json",
+      "file_records": 6130,
+      "positive_candidates": 894,
+      "not_selected": 5236,
+      "review_methods": {
+        "automated_full_content_topic_screen": 6130
+      },
+      "semantically_reviewed_records": 0,
+      "exclusion_details_in": "libraries/coda_markdown.json"
+    },
+    {
+      "source_id": "ana_library",
+      "records_file": "libraries/ana_library.json",
+      "file_records": 9007,
+      "positive_candidates": 1081,
+      "not_selected": 7926,
+      "review_methods": {
+        "automated_full_content_topic_screen": 9007
+      },
+      "semantically_reviewed_records": 0,
+      "exclusion_details_in": "libraries/ana_library.json"
+    }
+  ],
+  "separate_library_semantic_review_records": 10,
+  "curated_positive_records": 114,
+  "normal_form_close_reviews": "normal_forms_close_review.json",
+  "remaining_review_queue": "remaining_review_queue.json",
+  "bounded_current_omega_probe": "omega_certificate_length_reproduction.json",
+  "positive_candidates_awaiting_semantic_review": 4136,
+  "library_byte_identical_cross_source_groups": 6102,
+  "entry_points": {
+    "curated_relevance": "curated_relevant_files.json",
+    "epic": "epic.json",
+    "simplex_findings": "simplex_normal_forms/findings.json",
+    "copy_provenance": "simplex_normal_forms/copy_manifest.json",
+    "code_findings": "anomalon_code/recommendations.json",
+    "cognitive_findings": "cognitive_documentation/findings_and_proposals.json",
+    "library_screen_rules": "libraries/screen_summary.json",
+    "library_duplicate_paths": "libraries/duplicates.json",
+    "library_semantic_reviews": "libraries/semantic_reviews.json",
+    "validation": "validation.json"
+  },
+  "preservation": "Only new files under this audit directory; four simplex YAML references and source LICENSE copied verbatim. Existing Omega sources, history and manifests preserved. No commit, push, PR or merge."
+}

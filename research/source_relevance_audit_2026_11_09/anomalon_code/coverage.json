@@ -1,0 +1,42 @@
+{
+  "anomalon_lean4": {
+    "file_records": 1659,
+    "relevant_candidates": 57,
+    "semantic_review_records": 10,
+    "excluded_directories": [
+      {
+        "path": ".lake",
+        "reason": "tooling/cache/dependency directory; not traversed or classified"
+      },
+      {
+        "path": "quantum_mechanics/.lake",
+        "reason": "tooling/cache/dependency directory; not traversed or classified"
+      }
+    ],
+    "read_errors": [],
+    "all_inventoried_files_hashed": true,
+    "excluded_directories_are_not_reviewed": true
+  },
+  "anomalon_rust": {
+    "file_records": 3735,
+    "relevant_candidates": 1331,
+    "semantic_review_records": 48,
+    "excluded_directories": [
+      {
+        "path": "target",
+        "reason": "tooling/cache/dependency directory; not traversed or classified"
+      },
+      {
+        "path": "omega_contracts/target",
+        "reason": "tooling/cache/dependency directory; not traversed or classified"
+      },
+      {
+        "path": "omega_wdp/action_host/target",
+        "reason": "tooling/cache/dependency directory; not traversed or classified"
+      }
+    ],
+    "read_errors": [],
+    "all_inventoried_files_hashed": true,
+    "excluded_directories_are_not_reviewed": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Three exact cases on a two-vertex one-edge zero cochain. Demonstrates missing certificate-length refusal guards only; not a mathematical proof or general solver validation.",
+  "source_hashes": {
+    "code/python/src/wdp/obstruction.py": "002b426d14a98d2955dadddfe6499c38f7c2c2ed8433c558a28b2f53a4022b67",
+    "code/python/src/wdp/cochains.py": "73e390fc17b600006092a823e8605c3c78af0e9e8ee3518bb5ab74a4b3379755",
+    "code/python/src/wdp/core.py": "9889d6f3f8691047ba0c8716737508336dc651e1fcd3c3501f6bbbc4258e7ddf"
+  },
+  "results": [
+    {
+      "case": "well_shaped_zero_certificate",
+      "outcome": "Accepted"
+    },
+    {
+      "case": "missing_potential",
+      "outcome": "IndexError",
+      "message": "tuple index out of range"
+    },
+    {
+      "case": "missing_dual",
+      "outcome": "IndexError",
+      "message": "tuple index out of range"
+    }
+  ],
+  "expected_static_findings_reproduced": true,
+  "implementation_changed": false,
+  "legacy_code_executed": false
+}

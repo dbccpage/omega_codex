@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "file_records": 1151,
+  "source_coverage_verified": true,
+  "current_source_hashes_verified": true,
+  "copy_hashes_verified": true,
+  "record_shape_verified": true,
+  "legacy_builds_or_tests_run": false
+}

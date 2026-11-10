@@ -1,0 +1,61 @@
+{
+  "scope": "Selected substantive findings; preliminary relevance values in review.json are broader topic screening.",
+  "findings": [
+    {
+      "id": "SNF-01",
+      "source_file": "contracts/nf.change.rational_quotient.yaml",
+      "contents": "Specifies a canonical representative for Q^m/im(d0) under a fixed coordinate order and exact rational arithmetic.",
+      "relevance": "Concrete quotient-normalization candidate for Omega; four laws are stated rather than only a governance declaration.",
+      "limit": "Referenced code/bqnf_sign_evaluator.py, docs/normal_form_audit.md, and code/tests/test_normal_form_laws.py are absent from this checkout. Chosen representative norm is not generally the quotient distance."
+    },
+    {
+      "id": "SNF-02",
+      "source_file": "contracts/nf.change.sign_switching.yaml",
+      "contents": "Specifies a forest-gauge representative for vertex switching on a fixed ordered labelled finite multigraph, including loops.",
+      "relevance": "Connects finite cycle obstructions and gauge choice to explicit soundness, idempotence, completeness and determinism.",
+      "limit": "Same missing implementation/evidence paths as SNF-01. This is neither arbitrary-unitary normalization nor a solution to a general sign problem."
+    },
+    {
+      "id": "SNF-03",
+      "source_file": "contracts/nf.derivation.pdnf.yaml",
+      "contents": "Requires witness presence, supplied irreflexivity and explicit exhaustive scope; carrier lower bounds are conditional.",
+      "relevance": "Compare directly with checked PrimitiveDifference/OccurrenceLadder statements and their admission boundaries.",
+      "limit": "The source labels this a draft form_contract and qualifies_as_true_normal_form=false. Witness counts do not establish performed witnessing."
+    },
+    {
+      "id": "SNF-04",
+      "source_file": "contracts/nf.derivation.obnf.yaml",
+      "contents": "Separates bare collisions from violations of a protected law.",
+      "relevance": "Supports Omega's quotient/readout distinction and avoids absolute obstruction language.",
+      "limit": "The protected law is admitted rather than derived; legacy theorem references need statement-level mapping."
+    },
+    {
+      "id": "SNF-05",
+      "source_file": "contracts/nf.derivation.scnf.yaml",
+      "contents": "Requires a named measure, grammar, isomorphism relation, complete minimizer set and tie record.",
+      "relevance": "Useful source for task-relative minimum-claim discipline.",
+      "limit": "A named measure alone does not specify the task and comparison class; Omega should retain its stronger explicit requirements."
+    },
+    {
+      "id": "SNF-06",
+      "source_file": "contracts/_golden_nfs/normal_form_contract_schema.yaml",
+      "contents": "Current v1 contract meta-schema.",
+      "relevance": "Current source differs from historical Omega copies; reference copy preserves the exact source bytes.",
+      "limit": "Source contains duplicate coda_mur.unmapped_field_drop keys in loss_ledger_trigger_registry after replacing a former gtmur key, and duplicated enum value. A strict YAML checker should reject or report the duplicate mapping key before this schema is adopted."
+    },
+    {
+      "id": "SNF-07",
+      "source_file": "pyproject.toml and LICENSE",
+      "contents": "Project metadata declares MIT, while LICENSE contains Apache-2.0 text.",
+      "relevance": "Source-copy provenance requires preserving the actual license file.",
+      "limit": "The mismatch remains unresolved; no redistribution or publication was performed."
+    },
+    {
+      "id": "SNF-08",
+      "source_file": "Omega education/8_witnessed_difference_programme/normal_forms/README.md",
+      "contents": "Index prose claims twelve contracts and nine executable checks, while its displayed table has twenty contract rows.",
+      "relevance": "Existing local inventory needs a bounded reconciliation before adding another parallel index.",
+      "limit": "Displayed rows were compared with prose; actual complete contract counts and verification statuses still require an inventory check. Existing README was preserved unchanged."
+    }
+  ]
+}

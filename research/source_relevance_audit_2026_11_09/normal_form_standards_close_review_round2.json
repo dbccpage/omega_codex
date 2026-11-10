@@ -1,0 +1,87 @@
+{
+  "reviews": [
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "contracts/_golden_nfs/standard.yaml",
+      "sha256": "21332f4439a05dde3d4e41a0e7df12dc949f849a57bfc5d1a99492c87397c54e",
+      "relevant": 1,
+      "summary": "Separates relational schema qualification, mathematical classification, reconstruction target, decision subject, decision mode and BudgetUnknown.",
+      "why_relevant": "Useful vocabulary for the Omega audit; import only those distinctions into current contracts after agreement, not the entire governance catalog.",
+      "review_method": "semantic_complete_file_round2",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 422
+      },
+      "import_decision": "reference_only",
+      "findings": [
+        "The relational-schema profile is explicitly scoped. A false qualification flag is not a general mathematical impossibility claim.",
+        "Document schema v0 and new contract v1 require explicit reconciliation before adopting a validator."
+      ],
+      "validation_limit": "Local source reading and comparison; no external bibliography verification, execution or theorem validation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "contracts/_golden_nfs/normal_form_definitions.yaml",
+      "sha256": "bf3ce9c513024901c8a635a88bc1d698f41169c845ee121c25dfcbf27ad04c7b",
+      "relevant": 1,
+      "summary": "Broad treatise combining relational dependencies, cochain decomposition, sign switching, meron cancellation and operational evidence contracts.",
+      "why_relevant": "Retain as a historical comparison source for the narrower current standard and for claim hygiene; it should not become Omega normative definitions.",
+      "review_method": "semantic_complete_file_round2",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 456
+      },
+      "import_decision": "do_not_import",
+      "findings": [
+        "Opening iff True Normal Form criterion is broader than the newer standard relational_schema_profile.",
+        "Lossless reconstruction targets vary between exact reconstruction, equivalence orbit and an error bound; they need separate types.",
+        "The meron section infers strict positivity from nonempty survivors without stating strictly positive survivor weights."
+      ],
+      "validation_limit": "Local source reading and comparison; no external bibliography verification, execution or theorem validation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "contracts/nf.change.rational_quotient.yaml",
+      "sha256": "d6d86273e2156bd4db38e1f3b6a7e0e8125bf7df71c17096106228f5fe668191",
+      "relevant": 1,
+      "summary": "Fixed exact rational additive quotient section defined by zero RREF pivot coordinates and an explicit gauge replay.",
+      "why_relevant": "Worth retaining as a specification if Omega needs arbitrary rational matrix-image quotients beyond its integer table gradient normalizer.",
+      "review_method": "semantic_complete_file_round2",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 76
+      },
+      "import_decision": "adapt_after_slice_agreement",
+      "findings": [
+        "The fixed coordinate order is part of the input convention. Representative norm is explicitly not a general quotient distance.",
+        "Referenced evaluator and test files are absent from this simplex checkout; executable metadata cannot be adopted as checked evidence.",
+        "The quadrilateral false flag concerns the separate relational qualification profile; it does not refute the stated canonicalizer laws."
+      ],
+      "validation_limit": "Local source reading and comparison; no external bibliography verification, execution or theorem validation."
+    },
+    {
+      "source_id": "simplex_normal_forms",
+      "file": "contracts/nf.change.sign_switching.yaml",
+      "sha256": "669306a959b8c0351e24998f515093fb53a715be7b011ee461e6c76961de969a",
+      "relevant": 1,
+      "summary": "Vertex-switching quotient section for a fixed ordered labelled binary multigraph, with forest-zero representative and gauge replay.",
+      "why_relevant": "Worth retaining as a bounded F2 graph specification; compare existing Omega sign/gauge modules before adding code.",
+      "review_method": "semantic_complete_file_round2",
+      "review_extent": {
+        "whole_document_read": true,
+        "start_line": 1,
+        "end_line": 77
+      },
+      "import_decision": "adapt_after_slice_agreement",
+      "findings": [
+        "Loops cannot change under vertex switching and must be retained in the representative.",
+        "Forest edge order and least-vertex root conventions are supplied. This is not canonicalization under vertex relabeling.",
+        "Missing referenced evaluator/tests prevent adoption of its executable verification label."
+      ],
+      "validation_limit": "Local source reading and comparison; no external bibliography verification, execution or theorem validation."
+    }
+  ]
+}

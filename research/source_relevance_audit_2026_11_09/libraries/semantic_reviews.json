@@ -1,0 +1,442 @@
+{
+  "schema_version": "omega.library_semantic_reviews.v1",
+  "scope": "Ten selected candidate documents with exact semantic reading extents. This complements, and does not upgrade, the exhaustive automated inventory to an exhaustive semantic audit.",
+  "source_custody": "Read-only local files; hashes verified against full-screen inventories. No source files copied, changed, executed or built.",
+  "relevance_meaning": "Worth retaining as a scoped reference, idea source or explicit error specimen; not proof acceptance and not authorization for a new reconstruction slice.",
+  "current_omega_context_inspected": [
+    {
+      "file": "lean4/WitnessedDifference/Core.lean",
+      "extent": "lines 1-140"
+    },
+    {
+      "file": "lean4/WitnessedDifference/Boundaries.lean",
+      "extent": "whole file"
+    },
+    {
+      "file": "lean4/WitnessedDifference/WitnessedReasoning.lean",
+      "extent": "lines 1-100"
+    },
+    {
+      "file": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "extent": "lines 1-130"
+    },
+    {
+      "file": "lean4/WitnessedDifference/ObserverDescent.lean",
+      "extent": "whole file"
+    },
+    {
+      "file": "lean4/WitnessedDifference/Obstruction.lean",
+      "extent": "lines 1-110"
+    },
+    {
+      "file": "lean4/WitnessedDifference/IdentificationObstruction.lean",
+      "extent": "lines 1-100"
+    }
+  ],
+  "reviews": [
+    {
+      "source": "coda_markdown",
+      "file": "LIB-016574_witnessed_symmetric_choice_stronger_cpt.md",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine_library\\coda_library\\markdown\\LIB-016574_witnessed_symmetric_choice_stronger_cpt.md",
+      "sha256": "09a92f0bfc324c71b03053054165f52994eedd0931fde234219572bd2ab442f0",
+      "bytes": 138228,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 170
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "The local manuscript claims a strict expressive-power separation between CPT with counting and a witnessed-symmetric-choice extension. The proposed mechanism selects within an orbit while supplying automorphisms preserving the full vocabulary, parameters and previous intermediate states; a charged-grid construction supplies the claimed separation.",
+      "why_relevant": "Relevant to the precise difference between invariant output, arbitrary selection and selection with explicit symmetry witnesses. Its choice-history preservation requirements are useful comparison obligations for an Omega normal-form or selection contract.",
+      "assumptions": [
+        "Finite relational vocabulary, hereditarily finite sets over atoms, a specified CPT/WSC evaluation semantics and polynomial resource bounds.",
+        "Witnessing automorphisms must fix the declared history; one syntactic choice occurrence can execute repeatedly."
+      ],
+      "limitations": [
+        "This is selected introductory material, not an independent verification of the long support-transfer proof or complexity separation.",
+        "OpenAI authorship, date, PDF provenance and publication status are local-source assertions not externally verified in this audit.",
+        "An algorithmic automorphism certificate does not establish a performed physical observation or derive witness acquisition from Genesis."
+      ],
+      "relationship_to_current_omega": [
+        "Compare current symmetry and observer modules before proposing any new theorem; this source concerns a much stronger computational language than the finite Bool countermodels."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "coda_markdown",
+      "file": "LIB-001231_trustworthy_runtime_.md",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine_library\\coda_library\\markdown\\LIB-001231_trustworthy_runtime_.md",
+      "sha256": "3e6b5432538ae15ef46c3893592c06279a656baeb79b7a478cf7924fde4df877",
+      "bytes": 101278,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 100
+          },
+          {
+            "start": 400,
+            "end": 461
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "CopilotVerifier is described as a translation-validation companion to a Haskell-embedded monitor DSL compiler. It uses LLVM symbolic execution and SMT verification conditions to relate DSL and generated-C transitions, outputs and crash behavior by a strong bisimulation argument.",
+      "why_relevant": "Provides concrete obligations for a normal-form implementation or replay adapter: initial-state correspondence, transition preservation, output correspondence and matched failure behavior. It carefully separates correctness of the chosen monitor specification from correctness of its compilation.",
+      "assumptions": [
+        "Declared Copilot semantics, generated C/LLVM semantics, an explicit state correspondence and per-transition verification conditions.",
+        "The source groups the internal actions of one C step into a single transition to align it with a DSL step."
+      ],
+      "limitations": [
+        "The selected text says the tool proves per-transition conditions whose conjunction implies bisimulation; it does not directly prove the overall bisimulation property inside the SMT fragment.",
+        "No Copilot, Crucible, What4, LLVM or solver execution was performed; the local paper reports the implementation and results.",
+        "The draft-under-review marker, copyright and arXiv metadata were inspected only as local-source assertions."
+      ],
+      "relationship_to_current_omega": [
+        "Omega already has checked-trace and behavioral-equivalence definitions. Use this as a backend-correspondence comparison, not evidence those adapters have been independently validated."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "coda_markdown",
+      "file": "LIB-014816_cohomological_obstruction.md",
+      "absolute_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine_library\\coda_library\\markdown\\LIB-014816_cohomological_obstruction.md",
+      "sha256": "1a14cf782f14868b5440410154778063ec70dd47149b2acdca5988c9b2935ec6",
+      "bytes": 81011,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 116
+          },
+          {
+            "start": 156,
+            "end": 335
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "The local manuscript proposes nonlinear causal discrepancy energies over Wasserstein probability spaces, then attempts to define a linearized tangent sheaf and H1 obstruction. It discusses regularity and bi-Lipschitz mechanism assumptions and distinguishes the nonlinear energy from a putative linear cohomology quotient.",
+      "why_relevant": "Worth retaining as a carefully flagged idea source and adversarial example for separating metric residual, cohomology and nonlinear feasibility; those distinctions directly affect Omega obstruction contracts.",
+      "assumptions": [
+        "Smooth compact manifolds, absolutely continuous measures, mechanism regularity, positive edge weights and an explicitly defined linear complex are substantial admissions.",
+        "A tangent pushforward naturally lands at the pushed-forward base measure; identifying it with a chosen target tangent stalk needs a justified construction."
+      ],
+      "limitations": [
+        "Publication metadata contains Editor: Action Editor Name and a JMLR link ending 24-0000.html; its stated 2024 journal chronology and 2026 arXiv metadata are unverified and warrant provenance checking before citation.",
+        "A nonzero H1 space alone does not show a particular stress or residual represents a nonzero class; zero residuals can coexist with nontrivial cohomology.",
+        "The excerpt does not establish the required target tangent identification or specify the graph d1 sufficiently for accepting the subsequent obstruction implications.",
+        "No claimed PDE, causal-discovery, biological or empirical result is validated by this selected local reading."
+      ],
+      "relationship_to_current_omega": [
+        "Current WitnessedDifference.Obstruction already distinguishes repair quotient, descended closure and its zero-charge subtype. Compare against that actual source rather than importing nonlinear assertions."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "ana_library",
+      "file": "02_formal_verification/LIB-019312_quotients_of_bounded_natu.md",
+      "absolute_path": "C:\\.ana\\library\\02_formal_verification\\LIB-019312_quotients_of_bounded_natu.md",
+      "sha256": "f0276d83183df68c135d3a548bc7f8b2bd715969a908f6a94ab183f8fe0443bb",
+      "bytes": 83457,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 85,
+            "end": 150
+          },
+          {
+            "start": 365,
+            "end": 430
+          },
+          {
+            "start": 675,
+            "end": 705
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "The paper studies when a quotient of a bounded natural functor inherits mapper, setter and relator structure. A naive setter lift fails when equivalent representatives contain different atoms; the example collapses every left injection in alpha+alpha while retaining right injections.",
+      "why_relevant": "A concrete source for structure-preserving quotient obligations and a finite counterexample to assuming all metadata descends. Useful for normal-form contracts that must state which maps and observations survive identification.",
+      "assumptions": [
+        "An admitted BNF structure and equivalence relation, a mapper preserving equivalence, and the paper-specific inheritance conditions for setters/relators.",
+        "Its main theorem names conditions 3.1, 3.9 and 3.12; the selected review did not audit every condition or proof."
+      ],
+      "limitations": [
+        "The Isabelle/HOL automation and cited Lean polynomial-functor issue are source reports, not freshly reproduced checks.",
+        "Do not translate HOL definitions or use classical lifting machinery silently in the pinned Lean core-only environment.",
+        "The article does not supply a Genesis derivation or automatically a canonical representative."
+      ],
+      "relationship_to_current_omega": [
+        "Existing BehavioralQuotient and ZeroEquivalence already express descent and universal-comparison patterns. The potentially new comparison is additional functor/setter preservation, subject to a separately agreed finite example."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "ana_library",
+      "file": "02_formal_verification/LIB-019970_pushdown_normal_form_bisi.md",
+      "absolute_path": "C:\\.ana\\library\\02_formal_verification\\LIB-019970_pushdown_normal_form_bisi.md",
+      "sha256": "ca6f42de5395c31def33733b842f59373175709508a1daf118ed0a20eeff6fc4",
+      "bytes": 136788,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 85,
+            "end": 170
+          },
+          {
+            "start": 645,
+            "end": 680
+          },
+          {
+            "start": 985,
+            "end": 1035
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "Pushdown Normal-Form Bisimulation compares higher-order programs with local state using a stackless labeled transition system and continuation-graph saturation. The selected definitions expose termination, matched calls/returns, freshness, compatibility and nominal permutation behavior.",
+      "why_relevant": "Relevant to contextual equivalence, typed observation interfaces and finite representations of unbounded stack behavior. It also shows that normal-form bisimulation is a technical semantics term and does not itself promise a unique canonical data representative.",
+      "assumptions": [
+        "The specified call-by-value language, local state, nominal names, labeled transition semantics and well-bracketed continuation structure.",
+        "Decidability is restricted to terms reaching bounded configurations; unbounded stacks are not a claim of general program-equivalence decidability."
+      ],
+      "limitations": [
+        "Selected definitions and introduction only; full abstraction, saturation soundness and decidability proofs were not independently audited.",
+        "The source prototype was not executed or copied.",
+        "Do not identify this PDNF acronym with Primitive Difference Normal Form contracts."
+      ],
+      "relationship_to_current_omega": [
+        "Omega BehavioralQuotient already quantifies over finite context words for total deterministic actions. This is a possible later operational-semantics comparison with callbacks/local state, not a replacement theorem."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "ana_library",
+      "file": "02_formal_verification/LIB-020718_the_optimizer_quotient_an.md",
+      "absolute_path": "C:\\.ana\\library\\02_formal_verification\\LIB-020718_the_optimizer_quotient_an.md",
+      "sha256": "564c8453d41f98af18288247a986d5cb03d89d465f37b306e442e6ed835bc32c",
+      "bytes": 137440,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 85,
+            "end": 145
+          },
+          {
+            "start": 194,
+            "end": 305
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "The optimizer quotient identifies finite decision states with identical sets of optimal actions. The selected text gives a quotient/image correspondence and a factorization from any surjective abstraction that preserves optimizer fibers; other sections advertise regime-dependent certification complexity.",
+      "why_relevant": "Direct task-relative canonical quotient example: it names the action set, rational utility, observed target, equivalence relation, and direction of the universal comparison map. It can clarify how exact decision preservation differs from value preservation or arbitrary compression.",
+      "assumptions": [
+        "Finite action and coordinate spaces, product state space, rational utility and equality of complete argmax sets, including ties.",
+        "The factorization assumes the abstraction is surjective and never identifies states with different optimizer values; a nonempty action set is needed for the displayed max definition."
+      ],
+      "limitations": [
+        "The claimed coNP/PP/PSPACE results, certification trilemma and 22K-line Lean artifact were not verified in this selected review.",
+        "Complexity depends on input encoding and regime; no complexity claim should be inherited from the abstract alone.",
+        "Minimal-by-inclusion coordinate sets must not be confused with a minimum-cost representation under a different comparison class."
+      ],
+      "relationship_to_current_omega": [
+        "Compare the existing coarsest readout-respecting quotient results before proposing implementation; a utility/argmax fixture is a specialization, not a new general quotient principle."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "ana_library",
+      "file": "04_higher_category_and_cohomology/LIB-019004_notes_on_category_theory.md",
+      "absolute_path": "C:\\.ana\\library\\04_higher_category_and_cohomology\\LIB-019004_notes_on_category_theory.md",
+      "sha256": "32bbeb76c95f95a93827ed46b72753887ca43ac52ce87ed83dee16088e5bcf39",
+      "bytes": 452820,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 492,
+            "end": 530
+          },
+          {
+            "start": 690,
+            "end": 725
+          },
+          {
+            "start": 922,
+            "end": 950
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "Selected tutorial definitions cover categories, groups as one-object delooping categories, invertible-arrow groupoids and cores. The delooping discussion explicitly separates one object from the many group elements appearing as its arrows.",
+      "why_relevant": "A clear reference for Omega comparisons between positions, operations and groupoid presentations; it prevents treating one categorical object as one possible state or one admitted morphism.",
+      "assumptions": [
+        "A supplied category with objects, arrows, identities and associative composition, or a supplied group for delooping.",
+        "Concrete state effects still require an action or other representation; the formal delooping alone gives none."
+      ],
+      "limitations": [
+        "Only three definition ranges were read, not the 8,734-line notes.",
+        "No categorical equivalence between Omega positional and operational candidates is proved by citing a tutorial.",
+        "The excerpt does not derive chronology, time, a physical carrier or performed witnessing."
+      ],
+      "relationship_to_current_omega": [
+        "TorsorAndOperations and current foundational slices already investigate operations versus positions; use as conceptual reference and admission audit."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "ana_library",
+      "file": "04_higher_category_and_cohomology/LIB-020697_on_the_category_theoretic.md",
+      "absolute_path": "C:\\.ana\\library\\04_higher_category_and_cohomology\\LIB-020697_on_the_category_theoretic.md",
+      "sha256": "1c6231a41d16a87455dda860fa6df88425c4bb3cb1a199a482b3e061325466fd",
+      "bytes": 25909,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 85,
+            "end": 140
+          },
+          {
+            "start": 218,
+            "end": 360
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "The manuscript separates interpreted objects, semantic arrows, global/generalized names and internal inhabitedness. Its central concrete example is the sheaf of local sections of the connected double cover of the circle: local inhabitedness does not provide a global section.",
+      "why_relevant": "Relevant to the distinction between supplied names, local existence, global choice and observer-visible identity. A bounded local-versus-global selection example may help articulate an admission contract.",
+      "assumptions": [
+        "A declared semantic environment, terminal object and global elements; topos/internal-language structure is additional.",
+        "For the no-global-section example use the specific connected double cover z maps to z squared, with its proof, rather than arbitrary nontrivial covers."
+      ],
+      "limitations": [
+        "The broad pairwise/collective independence theorem is not established by the selected examples alone; recoverability must fix precisely what data and functors are retained.",
+        "The source states a general nontrivial covering has no section. That is too broad without conditions: a covering can contain a trivial sheet alongside a nontrivial component and admit a global section.",
+        "No topos or covering formalization was built, and the source does not establish ontological existence or consciousness."
+      ],
+      "relationship_to_current_omega": [
+        "ObserverDescent already separates compatible local sections from admissible global unions. A new proposal must identify a concrete missing task rather than rebrand that result."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "ana_library",
+      "file": "04_higher_category_and_cohomology/LIB-020776_sheaf_theoretic_planning.md",
+      "absolute_path": "C:\\.ana\\library\\04_higher_category_and_cohomology\\LIB-020776_sheaf_theoretic_planning.md",
+      "sha256": "874ce781ac5225410a5b472debf7b70ba8e1b37d34886fd14436c8da315dc0f4",
+      "bytes": 29336,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 87,
+            "end": 101
+          },
+          {
+            "start": 122,
+            "end": 225
+          },
+          {
+            "start": 380,
+            "end": 430
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "The manuscript proposes histories as sheaves on interval inclusions, actions as natural transformations, memory/world/goal comparisons and sheaf-Laplacian consensus diagnostics. Selected later claims concern compilation to finite planning and cohomological diagnosis.",
+      "why_relevant": "Useful as an explicitly limited source of restriction/naturality obligations for persistent histories, and as a counterexample to treating sheaf vocabulary as automatic implementation or correctness.",
+      "assumptions": [
+        "An admitted interval category and coverage satisfying topology axioms, actual restriction maps, a sheaf property and a declared history/action interpretation.",
+        "Linear spectral claims additionally require vector-space stalks, chosen inner products and a defined differential."
+      ],
+      "limitations": [
+        "Linear Laplacian nullity gives the dimension of a kernel/global-section space under stated conditions, not the number of its sections.",
+        "Nonzero H0 is not in itself proof of mutually exclusive states or planning failure; it can simply mean nonzero compatible global data exists.",
+        "The selected runtime/scalability claims were not rerun; natural-transformation actions and interval semantics remain supplied modeling choices.",
+        "This is not a derivation of time or persistence from an uninterpreted mark."
+      ],
+      "relationship_to_current_omega": [
+        "Existing ObserverDescent already checks gluing/admissibility and existing Obstruction separates closure from repair. Consider only a separately agreed temporal-interface specialization if needed."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    },
+    {
+      "source": "ana_library",
+      "file": "04_higher_category_and_cohomology/LIB-020978_capability_sheaves_for_co.md",
+      "absolute_path": "C:\\.ana\\library\\04_higher_category_and_cohomology\\LIB-020978_capability_sheaves_for_co.md",
+      "sha256": "eca28974279241b89a602374ef0de1d910e54b565c69f625e1497db7e22635b2",
+      "bytes": 63667,
+      "relevant": 1,
+      "review_method": "semantic_selected_sections",
+      "semantic_review_extent": {
+        "unit": "one-based inclusive line ranges in the exact hashed UTF-8 text",
+        "ranges": [
+          {
+            "start": 96,
+            "end": 215
+          },
+          {
+            "start": 921,
+            "end": 985
+          }
+        ],
+        "whole_document_read": false,
+        "remaining_text": "Covered only by the separate automated full-content screen, not semantic review."
+      },
+      "summary": "The source constructs finite typed behavior signatures and overlap field projections for agent-harness components. Exact CSP acceptance is kept separate from a linearized cohomology diagnostic. Its abstract reports a constant-cokernel-score failure, candidate-indexed repair, and no supported real-repository advantage over matched controls.",
+      "why_relevant": "A strong finite specification example for normal forms over typed local evidence, complete overlap registration and admissible global behavior. The constant-class observation is a useful guard against scoring candidates by a quotient that is mathematically unchanged.",
+      "assumptions": [
+        "Explicit finite stalks, registered useful subsets, literal restriction projections and all overlaps required for the gluing claim.",
+        "A separately defined linearization and relative quotient are diagnostics; exact semantic CSP remains the acceptance criterion."
+      ],
+      "limitations": [
+        "Experimental counts, p-values, source-aware patches, official executions and sealed-split status are source-reported historical claims, not current externally verified facts.",
+        "The local abstract explicitly says exact CSP matches the controlled quotient and the discovery gate fails; do not claim general cohomological superiority.",
+        "The augmented-feasibility proof assumes a sheaf and complete overlap registration; it does not derive those assumptions from local scores."
+      ],
+      "relationship_to_current_omega": [
+        "Compare with ObserverDescent constrained_glue_iff_union_admissible and BehavioralQuotient before declaring novelty. Potentially useful new work is a small finite typed fixture and a constant-score rejection check, subject to agreement."
+      ],
+      "publication_verification": "No external provenance/publication verification performed; identities, dates and reported results are local source assertions."
+    }
+  ]
+}
