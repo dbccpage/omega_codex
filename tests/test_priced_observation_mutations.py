@@ -15,6 +15,22 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "lean4/PricedObservation.lean"
 
+# Independent boundary cases for the exported Bellman choices. A finite zero-cost
+# problem still needs an action; resolved and infeasible rows must have none.
+REGRESSION_FIXTURES = """
+namespace OmegaCodex.PricedObservation.ChoiceRegression
+def freeSplit : Instance 2 1 Nat Nat Nat where
+  report := fun _ => 0
+  question := fun x => x.val
+  meas := fun _ x => x.val
+  price := fun _ => 0
+  den := 1
+example : pick freeSplit (states 2) = some 0 := by decide
+example : pick { freeSplit with question := fun _ => 0 } (states 2) = none := by decide
+example : pick Witness.submittedInfeasible [0, 4] = none := by decide
+end OmegaCodex.PricedObservation.ChoiceRegression
+"""
+
 MUTATIONS = {
     "M01_T1_hits_every_member_instead_of_some": [
         "Unresolved inst x y → ∃ i ∈ S, i ∈ separators inst x y := by",
@@ -92,6 +108,14 @@ MUTATIONS = {
         "def adaptiveOpt : Cost := maxList ((states n).map fun x => V inst (fiber inst x))",
         "def adaptiveOpt : Cost := V inst (states n)",
     ],
+    "M20_choose_an_action_at_a_resolved_leaf": [
+        "  if qconst inst C then none else\n",
+        "  if false then none else\n",
+    ],
+    "M21_choose_an_action_when_infeasible": [
+        "    if V inst C = .inf then none else\n",
+        "    if False then none else\n",
+    ],
 }
 
 
@@ -119,7 +143,7 @@ class PricedObservationMutationTests(unittest.TestCase):
         tmp = Path(tempfile.mkdtemp())
         try:
             path = tmp / "PricedObservationMutant.lean"
-            path.write_text(text, encoding="utf-8")
+            path.write_text(text + REGRESSION_FIXTURES, encoding="utf-8")
             return subprocess.run(["lean", str(path)], cwd=ROOT, env=self.env,
                                   capture_output=True, text=True, encoding="utf-8")
         finally:

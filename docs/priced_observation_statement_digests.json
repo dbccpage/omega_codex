@@ -2,9 +2,9 @@
   "AuthorityEffect": "None",
   "module": "PricedObservation",
   "source": "lean4/PricedObservation.lean",
-  "source_sha256": "4f97f7ac2c76776557ceb91d424c0b3abbd771e164ae919509a23f04b29dcd5b",
+  "source_sha256": "5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d",
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "method": "sha256 of whitespace-normalized `#check @name` (theorems) or `#print name` (definitions) output, with pp.fullNames true",
   "declarations": [
     {
@@ -460,7 +460,7 @@
     {
       "name": "OmegaCodex.PricedObservation.pick",
       "kind": "def",
-      "sha256": "e68d303341475141c357909397dc5bbdb27c9a4d28fa6973836678a382b2105c"
+      "sha256": "4622d296780610e1d9ac4ba741378e01c6f8bd42f455d7bf1b9a2cecb25a51b3"
     },
     {
       "name": "OmegaCodex.PricedObservation.optTree",

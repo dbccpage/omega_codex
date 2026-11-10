@@ -88,7 +88,8 @@ on each report fiber), the class is all trees `Tree k M`, the measure is worst-c
   shelf with non-splitting options valued `∞`. The two minima are equal by definition of `∞`
   as the identity of `min`.
 - Ties: `pick` takes the first minimizing instrument in shelf order, the least index, as the
-  Rust reference does. The fixed table lists subsets in `subsets` order, not mask order;
+  Rust reference does. Resolved and infeasible rows return `none`, including resolved
+  rows with zero-priced measurements. The fixed table lists subsets in `subsets` order, not mask order;
   `fixedOpt` is a value, and no fixed tie-break is claimed.
 - The source's prices are positive rationals. Here they are numerators over `den`; T1–T7
   hold for any natural prices, including zero, and T0 needs only `c > 0`.
@@ -126,3 +127,22 @@ python3 -m unittest discover -s tests
 The receipt check verified 99 theorems; all 19 statement mutations failed to compile and the
 original compiled; the digest table matched 154 declarations; the full unit suite ran 546
 tests with 67 skipped (the gated Lean-mutation suites) and no failures.
+
+### Review repair, 2026-11-10
+
+The original `pick` searched for an option equal to `V(C)` even when `V(C)` was
+infinite. For `Witness.submittedInfeasible` on indices `[0, 4]`, it returned
+`some 0` although that measurement does not split the pair. It also returned an
+action on an already-resolved set when a zero-priced measurement split that set.
+The Bellman table now records `none` for both kinds of row, as required by the
+source's terminal and infeasible certificate cases. A feasible, unresolved
+zero-cost problem still returns its minimizing measurement.
+
+The repair adjusts `pick` and the affected proofs without changing any of the 99
+theorem statements or their axiom dependencies. The source-bound receipt and
+statement-digest table were regenerated; only the `pick` declaration digest
+changed. Local Windows checks passed the pinned Lean build, all 99 theorem receipt
+checks, all 154 declaration digests, and 21 statement mutations. Three independent
+boundary examples check an unresolved free measurement, a resolved free
+measurement, and the documented infeasible pair. The latter two examples fail
+by `decide` on the original source and pass on the repaired source.

@@ -864,10 +864,13 @@ section Upper
 variable {n k : Nat} {P A M : Type} [DecidableEq P] [DecidableEq A] [DecidableEq M]
 variable (inst : Instance n k P A M)
 
-/-- The chosen measurement at `C`: the first instrument, in shelf order, whose Bellman
-option equals `V(C)`. This is the tie-break of the Rust reference (least index). -/
+/-- The chosen measurement at a nonterminal, feasible `C`: the first instrument, in shelf
+order, whose Bellman option equals `V(C)`. Resolved and infeasible rows have no action.
+This is the tie-break of the Rust reference (least index). -/
 def pick (C : List (Fin n)) : Option (Fin k) :=
-  (shelf k).find? fun i => decide (option inst (V inst) C i = V inst C)
+  if qconst inst C then none else
+    if V inst C = .inf then none else
+      (shelf k).find? fun i => decide (option inst (V inst) C i = V inst C)
 
 /-- The strategy built by choosing a minimizing measurement at every node. -/
 def optTree : Nat → List (Fin n) → Tree k M
@@ -914,10 +917,13 @@ theorem optTree_spec : ∀ (f : Nat) (C : List (Fin n)) (v : Nat), C.length ≤ 
       obtain ⟨i0, _, hi0⟩ := List.mem_map.mp (minList_attained hV')
       cases hp : pick inst C with
       | none =>
-        have := List.find?_eq_none.mp hp i0 (mem_shelf i0)
+        have hp' : (shelf k).find? (fun i => decide (option inst (V inst) C i = V inst C)) = none := by
+          simpa [pick, hq, hV] using hp
+        have := List.find?_eq_none.mp hp' i0 (mem_shelf i0)
         exact absurd (decide_eq_true (hi0.trans hV.symm)) this
       | some j =>
-        have hp' : (shelf k).find? (fun i => decide (option inst (V inst) C i = V inst C)) = some j := hp
+        have hp' : (shelf k).find? (fun i => decide (option inst (V inst) C i = V inst C)) = some j := by
+          simpa [pick, hq, hV] using hp
         have h1 := List.find?_some hp'
         have h2 : option inst (V inst) C j = V inst C := of_decide_eq_true h1
         have hj : option inst (V inst) C j = .fin v := h2.trans hV
@@ -1426,6 +1432,15 @@ theorem optimalStrategy_scale (hc : 0 < c) (σ : P → Tree k M) :
 so the strategy returned as data is unchanged. -/
 theorem pick_scale (hc : 0 < c) (C : List (Fin n)) : pick (scaleBy c inst) C = pick inst C := by
   unfold pick
+  have hq : qconst (scaleBy c inst) C = qconst inst C := rfl
+  have hinf : (V (scaleBy c inst) C = .inf) ↔ V inst C = .inf := by
+    rw [V_scale]
+    cases V inst C <;> simp [Cost.scale]
+  simp only [hq, hinf]
+  split
+  · rfl
+  split
+  · rfl
   congr 1
   funext i
   have ho : option (scaleBy c inst) (V (scaleBy c inst)) C i = (option inst (V inst) C i).scale c := by
@@ -1516,6 +1531,11 @@ theorem bellmanTable_complete (g : Fin n → Bool) :
 /-- A chosen measurement is a minimizing option. -/
 theorem pick_spec {C : List (Fin n)} {i : Fin k} (h : pick inst C = some i) :
     option inst (V inst) C i = V inst C := by
+  unfold pick at h
+  split at h
+  · cases h
+  split at h
+  · cases h
   have hp : (shelf k).find? (fun j => decide (option inst (V inst) C j = V inst C)) = some i := h
   have h1 := List.find?_some hp
   exact of_decide_eq_true h1
