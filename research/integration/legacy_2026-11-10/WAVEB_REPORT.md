@@ -1,6 +1,6 @@
 # Wave B integration report (LGGR, PFP, CW)
 
-Date: 2026-11-10. Base: origin/main `6c70ac0`, the commit the ids were assigned against. Branch: `claude/project-thread-5gm1tz`; pull request: the draft pull request opened from this branch. Toolchain: Lean 4.33.0, core only, built with `lake`. Legacy sources, read-only: `local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11` (LGGR), `proposal_fidelity_protocol_pfp@8050c66900899771766f33e8f5fdd200b7dd9120` (PFP), `cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@15df75f8c153e30a7f5902447fef7e310ed10b2d` (CW). Specification: `research/integration/legacy_2026-11-10/waveB.json`.
+Date: 2026-11-10. Base: origin/main `6c70ac0`, the commit the ids were assigned against. Branch: `claude/project-thread-5gm1tz`; pull request: #36 (draft). Toolchain: Lean 4.33.0, core only, built with `lake`. Legacy sources, read-only: `local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11` (LGGR), `proposal_fidelity_protocol_pfp@8050c66900899771766f33e8f5fdd200b7dd9120` (PFP), `cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@15df75f8c153e30a7f5902447fef7e310ed10b2d` (CW). Specification: `research/integration/legacy_2026-11-10/waveB.json`.
 
 ## 1. Result
 
@@ -555,7 +555,26 @@ Changes outside the files the prompt lists, for the author to accept or reject:
 
 Run in the cloud session on the branch, Lean 4.33.0. GitHub Actions was not starting jobs on this repository, so the `run:` steps of `.github/workflows/verify-genesis.yml` were run locally, one job at a time, each step with the environment the workflow gives it (checkout and toolchain installation steps are skipped; the build step is `lake build`). Times are wall-clock on the cloud machine.
 
-- (results are in the pull request text)
+- `CI job offline-verification, step "Verify preserved record"`: exit 0 in 3s
+- `CI job offline-verification, step "Validate derivation DAG"`: exit 0 in 0s
+- `CI job offline-verification, step "Test corruption and answer misassociation"`: exit 0 in 1m41s (698 unittest tests in 1 run(s))
+- `CI job offline-verification, step "Run code/python/tests suite and verify failing test rejection"`: exit 0 in 8s (pytest: 484 passed, 5 skipped)
+- `CI job offline-verification, step "Run Rust kernel test suite (debug and release)"`: exit 0 in 3s (cargo: 18 passed, 0 failed)
+- `CI job primitive-difference, step "Build the dependency-free Lean module (lean-action build: lake build)"`: exit 0 in 0s
+- `CI job primitive-difference, step "Check every theorem and its axiom dependencies"`: exit 0 in 4m02s
+- `CI job primitive-difference, step "Strict compiled-artifact coverage and Lean-bound receipt verification"`: exit 0 in 14s (pytest: 8 passed)
+- `CI job primitive-difference, step "Prove receipt gate rejects compilable theorem removal and weakening"`: exit 0 in 2m00s (12 unittest tests in 1 run(s))
+- `CI job primitive-difference, step "Prove OccurrenceLadder statement mutations fail to compile"`: exit 0 in 12s (2 unittest tests in 1 run(s))
+- `CI job primitive-difference, step "Prove legacy wave 1 statement mutations fail to compile"`: exit 0 in 45s (16 unittest tests in 8 run(s))
+- `CI job primitive-difference, step "Legacy wave 2 statement mutations fail to compile"`: exit 0 in 6m24s (39 unittest tests in 19 run(s))
+- `CI job primitive-difference, step "Prove PricedObservation (Codex slice C) statement mutations fail and digests match"`: exit 0 in 1m39s (4 unittest tests in 2 run(s))
+- `CI job primitive-difference, step "LGGR/PFP/CW wave A statement mutations fail to compile"`: exit 0 in 1m04s (16 unittest tests in 8 run(s))
+- `CI job primitive-difference, step "LGGR/PFP/CW wave B statement mutations fail to compile"`: exit 0 in 8m27s (111 unittest tests in 17 run(s))
+- `CI job primitive-difference, step "Check Omega admission replay against WDP histories"`: exit 0 in 1m50s (4 unittest tests in 1 run(s))
+- `lint script of the lead, kept in the session and not in the repository (files, line endings, revision hashes against the three pins, the retired label, claim-hygiene words in docstrings and node text, theorem lists against the files, the axiom census)`: ALL OK for the 18 slices
+- `hosted checks on the pull request (GitHub Actions)`: both jobs end after 3 seconds with no runner assigned, on this branch and on main since 2026-11-10 09:06 UTC; re-run once with the same result; not caused by this change
+
+Job time. The `primitive-difference` steps took 26m38s here with the Lean build already cached; the wave B mutation step is 8m27s of that. The job has `timeout-minutes: 25`. The last green hosted run (main `a1d892f`) took 20m03s before the PricedObservation, wave A and wave B steps existed, and its steps ran about 1.2 to 1.4 times slower than the same steps here, so the hosted job will pass the limit once Actions runs again. The limit is not changed by this wave; the decision is the author's.
 
 Text lint: the claim-hygiene words of the validator and of the catalog generator do not occur in the new docstrings, node texts or edge notes; the retired four-letter label occurs nowhere in the added lines; every revision hash in the new files is one of the three pins; the regenerated catalog files keep their line endings.
 
