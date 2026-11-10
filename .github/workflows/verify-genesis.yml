@@ -112,7 +112,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 182, f"Expected 182 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 183, f"Expected 183 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -156,6 +156,7 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p test_obstruction_readings_mutations.py -v
           python3 -m unittest discover -s tests -p test_obstruction_protocol_witnesses_mutations.py -v
+          python3 -m unittest discover -s tests -p test_gauge_cost_distance_mutations.py -v
           python3 -m unittest discover -s tests -p test_triangle_blindness_mutations.py -v
           python3 -m unittest discover -s tests -p test_two_relation_change_cost_mutations.py -v
           python3 -m unittest discover -s tests -p test_local_strategy_capacity_mutations.py -v

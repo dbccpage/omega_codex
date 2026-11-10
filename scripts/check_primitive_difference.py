@@ -845,6 +845,11 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("WitnessedDifference.ObstructionReadings", "WitnessedDifference.PairExcessCost"),
     },
+    "WitnessedDifference.GaugeCostDistance": {
+        "namespace": "WitnessedDifference.GaugeCostDistance.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.PairExcessCost", "WitnessedDifference.MarkedGaugeTransport"),
+    },
     "WitnessedDifference.TriangleBlindness": {
         "namespace": "WitnessedDifference.TriangleBlindness.",
         "allowed_axioms": {"propext", "Quot.sound"},
@@ -1096,6 +1101,7 @@ RECEIPTS = {
     # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
     "WitnessedDifference.ObstructionReadings": "docs/wdp_obstruction_readings_verification.json",
     "WitnessedDifference.ObstructionProtocolWitnesses": "docs/wdp_obstruction_protocol_witnesses_verification.json",
+    "WitnessedDifference.GaugeCostDistance": "docs/wdp_gauge_cost_distance_verification.json",
     "WitnessedDifference.TriangleBlindness": "docs/wdp_triangle_blindness_verification.json",
     "WitnessedDifference.TwoRelationChangeCost": "docs/wdp_two_relation_change_cost_verification.json",
     "LocalStrategyCapacity": "docs/local_strategy_capacity_verification.json",
