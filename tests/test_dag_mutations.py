@@ -327,19 +327,19 @@ class DagParentReferencingMutationTests(DagMutationAndRecoveryBase):
         def mut(d: dict) -> None:
             for n in d["nodes"]:
                 if n["id"] == "DER-01":
-                    n["title"] += " References OWE-99 in title."
+                    n["title"] += " References DER-999 in title."
                     break
 
         def rev(d: dict) -> None:
             for n in d["nodes"]:
                 if n["id"] == "DER-01":
-                    n["title"] = n["title"].replace(" References OWE-99 in title.", "")
+                    n["title"] = n["title"].replace(" References DER-999 in title.", "")
                     break
 
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Dangling node reference 'OWE-99' in node\[DER-01\]\.title",
+            r"Dangling node reference 'DER-999' in node\[DER-01\]\.title",
         )
 
     def test_dangling_node_reference_in_node_statement_fails_and_recovers(self) -> None:

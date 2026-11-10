@@ -56,6 +56,15 @@ class DerivationDagTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Dangling node reference 'OWE-11'"):
             validator.validate_dag_data(mutated, root=ROOT)
 
+    def test_three_digit_node_references_are_validated(self) -> None:
+        valid_ids = {node["id"] for node in self.data["nodes"]}
+        validator.check_node_id_references("Uses DER-100 and DER-113.", valid_ids, "fixture")
+        for ref in ("DER-999", "OWE-100", "IMG-100", "DER-1000"):
+            with self.subTest(ref=ref):
+                with self.assertRaisesRegex(ValueError, "Dangling node reference"):
+                    validator.check_node_id_references(f"Uses {ref}.", valid_ids, "fixture")
+        validator.check_node_id_references("formerly DER-999", valid_ids, "fixture")
+
     def test_missing_theorem_in_receipt_fails_closed(self) -> None:
         mutated = copy.deepcopy(self.data)
         for node in mutated["nodes"]:

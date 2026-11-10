@@ -56,7 +56,7 @@ FORBIDDEN_REGEX = re.compile(
     re.IGNORECASE,
 )
 
-NODE_ID_REF_REGEX = re.compile(r"(?<!formerly )\b(?:OWE|DER|IMG)-\d{2}\b")
+NODE_ID_REF_REGEX = re.compile(r"(?<!formerly )\b(?:OWE|DER|IMG)-\d{2,}\b")
 
 
 def sha256_file(path: Path) -> str:
