@@ -9,7 +9,8 @@ Source: 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, file
 `no_recovery_modulus_unbounded`, `trivial_ker_allGreen_implies_sound`,
 `id_allGreen_implies_I_zero`, `idCon_ker_trivial`, `Iof_zero_iff`, `nat_gap`,
 `gap_splits`, `obs_le_mass`, `disjoint_fragment`). This module is a Lean 4.33 core-only
-reconstruction with no import; it is written fresh, not copied.
+reconstruction with no import; its definitions follow the legacy shapes and its statements
+and proofs are restated (see the copy note below).
 
 Counterparts written over the external math library (archival copies inside Omega, read-only, not imported and not
 edited): `atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean`

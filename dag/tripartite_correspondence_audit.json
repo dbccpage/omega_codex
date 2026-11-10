@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 307 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 276 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 311 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 280 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 276 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 280 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 12 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 307,
-    "perfected_count": 276,
+    "total_nodes": 311,
+    "perfected_count": 280,
     "conditionally_perfected_count": 4,
     "non_perfected_count": 27,
     "bucket_counts": {
-      "DERIVED": 281,
+      "DERIVED": 285,
       "OWED": 16,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 280,
+      "lean_verified": 284,
       "lean_partial": 3,
       "lean_missing": 24,
-      "python_verified": 295,
+      "python_verified": 299,
       "python_missing": 12,
       "rust_mechanized": 42,
-      "prose_documented": 307,
+      "prose_documented": 311,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 3621,
-    "lean_formalized_total_modules": 178,
-    "python_unique_check_scripts": 49,
-    "python_mechanized_nodes_count": 295,
+    "lean_formalized_total_theorems": 3889,
+    "lean_formalized_total_modules": 182,
+    "python_unique_check_scripts": 53,
+    "python_mechanized_nodes_count": 299,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -311,7 +311,11 @@
     "DER-105",
     "DER-106",
     "DER-107",
-    "DER-108"
+    "DER-108",
+    "DER-109",
+    "DER-110",
+    "DER-111",
+    "DER-112"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -24650,6 +24654,248 @@
     },
     {
       "id": "DER-95",
+      "code": "H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Obstruction Readings on a Named One-Relation Change System: Local Cause vs Outcome, Refuse vs Perform, Injective Renaming, and Two Cost Measures",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ObstructionReadings",
+          "source_file": "lean4/WitnessedDifference/ObstructionReadings.lean",
+          "receipt_file": "docs/wdp_obstruction_readings_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 83,
+          "theorems": [
+            "mem_dedup",
+            "dedup_nodup",
+            "dedup_of_nodup",
+            "dedup_idem",
+            "length_dedup_le",
+            "dedup_map",
+            "dedup_filter",
+            "nodup_filter",
+            "hasXrx_iff_any",
+            "hasXrx_iff_not_loopFree",
+            "loopFree_iff_not_hasXrx",
+            "mem_identify",
+            "adding_xrx_obstructed",
+            "hasXrx_identify_iff",
+            "m1_imp_m2",
+            "m1_iff_m2_of_loopFree",
+            "loopy_disagree",
+            "Step17.loopFree_out",
+            "merge_mem_filter",
+            "Step17.wf",
+            "Step17.nonempty",
+            "Step17.names_stay_merged",
+            "Step17.nodup",
+            "Reach17.toReachAll",
+            "Reach17.loopFree",
+            "ReachAll.wf",
+            "ReachAll.nonempty",
+            "ReachAll.names_stay_merged",
+            "ReachAll.nodup",
+            "ReachAll.zero_eq",
+            "ReachAll.one_step",
+            "given_fixture",
+            "no_xrx_unobstructed",
+            "identify_given_eq",
+            "reach_cleared",
+            "reach_oneTerm",
+            "refusal_does_not_enter",
+            "perform_first_givenA",
+            "merge_eq_left_iff",
+            "remove_first_eq_perform_first",
+            "remove_first_needs_loopFree",
+            "miss_le_one",
+            "miss_of_mem",
+            "miss_le_of_subset",
+            "miss_remove_of_ne",
+            "miss_identify",
+            "identify_keeps_apart",
+            "size_remove",
+            "size_identify",
+            "Step17.costA_le",
+            "Step17.costB_le",
+            "Reach17.costA_le",
+            "Reach17.costB_le",
+            "cost_lower_bound_A",
+            "cost_lower_bound_B",
+            "cost_bound_fails_A",
+            "cost_bound_fails_B",
+            "cost_bound_attained",
+            "Reach17.arb_gone",
+            "arb_not_gone",
+            "renamePair_injective",
+            "mem_rename_T",
+            "mem_rename_A",
+            "filter_ne_map",
+            "rename_remove",
+            "merge_rename",
+            "rename_identify",
+            "rename_commutes",
+            "obstructedM1_cast",
+            "Step17.renamed_obstructedM1",
+            "hasXrx_rename",
+            "loopFree_rename",
+            "Reach17.rename",
+            "ReachAll.rename",
+            "rename_needs_injective",
+            "rename_succ_fixture",
+            "Step17.merged_names_has_xrx",
+            "merged_needs_two",
+            "fewest_unique",
+            "fewest_cleared",
+            "fewest_oneTerm",
+            "fewest_depends_on_listing",
+            "additions_diverge"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_obstruction_readings_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-96",
+      "code": "H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Refusal Memory and Cross-Relation Guard: Two Obstruction Protocols and What Each Does Not Keep Out",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ObstructionProtocolWitnesses",
+          "source_file": "lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean",
+          "receipt_file": "docs/wdp_obstruction_protocol_witnesses_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 28,
+          "theorems": [
+            "written_spec",
+            "perform_loopFree",
+            "ReachRM.zero_eq",
+            "ReachRM.one_step",
+            "StepRM.loop_only_by_override",
+            "one_attempt_no_loop",
+            "refusal_step_iff",
+            "second_attempt_performs",
+            "performed_within_double",
+            "two_attempt_difference",
+            "two_attempt_add_loop",
+            "one_attempt_fixtures",
+            "attempts_exceed_changes",
+            "idle_attempt",
+            "StepG.toStep",
+            "ReachG.toReach",
+            "StepGEdit.toStepG",
+            "ReachGEdit.toReachG",
+            "disjoint_iff_not_overlapping",
+            "add_keeps_disjoint",
+            "StepGEdit.disjoint",
+            "StepG.disjoint_or_identify",
+            "ReachGEdit.disjoint",
+            "overlapping_unreachable_without_identification",
+            "guard_blocks_addition",
+            "sPre_reached",
+            "identification_bypasses_guard",
+            "overlap_reached_from_empty"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_obstruction_protocol_witnesses_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S4_retention_state_bit",
+          "M1_carrier_multiplicity",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-97",
       "code": "H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS",
       "bucket": "DERIVED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
@@ -24731,7 +24977,7 @@
       }
     },
     {
-      "id": "DER-96",
+      "id": "DER-98",
       "code": "H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE",
       "bucket": "DERIVED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
@@ -24836,7 +25082,117 @@
       }
     },
     {
-      "id": "DER-97",
+      "id": "DER-99",
+      "code": "L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Coloured Radius-d Window Capacity Bound, Finite-Alphabet Local Strategy Class Exclusion and 2^w Signature Capacity (N21-N22)",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "LocalStrategyCapacity",
+          "source_file": "lean4/LocalStrategyCapacity.lean",
+          "receipt_file": "docs/local_strategy_capacity_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 45,
+          "theorems": [
+            "collision_of_lt",
+            "collision_forced_iff",
+            "digit_split",
+            "encode_lt",
+            "encode_inj",
+            "mem_ball_iff",
+            "ball_left_clipped",
+            "window_on_chain",
+            "colourBall_length",
+            "colourBall_bounded",
+            "local_view_blind",
+            "colour_window_collision",
+            "capacity_bound",
+            "point_code_local",
+            "colour_bound_needed",
+            "locality_needed",
+            "mod_separates",
+            "local_view_can_separate",
+            "radius_one_separates_below_threshold",
+            "baseObstructed_iff",
+            "inherited_obstruction_iff",
+            "all_index_locality_collapses",
+            "clearsOn_of_lt_three",
+            "identityGrade_implies_clears",
+            "strategy_capacity_collision",
+            "clearing_alphabet_lower_bound",
+            "finite_local_not_clears",
+            "g1_class_exclusion",
+            "structuralColour_lt_eight",
+            "bare_clearsOn_iff",
+            "presence_same_kernel",
+            "depthTwo_clearsOn_iff",
+            "bare_classification",
+            "presence_classification",
+            "depthTwo_classification",
+            "stagewise_classification",
+            "valued_classification",
+            "radius_zero_minimum_alphabet",
+            "radiusTwo_classification",
+            "class_nonvacuity",
+            "clears_does_not_imply_not_fires",
+            "bits_length",
+            "bits_inj",
+            "signature_capacity",
+            "signature_capacity_exact"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_local_strategy_capacity_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N21",
+            "N22"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-100",
       "code": "L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT",
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
@@ -24959,7 +25315,7 @@
       }
     },
     {
-      "id": "DER-98",
+      "id": "DER-101",
       "code": "L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2",
       "bucket": "DERIVED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
@@ -25046,7 +25402,7 @@
       }
     },
     {
-      "id": "DER-99",
+      "id": "DER-102",
       "code": "L57-NINE-READINGS-MATRIX",
       "bucket": "DERIVED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
@@ -25254,7 +25610,7 @@
       }
     },
     {
-      "id": "DER-100",
+      "id": "DER-103",
       "code": "L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE",
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
@@ -25336,7 +25692,7 @@
       }
     },
     {
-      "id": "DER-101",
+      "id": "DER-104",
       "code": "L57-REGIME4-RENAMING-ISO4-TRANSPORT",
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
@@ -25462,7 +25818,185 @@
       }
     },
     {
-      "id": "DER-102",
+      "id": "DER-105",
+      "code": "L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "RungRegime Isomorphism with Rules and Sorted Requirements: Component Counts on Clean Regimes, Separability, Demand and Exhaustion Transport, and Matched-History First Counts",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RungIso",
+          "source_file": "lean4/WitnessedDifference/RungIso.lean",
+          "receipt_file": "docs/wdp_rung_iso_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 112,
+          "theorems": [
+            "collapsed_iff_not_separable",
+            "separable_ne",
+            "plug_args_lt",
+            "plug_eq_of_no_hole",
+            "wfCtx_of_plug_mem",
+            "collapsed_iff_collapsedRung",
+            "collapsed_differs_off_wf",
+            "sortPair_sorted",
+            "sortPair_map",
+            "reqs_carried_unordered",
+            "wf_reqs_sorted",
+            "iso_equivalence",
+            "refl_needs_sorted_reqs",
+            "dmap_inj",
+            "fmap_inj",
+            "nodup_map_of_inv",
+            "remove_one",
+            "length_le_of_nodup_sub",
+            "count_le_of_inv",
+            "range_nodup",
+            "data_le",
+            "forms_le",
+            "iso_data",
+            "iso_forms",
+            "map_inv",
+            "insts_le",
+            "rules_le",
+            "reqs_le",
+            "components_iso",
+            "size_iso",
+            "insts_need_nodup",
+            "insts_need_wf",
+            "rules_need_nodup",
+            "rules_need_wf",
+            "reqs_need_nodup",
+            "reqs_need_wf",
+            "bool_cleanness_lacks_wf",
+            "plug_cmap",
+            "wfCtx_cmap",
+            "cmap_symm_cmap",
+            "derivable_fwd",
+            "derivable_imap",
+            "derivable_cmap",
+            "separable_fwd",
+            "separable_iso",
+            "collapsed_iso",
+            "separable_symm",
+            "collapsed_symm",
+            "demand_label_ne_free",
+            "honour_symm",
+            "honour_iso",
+            "uniform_preserved",
+            "demand_transport",
+            "hasDemand_fwd",
+            "hasDemand_iso_of_uniform",
+            "uniform_inhabited",
+            "no_demand_below_two",
+            "demand_instances",
+            "swap_pair_clean",
+            "ctx_of_single_unary",
+            "uniform_needed",
+            "any_range_of_inv",
+            "unary_derivable_iso",
+            "unarySeparated_iso",
+            "holdsTwoBool_iso",
+            "formExhaustedBool_iso",
+            "demandAtPair_iso_of_uniform",
+            "hasDemandBool_iso_of_uniform",
+            "holdsTwo_iso",
+            "exhausted_iff_not_distinguishes",
+            "holdsTwo_iff_distinguishes",
+            "distinguishes_fwd",
+            "distinguishes_iso",
+            "exhausted_iso",
+            "exhausted_of_rule",
+            "exhausted_of_no_inst",
+            "exhausted_of_le_one",
+            "transport_needs_admitted",
+            "exhaustion_instances",
+            "unarySeparated_separable",
+            "unary_reading_differs",
+            "step_cases",
+            "mem_insertNew",
+            "nodup_insertNew",
+            "getD_append_lt",
+            "wf_step",
+            "dupfree_step",
+            "reqs_sorted_step",
+            "clean_step",
+            "replay_invariant",
+            "wf_replay",
+            "clean_replay",
+            "no_return_to_class",
+            "base_regimes_clean",
+            "replay_append",
+            "related_symm",
+            "matched_symm",
+            "related_of_sorted",
+            "matched_refl",
+            "matched_refl_needs_sorted_reqs",
+            "demandAt_fwd",
+            "demandAt_matched",
+            "first_demand_matched_of_uniform",
+            "matched_first_counts_equal",
+            "swap_histories_matched",
+            "swap_histories_first_count",
+            "first_count_needs_uniform",
+            "replay_renameSupply",
+            "stateAt_renameSupply",
+            "first_demand_renameSupply",
+            "firstDemandIndexOpt_renameSupply",
+            "only_supply_tokens_inert"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_rung_iso_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-106",
       "code": "L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY",
       "bucket": "DERIVED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
@@ -25566,7 +26100,7 @@
       }
     },
     {
-      "id": "DER-103",
+      "id": "DER-107",
       "code": "L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL",
       "bucket": "DERIVED",
       "layer": "5_INTERNAL_METATHEORY",
@@ -25641,7 +26175,7 @@
       }
     },
     {
-      "id": "DER-104",
+      "id": "DER-108",
       "code": "L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD",
       "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
@@ -25739,7 +26273,7 @@
       }
     },
     {
-      "id": "DER-105",
+      "id": "DER-109",
       "code": "L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP",
       "bucket": "DERIVED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
@@ -25828,7 +26362,7 @@
       }
     },
     {
-      "id": "DER-106",
+      "id": "DER-110",
       "code": "L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT",
       "bucket": "DERIVED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
@@ -25918,7 +26452,7 @@
       }
     },
     {
-      "id": "DER-107",
+      "id": "DER-111",
       "code": "L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION",
       "bucket": "DERIVED",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
@@ -26004,7 +26538,7 @@
       }
     },
     {
-      "id": "DER-108",
+      "id": "DER-112",
       "code": "L57-FINITE-COMMUTATOR-TRACE-ALL-N",
       "bucket": "DERIVED",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",

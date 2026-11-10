@@ -105,14 +105,14 @@ jobs:
           use-github-cache: "false"
       - name: Check every theorem and its axiom dependencies
         run: |
-          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer
+          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity LocalStrategyCapacity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer
           python3 - << 'PY'
           import json
           import sys
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 178, f"Expected 178 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 182, f"Expected 182 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -154,13 +154,17 @@ jobs:
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"
         run: |
+          python3 -m unittest discover -s tests -p test_obstruction_readings_mutations.py -v
+          python3 -m unittest discover -s tests -p test_obstruction_protocol_witnesses_mutations.py -v
           python3 -m unittest discover -s tests -p test_triangle_blindness_mutations.py -v
           python3 -m unittest discover -s tests -p test_two_relation_change_cost_mutations.py -v
+          python3 -m unittest discover -s tests -p test_local_strategy_capacity_mutations.py -v
           python3 -m unittest discover -s tests -p test_family_knowledge_mutations.py -v
           python3 -m unittest discover -s tests -p test_pointed_initiality_mutations.py -v
           python3 -m unittest discover -s tests -p test_nine_readings_mutations.py -v
           python3 -m unittest discover -s tests -p test_rule_coverage_blindness_mutations.py -v
           python3 -m unittest discover -s tests -p test_regime4_renaming_mutations.py -v
+          python3 -m unittest discover -s tests -p test_rung_iso_mutations.py -v
           python3 -m unittest discover -s tests -p test_discrete_noether_ladder_mutations.py -v
           python3 -m unittest discover -s tests -p test_diagonal_flip_mutations.py -v
           python3 -m unittest discover -s tests -p test_observer_redundancy_mutations.py -v

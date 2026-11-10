@@ -835,6 +835,16 @@ MODULES = {
         "imports": (),
     },
     # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+    "WitnessedDifference.ObstructionReadings": {
+        "namespace": "WitnessedDifference.ObstructionReadings.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.IdentificationObstruction",),
+    },
+    "WitnessedDifference.ObstructionProtocolWitnesses": {
+        "namespace": "WitnessedDifference.ObstructionProtocolWitnesses.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ObstructionReadings", "WitnessedDifference.PairExcessCost"),
+    },
     "WitnessedDifference.TriangleBlindness": {
         "namespace": "WitnessedDifference.TriangleBlindness.",
         "allowed_axioms": {"propext", "Quot.sound"},
@@ -844,6 +854,11 @@ MODULES = {
         "namespace": "WitnessedDifference.TwoRelationChangeCost.",
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("WitnessedDifference.PairExcessCost",),
+    },
+    "LocalStrategyCapacity": {
+        "namespace": "OmegaCodex.LocalStrategyCapacity.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("ProfilePreorderAndGenerator",),
     },
     "WitnessedDifference.FamilyKnowledge": {
         "namespace": "WitnessedDifference.FamilyKnowledge.",
@@ -869,6 +884,11 @@ MODULES = {
         "namespace": "OmegaCodex.Regime4Renaming.",
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("MinimalSeparation",),
+    },
+    "WitnessedDifference.RungIso": {
+        "namespace": "WitnessedDifference.RungIso.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.WdpBatch9", "WitnessedDifference.WdpBatch10", "WitnessedDifference.WdpBatch11"),
     },
     "WitnessedDifference.DiscreteNoetherLadder": {
         "namespace": "WitnessedDifference.DiscreteNoetherLadder.",
@@ -1074,13 +1094,17 @@ RECEIPTS = {
     "AdmissionAcyclicity": "docs/admission_acyclicity_verification.json",
     "WitnessedDifference.CabelloParity": "docs/wdp_cabello_parity_verification.json",
     # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+    "WitnessedDifference.ObstructionReadings": "docs/wdp_obstruction_readings_verification.json",
+    "WitnessedDifference.ObstructionProtocolWitnesses": "docs/wdp_obstruction_protocol_witnesses_verification.json",
     "WitnessedDifference.TriangleBlindness": "docs/wdp_triangle_blindness_verification.json",
     "WitnessedDifference.TwoRelationChangeCost": "docs/wdp_two_relation_change_cost_verification.json",
+    "LocalStrategyCapacity": "docs/local_strategy_capacity_verification.json",
     "WitnessedDifference.FamilyKnowledge": "docs/wdp_family_knowledge_verification.json",
     "WitnessedDifference.PointedInitiality": "docs/wdp_pointed_initiality_verification.json",
     "WitnessedDifference.NineReadings": "docs/wdp_nine_readings_verification.json",
     "RuleCoverageBlindness": "docs/rule_coverage_blindness_verification.json",
     "Regime4Renaming": "docs/regime4_renaming_verification.json",
+    "WitnessedDifference.RungIso": "docs/wdp_rung_iso_verification.json",
     "WitnessedDifference.DiscreteNoetherLadder": "docs/wdp_discrete_noether_ladder_verification.json",
     "WitnessedDifference.DiagonalFlip": "docs/wdp_diagonal_flip_verification.json",
     "WitnessedDifference.ObserverRedundancy": "docs/wdp_observer_redundancy_verification.json",

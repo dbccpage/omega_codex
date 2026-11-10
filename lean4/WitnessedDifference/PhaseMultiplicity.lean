@@ -66,15 +66,18 @@ where it is needed at `k = 1`; (d) the Gaussian-integer witnesses reuse
 `mu4_realizes_three` ties them to `Realizable 4 3`; (e) the source's `Gauss.lean`
 polarization and fiber lemmas are not carried here.
 
-Provenance. This file is written from the statements, not copied from the source. The
-following still follow the legacy text closely, because they are short: the definitions
-`neg`, `rep`, `Invariant`, `Separates`, `Realizable` (same names and bodies), the one-line
-statements `rep_le`, `rep_eq_self`, `multiplicity_bound`, `realizable_iff`, and the
-`decide` checks `sign_pair`, `mu4_triple`, `mu4_readout_invariant`, `mu4_readout_values`.
-Proofs are restructured: the pigeonhole `distinct_below_card` inducts on the list and shifts
-entries down past the head instead of filtering by the top value; `multiplicity_bound` factors
-the readout through `rep` with `List.map_map` and `List.pairwise_map`; `rep_separates` uses an
-ascending index list `idx` instead of the source's descending list. New here (not in the source):
+Provenance. About a quarter of the code lines equal a line of the source (reviewer's count:
+26 percent). The following follow the legacy text closely: the definitions `neg`, `rep`,
+`Invariant`, `Separates`, `Realizable` (same names and bodies); the statements `rep_le`,
+`rep_eq_self`, `rep_invariant`, `readout_factors`, `rep_separates`, `multiplicity_bound`,
+`realizable_iff`, `finite_order_suffices`; the one-line proofs of `rep_le` and `rep_eq_self`;
+the proof of `realizable_iff`, which is the legacy argument with its index list renamed, and
+the forward half of `three_needs_four`, which reuses it; and the `decide` checks `sign_pair`,
+`mu4_triple`, `mu4_readout_invariant`, `mu4_readout_values`. Restructured proofs: the
+pigeonhole `distinct_below_card` inducts on the list and shifts entries down past the head
+instead of filtering by the top value; `multiplicity_bound` factors the readout through `rep`
+with `List.map_map` and `List.pairwise_map`; `rep_separates` uses an ascending index list
+`idx` where the source uses a descending one. New here (not in the source):
 `neg_cases`, `neg_neg`, `neg_lt`, `rep_cases`, `rep_eq_iff`, `orbit_count`,
 `order_four_boundary`, `invariance_needed`, `index_bound_needed`, `mu4_realizes_three`, the
 `Decidable` instances, and the all-`N` form of `three_needs_four`.
