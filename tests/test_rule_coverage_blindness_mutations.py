@@ -85,7 +85,7 @@ class RuleCoverageBlindnessMutationTests(unittest.TestCase):
             path = tmp / "RuleCoverageBlindness.lean"
             path.write_text(text, encoding="utf-8")
             return subprocess.run(["lean", str(path)], cwd=ROOT, env=self.env,
-                                  capture_output=True, text=True, timeout=600)
+                                  capture_output=True, text=True, encoding="utf-8", timeout=600)
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 

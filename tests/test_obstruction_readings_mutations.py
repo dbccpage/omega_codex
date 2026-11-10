@@ -121,7 +121,7 @@ class ObstructionReadingsMutationTests(unittest.TestCase):
             path = tmp / "ObstructionReadingsMutant.lean"
             path.write_text(text, encoding="utf-8")
             return subprocess.run(["lean", str(path)], cwd=ROOT, env=self.env,
-                                  capture_output=True, text=True)
+                                  capture_output=True, text=True, encoding="utf-8")
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
