@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 320 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 289 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 348 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 317 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 289 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 317 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 12 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 320,
-    "perfected_count": 289,
+    "total_nodes": 348,
+    "perfected_count": 317,
     "conditionally_perfected_count": 4,
     "non_perfected_count": 27,
     "bucket_counts": {
-      "DERIVED": 294,
+      "DERIVED": 322,
       "OWED": 16,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 293,
+      "lean_verified": 321,
       "lean_partial": 3,
       "lean_missing": 24,
-      "python_verified": 308,
+      "python_verified": 336,
       "python_missing": 12,
       "rust_mechanized": 42,
-      "prose_documented": 320,
+      "prose_documented": 348,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 4257,
-    "lean_formalized_total_modules": 191,
-    "python_unique_check_scripts": 64,
-    "python_mechanized_nodes_count": 308,
+    "lean_formalized_total_theorems": 5379,
+    "lean_formalized_total_modules": 219,
+    "python_unique_check_scripts": 94,
+    "python_mechanized_nodes_count": 336,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -324,7 +324,35 @@
     "DER-118",
     "DER-119",
     "DER-120",
-    "DER-121"
+    "DER-121",
+    "DER-122",
+    "DER-123",
+    "DER-124",
+    "DER-125",
+    "DER-126",
+    "DER-127",
+    "DER-128",
+    "DER-129",
+    "DER-130",
+    "DER-131",
+    "DER-132",
+    "DER-133",
+    "DER-134",
+    "DER-135",
+    "DER-136",
+    "DER-137",
+    "DER-138",
+    "DER-139",
+    "DER-140",
+    "DER-141",
+    "DER-142",
+    "DER-143",
+    "DER-144",
+    "DER-145",
+    "DER-146",
+    "DER-147",
+    "DER-148",
+    "DER-149"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -27575,6 +27603,2941 @@
       "admissions_and_bridges": {
         "unpriced_inputs_or_admissions": [
           "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-122",
+      "code": "L57-PROBE-ACQUISITION-COST-EXACT",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Probe Acquisition: Exact n(n-1)/2 Worst-Case Cost, Lower Bound and Complete-Table Sufficiency",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ProbeAcquisition",
+          "source_file": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "receipt_file": "docs/wdp_probe_acquisition_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 32,
+          "theorems": [
+            "isPair_iff",
+            "asked_iff",
+            "run_succ_none",
+            "run_succ_some",
+            "run_mono",
+            "run_length_le",
+            "run_consistent",
+            "run_congr",
+            "merge_agrees",
+            "merge_merges",
+            "mem_allPairs",
+            "nodup_range_n",
+            "allPairs_nodup",
+            "allPairs_length",
+            "all_or_witness",
+            "uncovered_pair",
+            "lower_bound",
+            "no_acquisition_below_bound",
+            "no_acquisition_in_fewer_steps",
+            "no_acquisition_below_half_square",
+            "transcripts_silent_below_bound",
+            "lower_bound_instance",
+            "run_scripted",
+            "run_complete",
+            "sameT_full",
+            "complete_table_acquires",
+            "acquisition_cost_exact",
+            "fixed_family_cheap",
+            "acquires_implies_fixes",
+            "empty_transcript_fixes_nothing",
+            "classes_two_iff",
+            "promised_count_refuted"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_probe_acquisition_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N15",
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-123",
+      "code": "L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Assert Or Demur Policy, Scoped Authorization, Determination Not Truth and Pair Claim Outcomes",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ScopedAuthorization",
+          "source_file": "lean4/WitnessedDifference/ScopedAuthorization.lean",
+          "receipt_file": "docs/wdp_scoped_authorization_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 35,
+          "theorems": [
+            "sigEq_symm_local",
+            "sigEq_trans_local",
+            "knowsB_iff",
+            "mem_residualsL",
+            "respond_assert_iff",
+            "respond_demur_iff",
+            "demur_carries_witness",
+            "demurral_fixture",
+            "settled_transfer",
+            "demurred_known",
+            "demurred_total_iff",
+            "demurral_marks_unsettled",
+            "knowsB_scoped_sound",
+            "scoped_sound_le_knowsB",
+            "scoped_sound_refuses_residual",
+            "unsound_rule_exists",
+            "authorization_not_correctness",
+            "no_correctness_on_empty_carrier",
+            "determination_not_truth",
+            "empty_carrier_no_determination_gap",
+            "truth_is_a_further_question",
+            "truth_from_admitted_target",
+            "agreement_known_of_admitted",
+            "agreement_not_known_without_target",
+            "separatesB_iff",
+            "same_never_supported",
+            "apart_never_refuted",
+            "same_refuted_iff",
+            "apart_supported_iff",
+            "apart_persists",
+            "same_refuted_persists",
+            "same_never_established",
+            "same_survives_iff_eq",
+            "sameRel_iff",
+            "identity_not_absolute"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_scoped_authorization_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-124",
+      "code": "L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Regime4 Uncollapse by Mention, Re-collapse Against Requirements, Family Criterion and Genesis Two-Item Floor",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.Regime4Uncollapse",
+          "source_file": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+          "receipt_file": "docs/wdp_regime4_uncollapse_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 49,
+          "theorems": [
+            "collapsed4_self",
+            "applyDelta4_nil",
+            "applyDelta4_cons",
+            "mem_plug4_args",
+            "hole_reflects4",
+            "plug4_inj_datum",
+            "slotsOk_of_derivable",
+            "applyItem4_newDatum_eq",
+            "applyItem4_newForm_eq",
+            "applyItem4_newInst_eq",
+            "wf4_applyItem4",
+            "wf4_applyDelta4",
+            "collapsed4_newDatum",
+            "collapsed4_newInst_unmentioned",
+            "uncollapse_item_only_by_mention",
+            "uncollapse_delta_only_by_mention",
+            "uncollapse_item_only_by_new_mention",
+            "holeAt4_plug",
+            "holeAt4_has_hole",
+            "newInst_mention_separates",
+            "uncollapse_item_iff_new_mention",
+            "one_instance_separates_iff_mentions",
+            "ctx_unary4",
+            "ctx_binary4",
+            "slotOk4_one",
+            "wf_range_clause_needed",
+            "wf_form_clause_needed",
+            "mention_not_sufficient",
+            "delta_mentions_not_sufficient",
+            "iff_needs_distinct_pair",
+            "one_instance_fixture_separates",
+            "recollapse_by_instance",
+            "not_validResponse4_of_collapsed_req",
+            "not_validResponse4_of_collapsed_target",
+            "recollapse_not_validResponse4",
+            "recollapse_breaks_requirement",
+            "collapsed4_unadmitted_pair",
+            "separable4_unadmitted_audit",
+            "collapsedIn4_cons",
+            "family_uncollapse_iff_separates",
+            "family_index_dependence",
+            "family_index_repaired",
+            "collapsedInR4_rename_cons",
+            "genesis_delta_length",
+            "genesis_floor_two_items",
+            "genesis_valid_response_floor",
+            "genesis_two_items_attained",
+            "genesis_floor_needs_no_form",
+            "genesis_floor_needs_no_instance"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_regime4_uncollapse_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N17"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-125",
+      "code": "L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Additive Versus Exact Costs, Commit-Span Countermodel, and a Minimal Closed-Not-Exact Passage Machine",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PathDependentCost",
+          "source_file": "lean4/WitnessedDifference/PathDependentCost.lean",
+          "receipt_file": "docs/wdp_path_dependent_cost_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 35,
+          "theorems": [
+            "act_append",
+            "edgeSum_additive",
+            "additive_empty_zero",
+            "additive_eq_edgeSum",
+            "exact_agrees_on_routes",
+            "not_exact_of_routes",
+            "le_act",
+            "closed_walk_stationary",
+            "closed_walk_instance",
+            "closed_walk_needs_anti",
+            "closed_walk_needs_mono",
+            "closed_walk_needs_trans",
+            "span_reads_state",
+            "span_square_commutes",
+            "span_early",
+            "span_late",
+            "span_prices_order",
+            "span_additive",
+            "span_not_exact",
+            "unit_count_blind",
+            "writes_closed",
+            "writes_loop_cost",
+            "loop_returns",
+            "writes_not_exact",
+            "writes_swap_needs_commute",
+            "writes_closed_instance",
+            "cell_length",
+            "nonempty_not_erased",
+            "cell_cost",
+            "cannot_erase_loop",
+            "cell_instance",
+            "natDiff_additive_of_diff",
+            "natDiff_additive_of_mono",
+            "natDiff_not_additive",
+            "natDiff_additive_needs_mono"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_path_dependent_cost_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-126",
+      "code": "L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Prefix Threads, Even Subsystem, Twin Quotient and Orbit Eventual Periodicity",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PrefixThreads",
+          "source_file": "lean4/WitnessedDifference/PrefixThreads.lean",
+          "receipt_file": "docs/wdp_prefix_threads_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 43,
+          "theorems": [
+            "entry_stable",
+            "toSeq_ofSeq",
+            "ofSeq_toSeq",
+            "toSeq_injective",
+            "ofSeq_injective",
+            "eventual_agrees",
+            "eventual_not_compatible",
+            "eentry_stable",
+            "etoSeq_eofSeq",
+            "eofSeq_etoSeq",
+            "restrictEven_eq",
+            "restrictEven_injective",
+            "restrictEven_surjective",
+            "shift_not_local",
+            "shift_not_local_list",
+            "shift_local_on_three_prefix",
+            "shift_local_on_three_prefix_thread",
+            "bond_stepStage",
+            "toSeq_stepThread",
+            "stepThread_eq_ofSeq",
+            "stepThread_comp",
+            "twinLo_below",
+            "twinHi_below",
+            "twinLo_at",
+            "twinHi_at",
+            "twinLo_above",
+            "twinHi_above",
+            "twins_distinct_and_related",
+            "twin_collapse_cylinders_disjoint",
+            "unrelated_of_quotient_ne",
+            "dval_twin_diff",
+            "twin_fixture_binary",
+            "dval_fixture_binary",
+            "orbit_lt",
+            "orbit_add_periodic",
+            "orbit_eventually_periodic",
+            "cyc_maps",
+            "cyc_orbit",
+            "cycle_period_sum_ge",
+            "cycle_period_sum_eq",
+            "cycle_fixture_four",
+            "orbit_succ",
+            "succ_orbit_not_periodic"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_prefix_threads_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N25",
+            "N26"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-127",
+      "code": "L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Simulation Into a Monotone Host: Cycle Core Collapse, Register Counter-Encoding and Observation Constancy",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SimulationCycleCollapse",
+          "source_file": "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+          "receipt_file": "docs/wdp_simulation_cycle_collapse_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 41,
+          "theorems": [
+            "run_append",
+            "reach_trans",
+            "reach_step",
+            "mu_run",
+            "core_run_of_mu_le",
+            "cycle_core",
+            "swap_core",
+            "strict_reach_antisymm",
+            "plus_head",
+            "plus_of_run",
+            "strict_no_return_run",
+            "run_trHist",
+            "trHist_append",
+            "lift_reach",
+            "comp_trHist",
+            "lift_cycle_core",
+            "lift_cycle_core_comp",
+            "acyclic_of_core_injective",
+            "counter_core_injective",
+            "counter_acyclic",
+            "toggle_cycle",
+            "toggle_core_collapse",
+            "counter_encoding",
+            "toggle_counter_encoding",
+            "acyclic_needs_core_injective",
+            "cycle_core_needs_keep",
+            "cycle_core_needs_mono",
+            "rot_period_four",
+            "rot_cycle",
+            "rot_period_exact",
+            "rot_core_collapse",
+            "rot_no_faithful_counter",
+            "rot_const_sim_exists",
+            "replay_obs",
+            "obs_on_cycle",
+            "obs_const_on_cycle",
+            "toggle_no_faithful_obs",
+            "toggle_obs_sim_regHost",
+            "obs_const_needs_faithful",
+            "idObsSim_faithful",
+            "host_obs_const_on_cycle"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_simulation_cycle_collapse_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-128",
+      "code": "L57-FOOTPRINT-COMMUTATION-ADAPTER",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Footprint-Derived Commuting Squares, Their Failure on the Tape, and the Adapter to Guarded Swap",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FootprintCommutation",
+          "source_file": "lean4/WitnessedDifference/FootprintCommutation.lean",
+          "receipt_file": "docs/wdp_footprint_commutation_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 52,
+          "theorems": [
+            "hi_pack",
+            "lo_pack",
+            "pack2_lt",
+            "hi_lt",
+            "lo_lt",
+            "unpack3_pack3",
+            "pack3_lt",
+            "unpack3_lt",
+            "ext",
+            "locusInterferes_symm",
+            "interferes_symm",
+            "isDisjoint_symm",
+            "single_pairwise_disjoint",
+            "single_self_interferes",
+            "bool_three",
+            "bool_four",
+            "disjoint_at",
+            "disjoint_commutes",
+            "updAt_respects",
+            "updAt_commute",
+            "opW1_respects",
+            "opW2_respects",
+            "write_write_conflict",
+            "opCopyM_respects",
+            "opIncM_respects",
+            "read_write_conflict",
+            "lying_footprint_fails",
+            "left_right_comm",
+            "flipB_lt",
+            "uncoupled_square_holds",
+            "left_right_needs_range",
+            "coupling_breaks_the_square",
+            "alt_tape",
+            "alt_mirror_tape",
+            "square_on_the_outcome",
+            "square_fails_on_the_tape",
+            "solo_tape",
+            "locus1_stutters",
+            "locus2_stutters",
+            "locus1_is_its_own_run",
+            "locus2_is_its_own_run",
+            "mirror_locus_runs",
+            "guard_after",
+            "guarded_pair_commutes",
+            "footprint_swap_preserves_run",
+            "opB_respects",
+            "fixture_disjoint_pairs",
+            "fixture_swap_in_context",
+            "fixture_refusal_agrees",
+            "interfering_events_do_not_commute",
+            "opY_respects",
+            "guard_reads_needed"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_footprint_commutation_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N26"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-129",
+      "code": "L57-CANCELLATION-CERTIFICATE-DOMINATION",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Cancellation Certificate on Integer Lists Exists Exactly When Per-Magnitude Domination Holds",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.CancellationCertificate",
+          "source_file": "lean4/WitnessedDifference/CancellationCertificate.lean",
+          "receipt_file": "docs/wdp_cancellation_certificate_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 28,
+          "theorems": [
+            "cnt_append",
+            "cnt_pairBlock_balanced",
+            "cnt_zero_of_nonneg",
+            "cnt_zero_of_nonpos",
+            "cnt_del",
+            "length_del",
+            "findNeg_some",
+            "findNeg_none",
+            "certificate_dominated",
+            "step_dominated",
+            "step_rearr",
+            "descent_pos",
+            "cnt_map_neg",
+            "nonneg_map_neg",
+            "dominated_certificate_pos",
+            "dominated_certificate_neg",
+            "certificate_iff_dominated",
+            "rearr_of_perm",
+            "wedge_total",
+            "refusal_total",
+            "wedge_no_certificate",
+            "refusal_no_certificate",
+            "control_certificate",
+            "control_has_certificate",
+            "signless_certificate_trivial",
+            "single_sign_needed",
+            "pos_not_neg",
+            "neg_not_pos"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_cancellation_certificate_mutations.py",
+            "scripts/check_certificate_refusal.py",
+            "tests/test_check_certificate_refusal.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N29"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-130",
+      "code": "L57-FAMILY-CLOSURE-NATURALITY-BASE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Family Closure Leaves the Natural-Section Obligation Unchanged, With the Presentation-Family Base",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FamilyClosureNaturality",
+          "source_file": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+          "receipt_file": "docs/wdp_family_closure_naturality_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 28,
+          "theorems": [
+            "zeroRel_transport",
+            "mapPair_refl",
+            "mapPair_trans",
+            "mapPair_symm_left",
+            "mapPair_symm_right",
+            "sec_closure_eq",
+            "mapPair_nil",
+            "mapPair_comp",
+            "mapPair_one",
+            "mapPair_oneInv",
+            "mapPair_inv",
+            "mapPair_closureInv",
+            "mapPair_closureComp",
+            "comp_assoc",
+            "nil_comp",
+            "comp_nil",
+            "natural_symm",
+            "natural_on_path",
+            "natural_iff_natural_closure",
+            "has_natural_section_iff",
+            "natural_closure_closure",
+            "negIso_moves",
+            "negFam_no_natural",
+            "negFam_closure_no_natural",
+            "negFam_const_not_natural_backwards",
+            "idFam_has_natural",
+            "idFam_closure_has_natural",
+            "negFam_word_returns"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_family_closure_naturality_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-131",
+      "code": "L57-FAMILY-EMBEDDING-SECTION-IFF",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Flat Family Embeds Into Heterogeneous Family With Natural-Section Existence Preserved Both Ways",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FamilyEmbedding",
+          "source_file": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+          "receipt_file": "docs/wdp_family_embedding_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 13,
+          "theorems": [
+            "recast_rfl",
+            "mapPair_recast_val",
+            "embedIso_self",
+            "hnatural_of_natural",
+            "natural_of_hnatural",
+            "natural_section_iff_embed",
+            "one_object_section_iff",
+            "hom_cells",
+            "obstructed_no_section",
+            "obstructed_H_no_section",
+            "clean_natural",
+            "clean_has_section",
+            "clean_H_has_section"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_family_embedding_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-132",
+      "code": "L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Many-Object Natural Sections: Walk Transport, Forest Generator Criterion and Holonomy Criterion with Hop Fixtures",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.NaturalSectionHolonomy",
+          "source_file": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+          "receipt_file": "docs/wdp_natural_section_holonomy_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 49,
+          "theorems": [
+            "transport_append",
+            "transport_reverse_transport",
+            "reverse_transport_transport",
+            "symm_of_natural",
+            "transport_of_natural",
+            "Forest.gen_transport",
+            "section_iff_generators",
+            "transport_of_loopFixed",
+            "section_iff_loops_fixed",
+            "trivialForest_gen",
+            "section_iff_fixed_pair",
+            "oneObject_walk_fixed",
+            "section_iff_one_object_loops",
+            "one_object_holonomy_recovered",
+            "Repres.iso_mapPair",
+            "section_iff_represent",
+            "obstruction_survives_represent",
+            "flipFamily_const_natural",
+            "chain_hops_keep_order",
+            "chainFlip_const_natural",
+            "squareWalk_transport",
+            "starWalk_transport",
+            "squareFlip_no_natural_section",
+            "starFlip_no_natural_section",
+            "squareFlip_section_without_free",
+            "chain2_has_section",
+            "square2_no_section",
+            "star2_no_section",
+            "adjacency_separation_two_labels",
+            "square2_obstruction_survives",
+            "swapLow_invol",
+            "fourWalk_moves_pair01",
+            "constant23_natural",
+            "loop_moves_pair_yet_section",
+            "hopPerm_back",
+            "cyc3_even_no_fixed",
+            "cyc3Iso_moves",
+            "cyc3Iso_not_involution",
+            "star_nonInvolutive_no_section",
+            "hole3_comp",
+            "hole3Walk_transport_val",
+            "hole3Walk_fixes_no_pair",
+            "square3_no_section",
+            "even_loop_no_fixed_pair",
+            "pair_ext3",
+            "star3_gen_fixes",
+            "star3_has_section",
+            "star3_holonomy_form",
+            "star3_square3_adjacency_separation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_natural_section_holonomy_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-133",
+      "code": "L57-CHORD-SQUARE-REPAIR-PRICE",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Chord Square Natural Section Iff Both Faces Flat, Outer-Blind Countermodel, and the Support-Mass Repair Price 0 / 1 / 2",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ChordSquareRepairPrice",
+          "source_file": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+          "receipt_file": "docs/wdp_chord_square_repair_price_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 53,
+          "theorems": [
+            "inv_e",
+            "inv_inv",
+            "cancel_left",
+            "eq_of_op_inv_eq_e",
+            "eq_inv_of_op_eq_e",
+            "op_inv_cancel",
+            "eq_inv_of_op_eq_e_right",
+            "inv_op_rev",
+            "assoc3",
+            "tele",
+            "tr_back",
+            "section_of_potential",
+            "flux_of_fixed",
+            "outer_flux_eq_sum",
+            "compT1_true",
+            "compT2_true",
+            "section_fluxes_flat",
+            "potential_steps",
+            "section_iff_faces_flat",
+            "ctr_flux1",
+            "ctr_fluxOuter",
+            "outer_zero_but_obstructed",
+            "ctr_identity_has_section",
+            "compSq_true",
+            "square_section_iff_flux_zero",
+            "flux1_d0",
+            "flux2_d0",
+            "coboundary_of_flat",
+            "ind_zero_iff",
+            "ind_le_one",
+            "ind_one_of_ne",
+            "mass_zero_iff",
+            "mass_congr",
+            "repair_mass_zero_iff_faces_flat",
+            "repair_mass_zero_iff_section",
+            "resA_e01",
+            "resA_e13",
+            "resA_e32",
+            "resA_e20",
+            "resA_e03",
+            "resB_e01",
+            "resB_e03",
+            "resB_e32",
+            "resB_e20",
+            "repair_mass_le_two",
+            "axes_of_small_residual",
+            "repair_mass_le_one_iff",
+            "pairRep_flux1",
+            "pairRep_flux2",
+            "z3_outer_zero_obstructed",
+            "z3_price_zero_exact",
+            "z3_price_one_exact",
+            "z3_price_two_exact"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_chord_square_repair_price_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-134",
+      "code": "L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "RungRegime History Round Counts: Growth and Rest Split, No Return and Recurrence on a Clean Base, Naming Bounds",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RungRoundCounts",
+          "source_file": "lean4/WitnessedDifference/RungRoundCounts.lean",
+          "receipt_file": "docs/wdp_rung_round_counts_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 51,
+          "theorems": [
+            "tally_cons",
+            "tally_cons_none",
+            "replay_cons_some",
+            "replay_cons_none",
+            "step_parts",
+            "step_kinds",
+            "growths_counted",
+            "rest_counted",
+            "changes_eq_growths_add_rest",
+            "elems_eq_base_add_changes",
+            "tally_append",
+            "still_of_no_changes",
+            "growths_rest_from_regimes",
+            "changingCount_eq_changes",
+            "no_return_class",
+            "recurrence_is_stutter",
+            "counts_of_class",
+            "counts_of_class_genesis",
+            "filter_length_snoc",
+            "naming_snoc_inst",
+            "naming_snoc_req",
+            "naming_step",
+            "after_le_rest",
+            "naming_bounded",
+            "tail_forced",
+            "pinned_by_requirement",
+            "split_fixture",
+            "pinned_fixture",
+            "tail_needs_empty_base_naming",
+            "naming_bound_attained",
+            "no_return_instance",
+            "no_return_needs_change",
+            "recurrence_instance",
+            "recurrence_applies",
+            "counts_of_class_instance",
+            "counts_of_class_applies",
+            "exists_nodup",
+            "added_eq_gen",
+            "inI_mono",
+            "inF_mono",
+            "inQ_mono",
+            "Ext.refl",
+            "nodup_trans",
+            "Ext.trans",
+            "Ext.step",
+            "Ext.replay",
+            "sortPair_in",
+            "elems_iso_of_reach",
+            "counts_of_class_noclean",
+            "recurrence_noclean",
+            "no_return_noclean"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_rung_round_counts_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-135",
+      "code": "L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Orbit and Requirement Readings Carried Along the Regime Isomorphism: E1, E3, E4, E8 Invariance and the Genesis Pair of Reading L",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.GenesisIsoTransport",
+          "source_file": "lean4/WitnessedDifference/GenesisIsoTransport.lean",
+          "receipt_file": "docs/wdp_genesis_iso_transport_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 34,
+          "theorems": [
+            "oneOrbit_iso",
+            "reqMember_iso",
+            "oneOrbit_symm",
+            "oneOrbit_trans",
+            "oneOrbit_refl",
+            "oneOrbit_refl_needs_sorted",
+            "carried_flip_iff",
+            "demand_carried",
+            "e1_carried",
+            "e3_carried",
+            "e4_carried",
+            "e8_carried",
+            "carried_e3_iff_e4",
+            "e1_never_demands",
+            "e1_flip_demands",
+            "e8_quiet_without_reqs",
+            "e3_e4_differ_on_collapsed_orbit",
+            "ruleReading_carried",
+            "ruleReading_observables",
+            "readings_use_observables",
+            "readings_cover_orbit_cells",
+            "demand_of_readDemand",
+            "reqMember_iso_needs_admitted",
+            "reqMember_iso_needs_admitted_first",
+            "oneOrbit_iso_needs_admitted_first",
+            "oneOrbit_iso_needs_admitted",
+            "genL_replays",
+            "genL_one_orbit",
+            "genL_collapsed",
+            "e4_demands_at_genL",
+            "e3_quiet_at_genL",
+            "e1_flip_demands_at_genL",
+            "minima_differ_at_genL",
+            "allApart_demand_at_genL"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_genesis_iso_transport_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-136",
+      "code": "L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Stake Demand Locality and Inertia of Supply, Impose and Form Admission over Well-Formed Contexts, with Inert-Run First-Demand Index",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.StakeDemandInertia",
+          "source_file": "lean4/WitnessedDifference/StakeDemandInertia.lean",
+          "receipt_file": "docs/wdp_stake_demand_inertia_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "collapsed_of_no_insts",
+            "demand_iff_apart_of_no_insts",
+            "apart_demand_of_no_forms",
+            "demandAtPairBool_iff_demand_of_no_insts",
+            "no_insts_instance",
+            "needs_no_insts_fixture",
+            "demand_depends_only_on_label",
+            "label_locality_instance",
+            "separable_of_sameCore",
+            "demand_of_sameCore",
+            "not_derivable_of_new_form",
+            "separable_addForm",
+            "demand_inert_step",
+            "admitForm_needs_wf",
+            "admitDatum_not_inert",
+            "admitRuleAll_not_inert",
+            "admitInst_not_inert",
+            "demands_replay_inert",
+            "demandAt_inert_run",
+            "take_succ_split",
+            "stateAt_pred_some",
+            "no_first_demand_under_inert_run",
+            "first_demand_index_zero",
+            "no_demand_is_first_under_an_inert_run",
+            "run_needs_wf_fixture",
+            "inert_run_instance",
+            "datum_run_first_demand_two"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_stake_demand_inertia_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-137",
+      "code": "L57-TWO-NESS-FLOOR-AND-STEP-KEEP",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Two-Ness Floor of Four Events Over All Accepted Histories, Step Keep and Loss, and Representative Lists",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.TwoNessFloor",
+          "source_file": "lean4/WitnessedDifference/TwoNessFloor.lean",
+          "receipt_file": "docs/wdp_two_ness_floor_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 36,
+          "theorems": [
+            "holdsTwo_parts",
+            "insertNew_length_le_succ",
+            "step_counts_le",
+            "step_parts_le",
+            "step_formInst_le",
+            "replay_measure_le",
+            "replay_parts_le",
+            "replay_formInst_le",
+            "twoness_needs_four",
+            "twoness_floor_from_base",
+            "twoness_needs_two_from_R2L",
+            "twoness_needs_two_from_R2F",
+            "getD_append_lt_list",
+            "twoPoint_holdsTwo",
+            "holdsTwo_extend",
+            "twoness_floor_attained",
+            "twoness_from_R2L_attained",
+            "twoness_from_R2F_attained",
+            "base_history_rejected_from_genesis",
+            "holdsTwo_step_keep",
+            "not_holdsTwo_of_rule_covers",
+            "twoness_lost_by_inst",
+            "twoness_lost_by_rule_single_form",
+            "twoness_lost_by_rule",
+            "rule_loss_needs_single_form",
+            "reps_iso",
+            "holdsTwo_of_reps",
+            "reps_of_no_insts",
+            "no_twoness_without_insts",
+            "reps_twoPoint",
+            "reps_length_one_no_twoness",
+            "holdsTwoBool_to_holdsTwo",
+            "bool_floor",
+            "readings_differ_wf",
+            "readings_differ_not_wf",
+            "readings_differ_not_wf_regime"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_two_ness_floor_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N29",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "M3_step_history_dynamics",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-138",
+      "code": "L57-SEPARATION-NEEDS-MENTIONING-INSTANCE",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Separation Needs a Mentioning Instance: Collapsed Pairs Stay Collapsed Under Non-Instance Events on Well-Formed RungRegimes",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SeparationNeedsMention",
+          "source_file": "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+          "receipt_file": "docs/wdp_separation_needs_mention_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "mem_plug_of_hole",
+            "derivable_inst_unmentioned",
+            "separable_inst_unmentioned",
+            "collapsed_inst_unmentioned",
+            "slots_ok_of_plug_mem",
+            "collapsed_step_keep",
+            "separable_step_keep",
+            "replay_cons",
+            "separation_needs_mention",
+            "collapse_needs_mention_or_rule",
+            "moved_pairs_meet_mentions",
+            "one_inst_moves_two_pairs",
+            "response_collapses_a_pair",
+            "separation_instance",
+            "getD_lt",
+            "separation_needs_wf",
+            "collapse_needs_rule"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_separation_needs_mention_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-139",
+      "code": "L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Changing-Count Succession on RungRegime: Element Difference, Path-Freeness, Order, Non-Definability and Regime No-Return",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RungSuccessionCount",
+          "source_file": "lean4/WitnessedDifference/RungSuccessionCount.lean",
+          "receipt_file": "docs/wdp_rung_succession_count_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "changingCount_eq_size_diff",
+            "changes_eq_size_sub",
+            "changes_path_free",
+            "changes_from_genesis",
+            "changeW_supply",
+            "admittingCount_cons",
+            "changeW_le_admitting",
+            "changes_le_admitting",
+            "changes_le_admitting_le_every",
+            "every_not_given_base",
+            "admitting_not_given_base",
+            "changing_not_of_regime",
+            "no_return",
+            "law_fixture",
+            "order_fixture",
+            "no_return_instance",
+            "stutter_returns"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_rung_succession_count_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-140",
+      "code": "L57-BINARY-VISIBILITY-ROWS-COLUMNS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Binary RungRegime: Well-Formed Contexts, Separability as Row and Column Visibility, and Two-Point Exhibits",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.BinaryVisibility",
+          "source_file": "lean4/WitnessedDifference/BinaryVisibility.lean",
+          "receipt_file": "docs/wdp_binary_visibility_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 24,
+          "theorems": [
+            "binary_getD",
+            "slots_two_iff",
+            "wfCtx_binary",
+            "wfCtx_row",
+            "wfCtx_column",
+            "visible_of_ctx",
+            "visible_of_separable",
+            "separable_of_visible",
+            "separable_iff_visible",
+            "collapsed_iff_not_visible",
+            "iff_gap",
+            "rows_columns_of_self",
+            "visible_iff_rows_columns",
+            "A_separable",
+            "A_separable_rev",
+            "pairRegime_binary",
+            "bothLinks_separable",
+            "everyPair_collapsed",
+            "noPair_collapsed",
+            "witness_alone_invisible",
+            "unary_form_not_visible",
+            "ternary_form_not_visible",
+            "visible_needs_admitted",
+            "visible_needs_admitted_rev"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_binary_visibility_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-141",
+      "code": "L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Which Automorphisms of a Rung Regime Survive an Adding Event: Fixer Meet for Instances, Rules and Requirements, Datum and Form Lifts, and Six Loss and Gain Witnesses",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RungAutomorphismMeet",
+          "source_file": "lean4/WitnessedDifference/RungAutomorphismMeet.lean",
+          "receipt_file": "docs/wdp_rung_automorphism_meet_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 67,
+          "theorems": [
+            "mem_addInst",
+            "mem_addRule",
+            "mem_addReq",
+            "addInst_of_step",
+            "addRule_of_step",
+            "addReq_of_step",
+            "sameMaps_agrees",
+            "inst_back",
+            "req_back",
+            "inst_img_agree",
+            "req_img_agree",
+            "inst_agrees_fix",
+            "rule_agrees_fix",
+            "req_agrees_fix",
+            "inst_meet",
+            "rule_meet",
+            "req_meet",
+            "inst_lost_of_moved",
+            "rule_lost_of_moved",
+            "req_lost_of_moved",
+            "inst_meet_after",
+            "rule_meet_after",
+            "req_meet_after",
+            "inst_meet_after_of_wf",
+            "rule_meet_after_of_wf",
+            "req_meet_after_of_wf",
+            "inst_gained_of_moved",
+            "rule_gained_of_moved",
+            "req_gained_of_moved",
+            "oneOrbit_fixer",
+            "supply_keeps",
+            "extFix_lt",
+            "extFix_ge",
+            "extFix_range",
+            "extFix_inv",
+            "datum_lift",
+            "form_lift",
+            "form_hyp_of_formlt",
+            "form_hyp_of_arity",
+            "datum_lift_of_wf",
+            "form_lift_of_wf",
+            "oneOrbit_datum_lift",
+            "inst_loss",
+            "inst_gain",
+            "rule_loss",
+            "rule_gain",
+            "req_loss",
+            "req_gain",
+            "kinds_move_both_ways",
+            "meets_applied",
+            "inst_meet_needs_new",
+            "rule_meet_needs_new",
+            "req_meet_needs_new",
+            "inst_meet_needs_ok",
+            "rule_meet_needs_ok",
+            "req_meet_needs_ok",
+            "inst_after_needs_wf",
+            "rule_after_needs_wf",
+            "req_after_needs_wf",
+            "datum_lift_needs_wf",
+            "form_lift_needs_wf",
+            "datum_lift_needs_reqs2",
+            "datum_lift_needs_reqs1",
+            "inst_after_needs_formlt",
+            "req_after_needs_sorted",
+            "inst_meet_needs_hf",
+            "req_meet_needs_sorted"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_rung_automorphism_meet_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M2_indexed_context_family",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-142",
+      "code": "L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Support-Lawful Diagonal and Lawful Escape Criterion over the InternalMetatheory World",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LawfulDiagonal",
+          "source_file": "lean4/WitnessedDifference/LawfulDiagonal.lean",
+          "receipt_file": "docs/wdp_lawful_diagonal_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 13,
+          "theorems": [
+            "indexWorld_len",
+            "step_note_data",
+            "step_lawful",
+            "opDiag_data_length",
+            "diagEvent_supp_agrees_with_step",
+            "opDiag_escapes",
+            "tower_persists_operational",
+            "opDiag_not_lawful",
+            "lawful_escape_iff",
+            "lawful_no_escape",
+            "lawful_escape_needs_unlawful_catalogue",
+            "unlawful_code_can_be_escaped",
+            "opDiag_escapes_step_catalogue"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_lawful_diagonal_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N12",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-143",
+      "code": "L57-INTERPRETER-VERDICT-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Verdict-Level Interpreter Boundary, Derived Apartness, and Well-Formed Reachable Separation Witness",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "InterpreterVerdict",
+          "source_file": "lean4/InterpreterVerdict.lean",
+          "receipt_file": "docs/interpreter_verdict_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 46,
+          "theorems": [
+            "bool_not_ne_self",
+            "quiescent_reads_guard",
+            "obstructed_reads_guard",
+            "interp_not_step",
+            "coded_member_separated",
+            "coded_member_separated_obstructed",
+            "supp_ne_of_quiescent_ne",
+            "verdict_entails_supp",
+            "interp_kernel_lawful",
+            "lawful_interp_forces_guard",
+            "rstep_interprets",
+            "rstep_quotes",
+            "lawful_unique_at",
+            "lawful_unique",
+            "liftStep_quotes",
+            "liftStep_not_interprets",
+            "interprets_alone_not_unique",
+            "rstep_ne_lift",
+            "rstep_not_lift",
+            "vsep_irrefl",
+            "vsep_symm",
+            "vsep_cotrans",
+            "vsep_uncoded",
+            "vsep_ne",
+            "obstruction_under_irrefl",
+            "collapse_obstructed",
+            "quiescent_admitTok",
+            "coded_pair_not_vsep",
+            "aligned_trajectory",
+            "vsep_uncoded_iff",
+            "codes_agree_of_guardsPass",
+            "require_guard_irrelevant",
+            "codes_separated_needs_guard",
+            "vsep_uncoded_needs_guard",
+            "wf_of_reqs_data",
+            "reqOkB_spec",
+            "wf_interpStep",
+            "genesis_witness_rejected",
+            "genesis_witness_kernel_wf",
+            "genesis_witness_unguarded_not_wf",
+            "accWorld_reached",
+            "accWorld_wf",
+            "quiescent_reads_accept",
+            "accWorld_outputs_wf",
+            "interp_not_step_wf",
+            "vsep_uncoded_wf"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_interpreter_verdict_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N12",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-144",
+      "code": "H3V-FEEDBACK-RECORD-COST",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Pair-Level Feedback Cost with a Record of Leftovers: Potential Parity, Exact Change Minimum, No Fall on Shortest Runs and Exchange Symmetry",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FeedbackRecordCost",
+          "source_file": "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+          "receipt_file": "docs/wdp_feedback_record_cost_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 56,
+          "theorems": [
+            "reach16_trans",
+            "reach16_single",
+            "step16_proj",
+            "step16_wf",
+            "reach16_wf",
+            "reach16_proj",
+            "addStep_embed",
+            "addReach_embed",
+            "step_embed",
+            "rise16_step",
+            "fall16_step",
+            "step16_rise_or_fall",
+            "rise16_potential",
+            "fall16_potential",
+            "step16_potential_step",
+            "reach16_potential_le",
+            "reach16_potential_parity",
+            "empty16_potential",
+            "run_length_parity",
+            "fewest_changes16_lower",
+            "reach16_record",
+            "reach16_by_additions",
+            "fewest_changes16",
+            "result16_iff",
+            "reachD_reach",
+            "reach_reachD",
+            "reachD_potential",
+            "no_fall_on_shortest",
+            "shortest_run_has_no_fall",
+            "leftOne_wf",
+            "ara16_wf",
+            "leftOne_potential",
+            "ara16_potential",
+            "leftOne_admit",
+            "admission_not_cheaper",
+            "ara16_even_runs",
+            "potential_of_empty_record",
+            "size_is_cost_iff_empty_record",
+            "size_not_cost_off_empty_record",
+            "nonwf_record_not_reached",
+            "nonwf_assertion_not_reached",
+            "remove_admit_same",
+            "remove_admit_other_not_start",
+            "remove_admit_other_not_direct",
+            "remove_admit_other_not_direct_after",
+            "other_direct_needs_membership",
+            "map_partner_del",
+            "swap_step",
+            "swap_reach",
+            "swap_swap",
+            "ara16_swap_ne",
+            "potential_swap",
+            "mass_swap",
+            "exchange_symmetry",
+            "step16_mass_le",
+            "reach16_mass_le"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_feedback_record_cost_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-145",
+      "code": "H3V-FEEDBACK-RECORD-REACH",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Feedback Record Reachability: One-Way Fixtures, Two-Change Cycles with Unbounded Runs, and Results Free of the Record",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FeedbackRecordReach",
+          "source_file": "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+          "receipt_file": "docs/wdp_feedback_record_reach_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 31,
+          "theorems": [
+            "oneTerm16_mass",
+            "ara16_mass",
+            "oneTerm16_add",
+            "ara_remove",
+            "no_run_ara16_to_oneTerm16",
+            "has_term_criterion_fails16",
+            "one_way16",
+            "map_eq_self",
+            "glue_fresh",
+            "addTerm_identify",
+            "cycle2_term_route",
+            "cycle2_assert",
+            "cycle2_record",
+            "cycle2_term",
+            "cycle2_of_assertion",
+            "cycles16",
+            "unbounded_term",
+            "unbounded_assert",
+            "ara16_cycles",
+            "add_remove_ne16",
+            "term_cycle_route_needs_wf",
+            "step16_n_pos",
+            "step16_from_empty",
+            "reach16_from_term",
+            "reach16_from_empty",
+            "no_return_to_empty16",
+            "no_cycle_at_empty16",
+            "ofSt_wf_iff",
+            "results_ninth_iff16",
+            "results_pair16",
+            "results_pair16_instance"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_feedback_record_reach_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-146",
+      "code": "H3V-IDENTIFICATION-UNDO-BARE-CRITERION",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Identification Is Undone by One Change Up to Renaming Exactly When a Term Is Bare",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.IdentificationUndo",
+          "source_file": "lean4/WitnessedDifference/IdentificationUndo.lean",
+          "receipt_file": "docs/wdp_identification_undo_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 33,
+          "theorems": [
+            "swp_swp",
+            "swp_lt",
+            "Renaming.refl",
+            "ndist_perm",
+            "ndist_map_le",
+            "ndist_map_lt",
+            "ends_map",
+            "ends_perm",
+            "bare_iff_not_mem_ends",
+            "glue_same",
+            "backU_glue",
+            "backV_glue",
+            "iso_swp",
+            "iso_backU",
+            "map_glue_back",
+            "undone_of_bare_left",
+            "undone_of_bare_right",
+            "undone_of_bare",
+            "undoing_step_is_addTerm",
+            "bare_of_undone",
+            "undone_identify_iff_bare",
+            "exact_undo_gives_bare",
+            "addition_nothing_left",
+            "removal_clearable",
+            "outcomes_exclusive_nl_cl",
+            "outcomes_exclusive_cl_un",
+            "removal_only_clearable",
+            "removal_needs_wf",
+            "identify_clearable_iff",
+            "identify_uncleared_iff",
+            "identify_same_needs_distinct",
+            "twoEmpty_identify_restored",
+            "twoBetween_not_undone"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_identification_undo_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-147",
+      "code": "H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO",
+      "bucket": "DERIVED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Carrying Maps Along Changes Without Removal, Persisting Obstructions, and the Split Number",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.CarryingMapObstruction",
+          "source_file": "lean4/WitnessedDifference/CarryingMapObstruction.lean",
+          "receipt_file": "docs/wdp_carrying_map_obstruction_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 25,
+          "theorems": [
+            "Carries.id",
+            "Carries.comp",
+            "mem_identify_iff",
+            "Step3.carries",
+            "Reach.carries",
+            "no_return_to_legal",
+            "Step3.legal",
+            "Reach.legal_iff",
+            "obstruction_persists",
+            "identify_images_obstructed",
+            "Step3.ne_remove",
+            "names_stay_apart",
+            "removal_answer_unreachable",
+            "Carries.split",
+            "split_mono",
+            "least_split_mono",
+            "split_zero_false",
+            "step_path_tri",
+            "fixture_split_rises",
+            "fixture_removal_lowers_split",
+            "least_split_path",
+            "least_split_tri",
+            "fixture_least_split",
+            "fixture_instance",
+            "fixture_removal_reachable_without_pair"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_carrying_map_obstruction_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N08"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-148",
+      "code": "H3V-FILLED-MARK-COST",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Filled Marks: Additive Seed-23 Cost Plus Fills, Parity Failure, Told Classification and Identify-Dependent Reachability (Seeds 24 and 25)",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FilledMarkCost",
+          "source_file": "lean4/WitnessedDifference/FilledMarkCost.lean",
+          "receipt_file": "docs/wdp_filled_mark_cost_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 103,
+          "theorems": [
+            "idF_iff",
+            "idF_of",
+            "idF_false",
+            "FReach.trans",
+            "FReach.single",
+            "FStep.wf",
+            "FReach.wf",
+            "bare_wf",
+            "FSt.F_out",
+            "FStep.of_step",
+            "FReach.of_reach",
+            "FReach.forget",
+            "FStep.hasFilled",
+            "filled_persists",
+            "fcount_congr",
+            "fcount_zero",
+            "fcount_fill",
+            "fc_fill",
+            "fc_addTerm",
+            "ite_le_ite",
+            "fcount_image_le",
+            "fc_identify_le",
+            "FSame.fc",
+            "FSame.hasFilled",
+            "FStep.pot_le",
+            "FReach.pot_le",
+            "gain_none",
+            "reach_fill_to",
+            "reach_upper",
+            "FCost.unique",
+            "fcost_eq_of_wf",
+            "fcost_eq",
+            "fcost_exists",
+            "fcost_bare",
+            "fill_cost",
+            "cost3_nothing",
+            "pairFilled_wf",
+            "identify_two_filled_even",
+            "fill_needs_unfilled",
+            "told_iff",
+            "told_not_nothing",
+            "told_congr",
+            "never_told_of_loops_zero",
+            "told_after_fill",
+            "not_told_cases",
+            "toldOne_told",
+            "awayOne_fixture",
+            "not_told_cases_needs_hyps",
+            "twoWayFilled_never_told",
+            "identify_tells",
+            "aroundFilled_never_told",
+            "reach_clear_f",
+            "reach_grow_f",
+            "reach_atoms_f",
+            "collapse_f",
+            "glue_move",
+            "idF_move",
+            "fill_same",
+            "reach_from_one",
+            "filled_reach_iff",
+            "seed23_criterion_fails_iff",
+            "oneFilled_not_reach",
+            "bad_start_inv",
+            "badStart_fixture",
+            "i2_unfills",
+            "Tri.norm_least",
+            "Tri.norm_within",
+            "Tri.norm_distinct",
+            "mem_dedup",
+            "dedup_nodup",
+            "length_dedup_le",
+            "length_carry_le",
+            "mem_carry",
+            "TReach.trans",
+            "TReach.single",
+            "carry_wf",
+            "TStep.wf",
+            "TReach.wf",
+            "tbare_wf",
+            "TStep.of_step",
+            "TReach.of_reach",
+            "TReach.forget",
+            "nothing_filled_of_lt_three",
+            "TStep.psi_le",
+            "TReach.psi_le",
+            "reach_fill_all",
+            "reach_build",
+            "build_same",
+            "tcost_eq",
+            "tcost_bare",
+            "tfill_cost",
+            "triFilled_wf",
+            "parity_fails",
+            "tfill_needs_new_triple",
+            "not_tcost_of_bad_triple",
+            "triple_clauses_needed",
+            "reach_clear_t",
+            "reach_grow_t",
+            "reach_atoms_t",
+            "collapse_t",
+            "triple_reach_iff",
+            "empty_never_returned_t",
+            "triple_vanishes"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_filled_mark_cost_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28",
+            "OQ-02"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-149",
+      "code": "H3V-ADDITIVE-REACH-CONTAINMENT",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Additions-Only Reachability Is Containment, With Unique Length and No Return",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.AdditiveReachContainment",
+          "source_file": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+          "receipt_file": "docs/wdp_additive_reach_containment_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 84,
+          "theorems": [
+            "Chain.trans",
+            "Chain.eq_of_zero",
+            "chain_measure",
+            "chain_length_unique",
+            "chain_antisymm",
+            "chain_plus_succ",
+            "chain_plus",
+            "chain_no_return",
+            "anyLt_eq_true",
+            "anyLt_false",
+            "cnt_congr",
+            "cnt_mono",
+            "cnt_bump",
+            "cnt2_congr",
+            "cnt2_mono",
+            "cnt2_bump",
+            "ind_le",
+            "and_not_true",
+            "bool_eq_of",
+            "St.ext",
+            "step_size",
+            "reach_size",
+            "reach_length_unique",
+            "reach_antisymm",
+            "reach_no_return",
+            "contains_refl",
+            "contains_trans",
+            "step_contains",
+            "reach_contains",
+            "step_legal",
+            "step_closed",
+            "reach_legal",
+            "reach_closed",
+            "contains_size_le",
+            "progress",
+            "reach_of_contains_aux",
+            "reach_of_contains",
+            "reach_iff_contains",
+            "reach_iff_contains_size",
+            "exact_length",
+            "MSt.ext",
+            "step4_size",
+            "reach4_size",
+            "reach4_length_unique",
+            "reach4_antisymm",
+            "reach4_no_return",
+            "contains4_refl",
+            "contains4_trans",
+            "step4_contains",
+            "reach4_contains",
+            "reach4_mult_le",
+            "step4_legal",
+            "step4_closed",
+            "reach4_legal",
+            "reach4_closed",
+            "contains4_size_le",
+            "progress4",
+            "reach4_of_contains_aux",
+            "reach4_of_contains",
+            "reach4_iff_contains",
+            "reach4_iff_contains_size",
+            "exact_length4",
+            "contains4_iff_contains",
+            "size_supp",
+            "supp_legal",
+            "supp_wf",
+            "reach4_iff_reach",
+            "s0_g0_contains",
+            "g0_legal",
+            "g0_wf",
+            "third_example",
+            "m0_m1_contains",
+            "m1_legal",
+            "m1_wf",
+            "counted_example",
+            "not_simple_length_differs",
+            "loop_unreachable",
+            "dangling_unreachable",
+            "loop_unreachable4",
+            "dangling_unreachable4",
+            "source_simple_needed",
+            "reach_bound",
+            "big_term_unreachable",
+            "restricted_size_jump"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_additive_reach_containment_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/research_map.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M1_carrier_multiplicity",
+          "M3_step_history_dynamics",
+          "S5_additive_cost_target"
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []

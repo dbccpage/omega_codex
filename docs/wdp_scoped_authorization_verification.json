@@ -1,0 +1,109 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ScopedAuthorization.lean",
+  "source_sha256": "9cbeb944045ad74dc491f1929acf96047511fe0050eefaa12419dddde5560972",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 35,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sigEq_symm_local": [],
+    "sigEq_trans_local": [],
+    "knowsB_iff": [
+      "propext"
+    ],
+    "mem_residualsL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respond_assert_iff": [
+      "propext"
+    ],
+    "respond_demur_iff": [
+      "propext"
+    ],
+    "demur_carries_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demurral_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "settled_transfer": [],
+    "demurred_known": [],
+    "demurred_total_iff": [
+      "propext"
+    ],
+    "demurral_marks_unsettled": [],
+    "knowsB_scoped_sound": [
+      "propext"
+    ],
+    "scoped_sound_le_knowsB": [
+      "propext"
+    ],
+    "scoped_sound_refuses_residual": [],
+    "unsound_rule_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "authorization_not_correctness": [
+      "propext"
+    ],
+    "no_correctness_on_empty_carrier": [],
+    "determination_not_truth": [],
+    "empty_carrier_no_determination_gap": [],
+    "truth_is_a_further_question": [],
+    "truth_from_admitted_target": [],
+    "agreement_known_of_admitted": [
+      "propext"
+    ],
+    "agreement_not_known_without_target": [],
+    "separatesB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_never_supported": [
+      "propext"
+    ],
+    "apart_never_refuted": [
+      "propext"
+    ],
+    "same_refuted_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apart_supported_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apart_persists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_refuted_persists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_never_established": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_survives_iff_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sameRel_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identity_not_absolute": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

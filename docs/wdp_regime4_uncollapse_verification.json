@@ -1,0 +1,196 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+  "source_sha256": "d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def",
+  "direct_imports": {
+    "lean4/Regime4Renaming.lean": "97917cb2e6fae923ef3745dfcf01c6181a54916a1eb344b4c56fc6d4425f0702"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 49,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "collapsed4_self": [
+      "propext"
+    ],
+    "applyDelta4_nil": [
+      "propext"
+    ],
+    "applyDelta4_cons": [
+      "propext"
+    ],
+    "mem_plug4_args": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hole_reflects4": [],
+    "plug4_inj_datum": [],
+    "slotsOk_of_derivable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyItem4_newDatum_eq": [
+      "propext"
+    ],
+    "applyItem4_newForm_eq": [
+      "propext"
+    ],
+    "applyItem4_newInst_eq": [
+      "propext"
+    ],
+    "wf4_applyItem4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf4_applyDelta4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_newDatum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_newInst_unmentioned": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncollapse_item_only_by_mention": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncollapse_delta_only_by_mention": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncollapse_item_only_by_new_mention": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holeAt4_plug": [],
+    "holeAt4_has_hole": [
+      "propext",
+      "Quot.sound"
+    ],
+    "newInst_mention_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncollapse_item_iff_new_mention": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_instance_separates_iff_mentions": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ctx_unary4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ctx_binary4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slotOk4_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_range_clause_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wf_form_clause_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mention_not_sufficient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "delta_mentions_not_sufficient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iff_needs_distinct_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_instance_fixture_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recollapse_by_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_validResponse4_of_collapsed_req": [
+      "propext"
+    ],
+    "not_validResponse4_of_collapsed_target": [
+      "propext"
+    ],
+    "recollapse_not_validResponse4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recollapse_breaks_requirement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_unadmitted_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable4_unadmitted_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsedIn4_cons": [
+      "propext"
+    ],
+    "family_uncollapse_iff_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family_index_dependence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "family_index_repaired": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsedInR4_rename_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genesis_delta_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genesis_floor_two_items": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genesis_valid_response_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genesis_two_items_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genesis_floor_needs_no_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genesis_floor_needs_no_instance": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

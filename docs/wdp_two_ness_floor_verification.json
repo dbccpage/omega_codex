@@ -1,0 +1,157 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/TwoNessFloor.lean",
+  "source_sha256": "4ca58e010a0e3de06a210d9606bfd1f66526a068b3d7e0bd6ecc97172e6a3ffe",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 36,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "holdsTwo_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "insertNew_length_le_succ": [
+      "propext"
+    ],
+    "step_counts_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_parts_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_formInst_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_measure_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_parts_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_formInst_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_needs_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_floor_from_base": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_needs_two_from_R2L": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_needs_two_from_R2F": [
+      "propext",
+      "Quot.sound"
+    ],
+    "getD_append_lt_list": [
+      "propext"
+    ],
+    "twoPoint_holdsTwo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holdsTwo_extend": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_floor_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_from_R2L_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_from_R2F_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "base_history_rejected_from_genesis": [
+      "propext"
+    ],
+    "holdsTwo_step_keep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_holdsTwo_of_rule_covers": [
+      "propext"
+    ],
+    "twoness_lost_by_inst": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_lost_by_rule_single_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoness_lost_by_rule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rule_loss_needs_single_form": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reps_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holdsTwo_of_reps": [
+      "propext"
+    ],
+    "reps_of_no_insts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_twoness_without_insts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reps_twoPoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reps_length_one_no_twoness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holdsTwoBool_to_holdsTwo": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bool_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readings_differ_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readings_differ_not_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readings_differ_not_wf_regime": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,159 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PrefixThreads.lean",
+  "source_sha256": "cf3b60c6ffc72913195f19bee0c5c3f2a7ba075876e5f0aad4191fac419683a0",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 43,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "entry_stable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toSeq_ofSeq": [],
+    "ofSeq_toSeq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toSeq_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ofSeq_injective": [],
+    "eventual_agrees": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eventual_not_compatible": [
+      "propext"
+    ],
+    "eentry_stable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "etoSeq_eofSeq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eofSeq_etoSeq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restrictEven_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restrictEven_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restrictEven_surjective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_not_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shift_not_local_list": [],
+    "shift_local_on_three_prefix": [],
+    "shift_local_on_three_prefix_thread": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bond_stepStage": [],
+    "toSeq_stepThread": [],
+    "stepThread_eq_ofSeq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepThread_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twinLo_below": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twinHi_below": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twinLo_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twinHi_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twinLo_above": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twinHi_above": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twins_distinct_and_related": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twin_collapse_cylinders_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unrelated_of_quotient_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dval_twin_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twin_fixture_binary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dval_fixture_binary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orbit_lt": [],
+    "orbit_add_periodic": [],
+    "orbit_eventually_periodic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyc_maps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyc_orbit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_period_sum_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_period_sum_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_fixture_four": [],
+    "orbit_succ": [],
+    "succ_orbit_not_periodic": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

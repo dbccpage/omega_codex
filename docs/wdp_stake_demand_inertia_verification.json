@@ -1,0 +1,114 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/StakeDemandInertia.lean",
+  "source_sha256": "dfd46efb14ef8f7b1c3d75734bfd4591d133ea13108de25cacc38aa5ab7e80c4",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "collapsed_of_no_insts": [
+      "propext"
+    ],
+    "demand_iff_apart_of_no_insts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apart_demand_of_no_forms": [
+      "propext"
+    ],
+    "demandAtPairBool_iff_demand_of_no_insts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_insts_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "needs_no_insts_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demand_depends_only_on_label": [
+      "propext"
+    ],
+    "label_locality_instance": [
+      "propext"
+    ],
+    "separable_of_sameCore": [
+      "propext"
+    ],
+    "demand_of_sameCore": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_derivable_of_new_form": [
+      "propext"
+    ],
+    "separable_addForm": [
+      "propext"
+    ],
+    "demand_inert_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admitForm_needs_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admitDatum_not_inert": [
+      "propext"
+    ],
+    "admitRuleAll_not_inert": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admitInst_not_inert": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demands_replay_inert": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demandAt_inert_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "take_succ_split": [],
+    "stateAt_pred_some": [
+      "propext"
+    ],
+    "no_first_demand_under_inert_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_demand_index_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_demand_is_first_under_an_inert_run": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_needs_wf_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inert_run_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "datum_run_first_demand_two": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -10,7 +10,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 294,
+      "count": 322,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -1966,6 +1966,286 @@
       "source": "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
       "receipt": "docs/wdp_tolerance_holonomy_bound_verification.json",
       "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ProbeAcquisition",
+      "source": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+      "receipt": "docs/wdp_probe_acquisition_verification.json",
+      "theorems_checked": 32,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ScopedAuthorization",
+      "source": "lean4/WitnessedDifference/ScopedAuthorization.lean",
+      "receipt": "docs/wdp_scoped_authorization_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.Regime4Uncollapse",
+      "source": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+      "receipt": "docs/wdp_regime4_uncollapse_verification.json",
+      "theorems_checked": 49,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PathDependentCost",
+      "source": "lean4/WitnessedDifference/PathDependentCost.lean",
+      "receipt": "docs/wdp_path_dependent_cost_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PrefixThreads",
+      "source": "lean4/WitnessedDifference/PrefixThreads.lean",
+      "receipt": "docs/wdp_prefix_threads_verification.json",
+      "theorems_checked": 43,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SimulationCycleCollapse",
+      "source": "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+      "receipt": "docs/wdp_simulation_cycle_collapse_verification.json",
+      "theorems_checked": 41,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FootprintCommutation",
+      "source": "lean4/WitnessedDifference/FootprintCommutation.lean",
+      "receipt": "docs/wdp_footprint_commutation_verification.json",
+      "theorems_checked": 52,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CancellationCertificate",
+      "source": "lean4/WitnessedDifference/CancellationCertificate.lean",
+      "receipt": "docs/wdp_cancellation_certificate_verification.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FamilyClosureNaturality",
+      "source": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "receipt": "docs/wdp_family_closure_naturality_verification.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FamilyEmbedding",
+      "source": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+      "receipt": "docs/wdp_family_embedding_verification.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.NaturalSectionHolonomy",
+      "source": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+      "receipt": "docs/wdp_natural_section_holonomy_verification.json",
+      "theorems_checked": 49,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ChordSquareRepairPrice",
+      "source": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "receipt": "docs/wdp_chord_square_repair_price_verification.json",
+      "theorems_checked": 53,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RungRoundCounts",
+      "source": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "receipt": "docs/wdp_rung_round_counts_verification.json",
+      "theorems_checked": 51,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GenesisIsoTransport",
+      "source": "lean4/WitnessedDifference/GenesisIsoTransport.lean",
+      "receipt": "docs/wdp_genesis_iso_transport_verification.json",
+      "theorems_checked": 34,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.StakeDemandInertia",
+      "source": "lean4/WitnessedDifference/StakeDemandInertia.lean",
+      "receipt": "docs/wdp_stake_demand_inertia_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.TwoNessFloor",
+      "source": "lean4/WitnessedDifference/TwoNessFloor.lean",
+      "receipt": "docs/wdp_two_ness_floor_verification.json",
+      "theorems_checked": 36,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SeparationNeedsMention",
+      "source": "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+      "receipt": "docs/wdp_separation_needs_mention_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RungSuccessionCount",
+      "source": "lean4/WitnessedDifference/RungSuccessionCount.lean",
+      "receipt": "docs/wdp_rung_succession_count_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.BinaryVisibility",
+      "source": "lean4/WitnessedDifference/BinaryVisibility.lean",
+      "receipt": "docs/wdp_binary_visibility_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RungAutomorphismMeet",
+      "source": "lean4/WitnessedDifference/RungAutomorphismMeet.lean",
+      "receipt": "docs/wdp_rung_automorphism_meet_verification.json",
+      "theorems_checked": 67,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.LawfulDiagonal",
+      "source": "lean4/WitnessedDifference/LawfulDiagonal.lean",
+      "receipt": "docs/wdp_lawful_diagonal_verification.json",
+      "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "InterpreterVerdict",
+      "source": "lean4/InterpreterVerdict.lean",
+      "receipt": "docs/interpreter_verdict_verification.json",
+      "theorems_checked": 46,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FeedbackRecordCost",
+      "source": "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+      "receipt": "docs/wdp_feedback_record_cost_verification.json",
+      "theorems_checked": 56,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FeedbackRecordReach",
+      "source": "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+      "receipt": "docs/wdp_feedback_record_reach_verification.json",
+      "theorems_checked": 31,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.IdentificationUndo",
+      "source": "lean4/WitnessedDifference/IdentificationUndo.lean",
+      "receipt": "docs/wdp_identification_undo_verification.json",
+      "theorems_checked": 33,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CarryingMapObstruction",
+      "source": "lean4/WitnessedDifference/CarryingMapObstruction.lean",
+      "receipt": "docs/wdp_carrying_map_obstruction_verification.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.FilledMarkCost",
+      "source": "lean4/WitnessedDifference/FilledMarkCost.lean",
+      "receipt": "docs/wdp_filled_mark_cost_verification.json",
+      "theorems_checked": 103,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.AdditiveReachContainment",
+      "source": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+      "receipt": "docs/wdp_additive_reach_containment_verification.json",
+      "theorems_checked": 84,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -23628,6 +23908,2045 @@
           "docs/research_map.md"
         ]
       }
+    },
+    {
+      "id": "DER-122",
+      "code": "L57-PROBE-ACQUISITION-COST-EXACT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Probe Acquisition: Exact n(n-1)/2 Worst-Case Cost, Lower Bound and Complete-Table Sufficiency",
+      "statement": "In lean4/WitnessedDifference/ProbeAcquisition.lean (core-only reconstruction of 19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean and textbook/institutions/units/12 to 15; layer operational specification): Part A, lower bound: transcripts of adaptive equality-probe protocols depend only on the answers on queried pairs (run_congr); a transcript shorter than the number of pairs leaves some pair x < y < n unprobed (uncovered_pair, with allPairs_length stating 2 * pairs = n(n-1) and the choice-free count of FamilyKnowledge.nodup_length_le); then the merge actor has the same transcript as the identity (lower_bound), so for every protocol and every rule some actor is not sharply acquired below the bound (no_acquisition_below_bound, no_acquisition_in_fewer_steps, no_acquisition_below_half_square) and two actors of different capability have identical transcripts (transcripts_silent_below_bound). Part B, sufficiency: the scripted complete table of all pairs, read by sameT, is sharp for every actor (complete_table_acquires). Combined: acquisition_cost_exact. Negative fixtures: fixed_family_cheap (one probe suffices for {id, merge 0 1} on two points), empty_transcript_fixes_nothing with acquires_implies_fixes (an evaluator sharp for all actors consistent with T forces T to fix the partition), lower_bound_instance, and promised_count_refuted (the promised exactly-N count is 1 at n = N = 2 while zero probes suffice; a countermodel). Minima: task, every actor on range n gets an evaluator sharp on 0..n-1; comparison class, adaptive equality-probe protocols with an external rule; cost measure, number of probes in the worst case. Admissions without a catalog key, named in the module: probe grammar, supplied protocol and rule, chosen carrier Nat -> Nat on 0..n-1, evaluator as a verdict function, DecidableEq on Nat, shared datum index. Differences from the source: verdict-function evaluator instead of the view list, sameT instead of the one-view-per-datum table, counts and carriers rebuilt locally, exact-N refutation decided at n = N = 2 only. OPEN/OWED: view-count bound (log_views), converse of acquires_implies_fixes, finite table encoding of signatures, refutation for n = N up to 6.",
+      "research_map_refs": [
+        "N15",
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+        "lean_module": "WitnessedDifference.ProbeAcquisition",
+        "receipt_json": "docs/wdp_probe_acquisition_verification.json",
+        "lean_theorems": [
+          "isPair_iff",
+          "asked_iff",
+          "run_succ_none",
+          "run_succ_some",
+          "run_mono",
+          "run_length_le",
+          "run_consistent",
+          "run_congr",
+          "merge_agrees",
+          "merge_merges",
+          "mem_allPairs",
+          "nodup_range_n",
+          "allPairs_nodup",
+          "allPairs_length",
+          "all_or_witness",
+          "uncovered_pair",
+          "lower_bound",
+          "no_acquisition_below_bound",
+          "no_acquisition_in_fewer_steps",
+          "no_acquisition_below_half_square",
+          "transcripts_silent_below_bound",
+          "lower_bound_instance",
+          "run_scripted",
+          "run_complete",
+          "sameT_full",
+          "complete_table_acquires",
+          "acquisition_cost_exact",
+          "fixed_family_cheap",
+          "acquires_implies_fixes",
+          "empty_transcript_fixes_nothing",
+          "classes_two_iff",
+          "promised_count_refuted"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_probe_acquisition_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-123",
+      "code": "L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Assert Or Demur Policy, Scoped Authorization, Determination Not Truth and Pair Claim Outcomes",
+      "statement": "In lean4/WitnessedDifference/ScopedAuthorization.lean (core-only reconstruction of 19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean and Chain.lean, with the textbook units 08, 10 and 11 read for labels; layer formal distinction): the response policy asserts a claim iff the family Knows it and otherwise demurs with a retained residual list (respond_assert_iff, respond_demur_iff); a demurral carries a pair of data with equal signatures and unequal claim (demur_carries_witness); the demurred claim, with unsettled data marked 0 and settled values shifted by one, is always known and has no mark on D iff the claim is known (demurred_known, demurred_total_iff). Under the named admission ScopedSound, a hypothesis on the rule, no rule authorizes a claim with a residual (scoped_sound_refuses_residual), knowsB is ScopedSound and every ScopedSound rule authorizes only what knowsB authorizes (knowsB_scoped_sound, scoped_sound_le_knowsB). On a nonempty carrier knowsB authorizes two constant claims that agree nowhere (authorization_not_correctness) and every family knows two claims that agree nowhere (determination_not_truth); agreement is a further question (truth_is_a_further_question) and with the target admitted as a member agreement gives knowledge and agreement is known (truth_from_admitted_target, agreement_known_of_admitted). For pair claims, sameness is never supported, apartness never refuted, supported apartness and refuted sameness persist under extension, every family has an extension refuting sameness of distinct data, and sameness survives all extensions iff x = y (same_never_supported, apart_never_refuted, apart_persists, same_refuted_persists, same_never_established, same_survives_iff_eq); sameRel [] 0 1 holds and sameRel [id] 0 1 fails (identity_not_absolute). Negative fixtures: an always-authorizing rule is not ScopedSound (unsound_rule_exists); the empty carrier (no_correctness_on_empty_carrier, empty_carrier_no_determination_gap); no admitted target (agreement_not_known_without_target). No minimum is claimed. Admissions without a catalog key, named in the module: ScopedSound as a hypothesis, the 0 mark, the admitted target, the supplied indicator member, the three-valued Outcome. The words knows, authorization, determination and truth are labels for definitions. Differences from the source: knowsB is decide of Knows; residual_answerable is imported from FamilyKnowledge; evidence_is_not_a_digest is not carried. OPEN/OWED: any rule beyond scoped soundness, any derivation of ScopedSound.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ScopedAuthorization.lean",
+        "lean_module": "WitnessedDifference.ScopedAuthorization",
+        "receipt_json": "docs/wdp_scoped_authorization_verification.json",
+        "lean_theorems": [
+          "sigEq_symm_local",
+          "sigEq_trans_local",
+          "knowsB_iff",
+          "mem_residualsL",
+          "respond_assert_iff",
+          "respond_demur_iff",
+          "demur_carries_witness",
+          "demurral_fixture",
+          "settled_transfer",
+          "demurred_known",
+          "demurred_total_iff",
+          "demurral_marks_unsettled",
+          "knowsB_scoped_sound",
+          "scoped_sound_le_knowsB",
+          "scoped_sound_refuses_residual",
+          "unsound_rule_exists",
+          "authorization_not_correctness",
+          "no_correctness_on_empty_carrier",
+          "determination_not_truth",
+          "empty_carrier_no_determination_gap",
+          "truth_is_a_further_question",
+          "truth_from_admitted_target",
+          "agreement_known_of_admitted",
+          "agreement_not_known_without_target",
+          "separatesB_iff",
+          "same_never_supported",
+          "apart_never_refuted",
+          "same_refuted_iff",
+          "apart_supported_iff",
+          "apart_persists",
+          "same_refuted_persists",
+          "same_never_established",
+          "same_survives_iff_eq",
+          "sameRel_iff",
+          "identity_not_absolute"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_scoped_authorization_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-124",
+      "code": "L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Regime4 Uncollapse by Mention, Re-collapse Against Requirements, Family Criterion and Genesis Two-Item Floor",
+      "statement": "In lean4/WitnessedDifference/Regime4Uncollapse.lean (core-only restatement on MinimalSeparation.Regime4 of 19L57G1@217130a:research/uncollapse/lean/ResearchUncollapse.lean and textbook/institutions/units/16_uncollapse_and_recollapse.md; layer formal distinction): with a local well-formedness predicate Wf4 stated as a hypothesis (instances name declared forms and admitted data), an admitted item that is not an instance mentioning d or d' keeps a collapsed pair collapsed, and so does a whole delta none of whose items is such an instance (uncollapse_item_only_by_mention, uncollapse_delta_only_by_mention); for d distinct from d' a collapsed pair is uncollapsed by one item exactly when the item is an instance new to the regime that mentions d or d' (uncollapse_item_iff_new_mention, newInst_mention_separates), which on a regime with no instances is the Regime4 form of the one-instance touch criterion of PrimitiveContextFloor.one_instance_separates_iff_touches (one_instance_separates_iff_mentions, TFQ-0631); a separated pair is re-collapsed by an instance (recollapse_by_instance), and a delta whose result collapses an imposed requirement or its own target is not a valid response (not_validResponse4_of_collapsed_req, not_validResponse4_of_collapsed_target, recollapse_breaks_requirement); separable4 ranges over bare naturals (separable4_unadmitted_audit, collapsed4_unadmitted_pair, which needs only the range clause of Wf4); for a list of regimes that collapse d, d', adding a regime uncollapses them exactly when it separates them (family_uncollapse_iff_separates), the raw-index family depends on presentation through a Ren4 swap of Regime4Renaming (family_index_dependence), and carrying index maps repairs it (family_index_repaired, collapsedInR4_rename_cons); and every delta from a regime with no forms and no instances that separates any pair has at least two items, attained on R2L4 (genesis_floor_two_items, genesis_valid_response_floor, genesis_two_items_attained). Negative fixtures: each clause of Wf4 (wf_range_clause_needed, wf_form_clause_needed), mention without newness (mention_not_sufficient), the failure of the item criterion at delta level (delta_mentions_not_sufficient), d equal to d' (iff_needs_distinct_pair), and each genesis clause of the floor (genesis_floor_needs_no_form, genesis_floor_needs_no_instance). Minima: task separate any pair from a genesis regime, comparison class every Item4 list on which applyDelta4 succeeds and whose result separates the pair, cost measure item count; DER-07 gives the length-one case on R2L4 and arity-weighted uniqueness, which are not restated. Admissions without a catalog key, named in the module: Wf4, raw natural-number indices, identical-index family comparison and supplied index maps, DecidableEq on Nat, lists and Regime4, chosen fixtures. Differences from the source: restated on Regime4 with new proofs; necessity strengthened to an exact criterion for one item; rule-based fixtures replaced by re-admission because Regime4 has no rules. OPEN/OWED: rule re-collapse, unit 16 recollapse_changes_views and verdict_mono, Apartness packaging, an exact criterion for deltas, any statement outside Wf4.",
+      "research_map_refs": [
+        "N12",
+        "N17"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+        "lean_module": "WitnessedDifference.Regime4Uncollapse",
+        "receipt_json": "docs/wdp_regime4_uncollapse_verification.json",
+        "lean_theorems": [
+          "collapsed4_self",
+          "applyDelta4_nil",
+          "applyDelta4_cons",
+          "mem_plug4_args",
+          "hole_reflects4",
+          "plug4_inj_datum",
+          "slotsOk_of_derivable",
+          "applyItem4_newDatum_eq",
+          "applyItem4_newForm_eq",
+          "applyItem4_newInst_eq",
+          "wf4_applyItem4",
+          "wf4_applyDelta4",
+          "collapsed4_newDatum",
+          "collapsed4_newInst_unmentioned",
+          "uncollapse_item_only_by_mention",
+          "uncollapse_delta_only_by_mention",
+          "uncollapse_item_only_by_new_mention",
+          "holeAt4_plug",
+          "holeAt4_has_hole",
+          "newInst_mention_separates",
+          "uncollapse_item_iff_new_mention",
+          "one_instance_separates_iff_mentions",
+          "ctx_unary4",
+          "ctx_binary4",
+          "slotOk4_one",
+          "wf_range_clause_needed",
+          "wf_form_clause_needed",
+          "mention_not_sufficient",
+          "delta_mentions_not_sufficient",
+          "iff_needs_distinct_pair",
+          "one_instance_fixture_separates",
+          "recollapse_by_instance",
+          "not_validResponse4_of_collapsed_req",
+          "not_validResponse4_of_collapsed_target",
+          "recollapse_not_validResponse4",
+          "recollapse_breaks_requirement",
+          "collapsed4_unadmitted_pair",
+          "separable4_unadmitted_audit",
+          "collapsedIn4_cons",
+          "family_uncollapse_iff_separates",
+          "family_index_dependence",
+          "family_index_repaired",
+          "collapsedInR4_rename_cons",
+          "genesis_delta_length",
+          "genesis_floor_two_items",
+          "genesis_valid_response_floor",
+          "genesis_two_items_attained",
+          "genesis_floor_needs_no_form",
+          "genesis_floor_needs_no_instance"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_regime4_uncollapse_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-125",
+      "code": "L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Additive Versus Exact Costs, Commit-Span Countermodel, and a Minimal Closed-Not-Exact Passage Machine",
+      "statement": "In lean4/WitnessedDifference/PathDependentCost.lean (core-only reconstruction of 19L57G1@217130a:research/path_dependent_cost/lean/PathDependentCost/Cochain.lean, textbook/path_lab/11_local_agreement_and_global_values.md, textbook/path_lab/costs_lean.py, research/reach_additivity/lean/ReachAdditivity/Additive.lean; layer formal distinction): over a step function applied left to right, a cost additive along list append is zero on the empty route (additive_empty_zero), equals the edge sum of its single-move restriction (additive_eq_edgeSum), and every edge sum is additive (edgeSum_additive); an exact cost (difference of a state functional) agrees on equal-endpoint routes (exact_agrees_on_routes), so two such routes with different totals refute exactness for every functional (not_exact_of_routes); with a transitive, antisymmetric order and non-decreasing moves (reflexivity is not used) a directed closed walk is stationary (closed_walk_stationary, instance closed_walk_instance). On Nat x Bool with grow and commit, the span cost gives commit-early n and commit-late n+1 on a commuting square (span_square_commutes, span_early, span_late, span_prices_order): additive, reads the state, not exact (span_additive, span_reads_state, span_not_exact), while the unit count gives equal totals (unit_count_blind). A minimal local passage machine (setBudget, setLicense) has a state-change count closed on every commuting square (writes_closed), not exact because the budget loop returns to its start at cost 2 (writes_loop_cost, loop_returns, writes_not_exact), and the loop (cost 2) is not joined by adjacent commuting swaps to any history of cost 0, the empty one included (cell_cost, cannot_erase_loop; cell_instance shows swaps exist); the general length fact that no nonempty history reaches the empty one is carried separately (cell_length, nonempty_not_erased). The Nat truncated difference is not additive (natDiff_not_additive) and is additive under two local monotonicity inequalities (natDiff_additive_of_diff) and under global monotonicity (natDiff_additive_of_mono); the Int difference of the same functional is additive by the cited telescoping. Negative fixtures: closed_walk_needs_anti, closed_walk_needs_mono, closed_walk_needs_trans, writes_swap_needs_commute, natDiff_additive_needs_mono. Minima: none stated. Admissions without a catalog key, named in the module: the order laws as hypotheses, chosen carrier Nat x Bool and weighting span, the chosen passage machine, Cell as adjacent commuting swaps, Closed as agreement on commuting squares, supplied Nat functional. Differences from the source: the legacy sealed trace algebra is replaced by a smallest local machine; exact_closed and budgetDelta_exact, the item-count non-difference and diff telescoping are cited to SemiringTransport, not restated. The S5 additive cost target is owed by OWE-03, which this module sits beside. OPEN/OWED: non-self cycle classification, exhaustion of additive weightings, link to the sealed trace algebra.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PathDependentCost.lean",
+        "lean_module": "WitnessedDifference.PathDependentCost",
+        "receipt_json": "docs/wdp_path_dependent_cost_verification.json",
+        "lean_theorems": [
+          "act_append",
+          "edgeSum_additive",
+          "additive_empty_zero",
+          "additive_eq_edgeSum",
+          "exact_agrees_on_routes",
+          "not_exact_of_routes",
+          "le_act",
+          "closed_walk_stationary",
+          "closed_walk_instance",
+          "closed_walk_needs_anti",
+          "closed_walk_needs_mono",
+          "closed_walk_needs_trans",
+          "span_reads_state",
+          "span_square_commutes",
+          "span_early",
+          "span_late",
+          "span_prices_order",
+          "span_additive",
+          "span_not_exact",
+          "unit_count_blind",
+          "writes_closed",
+          "writes_loop_cost",
+          "loop_returns",
+          "writes_not_exact",
+          "writes_swap_needs_commute",
+          "writes_closed_instance",
+          "cell_length",
+          "nonempty_not_erased",
+          "cell_cost",
+          "cannot_erase_loop",
+          "cell_instance",
+          "natDiff_additive_of_diff",
+          "natDiff_additive_of_mono",
+          "natDiff_not_additive",
+          "natDiff_additive_needs_mono"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_path_dependent_cost_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-126",
+      "code": "L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Prefix Threads, Even Subsystem, Twin Quotient and Orbit Eventual Periodicity",
+      "statement": "In lean4/WitnessedDifference/PrefixThreads.lean (core-only reconstruction of 19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean, Periodic.lean, research/target_b_dynamics/lean/Limits.lean, Commute.lean, research/twin_pricing/lean/TwinRelation.lean, QuotientTopology.lean; layer formal distinction; no interval identification and no topology): threads are compatible families of words Fin n -> Fin c under the forget-last-entry bond, and ofSeq and toSeq are mutually inverse (toSeq_ofSeq, ofSeq_toSeq); a family over Fin 2 satisfying the bond from scale 2 on is not a thread (eventual_agrees, eventual_not_compatible); the even-scale subsystem has its own thread/sequence bijection and restriction to even scales equals eofSeq after toSeq, injective and onto (eofSeq_etoSeq, restrictEven_eq, restrictEven_injective, restrictEven_surjective); the shift is not a function of the observed 2-prefix on threads over Fin 2 and on lists, while a 3-prefix suffices (shift_not_local, shift_not_local_list, shift_local_on_three_prefix, shift_local_on_three_prefix_thread); a pointwise step lifts to threads as the sequence composed with F (stepThread_eq_ofSeq, stepThread_comp); elementary twins agree below coordinate p, differ at p, are distinct threads and TwinRel-related (twins_distinct_and_related), are one point of the quotient by TwinRel while their depth p + 1 cylinders are disjoint (twin_collapse_cylinders_disjoint), distinct quotient points have unrelated representatives, one direction only (unrelated_of_quotient_ne), and the integer base-c valuation of the two representations differs by exactly 1 at every depth p + 1 + k (dval_twin_diff); for g mapping [0, n) into itself and x < n the orbit satisfies orbit (i + k + t) = orbit (i + t) for some i, k with 0 < k and i + k <= n, the pigeonhole cited from ObserverResolution (orbit_eventually_periodic), and on the n-cycle every repetition has n <= i + k, so the bound is attained (cycle_period_sum_ge, cycle_period_sum_eq). Negative fixtures: eventual_not_compatible, shift_not_local against shift_local_on_three_prefix_thread, succ_orbit_not_periodic. Minima: task, find a repetition of an orbit; comparison class, every g on [0, n) and x < n; cost measure, i + k. Admissions without a catalog key, named in the module: carrier Fin c, bonding as prefix restriction, TwinRel as a chosen equivalence closure, Quotient of that setoid, base-c integer valuation, hypothesis that g maps [0, n) into itself; axioms propext and Quot.sound from funext, Subtype.ext and Quotient.sound. Differences from the source: the quotient-distinctness statement is one direction only (the legacy name said iff); the valuation is for every base; the stage-level square and toSeq_stepThread are definitional helpers; the 192-run census is replaced by the n-cycle. OPEN/OWED: fork compatibility (needs the legacy Control), every topological claim (OWE-10), general cofinal restriction, relation to the dyadic towers.",
+      "research_map_refs": [
+        "N23",
+        "N25",
+        "N26"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PrefixThreads.lean",
+        "lean_module": "WitnessedDifference.PrefixThreads",
+        "receipt_json": "docs/wdp_prefix_threads_verification.json",
+        "lean_theorems": [
+          "entry_stable",
+          "toSeq_ofSeq",
+          "ofSeq_toSeq",
+          "toSeq_injective",
+          "ofSeq_injective",
+          "eventual_agrees",
+          "eventual_not_compatible",
+          "eentry_stable",
+          "etoSeq_eofSeq",
+          "eofSeq_etoSeq",
+          "restrictEven_eq",
+          "restrictEven_injective",
+          "restrictEven_surjective",
+          "shift_not_local",
+          "shift_not_local_list",
+          "shift_local_on_three_prefix",
+          "shift_local_on_three_prefix_thread",
+          "bond_stepStage",
+          "toSeq_stepThread",
+          "stepThread_eq_ofSeq",
+          "stepThread_comp",
+          "twinLo_below",
+          "twinHi_below",
+          "twinLo_at",
+          "twinHi_at",
+          "twinLo_above",
+          "twinHi_above",
+          "twins_distinct_and_related",
+          "twin_collapse_cylinders_disjoint",
+          "unrelated_of_quotient_ne",
+          "dval_twin_diff",
+          "twin_fixture_binary",
+          "dval_fixture_binary",
+          "orbit_lt",
+          "orbit_add_periodic",
+          "orbit_eventually_periodic",
+          "cyc_maps",
+          "cyc_orbit",
+          "cycle_period_sum_ge",
+          "cycle_period_sum_eq",
+          "cycle_fixture_four",
+          "orbit_succ",
+          "succ_orbit_not_periodic"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_prefix_threads_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-127",
+      "code": "L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Simulation Into a Monotone Host: Cycle Core Collapse, Register Counter-Encoding and Observation Constancy",
+      "statement": "In lean4/WitnessedDifference/SimulationCycleCollapse.lean (core-only reconstruction of 19L57G1@217130a:research/native_bridge/lean/ResearchNativeBridge/Path.lean, Sim.lean, Observe.lean, research/domain_adapters/lean/ResearchDomainAdapters/Adapter.lean, Domains.lean and research/native_bridge/CLAIMS.md; layer structural obstruction, no physical reading): over total deterministic step functions, a host with a supplied measure that no step lowers and a core kept by every measure-keeping step has the same core at every state of a cycle (cycle_core, with mu_run, core_run_of_mu_le; swap_core for a reversible step); the strict case is rederived from it with core id (strict_reach_antisymm) and the no-return fact for nonempty runs is obtained from OmegaCodex.InternalMetatheory.strict_measure_no_return (DER-18) through plus_of_run (strict_no_return_run). A commuting translation Sim (enc, tr, comm) lifts runs and reachability (run_trHist, trHist_append, lift_reach), composes (comp_trHist), sends a source cycle to equal cores of the two encodings (lift_cycle_core, lift_cycle_core_comp), and forces the source to have no cycle through two states when the core of the encoding is injective (acyclic_of_core_injective). Instances on declared toy hosts: a faithful monotone counter into an occurrence-record host (counter_core_injective, counter_acyclic), the Bool toggle (toggle_cycle, toggle_core_collapse) and an Int period-4 quarter turn (rot_period_four, rot_cycle, rot_period_exact, rot_core_collapse, rot_no_faithful_counter, rot_const_sim_exists). Counter-encoding, a refutation: every system with an injective numbering commutes into a register host with an injective encoding whose core is constant (counter_encoding), and for the toggle the two encodings are distinct with one core on a cycle (toggle_counter_encoding); so a commuting square with an injective encoding does not force the core of the encoding to reproduce the source. Observation: with a target observation that factors through the core, a translation constant on cycles when the observation map is faithful (replay_obs, obs_on_cycle, obs_const_on_cycle, host_obs_const_on_cycle); the toggle observed by itself has no faithful observation map into any monotone host (toggle_no_faithful_obs) while non-faithful ones exist (toggle_obs_sim_regHost) and the identity translation and the regHost factoring are non-emptiness witnesses by construction (idObsSim_faithful, toggle_obs_sim_regHost first conjunct), not results. Negative fixtures: acyclic_needs_core_injective, cycle_core_needs_keep, cycle_core_needs_mono, obs_const_needs_faithful. No minimum is claimed. Admissions without a catalog key, named in the module: total step functions (Option-valued steps not adapted), supplied measure, core and keep-or-grow premises, supplied translation data, supplied observation and observation map with the factoring hypothesis, declared toy hosts, chosen carriers. Differences from the source: paths are the proposition Reach, not the dependent Path type; host-specific passage statements are restated for a generic or Omega-local host (the legacy passage is sealed); the register host replaces the budget field. OPEN/OWED: NB-15 (no rule selects a translation's event lists) and NB-17 stay open; OWE-12 is mentioned, not discharged; passage-specific cycle results (NB-6) not carried.",
+      "research_map_refs": [
+        "N14",
+        "N15"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
+        "lean_module": "WitnessedDifference.SimulationCycleCollapse",
+        "receipt_json": "docs/wdp_simulation_cycle_collapse_verification.json",
+        "lean_theorems": [
+          "run_append",
+          "reach_trans",
+          "reach_step",
+          "mu_run",
+          "core_run_of_mu_le",
+          "cycle_core",
+          "swap_core",
+          "strict_reach_antisymm",
+          "plus_head",
+          "plus_of_run",
+          "strict_no_return_run",
+          "run_trHist",
+          "trHist_append",
+          "lift_reach",
+          "comp_trHist",
+          "lift_cycle_core",
+          "lift_cycle_core_comp",
+          "acyclic_of_core_injective",
+          "counter_core_injective",
+          "counter_acyclic",
+          "toggle_cycle",
+          "toggle_core_collapse",
+          "counter_encoding",
+          "toggle_counter_encoding",
+          "acyclic_needs_core_injective",
+          "cycle_core_needs_keep",
+          "cycle_core_needs_mono",
+          "rot_period_four",
+          "rot_cycle",
+          "rot_period_exact",
+          "rot_core_collapse",
+          "rot_no_faithful_counter",
+          "rot_const_sim_exists",
+          "replay_obs",
+          "obs_on_cycle",
+          "obs_const_on_cycle",
+          "toggle_no_faithful_obs",
+          "toggle_obs_sim_regHost",
+          "obs_const_needs_faithful",
+          "idObsSim_faithful",
+          "host_obs_const_on_cycle"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_simulation_cycle_collapse_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-128",
+      "code": "L57-FOOTPRINT-COMMUTATION-ADAPTER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Footprint-Derived Commuting Squares, Their Failure on the Tape, and the Adapter to Guarded Swap",
+      "statement": "In lean4/WitnessedDifference/FootprintCommutation.lean (core-only reconstruction of 19L57G1@217130a:research/concurrency/lean/CommuteSquare.lean, Footprint.lean, Carrier.lean, research/represented_execution/lean/Product.lean, Schedule.lean; layer formal distinction): on a three-coordinate state, for supplied Bool read and write footprints that are disjoint in the Bernstein sense and operations that respect them (keep unwritten loci, write only from read loci), the two operations commute (disjoint_commutes), interference and disjointness are symmetric and the one-locus footprints are pairwise disjoint (interferes_symm, isDisjoint_symm, single_pairwise_disjoint); coordinate updates respect their footprint so their pairwise commutation is derived (updAt_respects, updAt_commute); the packed carrier has unpack3_pack3, pack3_lt, unpack3_lt. For guarded events with an Option-valued step, disjoint footprints give run [x,y] = run [y,x] (guarded_pair_commutes), and this discharges the commutation hypothesis of commuting_swap_preserves_run (footprint_swap_preserves_run). On the packed pair m*a+b, left and right moves commute when the right one keeps its range (left_right_comm); on the two-point system two schedules reach the same datum and record different tapes, and the destuttered one-locus projection equals the solo run (square_on_the_outcome, square_fails_on_the_tape, locus1_is_its_own_run, locus2_is_its_own_run). Negative fixtures: write_write_conflict, read_write_conflict, lying_footprint_fails, left_right_needs_range, coupling_breaks_the_square, interfering_events_do_not_commute, guard_reads_needed. No minimum is claimed. Admissions without a catalog key, named in the module: supplied footprints and guards, Respects as definition, chosen carrier, readouts. Differences from the source: the any-g reading of the square is false and g must keep its range; 0<m dropped; update commutation derived, not unfolded; the tape section uses an explicit step function, not the legacy control machine. OPEN/OWED: legacy obs_one_locus, the full trace quotient of R-MAZURKIEWICZ (only order-on-tape is carried), footprints derived from operations; the IMG-02 node is mentioned only.",
+      "research_map_refs": [
+        "N18",
+        "N26"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FootprintCommutation.lean",
+        "lean_module": "WitnessedDifference.FootprintCommutation",
+        "receipt_json": "docs/wdp_footprint_commutation_verification.json",
+        "lean_theorems": [
+          "hi_pack",
+          "lo_pack",
+          "pack2_lt",
+          "hi_lt",
+          "lo_lt",
+          "unpack3_pack3",
+          "pack3_lt",
+          "unpack3_lt",
+          "ext",
+          "locusInterferes_symm",
+          "interferes_symm",
+          "isDisjoint_symm",
+          "single_pairwise_disjoint",
+          "single_self_interferes",
+          "bool_three",
+          "bool_four",
+          "disjoint_at",
+          "disjoint_commutes",
+          "updAt_respects",
+          "updAt_commute",
+          "opW1_respects",
+          "opW2_respects",
+          "write_write_conflict",
+          "opCopyM_respects",
+          "opIncM_respects",
+          "read_write_conflict",
+          "lying_footprint_fails",
+          "left_right_comm",
+          "flipB_lt",
+          "uncoupled_square_holds",
+          "left_right_needs_range",
+          "coupling_breaks_the_square",
+          "alt_tape",
+          "alt_mirror_tape",
+          "square_on_the_outcome",
+          "square_fails_on_the_tape",
+          "solo_tape",
+          "locus1_stutters",
+          "locus2_stutters",
+          "locus1_is_its_own_run",
+          "locus2_is_its_own_run",
+          "mirror_locus_runs",
+          "guard_after",
+          "guarded_pair_commutes",
+          "footprint_swap_preserves_run",
+          "opB_respects",
+          "fixture_disjoint_pairs",
+          "fixture_swap_in_context",
+          "fixture_refusal_agrees",
+          "interfering_events_do_not_commute",
+          "opY_respects",
+          "guard_reads_needed"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_footprint_commutation_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-129",
+      "code": "L57-CANCELLATION-CERTIFICATE-DOMINATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Cancellation Certificate on Integer Lists Exists Exactly When Per-Magnitude Domination Holds",
+      "statement": "In lean4/WitnessedDifference/CancellationCertificate.lean (core-only reconstruction of 19L57G1@217130a:research/natural_sections/lean/NaturalSections/SignRepair.lean; layer structural obstruction): for a list of integers, a certificate is a rearrangement (equal counts at every integer) into a block of exact-opposite pairs x, -x followed by a residual that is all non-negative or all non-positive. States: a certificate forces per-magnitude domination in one orientation (certificate_dominated); domination on the non-negative side yields a certificate by descent on a fuel bound (dominated_certificate_pos) and on the other side by negating the list (dominated_certificate_neg); so a certificate exists iff the list is dominated in one orientation (certificate_iff_dominated). The wedge [-2,-2,-1,2,2,2] has total 1 and no certificate (wedge_total, wedge_no_certificate); the refusal witness [2,-1,-1] has total 0 and no certificate (refusal_total, refusal_no_certificate); [1,2,-1] carries an exhibited certificate (control_certificate, control_has_certificate); equal counts follow from List.Perm (rearr_of_perm). Negative fixtures: without the sign condition the wedge has a rearrangement into pair block plus residual but no certificate (single_sign_needed, signless_certificate_trivial); [1] is dominated only in one orientation and [-1] only in the other (pos_not_neg, neg_not_pos). Minima: none claimed. Admissions without a catalog key, named in the module: List Int carrier, equal-count formalisation of rearrangement chosen because core Perm and erase lemmas use Classical.choice, DecidableEq Int, the certificate shape. Differences from the source: own count and delete, negation for the second orientation, witness and separability parts not carried. Differs from DER-71 (zero-sum cycle conservation on cochains) and DER-76 (counting forces an l1 cost). OPEN/OWED: the bounded and row censuses (Python), the converse of rearr_of_perm, real-valued weights.",
+      "research_map_refs": [
+        "N26",
+        "N29"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CancellationCertificate.lean",
+        "lean_module": "WitnessedDifference.CancellationCertificate",
+        "receipt_json": "docs/wdp_cancellation_certificate_verification.json",
+        "lean_theorems": [
+          "cnt_append",
+          "cnt_pairBlock_balanced",
+          "cnt_zero_of_nonneg",
+          "cnt_zero_of_nonpos",
+          "cnt_del",
+          "length_del",
+          "findNeg_some",
+          "findNeg_none",
+          "certificate_dominated",
+          "step_dominated",
+          "step_rearr",
+          "descent_pos",
+          "cnt_map_neg",
+          "nonneg_map_neg",
+          "dominated_certificate_pos",
+          "dominated_certificate_neg",
+          "certificate_iff_dominated",
+          "rearr_of_perm",
+          "wedge_total",
+          "refusal_total",
+          "wedge_no_certificate",
+          "refusal_no_certificate",
+          "control_certificate",
+          "control_has_certificate",
+          "signless_certificate_trivial",
+          "single_sign_needed",
+          "pos_not_neg",
+          "neg_not_pos"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_cancellation_certificate_mutations.py",
+          "scripts/check_certificate_refusal.py",
+          "tests/test_check_certificate_refusal.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-130",
+      "code": "L57-FAMILY-CLOSURE-NATURALITY-BASE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Family Closure Leaves the Natural-Section Obligation Unchanged, With the Presentation-Family Base",
+      "statement": "In lean4/WitnessedDifference/FamilyClosureNaturality.lean (core-only reconstruction of 19L57G1@217130a:research/closed_family/lean/ClosedFamily/Closure.lean and research/closed_family/CLAIM_LEDGER.md CF-18, with the base definitions reconstructed from atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PresentationNaturality.lean; layer formal distinction): the module declares a shared base (DiffObs, NonZeroPair, Bij, PresIso with refl/symm/trans, mapPair with mapPair_refl, mapPair_trans, mapPair_symm_left, mapPair_symm_right, the flat Family with Sec and IsNatural, and the heterogeneous HFamily with HSec and HIsNatural, the last three only declared). Over a flat Family it states: words of declared arrows and formal inverses with concatenation, reversal and interpretation by refl/symm/trans only; the bundle laws on mapPair (mapPair_nil, mapPair_comp, mapPair_inv, with mapPair_one, mapPair_oneInv, mapPair_closureInv, mapPair_closureComp); word laws (comp_assoc, comp_nil, and the helper nil_comp); natural along an arrow gives natural along it backwards (natural_symm) and along every word (natural_on_path); a section is natural for closure D iff natural for D (natural_iff_natural_closure); a natural section exists for D iff for closure D (has_natural_section_iff); closing twice adds nothing (natural_closure_closure). Negative fixtures: Bool with negation has no natural section before or after closing (negFam_no_natural, negFam_closure_no_natural, from negIso_moves); a constant section fails naturality forwards and backwards (negFam_const_not_natural_backwards), so natural_symm needs its hypothesis; the identity family has a natural section before and after closing (idFam_has_natural, idFam_closure_has_natural); a word on the negation family then its reversal returns the pair while one step moves it (negFam_word_returns). Sec (closure D) = Sec D holds by unfolding (sec_closure_eq, a helper, not a result). The laws are on mapPair only, not on equality of PresIso records. No minimum is claimed. Admissions without a catalog key, named in the module: chosen monomorphic carriers, supplied invertible per-arrow maps, declared family, fixture readout xor with zero predicate v = false. Differences from the source: base reconstructed rather than pinned verbatim; the legacy declarations closure_contains_inverse and closure_contains_composite are carried as arrows with their action on pairs. OPEN/OWED (CF-18): record-level PresIso laws, families with relations among arrows, closure of a heterogeneous family, invariance of fixed-point witness data under closing.",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+        "lean_module": "WitnessedDifference.FamilyClosureNaturality",
+        "receipt_json": "docs/wdp_family_closure_naturality_verification.json",
+        "lean_theorems": [
+          "zeroRel_transport",
+          "mapPair_refl",
+          "mapPair_trans",
+          "mapPair_symm_left",
+          "mapPair_symm_right",
+          "sec_closure_eq",
+          "mapPair_nil",
+          "mapPair_comp",
+          "mapPair_one",
+          "mapPair_oneInv",
+          "mapPair_inv",
+          "mapPair_closureInv",
+          "mapPair_closureComp",
+          "comp_assoc",
+          "nil_comp",
+          "comp_nil",
+          "natural_symm",
+          "natural_on_path",
+          "natural_iff_natural_closure",
+          "has_natural_section_iff",
+          "natural_closure_closure",
+          "negIso_moves",
+          "negFam_no_natural",
+          "negFam_closure_no_natural",
+          "negFam_const_not_natural_backwards",
+          "idFam_has_natural",
+          "idFam_closure_has_natural",
+          "negFam_word_returns"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_family_closure_naturality_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-131",
+      "code": "L57-FAMILY-EMBEDDING-SECTION-IFF",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Flat Family Embeds Into Heterogeneous Family With Natural-Section Existence Preserved Both Ways",
+      "statement": "In lean4/WitnessedDifference/FamilyEmbedding.lean (core-only reconstruction of 19L57G1@217130a:research/family_embedding/lean/FamilyEmbedding.lean and research/family_embedding/STATUS.md, on the base of WitnessedDifference.FamilyClosureNaturality; layer formal distinction): the flat family F embeds into a heterogeneous family H F whose Hom a b is the subtype of arrows from a to b, the isomorphism being the declared one recast along the endpoint equalities (recast, recast_rfl, embedIso_self). States: transport of mapPair along the recast on pair values, free of casts (mapPair_recast_val); a natural section of F is natural for H F and conversely, the same section (hnatural_of_natural, natural_of_hnatural); hence a natural section of F exists iff one of H F exists (natural_section_iff_embed); at one object (family oneObj O K) a natural section of the embedding exists iff K fixes an admissible pair (one_object_section_iff). Negative fixtures: two objects, four arrows (loops negation, crossings identity), every Hom cell inhabited (hom_cells), no natural section on the flat family nor on its embedding (obstructed_no_section, obstructed_H_no_section); with identities everywhere the constant pair is natural on both (clean_natural, clean_has_section, clean_H_has_section). No minimum is claimed. Admissions without a catalog key, named in the module: one carrier shared by all objects, supplied per-arrow isomorphisms, Bool fixtures with the imported boolEqObs readout and negIso, declared families. Differences from the source: recast built by subst instead of the cast operator; transport law stated on pair values; one-object statement made against this module's one-object family as a fixed admissible pair, not composed with the sealed hAuto_iff_auto. OPEN/OWED: heterogeneous crossing carriers; the bridge to the fixed-pair criterion of DER-15 (a plain observer map on a bare carrier) is not carried.",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+        "lean_module": "WitnessedDifference.FamilyEmbedding",
+        "receipt_json": "docs/wdp_family_embedding_verification.json",
+        "lean_theorems": [
+          "recast_rfl",
+          "mapPair_recast_val",
+          "embedIso_self",
+          "hnatural_of_natural",
+          "natural_of_hnatural",
+          "natural_section_iff_embed",
+          "one_object_section_iff",
+          "hom_cells",
+          "obstructed_no_section",
+          "obstructed_H_no_section",
+          "clean_natural",
+          "clean_has_section",
+          "clean_H_has_section"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_family_embedding_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-132",
+      "code": "L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Many-Object Natural Sections: Walk Transport, Forest Generator Criterion and Holonomy Criterion with Hop Fixtures",
+      "statement": "In lean4/WitnessedDifference/NaturalSectionHolonomy.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/natural_sections/lean/NaturalSections.lean, NaturalSections/Represent.lean, NaturalSections/HopFixture.lean, HopFixture3.lean, HopFixture4.lean; layer structural obstruction, no physical reading): over an arbitrary declared heterogeneous family of presentation observers, walks of declared arrows taken forwards or backwards transport admissible pairs, the reverse walk undoes transport both ways (transport_reverse_transport, reverse_transport_transport), and a natural section is carried to itself along every walk (transport_of_natural). For a forest given as data, with no tree, acyclicity or spanning property required or encoded, a natural section exists iff some choice of pairs satisfies the generator condition for every declared arrow (section_iff_generators); when the roots are constant along arrows (a sufficient condition kept for a choice-free derivation, not shown needed), iff some choice of pairs at the roots is fixed by every closed walk at its root (section_iff_loops_fixed). The one-object family is the trivial-forest case (section_iff_fixed_pair, section_iff_one_object_loops, one_object_holonomy_recovered), the fixed-pair criterion that DER-15 states over its own carriers; no bridge theorem to LocalGlobalObstruction is stated. Pointwise re-presentation does not change whether a natural section exists (section_iff_represent, obstruction_survives_represent). Fixtures: hard-core particles on four sites, one generic family with a flip map (flipFamily): any flip map that fixes a pair gives a natural constant section (flipFamily_const_natural), the chain has one for every flip map (chainFlip_const_natural), the square has none when the flip map moves every pair (squareFlip_no_natural_section), the star has none when the flip map moves every pair, with no involution hypothesis (starFlip_no_natural_section, star_nonInvolutive_no_section for a 3-cycle flip map); at two labels chain yes, square and star no (adjacency_separation_two_labels, square2_obstruction_survives); at three labels the hole picture gives a square whose closed walk is an even 3-cycle fixing no index and no natural section (even_loop_no_fixed_pair, square3_no_section) and a star with a natural section by the generator criterion (star3_has_section, star3_holonomy_form); at four labels the square-plus-edge closed walk moves the pair (0,1) yet the constant pair (2,3) is natural (loop_moves_pair_yet_section). Negative fixtures: the identity flip map gives the square a section (squareFlip_section_without_free); parity of the holonomy and triviality of the holonomy are each not the criterion (even_loop_no_fixed_pair, loop_moves_pair_yet_section). Minima: none claimed. Admissions without a catalog key, named in the module: supplied invertible per-arrow maps (PresIso data), declared arrows and forest, DecidableEq on Fin n through eqObs, declared hop and flip rules, Nat site labels, carriers Bool, Fin 3, Fin 4. Differences from the source: base imported from FamilyClosureNaturality; walks are one inductive type; the two-label and four-label fixtures share one generic family; the star and square non-existence statements are generic in the flip map. OPEN/OWED: the Python census, the holonomy criterion without the constant-roots hypothesis (holds classically, uses Classical.choice), derivation of the forest without a choice; OWE-08 is mentioned in the module text only.",
+      "research_map_refs": [
+        "N11",
+        "N17",
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+        "lean_module": "WitnessedDifference.NaturalSectionHolonomy",
+        "receipt_json": "docs/wdp_natural_section_holonomy_verification.json",
+        "lean_theorems": [
+          "transport_append",
+          "transport_reverse_transport",
+          "reverse_transport_transport",
+          "symm_of_natural",
+          "transport_of_natural",
+          "Forest.gen_transport",
+          "section_iff_generators",
+          "transport_of_loopFixed",
+          "section_iff_loops_fixed",
+          "trivialForest_gen",
+          "section_iff_fixed_pair",
+          "oneObject_walk_fixed",
+          "section_iff_one_object_loops",
+          "one_object_holonomy_recovered",
+          "Repres.iso_mapPair",
+          "section_iff_represent",
+          "obstruction_survives_represent",
+          "flipFamily_const_natural",
+          "chain_hops_keep_order",
+          "chainFlip_const_natural",
+          "squareWalk_transport",
+          "starWalk_transport",
+          "squareFlip_no_natural_section",
+          "starFlip_no_natural_section",
+          "squareFlip_section_without_free",
+          "chain2_has_section",
+          "square2_no_section",
+          "star2_no_section",
+          "adjacency_separation_two_labels",
+          "square2_obstruction_survives",
+          "swapLow_invol",
+          "fourWalk_moves_pair01",
+          "constant23_natural",
+          "loop_moves_pair_yet_section",
+          "hopPerm_back",
+          "cyc3_even_no_fixed",
+          "cyc3Iso_moves",
+          "cyc3Iso_not_involution",
+          "star_nonInvolutive_no_section",
+          "hole3_comp",
+          "hole3Walk_transport_val",
+          "hole3Walk_fixes_no_pair",
+          "square3_no_section",
+          "even_loop_no_fixed_pair",
+          "pair_ext3",
+          "star3_gen_fixes",
+          "star3_has_section",
+          "star3_holonomy_form",
+          "star3_square3_adjacency_separation"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_natural_section_holonomy_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-133",
+      "code": "L57-CHORD-SQUARE-REPAIR-PRICE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Chord Square Natural Section Iff Both Faces Flat, Outer-Blind Countermodel, and the Support-Mass Repair Price 0 / 1 / 2",
+      "statement": "In lean4/WitnessedDifference/ChordSquareRepairPrice.lean (core-only reconstruction of 19L57G1@217130a:research/natural_sections/lean/NaturalSections/TwoComplex.lean, QuotientMass.lean and HopFixturePhase.lean; layer structural obstruction): over a group structure Grp with no commutativity field, the chord square (four vertices, five edges, two declared faces, phases in the group, an instance of HFamily from NaturalSectionHolonomy) has outer flux equal to the face-1 flux followed by the face-2 flux (outer_flux_eq_sum); a natural section exists iff both face fluxes are the identity (section_iff_faces_flat, no commutativity); the outer flux being the identity does not suffice: for every Phi different from the identity the separating assignment has outer flux the identity and no section (outer_zero_but_obstructed), decided at Z_3 (z3_outer_zero_obstructed), and the hypothesis Phi different from the identity is needed (ctr_identity_has_section). Repair price: a gauge repair w - d0 theta has support mass 0 iff both fluxes vanish iff a section exists (repair_mass_zero_iff_faces_flat, repair_mass_zero_iff_section, no commutativity); for every Grp, commutative or not, a repair of mass at most 1 exists iff f1 = 0 or f2 = 0 or f2 = -f1 (repair_mass_le_one_iff, with axes_of_small_residual) and a repair of mass at most 2 always exists (repair_mass_le_two), by two explicit tree potentials; decided Z_3 fixtures attain price exactly 0, 1 and 2 (z3_price_zero_exact, z3_price_one_exact, z3_price_two_exact). One-edge flux square with registers in a group: a natural section exists iff the flux is the identity (square_section_iff_flux_zero). Negative fixtures: Phi = identity in the outer-blind countermodel; the Z_3 fixtures show the price is not always 0 and the axis condition can fail. Minima: task = make the phase assignment a coboundary by changing edge values within its gauge class, comparison class = gauge repairs w - d0 theta of the fixed five-edge chord square, cost measure = support mass (number of edges whose residual is not the identity); bounds in general, exact at the Z_3 fixtures. Admissions without a catalog key, named in the module: chosen carriers V4, E5 and Bool labels, supplied group structure, DecidableEq on the register type for the mass only, declared hop rule and faces, none for commutativity (not assumed). Differences from the source: the group structure is not named AbGroup and has no commutativity field; Z_3 fixtures replace the Z_4 instances; the one-edge flux square has four objects (the legacy has an extra frozen particle); fill_transfers is not carried as its own statement. OPEN/OWED: the gauge-class description by flux pairs (not carried), the Z_N census, other cost measures, a bridge to the Int-valued quotient statements of DER-51 and DER-47.",
+      "research_map_refs": [
+        "N26",
+        "N28",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+        "lean_module": "WitnessedDifference.ChordSquareRepairPrice",
+        "receipt_json": "docs/wdp_chord_square_repair_price_verification.json",
+        "lean_theorems": [
+          "inv_e",
+          "inv_inv",
+          "cancel_left",
+          "eq_of_op_inv_eq_e",
+          "eq_inv_of_op_eq_e",
+          "op_inv_cancel",
+          "eq_inv_of_op_eq_e_right",
+          "inv_op_rev",
+          "assoc3",
+          "tele",
+          "tr_back",
+          "section_of_potential",
+          "flux_of_fixed",
+          "outer_flux_eq_sum",
+          "compT1_true",
+          "compT2_true",
+          "section_fluxes_flat",
+          "potential_steps",
+          "section_iff_faces_flat",
+          "ctr_flux1",
+          "ctr_fluxOuter",
+          "outer_zero_but_obstructed",
+          "ctr_identity_has_section",
+          "compSq_true",
+          "square_section_iff_flux_zero",
+          "flux1_d0",
+          "flux2_d0",
+          "coboundary_of_flat",
+          "ind_zero_iff",
+          "ind_le_one",
+          "ind_one_of_ne",
+          "mass_zero_iff",
+          "mass_congr",
+          "repair_mass_zero_iff_faces_flat",
+          "repair_mass_zero_iff_section",
+          "resA_e01",
+          "resA_e13",
+          "resA_e32",
+          "resA_e20",
+          "resA_e03",
+          "resB_e01",
+          "resB_e03",
+          "resB_e32",
+          "resB_e20",
+          "repair_mass_le_two",
+          "axes_of_small_residual",
+          "repair_mass_le_one_iff",
+          "pairRep_flux1",
+          "pairRep_flux2",
+          "z3_outer_zero_obstructed",
+          "z3_price_zero_exact",
+          "z3_price_one_exact",
+          "z3_price_two_exact"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_chord_square_repair_price_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-134",
+      "code": "L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "RungRegime History Round Counts: Growth and Rest Split, No Return and Recurrence on a Clean Base, Naming Bounds",
+      "statement": "In lean4/WitnessedDifference/RungRoundCounts.lean (core-only reconstruction of 19L57G1@217130a:research/second_duration/lean/SecondDuration/{Rounds,Gaps}.lean and research/second_class/lean/SecondClass/{Rounds,Recur}.lean; layer formal distinction): on WdpBatch9.RungRegime, one recursion tally sums a step weight over a replayed history and gives four counts, growths (datum count rises), rest (regime changes, datum count does not rise), changes (regime changes) and after t (rest rounds taken while the regime has more than t data); step_kinds classifies an accepted event as stutter, growth or rest round. States: for a replayed history the datum count reached is the base's plus the growths and the element count is the base's plus the growths plus the rest rounds (growths_counted, rest_counted), with both counts equal to WdpBatch11.growthCountFromState and restSumFromState of base and regime reached (growths_rest_from_regimes); changes is growths plus rest, the unsplit law rungElems r = rungElems b + changes b h is derived from the split as a helper, and changes is WdpBatch11.changingCount on replayable histories (changes_eq_growths_add_rest, elems_eq_base_add_changes, changingCount_eq_changes); counts of a concatenation add (tally_append) and a replayed history with zero changes reaches its base (still_of_no_changes). On a RungIso.Clean base: after a changing first event no later regime is Iso to the base (no_return_class), a regime reached after the whole history that is Iso to one reached after a prefix equals it and the remainder changes nothing (recurrence_is_stutter), and two histories to Iso regimes share changes, growths and rest (counts_of_class, counts_of_class_genesis); these use RungIso.no_return_to_class, components_iso, size_iso, clean_replay and replay_append; the same three statements hold for every base with no Clean hypothesis (counts_of_class_noclean, recurrence_noclean, no_return_noclean, through the extension relation Ext and elems_iso_of_reach). Naming: a replayed history leaves the number of instances with an argument at or above t plus requirements with second datum at or above t at most the base's value plus after t b h, with no well-formedness hypothesis (naming_step, after_le_rest, naming_bounded); if the base names nothing and the regime reached names as many as the history has rest rounds, every rest round is taken after t (tail_forced); every history from genesisRegime to baseR2L has exactly one rest round, taken after the second growth (pinned_by_requirement). Fixtures: split_fixture, pinned_fixture, naming_bound_attained, no_return_instance, recurrence_instance, recurrence_applies, counts_of_class_instance, counts_of_class_applies. Negative fixtures: split_fixture (element count differs from base plus growths, so the rest term is needed), tail_needs_empty_base_naming (base already naming a datum), no_return_needs_change (stutter step with an Iso of the regime to itself). Minima: none stated; naming_bounded is an upper bound and pinned_by_requirement an equality attained on pinned_fixture. Admissions without a catalog key, named in the module: chosen CHANGING reading of a round, chosen carrier RungRegime, chosen naming readout with supplied threshold t, supplied Iso datum, Clean base hypothesis of the legacy-form theorems, DecidableEq RungRegime. Differences from the source: four recursions become one weighted recursion; growths_given_base and rest_given_base become explicit equalities with WdpBatch11 functions; replayE_split is cited as RungIso.replay_append; counts_not_of_class is not carried (duplicate of WdpBatch11.rung6_succession_element_count_and_countermodels). OPEN/OWED: the duration vectors and during counts of Gaps.lean are not carried; the headline unsplit succession law and its countermodels belong to WitnessedDifference.RungSuccessionCount.",
+      "research_map_refs": [
+        "N12",
+        "N30",
+        "N32"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RungRoundCounts.lean",
+        "lean_module": "WitnessedDifference.RungRoundCounts",
+        "receipt_json": "docs/wdp_rung_round_counts_verification.json",
+        "lean_theorems": [
+          "tally_cons",
+          "tally_cons_none",
+          "replay_cons_some",
+          "replay_cons_none",
+          "step_parts",
+          "step_kinds",
+          "growths_counted",
+          "rest_counted",
+          "changes_eq_growths_add_rest",
+          "elems_eq_base_add_changes",
+          "tally_append",
+          "still_of_no_changes",
+          "growths_rest_from_regimes",
+          "changingCount_eq_changes",
+          "no_return_class",
+          "recurrence_is_stutter",
+          "counts_of_class",
+          "counts_of_class_genesis",
+          "filter_length_snoc",
+          "naming_snoc_inst",
+          "naming_snoc_req",
+          "naming_step",
+          "after_le_rest",
+          "naming_bounded",
+          "tail_forced",
+          "pinned_by_requirement",
+          "split_fixture",
+          "pinned_fixture",
+          "tail_needs_empty_base_naming",
+          "naming_bound_attained",
+          "no_return_instance",
+          "no_return_needs_change",
+          "recurrence_instance",
+          "recurrence_applies",
+          "counts_of_class_instance",
+          "counts_of_class_applies",
+          "exists_nodup",
+          "added_eq_gen",
+          "inI_mono",
+          "inF_mono",
+          "inQ_mono",
+          "Ext.refl",
+          "nodup_trans",
+          "Ext.trans",
+          "Ext.step",
+          "Ext.replay",
+          "sortPair_in",
+          "elems_iso_of_reach",
+          "counts_of_class_noclean",
+          "recurrence_noclean",
+          "no_return_noclean"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_rung_round_counts_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-135",
+      "code": "L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Orbit and Requirement Readings Carried Along the Regime Isomorphism: E1, E3, E4, E8 Invariance and the Genesis Pair of Reading L",
+      "statement": "In lean4/WitnessedDifference/GenesisIsoTransport.lean (core-only reconstruction of 19L57G1@217130a:research/second_engine/lean/SecondEngine/Orbit.lean, Stake.lean, Genesis.lean; layer formal distinction): for every Iso r s and admitted data i, j, orbit membership (some automorphism of r sends i to j) and requirement membership of the sorted pair are carried forward and back (oneOrbit_iso, reqMember_iso); orbit membership is symmetric at an admitted datum, transitive, and reflexive when requirement pairs are ordered (oneOrbit_symm, oneOrbit_trans, oneOrbit_refl). A reading is a pair of predicates (apart, same) with the flip exchanging them; it is Carried when both are invariant under every Iso at admitted data; the readings E1, E3, E4, E8 are Carried (e1_carried, e3_carried, e4_carried, e8_carried), the demands of a carried reading are carried (demand_carried), a reading is carried iff its flip is (carried_flip_iff), so E3 is carried iff E4 is (carried_e3_iff_e4); E1 never demands and its flip demands exactly the collapsed or separable pairs (e1_never_demands, e1_flip_demands); E8 and its flip are quiet without requirements (e8_quiet_without_reqs). Tie to WdpBatch9: the observable each of the four rules reads in primaryObservable is the one its reading uses (ruleReading_observables records the table entries; readings_use_observables ties each reading to its observable; e3_e4_differ_on_collapsed_orbit is a positive statement), and the rules that read pair orbits are E3, E4, E6, of which E3 and E4 have a carried reading here and E6 has none (readings_cover_orbit_cells, ruleReading_carried); a demand of the reading of a declared stake at an ordered pair of admitted data is a demand of that stake (demand_of_readDemand). At the regime of two data and nothing else, reached by two admitDatum events, the swap is an automorphism and the pair (0, 1) is collapsed, so E4 has a demand there, E3 has none, the flip of E1 has one and E1 has none, and allApartStake has a demand (genL_replays, genL_one_orbit, genL_collapsed, e4_demands_at_genL, e3_quiet_at_genL, e1_flip_demands_at_genL, minima_differ_at_genL, allApart_demand_at_genL). Negative fixtures: the admitted-range hypotheses of both transports (oneOrbit_iso_needs_admitted, reqMember_iso_needs_admitted), ordered requirements for reflexivity (oneOrbit_refl_needs_sorted), with only the first datum outside the admitted range (oneOrbit_iso_needs_admitted_first, reqMember_iso_needs_admitted_first). Minima: none stated; the source remark about count-minimal engines is not a theorem here. Admissions without a catalog key, named in the module: chosen carrier RungRegime, supplied Iso inhabitants, Reading as a chosen pair of predicates, ruleReading as a chosen table, declared stake in ofStake. Differences from the source: isoTrans and isoSymm are cited from RungIso, source Demand is named ReadDemand, E3.flip = E4 is rfl and not carried, the demand bridge is one direction. This states invariance of the Lean-side readings under Iso; it does not replay the Python rectangle transport of WdpBatch9 and discharges only the Lean side of the OPEN cell for E3 and E4. OPEN/OWED: E6 stays OPEN with no reading and no result; the five other menu rules have no reading here; Python replay.",
+      "research_map_refs": [
+        "N12",
+        "N30",
+        "N32"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GenesisIsoTransport.lean",
+        "lean_module": "WitnessedDifference.GenesisIsoTransport",
+        "receipt_json": "docs/wdp_genesis_iso_transport_verification.json",
+        "lean_theorems": [
+          "oneOrbit_iso",
+          "reqMember_iso",
+          "oneOrbit_symm",
+          "oneOrbit_trans",
+          "oneOrbit_refl",
+          "oneOrbit_refl_needs_sorted",
+          "carried_flip_iff",
+          "demand_carried",
+          "e1_carried",
+          "e3_carried",
+          "e4_carried",
+          "e8_carried",
+          "carried_e3_iff_e4",
+          "e1_never_demands",
+          "e1_flip_demands",
+          "e8_quiet_without_reqs",
+          "e3_e4_differ_on_collapsed_orbit",
+          "ruleReading_carried",
+          "ruleReading_observables",
+          "readings_use_observables",
+          "readings_cover_orbit_cells",
+          "demand_of_readDemand",
+          "reqMember_iso_needs_admitted",
+          "reqMember_iso_needs_admitted_first",
+          "oneOrbit_iso_needs_admitted_first",
+          "oneOrbit_iso_needs_admitted",
+          "genL_replays",
+          "genL_one_orbit",
+          "genL_collapsed",
+          "e4_demands_at_genL",
+          "e3_quiet_at_genL",
+          "e1_flip_demands_at_genL",
+          "minima_differ_at_genL",
+          "allApart_demand_at_genL"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_genesis_iso_transport_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-136",
+      "code": "L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Stake Demand Locality and Inertia of Supply, Impose and Form Admission over Well-Formed Contexts, with Inert-Run First-Demand Index",
+      "statement": "In lean4/WitnessedDifference/StakeDemandInertia.lean (core-only reconstruction of 19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/NoFirst.lean, Inert.lean, Run.lean; layer formal distinction), over RungIso's wf, separable, collapsed and Demand and WdpBatch10's declared two-sided Stake: a demand at a pair depends on the stake only through that pair's label (demand_depends_only_on_label, label_locality_instance); regimes with equal data count, forms, instances and rules have the same demands (separable_of_sameCore, demand_of_sameCore); on a well-formed regime appending a form changes no separability (not_derivable_of_new_form, separable_addForm), so an accepted supply, impose or admitForm event changes no demand of any stake (demand_inert_step), while datum, rule and instance admission are each shown not inert by one decided finite witness (admitDatum_not_inert, admitRuleAll_not_inert, admitInst_not_inert); an inert accepted history from a well-formed base reaches only regimes with exactly the base's demands (demands_replay_inert, demandAt_inert_run, take_succ_split, stateAt_pred_some), so no successor index is a first-demand index and the only possible index is 0, at which the base itself has the demand (no_first_demand_under_inert_run, first_demand_index_zero, via WdpBatch10.successor_first_demand_not_inert; inert_run_instance; the source form is no_demand_is_first_under_an_inert_run); at a regime with no instances a held pair i<j<data is a demand iff the stake labels it apart, with rules allowed, and at a regime with no forms every apart-labelled held pair is a demand, tied to WdpBatch10's Boolean demand test (collapsed_of_no_insts, demand_iff_apart_of_no_insts, apart_demand_of_no_forms, demandAtPairBool_iff_demand_of_no_insts, no_insts_instance). Negative fixtures: admitForm_needs_wf (a stray instance on an unadmitted form, so the well-formedness hypothesis is needed, also at run level in run_needs_wf_fixture), datum_run_first_demand_two (two admitDatum events give first-demand index 2, so the inertness hypothesis is needed), needs_no_insts_fixture (a regime with a form and an instance has an apart-labelled held pair that is no demand). Minima: none stated. Admissions without a catalog key, named in the module: chosen carrier RungRegime with Nat-indexed data and List components, declared stake supplied and not an event, InertEvent as the chosen predicate for the three inert kinds, well-formed base hypothesis. Differences from the source: Omega's carrier and RungIso.Demand replace the sealed kernel; the inert-run statement is for accepted histories only; collapsed_of_not_separable and demand_needs_label are cited from RungIso, not restated; inertness of the three kinds is stated per accepted event and not as a claim that no other event is inert for any stake. OPEN/OWED: whether datum or rule admission is inert at some regime and stake is not stated.",
+      "research_map_refs": [
+        "N12",
+        "N27",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/StakeDemandInertia.lean",
+        "lean_module": "WitnessedDifference.StakeDemandInertia",
+        "receipt_json": "docs/wdp_stake_demand_inertia_verification.json",
+        "lean_theorems": [
+          "collapsed_of_no_insts",
+          "demand_iff_apart_of_no_insts",
+          "apart_demand_of_no_forms",
+          "demandAtPairBool_iff_demand_of_no_insts",
+          "no_insts_instance",
+          "needs_no_insts_fixture",
+          "demand_depends_only_on_label",
+          "label_locality_instance",
+          "separable_of_sameCore",
+          "demand_of_sameCore",
+          "not_derivable_of_new_form",
+          "separable_addForm",
+          "demand_inert_step",
+          "admitForm_needs_wf",
+          "admitDatum_not_inert",
+          "admitRuleAll_not_inert",
+          "admitInst_not_inert",
+          "demands_replay_inert",
+          "demandAt_inert_run",
+          "take_succ_split",
+          "stateAt_pred_some",
+          "no_first_demand_under_inert_run",
+          "first_demand_index_zero",
+          "no_demand_is_first_under_an_inert_run",
+          "run_needs_wf_fixture",
+          "inert_run_instance",
+          "datum_run_first_demand_two"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_stake_demand_inertia_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-137",
+      "code": "L57-TWO-NESS-FLOOR-AND-STEP-KEEP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Two-Ness Floor of Four Events Over All Accepted Histories, Step Keep and Loss, and Representative Lists",
+      "statement": "In lean4/WitnessedDifference/TwoNessFloor.lean (core-only reconstruction of 19L57G1@217130a:research/second_profile/lean/SecondProfile/Stage.lean, Keep.lean, Classes.lean; layer structural obstruction): a regime holding two (RungIso.HoldsTwo) has at least two data, one form and one instance, with no well-formedness hypothesis (holdsTwo_parts); each accepted event raises data + |forms| + |insts| and |forms| + |insts| by at most one (step_parts_le, step_formInst_le), hence a history by at most its length (replay_parts_le, replay_formInst_le); every accepted history from genesisRegime reaching a regime that holds two has at least four events (twoness_needs_four) and the four-event history twoNessFromEmpty4 attains it (twoness_floor_attained); from any base the formInst count plus the history length is at least two (twoness_floor_from_base), so at least two events from baseR2L and baseR2F (twoness_needs_two_from_R2L, twoness_needs_two_from_R2F), attained by a two-event history (twoness_from_R2L_attained, twoness_from_R2F_attained); supply, datum, form and impose events keep two-ness on every regime (holdsTwo_step_keep, via holdsTwo_extend); an instance or a uniform rule can lose it on a well-formed two-datum regime (twoness_lost_by_inst, twoness_lost_by_rule, twoness_lost_by_rule_single_form); representative lists (pairwise-separable covers) are carried by an isomorphism with the same length (reps_iso), two entries give two-ness (holdsTwo_of_reps), no instance gives a one-entry cover and no two-ness (reps_of_no_insts, no_twoness_without_insts). Under wf the Boolean reading implies HoldsTwo (holdsTwoBool_to_holdsTwo), so every accepted history reaching holdsTwoBool = true has at least four events (bool_floor). Negative fixtures: the converse fails and wf is needed (readings_differ_wf, readings_differ_not_wf, readings_differ_not_wf_regime); the rule loss needs a single form (rule_loss_needs_single_form); one entry does not give two-ness (reps_length_one_no_twoness); the two-event history of the other bases is rejected from genesisRegime (base_history_rejected_from_genesis). Minima: task reach a regime for which HoldsTwo holds; comparison class all accepted replay histories from the stated base; cost measure the number of events; values four from genesisRegime and two from baseR2L and baseR2F. Relation to WdpBatch11.rung9_twoness_observational_classes_and_stage_bounds: that theorem checks two listed histories under the Boolean unary reading by decision; here the reading is the Prop HoldsTwo over well-formed contexts and the bound covers every accepted history. Admissions without a catalog key, named in the module: chosen carrier RungRegime with Nat-indexed data, DecidableEq through insertNew, chosen readout derivableRung, supplied Iso in reps_iso, potential functions parts and formInst. Differences from the source: kernel and Iso come from RungIso and WdpBatch9; the step bound is stated for two measures; holdsTwo_iso is cited from RungIso, not restated. OPEN/OWED: counting observational classes as a number, the converse of holdsTwoBool_to_holdsTwo, floors for other bases or histories with rejected events.",
+      "research_map_refs": [
+        "N26",
+        "N29",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "M3_step_history_dynamics",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/TwoNessFloor.lean",
+        "lean_module": "WitnessedDifference.TwoNessFloor",
+        "receipt_json": "docs/wdp_two_ness_floor_verification.json",
+        "lean_theorems": [
+          "holdsTwo_parts",
+          "insertNew_length_le_succ",
+          "step_counts_le",
+          "step_parts_le",
+          "step_formInst_le",
+          "replay_measure_le",
+          "replay_parts_le",
+          "replay_formInst_le",
+          "twoness_needs_four",
+          "twoness_floor_from_base",
+          "twoness_needs_two_from_R2L",
+          "twoness_needs_two_from_R2F",
+          "getD_append_lt_list",
+          "twoPoint_holdsTwo",
+          "holdsTwo_extend",
+          "twoness_floor_attained",
+          "twoness_from_R2L_attained",
+          "twoness_from_R2F_attained",
+          "base_history_rejected_from_genesis",
+          "holdsTwo_step_keep",
+          "not_holdsTwo_of_rule_covers",
+          "twoness_lost_by_inst",
+          "twoness_lost_by_rule_single_form",
+          "twoness_lost_by_rule",
+          "rule_loss_needs_single_form",
+          "reps_iso",
+          "holdsTwo_of_reps",
+          "reps_of_no_insts",
+          "no_twoness_without_insts",
+          "reps_twoPoint",
+          "reps_length_one_no_twoness",
+          "holdsTwoBool_to_holdsTwo",
+          "bool_floor",
+          "readings_differ_wf",
+          "readings_differ_not_wf",
+          "readings_differ_not_wf_regime"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_two_ness_floor_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-138",
+      "code": "L57-SEPARATION-NEEDS-MENTIONING-INSTANCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Separation Needs a Mentioning Instance: Collapsed Pairs Stay Collapsed Under Non-Instance Events on Well-Formed RungRegimes",
+      "statement": "In lean4/WitnessedDifference/SeparationNeedsMention.lean (core-only reconstruction of 19L57G1@217130a:research/second_response/lean/SecondResponse/Move.lean; layer structural obstruction): on WdpBatch9.RungRegime with RungIso.wf, separable and collapsed, a pair of data moves between collapsed and separable only through events that mention it. States: adding an instance whose arguments miss the plugged datum leaves derivability unchanged, so an accepted instance admission mentioning neither datum of a pair leaves its separability and collapse unchanged, with no wf hypothesis (derivable_inst_unmentioned, separable_inst_unmentioned, collapsed_inst_unmentioned); on a wf regime every accepted event that is not an instance admission keeps a collapsed pair collapsed (collapsed_step_keep, with slots_ok_of_plug_mem), and with no wf hypothesis every accepted event that is neither an instance nor a rule admission keeps a separable pair separable (separable_step_keep); main result: from a wf base, every history accepted by replayRung that turns a collapsed pair d, d' into a separable one contains admitInst f args with d or d' among args (separation_needs_mention, using replay_cons and RungIso.wf_step); the reverse, with no hypothesis on the base, an accepted history turning a separable pair into a collapsed one contains such a mentioning instance or a rule admission (collapse_needs_mention_or_rule); for a wf base and a history without rule admission either move needs a mentioning instance (moved_pairs_meet_mentions). Countermodels: one admitInst on a wf regime with three data separates two collapsed pairs at once (one_inst_moves_two_pairs); another separates one collapsed pair and collapses a separable pair (response_collapses_a_pair). Fixture applying the main result: separation_instance. Negative fixtures: separation_needs_wf (a base that is not wf, a pair collapsed on it, the history [admitDatum] with no instance admission, pair separable afterwards, so wf cannot be dropped); collapse_needs_rule (one rule admission collapses a separable pair with no instance admission, so the rule clause cannot be dropped). This is a structural obstruction on histories; it does not price OWE-07 (operational witness acquisition) and constructs no history. Existing one-step analogue in the atlas: Derivation/Mention.lean collapsed_append_unmentioning. No minima. Admissions without a catalog key, named in the module: chosen carrier RungRegime, chosen readout derivableRung at plugged contexts, DecidableEq via insertNew, wf of the base as hypothesis, the history supplied. Differences from the source: step_wf is cited as RungIso.wf_step, not restated; collapsed_inst_unmentioned is derived from the separable version; separation_needs_inst is not carried; Omega's wf also asks ordered requirements and arity at least one, unused here. OPEN/OWED: how a mentioning instance is obtained (OWE-07) is not addressed.",
+      "research_map_refs": [
+        "N12",
+        "N30",
+        "N32"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SeparationNeedsMention.lean",
+        "lean_module": "WitnessedDifference.SeparationNeedsMention",
+        "receipt_json": "docs/wdp_separation_needs_mention_verification.json",
+        "lean_theorems": [
+          "mem_plug_of_hole",
+          "derivable_inst_unmentioned",
+          "separable_inst_unmentioned",
+          "collapsed_inst_unmentioned",
+          "slots_ok_of_plug_mem",
+          "collapsed_step_keep",
+          "separable_step_keep",
+          "replay_cons",
+          "separation_needs_mention",
+          "collapse_needs_mention_or_rule",
+          "moved_pairs_meet_mentions",
+          "one_inst_moves_two_pairs",
+          "response_collapses_a_pair",
+          "separation_instance",
+          "getD_lt",
+          "separation_needs_wf",
+          "collapse_needs_rule"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_separation_needs_mention_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-139",
+      "code": "L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Changing-Count Succession on RungRegime: Element Difference, Path-Freeness, Order, Non-Definability and Regime No-Return",
+      "statement": "In lean4/WitnessedDifference/RungSuccessionCount.lean (core-only reconstruction of 19L57G1@217130a:research/second_succession/lean/SecondSuccession/Count.lean, Readings.lean and research/second_symmetry/lean/SecondSymmetry/Grow.lean; layer formal distinction): for a replayed history the changing count equals the element count of the regime reached minus the base's, in Nat and Option form (changes_eq_size_sub, changingCount_eq_size_diff), is path-free (changes_path_free) and from genesis equals the element count reached (changes_from_genesis); it is at most the admitting count for every base and history, which is at most the every count (changes_le_admitting, changes_le_admitting_le_every); no function of base and regime reached gives the every or admitting count and none of the regime alone gives the changing count (every_not_given_base, admitting_not_given_base, changing_not_of_regime); after a changing first event no history returns to the base and the element count has risen (no_return). The exact law itself is cited from RungRoundCounts.elems_eq_base_add_changes. Negative fixtures: stutter_returns (no_return needs a changing first event), order_fixture (both inequalities strict), law_fixture. Minima: none. Admissions without a catalog key, named in the module: chosen CHANGING reading of a round, chosen carrier RungRegime, DecidableEq RungRegime, non-definability limited to functions of the stated arguments. Differences from the source: law cited, Nat changes tied to Option changingCount, regime no_return derived from the law with no Clean hypothesis. OPEN/OWED: none beyond the cited duplicates.",
+      "research_map_refs": [
+        "N12",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RungSuccessionCount.lean",
+        "lean_module": "WitnessedDifference.RungSuccessionCount",
+        "receipt_json": "docs/wdp_rung_succession_count_verification.json",
+        "lean_theorems": [
+          "changingCount_eq_size_diff",
+          "changes_eq_size_sub",
+          "changes_path_free",
+          "changes_from_genesis",
+          "changeW_supply",
+          "admittingCount_cons",
+          "changeW_le_admitting",
+          "changes_le_admitting",
+          "changes_le_admitting_le_every",
+          "every_not_given_base",
+          "admitting_not_given_base",
+          "changing_not_of_regime",
+          "no_return",
+          "law_fixture",
+          "order_fixture",
+          "no_return_instance",
+          "stutter_returns"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_rung_succession_count_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-140",
+      "code": "L57-BINARY-VISIBILITY-ROWS-COLUMNS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Binary RungRegime: Well-Formed Contexts, Separability as Row and Column Visibility, and Two-Point Exhibits",
+      "statement": "In lean4/WitnessedDifference/BinaryVisibility.lean (core-only reconstruction of 19L57G1@217130a:research/setting_translation/lean/Visible.lean; layer formal distinction): for a RungRegime all of whose forms have arity two, the well-formed contexts are the self-instance, row and column shapes (slots_two_iff, wfCtx_binary, wfCtx_row, wfCtx_column); two data are separable iff some form's self-instance, row at an admitted datum or column at an admitted datum differs (visible_of_separable, separable_of_visible, separable_iff_visible), collapsed iff not visible (collapsed_iff_not_visible), and on admitted data the self clause is redundant (iff_gap, rows_columns_of_self, visible_iff_rows_columns). A link derivable with the self-instance at the second endpoint not derivable separates the pair in both orders (A_separable, A_separable_rev, bothLinks_separable); the constant relation and the empty relation on two points leave the pair collapsed (everyPair_collapsed, noPair_collapsed, witness_alone_invisible). Negative fixtures: regimes with a unary or ternary form that are separable but not visible (unary_form_not_visible, ternary_form_not_visible) show the arity hypothesis needed; visible_needs_admitted and visible_needs_admitted_rev show the admitted-data hypothesis needed. Minima: none stated. Admissions without a catalog key, named in the module: chosen carrier RungRegime on Nat data, the Binary hypothesis, chosen two-point regimes. Differences from the source: exhibits stated on regimes, not on the legacy encoded setting. OPEN/OWED: Magnification-dependent engine minima, encoding of finite settings.",
+      "research_map_refs": [
+        "N12",
+        "N30",
+        "N32"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/BinaryVisibility.lean",
+        "lean_module": "WitnessedDifference.BinaryVisibility",
+        "receipt_json": "docs/wdp_binary_visibility_verification.json",
+        "lean_theorems": [
+          "binary_getD",
+          "slots_two_iff",
+          "wfCtx_binary",
+          "wfCtx_row",
+          "wfCtx_column",
+          "visible_of_ctx",
+          "visible_of_separable",
+          "separable_of_visible",
+          "separable_iff_visible",
+          "collapsed_iff_not_visible",
+          "iff_gap",
+          "rows_columns_of_self",
+          "visible_iff_rows_columns",
+          "A_separable",
+          "A_separable_rev",
+          "pairRegime_binary",
+          "bothLinks_separable",
+          "everyPair_collapsed",
+          "noPair_collapsed",
+          "witness_alone_invisible",
+          "unary_form_not_visible",
+          "ternary_form_not_visible",
+          "visible_needs_admitted",
+          "visible_needs_admitted_rev"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_binary_visibility_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-141",
+      "code": "L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Which Automorphisms of a Rung Regime Survive an Adding Event: Fixer Meet for Instances, Rules and Requirements, Datum and Form Lifts, and Six Loss and Gain Witnesses",
+      "statement": "In lean4/WitnessedDifference/RungAutomorphismMeet.lean (core-only reconstruction of 19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/IsoKernel.lean, Aut.lean, Grow.lean, Meet.lean, Witness.lean; layer formal distinction): an automorphism is a value of RungIso.Iso r r; it fixes an instance e when its image is e, a rule f when fmap f = f, a requirement q when its sorted image is q. A supply step returns the regime (supply_keeps). For a regime whose instance arguments and requirement components are admitted (datum_lift) or whose instances have a form in range or no arguments (form_lift), every automorphism has an agreeing extension, fixing the new index, to the regime after admitDatum and after admitForm (datum_lift, form_lift), so these two kinds lose none, and an orbit of admitted data persists after admitDatum (oneOrbit_datum_lift). For a new instance, rule or requirement with admitted form and arguments, an automorphism survives into the regime after (same four maps) exactly when it fixes the element (inst_meet, rule_meet, req_meet); for a regime before whose listed elements of that kind have admitted indices (one or two clauses per kind; _of_wf corollaries for wf r), an automorphism of the regime after fixes the element exactly when its four maps are those of an automorphism before (inst_meet_after, rule_meet_after, req_meet_after); both rest on cores stating that agreement on the admitted data and forms forces both to fix the element (inst_agrees_fix, rule_agrees_fix, req_agrees_fix), and a fixer keeps orbits (oneOrbit_fixer). Six witnesses on well-formed regimes with a new admitted element: for each adding kind one regime where an automorphism has no agreeing automorphism after (lost) and one where an automorphism after has no agreeing automorphism before (gained) (inst_loss, inst_gain, rule_loss, rule_gain, req_loss, req_gain, kinds_move_both_ways); the six meet statements apply to the loss regimes (meets_applied). WdpBatch10.rung5_symmetry_step_law_and_both_ways_witness covers admitInst by an S3 count and is cited, not restated. Negative fixtures: not already admitted (inst_meet_needs_new, rule_meet_needs_new, req_meet_needs_new), admitted form and arguments (inst_meet_needs_ok, rule_meet_needs_ok, req_meet_needs_ok), the clauses read by the after direction (inst_after_needs_wf, inst_after_needs_formlt, rule_after_needs_wf, req_after_needs_wf, req_after_needs_sorted, req_meet_needs_sorted, inst_meet_needs_hf) and by the lifts (datum_lift_needs_wf, datum_lift_needs_reqs1, datum_lift_needs_reqs2, form_lift_needs_wf). Minima: none stated, no count of automorphisms. Admissions without a catalog key, named in the module: chosen carrier RungRegime, DecidableEq through insertNew, supplied Iso values, the three fixing equations as readout, survival as equal maps and agreement as equal maps on admitted ranges. Differences from the source: Iso and sortPair cited from RungIso; two iff statements per kind and agreement cores in place of three one-direction facts; loss and gain use agreement on admitted ranges (stronger than equal maps); supply_keeps is true by the step; lifts are stated on stepRung. OPEN/OWED: counts of automorphisms, composition along a history.",
+      "research_map_refs": [
+        "N12",
+        "N30"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M2_indexed_context_family",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RungAutomorphismMeet.lean",
+        "lean_module": "WitnessedDifference.RungAutomorphismMeet",
+        "receipt_json": "docs/wdp_rung_automorphism_meet_verification.json",
+        "lean_theorems": [
+          "mem_addInst",
+          "mem_addRule",
+          "mem_addReq",
+          "addInst_of_step",
+          "addRule_of_step",
+          "addReq_of_step",
+          "sameMaps_agrees",
+          "inst_back",
+          "req_back",
+          "inst_img_agree",
+          "req_img_agree",
+          "inst_agrees_fix",
+          "rule_agrees_fix",
+          "req_agrees_fix",
+          "inst_meet",
+          "rule_meet",
+          "req_meet",
+          "inst_lost_of_moved",
+          "rule_lost_of_moved",
+          "req_lost_of_moved",
+          "inst_meet_after",
+          "rule_meet_after",
+          "req_meet_after",
+          "inst_meet_after_of_wf",
+          "rule_meet_after_of_wf",
+          "req_meet_after_of_wf",
+          "inst_gained_of_moved",
+          "rule_gained_of_moved",
+          "req_gained_of_moved",
+          "oneOrbit_fixer",
+          "supply_keeps",
+          "extFix_lt",
+          "extFix_ge",
+          "extFix_range",
+          "extFix_inv",
+          "datum_lift",
+          "form_lift",
+          "form_hyp_of_formlt",
+          "form_hyp_of_arity",
+          "datum_lift_of_wf",
+          "form_lift_of_wf",
+          "oneOrbit_datum_lift",
+          "inst_loss",
+          "inst_gain",
+          "rule_loss",
+          "rule_gain",
+          "req_loss",
+          "req_gain",
+          "kinds_move_both_ways",
+          "meets_applied",
+          "inst_meet_needs_new",
+          "rule_meet_needs_new",
+          "req_meet_needs_new",
+          "inst_meet_needs_ok",
+          "rule_meet_needs_ok",
+          "req_meet_needs_ok",
+          "inst_after_needs_wf",
+          "rule_after_needs_wf",
+          "req_after_needs_wf",
+          "datum_lift_needs_wf",
+          "form_lift_needs_wf",
+          "datum_lift_needs_reqs2",
+          "datum_lift_needs_reqs1",
+          "inst_after_needs_formlt",
+          "req_after_needs_sorted",
+          "inst_meet_needs_hf",
+          "req_meet_needs_sorted"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_rung_automorphism_meet_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-142",
+      "code": "L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Support-Lawful Diagonal and Lawful Escape Criterion over the InternalMetatheory World",
+      "statement": "In lean4/WitnessedDifference/LawfulDiagonal.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean; layer structural obstruction): the diagonal event of tower_persists agrees in supp with step at (genesis, note 0), a statement about step only (diagEvent_supp_agrees_with_step); for every code list there is a world function, opDiag, differing in supp from every coded evaluator (opDiag_escapes, tower_persists_operational), unlike the notes-only witness of tower_persists; opDiag is not Lawful for any code list (opDiag_not_lawful); a support-lawful function escapes a catalogue iff no code in it agrees with step in supp (lawful_escape_iff), and one lawful code closes escape (lawful_no_escape). Negative fixtures: lawful_escape_needs_unlawful_catalogue, unlawful_code_can_be_escaped, opDiag_escapes_step_catalogue. Admissions without a catalog key, named in the module: chosen readout supp in Lawful, chosen carrier indexWorld, supplied evaluators, chosen datum 0. Differences from the source: opDiag_not_lawful holds for every code list; the duplicate self-interpreter results are cited, not carried. OPEN/OWED: the open denotational bridge; IMG-10 only in text.",
+      "research_map_refs": [
+        "N11",
+        "N12",
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/LawfulDiagonal.lean",
+        "lean_module": "WitnessedDifference.LawfulDiagonal",
+        "receipt_json": "docs/wdp_lawful_diagonal_verification.json",
+        "lean_theorems": [
+          "indexWorld_len",
+          "step_note_data",
+          "step_lawful",
+          "opDiag_data_length",
+          "diagEvent_supp_agrees_with_step",
+          "opDiag_escapes",
+          "tower_persists_operational",
+          "opDiag_not_lawful",
+          "lawful_escape_iff",
+          "lawful_no_escape",
+          "lawful_escape_needs_unlawful_catalogue",
+          "unlawful_code_can_be_escaped",
+          "opDiag_escapes_step_catalogue"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_lawful_diagonal_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-143",
+      "code": "L57-INTERPRETER-VERDICT-BOUNDARY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Verdict-Level Interpreter Boundary, Derived Apartness, and Well-Formed Reachable Separation Witness",
+      "statement": "In lean4/InterpreterVerdict.lean (core-only reconstruction of 19L57G1@217130a:research/interpreter_verdict/lean/ResearchInterpreterVerdict.lean; layer structural obstruction): at (genesis, require 0 0) the quiescence verdict of interpStep c reads the guardRequire bit (quiescent_reads_guard, obstructed_reads_guard); for every step function some code disagrees with it on quiescence there, and every coded member is separated from its guard flip (interp_not_step, coded_member_separated); a quiescence difference is a support difference through effectual_outside_dichotomy (supp_ne_of_quiescent_ne, verdict_entails_supp), and an interpreter that is support-lawful in the sense of WitnessedDifference.LawfulDiagonal keeps guardRequire (interp_kernel_lawful, lawful_interp_forces_guard). On RWorld = ConstitutionDesc x World, with the laws Interprets and Quotes taken as admitted definitions, any step satisfying both equals rstep pointwise (lawful_unique_at) and as functions at the cost of funext (lawful_unique); liftStep quotes and never interprets and rstep is the lift of no step function (liftStep_not_interprets, rstep_ne_lift, rstep_not_lift). The apartness VSep on Option ConstitutionDesc is irreflexive, symmetric and cotransitive with VSep (some d) none for every d (vsep_irrefl, vsep_symm, vsep_cotrans, vsep_uncoded); identifying none with a coded member is a fidelity obstruction relative to Irrefl (collapse_obstructed). Countermodel: flipping dedupAdmit is never verdict-visible (coded_pair_not_vsep). VSep (some d) none is witnessed exactly at a world carrying another code (vsep_uncoded_iff); separation needs a failing guard (codes_agree_of_guardsPass, codes_separated_needs_guard, vsep_uncoded_needs_guard). Second part: with WF (requirement pairs distinct and inside the data range) every guard but guardRequire at require preserves WF (wf_interpStep); the genesis witness is rejected by the kernel, its kernel outcome is WF and its guard-off outcome is not (genesis_witness_rejected, genesis_witness_kernel_wf, genesis_witness_unguarded_not_wf); accWorld is WF and kernel-reachable by 5 events (accWorld_reached, accWorld_wf), and on mark [0] 1 quiescence equals guardAccept with both outcomes WF, so separation holds at a WF reachable world with WF outcomes (quiescent_reads_accept, interp_not_step_wf, vsep_uncoded_wf). Negative fixtures: interprets_alone_not_unique (Quotes is needed), coded_pair_not_vsep, genesis_witness_unguarded_not_wf, codes_separated_needs_guard. Minima: none stated. Admissions without a catalog key, named in the module: laws Interprets and Quotes as admitted definitions, funext, carrier Option ConstitutionDesc and RWorld, quiescence as the only verdict read, guardsPass, WF, accWorld and its history. Differences from the source: aligned_coded_equals_uncoded and aligned_no_verdict are definitional and not carried; the sealed PrimitiveCore setting, the closure-family verdict and the Reading-based identification statements are not carried; Cotrans, FidelityObstruction and WF are defined here. The quantifier over step functions is a metatheory schema. OPEN/OWED: locatedness of VSep, evaluators of other types, the open denotational bridge.",
+      "research_map_refs": [
+        "N11",
+        "N12",
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/InterpreterVerdict.lean",
+        "lean_module": "InterpreterVerdict",
+        "receipt_json": "docs/interpreter_verdict_verification.json",
+        "lean_theorems": [
+          "bool_not_ne_self",
+          "quiescent_reads_guard",
+          "obstructed_reads_guard",
+          "interp_not_step",
+          "coded_member_separated",
+          "coded_member_separated_obstructed",
+          "supp_ne_of_quiescent_ne",
+          "verdict_entails_supp",
+          "interp_kernel_lawful",
+          "lawful_interp_forces_guard",
+          "rstep_interprets",
+          "rstep_quotes",
+          "lawful_unique_at",
+          "lawful_unique",
+          "liftStep_quotes",
+          "liftStep_not_interprets",
+          "interprets_alone_not_unique",
+          "rstep_ne_lift",
+          "rstep_not_lift",
+          "vsep_irrefl",
+          "vsep_symm",
+          "vsep_cotrans",
+          "vsep_uncoded",
+          "vsep_ne",
+          "obstruction_under_irrefl",
+          "collapse_obstructed",
+          "quiescent_admitTok",
+          "coded_pair_not_vsep",
+          "aligned_trajectory",
+          "vsep_uncoded_iff",
+          "codes_agree_of_guardsPass",
+          "require_guard_irrelevant",
+          "codes_separated_needs_guard",
+          "vsep_uncoded_needs_guard",
+          "wf_of_reqs_data",
+          "reqOkB_spec",
+          "wf_interpStep",
+          "genesis_witness_rejected",
+          "genesis_witness_kernel_wf",
+          "genesis_witness_unguarded_not_wf",
+          "accWorld_reached",
+          "accWorld_wf",
+          "quiescent_reads_accept",
+          "accWorld_outputs_wf",
+          "interp_not_step_wf",
+          "vsep_uncoded_wf"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_interpreter_verdict_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-144",
+      "code": "H3V-FEEDBACK-RECORD-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Pair-Level Feedback Cost with a Record of Leftovers: Potential Parity, Exact Change Minimum, No Fall on Shortest Runs and Exchange Symmetry",
+      "statement": "In lean4/WitnessedDifference/FeedbackRecordCost.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Sixteenth/State.lean, Step.lean, Cost.lean, Reach.lean, Compare.lean; layer operational specification): the state RSt is the ninth state of PairExcessCost with a record list of leftover pairs, with five changes Step16 (term, direct assertion, removal that records its pair, admission of a recorded pair as an assertion, identification applied to assertions and record); every change of a well-formed state projects to a ninth change, an admission to a direct addition (step16_proj, reach16_proj). States: potential = size + 2 * record length moves by exactly one per change, so run length has the parity of the potential reached (step16_potential_step, run_length_parity); a well-formed state is reached from the empty state in exactly its potential and no run is shorter (fewest_changes16, with reach16_by_additions and fewest_changes16_lower); a run of that length counts no admission and no identification (no_fall_on_shortest, shortest_run_has_no_fall); ara16 is reached in 2 changes and no fewer, a 4-change route through leftOne ends in an admission, and every length-2 run counts no fall (admission_not_cheaper); on a well-formed state the ninth size is the fewest changes iff the record is empty, witness leftOne with size 1 and cost 3 (size_is_cost_iff_empty_record, size_not_cost_off_empty_record); remove then admit into the same relation returns the state up to list order, into the other relation it differs from the start and from direct addition (remove_admit_same, remove_admit_other_not_start, remove_admit_other_not_direct_after; remove_admit_other_not_direct compares with the start-state addition and needs membership, other_direct_needs_membership); exchange of the two relations is a symmetry of changes, runs, potential and mass (exchange_symmetry, swap_swap, ara16_swap_ne); no change lowers the mass (step16_mass_le). Negative fixtures: nonwf_record_not_reached and nonwf_assertion_not_reached (both clauses of well-formedness are needed), size_not_cost_off_empty_record, the two remove-admit inequalities. Minima: task reach the well-formed state itself from the empty state, comparison class every run of the five changes, cost the number of changes. Admissions without a catalog key, named in the module: record as a list of pairs (reading C-R1), admission as a fourth kind of assertion addition, sum reading of identification on the record, relations as Rel, list order as data. Differences from the source: list carrier instead of Finset multiplicity maps; potential statements need no well-formedness; remove_admit_same stated up to List.Perm; size-is-cost stated as an iff; admission_costs_three reworded (no statement says costs three). OPEN/OWED: the map to AdmissionCount totals, the source reachability results after the minimum (cycles, unbounded admit-remove, results_pair16, empty state never returned to), and the comparison fixtures twoBoth16 and clearing_is_a_kind16.",
+      "research_map_refs": [
+        "N27",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+        "lean_module": "WitnessedDifference.FeedbackRecordCost",
+        "receipt_json": "docs/wdp_feedback_record_cost_verification.json",
+        "lean_theorems": [
+          "reach16_trans",
+          "reach16_single",
+          "step16_proj",
+          "step16_wf",
+          "reach16_wf",
+          "reach16_proj",
+          "addStep_embed",
+          "addReach_embed",
+          "step_embed",
+          "rise16_step",
+          "fall16_step",
+          "step16_rise_or_fall",
+          "rise16_potential",
+          "fall16_potential",
+          "step16_potential_step",
+          "reach16_potential_le",
+          "reach16_potential_parity",
+          "empty16_potential",
+          "run_length_parity",
+          "fewest_changes16_lower",
+          "reach16_record",
+          "reach16_by_additions",
+          "fewest_changes16",
+          "result16_iff",
+          "reachD_reach",
+          "reach_reachD",
+          "reachD_potential",
+          "no_fall_on_shortest",
+          "shortest_run_has_no_fall",
+          "leftOne_wf",
+          "ara16_wf",
+          "leftOne_potential",
+          "ara16_potential",
+          "leftOne_admit",
+          "admission_not_cheaper",
+          "ara16_even_runs",
+          "potential_of_empty_record",
+          "size_is_cost_iff_empty_record",
+          "size_not_cost_off_empty_record",
+          "nonwf_record_not_reached",
+          "nonwf_assertion_not_reached",
+          "remove_admit_same",
+          "remove_admit_other_not_start",
+          "remove_admit_other_not_direct",
+          "remove_admit_other_not_direct_after",
+          "other_direct_needs_membership",
+          "map_partner_del",
+          "swap_step",
+          "swap_reach",
+          "swap_swap",
+          "ara16_swap_ne",
+          "potential_swap",
+          "mass_swap",
+          "exchange_symmetry",
+          "step16_mass_le",
+          "reach16_mass_le"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_feedback_record_cost_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-145",
+      "code": "H3V-FEEDBACK-RECORD-REACH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Feedback Record Reachability: One-Way Fixtures, Two-Change Cycles with Unbounded Runs, and Results Free of the Record",
+      "statement": "In lean4/WitnessedDifference/FeedbackRecordReach.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean and State.lean; layer operational specification) on the state RSt of FeedbackRecordCost: the mass never falls along a run (cited from FeedbackRecordCost, aggregate analogue AdmissionCount.every_run_mass_monotone) and is used for one-way reachability: oneTerm16 reaches ara16 in one change and ara16 never reaches oneTerm16, while on the ninth state ara reaches the one-term state, so the has-a-term criterion fails (one_way16, has_term_criterion_fails16, no_run_ara16_to_oneTerm16). Every state with a term reaches itself in two changes (cycle2_term, by the assertion, record-only or add-term route; the add-term route cycle2_term_route needs well-formedness); a state with an assertion reaches itself in two changes by removing its head assertion and admitting the leftover (cycle2_assert, cycle2_of_assertion); so runs of length 2k + j exist for every k (cycles16, unbounded_term, unbounded_assert, ara16_cycles); add-then-remove is not a cycle (add_remove_ne16). The empty state has no cycle and is never returned to (no_cycle_at_empty16, no_return_to_empty16). The ninth's results are exactly the empty-record results (results_ninth_iff16), and any two lists of pairs on the same terms with any record on those terms make a result (results_pair16); that a state is a result iff well formed is result16_iff of FeedbackRecordCost. Negative fixtures: term_cycle_route_needs_wf (route only), no_cycle_at_empty16, add_remove_ne16. No minimum is stated. Admissions without a catalog key, named in the module: record as a list of pairs (reading C-R1), admission as a fourth kind of assertion addition, sum reading of identification on the record, relations as Rel, list order as data. Differences from the source: list carrier instead of Finset multiplicity maps; cycle2_assert stated for the head assertion with exact return, covering every state with an assertion; results_pair16 over pair lists; empty-state facts added. OPEN/OWED: reach16_admit_all, the exchange reachability results, the map to AdmissionCount totals.",
+      "research_map_refs": [
+        "N27",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+        "lean_module": "WitnessedDifference.FeedbackRecordReach",
+        "receipt_json": "docs/wdp_feedback_record_reach_verification.json",
+        "lean_theorems": [
+          "oneTerm16_mass",
+          "ara16_mass",
+          "oneTerm16_add",
+          "ara_remove",
+          "no_run_ara16_to_oneTerm16",
+          "has_term_criterion_fails16",
+          "one_way16",
+          "map_eq_self",
+          "glue_fresh",
+          "addTerm_identify",
+          "cycle2_term_route",
+          "cycle2_assert",
+          "cycle2_record",
+          "cycle2_term",
+          "cycle2_of_assertion",
+          "cycles16",
+          "unbounded_term",
+          "unbounded_assert",
+          "ara16_cycles",
+          "add_remove_ne16",
+          "term_cycle_route_needs_wf",
+          "step16_n_pos",
+          "step16_from_empty",
+          "reach16_from_term",
+          "reach16_from_empty",
+          "no_return_to_empty16",
+          "no_cycle_at_empty16",
+          "ofSt_wf_iff",
+          "results_ninth_iff16",
+          "results_pair16",
+          "results_pair16_instance"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_feedback_record_reach_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-146",
+      "code": "H3V-IDENTIFICATION-UNDO-BARE-CRITERION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Identification Is Undone by One Change Up to Renaming Exactly When a Term Is Bare",
+      "statement": "In lean4/WitnessedDifference/IdentificationUndo.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Tenth/{Step,State}.lean, paper/tenth D8, lean4/Twelfth/Step.lean; layer formal distinction, on the PairExcessCost carrier of atom lists): states that for terms u and v of a state, identifying them is undone by one later change, up to renaming of the terms and order of the assertions, exactly when u or v occurs in no assertion of either relation (undone_identify_iff_bare, with undone_of_bare, bare_of_undone, exact_undo_gives_bare for exact restoration), that under the chosen reading C-L1 an addition leaves nothing, a removal of an asserted atom of a well-formed state is cleared by re-adding it, and an identification is clearable exactly when a term is bare and uncleared otherwise (addition_nothing_left, removal_clearable, identify_clearable_iff, identify_uncleared_iff), with the empty two-term state restored exactly by adding a term and the two-term state with the single assertion 0 r 1 not undone, exactly or up to renaming (twoEmpty_identify_restored, twoBetween_not_undone). Negative fixtures: a removal from a state with an atom between absent terms is not cleared, and non-bare identification is not undone (removal_needs_wf, twoBetween_not_undone), and the criterion fails for u equal to v (identify_same_needs_distinct); the three outcomes are pairwise exclusive (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un, removal_only_clearable). Admissions without a catalog key, named in the module: reading C-L1 (cleared means one later change), renaming by a bijection of the terms with supplied inverse. Differences from the source: lists instead of multiplicity functions, the classification as a relation, the criterion without well-formedness, the reverse direction by a count of distinct terms instead of the bare-count invariant. Discharges the tenth seed obligation O1. OPEN/OWED: totality of the classification (needs excluded middle), legacy item O2, restoration by two or more changes; IMG-09 only in text.",
+      "research_map_refs": [
+        "N27",
+        "N28"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/IdentificationUndo.lean",
+        "lean_module": "WitnessedDifference.IdentificationUndo",
+        "receipt_json": "docs/wdp_identification_undo_verification.json",
+        "lean_theorems": [
+          "swp_swp",
+          "swp_lt",
+          "Renaming.refl",
+          "ndist_perm",
+          "ndist_map_le",
+          "ndist_map_lt",
+          "ends_map",
+          "ends_perm",
+          "bare_iff_not_mem_ends",
+          "glue_same",
+          "backU_glue",
+          "backV_glue",
+          "iso_swp",
+          "iso_backU",
+          "map_glue_back",
+          "undone_of_bare_left",
+          "undone_of_bare_right",
+          "undone_of_bare",
+          "undoing_step_is_addTerm",
+          "bare_of_undone",
+          "undone_identify_iff_bare",
+          "exact_undo_gives_bare",
+          "addition_nothing_left",
+          "removal_clearable",
+          "outcomes_exclusive_nl_cl",
+          "outcomes_exclusive_cl_un",
+          "removal_only_clearable",
+          "removal_needs_wf",
+          "identify_clearable_iff",
+          "identify_uncleared_iff",
+          "identify_same_needs_distinct",
+          "twoEmpty_identify_restored",
+          "twoBetween_not_undone"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_identification_undo_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-147",
+      "code": "H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Carrying Maps Along Changes Without Removal, Persisting Obstructions, and the Split Number",
+      "statement": "In lean4/WitnessedDifference/CarryingMapObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Second/Carry.lean, Step.lean, Answers.lean; layer structural obstruction): for the change system without removal (identify, add a term, add an assertion; Step3, Reach) every change and every sequence has a carrying map sending terms to terms, assertions to assertions and names to names (Step3.carries, Reach.carries); a loop is never cleared and legality is preserved both ways along a sequence (no_return_to_legal, Reach.legal_iff); an asserted pair keeps its images related and identifying them stays obstructed, using identification_obstructed_iff (obstruction_persists, identify_images_obstructed); no change is a removal and the outcome of removing a r b then identifying a and b is unreachable from a state asserting a r b (Step3.ne_remove, names_stay_apart, removal_answer_unreachable); a k-split of the later state gives a k-split of the earlier one and least split numbers do not decrease (split_mono, least_split_mono, split_zero_false). Negative fixtures: the split number can rise (fixture_split_rises), a removal lowers it (fixture_removal_lowers_split), and without a r b asserted the removal outcome is reached (fixture_removal_reachable_without_pair); fixture_instance and fixture_least_split show the hypotheses are satisfiable. Minima: task is a split of the colours into classes with no asserted pair inside a class, comparison class is colourings c : Nat -> Fin k of all of Nat, cost measure is k. Admissions without a catalog key, named in the module: term and assertion lists as carrier, DecidableEq Nat inside merge, colouring of all of Nat. Differences from the source: lists instead of finite sets, extensional removal, no step count. OPEN/OWED: names_apart and two_terms of the source, a clique lower bound.",
+      "research_map_refs": [
+        "N04",
+        "N08"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CarryingMapObstruction.lean",
+        "lean_module": "WitnessedDifference.CarryingMapObstruction",
+        "receipt_json": "docs/wdp_carrying_map_obstruction_verification.json",
+        "lean_theorems": [
+          "Carries.id",
+          "Carries.comp",
+          "mem_identify_iff",
+          "Step3.carries",
+          "Reach.carries",
+          "no_return_to_legal",
+          "Step3.legal",
+          "Reach.legal_iff",
+          "obstruction_persists",
+          "identify_images_obstructed",
+          "Step3.ne_remove",
+          "names_stay_apart",
+          "removal_answer_unreachable",
+          "Carries.split",
+          "split_mono",
+          "least_split_mono",
+          "split_zero_false",
+          "step_path_tri",
+          "fixture_split_rises",
+          "fixture_removal_lowers_split",
+          "least_split_path",
+          "least_split_tri",
+          "fixture_least_split",
+          "fixture_instance",
+          "fixture_removal_reachable_without_pair"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_carrying_map_obstruction_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-148",
+      "code": "H3V-FILLED-MARK-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Filled Marks: Additive Seed-23 Cost Plus Fills, Parity Failure, Told Classification and Identify-Dependent Reachability (Seeds 24 and 25)",
+      "statement": "In lean4/WitnessedDifference/FilledMarkCost.lean (core-only reconstruction of H3V7N5QF@e38945d146faaa2c60dcae96cb6b6c6c5123bf38:lean4_core/Twentyfourth/Basic.lean, Same.lean, Tell.lean, Cost.lean, Reach.lean and lean4_core/Twentyfifth/Fill.lean, Cost.lean, Reach.lean; layer operational specification): on the state and the five changes of GaugeCostDistance extended by filled marks, seed 24 with a filled-term predicate (FSt, FStep, FReach) and seed 25 with a list of filled triples (TSt, TStep, TReach), a result is told from the result with the same filled terms and nothing asserted exactly when some filled term has a loop of nonzero excess (told_iff, stated through WdpBatch4.TermBalances24), a told result is not the result asserting nothing (told_not_nothing), told is a mark of the result (told_congr), when every loop has excess zero no choice of filled terms tells (never_told_of_loops_zero), and a result neither asserting nothing nor told is one of three kinds: a nonzero loop only at an unfilled term (one filling tells, told_after_fill), every loop zero with a nonzero two-way sum, or every loop and two-way sum zero with a nonzero sum around three terms, no filling telling in the last two (ThreeKinds, not_told_cases, with witnesses toldOne_told, awayOne_fixture, twoWayFilled_never_told, aroundFilled_never_told, identify_tells); the fewest changes to a result, an exact minimum, is the seed-23 cost (Cost3 of GaugeCostDistance) of its assertions plus the number of filled terms (fcost_eq, fcost_exists, fcost_bare, stated with only the assertions half of well-formedness; fcost_eq_of_wf) and plus the number of filled triples (tcost_eq, tcost_bare), a filling raising it by one (fill_cost, tfill_cost); parity fails: identifying two filled terms moves the cost from 4 to 2 (identify_two_filled_even) and identifying in a filled triple a b c moves it from 4 to 2 (parity_fails); under reading C-I1 a filled term never goes away (filled_persists), a result reaches another exactly when the other has a term or the first is empty and the other has a filled term or the first has none (filled_reach_iff), the seed-23 reach criterion fails exactly from a result with a filled term to one without (seed23_criterion_fails_iff, oneFilled_not_reach), and reading C-I2 would empty the filled set (i2_unfills); with filled triples a result reaches another exactly when the other has a term or the first is empty, filled triples vanishing by identification, and the empty result is never returned to (triple_reach_iff, empty_never_returned_t, triple_vanishes). Negative fixtures: badStart_fixture, triple_clauses_needed, not_told_cases_needs_hyps, fill_needs_unfilled, tfill_needs_new_triple, oneFilled_not_reach, i2_unfills, parity_fails, identify_two_filled_even. Minima (FCost, TCost): task reach some state of the result from the empty state, comparison class every run of the five changes (add a term, add an assertion, remove an atom, identify two terms with filled marks carried by C-I1, fill), cost the number of changes. Admissions without a catalog key, named in the module: chosen carrier PairExcessCost.St with a Bool predicate or a list of triples, readings C-inh, C-F1, C-O1 (fill given a triple written from its least term), C-I1 (merged term filled if either was; degenerate triples dropped and duplicates merged), the loop excess as chosen readout, DecidableEq. Differences from the source: told_iff through TermBalances24 of the excess table; sameness read on the present terms; the criterion failure stated as an iff where the source has one instance; the C-I2 witness is the filled set only, no C-I2 change relation; terms named as given, renaming not carried. OPEN/OWED: the carrier translation between the GaugeCostDistance least shift sum over ordered pairs and Phi_1 on edge cochains stays OWED and is neither assumed nor stated here; not carried: shortest24, Step24.cost_le, Step25.cost_le, not_same, Cost24.congr, rewriting of terms, the exchange of relations, seed-25 Balance, Blind, Map, Record, reading C-I3.",
+      "research_map_refs": [
+        "N27",
+        "N28",
+        "OQ-02"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/FilledMarkCost.lean",
+        "lean_module": "WitnessedDifference.FilledMarkCost",
+        "receipt_json": "docs/wdp_filled_mark_cost_verification.json",
+        "lean_theorems": [
+          "idF_iff",
+          "idF_of",
+          "idF_false",
+          "FReach.trans",
+          "FReach.single",
+          "FStep.wf",
+          "FReach.wf",
+          "bare_wf",
+          "FSt.F_out",
+          "FStep.of_step",
+          "FReach.of_reach",
+          "FReach.forget",
+          "FStep.hasFilled",
+          "filled_persists",
+          "fcount_congr",
+          "fcount_zero",
+          "fcount_fill",
+          "fc_fill",
+          "fc_addTerm",
+          "ite_le_ite",
+          "fcount_image_le",
+          "fc_identify_le",
+          "FSame.fc",
+          "FSame.hasFilled",
+          "FStep.pot_le",
+          "FReach.pot_le",
+          "gain_none",
+          "reach_fill_to",
+          "reach_upper",
+          "FCost.unique",
+          "fcost_eq_of_wf",
+          "fcost_eq",
+          "fcost_exists",
+          "fcost_bare",
+          "fill_cost",
+          "cost3_nothing",
+          "pairFilled_wf",
+          "identify_two_filled_even",
+          "fill_needs_unfilled",
+          "told_iff",
+          "told_not_nothing",
+          "told_congr",
+          "never_told_of_loops_zero",
+          "told_after_fill",
+          "not_told_cases",
+          "toldOne_told",
+          "awayOne_fixture",
+          "not_told_cases_needs_hyps",
+          "twoWayFilled_never_told",
+          "identify_tells",
+          "aroundFilled_never_told",
+          "reach_clear_f",
+          "reach_grow_f",
+          "reach_atoms_f",
+          "collapse_f",
+          "glue_move",
+          "idF_move",
+          "fill_same",
+          "reach_from_one",
+          "filled_reach_iff",
+          "seed23_criterion_fails_iff",
+          "oneFilled_not_reach",
+          "bad_start_inv",
+          "badStart_fixture",
+          "i2_unfills",
+          "Tri.norm_least",
+          "Tri.norm_within",
+          "Tri.norm_distinct",
+          "mem_dedup",
+          "dedup_nodup",
+          "length_dedup_le",
+          "length_carry_le",
+          "mem_carry",
+          "TReach.trans",
+          "TReach.single",
+          "carry_wf",
+          "TStep.wf",
+          "TReach.wf",
+          "tbare_wf",
+          "TStep.of_step",
+          "TReach.of_reach",
+          "TReach.forget",
+          "nothing_filled_of_lt_three",
+          "TStep.psi_le",
+          "TReach.psi_le",
+          "reach_fill_all",
+          "reach_build",
+          "build_same",
+          "tcost_eq",
+          "tcost_bare",
+          "tfill_cost",
+          "triFilled_wf",
+          "parity_fails",
+          "tfill_needs_new_triple",
+          "not_tcost_of_bad_triple",
+          "triple_clauses_needed",
+          "reach_clear_t",
+          "reach_grow_t",
+          "reach_atoms_t",
+          "collapse_t",
+          "triple_reach_iff",
+          "empty_never_returned_t",
+          "triple_vanishes"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_filled_mark_cost_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-149",
+      "code": "H3V-ADDITIVE-REACH-CONTAINMENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Additions-Only Reachability Is Containment, With Unique Length and No Return",
+      "statement": "In lean4/WitnessedDifference/AdditiveReachContainment.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Third/Cost.lean, Fourth/Cost.lean, Fourth/Contain.lean, Fourth/Compare.lean; layer formal distinction): on states with a bound N (term predicate, assertion predicate or multiplicity function, two names), an additions-only step raises size (terms plus assertions, or terms plus multiplicity mass) by exactly one (step_size, step4_size), so every sequence from s to t has the same length (reach_length_unique, reach4_length_unique), reaching both ways forces zero steps and equality (reach_antisymm, reach4_antisymm), and a nonempty sequence never returns, through the imported strict-measure law strict_measure_no_return (reach_no_return, reach4_no_return). Third seed: a legal state with bounded support and closed assertions is reachable from s iff it contains s, terms, assertions and names fixed (reach_iff_contains, reach_of_contains), and the length is exactly the size difference, attained and unique (exact_length, reach_iff_contains_size). Counted seed: reachability is counted containment with M p <= M' p pointwise (reach4_iff_contains, reach4_of_contains), multiplicities never fall (reach4_mult_le), and the length is the size difference (exact_length4, reach4_iff_contains_size). Comparison: on simple states (M <= 1) counted containment is containment of the supports (contains4_iff_contains), size is kept (size_supp), and counted reachability of simple legal closed states equals third-seed reachability of the supports in the same number of steps (reach4_iff_reach). Negative fixtures: a loop assertion is contained, closed, not legal and unreachable (loop_unreachable, loop_unreachable4); a dangling assertion is contained, legal, not closed and unreachable (dangling_unreachable, dangling_unreachable4); a doubled multiplicity takes two counted steps while the supports take one third-seed step (not_simple_length_differs); the legacy size that counts multiplicity only between present terms rises by two in one step on a state with off-term mass (restricted_size_jump); a non-simple source with equal support (source_simple_needed); a term above the bound (big_term_unreachable). Instances: third_example, counted_example. Minima: task = reach t from s; comparison class = additions-only step sequences; cost measure = number of steps (exact_length, exact_length4). Admissions without a catalog key, named in the module: chosen carrier of Bool and Nat valued functions with an explicit bound N, size measure as bounded sums, DecidableEq on Nat. Differences from the source: Finset carrier replaced by bounded functions; the legacy WF name clause is dropped (unused); the source WF hypothesis of reach4_iff is dropped because the size here sums over the whole bounded grid, and restricted_size_jump shows why the legacy needs it. This module does not discharge OWE-04 (M1 carrier multiplicity); the counted seed is a worked example only. OPEN/OWED: the legacy clause up to writing iff some embedding (Rename.lean) is not carried, no renaming notion is built. Statements are degenerate at N = 0 and N = 1.",
+      "research_map_refs": [
+        "N12",
+        "N18"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "M1_carrier_multiplicity",
+        "M3_step_history_dynamics",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+        "lean_module": "WitnessedDifference.AdditiveReachContainment",
+        "receipt_json": "docs/wdp_additive_reach_containment_verification.json",
+        "lean_theorems": [
+          "Chain.trans",
+          "Chain.eq_of_zero",
+          "chain_measure",
+          "chain_length_unique",
+          "chain_antisymm",
+          "chain_plus_succ",
+          "chain_plus",
+          "chain_no_return",
+          "anyLt_eq_true",
+          "anyLt_false",
+          "cnt_congr",
+          "cnt_mono",
+          "cnt_bump",
+          "cnt2_congr",
+          "cnt2_mono",
+          "cnt2_bump",
+          "ind_le",
+          "and_not_true",
+          "bool_eq_of",
+          "St.ext",
+          "step_size",
+          "reach_size",
+          "reach_length_unique",
+          "reach_antisymm",
+          "reach_no_return",
+          "contains_refl",
+          "contains_trans",
+          "step_contains",
+          "reach_contains",
+          "step_legal",
+          "step_closed",
+          "reach_legal",
+          "reach_closed",
+          "contains_size_le",
+          "progress",
+          "reach_of_contains_aux",
+          "reach_of_contains",
+          "reach_iff_contains",
+          "reach_iff_contains_size",
+          "exact_length",
+          "MSt.ext",
+          "step4_size",
+          "reach4_size",
+          "reach4_length_unique",
+          "reach4_antisymm",
+          "reach4_no_return",
+          "contains4_refl",
+          "contains4_trans",
+          "step4_contains",
+          "reach4_contains",
+          "reach4_mult_le",
+          "step4_legal",
+          "step4_closed",
+          "reach4_legal",
+          "reach4_closed",
+          "contains4_size_le",
+          "progress4",
+          "reach4_of_contains_aux",
+          "reach4_of_contains",
+          "reach4_iff_contains",
+          "reach4_iff_contains_size",
+          "exact_length4",
+          "contains4_iff_contains",
+          "size_supp",
+          "supp_legal",
+          "supp_wf",
+          "reach4_iff_reach",
+          "s0_g0_contains",
+          "g0_legal",
+          "g0_wf",
+          "third_example",
+          "m0_m1_contains",
+          "m1_legal",
+          "m1_wf",
+          "counted_example",
+          "not_simple_length_differs",
+          "loop_unreachable",
+          "dangling_unreachable",
+          "loop_unreachable4",
+          "dangling_unreachable4",
+          "source_simple_needed",
+          "reach_bound",
+          "big_term_unreachable",
+          "restricted_size_jump"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_additive_reach_containment_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -29588,6 +31907,738 @@
       "to": "DER-121",
       "kind": "extends_to",
       "note": "sits beside the telescoping holonomy of SemiringTransport without importing it; here the holonomy is a signed Int sum with one tolerance per edge"
+    },
+    {
+      "from": "DER-101",
+      "to": "DER-122",
+      "kind": "derives",
+      "note": "Imports FamilyKnowledge: nodup_length_le for the uncovered-pair count, information for the exact-N refutation."
+    },
+    {
+      "from": "DER-08",
+      "to": "DER-122",
+      "kind": "extends_to",
+      "note": "sits beside the quotient-refinement round bound; no import; adds an adaptive probe lower bound."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-122",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-122",
+      "kind": "requires_admission",
+      "note": "The cost is a count of probes and the bound is a minimum of that count."
+    },
+    {
+      "from": "DER-101",
+      "to": "DER-123",
+      "kind": "derives",
+      "note": "Imports FamilyKnowledge: Knows, SigEq, Residual, not_knows_iff_witness."
+    },
+    {
+      "from": "TFQ-0626",
+      "to": "DER-123",
+      "kind": "extends_to",
+      "note": "sits beside ProposalAdmissionBridge.evaluation_does_not_determine_authorization without importing it; adds scoped soundness and the constant-claim countermodel."
+    },
+    {
+      "from": "TFQ-0592",
+      "to": "DER-123",
+      "kind": "extends_to",
+      "note": "sits beside the authority-isolation layer; adds authorization and determination as distinct from truth on a decidable policy."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-123",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-105",
+      "to": "DER-124",
+      "kind": "derives",
+      "note": "Imports Regime4Renaming: Ren4, mapData4, collapsed4_mapData, separable4_iff_not_collapsed4, symmetry of collapse."
+    },
+    {
+      "from": "DER-06",
+      "to": "DER-124",
+      "kind": "derives",
+      "note": "Uses Regime4, Item4, applyItem4, applyDelta4, collapsed4, separable4 of MinimalSeparation through the import."
+    },
+    {
+      "from": "DER-07",
+      "to": "DER-124",
+      "kind": "extends_to",
+      "note": "Sits beside cost1_insufficient_general and mu2_unique_general: the genesis floor is for every genesis regime, pair and delta length in item count, without weights or uniqueness."
+    },
+    {
+      "from": "DER-08",
+      "to": "DER-124",
+      "kind": "extends_to",
+      "note": "Sits beside the RT-09 re-collapse witness: adds the exact one-item uncollapse criterion and the requirement-refused re-collapse."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-124",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-124",
+      "kind": "requires_admission",
+      "note": "The statements work over contexts of Regime4 and over lists of regimes compared by raw or supplied indices."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-124",
+      "kind": "requires_admission",
+      "note": "The genesis floor is a lower bound on a count of delta items."
+    },
+    {
+      "from": "TFQ-0699",
+      "to": "DER-125",
+      "kind": "extends_to",
+      "note": "sits beside SemiringTransport (telescoping, coboundary_trivial_holonomy) without importing it; adds the converse side: additive costs that are not exact."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-125",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-125",
+      "kind": "requires_admission",
+      "note": "Costs are Int-valued and additivity along concatenation is the declared target."
+    },
+    {
+      "from": "TFQ-0553",
+      "to": "DER-126",
+      "kind": "derives",
+      "note": "Imports ObserverResolution: pigeonhole_resolution_limit gives the collision in the orbit."
+    },
+    {
+      "from": "DER-67",
+      "to": "DER-126",
+      "kind": "extends_to",
+      "note": "Sits beside the dyadic towers and compatible projective families without importing them; adds the thread/sequence bijection, the twin quotient and the base-c valuation difference."
+    },
+    {
+      "from": "DER-34",
+      "to": "DER-126",
+      "kind": "extends_to",
+      "note": "Sits beside the stabilization pigeonhole bound without importing it; adds the orbit eventual periodicity bound i + k <= n with attainment on the n-cycle."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-126",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-126",
+      "kind": "requires_admission",
+      "note": "The bound i + k <= n is an upper bound on an additive count of orbit steps, with attainment on the n-cycle."
+    },
+    {
+      "from": "DER-18",
+      "to": "DER-127",
+      "kind": "derives",
+      "note": "Imports InternalMetatheory: strict_measure_no_return and PlusStep, used in strict_no_return_run."
+    },
+    {
+      "from": "DER-59",
+      "to": "DER-127",
+      "kind": "extends_to",
+      "note": "sits beside the observer adapter results without importing them; adds commuting translations, cycle core collapse and observation constancy on cycles."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-127",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-127",
+      "kind": "requires_admission",
+      "note": "Runs are replays of event lists through a step function, as in the step-history setting of the parent nodes."
+    },
+    {
+      "from": "DER-42",
+      "to": "DER-128",
+      "kind": "derives",
+      "note": "Imports GuardedHistoryCoherence: run, commuting_swap_preserves_run."
+    },
+    {
+      "from": "DER-12",
+      "to": "DER-128",
+      "kind": "extends_to",
+      "note": "Guarded commutation in a simplified model; sits beside it without importing it and adds footprint-derived commutation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-128",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-128",
+      "kind": "requires_admission",
+      "note": "The adapter works over step histories (words of events with an Option-valued step), as the parent node does."
+    },
+    {
+      "from": "DER-71",
+      "to": "DER-129",
+      "kind": "extends_to",
+      "note": "DER-71 is zero-sum cycle conservation under coboundary edits on cochains; this module states a count criterion for pairing integers into opposites, a different statement, no import."
+    },
+    {
+      "from": "DER-76",
+      "to": "DER-129",
+      "kind": "extends_to",
+      "note": "DER-76 is bare counting with disjoint additivity forcing an l1 cost on a window; this module is a per-magnitude count criterion for cancellation certificates, no import."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-129",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-15",
+      "to": "DER-130",
+      "kind": "extends_to",
+      "note": "parent: the flat Family, Sec and IsNatural of the one-arrow case, extended here to words and closure without importing it."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-130",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-15",
+      "to": "DER-131",
+      "kind": "extends_to",
+      "note": "sits beside the fixed-pair criterion at one object without importing LocalGlobalObstruction; adds the flat-to-heterogeneous embedding."
+    },
+    {
+      "from": "DER-130",
+      "to": "DER-131",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.FamilyClosureNaturality (same wave) and builds on its declarations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-131",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-15",
+      "to": "DER-132",
+      "kind": "extends_to",
+      "note": "parent: the one-object fixed-pair criterion, extended to many objects with walks, forests and holonomy, without importing LocalGlobalObstruction."
+    },
+    {
+      "from": "DER-64",
+      "to": "DER-132",
+      "kind": "extends_to",
+      "note": "sits beside rooted spanning trees and cycle holonomy of marked gauge transport; here the forest is data and no tree property is used."
+    },
+    {
+      "from": "DER-130",
+      "to": "DER-132",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.FamilyClosureNaturality (same wave) and builds on its declarations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-132",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-133",
+      "kind": "extends_to",
+      "note": "sits beside the Int-valued repair quotient C^1 / im d0 and H^1; here the phases are in a group and the price is the support mass; no bridge theorem is stated."
+    },
+    {
+      "from": "DER-47",
+      "to": "DER-133",
+      "kind": "extends_to",
+      "note": "sits beside root-star gauge normalization on Int tables; here the gauge is a group-valued potential on the chord square; Int tables are not imported."
+    },
+    {
+      "from": "DER-132",
+      "to": "DER-133",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.NaturalSectionHolonomy (same wave) and builds on its declarations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-133",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-133",
+      "kind": "requires_admission",
+      "note": "The support mass is an additive count of edges; the price statements are bounds and exact values of this count over the stated gauge repairs."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-134",
+      "kind": "derives",
+      "note": "Imports RungIso: Iso, Clean, step_cases, components_iso, size_iso, clean_replay, no_return_to_class, replay_append, base_regimes_clean."
+    },
+    {
+      "from": "DER-73",
+      "to": "DER-134",
+      "kind": "derives",
+      "note": "Uses WdpBatch11 changingCount, growthCountFromState and restSumFromState (through RungIso); the growth/rest split refines its CHANGING and duration readings."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-134",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-134",
+      "kind": "requires_admission",
+      "note": "RungIso.Iso and Clean read regimes through the indexed context family of RungIso. stepRung and replayRung index regimes by event histories; the counts are over histories."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-135",
+      "kind": "derives",
+      "note": "Imports RungIso: Iso, Iso.symm, Iso.trans, separable_iso, collapsed_iso, sortPair_map, Demand."
+    },
+    {
+      "from": "DER-72",
+      "to": "DER-135",
+      "kind": "extends_to",
+      "note": "WdpBatch10 stake labels and Demand are used through RungIso; adds regime-dependent readings and their invariance."
+    },
+    {
+      "from": "DER-74",
+      "to": "DER-135",
+      "kind": "extends_to",
+      "note": "sits beside the engine class census without importing it; adds reading-level facts at the genesis pair of reading L."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-135",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-135",
+      "kind": "requires_admission",
+      "note": "Contexts RungCtx are an indexed family over a regime; separable and collapsed read only well-formed contexts."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-136",
+      "kind": "derives",
+      "note": "Imports RungIso: wf, wfCtx, separable, collapsed, Demand, stateAt, DemandAt, step_cases, wf_step, replay_append."
+    },
+    {
+      "from": "DER-72",
+      "to": "DER-136",
+      "kind": "derives",
+      "note": "Uses WdpBatch10 Stake, IsFirstDemandIndex, successor_first_demand_not_inert, demandAtPairBool, unarySeparatedBool_false_of_no_insts through RungIso."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-136",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-136",
+      "kind": "requires_admission",
+      "note": "Contexts RungCtx are an indexed family over a regime; wfCtx selects the ones a regime reads. stepRung and replayRung index regimes by event histories (inert replay sections)."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-137",
+      "kind": "derives",
+      "note": "Imports RungIso: HoldsTwo, Iso, separable_iso, collapsed_iso, step_cases, exhausted_of_no_inst."
+    },
+    {
+      "from": "DER-73",
+      "to": "DER-137",
+      "kind": "extends_to",
+      "note": "Sits beside WdpBatch11 two-ness stage bounds; states the floor for every accepted history under the Prop reading instead of two listed histories under the Boolean reading."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-137",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-137",
+      "kind": "requires_admission",
+      "note": "HoldsTwo quantifies over well-formed contexts of a regime. The floor ranges over stepRung and replayRung histories."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-137",
+      "kind": "requires_admission",
+      "note": "The floor is a minimum of an event count."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-138",
+      "kind": "derives",
+      "note": "Imports RungIso: wf, wfCtx, separable, collapsed, collapsed_iff_not_separable, wf_step, step_cases, mem_insertNew, getD_append_lt, ctx_of_single_unary."
+    },
+    {
+      "from": "DER-73",
+      "to": "DER-138",
+      "kind": "extends_to",
+      "note": "Sits beside the WdpBatch11 history readings (through RungIso); adds which events can move a pair between collapsed and separable."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-138",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-138",
+      "kind": "requires_admission",
+      "note": "separable and collapsed quantify over the well-formed contexts of a regime. stepRung and replayRung index regimes by event histories."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-139",
+      "kind": "derives",
+      "note": "Imports RungIso through RungRoundCounts: carrier and replay."
+    },
+    {
+      "from": "DER-73",
+      "to": "DER-139",
+      "kind": "derives",
+      "note": "Uses WdpBatch11 counts: changingCount, admittingCount, everyCount, stepRung_change_eq_elems_diff."
+    },
+    {
+      "from": "DER-134",
+      "to": "DER-139",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.RungRoundCounts (same wave) and builds on its declarations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-139",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-139",
+      "kind": "requires_admission",
+      "note": "stepRung and replayRung index regimes by event histories."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-139",
+      "kind": "requires_admission",
+      "note": "The count of changing rounds is an additive cost of a history."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-140",
+      "kind": "derives",
+      "note": "Imports RungIso: wf, wfCtx, separable, collapsed_iff_not_separable."
+    },
+    {
+      "from": "DER-06",
+      "to": "DER-140",
+      "kind": "extends_to",
+      "note": "Sits beside MinimalSeparation separable4 (context enumeration on Regime4) without importing it; adds a row and column criterion on RungRegime."
+    },
+    {
+      "from": "DER-73",
+      "to": "DER-140",
+      "kind": "extends_to",
+      "note": "Sits beside WdpBatch11 counts on the same RungRegime carrier; adds the binary visibility criterion."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-140",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-140",
+      "kind": "requires_admission",
+      "note": "Contexts are the well-formed context family of RungIso over a regime."
+    },
+    {
+      "from": "DER-106",
+      "to": "DER-141",
+      "kind": "derives",
+      "note": "Imports RungIso through GenesisIsoTransport: Iso, Iso.refl, Iso.symm, wf, sortPair, sortPair_map, step_cases, mem_insertNew, map_inv, getD_append_lt."
+    },
+    {
+      "from": "DER-72",
+      "to": "DER-141",
+      "kind": "extends_to",
+      "note": "sits beside rung5_symmetry_step_law_and_both_ways_witness (admitInst S3 count) without importing a count; adds which automorphisms survive each adding kind."
+    },
+    {
+      "from": "DER-135",
+      "to": "DER-141",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.GenesisIsoTransport (same wave) and builds on its declarations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-141",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-141",
+      "kind": "requires_admission",
+      "note": "Inherited through RungIso and GenesisIsoTransport: regimes with RungCtx contexts; this module reads no context itself. stepRung of WdpBatch9 is read for the step guards and for the lifts and add-regime lemmas."
+    },
+    {
+      "from": "DER-17",
+      "to": "DER-142",
+      "kind": "derives",
+      "note": "Imports InternalMetatheory: World, Event, step, supp, genesis, diagEvent, tower_persists."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-142",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-17",
+      "to": "DER-143",
+      "kind": "derives",
+      "note": "Imports InternalMetatheory: World, interpStep, quiescentB, supp, effectual_outside_dichotomy, evalOpt."
+    },
+    {
+      "from": "DER-16",
+      "to": "DER-143",
+      "kind": "derives",
+      "note": "Uses interp_describe and kernelDesc of the constitutional interpreter."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-143",
+      "kind": "derives",
+      "note": "Imports PrimitiveDifference: Irrefl, irrefl_witness_ne, Push, identified_witness_violates_irrefl."
+    },
+    {
+      "from": "DER-142",
+      "to": "DER-143",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.LawfulDiagonal (same wave) and builds on its declarations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-143",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-99",
+      "to": "DER-144",
+      "kind": "derives",
+      "note": "Imports TwoRelationChangeCost: IsMin, isMin_unique, addReach_state, and through it the PairExcessCost state, steps, size and del."
+    },
+    {
+      "from": "DER-70",
+      "to": "DER-144",
+      "kind": "extends_to",
+      "note": "Sits beside AdmissionCount without importing it; adds the pair-level record, per-change potential and the exact minimum on a list carrier; the map to its totals is not carried."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-144",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-144",
+      "kind": "requires_admission",
+      "note": "The module states an exact minimum of a change count (potential) as an additive cost target."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-144",
+      "kind": "requires_admission",
+      "note": "The module works over step histories (runs of changes) of the declared change system."
+    },
+    {
+      "from": "DER-70",
+      "to": "DER-145",
+      "kind": "extends_to",
+      "note": "the aggregate analogue of mass monotonicity; this module adds one-way reachability, cycles and results on the pair-level state with a record, without importing AdmissionCount."
+    },
+    {
+      "from": "DER-144",
+      "to": "DER-145",
+      "kind": "derives",
+      "note": "imports WitnessedDifference.FeedbackRecordCost (same wave) and builds on its declarations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-145",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-145",
+      "kind": "requires_admission",
+      "note": "States, changes and runs form a step-history system."
+    },
+    {
+      "from": "DER-99",
+      "to": "DER-146",
+      "kind": "derives",
+      "note": "Imports TwoRelationChangeCost: addStep_size, and through it the state, the four changes and the identification of PairExcessCost."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-146",
+      "kind": "extends_to",
+      "note": "Sits beside the merger algebra on two positions without importing it; adds the one-change restoration criterion for merging terms."
+    },
+    {
+      "from": "DER-18",
+      "to": "DER-146",
+      "kind": "extends_to",
+      "note": "Sits beside the strict no-return law without importing it; adds exactly when an identification is returned from in one change."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-146",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-146",
+      "kind": "requires_admission",
+      "note": "The four changes of PairExcessCost.Step and one-change restoration are the step dynamics."
+    },
+    {
+      "from": "DER-87",
+      "to": "DER-147",
+      "kind": "derives",
+      "note": "Imports IdentificationObstruction: Legal, Image, merge, identification_obstructed_iff, identification_legal_iff."
+    },
+    {
+      "from": "TFQ-0537",
+      "to": "DER-147",
+      "kind": "extends_to",
+      "note": "Sits beside pointed relation independence without importing it; adds persistence of obstructions along changes."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-147",
+      "kind": "extends_to",
+      "note": "Sits beside the closure and merger algebra without importing it; adds the change system without removal."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-147",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-147",
+      "kind": "requires_admission",
+      "note": "The module works over step histories (runs of changes) of the declared change system."
+    },
+    {
+      "from": "DER-97",
+      "to": "DER-148",
+      "kind": "derives",
+      "note": "Imports GaugeCostDistance: St, Step, Reach, excess, phi, Same3, Cost3, cost3_iff, cost3_exists, same3_nothing_iff_obstructionFree, Same3.loop, Same3.twoWay, Same3.around."
+    },
+    {
+      "from": "DER-64",
+      "to": "DER-148",
+      "kind": "extends_to",
+      "note": "Sits beside MarkedGaugeTransport (whose SameFixed bridges Same3, reached through GaugeCostDistance) without importing it; adds filled marks, their additive cost and reachability."
+    },
+    {
+      "from": "DER-37",
+      "to": "DER-148",
+      "kind": "extends_to",
+      "note": "Sits beside Source25PairTransport without importing it; its carry drops degenerate triples as reading C-I1 does here; adds cost, parity failure and reachability for filled triples on the PairExcessCost carrier."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-148",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-148",
+      "kind": "requires_admission",
+      "note": "The module states an exact minimum of a change count, seed-23 cost plus the number of filled marks, as an additive cost target."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-148",
+      "kind": "requires_admission",
+      "note": "The module works over step histories (runs of the five changes) and reachability between results."
+    },
+    {
+      "from": "DER-18",
+      "to": "DER-149",
+      "kind": "derives",
+      "note": "Imports InternalMetatheory and uses strict_measure_no_return for the no-return statements."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-149",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-149",
+      "kind": "requires_admission",
+      "note": "The counted seed puts multiplicities on assertions; worked example only, OWE-04 is not discharged. Reachability is stated over step sequences with step counts."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-149",
+      "kind": "requires_admission",
+      "note": "The cost is the number of steps and equals a size difference."
     }
   ],
   "admissions_catalog": {
