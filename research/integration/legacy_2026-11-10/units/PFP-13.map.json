@@ -1,0 +1,837 @@
+{
+ "unit": "PFP-13",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Five non-PFP finite cochain papers: l1-native cohomology (weighted l1 quotient, circulation duality, general list certificate, 3-cycle fixtures), a duplicate l1 obstruction framework with refuted iterator and countermodels, a C3 degree-separation DSL, covering-edge descent (d1 d0 = curvature, operator cocycle, incidence DGA, standalone modules already in Omega), and operator lifts (same as LGGR copy). The new value is the general certificate, the curvature identities and degree separation.",
+ "results": [
+  {
+   "id": "PFP-13/l1-general-list-certificate",
+   "statement": "For lists z,w,omega,r and any map D with <z,D p'>=0 for all p', |z_e|<=w_e, r=omega+D p and ||r||_{1,w}=<z,omega>: ||r||_{1,w} <= ||omega+D p'||_{1,w} for all p'.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_general_certificate.lean:general_finite_certificate_optimality",
+   "admissions": [
+    "List Int carriers with equal lengths",
+    "coboundary is an arbitrary map, only annihilation by z assumed",
+    "Nat weights (no positivity needed)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:certificate_optimality (takes weak_duality as a supplied structure field)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only 3-edge versions (WdpBatch4.certified_primal_dual_optimality); this derives the weak_duality field of DualWitnessCertificateCore in any dimension."
+  },
+  {
+   "id": "PFP-13/l1-dot-le-weighted-norm",
+   "statement": "Hoelder-type lemma: if |z_e|<=w_e coordinatewise and lengths agree then <z,r> <= sum_e w_e |r_e| over Int lists.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_general_certificate.lean:dot_le_weighted_l1_norm",
+   "admissions": [
+    "List Int / List Nat carriers",
+    "equal lengths"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Helper needed for the general certificate; Omega has only fixed-arity analogues (rat_mul_le_mul_ratAbs)."
+  },
+  {
+   "id": "PFP-13/l1-zero-weight-countermodel",
+   "statement": "With weights (0,1,1) the nonzero cochain (10,0,0) has weighted l1 norm 0: positive definiteness needs strictly positive weights.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_t02_quotient_norm.lean:zero_weight_refusal_counterexample",
+   "admissions": [
+    "carrier: three Int edges",
+    "chosen weights (0,1,1)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small premise-necessity witness for the positive-weight hypothesis; fits beside the general certificate."
+  },
+  {
+   "id": "PFP-13/l1-3cycle-norm-axioms",
+   "statement": "On the integer 3-edge cochain: weighted l1 triangle inequality, residual-sum subadditivity, positive definiteness for w>0 (ambient norm, not minimised quotient norm).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_t02_quotient_norm.lean:l1_norm3_triangle,l1_quotient_subadditive,l1_norm3_positive_definite",
+   "admissions": [
+    "fixed 3-edge carrier",
+    "supplied residual representatives"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Routine fixed-arity norm facts; ledger itself says no quotient norm is established."
+  },
+  {
+   "id": "PFP-13/l1-3cycle-coercivity",
+   "statement": "Gauge-fixed (v0=0) potential on the 3-cycle: w_min|v1| <= ||d0 p||_{1,w} and w_min|v2| <= 2||d0 p||_{1,w}.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_t01_attainment.lean:l1c_t01_coercivity_bound",
+   "admissions": [
+    "3-vertex cycle",
+    "gauge v0=0",
+    "w_min supplied as lower bound on w0,w1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Fixed 3-cycle coercivity instance; low value alone."
+  },
+  {
+   "id": "PFP-13/l1-3cycle-weak-duality",
+   "statement": "On the 3-cycle a capacity-bounded circulation pairs with omega at most the weighted l1 norm of every residual omega - d0 p; zero-gap data certify optimality.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_t03_weak_duality.lean:l1c_t03_weak_duality; l1c_t04_complementary_slackness.lean:l1c_t04_primal_optimality",
+   "admissions": [
+    "3-edge carrier",
+    "Int coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle, certified_primal_dual_optimality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same triangle weak duality and zero-gap certificate already in WdpBatch4."
+  },
+  {
+   "id": "PFP-13/l1-3cycle-flux-lower-bound",
+   "statement": "Flux S is gauge invariant; ||omega+d0 p||_{1,w} >= w_min |S| for all p; the 1-sparse representative (S,0,0) has norm w0|S|.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_t05_cycle_invariant.lean:cycle3_topological_lower_bound,sparse_representative_attainment",
+   "admissions": [
+    "3-cycle",
+    "w_min lower bound supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound, triangle_l1_strong_duality_attained"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Unit-weight triangle bound and attainment exist; weighted w_min form is a trivial rescaling."
+  },
+  {
+   "id": "PFP-13/l1-hoelder-1-inf-3cycle",
+   "statement": "For divergence-free W on the 3-cycle: <W,h> <= ||W||_inf * ||h - d0 p||_1.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_lp_duality.lean:holder_weak_duality_1_inf",
+   "admissions": [
+    "3-cycle",
+    "circulations are constant on the cycle"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:weighted_l1_weak_duality_triangle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Special case of triangle weighted weak duality with capacity |c|; not the general Hoelder theorem (ledger LpC-T3 agrees)."
+  },
+  {
+   "id": "PFP-13/l1-loop-nilpotency",
+   "statement": "Pure-gauge loop sum vanishes on triangle, 4-plaquette and 5-cycle: d1(d0 f)=0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_t07_bianchi_nilpotency.lean:triangle_bianchi_nilpotency,plaquette_bianchi_nilpotency,cycle5_loop_nilpotency",
+   "admissions": [
+    "fixed small cycles"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the n-cycle telescoping version."
+  },
+  {
+   "id": "PFP-13/l2-hodge-3cycle",
+   "statement": "On the 3-cycle, divergence-free W is l2-orthogonal to im d0 and ||W+d0 p||_2^2 = ||W||_2^2 + ||d0 p||_2^2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_lp_hodge_decomposition.lean:hodge_orthogonality,hodge_helmholtz_energy_conservation",
+   "admissions": [
+    "3-cycle",
+    "Int coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Fixed-carrier instance of a classical identity; not the Moore-Penrose statement (ledger LpC-T4H)."
+  },
+  {
+   "id": "PFP-13/lp-zero-energy-kernel",
+   "statement": "For p>=1 and gauge-fixed p1,p2 on the 3-cycle, zero L^p energy of d0(p1-p2) forces p1=p2 (kernel triviality, not strict convexity).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/001_l1_native_cohomology/lean4/l1c_lp_strict_uniqueness.lean:gauge_fixed_lp_zero_difference",
+   "admissions": [
+    "3-cycle",
+    "gauge v0=0",
+    "Nat exponent"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Kernel triviality only; docstring calls it strict uniqueness of the minimiser."
+  },
+  {
+   "id": "PFP-13/lp-classical-family",
+   "statement": "Prose: finite L^p quotient attainment, Phi_p norm on C^1/im d0, Fenchel-Rockafellar Hoelder duality, p-Laplacian uniqueness, total unimodularity, Schatten-p extension.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/non_pfp/001_l1_native_cohomology/l1_native_cohomology_claim_ledger.md:LpC-T1..LpC-T8,L1C-T6",
+   "admissions": [
+    "real coefficients",
+    "classical convex analysis imported"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Classical background, not mechanised; cite only."
+  },
+  {
+   "id": "PFP-13/l1-receipt-negative-controls",
+   "statement": "Python exact LP receipts: validator rejects forged zero gap with infeasible primal and tampered fields; rational weights round-trip; linf cycle formula.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/non_pfp/001_l1_native_cohomology/code/tests/test_publication_regressions.py",
+   "admissions": [
+    "Fraction arithmetic",
+    "shipped solver as oracle"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "code/python/src/po/dual_certifier.py:verify_dual_witness_certificate"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega verifier already checks residual, gap, cocycle, capacity and slackness."
+  },
+  {
+   "id": "PFP-13/l1of-lean-copy",
+   "statement": "Paper 002 Lean modules (lp_general_certificate, lp_weak_duality, lp_hodge_helmholtz, lp_strict_convexity, lp_cochains) restate the 001 declarations with the same names.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/002_l1_obstruction_framework/lean4/lp_general_certificate.lean",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Same content as PFP-13/l1-general-list-certificate and 001 fixtures; integrate once."
+  },
+  {
+   "id": "PFP-13/l1of-iterator-refuted",
+   "statement": "The three-step primal-dual candidate update is refuted on one edge (omega=1,s=0,phi=0,sigma=1,tau=1/2): non-optimal fixed points and exits from the dual unit ball.",
+   "kind": "countermodel",
+   "status": "refuted",
+   "source": "papers/non_pfp/002_l1_obstruction_framework/l1_obstruction_framework_claim_ledger.md:C3,C5",
+   "admissions": [
+    "single edge",
+    "chosen step sizes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record as a refuted iterator so no Omega node relies on that descent scheme."
+  },
+  {
+   "id": "PFP-13/l1of-optimum-not-divergence-free",
+   "statement": "Triangle: r=(2,1,1) with phi=(1,1,1) is KKT optimal yet d0* r=(-1,1,0)!=0; r=(3,0,0) is certified by the same phi with phi nonzero off the support.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/non_pfp/002_l1_obstruction_framework/code/tests/test_004_l1_obstruction_framework.py:test_primal_residual_divergence_non_equivalence_counterexample",
+   "admissions": [
+    "oriented 3-cycle",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact integer countermodel separating optimality from primal divergence-freeness; decidable in core Lean."
+  },
+  {
+   "id": "PFP-13/l1of-holonomy-overcount",
+   "statement": "5-edge graph, omega=e(0,2): cycles c1,c2 give |hol1|+|hol2|=2 > l1 optimum 1; the capacity-normalised single-cycle bound 1 is valid.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/non_pfp/002_l1_obstruction_framework/code/tests/test_004_l1_obstruction_framework.py:test_overlapping_cycle_holonomy_counterexample",
+   "admissions": [
+    "chosen 4-vertex 5-edge graph",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Shows summed holonomy is not a lower bound when cycles share edges; small decide-level witness."
+  },
+  {
+   "id": "PFP-13/l1of-bell-product-defect",
+   "statement": "Bell state: identical maximally mixed marginals give edge defect 0 while ||rho - rho_A x rho_B||_1 = 3/2, refuting coboundary defect = bipartite product defect.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/non_pfp/002_l1_obstruction_framework/code/tests/test_004_l1_obstruction_framework.py:test_bell_state_marginal_compatibility_vs_correlation",
+   "admissions": [
+    "float64 numpy",
+    "Bell state |Phi+>"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger-worthy negative boundary; float check only, exact Lean version would need Gaussian-rational 4x4 trace norm."
+  },
+  {
+   "id": "PFP-13/l1of-prose-theorems",
+   "statement": "Prose-proved: functorial aggregation monotonicity (Thm 2.1), Schatten distinguishability bound (Thm 5.1), spectral-gap comparison (Prop E.7e); Schatten classification is a sketch.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/non_pfp/002_l1_obstruction_framework/l1_obstruction_framework_claim_ledger.md:C1,C2,C14,C19",
+   "admissions": [
+    "contractive aggregation map",
+    "imported Kadison/Sourour"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Unmechanised finite-math proofs; cite only."
+  },
+  {
+   "id": "PFP-13/dsl-degree-separation",
+   "statement": "On C3: dist_l1((1,0,0), im d0)=1, attained at f=0, identical with or without the 2-cell, while Gamma2 is none without the 2-cell and some 1 with it.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:c3_degree_separation_instance",
+   "admissions": [
+    "carrier Int^3 on C3",
+    "hasTwoCell flag supplied",
+    "Option readout (none = undefined)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Omega statement that a missing 2-cell gives an undefined, not zero, degree-2 readout while degree-1 data agree."
+  },
+  {
+   "id": "PFP-13/dsl-degree1-lggr-instance",
+   "statement": "Models (1,0,0) without/with 2-cell are zero-related on C1 data but gamma2? differs, so no C1-local readout determines Gamma2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:c1_local_green_not_gamma2_global",
+   "admissions": [
+    "PrimitiveDifference local copy",
+    "chosen two models"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Instance of the existing general theorem; worth stating as the degree-separation consequence using Omega's lemma."
+  },
+  {
+   "id": "PFP-13/dsl-sign-collision",
+   "statement": "Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision",
+   "admissions": [
+    "C3 carrier",
+    "chosen witnesses"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small l2-aggregate blindness witness; complements DiscreteCoordinateL1.ce1_quadratic_not_l1_scalar."
+  },
+  {
+   "id": "PFP-13/dsl-other-lggr-instances",
+   "statement": "Diagnostic constructibility, composite fingerprint and context replacement each fail to determine acceptance or the gated readout; general context-fingerprint obstruction.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:diagnostic_local_green_not_acceptance_authority,degreeDsl_local_green_not_global_gate,contextual_local_green_not_global_gate,localGreenGlobalRed_context_obstruction_of_witness",
+   "admissions": [
+    "Bool DSL flags",
+    "chosen witnesses"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as LGGR-03/pd-context-fingerprint and pd-pair-lggr-obstruction."
+  },
+  {
+   "id": "PFP-13/dsl-acceptance-gate",
+   "statement": "acceptanceAuthorized s = hasEval && raw, so hasEval=false gives no acceptance; DeclaredProjection contracts are structure fields.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:no_eval_no_acceptance,declaredProjection_kills_exact",
+   "admissions": [
+    "definitional gate"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Definitional; Omega already separates evaluation from authorization."
+  },
+  {
+   "id": "PFP-13/ced-standalone-modules",
+   "statement": "StrictCompletion, ReggeBianchi, SheafContextuality (PR box, CHSH), PrimeTriadRouter, DualWitness/CODA zero gap, CurvedDerivation core: same declarations as Omega ProjectionObstruction.",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/StrictCompletion.lean; ReggeBianchiStandalone.lean; SheafContextualityStandalone.lean; PrimeTriadRouterStandalone.lean; DualWitnessStandalone.lean",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean; Curvature/ReggeBianchi.lean; Presheaf/SheafContextuality.lean; Presheaf/PrimeTriadRouter.lean; DualWitness/ZeroGap.lean"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already ported into Omega (TFQ-0601, TFQ-0614, TFQ-0611, TFQ-0682)."
+  },
+  {
+   "id": "PFP-13/ced-d1d0-eq-curvature",
+   "statement": "Triple a<b<c, rBA additive: d1(d0 s) = K(s_c) with K = rBA o rCB - rCA; Flat iff chain-composable iff d1 d0 = 0 on all sections.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean:TripleRestriction.d1_d0_eq_curvature,flat_iff_chainComposable,d1_d0_zero_iff_flat",
+   "admissions": [
+    "AddCommGroup fibre (Mathlib abel)",
+    "rBA preserves subtraction",
+    "Inhabited A for the converse"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/CurvatureCochain.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Atlas copy only, Mathlib-based; core port gives the real content of TFQ-0601 and DER-54 (d1 d0=0 is exactly functoriality)."
+  },
+  {
+   "id": "PFP-13/ced-d2-curvature-boundary",
+   "statement": "On a quadruple: d2 K(s) = K_cba(rDC s_d) - K_cba(s_c); it vanishes when the lower triple is flat or the top link is compatible.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean:QuadRestriction.d2_curvature_eq_lower_curvature_difference,d2_curvature_zero_of_lower_flat,d2_curvature_zero_of_edge_compatible",
+   "admissions": [
+    "AddCommGroup fibre",
+    "rBA preserves subtraction"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/CurvatureCochain.lean"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Section-level d2 formula absent from Omega Lean."
+  },
+  {
+   "id": "PFP-13/ced-operator-cocycle",
+   "statement": "Unconditional operator cocycle: delta2(K)(s_d)=0 on every quadruple for arbitrary restrictions with rBA additive, no flatness assumed.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CohomologyClass.lean:delta2_operator_curvature_identically_zero",
+   "admissions": [
+    "AddCommGroup fibre",
+    "rBA preserves subtraction"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0601 (statement claims delta_2 K = 0; cited module does not prove it)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Discharges the unproved half of TFQ-0601's stated result."
+  },
+  {
+   "id": "PFP-13/ced-h2-not-generic",
+   "statement": "On a non-flat scalar chain delta2(delta1 T) = 6 != 0, so im delta1 is not inside ker delta2 and no generic H^2 quotient exists.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/covering_edge_descent_claim_ledger.md:PO001-C12",
+   "admissions": [
+    "scalar fibres",
+    "chosen non-flat restriction scalars"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decidable Int witness; fences any H^2 promotion (IMG-01) behind flatness."
+  },
+  {
+   "id": "PFP-13/ced-curved-derivation",
+   "statement": "delta2(delta1 t) = [K,t] on a quadruple for operator 1-cochains, proved from additivity of restrictions.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivation.lean:delta2_delta1_eq_commutator",
+   "admissions": [
+    "AddCommGroup fibre",
+    "additive rBA, rCA",
+    "Mathlib abel"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean:delta2_delta1_eq_commutator_core (takes the identity as hypothesis h_cancel)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's core port assumes its conclusion; a core proof from additivity removes h_cancel."
+  },
+  {
+   "id": "PFP-13/ced-incidence-dga",
+   "statement": "Strict-chain incidence cochains with noncommutative coefficients: b^2=0, cup associative, graded Leibniz, covariant D^2 = [K,-]; same laws restricted to poset strict chains.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean:b_square,cup_assoc,b_leibniz,covariant_square,poset_b_nilpotent,poset_leibniz,poset_d_square",
+   "admissions": [
+    "Mathlib AddCommGroup/Ring, noncomm_ring",
+    "endpoint-labelled word model",
+    "PartialOrder P"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:d2_zero_unrestricted (b^2=0 only, Int)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cup/Leibniz/D^2=[K,-] are absent from Omega; heavy Mathlib port, best after the triple/quad slice."
+  },
+  {
+   "id": "PFP-13/ced-abstract-curvature",
+   "statement": "Graded derivation algebra: for odd a, D_a^2 x = F_a x - x F_a and Bianchi D_a F_a = 0 with F_a = da + a^2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean:covariant_square,bianchi",
+   "admissions": [
+    "supplied derivation structure (leibniz, square_zero, parity)",
+    "noncomm ring"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Genuine algebraic Bianchi identity; Omega's 'Bianchi' results are d^2=0 or Regge instances."
+  },
+  {
+   "id": "PFP-13/ced-heterogeneous-embedding",
+   "statement": "Heterogeneous fibres embed into a block matrix coefficient ring preserving b, cup, curvature and covariant derivative; corner idempotents detect vertices.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean:embed_b,embed_cup,embed_curvature,embed_covariant",
+   "admissions": [
+    "Mathlib LinearAlgebra.Pi",
+    "ConcreteIncidence"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Depends on the DGA port; defer."
+  },
+  {
+   "id": "PFP-13/ced-payload-lggr",
+   "statement": "Packets with equal payload but different curvature are zero-related; payload factors through the quotient, curvature does not.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean:payload_green_curvature_red",
+   "admissions": [
+    "product carrier Payload x Curv",
+    "DecidableEq not needed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:localGreenGlobalRed_pair_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Product-projection instance of the general pair obstruction."
+  },
+  {
+   "id": "PFP-13/ced-primitive-difference-copy",
+   "statement": "Local PrimitiveDifference: ZeroRel equivalence, ResidualQuotient, invariantFactor exists iff invariant-congruent.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifference.lean:invariantFactor_exists_iff_invariantCongruent",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:unary_descends_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as LGGR-03/pd-quotient-kernel."
+  },
+  {
+   "id": "PFP-13/ced-transport-telescoping",
+   "statement": "Noncommutative path telescoping firstWord - secondWord = sum of prefix*(p1-p2)*suffix terms; split descent and compositor units.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/TransportIdentities.lean:finite_path_telescoping,split_descent",
+   "admissions": [
+    "Mathlib noncomm_ring"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope (commutative)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Noncommutative telescoping; only useful with the DGA slice."
+  },
+  {
+   "id": "PFP-13/ced-flat-but-lossy",
+   "statement": "A nonnegative column-stochastic idempotent 2x2 projection has curvature P^2-P=0 yet maps two states differing by 1 to the same image.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/FlatLossAndCurvature.lean:curvature_zero,collapsed_difference,positive_normalized",
+   "admissions": [
+    "Mathlib Matrix over Rat",
+    "chosen projection"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean:retract_idempotent,orbit_leaves"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Flatness does not mean no loss; Omega already shows idempotent retraction losing a bit."
+  },
+  {
+   "id": "PFP-13/ced-python-suite",
+   "statement": "Exact Python suites: CODA and dual-witness LP solvers, Bell gluing LP, Q(zeta8) SU(2)/SO(4) holonomy, Regge face poset, DDC diamond commutator, cover normal form.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/code/*.py, code/tests/*.py",
+   "admissions": [
+    "Fraction / cyclotomic exact arithmetic",
+    "declared fixtures"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code; code/python/src/po/covering_edge.py"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Archived in atlas and partly ported to code/python/src/po; no new check beyond the countermodels above."
+  },
+  {
+   "id": "PFP-13/lifts-trace-gap",
+   "statement": "If ||a||^2=||b||^2 for equal-length Int lists then ||a-b||^2 ||a+b||^2 = 4(||a||^2||b||^2 - <a,b>^2).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/005_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:trace_gap_identity",
+   "admissions": [
+    "List Int",
+    "equal length"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Byte-identical to LGGR Lifts.lean; integrate once via LGGR-00/lift-trace-gap-identity."
+  },
+  {
+   "id": "PFP-13/lifts-mass-and-gate",
+   "statement": "Trace norm = l1 mass; negation and nonzero scaling preserve normalised weights, |c|>1 raises mass; lexicographic guardrail gate laws.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/non_pfp/005_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:trace_norm_eq_mass,mass_neg,weight_scale_cross,scale_increases_mass,guardrail_rejects_before_primary,feasible_dominates",
+   "admissions": [
+    "List Int",
+    "declared gate order"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as LGGR-00/lift-density-fiber and LGGR-00/gate-lexicographic."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "General list l1 certificate discharges DualWitnessCertificateCore.weak_duality",
+   "goal": "Core-Lean port of dot_le_weighted_l1_norm and general_finite_certificate_optimality over Fin m -> Int, then derive weak_duality from dual_box_feasible + is_cocycle, plus the zero-weight countermodel.",
+   "result_ids": [
+    "PFP-13/l1-general-list-certificate",
+    "PFP-13/l1-dot-le-weighted-norm",
+    "PFP-13/l1-zero-weight-countermodel"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean",
+    "docs/projection_obstruction_general_certificate_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0326",
+    "TFQ-0544"
+   ],
+   "depends_on_omega": [
+    "ProjectionObstruction.DualWitness.DiscreteLinearSystem",
+    "ProjectionObstruction.DualWitness.ZeroGap"
+   ],
+   "est_decls": 8,
+   "value": "high",
+   "why": "Turns a supplied structure field into a theorem in every dimension; replaces the tautological weak_duality_bound cited by TFQ-0326."
+  },
+  {
+   "title": "Coboundary-curvature identity d1 d0 = K and unconditional delta2 K = 0",
+   "goal": "Core-Lean port of d1_d0_eq_curvature, flat iff composable, quad d2 formula, operator cocycle, H^2 countermodel (=6), and the curved derivation proved without h_cancel.",
+   "result_ids": [
+    "PFP-13/ced-d1d0-eq-curvature",
+    "PFP-13/ced-d2-curvature-boundary",
+    "PFP-13/ced-operator-cocycle",
+    "PFP-13/ced-h2-not-generic",
+    "PFP-13/ced-curved-derivation"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+    "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean (remove h_cancel)"
+   ],
+   "dag_attach": [
+    "TFQ-0601",
+    "TFQ-0614",
+    "DER-54",
+    "IMG-01"
+   ],
+   "depends_on_omega": [
+    "ProjectionObstruction.Curvature.CurvedDerivation"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "TFQ-0601 states delta_2 K = 0 and functorial completion but its module proves neither; this gives the exact functoriality = d1 d0 = 0 statement and removes an assumed conclusion."
+  },
+  {
+   "title": "C3 degree separation: undefined Gamma2 without a 2-cell",
+   "goal": "Port c3_degree_separation_instance, the degree-1 LGGR instance via ZeroEquivalence.localGreenGlobalRed_pair_obstruction, and the squared-aggregate sign collision.",
+   "result_ids": [
+    "PFP-13/dsl-degree-separation",
+    "PFP-13/dsl-degree1-lggr-instance",
+    "PFP-13/dsl-sign-collision"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/DegreeSeparation.lean"
+   ],
+   "dag_attach": [
+    "DER-54"
+   ],
+   "depends_on_omega": [
+    "ZeroEquivalence"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Shows degree-1 data cannot fix a degree-2 readout and that missing structure is undefined, not zero; keeps formal distinction and readout separate."
+  },
+  {
+   "title": "l1 certificate countermodels: non-divergence-free optimum and holonomy overcount",
+   "goal": "Decidable Int witnesses: KKT-optimal r=(2,1,1) with d0* r != 0; overlapping cycles where summed |holonomy| 2 exceeds l1 optimum 1 while the normalised bound holds.",
+   "result_ids": [
+    "PFP-13/l1of-optimum-not-divergence-free",
+    "PFP-13/l1of-holonomy-overcount"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/DualWitness/Countermodels.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0548",
+    "TFQ-0544"
+   ],
+   "depends_on_omega": [
+    "ProjectionObstruction.DualWitness.GeneralCertificate (slice 1)"
+   ],
+   "est_decls": 5,
+   "value": "medium",
+   "why": "Blocks two plausible but false shortcuts (optimal residual is a circulation; holonomies add) with exact finite witnesses."
+  },
+  {
+   "title": "Strict-chain incidence DGA and abstract Bianchi D_a F_a = 0",
+   "goal": "Core-only reconstruction of b^2=0, cup associativity, graded Leibniz and D^2=[K,-] on strict chains over a minimal ring class, plus AllDegreeCurvature bianchi.",
+   "result_ids": [
+    "PFP-13/ced-incidence-dga",
+    "PFP-13/ced-abstract-curvature"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/Curvature/IncidenceDGA.lean"
+   ],
+   "dag_attach": [
+    "IMG-01",
+    "DER-91"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GeneralBoundaryCancellation"
+   ],
+   "est_decls": 25,
+   "value": "medium",
+   "why": "Only route to a genuine non-abelian curvature calculus in Omega; heavy because the source relies on Mathlib noncomm_ring."
+  },
+  {
+   "title": "Ledger rows for refuted and fenced PFP l1/curvature claims",
+   "goal": "Add claim-ledger rows: refuted 3-step iterator, Bell product-defect refutation, d1 d0 = 0 as a flatness assumption, TFQ-0601 path-independence condition.",
+   "result_ids": [
+    "PFP-13/l1of-iterator-refuted",
+    "PFP-13/l1of-bell-product-defect",
+    "PFP-13/ced-h2-not-generic"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (new PFP rows)",
+    "dag/derivations/03_finite_obstruction/tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md"
+   ],
+   "dag_attach": [
+    "TFQ-0601"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Records negative results so later slices do not rebuild refuted schemes and corrects TFQ-0601's unconditional wording."
+  }
+ ],
+ "errors_or_overclaims": [
+  "001 l1c_t07 names d1(d0 f)=0 on triangle/plaquette/5-cycle a 'Bianchi identity'; it is coboundary nilpotency (loop telescoping), not the Bianchi identity D F = 0.",
+  "001 gauge_fixed_lp_zero_difference is documented as 'Strict Uniqueness of Minimizer Theorem' but proves only kernel triviality of d0 on gauge-fixed 3-cycle potentials (ledger LpC-T4P concedes).",
+  "002 ledger C18 takes d1 d0 = 0 as a declared axiom; 004 proves d1 d0 = K, so it holds exactly on flat (chain-composable) presheaves and is a substantive hypothesis.",
+  "003 ledger FOC-006-C18 is typed [OPEN] (no DetectorAdequacy certificate) but its status column reads DISCHARGED: contradictory row.",
+  "002 Bell product-defect refutation (3/2) is a float64 numpy check, not an exact certificate.",
+  "004 non-standalone Lean (ConcreteIncidence, CurvatureCochain, CohomologyClass, CurvedDerivation, AllDegreeCurvature, FlatLoss) imports Mathlib; cannot be copied into Omega core.",
+  "Omega TFQ-0601 states unconditional strict completion and delta_2 K = 0; PO001-C02 needs path-independent composites, and Presheaf.StrictCompletion proves neither.",
+  "Omega ProjectionObstruction.Curvature.delta2_delta1_eq_commutator_core takes its own conclusion as hypothesis h_cancel; the PFP source proves it from additivity.",
+  "Omega ProjectionObstruction.DualWitness.weak_duality_bound is the tautology h -> h, and DualWitnessCertificateCore supplies weak_duality as a field; TFQ-0326 rests on these.",
+  "005 Lifts.lean is byte-identical to LGGR papers/013 Lifts.lean; one integration only."
+ ]
+}

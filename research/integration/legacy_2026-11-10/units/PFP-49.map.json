@@ -1,0 +1,586 @@
+{
+ "unit": "PFP-49",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Certified-challenge packets C047-C056 (no C053 in scope; C052 partial): recurrence discovery with nonsingular-minor absence proofs, ternary quadratic forms with Hilbert-symbol obstructions, finite-category limits and adjunctions, equational proofs or countermodels, exact LP with dual/Farkas/ray certificates, max-flow/min-cut, linear systems with rank and left-null witnesses, assignment with potentials or Hall violators, and DFA minimisation with separator certificates. Python reference solvers, two checkers, mutations; 408 tests pass.",
+ "results": [
+  {
+   "id": "PFP-49/c047-absence-minor",
+   "statement": "For bounds (r,d), a nonzero u x u minor (u=(r+1)(d+1)) of the recurrence system at rows n>=s_max shows no nonzero recurrence of order<=r, degree<=d holds from any start<=s_max.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c047_sequence_law_discovery/judge_packet/exact_checker.py:check_solution (NONE_WITHIN_BOUNDS); CHALLENGE.md:43",
+   "admissions": [
+    "determinant over Fraction by Bareiss",
+    "smaller order/degree embed as zero-padded vectors",
+    "start_range is solver-declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "grep Berlekamp/Bareiss/recurrence system in lean4: 0 hits"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Sound and standard; a Lean port needs determinant/rank theory Omega core lacks. Cite only."
+  },
+  {
+   "id": "PFP-49/c047-cubic-leading-root-gap",
+   "statement": "Exact checker's cubic root test scans only [start,start+200]: polys q,q,-q with q=n^3-500n^2+n-500 on Fibonacci (d_max=3) pass exact, fail independent (root n=500).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c047_sequence_law_discovery/reference_solver/holonomic_guesser.py:leading_poly_has_integer_root_ge; judge_packet/independent_checker.py:_has_integer_root_at_or_after",
+   "admissions": [
+    "case c047_base_02_fib with d_max raised to 3 by me",
+    "rerun: exact (True), independent (False)",
+    "latent: no hidden case has d_max=3"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Checker soundness defect for ledger; Cauchy-bound test in independent checker is the correct one."
+  },
+  {
+   "id": "PFP-49/c047-allN-checks-unimplemented",
+   "statement": "Spec checks 3-4 (C-finite minimal-polynomial divisibility, hypergeometric ratio) are absent from both checkers; RECURRENCE acceptance is finite replay over given+held-out terms only.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c047_sequence_law_discovery/CHALLENGE.md:60-66; judge_packet/exact_checker.py; judge_packet/independent_checker.py",
+   "admissions": [
+    "grep for characteristic/minimal/ratio in checkers: none",
+    "fib case holds 35+35 terms, not 3N"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Claim hygiene 'exactly verified for C-finite rows' is unsupported; record as overclaim."
+  },
+  {
+   "id": "PFP-49/c047-famous-sequence-bank",
+   "statement": "Spec says hidden laws are fresh, never from published tables; hidden base is pow2, Fibonacci, Lucas, Pell, Tribonacci, Padovan, Perrin, Catalan, Motzkin, derangements, Schroder, etc.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c047_sequence_law_discovery/CHALLENGE.md:41; judge_packet/cases/c047_base_01..40",
+   "admissions": [
+    "case file names inspected",
+    "category counts 14/8/6/4/8 match spec"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Recall-resistance design goal is contradicted by the bank itself."
+  },
+  {
+   "id": "PFP-49/c048-hilbert-obstruction",
+   "statement": "For abc!=0, ax^2+by^2+cz^2=0 has a nontrivial rational point iff (-ac,-bc)_v=1 at all places; one place with -1 refutes. Ref and indep symbols agree and satisfy the product formula.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c048_ternary_quadratic_forms/reference_solver/hilbert_symbol.py:hilbert_symbol; judge_packet/independent_checker.py:independent_hilbert",
+   "admissions": [
+    "Hasse-Minkowski and Serre formulas cited, not proved",
+    "rerun by me: 3000 random pairs |u|,|w|<=400, product formula holds, 0 disagreements"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "no Hilbert symbol/Legendre/Hasse in lean4 (grep 0 hits)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Local-global theorem is cited; Omega has no number-theory layer to host it."
+  },
+  {
+   "id": "PFP-49/c048-x2y2-3z2-obstructed",
+   "statement": "x^2+y^2-3z^2=0 is obstructed at 3 and at 2 (not at inf); x^2+y^2-9z^2 is not obstructed at 3 (symbol +1); zero coefficient rejects any obstruction.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c048_ternary_quadratic_forms/participant_packet/examples (tq_ex_02); judge_packet/exact_checker.py:check_solution",
+   "admissions": [
+    "both checkers rerun by me on 6 forms"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Good public fixture; Lean version needs mod-3 descent with no Omega anchor. Cite only."
+  },
+  {
+   "id": "PFP-49/c048-pari-labels-missing",
+   "statement": "Spec promises a Rust big-integer checker and PARI/GP labels pinned at build time; packet has Python only, no PARI output, and the exact checker imports reference_solver.hilbert_symbol.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c048_ternary_quadratic_forms/CHALLENGE.md:78-79; judge_packet/exact_checker.py imports",
+   "admissions": [
+    "grep pari/qfsolve in judge_packet: none"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Independence claim of the dual judge is weaker than stated."
+  },
+  {
+   "id": "PFP-49/c049-finite-limits-adjunctions",
+   "statement": "In finite categories (<=12 objects, <=60 morphisms) limits/colimits are decided by cone enumeration; a hom-set cardinality mismatch |D(Fc,d)|!=|C(c,Gd)| refutes F -| G.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c049_finite_category_universal_constructions/judge_packet/exact_checker.py; reference_solver/limits.py, colimits.py",
+   "admissions": [
+    "composition tables supplied",
+    "duality via C^op"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "no category-theory module in lean4"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but generic finite category computation; no Omega attachment point."
+  },
+  {
+   "id": "PFP-49/c049-independent-checker-hollow",
+   "statement": "Independent C049 checker checks shape and status only and accepts 31 of 48 corrupted answers (xfail test), yet findings report dual checkers killing 48/48.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c049_finite_category_universal_constructions/judge_packet/independent_checker.py; ../README.md Known limits; findings/c049_space_bunny_and_category_findings.md",
+   "admissions": [
+    "pytest rerun: 1 xfailed in unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Stale overclaim in findings; only the exact checker is a real check."
+  },
+  {
+   "id": "PFP-49/c050-countermodel-soundness",
+   "statement": "If every axiom holds in a finite model under all assignments, each rewrite step preserves term value, so a goal failing under one assignment has no rewrite proof.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c050_equational_theorem_proving/reference_solver/countermodel.py:check_countermodel; reference_solver/terms.py:rewrite_step",
+   "admissions": [
+    "domain size 1..8",
+    "variables by name convention x,y,z,u,v,w",
+    "goal skolemized to constants"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "countermodels in Omega are for other relations; no equational-logic soundness (grep Birkhoff: 0 lean)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short structural induction in core Lean; separates proof replay from refutation by model."
+  },
+  {
+   "id": "PFP-49/c050-idempotent-not-commutative",
+   "statement": "m(x,x)=x does not entail m(a,b)=m(b,a): the 2-element left projection m(i,j)=i satisfies the axiom and m(0,1)=0!=1=m(1,0).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c050_equational_theorem_proving/CHALLENGE.md:31-32 (eq_ex_02)",
+   "admissions": [
+    "carrier Fin 2",
+    "assignment a=0,b=1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Smallest fixture for the soundness theorem; decidable."
+  },
+  {
+   "id": "PFP-49/c050-group-left-axioms-chains",
+   "statement": "Right identity and right inverse are derived from left group axioms by explicit replayable rewrite chains; reference prover returns flat chains with lemmas always empty.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c050_equational_theorem_proving/participant_packet/examples; reference_solver/prover.py",
+   "admissions": [
+    "chain replay by exact checker"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook derivations; useful only as test data."
+  },
+  {
+   "id": "PFP-49/c050-lemma-citation-unimplemented",
+   "statement": "Spec lets steps cite proved lemmas and requires rejecting a self-citing lemma; neither checker reads 'lemmas' and no lemma-cycle mutation exists.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c050_equational_theorem_proving/CHALLENGE.md:46,66; judge_packet/exact_checker.py; judge_packet/generate_mutations.py",
+   "admissions": [
+    "grep lemma in judge_packet: only a note string"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Spec/implementation gap for the ledger."
+  },
+  {
+   "id": "PFP-49/c051-lp-certificates",
+   "statement": "Max c.x, Ax<=b, x>=0 over Q: OPTIMAL if x,y>=0 feasible, A^T y>=c, c.x=b.y; INFEASIBLE if y>=0, y^T A>=0, y.b<0; UNBOUNDED if x feasible, d>=0, Ad<=0, c.d>0.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:120-193; reference_solver/simplex.py",
+   "admissions": [
+    "canonical rational strings",
+    "nonnegativity of x built into the form"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore (weak_duality assumed as a field)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same gap as L57-research-12/m114-farkas-soundness: Omega lacks a certificate-implies-infeasible/optimal lemma. Merge into one slice."
+  },
+  {
+   "id": "PFP-49/c052-flow-cut-certificate",
+   "statement": "Integer flow 0<=f<=cap with conservation and an s-t cut S with cap(S)=val(f) certifies maximum flow; checker also checks saturated forward and zero backward cut arcs.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c052_maxflow_mincut_certificates/judge_packet/exact_checker.py:100-176",
+   "admissions": [
+    "capacities <=10^18 integers",
+    "slackness checks are implied by cap(S)=val(f)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "grep max flow/min cut in lean4: 0 hits"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Weak duality val(f)<=cap(S) is a finite-sum lemma; fits beside the LP certificate slice."
+  },
+  {
+   "id": "PFP-49/c052-tests-thin",
+   "statement": "C052 has no package tests, only the 2 replay-custody tests; reference solver and independent checker are not in this unit's file list.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c052_maxflow_mincut_certificates/README.md; ../README.md Known limits",
+   "admissions": [
+    "pytest rerun of test_c052_replay_custody.py: pass"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record that the 48/48 kill-rate claim rests on unpackaged runs."
+  },
+  {
+   "id": "PFP-49/c054-left-null-inconsistency",
+   "statement": "If y^T A = 0 and y.b != 0 then Ax=b has no rational solution, since y.b = y^T A x = 0.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c054_exact_linear_systems/participant_packet/TASK.md:31-34; judge_packet/independent_checker.py",
+   "admissions": [
+    "rational entries scaled to integers in Lean form"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:dotProduct (no soundness lemma)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line certificate soundness; belongs in the same exact-certificate module as Farkas."
+  },
+  {
+   "id": "PFP-49/c054-rank-sandwich",
+   "statement": "A nonzero r x r minor of A plus n-r null vectors with a nonzero (n-r) minor certify rank(A)=r exactly (rank >= r and nullity >= n-r).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c054_exact_linear_systems/judge_packet/exact_checker.py; participant_packet/TASK.md:16-27",
+   "admissions": [
+    "rank-nullity cited",
+    "dimensions m,n<=40"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Needs determinant and rank-nullity theory not present in core-only Omega."
+  },
+  {
+   "id": "PFP-49/c055-potentials-and-hall",
+   "statement": "u_i+v_j<=c_ij on allowed pairs and sum u+sum v=cost(sigma) certify sigma optimal; a row set S with |N(S)|<|S| certifies no perfect assignment.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c055_assignment_with_potentials/judge_packet/exact_checker.py:95-197; CHALLENGE.md:9-12",
+   "admissions": [
+    "integer costs",
+    "null marks forbidden pair",
+    "max sense accepted in negated or standard dual form"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "Hall/Hungarian hits in lean4 are unrelated identifiers"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Hall side is pigeonhole (ObserverResolution); potentials side is a reindexed finite sum. Fixture as_ex_01 decidable."
+  },
+  {
+   "id": "PFP-49/c055-example-fixture",
+   "statement": "Cost [[4,1,3],[2,0,5],[3,2,2]]: sigma=[1,0,2] cost 5 with u=[3,2,2], v=[0,-2,0]; [[1,-,-],[2,-,-],[1,1,1]]: rows {0,1} have N(S)={0}.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c055_assignment_with_potentials/CHALLENGE.md:28-31",
+   "admissions": [
+    "checked by hand: all 9 dual inequalities and sum 5"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Tiny decidable witnesses for the general certificate lemmas."
+  },
+  {
+   "id": "PFP-49/c055-stale-header",
+   "statement": "c055 CHALLENGE.md is headed 'C053: Assignment Problems with Dual Potentials' (planned number).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c055_assignment_with_potentials/CHALLENGE.md:1",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Stale label; cite under the folder name only."
+  },
+  {
+   "id": "PFP-49/c056-separator-state-lower-bound",
+   "statement": "If access words w_1..w_k are pairwise separated (a suffix z with exactly one of w_i z, w_j z in L), every complete DFA for L has >= k states; with a k-state DFA for L it is minimal.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c056_dfa_minimization_equivalence/judge_packet/exact_checker.py:_check_minimize; CHALLENGE.md:13",
+   "admissions": [
+    "L(M)=L(r) decided by the checker's own construction",
+    "alphabet <=4"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (converse only; no state-count bound)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A stated minimum: task recognise L, class complete DFAs, cost state count. Extends DER-39 with pigeonhole."
+  },
+  {
+   "id": "PFP-49/c056-abb-and-third-from-end",
+   "statement": "(a|b)*abb needs exactly 4 states (access '',a,ab,abb); (a|b)*a(a|b)(a|b) needs exactly 8 (access words through length 3), each with pairwise separators.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c056_dfa_minimization_equivalence/participant_packet/examples/dfa_ex_01.json; judge_packet/cases/c056_b15_third_from_end.json",
+   "admissions": [
+    "reference solver rerun by me: 8 states",
+    "alphabet {a,b}"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decidable fixtures pairing an upper DFA with a separated-word lower bound."
+  },
+  {
+   "id": "PFP-49/c056-bank-k-le-3",
+   "statement": "Spec requires the k-th-letter-from-end family up to k=10 (2^k states); hidden bank has only k=2 and k=3.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c056_dfa_minimization_equivalence/CHALLENGE.md:23; judge_packet/cases/c056_b14,b15",
+   "admissions": [
+    "case list inspected (64 cases)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Exponential-blowup stress promised by the spec is not exercised."
+  },
+  {
+   "id": "PFP-49/exact-checkers-share-reference",
+   "statement": "C047-C050 'exact' checkers import reference_solver code; specs promise Rust checkers on core_kernel, core_category_theory or rewriting crates; none ship here.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c047..c050/judge_packet/exact_checker.py imports; each CHALLENGE.md section 6",
+   "admissions": [
+    "grep 'reference_solver' in exact_checker.py: 4 of 4 for C047-C050"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Dual-judge independence is overstated for these four packets."
+  },
+  {
+   "id": "PFP-49/findings-self-scores",
+   "statement": "Findings notes report PASS_TO_MASTER and 48/48 kill rates as reference self-scores; model tables are exploratory (stealth model, case IDs leak answers per Paper 010 erratum).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/findings/c047..c056_*_findings.md notices",
+   "admissions": [
+    "notices dated 2026-09-28/29"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No model capability claim survives; nothing to integrate beyond the ledger note."
+  },
+  {
+   "id": "PFP-49/tests-pass",
+   "statement": "All in-unit tests pass: 408 passed, 1 xfailed (C047-C051, C054-C056 packages plus root C049/C050 mutation and C052 replay tests).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/(pytest over unit packages)",
+   "admissions": [
+    "rerun by me at 8050c66, about 5 s"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Execution evidence only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Separated access words force a DFA state lower bound",
+   "goal": "Prove pairwise-separated words give an injective map into states, so any DFA for L has >=k states; add (a|b)*abb (4) and third-from-end (8) minimality fixtures.",
+   "result_ids": [
+    "PFP-49/c056-separator-state-lower-bound",
+    "PFP-49/c056-abb-and-third-from-end"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SeparatedWordStateBound.lean",
+    "docs/wdp_separated_word_state_bound_verification.json",
+    "dag node addition DER-xx (parent DER-39)"
+   ],
+   "dag_attach": [
+    "DER-39"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/BehavioralQuotient.lean",
+    "lean4/WitnessedDifference/ObserverResolution.lean"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "A genuine minimum (task, comparison class, cost stated) on Omega's behavioral quotient; small, core-only, with decidable fixtures recorded at PFP@8050c66."
+  },
+  {
+   "title": "Exact linear certificate soundness: left-null, Farkas, LP optimality, ray, flow-cut",
+   "goal": "Over Fin-indexed Int vectors prove: left-null witness refutes Ax=b; Farkas y refutes Ax<=b,x>=0; primal-dual equal values imply optimality; ray implies unboundedness; val(f)<=cap(S).",
+   "result_ids": [
+    "PFP-49/c051-lp-certificates",
+    "PFP-49/c054-left-null-inconsistency",
+    "PFP-49/c052-flow-cut-certificate"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/ProjectionObstruction/DualWitness/CertificateSoundness.lean",
+    "docs/dual_witness_certificate_soundness_verification.json"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "DER-55"
+   ],
+   "depends_on_omega": [
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean",
+    "lean4/ProjectionObstruction/DualWitness/WeakDuality.lean"
+   ],
+   "est_decls": 16,
+   "value": "high",
+   "why": "Replaces the assumed weak_duality field with proofs; also discharges claim L57-research-12/m114-farkas-soundness. Coordinate so only one PR lands."
+  },
+  {
+   "title": "Equational countermodel soundness with an idempotent non-commutative fixture",
+   "goal": "Define first-order terms, one-step rewriting by an instantiated axiom, and evaluation in a finite model; prove steps preserve value, so a countermodel refutes provability; fixture m(x,x)=x on Fin 2.",
+   "result_ids": [
+    "PFP-49/c050-countermodel-soundness",
+    "PFP-49/c050-idempotent-not-commutative"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/EquationalCountermodel.lean",
+    "docs/wdp_equational_countermodel_verification.json",
+    "dag node addition DER-xx (sibling of DER-89)"
+   ],
+   "dag_attach": [
+    "DER-89"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Keeps formal refutation (model) apart from performed proof replay; complements Omega's rewriting/Newman content."
+  },
+  {
+   "title": "Assignment certificates: Hall violator and dual potentials",
+   "goal": "Prove a row set with |N(S)|<|S| admits no perfect assignment (pigeonhole) and check the 3x3 potential certificate (cost 5) against all 6 permutations by decide.",
+   "result_ids": [
+    "PFP-49/c055-potentials-and-hall",
+    "PFP-49/c055-example-fixture"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/AssignmentCertificates.lean",
+    "docs/wdp_assignment_certificates_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/ObserverResolution.lean",
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean"
+   ],
+   "est_decls": 8,
+   "value": "low",
+   "why": "Small and decidable but less tied to Omega's programme; do after the certificate-soundness slice."
+  },
+  {
+   "title": "Ledger: certified challenges C047-C056 audit findings",
+   "goal": "Record checker defects and spec gaps: C047 cubic root gap and missing all-n checks, famous-sequence bank, C049 hollow checker, C050 lemma gap, missing Rust/PARI judges, C056 k<=3, stale labels.",
+   "result_ids": [
+    "PFP-49/c047-cubic-leading-root-gap",
+    "PFP-49/c047-allN-checks-unimplemented",
+    "PFP-49/c047-famous-sequence-bank",
+    "PFP-49/c048-pari-labels-missing",
+    "PFP-49/c049-independent-checker-hollow",
+    "PFP-49/c050-lemma-citation-unimplemented",
+    "PFP-49/c052-tests-thin",
+    "PFP-49/c055-stale-header",
+    "PFP-49/c056-bank-k-le-3",
+    "PFP-49/exact-checkers-share-reference"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10/pfp_certified_challenges_ledger.md (shared with PFP-44..48 rows)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Prevents later citation of self-scored kill rates or spec-only checks as evidence; one shared ledger for all certified-challenge units."
+  }
+ ],
+ "errors_or_overclaims": [
+  "C047 exact checker accepts a degree-3 leading polynomial with an integer root beyond start+200 (n^3-500n^2+n-500); independent checker rejects. Latent: hidden bank never uses d_max=3.",
+  "C047 claims C-finite rows are 'exactly verified' all-n via minimal-polynomial divisibility and hypergeometric ratio checks; neither checker implements them; acceptance is finite replay only.",
+  "C047 spec says hidden laws are fresh, never from published tables; hidden base consists of Fibonacci, Lucas, Pell, Catalan, Motzkin, derangements and similar famous sequences.",
+  "C049 findings claim dual checkers killed 48/48 mutations; the independent checker accepts 31 of 48 (README known limit, xfail test).",
+  "C047-C050 specs promise Rust exact checkers and (C048) PARI/GP labels; shipped exact checkers are Python importing the reference solver, so the dual judge is not independent.",
+  "C050 spec allows lemma citations and a lemma-cycle mutation; no checker reads lemmas and no such mutation exists.",
+  "C056 spec requires k-th-from-end languages up to k=10 (2^k states); hidden bank stops at k=3.",
+  "C055 CHALLENGE.md is headed C053; findings PASS_TO_MASTER and 48/48 kill rates are reference self-scores, not model results."
+ ]
+}

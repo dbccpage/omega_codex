@@ -1,0 +1,25 @@
+{
+ "unit": "PFP-44",
+ "checked": 20,
+ "corrections": [
+  {"id": "PFP-44/c011-reference-certificates-46-cases", "field": "omega_counterpart", "old": "none: LGGR-03 slice scripts/check_l1_repair_certificates.py (proposed)", "new": "code/python/src/wdp/obstruction.py:exact_quotient_l1, verify_quotient_certificate (QuotientCertificate)", "evidence": "Omega already has exact Fraction 2-phase simplex weighted-L1 Phi1 with potential, residual and dual, plus a certificate verifier and unit/e2e tests."},
+  {"id": "PFP-44/c011-reference-certificates-46-cases", "field": "verdict", "old": "INTEGRATE_CHECK", "new": "DUPLICATE", "evidence": "Same solver/checker capability exists in wdp.obstruction; only optional extra fixtures (diamond, b1=16 ladder, 10^20 claims) remain, as tests of that module."},
+  {"id": "PFP-44/c011-checker-mutation-kill", "field": "omega_counterpart", "old": "none: LGGR-04 slice (proposed)", "new": "code/python/tests/mutation/test_adversarial_certificate_mutations.py (potential, circulation, dual bound, value mismatch, float injection; triangle sample)", "evidence": "Existing mutation tests cover most mutation kinds; new value is only the b1=2 suboptimal zero-reaching repair and 1/12 capacity overflow. Extend that file."},
+  {"id": "PFP-44/c013-integral-homology-snf-families", "field": "omega_counterpart", "old": "WdpBatch2.lean rp2_* (RP2 only)", "new": "education/3_minimal_symbol_systems/domains/mathematics/code/smith_normal_form.py (build_rp2/klein/moore_space_complex) + tests/test_smith_normal_form.py; lean4/integral_homology_torsion.lean", "evidence": "Omega SNF tests already check RP2 Z/2, Klein Z+Z/2 and Moore Z/m for m in 2,3,5,7. 'Omega certifies only RP2' is false."},
+  {"id": "PFP-44/c013-integral-homology-snf-families", "field": "verdict", "old": "INTEGRATE_CHECK", "new": "DUPLICATE", "evidence": "Only lens L(p) and suspended RP2 (3-dim) are not in Omega's SNF tests; at most add those as fixtures to the existing education SNF test file."},
+  {"id": "PFP-44/c017-s3-sign-blind-and-order-reversal", "field": "source", "old": "judge_packet/cases/poisoned/pois_01 (s3_commutator_trap)", "new": "judge_packet/cases/poisoned/pois_09.json (pois_09_s3_commutator_trap_periodic); CHALLENGE.md:15,31", "evidence": "pois_01 is pois_01_inv_mismatch_S3; the s3 commutator trap is pois_09."}
+ ],
+ "slice_notes": [
+  {"title": "Diamond b1=2 L1 certificate: shared edge beats chord-only repair", "keep": true, "note": "Rechecked: y circulation, |y|<=w, sum c*y=8=sum w|r|, chord-only 26. DualWitnessCertificateCore.weak_duality is a field: prove it for Fin 4 gauges or depend on PFP-13 GeneralCertificate. Use NEW-A placeholder id."},
+  {"title": "S3 sign-blind plaquette and product-order countermodels", "keep": true, "note": "Claims check (a=s,b=r,c=e gives dcba=r). No S3 holonomy in Omega. IMG-07 is U(1)/SU(2)/SU(3) lattice gauge, not 'nonabelian gauge groupoids'; attach is loose. Paths free."},
+  {"title": "Integral homology SNF check on Moore, lens and Klein fixtures", "keep": false, "note": "Mostly duplicates education SNF (RP2, Klein, Moore 2,3,5,7). research/checks/ does not exist. Narrow to lens L(p) and suspended RP2 fixtures added to the existing education SNF tests."},
+  {"title": "Line sheaf on a 3-cycle: global section iff scalar holonomy 1", "keep": false, "note": "Over Int, abc=1 forces a,b,c in {+-1}, so it is the sign twist again; the source's interesting case needs Q scalars (e.g. 2,1/2,1). Low value; skip or restate over a rational carrier."},
+  {"title": "Ledger: certified challenges C011-C017", "keep": true, "note": "Audit facts confirmed (57 c011 tests, missing test files, stale receipts, absent eval module/adversary dir, stealth model). Add wdp.obstruction and education SNF as counterparts; new dir legacy_2026-11-10_pfp."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper missed Omega's code/python/src/wdp/obstruction.py exact weighted-L1 solver/verifier; c011 check results and LGGR-03/LGGR-04 slice refs should point there rather than to proposed scripts.",
+  "Mapper's 'Omega certifies only RP2 torsion' (c013) is wrong: education SNF code and tests cover Klein and Moore Z/m (m=2,3,5,7) and integral_homology_torsion.lean has Klein/torus/S2 certs.",
+  "Line-sheaf reason 'generalises to any Int scalar holonomy' overclaims: Int units are +-1, so the Int version is the Bool sign twist; the source statement is over Q with invertible scalars.",
+  "c017 S3 result cites pois_01 as s3_commutator_trap; the trap is pois_09. IMG-07 is described as non-abelian gauge groupoids but is titled finite lattice gauge U(1)/SU(2)xU(1)/SU(3)."
+ ]
+}

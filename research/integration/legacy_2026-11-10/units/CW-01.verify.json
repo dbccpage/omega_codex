@@ -1,0 +1,30 @@
+{"unit": "CW-01", "checked": 29,
+ "corrections": [
+  {"id": "CW-01/panel-equiv-equivalence", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Omega InternalMetatheory.panel_equiv is PanelEquiv on panelSig over List (List View) and Nat indices; CW's is generic eval : Obs -> State -> Value. Different carrier; content is kernel-of-a-map."},
+  {"id": "CW-01/panel-equiv-equivalence", "field": "omega_counterpart", "old": "lean4/InternalMetatheory.lean:panel_equiv (DER-17)", "new": "lean4/InternalMetatheory.lean:panel_equiv (DER-17), specific View-panel instance only (analogue, not twin)",
+   "evidence": "Omega def PanelEquiv panel i j := panelSig panel i = panelSig panel j; no generic evaluator-panel equivalence."}
+ ],
+ "slice_notes": [
+  {"title": "Closed-not-exact annulus with certified minimum L1 repair 9", "keep": true,
+   "note": "Re-checked: all 6 faces closed, a=(0,-2,-1,0,-2,-1) gives 9, dual y in {-1,0,1}^12 div-free attains 9. Path free; deps exist. Lean lower bound is over Int potentials only: state that admission."},
+  {"title": "Report-grounded improvement must change the report", "keep": true,
+   "note": "Path free; no dominance/Goodhart decls in Omega. Reuse pigeonhole_inj_le, do not port NodupL. CW-04 plans to extend this same file: one owner. DER-17 attach is weak."},
+  {"title": "Record-relative determination operator", "keep": true,
+   "note": "No Determined/introspection operator in Omega; registry knows-iff-determined is function-level (DER-11), not this pointwise modal operator. Source axiom-free. Path free."},
+  {"title": "Memory contract and action-extension fixture", "keep": true,
+   "note": "No generic run-homomorphism lemma in Omega (only quotient_run/minimal_runWord). Derive implemented-memory result from rInfinity_coarsest_congruence; do not re-prove it."},
+  {"title": "Adaptive two versus fixed three queries", "keep": true,
+   "note": "Fixture verified (each 2-panel collides). Overlaps CW-02 AdaptiveQueryBudget.lean and CW-00/CW-05 acquisition slices: merge into one query module or make this a section there."},
+  {"title": "Checked archive and guarded invariant", "keep": true,
+   "note": "Path free, deps exist. Drop CW-01/live-memory-source-supported from result_ids: map marks it REFERENCE. Label as operational specification, not structural result."},
+  {"title": "Finite-prefix charge conservation (choice-free)", "keep": true,
+   "note": "Confirmed source axiom report: refinement/lift_prefix_bound use Classical.choice; must re-prove. Low value; fine as small PR."},
+  {"title": "CW paper-000 claim reconciliation and overclaim ledger", "keep": true,
+   "note": "Doc-only; record panel-equiv as REFERENCE per correction. Replace placeholder target path with research/integration/legacy_2026-11-09 or a dated CW ledger."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper overstated CW-01/panel-equiv-equivalence as DUPLICATE: Omega's panel_equiv is a specific View-panel carrier, not the generic evaluator form.",
+  "Slice 'Checked archive and guarded invariant' integrates CW-01/live-memory-source-supported although the same map marks it REFERENCE.",
+  "Target ReportGroundedImprovement.lean is also claimed by CW-04's slice; adaptive query fixture overlaps CW-02 AdaptiveQueryBudget.lean. Needs one owner per file."
+ ]}

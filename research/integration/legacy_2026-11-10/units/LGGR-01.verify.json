@@ -1,0 +1,24 @@
+{"unit": "LGGR-01", "checked": 35,
+ "corrections": [
+  {"id": "LGGR-01/ab-defect-status-classify", "field": "omega_counterpart", "old": "none", "new": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy, diag_unique", "evidence": "Omega proves constructive exact/active/closedResidual trichotomy for any window; 029 classify is a Bool-flag Option table of the same three sectors."},
+  {"id": "LGGR-01/ab-defect-status-classify", "field": "verdict", "old": "SKIP", "new": "DUPLICATE", "evidence": "Omega counterpart is strictly stronger (Prop-level trichotomy plus Diag uniqueness)."},
+  {"id": "LGGR-01/og-carrier-mixing-forces-lggr", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "No Omega counterpart (ref empty). Statement is identical to epk-green-mixed-forces-ngd (same hypotheses, orgDeltaComposed); integrate once via slice 1."},
+  {"id": "LGGR-01/o3-sample-defect-identity", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Count identity global_sub_local_eq_defect_sum has no Omega counterpart; only the descent part matches unary_no_factor_of_witness. Covered by epk-count-gap-identity in slice 1."},
+  {"id": "LGGR-01/fa-lggr-split-extraction", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "rel is an arbitrary Nat->Nat->Bool relation on indices <n, not a Setoid; content is Bool witness extraction, not pair_descends_iff. No integration value either way."},
+  {"id": "LGGR-01/fp-reflection-descent", "field": "statement", "old": "A completed witness descends iff it is in im(eta) -- rfl from the definition.", "new": "ReflectionDescent eta R_hat r_hat iff R_hat r_hat and r_hat in im(eta); rfl from the definition.", "evidence": "core.lean:252 statement includes the R_hat r_hat conjunct."},
+  {"id": "LGGR-01/fp-reflection-descent", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/PresentationCompletion.lean:imageQuery_agrees", "new": "none", "evidence": "imageQuery_agrees is answer-map agreement under RelativeControl with a selector; not a descent-iff-image statement."}
+ ],
+ "slice_notes": [
+  {"title": "Evaluator gluing defect calculus (LGGR-I/II core)", "keep": true, "note": "All cited theorems exist and are sorry-free; no Omega counterpart. Use NEW-A01 not DER-95. LGGR-I E1/E2/E6/E7 use Classical.choice: re-prove constructively. 32 decls is large; may split carrier part."},
+  {"title": "Finite calibration coverage and its sharp minimum", "keep": true, "note": "Verified calibration_from_representatives/sharpness; minimum needs disjoint classes (stated). Use NEW-A02 not DER-96. ZeroEquivalence import unneeded (List-based). No collision."},
+  {"title": "Completion-relative obstruction: 2-adic thread with no integer lift", "keep": true, "note": "Verified finite_stage_identity, thread_compatibility, no_integral_global_solution (propext, Quot.sound only). Use NEW-A03 not DER-97. OWE-10 (continuum completeness) attach is tenuous: 2-adic, not continuum."},
+  {"title": "Finite path-kernel product-of-sums composition", "keep": false, "note": "raw theorem has no G1 hypothesis; it is list-sum distributivity under weight factorization. No consumer named; low value, defer."},
+  {"title": "Authority-firewall audit ledger (papers 027-030)", "keep": true, "note": "Audit claims verified (vacuous AF-03, lrgrWitness alone yields H2a conclusion, 9 unused Prop fields). Target dir legacy_2026-11-10 is new, no collision."}
+ ],
+ "new_errors_or_overclaims": [
+  "Slices name new DAG ids DER-95/96/97, violating the DAG id rule; must be placeholders NEW-A01..A03.",
+  "Map error list claims LGGR-I/II use Classical.choice; LGGR-II axiom_report shows no Classical.choice. Only LGGR-I (14 report lines, e.g. E1_ngd_pgd_zdr_partition, E2_count_gap_eq_delta_sum).",
+  "LGGR-I and LGGR-II lean-toolchain pin v4.35.0 while their axiom reports state Lean 4.33.1; receipts are stale relative to the toolchain.",
+  "029 c3_cycle_not_exact uses cyclic orientation d0=(-a+b,-b+c,a-c) whereas Omega oq02_vortex_not_in_im_d0 uses (v1-v0,v2-v1,v2-v0); same H^1 fact up to edge reorientation, not a literal duplicate.",
+  "Slice 3 OWE-10 attachment overreaches: OWE-10 is the profile preorder/continuum completeness bridge; a 2-adic completion countermodel does not inform real-line completeness directly."
+ ]}

@@ -1,0 +1,625 @@
+{
+ "unit": "PFP-40",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "pfp/infrastructure: exact solvers (rational Phi1/Gamma2/Hodge, broken by an undefined name, and a working integer SNF cycle-balance verdict with cocycle witness), the K0 chord-square cycle-repair quartet, Paper 008 graph-retraction tasks with potential/dual-walk certificates, C006/C007/C009 session harnesses, a three-valued release gate, and about 230 YAML gate, mode and normal-form contracts that are governance specs without proofs.",
+ "results": [
+  {
+   "id": "PFP-40/exact-rational-solver-nameerror",
+   "statement": "ExactRationalSolver.compute_gamma2, compute_phi1, verify_duality_gap and compute_hodge_decomposition read an undefined name core (parameter is omega): every call raises NameError.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "pfp/infrastructure/exact_math.py:ExactRationalSolver",
+   "admissions": [
+    "static reading; no module-level core binding exists in the file"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Audit finding: the rational solver half of exact_math.py cannot run at 8050c66; only the SNF solver and witness utilities are live."
+  },
+  {
+   "id": "PFP-40/phi1-active-set-enumeration",
+   "statement": "Phi1(w)=min_a ||w-d0 a||_1 over Q: return 0 if w in im d0, else enumerate rank(d0)-row active sets with zero residual, solve exactly, keep the least residual; refuse if C(m,r)>100000.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:ExactRationalSolver.compute_phi1",
+   "admissions": [
+    "unit weights",
+    "Fraction arithmetic",
+    "enumeration cap 100000 active sets",
+    "only runs once the core/omega bug is fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Sound: an L1 optimum is attained at a basic point where rank(d0) independent residuals vanish. Omega has no generic exact Phi1 reference solver."
+  },
+  {
+   "id": "PFP-40/zero-gap-dual-check",
+   "statement": "verify_duality_gap accepts phi1 only with y in Q^E, |y|_inf<=1, d0^T y=0 and <y,w>=phi1 exactly; otherwise DUALITY_GAP_NONZERO.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:ExactRationalSolver.verify_duality_gap",
+   "admissions": [
+    "unit weights",
+    "phi1 and y supplied by caller"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:certificate_optimality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Weak-duality optimality certificate; same as PFP-22/phi1-residual-objective and PFP-38/k8-residual-class."
+  },
+  {
+   "id": "PFP-40/gamma2-l1-of-d1",
+   "statement": "Gamma2(w)=||d1 w||_1, the l1 norm of the face coboundary of the 1-cochain.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:ExactRationalSolver.compute_gamma2",
+   "admissions": [
+    "declared faces",
+    "unit weights",
+    "dead code until core bug fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch5.lean:lggrQuotientVerdict"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already pairs Phi1 with Gamma2 in the LGGR quotient verdict and DER-54 window trichotomy."
+  },
+  {
+   "id": "PFP-40/rational-hodge-three-way",
+   "statement": "Over Q, w = d0 phi + h + d1^T psi with (d1 d1^T)psi=d1 w, (d0^T d0)phi=d0^T w; checks d1 exact=0, d1 h=0, d0^T h=0 and pairwise orthogonality.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:ExactRationalSolver.compute_hodge_decomposition",
+   "admissions": [
+    "standard Q inner product (unit weights)",
+    "requires d1 d0=0",
+    "dead code until core bug fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_18_discrete_hodge_decomposition.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct normal-equation construction; Lean form is already proposed by PFP-27/qddc-filled-triangle-hodge. No new mathematics here."
+  },
+  {
+   "id": "PFP-40/integer-snf-certified",
+   "statement": "compute_snf returns U,D,V,V^-1 with U A V = D re-checked and the invariant-factor divisibility chain d_i | d_{i+1} re-checked before acceptance; 10000-step pivot cap.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:ExactIntegerSmithNormalFormSolver.compute_snf",
+   "admissions": [
+    "integer entries",
+    "unimodularity of U,V not re-checked, only U A V = D",
+    "iteration cap"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "education/3_minimal_symbol_systems/domains/mathematics/code/smith_normal_form.py"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's education SNF already computes integral homology and torsion; this version adds the divisibility re-check PFP-09 found missing in prose."
+  },
+  {
+   "id": "PFP-40/snf-cycle-balance-verdict",
+   "statement": "For z in ker d1: z in im d2 over Z iff every (U z)_i is divisible by d_i and (U z)_i=0 where d_i=0; preimage c=V y is replayed (d2 c = z).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:ExactIntegerSmithNormalFormSolver.evaluate_genesis_cycle_balance",
+   "admissions": [
+    "static cell bounds |V|<=64,|E|<=128,|B|<=64",
+    "field Z",
+    "d1 d2=0 checked"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0549 (lean4/WitnessedDifference/WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Correct integer exactness test with replayed preimage; Omega proves single torsion instances in Lean but has no general SNF balance check."
+  },
+  {
+   "id": "PFP-40/free-obstruction-cocycle-row",
+   "statement": "If d_i=0 and (U z)_i != 0, row u_i of U satisfies u_i d2 = 0 and <u_i,z> != 0, so z is not a boundary: a checkable cocycle witness.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:evaluate_genesis_cycle_balance (cocycle_witness)",
+   "admissions": [
+    "witness taken from computed U, not independently re-checked against d2"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Pairing obstruction: a closed functional with nonzero value rules out exactness; Omega has the Lean form."
+  },
+  {
+   "id": "PFP-40/beta-mode-tautology",
+   "statement": "With beta supplied, the verdict tests z = d2 beta for membership in im d2, which always holds: the beta route is always EXACT and checks nothing beyond d1 d2 = 0.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:evaluate_genesis_cycle_balance (beta branch)",
+   "admissions": [
+    "docstring frames it as psi(beta)=[d2 beta] in H_1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Overclaim: a boundary's class in H_1 is zero by construction; only the target_cycle route is a real test."
+  },
+  {
+   "id": "PFP-40/status-labels-swapped-sense",
+   "statement": "Unbalanced verdicts are labelled OPEN_OBSTRUCTION if any torsion coefficient fails, else STABILIZED_SURVIVOR for a free obstruction; both are certified non-exactness, neither is open.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/exact_math.py:evaluate_genesis_cycle_balance",
+   "admissions": [
+    "TerminalStatus vocabulary chosen by author"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Naming: a certified torsion obstruction is reported as OPEN; ledger should record it as a certified obstruction, not an open cell."
+  },
+  {
+   "id": "PFP-40/k0-chord-square-repair",
+   "statement": "K0 chord square (V=4, E=5, face f0=e0+e1-e4): d1 d2=0, z=e2+e3+e4 in ker d1 is not in im d2 (H_1=Z); attaching f1 with boundary z gives d2'=[d2|z], preimage c=(0,1).",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/yaml/cycle_balance/01_genesis_cycle_balance_problem.json; 02_genesis_cycle_balance_candidate.json; 00_genesis_cycle_balance_wire.mssn",
+   "admissions": [
+    "integer coefficients",
+    "chosen orientations",
+    "receipt 04 is UNVERIFIED: the repo stores no verified receipt"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-13/chord-square-faces-flat (cochain dual, not homology)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Verified by hand: cocycle u=e2* has u d2=0, <u,z>=1. Small concrete homology-repair example absent from Omega Lean; L57 covers only the cochain side."
+  },
+  {
+   "id": "PFP-40/quartet-digest-binding",
+   "statement": "Problem, candidate, verifier, receipt are content-addressed by sha256 of sorted-key compact JSON; receipt digest taken with its own field blank; hashes bind content but do not certify verification.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/yaml/cycle_balance/pfp_cycle_balance_quartet.yaml; README.md; mssn_transcoder.py",
+   "admissions": [
+    "fixed K0 carrier only",
+    "signed 64-bit bounds"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Custody plumbing; operational specification, not a mathematical result."
+  },
+  {
+   "id": "PFP-40/mssn-transcoder-fixed-carrier",
+   "statement": "MssnCycleRepairTranscoder round-trips the cycle_repair wire AST and the four-object JSON suite for the fixed K0 incidence only; other carriers, duplicate clauses and out-of-range integers are refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/mssn_transcoder.py:MssnCycleRepairTranscoder",
+   "admissions": [
+    "K0 hard-wired"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Serialization tooling."
+  },
+  {
+   "id": "PFP-40/retraction-six-graph-tasks",
+   "statement": "Six integer difference-constraint graphs (tree, triangle 2+3-5=0, 2+3-6, diamond 5=5, 5!=6, K4 cycle B->D->C->B sum -1); consistent iff a potential exists iff all closed walks sum to 0.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/retraction_benchmark.py:BENCHMARK_INSTANCES",
+   "admissions": [
+    "integer claims",
+    "connected graphs",
+    "first vertex as root"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:finite_obstruction_certificate_complete"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instances of potential-exists iff zero holonomy; Omega has the theorem (DER-47). Fixtures add no new mathematics."
+  },
+  {
+   "id": "PFP-40/tree-chord-dual-walk",
+   "statement": "BFS tree potential; for the first violated edge u->v, root path to u, the edge, and reversed root path to v form a closed walk with nonzero signed sum; verifier replays closure and sum.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/retraction_benchmark.py:inconsistency_witness, verify_inconsistency_witness, host_certificate",
+   "admissions": [
+    "integer claims",
+    "residual_sum is tree-dependent, not the L1 repair distance (stated)"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-47"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct fundamental-cycle witness; DER-47 already says chords capture holonomy."
+  },
+  {
+   "id": "PFP-40/c006-fundamental-cycle-residuals",
+   "statement": "C006 session structure: spanning tree (validated: |T|=|V|-1, distinct, subset of E), chords, fundamental cycles and per-chord cycle residual sum sign*claim; closed chords are those with residual 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/mechanism_sessions.py:_structure, _measure",
+   "admissions": [
+    "Phi1 measured by native Rust solver plus independent check_certificate",
+    "integer boards"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-47"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same tree/chord holonomy decomposition as DER-47; session plumbing around it."
+  },
+  {
+   "id": "PFP-40/c007-compaction-retention",
+   "statement": "C007 compaction sessions re-measure immutable constraint identities after each host release event and report constraint_retention; text arms only, no KV-cache claim.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/context_compaction_sessions.py:constraint_retention",
+   "admissions": [
+    "host-supplied release schedule",
+    "native measurement"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Experiment harness; no mathematical content."
+  },
+  {
+   "id": "PFP-40/coverage-at-k",
+   "statement": "coverage@k = 1 - C(n-c,k)/C(n,k) exactly in Fraction, with duplicates kept in n; rejects c>n or k outside 1..n.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/sampling_frontier.py:coverage_at_k",
+   "admissions": [
+    "n samples, c correct"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Standard unbiased pass@k estimator; not Omega mathematics."
+  },
+  {
+   "id": "PFP-40/pilot-ground-truth-defects",
+   "statement": "Pilot truth: x*y=2x-y gives (3*2)*1=7 != 3=3*(2*1); graph_repair req_0 expects edge 3 though any edge of 1->2->3->1 works; cochain_defect prompts carry no data.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/pilot_runner.py:get_ground_truth",
+   "admissions": [
+    "fixed answers hard-coded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Magma and linear answers verified; graph_repair has a non-unique answer graded as unique, and cochain_defect tasks are unanswerable from the prompt."
+  },
+  {
+   "id": "PFP-40/finite-qm-cochain-judge",
+   "statement": "NativeCochainJudge accepts only if reduced rationals for potential, dual witness, phi1, gamma2 pass the native certificate checker and phi1, gamma2 match its disposition; no Hilbert/Born import.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/finite_qm_cochain_judge.py:NativeCochainJudge",
+   "admissions": [
+    "coefficient ring Q",
+    "native host checker trusted"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Adapter over a checker mapped elsewhere (PFP-28); its own content is reduced-rational parsing."
+  },
+  {
+   "id": "PFP-40/release-gate-three-valued",
+   "statement": "Release requires every layer SATISFIED; UNVERIFIABLE (no subject) is never folded into SATISFIED or VIOLATED; Lean concordance layer is UNVERIFIABLE, so SYMGAM-010 release_ready=false.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/release_gate.py:is_release_ready, verify_lean_concordance; release_dossier.json",
+   "admissions": [
+    "lean4/ in PFP is a pointer with no Lake project"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Good evidence discipline (absent proof is not a pass); process, not mathematics. Records that PFP itself has no Lean to check."
+  },
+  {
+   "id": "PFP-40/lggr-defect-functional",
+   "statement": "Delta_E = E_g - prod_i E_i in {-1,0,1} with Boolean evaluators; Delta_E=-1 is the Local-Green/Global-Red witness (all local pass, global fails).",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/schemas/lggr_defect_packet_schema.yaml",
+   "admissions": [
+    "Boolean verdicts",
+    "six-role vote overlay is decorative"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Schema of the LGGR evaluator defect already archived in Omega atlas; Omega Lean has finite_localGreenGlobalRed (lean4/ZeroEquivalence.lean)."
+  },
+  {
+   "id": "PFP-40/stage-transition-contract",
+   "statement": "Stage contract: admission precedes measurement; exit requires r(u(s))=s and defect_out <= defect_in + budget; invariants d1 d0=0 and zero duality gap.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/contracts/pfp_stage_transition_contract.yaml",
+   "admissions": [
+    "predicates are strings, not executed here"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:retraction_defect_commutes"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Section-retraction contract; Omega has the retraction-defect lemmas and PFP-38 maps the executable K10 down rule."
+  },
+  {
+   "id": "PFP-40/claimed-move-homology-flags",
+   "statement": "Move taxonomy flags ATTACH_2CELL and REMOVE_1CELL as homology-changing and CONTRACT_EDGE, GAUGE_TRANSFORM, REWRITE as homology-preserving.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/taxonomy/claimed_moves.yaml",
+   "admissions": [
+    "flags asserted, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "CONTRACT_EDGE preserves homology only for non-loop edges; GAUGE_TRANSFORM acts on cochains, not on the complex. Flags need conditions."
+  },
+  {
+   "id": "PFP-40/sign-reversing-involution-mode",
+   "statement": "Mode 08: a fixed-point-free involution Xi with w(Xi x)=w(x) and sign(Xi x)=-sign(x) makes the signed sum over each declared pair vanish.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/modes/mode_08_discrete_cochain_involutions/contract.yaml",
+   "admissions": [
+    "finite declared pairs",
+    "no verifier in this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard sign-reversing involution cancellation; contract only, no checked instance."
+  },
+  {
+   "id": "PFP-40/mub6-open-bound",
+   "statement": "Mode 18: verify mutual unbiasedness |<u,v>|^2=1/6 for candidate MUB triads in C^6 in exact cyclotomic arithmetic; existence of a complete set of 7 MUBs kept open.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/modes/mode_18_mub6_moduli_variety/contract.yaml",
+   "admissions": [
+    "no solver in this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correctly open; note the real open question is already whether 4 MUBs exist in d=6."
+  },
+  {
+   "id": "PFP-40/bqnf-average-insufficiency",
+   "statement": "Histories {1,5} and {2,3,4} both have mean 3; after INSERT 9 the means are 5 and 4.5, so AVG is not maintainable from the mean; with (SUM,COUNT) each update is an exact delta.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/fixtures/fix_bqnf_average_maintenance.yaml",
+   "admissions": [
+    "values stored as YAML floats (9.0) despite the exact-arithmetic rule"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Descent.lean:function_descends_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-28/bqnf-average-insufficiency: the update does not descend through the mean fiber."
+  },
+  {
+   "id": "PFP-40/l1-constraint-closure-nf",
+   "statement": "L1CCNF: certify alpha*, w* by exact P(alpha*)=||w-D alpha*||_1, D^T w*=0, |w*|_inf<=1, gap 0; exact closure iff gap 0 and P=0; positive optimal residual is not closure.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/normal_forms/nf.physics.l1_constraint_closure.yaml",
+   "admissions": [
+    "contract status draft, verification absent"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:certificate_optimality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "L1 primal-dual certificate already in Omega Lean; physics framing (Hamiltonian constraint) is non-claimed."
+  },
+  {
+   "id": "PFP-40/normal-form-contract-family",
+   "statement": "About 105 smplx.nf.contract.v0 YAMLs (classical 0NF-6NF/BCNF/DKNF, epistemic, DDC, derivation, CDT/Regge physics) plus SQL schemas; most are draft with verification_status absent.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/normal_forms/ (nf.*.yaml, _golden_nfs/, normal_forms_schema.sql, index.yaml)",
+   "admissions": [
+    "generated contract template; sampled l1_constraint_closure, bell_contextuality, sign_switching, rational_quotient, acnf"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Specifications without proofs or receipts; PFP-06 and PFP-28 already map the substantive ones. Cite, do not copy."
+  },
+  {
+   "id": "PFP-40/planned-tests-roadmap",
+   "statement": "planned-tests.md (515 rows) and 516-615 list tests with no module or receipt, e.g. signed rational fold 1/2+1/3-3/5=7/30 != 0, 1/2+1/3-5/6=0.",
+   "kind": "open",
+   "status": "open",
+   "source": "pfp/infrastructure/yaml/normal_forms/planned-tests.md; planned-tests-516-615.md",
+   "admissions": [
+    "planned only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Arithmetic examples checked by hand and correct; no executed evidence."
+  },
+  {
+   "id": "PFP-40/gates-intergates-modes",
+   "statement": "21 gate YAMLs, 8 intergates, 20 mode contracts, claim-hygiene lists and audit taxonomy: process rules for an adversary tribunal over model proposals, authority_effect None.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/yaml/gates/; yaml/modes/; yaml/demo_runners/; yaml/judge_audit/",
+   "admissions": [
+    "persona metaphors (nocebo, oil spill, anti-cowardice)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Governance and prompt process; no mathematical statements."
+  },
+  {
+   "id": "PFP-40/harness-plumbing",
+   "statement": "braid_tournament (offline labels; referee checks SO/noise, not target-gate equivalence), challenge_execution, providers, formal_matrix, numbered_prompts, finite_qm prompts and operad catalog.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/braid_tournament.py; challenge_execution.py; providers.py; formal_matrix.py; numbered_prompts.py; finite_qm_prompt.py; yaml/prompts/",
+   "admissions": [
+    "model runs, gateways and spend accounting"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "LLM experiment harness; PFP-27/braid-tournament-scope already records the braid scope."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Exact cycle-balance and Phi1 reference check",
+   "goal": "Exact check script: integer SNF balance test with replayed preimage and cocycle-row witness, plus Phi1 by active-set enumeration with zero-gap dual check, on K0 chord square and six retraction graphs.",
+   "result_ids": [
+    "PFP-40/snf-cycle-balance-verdict",
+    "PFP-40/free-obstruction-cocycle-row",
+    "PFP-40/phi1-active-set-enumeration",
+    "PFP-40/k0-chord-square-repair",
+    "PFP-40/retraction-six-graph-tasks"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_cycle_balance_phi1.py",
+    "tests/test_check_cycle_balance_phi1.py"
+   ],
+   "dag_attach": [
+    "TFQ-0549",
+    "DER-47"
+   ],
+   "depends_on_omega": [
+    "education/3_minimal_symbol_systems/domains/mathematics/code/smith_normal_form.py"
+   ],
+   "est_decls": 8,
+   "value": "high",
+   "why": "Omega has Lean instances but no generic exact checker for integral exactness or Phi1; reconstruct (not copy) citing source revision 8050c66 and the core/omega bug."
+  },
+  {
+   "title": "Chord-square homology repair in Lean",
+   "goal": "Core-only Lean: K0 chord square d1,d2 over Int, d1 d2=0, z=e2+e3+e4 closed, u=e2* closed with <u,z>=1 so z not in im d2, and attaching f1 makes z=d2'(0,1).",
+   "result_ids": [
+    "PFP-40/k0-chord-square-repair",
+    "PFP-40/free-obstruction-cocycle-row"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ChordSquareCycleRepair.lean",
+    "docs/chord_square_cycle_repair_verification.json"
+   ],
+   "dag_attach": [
+    "DER-47",
+    "TFQ-0549"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/GuardedChainTransport.lean"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Smallest concrete homology-level repair (as opposed to the L57 cochain-level chord square); separates structural obstruction (cocycle u) from the operational move (attach 2-cell)."
+  },
+  {
+   "title": "Ledger: PFP infrastructure audit findings",
+   "goal": "Record in the claim ledger: dead rational solver (core NameError), tautological beta route, OPEN label on certified torsion, non-unique graph_repair answer, unconditional homology flags.",
+   "result_ids": [
+    "PFP-40/exact-rational-solver-nameerror",
+    "PFP-40/beta-mode-tautology",
+    "PFP-40/status-labels-swapped-sense",
+    "PFP-40/pilot-ground-truth-defects",
+    "PFP-40/claimed-move-homology-flags"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP-40 entries)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops later integrators citing these PFP modules as working or as evidence; no code needed."
+  }
+ ],
+ "errors_or_overclaims": [
+  "exact_math.py ExactRationalSolver: four methods use undefined name core instead of omega; Gamma2, Phi1, duality-gap and Hodge paths raise NameError at 8050c66.",
+  "evaluate_genesis_cycle_balance beta route tests d2 beta in im d2, which always holds; docstring psi(beta)=[d2 beta] in H_1 presents a tautology as a check.",
+  "Certified torsion non-exactness is labelled OPEN_OBSTRUCTION and free non-exactness STABILIZED_SURVIVOR; both are certified, not open.",
+  "compute_snf re-checks U A V = D and divisibility but not that U and V are unimodular; V_inv is maintained but never verified against V.",
+  "cycle_balance receipt 04 is UNVERIFIED with null witness; no verified receipt for the K0 repair exists in the repo, despite wire qed<exact>.",
+  "pilot_runner graph_repair req_0 grades edge 3 as the unique answer though removing any edge of the 3-cycle restores acyclicity; cochain_defect prompts carry no data.",
+  "claimed_moves.yaml: CONTRACT_EDGE preserves homology only for non-loop edges; GAUGE_TRANSFORM acts on cochains and has no homology to preserve.",
+  "fix_bqnf_average_maintenance.yaml stores values as floats (9.0, 4.5) while governing an exact-arithmetic discipline.",
+  "Mode 18 frames the open MUB(6) problem as existence of 7 MUBs; even 4 MUBs in d=6 is open."
+ ]
+}

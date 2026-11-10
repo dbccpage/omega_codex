@@ -1,0 +1,334 @@
+{
+ "unit": "PFP-32",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Level engine v1 (Mode E harness for the MSS-N reach plan). It pins 19L57G1 and answers supplied challenges at levels 000-100, emitting content-addressed bundles, loss ledgers and reach records. The reusable math is the core-only Lean ExactRat library: a quotient rational field, Laplace determinants, and forward-difference induction. The rest is a lift certifier for record_reading's rungs (computed D=0) plus gate, injection and prediction bookkeeping.",
+ "results": [
+  {
+   "id": "PFP-32/exactrat-quotient-field",
+   "statement": "QN := Quotient of Frac (Int num, positive Nat den) by cross-multiplication; commutative-ring laws, mul_inv_cancel (x≠0), inv_zero, DecidableEq, positive-cone order (trichotomy, lt_trans, mul_pos).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Laws.lean:mul_inv_cancel,trichotomy,lt_trans",
+   "admissions": [
+    "den : Nat with 0<den",
+    "0⁻¹ = 0 by convention",
+    "axioms propext, Quot.sound (lean/axioms.txt)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteHermitianization.lean:Q (RawRat quotient; add_comm, mul_inv_cancel, inv_zero, mul_pos, le_iff_sub_nonneg)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's FiniteHermitianization Q is the same cross-multiplication quotient with ring, field and order laws; an archive copy also sits in research/recovered_sources/.../anomalon/lean4/ExactRat."
+  },
+  {
+   "id": "PFP-32/forward-difference-nonneg-from",
+   "statement": "nonneg_from: if the d-th forward difference of rational polynomial p is constant and p and its first d differences are ≥0 at n0, then eval p n ≥ 0 for all n ≥ n0; pos_from is the strict form.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Poly.lean:nonneg_from,pos_from,nonneg_step,eval_diff",
+   "admissions": [
+    "Poly = List QN coefficient list",
+    "hypotheses are Bool checks decided at the single point n0",
+    "constAfter checks the d-th difference is a constant list"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No forward-difference or for-all-n polynomial bound exists in Omega lean4. It turns a decidable check at one point into a statement for every n ≥ n0, and can be rebuilt on Omega's Q."
+  },
+  {
+   "id": "PFP-32/halving-bound",
+   "statement": "halving_bound: if the reversed coefficient lists of c−g and c+g pass nonneg_from from 2^k0, then |g(1/2^k)| ≤ c (as 0≤c−g, 0≤c+g) for every k ≥ k0; via eval_reverse (p.reverse at x = x^(len−1)·p(x⁻¹)).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Poly.lean:halving_bound,eval_reverse,eval_append",
+   "admissions": [
+    "dyadic points 1/2^k only",
+    "c and g supplied per level (073 refined_sums)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A bound at every refinement depth by reciprocal substitution. It is small and core-only, and goes in the same slice as nonneg_from."
+  },
+  {
+   "id": "PFP-32/laplace-det-leading-minors",
+   "statement": "det over List (List QN) by first-row Laplace expansion with a fuel bound; leadingMinors, minorsPositive and isSymmetric are kernel-decidable; only det_one_by_one and det_two_by_two are proved.",
+   "kind": "definition",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Linear.lean:detAux,det,leadingMinors,det_two_by_two",
+   "admissions": [
+    "rows as lists; ragged input not refused",
+    "no multilinearity or multiplicativity theorem",
+    "Sylvester's criterion is assumed, not proved"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:leading_minor_trap (Int literals only; no det definition in Omega)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has no determinant over Q. A decidable det plus the 2x2 lemma is cheap, but it should be labelled a decision procedure, not a positive-definiteness theorem."
+  },
+  {
+   "id": "PFP-32/minors-positive-not-sylvester",
+   "statement": "minorsPositive decides 'all leading principal minors > 0' and is used for level 005's form_positive; no Lean theorem links it to positive definiteness of the symmetric Gram form.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Linear.lean:minorsPositive",
+   "admissions": [
+    "Sylvester's criterion supplied by the doc-comment",
+    "symmetry checked separately"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Kernel certificates decide the minors, not definiteness. Record this as an admission if any 005-style certificate is imported."
+  },
+  {
+   "id": "PFP-32/kernel-certificate-generation",
+   "statement": "lean_gen.py writes per-level modules that restate each Python verdict as a decide theorem over ExactRat. lean_audit.py checks all 1019 reported declarations use at most {propext, Quot.sound}: 611 both, 258 propext, 150 none.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/tools/lean_audit.py; lean/axioms.txt; lean/AxiomReport.lean",
+   "admissions": [
+    "level modules live outside this unit (payload/*/lean)",
+    "certificate content is the Python fixture, re-decided"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "docs/*_verification.json receipts (Omega's own axiom-receipt convention)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same pattern as Omega's axiom receipts. The certificates are fixture-specific decide checks."
+  },
+  {
+   "id": "PFP-32/record-reading-lift-step0",
+   "statement": "Lift rung0→rung1 on the 3-point setting: demand 0,1,0,0 unwritable by all 64 rung0 programs; minimal extension cost 3 (2 tied); fails R2.8 descent because Record.forget gives every new term an old meaning.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/lifts/record_reading/expect.json:steps.step0; README.md:A3",
+   "admissions": [
+    "demand is the carrier's own exhibit tape (supplied)",
+    "extension class rungs 0-2 pre-registered",
+    "short-key padding rule"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "claim_registry L57-research-17/forget-collapses (forget_twist), L57-research-17/depth-ladder"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reuses the 19L57G1 record_reading claims already registered and adds the negative 'lift not licensed: non-descent'. Belongs in the ledger, not in code."
+  },
+  {
+   "id": "PFP-32/record-reading-lift-step1",
+   "statement": "Lift rung1→rung2: demand 0,1,2,0,1,0 unwritable by all 262144 rung1 programs; minimal extension cost 5 (16 tied); fails rollback and descent: 19L57G1 defines no down map from rung2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/lifts/record_reading/expect.json:steps.step1",
+   "admissions": [
+    "supplied demand",
+    "cost measure = extension size over the pre-registered class"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "claim_registry L57-research-17/depth-ladder (depth_two_is_deeper)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "The depth ladder is proved in 19L57G1, but the retraction is missing. That makes it an OWED partial-retraction item, not a result."
+  },
+  {
+   "id": "PFP-32/partial-restriction-diagnostic",
+   "statement": "With the harness's partial restriction (identity on lifted image, NON_DESCENT otherwise) in place of the carrier's down map, both steps pass all 16 conditions (diagnostic depth 2); not the carrier's map, so no verdict.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/tests/test_ladder.py:test_a_partial_carrier_map_would_give_depth_two",
+   "admissions": [
+    "harness-supplied map, not 19L57G1's"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Names exactly what would discharge R2.8, a partial retraction. It is useful as the statement of an owed obligation."
+  },
+  {
+   "id": "PFP-32/lift-certifier-16-conditions",
+   "statement": "Lift certifier computes 16 conditions (survivor, claims fixed, exhaustion, context witness, preregistration, minimal with ties, traceable, resolved, preserved, rollback d(u(x))=x, descent, nontrivial, survival, authority, budget, replay) plus chain.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/README.md:A3 table; tools/lift_check.py; INJECTIONS.md:I18-I35",
+   "admissions": [
+    "criteria from PFP document 07 §5 / C04 R2",
+    "each guard proven only by mutation injection"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "This is an operational specification of a lift licence and is PFP-internal. Cite it if Omega formalises supplied-demand lifts."
+  },
+  {
+   "id": "PFP-32/level-band-outcomes",
+   "statement": "108 records replayed EVIDENCE_ONLY at R1. 19L57G1 key: C=20, A=2, D=0. 19L57G1+harness key: C=67, A=19, D=0. The keys are never summed. Every value is computed by the receiving side's CLI.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/README.md:Round P7B Replayed",
+   "admissions": [
+    "challenges supplied, not derived",
+    "harness computations counted under a separate key",
+    "ruling D4 framing"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "This is grade bookkeeping for PFP's reach plan, not mathematics. D=0 everywhere, so no derived reach exists to import."
+  },
+  {
+   "id": "PFP-32/bundles-generated",
+   "statement": "319 content-addressed bundles (109 layer-1 bundles, 108 challenge-evidence, 102 loss ledgers mssn.loss-ledger.v2) generated by outward/bundles.py via run_bootstrap.py; sampled 3.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/bundles/*.json; outward/bundles.py",
+   "admissions": [
+    "generated output",
+    "sha256 names over canonical JSON"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Bulk generated receipts. No bulk copy under AGENTS.md."
+  },
+  {
+   "id": "PFP-32/prediction-scoring",
+   "statement": "Frozen-by-digest predictions per round (E0, E0.5, P2-P7B) scored with misses recorded, e.g. E0 P4: naming one sign leaves an automorphism, so no tie; P3 Q1 replays reached R1 contrary to prediction.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/predictions/*_scoring.md; FROZEN*.json",
+   "admissions": [
+    "post-hoc fixture named_sign_uneven added after the result and labelled"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Good process hygiene: predictions are frozen by digest and misses are kept. There is no mathematical content to port."
+  },
+  {
+   "id": "PFP-32/injection-panel",
+   "statement": "Injection panel: each injection is a minimal on-disk defect that must make a named command exit nonzero with an exact code, then recover. INJECTIONS.md tables I1-I144, e.g. I16 Classical.choice → RR-AXIOM.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/INJECTIONS.md; tools/inject.py",
+   "admissions": [
+    "mutation testing of guards, not of mathematics"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mutation-testing method for gates. It could inform Omega CI, but it is not a result."
+  },
+  {
+   "id": "PFP-32/g013-rfl-interchange-finding",
+   "statement": "Finding (level 027): 19L57G1's g013_trace_calculus proves its interchange coherence by rfl, which is the level's own negative instance; recorded, not changed.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/README.md:Round P4 table row 027",
+   "admissions": [
+    "reading of the 027 checker's negative instance"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "This is an audit flag on a 19L57G1 tree. If Omega cites g013 interchange coherence, the definitional (rfl) nature should be booked."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Forward-difference induction over Omega Q",
+   "goal": "Reconstruct nonneg_from, pos_from, eval_reverse and halving_bound over FiniteHermitianization's Q, so one decidable check at n0 yields bounds for all n ≥ n0 or every depth k ≥ k0.",
+   "result_ids": [
+    "PFP-32/forward-difference-nonneg-from",
+    "PFP-32/halving-bound"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ForwardDifferenceBounds.lean",
+    "docs/wdp_forward_difference_bounds_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "WitnessedDifference.FiniteHermitianization"
+   ],
+   "est_decls": 22,
+   "value": "medium",
+   "why": "It is the only genuinely new general theorem in the unit and core-only. It gives Omega a reusable route from a finite check to a for-all-n statement. Record the source as PFP@8050c66 Poly.lean."
+  },
+  {
+   "title": "Decidable Laplace determinant over Q",
+   "goal": "Add det/leadingMinors over Omega Q with det_one_by_one and det_two_by_two, documented as a decision procedure; Sylvester's criterion stated as an explicit admission.",
+   "result_ids": [
+    "PFP-32/laplace-det-leading-minors",
+    "PFP-32/minors-positive-not-sylvester"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RationalDeterminant.lean"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [
+    "WitnessedDifference.FiniteHermitianization"
+   ],
+   "est_decls": 8,
+   "value": "low",
+   "why": "Omega has no rational determinant, and Gram and positivity checks recur. It is small, but it has no laws, so its value is mainly as a certificate tool."
+  },
+  {
+   "title": "record_reading lift non-licence ledger entry",
+   "goal": "Add ledger rows saying rung0→1 fails descent (forget_twist) and rung1→2 has no down map, reusing L57-research-17 claims; state the partial retraction as an owed item with its task, class and cost.",
+   "result_ids": [
+    "PFP-32/record-reading-lift-step0",
+    "PFP-32/record-reading-lift-step1",
+    "PFP-32/partial-restriction-diagnostic",
+    "PFP-32/g013-rfl-interchange-finding"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (append PFP rows)"
+   ],
+   "dag_attach": [
+    "OWE-13"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "It prevents a later import from reading the depth ladder as licensed lifts. The minimum is stated over a pre-registered class with an explicit cost (extension size)."
+  }
+ ],
+ "errors_or_overclaims": [
+  "README E0.5 says 'All 49 reported declarations' depend on at most propext/Quot.sound; the committed axioms.txt now reports 1019 (43 ExactRat). The count is stale, but the policy still holds.",
+  "minorsPositive's doc-comment calls it Sylvester's criterion, but nothing proves it. Level 005's form_positive kernel certificates decide leading minors, not positive definiteness.",
+  "Linear.lean proves no determinant law beyond 1x1 and 2x2 evaluation, and detAux silently accepts ragged or non-square lists (getD 0). 'Laplace determinant' is a definition, not a verified determinant.",
+  "README P7A: the author's ruling says 'all 13' blocked levels but the list has 14; the engine records the discrepancy rather than correcting it.",
+  "The lift step0 table reports d(u(x))=x holding on all 64 old images, yet the step fails descent. The rollback PASS should not be read as a licence: the computed depth is 0.",
+  "README P7B cites injections I145-I161 in INJECTIONS.md, but the committed INJECTIONS.md table stops at I144, so those 17 guards have no recorded fire/recover row."
+ ]
+}

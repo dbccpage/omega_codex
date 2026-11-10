@@ -1,0 +1,342 @@
+[
+ {
+  "id": "A01",
+  "title": "k-cycle weighted L1 minimum w_min*|h| with ties and C4 fixture",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/CycleL1Minimum.lean",
+   "docs/wdp_cycle_l1_minimum_verification.json",
+   "tests/test_cycle_l1_minimum_mutations.py",
+   "dag/derivation_dag.json: node NEW-A01 (DERIVED)"
+  ],
+  "sources": [
+   "PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SparseLanding.lean",
+   "PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SparseLandingGeneral.lean",
+   "PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/docs/completion_supplement.md",
+   "PFP@8050c66:papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 2",
+   "PFP@8050c66:education/004_oepfp/math/10_finite_qm_certificate_scope.md:Worked example",
+   "PFP@8050c66:education/004_oepfp/curriculum/scenes/scene1_symbol_game_state_machine.py:269",
+   "PFP@8050c66:wiki/Rewriting-PFP-Graph-Prompts.md:Prompt 3-4"
+  ],
+  "imports": [
+   "WitnessedDifference.Obstruction"
+  ],
+  "dag_attach": [
+   "DER-51",
+   "DER-50",
+   "DER-14"
+  ],
+  "spec": "Carrier: k-cycle (k>=1) with edges oriented along the cycle, Nat weights w_e>0, Int claims c, Int potentials u; cost sum w_e*|c_e-(u_{e+1}-u_e)|, task: zero the circulation h=sum c, comparison class: all Int potentials. Prove (1) lower bound cost >= w_min*|h| via the constant dual y=sgn(h)*w_min (box-feasible, divergence-free), reusing Obstruction.dual_certificate_lower_bound where shapes match; (2) attainment by concentrating -h on a lightest edge, so minimum = w_min*|h|; (3) unit-weight corollary Phi1=|h|; (4) uniqueness of the minimiser when h!=0 and the lightest edge is unique, and a tie countermodel on the unit triangle (land_cycle_witness 'nearest' is not unique); (5) NSP margin lemma margin_le_dirDeriv with sign data supplied as an admission; (6) fixtures by decide: C4 c=(2,-3,5,7), edge 03 orientation declared, potential (0,2,-1,4), residual (0,0,0,3), dual (-1,-1,-1,1), and (-1,-1,-1,0) failing conservation; CUT vs projection on weights (1,2,2). Cite WdpBatch9.weighted_l1_unique_minimal_mass_concentration as the k=4 case. Admission: Q results follow by clearing denominators, stated not proved.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module WitnessedDifference.CycleL1Minimum --receipt docs/wdp_cycle_l1_minimum_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_cycle_l1_minimum_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "C4 fixture: Phi1=3 primal and dual both decided",
+   "tie countermodel exhibits two distinct minimisers",
+   "general theorem quantified over k, w, c (not a fixed-size instance)"
+  ]
+ },
+ {
+  "id": "A02",
+  "title": "General list certificate derives DualWitnessCertificateCore.weak_duality",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean",
+   "docs/po_dual_witness_general_certificate_verification.json",
+   "tests/test_po_dual_witness_general_certificate_mutations.py",
+   "dag/derivation_dag.json: node NEW-A02 (DERIVED)"
+  ],
+  "sources": [
+   "PFP@8050c66:papers/non_pfp/001_l1_native_cohomology/lean4/l1c_general_certificate.lean:general_finite_certificate_optimality",
+   "PFP@8050c66:papers/non_pfp/001_l1_native_cohomology/lean4/l1c_general_certificate.lean:dot_le_weighted_l1_norm",
+   "PFP@8050c66:papers/non_pfp/001_l1_native_cohomology/lean4/l1c_t02_quotient_norm.lean:zero_weight_refusal_counterexample"
+  ],
+  "imports": [
+   "ProjectionObstruction.DualWitness.DiscreteLinearSystem",
+   "ProjectionObstruction.DualWitness.ZeroGap"
+  ],
+  "dag_attach": [
+   "TFQ-0326",
+   "TFQ-0544"
+  ],
+  "spec": "On DiscreteLinearSystem m k (residual K - M gamma), prove: dotProduct_le_weightedL1: |Y_i|<=w_i for all i implies <Y,r> <= weightedL1 w r; weak_duality_of_box_cocycle: dual_box_feasible and is_cocycle (<Y, M gamma>=0 for all gamma) imply dualObjective Y <= primalObjective gamma for all gamma, using <Y,K-M gamma>=<Y,K>. Provide DualWitnessCertificateCore.ofBoxCocycle that builds the structure without supplying weak_duality, and show ZeroGap's triangle certificate is an instance. Add the zero-weight refusal countermodel (weights (0,1,1) on three edges) showing box feasibility with a zero weight forces Y_i=0. Do not edit DiscreteLinearSystem.lean or WeakDuality.lean; record in the docstring that weak_duality_bound is h->h and that this module discharges the supplied field. Admissions: Int carrier at common denominator scale; applyM arbitrary, only annihilation by Y assumed. Sign convention must match residual = K - M gamma.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module ProjectionObstruction.DualWitness.GeneralCertificate --receipt docs/po_dual_witness_general_certificate_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_po_dual_witness_general_certificate_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "ofBoxCocycle takes no weak_duality argument",
+   "ZeroGap triangle certificate reconstructed via ofBoxCocycle",
+   "zero-weight countermodel decided"
+  ]
+ },
+ {
+  "id": "A03",
+  "title": "Parity certificates for contextuality: soundness, odd dimension, Mermin-Peres, GHZ, Specker",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/ContextParityCertificates.lean",
+   "docs/wdp_context_parity_certificates_verification.json",
+   "tests/test_context_parity_certificates_mutations.py",
+   "dag/derivation_dag.json: node NEW-A03 (DERIVED, sibling of DER-94)"
+  ],
+  "sources": [
+   "PFP@8050c66:workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/exact_checker.py:verify_exact",
+   "PFP@8050c66:workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/CHALLENGE.md:section 9",
+   "PFP@8050c66:ops/lean4/quantum_mechanics/DerivationDagQMClosure.lean:ds_qm120_mermin_peres_f2_no_global_section",
+   "PFP@8050c66:operads/tests/fixtures/prompt_hierarchy/p_qm_230_ghz_mermin_paradox.binding.yaml",
+   "LGGR@0b026fa:lean4/LggrVIII.lean:mermin_peres_magic_square_parity_obstruction",
+   "LGGR@0b026fa:lean4/LggrVIII.lean:pairwise_compatible_three_cycle_contextual_obstruction"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "DER-94",
+   "TFQ-0690"
+  ],
+  "spec": "Generic part (List carriers, no Fintype): contexts as lists of ray indices, valuation v : Nat -> Nat. Prove double counting: sum over contexts of context sums = sum over rays of degree*v. Parity certificate soundness: if every ray has even degree and the number of contexts is odd, no valuation gives every context sum exactly 1. Odd-dimension impossibility: with all contexts of uniform odd size no such parity certificate exists (stated as the arithmetic fact). Instances by decide: Mermin-Peres 3x3 Bool table with row parities even and column parities (even,even,odd) has no global assignment (512 cases); GHZ-Mermin sign table has no global +-1 assignment; Specker anti-correlated triangle: no nonnegative global table with the pairwise marginals (Int masses scaled by 2). Follow the CabelloParity.double_count pattern; do not import it unless a lemma is reused verbatim. Admissions: parity and sign constraints are supplied as bits, not derived from Pauli algebra; structural claim only, not a quantum-mechanical one.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module WitnessedDifference.ContextParityCertificates --receipt docs/wdp_context_parity_certificates_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_context_parity_certificates_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "general soundness theorem quantified over context lists",
+   "Mermin-Peres, GHZ and Specker no-go decided",
+   "docstring states parity data are supplied"
+  ]
+ },
+ {
+  "id": "A04",
+  "title": "Action sufficiency on listed carriers, Helly-2 failure, act 1 vs identify 11",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/ActionSufficiency.lean",
+   "docs/wdp_action_sufficiency_verification.json",
+   "tests/test_action_sufficiency_mutations.py",
+   "dag/derivation_dag.json: node NEW-A04 (DERIVED)"
+  ],
+  "sources": [
+   "CW@15df75f:lean4/Finite.lean:policy_iff_fibers",
+   "CW@15df75f:documentation/programme/research_core.md:sections 3-5",
+   "CW@15df75f:documentation/programme/claims.md:ACT-04,ACT-05,ACT-06",
+   "CW@15df75f:fixtures/institution.json",
+   "CW@15df75f:witnessed_decisions/demo.py:main"
+  ],
+  "imports": [
+   "WitnessedDifference.ProposalAdmissionBridge"
+  ],
+  "dag_attach": [
+   "DER-11",
+   "TFQ-0626",
+   "DER-52"
+  ],
+  "spec": "Carrier: models P as a List with DecidableEq, report Q : P -> D, permitted actions allowed : P -> Act -> Bool, Act a List with a declared default. Choice-free: a policy pi : D -> Act with allowed p (pi (Q p)) for every listed p exists iff every occupied fiber has a common permitted action; construct pi by List.find on the fiber, not Classical.choose. Countermodel: an empty carrier shows the totality default is an admission. Full-signature corollary on a fixed declared witness family. Helly-2 fixture: three models, three actions, every pair shares an action but no triple does. Cost fixture: three models, tests t1 (cost 1) and t2 (cost 10), comparison class all non-repeating adaptive test trees over {t1,t2}, cost measure worst-case total price: acting needs cost 1, identifying the model needs 11; prove both values are minima over the class by decide on the finite tree list. Rebuilt from CW Finite.lean, which uses Classical.choice; nothing copied. Say '11x' is fixture-specific.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module WitnessedDifference.ActionSufficiency --receipt docs/wdp_action_sufficiency_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_action_sufficiency_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "iff theorem quantified over arbitrary listed carriers",
+   "Helly-2 fixture decided",
+   "both minima (1 and 11) proved over the declared tree class, which is defined in the module"
+  ]
+ },
+ {
+  "id": "A05",
+  "title": "Universal-image (forall-along-q) descent adjunction",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/UniversalImageDescent.lean",
+   "docs/wdp_universal_image_descent_verification.json",
+   "tests/test_universal_image_descent_mutations.py",
+   "dag/derivation_dag.json: node NEW-A05 (DERIVED)"
+  ],
+  "sources": [
+   "LGGR@0b026fa:papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean:lawvere_adjunction,descent_soundness,descent_maximality,exact_preservation_iff_fiber_constant,descent_composition,descent_conjunction",
+   "PFP@8050c66:papers/non_pfp/012_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean (mirror)"
+  ],
+  "imports": [
+   "WitnessedDifference.Descent"
+  ],
+  "dag_attach": [
+   "DER-43",
+   "TFQ-0626",
+   "TFQ-0660"
+  ],
+  "spec": "For q : X -> Y and Prop-valued A : X -> Prop define allAlong q A y := forall x, q x = y -> A x. Prove: adjunction (forall x, B (q x) -> A x) iff (forall y, B y -> allAlong q A y); soundness allAlong q A (q x) -> A x; maximality (any sound B is below allAlong); exact descent: A = allAlong q A o q iff A is fiber-constant in the Prop sense (A x <-> A x' when q x = q x'), named PropFiberConstant to avoid clashing with Descent.FiberConstant; relate to Descent.FiberConstant for Bool-valued A via decide; composition allAlong (r o q) = allAlong r o allAlong q; conjunction. Countermodel: allAlong is vacuously true off the image of q (two-point Y, one-point image). Admissions: Prop-valued predicates; if funext/propext is needed for an equality form, state it and keep the Iff form axiom-free. Cite ZeroEquivalence.unary_no_factor_of_witness for the mixed-fiber obstruction instead of re-proving it.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module WitnessedDifference.UniversalImageDescent --receipt docs/wdp_universal_image_descent_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_universal_image_descent_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "Iff forms carry no axioms",
+   "off-image vacuity countermodel decided",
+   "no new definition named FiberConstant"
+  ]
+ },
+ {
+  "id": "A06",
+  "title": "Representative calibration completeness and sharpness",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/RepresentativeCalibration.lean",
+   "docs/wdp_representative_calibration_verification.json",
+   "tests/test_representative_calibration_mutations.py",
+   "dag/derivation_dag.json: node NEW-A06 (DERIVED)"
+  ],
+  "sources": [
+   "LGGR@0b026fa:papers/030_authority_firewall_and_verification_limits/lean4/Calibration.lean:calibration_from_representatives,representatives_from_calibration,sharpness",
+   "PFP@8050c66:papers/non_pfp/011_authority_firewall_and_verification_limits/lean4/Calibration.lean (mirror)",
+   "PFP@8050c66:workflows/wf41_detector_adequacy_and_two_signal_admission/README.md"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "TFQ-0589",
+   "TFQ-0684",
+   "DER-69"
+  ],
+  "spec": "Carrier: a partition given as classes : List (List Nat), Bool-valued spec and det that are constant on each class. Task: certify det = spec on every listed element; comparison class: sets R of probe points; cost: |R|. Prove completeness: if R contains one representative of every class, agreement on R implies agreement everywhere; converse: agreement everywhere implies agreement on R. Sharpness: if the classes are pairwise disjoint and R misses some class, there is a class-constant det' that agrees with spec on R but is wrong on the missed class (flip on that class); hence the minimum |R| is the number of nonempty classes. Show by countermodel that disjointness is needed for the flip to stay class-constant. Fixtures by decide (example_complete, example_sharpness). Operational reading: label the receipt as calibration of a declared detector, not authority. LGGR ships an axiom report for 030; PFP 011 ships none, so replay it on 4.33 before claiming it.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module WitnessedDifference.RepresentativeCalibration --receipt docs/wdp_representative_calibration_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_representative_calibration_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "minimum stated with task, comparison class, cost",
+   "disjointness-needed countermodel decided"
+  ]
+ },
+ {
+  "id": "A07",
+  "title": "Coboundary-curvature d1 d0 = K and delta2 delta1 = commutator from additivity",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+   "docs/po_curvature_curvature_cochain_verification.json",
+   "tests/test_po_curvature_cochain_mutations.py",
+   "dag/derivation_dag.json: node NEW-A07 (DERIVED) plus edge to TFQ-0682"
+  ],
+  "sources": [
+   "PFP@8050c66:papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean:TripleRestriction.d1_d0_eq_curvature,QuadRestriction.d2_curvature",
+   "PFP@8050c66:papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivation.lean:delta2_delta1_eq_commutator",
+   "PFP@8050c66:papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/covering_edge_descent_claim_ledger.md:PO001-C12"
+  ],
+  "imports": [
+   "ProjectionObstruction.Curvature.CurvedDerivation",
+   "ProjectionObstruction.Curvature.ReggeBianchi"
+  ],
+  "dag_attach": [
+   "TFQ-0601",
+   "TFQ-0608",
+   "TFQ-0682"
+  ],
+  "spec": "Fix the fibre to Int (core has no AddCommGroup or abel). Restriction maps r : Int -> Int with the additivity admission r (a - b) = r a - r b. TripleRestriction: d0 s, d1 t and curvature K = r_BA o r_CB - r_CA; prove d1 (d0 s) = K applied to s, and the converse on a witness point. QuadRestriction: delta2 K = 0 under the same admission, and state that ReggeBianchi.regge_bianchi_identity_unconditional already gives the operator form. New theorem delta2_delta1_eq_commutator_of_additive: for Operator1CochainCore over Int with additive restrictions, delta2_delta1 t sd = commutatorKT t sd, proved by rewriting with additivity and omega; it must not take h_cancel. Do not change delta2_delta1_eq_commutator_core (cited by TFQ-0608 and its receipt). Countermodel (PO001-C12): scalar non-flat restrictions where H2 is not generic. Docstring records that the existing core theorem assumes its conclusion.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module ProjectionObstruction.Curvature.CurvatureCochain --receipt docs/po_curvature_curvature_cochain_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_po_curvature_cochain_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "new theorem has no hypothesis equal to its unfolded goal (review check)",
+   "CurvedDerivation.lean byte-unchanged and its receipt still verifies",
+   "non-additive countermodel shows the additivity admission is needed"
+  ]
+ },
+ {
+  "id": "A08",
+  "title": "Tolerance-sum holonomy bound and local-green/global-red witness",
+  "kind": "lean_module",
+  "targets": [
+   "lean4/WitnessedDifference/ToleranceHolonomyBound.lean",
+   "docs/wdp_tolerance_holonomy_bound_verification.json",
+   "tests/test_tolerance_holonomy_bound_mutations.py",
+   "dag/derivation_dag.json: node NEW-A08 (DERIVED)"
+  ],
+  "sources": [
+   "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/lean4/Representation.lean:cycle_defect_bound,sharp_cycle_attains",
+   "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/representation_abundance_is_not_physical_authority.md:Theorem 3.2",
+   "LGGR@0b026fa:papers/003_representation_abundance_is_not_physical_authority/code/tests/test_representation_abundance.py:test_false_green",
+   "PFP@8050c66:papers/non_pfp/015_representation_abundance_is_not_physical_authority (byte-identical mirror)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "TFQ-0699",
+   "DER-15",
+   "DER-50"
+  ],
+  "spec": "Carrier: a cycle as a list of edges with orientation signs s_e in {+1,-1}, Int drifts eps_e, Nat tolerances tau_e (rational data scaled to a common denominator, stated as an admission). Holonomy H = sum s_e*eps_e. Prove |H| <= sum tau_e whenever |eps_e| <= tau_e for every edge (local green on every edge), and sharpness: the field eps_e = s_e*tau_e attains equality. Local-green/global-red witness: for k >= 1 edges and m = min tau > 0, eps_e = s_e*m is green on every edge and has |H| = k*m > 0, so no edgewise test detects the nonzero holonomy. Hexagon fixture of the LGGR test (tolerances and drift scaled to Int, value 3/5 becomes an Int ratio) by decide. Prove the witness fresh: LGGR false_green_holonomy/false_green_local only show 0 < k*eps and |eps| <= |tau|. Edge-simplicity is not encoded: say so. Compare with WdpBatch13.m1_int_paired_bound (uniform) in the docstring.",
+  "acceptance": [
+   "lake build passes on Lean 4.33 core (no Mathlib, no Std import)",
+   "python3 scripts/check_primitive_difference.py --module WitnessedDifference.ToleranceHolonomyBound --receipt docs/wdp_tolerance_holonomy_bound_verification.json then --verify-receipt: axioms subset of {propext, Quot.sound}, no Classical.choice, no sorryAx",
+   "python3 scripts/validate_derivation_dag.py passes with the NEW-A placeholder node(s) added",
+   "tests/test_tolerance_holonomy_bound_mutations.py: deleting a hypothesis or flipping a fixture literal breaks the build",
+   "bound and sharpness quantified over arbitrary edge lists",
+   "witness theorem gives every-edge green and nonzero holonomy in one statement",
+   "hexagon fixture decided"
+  ]
+ },
+ {
+  "id": "A09",
+  "title": "Exact CF vs negative-mass certificate check",
+  "kind": "check_script",
+  "targets": [
+   "scripts/check_cf_negative_mass.py",
+   "tests/test_cf_negative_mass.py",
+   "docs/cf_negative_mass_fixture.json"
+  ],
+  "sources": [
+   "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/code/bell_certificates.py:check,isotropic",
+   "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/data/five_setting_certificates.json",
+   "CW@15df75f:papers/research/2026_10_23_rsi_review/supplied_packet/reproduce_findings.py",
+   "LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/code/lggr_vii_core.py",
+   "LGGR@0b026fa:lean4/LggrVII.lean:ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal"
+  ],
+  "imports": [
+   "code/python/src/wdp/obstruction.py:solve_standard_lp,verify_standard_lp"
+  ],
+  "dag_attach": [
+   "DER-94",
+   "TFQ-0690"
+  ],
+  "spec": "Stdlib Python with Fraction only. Build each no-signalling table explicitly in the script (never load the legacy SciPy-generated 173KB fixture; cite rev 15df75f). For each case compute local packing mass (CF = 1 - packing) and minimal negative mass N_min by exact simplex via wdp.obstruction.solve_standard_lp, and verify primal and dual certificates with verify_standard_lp. Pinned cases: isotropic CHSH repair at chosen visibilities; Mermin p*: packing 45/64 (CF 19/64), N_min 25/256; Q_{5/8}: packing 3/4 (CF 1/4), N_min 1/8; 5x5 case CF 698/925 vs N 167/925 (CF > 4N); two disjoint PR boxes: CHSH-L1 distance 2 each, 4 for the pair, CF stays 1 (so CF != L1/2). Verify no-signalling first. Negative tests: a forged dual, a perturbed marginal, a non-normalised table must each fail. Output docs/cf_negative_mass_fixture.json with values and certificate digests. Label results FINITE_COMPUTATION; quantum realisability is not checked. The GHZ rnd2 point is out of scope (not derivable from LGGR).",
+  "acceptance": [
+   "python3 scripts/check_cf_negative_mass.py exits 0 and reproduces every pinned value exactly",
+   "pytest tests/test_cf_negative_mass.py passes, including three forged-certificate negative tests",
+   "no import of scipy/numpy; only stdlib and code/python/src/wdp",
+   "fixture JSON regenerated byte-identically on rerun",
+   "validate_derivation_dag.py passes after adding the script to DER-94 evidence list"
+  ]
+ },
+ {
+  "id": "A10",
+  "title": "DAG and docstring text corrections found by the LGGR/PFP/CW audit",
+  "kind": "dag_nodes",
+  "targets": [
+   "dag/derivation_dag.json (title/statement/notes text of DER-51, DER-47, TFQ-0601, TFQ-0608, TFQ-0326, IMG-05, TFQ-0549 only)",
+   "dag/derivations/06_wdp/der_51_wdp_obstruction_cohomology_and_weak_strong_duality.md",
+   "research/reviews/2026-11-10-legacy-lggr-pfp-cw-text-corrections.md"
+  ],
+  "sources": [
+   "PFP@8050c66:operads/patterns/helpful/markdown/HP_MD_005_induced_cochain_quotient.md",
+   "PFP@8050c66:papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/covering_edge_descent_claim_ledger.md",
+   "PFP@8050c66:workflows/tasks/certified_challenges (c019 RP2 cohomology spec)",
+   "PFP@8050c66:pfp/infrastructure (MUB(6) mode notes)"
+  ],
+  "imports": [],
+  "dag_attach": [
+   "DER-51",
+   "DER-47",
+   "TFQ-0601",
+   "TFQ-0608",
+   "TFQ-0326",
+   "IMG-05",
+   "TFQ-0549"
+  ],
+  "spec": "Text-only edits, no status promotion, no Lean edits. DER-51: call C1/im d0 the repair quotient Q1 and reserve H1 for ker kappa, as Obstruction.lean defines them. DER-47: replace 'rooted spanning-tree gauge normalization, fundamental chords' with the root-star gauge on complete tables that RootGaugeNormalization.lean proves. TFQ-0601: cite TFQ-0682 (ReggeBianchi) for delta2 K = 0 on Int. TFQ-0608: note that delta2_delta1_eq_commutator_core assumes h_cancel (its own unfolded goal), that the additive proof lands with A07, and that Regge metric deficit and additive cochain obstruction are separate (DER-53 OBL-R03). TFQ-0326: note weak_duality is a supplied certificate field and WeakDuality.weak_duality_bound is h->h; A02 derives it. IMG-05: 'dimension-6 obstructions' becomes 'dimension 6: existence of 4 MUBs is open'. TFQ-0549: record that the WdpBatch2 docstring claim H2(RP2;Z)=0 is false (Z/2; the right inverse is over Q); the docstring fix is wave B (B12). The review file lists each change with source evidence at PFP@8050c66 and the Omega file:line.",
+  "acceptance": [
+   "python3 scripts/validate_derivation_dag.py passes",
+   "git diff on derivation_dag.json touches only title/statement/notes strings of the seven listed nodes; no status or edge changes",
+   "no lean4/ file changes",
+   "review file lists every change with Omega file:line and legacy source path at the pinned commit",
+   "grep for the forbidden four-letter string returns nothing"
+  ]
+ }
+]

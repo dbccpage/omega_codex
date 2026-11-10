@@ -1,0 +1,528 @@
+{
+ "unit": "PFP-47",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Certified-challenge packets c030-c039 (partial c034, c037; no c035/c036) for an LLM benchmark protocol: tensor-network contraction order, U(1) and 6D anomaly cancellation, Lie weight multiplicities, Batyrev Hodge numbers, Verlinde fusion, discrete curvature, and Z2 toric-code degeneracy and Gauss-law sectors. Each has a reference solver, two checkers, mutation suites and pytest. Mostly reference physics; finite F2 toric, open-leg cost bound and n<=4 U(1) obstruction are integrable.",
+ "results": [
+  {
+   "id": "PFP-47/tn-step-cost",
+   "statement": "Pairwise contraction of tensors with index sets I,J costs prod_{e in I∪J} dim(e) and yields I△J; total cost = sum over n-1 steps; size = prod of result dims.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/reference_solver/tensor_network.py",
+   "admissions": [
+    "each index in 1 or 2 tensors (no hyperedges)",
+    "dims integers 2..64",
+    "naming by concatenation"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No contraction-order cost model in Omega (grep tensor network/contraction order: only prose in atlas/education); carrier for the open-leg bound below."
+  },
+  {
+   "id": "PFP-47/tn-open-leg-lower-bound",
+   "statement": "Every complete contraction order has final step cost >= P and final size = P, P = product of open-leg dims; so P>B (or P>S) certifies BOUND_NOT_MET for any N.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/judge_packet/checkers/exact_checker.py:_check_unknown_witness",
+   "admissions": [
+    "comparison class: all binary contraction trees on the given network",
+    "cost measure: sum of step products"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A stated minimum with task, comparison class and cost measure; a finite certificate that makes refusal checkable. Small core-Lean lemma over List Nat."
+  },
+  {
+   "id": "PFP-47/tn-three-chain-8448",
+   "statement": "Chain A(i,j)B(j,k)C(k,l), dims 2,64,64,2: order ((A,B),C) costs 8192+256=8448 and is optimal by subset DP; ((B,C),A) costs 8192+256 too, (A,C) outer product worse.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/tests/test_exact_dp_solver.py",
+   "admissions": [
+    "dims chosen by author"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Decidable worked instance for the cost model; kernel-checkable by decide."
+  },
+  {
+   "id": "PFP-47/tn-subset-dp-optimum",
+   "statement": "Exact optimum for N<=12 via DP over subsets (about 3^12 = 5.3e5 splits); infeasible bounds B = opt-1 verified on 4 small judge cases (base_03,06,08,11).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/reference_solver/exact_dp_solver.py",
+   "admissions": [
+    "N<=12 cutoff",
+    "exact big-int arithmetic"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard algorithm; optimality beyond 12 tensors not claimed. I re-ran solve+evaluate_dual on all 45 cases: all pass."
+  },
+  {
+   "id": "PFP-47/tn-trivial-responder-audit",
+   "statement": "Before 2026-09-28 the judge accepted UNKNOWN/BOUND_NOT_MET unchecked for N>12, so a constant refusal passed 28 of 46 cases; now refusal needs DP proof (N<=12) or open-leg witness.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/tests/test_trivial_responders.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete instance of 'refusal is a claim needing a witness'; belongs in a claim-hygiene ledger row, not code."
+  },
+  {
+   "id": "PFP-47/tn-judge-hygiene",
+   "statement": "2026-09-29 correction removed a judge case duplicating a shipped participant example and added mutation-suite tests (58 mutations: corrupt cost, reuse, truncation, false optimality).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/tests/test_c030_judge_set_hygiene.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Benchmark-custody hygiene; no mathematical content for Omega."
+  },
+  {
+   "id": "PFP-47/u1-anomaly-conditions",
+   "statement": "Chiral U(1) assignment: primitive multiset of nonzero ints, |q|<=Q, sum q = 0 and sum q^3 = 0, not equal to its negation; canonical rep = lexmin(sort q, sort -q).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/reference_solver/diophantine_u1.py",
+   "admissions": [
+    "integer charges",
+    "equivalence = permutation and global sign"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-07"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "IMG-07 (IMAGINED) names 'anomaly cancellation checks'; this is the smallest exact abelian instance."
+  },
+  {
+   "id": "PFP-47/u1-no-chiral-n-le-4",
+   "statement": "For n<=4 every solution of sum q = sum q^3 = 0 is vector-like: with d=-(a+b+c), a^3+b^3+c^3+d^3 = -3(a+b)(b+c)(c+a), so a pair cancels, then the rest.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/CHALLENGE.md:3",
+   "admissions": [
+    "integers",
+    "n=4 via the identity; n<=3 by direct cases (charges nonzero)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "True and short; a structural obstruction (no chiral witness exists below n=5). Provable in core Lean via grind/ring identity plus Int.mul_eq_zero."
+  },
+  {
+   "id": "PFP-47/u1-n5-witness",
+   "statement": "(1,5,-7,-8,9) is a primitive chiral solution: sums 0 and 1+125-343-512+729 = 0; so n=5 is the least n with chiral solutions.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/CHALLENGE.md:3",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "decide-checkable witness pairing with the n<=4 obstruction to make 'minimum n = 5' a stated minimum."
+  },
+  {
+   "id": "PFP-47/u1-dual-enumeration",
+   "statement": "Enumerations (n<=10, Q<=12) and completions (n<=12, Q<=2e6) are cross-checked by an algebraic checker and an independent meet-in-the-middle enumerator over (sum q, sum q^3).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/judge_packet/checkers/u1_mitm_checker.py",
+   "admissions": [
+    "bounds n,Q",
+    "both checkers written by same author"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Benchmark machinery; counts are not mathematically new (Costa-Dobrescu-Fox general solution)."
+  },
+  {
+   "id": "PFP-47/u1-completeness-audit",
+   "statement": "Pre-fix: for n=9,10 both checkers skipped the completeness comparison without ground truth, so the constant empty enumeration passed.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/tests/test_enumeration_completeness.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Second instance of 'absence claim accepted without witness'; same ledger row as tn-trivial-responder-audit."
+  },
+  {
+   "id": "PFP-47/sugra6d-conditions",
+   "statement": "6D (1,0) anomaly conditions: H-V+29T=273, B_adj = sum x_R B_R, a.a = 9-T, a.b_i, b_i.b_j from A,C coefficients, Gram matrix realizable in signature (1,T).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c032_six_d_sugra_anomaly_cancellation/reference_solver/sugra_6d.py",
+   "admissions": [
+    "KMT 2010 normalizations lambda_i pinned",
+    "SO(8) excluded",
+    "coefficients derived from weight systems"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-07"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Physics convention-heavy; Omega core has no Lie weight systems; cite only."
+  },
+  {
+   "id": "PFP-47/sugra6d-quartic-fold-fix",
+   "statement": "For SU(2),SU(3),Sp(1): tr_fund F^4 = 1/2 (tr F^2)^2, so B=0, C_fund=1/2; pre-fix table (C_fund=0) gave b.b=-2 for SU(2)+10 fund at T=1 instead of -1.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c032_six_d_sugra_anomaly_cancellation/tests/test_quartic_fold_and_weight_route.py",
+   "admissions": [
+    "KMT normalization"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Corrected convention error in legacy checker; record as provenance only."
+  },
+  {
+   "id": "PFP-47/sugra6d-inertia",
+   "statement": "Signature condition checked exactly by LDL^T inertia (checker 1) and Sylvester minors (checker 2) over Q.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c032_six_d_sugra_anomaly_cancellation/judge_packet/checkers/sugra_matrix_checker.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Generic exact linear algebra."
+  },
+  {
+   "id": "PFP-47/lie-weight-multiplicities",
+   "statement": "Weight multiplicities for rank<=4 simple algebras (A1-A4,B2-B4,C3-C4,D4,G2,F4) by Freudenthal recursion, cross-checked by Kostant partition function and Brauer-Klimyk; e.g. G2 7x7 = 1+7+14+27.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c033_lie_algebra_weight_multiplicities/judge_packet/checkers/kostant_checker.py",
+   "admissions": [
+    "Bourbaki labelling",
+    "Cartan data supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard representation theory; no Omega attachment."
+  },
+  {
+   "id": "PFP-47/cy-batyrev-hodge",
+   "statement": "h11, h21 of CY hypersurfaces from reflexive 4D polytopes via Batyrev lattice-point formulas incl. codim-2 correction; quintic (1,101); mirror swaps h11,h21.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c034_calabi_yau_hodge_numbers/CHALLENGE.md:3",
+   "admissions": [
+    "Kreuzer-Skarke data where used",
+    "only CHALLENGE and base cases in unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Out of Omega's scope; checkers of c034 outside this unit."
+  },
+  {
+   "id": "PFP-47/su2k-verlinde-fusion",
+   "statement": "SU(2)_k fusion N_ab^c = 1 iff |a-b|<=c<=min(a+b,2k-a-b), a+b+c even; Verlinde over exact cyclotomic field agrees with combinatorial rule; Ising and Lee-Yang (phi x phi = 1+phi) fusion.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c037_virasoro_minimal_model_fusion/judge_packet/checkers/verlinde_cyclotomic_checker.py",
+   "admissions": [
+    "k<=20, p<=13",
+    "Kac label convention pinned"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/domains/ansi_sql/code/nonabelian_anyon_evaluator.py"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has only an education-level Fibonacci/Ising table; standard CFT facts, cite only."
+  },
+  {
+   "id": "PFP-47/combinatorial-gauss-bonnet",
+   "statement": "For a closed triangulated surface, k_v = 1 - deg(v)/6 sums to chi = V-E+F (octahedron 2, Csaszar torus 0, 6-vertex RP^2 1).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c038_regge_combinatorial_curvature/reference_solver/regge_surface.py:solve_surface_case",
+   "admissions": [
+    "2E=3F",
+    "sum deg = 2E"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:discrete_gauss_bonnet_triangulated_surface"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves 6V - sumK = 6(V-E+F) from 2E=3F, sumK=2E (DER-53); same identity scaled by 6."
+  },
+  {
+   "id": "PFP-47/surface-validation-classification",
+   "statement": "Closed-surface test (every edge in 2 triangles, each vertex link a single cycle), BFS orientability, and classification by chi (orientable g or nonorientable h).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c038_regge_combinatorial_curvature/judge_packet/checkers/combinatorial_primal_checker.py:_c1_verify_surface_manifold",
+   "admissions": [
+    "triangle list input"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Hypothesis validation for DER-53's identity; Omega takes 2E=3F as a hypothesis. Useful only as test fixture."
+  },
+  {
+   "id": "PFP-47/forman-ollivier-curvature",
+   "statement": "Edge curvatures: Forman F(u,v) = 4 - deg u - deg v; Ollivier kappa with lazy measure alpha, certified by exact transport plan plus Kantorovich 1-Lipschitz dual potential (primal = dual).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c038_regge_combinatorial_curvature/reference_solver/exact_transport.py",
+   "admissions": [
+    "laziness alpha rational",
+    "graph metric"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No Omega counterpart (grep Ollivier/Forman in lean4: none); primal-dual certificate idea matches DER-55 L1 duality but not needed."
+  },
+  {
+   "id": "PFP-47/toric-k-equals-h1",
+   "statement": "Toric code on a cellulated closed surface: k = E - rank_F2(A_v) - rank_F2(B_p) = dim H^1(S;Z2); sphere 0, torus 2, genus g 2g, RP^2 1, Klein bottle 2; GSD = 2^k.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/reference_solver/cell_complex.py:solve_degeneracy_query",
+   "admissions": [
+    "CW faces as edge walks",
+    "multiplicities mod 2"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has only the 3x3 torus ranks (face_rank=8, star_rank=8) and an arithmetic quotient identity; non-orientable and CW instances are new."
+  },
+  {
+   "id": "PFP-47/toric-one-vertex-torus",
+   "statement": "One-vertex torus: V=1, E=2, F=1, every A_v and B_p is identity mod 2, so k=2 and GSD=4 on 2 qubits.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/CHALLENGE.md:3",
+   "admissions": [
+    "CW complex allowed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Smallest witness that k counts H^1, not stabilizer count; decide-checkable with Omega's matrixRank."
+  },
+  {
+   "id": "PFP-47/rp2-toric-k1",
+   "statement": "Six-vertex RP^2 (V=6,E=15,F=10): star rank 5, plaquette rank 9, k=1; distinguishes F2-homology count from orientable 2g formula.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/tests/test_reference_solver.py",
+   "admissions": [
+    "F2 coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Non-orientable instance absent from Omega; decide over ToricSyndromeCorrespondence.matrixRank."
+  },
+  {
+   "id": "PFP-47/gauss-law-sector-dim",
+   "statement": "On a connected graph, the sector A_v = c_v is empty iff prod c_v = -1 (since prod_v A_v = I), else has dimension 2^(E-V+1) (A_v generate a group of order 2^(V-1)).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/reference_solver/gauss_sector.py:solve_gauss_law_sector",
+   "admissions": [
+    "connected graph",
+    "Z2 gauge group"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the parity relation only on the 4-cycle; the charge-parity obstruction plus 2^(E-V+1) count is new and attaches to IMG-07 Gauss law."
+  },
+  {
+   "id": "PFP-47/c039-dual-checkers",
+   "statement": "Degeneracy and sector answers are cross-checked by a stabilizer-tableau (symplectic) checker and a homology/cohomology checker with dense Hilbert-space GSD on small cases.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/judge_packet/checkers/homology_cohomology_checker.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Benchmark machinery; tests pass (23)."
+  },
+  {
+   "id": "PFP-47/sg-cp-certified-challenge-pattern",
+   "statement": "Each challenge pairs a frozen solve(), two independently written checkers requiring consensus, relabel controls, poisoned cases and a mutation suite; narrowest-claim hygiene per challenge.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/CHALLENGE.md:14",
+   "admissions": [
+    "SG-CP v1 protocol",
+    "model-arm budgets"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification of LLM benchmarks; Omega keeps performed witnessing separate; cite only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Z2 toric code and Gauss-law sector on small CW surfaces",
+   "goal": "Decide-checked F2 ranks for one-vertex torus, 6-vertex RP^2 and a Klein bottle (k=2,1,2), plus charge-parity emptiness and 2^(E-V+1) count on small connected graphs.",
+   "result_ids": [
+    "PFP-47/toric-k-equals-h1",
+    "PFP-47/toric-one-vertex-torus",
+    "PFP-47/rp2-toric-k1",
+    "PFP-47/gauss-law-sector-dim"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ToricCellSurfaces.lean",
+    "docs/wdp_toric_cell_surfaces_verification.json",
+    "dag node addition DER-xx (parents TFQ-0622, DER-51; partial step toward IMG-07)"
+   ],
+   "dag_attach": [
+    "TFQ-0622",
+    "TFQ-0586",
+    "IMG-07",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ToricSyndromeCorrespondence",
+    "WitnessedDifference.WdpBatch6"
+   ],
+   "est_decls": 14,
+   "value": "high",
+   "why": "Reuses Omega's matrixRank; adds non-orientable and CW witnesses that Omega lacks and states the Gauss-law parity obstruction separately from the sector count."
+  },
+  {
+   "title": "Tensor contraction cost model with open-leg lower bound",
+   "goal": "Core-Lean contraction-tree cost on List Nat index dims; prove final-step cost >= open-leg product P for every tree; decide the 3-chain optimum 8448 within a stated comparison class.",
+   "result_ids": [
+    "PFP-47/tn-step-cost",
+    "PFP-47/tn-open-leg-lower-bound",
+    "PFP-47/tn-three-chain-8448"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ContractionOpenLegBound.lean",
+    "docs/wdp_contraction_open_leg_bound_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "A minimum stated with task, comparison class (binary trees) and cost measure; a finite refusal certificate. No existing DAG node, so it needs a new DERIVED node."
+  },
+  {
+   "title": "Abelian U(1) anomaly: no chiral solution below n = 5",
+   "goal": "Prove n<=4 solutions of sum q = sum q^3 = 0 over Int are vector-like via the 3(a+b)(b+c)(c+a) identity; decide (1,5,-7,-8,9) is chiral and primitive.",
+   "result_ids": [
+    "PFP-47/u1-anomaly-conditions",
+    "PFP-47/u1-no-chiral-n-le-4",
+    "PFP-47/u1-n5-witness"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/U1AnomalyMinimum.lean",
+    "dag node addition (partial discharge of IMG-07 'anomaly cancellation checks')"
+   ],
+   "dag_attach": [
+    "IMG-07"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Short exact obstruction plus witness, giving a stated minimum n=5; only abelian, so IMG-07 stays IMAGINED for non-abelian parts."
+  },
+  {
+   "title": "Refusal-needs-witness audit rows",
+   "goal": "Add claim-ledger rows recording two legacy cases where an absence claim (UNKNOWN, empty enumeration) passed without a certificate, and the fixes.",
+   "result_ids": [
+    "PFP-47/tn-trivial-responder-audit",
+    "PFP-47/u1-completeness-audit",
+    "PFP-47/sugra6d-quartic-fold-fix"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (new PFP rows)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Provenance of checker failures; supports the performed-witnessing distinction without code."
+  }
+ ],
+ "errors_or_overclaims": [
+  "c030 CHALLENGE §6 says the exact and independent checkers are Rust; the shipped checkers are Python (exact_checker.py, independent_checker.py). Stale spec.",
+  "c030 CHALLENGE §2/§3: 'no compact lower-bound certificate' and 'every large-network bound is feasible' are contradicted by TASK.md open-leg witnesses and infeasible base_24/25/26 (N=15,18,16).",
+  "c030 §6 promises 12 cases with <=12 tensors and 6 poisoned; packet has 11 (base_07 'tree_d3_b2' has 15 tensors) and 5 poisoned (poison_02 absent).",
+  "c030 judge pre-2026-09-28 accepted unchecked UNKNOWN for N>12: constant refusal passed 28 of 46 cases. Fixed; past scores from that judge are invalid.",
+  "c031 checkers pre-fix skipped completeness for n=9,10, so the empty enumeration passed. Fixed by test_enumeration_completeness.py.",
+  "c032 pre-fix quartic table (C_fund=0, C_adj=6 for SU(2)/SU(3); 3 for Sp(1)) was wrong under KMT normalization and made both checkers reject correct b.b=-1.",
+  "All CHALLENGE.md files say Status: planned although reference solvers, judge packets and passing tests exist (c030 29, c031 29, c032 142, c033 55, c037 23, c038 33, c039 23 tests pass).",
+  "Omega-side note: ToricSyndromeCorrespondence.commutation_quotient_dimension proves only (2L^2+2)-(2L^2-2)=4, not a rank fact for general L; only L=3 ranks are decided."
+ ]
+}

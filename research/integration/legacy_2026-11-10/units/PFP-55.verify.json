@@ -1,0 +1,30 @@
+{
+ "unit": "PFP-55",
+ "checked": 15,
+ "corrections": [
+  {"id": "PFP-55/po035-lp-small-value-fixture", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "PFP D0 rows (-1,1,0),(0,-1,1),(1,0,-1) orient edge 2->0, delta=(1,1,1)/1e8, value 3/1e8. Omega triDefect=(1,1,0), edge 02, dual (1,1,-1), pairing 2. Not the same fixture."},
+  {"id": "PFP-55/po035-lp-small-value-fixture", "field": "omega_counterpart", "old": "Obstruction.lean:tri_dual_annihilates, tri_dual_bounded, tri_dual_pairing", "new": "lean4/WitnessedDifference/Obstruction.lean:matching_certificate_is_optimal (generic; fixture is an instance after clearing 10^8 and reorienting edge 02)",
+   "evidence": "tri_dual_pairing proves the pairing is 2 for triDefect (1,1,0); only the generic matching-certificate theorem covers the PFP fixture."},
+  {"id": "PFP-55/po035-twisted-coboundary-curvature", "field": "omega_counterpart", "old": "CurvedDerivation.lean:delta2_delta1_eq_commutator_core; DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero", "new": "atlas WDP claim ledger WDP-CH16-P05 (prose, d1 d0 s = K s(c)); research/recovered_sources/papers_lean_recovery/001_.../lean4/CurvatureCochain.lean:TripleRestriction.d1_d0_eq_curvature, d1_d0_zero_iff_flat (Mathlib, not in lean4/); ProjectionObstruction/Curvature/ReggeBianchi.lean:curvature (def only)",
+   "evidence": "Mapper missed the general linear-restriction version already stated in WDP-CH16-P05 and Lean-proved (Mathlib abel) in recovered PFP paper 001. Verdict INTEGRATE_LEAN stands: no core lean4/ proof."},
+  {"id": "PFP-55/po035-lp-exact-obstruction", "field": "omega_counterpart", "old": "Obstruction.lean:dual_certificate_lower_bound (DER-51)", "new": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal (DER-51)",
+   "evidence": "The 'equal primal/dual values are an exact certificate' half is matching_certificate_is_optimal, not the weak-duality lemma."},
+  {"id": "PFP-55/po035-projected-residual-continuity", "field": "verdict", "old": "INTEGRATE_LEAN", "new": "INTEGRATE_DOC",
+   "evidence": "General statement concerns time derivatives of a Schrodinger flow on C^n; core Lean has no derivatives. The map's own slices put it in the doc slice (NEW-A04 OWED); only the Z[i] fixture is Lean."}
+ ],
+ "slice_notes": [
+  {"title": "Twisted transport coboundary and projected-residual current on finite carriers", "keep": true,
+   "note": "Reconstruct from TripleRestriction pattern (recovered PO-001 CurvatureCochain, WDP-CH16-P05) in core Lean, not rank-1 only; depend on ReggeBianchi.curvature, not DiscreteGaussBonnet; put Z[i] current fixture in a separate module."},
+  {"title": "Interval homogeneity under dilation (OBL-R01 addendum)", "keep": true,
+   "note": "Path free; claim is correct but a 1-line ring identity over discreteMinkowskiInterval, so low value; core Lean has no ring tactic, use Int.mul lemmas. Could be one theorem appended to slice 1 PR."},
+  {"title": "PO035 corrected-claim ledger: R01-R04 conditional routes", "keep": true,
+   "note": "Targets exist (dag/derivations/03_finite_obstruction, claim_ledger rows R01-R04). Label rows as reviewer-authored conditional routes, not model outputs or general proofs (source README). Add LP 3/1e8 fixture to R04."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map reason for po035-quotient-curvature-map says DER-51 proves ker(kappa)=im(d0); kappa_exact_sequence proves ker(kappa)=H1 on Q1 and kappa onto im d1. DUPLICATE verdict itself is correct.",
+  "Twisted-coboundary identity is not new to PFP: PFP paper 001 already Lean-proves the general TripleRestriction.d1_d0_eq_curvature (Mathlib); Omega holds it only in research/ and as WDP-CH16-P05 prose.",
+  "Slice 1 bundles an unrelated Z[i] projected-current fixture into a twisted-transport module, mixing two formal topics in one file.",
+  "po035-additive-vs-regge-split DUPLICATE holds on a different carrier (Omega K4^(2) vs PFP single cyclic triangle); the 'not a metric-preserving frame change' sentence is prose with no Omega Lean counterpart."
+ ]
+}

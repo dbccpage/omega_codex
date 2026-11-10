@@ -1,0 +1,24 @@
+{"unit": "CW-04", "checked": 22,
+ "corrections": [
+  {"id": "CW-04/report-collision-horizon-card", "field": "status", "old": "lean_proved", "new": "prose_only", "evidence": "Core.lean has no lakefile, build log or axiom report; round_5 prompt says no Lean was run; paper-000 ledger RSI-31: round-5 Lean imports Mathlib and was not elaborated in this package."},
+  {"id": "CW-04/purification-event-count", "field": "status", "old": "lean_proved", "new": "prose_only", "evidence": "Same unelaborated Mathlib Core.lean (RSI-31); proof text plausible but no build receipt. Omega counterpart strict_refinement_count_lower_bound is a lower-bound analogue, not this filter count."},
+  {"id": "CW-04/charged-bounded-horizon", "field": "status", "old": "lean_proved", "new": "prose_only", "evidence": "quantum_rsi_bounded_horizon is in unelaborated Core.lean; ledger RSI-31 is [OPEN] 'pending core-Lean re-proof without Mathlib'. Reason 'proved form' overclaims."},
+  {"id": "CW-04/baker-entropy-transcendence", "field": "status", "old": "lean_proved", "new": "prose_only", "evidence": "Same unbuilt Mathlib Core.lean; no elaboration record. SKIP verdict stands."},
+  {"id": "CW-04/gluing-endpoint-predicate", "field": "status", "old": "lean_proved", "new": "prose_only", "evidence": "A def in unbuilt Core.lean; definitions are not 'proved' and the file was never elaborated (RSI-31)."},
+  {"id": "CW-04/bool-anti-prediction", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega self_hosting_diagonal_obstruction is a Cantor diagonal over eval : Nat->Nat->Bool, a different statement; CW's is just predict x != !(predict x), a core Bool fact. Cite, do not port."},
+  {"id": "CW-04/bool-anti-prediction", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:self_hosting_diagonal_obstruction", "new": "none (Lean core Bool lemma suffices); diagonal obstruction is related, not a twin", "evidence": "GaussianIntQuantumReadout.lean:284 states not exists code, forall n, eval code n = !(eval n n); uses b != !b internally only."},
+  {"id": "CW-04/institutions-propositions", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global (triangle)", "new": "ObserverDescent.lean:equality_constraint_countermodel_no_global (2-context Bool); 3-cycle analogue FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment", "evidence": "As corrected in CW-02 verify: Omega's equality countermodel is not the a=b,b=c,c!=a triangle."},
+  {"id": "CW-04/memory-capacity-ceil-log2", "field": "status", "old": "python_checked", "new": "prose_only", "evidence": "finite_limits.py:memory_capacity only counts future classes and returns (count-1).bit_length(); the '>= k reached states for every exact memory' lower bound is research_note prose, not checked."}
+ ],
+ "slice_notes": [
+  {"title": "Charged report-grounded horizon (card and budget)", "keep": true, "note": "Fresh core-only proof, not a port: Core.lean is unelaborated Mathlib. Use Fin n report codomain (no Fintype), prove sharp k < n. Same file as CW-01 slice: one owner. DER-17/DER-26 attach weak."},
+  {"title": "RSI and quantum-draft refutation ledger", "keep": true, "note": "Doc-only, nothing in Omega covers CF, zero-MI, alignment, endpoint-gluing. Drop all-task-deficiency (open programme, not refuted). claim_registry.json is the 19L57G1/H3V7N5QF wave: confirm owner."},
+  {"title": "Disjoint PR boxes: L1 defect adds, contextual fraction does not", "keep": true, "note": "Math re-derived: each PR box has CHSH-L1 distance 2 to local polytope, pair 4, CF 1; probe confirms. code/python/checks/ does not exist (Omega uses code/python/src,tests). Depends on CW-02 slice."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper marked all five Core.lean items lean_proved; the file imports Mathlib, has no build record, and the source ledger (RSI-31) itself says it was not elaborated.",
+  "charged-bounded-horizon reason calls it the 'corrected, proved form'; source status is [OPEN] pending core-Lean re-proof.",
+  "bool-anti-prediction DUPLICATE overstates Omega coverage: the Nat diagonal obstruction is a different statement, not the Bool fact.",
+  "Slice 2 is titled a refutation ledger but includes all-task-deficiency-programme, an unrefuted open proposal; keep open items out of the refuted list.",
+  "Slice 1 again targets ReportGroundedImprovement.lean also claimed by CW-01; and slice 3 target dir code/python/checks/ is not an existing Omega layout."
+ ]}

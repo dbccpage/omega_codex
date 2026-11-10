@@ -1,0 +1,552 @@
+{
+ "unit": "PFP-10",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "operads/ tests and fixtures: prompt-hierarchy 'operad lock' sidecars for QM-226..231 and relational stages P_REL_01..07 with a DoF-count gate, planar substitution index-shift and unit tests, runtime/receipt contracts and a StructureBench rank(QD)=rank(D) gate audit. Math is pinned literals: relational projector ranks (owned by PFP-07/PFP-11 Lean), GHZ parity and planar countermodels; much is operational, with self-certifying pins and stale paths.",
+ "results": [
+  {
+   "id": "PFP-10/ghz-mermin-parity-no-go",
+   "statement": "No +-1 assignment to x1,y1,x2,y2,x3,y3 meets x1x2x3=+1 and x1y2y3=y1x2y3=y1y2x3=-1 (product of the four is +1 vs -1); pinned as quantum -1 vs classical +1, Mermin 4 vs 2.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_qm_230_ghz_mermin_paradox.binding.yaml; operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_goals_4_to_9_qm_226_to_231_sidecars_and_derivation_map_operad (w230)",
+   "admissions": [
+    "pins (-1,1) and (4,2) are hand-entered literals",
+    "stabiliser sign table supplied, not derived from Pauli algebra"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CabelloParity.lean (DER-94, nearest; 18-ray KS parity, not GHZ)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega core Lean has Cabello parity and CHSH/PR box but no GHZ-Mermin parity table; a 64-assignment decide no-go is tiny and exact."
+  },
+  {
+   "id": "PFP-10/dof-lock-count",
+   "statement": "locked_constraint_count = |source_colours|+|required_slot_pins|+|equality groups|+|boundary witness slots|; e.g. 3+2+1+1=7 for P_QM_FULL_LOCK, PASS leaves residual 0.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_operad_dof_locks_refuse_all_three_cheat_modes_and_pass_full_answer",
+   "admissions": [
+    "count of named checks taken as 'degrees of freedom'",
+    "refusal precedence: colours, pins, free params, equality groups, boundary slots"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational gate specification; 'residual DoF' counts unmet named checks and measures no parameter space."
+  },
+  {
+   "id": "PFP-10/dof-three-cheat-refusals",
+   "statement": "Missing boundary witness -> DOF_SCALAR_PROXY_SUBSTITUTION; pin mismatch -> DOF_UNPINNED_SUBCHANNEL_COMPENSATION; free_parameter_count!=0 -> DOF_NONZERO_FREE_PARAMETERS; paper!=code witness -> DESYNC.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_operad_dof_locks_refuse_all_three_cheat_modes_and_pass_full_answer, test_coupled_bipartite_workflow_refuses_adversarial_cheat_modes",
+   "admissions": [
+    "pins compared payload[slot] vs payload['slot_pins'][slot], both caller-supplied",
+    "any non-falsy value counts as a boundary witness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mutation controls on a receipt gate; no mathematical content beyond equality tests."
+  },
+  {
+   "id": "PFP-10/derivation-map-composite",
+   "statement": "collect_derivation_map_operads composes per-stage operations into one coloured operation; composite signature (Contract, Code, State, Code, Proof) -> Receipt, 10 locks, PASS; QM-226..231 map 45 locks.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_collect_derivation_map_operads_composes_stages_and_eliminates_dof",
+   "admissions": [
+    "stage payloads hand-written",
+    "composition only on colour signatures"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Signature-level multi-stage composition; laws themselves belong to the planar slice (PFP-06/07/08)."
+  },
+  {
+   "id": "PFP-10/lamb-bethe-log-pins",
+   "statement": "Pins ln k0(2S)-ln k0(2P)=2.8417865 and two-loop+recoil 1.654 MHz; cheat 2.9841280 / 3.660 refused as compensation; Bloch witness (3/5,4/5,0).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_operad_dof_locks_refuse_all_three_cheat_modes_and_pass_full_answer",
+   "admissions": [
+    "Bethe log value and MHz offset are literature literals",
+    "Bloch unit vector supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Literature constants used as gate fixtures; nothing derived (2.8117698+0.0300167 = 2.8417865 consistent)."
+  },
+  {
+   "id": "PFP-10/qm-226-228-231-literal-pins",
+   "statement": "QM-226 F2(0)=1/2 (alpha/pi units), F1(0)=1; QM-227 Michel (rho,eta,xi,delta)=(3/4,0,1,3/4); QM-228 GMO 4522 vs 4509 MeV, decuplet 146 MeV; QM-231 Chern 1 vs 0.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_qm_226..231 *.binding.yaml; operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_goals_4_to_9_qm_226_to_231_sidecars_and_derivation_map_operad",
+   "admissions": [
+    "standard-model values and PDG-style masses entered as literals",
+    "free_parameter_count 0 asserted, not checked"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-07"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard results pinned by hand; Omega keeps lattice gauge physics IMAGINED (IMG-07); nothing here discharges it."
+  },
+  {
+   "id": "PFP-10/regge-4simplex-fvector",
+   "statement": "Single 4-simplex f-vector (V,E,T,S)=(5,10,10,5), Regge Bianchi residual 0, deficit hinge witness (1,1,1).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_qm_229_regge_4simplex_gravity.binding.yaml; operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_goals_4_to_9_qm_226_to_231_sidecars_and_derivation_map_operad (w229)",
+   "admissions": [
+    "values supplied as literals"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves a discrete Regge Bianchi identity; f-vector (5,10,10,5) is binomial C(5,k+1) and adds nothing."
+  },
+  {
+   "id": "PFP-10/rel-stage1-4-pins",
+   "statement": "Stages 1-4 pins: survivors (0,1,1,1,0,1,1), D2 floor 2, retraction defect 0; 2P+-, kernel rank 1; diamond (4,5,2), 8 trees, holonomy (1,-1); K=[T01,T12], tr 0, K^3+3K=0, Phi3 on W0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_rel_01..04 *.binding.yaml; ops/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage1..stage4_*_eq",
+   "admissions": [
+    "integer-scaled MatZ := Nat -> Nat -> Int",
+    "rfl on fixed summaries",
+    "imports Std",
+    "pins checked only in workflow tests here"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (archival copy, identical; not integrated)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-07/diamond-cut-vs-chord-holonomy, PFP-07/s3-swap-commutator-cubic, swap-projector-char2-boundary; integrate via PFP-07 slice."
+  },
+  {
+   "id": "PFP-10/rel-stage5-prism",
+   "statement": "D2xD3 prism: (V,E,b1,trees)=(6,9,4,75); 4-sector projector ranks (1,1,2,2); J23=sigma(x)K with J^3+3J=0; interlayer twist witness ((0,0),(-2,1),75).",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_rel_05_bipartite_d2_x_d3_prism_factorization.binding.yaml; ops/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage5_d2_x_d3_four_sector_ranks_and_j23_cubic",
+   "admissions": [
+    "rfl on fixed 6x6 integer matrices",
+    "scale-6 projectors"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-07/prism-d2xd3-projectors-twist; Lean owner is the ops/ unit (PFP-11); this unit only pins the tuple."
+  },
+  {
+   "id": "PFP-10/rel-stage6-d3xd3",
+   "statement": "D3xD3: 5-sector ranks (1,2,2,3,1) (W0(x)W0 = Sym 3 + Alt 1); (KxK)^2-9I=0 on W00; 3-cycle traces (0,1,0); antisymmetric singlet minor 1 vs separable 0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_rel_06_bipartite_d3_x_d3_exterior_singlet_factorization.binding.yaml; ops/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage6_d3_x_d3_five_sector_ranks_and_rational_involution",
+   "admissions": [
+    "rfl on fixed 9x9 integer matrices",
+    "scale-18 projectors"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-07/d3xd3-exterior-singlet; standard S2-isotypic split of a 2-dim tensor square."
+  },
+  {
+   "id": "PFP-10/rel-stage7-schur-weyl-pigeonhole",
+   "statement": "Q^27=(L+ + W0)^(x)3: binomial ranks (1,6,12,8); W0^(x)3 Schur-Weyl Sym/mixed/Alt ranks (4,4,0) since dim W0=2<3; Levi-Civita lies in L+ (x) Lambda^2 W0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_rel_07_tripartite_d3_x_d3_x_d3_levi_civita_and_schur_weyl.binding.yaml; ops/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage7_d3_cubed_schur_weyl_obstruction_and_levi_civita_localization",
+   "admissions": [
+    "rfl on fixed 27x27 integer matrices",
+    "scale-6 Sym/Alt projectors"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-07/tripartite-d3-cubed; correct standard facts, numerically verified instance only."
+  },
+  {
+   "id": "PFP-10/rel-cheat-refusals",
+   "statement": "Workflow refuses: Lie-algebra import (ANTI_UNMAPPED_CONTINUUM_IMPORT), merging W_n^active with H_n, missing boundary witness, witness drift, false rank Lambda^3(W0)=1, stray free parameter.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_genesis_relational_derivation_refuses_all_four_adversarial_cheat_modes, test_tripartite_d3_cubed_workflow_refuses_adversarial_cheat_modes",
+   "admissions": [
+    "refusal is pin inequality against derivation outputs",
+    "keyword detector for continuum import"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gate mutation controls; the mathematics they guard is in the rel-stage results."
+  },
+  {
+   "id": "PFP-10/native-witness-binding-text-match",
+   "statement": "Stage code_witness equals proof_witness, where proof_witness is the RHS tuple regex-extracted from Lean theorem text in CoupledRelationalProjectors.lean; Rust action coupled_relational_operad_verify.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_pfp_operad_dof_and_qm_antibodies.py:test_stage5_to_7_code_and_proof_witness_slots_bind_to_rust_and_lean4_modules",
+   "admissions": [
+    "Lean is read as text, never compiled",
+    "paths engine/... and lean4/quantum_mechanics/... assumed at repo root"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Cross-layer equality of source text, not of checked proofs; also paths are stale at 8050c66 (files live under ops/)."
+  },
+  {
+   "id": "PFP-10/planar-nested-index-shift",
+   "statement": "For nested o_i then o_{i+j}, ordered boundary is the literal splice (3 fixtures); using o_j instead yields a permutation of the correct multiset with same target, so colours cannot detect it.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_planar_slot_laws.py:test_nested_nonzero_slots_preserve_literal_positions; operads/tests/unit/test_planar_nested_contract.py",
+   "admissions": [
+    "colour vocabulary fixed (Paper, Code, Audit, ...)",
+    "all wrong slots chosen to expect Code"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fixtures for the planar substitution slice (PFP-07/planar-substitution-assoc, PFP-08/planar-sequential-assoc); Omega has no Lean planar operad."
+  },
+  {
+   "id": "PFP-10/planar-disjoint-reindex",
+   "statement": "Disjoint slots l<r: (theta o_l phi) o_{r+|phi|-1} psi = (theta o_r psi) o_l phi, incl. nullary phi; using o_r unshifted is admissible yet gives a different ordering.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_planar_slot_laws.py:test_disjoint_right_slot_reindexes_after_left_splice, test_disjoint_original_slot_can_be_admissible_and_still_be_wrong",
+   "admissions": [
+    "three phi arities 0,1,3 only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Parallel-interchange law with arity-dependent shift and admissible-but-wrong countermodel; same law as PFP-08/planar-parallel-interchange."
+  },
+  {
+   "id": "PFP-10/planar-unit-nullary",
+   "statement": "Identity insertion at any slot and outer identity preserve boundary; nullary substitution deletes exactly the chosen slot; arity-0 result then refuses index 0 (INDEX_OUT_OF_RANGE).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_planar_slot_laws.py:test_identity_insertions_preserve_each_ordered_boundary, test_nullary_substitution_removes_only_the_selected_slot",
+   "admissions": [
+    "identity op supplied per colour"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Unit laws and nullary edge case to include in the same planar Lean module (PFP-08/planar-identity-structural)."
+  },
+  {
+   "id": "PFP-10/tree-witness-composes",
+   "statement": "TreeCompositionWitness now computes both bracketings; f:(Paper,Audit)->Receipt, g:(Proof,Code)->Audit, h:(State)->Proof give (Paper,State,Code)->Receipt; wrong shift j refused.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_operad_sequential_associativity_witness.py",
+   "admissions": [
+    "monkeypatched bracketing as mutation",
+    "bool index refused"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-07/planar-tree-assoc-witness; documents a repaired vacuous witness (old version returned True after typing checks only)."
+  },
+  {
+   "id": "PFP-10/repeated-step-not-cycle",
+   "statement": "Repeated (slot, op) pair is sequential composition: W:(Code)->Receipt, X:(Code,State)->Code gives (W o_0 X) o_0 X = (Code,State,State)->Receipt; old CYCLE_OBSTRUCTION was false.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_workflow_graph_repeated_steps.py",
+   "admissions": [
+    "single-colour-at-slot-0 composites"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Countermodel to a retired validator rule; consumer would be the planar slice's fixtures, no separate value."
+  },
+  {
+   "id": "PFP-10/n-cycle-rejection",
+   "statement": "Kahn scheduler rejects directed n-cycles of agents for n=2..8 (empty topological order and stages); slot index 99 on arity-1 root refused SLOT_INDEX_OUT_OF_BOUNDS.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/integration/test_higher_operad_laws_and_cyclic_graphs.py",
+   "admissions": [
+    "single colour Data"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Software scheduling check; nothing mathematical beyond acyclicity detection."
+  },
+  {
+   "id": "PFP-10/binary-trees-height3",
+   "statement": "Ordered one-colour binary pair trees of height <= 3 number 26 (t0=1, t_n=1+t_{n-1}^2: 1,2,5,26); native kernel and Python oracle agree on outputs and give 26 distinct term ids.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/integration/test_operad_native_runtime.py:test_finite_depth_three_value_tree_interface_and_order_differential",
+   "admissions": [
+    "native kernel via FFI",
+    "pair op as list constructor"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct small enumeration used as an injectivity control; too minor for its own Omega slice."
+  },
+  {
+   "id": "PFP-10/input-order-permutation",
+   "statement": "External-to-planar order (2,0,1) has inverse (1,2,0); nested pair on [10,20,30] gives [20,[30,10]]; invalid orders refused before any effect.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/integration/test_operad_input_action.py; operads/tests/integration/test_operad_realization.py",
+   "admissions": [
+    "noncommutative pair op as witness"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Runtime input-routing contract; permutation inverse is trivial."
+  },
+  {
+   "id": "PFP-10/gate-incidence-rank-soundness",
+   "statement": "11x4 gate-by-artifact incidence D; audit sound iff rank(QD)=rank(D); full coverage 3=3; masking novella gates gives rank 2 and witness v=e_novella with Dv!=0, QDv=0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_structurebench_exact_and_audit.py:test_audit_gate_incidence_sound_on_full_coverage, test_audit_gate_incidence_detects_unsoundness_with_witness",
+   "admissions": [
+    "Q = diagonal projector onto decided gates",
+    "rank computed in native lggr_soundness over FFI",
+    "incidence matrix hand-declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/projection_obstruction/projection_obstruction_paper/lean4/po000_l004_observer_visibility.lean:PO000.ObserverVisibility.Coupled.allGreen_forces_zero"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of LGGR observer soundness im D cap ker Q = 0; same as L57-research-14/ov-sound-iff-imD-cap-K (REFERENCE)."
+  },
+  {
+   "id": "PFP-10/no-vacuous-decisions",
+   "statement": "A constraint with no evidence or a non-PASS verdict is NOT_APPLICABLE/UNVERIFIABLE, never SATISFIED; coverage counts only SATISFIED+VIOLATED; absent files do not pass 'all UTF-8'.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_structurebench_no_vacuous_decisions.py",
+   "admissions": [
+    "four-file bout bundle",
+    "payload-nested phi_1/gamma_2"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "PFP-07 proposed research/integration/legacy_2026-11-09/reporting_rules.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Reporting rule (vacuous truth is not a decided pass; denominators count decided cases) fits the PFP-07 reporting-rules ledger."
+  },
+  {
+   "id": "PFP-10/c3-null-proof-hash",
+   "statement": "PASS_TO_MASTER with lean4_proof_hash null is C3 VIOLATED, and the bout service still writes a null hash; the 'a'*64 hash in fixtures is a structural token, not a checked proof.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_oewas_007_structurebench_contracts.py; operads/tests/integration/test_structurebench_production_bundle_contract.py",
+   "admissions": [
+    "SHA-256 sorted-key receipt format"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honest self-audit: no produced PASS_TO_MASTER bundle carries a proof hash; nothing for Omega to integrate."
+  },
+  {
+   "id": "PFP-10/two-signal-antibody-gate",
+   "statement": "An admitted antibody fires only with both epitope match (signal 1) and independent host danger (signal 2); a 'candidate' antibody stays inert; empty danger binding cannot substitute.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/unit/test_prompt_hierarchy.py:test_two_signal_danger_gate_requires_both_signals, test_candidate_antibody_remains_inert",
+   "admissions": [
+    "regex epitopes",
+    "danger codes as strings"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Governance gating logic, no mathematical content."
+  },
+  {
+   "id": "PFP-10/evaluator-scope-rule",
+   "statement": "An evaluator promotes only the claim type it tests: cargo test -> behaviour, SymPy -> symbolic computation, Lean -> validity relative to axioms, references -> provenance, confidence -> nothing.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "operads/tests/fixtures/prompt_hierarchy/p_research_04.yaml:system_prompt.evaluator_scope_rule",
+   "admissions": [
+    "evidence levels F0-F4 declared, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (separation of formal distinction, operational specification and performed witnessing)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's binding rules already separate these layers; cite only."
+  },
+  {
+   "id": "PFP-10/am-fsp-4-detector",
+   "statement": "Antimorphism row AM-FSP-4 confirmed by exact rational detector 1 - 3/2 = -1/2 != 0; unconfirmed or scripted rows cannot enter a hidden judge suite.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/mssn_sn_demos/test_antimorphism_farm.py",
+   "admissions": [
+    "112-row harvest under pinned classifier digest"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Benchmark curation logic; arithmetic is trivial."
+  },
+  {
+   "id": "PFP-10/receipt-prefix-incomplete",
+   "statement": "A copied valid receipt prefix is internally intact yet incomplete against an externally retained tip; a foreign tip is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/tests/integration/test_receipt_completion_contract.py",
+   "admissions": [
+    "hash chain receipt format"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0592"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Receipt-independence point already recorded in Omega (TFQ-0592 authority isolation and receipt independence)."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "GHZ-Mermin parity table: no global +-1 assignment",
+   "goal": "Core-Lean decide module: six Bool/sign variables, four product constraints; no assignment satisfies all (64-case decide), each 3-subset satisfiable; state task, class (sign assignments) and cost.",
+   "result_ids": [
+    "PFP-10/ghz-mermin-parity-no-go"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GhzMerminParity.lean",
+    "docs/ghz_mermin_parity_verification.json",
+    "dag: new DERIVED node beside DER-94, citing PFP@8050c66 operads/tests/fixtures/prompt_hierarchy/p_qm_230_ghz_mermin_paradox.binding.yaml"
+   ],
+   "dag_attach": [
+    "DER-94"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/CabelloParity.lean"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Omega has Cabello KS parity and CHSH but no GHZ parity no-go; local-satisfiable / global-refused fits the local-green-global-red pattern; small and exact, no Hilbert space claimed."
+  },
+  {
+   "title": "Add PFP-10 planar index-shift and unit fixtures to the planar Lean slice",
+   "goal": "Append the literal-position fixtures, admissible-but-wrong unshifted countermodels and nullary/unit cases as decide examples to the single planar substitution module proposed by PFP-06/07/08.",
+   "result_ids": [
+    "PFP-10/planar-nested-index-shift",
+    "PFP-10/planar-disjoint-reindex",
+    "PFP-10/planar-unit-nullary"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/PlanarOperadComposition.lean (PFP-08 slice; one module only)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "low",
+   "why": "Countermodels show colour typing cannot catch an index-shift error; worthwhile only alongside the general laws, so fold into the one planar module, not a new PR."
+  },
+  {
+   "title": "Ledger: PFP-10 operad tests, DoF locks and stale bindings",
+   "goal": "Record PFP-10 counterparts, the vacuous-decision reporting rule, and overclaims (DoF count, self-supplied pins, text-matched Lean witnesses, missing .agents/ and engine/ paths).",
+   "result_ids": [
+    "PFP-10/no-vacuous-decisions",
+    "PFP-10/dof-lock-count",
+    "PFP-10/native-witness-binding-text-match",
+    "PFP-10/qm-226-228-231-literal-pins",
+    "PFP-10/gate-incidence-rank-soundness",
+    "PFP-10/rel-stage1-4-pins",
+    "PFP-10/rel-stage7-schur-weyl-pigeonhole"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10_pfp/PFP-10_ledger.md",
+    "research/integration/legacy_2026-11-09/reporting_rules.md (append vacuous-decision rule)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Keeps operational gate checks out of the DAG while recording that the relational stage pins are owned by the PFP-07/PFP-11 reconstruction, so they are not integrated twice."
+  }
+ ],
+ "errors_or_overclaims": [
+  "'residual_degrees_of_freedom == 0' only counts named checks that passed (colours+pins+groups+boundary slots); it measures no parameter freedom and does not show a derivation is forced.",
+  "QM-226..231, P_QM_FULL_LOCK: pins are checked against payload['slot_pins'] from the same caller, so 'independent' pins self-certify; free_parameter_count=0 is asserted.",
+  "Physics 'derivation' prompts (Schwinger g-2, Michel parameters, GMO masses, Chern number, Bethe log) pin textbook/literature literals; nothing in PFP-10 derives them from the finite relational stages.",
+  "Boundary 'falsifier witness' accepts any non-empty value (e.g. 1/100, -1/2, the zero vector (0,0,0,0)); it is never checked to falsify anything.",
+  "proof_witness is the RHS tuple regex-parsed from Lean source text; code==proof equality does not certify the Lean file compiles or that the theorem is proved.",
+  "Stale at 8050c66: tests read engine/... and lean4/quantum_mechanics/... at repo root (both only under ops/), and _find_repo_root needs .agents/, which is absent, so the DoF test module cannot run.",
+  "test_higher_operad_laws_and_cyclic_graphs.py docstring claims cycle rejection for N in [2,10]; the test loops N=2..8 only.",
+  "GMO pin: lhs 4522 MeV vs rhs 4509 MeV differ by 13 MeV; labelled an exact pinned sub-channel though it is an approximate SU(3) relation with empirical masses."
+ ]
+}

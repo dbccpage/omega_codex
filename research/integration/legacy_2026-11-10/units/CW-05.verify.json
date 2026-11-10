@@ -1,0 +1,17 @@
+{"unit": "CW-05", "checked": 26,
+ "corrections": [
+  {"id": "CW-05/task-switch-compression", "field": "omega_counterpart", "old": "lean4/OccurrenceLadder.lean:bit_cuts_incomparable", "new": "lean4/WitnessedDifference/ComponentReports.lean:refinement_converse_fails (x.1 report fails x.2 query; fine report succeeds); parity-of-two-bits part has no named Omega lemma", "evidence": "bit_cuts_incomparable is about two Fin 3 Boolean coarsenings mergeA/mergeB not factoring through each other, not about (x,y) worlds or x xor y."},
+  {"id": "CW-05/excluded-established-unresolved", "field": "omega_counterpart", "old": "none", "new": "lean4/WitnessedDifference/Routing.lean:RelativeStatus (supported/refuted/outsideProfile/undetermined; near, not model-quantified)", "evidence": "Routing.route already separates refuted from undetermined from Bool inputs; CW version quantifies over a model list, so stays INTEGRATE_LEAN but should cite/reuse Routing."}
+ ],
+ "slice_notes": [
+  {"title": "Finite action sufficiency on listed carriers (from CW Finite.lean)", "keep": true, "note": "Verified: policy_iff_fibers in lean4/Finite.lean uses Classical.choice (evidence/lean.txt); no Omega counterpart found; target paths free; DER-11/TFQ-0626 exist. Merge with CW-00 slice 1."},
+  {"title": "Adaptive acquisition minimax oracle and independent checker", "keep": true, "note": "Tests verified (585 cases, 2-model closed form, adaptive 2 vs fixed 3, fixture 1/11). Paths free. TFQ-0573 is a different 8-state model; attach loosely. Overlaps CW-00 slice 4."},
+  {"title": "Model-relative sound pruning contract", "keep": true, "note": "Source itself calls the proposition 'close to tautological' (LEVIN-002 s4); keep only as a small soundness contract with the completeness admission named; relate status type to Routing.RelativeStatus."},
+  {"title": "Reserve fixture: total hides sign, one bit repairs", "keep": true, "note": "Lean verified (no_total_readout, bit_suffices). Enlarged state (-1,101) violates Domain's 0<=a, so the slice must define a second domain explicitly. omega is core; Std import droppable."},
+  {"title": "Phase-loss report collision under scaled Hadamard", "keep": true, "note": "Omega has scaledHadamard and global-phase blindness (AmplitudeBridge.quadReadout_phaseBlind) but no relative-phase weight-report collision; gap is real."},
+  {"title": "CW-05 duplicate and overclaim ledger", "keep": true, "note": "target_paths is a placeholder ('<cw ledger>'); integrator must name the actual registry file. Fix task-switch counterpart per correction."}
+ ],
+ "new_errors_or_overclaims": [
+  "CW-05/aps-triangle-l1-repair-2 says 'for every height f' but aps/check_examples.py only enumerates heights in [-2,3]^3; universality comes from algebra (and Omega's Lean tri_residual_lower_bound), not the Python check.",
+  "Mapper's CW-05/exact-minimax-acquisition-oracle omits nearest prior registry entry L57-research-00/acquisition-game-values (exact adaptive minimax, equality-probe grammar); different model, but should be cited to avoid a second unrelated minimax ledger."
+ ]}

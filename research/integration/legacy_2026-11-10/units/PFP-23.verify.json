@@ -1,0 +1,38 @@
+{
+ "unit": "PFP-23",
+ "checked": 16,
+ "corrections": [
+  {"id": "PFP-23/zero-defect-iff-exact", "field": "verdict", "old": "DUPLICATE", "new": "SKIP",
+   "evidence": "zero_defect_iff_exact is pointwise (d0 c e - W e = 0) <-> (d0 c e = W e), a sub_eq_zero rewrite; isPhi_zero_iff is a Phi-minimum criterion on a scalar Int carrier. Not the same statement."},
+  {"id": "PFP-23/zero-defect-iff-exact", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff", "new": "none (trivial; PFP-17/incidence-column-sum is REFERENCE)",
+   "evidence": "TotalUnimodularity.lean:73-83 proves only Int.eq_of_sub_eq_zero / Int.sub_eq_zero_of_eq per edge."},
+  {"id": "PFP-23/sn-tower-identity-types", "field": "omega_counterpart", "old": "lean4/PrimitiveDifference.lean:irrefl_witness_ne,no_invariant_unary_separator; lean4/ZeroEquivalence.lean:zeroRel_equivalence", "new": "add lean4/TorsorAndOperations.lean:D2_preserve_iff_id,subsingleton_image_no_irrefl_witness; lean4/ZeroEquivalence.lean:classOf_eq_iff_zeroRel",
+   "evidence": "oriented_rigid and no_witness_on_subsingleton are covered by TorsorAndOperations (as PFP-17 cites), not by PrimitiveDifference. Verdict DUPLICATE stands."},
+  {"id": "PFP-23/sparse-landing-3cycle", "field": "statement", "old": "... admissions: weights (1,w1,w2) chosen", "new": "weights fixed at (1,2,2) (uniform (1,1,1) for tie); w1,w2 are gauge-direction coordinates of (-(w1+w2),w1,w2), not weights",
+   "evidence": "SparseLanding.lean:52-105: nsp_e0_asymmetric hard-codes 2|w1|+2|w2|; landing_* use 1|r0|+2|r1|+2|r2| on r0+r1+r2=1."},
+  {"id": "PFP-23/weighted-cycle-min-rho-h", "field": "status", "old": "prose_only", "new": "python_checked",
+   "evidence": "Proof is prose (completion_supplement.md) but test_weighted_cycle_supplement.py checks three closed-form rows and first-row uniqueness; 5 tests pass. Ledger P4-12 cites them."},
+  {"id": "PFP-23/weighted-cycle-min-rho-h", "field": "omega_counterpart", "old": "WdpBatch9:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg only)", "new": "add atlas/projection_obstruction/so_k_invariant_gauge_classification/lean4/gs002_l003_03_weighted_cycle_quotient.lean (Mathlib, value only, archival)",
+   "evidence": "Same correction as PFP-17 verify; verdict INTEGRATE_LEAN stands (core-only port plus uniqueness are new). Statement also needs h != 0 for uniqueness."},
+  {"id": "PFP-23/mirror-of-papers-003-006", "field": "statement", "old": "code/lean4/demos/docs byte-identical; only paper.md/tex and claim ledgers differ", "new": "code/lean4/demos/docs identical; paper.md/tex/pdf, README.md, MANIFEST.sha256, SHA256SUMS differ; claim_ledger*, source.md, build_receipt.json exist only in mirror",
+   "evidence": "diff -rq for 003-006: README/MANIFEST/SHA256SUMS differ in every folder; canonical folders have no claim_ledger.md (only-in mirror), and hold the 2026-10-02 zip."},
+  {"id": "PFP-23/mirror-of-papers-003-006", "field": "reason", "old": "Omega's recovered 004 Lean copy equals these files modulo CRLF", "new": "Omega's recovered 004 copy holds 5 of 8 .lean files (IdentityTypes, SnTower, SparseLanding, SparseLandingGeneral, TotalUnimodularity); Census, FullCensus, Topology50 absent",
+   "evidence": "diff -r --strip-trailing-cr: matching files equal; 'Only in' source for Census.lean, FullCensus.lean, Topology50.lean, axiom reports, lake-manifest.json."},
+  {"id": "PFP-23/worked-triangle-weighted", "field": "source", "old": "005/code/tests/test_offline_worksheet.py:test_lower_bound_is_attained_and_replacement_is_consistent", "new": "same test passes; but sibling test_printed_worksheet_runs_and_matches_section_2 FAILS in the mirror (passes in papers/pfp/005)",
+   "evidence": "Mirror paper.md (pandoc reflow) has 0 ```python worksheet blocks; test asserts exactly 1. Arithmetic re-verified: r=(3,0,0), cost 3 = rho|h| with rho=1,h=3."}
+ ],
+ "slice_notes": [
+  {"title": "Detector admission Lemmas A-C as finite Bool/Nat facts", "keep": true,
+   "note": "Same target as PFP-16 slice (TwoSignalGate.lean): do once. Paths free; no Omega counterpart. Lemma C mirrors PrimitiveDifference:universal_soundness_iff_entails_irrefl in shape; cite it. Hill: t=1/2 integer n only."},
+  {"title": "Weighted directed-cycle minimum rho|h| with worked fixtures", "keep": true,
+   "note": "Same as PFP-17 slice 1; paths free, DER-50/DER-51 and deps exist. Cite atlas weighted_cycle_quotient as prior art. SparseLanding weights are fixed (1,2,2); uniqueness needs h!=0 and unique argmin w."},
+  {"title": "Ledger rows for the 2026-10-23 author-review mirror of PFP III-VI", "keep": true,
+   "note": "Write a new wave ledger under research/integration (not append to wave-1 claim_registry.json). Add row: mirror's worksheet test fails due to paper reflow. README scope fix is a valid doc correction."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mirror breaks its own test: 005/code/tests/test_offline_worksheet.py::test_printed_worksheet_runs_and_matches_section_2 fails in author_review (0 worksheet blocks in reflowed paper.md) but passes in papers/pfp/005. Identical code is not an identical package.",
+  "Map's zero-defect-iff-exact DUPLICATE overstates: the Lean is a pointwise sub_eq_zero rewrite, not an exactness or Phi criterion.",
+  "Map says Omega's recovered 004 Lean 'equals these files'; it lacks Census.lean, FullCensus.lean, Topology50.lean and the axiom reports, so the census is not reproducible from Omega's copy.",
+  "Topology50.lean contains 60 theorems, not 50; the '50/50' benchmark count names the exercise set, not the declaration count."
+ ]
+}

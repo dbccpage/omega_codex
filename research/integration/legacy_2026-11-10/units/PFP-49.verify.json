@@ -1,0 +1,24 @@
+{
+ "unit": "PFP-49",
+ "checked": 15,
+ "corrections": [
+  {"id": "PFP-49/c050-idempotent-not-commutative", "field": "source", "old": "c050_equational_theorem_proving/CHALLENGE.md:31-32 (eq_ex_02)", "new": "c050_equational_theorem_proving/CHALLENGE.md:42-43; participant_packet/examples/eq_ex_02_idempotent_comm_countermodel.json", "evidence": "Lines 31-32 are the hidden-family list; eq_ex_02 with table m=[[0,0],[1,1]] (left projection), a=0,b=1 is at :42-43. Statement itself confirmed."},
+  {"id": "PFP-49/c055-example-fixture", "field": "source", "old": "c055_assignment_with_potentials/CHALLENGE.md:28-31", "new": "c055_assignment_with_potentials/CHALLENGE.md:41-44 (as_ex_01, as_ex_04)", "evidence": "Examples are at :41-44; recomputed: cost 5, all 9 dual inequalities hold, brute-force minimum over 6 permutations is 5."},
+  {"id": "PFP-49/c050-group-left-axioms-chains", "field": "statement", "old": "Right identity and right inverse are derived from left group axioms by explicit replayable rewrite chains; reference prover returns flat chains with lemmas always empty.", "new": "Spec (CHALLENGE.md:52) promises right-identity/right-inverse chains from left group axioms; shipped examples and cases only have left-axiom instances (eq_ex_08, base_15). Prover lemmas always [].", "evidence": "eq_ex_08 and c050_base_15 goal is m(i(a),a)=e, an axiom instance; no case with goal m(a,e)=a or m(a,i(a))=e found by grep. prover.py:37,65,96 lemmas []."},
+  {"id": "PFP-49/c051-lp-certificates", "field": "omega_counterpart", "old": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore (weak_duality assumed as a field)", "new": "DiscreteLinearSystem.lean:DualWitnessCertificateCore; WeakDuality.lean:weak_duality_bound (tautology h->h); ZeroGap.lean:certificate_optimality", "evidence": "WeakDuality.lean only restates its hypothesis; certificate_optimality uses the assumed field. These are for the L1 gauge problem, not LP Ax<=b. Verdict INTEGRATE_LEAN stands."},
+  {"id": "PFP-49/c050-countermodel-soundness", "field": "omega_counterpart", "old": "none", "new": "lean4/WitnessedDifference/ExecutableReasoning.lean:checkCountermodel_sound, checked_verdicts_exclusive (propositional Horn analogue)", "evidence": "Omega already proves proof/countermodel exclusivity for finite propositional theories; equational term version absent, so INTEGRATE_LEAN stands but should mirror that module."}
+ ],
+ "slice_notes": [
+  {"title": "Separated access words force a DFA state lower bound", "keep": true, "note": "Targets free, deps exist. Reuse ProfilePreorderAndGenerator.lean:multi_round_memory_capacity_lower_bound/pigeonhole_inj_le. Replace 'DER-xx' with NEW-Axx placeholder per DAG rule."},
+  {"title": "Exact linear certificate soundness: left-null, Farkas, LP optimality, ray, flow-cut", "keep": true, "note": "Path free, deps exist. Overclaim: LP weak duality does not discharge DualWitnessCertificateCore.weak_duality (L1 gauge objective). Flow-cut uses a graph carrier; consider splitting it off."},
+  {"title": "Equational countermodel soundness with an idempotent non-commutative fixture", "keep": true, "note": "Path free. Dependency LocalToGlobalConfluence (Newman) is not needed; ExecutableReasoning.lean (checkCountermodel_sound) is the right sibling. Use NEW-Axx, not DER-xx."},
+  {"title": "Assignment certificates: Hall violator and dual potentials", "keep": true, "note": "Path free; pigeonhole_resolution_limit exists in ObserverResolution. Low value, no DAG attach; do last. Fixture verified (cost 5)."},
+  {"title": "Ledger: certified challenges C047-C056 audit findings", "keep": true, "note": "Path does not exist yet (no collision). PFP-44 proposed legacy_2026-11-10_pfp/...; integrator must pick one shared ledger path. Add c050 right-identity gap and deg>=4 root gap."}
+ ],
+ "new_errors_or_overclaims": [
+  "C047 holonomic_guesser.leading_poly_has_integer_root_ge returns False for every degree >= 4 polynomial, so no leading-root check at all above cubic (latent if bank d_max <= 3).",
+  "C050 spec promises public right-identity and right-inverse chains from left group axioms; no shipped example or hidden case has those goals.",
+  "Slice 2 'replaces the assumed weak_duality field' overclaims: that field bounds the L1 gauge dual, not LP c.x <= b.y; WeakDuality.lean's theorems are tautologies.",
+  "Slices 1 and 3 name 'DER-xx' nodes, contrary to the NEW-A01 placeholder rule."
+ ]
+}

@@ -1,0 +1,616 @@
+{
+ "unit": "PFP-57",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Root README, SCORING.md rubric and about 140 wiki pages. The pages summarise the PFP papers 000-021, the EIS/PCIV/operad subsystems, the steering pilots, the WF1-WF49 workflow DAG, the runnable test catalogue, and the Pre-Genesis/Genesis/S(n)/MSS-N/WDP rewriting layers (copied from Omega's own education folders). Nearly all the mathematics is already mapped in PFP-16..53 or exists in Omega. New here: worked repair examples and a few wording errors. The two-signal table in the wiki is the current one; the Paper 003 table is stale.",
+ "results": [
+  {
+   "id": "PFP-57/three-agent-cycle-gluing",
+   "statement": "Operads-Local-to-Global: compatible local families glue uniquely iff pairwise overlap agreement; Boolean x=y, y=z, z!=x has each local table satisfiable but no global assignment.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "wiki/Operads-Local-to-Global.md; wiki/Paper-015.md",
+   "admissions": [
+    "explicit finite assignment tables",
+    "full-domain tables added for uncovered variables"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:glue_global, unique_gluing; lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-24/finite-gluing-theorem and PFP-24/three-agent-cycle-obstruction (DER-66, DER-52/TFQ-0588)."
+  },
+  {
+   "id": "PFP-57/two-signal-table-current",
+   "statement": "EIS-Two-Signal-Gate: none->TOLERATED; S1 only->DIAGNOSTIC_ONLY; S2 only (any severity)->DIAGNOSTIC_ONLY; both LOW/MEDIUM->DEFENSIVE_LOCKDOWN; both HIGH/CRITICAL->QUARANTINED.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "wiki/EIS-Two-Signal-Gate.md; eis/domain/danger_gate.py:1-16,111-173",
+   "admissions": [
+    "closed registry of danger kinds",
+    "severity scale LOW<MEDIUM<HIGH<CRITICAL",
+    "Signal 2 producer whitelist"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Operational policy, not maths. Recorded to correct PFP-16/PFP-23, which used the stale Paper 003 A.1 table (S2-only HIGH->LOCKDOWN), dropped 2026-09-29."
+  },
+  {
+   "id": "PFP-57/hill-quorum-cap",
+   "statement": "allostery gate: H(S)=S^n/(K^n+S^n)>=t is a threshold on the sensor sum S (n=2,K=2,t=1/2 gives S>=2); with per-sensor cap c=1 fewer than quorum_size distinct positive sensors cannot activate.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "wiki/EIS-Two-Signal-Gate.md:'Counting a quorum of sensors'; eis/domain/allostery.py",
+   "admissions": [
+    "exact rational signals",
+    "case-insensitive sensor id dedup",
+    "chosen n, K, t, cap"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-16/lemma-b-hill-sum-threshold and PFP-43/eis-allostery-quorum. Detector policy, outside Omega's derivation programme."
+  },
+  {
+   "id": "PFP-57/negative-selection-panel-scope",
+   "statement": "Thymus: a detector rule that matches any self-panel fixture under its bound matcher is refused; passing the panel shows only no firing on those fixtures, not zero false positives.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "wiki/EIS-Antibody-Lifecycle.md:'Negative selection'; eis/domain/thymus.py",
+   "admissions": [
+    "sealed self panel",
+    "matcher binding"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-05/negative-selection-zero-fp (REFERENCE)."
+  },
+  {
+   "id": "PFP-57/safe-regex-linear-bound",
+   "statement": "safe_pattern admits only bounded, non-nested, backreference-free regexes with choice product <=256; claims search cost <=(n+1)*P*(L+B), linear in n.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "wiki/EIS-Antibody-Lifecycle.md:'Safe patterns'; eis/domain/safe_pattern.py",
+   "admissions": [
+    "Python re backtracking cost model"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Software engineering bound. The page itself says it is an argument and not a proof."
+  },
+  {
+   "id": "PFP-57/pciv-exact-selection-arith",
+   "statement": "PCIV: Pareto fronts without weighted sums; evaporation 100*2^-10+1 = 281/256; largest-remainder buckets 3/5,1/4,3/20 at N=10 give 6/3/1; inheritance weight (1/2)^d for d<=10.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "wiki/PCIV-Selection-and-Retrieval.md; wiki/PCIV-Mutation-and-Inheritance.md; pciv/use_cases/fitness.py",
+   "admissions": [
+    "half-life epoch unit",
+    "declared tie-break toward unmeasured bucket",
+    "damping 17/20"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "I re-checked the arithmetic and it is correct. It is prompt-population bookkeeping, not part of Omega."
+  },
+  {
+   "id": "PFP-57/sn-old-image-retraction",
+   "statement": "S(n): an injective section lift u_n with a typed retraction r_n: r_n(u_n x)=inl x, r_n(y)=NON_DESCENT off image; stage-strict; image decidable; no composition law r_j o r_k.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "wiki/Rewriting-Sn-Retraction.md (education Lean model of theory_of_finite_quantum_mechanics)",
+   "admissions": [
+    "flat base presentations only",
+    "stage numerals as labels"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "education/2_symmetric_group_presentations/lean4/SnOffImage.lean:old_image_base', accepted_only_from_section, nonDescent_iff_off_image, sectionLift_injective, retraction_stage_strict, inImage_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's education copy has exactly these theorems. It sits outside lakefile defaultTargets, and the wiki adds nothing to it."
+  },
+  {
+   "id": "PFP-57/pregenesis-genesis-rewriting-layers",
+   "statement": "Pre-Genesis (no rules, quiescence, opaque vs exact-inscription conventions) and Genesis (regime D,F,I,R; supply admits nothing; atomic delta bundles; irreflexive self-loop refused).",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-Pre-Genesis*.md; wiki/Rewriting-Genesis*.md",
+   "admissions": [
+    "declared state-comparison convention",
+    "duplicate policy"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/1_pregenesis_empty_mark/rewriting/rewriting_strategies_pregen_wire.md; education/4_genesis_primitives/rewriting/rewriting_strategies_gen_wire.md"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The wiki pages paraphrase the wire-strategy documents that Omega already holds under education/."
+  },
+  {
+   "id": "PFP-57/genesis-reading-L3-F5",
+   "statement": "First nontrivial Genesis requirement: Reading L has three tied minimal classes (plus an arity-indexed infinite family), Reading F has five; no continuation is forced.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-Genesis.md:'Two readings, more than one answer'",
+   "admissions": [
+    "choice of reading L or F",
+    "cost measure = item count"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch7.lean:sealed_terminal_clauses_a_to_f_bundle (readingLMu1TiedClasses=3, readingFMu1Classes=5 as numerals)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has the counts only as defined numerals (TFQ-0451..0454). The derived census is the job of PFP-18/g01-readingF-five-classes."
+  },
+  {
+   "id": "PFP-57/sn-odd-conflict-two-tags",
+   "statement": "If q collides on a,b,c with all pairs needing separation, one binary tag (a 2-colouring of the conflict triangle) fails; two tags suffice: (7,0,0),(7,1,0),(7,0,1).",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-Sn-Graph-Examples.md:Example 5",
+   "admissions": [
+    "chosen base observation q",
+    "binary tags"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BridgeObligationReductions.lean:pair_quotient_fin3_uniqueness_vs_single_bool_surjection_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "No Bool->Fin 3 is surjective (part 1); a pair of Bools reaches three classes (part 2). This is the same fact."
+  },
+  {
+   "id": "PFP-57/bubble-sort-peak-braid",
+   "statement": "Rules ba=>ab, cb=>bc, ca=>ac: from cba both branches reach abc in 3 steps (inversion count); read as s1s2s1=s2s1s2. Checked from cba only.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-Sn-Graph-Examples.md:Example 6",
+   "admissions": [
+    "three-letter alphabet",
+    "single start word"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:normal_form_unique_of_terminating"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook. Omega's Newman-style uniqueness covers the general mechanism."
+  },
+  {
+   "id": "PFP-57/mssn-tiers-and-homology-target",
+   "statement": "MSS-N: 38-symbol alphabet, packet grammar, tiers S/H/D, Newman's lemma, critical peaks; boundaries d1<ab>=<b>-<a>, d2<abc>=<bc>-<ac>+<ab>, d1 d2=0; a filled 2-cell repairs a 1-cycle.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-MSS-N*.md",
+   "admissions": [
+    "declared codecs (rationals, simplices)",
+    "parse_boundary rejects <> unlike spec"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/rewriting/rewriting_strategies_mssn_wire.md; education/3_minimal_symbol_systems/grammar"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Paraphrase of Omega's MSS-N education wire docs. The page says itself that there is no parser and no termination or confluence proof."
+  },
+  {
+   "id": "PFP-57/rewrite-two-normal-forms",
+   "statement": "ab->d, bc->e: abc has normal forms dc and ae; adding dc->e, ae->e joins at e (length-decreasing), but abc and e then share a normal form while differing on #a.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "wiki/Test-Rewrite-Normal-Form-Loss.md; workflows/tasks/rewrite_normal_form_loss/run.py",
+   "admissions": [
+    "chosen query: count of letter a"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:normal_form_unique_of_terminating, kleene_not_confluent"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Already taken by the PFP-51 slice 'Terminating non-confluent rewrite and normal-form query loss' (INTEGRATE_LEAN there)."
+  },
+  {
+   "id": "PFP-57/wdp-price-table",
+   "statement": "WDP: everything starts from an admitted cut (X,E,tau,K); each further structure (residuals, retention, succession, duration, probability, observer, measurement) needs declared extra data.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-WDP.md",
+   "admissions": [
+    "listed declarations are the admissions"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/8_witnessed_difference_programme/reading_guide.md; atlas/finite_obstruction_calculus/witnessed_difference_programme"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "A summary of Omega's own WDP programme, citing the theory repo's reading guide."
+  },
+  {
+   "id": "PFP-57/ddc-eight-letters",
+   "statement": "DDC letters E,R,C,I,Lambda,D,M,T with pre/postconditions; E needs Phi1=Gamma2=0; R keeps Phi1,Gamma2; M preserves state (Ddc.M_preserves_state); after M only C, Lambda or T.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-WDP-DDC.md",
+   "admissions": [
+    "adequate (non-blind) detector",
+    "recognised reason codes"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Theorems.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega's DDC Lean is archive-only, and M_preserves_state is definitional. This is operational specification, which AGENTS.md keeps apart from proofs."
+  },
+  {
+   "id": "PFP-57/wdp-path-exact-repair",
+   "statement": "Path v0..v3 with phi=(0,2,-1,5): x=d0 phi=(2,-3,6) is exact; rooted integration recovers phi and E gives zero; E is idempotent.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-WDP-Examples.md:Example 1",
+   "admissions": [
+    "root v0 fixed at 0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, normal_is_idempotent"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Covered by root-gauge normalisation (DER-47). I re-checked the arithmetic."
+  },
+  {
+   "id": "PFP-57/homotopy-not-raw-class",
+   "statement": "Over Q, d0(t)=(t,0), d1(a,b)=b: id ~ 0 via H1(a,b)=a, H2(t)=(0,t) (d0H1+H2d1=id), yet id and 0 send (0,1) to different classes in C1/im d0.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-WDP-Examples.md:Example 3",
+   "admissions": [
+    "carrier Q (Int suffices)",
+    "raw repair class = C1/im d0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CochainTransport.lean:homotopy_agrees_on_closed_classes (positive direction only); countermodel prose in atlas/.../01_substantiated/primitive_admission_and_transport.md:83"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "I checked all three homotopy equations. Omega proves agreement on closed classes (DER-38) but has no Lean countermodel showing the raw-class limit."
+  },
+  {
+   "id": "PFP-57/three-faces-not-fourth",
+   "statement": "Fill 013, 023, 123 on a 4-vertex table, set excess only on arc 20 to 1: those three faces balance but the new 012 equation fails; reverse arcs are independent.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-WDP-Examples.md:Example 4",
+   "admissions": [
+    "directed arcs independent (no antisymmetry)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BalancePreservingEdits.lean:threeFaceCounter, three_faces_do_not_force_fourth"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same counter table (DER-71/TFQ-0672)."
+  },
+  {
+   "id": "PFP-57/c4-square-certificate",
+   "statement": "C4 edges 01,12,23,03, c=(2,-3,5,7): a=(0,2,-1,4) leaves residual (0,0,0,3); dual w=(-1,-1,-1,1) balances, |w|<=1, w.c=3, so Phi1=3; the zero dual is feasible but leaves gap 3.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-PFP-Residual-Repair.md",
+   "admissions": [
+    "unit weights",
+    "face orientation 01+12+23-03"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "I re-checked it. It is a cycle primal-dual certificate, as in PFP-14/cycle-primal-dual-certificates (TFQ-0544)."
+  },
+  {
+   "id": "PFP-57/l1-vs-l2-triangle-tie",
+   "statement": "Triangle ab=2, bc=3, ac=7, defect -2: sparse repair (0,0,-2) and least-squares (2/3,2/3,-2/3) both have l1 cost 2 = min, so with unit weights l1 does not force a sparse repair.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-PFP-Graph-Prompts.md:Prompt 3-4; wiki/Rewriting-Shells.md:'L2 parrot to L1 sparse'",
+   "admissions": [
+    "unit weights",
+    "cycle w=(+1,+1,-1) as dual certificate"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:oq07_weights_not_forced_without_symmetry (unique minimiser only for asymmetric weights), weightedL1"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The wiki's own table shows the tie, but the prose says l1 'puts the whole defect on one edge'. Omega has no unit-weight tie fixture."
+  },
+  {
+   "id": "PFP-57/graph-gauge-higgs-labels",
+   "statement": "On a triangle with vertex phase theta and edge field A, alpha=-theta gives unitary gauge A'=A-d theta; loop holonomy -2 is invariant; min sum|D| = 2.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "wiki/Rewriting-PFP-Graph-Prompts.md:Prompt 4",
+   "admissions": [
+    "physics labels 'Higgs', 'Goldstone eaten' supplied by narration"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/RationalPhaseBoundary.lean:triangular_holonomy_gauge_invariant; lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_gauge_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The mathematics is gauge invariance of holonomy, which Omega has. The Higgs/Goldstone wording is interpretation and must not enter Omega."
+  },
+  {
+   "id": "PFP-57/channel-independent-soundness",
+   "statement": "Paper 017 Thm 1 (wiki): with a decoder binding replies to the task and a sound host checker, no proposal channel can get an invalid candidate accepted; coverage is empirical.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "wiki/Operads-Rewriting-and-Packetization.md:'Why the channel does not matter'",
+   "admissions": [
+    "decoder binds every reply",
+    "sound checker"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:realized_repair_is_sound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-24/channel-independent-soundness (DER-41)."
+  },
+  {
+   "id": "PFP-57/nulltree-ideal-and-guards",
+   "statement": "Paper 017 Thms 3,5,6: defective trees form a two-sided ideal (f o 0 = 0 o g = 0); retry admission 1-(1-p1)(1-pr)^(R-1); a local-slot guard without the cycle sum has infinite false greens.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "wiki/Operads-Prompt-Trees.md:'The null tree', 'Why a two-stage prompt helps'",
+   "admissions": [
+    "sound-complete stage-1 guard",
+    "conditionally independent retries"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mapped in PFP-24 (operad-ideal-absorption, guarded-retry-admission-rate: REFERENCE; partial-guard-false-green-kernel: INTEGRATE_LEAN there)."
+  },
+  {
+   "id": "PFP-57/operad-partial-composition-laws",
+   "statement": "Coloured planar operad: nested and disjoint associativity of o_i checked on one instance (audit/falsifier/cite) at colour-signature level only; 10 closed colours.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "wiki/Operads-Primer.md:'Worked example'; operads/.../planar.py:TreeCompositionWitness.verify_sequential_associativity",
+   "admissions": [
+    "closed colour set",
+    "planar (no reordering) unless declared equivariant"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "I checked both laws on the example. This is standard operad algebra for capability typing, and Omega has no operads (grep empty). Not on the derivation path."
+  },
+  {
+   "id": "PFP-57/test-catalog-quiz-checkers",
+   "statement": "Test catalogue of 16 stdlib demos: odd XOR cycle, integer vs rational lift, interference, Born normalisation, quotients, clique homology, Hodge, coboundaries, angle defects, PV integrals, LP.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "wiki/Test-Catalog.md; wiki/Test-{Xor-Cycle-Obstruction,Integer-Obstruction-Lift,Interference-Weights,Finite-Quotients,Hodge-Decomposition,...}.md",
+   "admissions": [
+    "per-demo chosen carriers"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "see PFP-51 results (e.g. LocalCompatibility.lean:three_window_frustrated_parity_obstruction; WdpBatch2.lean:rp2_no_integral_repair_for_single_triangle)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "The wiki pages describe the code mapped in PFP-51. They add only test counts and run commands."
+  },
+  {
+   "id": "PFP-57/certified-challenge-pages",
+   "statement": "C011/C021/C039/C047/C048/C050-C058 pages: LP duals/Farkas, max-flow/min-cut, Bareiss, Hall, Myhill-Nerode, Hasse-Minkowski, toric code k=dim H1(S;Z2), 0-1 principle, 8-bit-only proofs.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "wiki/Test-*Capsule.md, Test-*Certificates.md, Test-Sorting-Network-Zero-One-Principle.md, Test-Superoptimizer-Equivalence-Limits.md, Demos-Pilots-And-Tests.md",
+   "admissions": [
+    "literature table of optimal sorting-network sizes (trusted)",
+    "sampling above 8 bits"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "see PFP-44..50, PFP-53 maps"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Summaries of packets mapped elsewhere. I spot-checked the sorting-network sizes 5,9,...,39 and the 50 packages c011-c060; both are correct."
+  },
+  {
+   "id": "PFP-57/challenge-known-limits",
+   "statement": "Known limits: C049 independent checker accepts 31/48 corrupted answers (xfail); C027 dual judge fails closed on the 33-ray Peres set; C055 CHALLENGE.md headed C053; C052 has only a replay test.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "wiki/Demos-Pilots-And-Tests.md:'Known limits of the challenges'",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Any Omega port of these checkers must carry the limits. Add them to the PFP cite-only ledger next to the PFP-49/50 entries."
+  },
+  {
+   "id": "PFP-57/workflow-results-addition",
+   "statement": "WF1-WF5 on 'sum of 17, 25, -4' (=38): all accepted paths correct; none saved tokens, dollars or time over the plain seed; WF3/WF5 refused on DeepSeek V4.1 Flash; total $0.0047.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "wiki/Workflow-Results.md",
+   "admissions": [
+    "single task, single runs, one model per round"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "LLM harness measurement. The extra-cost table matches its inputs (I re-checked it), but it has no bearing on Omega."
+  },
+  {
+   "id": "PFP-57/workflow-dag-wf1-wf49",
+   "statement": "WF1-WF5 implemented runners; WF6-WF49 proposals read off pilots, challenges and papers; most source pilots 52-187 never dispatched.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "wiki/Workflow-DAG.md; wiki/Workflow-WF1..WF5.md; wiki/Workflow-Contracts.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as PFP-52/workflow-dag-honesty."
+  },
+  {
+   "id": "PFP-57/steering-pilots",
+   "statement": "Steering pages: admitted guidance, decode-time self-certification masks, hashed-feature prompt 'density matrices' (entropy sign depends on dimension), attention edits, critique loops.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "wiki/Steering-*.md",
+   "admissions": [
+    "SHA-256 hashed features as coordinates"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Model-steering engineering. The 'density matrix' is a hashed-feature descriptor and must not be read as quantum content."
+  },
+  {
+   "id": "PFP-57/lean-kernel-census-readme",
+   "statement": "README: the Lean 4 kernel's 2026-10-27 axiom census checks 1,144 constants across nine roots, 375 of them non-internal theorem constants (281 axiom-free).",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "README.md:'Mathematics and formal verification'; lean4/README.md:42-50",
+   "admissions": [
+    "nine chosen roots"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "CONTRIBUTING.md (per-module receipts docs/*_verification.json)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Consistent with lean4/README.md. Same as PFP-43/axiom-census (INTEGRATE_CHECK there)."
+  },
+  {
+   "id": "PFP-57/scoring-rubric",
+   "statement": "SCORING.md v2.0.0: fail-closed weakest-link code rubric, levels L1-L5, five gates, 9 language profiles; RULE_LEAN_001-006 (claim mapping, no sorry laundering, partial def excluded).",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "SCORING.md:3.1-4.2",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md; CONTRIBUTING.md"
+   },
+   "verdict": "SKIP",
+   "reason": "Governance rubric for the PFP workspace. Omega's binding rules already cover its Lean points, and Omega has no rubric file (grep empty)."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Unit-weight l1 tie and raw-class homotopy countermodels",
+   "goal": "Two decide fixtures: (a) Int triangle where a sparse repair and the scaled least-squares repair are both l1-minimal, so l1 does not force sparsity; (b) a homotopy id~0 that separates C1/im d0 classes.",
+   "result_ids": [
+    "PFP-57/l1-vs-l2-triangle-tie",
+    "PFP-57/homotopy-not-raw-class"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RepairTieAndHomotopyLimits.lean",
+    "docs/repair_tie_and_homotopy_limits_verification.json",
+    "dag node NEW-A01"
+   ],
+   "dag_attach": [
+    "DER-14",
+    "OWE-09",
+    "DER-38",
+    "TFQ-0673"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction (validRepair, weightedL1)",
+    "WitnessedDifference.CochainTransport"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Complements oq07 (asymmetric weights give a unique minimiser) with the symmetric case (a tie, so sparsity is a tie-break), and gives DER-38 its missing negative side."
+  },
+  {
+   "title": "Two-signal gate correction note for PFP-16/PFP-23",
+   "goal": "Record that the current EIS gate gives Signal-2-only DIAGNOSTIC_ONLY at every severity, so any slice built from the Paper 003 A.1 table must use the current table, not the pre-2026-09-29 one.",
+   "result_ids": [
+    "PFP-57/two-signal-table-current"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09 PFP ledger entry (integrator's choice of file)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Without this note, the integrator would formalise a decision table the source code abandoned."
+  },
+  {
+   "title": "PFP wiki cite-only ledger",
+   "goal": "One ledger section mapping wiki pages to existing Omega counterparts (education rewriting docs, SnOffImage, BalancePreservingEdits, gluing, LP), plus the challenge known-limits and wording errors.",
+   "result_ids": [
+    "PFP-57/sn-old-image-retraction",
+    "PFP-57/pregenesis-genesis-rewriting-layers",
+    "PFP-57/mssn-tiers-and-homology-target",
+    "PFP-57/three-faces-not-fourth",
+    "PFP-57/three-agent-cycle-gluing",
+    "PFP-57/challenge-known-limits",
+    "PFP-57/genesis-reading-L3-F5"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09 (PFP wiki cite-only section)"
+   ],
+   "dag_attach": [
+    "DER-66",
+    "DER-71",
+    "DER-52"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops the wiki's paraphrases of Omega's own education material from being re-imported as new results."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Rewriting-PFP-Graph-Prompts and Rewriting-Shells say the l1 repair 'puts the whole defect on one edge'. With unit weights the l2 repair (2/3,2/3,-2/3) also costs 2, so sparsity is a choice.",
+  "Paper 003 A.1 (paper.md:160; code/danger_gate.py:9), used by PFP-16/23: S2-only HIGH/CRITICAL -> DEFENSIVE_LOCKDOWN. Current eis/domain/danger_gate.py and the wiki say DIAGNOSTIC_ONLY; stale.",
+  "Core-Concepts: a retraction step is 'admitted only if it does not increase the obstruction (strict descent)'. Non-increase is not strict descent; Paper 001 shows strict descent need not terminate.",
+  "Paper-021 wiki page says it names WF6-WF23 and places 'all twenty-three' in one graph. Its title and workflows/dag/workflow_dag.json have 49 nodes (WF1-WF49), so the page is stale.",
+  "Rewriting-PFP-Graph-Prompts Prompt 4 calls root gauge fixing 'the Goldstone is eaten' and the l1 holonomy a 'Higgs' energy. These are physics labels on a cochain gauge identity, not derived.",
+  "repo_catalog PFP_catalog.json describes README.md as the 'WF49 README ... zero campaign cases executed'. At 8050c66 the root README is the PFP overview; the catalog entry is wrong.",
+  "Rewriting-MSS-N notes the spec admits the ground packet <>, but pfp/domain/rewriting/rewrites.py:parse_boundary rejects it. The spec and the parser disagree."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "PFP-33",
+ "checked": 15,
+ "corrections": [
+  {"id": "PFP-33/v2-is-v1-relocated", "field": "statement", "old": "All 56 v2 Lean sources are byte-identical to v1.", "new": "All 58 v2 Lean sources (52 level modules, AxiomReport, ExactRat.lean, ExactRat/{Basic,Laws,Linear,Poly}) are byte-identical to v1/engine/lean.", "evidence": "find v2/lean/sources -name '*.lean' gives 58; cmp against v1/engine/lean finds no difference and nothing missing. The same 56->58 count applies to the summary."},
+  {"id": "PFP-33/record-reading-lift-repinned", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "The registry entry L57-research-17/record-is-read has omega {kind:none} and verdict INTEGRATE_LEAN. No twist_tape/record_is_read in lean4/ or dag/. A registry mapping is not an Omega counterpart."},
+  {"id": "PFP-33/record-reading-lift-repinned", "field": "omega_counterpart", "old": "doc: claim_registry.json:L57-research-17/record-is-read", "new": "none (related registry ids: L57-research-17/record-is-read, L57-research-17/selection-burden; PFP-29 slice 'record_reading lift minimality check')", "evidence": "The 64-program minimal-lift certificate (2 tied minima, cost 3) is a 19L57G1 harness result. It is not stated in Omega, and the registry gives it no counterpart."},
+  {"id": "PFP-33/exactrat-quotient-field", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/FiniteHermitianization.lean:RawRat.setoid,Q.mul_inv_cancel,Q.mul_pos", "new": "same refs, plus Q.add_nonneg, Q.mul_nonneg, Q.inv_zero, Q.le_iff_sub_nonneg; Q has no named lt_trans, lt_trichotomy, lt_irrefl or add_lt_add_right", "evidence": "grep of FiniteHermitianization.lean finds no lt_trans/trichotomy/add_lt lemmas. The ring and field laws are duplicates, but the order laws are only partly present. DUPLICATE stands; the reason overstates."}
+ ],
+ "slice_notes": [
+  {"title": "Forward-difference induction and halving bound over Omega's Q", "keep": true, "note": "Statements verified (Poly.lean eval_diff, nonneg_from, pos_from, eval_reverse, halving_bound). No Omega file or counterpart exists. Q lacks lt_trans/lt_irrefl/trichotomy, so add them. Merge with PFP-30's same-target slice."},
+  {"title": "Level evidence-ceiling and loss ledger totals", "keep": true, "note": "Counts reproduced. evidence_ledger.json is absent. Same targets as PFP-29's 'MSS level evidence-ceiling ledger': one PR, not two. Label EXPECTED/LEAN_HARNESS_BUILD as performed witnessing."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map overcounts integration: record-reading-lift DUPLICATE cites a claim-registry id whose own Omega counterpart is none, so the result is not yet in Omega.",
+  "Lean source count is 58, not 56 (52 levels + AxiomReport + ExactRat.lean + 4 ExactRat modules); the summary repeats 56.",
+  "Carrier tally: 86 bundles pin repo the_symbol_game with commit null, 22 pin 19L57G1@b368f28c, and 1 has no carrier at all. The map's 86-null figure is confirmed; the 1 carrierless bundle is unmentioned.",
+  "Omega's Q is called a full ordered-field duplicate, but it lacks strict-order lemmas that nonneg_step/halving_bound use (lt_trans, lt_irrefl), so the port's est_decls must include them."
+ ]
+}

@@ -1,0 +1,18 @@
+{"unit": "PFP-17", "checked": 19,
+ "corrections": [
+  {"id": "PFP-17/weighted-cycle-min-rho-h", "field": "omega_counterpart", "old": "LocalGlobalObstruction triangle duality + WdpBatch9 4-cycle only", "new": "add atlas/projection_obstruction/so_k_invariant_gauge_classification/lean4/gs002_l003_03_weighted_cycle_quotient.lean:weighted_cycle_quotient (Mathlib, IsGLB value w_min*|S|, no uniqueness; archival, not wired to DAG)", "evidence": "Atlas already proves the weighted n-cycle value (Mathlib, Real). Verdict stays INTEGRATE_LEAN: core-only port + uniqueness are new; reason 'value is new' is overstated."},
+  {"id": "PFP-17/flow-cert-other-fixtures", "field": "statement", "old": "near_balance, near_gap, near_price, mut each fail exactly one clause", "new": "near_balance (same profile as own_neg), near_gap, near_price each fail exactly one clause; mut fails two (capacity and zero gap); pos passes all four", "evidence": "FlowCertificate.lean: mut_within_capacity = false and mut_zero_gap = false; near_balance_* matches own_neg_* exactly."},
+  {"id": "PFP-17/level22-23-vacuous", "field": "verdict", "old": "DUPLICATE", "new": "SKIP", "evidence": "ObserverDescent covers only the Level23 overlap-conflict idea; Level22 reindex (fields copied by rfl) has no Omega counterpart and no content. Nothing to cite as a duplicate."}
+ ],
+ "slice_notes": [
+  {"title": "Weighted directed-cycle L1 minimum and unique landing", "keep": true, "note": "Paths free; deps exist. Cite atlas weighted_cycle_quotient (Mathlib) as prior art, reprove core-only over Int. Uniqueness needs h!=0 or trivially r=0; state tie rule as admission."},
+  {"title": "Zero-gap dual witness without balance countermodel", "keep": true, "note": "Path free; DiscreteLinearSystem and ZeroGap exist. Omega core also has weak_duality: show own_neg satisfies it (min primal 1 = dual), so is_cocycle is not implied. Drop mut as a one-clause fixture."},
+  {"title": "Weighted NSP margin bound over lists", "keep": true, "note": "Fold into the weighted-cycle module rather than a separate PR. State that sgn and gauge membership are supplied; record convexity closure as an OWED placeholder (NEW-A..)."},
+  {"title": "Two-face fixture where Phi1 and Gamma2 differ", "keep": true, "note": "Values re-verified (face sums 7,5; f=(0,-2,-2,-1) gives residual (5,2,0,0,0)). Path free. Low value; Gamma2 is a chosen readout, label as such."},
+  {"title": "PFP IV-VIII scope ledger", "keep": true, "note": "Appending to the prior wave's claim_registry.json edits another wave's artifact; prefer a new ledger file under research/integration for this wave, with source revision 8050c66."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map omits that SparseLanding.lean and SparseLandingGeneral.lean already sit in Omega at research/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/ (archival copy, not integration).",
+  "flow-cert reason 'is_cocycle is not redundant' needs care: for certifying the minimum value, weak_duality + zero_gap suffice; is_cocycle matters for LP dual feasibility, not the value claim.",
+  "FlowCertificate fixtures net_own_neg and net_near_balance have identical clause profiles (only balance fails); the suite is not five distinct one-clause failures."
+ ]}

@@ -1,0 +1,34 @@
+{
+ "unit": "CW-02",
+ "checked": 25,
+ "corrections": [
+  {"id": "CW-02/authority-gate", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Omega Observer.acceptance_does_not_entail_authority is one Unit witness; no counterpart for compose_refused_link, pass_implies_policy, provenance_pass_can_be_unsafe. Implementation model: cite."},
+  {"id": "CW-02/triangle-constraint-obstruction", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/ObserverDescent.lean:equality_constraint_countermodel_no_global", "new": "ObserverDescent.lean:equality_constraint_countermodel_compatible + _no_global (2-context Bool); closest 3-cycle: FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment",
+   "evidence": "Omega's equality countermodel is a 2-point Bool->Bool shape, not the a=b,b=c,c!=a triangle; frustrated_spin_cycle is the 3-variable Bool cycle. CW Lean is mere transitivity, so DUPLICATE stands."},
+  {"id": "CW-02/query-fixture-adaptive-gap", "field": "statement", "old": "... all three fixed queries identify; no allowed query refuses.", "new": "... all three fixed queries identify; with the empty allowed list the depth-4 budget is refused (fixture_no_allowed_query_refuses).",
+   "evidence": "QueryBudget.lean:144 proves possible fixtureObserve [] fixtureDone 4 univ = false; it is the empty query list, not 'no allowed query'."},
+  {"id": "CW-02/contextual-l1-weak-duality", "field": "omega_counterpart", "old": "EmpiricalRepair.lean:weak_duality; WdpBatch4.lean:weighted_l1_weak_duality_triangle", "new": "EmpiricalRepair.lean:weak_duality (general standard-form Int LP: Ax=b, x>=0, yA<=c) gives the contextual form after slack encoding",
+   "evidence": "EmpiricalRepair.weak_duality is generic; the l1 contextual form is an instance. Verdict INTEGRATE_LEAN kept only as a thin corollary that reuses it, not a parallel proof."}
+ ],
+ "slice_notes": [
+  {"title": "Adaptive query budget: exact minimum depth for witness acquisition", "keep": true,
+   "note": "Sources verified (possible_iff_bounded_plan, fixtures by decide). Drop WdpBatch6 dependency (different statement) and TFQ-0592 attach (authority isolation, unrelated); OWE-07 attach fine. Finset->List rebuild needed."},
+  {"title": "Side-record minimum: fixed-length side bits for exact profile recovery", "keep": true,
+   "note": "Prop 3 is PROSE_PROOF + 216 Python cases (IK-05); new proof, not port. pigeonhole_inj_le is in lean4/ProfilePreorderAndGenerator.lean (top-level). ObserverResolution dep unjustified. State codebook cost excluded."},
+  {"title": "Fiber minimax radius and greatest sound report-only acceptor", "keep": true,
+   "note": "Source is Real/Mathlib; core rebuild must use doubled Int scale (midpoint (lo+hi)/2 not integral). attained_fiber_minimax needs the supplied attaining pair; keep that admission. Paths free."},
+  {"title": "Contextual l1 defect: weak duality and exact Bell certificates", "keep": true,
+   "note": "Reuse EmpiricalRepair.weak_duality via slack encoding rather than a second duality. 16x16 Int-scaled certificates; boundary fixture (denominator 4e8) may be costly for decide. Real optimality stays cited."},
+  {"title": "Hash-chain ledger: verified is not complete", "keep": true,
+   "note": "Verified: prefix_verifies general; truncation/tamper are toy-digest (2p+x+1) instances. Attach DER-20 (hash manifest) as well; add a docs/*_verification.json receipt; state no collision resistance."},
+  {"title": "CW-02 duplicate and overclaim ledger", "keep": true,
+   "note": "Record authority-gate as REFERENCE, not duplicate. claim_registry.json under legacy_2026-11-09 belongs to the earlier 19L57G1/H3V7N5QF wave; confirm the integrator wants CW rows there vs a new registry."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper overstates invariant_export_blind as restating its hypothesis: it is a one-step rewrite (congruence), trivially true but not literally hinv; only invariant_verdict_blind is literally vacuous.",
+  "Authority-gate DUPLICATE overclaims Omega coverage: composite refusal, pass-implies-policy and the provenance-pass-unsafe countermodel have no Omega counterpart.",
+  "Slice 1 dag_attach TFQ-0592 and depends_on WdpBatch6 are not supported by the content; toric_adaptive_transcript_indistinguishable is a different statement.",
+  "fiber-minimax 'Omega has only the 2e diameter half' is right, but ComponentReports.fiber_diameter_le is over an Int pseudometric, so the minimax slice must fix a scale convention rather than import Real statements."
+ ]
+}

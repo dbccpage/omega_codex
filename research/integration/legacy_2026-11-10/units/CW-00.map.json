@@ -1,0 +1,679 @@
+{
+ "unit": "CW-00",
+ "repo": "CW",
+ "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+ "summary": "Documentation tree of the CW repo: the maintained programme (research core, claim ledger ACT/GOV/ECON/INT/INST/LIM, crosswalk to 19L57G1, institution delivery record), three synthetic experiment reports with protocols (economics, longitudinal retention, learned ranking), an imported speculative corpus (cognitive-obstruction bundles, council fibration, manifesto, basis JSONL catalogues) and a lesson_001 triangle/rigidity pedagogy bundle. The only new finite mathematics is task-relative action sufficiency, Helly failure and witness-acquisition minimax.",
+ "results": [
+  {
+   "id": "CW-00/forward-transcript-nonidentifiability",
+   "statement": "ACT-01: two models agree on A's forward transcript but differ on B's reverse query at audit, so no function of the forward transcript answers the reverse query in both models.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "documentation/programme/research_core.md:20 (section 2); claims.md:ACT-01",
+   "admissions": [
+    "two-model family M0/M1 declared",
+    "uncoupled forward/reverse maps",
+    "contexts public/audit enumerated"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Instance of equal report / opposite decision gives no decoder; Omega proves it generally (TFQ-0626)."
+  },
+  {
+   "id": "CW-00/policy-iff-occupied-fibers-common-action",
+   "statement": "ACT-02: for finite P, Q:P->D, nonempty carrier U, permitted A(p) subset U: some policy a:D->U has a(Q p) in A(p) for all p iff every nonempty fiber's action sets intersect.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "documentation/programme/research_core.md:43 (section 3); lean4/Finite.lean:policy_iff_fibers (outside this unit)",
+   "admissions": [
+    "[Nonempty Act] default for unused labels",
+    "permission sets stipulated",
+    "source proof uses Classical.choice over arbitrary types"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Set-valued (relational) generalisation of factorization_iff_fiber_constancy; absent from Omega. Restate choice-free on List carriers (crosswalk says not done)."
+  },
+  {
+   "id": "CW-00/policy-empty-carrier-countermodel",
+   "statement": "Without a nonempty action carrier the unrestricted ACT-02 statement fails: P empty, D nonempty, U empty makes the fiber condition vacuous but no total policy D->U exists.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "documentation/programme/research_core.md:57",
+   "admissions": [
+    "total policy on all of D (not only Q(P))"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Records why the Nonempty admission is load-bearing; one-line Lean countermodel belongs beside the theorem."
+  },
+  {
+   "id": "CW-00/query-iff-fiber-constant",
+   "statement": "ACT-03: a query q:P->Y has a readout through Q on Q(P) iff q is constant on every fiber; a total readout on larger D needs nonempty Y or a default.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "documentation/programme/research_core.md:61; lean4/Finite.lean:query_iff_fibers (outside unit)",
+   "admissions": [
+    "[Nonempty Y]",
+    "Classical.choice in source"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy; lean4/RetentionAndRefusal.lean:oq06_history_report_criterion_fin"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as registry L57-textbook-02/map-factors-fiberconstant; Omega has it choice-free (DER-11, TFQ-0626)."
+  },
+  {
+   "id": "CW-00/pairwise-intersections-miss-triple-conflict",
+   "statement": "ACT-04: action sets {a,b},{b,c},{a,c} intersect pairwise but not jointly; the only inclusion-minimal conflicting subset is {m1,m2,m3}, so pairwise checking wrongly accepts.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "documentation/programme/research_core.md:74 (section 4); claims.md:ACT-04",
+   "admissions": [
+    "carrier of three models and three actions",
+    "exact fixture action sets"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction (analogous, different object)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Helly-2 failure for action intersection is not in Omega; DER-52 has the parity-section analogue only. Decidable fixture."
+  },
+  {
+   "id": "CW-00/action-cost-1-identification-cost-11",
+   "statement": "ACT-05: tests t1 (cost 1, outcomes 0,1,1) and t2 (cost 10, outcomes 0,0,1) on m1..m3: worst-case adaptive cost to reach a common permitted action is exactly 1; to identify the model it is exactly 11.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "documentation/programme/research_core.md:88 (section 5); claims.md:ACT-05",
+   "admissions": [
+    "two deterministic tests with stipulated integer prices",
+    "no test repetition",
+    "worst-case (minimax) cost measure, no prior"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Task-relative minimum with task, comparison class (adaptive trees over 2 tests) and cost stated; small enough for decide."
+  },
+  {
+   "id": "CW-00/witness-acquisition-minimax-recurrence",
+   "statement": "V(K,T)=0 if K has a common action, else min over informative t of c(t)+max over nonempty outcomes V(K_t,o, T\\t); empty minimum is an explicit no-solution result, not a large cost.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "documentation/programme/research_core.md:101-121",
+   "admissions": [
+    "deterministic stationary tests",
+    "positive integer costs",
+    "caps 12 models, 10 tests",
+    "prose induction proof only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact oracle with typed no-solution outcome; port as an independent check script, compare against brute-force tree enumeration."
+  },
+  {
+   "id": "CW-00/full-signature-impossibility-certificate",
+   "statement": "ACT-06: if a class of models with identical outcomes on every available test has no common action, no test sequence gives a valid policy; if every such class has one, acquiring all tests works.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "documentation/programme/research_core.md:123-131; claims.md:ACT-06",
+   "admissions": [
+    "fixed declared witness family",
+    "stationary deterministic outcomes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Corollary of ACT-02 with Q = full test signature; one extra declaration in the same module."
+  },
+  {
+   "id": "CW-00/feasibility-not-authority",
+   "statement": "GOV-01 / INS-03: a model-valid policy does not confer a mandate; authorized s = evaluated && mandate, and transmission or revision never promote authorization.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "documentation/programme/claims.md:GOV-01,INS-03; programme/institution.md:71; lean4/Institution.lean:authorization_requires_both (outside unit)",
+   "admissions": [
+    "mandate supplied by caller",
+    "Admission record with two Bool fields"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already separates evaluation from authorization (also registry L57-research-00/authorization-not-correctness)."
+  },
+  {
+   "id": "CW-00/more-computation-same-evidence",
+   "statement": "LIM-01: any reasoner restricted to the same forward evidence and uncoupled model family cannot separate ACT-01's two reverse answers; extra channels or restrictions can change this.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/programme/research_core.md:233-238; claims.md:LIM-01",
+   "admissions": [
+    "same evidence channel",
+    "admitted model class"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:postprocessing_cannot_restore_decision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Post-processing of an equal report cannot restore a decision: exactly Omega's lemma."
+  },
+  {
+   "id": "CW-00/reserve-ambiguity-bit-sufficiency",
+   "statement": "INS-01: on Domain a+b=100, 0<=a<=120, states (80,20),(120,-20) share the total but differ on Target, so no total readout exists; the bit 0<=b suffices.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "documentation/programme/institution.md:71-75; claims.md:INS-01; lean4/Institution.lean:no_total_readout,bit_suffices (outside unit)",
+   "admissions": [
+    "carrier Int with stipulated Domain",
+    "chosen readout a+b"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Concrete instance of an existing Omega lemma; only its fixture value would be new."
+  },
+  {
+   "id": "CW-00/joint-receipts-determine-parity",
+   "statement": "INST-01: actor X sees x, Y sees y on {0,1}^2; neither alone determines x xor y, the institution with both correctly linked receipts does; correspondence is an admitted rule.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "documentation/programme/research_core.md:226 (section 8); claims.md:INST-01",
+   "admissions": [
+    "correspondence of the two records admitted",
+    "four-state model"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalCompatibility.lean:concrete_binary_decoder,blind_observer_collision"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same family as registry L57-textbook-02/inst-exceeds-example and inst-correspondence-matters (already queued); do not integrate twice."
+  },
+  {
+   "id": "CW-00/crosswalk-pQ-exact-correction",
+   "statement": "Crosswalk: pQ_exact says the institution separates exactly the pairs some seat separates, not that it knows only what some seat knows; exceeds_iff proves the opposite.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "documentation/programme/crosswalk_19l57g1.md:30-35",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Compression.lean:pQ_exact"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Registry L57-textbook-02/inst-pQ-exact (DUPLICATE) and L57-research-00/exceeds-iff (INTEGRATE_LEAN) already cover it."
+  },
+  {
+   "id": "CW-00/crosswalk-constructive-fiber-restatement-open",
+   "statement": "Open: CW's two fiber theorems use classical choice over arbitrary types and need a constructive restatement over finite lists before the 19L57G1 core can import them.",
+   "kind": "open",
+   "status": "open",
+   "source": "documentation/programme/crosswalk_19l57g1.md:fiber row",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Discharged for ACT-02 by slice 1 (query half already choice-free in Omega DER-11)."
+  },
+  {
+   "id": "CW-00/task-switch-retention-option-value",
+   "statement": "ECON-02: on {0,1}^2 the x record suffices for route-x but repair-y does not factor; keeping the y receipt costs 2, reacquiring costs 8, net expected saving 8p-2, positive iff p>1/4.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "documentation/programme/research_core.md:165-175; claims.md:ECON-02",
+   "admissions": [
+    "stipulated task-change probability p",
+    "stipulated prices 2 and 8",
+    "negligible retrieval cost"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Priced retention example with explicit task, comparison and cost; fits a DAG note beside retention nodes, not code."
+  },
+  {
+   "id": "CW-00/cost-shifting-accounting",
+   "statement": "ECON-01: discarding a receipt saves the intake office 2 but costs the reviewer 8 on a stipulated appeal; with no appeal or reacquisition cost 1 retention costs more. Accounting, not equilibrium.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/programme/research_core.md:156-162",
+   "admissions": [
+    "stipulated payer allocation and prices"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Institutional accounting arithmetic outside Omega's formal scope."
+  },
+  {
+   "id": "CW-00/evidence-vs-latest-answer-retention",
+   "statement": "LEARN-01: retaining three bit observations determines all 7 nonzero parities of {0,1}^3; retaining one checked parity determines 1; 360 episodes show 24 vs 104 reads at cap 2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "documentation/experiments/longitudinal.md:22-48; claims.md:LEARN-01",
+   "admissions": [
+    "fixed three-bit world model",
+    "supplied source admission and correspondence",
+    "read caps 0,1,2"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The finite core (which parities factor through a retained record) is decidable on Fin 8 and not in Omega; measured reads stay REFERENCE."
+  },
+  {
+   "id": "CW-00/trusted-misreport-checked-wrong",
+   "statement": "LEARN-02: an admitted lying source yields 16 internally checked but wrong answers per cell; integrity and conditional validity do not establish truth.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "documentation/experiments/longitudinal.md:66-76; claims.md:LEARN-02",
+   "admissions": [
+    "trusted_misreport condition stipulated",
+    "truth sidecar used only in scoring"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-00/determination-not-truth"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical illustration of determination-not-truth already queued from 19L57G1."
+  },
+  {
+   "id": "CW-00/economics-v3-benchmark",
+   "statement": "ECO-03: 2,178 trials over 121 reserve states x 3 workflows; all 726/726 correct; full information uses fewer messages and bytes than compressed repair or executable obligations.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "documentation/experiments/economics.md; experiments/protocols/economics_protocol.md",
+   "admissions": [
+    "synthetic in-memory observations",
+    "local Windows clocks",
+    "stipulated payers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Engineering measurement with no mathematical content to integrate."
+  },
+  {
+   "id": "CW-00/learned-ranking-mixed-results",
+   "statement": "INT-02: six-feature linear ranker, 5,400 equal-cap trials; worse than fixed order on held-out cap 4 (111 vs 117/144), better on shifted cap 8 (183 vs 162/216); 0 unsafe certifications.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "documentation/experiments/ranking.md; experiments/protocols/ranking_protocol.md",
+   "admissions": [
+    "synthetic tasks",
+    "train-only fit",
+    "independent action check"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Shows proposal and checking stay separate; empirical, not Omega mathematics."
+  },
+  {
+   "id": "CW-00/checklist-equals-ledger-verdicts",
+   "statement": "INS-04: on 11 frozen cases the interval checklist and executable evaluator both get 2/2 supported, 2/2 refuted, 7/7 abstentions; proof-promotion baseline has 8/9 unsupported acceptances.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "documentation/programme/institution.md:78-86",
+   "admissions": [
+    "frozen fixture suite"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Negative control for proof-promotion; no superiority claim, nothing to port."
+  },
+  {
+   "id": "CW-00/receipt-replay-mutation-detection",
+   "statement": "REC-01: replay detects altered cost, assumptions, branch coverage, action, budget and unjustified exclusion, given a trusted fixture and journal outside the receipt.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "documentation/programme/claims.md:REC-01; institution.md:346-370",
+   "admissions": [
+    "trusted fixture and journal",
+    "no authentication"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Reference implementation behaviour; no general theorem."
+  },
+  {
+   "id": "CW-00/intuition-proposal-hypothesis",
+   "statement": "INT-01: intuition modelled as compressed proposal ranking can lower acquisition cost but unchecked proposals fail after task shift; checked versions return unresolved, never impossible.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/programme/research_core.md:186 (section 7)",
+   "admissions": [
+    "cached ordering stipulated",
+    "16-unit cap declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Working hypothesis; keeps proposal, check and authorization distinct, consistent with Omega."
+  },
+  {
+   "id": "CW-00/genesis-summary-in-manifesto",
+   "statement": "Manifesto 6 summarises Genesis: nothing follows from <> alone; primitive difference needs a two-element carrier, irreflexive relation, witness and protection law; untagged refusal = admission.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/difference_and_experience_manifesto.md:129-141",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-01; DER-09"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Secondary summary of results Omega already holds (DER-01 primitive difference, DER-09 refusal hierarchy)."
+  },
+  {
+   "id": "CW-00/zero-error-capacity-noncomputability",
+   "statement": "Cites Boche-Deppe: Shannon zero-error capacity C0(W) is not Banach-Mazur computable from a computable channel matrix W; graph Shannon capacity from a given graph is left open.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/difference_and_experience_manifesto.md:174-188",
+   "admissions": [
+    "external literature, not checked here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Literature pointer for why exact zero tests must be supplied as discrete witnesses; cite only."
+  },
+  {
+   "id": "CW-00/gauss-bonnet-regge-pedagogy",
+   "statement": "Lesson 1.43-1.46, 1.73-1.76: geodesic triangle angle excess equals integral of K over it; Regge calculus reads curvature from deficit angles at vertices.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/pedagogy/lesson_001/en/001.44_angle_deficit_curvature.md; 001.75_curvature_from_triangles.md",
+   "admissions": [
+    "smooth surface / piecewise-flat background"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-53 (lean4/WitnessedDifference/DiscreteGaussBonnet.lean)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Classical exposition; Omega already has the combinatorial Gauss-Bonnet / Regge deficit split."
+  },
+  {
+   "id": "CW-00/polygon-rigidity-counts",
+   "statement": "Lesson 1.19-1.24, 1.48-1.58: polygon with N vertices and fixed edges has N-3 internal DOF; Maxwell count 2n-e-3 (3n-e-6 in 3D) is necessary not sufficient; Laman characterises 2D.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/pedagogy/lesson_001/en/001.19_n_minus_3_formula.md; 001.48_maxwell_count.md; 001.52_laman_condition.md",
+   "admissions": [
+    "generic embeddings (not stated in source)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Classical rigidity theory with no link to Omega's DAG; pedagogy only (errors listed)."
+  },
+  {
+   "id": "CW-00/triangle-metric-pedagogy",
+   "statement": "Lesson 1 basics: triangle inequality, law of cosines, Heron's formula, 2D cross product as signed area and orientation sign, angle sum pi in the flat case.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "documentation/pedagogy/lesson_001/en/001.09-001.42, 001.55; manim/*.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "education/4_genesis_primitives/primitives/code/simplicial_complex.py (law of cosines, Heron)"
+   },
+   "verdict": "SKIP",
+   "reason": "Standard school geometry; Omega education already computes these; media scripts are rendering only."
+  },
+  {
+   "id": "CW-00/belief-presheaf-cech-obstruction",
+   "statement": "Cognitive-obstruction model: mismatched restrictions of local beliefs on overlaps are read as a nonzero Cech H^1 class; prediction error as curvature of a connection; biases as projections.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "documentation/cognitive_obstruction_modeling.md:20-100",
+   "admissions": [
+    "reasoning manifold M, presheaf of sets B, principal G-bundle: all postulated"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean (proper finite version)"
+   },
+   "verdict": "SKIP",
+   "reason": "Analogy with mathematical errors (see errors list); Omega's sheaf contextuality is the rigorous counterpart."
+  },
+  {
+   "id": "CW-00/sieve-curvature-correlation",
+   "statement": "test_results.md: toy sieve-network simulation reports Pearson r=0.955 between a difference-curvature metric and error-detection rate over 50 perturbation intensities.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "documentation/test_results.md:16",
+   "admissions": [
+    "metric and detection rate both generated from the same exploit-intensity parameter"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Correlation is built into the simulation design; no evidential value for Omega."
+  },
+  {
+   "id": "CW-00/council-fibration-count",
+   "statement": "Council fibration pi:E79->B12: fiber sizes sum to 92, prose decomposition sums to 76, title says 79; the document records the inconsistency as open.",
+   "kind": "audit",
+   "status": "open",
+   "source": "documentation/councils_fibration_projection.md:24-64",
+   "admissions": [
+    "council registry not available"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Organisational map of an agent swarm; 'fibration' is only a surjection; no mathematics for Omega."
+  },
+  {
+   "id": "CW-00/basis-catalogues",
+   "statement": "basis_*.jsonl and universal_morphisms.jsonl: generated concept catalogues (group axioms, AMO physics equations, unification chain triangle->qubit->field, tiered 'morphism' edges).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "documentation/basis_mathematics.jsonl; basis_physics.jsonl; basis_unification_chain.jsonl; basis_cognitive_warfare.jsonl; basis_number_as_universe.jsonl; universal_morphisms.jsonl",
+   "admissions": [
+    "catalogue generator not in this unit; entries are data, not claims"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Bulk generated catalogues with truncated definitions and speculative edges; README says import does not certify them."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Finite action sufficiency on listed carriers",
+   "goal": "Choice-free Lean: a valid policy D->Act exists iff each occupied fiber of Q on List P has a common permitted action; empty-carrier countermodel; full-signature corollary; Helly-2 failure fixture.",
+   "result_ids": [
+    "CW-00/policy-iff-occupied-fibers-common-action",
+    "CW-00/policy-empty-carrier-countermodel",
+    "CW-00/full-signature-impossibility-certificate",
+    "CW-00/pairwise-intersections-miss-triple-conflict",
+    "CW-00/crosswalk-constructive-fiber-restatement-open"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ActionSufficiency.lean",
+    "docs/wdp_action_sufficiency_verification.json",
+    "dag node NEW-A01 (DERIVED)",
+    "dag/derivations/06_wdp/<new>_action_sufficiency.md"
+   ],
+   "dag_attach": [
+    "DER-11",
+    "DER-52",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge",
+    "RetentionAndRefusal"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Extends Omega's factorization criterion from single answers to permitted action sets, the relation needed for any decision without identification; source rev CW@15df75f."
+  },
+  {
+   "title": "Action vs identification minimum on the two-test fixture",
+   "goal": "Lean by decide: on 3 models with t1 (cost 1) and t2 (cost 10), worst-case adaptive cost is 1 for a common action and 11 for identification, over all non-repeating test trees.",
+   "result_ids": [
+    "CW-00/action-cost-1-identification-cost-11"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ActionSufficiency.lean (fixture section) or lean4/WitnessedDifference/ActionAcquisitionFixture.lean",
+    "dag node NEW-A02"
+   ],
+   "dag_attach": [
+    "NEW-A01"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ActionSufficiency (slice 1)"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "A stated minimum with task, comparison class and cost measure showing a task-relative target can be 11x cheaper than identification."
+  },
+  {
+   "title": "Which parities survive retention: evidence vs latest answer",
+   "goal": "Lean by decide on Fin 8: every nonzero parity factors through the three retained bits; a single retained parity determines exactly one nonzero parity (itself).",
+   "result_ids": [
+    "CW-00/evidence-vs-latest-answer-retention",
+    "CW-00/joint-receipts-determine-parity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ParityRetention.lean",
+    "docs/wdp_parity_retention_verification.json",
+    "dag node NEW-A03"
+   ],
+   "dag_attach": [
+    "DER-52",
+    "DER-10"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge",
+    "WitnessedDifference.LocalCompatibility"
+   ],
+   "est_decls": 5,
+   "value": "medium",
+   "why": "Gives the formal core of the longitudinal finding (latest-answer retention forgets capability) without importing the experiment."
+  },
+  {
+   "title": "Minimax witness-acquisition oracle check",
+   "goal": "Independent Python check: reconstruct V(K,T) with explicit no-solution, cross-check against brute-force tree enumeration on all small permission tables, confirm fixture values 1 and 11.",
+   "result_ids": [
+    "CW-00/witness-acquisition-minimax-recurrence",
+    "CW-00/action-cost-1-identification-cost-11"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_action_acquisition_minimax.py",
+    "tests/test_action_acquisition_minimax.py"
+   ],
+   "dag_attach": [
+    "NEW-A01"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "The recurrence's correctness is prose-only in CW; an exhaustive census is the cheap independent evidence."
+  },
+  {
+   "title": "CW programme claim ledger reconciliation",
+   "goal": "Record ACT-01/03, GOV-01, LIM-01 as duplicates of ProposalAdmissionBridge lemmas, ECON-02 as a priced retention note, and the pedagogy/obstruction-model errors, citing CW@15df75f.",
+   "result_ids": [
+    "CW-00/forward-transcript-nonidentifiability",
+    "CW-00/query-iff-fiber-constant",
+    "CW-00/feasibility-not-authority",
+    "CW-00/more-computation-same-evidence",
+    "CW-00/task-switch-retention-option-value",
+    "CW-00/belief-presheaf-cech-obstruction",
+    "CW-00/sieve-curvature-correlation"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/<cw ledger>/claim_registry additions",
+    "research/reviews/<date>-cw-documentation-audit.md"
+   ],
+   "dag_attach": [
+    "TFQ-0626",
+    "DER-11"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents re-integrating results Omega already has and records which imported claims are wrong."
+  }
+ ],
+ "errors_or_overclaims": [
+  "cognitive_obstruction_modeling.md 2.2: one overlap mismatch is not a Cech 1-cocycle; H^1 needs abelian-group or torsor coefficients and the cocycle condition; a presheaf of belief sets has none.",
+  "cognitive_obstruction_modeling.md 4: calls a logical error a 'non-zero coboundary delta sigma' that is detected; coboundaries are cohomologically trivial, so this reverses the meaning of obstruction.",
+  "cognitive_obstruction_modeling.md 3.2: P_conf (keep curvature if 'aligned with prior', else 0) is not a projection on any stated space; 'curvature = prediction error' is asserted, not derived.",
+  "test_results.md: r=0.955 between Delta-Omega and detection rate is induced because both are generated from the same exploit intensity; 'mathematical validation of internal consistency' overclaims.",
+  "councils_fibration_projection.md: '79 councils' decomposes to 76 in prose and the fibers sum to 92; pi is just a surjection, calling it a 'fibration' (with operadic mapping) is an overclaim.",
+  "pedagogy 001.61: log2(10^18)~60 bits per number, then '3 x ~20 bits = ~60 bits'; three such numbers need ~180 bits (~23 bytes), not 'less than 8 bytes'.",
+  "pedagogy 001.51/001.52: 'double banana' is the classic 3D counterexample to 3n-6; used as a 2D Maxwell example, with n=8 (13 edges) in 1.51 and n=6 (9 edges) in 1.52.",
+  "pedagogy 001.52 (and 1.19, 1.48-1.51): Laman's theorem and the N-3 / Maxwell counts are about generic rigidity; stated without 'generic', the iff is false for special embeddings.",
+  "pedagogy 001.01: 'point-space adjunction' F -| G is never given categories, functors or unit/counit; 'reality is the fixed point F(G(Space)) = Space' is not an adjunction property.",
+  "pedagogy 001.81: 'two phases plus normalization gives a triangle' has no mathematical content; a pure qubit has 2 real parameters on S^2, not a triangle.",
+  "basis_physics.jsonl BEC record: T_c = (n/zeta(3/2))^(2/3) hbar^2/(2 pi m k_B) puts 2 pi in the denominator; correct is 2 pi hbar^2/(m k_B) (n/zeta(3/2))^(2/3), off by (2 pi)^2.",
+  "universal_morphisms.jsonl: several distinct edges share the label 'Forms/Ideas -> Participatory' for different targets (e.g. Virtue Ethics); labels do not match their source/target.",
+  "programme/research_core.md section 9: 'Anomalon/Bolin, which IS the Omega Engine' is an ownership claim, not a result; Omega Codex is a separate repo and nothing here is integrated into it.",
+  "CW Lean policy_iff_fibers/query_iff_fibers use Classical.choice (claims.md: propext, Classical.choice, Quot.sound); they cannot be ported unchanged under Omega's choice-free core convention."
+ ]
+}

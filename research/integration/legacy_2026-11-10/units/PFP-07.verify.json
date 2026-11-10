@@ -1,0 +1,27 @@
+{
+ "unit": "PFP-07",
+ "checked": 20,
+ "corrections": [
+  {"id": "PFP-07/diamond-cut-vs-chord-holonomy", "field": "omega_counterpart", "old": "DER-64 (MarkedGaugeTransport.lean); LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0", "new": "add archival copy research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage3_diamond_coboundary_vs_chord_holonomy_eq (not integrated)", "evidence": "Omega already holds the source Lean; it hardcodes trees as 3*3-1 and holonomy as literals, so all-tree non-descent is unproved there. INTEGRATE_LEAN stands."},
+  {"id": "PFP-07/diamond-cut-vs-chord-holonomy", "field": "status", "old": "python_checked", "new": "python_checked (arithmetic only; shipped stage fn raises FileNotFoundError at 8050c66)", "evidence": "derive_stage_03 calls load_coupled_native_rust_and_lean4_witnesses, reading engine/crates_rs/... absent at 8050c66. Independent recheck: 8 trees, 8 obstructed."},
+  {"id": "PFP-07/s3-swap-commutator-cubic", "field": "omega_counterpart", "old": "none", "new": "atlas_path research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage4_d3_swap_commutator_and_cyclotomic_w0_eq (archival, not integrated)", "evidence": "Mapper's 'no S3 commutator in Omega' missed the research/ copy; it proves K, tr K=0, K^3+3K=0, Phi3 on W0 by decide. Verdict stays INTEGRATE_LEAN."},
+  {"id": "PFP-07/s3-swap-commutator-cubic", "field": "status", "old": "python_checked", "new": "python_checked (arithmetic only; stage fn crashes at 8050c66); lean_proved in PFP ops/lean4 copy", "evidence": "Same missing Rust paths; Lean file lives at ops/lean4/quantum_mechanics/, not the lean4/ path the Python binds."},
+  {"id": "PFP-07/swap-projector-char2-boundary", "field": "omega_counterpart", "old": "none", "new": "atlas_path .../anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage2_d2_collision_tagging_and_swap_projectors_eq (pPlus2/pMinus2; archival)", "evidence": "Scaled projectors 2P+,2P- with zero defects are in Omega's research copy; the char-2 boundary is not there. INTEGRATE_LEAN stands for the char-2 part."},
+  {"id": "PFP-07/prism-d2xd3-projectors-twist", "field": "omega_counterpart", "old": "none", "new": "atlas_path .../anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean:stage5_d2_x_d3_four_sector_ranks_and_j23_cubic (archival)", "evidence": "Research copy has ranks (1,1,2,2) and J^3+3J=0; 75 trees confirmed independently. Port belongs with PFP-11 slice."},
+  {"id": "PFP-07/declared-family-acceptance", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_DOC", "evidence": "AGENTS.md:21 covers minima/lower bounds only, not acceptance relative to a declared family; L57-research-00/fixed-family-cheap has omega kind none (not in Omega)."},
+  {"id": "PFP-07/axiom-allowlist-pattern", "field": "omega_counterpart", "old": "kind lean_decl", "new": "kind doc (Python check): code/python/src/wdp/standalone_calculi/axiom_auditor.py:ALLOWED_AXIOMS", "evidence": "The counterpart is a Python auditor, not a Lean declaration. DUPLICATE stands."}
+ ],
+ "slice_notes": [
+  {"title": "Correct DER-51 text: repair quotient Q1 vs first cohomology H1", "keep": true, "note": "Confirmed: DER-51 title says 'H^1 = C^1/im(d0)', Obstruction.lean:26 Q1, :66 H1 subtype. Real write-up path: dag/derivations/06_wdp/der_51_wdp_obstruction_cohomology_and_weak_strong_duality.md."},
+  {"title": "Relational S3 and diamond fixtures in core Lean", "keep": true, "note": "Target 'DAG node DER-95' breaks the DAG id rule; use NEW-A01. Must prove all-tree non-descent (research copy hardcodes 3*3-1). Merge with PFP-11 slice; cite research copy."},
+  {"title": "Claim-scope vs receipt check over DAG nodes", "keep": true, "note": "Paths free, deps exist. Valid finding: DAG claims 'zero Classical.choice' while axiom_auditor allows it. Operational check only; no formal claim."},
+  {"title": "Reporting rules ledger: denominators, initial information, baselines", "keep": true, "note": "No Omega counterpart found; path free. Add declared-family-acceptance (now INTEGRATE_DOC) to this ledger."},
+  {"title": "Planar coloured substitution associativity in core Lean", "keep": true, "note": "No operad in Omega lean4; path free; DER-31 exists. Low value, no consumer: defer until requested."}
+ ],
+ "new_errors_or_overclaims": [
+  "Every derive_stage_0N in genesis_relational_derivation.py calls load_coupled_native_rust_and_lean4_witnesses, which reads engine/crates_rs/... and lean4/quantum_mechanics/... absent at 8050c66 (Lean is at ops/lean4/), so the workflow raises FileNotFoundError.",
+  "CoupledRelationalProjectors.lean stage3 'proves' 8 spanning trees as the literal 3*3-1 and the holonomy as literal sums: an rfl/decide check on a summary tuple, not a theorem about the diamond graph.",
+  "Mapper's 'no Omega counterpart' for stages 2-5 missed Omega's archival copy research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean; it is not integrated, but it must be cited.",
+  "Map slice target 'DAG node DER-95' breaks MAP_BRIEF's DAG id rule (wave 2 owns DER-95+); use NEW-Axx placeholders."
+ ]
+}

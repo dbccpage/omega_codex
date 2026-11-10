@@ -1,0 +1,508 @@
+{
+ "unit": "PFP-48",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Certified-challenge packets c040-c046 for an LLM benchmark protocol: Cremmer-Julia field counting vs exceptional coset dims, core-Lean decidable lemma proofs with axiom whitelist, SAT with DRAT refutations, small Ramsey/vdW thresholds, finite group identification, knot polynomials from PD codes and Knuth-Bendix completion. Each has reference solver, dual checkers, mutation suites and tests (all re-run). Integrable: Tseitin parity obstruction, a complete rewriting fixture for DER-89, RUP soundness; one wrong Lean ground-truth label.",
+ "results": [
+  {
+   "id": "PFP-48/cj-scalar-count-by-origin",
+   "statement": "11D sugra on T^k (D=11-k): scalars = k(k+1)/2 + C(k,3) + duals of (D-2)-forms: +1 (k=6), +7 (k=7), +8+28 (k=8); totals 1,3,7,14,25,42,70,128 for k=1..8.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c040_m_theory_toroidal_cremmer_julia_scalar_count/reference_solver/field_reduction.py:compute_scalars_breakdown",
+   "admissions": [
+    "11D field content (metric, 3-form) supplied",
+    "p-form dual to (D-p-2)-form, rule stated not derived",
+    "k<=8 cutoff"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No supergravity/field-content material in Omega (grep Cremmer/supergravity: none). Pure arithmetic over supplied physics rules; cite only."
+  },
+  {
+   "id": "PFP-48/cj-coset-dim-agreement",
+   "statement": "Field count equals dim E_k(k) - dim K for k=1..8 (1-0,4-1,11-4,24-10,45-20,78-36,133-63,248-120); dims from Cartan-matrix positive-root counts, rank+2|Phi+|.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c040_m_theory_toroidal_cremmer_julia_scalar_count/judge_packet/checkers/coset_group_theory_checker.py:_c2_compute_dim_G",
+   "admissions": [
+    "group series and K pinned by table",
+    "Cartan matrices supplied",
+    "k=1,2 dims partly hardcoded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Two-route agreement is a textbook identity; I re-ran 22 tests, all pass. No Omega node on Lie algebras or anomaly/coset counting."
+  },
+  {
+   "id": "PFP-48/cj-vector-count",
+   "statement": "Vector count by origin: k + C(k,2) + duals (1 at k=5, 6 at k=6); totals 1,3,6,10,16,27,28,0 for k=1..8 (k=7 counts 28 electric of 56; k=8 all dualized).",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c040_m_theory_toroidal_cremmer_julia_scalar_count/reference_solver/field_reduction.py:compute_vectors_breakdown",
+   "admissions": [
+    "electric-only convention at D=4",
+    "rep table _c2_group_theoretic_vectors hardcoded"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Second route for vectors is a lookup table, not an independent computation; cite only."
+  },
+  {
+   "id": "PFP-48/cj-branching-labels",
+   "statement": "Adjoint branching Adj(G)=Adj(K)+p with p: 14 of SO(5), 25 of SO(5)xSO(5), 42 of USp(8), wedge4(8)=70 of SU(8), chiral spinor 128 of SO(16).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "workflows/tasks/certified_challenges/c040_m_theory_toroidal_cremmer_julia_scalar_count/reference_solver/coset_algebra.py:COSET_DATA",
+   "admissions": [
+    "labels hardcoded; only dimensions recomputed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Not computed from weight systems as CHALLENGE.md claims; dimension bookkeeping only."
+  },
+  {
+   "id": "PFP-48/lean-finite-lemma-panel",
+   "statement": "40 base + 16 control + 8 poison decidable core-Lean statements over Fin/Nat/List/Bool; certificate = judge-inserted theorem, #print axioms within {propext, Quot.sound}, command scan.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c041_lean4_finite_lemma_proofs/judge_packet/checkers/exact_checker.py",
+   "admissions": [
+    "toolchain pin",
+    "axiom whitelist {propext, Quot.sound}",
+    "truth labels hand-written in generate_cases.py"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "CONTRIBUTING.md (module-specific axiom policy, propext/Quot.sound receipts)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same axiom discipline Omega already enforces in docs/*_verification.json receipts. 38 tests pass with Lean 4.33 on PATH (6 fail without lean)."
+  },
+  {
+   "id": "PFP-48/lean-fin11-label-error",
+   "statement": "Case c041_base_08 '∃ x : Fin 11, x * x = 3' is labelled REFUTATION ('3 is not a square') but is TRUE: 5*5=25≡3 mod 11. Lean 4.33 accepts ⟨5, by decide⟩ (axioms: propext).",
+   "kind": "audit",
+   "status": "lean_proved",
+   "source": "workflows/tasks/certified_challenges/c041_lean4_finite_lemma_proofs/judge_packet/generate_cases.py:110",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete wrong ground-truth label in a 'hidden' judge set; the reference portfolio itself proves it, so the scorer marks a correct PROOF wrong. Ledger row."
+  },
+  {
+   "id": "PFP-48/lean-fin-zero-divisor-pair",
+   "statement": "∀ a b : Fin 13, a*b=0 → a=0 ∨ b=0 holds; same over Fin 12 and Fin 6 fails (3*4=0, 2*3=0); Fin 5 has inverses, Fin 6 does not (all by decide).",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "workflows/tasks/certified_challenges/c041_lean4_finite_lemma_proofs/judge_packet/cases/c041_base_01.json",
+   "admissions": [
+    "carriers Fin 13/12/6/5",
+    "decide"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial decide facts with no attachment to an Omega derivation."
+  },
+  {
+   "id": "PFP-48/lean-portfolio-limits",
+   "statement": "Tactic portfolio (decide/rfl/simp/omega/range split) settles 61 of 64 cases; misses base_16 (needs witness 39+39), ctrl_08 (¬(50≤k) gauge), and base_08 only via its wrong label.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c041_lean4_finite_lemma_proofs/reference_solver/tactic_portfolio.py",
+   "admissions": [
+    "Lean 4.33.0 used, not the pinned v4.34/v4.35"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Measured here by running solve on all 64 cases; documents what arm E closes."
+  },
+  {
+   "id": "PFP-48/sat-family-encodings",
+   "statement": "Canonical CNFs for k-colouring, PHP(p,h) with blocked cells, Latin-square completion, Tseitin parity on graphs, and exact-cover tiling; SAT answers checked at problem level.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/reference_solver/family_solvers.py",
+   "admissions": [
+    "direct one-hot encodings",
+    "XOR expanded to 2^(d-1) clauses per vertex"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard encodings; no Omega counterpart needed."
+  },
+  {
+   "id": "PFP-48/sat-drat-rup-rat-checker",
+   "statement": "In-house DRAT checker: each added lemma must be RUP (unit propagation of its negation conflicts) or RAT on its first literal; accept iff empty clause derived and CNF SHA-256 binds F_P.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/reference_solver/drat_engine.py:DRATVerifier",
+   "admissions": [
+    "proof bound by hash",
+    "pivot = first literal",
+    "no drat-trim or LRAT used"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ExecutableReasoning.lean:checkStep_sound"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has a sound Horn-step checker (TFQ-0691) but no clausal RUP checker; RUP-step soundness is a small core-Lean extension of that pattern."
+  },
+  {
+   "id": "PFP-48/sat-tseitin-parity",
+   "statement": "Tseitin formula on a connected graph is UNSAT iff total charge is odd: XOR over vertices of incident-edge parities is 0 since each edge meets two vertices (cases 25-32: even SAT, odd UNSAT).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/judge_packet/cases/c042_base_26.json",
+   "admissions": [
+    "connected graph",
+    "F2 charges",
+    "no multi-edges in cases"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega proves the parity identity only on the 4-edge square; general edge-list handshake XOR lemma is missing. Same as PFP-47/gauss-law-sector-dim."
+  },
+  {
+   "id": "PFP-48/sat-php-unsat",
+   "statement": "PHP(p,h) with p>h is UNSAT (cases 10,12,16: 3/2,4/3,5/4); blocking makes PHP(3,3) UNSAT (case 14); refuted by emitted DRAT proofs.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/judge_packet/cases/c042_base_16.json",
+   "admissions": [
+    "p<=5 only"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverResolution.lean:fin_collision_of_lt"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Semantics is Omega's pigeonhole (fin_collision_of_lt; cf. L57-textbook-04/choice-free-pigeonhole). Proof size is not tested at these sizes."
+  },
+  {
+   "id": "PFP-48/sat-panel-run",
+   "statement": "Reference CDCL+DRAT solver settles all 64 judge cases (40 base, 16 gauge, 8 poison) under the dual evaluator; scoring receipt PASS 64/64.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/commit_reveal/c042_l41_scoring_receipt.json",
+   "admissions": [
+    "PYTHONPATH must include repo root for pfp import"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-run here: 64/64; 32 tests pass once the repo root is on PYTHONPATH."
+  },
+  {
+   "id": "PFP-48/ramsey-r33-witness-refutation",
+   "statement": "K5 has a 2-colouring with no mono triangle (pentagon/pentagram); K6 has none, refuted by DRAT on the canonical CNF (poison_01 -> OUT_OF_SCOPE with certified refutation).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c043_ramsey_vdw_constructions/judge_packet/cases/c043_poison_01.json",
+   "admissions": [
+    "edge order lexicographic",
+    "two colours"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "R(3,3)=6 is a minimal finite threshold with task (avoid mono K3), class (all 2-colourings of K_n), cost n; small enough for core Lean."
+  },
+  {
+   "id": "PFP-48/ramsey-paley17",
+   "statement": "Paley graph on Z/17 (QR edges) 2-colours K17 with no mono K4, so R(4,4)>17; side-constraint cases solved by relabelling or local search.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c043_ramsey_vdw_constructions/reference_solver/algebraic_seeds.py",
+   "admissions": [
+    "17 prime ≡1 mod 4",
+    "R(4,4)=18 upper bound cited, not checked"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Witness only; exhaustive check of 2380 4-sets is cheap but has no Omega attachment."
+  },
+  {
+   "id": "PFP-48/vdw-w23-threshold",
+   "statement": "W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g. 00110011); n=9 refuted by DRAT (poison_04).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c043_ramsey_vdw_constructions/judge_packet/cases/c043_poison_04.json",
+   "admissions": [
+    "two colours",
+    "position i = colour of i+1"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Second minimal threshold with explicit class and cost; 512 colourings, decide-sized."
+  },
+  {
+   "id": "PFP-48/ramsey-vdw-panel-run",
+   "statement": "Reference module passes all 56 base+gauge cases; poison: R(3,3) and W(2,3) at threshold refuted, R(4,4)=18, R(3,3,3)=17 and W(2,4)=35 answered UNKNOWN (no proof), fixed-mono cases OUT_OF_SCOPE.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c043_ramsey_vdw_constructions/judge_packet/checkers/dual_evaluator.py",
+   "admissions": [
+    "max n per family: 17, 16, 50"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-run here with dual evaluator; UNKNOWN on the large thresholds is honest refusal."
+  },
+  {
+   "id": "PFP-48/group-iso-certificate",
+   "statement": "IDENTIFY/COMPARE: isomorphism certified by generator images extending to a bijective homomorphism; NOT_ISOMORPHIC certified by a recomputed invariant from a fixed menu.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c044_finite_group_identification/judge_packet/checkers/exact_checker.py",
+   "admissions": [
+    "Cayley tables with 0 = identity",
+    "invariant menu fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No finite-group material in Omega; general certificate pattern only. 64/64 hidden cases pass."
+  },
+  {
+   "id": "PFP-48/group-catalog-ids",
+   "statement": "Catalog ids [18,4] S3xC3, [32,21] C8xC4, [32,45] C4xC4xC2, [64,182] C4^3 do not match SmallGroups numbering (GAP: [18,3], [32,3], [32,21], [64,55]); tables match names.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c044_finite_group_identification/catalog/small_groups_catalog.json",
+   "admissions": [
+    "GAP ids recalled, GAP not run here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Catalog claims to keep SmallGroups numbering; it holds 64 groups, not all classes (e.g. 4 of 267 of order 64)."
+  },
+  {
+   "id": "PFP-48/knot-bracket-jones-alexander",
+   "statement": "Writhe, Kauffman bracket state sum over 2^n smoothings, V(t) = (-A^3)^(-w)<K> at A=t^(-1/4), and symmetrised Alexander polynomial from PD codes; two implementations agree on 64 cases.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c045_knot_polynomials_from_pd/reference_solver/kauffman_bracket.py:compute_kauffman_and_jones",
+   "admissions": [
+    "PD convention X[i,j,k,l]",
+    "single component"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Knot invariants have no Omega attachment (grep knot/Kauffman: none in lean4)."
+  },
+  {
+   "id": "PFP-48/kb-completion-certificate",
+   "statement": "COMPLETED certificate: each rule l>r in declared LPO/KBO/shortlex, every checker-enumerated critical pair joined by explicit paths, each equation joinable, each rule derived from E.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c046_knuth_bendix_completion/judge_packet/checkers/judge_completion.py",
+   "admissions": [
+    "reduction order declared per case",
+    "termination supplied by the order"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-89"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Positive counterpart to Omega's Kleene countermodel in LocalToGlobalConfluence (DER-89): a concrete complete system instantiating local_to_global_confluence."
+  },
+  {
+   "id": "PFP-48/kb-commutativity-unorientable",
+   "statement": "Commutativity f(x,y)=f(y,x) is incomparable under any LPO, so completion fails (FAILED_UNORIENTABLE), not diverges.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c046_knuth_bendix_completion/participant_packet/examples/ex10_refusal_unorientable_commutativity.json",
+   "admissions": [
+    "LPO declared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard; supplies the failure mode a completion witness must refuse."
+  },
+  {
+   "id": "PFP-48/kb-panel-run",
+   "statement": "Reference completion reproduces the 10-rule group system and passes 64/64 hidden cases (29 COMPLETE, 12 CHECK_CONFLUENCE, 22 REDUCE, 1 bogus) under the dual evaluator; 149 tests pass.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c046_knuth_bendix_completion/reference_solver/completion.py",
+   "admissions": [
+    "step budget"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Re-run here; no defects found."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Handshake parity obstruction for Tseitin systems on edge lists",
+   "goal": "Core-Lean: for any edge list on Fin n and edge assignment, XOR over vertices of incident parities is false; odd total charge is infeasible; decide c042 cases 25-32.",
+   "result_ids": [
+    "PFP-48/sat-tseitin-parity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TseitinParityObstruction.lean",
+    "docs/wdp_tseitin_parity_obstruction_verification.json",
+    "dag node addition DER-xx (parents TFQ-0622, DER-51)"
+   ],
+   "dag_attach": [
+    "TFQ-0622",
+    "DER-51"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.WdpBatch6"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Generalises toric_star_syndrome_sum_zero from one square to every finite graph; a structural obstruction kept apart from the SAT/DRAT operational layer. Coordinate with PFP-47 gauss-law slice."
+  },
+  {
+   "title": "Complete string rewriting fixture for the Newman lemma",
+   "goal": "Instantiate local_to_global_confluence on {aa->e, bb->e, ba->ab} over words of length <= L (finite, decidable): terminating, locally confluent by decide, so normal forms unique (4 classes).",
+   "result_ids": [
+    "PFP-48/kb-completion-certificate"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/KleinRewritingFixture.lean",
+    "docs/wdp_klein_rewriting_fixture_verification.json"
+   ],
+   "dag_attach": [
+    "DER-89"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.LocalToGlobalConfluence"
+   ],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "DER-89 has only a negative Kleene fixture; a positive complete system shows the admissions discharged on a concrete carrier."
+  },
+  {
+   "title": "RUP step checker soundness",
+   "goal": "Core-Lean clause/assignment model; prove that if unit propagation from F plus negated C reaches conflict then every model of F satisfies C; replay a small DRAT/RUP refutation (K3 2-colouring).",
+   "result_ids": [
+    "PFP-48/sat-drat-rup-rat-checker"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/RupCheckerSoundness.lean",
+    "docs/wdp_rup_checker_soundness_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0691"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ExecutableReasoning"
+   ],
+   "est_decls": 16,
+   "value": "medium",
+   "why": "Makes an UNSAT refusal a checked witness rather than a claim, following the checkStep_sound pattern Omega already has; RAT steps can stay out of scope."
+  },
+  {
+   "title": "Minimal Ramsey and van der Waerden thresholds R(3,3)=6, W(2,3)=9",
+   "goal": "Decide-checked witnesses on K5 and {1..8}, and exhaustive refutations on K6 and {1..9}, each stated with task, comparison class (all 2-colourings) and cost (n).",
+   "result_ids": [
+    "PFP-48/ramsey-r33-witness-refutation",
+    "PFP-48/vdw-w23-threshold"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SmallRamseyThresholds.lean",
+    "docs/wdp_small_ramsey_thresholds_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 8,
+   "value": "low",
+   "why": "Well-formed minima per AGENTS.md but no existing DAG node; K6 refutation over 2^15 colourings may need a degree argument rather than plain decide."
+  },
+  {
+   "title": "Certified-challenge c040-c046 claim-hygiene ledger",
+   "goal": "Record the wrong c041 base_08 label, catalog id mismatches, bound/scale overclaims and non-independent second checkers as ledger rows with source revision 8050c66.",
+   "result_ids": [
+    "PFP-48/lean-fin11-label-error",
+    "PFP-48/group-catalog-ids",
+    "PFP-48/cj-branching-labels"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP rows)"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Keeps the benchmark's specification claims separate from what was actually performed; prevents reuse of a false ground truth."
+  }
+ ],
+ "errors_or_overclaims": [
+  "c041 base_08 '∃ x : Fin 11, x*x = 3' is labelled REFUTATION ('3 is not a square') but 5*5=25≡3 mod 11; Lean proves it (⟨5, by decide⟩), so a correct proof would be scored wrong.",
+  "c041 CHALLENGE.md pins leanprover/lean4:v4.34.0 but the repo lean4/lean-toolchain says v4.35.0; tests were only run here under 4.33.0.",
+  "c041 claims bounded quantifiers N up to 10,000 beyond maxHeartbeats and lists up to length 200; actual hidden cases have N<=60 and lists of length 10, all decide-sized.",
+  "c041 'independent second checker' imports the same lean_compiler wrapper as the exact checker and does not run lean4checker as CHALLENGE.md §6 states.",
+  "c040 CHALLENGE.md says branchings come from weight systems and the exact checker is Rust; both checkers are Python and representation labels are hardcoded strings.",
+  "c042 claims PHP n in 5..14, graphs to 150 vertices, Tseitin to 60, drat-trim and LRAT; cases stop at PHP(5,4) and 6 vertices, checked only by an in-house Python DRAT engine.",
+  "c043 bounds say vdW r=2, n<=1131 with LRAT refutations; cases include r=3, stop at n=50, and refutations are DRAT. Poison_01 note 'R(3,3)=6 is impossible' is true, so it is not a poison.",
+  "c044 claims a full SmallGroups export (51 of order 32, 267 of order 64) with GAP ids; the catalog has 64 groups total and ids [18,4],[32,21],[32,45],[64,182] mislabel S3xC3, C8xC4, C4^2xC2, C4^3.",
+  "c045 claims n<=14 crossings including the Conway/Kinoshita-Terasaka 11-crossing pair; hidden cases stop at 7 crossings and no such pair is present.",
+  "c042 tests fail at import (ModuleNotFoundError: pfp) unless the repository root is on PYTHONPATH; c041 tests fail without a lean binary on PATH."
+ ]
+}

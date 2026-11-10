@@ -1,0 +1,18 @@
+{"unit": "PFP-00", "checked": 24,
+ "corrections": [
+  {"id": "PFP-00/filled-face-not-cocycle", "field": "omega_counterpart", "old": "lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant", "new": "lean4/LocalGlobalObstruction.lean:triangle_int_exact_iff (with d1SignedCycInt_residual_invariant)", "evidence": "The cited decl only proves that d1 is gauge invariant. triangle_int_exact_iff (d1 h = 0 iff h is exact on the filled triangle) is the statement that a cochain with d1 c != 0 has no class."},
+  {"id": "PFP-00/cost-measure-changes-winner", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega has only the AGENTS.md rule and a different fixture (WdpBatch8, 111 candidates). The cited registry entry H3V-04/additions-not-round-20 is itself INTEGRATE_LEAN, not a duplicate."},
+  {"id": "PFP-00/unit-cycle-phi1-scope", "field": "omega_counterpart", "old": "none", "new": "partial: lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal", "evidence": "Generic weak duality and certificate optimality over any edge List already exist. Only the n-cycle instance and the attaining potential are missing, so the verdict stays INTEGRATE_LEAN."},
+  {"id": "PFP-00/retained-mass-conditioning", "field": "omega_counterpart", "old": "atlas_path research/recovered_sources/.../TokenFrontier.lean", "new": "doc (archival, not integrated) research/recovered_sources/external_sources/anomalon/lean4/TokenFrontier.lean", "evidence": "The path is under research/recovered_sources, not atlas/. The file header says it does not connect mass to a finite sum or prove normalisation."}
+ ],
+ "slice_notes": [
+  {"title": "Unit-weight n-cycle L1 obstruction equals |circulation|", "keep": true, "note": "Valid; no path collision. Reuse Obstruction.lean dual_certificate_lower_bound/matching_certificate_is_optimal; est_decls drops. 'DER-next' breaks the id rule: use NEW-A01."},
+  {"title": "Retained-mass normalisation and zero-mass refusal", "keep": true, "note": "No collision; core-only Nat arithmetic is feasible. The DER-45 attachment (token supply admission floor) is loose. Label it an operational specification, not a result about language models."},
+  {"title": "Ledger note: PFP beginner curriculum counterparts and errors", "keep": true, "note": "Path is free. Apply this verify's corrections: cost-measure is REFERENCE, filled-face cites triangle_int_exact_iff. Cite commit 8050c66."},
+  {"title": "Grammar 000 packet round-trip and unique readability", "keep": false, "note": "No DAG node or Omega module needs it, and the mapper says to take it only if Omega formalises mark syntax. Defer: it fails the smallest-useful-piece test."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map slice 1 target_paths says 'dag node addition (DER-next)'; the DAG id rule requires a placeholder such as NEW-A01.",
+  "Map slice 1 lists only CycleQuotient and LocalGlobalObstruction as dependencies and misses the generic L1 duality in WitnessedDifference/Obstruction.lean (DER-51), which already gives the n-cycle lower bound.",
+  "boundary-squared-zero is a DUPLICATE only in dual form: Omega proves the cochain identity d1(d0 f)=0 (Cochain.triangle_d1_d0), not the chain boundary d1 o d2 = 0. Accepted, but the ledger should say so."
+ ]}

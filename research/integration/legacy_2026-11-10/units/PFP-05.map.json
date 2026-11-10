@@ -1,0 +1,885 @@
+{
+ "unit": "PFP-05",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Symbol Game education estate: a 10-chapter maths spine (difference/cuts, cochains, L1 obstruction and LP duality, L1 vs Hodge representatives, observers, lift contracts, zeta/Ihara quarantine) and application notes (MUB, Regge, higher cochains, decoding, immune system). Also an obligations register, 101 unbacked level specifications and LLM challenge benchmarks. Most maths is already in Omega. New: the C4 certificate and unit-cycle minimizer set, inclusion-minimal vs minimum, degree-3 duality, D2 rigidity, and a cup identity.",
+ "results": [
+  {
+   "id": "PFP-05/c4-certificate-phi1-3",
+   "statement": "Oriented 4-cycle edges 01,12,23,03, c=(2,-3,5,7): potential (0,2,-1,4) leaves residual (0,0,0,3); dual (-1,-1,-1,1) conserves with |w|<=1 and <w,c>=3, so Phi1=3.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/10_finite_qm_certificate_scope.md:Worked example",
+   "admissions": [
+    "unit weights",
+    "declared orientation of edge 03",
+    "rational carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality, matching_objective_lower_bound; lean4/WitnessedDifference/WdpBatch9.lean:hol4_d0_zero"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has general LP weak duality and 4-cycle holonomy invariance, but no closed C4 L1 certificate; fixture for the unit-cycle Phi1=|circ| slice."
+  },
+  {
+   "id": "PFP-05/c4-face-gamma2-equals-phi1-here",
+   "statement": "Declaring face 01+12+23-03 gives d1=(1,1,1,-1), d1 d0=0, d1 c=-3, Gamma2=3; Phi1=Gamma2 on this fixture only, not a general identity; without the face Gamma2=0 but Phi1=3.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/10_finite_qm_certificate_scope.md:Face signs and the limit of repair",
+   "admissions": [
+    "declared 2-cell",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean (DER-54 window trichotomy); lean4/LocalGlobalObstruction.lean:d1SignedCycInt_residual_invariant"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Face-declared vs face-free comparison is new as a 4-cycle fixture; fold into the unit-cycle slice as a two-carrier decide check."
+  },
+  {
+   "id": "PFP-05/coboundary-subtraction-preserves-phi1",
+   "statement": "For r=c-d0 a: min_b ||r-d0 b||_1 = min_u ||c-d0 u||_1 and d1 r = d1 c, so exact repair concentrates the residual but cannot lower Phi1 or Gamma2.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/rewriting/finite_qm_residual_repair.md:Why exact repair cannot erase this optimum",
+   "admissions": [
+    "fixed carrier",
+    "fixed norm"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-51 (lean4/WitnessedDifference/Obstruction.lean:kappa_well_defined); DER-71 (BalancePreservingEdits.lean)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Quotient-level well-definedness of Phi1 and coboundary perturbation invariance are DER-51/DER-71."
+  },
+  {
+   "id": "PFP-05/zero-dual-gap",
+   "statement": "Zero dual is feasible with bound 0 against achieved cost 3: feasibility without matching objective certifies nothing; (-1,-1,-1,0) fails conservation at vertices 0 and 3.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "education/004_oepfp/rewriting/finite_qm_residual_repair.md:Hear the zero dual",
+   "admissions": [
+    "C4 fixture"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:matching_objective_lower_bound"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Two negative decide cases (gap 3, infeasible dual) belong in the C4 certificate module."
+  },
+  {
+   "id": "PFP-05/observation-change-is-new-task",
+   "statement": "Changing the direct observation 7 to 4 gives d1 c'=0, Phi1'=0: a different input, not a repair of the original task (which keeps Phi1=Gamma2=3).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/rewriting/finite_qm_residual_repair.md:Four operations with different obligations",
+   "admissions": [
+    "C4 fixture"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (operational specification vs performed witnessing)"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful ledger distinction (representation vs witness replacement vs coboundary subtraction vs input change); doc row only."
+  },
+  {
+   "id": "PFP-05/unit-3cycle-minimizer-simplex",
+   "statement": "Unit 3-cycle, c=(1/3,1/3,1/3): Phi1=1 and the minimizer set is exactly {x>=0, x1+x2+x3=1}; minimizers need be neither unique, sparse nor integral.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/04_math_minimal_representatives_and_hodge.md:2.1",
+   "admissions": [
+    "unit weights",
+    "rational carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained (value only, no minimizer-set characterisation)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega proves the value, not the minimizer set; on a unit cycle, x in the coset is L1-minimal iff all coordinates share the circulation's sign."
+  },
+  {
+   "id": "PFP-05/dual-unique-primal-not",
+   "statement": "On the same 3-cycle the normalised optimal dual (1,1,1) is unique while primal minimizers form a 2-simplex.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/04_math_minimal_representatives_and_hodge.md:3.3",
+   "admissions": [
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small addition to the unit-cycle slice; Omega has the certificate but not the uniqueness contrast."
+  },
+  {
+   "id": "PFP-05/pi1-lex-sparsity-selector",
+   "statement": "Selector Pi1: among L1 minimizers take max zero count, enumerate faces F_Z, lex-min each; on the 3-cycle with order (ab,bc,ca) Pi1=(0,0,1); order is declared policy.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/04_math_minimal_representatives_and_hodge.md:3.1-3.2",
+   "admissions": [
+    "edge order",
+    "exact LP over Q",
+    "finite face enumeration"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:canonical_minimizer_elimination (different selector)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Deterministic tie-break is a policy, not mathematics; a small exact check of the 3-cycle answer and order dependence suffices."
+  },
+  {
+   "id": "PFP-05/harmonic-projection-leaves-coset",
+   "statement": "Filled triangle, c=(1,1,1): H^1=0 so harmonic projection gives 0, which is not in c+im d0; the least-squares representative is c itself (coexact, beta=1).",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/04_math_minimal_representatives_and_hodge.md:1",
+   "admissions": [
+    "unit inner product",
+    "declared 2-cell"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0, triangle_int_exact_iff; lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "0 in c+im d0 iff c in im d0, refuted by oq02_vortex_not_in_im_d0; the L2 numerics add nothing formal."
+  },
+  {
+   "id": "PFP-05/hodge-decomposition-prose",
+   "statement": "Discrete Hodge decomposition C^1 = im d0 (+) H^1 (+) im d1* and Delta_1 = d0 d0* + d1* d1 over Q with declared inner product.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/04_math_minimal_representatives_and_hodge.md:4",
+   "admissions": [
+    "inner product weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard linear algebra; Omega has no Hodge module and none is needed for L1 obstruction work."
+  },
+  {
+   "id": "PFP-05/lp-three-condition-optimality",
+   "statement": "Exact optimality needs primal feasibility, dual feasibility (d0^T y=0, |y_e|<=w_e) and zero gap; matching printed numbers alone are not a certificate.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/03_math_obstruction_mass_duality_and_exact_lp.md:3,5",
+   "admissions": [
+    "rational arithmetic"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality, matching_objective_lower_bound; lean4/ProjectionObstruction/DualWitness/WeakDuality.lean:weak_duality_bound"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves weak duality and the matching-objective certificate."
+  },
+  {
+   "id": "PFP-05/d2-oriented-rigid",
+   "statement": "Directed cut D2 on Bool (false->true): every endomap preserving and reflecting D2 is the identity, while negation is an automorphism of the symmetric link S2.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/math/01_math_difference_cuts_and_rigidity.md:5 (oriented_rigid, swap_is_S2_automorphism)",
+   "admissions": [
+    "carrier Bool",
+    "declared orientation"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:counterpart_unique, swap_preserves_relation (S2 side only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "S2 symmetry is in Omega; D2 rigidity is not. Proof lives in papers/pfp/004_.../lean4/SnTower.lean; doc link to lean4/SnTower.lean is broken."
+  },
+  {
+   "id": "PFP-05/irrefl-witness-and-subsingleton",
+   "statement": "Irreflexive r with r a b gives a != b; a subsingleton carrier admits no witness; any swap-invariant Bool classifier is constant.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "education/004_oepfp/math/01_math_difference_cuts_and_rigidity.md:5",
+   "admissions": [
+    "carrier Bool"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:irrefl_witness_ne, no_invariant_unary_separator; lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean:no_cut_on_subsingleton"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "All three are DER-01/DER-45 declarations."
+  },
+  {
+   "id": "PFP-05/sg-l0-graph-non-determination",
+   "statement": "One marked occurrence expands over Bool both to the empty edge relation and to {(true,true)}: the bare primitive does not determine graph structure.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/01_primitive_difference_and_oesos_laws.md:1.2 (SG-L0)",
+   "admissions": [
+    "carrier Bool",
+    "two declared expansions"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/PrimitiveDifference.lean:local_pair_does_not_force_irrefl, static_relation_does_not_force_refusal"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already separates the bare mark from declared relations; the self-loop expansion even clashes with irreflexive difference, so it is a remark only."
+  },
+  {
+   "id": "PFP-05/oesos-five-branch-r1-priority",
+   "statement": "OESOS decision emits one of Repair/Unknown/Survivor/Extend/Refuse; an accepted reachable state forbids Extend (R1 priority); obstruction triggers but does not license extension.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/01_primitive_difference_and_oesos_laws.md:2.2-2.3",
+   "admissions": [
+    "declared Reach_C",
+    "declared extension preorder"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FaithfulRepresentation.lean:finite_exhaustion; lean4/RetentionAndRefusal.lean (DER-09 refusal hierarchy)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "True by definition of exhaustion; an operational specification, not derived structure."
+  },
+  {
+   "id": "PFP-05/inclusion-minimal-not-minimum",
+   "statement": "U={a,b,c}, {a,b} and {c} resolve, {a},{b} do not: {a,b} is inclusion-minimal with size 2 while the minimum is 1; reporting a minimum needs a lower-bound certificate.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/06_math_extension_descent_and_lift_contracts.md:6.1",
+   "admissions": [
+    "declared generator universe",
+    "declared resolution predicate"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "AGENTS.md (a minimum must state task, comparison class and cost measure)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Directly enforces Omega's minimum rule; no Lean decl separates irredundant from minimum-cardinality (grep found none)."
+  },
+  {
+   "id": "PFP-05/delta-subadditivity",
+   "statement": "If resolution is monotone and witness-wise, Delta(W) <= sum_w Delta({w}); NP(n+1)=NP(n)+Delta(W_n) is a declared accounting recurrence.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/06_math_extension_descent_and_lift_contracts.md:6.2",
+   "admissions": [
+    "monotone resolution",
+    "witness-wise resolution",
+    "union in U_n"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short finite-set proof; pairs with the inclusion-minimal countermodel; NP(n) itself is a definition."
+  },
+  {
+   "id": "PFP-05/h1-map-cocycle-condition",
+   "statement": "Correction: a degree-1 map induces [c] -> [I c] on H^1 iff it sends cocycles to cocycles and coboundaries to coboundaries; commuting with differentials is sufficient, not necessary.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/06_math_extension_descent_and_lift_contracts.md:102",
+   "admissions": [
+    "linear maps over Q"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean (DER-54 degree-1 quotient descent iff d1 o d0 = 0); lean4/WitnessedDifference/CochainTransport.lean"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard; Omega's DER-38/DER-54 already treat cochain-map transport and descent."
+  },
+  {
+   "id": "PFP-05/rank-d0-components",
+   "statement": "On a finite graph rank(d0)=|V|-c (c components), so im d0 = C^1 iff |E|=|V|-c, i.e. a forest.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/05_math_contexts_observers_and_detector_adequacy.md:175",
+   "admissions": [
+    "field coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:d1_rank_nullity, cycle_rational_betti; lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Tree exactness and Betti counts are DER-47 and GenesisIncidence."
+  },
+  {
+   "id": "PFP-05/debruijn-b21-zeta",
+   "statement": "Full binary shift B(2,1): A=[[1,1],[1,1]], spectrum {2,0}, tr A^k=2^k, zeta_A(z)=1/(1-2z) with one pole and no zeros; primitive orbits pi(n)=(1/n) sum mu(d)2^(n/d): 2,1,2,3,6.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/08_math_transfer_operators_periodic_orbits_and_zeta.md:2-4",
+   "admissions": [
+    "self-loops admitted as dynamics, not difference"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace; lean4/WitnessedDifference/TrotterCharPoly.lean (related trace/charpoly)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook symbolic dynamics, arithmetic correct; no Omega node needs it."
+  },
+  {
+   "id": "PFP-05/reflection-fallacy-negative-control",
+   "statement": "With z=2^-s, zeta_A(s)=1/(1-2^(1-s)) has no functional equation s<->1-s (zeta_A(0)=-1, pole at s=1): path reversal alone does not force reflection.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/09_math_reversal_spectral_shadows_and_quarantine.md:3",
+   "admissions": [
+    "substitution z=2^-s"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct negative control; quarantine-only content."
+  },
+  {
+   "id": "PFP-05/ihara-completed-reflection",
+   "statement": "For (q+1)-regular G, q>=2: zeta_G(u)^-1=(1-u^2)^(|E|-|V|) det(I-Au+qu^2 I); P((qu)^-1)=(qu^2)^-N P(u); Ramanujan |lambda|<=2 sqrt q puts poles on |u|=q^-1/2.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/09_math_reversal_spectral_shadows_and_quarantine.md:5",
+   "admissions": [
+    "q>=2",
+    "regular graph"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Checked: identity and C3 case (1-u^3)^2 are right; standard Ihara-Bass, cite only."
+  },
+  {
+   "id": "PFP-05/mub-bound-and-d6-gap",
+   "statement": "At most d+1 MUBs in C^d, saturated for prime powers; for d=6 at least 3 known, maximum open (Zauner); H_6 dimension conjectured 4.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_quantum_mub_and_stabilizers.md:1-2",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-05"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Literature summary under IMAGINED IMG-05; Omega MUB work is d=3,4 (claim_registry L57-research-15/mub-d3-cyclotomic)."
+  },
+  {
+   "id": "PFP-05/mub6-cusp-6cycle-phi1",
+   "statement": "Constant cochain mu=12133/30000 on a declared 6-cycle has circulation 12133/5000 and Phi1 exactly 12133/5000 (dual all-ones, potential k*mu).",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_quantum_mub_and_stabilizers.md:3.2-3.4",
+   "admissions": [
+    "three assumed_constant cusp parameters",
+    "6-cycle carrier declared by fiat",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:cycle_circulation_gauge_invariance"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Arithmetic is right but is generic unit-cycle Phi1=|circ|; carries no MUB content."
+  },
+  {
+   "id": "PFP-05/stabilizer-symplectic",
+   "statement": "Pauli group mod phases is F2^2n; P,Q commute iff symplectic form x.z'+z.x'=0 mod 2; n-k independent generators encode k qubits (corrected from k).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_quantum_mub_and_stabilizers.md:4",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (related syndrome algebra)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook; correction noted; no new formal content."
+  },
+  {
+   "id": "PFP-05/frustration-index-f2-phi1",
+   "statement": "Signed graph frustration index = min Hamming weight in sigma + im d0 over F2 (switching), i.e. Phi1 over F2; Harary balance iff every cycle sign is +1.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_antimorphism_and_path_inversion.md:2",
+   "admissions": [
+    "F2 encoding +1->0,-1->1",
+    "Hamming weight"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment; lean4/LocalGlobalObstruction.lean:triangle_f2_exact_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "F2 triangle frustration and exactness are in Omega (same as PFP-01/spin-triangle-f2)."
+  },
+  {
+   "id": "PFP-05/antimorphism-failure-taxonomy",
+   "statement": "Five observed proposal failures: AM-1 flat cut, AM-2 defect increase, AM-3 support outside asserted edges, AM-4 stationary repeat, AM-FSP-2 invalid witness (identity is not a sign inversion).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_antimorphism_and_path_inversion.md:3",
+   "admissions": [
+    "historical traces"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational failure taxonomy of LLM proposals; no mathematics to integrate."
+  },
+  {
+   "id": "PFP-05/path-dagger-involution",
+   "statement": "Free path category with contravariant involution: (e^dagger)^dagger=e, (p.q)^dagger = q^dagger . p^dagger.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_antimorphism_and_path_inversion.md:1",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DaggerObserverPairing.lean (DER-61 contra-involutive composition)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-61 already proves contra-involutive composition."
+  },
+  {
+   "id": "PFP-05/higher-phi-k-sphere-duals",
+   "statement": "Hollow tet: B=(1/4,-1/4,1/4,-1/4), Z=(1,-1,1,-1) give Phi2=1, gap 0; boundary of 4-simplex: H=(1/5,...), W=(1,-1,1,-1,1) give Phi3=1, gap 0.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_higher_cochains_and_bianchi_obstructions.md:4.1-4.2",
+   "admissions": [
+    "face order of boundary",
+    "unit weights"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Degree 2 is DUPLICATE; degree-3 L1 strong duality on the pentachoron boundary is missing from Omega and follows the same pattern."
+  },
+  {
+   "id": "PFP-05/abelian-cs-cup-identity",
+   "statement": "For abelian A in C^1, F=d1 A: d3(A cup F) = F cup F, so H=d2 B + A cup dA satisfies d3 H = F cup F; pairing the defect with closed 4-cycles can never fail.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_higher_cochains_and_bianchi_obstructions.md:5",
+   "admissions": [
+    "simplicial cup product",
+    "Q coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-01"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Correct Leibniz consequence (sign fixed in source); Omega has no cup product; a Delta^4 instance would be a bounded first step."
+  },
+  {
+   "id": "PFP-05/regge-dihedral-4simplex",
+   "statement": "Regular unit 4-simplex: CM diagonal cofactors 4, off-diagonal -1, so cos theta = 1/4; for a tetrahedron the cofactors are negative and the sign must be adjusted.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_regge_geometry_and_holonomy.md:1.2",
+   "admissions": [
+    "Cayley-Menger sign convention"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/wdp_appm_t2/witness.py"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same family as PFP-01/cm-regular-4simplex; add the dihedral cosine to that check."
+  },
+  {
+   "id": "PFP-05/regge-coherent-bianchi",
+   "statement": "With access paths from a spanning tree of the dual 2-sphere, prod_k U(g_k) R_k^(e_k) U(g_k)^-1 = I in SO(4) because dual-edge transports cancel pairwise; independent paths conjugate one factor.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_regge_geometry_and_holonomy.md:3.1",
+   "admissions": [
+    "coherent spanning tree",
+    "boundary orientation"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (abelian); lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "The stated cancellation is a free-group identity valid for any transports; record that it is combinatorial, against the note's metric-dependence claim."
+  },
+  {
+   "id": "PFP-05/retained-mass-renormalisation",
+   "statement": "Constrained decoding: P_c(t)=P(t)/M over valid set, sums to 1; M=0 only for empty valid set or truncated base; finite logit bias keeps full support; ||p||_1=1 on the simplex.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_constrained_decoding_and_token_frontiers.md:2-3",
+   "admissions": [
+    "exact softmax",
+    "rational representation"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/external_sources/anomalon/lean4/TokenFrontier.lean (archival)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-00/retained-mass-conditioning and PFP-02/three-layer-softmax-leak; reuse that slice."
+  },
+  {
+   "id": "PFP-05/newman-polygraph",
+   "statement": "2-polygraph steps with continuity v_i=u_{i+1}; Newman: terminating + locally confluent implies confluent.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_polygraph_rewriting_and_confluence.md:3.4",
+   "admissions": [
+    "well-founded termination"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/LocalToGlobalConfluence.lean:local_to_global_confluence, termination_hypothesis_needed"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-89 proves constructive Newman with the Kleene countermodel."
+  },
+  {
+   "id": "PFP-05/negative-selection-zero-fp",
+   "statement": "Negative selection: a detector screened against sealed self-panel S has zero false positives on S, provided the screened detector is the one executed; FPR needs |S|>0.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/math_epistemic_immune_system_and_negative_selection.md:2.2",
+   "admissions": [
+    "sealed self-panel",
+    "screened = executed detector"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Observer.lean:acceptance_does_not_entail_authority (related)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tautological by construction of the screen; zero FP on S says nothing off-panel."
+  },
+  {
+   "id": "PFP-05/fano-relaxation",
+   "statement": "Fano: P_e >= (H(T|Y)-1)/log2|T_S| (relaxed from |T_S|-1); vacuous when H(T|Y)<=1.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/information_theoretic_limits.md:2.1",
+   "admissions": [
+    "declared joint distribution"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard information theory; caveat stated correctly."
+  },
+  {
+   "id": "PFP-05/encyclopedia-tie-and-bounded-ties",
+   "statement": "ENC-0135: lexicographic TieR is unique if the optimal residual set is a non-empty finite subset of a total order; ENC-0136: positive weights make the optimal residual set bounded.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/05_examiner_theorems_and_invariant_register.md:Theorems 23-24",
+   "admissions": [
+    "finite or bounded optimal set"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct as corrected in the audit note; ENC-0136 no longer claims finiteness."
+  },
+  {
+   "id": "PFP-05/obligations-register-audit",
+   "statement": "Register of 38 obligations: 2 PROVED, 6 TESTED-FINITE, 30 OPEN; earlier MECHANIZED entries cite Lean files and SG_L0..SG_L10 declarations that do not exist at the pin.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/07_mathematical_obligations_register.yaml:audit_2026_10_20",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Use as evidence that PFP's Symbol Game spine is largely unproved; do not import status labels."
+  },
+  {
+   "id": "PFP-05/examiner-register-downgrades",
+   "statement": "Of 29 extracted 'theorems', 25 are PROVED-PROSE, 3 CONDITIONAL, 1 OPEN; most restate host policies (firewalls, terminalizer tables) rather than mathematics.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/math/05_examiner_theorems_and_invariant_register.md:3",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Status audit of operational claims; nothing to formalise."
+  },
+  {
+   "id": "PFP-05/paper043-lean-ledger-stale",
+   "statement": "Ledger reports lake build Paper043 PASS (2,974 jobs, 50/50 axiom audits), but no Paper043 files exist at the pin and LpWeakDuality, TerminalizerPolicy, FiniteConsequences do not elaborate.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/levels/meta_03_symbol_game_proof_ledger.md:Current-source status",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Historical receipts not reproducible; Omega's weak duality is already proved core-only."
+  },
+  {
+   "id": "PFP-05/level-specs-unbacked",
+   "statement": "101 level specifications (levels 00-100) each name an evaluator, packet schema and REFEREE outcomes, but no evaluator, schema or referee exists in source; test vectors are unexecuted.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/levels/level_18_discrete_hodge_decomposition.md:Source status (same note on all 101 levels)",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Templated curriculum specification with no checked content."
+  },
+  {
+   "id": "PFP-05/c017-nonabelian-holonomy-bench",
+   "statement": "C017 S3/Q8 plaquette holonomy: canonical plaquette token order raised LLM pass rate to 3/5; Arm 6 certified a 5x6 S3 torus FLAT_NONTRIVIAL from two commuting loop holonomies r, r^2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/levels/level_symbol_game_challenge_and_demos_findings.md:3",
+   "admissions": [
+    "dual Python checkers",
+    "named LLMs via OpenRouter"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical LLM benchmark; the Arm 6 flatness reasoning is unsound (see errors)."
+  },
+  {
+   "id": "PFP-05/llm-challenge-benchmarks",
+   "statement": "C043-C059 reports (Ramsey/vdW, groups, knots, Knuth-Bendix, LP, max-flow, Bareiss, DFA, SQL...) compare an unidentified OpenRouter model with LLaMA baselines on 10-case panels.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "education/004_oepfp/levels/level_c043_space_bunny_and_combinatorial_findings.md (and c044-c059, level_challenges_findings_and_updates.md)",
+   "admissions": [
+    "single runs",
+    "irreproducible stealth model"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Empirical evidence about LLM runs; no mathematics for Omega; source itself flags the results as non-reproducible."
+  },
+  {
+   "id": "PFP-05/stoquastic-demo-table",
+   "statement": "demo2 runs label five Hamiltonians stoquastic or not and match terminals; frustrated triangle plaquette gives OpenSignObstruction as an irreducible Phi1>0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/levels/level_challenges_findings_and_updates.md:6.1",
+   "admissions": [
+    "ground-truth labels supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0585"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Labels are supplied, not derived; one label is doubtful (see errors)."
+  },
+  {
+   "id": "PFP-05/curriculum-indexes",
+   "statement": "Hub README, index, level README, lesson crosswalk, historical 22-level curriculum, OESOS layer index and math crosswalk: navigation and numbering firewalls (chapter != level != stage).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/README.md; index.md; levels/README.md; levels/curriculum_lesson_crosswalk.md; levels/meta_01_symbol_game_historical_curriculum.md; math/oesos_layers_index.md; math/math_challenges_and_demos_crosswalk.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Navigation only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Unit-cycle L1 quotient certificate with C4 fixture",
+   "goal": "Core Lean over Int: unit n-cycle Phi1=|circulation| (all-ones dual, one-edge concentration); minimizers are the same-sign coset points; decide C4 (2,-3,5,7) Phi1=3, zero-dual gap, face/no-face.",
+   "result_ids": [
+    "PFP-05/c4-certificate-phi1-3",
+    "PFP-05/c4-face-gamma2-equals-phi1-here",
+    "PFP-05/zero-dual-gap",
+    "PFP-05/unit-3cycle-minimizer-simplex",
+    "PFP-05/dual-unique-primal-not"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/UnitCycleQuotient.lean",
+    "docs/wdp_unit_cycle_quotient_verification.json",
+    "dag node addition (DER-next) under DER-51"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-54",
+    "DER-30"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/EmpiricalRepair.lean",
+    "lean4/WitnessedDifference/WdpBatch9.lean"
+   ],
+   "est_decls": 12,
+   "value": "high",
+   "why": "Closes the general unit-cycle Phi1 statement already flagged by PFP-00/unit-cycle-phi1-scope and PFP-03/unit-cycle-last-edge-retraction; adds the minimizer-set and dual-uniqueness contrasts."
+  },
+  {
+   "title": "Inclusion-minimal versus minimum-cardinality generator sets",
+   "goal": "Finite Lean: irredundant resolving set {a,b} vs minimum {c} countermodel; lower-bound certificate predicate; subadditivity of Delta under monotone, witness-wise resolution.",
+   "result_ids": [
+    "PFP-05/inclusion-minimal-not-minimum",
+    "PFP-05/delta-subadditivity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/MinimumVersusIrredundant.lean",
+    "docs/wdp_minimum_vs_irredundant_verification.json"
+   ],
+   "dag_attach": [
+    "DER-07",
+    "DER-88"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/Difference.lean"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Gives the AGENTS.md minimum rule (task, comparison class, cost measure) a formal countermodel; small and self-contained."
+  },
+  {
+   "title": "Pentachoron-boundary degree-3 L1 strong duality",
+   "goal": "Extend HigherSimplicialCohomology: on the boundary of the 4-simplex, Phi3([H]) = |<H,W>| with W=(1,-1,1,-1,1); weak duality, attainment, and the H=(1/5,...) fixture scaled to Int.",
+   "result_ids": [
+    "PFP-05/higher-phi-k-sphere-duals"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (append) or PentachoronDuality.lean"
+   ],
+   "dag_attach": [
+    "DER-55",
+    "IMG-01"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+   ],
+   "est_decls": 5,
+   "value": "medium",
+   "why": "Omega has degree-2 duality and degree-3 exactness but not degree-3 L1 duality; straight extension of an existing module."
+  },
+  {
+   "title": "D2 directed-cut rigidity next to S2 symmetry",
+   "goal": "Add oriented_rigid: an endomap of Bool preserving and reflecting false->true is id; contrast with counterpart symmetry of S2.",
+   "result_ids": [
+    "PFP-05/d2-oriented-rigid"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/PrimitiveDifference.lean (append)"
+   ],
+   "dag_attach": [
+    "DER-01"
+   ],
+   "depends_on_omega": [
+    "lean4/PrimitiveDifference.lean"
+   ],
+   "est_decls": 2,
+   "value": "low",
+   "why": "One-line decide theorem; makes the orientation/symmetry contrast explicit in DER-01, reconstructed from papers/pfp/004 SnTower.lean@8050c66."
+  },
+  {
+   "title": "Abelian Chern-Simons cup identity on Delta^4",
+   "goal": "Define the simplicial cup product C^1 x C^2 -> C^3 and C^2 x C^2 -> C^4 on Delta^4 over Int; prove d3(A cup d1 A) = d1 A cup d1 A.",
+   "result_ids": [
+    "PFP-05/abelian-cs-cup-identity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CupProductDelta4.lean"
+   ],
+   "dag_attach": [
+    "IMG-01"
+   ],
+   "depends_on_omega": [
+    "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+   ],
+   "est_decls": 8,
+   "value": "low",
+   "why": "First cup product in Omega; bounded instance, but no current DAG node depends on it."
+  },
+  {
+   "title": "PFP Symbol Game estate: audit ledger",
+   "goal": "Doc ledger: obligations register 30/38 OPEN, stale Paper043 receipts, 101 unbacked level specs, the four repair operations, Regge cancellation is combinatorial, MUB6/Karlsson overclaims.",
+   "result_ids": [
+    "PFP-05/obligations-register-audit",
+    "PFP-05/observation-change-is-new-task",
+    "PFP-05/regge-coherent-bianchi",
+    "PFP-05/paper043-lean-ledger-stale",
+    "PFP-05/level-specs-unbacked"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/units/PFP-05_ledger.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops PFP status labels or empirical claims being imported as Omega results."
+  }
+ ],
+ "errors_or_overclaims": [
+  "MUB note 3.4 calls a constant cochain on a 6-cycle declared by fiat, from three assumed_constant parameters, an 'irreducible topological obstruction'; it carries no MUB(6) content.",
+  "level_symbol_game_challenge_and_demos_findings.md 5.2 lists 'Proved Mathematical Results' that are checks at 20 sample points of the Karlsson family; sampling does not prove Conjectures 2(a)/2(b).",
+  "C017 Arm 6 certifies FLAT_NONTRIVIAL on a 5x6 S3 torus from two commuting loop holonomies, skipping the 6 plaquettes with non-identity links; commuting is necessary, not sufficient.",
+  "Challenges findings 6.1 labels the 2-site repulsive Hubbard dimer 'not stoquastic'; an open 2-site chain has a sign-free basis (Jordan-Wigner order), so OpenSignObstruction is doubtful.",
+  "math_regge_geometry_and_holonomy.md derives the SO(4) Bianchi product = I by pairwise cancellation of dual-edge transports (true for any transports), yet its table calls the identity metric-dependent.",
+  "01_math_difference_cuts_and_rigidity.md links lean4/SnTower.lean, absent at 8050c66; the theorems live in papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SnTower.lean.",
+  "meta_03 proof ledger keeps 'lake build Paper043 PASS (2,974 jobs)' and '50/50 axioms' rows though no Paper043 files exist and four cited files do not elaborate; it also relies on Mathlib.",
+  "07_mathematical_obligations_register.yaml: earlier MECHANIZED statuses cited SG_L0..SG_L10 Lean declarations that exist in no .lean file; 30 of 38 obligations are OPEN after the audit.",
+  "All 101 level specifications print REFEREE outcomes and test vectors for evaluators (e.g. CochainResidualModule) that do not exist in source; their placeholder digests (blake3:b8d4e912) are unbound.",
+  "C043 claim hygiene cites 'PASS_TO_MASTER 64/64, 100% mutation kill' as support; the source concedes it is the reference solver's self-score; the stealth model is irreproducible.",
+  "math/README.md presents chapter 01/03 Lean statements as mechanization while the files are untypechecked or not at the cited path; status labels overstate what was checked."
+ ]
+}

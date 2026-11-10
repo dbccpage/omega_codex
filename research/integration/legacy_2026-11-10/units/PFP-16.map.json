@@ -1,0 +1,821 @@
+{
+ "unit": "PFP-16",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP papers 000-003: Symbol Game introduction and teaching packet checker; exact weighted-l1 graph repair with weak duality, cycle minimum and descent countermodel plus three small Lean files; signed-graph balance (Harary), stoquastic diagonal-sign reduction, resumable frontier search and a restricted Fock path-pairing gap; failure-detector admission with exact Lemmas A-C (derived-signal collapse, Hill gate is a sum threshold, panel screening). Repair, duality and C3 facts duplicate Omega; balance, Lemmas A/B and whole-sum involution cancellation are new.",
+ "results": [
+  {
+   "id": "PFP-16/sn-mss-game-distinct",
+   "statement": "S(n) Genesis stages, MSS-N atlas entries and the Symbol Game workflow are distinct; MSS-2 is not S(2); an atlas crosswalk is not a derivation.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/000_pfp_introduction/paper.md:Sec 2",
+   "admissions": [
+    "stage readings S(0)-S(6) summarised, not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis; atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/paper.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Expository orientation; Omega already keeps Genesis and MSS atlas separate. No new result."
+  },
+  {
+   "id": "PFP-16/teaching-checker-refusals",
+   "statement": "Teaching packet checker rejects self-relation, carrier escape and reversed goal on carrier {a,b}; incomplete or ill-typed packets are refused without mutating the board.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/000_pfp_introduction/code/basic_packets.py:check; code/tests/test_basic_packets.py",
+   "admissions": [
+    "declared teaching schema",
+    "carrier {a,b}, one relation label"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Refusal-is-noop already proved abstractly in Omega; the checker is a schema-specific teaching tool."
+  },
+  {
+   "id": "PFP-16/lesson-packets-budget-rename",
+   "statement": "Bijective renaming preserves the declared directed edge (collapse control fails); with fuel 1 a session ends UNKNOWN even if the second scripted answer would pass.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/000_pfp_introduction/code/lesson_packets.py:bounded_session,rename_edges; code/tests/test_lesson_packets.py",
+   "admissions": [
+    "scripted answers",
+    "finite fuel"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean:budget_mono"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Budget and relabelling facts are covered by Omega budget/transport lemmas; teaching-only."
+  },
+  {
+   "id": "PFP-16/cost-ge-phi-exactness",
+   "statement": "With positive weights, D_c(s)=sum w_e|c_e-(Bs)_e| >= Phi(c), and Phi(c)=0 iff c in im B; a zero weight hides a nonzero residual.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 2; code/tests/test_review_regressions.py",
+   "admissions": [
+    "positive rational weights",
+    "oriented finite graph, no self-loops",
+    "attainment of LP minimum"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_zero_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "isPhi_zero_iff proves exactness for definite J; zero-weight countermodel already mapped as PFP-13/l1-zero-weight-countermodel."
+  },
+  {
+   "id": "PFP-16/phi-coboundary-invariance",
+   "statement": "Phi(c+Bh)=Phi(c) for every potential h; a section update leaves Phi unchanged and can only lower D_c(s) toward Phi.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 2; code/tests/test_zenodo_regression_suite.py::test_regression_3_cut_invariance_and_defect_descent",
+   "admissions": [
+    "additive d0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "isPhi_shift is the same substitution argument; the python test covers only the section-update case."
+  },
+  {
+   "id": "PFP-16/weak-duality-certificate",
+   "statement": "A circulation y with B^T y=0, |y_e|<=w_e gives c.y <= D_c(s) for all s; equal objectives certify optimality; an unbalanced or over-capacity y with equal value certifies nothing.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 3; code/tests/test_review_regressions.py::test_degenerate_multicycle_dual_is_feasible",
+   "admissions": [
+    "exact rationals",
+    "declared vertex/edge coverage"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound, matching_certificate_is_optimal"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves both on a list of edges with Int weights (DER-51)."
+  },
+  {
+   "id": "PFP-16/directed-cycle-minimum",
+   "statement": "On a directed n-cycle, Phi(c)=min_e w_e*|sum_e c_e|; fitted vector unique if the cheapest edge is unique; uniform weights give an (n-1)-simplex of optima. Triangle: 6 at 0, 3 optimum.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 4; code/tests/test_manuscript_witnesses.py::test_manuscript_triangle_costs_and_certificate",
+   "admissions": [
+    "positive weights",
+    "directed cycle carrier",
+    "n>=3"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch9.lean:weighted_l1_unique_minimal_mass_concentration (4-cycle, nonneg residuals only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-02/weighted-3cycle-phi1 slice (general n-cycle); fold this paper's uniqueness and simplex-face facts into that slice."
+  },
+  {
+   "id": "PFP-16/sparse-optimum-support",
+   "statement": "Some optimal residual is supported on at most |E|-rank B edges (basic feasible solution); other optima may be dense; cycle rank does not bound optimal-face dimension.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 4",
+   "admissions": [
+    "LP basic-solution theory",
+    "rank over Q"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Standard LP fact needing rank/vertex theory outside core Lean; record as a scoped DAG note under DER-51."
+  },
+  {
+   "id": "PFP-16/weighted-nsp-uniqueness",
+   "statement": "If every nonzero z in im B has sum_{S} w|z| < sum_{not S} w|z|, a residual supported on S is the unique weighted-l1 optimum in its coset; failure is not a nonuniqueness proof.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 4",
+   "admissions": [
+    "support set S declared",
+    "positive weights"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "research/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean:dirDeriv_pos (archival, not integrated)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Short triangle-inequality proof over a List of edges; archival copy exists but is unconnected to DER-51."
+  },
+  {
+   "id": "PFP-16/strict-descent-no-termination",
+   "statement": "Strict rational descent need not terminate: single edge, report 0, unit weight, s_b=2^{-t} gives D_t=2^{-t}>0 forever; only per-attempt fuel bounds a run.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 5; code/tests/test_manuscript_witnesses.py::test_rational_descent_exhausts_fuel_without_reaching_minimum",
+   "admissions": [
+    "rational potentials",
+    "fuel counts attempts, not wall time"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Small, correct countermodel worth a ledger row beside Omega's budget lemmas; trivially formalisable but low value."
+  },
+  {
+   "id": "PFP-16/report-replacement-changes-question",
+   "statement": "Replacing reports c by fitted Bs makes quotient cost 0 by construction but does not make the original reports consistent; it changes the problem.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 2",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Useful audit of historical APIs: a forbidden move distinct from section repair; belongs in the claim ledger."
+  },
+  {
+   "id": "PFP-16/lean-pair-cancellation",
+   "statement": "SymbolGame001.pair_cancellation: for an InvolutionWitness (involutive, fixed-point-free, sign-reversing, weight-preserving), sign(x)w(x)+sign(xi x)w(xi x)=0.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/lean4/InvolutionLaws.lean:pair_cancellation",
+   "admissions": [
+    "Sign two-valued",
+    "Nat weights",
+    "witness supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:ite_pair_cancel (analogous single-pair cancel)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Only one orbit; the useful statement is the whole-sum version (see involution-cancellation-certificate). Involutive and fpf fields unused."
+  },
+  {
+   "id": "PFP-16/lean-odd-cycle-c3",
+   "statement": "SymbolGame001.odd_cycle_c3_sign_obstruction: no eta0..eta2 in {+-1} make all three edge products eta_i*eta_j equal -1 on C3.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/lean4/OddCycleObstruction.lean:odd_cycle_c3_sign_obstruction",
+   "admissions": [
+    "carrier C3",
+    "+-1 gauge"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement in Bool form (pairwise unequal on 3 vertices impossible); also LocalGlobalObstruction.lean:triangle_f2_exact_iff."
+  },
+  {
+   "id": "PFP-16/lean-non-authority",
+   "statement": "SymbolGame001.non_authority_invariant: an admitted PacketEnvelope has authority=none; AuthorityEffect has one constructor, so it holds by construction, hypothesis unused.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/lean4/NonAuthority.lean:non_authority_invariant",
+   "admissions": [
+    "one-constructor enum"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Vacuous by type design; ledger PFP001-10 admits it. Omega's authority separation is stronger."
+  },
+  {
+   "id": "PFP-16/solver-enumeration-cap",
+   "statement": "Python reference returns primal potential and dual circulation only after independent verification, caps spanning-tree enumeration at 100,000 per component; governor admits only strict decreases.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/code/symbol_game_governor.py; code/tests/test_governor.py",
+   "admissions": [
+    "exponential enumeration",
+    "Rust solver out of scope"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Implementation-level; Omega already has the certificate theorems it checks."
+  },
+  {
+   "id": "PFP-16/adversarial-demo-labels",
+   "statement": "Demo 2 r1-r7 JSONL traces and receipts label stoquastic/free-fermion/Hubbard/triangular runs; archived adversarial labels are not independent physical ground truth.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/results/*.jsonl; results/receipt.json",
+   "admissions": [
+    "generated by run_demos.py / run_adversarial_debate_benchmark.py"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0585"
+   },
+   "verdict": "SKIP",
+   "reason": "Historical model-run records; already referenced via PFP-05/stoquastic-demo-table."
+  },
+  {
+   "id": "PFP-16/harary-balance",
+   "statement": "Finite signed graph (multi-edges, self-loops allowed): bits alpha with alpha_u xor alpha_v=c_e for all edges exist iff every closed walk has even total edge parity.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 2; code/genesis_alpha/sign_graph.py; code/tests/test_manuscript_examples.py",
+   "admissions": [
+    "Z2 coefficients",
+    "per-component root",
+    "spanning-forest paths"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has Int gradient criteria on complete tables (RootGaugeNormalization) and C3 cases, but no sparse-graph Z2 balance iff closed-walk parity."
+  },
+  {
+   "id": "PFP-16/odd-self-loop-smallest",
+   "statement": "An odd self-loop alone is an obstruction (alpha_v xor alpha_v=1 impossible); running example bits (1,1,0) gauge (0,1,0); all-positive triangle (1,1,1) obstructed.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/tests/test_manuscript_examples.py::test_all_positive_triangle_and_odd_self_loop_are_obstructions",
+   "admissions": [
+    "fixed graph"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fixtures for the Harary slice (decide-level)."
+  },
+  {
+   "id": "PFP-16/stoquastic-diagonal-sign-reduction",
+   "statement": "For real symmetric exact H, (D_a H D_a)_ij=(-1)^(a_i+a_j)H_ij; all nonzero off-diagonals become negative iff a_i xor a_j=[H_ij>0], so diagonal-sign stoquasticity is the signed-graph problem.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 3; code/tests/test_sign_graph.py::SignGraphTests::test_exact_input_and_carrier_checks",
+   "admissions": [
+    "fixed basis",
+    "diagonal sign grammar only",
+    "exact rationals"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Correct entrywise reduction; physics bridge belongs in a DAG note, not core Lean; states its grammar limit honestly."
+  },
+  {
+   "id": "PFP-16/stoquastic-thermal-nonneg",
+   "statement": "If H' is stoquastic and beta>=0, e^{-beta H'}=e^{-beta a}sum beta^k (aI-H')^k/k! is entrywise nonnegative (a>=max diag).",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 3",
+   "admissions": [
+    "matrix exponential series",
+    "submultiplicative norm"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook fact requiring analysis; no core-Lean route."
+  },
+  {
+   "id": "PFP-16/frontier-search-resume",
+   "statement": "Batch-of-8 lexicographic gauge search: budget exhaustion is UNKNOWN with exact untested suffix; resume needs a contiguous replayed chain from 0; worker order is irrelevant.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/genesis_alpha/frontier_search.py; code/tests/test_frontier_search.py",
+   "admissions": [
+    "2^|V| candidates",
+    "SHA-256 digests",
+    "canonical batch order"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CertifiedProgress.lean:budget_mono"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Protocol engineering; Omega budget/replay lemmas (ProposalAdmissionBridge:replay_append) cover the logic."
+  },
+  {
+   "id": "PFP-16/frontier-worked-trace",
+   "statement": "Running 3-vertex example: indices 0,1 (000,001) fail; budget 2 gives UNKNOWN with interval [2,8); resuming with budget 1 verifies 010 at index 2, cursor 3.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/tests/test_manuscript_examples.py::test_frontier_worked_trace_of_section_4",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Worked control trace, not a result."
+  },
+  {
+   "id": "PFP-16/presentation-key-full-match",
+   "statement": "Index retrieval requires equality of the full presentation key (Hamiltonian digest, basis, grammar, adapter, checker...); a matching key does not certify the adapter.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/tests/test_frontier_search.py::test_index_separates_presentations_and_does_not_certify",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational specification, kept separate from formal claims."
+  },
+  {
+   "id": "PFP-16/involution-cancellation-certificate",
+   "statement": "For Z=sum sigma(x)A(x), an involution I on P with I(I x)=x, I x!=x, sigma(I x)=-sigma x, A(I x)=A x cancels P term-by-term; +2,-1,-1 sums to 0 with no such pairing.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 5",
+   "admissions": [
+    "finite carrier",
+    "pairing map supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean:ite_pair_cancel (single pair only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Whole-sum sign-reversing involution lemma plus the +2,-1,-1 countermodel is new to Omega and small in core Lean over List/Fin."
+  },
+  {
+   "id": "PFP-16/positive-trace-no-full-pairing",
+   "statement": "Tr e^{-beta H}>0 for Hermitian H on nonzero finite dimension, so no complete equal-weight pairing of all terms of a positive partition function exists.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 5",
+   "admissions": [
+    "spectral theorem",
+    "absolute convergence"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Corollary of positivity; analytic, cite only."
+  },
+  {
+   "id": "PFP-16/fock-path-gap",
+   "statement": "Triangle Hubbard t=1,U=2,beta=1/4: the 3-hop path weight -e^{-1}/384 has no positive equal-magnitude partner among rooted integrated paths (192 3-hop paths, 96/96; bounds for n>=4).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/exact_fock_gap.py; code/tests/test_exact_fock_gap.py::test_exact_gap_covers_every_length_class",
+   "admissions": [
+    "declared mode order",
+    "integrated rooted paths only",
+    "rational enclosures of e^-x"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Bounds verified (1/6144 < W* < e^{-1/2}/384 < ...); exact-rational enclosure check is portable; scope limited to one carrier."
+  },
+  {
+   "id": "PFP-16/fock-absolute-convergence",
+   "statement": "At most 4 outgoing hops per occupation state, <=64*4^n rooted closed n-hop sequences, each <=beta^n/n!; absolute sum <= 64 e^{4 beta}.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 6",
+   "admissions": [
+    "E>=0",
+    "unit hopping magnitude"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct counting bound; analytic series, cite only."
+  },
+  {
+   "id": "PFP-16/snapshot-hash-binding",
+   "statement": "Checking and hashing must use one immutable matrix snapshot; hashing a consumed iterator binds the wrong object (repaired 2026-09-24).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/PROVENANCE.md; code/tests/test_frontier_search.py::test_one_shot_matrix_is_digested_and_checked_from_one_snapshot",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Implementation custody lesson."
+  },
+  {
+   "id": "PFP-16/native-refusal-not-replaced",
+   "statement": "A native sign-graph executable's refusal or malformed output raises a typed error and is never replaced by a Python answer.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/native_sign_graph.py; code/tests/test_native_refusals.py",
+   "admissions": [
+    "fixture executables, not a Rust build"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Transport behaviour; Rust out of scope."
+  },
+  {
+   "id": "PFP-16/host-fuel-rollback",
+   "statement": "Demo 3 host charges one fuel unit per processed batch before applying it, rolls back covered elements, witness and phase on refusal, never refunds; fuel 0 gives FUEL_EXHAUSTED and TERMINAL.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/code/host_engine.py; code/tests/test_demo_3_host.py",
+   "admissions": [
+    "package re-implementation, not canonical host",
+    "12 fuel units"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:invalid_proposal_noop; lean4/AdmissionReplay.lean:refusal_iff_no_history"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Refusal-as-noop is in Omega; fuel charging on refusal is an operational policy, not a theorem."
+  },
+  {
+   "id": "PFP-16/no-native-port-refusal",
+   "statement": "Every nonempty declared route returns NO_NATIVE_PORT at the baseline; the worked gauge 010 batch is refused, rolled back, 11 of 12 fuel left; no witness is certified.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:Sec 5; code/tests/test_demo_3_host.py::test_known_gauge_witness_still_refuses_and_rolls_back",
+   "admissions": [
+    "source-inspected baseline 52cb545"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honest negative: a correct witness without a verifier port stays uncertified."
+  },
+  {
+   "id": "PFP-16/receipt-verifier-digest-only",
+   "statement": "Package receipt verifier refuses {}, certificate labels, non-hex bytes and unrecomputed digest edits, but an edited receipt with recomputed digests passes; no key, no producer authentication.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/code/host_engine.py:verify_receipt_bytes; code/tests/test_demo_3_host.py::test_verify_receipt_bytes_rejects_forgeries_and_empty",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Correctly narrowed claim (old P3-11 withdrawn); useful ledger row: hash chain is not authentication."
+  },
+  {
+   "id": "PFP-16/two-signal-table",
+   "statement": "Decision table: none->TOLERATED; S1 only->DIAGNOSTIC_ONLY; S2 only->LOCKDOWN if high/critical else DIAGNOSTIC; both->QUARANTINED if high/critical else LOCKDOWN.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:A.1; code/detector_lemmas.py:gate",
+   "admissions": [
+    "four severities",
+    "defect count >0 means present"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Finite definition needed for Lemma A slice."
+  },
+  {
+   "id": "PFP-16/lemma-a-derived-signal-collapse",
+   "statement": "If S2=g(m), the decision depends on m only; DIAGNOSTIC_ONLY reachable iff some m>=1 has g(m) absent or g(0) present low/medium; if S2 present iff m>=1 at one severity, exactly two outcomes.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:A.2; code/tests/test_two_signals_one_detector.py::test_derived_signal2_exhaustive_over_every_function_of_the_match_count",
+   "admissions": [
+    "Signal 2 a function of match count",
+    "13 Signal-2 values; counts 0..3 in check"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Correct (checked by hand); a finite non-independence obstruction for two-signal gates, provable by cases in core Lean."
+  },
+  {
+   "id": "PFP-16/lemma-b-hill-sum-threshold",
+   "statement": "Hill gate theta^n/(K^n+theta^n)>=t with 0<t<1 iff theta>=K(t/(1-t))^{1/n}; at t=1/2 threshold K for every n; one sensor can activate; t=0 always, t=1 never.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:A.3; code/tests/test_two_signals_one_detector.py::test_hill_rule_equals_sum_threshold_on_the_whole_domain",
+   "admissions": [
+    "n>0, K>0",
+    "positive signals summed",
+    "integer n in checks; real n by proof"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Cleared-denominator Nat form (theta^n(q-p)>=pK^n; t=1/2 gives theta>=K) is core-provable; shows 'quorum' is a sum threshold."
+  },
+  {
+   "id": "PFP-16/lemma-c-panel-screening",
+   "statement": "Screening sound for every finite panel iff executed E implies screened P on U; never rejects harmless rules iff P implies E; both iff E=P. Checked on all 4096 pairs, 63 panels, |U|=6.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:A.4; code/tests/test_two_signals_one_detector.py::test_screening_is_sound_for_every_panel_iff_executed_implies_screened",
+   "admissions": [
+    "finite universe in check",
+    "singleton panels in proof"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same as PFP-04/lemma-c-sound-all-iff (and -never-rejects, -both); reuse the PanelScreening slice from PFP-04."
+  },
+  {
+   "id": "PFP-16/bernoulli-zero-failure-bound",
+   "statement": "Zero failures in n independent Bernoulli trials give upper 95% bound 1-0.05^(1/n): n=8 about 31%, n=299 first below 1%.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:Sec 7",
+   "admissions": [
+    "independence",
+    "fixed sample, no optional stopping"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Arithmetic verified (n=298 gives 1.0002%); a planning note for safety gates, conditional on independence."
+  },
+  {
+   "id": "PFP-16/repo-audit-against-lemmas",
+   "statement": "At 30609de2c: Signal 2 derived from match count (Lemma A(3)); allostery gate is a float sum threshold firing on one sensor and on empty input at t=0; thymus screens a regex most matchers ignore.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:A.5; paper_claim_ledger.md:P3-23..P3-25",
+   "admissions": [
+    "source-inspected at 30609de2c",
+    "fixes claimed at fdc0035a8, not in this repo"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Concrete instances of the three lemmas' failure modes; ledger rows with commit pins, extends PFP-06 EIS audit rows."
+  },
+  {
+   "id": "PFP-16/phrase-detector-limits",
+   "statement": "Four phrase detectors fire on constructed fixtures and not on 3 clean controls; phrase match cannot see negation; harvest is 102 scripted + 10 single-model rows, not independently labelled.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/code/canaries.py; code/tests/test_danger_gate.py::test_phrase_match_does_not_see_negation",
+   "admissions": [
+    "fixed phrase lists",
+    "no accuracy estimate"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honest scoping; earlier 28-probe claim withdrawn in ledger. No mathematical content."
+  },
+  {
+   "id": "PFP-16/detector-admission-design",
+   "statement": "Detector admission needs reproduced defect, near misses, declared scope, frozen identities; D vs R prespecified experiment; per-route false-suppression upper bound <1% and no false terminal.",
+   "kind": "open",
+   "status": "prose_only",
+   "source": "papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:Sec 3, 6, 7; docs/functional_boundary_register.md",
+   "admissions": [
+    "no live effect estimate",
+    "anti-skill V2 record format retired"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Proposed method and study design; nothing measured."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Signed-graph Z2 balance: gauge iff every closed walk is even",
+   "goal": "On a finite edge list (loops, multi-edges) prove a Bool vertex gauge exists iff every closed walk has even parity, given root paths; fixtures: odd self-loop, all-positive triangle, (1,1,0).",
+   "result_ids": [
+    "PFP-16/harary-balance",
+    "PFP-16/odd-self-loop-smallest"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SignedGraphBalance.lean",
+    "docs/wdp_signed_graph_balance_verification.json",
+    "dag node addition (DER-next) extending DER-64 / DER-13"
+   ],
+   "dag_attach": [
+    "DER-64",
+    "DER-13",
+    "DER-71"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.SemiringTransport"
+   ],
+   "est_decls": 10,
+   "value": "high",
+   "why": "Omega has Int gradient criteria on complete tables and C3 cases only; the sparse Z2 balance criterion is the general finite fact behind every parity obstruction here."
+  },
+  {
+   "title": "Two-signal gate collapse and Hill threshold as sum threshold",
+   "goal": "Define the two-signal table; prove Lemma A (derived Signal 2 makes the decision a function of m, with reachability) and Lemma B in cleared-denominator Nat form (t=1/2 gives theta>=K for all n).",
+   "result_ids": [
+    "PFP-16/two-signal-table",
+    "PFP-16/lemma-a-derived-signal-collapse",
+    "PFP-16/lemma-b-hill-sum-threshold"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TwoSignalGate.lean",
+    "docs/wdp_two_signal_gate_verification.json"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 12,
+   "value": "medium",
+   "why": "Exact obstruction showing a derived second signal is not a second signal, and a 'quorum' needs no quorum; finite, core-provable, keeps operational gates separate from proofs."
+  },
+  {
+   "title": "Sign-reversing involution cancellation on a finite signed sum",
+   "goal": "Prove that an involutive, fixed-point-free, sign-reversing, weight-preserving map on a finite list makes the signed sum over it zero; add the +2,-1,-1 countermodel (zero total, no pairing).",
+   "result_ids": [
+    "PFP-16/involution-cancellation-certificate",
+    "PFP-16/lean-pair-cancellation"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/InvolutionCancellation.lean",
+    "docs/wdp_involution_cancellation_verification.json"
+   ],
+   "dag_attach": [
+    "DER-01"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GeneralBoundaryCancellation"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "PFP's Lean proves only one orbit; the whole-sum lemma plus countermodel separates a certified pairing from a nonnegative total."
+  },
+  {
+   "title": "Weighted null-space property implies unique l1 optimum in its coset",
+   "goal": "On a list of weighted edges, prove that if every nonzero z in a declared image set satisfies the strict NSP inequality on S, a residual supported on S is the unique weighted-l1 minimiser of r+z.",
+   "result_ids": [
+    "PFP-16/weighted-nsp-uniqueness"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WeightedNullSpaceUniqueness.lean",
+    "dag node addition under DER-51"
+   ],
+   "dag_attach": [
+    "DER-51",
+    "DER-50"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.Obstruction"
+   ],
+   "est_decls": 6,
+   "value": "low",
+   "why": "Complements weak duality with a uniqueness certificate; an archival copy exists in research/recovered_sources but is unconnected."
+  },
+  {
+   "title": "Ledger rows for PFP 000-003: duplicates, audits and scoped claims",
+   "goal": "Record duplicates (exactness, invariance, weak duality, C3), cycle minimum folded into PFP-02's slice, Lemma C into PFP-04's, and audit rows (report replacement, receipt forgery, EIS, Bernoulli).",
+   "result_ids": [
+    "PFP-16/cost-ge-phi-exactness",
+    "PFP-16/phi-coboundary-invariance",
+    "PFP-16/weak-duality-certificate",
+    "PFP-16/lean-odd-cycle-c3",
+    "PFP-16/directed-cycle-minimum",
+    "PFP-16/lemma-c-panel-screening",
+    "PFP-16/report-replacement-changes-question",
+    "PFP-16/receipt-verifier-digest-only",
+    "PFP-16/repo-audit-against-lemmas",
+    "PFP-16/bernoulli-zero-failure-bound",
+    "PFP-16/strict-descent-no-termination",
+    "PFP-16/sparse-optimum-support",
+    "PFP-16/stoquastic-diagonal-sign-reduction",
+    "PFP-16/lean-non-authority"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/claim_registry.json (PFP-16 rows)"
+   ],
+   "dag_attach": [
+    "DER-51"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Most of PFP 000-003 is already in Omega or is operational; one ledger pass prevents re-integration and pins the audits to commit 8050c66."
+  },
+  {
+   "title": "Exact-rational Fock path-gap check",
+   "goal": "Port exact_fock_gap.py: enumerate the 192 rooted 3-hop paths on the triangle Hubbard carrier and verify the length-class bounds with alternating-series rational enclosures, no floats.",
+   "result_ids": [
+    "PFP-16/fock-path-gap"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/checks/fock_triangle_path_gap.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Correct, honestly scoped sign-problem obstruction for one carrier; useful as a reproducible check but far from Omega's core."
+  }
+ ],
+ "errors_or_overclaims": [
+  "001 Lean InvolutionLaws is titled 'Fermion Sign Cancellation' but pair_cancellation proves only one orbit; involution_law and fixed_point_free are unused, and no whole-sum cancellation is proved.",
+  "001 non_authority_invariant holds by construction: AuthorityEffect has a single constructor and the admission hypothesis is unused; the ledger admits this (PFP001-10).",
+  "001 ledger PFP001-02 cites a test that checks only the section-update case, not invariance under adding a coboundary to the reports.",
+  "001 PFP001-05 (support <= |E|-rank B) and PFP001-06 (null-space uniqueness) have no executable or formal check; prose only.",
+  "002 Fock obstruction excludes only rooted integrated-path pairing on one carrier; 'physical_sign_problem_classification' is false in code; any reading as a sign-problem classification is an overclaim.",
+  "003 package receipt verifier accepts an edited receipt whose digests were recomputed; earlier P3-11 called this cryptographic forgery rejection (withdrawn). Hash chain is not authentication.",
+  "003 earlier P3-13 (28 probe runs, 4 failure modes, 13 detections) withdrawn: labels were prompt-specific and two detections fired on negated sentences.",
+  "003 repository fixes for Lemmas A-C are claimed at commit fdc0035a8 with passing counts not reproducible from this repo; treat as source-inspected claims only."
+ ]
+}

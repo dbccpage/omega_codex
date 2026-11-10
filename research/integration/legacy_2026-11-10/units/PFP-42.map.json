@@ -1,0 +1,208 @@
+{
+ "unit": "PFP-42",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "pfp/ application layer: the PREREG-DA-001 detector code (tree, citation-graph, disjoint-triangle and local extractors over the paper-033 l1 terminalizer, Cramer replay, Clopper-Pearson battery, Stage B dAUC), coboundary scoring and Exact/Closed/Open colouring, MUB(6)/Coda/Airy problem fixtures, mode checks, and WF1-WF5 integer-sum workflows with an LGGR gluing adapter. Mostly operational. Its math is carrier-level cochain facts already ledgered by PFP-27. One real defect: a rename broke every red verdict.",
+ "results": [
+  {
+   "id": "PFP-42/detectors-core-nameerror",
+   "statement": "run_detector and run_local loop over the undefined name core (was omega before rename commit 4203492d). Every red verdict (D1-D4) raises NameError at 8050c66, so Stage A/B and local-B1 runs cannot be reproduced.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/detectors.py:321 run_detector; local_detector.py:121 run_local",
+   "admissions": ["reproduced here with PI path patched and scipy installed: M1/M2/M4 raise NameError; restoring omega gives D2 red on 40/40 per family", "pyflakes reports undefined name 'core' at both lines"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Commit 4203492d says 'cochain omega unchanged', which is false here. Ledger it so the recorded Stage A results are not cited as replayable at 8050c66."
+  },
+  {
+   "id": "PFP-42/detectors-stale-pi-and-lock",
+   "statement": "PI_RELATIVE_PATH names atlas/coda_atlas/.../033_.../mod_reasoning_trace_validation_core.py, which is absent (file is papers/non_pfp/009_.../code/). lock_da_001.json: 3 of 4 pinned sha256 no longer match, so battery refuses.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/detectors.py:PI_RELATIVE_PATH; battery.py:verify_lock; pfp/documentation/detector_adequacy/lock_da_001.json",
+   "admissions": ["hashes recomputed here: detectors, pi, witness_replay mismatch; traces.py matches", "pi needs scipy.optimize.linprog"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Same ledger as the NameError. The lock is honest: it refuses after the rename. But prereg results now refer only to the lock commit 447a44942."
+  },
+  {
+   "id": "PFP-42/e0-tree-carrier-collapse",
+   "statement": "extract_e0_tree puts one edge per step, to its first citation: a forest carrier. Every 1-cochain on a forest is d0 of a potential, so pi returns Exact (green) on every trace, including all mutants.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/detectors.py:extract_e0_tree",
+   "admissions": ["carrier chosen by the extractor", "rerun here: D0 green on 40/40 for M1-M4, H1, H3-H6"],
+   "omega_counterpart": {"kind": "none", "ref": "same result as PFP-27/da-tree-carrier-collapse; nearest Omega: lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient (complete tables, not forests)"},
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "This is the code behind PFP-27/da-tree-carrier-collapse. Use the PFP-27 DetectorCarrierCollapse slice; do not add a separate one."
+  },
+  {
+   "id": "PFP-42/e0b-in-star-cancellation",
+   "statement": "extract_e0b puts step v's defect d on every edge (c,v) with c cited by v. If v has only in-edges, that in-star cochain is d0(d*delta_v), so it is exact; with two citations it cancels around every cycle through v.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/detectors.py:extract_e0b_citation_graph",
+   "admissions": ["defect copied onto all incoming edges by design", "rerun here (omega restored): D1 green 40/40 on M3, H1, H6"],
+   "omega_counterpart": {"kind": "none", "ref": "same result as PFP-27/da-citation-graph-cancellation"},
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It adds the general reason to PFP-27's 3-cycle (d,-d,0) case: an in-star cochain is a coboundary. It is one more lemma for the same slice."
+  },
+  {
+   "id": "PFP-42/e1-disjoint-triangle-soundness",
+   "statement": "extract_e1 gives each relation its own triangle with defect d on one edge, so the triangles share no edge or vertex. Min L1 repair is the sum of |d_s|. Exact iff all d_s=0; a constant +-1 dual on each triangle certifies it.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/detectors.py:extract_e1_disjoint_triangles; local_detector.py:_carrier",
+   "admissions": ["non-lenient: a missing citation refuses instead of skipping", "unit weights"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal (K=(1,0,0)); lean4/WitnessedDifference/WdpBatch5.lean:l1_and_l2sq_disjoint_replica_additive"},
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the unit single-edge triangle certificate and disjoint-replica L1 additivity. Scaling by |d| is routine."
+  },
+  {
+   "id": "PFP-42/local-detectors-boundary",
+   "statement": "D3 (all one-hop relations) and D4 (read relation only) never see the posed item. D4 stays green on M4: the reduced matrix is mutated and then read consistently.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/local_detector.py:local_defects, LOCAL_DETECTORS",
+   "admissions": ["written after held-out families were seen (exploratory)", "rerun here: D4 green on M4 seed 2"],
+   "omega_counterpart": {"kind": "none", "ref": "same result as PFP-27/da-locality-boundary"},
+   "verdict": "REFERENCE",
+   "reason": "PFP-27 already ledgers the documented rates. This is the code that produces them."
+  },
+  {
+   "id": "PFP-42/cramer-independent-replay",
+   "statement": "The ground truth uses Cramer's rule (traces.cramer), not the detectors' Gauss-Jordan. witness_replay.step_is_defective re-derives each named step independently. A red verdict is sound only if every named step is confirmed defective.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/traces.py:cramer; witness_replay.py:step_is_defective",
+   "admissions": ["external Adversary checker workflows/wf18_.../checking.py supplies mv and check_answer"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "REFERENCE",
+   "reason": "Good practice: a witness check independent of the detector. It is operational, with no new math."
+  },
+  {
+   "id": "PFP-42/clopper-pearson-and-kill-rule",
+   "statement": "battery.upper_bound_95 is an exact one-sided 95% Clopper-Pearson bound by log-space bisection. stage_b_analysis.decide returns DROPPED iff min events>=30 and the bootstrap dAUC upper bound <0.05.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/use_cases/detector_adequacy/battery.py:upper_bound_95; stage_b_analysis.py:decide",
+   "admissions": ["ridge 1e-2 logistic fit", "10,000 item bootstrap"],
+   "omega_counterpart": {"kind": "none", "ref": "same as PFP-27/da-clopper-pearson, PFP-27/da-stage-b-dropped"},
+   "verdict": "REFERENCE",
+   "reason": "Statistical procedure for performed witnessing. It belongs in the PFP-27 ledger, not in Lean."
+  },
+  {
+   "id": "PFP-42/wf4-lggr-by-construction",
+   "statement": "evaluate_global sets Delta_E = E_G - prod(local_green). WF4 local checks are structural only, and E_G adds integer_sum_judge and agreement. So five unanimous wrong totals 39 give Delta=-1 by construction.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/workflows/wf0004/workflow.py:evaluate_global; tests/test_wf0004.py:test_local_green_global_red_is_detected_even_with_unanimity",
+   "admissions": ["locals never evaluate semantics", "LggrGluingAdapter lives in ops/adversary (out of unit)"],
+   "omega_counterpart": {"kind": "atlas_path", "ref": "atlas/finite_obstruction_calculus/local_green_global_red/lggr_ii_organizational_gluing (calculus slice proposed as LGGR-01 'Evaluator gluing defect calculus')"},
+   "verdict": "REFERENCE",
+   "reason": "This is an application of Delta_E, not a new result. The -1 comes from the evaluator split, not from a gluing obstruction."
+  },
+  {
+   "id": "PFP-42/scoring-exact-by-reference",
+   "statement": "EvaluateCoboundaryScoreUseCase marks Exact iff remaining==0 and dual_witness_ref is not None. residual_colour_from_mass gives Exact on a boolean flag. llm_turn accepts Exact with any ref. The witness is never checked.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/use_cases/scoring.py:EvaluateCoboundaryScoreUseCase.execute, residual_colour_from_mass; llm_turn.py:407-410",
+   "admissions": ["repaired ids not checked against the open set (acknowledged in code comment)", "drop clamped to min(distinct claimed, open)"],
+   "omega_counterpart": {"kind": "lean_decl", "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:DualWitnessCertificateCore"},
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Same pattern as PFP-12/dual-witness-validator-omits-cocycle: here 'Exact' means a witness was named, not checked. Omega's certificate structure has the checks."
+  },
+  {
+   "id": "PFP-42/mub6-margin-arithmetic",
+   "statement": "37249/90000 - (85/9)(1/1000) = 12133/30000 and 6*12133/30000 = 12133/5000, recomputed exactly. The 6-cycle 'deltoid cusp' cochain is an encoding: no derivation links the margin to a holonomy.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/use_cases/problem_builders/mub6_problem.py:MARGIN_CUSP, CYCLE_CIRCULATION_REFERENCE",
+   "admissions": ["epsilon, Lipschitz constant and delta taken from 'Target A2' without derivation", "firewall: NOT MUB(6)=3"],
+   "omega_counterpart": {"kind": "dag_node", "ref": "IMG-05"},
+   "verdict": "REFERENCE",
+   "reason": "The arithmetic is correct but adds nothing to IMG-05. The builder also loads omega as float(MARGIN), which breaks its own zero-float constraint."
+  },
+  {
+   "id": "PFP-42/coda-two-face-fixture",
+   "statement": "Coda carrier: 4 vertices, edges 01,12,20,13,30, filled faces 012 and 013 (a disk, H^1=0). omega=(3,2,2,1,1) has face circulations (7,5). It is not closed, so the defect is all curvature, not a cohomology class.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/use_cases/problem_builders/coda_problem.py:build_coda_problem",
+   "admissions": ["face orientation read as listed vertex order", "float cochain values"],
+   "omega_counterpart": {"kind": "dag_node", "ref": "DER-30"},
+   "verdict": "REFERENCE",
+   "reason": "Fixture only. Omega's DER-30 covers exactness on filled simplices."
+  },
+  {
+   "id": "PFP-42/mode-check-permutation-braid",
+   "statement": "_permutations checks that Betti numbers are invariant under every vertex relabelling (n<=5) and tests s_i s_{i+1} s_i = s_{i+1} s_i s_{i+1} on the identity list only, a tautology for permutations.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/use_cases/pfp_mode_checks.py:_permutations",
+   "admissions": ["verify_tsnf supplied by domain/normal_forms/topology"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "SKIP",
+   "reason": "Relabelling invariance and the braid relation are standard. The check certifies nothing beyond input wellformedness."
+  },
+  {
+   "id": "PFP-42/wf5-span-custody-rewrite",
+   "statement": "The WF5 frontend accepts exactly 'Calculate the exact sum of <ints>.', lowers it to the pfp-packet-v1 grammar (diff/atom/op<...>) and decodes it independently. Any sign, operand or terminal change breaks preservation.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/workflows/wf0005/rewrite.py:source_query; packet.ebnf; tests/test_wf0005.py",
+   "admissions": ["single seed language", "tests not rerun here"],
+   "omega_counterpart": {"kind": "none", "ref": "grammar round-trip slice proposed elsewhere ('Grammar 000 packet round-trip and unique readability')"},
+   "verdict": "REFERENCE",
+   "reason": "Operational frontend. The grammar's unique readability is handled by the other unit's slice."
+  },
+  {
+   "id": "PFP-42/functional-boundary-and-ports",
+   "statement": "functional_boundary refuses to compute Phi1, Gamma2 or Xi in Python (the Rust core_functional crate owns them). The abstention governor and finite-gauge workbench are ports onto injected checkers, with no algorithm in this unit.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "pfp/functional_boundary.py; use_cases/abstention_governor.py; use_cases/finite_gauge_workbench.py",
+   "admissions": ["Rust out of scope"],
+   "omega_counterpart": {"kind": "none", "ref": ""},
+   "verdict": "SKIP",
+   "reason": "Architecture boundaries, not mathematics."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Add in-star exactness lemma to the PFP-27 detector carrier-collapse slice",
+   "goal": "Prove that on a finite directed graph, a 1-cochain equal to d on every in-edge of a sink v and 0 elsewhere is d0(d*delta_v). Pair it with the forest-collapse and single-edge triangle facts as one module.",
+   "result_ids": ["PFP-42/e0b-in-star-cancellation", "PFP-42/e0-tree-carrier-collapse"],
+   "kind": "lean_module",
+   "target_paths": ["lean4/WitnessedDifference/DetectorCarrierCollapse.lean (PFP-27 slice)", "docs/detector_carrier_collapse_verification.json"],
+   "dag_attach": ["TFQ-0003", "TFQ-0558"],
+   "depends_on_omega": ["LocalGlobalObstruction", "ProjectionObstruction.DualWitness.ZeroGap"],
+   "est_decls": 3,
+   "value": "high",
+   "why": "It gives the general reason the citation-graph detector cancels, beyond PFP-27's 3-cycle fixture. It is a few core-only lemmas with source revision 8050c66."
+  },
+  {
+   "title": "Ledger: PFP application-layer regressions and exact-by-reference findings",
+   "goal": "Record: the core/omega NameError from rename 4203492d, the stale PI path and lock mismatch, Exact-by-named-witness in scoring and llm_turn, the MUB(6) float load, and WF4 Delta_E=-1 by construction.",
+   "result_ids": ["PFP-42/detectors-core-nameerror", "PFP-42/detectors-stale-pi-and-lock", "PFP-42/scoring-exact-by-reference", "PFP-42/wf4-lggr-by-construction", "PFP-42/mub6-margin-arithmetic"],
+   "kind": "doc_ledger",
+   "target_paths": ["research/integration/legacy_2026-11-09/pfp_detector_adequacy_ledger.md (PFP-27 ledger, add section)"],
+   "dag_attach": ["TFQ-0558"],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Stops Omega from citing PFP Stage A/B as replayable at 8050c66. Keeps a named witness apart from a checked witness (performed witnessing vs operational spec)."
+  }
+ ],
+ "errors_or_overclaims": [
+  "Rename commit 4203492d says 'cochain omega unchanged' but changed omega.items() to core.items() in detectors.py:321 and local_detector.py:121. Every red verdict raises NameError at 8050c66.",
+  "detectors.PI_RELATIVE_PATH points to a missing atlas/coda_atlas/... file (moved to papers/non_pfp/009_...). lock_da_001.json pins 3 hashes that no longer match, so the Stage A battery cannot rerun at HEAD.",
+  "scoring/llm_turn: 'Exact' colour and is_exact_candidate need only a non-null dual_witness_ref string or flag. The witness is never verified, and repaired ids are not checked against the open set.",
+  "mub6_problem lists 'exact rational arithmetic (zero float leakage)' yet builds the initial cochain from float(MARGIN_CUSP).",
+  "LggrGluingAdapter's -1 interpretation says 'Non-factorization is exhibited'. In WF4 it comes from structural-only locals vs a semantic global judge, a split by design, not a gluing obstruction.",
+  "CONTEXT.md calls 'Strict Descent' a 'mathematical guarantee' that norms 'decrease or maintain'. That is non-strict, and no proof is given in this unit (pfp_stages.py itself says it is not a convergence theorem).",
+  "pfp_mode_checks._permutations 'BRAID_RELATION' check applies s_i s_{i+1} s_i = s_{i+1} s_i s_{i+1} to the identity list: always true, so it certifies nothing."
+ ]
+}

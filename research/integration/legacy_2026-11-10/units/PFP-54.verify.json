@@ -1,0 +1,26 @@
+{"unit": "PFP-54", "checked": 12,
+ "corrections": [
+  {"id": "PFP-54/q-triangle-lp-certificate", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "ZeroGap triangleSystem is K=(1,0,0) with gamma : Fin 3 -> Int. (1/3,1/3,1/3) is cohomologous to K only over Q, so the Lean counterpart has a different carrier. Instance of Omega's Q certifier."},
+  {"id": "PFP-54/q-triangle-lp-certificate", "field": "omega_counterpart", "old": "ZeroGap.lean:triangle_certificate_optimal; LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound", "new": "code/python/src/po/dual_certifier.py:solve_exact_l1_lp, verify_dual_witness_certificate (Q); Lean Int analogue ZeroGap.lean:triangle_certificate_optimal",
+   "evidence": "dual_certifier.py is an exact Fraction primal-dual L1 solver/certifier with refusals; it covers the rational carrier the source uses."},
+  {"id": "PFP-54/lp-certificate-judge", "field": "omega_counterpart", "old": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:certificate_optimality", "new": "code/python/src/po/dual_certifier.py:verify_dual_witness_certificate; lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:certificate_optimality",
+   "evidence": "The same-carrier counterpart of a Q Python judge is Omega's exact-rational certifier (float firewall tests exist); the Lean theorem is over Int. DUPLICATE verdict stands."},
+  {"id": "PFP-54/scope-audit-judge", "field": "omega_counterpart", "old": "none", "new": "education/3_minimal_symbol_systems/domains/mathematics/code/smith_normal_form.py (Betti from boundary matrices, partial)",
+   "evidence": "Omega already computes Betti/torsion from boundary matrices. Only the declared-vs-derived refusal and CHAIN_LAW_FAILURE typing are new, so INTEGRATE_CHECK stays, as a thin wrapper."},
+  {"id": "PFP-54/hollow-5simplex-chain-and-betti", "field": "omega_counterpart", "old": "IMG-01; pentachoron_d3_comp_d2_zero", "new": "IMG-01; pentachoron_d3_comp_d2_zero; education/.../physics/code/higher_order_regge_cohomology.py (generic Python nilpotence and Betti up to 4-simplices)",
+   "evidence": "The Python side (ranks, Betti) is already generic in Omega education code. No Lean or DAG counterpart for the boundary of Delta^5 exists (grep), so INTEGRATE_LEAN stands for the Lean part only."}
+ ],
+ "slice_notes": [
+  {"title": "Hollow 5-simplex degree-4 chain law and L1 certificate", "keep": true,
+   "note": "Verified: ranks (5,10,10,5), Betti (1,0,0,0,1), v* alternating, primal=dual=1. Admit C : Fin 15 -> Int (not Q, no Rat in core). Betti stays Python. Paths free. Extends IMG-01, no discharge."},
+  {"title": "F2 triangle minimum frustration weight = 1", "keep": true,
+   "note": "Not in Omega (grep). Near-corollary of triangle_f2_exact_iff (weight 0 iff exact). State the minimiser is non-unique: 3 edges and 6 spins attain it. Prefer appending to LocalGlobalObstruction.lean."},
+  {"title": "Declared-topology refusal ledger (S^2 x S^2 fixture, cup product)", "keep": true,
+   "note": "Re-checked: ranks (3,1,0,0) give Betti (1,0,1,2,1), chi=1. An optional script should reuse smith_normal_form.py, not copy checking.py. Placeholder NEW-A02 is fine."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper reason for hollow-5simplex-phi4-certificate says that scaled by 6 it 'becomes an Int statement (Phi=6)'. That holds only if the comparison class shrinks to integer 3-cochains. The Q class is not equivalent, so the Lean slice must state this admission.",
+  "Mapper reason for q-triangle-lp-certificate calls (1/3,1/3,1/3) cohomologous to K=(1,0,0). That is true over Q, not over Int, the carrier of the cited Lean theorems.",
+  "f2-triangle-min-defect-one is marked python_checked, but checker.py hard-codes is_minimal = (weight == 1). The >=1 bound follows only by implication from the checked d1*c=1 and d1*d0=0; the minimum over all 8 spins is never enumerated."
+ ]}

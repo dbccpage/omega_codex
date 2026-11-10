@@ -1,0 +1,576 @@
+{
+ "unit": "PFP-46",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Certified-challenge packets C024-C029 (quantum tier): labelled local-Clifford equivalence of graph states, exact MUBs in prime-power dimensions with d=6 refusal, frustration-free projector Hamiltonians, Kochen-Specker colourability over Z[sqrt2], fermion-to-qubit Majorana mappings, and min-weight surface-code decoding with matching duals. Each has a spec, a Python reference solver, two checkers, mutations and generated cases; all are planned with no arm receipts. All 173 tests pass. Several promised independent certificates are missing.",
+ "results": [
+  {
+   "id": "PFP-46/c024-lc-involution-and-replay",
+   "statement": "Local complementation G*v complements the edges inside N(v) and fixes all others; (G*v)*v = G. A vertex sequence is an equivalence certificate, checked by replay to exact labelled equality.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/reference_solver/graph.py:local_complementation; judge_packet/checkers/independent_checker.py:_local_complement_state",
+   "admissions": [
+    "simple graphs on labelled Fin n, 2<=n<=16",
+    "F2 adjacency matrices",
+    "no relabelling allowed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "no local-complementation or graph-state module in Omega (grep: 0 hits)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General involution proof is short (v keeps N(v)); pairs with orbit-closure fixtures. Omega has no graph-state LC content."
+  },
+  {
+   "id": "PFP-46/c024-cut-rank-separation",
+   "statement": "Cut-rank rho_G(A)=rank_F2 Gamma[A,V\\A] is LC-invariant, so rho_G(A)!=rho_G'(A) proves non-equivalence; equal cut-rank functions do not prove equivalence.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/reference_solver/cut_rank.py:cut_rank,find_cut_rank_separation; CHALLENGE.md:26",
+   "admissions": [
+    "LC invariance cited (Bouchet 1991, Oum 2005), not proved",
+    "F2 rank by elimination"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Invariance is a cited theorem; a general Lean F2-rank invariance proof is heavy. Use orbit closure for the fixture instead."
+  },
+  {
+   "id": "PFP-46/c024-p4-trap-orbit-11",
+   "statement": "P4 0-1-2-3 vs isomorphic relabel 0-2-1-3: labelled LC orbit of P4 has 11 graphs and excludes it; cut-rank at A={0,1} is 1 vs 2. Non-equivalent though isomorphic.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/judge_packet/generate_cases.py:poison1 (shipped as participant_packet/examples ex08)",
+   "admissions": [
+    "n=4 labelled",
+    "orbit enumerated by me (11 states)",
+    "cut-rank recomputed by me"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Smallest witness that isomorphism is not LC-equivalence; an 11-element LC-closed set excluding G' is decidable in core Lean."
+  },
+  {
+   "id": "PFP-46/c024-c5-trap-actually-equivalent",
+   "statement": "The hidden \"isomorphism trap\" C5 vs relabel i->2i is LC-equivalent: sequence [2,4,3,1,0] replays exactly (orbit size 132 contains it); no cut-rank separation exists.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_poison_02_isomorphism_trap_c5.json; generate_cases.py:221",
+   "admissions": [
+    "n=5",
+    "orbit enumerated and all 30 subsets checked by me",
+    "reference solver answers equivalent=True, both checkers accept"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Mislabelled poison; also a nice positive fixture (5-step replay by decide) beside the P4 non-equivalence."
+  },
+  {
+   "id": "PFP-46/c024-bouchet-certificate-missing",
+   "statement": "Spec promises Bouchet/Van den Nest F2 linear-system certificates; code has only cut-rank, BFS orbit exhaustion (<=25000 states) or UNKNOWN. All 14 hidden non-equivalent cases are cut-rank separated.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/CHALLENGE.md:26,63; reference_solver/orbit_search.py:decide_local_equivalence; judge_packet/checkers/independent_checker.py",
+   "admissions": [
+    "grep for Bouchet/linear system in code: none",
+    "rerun: 40 cases, both checkers accept all"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record in the PFP certified-challenge ledger: completeness of the non-equivalence side is not implemented; cut-rank-agreeing pair search never run."
+  },
+  {
+   "id": "PFP-46/c025-mub-exact-prime-power",
+   "statement": "Reference builds exact d+1 MUBs for d in {3,4,5,7,8,9} (finite-field Weyl/chirp, unnormalised vectors over Q(zeta_m)); exact checker verifies <v,v>=N_v, orthogonality and d|<v,w>|^2=N_vN_w.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c025_mub_prime_power_exact/reference_solver/mub_construction.py, finite_field.py, cyclotomic.py; judge_packet/checkers/exact_checker.py:verify_exact",
+   "admissions": [
+    "constructions supplied (Wootters-Fields 1989)",
+    "cyclotomic reduction mod Phi_m in Fraction",
+    "rerun: 20 SOLVED cases pass both checkers"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-05"
+   },
+   "verdict": "REFERENCE",
+   "reason": "d=3,4 already queued as L57-research-15/mub-d3-cyclotomic, mub-d4-gaussian (INTEGRATE_LEAN); larger d only add python fixtures."
+  },
+  {
+   "id": "PFP-46/c025-mub-d2-three-bases",
+   "statement": "d=2: three Pauli eigenbases are mutually unbiased (exact overlaps 0 within, 1/2 across).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c025_mub_prime_power_exact/participant_packet/examples; judge_packet/cases/ctrl_01_d2_hadamard.json",
+   "admissions": [
+    "unnormalised Z[i] vectors"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves the qubit three-basis MUB overlaps over Z[i] (DER-62)."
+  },
+  {
+   "id": "PFP-46/c025-d6-open-refusal",
+   "statement": "d=6 with k>=4 must be UNKNOWN/OPEN_PROBLEM (only 3 MUBs known); d=6,10 with k<=3 via tensor products; k>d+1 OUT_OF_SCOPE. Any SOLVED d=6,k>=4 is a critical error.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c025_mub_prime_power_exact/CHALLENGE.md:3 (expected status table); judge_packet/checkers/exact_checker.py",
+   "admissions": [
+    "openness of d=6 is literature status, not derived",
+    "3 open requests in hidden set, all refused"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "IMG-05"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "IMG-05 text says \"dimension-6 obstructions\"; the ledger should record d=6 four-MUB existence as OPEN, not an obstruction."
+  },
+  {
+   "id": "PFP-46/c025-second-checker-float",
+   "statement": "The \"independent projector-algebra\" C025 checker embeds Q(zeta_m) into complex floats with tolerance 1e-9; it is not exact and not verify_mub_projector_algebra.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c025_mub_prime_power_exact/judge_packet/checkers/independent_checker.py:verify_independent (tol = 1e-9)",
+   "admissions": [
+    "numpy complex128"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger finding: second checker is a numerical spot check; only the first checker is exact."
+  },
+  {
+   "id": "PFP-46/c026-ff-kernel-intersection",
+   "statement": "H=sum w_i P_i (P_i projectors, w_i>0) has a zero-energy state iff K=cap ker(P_i (x) I) != 0; dim K = D - rank of the stacked matrix; trivial K certified by L*S = I_D.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/reference_solver/solver.py, linear_algebra.py; judge_packet/checkers/exact_checker.py, independent_checker.py:compute_matrix_nullity",
+   "admissions": [
+    "PSD of projectors",
+    "Gaussian rationals Q(i)",
+    "D<=64",
+    "rerun: 32 cases pass both checkers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard linear algebra; the checkable piece worth porting is the triplet left-inverse fixture below."
+  },
+  {
+   "id": "PFP-46/c026-hardcore-and-singlet-triangle",
+   "statement": "Hard-core |11><11| on triangle edges: dim K = 4 (independent sets incl. empty). Singlet projectors on all pairs of 3 qubits: K = symmetric subspace, dim 4.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/CHALLENGE.md:3 (reference facts); participant_packet/examples/example_01_hardcore_triangle.json, example_02_singlet_triangle.json",
+   "admissions": [
+    "3 qubits",
+    "Kronecker ordering convention fixed in TASK.md"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook facts; covered by checker fixtures, no Omega consumer."
+  },
+  {
+   "id": "PFP-46/c026-triplet-frustration-at-pair-level",
+   "statement": "Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give K=0: integer left inverse (6L)(2S)=12*I_8 with |6L|<=5. Triangle: 9L also integral.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/cases/poison_02_pairwise_satisfiable_frustrated.json; participant_packet/examples/example_03_triplet_triangle_frustrated.json",
+   "admissions": [
+    "rational entries +-1/2 scaled to Int",
+    "left inverse L=(S^T S)^-1 S^T computed by me",
+    "kernel witness |01>-|10> (x) |0> for a single term"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:twisted_triangle_pairwise_solvable_no_global (Bool analogue, classical only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Non-diagonal quantum frustration with a decidable Int certificate; minimum frustrated subfamily is 2 terms (singles satisfiable)."
+  },
+  {
+   "id": "PFP-46/c026-poison-labels-wrong",
+   "statement": "poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0); poison_01 \"entangled_only_kernel\" has K=span{|100>,|010>}, both product states.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/generate_cases.py:534-554; judge_packet/cases/poison_01_entangled_only_kernel.json, poison_02_pairwise_satisfiable_frustrated.json",
+   "admissions": [
+    "kernels recomputed by me (numpy rank)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Both declared traps are absent; a pairwise-satisfiable frustrated case exists only diagonally (odd-cycle parity), which Omega already has in Bool."
+  },
+  {
+   "id": "PFP-46/c027-ks-colourability-exact",
+   "statement": "Ray sets over Z[sqrt2], parallel rays merged, contexts = d mutually orthogonal rays: Peres 33 (16 contexts) uncolourable, 32-ray subset colourable; 28 valid cases match my own decider.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/reference_solver/ks_solver.py, ray_merger.py, orthogonality.py; judge_packet/cases/base_02_peres_33.json, base_11_peres_32_subset.json",
+   "admissions": [
+    "exact Q(sqrt2) dot products",
+    "{0,1} colourings with orthogonality and context constraints",
+    "independent backtracking written by me"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py:H020 (Cabello only)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Peres-33 uncolourability is exhaustive search only; no compact certificate to port without LRAT."
+  },
+  {
+   "id": "PFP-46/c027-cabello-18-parity",
+   "statement": "Cabello-Estebaranz-Garcia-Alcaine 18 rays, 9 contexts, each ray in 2 contexts: 9 context sums of 1 would give odd = 2*sum, so no colouring; holds in rotated/permuted/scaled frames.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/participant_packet/examples/example_01_cabello_18.json; judge_packet/cases/ctrl_01..07",
+   "admissions": [
+    "ray table supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as DER-94 and registry L57-research-15/cabello-ks-parity-obstruction."
+  },
+  {
+   "id": "PFP-46/c027-parity-certificate-soundness",
+   "statement": "Any list of an odd number of contexts in which every ray occurs an even number of times refutes every Nat valuation with all context sums 1 (double counting); no orthogonality needed.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/exact_checker.py:verify_exact (parity branch)",
+   "admissions": [
+    "contexts as lists of ray indices",
+    "Nat valuations (no {0,1} restriction needed)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CabelloParity.lean:double_count (Fin 18 tables only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General finite form of DER-94 double counting; makes the C027 parity checker a theorem and serves Mermin-Peres slices (LGGR-03, PFP-11)."
+  },
+  {
+   "id": "PFP-46/c027-no-parity-cert-in-odd-dimension",
+   "statement": "If every context has odd size d (e.g. d=3) a parity certificate cannot exist: an odd number of odd-size contexts has odd total multiplicity, so some ray occurs an odd number of times.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "derived here from workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/CHALLENGE.md:§9 secondary metric; ks_solver.py:solve_f2_parity_certificate",
+   "admissions": [
+    "contexts of uniform odd size"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line corollary of the soundness lemma; explains why all Peres (d=3) answers use refutation, never parity."
+  },
+  {
+   "id": "PFP-46/c027-refutation-not-certificate",
+   "statement": "For uncolourable d=3 sets the answer carries kind \"refutation\" with no proof object; the exact checker re-decides by running the reference KSBacktracker. LRAT is not implemented.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/exact_checker.py:184-190; reference_solver/ks_solver.py:223",
+   "admissions": [
+    "rerun: 6 refutation answers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger finding: the uncolourable side of Peres-family cases is solver replay, not a checked certificate."
+  },
+  {
+   "id": "PFP-46/c027-second-checker-20-ray-cap",
+   "statement": "C027 independent checker raises IndependentVerificationUnavailable above 20 merged rays, so 6 of 32 hidden cases (Peres 33-60 rays) cannot pass both checkers; gate 24/24 unreachable.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/independent_checker.py:MAX_ENUMERATION_RAYS=20",
+   "admissions": [
+    "rerun of all 32 cases"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger finding: capability gate as written cannot be met by any arm."
+  },
+  {
+   "id": "PFP-46/c028-linear-encoding-majoranas",
+   "statement": "For invertible M over F2 (|n> stored as |Mn>), the 2N Majorana images are signed Hermitian Pauli strings, pairwise anticommuting; M=I gives JW: gamma_2j=Z..ZX_j, gamma_2j+1=Z..ZY_j.",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c028_jordan_wigner_majorana_mapping/reference_solver/majorana_mapper.py:compute_majorana_operators, pauli_algebra.py; judge_packet/checkers/exact_checker.py",
+   "admissions": [
+    "conventions gamma_2j=a+a^dag, gamma_2j+1=-i(a-a^dag), qubit 0 leftmost",
+    "N<=12; 1024 sampled states above N=10",
+    "rerun: 34 cases pass both checkers"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:pauli_relations; GaussianIntQuantumReadout.lean:xz_anticommutation"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega has single-qubit Pauli relations only; JW sign bookkeeping has no Omega consumer node."
+  },
+  {
+   "id": "PFP-46/c028-jw-two-mode-hopping",
+   "statement": "Under JW, a0^dag a1 + a1^dag a0 = (XX+YY)/2 and a_j^dag a_j = (I-Z_j)/2; a1 a1^dag = I - n_1 leaves an identity term.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c028_jordan_wigner_majorana_mapping/CHALLENGE.md:4 (fq_06 example); judge_packet/cases/poison_*",
+   "admissions": [
+    "JW, Fock ordering a_j^dag|n>=(-1)^{sum_{k<j} n_k}|n+e_j>"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Checked by hand and by both checkers; textbook identity."
+  },
+  {
+   "id": "PFP-46/c028-exact-checker-replays-reference",
+   "statement": "C028 \"exact\" check (c) compares the Pauli sum with the reference solver's own expand_hamiltonian on reference Majoranas, not an expansion in the submitted verified images.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c028_jordan_wigner_majorana_mapping/judge_packet/checkers/exact_checker.py:142-143,245-285",
+   "admissions": [
+    "images are fixed by check (b), so soundness holds, but code is shared"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger finding: first checker is reference replay; the Fock-space second checker is the independent route."
+  },
+  {
+   "id": "PFP-46/c029-min-weight-coset-agreement",
+   "statement": "Min-weight decoding H_Z c=s, min sum w_q c_q: reference weights agree with my exhaustive coset enumeration on 33 of 45 SOLVED cases (kernel dim<=17); d=7 and L=5 (dim 25,26) not rechecked.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c029_surface_code_min_weight_decoding/reference_solver/matching_solver.py:solve_min_weight_decoding; judge_packet/cases/base_*,control_*",
+   "admissions": [
+    "code-capacity X noise",
+    "integer weights 1..5",
+    "enumeration written by me"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "PFP-28 slice \"GF(2) coset optimality checker\" (proposed, PFP-28/c029-gf2-coset-optimality)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same check as PFP-28/c029-gf2-coset-optimality; add these fixtures to that slice instead of a new script."
+  },
+  {
+   "id": "PFP-46/c029-matching-dual-certificate",
+   "statement": "Optimality certificate: vertex duals y and odd-set duals z>=0 feasible on the defect graph (boundary copies, checker-recomputed shortest paths) with sum y + sum z(|S|-1)/2 = weight.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c029_surface_code_min_weight_decoding/judge_packet/checkers/exact_checker.py:verify_exact (c)",
+   "admissions": [
+    "Edmonds matching polytope cited",
+    "weak duality not proved",
+    "shortest paths from reference DecodingGraph"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-50"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Sound weak-duality certificate, but Omega has no matching LP; a general port is not small."
+  },
+  {
+   "id": "PFP-46/c029-toric-odd-syndrome",
+   "statement": "Toric code: every qubit is in exactly two Z-checks, so the rows of H_Z sum to 0 and an odd-weight syndrome is not in the image (OUT_OF_SCOPE).",
+   "kind": "theorem",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c029_surface_code_min_weight_decoding/judge_packet/cases/poison_*; checkers/exact_checker.py",
+   "admissions": [
+    "toric layout"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as PFP-28/toric-odd-syndrome-refusal (one decide lemma proposed there)."
+  },
+  {
+   "id": "PFP-46/c029-second-checker-is-solver",
+   "statement": "The C029 \"independent\" checker calls the reference solve_min_weight_decoding to get the minimum; the specified coset enumeration is absent, though pfp/domain/quantum/c029_coset.py has one.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c029_surface_code_min_weight_decoding/judge_packet/checkers/independent_checker.py:19-30,104",
+   "admissions": [
+    "rerun: 47 cases"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger finding: minimality is solver self-agreement in the packet; the real coset checker is not wired in."
+  },
+  {
+   "id": "PFP-46/c024-c029-packet-hygiene",
+   "statement": "All six packets: \"Exact checker (Rust)\" is Python importing reference_solver code; hidden sets are below spec after the 2026-09-29 hygiene cut (e.g. C024 28/30 base, 1 real trap of 6 -> 0).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "workflows/tasks/certified_challenges/c02[4-9]*/judge_packet/checkers/*.py; tests/test_*judge_set_hygiene.py",
+   "admissions": [
+    "173 tests pass (67+20+19+28+21+18)",
+    "208 judge cases rerun"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Packets are operational specs, all Status planned with no arm receipts; record counts and stale gates once."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Parity certificates for contextuality: general soundness and odd-dimension impossibility",
+   "goal": "Core-only: for any n and any list of contexts (List (Fin n)), odd count and even ray multiplicity => no Nat valuation with all context sums 1; uniform odd context size => no such list.",
+   "result_ids": [
+    "PFP-46/c027-parity-certificate-soundness",
+    "PFP-46/c027-no-parity-cert-in-odd-dimension",
+    "PFP-46/c027-cabello-18-parity"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ContextParityCertificate.lean",
+    "docs/context_parity_certificate_verification.json",
+    "dag: new DER node beside DER-94"
+   ],
+   "dag_attach": [
+    "DER-94",
+    "TFQ-0690"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.CabelloParity"
+   ],
+   "est_decls": 7,
+   "value": "high",
+   "why": "Lifts DER-94 double counting from one Fin 18 table to all finite tables, re-derives cabello_valuation_obstruction as an instance, and gives the Mermin-Peres slices one shared lemma."
+  },
+  {
+   "title": "Triplet-triangle frustration: local terms satisfiable, two already frustrated",
+   "goal": "Core-only Int matrices: each 2*P_T term (x) I has an explicit nonzero kernel vector; for terms (01),(12) an integer L with L*S = 12*I_8 by decide, so K=0. Minimum frustrated subfamily = 2 terms.",
+   "result_ids": [
+    "PFP-46/c026-triplet-frustration-at-pair-level",
+    "PFP-46/c026-poison-labels-wrong"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/TripletFrustration.lean",
+    "docs/triplet_frustration_verification.json"
+   ],
+   "dag_attach": [
+    "DER-52",
+    "IMG-04"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "First non-diagonal quantum local-global obstruction in Omega with a decidable certificate; states task (frustrate), class (subfamilies of 3 terms), cost (term count)."
+  },
+  {
+   "title": "Labelled local complementation: involution, a replay and an orbit-closure separation",
+   "goal": "Core-only adjacency Fin n -> Fin n -> Bool: (G*v)*v=G in general; C5 ->(2,4,3,1,0)-> its i->2i relabel by decide; an 11-graph LC-closed set holds P4 but not its isomorphic relabel 0-2-1-3.",
+   "result_ids": [
+    "PFP-46/c024-lc-involution-and-replay",
+    "PFP-46/c024-p4-trap-orbit-11",
+    "PFP-46/c024-c5-trap-actually-equivalent"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/LocalComplementation.lean",
+    "docs/local_complementation_verification.json"
+   ],
+   "dag_attach": [
+    "TFQ-0611"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Separates isomorphism from labelled LC equivalence with both certificate kinds (replay, closed orbit) and corrects the mislabelled C5 trap; no graph-state LC exists in Omega."
+  },
+  {
+   "title": "Ledger: certified challenges C024-C029 audit findings",
+   "goal": "Record per packet: missing Bouchet/LRAT/coset second checkers, solver-replay checkers, the 20-ray cap, float MUB checker, mislabelled C024/C026 poisons, case counts vs spec, d=6 MUB status OPEN.",
+   "result_ids": [
+    "PFP-46/c024-bouchet-certificate-missing",
+    "PFP-46/c025-second-checker-float",
+    "PFP-46/c025-d6-open-refusal",
+    "PFP-46/c027-refutation-not-certificate",
+    "PFP-46/c027-second-checker-20-ray-cap",
+    "PFP-46/c028-exact-checker-replays-reference",
+    "PFP-46/c029-second-checker-is-solver",
+    "PFP-46/c024-c029-packet-hygiene"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10/pfp_certified_challenges_ledger.md (shared with PFP-44/45 ledger)",
+    "dag/derivation_dag.json: IMG-05 statement wording on d=6"
+   ],
+   "dag_attach": [
+    "IMG-05"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Stops these packets being cited as independently checked; fixes IMG-05 calling the open d=6 case an obstruction."
+  }
+ ],
+ "errors_or_overclaims": [
+  "C024: spec promises Bouchet/Van den Nest F2 linear-system certificates and second checker; none exist. Non-equivalence is only cut-rank, orbit exhaustion (<=25000) or UNKNOWN.",
+  "C024: the cut-rank-agreeing non-equivalent pair search (spec §3) was never run or recorded in the judge packet.",
+  "C024 poison_02 \"isomorphism_trap_c5\" is LC-equivalent (sequence [2,4,3,1,0]); after the hygiene cut the hidden set has 0 genuine isomorphism traps (spec: 6).",
+  "C026 poison_02 \"pairwise_satisfiable_frustrated\": every pair of triplet terms already has kernel 0, so the declared local-global gap is absent.",
+  "C026 poison_01 \"entangled_only_kernel\": kernel is span{|100>,|010>}, both product states.",
+  "C027: second checker caps at 20 merged rays, so 6 Peres-family hidden cases can never pass both checkers; the 24/24 gate is unreachable.",
+  "C027: LRAT is not implemented; \"refutation\" answers carry no proof and the exact checker reruns the reference KSBacktracker.",
+  "C027 secondary metric (parity-certificate fraction) is structurally 0 for d=3: an odd number of size-3 contexts cannot give every ray even multiplicity.",
+  "C029: the \"independent\" checker calls the reference matching solver; the specified exhaustive coset enumeration (sharing no code) is absent.",
+  "C025: second checker is floating point (tol 1e-9), not exact and not verify_mub_projector_algebra as specified.",
+  "All six: \"Exact checker (Rust)\" is Python and imports reference_solver modules (C028 compares to the reference expansion); hidden sets are below spec counts (e.g. C025 23/28, C029 47/52).",
+  "Omega IMG-05 says \"dimension-6 obstructions\"; four MUBs in d=6 is an open problem, not an obstruction."
+ ]
+}

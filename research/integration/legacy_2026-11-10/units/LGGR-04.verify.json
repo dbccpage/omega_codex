@@ -1,0 +1,22 @@
+{"unit": "LGGR-04",
+ "checked": 17,
+ "corrections": [
+  {"id": "LGGR-04/tail-drawdown-not-peak-to-trough", "field": "status", "old": "prose_only", "new": "python_checked",
+   "evidence": "tests/test_martingale_receipts.py:test_loss_metric_uses_initial_value_and_stopped_terminal_values records tree 'peak_drop' 0,10,-10,30,-10,-10,-10 and asserts the anchor metric."},
+  {"id": "LGGR-04/tail-drawdown-not-peak-to-trough", "field": "source", "old": "README.md:'Two-step optional-stopping receipts'", "new": "README.md:'Two-step optional-stopping receipts'; tests/test_martingale_receipts.py:test_loss_metric_uses_initial_value_and_stopped_terminal_values",
+   "evidence": "Test at l.87-96 replays the README example; test_stress_multicycle_and_merges.py:2247 also checks tail_drawdown."}
+ ],
+ "slice_notes": [
+  {"title": "Self-contained exact LP certificate for CF > 2 N_min on GHZ (3,2,2)", "keep": true,
+   "note": "No Omega counterpart (grep rnd2, 19/64, 25/256 empty; L035-B5 is CHSH only). code/ dir absent so no collision. Must rebuild p explicitly; rnd2 point is not derivable from repo. Merge with LGGR-02."},
+  {"title": "Adversarial fixtures for the exact L1 certificate checker", "keep": true,
+   "note": "Lean premises verified (Obstruction.lean is Int, LGGR checker rational: state that). Target path is vague, not a file; TFQ-0544 exists in derivation_dag.json. Ride with LGGR-03 slice."},
+  {"title": "Ledger notes: conservation vs applicability, anchor vs path drawdown", "keep": true,
+   "note": "Target atlas/.../local_green_global_red/README.md has no ledger section (it is a reading index of archival copies); pick a real claim ledger. Cite LggrVIII Theorem 49 as instance only."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map says tail-drawdown example is prose only; it is replayed by tests/test_martingale_receipts.py, and LggrVIII.lean Theorem 49 (optional_stopping_expectation_conservation_vs_skew) formalizes a fixed integer budget example.",
+  "LGGR-04/filled-vs-unfilled-triangle statement says Phi=1; the cited tests assert status CLOSED_NONEXACT / CLOSURE_FAILURE, not a Phi value. Omega's vortex (1,1,1) uses cyclic orientation; check orientation matches before calling DUPLICATE in a port.",
+  "Omega L1 certificates (dual_certificate_lower_bound, matching_certificate_is_optimal) are over Int; LGGR negative fixtures use rationals, so a port must state the carrier change."
+ ]
+}

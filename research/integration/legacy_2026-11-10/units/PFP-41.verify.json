@@ -1,0 +1,23 @@
+{
+ "unit": "PFP-41",
+ "checked": 16,
+ "corrections": [
+  {"id": "PFP-41/qddc-d-squared-zero", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "Omega tri_d1_d0 is Int-only and d-side only; no delta1 (delta2 h) = 0 and no generic coefficient group in Omega. Fold into the Hodge slice instead of claiming a duplicate."},
+  {"id": "PFP-41/qddc-filled-triangle-hodge", "field": "omega_counterpart", "old": "none", "new": "GenesisIncidence.lean:filled_rational_betti (Betti only); Mathlib archive copy research/recovered_sources/external_sources/anomalon/lean4/pfp/Qddc.lean, not integrated", "evidence": "Matches PFP-27 verify. No Hodge or Laplacian decl in lean4/. Archive presence is not integration, so the verdict stays INTEGRATE_LEAN."},
+  {"id": "PFP-41/lift-necessity-irreflexive", "field": "omega_counterpart", "old": "PrimitiveDifference.lean:local_pair_does_not_force_irrefl; PrimitiveAdmissionFloor.lean:no_cut_on_subsingleton", "new": "lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean:instance_without_law_allows_singleton, no_cut_on_subsingleton, forwardCut", "evidence": "instance_without_law_allows_singleton is exactly 'exists r on Unit with r () ()'. forwardCut is the R={(0,1)} two-point witness. local_pair_does_not_force_irrefl is a Bool statement about a different thing."},
+  {"id": "PFP-41/tsnf-euler-poincare", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "Omega has only the Euler constants for the tetrahedron, octahedron and pentachoron, plus RP2 facts. It has no general Euler-Poincare theorem or random-complex SNF check, so only part of this result overlaps. A Python property test is not worth porting."},
+  {"id": "PFP-41/tsnf-euler-poincare", "field": "omega_counterpart", "old": "WdpBatch2.lean:rp2_delta1_delta0_zero; HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic", "new": "WdpBatch2.lean:rp2_column_sum_even, rp2_no_integral_repair_for_single_triangle (Z2 torsion); HigherSimplicialCohomology.lean:tetrahedron_euler_characteristic", "evidence": "rp2_delta1_delta0_zero is only the chain law. The Z2 torsion obstruction in WdpBatch2 is rp2_column_sum_even and rp2_no_integral_repair_for_single_triangle."},
+  {"id": "PFP-41/tranche-physics-tests-tautological", "field": "status", "old": "refuted", "new": "prose_only", "evidence": "Static reading shows the tests assert literals, e.g. d_s_uv = 2.0 then assertAlmostEqual. That leaves the physics uncertified, not refuted. No check was run."},
+  {"id": "PFP-41/trace-identity-audit", "field": "source", "old": "pfp/tests/judge_audit/test_trace_identity_check (in test_reference_values.py)", "new": "pfp/tests/judge_audit/test_reference_values.py:test_trace_identity_check", "evidence": "The test function is at test_reference_values.py:65. There is no file named test_trace_identity_check."}
+ ],
+ "slice_notes": [
+  {"title": "Chord-square Phi1 certificates (K0 three-class and basis-sum countermodel)", "keep": true, "note": "Rechecked: Phi1 is 0, 2, 1 and the sums are 2 vs 1. Open has y_star=None in the source; supply the dual (-1,-1,0,0,1) yourself. Name the new node NEW-A01, not 'under DER-54'. Leave Gamma2 out until it is defined. DER-47 can also attach."},
+  {"title": "Filled-triangle discrete Hodge decomposition, core-only", "keep": true, "note": "The path is free. This is the same slice as PFP-27's, so merge them into one PR. Include delta1 (delta2 h) = 0 over Int. The source is Mathlib and has no build receipt; cite PFP 8050c66, not the archive copy."},
+  {"title": "Ledger note: tautological tranche tests and GV task-data errors", "keep": true, "note": "Low value. The legacy_2026-11-09 claim_registry holds 19L57G1/H3V7N5QF claims; put the PFP notes in an integration2/PFP ledger instead. The GV values are correct (sextic n3=11900417220, decic n1=231200)."}
+ ],
+ "new_errors_or_overclaims": [
+  "qddc-filled-triangle-hodge and qddc-d-squared-zero are marked lean_proved, but Qddc.lean is a Mathlib project with no build receipt here. The source has no sorry or axiom, but the status depends on a Mathlib build Omega cannot reproduce.",
+  "epistemic-no-go-harness DUPLICATE is only partial. Omega covers the CHSH bound for 2-mixtures and PR-box strong contextuality, not the nerve-H1 cover invariant or the no-signalling enumeration in the harness.",
+  "Slice 1 target 'dag node addition under DER-54' must use a placeholder id (NEW-A01) under the DAG id rule."
+ ]
+}

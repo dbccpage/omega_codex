@@ -1,0 +1,19 @@
+{"unit": "LGGR-02", "checked": 33,
+ "corrections": [
+  {"id": "LGGR-02/vi-gram-kernel", "field": "omega_counterpart", "old": "none", "new": "lean_decl partial: lean4/WitnessedDifference/DaggerObserverPairing.lean:observerPairing_self_zero_iff_kernel (2-coord Int observer); verdict stays INTEGRATE_LEAN", "evidence": "Omega proves <Lx,Lx>=0 iff Lx=0 only for an IVec2-valued observer; the general r x c Rat statement Q^T Q x = 0 iff Q x = 0 is absent. Mapper's 'no Gram-kernel lemma' missed it."},
+  {"id": "LGGR-02/cycle-realizable-iff-sum-zero", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/SemiringTransport.lean:holonomy_telescope", "new": "holonomy_telescope; also lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean:closed_cycle_coboundary_zero (forward only)", "evidence": "CycleQuotient proves only that a coboundary has zero circulation; converse (zero sum => exact) still missing, so INTEGRATE_LEAN stands."}
+ ],
+ "slice_notes": [
+  {"title": "Observer visibility core (core Lean, L1 over Int)", "keep": true, "note": "Names all verified. Use NEW-A01 placeholder, not 'DER-xx'. Int/Rat rebuild changes no_recovery_modulus from f:R->R to f:Int->Int; state that as an admission. Source is Mathlib; nothing copies."},
+  {"title": "Rational Minkowski repair identities", "keep": true, "note": "Core-only confirmed (Init.Data.Rat.Lemmas, Init.Grind.Ordered.Ring). File has 63 theorem decls (ledger: 19 headline); est_decls is low. lean-toolchain is v4.35.0; recheck grind on 4.33."},
+  {"title": "Exact adjoint probing: Gram kernel and sign-cube recovery", "keep": true, "note": "Core-only confirmed; Core.lean has 61 decls vs est 30. Cite DaggerObserverPairing as the 2-coord precursor. 2^(c+1) query cost is a construction, not a stated minimum."},
+  {"title": "Certify CF vs N_min separation by exact LP", "keep": true, "note": "Re-solved with Omega solve_standard_lp: p* packing 45/64 (CF 19/64), N_min 25/256; Q58 packing 3/4 (CF 1/4), N_min 1/8. Python hard-codes both. No root tests/; use code/python/tests/."},
+  {"title": "History audits: prefix vs endpoint, coarsening and lossy projection", "keep": true, "note": "All cited decls exist and are core Int/List. No Omega PrefixBounded/endpoint counterpart (PrefixSafe is supply-count). Targets are free; deps exist."},
+  {"title": "Ledger: finite-dimensional recovery and cycle blind-spot dependence", "keep": true, "note": "LGR-T5B is prose-only per claim ledger; cycle dependence is 'supplementary' per paper section 292. Use a NEW-A placeholder, not 'OWE-xx'."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper's toolchain claim is wrong. At 0b026fa every lean4/lean-toolchain (V, VI, VII, VIII) pins v4.35.0. v4.34.0-rc1 appears only in V README/PROVENANCE/axiom_report and VI AXIOM_REPORT: stale docs vs pin.",
+  "Slices 1 and 6 write 'DER-xx' / 'OWE-xx' node ids; the DAG id rule requires NEW-A01.. placeholders.",
+  "retraction-reflects-repair DUPLICATE holds but only by instantiation: take add x y := y in Omega retraction_reflects_repair (additive becomes trivial, Repairs becomes exactness). Say so in the reason.",
+  "pstar-cf-vs-nmin status python_checked overstates the source: lggr_vii_core.verify_pstar_separation_Summary checks only no-signalling and hard-coded Fractions; optimality is certified only by this verify/map re-solve."
+ ]}

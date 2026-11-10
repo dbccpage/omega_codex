@@ -1,0 +1,32 @@
+{
+ "unit": "PFP-40",
+ "checked": 18,
+ "corrections": [
+  {"id": "PFP-40/free-obstruction-cocycle-row", "field": "omega_counterpart",
+   "old": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_exact",
+   "new": "lean4/WitnessedDifference/GuardedChainTransport.lean:nonzero_pairing_not_boundary",
+   "evidence": "not_exact: cycle z, pairing!=0 => cochain f not exact (wrong direction). not_boundary (l.541): f.Closed, f z!=0 => not C.Bounds z, which is the PFP U-row claim."},
+  {"id": "PFP-40/gamma2-l1-of-d1", "field": "omega_counterpart",
+   "old": "lean4/WitnessedDifference/WdpBatch5.lean:lggrQuotientVerdict",
+   "new": "lean4/WitnessedDifference/WdpBatch2.lean:gamma2_quotient_norm_laws",
+   "evidence": "lggrQuotientVerdict takes gamma2 : Nat as input; only its docstring names ||d1 delta||_1. gamma2_quotient_norm_laws defines Gamma q = norm2 (kappa q) with kappa=d1. DUPLICATE kept."},
+  {"id": "PFP-40/claimed-move-homology-flags", "field": "statement",
+   "old": "...CONTRACT_EDGE, GAUGE_TRANSFORM, REWRITE as homology-preserving.",
+   "new": "Flags ATTACH_2CELL, REMOVE_1CELL, LIFT_CARRIER preserves_homology:false and CONTRACT_EDGE, GAUGE_TRANSFORM, REFUSE_DESCENT, REWRITE_EXPRESSION true.",
+   "evidence": "claimed_moves.yaml has 7 categories; the id is REWRITE_EXPRESSION, and REFUSE_DESCENT and LIFT_CARRIER were left out."}
+ ],
+ "slice_notes": [
+  {"title": "Exact cycle-balance and Phi1 reference check", "keep": true,
+   "note": "No path collision. Also cite partial counterpart atlas/.../guarded_schedule_topology/algebra.py:check_top_cycle_pairing. Reuse the education SNF, which already checks det P,Q = +-1. Phi1 source is dead (NameError): reconstruct it."},
+  {"title": "Chord-square homology repair in Lean", "keep": true,
+   "note": "No collision; K0 verified by hand (H_1=Z, u=e2* closed, <u,z>=1). Build on nonzero_pairing_not_boundary. Drop 'smallest' (no comparison class). DER-47 is a weak attach; TFQ-0549 fits better."},
+  {"title": "Ledger: PFP infrastructure audit findings", "keep": true,
+   "note": "Doc only; all five findings confirmed in source. Fix the move list to the 7 YAML categories, and record that a torsion failure gives no Z-cocycle witness (witness only on d_i=0 rows)."}
+ ],
+ "new_errors_or_overclaims": [
+  "integer-snf-certified reason is wrong: Omega's education smith_normal_form.py already checks the divisibility law, P*A*Q=S, and asserts |det P|=|det Q|=1. Omega's version is stronger than PFP's, which does not check unimodularity.",
+  "zero-gap-dual-check and l1-constraint-closure-nf DUPLICATE of certificate_optimality: Omega's is over Int with weights and PFP's is over Q with unit weights. The verdict stands, but Omega has no Q version.",
+  "snf-cycle-balance: when the obstruction is torsion (d_i>1 does not divide (Uz)_i), cocycle_witness stays None. Row u_i is then only a Z/d_i cocycle, so torsion verdicts carry no checkable witness.",
+  "Slice 2 'smallest concrete homology-level repair' is a minimum claim with no task, comparison class or cost measure (AGENTS.md rule)."
+ ]
+}

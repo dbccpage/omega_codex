@@ -1,0 +1,782 @@
+{
+ "unit": "CW-05",
+ "repo": "CW",
+ "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+ "summary": "CW repo root: the actual Lean (Finite.lean policy/query fiber criteria; Institution.lean reserve sum-collision, sign-bit repair, admission non-promotion), the witnessed_decisions Python package (exact adaptive minimax acquisition oracle, independent receipt checker, institution ledger, economics/longitudinal/ranking experiments), root proposal notes (one-sided non-identifiability, ORPNI invariance, LEVIN sound pruning), APS QM checks, evidence receipt snapshots, wiki and ppo copies.",
+ "results": [
+  {
+   "id": "CW-05/policy-iff-fibers",
+   "statement": "policy_iff_fibers: for Q:P->D, allowed:P->Act->Prop, [Nonempty Act]: a policy D->Act valid for every p exists iff each occupied fiber of Q has a common allowed action.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Finite.lean:policy_iff_fibers",
+   "admissions": [
+    "[Nonempty Act] default for unoccupied d",
+    "Classical.choice/choose (lean.txt: propext, Classical.choice, Quot.sound)",
+    "Lean v4.35.0 toolchain"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same result as CW-00/policy-iff-occupied-fibers-common-action (this file is its Lean source); absent from Omega; restate choice-free on listed carriers."
+  },
+  {
+   "id": "CW-05/query-iff-fibers",
+   "statement": "query_iff_fibers: [Nonempty Y] a readout D->Y with readout(Q p)=q p exists iff Q p = Q p' implies q p = q p'; proved as a corollary of policy_iff_fibers with allowed p y := y = q p.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Finite.lean:query_iff_fibers",
+   "admissions": [
+    "[Nonempty Y]",
+    "Classical.choice via policy_iff_fibers"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the image-restricted, choice-free form (DER-11, TFQ-0626); same as CW-00/query-iff-fiber-constant."
+  },
+  {
+   "id": "CW-05/reserve-sum-collision",
+   "statement": "Institution.no_total_readout: on Domain a b (0<=a<=120, b=100-a) no d:Int->Bool satisfies d(a+b)=Target a b, witnessed by (80,20) and (120,-20) with equal total 100 (ambiguity, witness_states).",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "lean4/Institution.lean:no_total_readout,ambiguity,witness_states",
+   "admissions": [
+    "Int carrier and Domain stipulated",
+    "Target = decide(0<=a and 0<=b)",
+    "imports Std.Tactic"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Concrete instance of the equal-report/opposite-decision lemma; worth only as a named fixture (slice 3)."
+  },
+  {
+   "id": "CW-05/reserve-sign-bit-suffices",
+   "statement": "Institution.bit_suffices: on Domain a b, Target a b = decide(0<=b); one Boolean repair bit restores the target that the total hides, while total_threshold gives 100<=a+b.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Institution.lean:bit_suffices,total_threshold",
+   "admissions": [
+    "Domain supplies 0<=a",
+    "repair bit's truthfulness assumed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Omega fixture shows a one-bit repair restoring a hidden target on an Int domain; pairs with the collision as a minimal priced repair example."
+  },
+  {
+   "id": "CW-05/admission-no-promotion",
+   "statement": "authorized s = evaluated && mandate; transmit sets both false and revise clears evaluated, so authorized(transmit s)=authorized(revise s)=false; authorization requires both fields.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "lean4/Institution.lean:transmission_no_promotion,revision_no_promotion,authorization_requires_both",
+   "admissions": [
+    "two-Bool Admission record",
+    "transmit/revise defined to reset fields"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:evaluation_does_not_determine_authorization"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Holds by rfl from the chosen definitions; Omega's separation lemma plus registry L57-research-00/scoped-sound-authorization cover the content."
+  },
+  {
+   "id": "CW-05/exact-minimax-acquisition-oracle",
+   "statement": "core.solve: exact memoised adaptive minimax V(K,T) over non-repeating informative tests, target action (common permitted action) or identity, with full-signature impossibility certificate.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "witnessed_decisions/core.py:solve,impossible_class,terminal",
+   "admissions": [
+    "<=12 models, <=10 tests",
+    "deterministic total outcome tables",
+    "positive integer costs",
+    "lexicographic tie-break"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "TFQ-0573 (observation-cost optimisation, different model)"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Executable form of CW-00/witness-acquisition-minimax-recurrence; port with an independent brute-force tree enumerator."
+  },
+  {
+   "id": "CW-05/fixed-suite-cost",
+   "statement": "core.fixed_cost: minimum total cost of a non-adaptive test subset whose joint signature fibers are all terminal; None when no subset works.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "witnessed_decisions/core.py:fixed_cost",
+   "admissions": [
+    "exhaustive subsets of <=10 tests"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Comparison class for the adaptive minimum; needed to state any adaptive-vs-fixed minimum with its cost measure."
+  },
+  {
+   "id": "CW-05/three-way-fixture-costs",
+   "statement": "fixtures/institution.json: m1..m3 actions {a,b},{b,c},{a,c}; t1 cost1 (0,1,1), t2 cost10 (0,0,1): adaptive and fixed action cost 1, identity cost 11; sole conflict hyperedge {m1,m2,m3}.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "fixtures/institution.json; witnessed_decisions/demo.py:main; evidence/demo.json",
+   "admissions": [
+    "stipulated permissions and prices",
+    "worst-case cost, no prior"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Data for CW-00/action-cost-1-identification-cost-11 and pairwise-intersections-miss-triple-conflict; decide-sized."
+  },
+  {
+   "id": "CW-05/adaptive-2-vs-fixed-3",
+   "statement": "Four models 00..11 with singleton actions and unit tests root/left/right: adaptive worst cost 2, best fixed suite 3.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "tests/test_finite.py:test_adaptive_can_be_cheaper_than_fixed",
+   "admissions": [
+    "unit costs",
+    "identity-equivalent target"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same fixture class as CW-01/adaptive-two-vs-fixed-three; fold into that slice rather than duplicating."
+  },
+  {
+   "id": "CW-05/policy-criterion-exhaustive-585",
+   "statement": "sufficient(Q,A) agrees with brute-force policy existence on all 585 cases: 0..3 presentations, 2 labels, all action subsets of {0,1} including empty.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "tests/test_finite.py:test_fiber_criterion_exhaustive_policy_enumeration",
+   "admissions": [
+    "Act={0,1} nonempty",
+    "total policy on both labels"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap independent census for the action-sufficiency theorem; port alongside the Lean slice."
+  },
+  {
+   "id": "CW-05/two-model-closed-form",
+   "statement": "For 2 models, 9 action assignments and 16 two-test tables: minimax cost is 0 if actions intersect, else the cheapest separating test, else no solution.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "tests/test_finite.py:test_two_state_oracle_against_independent_closed_form",
+   "admissions": [
+    "test costs 2 and 5"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Closed-form cross-check of the oracle; small enough to include in the check script."
+  },
+  {
+   "id": "CW-05/independent-receipt-replay",
+   "statement": "checker.check replays a policy tree without calling solve: exact residuals, unused informative tests, leaf action common to residual, recomputed worst cost; replay needs a mandate to authorize.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "witnessed_decisions/checker.py:check,replay",
+   "admissions": [
+    "fixture trusted and supplied separately",
+    "checks feasibility/cost, not optimality"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Independent certificate checker separates performed witnessing from the planner; good model for Omega's check script."
+  },
+  {
+   "id": "CW-05/task-switch-compression",
+   "statement": "demo.task_switch on worlds (x,y): keeping x suffices for today's route-x but not tomorrow's repair-y; joint record suffices; x alone, y alone or a constant map do not determine x xor y.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "witnessed_decisions/demo.py:task_switch",
+   "admissions": [
+    "four worlds",
+    "stipulated action sets"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/OccurrenceLadder.lean:bit_cuts_incomparable"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Parity not determined by either bit is Omega's bit_cuts_incomparable; task-switch reading is CW-00/task-switch-retention-option-value."
+  },
+  {
+   "id": "CW-05/invariance-alone-inadequate",
+   "statement": "ORPNI S-02: a constant extraction map is perfectly invariant across observers and contexts yet separates nothing, so invariance alone does not yield informative knowledge.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "ORPNI-002_contextual_presentations_invariance_institutions_2026-10-30.md:4.3",
+   "admissions": [
+    "constant map Q_i(P)=0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/OccurrenceLadder.lean:constant_readout_witnesses_nothing"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves a constant readout witnesses no nontrivial distinction."
+  },
+  {
+   "id": "CW-05/one-sided-nonidentifiability",
+   "statement": "Two models agree on A's observations of B at both A-contexts but B's view of A is u,u vs u,v; A's transcript does not determine the reverse view without a coupling law.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "observer_relative_presentation_nonidentifiability_2026-10-30.md:4; fixtures/presentations.json; ORPNI-002:3.2",
+   "admissions": [
+    "two enumerated models",
+    "uncoupled forward/reverse maps"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:equal_report_opposite_decision_no_decoder"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as CW-00/forward-transcript-nonidentifiability."
+  },
+  {
+   "id": "CW-05/observer-completion-open",
+   "statement": "Smallest added receipt W making the reverse-view query single-valued on models compatible with E_A plus W; only the pairwise one-bit sufficiency is shown, no general minimum.",
+   "kind": "open",
+   "status": "open",
+   "source": "observer_relative_presentation_nonidentifiability_2026-10-30.md:6; ORPNI-002:3.3 (M-03)",
+   "admissions": [
+    "model class, witness family and cost not fixed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Open problem with no comparison class or cost measure; record as an OWED proposal only with those stated."
+  },
+  {
+   "id": "CW-05/compression-decision-incompatibility",
+   "statement": "ORPNI E-01: deterministic policy on Q-classes is valid iff each nonempty fiber's permitted-action intersection is nonempty; two equal-Q presentations with disjoint sets defeat every policy.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "ORPNI-002_contextual_presentations_invariance_institutions_2026-10-30.md:6.2",
+   "admissions": [
+    "nonempty A(p)",
+    "deterministic policy"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Prose copy of policy_iff_fibers (this unit's Finite.lean); integrate once via slice 1."
+  },
+  {
+   "id": "CW-05/sound-model-relative-pruning",
+   "statement": "LEVIN-002: if the true model lies in M_E, pruning action u only when no admissible <=h continuation from u reaches G in every m in M_E never removes the first step of a successful plan.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:4",
+   "admissions": [
+    "true model in M_E",
+    "fixed horizon and goal",
+    "matching action semantics"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Elementary but absent in Omega; with the single-transition countermodel it states exactly what pruning may claim (soundness contract)."
+  },
+  {
+   "id": "CW-05/transition-exclusion-not-action-pruning",
+   "statement": "LEVIN-002: all models excluding one transition from u does not imply u is goal-infeasible, since other outcomes of u may still reach G.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:4",
+   "admissions": [
+    "nondeterministic successor sets T_m(x,u)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Tiny explicit countermodel belongs beside the pruning soundness lemma."
+  },
+  {
+   "id": "CW-05/excluded-established-unresolved",
+   "statement": "LEVIN-002: actions classed Excluded (all compatible models rule out), Established (admissible in all), Unresolved (models disagree); Unresolved must not be collapsed into Excluded.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:3",
+   "admissions": [
+    "finite M_E",
+    "verifier-defined compatibility"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Three-valued classification gives the pruning lemma its statement; one inductive and two lemmas."
+  },
+  {
+   "id": "CW-05/finite-separating-suite",
+   "statement": "LEVIN-001 4.2: if every q-disagreeing compatible pair is separated by some admissible test, the union of one separating test per pair is a finite suite making q determined.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "LEVIN-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md:4.2",
+   "admissions": [
+    "finite model class",
+    "deterministic correct outcomes"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Corollary of the full-signature certificate (CW-00/full-signature-impossibility-certificate); no cost bound."
+  },
+  {
+   "id": "CW-05/worst-remaining-heuristic",
+   "statement": "LEVIN-001: choose test minimising max over outcomes of |{q(m)}| among compatible models; explicitly a heuristic, not optimal.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "LEVIN-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md:4",
+   "admissions": [
+    "admitted models only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Design heuristic; no theorem."
+  },
+  {
+   "id": "CW-05/readout-descent-standard",
+   "statement": "LEVIN-001 4.1 / LEVIN-002 4.1: task readout q descends through evidence e iff q is constant on e-fibers (on image; default elsewhere).",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "LEVIN-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md:4.1; LEVIN-002:4.1",
+   "admissions": [
+    "image restriction"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:factorization_iff_fiber_constancy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Standard descent fact; Omega has it choice-free."
+  },
+  {
+   "id": "CW-05/enlargement-destroys-support",
+   "statement": "Adding state [-1,101] to the reserve model turns a supported verdict underdetermined, and the old receipt can no longer authorize after the revise event.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "tests/test_institution.py:test_enlargement_destroys_support; witnessed_decisions/institution.py:Ledger",
+   "admissions": [
+    "model revision recorded as ledger event"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Non-monotonicity of support under model enlargement; one decide lemma beside the reserve fixture."
+  },
+  {
+   "id": "CW-05/institution-receipt-ledger",
+   "statement": "Institution evaluator: enumerates compatible states; verdict supported/refuted/underdetermined/inconsistent; hash-chained ledger; independent receipt checker; authorization needs proof+role+evidence.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "witnessed_decisions/institution.py:evaluate,Ledger; institution_checker.py:check; proofs.py:check_proof",
+   "admissions": [
+    "trusted model supplied",
+    "registered Lean statements pinned by sha256",
+    "Classical.choice allowed"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:declared_run_iff_replay (replay), evaluation_does_not_determine_authorization"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Engineering harness; formal content already in Omega; hash-chain truncation is CW-02/ledger-truncation-invisible."
+  },
+  {
+   "id": "CW-05/checklist-equals-obligations",
+   "statement": "Checklist and obligation ledger give identical verdicts on all frozen cases; proof promotion alone accepts unsupported claims; economics v3: 726/726 correct for all methods, ledger keeps ~2x bytes.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "witnessed_decisions/comparison.py; economics.py; economics_benchmark.py; evidence/economics-v3-20261101/summary.json",
+   "admissions": [
+    "synthetic 121-state domain",
+    "stipulated payers"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Negative/neutral engineering result; same as CW-00/checklist-equals-ledger-verdicts and economics-v3-benchmark."
+  },
+  {
+   "id": "CW-05/intuition-shift-comparison",
+   "statement": "Cached test order is valid on the training-like task but proposes invalid actions on the shifted task; checked variants abstain under budget 16 instead of proposing wrongly.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "witnessed_decisions/intuition.py:comparison; evidence/intuition.json",
+   "admissions": [
+    "3-model fixture",
+    "abstract overhead units"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Toy illustration; CW-00/intuition-proposal-hypothesis."
+  },
+  {
+   "id": "CW-05/longitudinal-retention-campaign",
+   "statement": "360 episodes/3600 rounds on 3-bit worlds, 7 parity queries: ledger and checklist retain 7 answerable queries vs 1 for answer_only; trusted misreport yields 16/80 checked wrong targets.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "witnessed_decisions/longitudinal.py; longitudinal_checker.py; evidence/longitudinal-publication-20261101/summary.json",
+   "admissions": [
+    "synthetic sources",
+    "stipulated conditions"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Formal core is CW-00/evidence-vs-latest-answer-retention; the campaign itself is experiment data."
+  },
+  {
+   "id": "CW-05/learned-ranking-mixed",
+   "statement": "5400 held-out trials: learned linear ranker never unsafe, ties fixed/cheapest at budgets 0-2, loses to fixed on held-out budget 4 (111 vs 117 certified), wins on shifted budget 8 (183 vs 162).",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "witnessed_decisions/ranking_experiment.py; ranking_tasks.py; ranking_worker.py; evidence/ranking-publication-20261101/summary.json",
+   "admissions": [
+    "seed 811 corpus",
+    "frozen weights"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same as CW-00/learned-ranking-mixed-results; no formal content."
+  },
+  {
+   "id": "CW-05/aps-triangle-l1-repair-2",
+   "statement": "APS S1: on the triangle with delta=(1,1,0), r01+r12-r02=2 for every height f, so the l1 repair is >=2, attained at f=(0,1,0) and (0,1,2).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "aps/check_examples.py:run_checks S1; aps/qm/supplement.md:S1",
+   "admissions": [
+    "unit weights",
+    "edge orientation 01,12,02"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_residual_lower_bound,tri_residual_at_witness"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exactly Omega's triangle dual-certificate lower bound and witness."
+  },
+  {
+   "id": "CW-05/aps-weights-do-not-fix-mixer",
+   "statement": "APS S3: c+=(1,1)/sqrt2 and c-=(1,-1)/sqrt2 have equal weight reports (1/2,1/2) but Hadamard readouts (1,0) vs (0,1); no function of weights predicts the mixer.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "aps/check_examples.py:S3; aps/qm/supplement.md:S3",
+   "admissions": [
+    "complex amplitudes and Hadamard admitted",
+    "Born squares admitted"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:scaledHadamard (gate only, no collision lemma)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Integer form (1,1),(1,-1) under scaledHadamard gives (2,0),(0,2): a phase-loss report collision Omega lacks; 2-3 decide lemmas."
+  },
+  {
+   "id": "CW-05/aps-qm-other-checks",
+   "statement": "APS S2,S4-S9: normalization rejects zero/negative scores; P=1/2+sqrt(w1w2)cos; V^2+D^2=1; exact amplitude-damping dilation (3/5,4/5); 5x^2-5x+1 has no rational root; Bell basis identity.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "aps/check_examples.py:run_checks",
+   "admissions": [
+    "floating point for S3-S5,S9",
+    "QM machinery admitted"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook identities citing theory_of_finite_quantum_mechanics; no new Omega content."
+  },
+  {
+   "id": "CW-05/aps-lesson001-audit",
+   "statement": "Lesson 001 review: 84 sections classified keep/qualify/replace/defer with corrected examples (e.g. 3<10 wording, (5,6,10) angle 130.54, vector angle 70.35, generic-rigidity qualifiers).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "aps/review/lesson_001.md; aps/review/report.md",
+   "admissions": [
+    "author approval absent"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Pedagogy corrections; CW-00 already lists the underlying lesson errors."
+  },
+  {
+   "id": "CW-05/evidence-receipt-snapshots",
+   "statement": "evidence/*: ~25 dated receipt dirs from tools/verify.py --record (tests, demo, intuition, economics, Lean axiom reports) plus frozen source copies for economics v2/v3, longitudinal, ranking.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "evidence/; tools/verify.py; tools/replay_*.py",
+   "admissions": [
+    "Windows Python 3.10.9",
+    "Lean v4.35.0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Generated receipts and byte copies of code already listed; nothing to integrate."
+  },
+  {
+   "id": "CW-05/cogwar-catalogue-audit",
+   "statement": "tools/audit_cogwar.py: deterministic inventory of three basis JSONL catalogues, keeps conflicting UIDs instead of last-writer-wins, validates the paper-005 DAG against a snapshot.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "tools/audit_cogwar.py; tests/test_cogwar_dag.py",
+   "admissions": [
+    "catalogue snapshot"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Catalogue hygiene for non-mathematical content."
+  },
+  {
+   "id": "CW-05/wiki-and-ppo-prose",
+   "statement": "wiki/ textbook and corpus pages (cognitive warfare, scams, flow) and ppo/ byte-identical copies of the root proposal notes; CODEX expansion and proof_knowledge_obligations_mvp are task/spec documents.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "wiki/*.md; ppo/*; CODEX_cognitive_warfare_research_expansion_2026-10-31.md; proof_knowledge_obligations_mvp.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Non-mathematical or duplicate prose; mathematical content already mapped above or in CW-00."
+  },
+  {
+   "id": "CW-05/levin-biology-anchor",
+   "statement": "LEVIN-001/002: planarian barium adaptation (Emmons-Bell et al. 2019) as motivation; WCGR-BIO-01 and WCGR-QM-01 explicitly marked unsupported.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "LEVIN-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md:1; LEVIN-002:12",
+   "admissions": [
+    "literature reports"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Empirical motivation owned by another repo (theory_of_adaptive_reasoning)."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Finite action sufficiency on listed carriers (from CW Finite.lean)",
+   "goal": "Choice-free Lean of policy_iff_fibers over a List carrier with decidable allowed sets, empty-carrier countermodel, and the three-way-v1 Helly-2 failure fixture by decide.",
+   "result_ids": [
+    "CW-05/policy-iff-fibers",
+    "CW-05/compression-decision-incompatibility",
+    "CW-05/three-way-fixture-costs"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ActionSufficiency.lean",
+    "docs/wdp_action_sufficiency_verification.json",
+    "dag node NEW-A01"
+   ],
+   "dag_attach": [
+    "DER-11",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge"
+   ],
+   "est_decls": 8,
+   "value": "high",
+   "why": "Same slice as CW-00 slice 1; this unit holds its Lean source (CW@15df75f lean4/Finite.lean). Merge, do not duplicate; source uses Classical.choice so reconstruct, not copy."
+  },
+  {
+   "title": "Adaptive acquisition minimax oracle and independent checker",
+   "goal": "Python check: reconstruct solve/fixed_cost/check, verify against brute-force tree enumeration, the 585-case policy census, 2-model closed form, fixture values 1/11 and adaptive 2 vs fixed 3.",
+   "result_ids": [
+    "CW-05/exact-minimax-acquisition-oracle",
+    "CW-05/fixed-suite-cost",
+    "CW-05/policy-criterion-exhaustive-585",
+    "CW-05/two-model-closed-form",
+    "CW-05/independent-receipt-replay",
+    "CW-05/three-way-fixture-costs",
+    "CW-05/adaptive-2-vs-fixed-3"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_action_acquisition_minimax.py",
+    "tests/test_action_acquisition_minimax.py"
+   ],
+   "dag_attach": [
+    "NEW-A01",
+    "TFQ-0573"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "States the minimum with task (action vs identity), comparison class (adaptive non-repeating trees vs fixed suites) and cost (worst-case sum of integer prices). Overlaps CW-00 slice 4."
+  },
+  {
+   "title": "Model-relative sound pruning contract",
+   "goal": "Lean: Excluded/Established/Unresolved over a finite model list; universal goal-infeasibility pruning is sound if the true model is listed; countermodel: excluding one transition does not prune u.",
+   "result_ids": [
+    "CW-05/sound-model-relative-pruning",
+    "CW-05/transition-exclusion-not-action-pruning",
+    "CW-05/excluded-established-unresolved"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ModelRelativePruning.lean",
+    "dag node NEW-A02"
+   ],
+   "dag_attach": [
+    "NEW-A01"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Separates structural exclusion from operational search: the guarantee carries the completeness admission explicitly, which Omega's rules require of any pruning claim."
+  },
+  {
+   "title": "Reserve fixture: total hides sign, one bit repairs",
+   "goal": "Core-only Lean (no Std import): (80,20),(120,-20) collide on total and differ on Target; sign bit determines Target on Domain; enlarging the domain by (-1,101) makes the sign bit insufficient.",
+   "result_ids": [
+    "CW-05/reserve-sum-collision",
+    "CW-05/reserve-sign-bit-suffices",
+    "CW-05/enlargement-destroys-support"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ReserveRepairFixture.lean"
+   ],
+   "dag_attach": [
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ProposalAdmissionBridge"
+   ],
+   "est_decls": 5,
+   "value": "low",
+   "why": "Concrete worked instance of equal-report/no-decoder plus a one-bit repair and its dependence on the admitted domain; useful for education, not new theory."
+  },
+  {
+   "title": "Phase-loss report collision under scaled Hadamard",
+   "goal": "Gaussian-int Lean: (1,1) and (1,-1) have equal component norms, scaledHadamard maps them to (2,0) and (0,2), so no function of the norm report gives the readout.",
+   "result_ids": [
+    "CW-05/aps-weights-do-not-fix-mixer"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (append) or PhaseLossCollision.lean"
+   ],
+   "dag_attach": [
+    "IMG-04"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.GaussianIntQuantumReadout",
+    "WitnessedDifference.ProposalAdmissionBridge"
+   ],
+   "est_decls": 3,
+   "value": "low",
+   "why": "Fills a small gap: Omega has the gate but no lemma that weight reports lose relative phase; keep Born map as an admission."
+  },
+  {
+   "title": "CW-05 duplicate and overclaim ledger",
+   "goal": "Record duplicates (query_iff, invariance-constant, one-sided nonidentifiability, triangle repair 2, task-switch parity, descent) and the overclaims below, citing CW@15df75f.",
+   "result_ids": [
+    "CW-05/query-iff-fibers",
+    "CW-05/invariance-alone-inadequate",
+    "CW-05/one-sided-nonidentifiability",
+    "CW-05/aps-triangle-l1-repair-2",
+    "CW-05/task-switch-compression",
+    "CW-05/readout-descent-standard",
+    "CW-05/admission-no-promotion",
+    "CW-05/observer-completion-open"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/<cw ledger>/claim_registry additions"
+   ],
+   "dag_attach": [
+    "DER-11",
+    "TFQ-0626"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Stops re-integration of results Omega already proves and records the open completion problem without a false minimum."
+  }
+ ],
+ "errors_or_overclaims": [
+  "lean4/Finite.lean policy_iff_fibers/query_iff_fibers depend on Classical.choice (evidence/lean.txt); they cannot be ported unchanged under Omega's choice-free convention.",
+  "Institution.transmission_no_promotion and revision_no_promotion hold by rfl because transmit/revise are defined to reset fields; they record a design choice, not a derived protocol property.",
+  "Repo pins Lean v4.35.0 and Institution.lean imports Std.Tactic; Omega uses Lean 4.33 core with no Std import, so the receipts do not transfer.",
+  "proofs.py ALLOWED axioms include Classical.choice while README calls Finite.lean dependency-free metatheory; 'dependency-free' means no imports, not no classical axioms.",
+  "README: 'Project Anomalon IS the Omega Engine' is an ownership claim; nothing in this repo is connected to Omega's Lean modules or DAG.",
+  "In three-way-v1 the fixed (non-adaptive) costs equal the adaptive ones (1 and 11); the fixture shows action vs identification, not an adaptivity gain (that needs the 4-model test).",
+  "Learned-ranking README framing as a ranking experiment: held-out budget 4 the learned ranker certifies fewer actions than fixed order (111 vs 117); no general advantage.",
+  "Observer-completion (ORPNI M-03, note section 6) has no stated witness family or cost, so 'smallest additional receipt' is not yet a well-posed minimum."
+ ]
+}

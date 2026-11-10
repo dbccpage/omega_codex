@@ -1,0 +1,16 @@
+{"unit": "PFP-10", "checked": 12,
+ "corrections": [
+  {"id": "PFP-10/ghz-mermin-parity-no-go", "field": "statement", "old": "No +-1 assignment to x1,y1,x2,y2,x3,y3 meets x1x2x3=+1 and x1y2y3=y1x2y3=y1y2x3=-1 (product of the four is +1 vs -1); pinned as quantum -1 vs classical +1, Mermin 4 vs 2.", "new": "Pins only: ghz_quantum_product_eigenvalue=-1, ghz_classical_parity_product=+1, mermin witness (4,2), diagram label 'ghz_4_commuting_stabilizers'. The 6-variable sign table is not in the source; Omega would reconstruct it from literature.", "evidence": "p_qm_230 yaml (44 lines) holds only slot names; test lines 454-466 give w230=(-1,1) and (4,2) literals; no GHZ in any PFP .lean"},
+  {"id": "PFP-10/regge-4simplex-fvector", "field": "verdict", "old": "DUPLICATE", "new": "REFERENCE", "evidence": "ReggeBianchi.lean:regge_bianchi_identity_unconditional is an operator-coboundary identity on a quadruple (0,1,2,3) with linear r10, not a 4-simplex Regge gravity deficit statement; PFP pins are literals only"},
+  {"id": "PFP-10/regge-4simplex-fvector", "field": "omega_counterpart", "old": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682)", "new": "nearest only: lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682); different statement", "evidence": "Omega carrier is Int->Int maps on a tetrahedral face quadruple; PFP's (5,10,10,5),0,(1,1,1) are unchecked payload values"}
+ ],
+ "slice_notes": [
+  {"title": "GHZ-Mermin parity table: no global +-1 assignment", "keep": true, "note": "No GHZ/Mermin in Omega lean4/dag (only archival anomalon copy, Mermin-Peres not GHZ); path free. PFP supplies pins only: cite as provenance, label reconstruction from literature; NEW-A node, DER-94 sibling not discharge."},
+  {"title": "Add PFP-10 planar index-shift and unit fixtures to the planar Lean slice", "keep": true, "note": "Fixtures confirmed in test_planar_slot_laws.py. But PFP-06/07/08 propose three paths (PlanarProfileSplice, PlanarSubstitution, PlanarOperadComposition); integrator must pick one; depends on unwritten module."},
+  {"title": "Ledger: PFP-10 operad tests, DoF locks and stale bindings", "keep": true, "note": "Sound doc ledger. reporting_rules.md does not yet exist in Omega legacy_2026-11-09; it depends on the PFP-07 ledger slice landing first, or must be created there."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map's GHZ statement presents a 6-variable parity table as the source's content; PFP-10 only pins (-1,+1) and (4,2), so the 'stabiliser sign table supplied' admission is also inaccurate (it is absent).",
+  "Map's DUPLICATE for regge-4simplex-fvector overstates equivalence: Omega's Regge-Bianchi is a linear operator coboundary identity on a tetrahedral quadruple, not 4-simplex Regge gravity.",
+  "Planar slices across PFP-06/07/08/10 name three different target Lean modules for one planar substitution theory; risk of duplicate modules unless merged."
+ ]}

@@ -1,0 +1,826 @@
+{
+ "unit": "PFP-31",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Second half (refined_sums..witnessed_triples, 49 challenges) of the Mode E level engine payload: per-challenge restatement, fixtures, mutation, Python spec and, for 23, a generated Lean certificate that re-decides each fixture verdict with core decide over ExactRat. Topics span cochains/Hodge split, gauge walk transport, CHSH, Gaussian-rational quantum tables, spectra, Markov/Bayes/Fisher, games and operational receipts. Only refined_sums proves a statement for all depths; the rest are fixture-level.",
+ "results": [
+  {
+   "id": "PFP-31/walk-transport-covariance",
+   "statement": "Regauging each permutation transport as g_src^-1 then t then g_tgt moves a walk's composite to g_first^-1 then composite then g_last; checked on a 3-label triangle fixture only.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/walk_transport/lean/WalkTransport.lean:covariance",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "labels Fin 3 as List Nat permutations",
+    "no general theorem: covariance decided per fixture"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:amp_gauge (Int phase cochains only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega's walk gauge law is Int-only; a nonabelian covariance lemma is missing (cf. registry L57-research-13/re-presentation-invariance, INTEGRATE_LEAN)."
+  },
+  {
+   "id": "PFP-31/one-end-relabel-not-gauge",
+   "statement": "A label change applied at one end of a link only is refused; walk_relabels' instance: convention_price's first moving assignment on the occupancy-3 square moves the member's section class.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/walk_relabels/RESTATEMENT.md; walk_transport/RESTATEMENT.md",
+   "admissions": [
+    "census member from sign_slice and convention_price replayed from the pinned 19L57G1 tree",
+    "six labels = rank orderings"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-03/slot-group-sections"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content as L57-research-03/slot-group-sections: edge-end relabelling is not a gauge. Reuse that ledger entry."
+  },
+  {
+   "id": "PFP-31/three-way-split",
+   "statement": "A 0/1 side load on a 2-complex splits as d0 p + h + d1^T q with d1 d0=0, d0^T h=0, d1 h=0, parts recomputed from incidence; checked on one fixture complex.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/three_way_split/lean/ThreeWaySplit.lean:pos_rims_close,pos_balanced,pos_rebuilds",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "complex, levels p, balanced part h and rim weights q all supplied",
+    "existence/uniqueness of the split not claimed"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_18_discrete_hodge_decomposition.md"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega Lean has no Hodge three-way split (only a harmonic triangle cycle in WdpBatch5); the general orthogonality lemma is small and core-only."
+  },
+  {
+   "id": "PFP-31/three-way-orthogonality-unchecked",
+   "statement": "Spec and restatement say the three parts are then pairwise orthogonal; no clause or Lean theorem checks or proves it.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/three_way_split/spec.py:module docstring",
+   "admissions": [
+    "follows from d1 d0=0 and balance by adjointness, but is asserted only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "True statement left unproved; it is the natural general theorem for the Omega slice."
+  },
+  {
+   "id": "PFP-31/route-replay-closed-not-exact",
+   "statement": "On two triangles sharing a side (one filled, one hollow), a closed route not exact carries the hollow boundary as balanced witness pairing nonzero with the load, excluding every potential.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/route_replay/RESTATEMENT.md; route_replay/spec.py",
+   "admissions": [
+    "sealed alternating boundary replayed from pinned clone",
+    "route code alone certifies nothing (refused)"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-30"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of ker d1 = im d0 failing on a hollow cycle with a pairing witness; Omega covers this in DER-30/DER-51/DER-55."
+  },
+  {
+   "id": "PFP-31/rim-cochains",
+   "statement": "Incidence tables derived from cells must compose to zero; the rim is exactly edges with one incident face plus their endpoints; the split-square diagonal declared rim is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/rim_cochains/lean/RimCochains.lean:pos_rim_exact,own_neg_rim_exact",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "square split into two triangles supplied",
+    "relative (off-rim) cells claimed and recomputed"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_72_finite_element_cochains.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Relative-cochain bookkeeping on one mesh; no new theorem beyond Omega's d1 d0 = 0 results. Ledger row."
+  },
+  {
+   "id": "PFP-31/signed-cells-boundary",
+   "statement": "Edge boundary = head - tail and every face's boundary of boundary is 0 at each vertex with Int coefficients; a dangling edge (end not a declared vertex) is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_cells/lean/SignedCells.lean:pos_boundary_closed,mut_boundary_closed",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean (DER-91)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's DER-91 proves signed boundary cancellation generally; this is one decided fixture."
+  },
+  {
+   "id": "PFP-31/refined-sums-every-depth",
+   "statement": "For f=x^2 on [0,1], left sums S_k satisfy |S_k - 1/3| <= (1/2) 2^-k for all k>=1 via error polynomial g=-1/2+h/6; bound 49/100 fails first at k=5.",
+   "kind": "theorem",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/refined_sums/lean/RefinedSums.lean:pos_every_depth,near_far_every_depth",
+   "admissions": [
+    "S(h)=I+h g(h) checked only at nodes h=1/N, N<=d+1; polynomiality of S in h (Faulhaber) is assumed, not proved",
+    "uses ExactRat.QN.halving_bound from engine/lean/ExactRat/Poly.lean"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_73_continuum_approximation.md"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Only genuinely universal-in-k theorem in this unit; Omega has no quadrature error result. Port as a check with the Faulhaber admission named."
+  },
+  {
+   "id": "PFP-31/refined-sums-listed-meshes-refused",
+   "statement": "Convergence inferred from listed meshes with no constant is refused; a constant that holds at listed depths (C=49/100 up to k=4) fails at k=5.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/refined_sums/lean/RefinedSums.lean:own_neg_rated,near_far_every_depth",
+   "admissions": [
+    "fixture choice of listed depths"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same slice as the every-depth bound: the finite-list-vs-all-depths gap is the point."
+  },
+  {
+   "id": "PFP-31/scale-steps-loss-composition",
+   "statement": "Coarsening by block averages: each step's error bound must be >= its error; a jump's map must equal the step composite and its loss bound lie between its error and the sum of step bounds.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/scale_steps/lean/ScaleSteps.lean:pos_bounds_hold,pos_bounds_composed",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "fine reading and block maps supplied",
+    "subadditivity of composite error (triangle inequality) not proved, only checked"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_32_coarse_graining.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Fixture-level loss ledger; the triangle-inequality fact is standard. Ledger row."
+  },
+  {
+   "id": "PFP-31/chsh-pythagorean-rows",
+   "statement": "Unit rows near (1,0),(0,1), far (4/5,3/5),(4/5,-3/5) give correlations 4/5,4/5,3/5,-3/5, total 14/5, enumerated 16-table local bound 2, margin 4/5; a label 14/5 on totals of 2 is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/two_party_bound/lean/TwoPartyBound.lean:pos_total_exact,pos_bound_exact,pos_excess_exact; row_margin/spec.py",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "rows in Q^2 supplied",
+    "'mixtures cannot pass the bound' stated in prose only"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-15/pythagorean-correlator-14-5"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same 14/5 correlator as L57-research-15 (REFERENCE there); deterministic bound duplicates ComponentQuantum.lean:deterministic_chsh."
+  },
+  {
+   "id": "PFP-31/site-checks-repetition-code",
+   "statement": "3-site code with checks on sites 1-2 and 2-3: single flips read 10,11,01 (nonzero, distinct); all-X vs all-Z on 3 sites meet at an odd count and do not commute.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/site_checks/RESTATEMENT.md; site_checks/spec.py",
+   "admissions": [
+    "tree's own commutation test and site-letter reading replayed",
+    "words of wrong length refused, never truncated"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/integration/legacy_2026-11-09/claim_registry.json:L57-research-15/stabilizer-code-syndromes"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Bit-flip code syndromes already registered (REFERENCE to ToricSyndromeCorrespondence.lean)."
+  },
+  {
+   "id": "PFP-31/shared-labels-square-no-section",
+   "statement": "Four-site chain (6 configs, 6 arrows, one label swap) carries an agreeing family; four-site square (8 arrows, odd-exchange cycles) carries none, though each local choice keeps its rule.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/shared_labels/RESTATEMENT.md; shared_labels/spec.py",
+   "admissions": [
+    "tree's natural-section decider replayed from 19L57G1",
+    "agreement checked over all context pairs"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-15"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance of the natural-section/twisted-holonomy obstruction already in DER-15 and L57-research-13 claims."
+  },
+  {
+   "id": "PFP-31/square-one-spectral",
+   "statement": "A self-mirrored 2x2 Gaussian-rational table squaring to 1 has real spectrum and a complete orthogonal idempotent split A = sum lambda P; the quarter turn (discriminant -4) is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/square_one/lean/SquareOne.lean:pos_spectral,own_neg_real_split",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "entries a+bi with a,b in Q",
+    "eigenvalues and projectors supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_50_pauli_observables.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Fixture checks; Omega's GaussianIntQuantumReadout.lean already has projector completeness and Born partition."
+  },
+  {
+   "id": "PFP-31/split-weights-born",
+   "statement": "For a unit row and a complete orthogonal idempotent self-mirrored split, each reported weight must equal the size of P applied to the row; the rule is checked, not claimed forced.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/split_weights/lean/SplitWeights.lean:pos_weights_exact",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "Born weight rule is the checked rule, explicitly not derived"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:born_projector_mass_partition"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already proves projector mass partition; the restatement's non-forcing caveat matches TFQ-0579 Born nonselection."
+  },
+  {
+   "id": "PFP-31/side-reduction-trace-one",
+   "statement": "The near-side reduction R[i][j]=sum_k s[i,k] conj s[j,k] of a unit 2x2 joint row has trace 1, is self-mirrored with nonnegative diagonal and determinant; [[1/4,0],[0,1/2]] is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/side_reduction/lean/SideReduction.lean:pos_reduced_exact,own_neg_trace_one",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_56_environment_tracing.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Partial-trace fixture; Omega has no partial trace module, but a fixture check adds no theorem. Ledger row."
+  },
+  {
+   "id": "PFP-31/size-keeping-unitary",
+   "statement": "A square Gaussian-rational table keeps size iff U*U and UU* are the unit table, decided on the whole table; the shear [[1,1],[0,1]] keeps |(1,0)| yet is refused.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/size_keeping/lean/SizeKeeping.lean:pos_size_keeping,own_neg_size_keeping",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteProcessComposition.lean:unitary_mass_preserving"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega already has unitary mass preservation; the shear row-sampling countermodel is a one-line ledger note."
+  },
+  {
+   "id": "PFP-31/unit-rows-mirror",
+   "statement": "A row of Gaussian rationals has unit size iff sum a^2+b^2 = 1; (1,i) has size 2, while squaring without conjugation would give 0.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/unit_rows/lean/UnitRows.lean:pos_unit_size,own_neg_unit_size",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_48_finite_hilbert_states.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Trivial fixture; the conjugation pitfall is worth one ledger line."
+  },
+  {
+   "id": "PFP-31/table-polynomial-irrational-root",
+   "statement": "det(xI-A) is recomputed; for [[1,1],[1,0]] it is x^2-x-1 and the rounded root 809/500 leaves -19/250000, so it is refused; claimed root intervals need a sign change.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/table_polynomial/lean/TablePolynomial.lean:own_neg_roots_vanish,pos_fences_change_sign",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "Q-coefficient tables"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/TrotterCharPoly.lean (DER-49 char poly identity)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Arithmetic verified (-19/250000 correct); Omega has char-poly machinery in DER-49."
+  },
+  {
+   "id": "PFP-31/table-roots-need-table",
+   "statement": "A root claimed with no table is refused: root 2 of x^2+1 has nothing to be a root of; with a table, the polynomial must be det(xI-A) and roots must vanish.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/table_roots/lean/TableRoots.lean:pos_polynomial,mut_roots_vanish",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_70_finite_transfer_spectra.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Scope rule (evidence before claim); ledger row with table_polynomial."
+  },
+  {
+   "id": "PFP-31/scope-fence-pole",
+   "statement": "A value u is read as a pole of a finite table's walk count iff det(I-uA)=0 for the 0/1 arc table; readings reaching past the table (zeros of other objects) are refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/scope_fence/lean/ScopeFence.lean:pos_determinant,near_value_determinant",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "0/1 arc table supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_10_spectral_epistemic_quarantine.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega's level 10 already names scope_fence; add the fixture as evidence only."
+  },
+  {
+   "id": "PFP-31/stable-profiles-deviation",
+   "statement": "A claimed stable joint move is refuted by one profitable unilateral change; in the prisoner's-dilemma table, (a,x) is refuted since player 1 gets 5>3 by moving to b.",
+   "kind": "countermodel",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/stable_profiles/lean/StableProfiles.lean:own_neg_no_gain",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "exact rational payoffs"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_40_equilibrium_evidence.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Pure Nash check on a 2x2 table; no Omega Lean counterpart, not worth a module. Ledger row."
+  },
+  {
+   "id": "PFP-31/step-weights-stochastic",
+   "statement": "A step table is a Markov kernel iff weights are nonnegative and each row sums to exactly 1; a row summing to 3/2 is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/step_weights/lean/StepWeights.lean:pos_rows_sum_to_one,own_neg_rows_sum_to_one",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_35_finite_markov_kernels.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Definition check only. Ledger row."
+  },
+  {
+   "id": "PFP-31/weighted-update-bayes",
+   "statement": "Sequential Bayes: each posterior = weight x likelihood / evidence, recomputed exactly; zero evidence (likelihood 0 on all live alternatives) is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/weighted_update/lean/WeightedUpdate.lean",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "prior and likelihoods supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_36_bayesian_updates.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Exact Bayes fixture; ledger row."
+  },
+  {
+   "id": "PFP-31/weight-slopes-fisher",
+   "statement": "A declared k x k information table must equal sum_o (d_i w_o)(d_j w_o)/w_o at a rational point, be symmetric with all principal minors >= 0; a table with a negative direction is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/weight_slopes/spec.py:minors",
+   "admissions": [
+    "polynomial weights summing to 1 identically, positive at the point",
+    "all principal minors (not only leading) checked: correct PSD test"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_34_statistical_manifolds.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Correct exact Fisher check; no theorem. Ledger row."
+  },
+  {
+   "id": "PFP-31/same-background-twins",
+   "statement": "Counterfactual: abduce every background consistent with the observation, rerun each with one variable forced and the same background; the answer is the set of values, never a pick.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/same_background/lean/SameBackground.lean:pos_answer_exact,own_neg_same_background",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+    "Boolean variables, one background, one parent each"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_38_counterfactuals.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Twin-network fixture; redrawing the background is the refused case. Ledger row."
+  },
+  {
+   "id": "PFP-31/signed-totals-cancellation",
+   "statement": "A cancellation record pairs exact opposite nonzero terms, uses each term once, leaves a one-sign rest and the exact total; 2,-1,-1 with total 0 and no pairs is refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_totals/lean/SignedTotals.lean:own_neg_rest_one_sign",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_66_signed_sum_models.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Cancellation witness format; ledger row."
+  },
+  {
+   "id": "PFP-31/squares-on-every-state",
+   "statement": "A map between finite systems must commute with step and reading on every state; equivalence needs a map back and both round trips identity; the toggle into the budget register is one-way only.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/register_squares/spec.py; step_squares/spec.py",
+   "admissions": [
+    "register_squares replays 19L57G1 budget register and preplay",
+    "constant core reading supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/IdentificationObstruction.lean (DER-87)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Own negative (state-reading not kept: both states share genesis core) is an identification instance; nothing new for Omega."
+  },
+  {
+   "id": "PFP-31/reindexed-fibres-contravariant",
+   "statement": "Fibres over a finite base with contravariant reindexing tables: identities are identity, composite tables reverse order, every composable pair has a composite; wrong-fibre reindexing refused.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/reindexed_fibres/lean/ReindexedFibres.lean:pos_base_closed",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_22_fibred_dependent_contexts.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Presheaf-law fixture; Omega DER-38 has contravariant pullback generally. Ledger row."
+  },
+  {
+   "id": "PFP-31/stage-chain-conservative",
+   "statement": "Possession-history stages: inclusions total on generators, equations kept, no identification, direct map = composite; an injective map into a stage equating images is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/stage_chain/RESTATEMENT.md; stage_chain/spec.py",
+   "admissions": [
+    "sealed possession reading replayed from pinned clone",
+    "stages state no equations"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_06_tower_extension_retraction.md"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bookkeeping over sealed stages; conservativity is trivial with no equations."
+  },
+  {
+   "id": "PFP-31/renamed-formulas-fragment",
+   "statement": "A typed renaming of a prenex formula, and a quantifier reorder, are accepted only if both agree on every structure of size <= k<=3 (<=12 cells); a disagreeing swap is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/renamed_formulas/spec.py:compare",
+   "admissions": [
+    "fragment bound k<=3, MAX_CELLS=12",
+    "reordering proved only within the fragment, stated so"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_91_typed_translation.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Honest finite-fragment scope; ledger row."
+  },
+  {
+   "id": "PFP-31/resolution-claims",
+   "statement": "UNSAT needs a replayed resolution refutation ending in the empty clause; SAT needs a consistent satisfying model; a bare solver flag is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/resolution_claims/spec.py",
+   "admissions": [
+    "propositional clause sets supplied"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_45_proof_kernel_boundary.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Certificate-checking pattern; ledger row."
+  },
+  {
+   "id": "PFP-31/use-once-terms",
+   "statement": "Linear terms: use counts computed from leaves and binders; every consumed name in scope, consumed exactly once, copies/discards only on copyable kinds, type = computed pair type.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/use_once_terms/lean/UseOnceTerms.lean:pos_at_most_once,own_neg_at_most_once",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_41_linear_resources.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Linear-typing fixture; ledger row."
+  },
+  {
+   "id": "PFP-31/witnessed-triples",
+   "statement": "Hoare triples over a finite Nat interval with x:=x+c: proved needs exactly the precondition values as witness, refuted needs one counterexample; unwitnessed 'proved' stays unproved.",
+   "kind": "check",
+   "status": "lean_proved",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/witnessed_triples/lean/WitnessedTriples.lean",
+   "admissions": [
+    "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_44_refinement_contracts.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Witness-first proof status; ledger row."
+  },
+  {
+   "id": "PFP-31/serial-receipts",
+   "statement": "Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts in a conflict-respecting order binding before/after state digests.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/serial_receipts/spec.py",
+   "admissions": [
+    "SHA-256 state digests"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_77_transactional_receipts.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Conflict serializability checker; ledger row."
+  },
+  {
+   "id": "PFP-31/typed-queries",
+   "statement": "Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants typed, outputs range-restricted) and answers equal the recomputed set-semantics join.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/typed_queries/spec.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_74_relational_query_mapping.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger row."
+  },
+  {
+   "id": "PFP-31/wired-handshakes",
+   "statement": "Wires join one output to one input of the same nominal type, direction read from port declarations, each port wired once; a handshake needs a return wire; output-to-output refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/wired_handshakes/spec.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_42_session_protocols.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Ledger row."
+  },
+  {
+   "id": "PFP-31/signed-chains",
+   "statement": "A body digest must match and its signing chain must start at the pinned root (never a supplied root), with vouch and act rights and verifying signatures; a bare checksum is refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_chains/spec.py",
+   "admissions": [
+    "signature scheme and pinned root supplied by the harness"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_82_security_provenance.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Operational specification only; ledger row."
+  },
+  {
+   "id": "PFP-31/rerun-calls",
+   "statement": "Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal to the digest of the result rerun here; guessed results refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/rerun_calls/spec.py",
+   "admissions": [
+    "four pinned tools"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_84_llm_tool_calls.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Operational; ledger row."
+  },
+  {
+   "id": "PFP-31/seeded-shrinks",
+   "statement": "A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes single failing steps and ends at a local minimum; seedless reports quarantined.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/seeded_shrinks/spec.py",
+   "admissions": [
+    "pinned LCG constants"
+   ],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_99_property_tests.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Operational; ledger row."
+  },
+  {
+   "id": "PFP-31/scoped-release",
+   "statement": "A release manifest links every in-scope claim to a test or one of four obligation kinds; frontier = claims with no test; no self-certification or authority effect.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/scoped_release/spec.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "education/3_minimal_symbol_systems/levels/level_100_open_horizon_and_release.md"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Matches Omega's AuthorityEffect: None discipline; ledger row."
+  },
+  {
+   "id": "PFP-31/tagged-digest",
+   "statement": "Containers decode only by their own tag, re-encode to themselves, and bind SHA-256 of canonical tag+body; bodies carry sealed signature-class counts on {0,1,2} before/after duplication.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/tagged_digest/spec.py",
+   "admissions": [
+    "canonical JSON: sorted keys, no whitespace, ASCII"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Encoding hygiene; the carried counts come from sealed 19L57G1 answers, not derived here."
+  },
+  {
+   "id": "PFP-31/payload-helpers",
+   "statement": "lists.py hosts lists of naturals as entries placed by of(entry,list); shared.py supplies relation rows, positions, exact Gaussian pairs and the certificate-module text generator.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "pfp/infrastructure/tower_evidence/level_engine/v1/payload/lists.py; shared.py",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Harness plumbing."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Nonabelian walk transport covariance",
+   "goal": "Prove for transports t: arrow -> (L -> L) and a change g with two-sided inverses that the regauged walk composite is g_first^-1 then composite then g_last; add a one-end-change countermodel on Fin 3.",
+   "result_ids": [
+    "PFP-31/walk-transport-covariance",
+    "PFP-31/one-end-relabel-not-gauge"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+    "docs/walk_transport_covariance_verification.json",
+    "dag node DER-95 (proposed)"
+   ],
+   "dag_attach": [
+    "DER-15",
+    "DER-64"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 9,
+   "value": "high",
+   "why": "Omega's gauge laws (amp_gauge, MarkedGaugeTransport) are Int/abelian; a general function-level covariance lemma is small, core-only, and also discharges L57-research-13/re-presentation-invariance."
+  },
+  {
+   "title": "Three-way split orthogonality on a finite 2-complex",
+   "goal": "Over Int vectors on finite index sets, prove adjointness of d0/d1 sums and that d0 p, h, d1^T q are pairwise orthogonal when d1 d0=0, d0^T h=0, d1 h=0; instantiate on the two-triangle fixture.",
+   "result_ids": [
+    "PFP-31/three-way-split",
+    "PFP-31/three-way-orthogonality-unchecked"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ThreeWaySplitOrthogonality.lean",
+    "docs/three_way_split_orthogonality_verification.json"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "DER-51"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 10,
+   "value": "medium",
+   "why": "Fills the gap the legacy prose asserts but never checks, and gives level 18 (discrete Hodge) its first Lean statement in Omega."
+  },
+  {
+   "title": "Left-sum error bound at every depth check",
+   "goal": "Exact-Fraction check that S_k - I = 2^-k g(2^-k) for f=x^2 and |g(2^-k)|<=1/2 for all k>=1 (closed-form g), plus the k=5 failure of C=49/100; state the Faulhaber admission.",
+   "result_ids": [
+    "PFP-31/refined-sums-every-depth",
+    "PFP-31/refined-sums-listed-meshes-refused"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/checks/left_sum_every_depth.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Only universal-in-depth claim of the unit; small, but its value is as a worked case of 'listed meshes are not a bound'."
+  },
+  {
+   "title": "Payload challenge evidence rows for levels 6-100",
+   "goal": "Add one row per PFP-31 challenge to the levels evidence ledger: level, challenge, fixture-only status, refused case, supplied tables, and registry/DAG cross-references.",
+   "result_ids": [
+    "PFP-31/rim-cochains",
+    "PFP-31/scale-steps-loss-composition",
+    "PFP-31/square-one-spectral",
+    "PFP-31/side-reduction-trace-one",
+    "PFP-31/unit-rows-mirror",
+    "PFP-31/table-roots-need-table",
+    "PFP-31/scope-fence-pole",
+    "PFP-31/stable-profiles-deviation",
+    "PFP-31/step-weights-stochastic",
+    "PFP-31/weighted-update-bayes",
+    "PFP-31/weight-slopes-fisher",
+    "PFP-31/same-background-twins",
+    "PFP-31/signed-totals-cancellation",
+    "PFP-31/reindexed-fibres-contravariant",
+    "PFP-31/renamed-formulas-fragment",
+    "PFP-31/resolution-claims",
+    "PFP-31/use-once-terms",
+    "PFP-31/witnessed-triples",
+    "PFP-31/serial-receipts",
+    "PFP-31/typed-queries",
+    "PFP-31/wired-handshakes",
+    "PFP-31/signed-chains",
+    "PFP-31/rerun-calls",
+    "PFP-31/seeded-shrinks",
+    "PFP-31/scoped-release"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "education/3_minimal_symbol_systems/levels/evidence_ledger.json",
+    "education/3_minimal_symbol_systems/levels/README.md"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "medium",
+   "why": "Extends the PFP-29 ledger slice; keeps fixture checks (operational specification) separate from theorems, as AGENTS.md requires."
+  }
+ ],
+ "errors_or_overclaims": [
+  "The 22 payload Lean modules other than RefinedSums are fixture certificates: each theorem restates a Python verdict on supplied tables by decide; none is a general theorem.",
+  "three_way_split: 'the three parts are then pairwise orthogonal' is asserted in spec and restatement but no clause or Lean theorem checks or proves it.",
+  "refined_sums: the every-depth bound assumes S(h) is a polynomial in h of degree <= d (Faulhaber), checked only at d+1 nodes; that admission is not stated in the Lean module.",
+  "row_margin/two_party_bound: 'weighted mixtures of the sixteen tables cannot pass the bound' is prose only; only the 16 deterministic tables are enumerated.",
+  "Exact copies of these Lean files sit in Omega at research/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ (archival, not built, not connected to DAG nodes).",
+  "split_weights correctly says the Born weight rule is checked, not forced; downstream readers must not treat the fixture as a derivation of the Born rule (cf. TFQ-0579)."
+ ]
+}

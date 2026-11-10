@@ -1,0 +1,18 @@
+{"unit": "PFP-46", "checked": 17,
+ "corrections": [
+  {"id": "PFP-46/c029-min-weight-coset-agreement", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_CHECK", "evidence": "Counterpart is a proposed PFP-28 slice, not Omega content (no coset/min-weight checker in lean4/, dag/, research/). Fold these fixtures into that pending slice."},
+  {"id": "PFP-46/c029-toric-odd-syndrome", "field": "verdict", "old": "DUPLICATE", "new": "INTEGRATE_LEAN", "evidence": "ToricSyndromeCorrespondence.face_rank only states rank 8 for L=3 faceRows; no all-row XOR=0 or odd-syndrome lemma. Hidden poison_02 is toric L=4. Same as pending PFP-28/toric-odd-syndrome-refusal."},
+  {"id": "PFP-46/c029-toric-odd-syndrome", "field": "omega_counterpart", "old": "lean_decl ToricSyndromeCorrespondence.lean:face_rank", "new": "none (related only: face_rank, L=3); pending PFP-28/toric-odd-syndrome-refusal", "evidence": "face_rank : matrixRank faceRows = 8 by decide, one fixed L=3 instance."},
+  {"id": "PFP-46/c027-parity-certificate-soundness", "field": "omega_counterpart", "old": "CabelloParity.lean:double_count (Fin 18 tables only)", "new": "CabelloParity.lean:double_count (general in context count n; fixed Fin 18 rays and Tetrad size-4 contexts)", "evidence": "double_count {n} (ctx : Fin n -> Tetrad) (v : Fin 18 -> Nat); the slice generalises ray count and context size, not the number of contexts."},
+  {"id": "PFP-46/c025-mub-exact-prime-power", "field": "omega_counterpart", "old": "dag_node IMG-05", "new": "dag_node IMG-05; pending registry claims L57-research-15/mub-d3-cyclotomic and mub-d4-gaussian (INTEGRATE_LEAN)", "evidence": "claim_registry.json holds d=3 and d=4 MUB claims not yet in lean4/; any MUB slice should reuse them."}
+ ],
+ "slice_notes": [
+  {"title": "Parity certificates for contextuality: general soundness and odd-dimension impossibility", "keep": true, "note": "Sound (double counting; odd count of odd-size contexts forces an odd multiplicity). No path collision. Use NEW-A placeholder, not 'new DER'. TFQ-0690 (CHSH) attach is weak; DER-94 suffices."},
+  {"title": "Triplet-triangle frustration: local terms satisfiable, two already frustrated", "keep": true, "note": "Rechecked: each term kernel 2, every pair kernel 0, 6L integral max |5|, triangle 9L integral. No quantum frustration in Omega. IMG-04 attach loose; state Int-scaled 2P_T admission."},
+  {"title": "Labelled local complementation: involution, a replay and an orbit-closure separation", "keep": true, "note": "Rechecked: P4 orbit 11 excludes 0-2-1-3, cut-rank {0,1} 1 vs 2; C5 orbit 132, [2,4,3,1,0] replays. No collision. TFQ-0611 (visibility gap) is not a real parent; attach as new node."},
+  {"title": "Ledger: certified challenges C024-C029 audit findings", "keep": true, "note": "Findings confirmed (C025 tol 1e-9 float checker, C027 20-ray cap, C028/C029 checkers import reference_solver, C026 poison labels). Add C029 toric fold-in to PFP-28 slice."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper used DUPLICATE for two C029 results whose only counterpart is a proposed PFP-28 slice; DUPLICATE requires existing Omega content.",
+  "C029 hidden set: 34 base + 10 control + 3 poison = 47 files confirmed; C025 hidden set has 23 cases confirmed."
+ ]}

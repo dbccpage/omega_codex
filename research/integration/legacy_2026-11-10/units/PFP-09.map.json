@@ -1,0 +1,697 @@
+{
+ "unit": "PFP-09",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "PFP operads/skills: about 160 agent skill contracts, rule references and governance scripts (PFP, WDP/CODA, Lean estate, papers), plus StructureBench bundle evaluator. Mostly process discipline and tautological checks. Mathematical content: L1 primal-dual and curvature-floor rules (mostly already in Omega DER-30/DER-54), a Lawvere forall-descent rule absent in Omega, and several refutable claims (CUT descent, survivor span, idempotent residual).",
+ "results": [
+  {
+   "id": "PFP-09/triangle-l1-primal-dual-certificate",
+   "statement": "Oriented triangle 0->1->2->0, c=(2,-1,0): f=(0,1,0) gives residual (1,0,0), L1 cost 1; dual circulation y=(1,1,1), |y|<=1, <c,y>=1; zero gap, slackness holds.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skills/governance-exact-solvers/scripts/check_exact_solvers.py:verify_exact_primal_dual_certificate",
+   "admissions": [
+    "Fraction carrier",
+    "single hand-chosen instance",
+    "unweighted L1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained; lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-30 proves weak and strong L1 duality on the triangle for every h; this is one instance."
+  },
+  {
+   "id": "PFP-09/curvature-floor-bound",
+   "statement": "In a complex with d1 d0=0: Gamma2(w)=||d1 w||_1 <= ||d1||_{1->1} * Phi1([w]), Phi1=min_phi ||w-d0 phi||_1; hence Phi1=0 forces Gamma2=0 and (Phi1=0, Gamma2>0) is impossible.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_01.md:Curvature-Forced Obstruction Floor",
+   "admissions": [
+    "L1 norms",
+    "operator norm of d1 as column-sum max",
+    "finite carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound; lean4/WitnessedDifference/FiniteWindowObstruction.lean:exact_implies_closed"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Correct. Omega has it only on the triangle (norm 1) and qualitatively; a tetrahedron/general finite Int version with explicit column-sum constant is new."
+  },
+  {
+   "id": "PFP-09/closure-ratio-piecewise",
+   "statement": "R_cl = 0 if Phi1=Gamma2=0; Gamma2/Phi1 if Phi1>0; +inf if Phi1=0, Gamma2>0, and that last signature must fail closed as unrealizable.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_01.md:Exact Piecewise Closure Ratio",
+   "admissions": [
+    "Phi1, Gamma2 supplied as numbers"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:ratio_class"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-54 ratio_class gives the cleared-denominator ratio; Omega diag maps phi=0 to exact without refusing gam>0, which PFP would flag."
+  },
+  {
+   "id": "PFP-09/four-class-residual-classifier",
+   "statement": "Residual r splits into r=0; r!=0 exact; closed non-exact (d1 r=0, r not in im d0); open (d1 r!=0). Norms alone cannot decide exactness; use d0, d1 or certificates.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_terminal_routing_and_curved_witness_invariants_01.md:Information Sufficiency",
+   "admissions": [
+    "declared d0, d1"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-54 sector_trichotomy is the three-sector version; splitting exact into zero/nonzero is trivial."
+  },
+  {
+   "id": "PFP-09/cut-move-strict-descent-vacuous",
+   "statement": "Doc: a CUT move c'=c-d0 phi is admissible iff Phi1(c')<Phi1(c), Phi1=min over gauges. Since Phi1 is gauge invariant, Phi1(c')=Phi1(c) always, so no CUT move is ever admissible.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "operads/skills/governance-pfp/references/simplicial_geometry_and_cochains.md:3.2 The CUT Move",
+   "admissions": [
+    "Phi1 defined as quotient minimum"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:isPhi_shift"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega isPhi_shift already proves the shift invariance that refutes the rule; record as a corrected claim, not code."
+  },
+  {
+   "id": "PFP-09/survivor-span-equals-beta1-false",
+   "statement": "Doc: survivors (Phi1>0, Gamma2=0) span a space of dim beta1(K). False: on the unfilled triangle (beta1=1) closed non-exact 1-cochains span all of C^1 (dim 3); only the quotient has dim beta1.",
+   "kind": "countermodel",
+   "status": "refuted",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_01.md:Topological Invariant on Simplicial Survivors",
+   "admissions": [
+    "Q or Int coefficients",
+    "unfilled triangle graph"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Omega statement of survivor span vs beta1; a decide-level countermodel (three closed non-exact basis vectors) fixes the claim to dim Q1-closed = beta1."
+  },
+  {
+   "id": "PFP-09/acyclic-no-survivors",
+   "statement": "On a complex with H^1=0 over Q every closed 1-cochain is exact (Phi1=0), so survivor certificates must exhibit beta1>0.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_01.md:Topological Invariant",
+   "admissions": [
+    "field coefficients"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_int_exact_iff; tet_int_exact_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-30 proves ker d1=im d0 on the filled triangle and tetrahedron, the acyclic instances."
+  },
+  {
+   "id": "PFP-09/idempotent-residual-not-l1-distance",
+   "statement": "Gate claims d(x,im C)=||x-Cx||_1 for idempotent C. False in general: C(x,y)=(x+y,0) is idempotent, x=(0,1) gives ||x-Cx||_1=2 but L1 distance to im C=span(1,0) is 1.",
+   "kind": "countermodel",
+   "status": "refuted",
+   "source": "operads/skills/goo-quotient-universal-factor-uniqueness-gate/SKILL.md:The single rule",
+   "admissions": [
+    "Int^2 carrier",
+    "oblique (non-L1-nearest) idempotent"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "No Omega result separating projection residual from L1 quotient distance; 2-D Int countermodel is a few decide lemmas, sharpens Phi1 vs residual-norm."
+  },
+  {
+   "id": "PFP-09/kernel-factorization-idempotent",
+   "statement": "For idempotent linear C and linear f: f factors through C (f=f.C) iff ker C is contained in ker f.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "operads/skills/goo-quotient-universal-factor-uniqueness-gate/SKILL.md:Kernel Factorization Condition",
+   "admissions": [
+    "linearity",
+    "idempotence"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Set-level counterpart already proved (decoder exists iff fiber-constant); linear case is a specialisation."
+  },
+  {
+   "id": "PFP-09/quotient-weighted-l1-not-phi1",
+   "statement": "A weighted coordinate sum is an l1 norm, not Phi1; a function evaluates Phi1 only if it minimises over gauges or the cochain is certified optimal residual.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_02.md:item 6",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/LocalGlobalObstruction.lean:triangle_l1_weak_duality_bound"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct hygiene rule; Omega already separates residualCochain1Int norm from the minimum."
+  },
+  {
+   "id": "PFP-09/lawvere-forall-descent",
+   "statement": "Along q:X->Y, forall_q A(y):= all x with q x=y satisfy A x; q^{-1}B subset A iff B subset forall_q A; forall_q commutes with conjunction; lossless descent iff A constant on fibers.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_terminal_routing_and_curved_witness_invariants_01.md:Lawvere Maximal Sound Authority Descent",
+   "admissions": [
+    "Prop-valued predicates",
+    "arbitrary map q"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:decoder_exists_iff_fiber_constant (fiber part only)"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fiber-constancy is in Omega; the right adjoint forall_q, its maximality and conjunction law are absent (grep Lawvere/forall_q: none). Core-only, ~5 decls."
+  },
+  {
+   "id": "PFP-09/complementary-slackness-misstated",
+   "statement": "Doc says slackness 'requires non-zero edge flow only when |r_e|=0'. Correct L1 slackness: r_e!=0 forces y_e=w_e sign(r_e); |y_e|<w_e forces r_e=0. Text reverses the implication.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_terminal_routing_and_curved_witness_invariants_01.md:Zero-Residual Flow Freedom",
+   "admissions": [
+    "weighted L1 LP"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:certified_primal_dual_optimality"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Omega's certificate uses the correct direction; note the PFP misstatement in the claim ledger."
+  },
+  {
+   "id": "PFP-09/curved-coupled-annihilator",
+   "statement": "When K=d1 d0!=0 a repair certificate needs d0^T y + K^T z = 0; dual y alone does not certify; outputs must keep FlatQuotient vs CurvedConstrained variants.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_terminal_routing_and_curved_witness_invariants_01.md:Curved Constrained Witness",
+   "admissions": [
+    "curved window, LP multipliers z, lambda"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:kappa_not_defined_instance"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Omega shows d1 fails to descend when d1 d0!=0; the LP certificate form is unproved prose without a checked instance."
+  },
+  {
+   "id": "PFP-09/antipodal-density-blindness",
+   "statement": "Rank-one lift v -> vv^T/Tr is even, so trace distance Xi(v,-v)=0 although circulation flips sign; for unit real a,b, Xi=1/2||a-b||_2||a+b||_2=sqrt(1-<a,b>^2).",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_cochain_defect_and_guarded_descent_invariants_01.md:Antipodal Fiber Blindness",
+   "admissions": [
+    "real unit vectors",
+    "pure-state trace distance"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Correct and absent in Omega (grep antipodal: none); small exact check of evenness and the product identity over Q with squared form."
+  },
+  {
+   "id": "PFP-09/galois-upper-closure",
+   "statement": "For a Galois connection alpha -| gamma, rho=gamma.alpha is an upper closure (monotone, extensive, idempotent); doc then defines loss as c - rho(c), which is ill-typed in a lattice.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/skills/panep-math-and-physics-prof/references/obstruction_theory_unification.md:2.2",
+   "admissions": [
+    "posets"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Closure fact is textbook; the subtraction needs a group structure the doc does not declare."
+  },
+  {
+   "id": "PFP-09/contextuality-iff-cech-h1",
+   "statement": "Doc: contextuality is precisely non-existence of a global section, iff H^1(C;E)!=0. Abramsky et al: cohomology is a sufficient witness only; false negatives exist.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "operads/skills/panep-math-and-physics-prof/references/obstruction_theory_unification.md:2.3",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Overclaim against the cited literature; nothing to integrate."
+  },
+  {
+   "id": "PFP-09/susy-cdt-witten-nicolai",
+   "statement": "Doc asserts 4D SUSY CDT with Witten index, Nicolai map with det = det D_F giving sign-free measure, and that {Q,Q*}=2H ensures boundary nilpotence d^2=0.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "operads/skills/panep-math-and-physics-prof/references/coda_cdt_susy_witten.md",
+   "admissions": [
+    "continuum physics"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "d^2=0 is combinatorial, not a SUSY consequence; Nicolai/positivity claims unproved; cited Lean file is a scratch path."
+  },
+  {
+   "id": "PFP-09/short-time-half-slope",
+   "statement": "PO-000: site floor a eta (nu t - 24 g^2 t^2) >= a eta nu t/2 for 0<t<=nu/(48 g^2), with g = max over vertices of incident interaction norm sum.",
+   "kind": "theorem",
+   "status": "prose_only",
+   "source": "operads/skills/panep-math-and-physics-prof/references/po_corpus_index.md:PO-000",
+   "admissions": [
+    "interaction norm g*>0",
+    "rate infimum nu*>0"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:half_slope_window; lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the half-slope window and the 48 g^2 jet bound."
+  },
+  {
+   "id": "PFP-09/po-archived-results",
+   "statement": "PO-002..PO-005 index entries assert proofs (blindspot bounds, ECI lower bounds, curvature tensors R=[D,D]) for papers marked 'Archived catalog entry' with no linked source.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/skills/panep-math-and-physics-prof/references/po_corpus_index.md:PO-002..PO-005",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Claims without sources; Omega atlas holds PO material, not these results. Do not import."
+  },
+  {
+   "id": "PFP-09/simplex-gram-sylvester",
+   "statement": "k-simplex with squared lengths s_ij embeds in R^k iff Gram G_ij=(s_0i+s_0j-s_ij)/2 is positive definite (Sylvester); equilateral triangle det G=3/4.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skills/governance-pfp/scripts/check_pfp.py:check_simplicial_gram_matrix",
+   "admissions": [
+    "Fraction carrier",
+    "one instance"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/certified_geometry.py"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook (nondegenerate case); Omega atlas already has certified geometry code; a single 3/4 determinant adds nothing."
+  },
+  {
+   "id": "PFP-09/coboundary-cycle-sum-zero",
+   "statement": "Exact rational coboundary of phi=(1/3,5/7,-2/5) sums to 0 on the 3-cycle; perturbing one edge by 1/10 gives nonzero holonomy.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/skills/governance-pfp/scripts/check_pfp.py:check_exact_rational_holonomy",
+   "admissions": [
+    "Fraction carrier",
+    "one instance"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch4.lean:triangle_holonomy_coboundary_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves holonomy invariance under coboundaries for all Int data."
+  },
+  {
+   "id": "PFP-09/active-register-sequence",
+   "statement": "Active obstruction count s_n=(0,1,1,1,0,1,1) for S(0)..S(6), distinct from cumulative ledger H_n; never merge them to force s_n=n.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "operads/skills/governance-pfp/references/active_obstruction_registers.md:2",
+   "admissions": [
+    "Genesis stage names"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "education/2_symmetric_group_presentations/lean4/SnTheorems.lean:dual_ledger_independence_at_stage_4"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega education Lean already proves s_4=0 while |H_4|=5."
+  },
+  {
+   "id": "PFP-09/section-retraction-typing",
+   "statement": "{u_N,r_N} is a section/retraction pair (r.u=id, u.r!=id), not an involution; F2 regression: Q(x,y)=x, R(x)=(x,0) has Q.R=id but R.Q!=id.",
+   "kind": "countermodel",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_exact_verification_and_witness_integrity_invariants_01.md:Explicit Domain and Codomain",
+   "admissions": [
+    "F2^2 carrier"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "education/2_symmetric_group_presentations/lean4/SnTheorems.lean (sectionLift, retractionDownMap)"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but elementary; Omega's Sn Lean already types section lifts and retraction down-maps."
+  },
+  {
+   "id": "PFP-09/swap-collision-symmetry",
+   "statement": "A transposition tau with p.tau=p but q.tau!=q witnesses that q does not factor through p (a collision pair p x=p y, q x!=q y).",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "operads/skills/auto-symmetry-hunter/SKILL.md:Workflow",
+   "admissions": [
+    "declared domain D and correspondence p->q"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentReports.lean:not_fiber_constant_iff_collision"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as Omega's collision characterisation of non-fiber-constancy."
+  },
+  {
+   "id": "PFP-09/pseudometric-separation",
+   "statement": "dist(q x,q y)<=2eps with eps=0 gives q x=q y only under the separation axiom or on the metric quotient; pseudometrics allow distinct points at distance 0.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/skills/goo-pseudometric-separation-claim-gate/SKILL.md",
+   "admissions": [
+    "requires Mathlib PseudoMetricSpace per doc"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct hygiene; the doc's Mathlib typing requirement conflicts with Omega's core-only rule."
+  },
+  {
+   "id": "PFP-09/hash-chain-tail-truncation",
+   "statement": "Internal hash-chain verify() cannot detect tail truncation (a prefix of a valid chain is valid); completeness needs an externally pinned tip.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_evaluator_fixture_and_axiom_solvency_invariants_01.md:Tail Truncation Invisibility",
+   "admissions": [
+    "append-only log model"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Belongs on the performed-witnessing side of Omega's receipt docs as a stated limit; prefix closure is trivial."
+  },
+  {
+   "id": "PFP-09/smith-normal-form-verifier",
+   "statement": "SNF verifier must check U, V unimodular and U S V = A; doc omits the diagonal divisibility chain s_i | s_{i+1}, so a non-normal diagonal would pass.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/skills/techne-documentation-manager/references/rule_details/math/rl_mathematical_solvers_and_exact_verification_02.md:item 4",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Incomplete specification; only matters if Omega ports an SNF checker."
+  },
+  {
+   "id": "PFP-09/kesten-mckay-not-ramanujan",
+   "statement": "d-regular graphs (d>=3): limiting spectral density is Kesten-McKay d sqrt(4(d-1)-l^2)/(2 pi (d^2-l^2)) on |l|<=2 sqrt(d-1); finite regular graphs need not be Ramanujan.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "operads/skills/governance-pfp/references/evidence_learned_antiskills.md",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct textbook statement; no Omega zeta/spectral content to attach."
+  },
+  {
+   "id": "PFP-09/rational-sum-regressions",
+   "statement": "Exact signed rational folding with regressions 1/7!=0, 1/2-1/2=0, 1/2-1/3=1/6, 1/2+1/3-3/5=7/30, 1/2+1/3-5/6=0; bool-is-int trap needs type(v) is bool.",
+   "kind": "check",
+   "status": "prose_only",
+   "source": "operads/skills/governance-exact-solvers/references/relational_math_discipline.md:1-2",
+   "admissions": [
+    "Python Fraction"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Implementation hygiene, no mathematical content for Omega."
+  },
+  {
+   "id": "PFP-09/vacuous-governance-checks",
+   "statement": "check_coda tripartite/enclosure/LP checks assert hard-coded constants (1-1=0, defect==residual); check_pfp opcode and retraction checks recompute their own formula/string.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/skills/governance-wdp/scripts/check_coda.py:test_exact_lp_duality_zero; governance-pfp/scripts/check_pfp.py:check_stage_opcode_formula",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Tautological tests; they verify nothing about the repo and must not be cited as evidence."
+  },
+  {
+   "id": "PFP-09/ast-scanner-phi-gamma-mislabel",
+   "statement": "ast_cochain_obstruction_scanner sets phi_1/gamma_2 as float weighted counts of import violations and cycles and calls zero 'is_exact'; no cochain complex or minimisation is built.",
+   "kind": "audit",
+   "status": "python_checked",
+   "source": "operads/skills/auto-obstruction-hunter/scripts/ast_cochain_obstruction_scanner.py:scan_package_obstructions",
+   "admissions": [
+    "networkx dependency graph",
+    "weights 1.5/1.0/0.5"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Mislabelled metric that also breaks PFP's own zero-float law; nothing to integrate."
+  },
+  {
+   "id": "PFP-09/structurebench-contracts",
+   "statement": "StructureBench C1 unary (strict JSON, sorted keys, no BOM), C2 binary (receipt/summary bijection, hash binding), C3 triplet (PASS_TO_MASTER needs phi_1=gamma_2=0 tape step and lean4_proof_hash).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "operads/structurebench/evaluator.py:StructureBenchEvaluator; operads/structurebench/pass_to_master.py:terminal_zero_obligation",
+   "admissions": [
+    "bundle file names",
+    "string tokens for zero"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Run-artifact format checker for the Adversary engine; performed witnessing tooling unrelated to Omega's DAG."
+  },
+  {
+   "id": "PFP-09/coloured-operad-architecture",
+   "statement": "Skills as operations of a coloured operad over 10 colours, workflows as substitution gamma, agents as sub-operad algebras; doc calls it symmetric yet uses planar trees.",
+   "kind": "definition",
+   "status": "prose_only",
+   "source": "operads/skills/_shared/categorical_architecture.md:1",
+   "admissions": [
+    "10 declared colours"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Agent-tooling metaphor; operad code was mapped in PFP-07. Symmetric vs planar label is inconsistent."
+  },
+  {
+   "id": "PFP-09/lean-axiom-policy-split",
+   "statement": "19L57G1 material uses {propext, Quot.sound}; other PFP Lean admits Classical.choice; Paper043 ledger claims 50 theorems with one Classical.choice use (weak LP duality).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/skills/adversary/references/19l57g1_epistemic_foundation.md; governance-pfp/references/two_object_identity_and_four_domains.md:5",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "doc",
+    "ref": "research/recovered_sources/external_sources/19L57G1/lean4"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Axiom census claims are unverified here; Omega reports axioms per decl. 19L57G1 already registered in claim_registry."
+  },
+  {
+   "id": "PFP-09/genesis-stage-scope-conflict",
+   "statement": "sn_four_layer_separation says native Genesis stops at S(6) (later models realizes:null), while mssn_tower_grammar lists Genesis S(0)..S(21) crosswalked to MSS rows.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "operads/skills/governance-pfp/references/sn_four_layer_separation.md:4; governance-pfp/references/mssn_tower_grammar_and_stages.md:4",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/genesis/"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Internal inconsistency in PFP docs on how far Genesis is derived; cite only."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Lawvere forall-along-a-map descent for predicates",
+   "goal": "Define forallAlong q A, prove preimage_subset_iff_subset_forallAlong, forallAlong_and, and lossless descent iff A fiber-constant, reusing ComponentReports.FiberConstant.",
+   "result_ids": [
+    "PFP-09/lawvere-forall-descent",
+    "PFP-09/kernel-factorization-idempotent",
+    "PFP-09/swap-collision-symmetry"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ForallAlongDescent.lean",
+    "docs/forall_along_descent_verification.json",
+    "dag node under TFQ-0660"
+   ],
+   "dag_attach": [
+    "TFQ-0660"
+   ],
+   "depends_on_omega": [
+    "WitnessedDifference.ComponentReports"
+   ],
+   "est_decls": 6,
+   "value": "medium",
+   "why": "Only genuinely new structural statement in the unit; makes the 'maximal sound transport' reading of fiber-constancy exact, core-only, no carrier assumptions."
+  },
+  {
+   "title": "Survivor span and oblique-residual countermodels",
+   "goal": "On the unfilled triangle show three closed non-exact cochains spanning C^1 (dim 3 vs beta1=1); on Int^2 show idempotent C(x,y)=(x+y,0) with ||x-Cx||_1=2 > L1 distance 1.",
+   "result_ids": [
+    "PFP-09/survivor-span-equals-beta1-false",
+    "PFP-09/idempotent-residual-not-l1-distance"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/ResidualVsQuotientCountermodels.lean",
+    "docs/residual_vs_quotient_countermodels_verification.json"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "DER-54"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction"
+   ],
+   "est_decls": 7,
+   "value": "medium",
+   "why": "Formal distinction: projection residual norm and survivor span are not the quotient invariants; decide-level, guards against two recurring legacy overclaims."
+  },
+  {
+   "title": "Curvature floor Gamma2 <= 2 * Phi1 on the tetrahedron",
+   "goal": "For Int cochains on the tetrahedron boundary prove ||d1 w||_1 <= 2 * ||w - d0 c||_1 for all c (each edge lies in 2 faces, so colsum(d1)=2), so Phi1=0 forces Gamma2=0.",
+   "result_ids": [
+    "PFP-09/curvature-floor-bound",
+    "PFP-09/closure-ratio-piecewise"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/CurvatureFloor.lean",
+    "docs/curvature_floor_verification.json"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "DER-54",
+    "DER-55"
+   ],
+   "depends_on_omega": [
+    "LocalGlobalObstruction",
+    "WitnessedDifference.HigherSimplicialCohomology"
+   ],
+   "est_decls": 5,
+   "value": "medium",
+   "why": "Extends triangle weak duality to a quantitative bound with stated cost measure (L1) and constant; constant 2 is the exact column-sum norm of d1."
+  },
+  {
+   "title": "Ledger corrections for PFP operads math rules",
+   "goal": "Record refuted/corrected claims: CUT strict descent vacuous (isPhi_shift), slackness direction, contextuality iff H^1, SUSY CDT, strict-descent with <=, hash-chain truncation limit.",
+   "result_ids": [
+    "PFP-09/cut-move-strict-descent-vacuous",
+    "PFP-09/complementary-slackness-misstated",
+    "PFP-09/contextuality-iff-cech-h1",
+    "PFP-09/hash-chain-tail-truncation",
+    "PFP-09/susy-cdt-witten-nicolai"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-10/pfp_operads_corrections.md"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "DER-54"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents later imports from reusing wrong rules; each correction cites an existing Omega theorem or the literature."
+  },
+  {
+   "title": "Antipodal blindness exact check",
+   "goal": "Exact Fraction check that vv^T/Tr is invariant under v->-v while edge circulation flips, and that (1/4)||a-b||^2||a+b||^2 = 1-<a,b>^2 for unit rational vectors.",
+   "result_ids": [
+    "PFP-09/antipodal-density-blindness"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "scripts/check_antipodal_density_blindness.py"
+   ],
+   "dag_attach": [],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Small, correct readout-loss fact (a chosen readout forgets orientation); no current Omega node, so value is modest."
+  }
+ ],
+ "errors_or_overclaims": [
+  "simplicial_geometry_and_cochains.md: CUT move admissible iff Phi1(c')<Phi1(c), but Phi1 is a min over gauges and so gauge invariant; no CUT move can ever be admissible.",
+  "rl_cochain_defect_01: survivors span a space of dim beta1(K) is false; closed non-exact cochains span all of ker d1 (dim 3 on the unfilled triangle); only the quotient has dim beta1.",
+  "goo-quotient gate: d(x,C)=||x-Cx||_1 for idempotent C is false for oblique C; C(x,y)=(x+y,0), x=(0,1) gives 2 vs true L1 distance 1.",
+  "rl_terminal_routing_01: complementary slackness stated backwards ('non-zero flow only when |r_e|=0'); correct: r_e!=0 forces |y_e|=w_e.",
+  "manifold_retraction_and_packets.md: 'Strict Descent' defined as Delta Obstruction <= 0, which is non-strict.",
+  "active_obstruction_registers.md: says {u_N,r_N} is never an involution pair, then lists {u_6,r_6} among 'dual involution pairs'.",
+  "check_pfp.py uses d_N for retraction while active_obstruction_registers.md forbids d_N and requires r_N; the retraction check only strips a string wrapper (tautological).",
+  "check_coda.py LP-duality, enclosure and tripartite tests assert hard-coded constants; check_pfp opcode test recomputes the formula it checks. They certify nothing.",
+  "ast_cochain_obstruction_scanner.py labels float weighted import-violation counts phi_1/gamma_2 and 'is_exact'; no cochain complex, no minimisation, and it breaks the zero-float law.",
+  "obstruction_theory_unification.md: contextuality 'precisely' iff Cech H^1!=0 overstates Abramsky et al.; cohomology witnesses are sufficient only, with known false negatives.",
+  "coda_cdt_susy_witten.md: claims SUSY algebra ensures boundary nilpotence d^2=0 and Nicolai Jacobian gives a sign-free 4D CDT measure; d^2=0 is combinatorial and the rest is unproved.",
+  "po_corpus_index.md: PO-002..PO-005 'prove' blindspot bounds, ECI lower bounds and curvature tensors for papers only listed as archived catalog entries with no source.",
+  "sn_four_layer_separation.md (Genesis native only to S(6)) conflicts with mssn_tower_grammar_and_stages.md (Genesis S(0)..S(21) levels with crosswalks).",
+  "rl_mathematical_solvers_02: SNF verifier spec omits the divisibility chain s_i | s_{i+1}; unimodular U,V with USV=A alone does not certify normal form.",
+  "categorical_architecture.md calls the skill operad symmetric while composing by planar trees; the symmetric-group action is never given.",
+  "goo-pseudometric gate requires Lean typing against Mathlib PseudoMetricSpace/MetricSpace, incompatible with Omega's core-only Lean rule."
+ ]
+}

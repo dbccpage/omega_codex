@@ -1,0 +1,27 @@
+{"unit": "PFP-15", "checked": 16,
+ "corrections": [
+  {"id": "PFP-15/c3-cycle-not-exact", "field": "omega_counterpart",
+   "old": "lean4/LocalGlobalObstruction.lean:d0CyclicInt,oq02_vortex_not_in_im_d0,oq02_signed_cyc_int_complex_holds; lean4/WitnessedDifference/GenesisIncidence.lean:cycle_rational_betti",
+   "new": "lean4/LocalGlobalObstruction.lean:d0CyclicInt,d1CyclicInt,rt04_cyclic_to_simplicial_intertwines,oq02_signed_cyc_int_complex_holds,oq02_vortex_not_in_im_d0",
+   "evidence": "d0CyclicInt=applyD0, d1CyclicInt=d1Face exactly. vortex1=(1,1,1) is in simplicial coords; cyclic (1,1,1) non-exactness is a one-step corollary via cycToSimp, not a named decl."},
+  {"id": "PFP-15/defect-trichotomy-classify", "field": "statement",
+   "old": "classify(isExact,isClosed,defect): exact&closed -> vanishesAsGauge, unclosed -> activeIncoherence, closed&non-exact -> survivingPrimitiveDifference; verified by rfl on three inputs.",
+   "new": "classify returns none if defect<0 or if exact with (unclosed or defect>0); exact&closed&0 -> vanishesAsGauge; non-exact&(unclosed or defect>0) -> activeIncoherence; else surviving. rfl on 3 inputs.",
+   "evidence": "FiniteBoundary.lean:9-17 if-chain: activeIncoherence only reached in the non-exact branch."},
+  {"id": "PFP-15/hexagon-example", "field": "source",
+   "old": "papers/non_pfp/015_.../code/mod_representation_abundance_core.py; representation_abundance_is_not_physical_authority.md:5.2",
+   "new": "papers/non_pfp/015_representation_abundance_is_not_physical_authority/code/tests/test_representation_abundance.py:test_false_green_cycle_obstruction (line 253ff; gate in mod_representation_abundance_core.py; prose md:237,395ff)",
+   "evidence": "The 6-edge 1/10 fixture lives in the test file, as corrected in LGGR-00 verify; core .py holds only the gate."}
+ ],
+ "slice_notes": [
+  {"title": "Tolerance-sum holonomy bound and local-green/global-red witness", "keep": true,
+   "note": "No Omega counterpart (only WdpBatch13.m1_int_paired_bound, uniform). Paths free; DER-15/DER-50/TFQ-0699 exist. Same as LGGR-00 slice: do once. Use NEW-A placeholder; prove false-green fresh (source lemmas vacuous)."},
+  {"title": "Representation-abundance ledger rows", "keep": true,
+   "note": "Low value; fold into LGGR-00 ledger slice to avoid duplicate rows. DER-43 exists. Mark plenitude as counting with no-new-profile hypothesis, selector as operational spec."}
+ ],
+ "new_errors_or_overclaims": [
+  "Map error '016 Lean pinned to v4.35.0' rests on README only: neither 015 nor 016 shipped lean4/ contains a lean-toolchain file; it exists only inside the dated 029 zip.",
+  "Slice 1 target 'new DER node' must be a NEW-A placeholder per the DAG id rule, not a DER number.",
+  "Int port of the false-green witness: eps=tau_min/2 needs doubled tolerances (or Nat/Int scaling) to stay integral; state the scaling as an admission.",
+  "c3 DUPLICATE is by one-line corollary through the RT-04 bridge; Omega has no theorem literally stating d0CyclicInt c != (1,1,1)."
+ ]}

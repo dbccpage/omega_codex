@@ -1,0 +1,30 @@
+{
+ "unit": "PFP-53",
+ "checked": 15,
+ "corrections": [
+  {"id": "PFP-53/wf12-potential-propagation-decision", "field": "omega_counterpart",
+   "old": "SemiringTransport.lean:coboundary_trivial_holonomy; RootGaugeNormalization.lean (DER-47)",
+   "new": "SemiringTransport.lean:coboundary_trivial_holonomy (soundness direction only); RootGaugeNormalization.lean:finite_obstruction_certificate_complete covers complete tables only",
+   "evidence": "RootGaugeNormalization uses Table V := V->V->Int (every ordered pair), root-star potential; no 'tree'/'chord'/graph in file. Sparse-graph completeness of BFS propagation is not in Omega Lean."},
+  {"id": "PFP-53/wf12-potential-propagation-decision", "field": "verdict",
+   "old": "DUPLICATE", "new": "REFERENCE",
+   "evidence": "Cycle-witness soundness is duplicated; the iff for sparse relation graphs is not. No slice needs it, so cite only rather than claim a duplicate."},
+  {"id": "PFP-53/c051-exact-simplex-reference", "field": "omega_counterpart",
+   "old": "kind lean_decl: code/python/src/po/dual_certifier.py:solve_exact_l1_lp", "new": "kind doc (Python): code/python/src/po/dual_certifier.py:solve_exact_l1_lp",
+   "evidence": "Ref is a Python function (exists at line 48), not a Lean declaration."}
+ ],
+ "slice_notes": [
+  {"title": "Inequality-form LP certificate soundness (weak duality, Farkas, ray)", "keep": true,
+   "note": "No Lean farkas/infeasible/unbounded in Omega; target paths free; EmpiricalRepair sum, sum_le, transpose_pairing exist. State Q->Int denominator clearing as admission; also discharges m114-farkas-soundness."},
+  {"title": "Single-cycle weighted L1 repair minimum on lists", "keep": true,
+   "note": "No general k-cycle minimum in Omega (only triangle/4-cycle; LocalGlobalObstruction.weightedL1Gen is a reusable cost def). Needs k>=1, positive weights; the minimum is Int-class, weighted-L1 cost."},
+  {"title": "Combinatorial dual certificates: flow-cut, assignment potentials, Hall violator", "keep": true,
+   "note": "No flow/cut/assignment/Hall lemma in Omega Lean; paths free. Core has no Fintype/card: Hall pigeonhole must be proved by hand on List/Fin; split it off if large. Depends on slice 1 placeholder."},
+  {"title": "WF11 certificate-checker audit ledger", "keep": true,
+   "note": "Findings verified: det-gauge note in C053 docstring, max-sense false reject reproduced on both checkers, commit-reveal Notice in c051 findings. Record as checked at 8050c66, not as performed witnessing."}
+ ],
+ "new_errors_or_overclaims": [
+  "Omega DER-47 node claims 'rooted spanning-tree gauge normalization' and 'fundamental chords', but RootGaugeNormalization.lean is a root-star gauge on complete tables with no tree or chord notion; the mapper inherited this overclaim.",
+  "Omega weak_duality (EmpiricalRepair) is the min-form with equality constraints Ax=b; C051 is the max-form with Ax<=b. The new lemma must not be described as a restatement of the existing one."
+ ]
+}

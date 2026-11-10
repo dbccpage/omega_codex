@@ -1,0 +1,21 @@
+{
+ "unit": "PFP-26",
+ "checked": 22,
+ "corrections": [
+  {"id": "PFP-26/mirror-of-009-and-013-019", "field": "source", "old": "papers/pfp/009_*/lean4, code; papers/pfp/01{3..9}_*/code/replay.py vs papers/pfp/publication/author_review_2026_10_23/{009,023..029}", "new": "papers/pfp/009_*/lean4, code; papers/pfp/01{3..7}_*/code/replay.py; papers/pfp/01{8,9}_*/docs vs papers/pfp/publication/author_review_2026_10_23/{009,023..029}", "evidence": "cmp: 013-017 replay.py identical to 023-027; 018 and 019 have no code/ dir; their docs/ diff -rq clean against 028/029. 009 lean4 and code diff -rq clean."},
+  {"id": "PFP-26/demo002-query-relative-adequacy", "field": "omega_counterpart", "old": "lean4/WitnessedDifference/ComponentReports.lean:fixture_factorable, refinement_converse_fails, constant_report_collides", "new": "lean4/WitnessedDifference/ComponentReports.lean:fixture_factorable (factorable half only; query-addition collision on the Fin 3 fixture is not stated, constant_report_collides is a Bool carrier)", "evidence": "fixture_factorable has report (0,0,1), query codes (1,1,2); constant_report_collides uses constant report on Bool. No Omega decl adds 'is a?' to the (0,0,1) fixture. Verdict DUPLICATE kept."},
+  {"id": "PFP-26/formal-math-trivial-baselines", "field": "statement", "old": "Under the runners' pass rule an answer needing no mathematics passes 10,10,0,3,2,1 of 10 in C045-C050; second checkers accept {} or bare refusals; 36/60 case ids leak the verdict.", "new": "Under the runners' pass rule a no-mathematics answer passes 10,10,0,3,2,1 of 10 in C045-C050; C045/C046 second checkers accept {} or bare refusals (others: weaker defects); 36/60 case ids leak the verdict.", "evidence": "paper_claim_ledger.md PFP10-39: {} and bare abstention accepted only by C045/C046 second checkers; C047 empty lists 9/10, C048 out-of-scope 10/10, C049 constant 8/10."}
+ ],
+ "slice_notes": [
+  {"title": "Generic-group plaquette holonomy and torus seam fixture", "keep": true, "note": "No Omega counterpart: SU2Curvature is Quat-only, AmplitudeBridge.holonomy_gauge_invariant is abelian U(1). Path free. Use NEW-A01 placeholder; keep PFP10-07 as prose scope, not proved; base_02 skip witness is S3."},
+  {"title": "Task-sufficient encoding code-count minimum", "keep": true, "note": "Confirmed missing (classCount4_le is Regime4; BridgeObligationReductions only image size <= memory). For a list carrier depend on RetentionAndRefusal decodeFin (DER-11), not ComponentReports which needs a section."},
+  {"title": "Acceptance-without-witness audit ledger rows", "keep": true, "note": "Mark rows historical/performed: C045-C050 checkers and F01-F06 (ow/pfp_v0.2) not rerun at 8050c66. Also attach TFQ-0684 (evaluator/authorization boundary); TFQ-0589 has acceptance_does_not_entail_authority."},
+  {"title": "Exhaustive seam census check", "keep": true, "note": "Low value: duplicates PFP test_flat_cycle_holonomies_commute_on_every_seam_pair (rerun: passes). Counts verified: 6*3+8*5=58, 2 trivial, 42 non-flat. Worth it only for the S3 half the Q8 Lean fixture lacks."}
+ ],
+ "new_errors_or_overclaims": [
+  "Mapper test counts wrong: at 8050c66 test_holonomy_checker.py runs 30 tests, all pass (not '15 of 18, 3 not run'); test_c017_replay.py runs 8, all pass (not 7). Needs -p no:debugging since code/ shadows stdlib 'code'.",
+  "010 lean4: lean-toolchain says v4.35.0 while axiom_report.txt says v4.34.0-rc1; mapper's 'Lean 4.34 rc' follows the report only. Omega is 4.33 core; the reconstruction must not rely on either.",
+  "010 lean4 also holds Census.lean/FullCensus.lean (only #print axioms of the single lemma); the Lean content of 010 is exactly one trivial theorem, so slice 1 is new reconstruction, not a port.",
+  "Mapper's 018/019 'replay.py byte-identical' claim is vacuous: those shelves have no code; only docs are identical."
+ ]
+}

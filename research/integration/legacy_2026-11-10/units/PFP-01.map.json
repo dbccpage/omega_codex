@@ -1,0 +1,564 @@
+{
+ "unit": "PFP-01",
+ "repo": "PFP",
+ "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+ "summary": "Superseded OEPFP 200 (discrete homology, L1 defect, LP certificates, DDA governor) and 300 (higher simplices, Cayley-Menger, Regge, sheaves, higher gauge) curriculum tracks: templated lesson pages, toy-arithmetic notebooks and eight system-integration notebooks. Almost all mathematics duplicates Omega DER-30/53/55 Lean results. New material is limited to 4-simplex Cayley-Menger/Gram checks and an SO(4) commutator countermodel; several advanced lessons are unbacked by their notebooks.",
+ "results": [
+  {
+   "id": "PFP-01/cm-regular-4simplex",
+   "statement": "Regular unit 4-simplex (all 10 squared lengths 1): 6x6 Cayley-Menger det = -5, V4^2 = -det/(2^4 (4!)^2) = 5/9216; scaling all squared lengths by 4 multiplies det by 4^4.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/system_integration/01_four_simplex_volume.ipynb",
+   "admissions": [
+    "unit squared lengths declared",
+    "notebook cell calls undefined regge_exact (marked 'Not runnable'); only Leibniz det of the 6x6 matrix actually runs"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/wdp_appm_t2/witness.py"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Omega has CM only for unit triangles (det -3, wdp_appm_t2); no 4-simplex CM volume or scaling-law control in Lean or checks."
+  },
+  {
+   "id": "PFP-01/gram-minors-regular-4simplex",
+   "statement": "Gram matrix at vertex 0 of the regular unit 4-simplex, G_ab=(l0a^2+l0b^2-lab^2)/2, has leading principal minors 1, 3/4, 1/2, 5/16 (all >0); collapsing edge 01 makes minor 1 zero.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_24_governor_integration_with_lean_4.ipynb:evaluate_stage_021",
+   "admissions": [
+    "Fraction arithmetic",
+    "positivity of leading minors taken as embeddability criterion (Sylvester), not proved here"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact Gram positivity gate is a clean finite check; cross-checks CM: det G/(4!)^2 = 5/9216 = V^2."
+  },
+  {
+   "id": "PFP-01/cm-corner-tetrahedron",
+   "statement": "Corner tetrahedron (0,e1,e2,e3): 5x5 Cayley-Menger det = 8 = 288*(1/6)^2; a 3-4-5 triangle gives -det(CM)=576=16*36 (Heron); collinear (1,2,3) gives CM 0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_10_the_4d_regge_complex.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_06_metric_simplices_and_cayley_menger.ipynb",
+   "admissions": [
+    "declared coordinates/lengths"
+   ],
+   "omega_counterpart": {
+    "kind": "atlas_path",
+    "ref": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/wdp_appm_t2/derivation.md"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Small extra fixtures for the same CM control script; lesson 300.10 is titled 4D but computes this 3D case."
+  },
+  {
+   "id": "PFP-01/so4-commutator-holonomy",
+   "statement": "For quarter-turns R_yz, R_xz in SO(4) (integer matrices), U=R_yz R_xz R_yz^T R_xz^T != I (U e0 = e2) although exponent sum is 0; U times the reversed commutator = I.",
+   "kind": "countermodel",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_10_holonomy_on_directed_graphs.ipynb",
+   "admissions": [
+    "generators chosen as integer rotation matrices",
+    "source cites Level21DiscreteRegge.lean:scalar_sum_does_not_certify_closure, not in this unit"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness,non_abelian_curvature_defect"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Omega has the quaternion commutator witness; an SO(4) integer-matrix version via decide is a tiny addition for Regge hinge closure."
+  },
+  {
+   "id": "PFP-01/stage21-governor",
+   "statement": "Stage-21 evaluator: refuses R021_GRAM_NOT_POSITIVE on a degenerate distance table, R021_SCALAR_SUM_CLOSURE when a loop declared identity has zero exponent sum but ordered product != I; admits Rx Rx^-1",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/concepts/lesson_200_24_governor_integration_with_lean_4.md:evaluate_stage_021",
+   "admissions": [
+    "payload schema and refusal codes are PFP conventions",
+    "stage_021.py not in unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Separates metric admissibility from holonomy closure; port the two refusals as negative controls in the CM/SO(4) check."
+  },
+  {
+   "id": "PFP-01/triangle-chain-law",
+   "statement": "On the filled triangle, d1(d0 f)=0 for all three basis potentials and rational fixtures; constructor refuses a face whose boundary edge is absent; reversed orientations still pass.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/system_integration/01_nilpotence_and_missing_boundaries.ipynb",
+   "admissions": [
+    "pfp.domain.ddc implementation (not in unit)"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_of_coboundary_zero"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Chain law on triangle/tetrahedron already proved (also DER-30); missing-boundary refusal is an implementation guard only."
+  },
+  {
+   "id": "PFP-01/triangle-lp-certificate",
+   "statement": "Triangle, unit weights, target (1/3,1/3,1/3): supplied primal/dual certificate both give objective 1 (zero gap); corrupt bound, broken dual closure, or zero dual give three distinct refusals.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/system_integration/02_exact_lp_certificates.ipynb",
+   "admissions": [
+    "witness_valid.json and checker.py outside unit",
+    "certificate supplied, no optimizer"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal,triangle_weak_duality"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the same triangle weak duality and certificate optimality (target (1,0,0)); rational target adds nothing structural."
+  },
+  {
+   "id": "PFP-01/triangle-l1-defect",
+   "statement": "Phi_1 of (1,0,0) on the oriented triangle equals 1 (min over gauge grid alpha0=0, alpha in [-3,3]^2); (1,1,1) has circulation 3 so Phi_1 = 3 and it is not a coboundary.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_09_weighted_l1_defect_functional.ipynb; education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_11_primal_nearest_coboundary_lp.ipynb",
+   "admissions": [
+    "bounded integer grid search stands in for the LP minimum"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean:triangle_certificate_optimal"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same as Omega triangle certificate; circulation lower bound is the cycle-witness argument of DER-30."
+  },
+  {
+   "id": "PFP-01/spin-triangle-f2",
+   "statement": "Over F2 on the antialigned triangle, all 8 spin assignments leave odd residual; weights: six of 1, two of 3, min 1. Target (1,1,0) has exactly the two gauge-related solutions.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/system_integration/04_frustrated_spin_triangle.ipynb",
+   "admissions": [
+    "F2 incidence D declared",
+    "checker.py outside unit"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FoundationalBridges.lean:frustrated_spin_cycle_no_joint_assignment"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the no-joint-assignment obstruction (also LocalCompatibility.three_window_frustrated_parity_obstruction); weight census is extra detail."
+  },
+  {
+   "id": "PFP-01/quantifier-order",
+   "statement": "On {0,1}: not exists a forall b, a=b, but forall a exists b, a=b; singleton removes the gap; five-quantifier space over 3 elements has 3^5=243 tuples.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/system_integration/03_quantifier_order.ipynb",
+   "admissions": [
+    "pfp.domain.tower.alternation outside unit",
+    "finite domain only"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Textbook fact; Omega has no quantifier-swap lemma but it would carry no obstruction content beyond Bool decide."
+  },
+  {
+   "id": "PFP-01/hollow-tet-boundary",
+   "statement": "Signed sum of the four oriented face boundaries of the hollow tetrahedron is zero on all six edges (boundary of the fundamental 2-cycle vanishes).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_04_2_cavities_on_hollow_tetrahedra.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_11_discrete_bianchi_identity_in_degree_3.ipynb",
+   "admissions": [
+    "face orientation signs declared"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:tet_d2_boundary_cancellation"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Exactly Omega's tetrahedron boundary cancellation (DER-55)."
+  },
+  {
+   "id": "PFP-01/phi2-hollow-tet",
+   "statement": "Phi_2 of the 2-cochain (1,0,0,0) on the hollow tetrahedron is 1, computed against images (m,m,m,m).",
+   "kind": "check",
+   "status": "refuted",
+   "source": "education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_05_degree_2_quotient_defect_phi_2.ipynb",
+   "admissions": [
+    "image of d1 modelled as constant vectors"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality,hollow_tet_exact_2cochain_iff_bianchi_zero"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Value 1 is right (=|bianchiCharge|) but the modelled image is wrong; Omega's strong duality is the correct statement."
+  },
+  {
+   "id": "PFP-01/pentachoron-chain-law",
+   "statement": "Hollow 4-/5-simplex complexes: d2 d1 = 0 in degree 3 and d3 d2 = 0 in degree 4; boundary of 5-simplex has C(6,5)=6 four-faces.",
+   "kind": "claim",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/300_advanced/concepts/lesson_300_11_discrete_bianchi_identity_in_degree_3.md; education/004_oepfp/curriculum/300_advanced/concepts/lesson_300_15_4_volume_curvature_invariance.md; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_13_4_manifold_complexes_on_s_4.ipynb",
+   "admissions": [
+    "notebooks only check triangle/tetrahedron sums or a binomial"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:pentachoron_d3_comp_d2_zero,pentachoron_3cocycle_exact_iff"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the pentachoron degree-3 law; the lessons never compute it."
+  },
+  {
+   "id": "PFP-01/gauss-bonnet-tetrahedron",
+   "statement": "Regular-tetrahedron triangulation of S^2: 4 vertices each deficit 1/2 turn, total 2 turns = chi(S^2); 6 equilateral triangles give deficit 0, 5 give 1/6 turn.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_06_metric_simplices_and_cayley_menger.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_07_2d_apex_angles_and_turn_sixths.ipynb",
+   "admissions": [
+    "equilateral angle = 1/6 turn declared, not derived from CM"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:platonic_triangulated_gauss_bonnet,discrete_gauss_bonnet_triangulated_surface"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the Platonic and general combinatorial Gauss-Bonnet (DER-53)."
+  },
+  {
+   "id": "PFP-01/triangle-betti",
+   "statement": "Triangle incidence delta0 has rank 2 over Q, so b0=1 and the unfilled cycle space has dim 1; filling the face gives b1=0.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_08_exact_subspaces_b_1_and_z_1.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_03_computing_exact_betti_numbers.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_25_advanced_capstone.ipynb",
+   "admissions": [
+    "filled b1 asserted as unfilled-1, not computed from d1 rank"
+   ],
+   "omega_counterpart": {
+    "kind": "dag_node",
+    "ref": "DER-30"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Triangle exactness ker d1 = im d0 is DER-30."
+  },
+  {
+   "id": "PFP-01/tum-triangle-minors",
+   "statement": "All 2x2 minors of the oriented triangle incidence lie in {-1,0,1}; replacing -1 by -2 creates minor 2.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_13_total_unimodularity_of_networks.ipynb",
+   "admissions": [
+    "only 2x2 minors checked, not all square submatrices"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Not a TU proof; the integrality claim in the syllabus is not established."
+  },
+  {
+   "id": "PFP-01/hodge-orthogonal",
+   "statement": "On the triangle, circulation cochain (1,1,1) is orthogonal to the gradient (1,-1,0) and has squared norm 3.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_09_weighted_l1_defect_functional.ipynb:gate 2",
+   "admissions": [
+    "one gradient checked, not all of im d0"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Single instance of cycle/coboundary orthogonality; covered conceptually by triangle_witness_is_cocycle."
+  },
+  {
+   "id": "PFP-01/sparse-landing",
+   "statement": "Dictionary (1,0),(0,1),(1,1), coefficients in {-1,0,1}: (1,0) has exactly one 1-sparse representation (1,0,0) and also a 2-sparse one (0,-1,1).",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_15_nullspace_property_and_sparse_landing.ipynb",
+   "admissions": [
+    "cites SparseLanding.lean (not in unit, not in Omega)",
+    "NSP itself never checked"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Uniqueness of the sparsest representation on one fixture; no nullspace-property statement is tested."
+  },
+  {
+   "id": "PFP-01/dda-contraction-order",
+   "statement": "DDA operators as set intersections: admissible sets shrink monotonically (4,3,2) and the final core is independent of intersection order.",
+   "kind": "claim",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_16_the_five_dda_operators.ipynb; education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_17_contravariant_state_contraction.ipynb; education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_18_order_independent_core_collapse.ipynb",
+   "admissions": [
+    "operators modelled as filters/intersections"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Associativity/commutativity of intersection; no obstruction content."
+  },
+  {
+   "id": "PFP-01/terminal-trichotomy",
+   "statement": "terminal(A,D) returns REFUSED_EMPTY, LANDED or RESIDUAL; implementation tests emptiness of A, not of A meet D, so terminal({1,2},{3}) returns RESIDUAL with empty next state.",
+   "kind": "audit",
+   "status": "refuted",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_19_terminal_state_trichotomy.ipynb:terminal",
+   "admissions": [
+    "trichotomy keyed on |A meet D|"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy"
+   },
+   "verdict": "SKIP",
+   "reason": "Buggy toy; Omega's sector_trichotomy is the real statement."
+  },
+  {
+   "id": "PFP-01/monotone-descent",
+   "statement": "Governor admits a move iff proposed defect <= current defect, else DEFECT_INCREASE.",
+   "kind": "definition",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_21_l1_governor_architecture.ipynb; education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_22_monotone_descent_enforcement.ipynb",
+   "admissions": [
+    "defect values supplied, not computed"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Operational policy, not a mathematical result."
+  },
+  {
+   "id": "PFP-01/survivor-birth-death",
+   "statement": "S_next=(S minus D) union B with D subset S and B disjoint from the remainder; equal counts can hide a changed survivor set; invalid removals and re-births are refused.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/system_integration/03_survivor_birth_and_death.ipynb",
+   "admissions": [
+    "pfp.domain.tower.tower_policies outside unit"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Bookkeeping discipline (identity over count); may inform a doc note, not code."
+  },
+  {
+   "id": "PFP-01/transfer-trace-3cycle",
+   "statement": "Directed 3-cycle permutation T: T^3=I, tr(T^n)=3 iff 3|n (n<=9), det(I-uT)=1-u^3 at u=1/2; removing the closing edge makes T nilpotent and det(I-uT)=1.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/system_integration/04_transfer_trace_and_shadow.ipynb",
+   "admissions": [
+    "notebook marked Not runnable: _det undefined",
+    "single u=1/2 evaluated"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:finite_history_sum_eq_ordered_trace"
+   },
+   "verdict": "REFERENCE",
+   "reason": "True and elementary; Omega has ordered transfer traces; no zeta interpretation claimed."
+  },
+  {
+   "id": "PFP-01/intersection-pairing-phi4",
+   "statement": "Hyperbolic form Q=[[0,1],[1,0]] gives x^TQx=2ab (=2 at (1,1)); degree-4 certificate on all-zero matrices passes with value 2 and refuses wrong value / dual norm excess.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/system_integration/02_pairing_and_degree_four_certificate.ipynb",
+   "admissions": [
+    "all boundary matrices zero",
+    "4-cochain assigned directly, no cup product computed (as notebook states)"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Honest evidence boundary but trivial fixture; no Pontryagin/Chern content to integrate."
+  },
+  {
+   "id": "PFP-01/higher-gauge-lessons",
+   "statement": "Lessons 300.14 and 300.21-300.24 claim Pontryagin pairings, 2-curvature H=d2B+CS(A), modified Bianchi d3H=Tr(F cup F), Green-Schwarz Phi_4=0; notebooks compute dot products, triangle sums or x-x=0.",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/300_advanced/concepts/lesson_300_24_green_schwarz_anomaly_cancellation.md; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_23_modified_bianchi_identity.ipynb",
+   "admissions": [
+    "no cup product, connection or 2-group implemented"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Titles have no computational backing in this unit."
+  },
+  {
+   "id": "PFP-01/gauge-shift-invariance",
+   "statement": "A vertex shift alpha changes edge values by alpha(t)-alpha(s) but leaves the triangle loop sum (6) unchanged; a uniform face shift changes the sum by 4.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_22_shift_transformations_and_curvature_h.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_21_discrete_higher_group_2_gauge_fields.ipynb",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:cochain_curvature_gauge_invariant"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Gauge invariance of curvature/holonomy is already proved."
+  },
+  {
+   "id": "PFP-01/sheaf-gluing-toy",
+   "statement": "Two local sections agreeing on their overlap glue uniquely to a dict union; disagreement on q is detected as overlap_conflict.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_19_overlap_gluing_and_sheaf_descent.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_18_presheaves_vs_sheaves_on_discrete_sites.ipynb; education/004_oepfp/curriculum/300_advanced/notebooks/lesson_300_20_section_amalgamation_in_lean_4.ipynb",
+   "admissions": [
+    "two-set cover only",
+    "Level23SheafDescent.lean cited, not in unit"
+   ],
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:glued_report_unique,sheaf_iff_existence_and_separated"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves general gluing uniqueness."
+  },
+  {
+   "id": "PFP-01/mss-toy-gates",
+   "statement": "MSS toy gates: 2 atoms give 4 depth-1 words; S(0) has payload 0; pseudometric with d=0 on distinct points; 3-cycle cubed is identity; union-find gives 2 classes.",
+   "kind": "check",
+   "status": "python_checked",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_01_minimal_symbol_systems.ipynb; education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_03_symmetric_group_actions.ipynb; education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_05_constructive_difference_setoids.ipynb",
+   "admissions": [
+    "all values hand-chosen"
+   ],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Pedagogical arithmetic; S_n tower content lives in atlas symmetric_groups_and_minimal_symbol_systems."
+  },
+  {
+   "id": "PFP-01/bullshit-excision",
+   "statement": "Lesson 200.23 '50-task benchmark: L1 sparsity vs dense CoT token waste' runs only a 5-token bracket filter (keeps 2).",
+   "kind": "audit",
+   "status": "prose_only",
+   "source": "education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_23_bullshit_excision_benchmark.ipynb",
+   "admissions": [],
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": ""
+   },
+   "verdict": "SKIP",
+   "reason": "No benchmark present; not mathematical."
+  }
+ ],
+ "proposed_slices": [
+  {
+   "title": "Cayley-Menger and Gram volume control for metric simplices",
+   "goal": "Port one exact-Fraction check: regular 4-simplex CM det -5, V^2=5/9216, s^4 scaling, Gram minors 1,3/4,1/2,5/16, corner tetrahedron det 8, collinear CM 0, with degenerate-table refusal.",
+   "result_ids": [
+    "PFP-01/cm-regular-4simplex",
+    "PFP-01/gram-minors-regular-4simplex",
+    "PFP-01/cm-corner-tetrahedron",
+    "PFP-01/stage21-governor"
+   ],
+   "kind": "check_script",
+   "target_paths": [
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/pfp_cayley_menger_simplices/witness.py",
+    ".../test_witness.py",
+    "derivation.md (source PFP@8050c66)"
+   ],
+   "dag_attach": [
+    "DER-53",
+    "IMG-08"
+   ],
+   "depends_on_omega": [
+    "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/derivation_controls/wdp_appm_t2/witness.py"
+   ],
+   "est_decls": 8,
+   "value": "medium",
+   "why": "Omega's CM control stops at unit triangles; this adds the 4-simplex metric admissibility layer that IMG-08 Regge work presupposes, as an operational check, not a curvature claim."
+  },
+  {
+   "title": "SO(4) integer commutator: zero exponent sum does not certify hinge closure",
+   "goal": "Core Lean: integer 4x4 matrices as Fin 4 -> Fin 4 -> Int, R_yz, R_xz orthogonal, commutator U != 1 and U*e0=e2, U*U_rev = 1, all by decide.",
+   "result_ids": [
+    "PFP-01/so4-commutator-holonomy"
+   ],
+   "kind": "lean_module",
+   "target_paths": [
+    "lean4/WitnessedDifference/SO4HingeCommutator.lean",
+    "docs/so4_hinge_commutator_verification.json"
+   ],
+   "dag_attach": [
+    "DER-53"
+   ],
+   "depends_on_omega": [
+    "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean"
+   ],
+   "est_decls": 7,
+   "value": "low",
+   "why": "Complements the quaternion non_abelian_witness in the Regge rotation group actually used for hinge holonomy; small, decidable."
+  },
+  {
+   "title": "PFP 200/300 curriculum audit ledger",
+   "goal": "Record that the 200/300 tracks are pedagogical duplicates of DER-30/53/55 results, and list the refuted/overclaimed cells (Phi_2 image, trichotomy bug, non-runnable notebooks, unbacked titles).",
+   "result_ids": [
+    "PFP-01/phi2-hollow-tet",
+    "PFP-01/terminal-trichotomy",
+    "PFP-01/higher-gauge-lessons",
+    "PFP-01/pentachoron-chain-law",
+    "PFP-01/bullshit-excision",
+    "PFP-01/transfer-trace-3cycle"
+   ],
+   "kind": "doc_ledger",
+   "target_paths": [
+    "research/integration/legacy_2026-11-09/ (append PFP-01 rows to claim ledger)"
+   ],
+   "dag_attach": [
+    "DER-30",
+    "DER-53",
+    "DER-55"
+   ],
+   "depends_on_omega": [],
+   "est_decls": 0,
+   "value": "low",
+   "why": "Prevents later citation of the curriculum as evidence for 4D/gauge results it does not compute."
+  }
+ ],
+ "errors_or_overclaims": [
+  "300.05 Phi_2: models im(d1) on the hollow tetrahedron as constant vectors (m,m,m,m); those have nonzero Bianchi charge and are not coboundaries. Value 1 is right only by coincidence.",
+  "200.19 terminal(): REFUSED_EMPTY tests the incoming set, not A meet D; terminal({1,2},{3}) returns RESIDUAL with an empty next state, contradicting the trichotomy.",
+  "300 system_integration 01 and 04 are marked 'Not runnable' (regge_exact, _det undefined) yet verified_route.md says the notebooks are integrated locally.",
+  "Titles overclaim: 300.10 '4D Regge, det(CM)=-5' computes a 3D tetrahedron (det 8); 300.11/300.15/300.23 'd2d1=0 on S^3', 'd3d2=0', 'd3H=Tr(F cup F)' compute triangle or tetrahedron sums.",
+  "300.14/300.24 Pontryagin and Green-Schwarz lessons compute a dot product and source minus itself; no cup product, connection or anomaly computed.",
+  "Syllabus 200.23/200.24 claim a 50-task benchmark and 'Topology-50: 50/50 governed vs 0/50 ungoverned'; the lessons contain no such data.",
+  "200.13 claims network LPs 'always have integer solutions' but checks only 2x2 minors of one 3x3 incidence matrix.",
+  "300.25 filled_b1 is set to unfilled_b1 - 1 rather than computed from rank d1; 200.04 calls a triangle circulation check 'S_n expressivity obstruction o_n in H^1'.",
+  "Source paths disagree: system_integration notebooks load education/curriculum/the_symbol_game/demos/... while lesson notebooks load education/pilots/demo_003/... for the same checkers."
+ ]
+}
