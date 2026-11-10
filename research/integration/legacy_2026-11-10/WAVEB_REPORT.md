@@ -1,12 +1,14 @@
 # Wave B integration report (LGGR, PFP, CW)
 
-Date: 2026-11-10. Base: origin/main `6c70ac0`, the commit the ids were assigned against. Branch: `claude/project-thread-5gm1tz`; pull request: #36 (draft). Toolchain: Lean 4.33.0, core only, built with `lake`. Legacy sources, read-only: `local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11` (LGGR), `proposal_fidelity_protocol_pfp@8050c66900899771766f33e8f5fdd200b7dd9120` (PFP), `cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@15df75f8c153e30a7f5902447fef7e310ed10b2d` (CW). Specification: `research/integration/legacy_2026-11-10/waveB.json`.
+Date: 2026-11-10. Base: origin/main `f2e7db4`, the commit the ids were assigned against. Branch: `claude/project-thread-5gm1tz`; pull request: #36. Toolchain: Lean 4.33.0, core only, built with `lake`. Legacy sources, read-only: `local_green_global_red_lggr@0b026fac77076df047bcc77f2dfd6533d9e91f11` (LGGR), `proposal_fidelity_protocol_pfp@8050c66900899771766f33e8f5fdd200b7dd9120` (PFP), `cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence@15df75f8c153e30a7f5902447fef7e310ed10b2d` (CW). Specification: `research/integration/legacy_2026-11-10/waveB.json`.
+
+Re-integration. The wave was built and reviewed against main `6c70ac0`, where its ids were DER-122 to DER-136. Legacy integration wave 3 (#37) merged first as main `f2e7db4` and took DER-122 to DER-149. Main was then merged into this branch, the shared registries (lakefile, checker tables, DAG, adversary tables, count tests, workflow, catalogs) were taken from main, and the wave B entries were appended again: ids DER-150 to DER-164, every hardcoded count recomputed, the tri-partite audit and then the gap catalog regenerated. No Lean source and no receipt of this wave changed in the merge, and the results in section 7 are those of the merged tree. Counts and ids below are the ones after the merge.
 
 ## 1. Result
 
-All 18 slices of `waveB.json` are built: 15 new core-only Lean modules (415 theorems, 312 statement mutants), two exact-arithmetic Python checks (B14, B15) and one correction of an existing module (B12: one docstring, one new theorem, a regenerated receipt). Each new module has a receipt written by `scripts/check_primitive_difference.py`, a mutation test and one DERIVED node (DER-122 to DER-136). No module imports Mathlib. Every theorem's axiom set is within `propext` and `Quot.sound`; `Classical.choice`, `sorryAx` and `native_decide` do not occur. B18 decides its 64-term checks with `decide +kernel`, which evaluates in the kernel and adds no axiom.
+All 18 slices of `waveB.json` are built: 15 new core-only Lean modules (415 theorems, 312 statement mutants), two exact-arithmetic Python checks (B14, B15) and one correction of an existing module (B12: one docstring, one new theorem, a regenerated receipt). Each new module has a receipt written by `scripts/check_primitive_difference.py`, a mutation test and one DERIVED node (DER-150 to DER-164). No module imports Mathlib. Every theorem's axiom set is within `propext` and `Quot.sound`; `Classical.choice`, `sorryAx` and `native_decide` do not occur. B18 decides its 64-term checks with `decide +kernel`, which evaluates in the kernel and adds no axiom.
 
-Counts after the change: 335 nodes (was 320), 1044 edges (993), 454 `requires_admission` edges (439), 309 DERIVED (294), 206 Lean modules in the inventory (191), 4673 theorems (4257), 304 perfected nodes in the tri-partite audit (289), 83 distinct Python check scripts (64), 207 registered checker modules (192).
+Counts after the change: 363 nodes (was 348), 1166 edges (1115), 509 `requires_admission` edges (494), 337 DERIVED (322), 234 Lean modules in the inventory (219), 5795 theorems (5379), 332 perfected nodes in the tri-partite audit (317), 113 distinct Python check scripts (94), 235 registered checker modules (220).
 
 Each slice was written by one worker and then attacked by a separate reviewer that did not write it. The reviewer got the legacy sources, the new module or script and the proposed node text, and tried to show that a statement is weaker than claimed, vacuous, mislabelled, or carries a hypothesis it does not need (attack list in section 7). In the first round seven slices were REFUTED (B01, B02, B04, B05, B06, B07, B17) and two were PLAUSIBLE (B08, B10). Each was fixed by its worker and reviewed again by the same reviewer, up to three rounds, until the reviewer could not break it. B11 and B16 were VERIFIED in the first round, but their minor points changed statements, so they also got a second round. The final verdict of every slice is VERIFIED. Section 3.2 lists what the reviews removed.
 
@@ -14,24 +16,24 @@ Each slice was written by one worker and then attacked by a separate reviewer th
 
 | Slice | Module or script | DER id | Theorems | Axioms seen | Mutants | Review rounds | Status |
 |---|---|---|---|---|---|---|---|
-| B01 | ProjectionObstruction.DualWitness.CertificateCountermodels | DER-122 | 28 | 7 none, 2 {propext}, 19 {Quot.sound, propext} | 27 fail | REFUTED, then VERIFIED | **VERIFIED** |
-| B02 | WitnessedDifference.ObserverCoverage | DER-123 | 20 | 1 none, 5 {propext}, 14 {Quot.sound, propext} | 17 fail | REFUTED, then VERIFIED | **VERIFIED** |
-| B03 | WitnessedDifference.AdaptiveQueryBudget | DER-124 | 17 | 7 none, 3 {propext}, 7 {Quot.sound, propext} | 21 fail | VERIFIED | **VERIFIED** |
-| B04 | WitnessedDifference.FiberMinimaxAcceptor | DER-125 | 35 | 18 none, 17 {Quot.sound, propext} | 24 fail | REFUTED, then VERIFIED | **VERIFIED** |
-| B05 | ReportGroundedImprovement | DER-126 | 14 | 14 {Quot.sound, propext} | 16 fail | REFUTED, then VERIFIED | **VERIFIED** |
-| B06 | WitnessedDifference.SignedGraphBalance | DER-127 | 43 | 11 none, 12 {propext}, 20 {Quot.sound, propext} | 20 fail | REFUTED twice, then VERIFIED | **VERIFIED** |
-| B07 | WitnessedDifference.InvolutionCancellation | DER-128 | 25 | 2 none, 6 {propext}, 17 {Quot.sound, propext} | 21 fail | REFUTED, PLAUSIBLE, then VERIFIED | **VERIFIED** |
-| B08 | WitnessedDifference.DetectorAdmissionLemmas | DER-129 | 42 | 22 none, 6 {propext}, 14 {Quot.sound, propext} | 35 fail | PLAUSIBLE twice, then VERIFIED | **VERIFIED** |
-| B09 | WitnessedDifference.KernelJoin | DER-130 | 20 | 4 none, 10 {propext}, 1 {Quot.sound}, 5 {Quot.sound, propext} | 14 fail | VERIFIED | **VERIFIED** |
-| B10 | WitnessedDifference.AnnulusRepairMinimum | DER-131 | 20 | 4 none, 6 {propext}, 10 {Quot.sound, propext} | 18 fail | PLAUSIBLE, then VERIFIED | **VERIFIED** |
-| B11 | WitnessedDifference.RecordDetermination | DER-132 | 15 | 15 none | 16 fail | VERIFIED twice | **VERIFIED** |
+| B01 | ProjectionObstruction.DualWitness.CertificateCountermodels | DER-150 | 28 | 7 none, 2 {propext}, 19 {Quot.sound, propext} | 27 fail | REFUTED, then VERIFIED | **VERIFIED** |
+| B02 | WitnessedDifference.ObserverCoverage | DER-151 | 20 | 1 none, 5 {propext}, 14 {Quot.sound, propext} | 17 fail | REFUTED, then VERIFIED | **VERIFIED** |
+| B03 | WitnessedDifference.AdaptiveQueryBudget | DER-152 | 17 | 7 none, 3 {propext}, 7 {Quot.sound, propext} | 21 fail | VERIFIED | **VERIFIED** |
+| B04 | WitnessedDifference.FiberMinimaxAcceptor | DER-153 | 35 | 18 none, 17 {Quot.sound, propext} | 24 fail | REFUTED, then VERIFIED | **VERIFIED** |
+| B05 | ReportGroundedImprovement | DER-154 | 14 | 14 {Quot.sound, propext} | 16 fail | REFUTED, then VERIFIED | **VERIFIED** |
+| B06 | WitnessedDifference.SignedGraphBalance | DER-155 | 43 | 11 none, 12 {propext}, 20 {Quot.sound, propext} | 20 fail | REFUTED twice, then VERIFIED | **VERIFIED** |
+| B07 | WitnessedDifference.InvolutionCancellation | DER-156 | 25 | 2 none, 6 {propext}, 17 {Quot.sound, propext} | 21 fail | REFUTED, PLAUSIBLE, then VERIFIED | **VERIFIED** |
+| B08 | WitnessedDifference.DetectorAdmissionLemmas | DER-157 | 42 | 22 none, 6 {propext}, 14 {Quot.sound, propext} | 35 fail | PLAUSIBLE twice, then VERIFIED | **VERIFIED** |
+| B09 | WitnessedDifference.KernelJoin | DER-158 | 20 | 4 none, 10 {propext}, 1 {Quot.sound}, 5 {Quot.sound, propext} | 14 fail | VERIFIED | **VERIFIED** |
+| B10 | WitnessedDifference.AnnulusRepairMinimum | DER-159 | 20 | 4 none, 6 {propext}, 10 {Quot.sound, propext} | 18 fail | PLAUSIBLE, then VERIFIED | **VERIFIED** |
+| B11 | WitnessedDifference.RecordDetermination | DER-160 | 15 | 15 none | 16 fail | VERIFIED twice | **VERIFIED** |
 | B12 | WitnessedDifference.WdpBatch2 (existing) | TFQ-0549 (existing node) | 27, one new | new theorem: {Quot.sound, propext} | n/a | VERIFIED | **VERIFIED** |
-| B13 | WitnessedDifference.TseitinParity | DER-133 | 25 | 7 {propext}, 18 {Quot.sound, propext} | 19 fail | VERIFIED | **VERIFIED** |
+| B13 | WitnessedDifference.TseitinParity | DER-161 | 25 | 7 {propext}, 18 {Quot.sound, propext} | 19 fail | VERIFIED | **VERIFIED** |
 | B14 | scripts/check_l1_cochain_classifier.py | evidence on TFQ-0544 | none (17 fixtures, 39 unit tests) | n/a | 19 refusal controls refuse | VERIFIED twice | **VERIFIED** |
 | B15 | scripts/check_cycle_balance_phi1.py | evidence on TFQ-0549 | none (15 fixtures, 42 unit tests) | n/a | 20 refusal controls refuse | VERIFIED | **VERIFIED** |
-| B16 | WitnessedDifference.EvaluatorGluingDefect | DER-134 | 56 | 42 none, 1 {propext}, 13 {Quot.sound, propext} | 27 fail | VERIFIED twice | **VERIFIED** |
-| B17 | WitnessedDifference.CompletionRelativeObstruction | DER-135 | 22 | 3 none, 11 {propext}, 8 {Quot.sound, propext} | 17 fail | REFUTED, then VERIFIED | **VERIFIED** |
-| B18 | WitnessedDifference.CfNegativeMassFixtures | DER-136 | 33 | 12 {propext}, 21 {Quot.sound, propext} | 20 fail | VERIFIED | **VERIFIED** |
+| B16 | WitnessedDifference.EvaluatorGluingDefect | DER-162 | 56 | 42 none, 1 {propext}, 13 {Quot.sound, propext} | 27 fail | VERIFIED twice | **VERIFIED** |
+| B17 | WitnessedDifference.CompletionRelativeObstruction | DER-163 | 22 | 3 none, 11 {propext}, 8 {Quot.sound, propext} | 17 fail | REFUTED, then VERIFIED | **VERIFIED** |
+| B18 | WitnessedDifference.CfNegativeMassFixtures | DER-164 | 33 | 12 {propext}, 21 {Quot.sound, propext} | 20 fail | VERIFIED | **VERIFIED** |
 
 Columns. Axioms seen: number of theorems per axiom set, from the receipt. Mutants: statement mutations that must fail to compile, run with `OMEGA_TEST_LEAN_MUTATIONS=1`; all fail. Review rounds: the reviewer's verdict in each round, in order.
 
@@ -109,7 +111,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
 
 ## 5. Per-slice detail
 
-### B01: `ProjectionObstruction.DualWitness.CertificateCountermodels` (DER-122)
+### B01: `ProjectionObstruction.DualWitness.CertificateCountermodels` (DER-150)
 
 - File `lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean`, receipt `docs/po_dual_witness_certificate_countermodels_verification.json`, mutation test `tests/test_po_dual_witness_certificate_countermodels_mutations.py`. Copy share against the legacy text: 0.0%.
 - Legacy sources: `PFP@8050c66:ops/research_papers/domain/coda/dual_witness.py:ExactDualWitnessValidator.verify`; `PFP@8050c66:ops/research_papers/infrastructure/rust_bridge/fallback_evaluator.py:solve_l1_dual_witness`; `PFP@8050c66:papers/pfp/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/FlowCertificate.lean:own_neg_*`; `PFP@8050c66:pfp/documentation/oepfp_v1_1_rc_specification.md:section 8`; `PFP@8050c66:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/mechanism_recreation_design.md:C004,C005`; `PFP@8050c66:workflows/tasks/certified_challenges/c011_cycle_rank_ladder_coboundary_repair/CHALLENGE.md`; `PFP@8050c66:papers/non_pfp/002_l1_obstruction_framework/code/tests/test_004_l1_obstruction_framework.py:test_primal_residual_divergence_non_equivalence_counterexample,test_overlapping_cycle_holonomy_counterexample`.
@@ -132,7 +134,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - Python validator and Rust bridge
 - Status: **VERIFIED**.
 
-### B02: `WitnessedDifference.ObserverCoverage` (DER-123)
+### B02: `WitnessedDifference.ObserverCoverage` (DER-151)
 
 - File `lean4/WitnessedDifference/ObserverCoverage.lean`, receipt `docs/wdp_observer_coverage_verification.json`, mutation test `tests/test_observer_coverage_mutations.py`. Copy share against the legacy text: 5.3%.
 - Legacy sources: `LGGR@0b026fa:papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean:coord_le_weightedNorm,observer_bounds_coordinate`; `LGGR@0b026fa:papers/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean:bundle_relative_non_tearing,blind_transfer_admitted,adequate_bundle_rejects_transfer,transfer_detected_and_rejected,ceiling_bounds_each`; `LGGR@0b026fa:papers/019_observer_robust_control_of_obstruction_diagnostics/code/tests/test_coordinate_scope.py:test_exact_one_edge_counterexample_to_raw_coordinate_bound`; `PFP@8050c66:papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:Counterexample 4.2`.
@@ -154,7 +156,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - SemiringTransport dependency (not needed)
 - Status: **VERIFIED**.
 
-### B03: `WitnessedDifference.AdaptiveQueryBudget` (DER-124)
+### B03: `WitnessedDifference.AdaptiveQueryBudget` (DER-152)
 
 - File `lean4/WitnessedDifference/AdaptiveQueryBudget.lean`, receipt `docs/wdp_adaptive_query_budget_verification.json`, mutation test `tests/test_adaptive_query_budget_mutations.py`. Copy share against the legacy text: 10.0%.
 - Legacy sources: `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:possible_iff_bounded_plan`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:rejected_budget_excludes_plan`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:actual_world_retained`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:valid_reaches_checked_leaf`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:fixture_two_queries_suffice`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:fixture_one_query_insufficient`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:fixture_every_fixed_pair_collides`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:fixture_fixed_three_identify`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean:fixture_no_allowed_query_refuses`; `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_adaptive_two_queries_versus_fixed_three`.
@@ -176,7 +178,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - informative_branch_card_lt
 - Status: **VERIFIED**.
 
-### B04: `WitnessedDifference.FiberMinimaxAcceptor` (DER-125)
+### B04: `WitnessedDifference.FiberMinimaxAcceptor` (DER-153)
 
 - File `lean4/WitnessedDifference/FiberMinimaxAcceptor.lean`, receipt `docs/wdp_fiber_minimax_acceptor_verification.json`, mutation test `tests/test_fiber_minimax_acceptor_mutations.py`. Copy share against the legacy text: 1.7%.
 - Legacy sources: `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/MindContracts.lean:whole_fiber_sound,whole_fiber_maximal`; `CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedQuantitative.lean:midpoint_error,fiber_pair_lower_bound,midpoint_decoder_attains,attained_fiber_minimax`; `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:fiber_soundness_is_maximal`; `CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean:refinement_cannot_increase_minimax,recursion_error_floor`; `LGGR@0b026fa:lean4/LggrVII.lean:verdict_ceiling_on_collision`; `LGGR@0b026fa:lean4/LggrVIII.lean:streaming_verdict_ceiling,single_colliding_pair_error_lower_bound,disjoint_colliding_pairs_additive_error_lower_bound,streaming_observer_fiber_minimax_monotonicity,collision_monotonicity`.
@@ -202,7 +204,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - LggrVII two-point minimax (duplicates fiber_diameter_le)
 - Status: **VERIFIED**.
 
-### B05: `ReportGroundedImprovement` (DER-126)
+### B05: `ReportGroundedImprovement` (DER-154)
 
 - File `lean4/ReportGroundedImprovement.lean`, receipt `docs/report_grounded_improvement_verification.json`, mutation test `tests/test_report_grounded_improvement_mutations.py`. Copy share against the legacy text: 1.9%.
 - Legacy sources: `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:lemma1c_goodhart_metric_collapse_on_collision`; `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:RsiTrajectory.dom_of_lt`; `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:rsi_impossible`; `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean:admissible_rsi_pairwise_report_ne`; `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean:growing_trajectory_is_not_report_grounded`; `CW@15df75f:papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean:report_collision_horizon`; `CW@15df75f:papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean:quantum_rsi_bounded_horizon`.
@@ -224,7 +226,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - succ_is_structurally_aligned: alignment countermodel for RelationallyAligned, not carried; grounding_necessary corresponds to growing_trajectory_is_not_report_grounded
 - Status: **VERIFIED**.
 
-### B06: `WitnessedDifference.SignedGraphBalance` (DER-127)
+### B06: `WitnessedDifference.SignedGraphBalance` (DER-155)
 
 - File `lean4/WitnessedDifference/SignedGraphBalance.lean`, receipt `docs/wdp_signed_graph_balance_verification.json`, mutation test `tests/test_signed_graph_balance_mutations.py`. Copy share against the legacy text: 0.0%.
 - Legacy sources: `PFP@8050c66:papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 2`; `PFP@8050c66:papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/tests/test_manuscript_examples.py:test_all_positive_triangle_and_odd_self_loop_are_obstructions`; `PFP@8050c66:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/sign_switching.py:classify_sign_gauge`; `PFP@8050c66:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/test_run_demo2_r1.py`; `PFP@8050c66:workflows/dag/workflow_dag.json:WF9.math`; `PFP@8050c66:workflows/wf18_dossier_replay_campaign/pilots/pilot_0000188/misc/source/claim.md:1`.
@@ -248,7 +250,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - seven original controls of the TFI demo
 - Status: **VERIFIED**.
 
-### B07: `WitnessedDifference.InvolutionCancellation` (DER-128)
+### B07: `WitnessedDifference.InvolutionCancellation` (DER-156)
 
 - File `lean4/WitnessedDifference/InvolutionCancellation.lean`, receipt `docs/wdp_involution_cancellation_verification.json`, mutation test `tests/test_involution_cancellation_mutations.py`. Copy share against the legacy text: 0.0%.
 - Legacy sources: `PFP@8050c66:papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md:Sec 5`; `PFP@8050c66:papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/lean4/InvolutionLaws.lean:pair_cancellation`; `PFP@8050c66:papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/code/certificate_gate.py:verify_sign_free`; `PFP@8050c66:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/final_v4/source_files/research/mssn_sn_tower/demos/demo_2/meron_witness.py:verify_meron_witness`; `PFP@8050c66:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:debate`.
@@ -271,7 +273,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - The legacy negative_coverage check as a separate Boolean (it corresponds to the survivor hypothesis).
 - Status: **VERIFIED**.
 
-### B08: `WitnessedDifference.DetectorAdmissionLemmas` (DER-129)
+### B08: `WitnessedDifference.DetectorAdmissionLemmas` (DER-157)
 
 - File `lean4/WitnessedDifference/DetectorAdmissionLemmas.lean`, receipt `docs/wdp_detector_admission_lemmas_verification.json`, mutation test `tests/test_detector_admission_lemmas_mutations.py`. Copy share against the legacy text: 4.6%.
 - Legacy sources: `PFP@8050c66:education/004_oepfp/lean4/ThymusScreening.lean:sound_all_iff,never_rejects_all_iff,both_all_iff,self_panel_soundness,control_not_sound`; `PFP@8050c66:papers/pfp/003_pfp_host_admitted_failure_detectors/paper.md:A.1-A.5`; `PFP@8050c66:papers/pfp/publication/author_review_2026_10_23/003/code/detector_lemmas.py:gate,hill_activates,sum_threshold_activates,sound_for_every_panel,rejects_no_harmless_rule,minimum_contributors`; `PFP@8050c66:wiki/EIS-Two-Signal-Gate.md`; `PFP@8050c66:eis/domain/danger_gate.py:1-16,111-173`.
@@ -297,7 +299,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - Exact ceiling form ceil(theta*/u) of the bounded-sensor count for t != 1/2 (T <= posCount * u and attainment at t = 1/2 are carried)
 - Status: **VERIFIED**.
 
-### B09: `WitnessedDifference.KernelJoin` (DER-130)
+### B09: `WitnessedDifference.KernelJoin` (DER-158)
 
 - File `lean4/WitnessedDifference/KernelJoin.lean`, receipt `docs/wdp_kernel_join_verification.json`, mutation test `tests/test_kernel_join_mutations.py`. Copy share against the legacy text: 3.4%.
 - Legacy sources: `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:commonInvariant_const_on_join`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:joinQuot_common`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:nontrivial_common_of_join_not_total`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:no_nontrivial_common_of_join_total`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:fin3_no_common_invariant`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:bool_nonconstant_same_kernel`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:aligned_channel_repairs`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:misaligned_channel_fails`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:kerLE_not_decidable_from_A_alone`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:kerLE_not_decidable_misaligned`; `CW@15df75f:papers/007_mathematics_without_a_human_container/lean/ObserverBridge.lean:aligned_decides_pos`.
@@ -322,7 +324,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - aligned_decides_neg as a separate theorem (covered by r3A_not_le_r3B)
 - Status: **VERIFIED**.
 
-### B10: `WitnessedDifference.AnnulusRepairMinimum` (DER-131)
+### B10: `WitnessedDifference.AnnulusRepairMinimum` (DER-159)
 
 - File `lean4/WitnessedDifference/AnnulusRepairMinimum.lean`, receipt `docs/wdp_annulus_repair_minimum_verification.json`, mutation test `tests/test_annulus_repair_minimum_mutations.py`. Copy share against the legacy text: 0.0%.
 - Legacy sources: `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_review_regressions.py:test_closed_nonexact_annulus_has_certified_cost_nine`; `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/code/exact_dual_witness_solver.py:verify_exact_l1_repair`.
@@ -342,7 +344,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - rational or real potential optimum
 - Status: **VERIFIED**.
 
-### B11: `WitnessedDifference.RecordDetermination` (DER-132)
+### B11: `WitnessedDifference.RecordDetermination` (DER-160)
 
 - File `lean4/WitnessedDifference/RecordDetermination.lean`, receipt `docs/wdp_record_determination_verification.json`, mutation test `tests/test_record_determination_mutations.py`. Copy share against the legacy text: 0.0%.
 - Legacy sources: `CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean:determined_is_true,positive_introspection,own_record_is_determined,refinement_preserves_determination,fiber_soundness_is_maximal`.
@@ -373,7 +375,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
 - Review: First round VERIFIED: the reviewer confirmed that `R` is integral, that `table * R = 2 * I_10`, that the column sums are twice the coefficients of `rp2TotalBoundary`, and by its own Smith normal form computation that the table has invariant factors 1 (nine times) and 2. Two wording points applied (the value `Z/2` is marked as standard and not derived; the identification with `RP^2` is by construction of the data).
 - Status: **VERIFIED**.
 
-### B13: `WitnessedDifference.TseitinParity` (DER-133)
+### B13: `WitnessedDifference.TseitinParity` (DER-161)
 
 - File `lean4/WitnessedDifference/TseitinParity.lean`, receipt `docs/wdp_tseitin_parity_verification.json`, mutation test `tests/test_tseitin_parity_mutations.py`. Copy share against the legacy text: 0.0%.
 - Legacy sources: `PFP@8050c66:workflows/tasks/certified_challenges/c042_sat_with_drat_certificates/judge_packet/cases/c042_base_25.json:c042_base_25 to c042_base_32 (tseitin)`.
@@ -440,7 +442,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - Legacy h1_free_rank, full torsion coefficient list, and the free witness reported next to a torsion one (kind names the preferred witness only).
 - Status: **VERIFIED** as a finite computation; it is evidence for the node it is attached to, not a theorem.
 
-### B16: `WitnessedDifference.EvaluatorGluingDefect` (DER-134)
+### B16: `WitnessedDifference.EvaluatorGluingDefect` (DER-162)
 
 - File `lean4/WitnessedDifference/EvaluatorGluingDefect.lean`, receipt `docs/wdp_evaluator_gluing_defect_verification.json`, mutation test `tests/test_evaluator_gluing_defect_mutations.py`. Copy share against the legacy text: 5.7%.
 - Legacy sources: `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean:exactly_one_defect_class, cancellation_not_pointwise_zero`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean:local_green_global_red_counterexample`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean:global_minus_local_count_eq_pgd_minus_ngd, zero_signed_delta_iff_ngd_pgd_counts_balance`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean:egd_count_eq_ngd_plus_pgd`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean:egd_plus_delta_eq_twice_pgd_count`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean:zero_mean_delta_does_not_force_zero_egd`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean:ngd_count_le_local_pass_count`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean:global_failure_count_eq_ngd_add_lrgr, ngd_strictly_below_global_failure_iff_lrgr_positive`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean:local_pass_count_does_not_determine_global_pass_count`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean:pass_rates_do_not_determine_defect_partition`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean:defect_packet_factors_through_diagnostic_dashboard_quotient`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean:defect_packet_plus_local_determines_global`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean:bool_dashboard_cannot_be_exact_diagnostic_dashboard`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean:green_mixed_forces_negative_defect, green_mixed_strict_pass_gap, sample_green_mixed_forces_ngd`; `LGGR@0b026fa:papers/lggr_ii_organizational_gluing/lean4/03_non_additivity.lean:three_binary_defects_sum_can_leave_binary_range`; `LGGR@0b026fa:papers/lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean:zero_defect_does_not_imply_all_pass, aligned_local_product_forces_zero_defect, aligned_validator_proxy_collapsing_detector`; `LGGR@0b026fa:papers/lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean:defectKind, defect_packet_eq_iff_defect_kind_eq`.
@@ -463,7 +465,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - legacy tiers beyond those listed in the assignment
 - Status: **VERIFIED**.
 
-### B17: `WitnessedDifference.CompletionRelativeObstruction` (DER-135)
+### B17: `WitnessedDifference.CompletionRelativeObstruction` (DER-163)
 
 - File `lean4/WitnessedDifference/CompletionRelativeObstruction.lean`, receipt `docs/wdp_completion_relative_obstruction_verification.json`, mutation test `tests/test_completion_relative_obstruction_mutations.py`. Copy share against the legacy text: 7.7%.
 - Legacy sources: `LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_stage_identity`; `LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:thread_compatibility`; `LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:no_integral_global_solution`; `LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_stage_collision_iff`; `LGGR@0b026fa:papers/lggr_iv_finite_presentations_completion_relative/lean4/core.lean:finite_notFinDesc_iff_collisions`.
@@ -486,7 +488,7 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
   - stage_collision_witness is carried as collision_blocks_factor.
 - Status: **VERIFIED**.
 
-### B18: `WitnessedDifference.CfNegativeMassFixtures` (DER-136)
+### B18: `WitnessedDifference.CfNegativeMassFixtures` (DER-164)
 
 - File `lean4/WitnessedDifference/CfNegativeMassFixtures.lean`, receipt `docs/wdp_cf_negative_mass_fixtures_verification.json`, mutation test `tests/test_cf_negative_mass_fixtures_mutations.py`. Copy share against the legacy text: 0.0%.
 - Legacy sources: `CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean:cf_gt_twice_negative_mass`; `CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean:ranking_reversal`; `CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/code/bell_certificates.py`; `LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal`; `LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/code/lggr_vii_core.py:build_pstar_behavior`.
@@ -513,10 +515,10 @@ Not a defect: in the branch without `D1` the legacy `classify_cochain` returns t
 
 - `lakefile.toml`: 13 roots appended to `WitnessedDifference`, one to `ProjectionObstruction`, and one new root library `ReportGroundedImprovement` (default target and `[[lean_lib]]`). B05 is a root library because it imports the root module `ProfilePreorderAndGenerator`, as the plan says.
 - `scripts/check_primitive_difference.py`: 15 `MODULES` and 15 `RECEIPTS` entries appended.
-- `dag/derivation_dag.json`: 15 nodes, 15 inventory entries and 51 edges appended (15 `requires_admission`, 36 `derives` or `extends_to`); DERIVED count 294 to 309; the TFQ-0549 statement and theorem lists; the theorem count of `WdpBatch2` in the inventory; two entries appended to the `python_checks` of TFQ-0544 and two to those of TFQ-0549. CRLF kept.
+- `dag/derivation_dag.json`: 15 nodes, 15 inventory entries and 51 edges appended (15 `requires_admission`, 36 `derives` or `extends_to`); DERIVED count 322 to 337; the TFQ-0549 statement and theorem lists; the theorem count of `WdpBatch2` in the inventory; two entries appended to the `python_checks` of TFQ-0544 and two to those of TFQ-0549. CRLF kept.
 - `scripts/wdp_adversarial_critiques.py`: `_LEGACY_WAVEB_ADV1` and `_LEGACY_WAVEB_ADV2` appended (both adversaries); `dag/tripartite_correspondence_audit.*` regenerated first, then `dag/test_gap_catalog.*`, each with its original line endings.
 - Hardcoded counts updated in the six count tests and in the CI assert on `len(checker.MODULES)`.
-- Ids: assigned in slice order from the next free id on the base. If another wave merges first, the ids, the counts and the catalogs have to be assigned again.
+- Ids: assigned in slice order from the next free id on the base, which is DER-150 on `f2e7db4` (wave 3 holds DER-122 to DER-149). If this wave merges as it is, the next free id is DER-165. If another change that adds DAG nodes merges first, the ids, the counts and the catalogs have to be assigned again, as was done once for wave 3.
 - `research_map_refs` of each new node are copied from its first `derives` parent, or from its first parent when it has none.
 - Layers: the layer strings were chosen by the workers from the existing vocabulary and accepted by the lead (B02, B04, B08, B09, B13 and B17 flagged theirs as the nearest fit). They are easy to change.
 - Edges: a `derives` edge is used only where the module uses the parent's module through its imports (B01 from DER-115 and, through it, TFQ-0003; B04 from TFQ-0660; B05 from DER-26; B09 from TFQ-0553; B10 from DER-51; B11 from DER-118; B13 from DER-116). Every other edge is `extends_to` with a note that says what the relation is.
@@ -546,35 +548,42 @@ OWE-07 and OWE-10 are OWED nodes; an edge from an OWED node to a DERIVED node ha
 Changes outside the files the prompt lists, for the author to accept or reject:
 
 1. `scripts/check_wave2_and_po.py`: the hardcoded census of `ProjectionObstruction` receipts goes from 24 to 25. Without it `validate_derivation_dag.py --run-checks` fails, because B01 adds one receipt.
-2. `.github/workflows/verify-genesis.yml`: `ReportGroundedImprovement` is added to the explicit `lake build` line of the receipt step, because that step checks every registered receipt and the new root library is not built otherwise; and one step is added that runs the 15 new mutation tests with `OMEGA_TEST_LEAN_MUTATIONS=1` and the two new unit-test files, after the wave A step of the same kind. The B18 mutation test compiles 20 mutants of about 40 seconds each, up to four at a time.
+2. `.github/workflows/verify-genesis.yml`: `ReportGroundedImprovement` is added to the explicit `lake build` line of the receipt step, because that step checks every registered receipt and the new root library is not built otherwise; and one step is added that runs the 15 new mutation tests with `OMEGA_TEST_LEAN_MUTATIONS=1` and the two new unit-test files, after the wave 3 step of the same kind. The B18 mutation test compiles 20 mutants of about 40 seconds each, up to four at a time.
 3. `dag/derivation_dag.json`: the `python_checks` lists of TFQ-0544 and TFQ-0549 gain the B14 and B15 scripts and their tests. This is how wave A attached its check script to DER-94.
 4. `research/reviews/2026-11-10-wdpbatch2-rp2-docstring-correction.md`: the correction note that B12 asks for.
 5. The branch is `claude/project-thread-5gm1tz`: the session that ran this wave can push to that branch only.
 
+Not made by the session that built this wave: commit `357d552` on this branch (pushed on 2026-11-10 at 21:15 UTC under the repository owner's name, after the merge of main) changes `timeout-minutes` of the `primitive-difference` job from 25 to 90 and adds `research/reviews/2026-11-10-pr36-merge-integration.md`, an independent record of the merge by the owner's Codex session. Its census of the merged tree agrees with the counts in section 1.
+
 ## 7. Verification
 
-Run in the cloud session on the branch, Lean 4.33.0. GitHub Actions was not starting jobs on this repository, so the `run:` steps of `.github/workflows/verify-genesis.yml` were run locally, one job at a time, each step with the environment the workflow gives it (checkout and toolchain installation steps are skipped; the build step is `lake build`). Times are wall-clock on the cloud machine.
+Run in the cloud session on the merged tree (the branch with main `f2e7db4` merged in), Lean 4.33.0. GitHub Actions was not starting jobs on this repository, so the `run:` steps of `.github/workflows/verify-genesis.yml` were run locally, one job at a time, each step with the environment the workflow gives it (checkout and toolchain installation steps are skipped; the build step is `lake build`). Times are wall-clock on the cloud machine.
 
-- `CI job offline-verification, step "Verify preserved record"`: exit 0 in 3s
+- `CI job offline-verification, step "Verify preserved record"`: exit 0 in 4s
 - `CI job offline-verification, step "Validate derivation DAG"`: exit 0 in 0s
-- `CI job offline-verification, step "Test corruption and answer misassociation"`: exit 0 in 1m41s (698 unittest tests in 1 run(s))
-- `CI job offline-verification, step "Run code/python/tests suite and verify failing test rejection"`: exit 0 in 8s (pytest: 484 passed, 5 skipped)
-- `CI job offline-verification, step "Run Rust kernel test suite (debug and release)"`: exit 0 in 3s (cargo: 18 passed, 0 failed)
+- `CI job offline-verification, step "Test corruption and answer misassociation"`: exit 0 in 1m42s (769 unittest tests in 1 run(s), 172 skipped)
+- `CI job offline-verification, step "Run code/python/tests suite and verify failing test rejection"`: exit 0 in 7s (pytest: 484 passed, 5 skipped)
+- `CI job offline-verification, step "Run Rust kernel test suite (debug and release)"`: exit 0 in 5s (cargo: 18 passed, 0 failed)
 - `CI job primitive-difference, step "Build the dependency-free Lean module (lean-action build: lake build)"`: exit 0 in 0s
-- `CI job primitive-difference, step "Check every theorem and its axiom dependencies"`: exit 0 in 4m02s
-- `CI job primitive-difference, step "Strict compiled-artifact coverage and Lean-bound receipt verification"`: exit 0 in 14s (pytest: 8 passed)
-- `CI job primitive-difference, step "Prove receipt gate rejects compilable theorem removal and weakening"`: exit 0 in 2m00s (12 unittest tests in 1 run(s))
-- `CI job primitive-difference, step "Prove OccurrenceLadder statement mutations fail to compile"`: exit 0 in 12s (2 unittest tests in 1 run(s))
-- `CI job primitive-difference, step "Prove legacy wave 1 statement mutations fail to compile"`: exit 0 in 45s (16 unittest tests in 8 run(s))
-- `CI job primitive-difference, step "Legacy wave 2 statement mutations fail to compile"`: exit 0 in 6m24s (39 unittest tests in 19 run(s))
-- `CI job primitive-difference, step "Prove PricedObservation (Codex slice C) statement mutations fail and digests match"`: exit 0 in 1m39s (4 unittest tests in 2 run(s))
-- `CI job primitive-difference, step "LGGR/PFP/CW wave A statement mutations fail to compile"`: exit 0 in 1m04s (16 unittest tests in 8 run(s))
-- `CI job primitive-difference, step "LGGR/PFP/CW wave B statement mutations fail to compile"`: exit 0 in 8m27s (111 unittest tests in 17 run(s))
-- `CI job primitive-difference, step "Check Omega admission replay against WDP histories"`: exit 0 in 1m50s (4 unittest tests in 1 run(s))
+- `CI job primitive-difference, step "Check every theorem and its axiom dependencies"`: exit 0 in 4m26s (235 registered modules, every receipt verified)
+- `CI job primitive-difference, step "Strict compiled-artifact coverage and Lean-bound receipt verification"`: exit 0 in 11s (pytest: 8 passed)
+- `CI job primitive-difference, step "Prove receipt gate rejects compilable theorem removal and weakening"`: exit 0 in 1m48s (12 unittest tests in 1 run(s))
+- `CI job primitive-difference, step "Prove OccurrenceLadder statement mutations fail to compile"`: exit 0 in 11s (2 unittest tests in 1 run(s))
+- `CI job primitive-difference, step "Prove legacy wave 1 statement mutations fail to compile"`: exit 0 in 42s (16 unittest tests in 8 run(s))
+- `CI job primitive-difference, step "Legacy wave 2 statement mutations fail to compile"`: exit 0 in 6m00s (39 unittest tests in 19 run(s))
+- `CI job primitive-difference, step "Prove PricedObservation (Codex slice C) statement mutations fail and digests match"`: exit 0 in 1m37s (4 unittest tests in 2 run(s))
+- `CI job primitive-difference, step "LGGR/PFP/CW wave A statement mutations fail to compile"`: exit 0 in 59s (16 unittest tests in 8 run(s))
+- `CI job primitive-difference, step "Legacy integration wave 3 statement mutations fail to compile"`: exit 0 in 8m55s (71 unittest tests in 29 run(s))
+- `CI job primitive-difference, step "LGGR/PFP/CW wave B statement mutations fail to compile"`: exit 0 in 7m19s (111 unittest tests in 17 run(s))
+- `CI job primitive-difference, step "Check Omega admission replay against WDP histories"`: exit 0 in 1m46s (4 unittest tests in 1 run(s); `validate_derivation_dag.py --run-checks`: 113 checks executed)
 - `lint script of the lead, kept in the session and not in the repository (files, line endings, revision hashes against the three pins, the retired label, claim-hygiene words in docstrings and node text, theorem lists against the files, the axiom census)`: ALL OK for the 18 slices
-- `hosted checks on the pull request (GitHub Actions)`: both jobs end after 3 seconds with no runner assigned, on this branch and on main since 2026-11-10 09:06 UTC; re-run once with the same result; not caused by this change
+- `python3 scripts/check_primitive_difference.py --module <M> --verify-receipt, for the 15 new modules and WitnessedDifference.WdpBatch2, on the merged tree`: 16 of 16 pass; the receipt files are byte-identical to the ones reviewed before the merge
+- `python3 scripts/verify_genesis_record.py; python3 scripts/validate_derivation_dag.py; python3 -m unittest discover -s tests, on the head that includes commit 357d552 (timeout line and one note file, not made by this session)`: exit 0; 76 anchored files; 769 tests OK, 172 skipped. The two CI job runs above were made on the merge commit ecd5f53, one commit earlier
+- `hosted checks on the pull request (GitHub Actions)`: on the two heads before the merge of main, both jobs ended after 3 seconds with no runner assigned, as on main since 2026-11-10 09:06 UTC (re-run once, same result); for the merged head no check run had been created 35 minutes after the push; not caused by this change
 
-Job time. The `primitive-difference` steps took 26m38s here with the Lean build already cached; the wave B mutation step is 8m27s of that. The job has `timeout-minutes: 25`. The last green hosted run (main `a1d892f`) took 20m03s before the PricedObservation, wave A and wave B steps existed, and its steps ran about 1.2 to 1.4 times slower than the same steps here, so the hosted job will pass the limit once Actions runs again. The limit is not changed by this wave; the decision is the author's.
+Job time. The `primitive-difference` steps took 33m54s here with the Lean build already cached; the wave 3 mutation step that is now on main is 8m55s of that and the wave B mutation step is 7m19s, so main alone is at about 26m35s here. On main the job has `timeout-minutes: 25`. The last green hosted run (main `a1d892f`) took 20m03s before the PricedObservation, wave A, wave 3 and wave B steps existed, and its steps ran about 1.2 to 1.4 times slower than the same steps here. By those ratios a hosted run of these steps takes about 40 to 48 minutes plus the build (main alone about 31 to 38), so it passes 25 minutes with or without this wave; that is an estimate, not a measurement. The session that built this wave did not change the limit. Commit `357d552` on this branch, pushed on 2026-11-10 under the repository owner's name, raises it to 90 minutes; its note `research/reviews/2026-11-10-pr36-merge-integration.md` says the owner's Codex session made the change while it checked the merge.
+
+One flake was seen in a test this wave does not change: on the first `python3 -m unittest discover -s tests` straight after the Lean build of the merged tree, `tests/test_admission_replay.py` hit its own 60-second limit on `lake env lean --run scripts/admission_replay_walk.lean` (one error, its four tests not run). It passed in about one second on re-run and passes in the job runs recorded above.
 
 Text lint: the claim-hygiene words of the validator and of the catalog generator do not occur in the new docstrings, node texts or edge notes; the retired four-letter label occurs nowhere in the added lines; every revision hash in the new files is one of the three pins; the regenerated catalog files keep their line endings.
 
