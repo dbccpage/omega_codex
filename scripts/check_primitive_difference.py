@@ -930,6 +930,12 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
+    "PricedObservation": {
+        "namespace": "OmegaCodex.PricedObservation.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
 }
 
 
@@ -1118,6 +1124,7 @@ RECEIPTS = {
     "WitnessedDifference.PhaseMultiplicity": "docs/wdp_phase_multiplicity_verification.json",
     "HornSoundnessTransfer": "docs/horn_soundness_transfer_verification.json",
     "WitnessedDifference.FiniteCommutatorTrace": "docs/wdp_finite_commutator_trace_verification.json",
+    "PricedObservation": "docs/priced_observation_verification.json",
 }
 
 

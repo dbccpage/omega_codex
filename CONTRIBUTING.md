@@ -136,3 +136,18 @@ Ordinary unit discovery includes their mutation cases. To run the real Lean
 removal/weakening regressions on Windows, set `OMEGA_TEST_LEAN_MUTATIONS=1` and run
 `python -m unittest discover -s tests -p test_lean_receipts.py -v`. CI runs those
 mutations in the Lean job; the offline archive job does not require Lean.
+
+## Priced observation slice (Codex slice C)
+
+Agreed by the user on 2026-11-10 as ticket OBL-03 (decisions CODEX-C option A and
+CODEX-C-SLICE): Lean for GEN-WDP-47, section 14.6 of the WDP text at `2362584`. See
+[docs/priced_observation.md](docs/priced_observation.md). It adds
+`lean4/PricedObservation.lean` (no imports; axioms within `propext`, `Quot.sound`), its
+receipt, a statement-digest table and a statement-mutation test. Run
+`lake build PricedObservation`,
+`python scripts/check_primitive_difference.py --module PricedObservation --verify-receipt`,
+`python scripts/priced_observation_digests.py --check` and, with
+`OMEGA_TEST_LEAN_MUTATIONS=1`,
+`python -m unittest discover -s tests -p test_priced_observation_mutations.py -v`.
+It does not authorize OBL-04 (the Rust comparison over the declared family) or the
+report-monotonicity, LP-bound and approximate-decoding parts it lists as not attempted.
