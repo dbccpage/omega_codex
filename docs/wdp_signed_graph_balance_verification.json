@@ -1,0 +1,143 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+  "source_sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 43,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "flip_src": [],
+    "flip_dst": [],
+    "walkB_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walkB_revW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "onGraph_revW": [
+      "propext"
+    ],
+    "parity_append": [
+      "propext"
+    ],
+    "parity_revW": [
+      "propext"
+    ],
+    "bx1": [],
+    "bx2": [],
+    "gauge_walk_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_of_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "edge_loop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gauge_or_odd_closed_walk": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gauge_of_even_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gauge_iff_even_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_closed_walk_no_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_self_loop_no_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_triangle_no_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "running_example_gauge": [],
+    "disconnected_roots_fixture": [
+      "propext"
+    ],
+    "loops_walk_stays": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_root_never": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sufficiency_needs_paths_fixture": [],
+    "pfx_zero": [],
+    "pfx_succ": [
+      "propext"
+    ],
+    "pfx_length": [
+      "propext"
+    ],
+    "cycle_telescope": [
+      "propext"
+    ],
+    "cycle_prefix_assignment": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_parity_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gauge_cycleEdges_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_gauge_iff_xor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_three_odd_no_assignment": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_one_odd_no_assignment": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_three_even_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_residual_ge_one": [],
+    "tri_residual_attained": [],
+    "tri_residual_weight_one_or_three": [],
+    "tri_minimiser_count": [
+      "propext"
+    ],
+    "tri_minimiser_not_unique": [],
+    "tfi_table_symmetric": [
+      "propext"
+    ],
+    "tfi_offdiag_nonpositive": [
+      "propext"
+    ],
+    "tfi_labels_false": [
+      "propext"
+    ],
+    "tfi_identity_gauge": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -23,7 +23,9 @@ defaultTargets = [
   "Regime4Renaming",
   "HornSoundnessTransfer",
   # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
-  "PricedObservation"
+  "PricedObservation",
+  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "ReportGroundedImprovement"
 ]
 
 [[lean_lib]]
@@ -244,7 +246,21 @@ roots = [
   "WitnessedDifference.ActionSufficiency",
   "WitnessedDifference.UniversalImageDescent",
   "WitnessedDifference.RepresentativeCalibration",
-  "WitnessedDifference.ToleranceHolonomyBound"
+  "WitnessedDifference.ToleranceHolonomyBound",
+  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "WitnessedDifference.ObserverCoverage",
+  "WitnessedDifference.AdaptiveQueryBudget",
+  "WitnessedDifference.FiberMinimaxAcceptor",
+  "WitnessedDifference.SignedGraphBalance",
+  "WitnessedDifference.InvolutionCancellation",
+  "WitnessedDifference.DetectorAdmissionLemmas",
+  "WitnessedDifference.KernelJoin",
+  "WitnessedDifference.AnnulusRepairMinimum",
+  "WitnessedDifference.RecordDetermination",
+  "WitnessedDifference.TseitinParity",
+  "WitnessedDifference.EvaluatorGluingDefect",
+  "WitnessedDifference.CompletionRelativeObstruction",
+  "WitnessedDifference.CfNegativeMassFixtures"
 ]
 
 [[lean_lib]]
@@ -284,7 +300,9 @@ roots = [
   "ProjectionObstruction",
   # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "ProjectionObstruction.DualWitness.GeneralCertificate",
-  "ProjectionObstruction.Curvature.CurvatureCochain"
+  "ProjectionObstruction.Curvature.CurvatureCochain",
+  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+  "ProjectionObstruction.DualWitness.CertificateCountermodels"
 ]
 
 
@@ -327,4 +345,9 @@ srcDir = "lean4"
 # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
 [[lean_lib]]
 name = "PricedObservation"
+srcDir = "lean4"
+
+# LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+[[lean_lib]]
+name = "ReportGroundedImprovement"
 srcDir = "lean4"

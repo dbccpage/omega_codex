@@ -1,0 +1,113 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+  "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 56,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "delta_trichotomy": [],
+    "exactly_one_defect_class": [],
+    "lggr_triple_delta": [],
+    "delta_eq_global_minus_local": [],
+    "delta_eq_pgd_minus_ngd": [],
+    "kinds_partition_triple": [],
+    "nz_eq_ngd_add_pgd": [],
+    "ngd_le_loc_triple": [],
+    "fail_eq_ngd_add_lrgr_triple": [],
+    "delta_eq_zero_iff_zdr": [],
+    "global_minus_local_eq_sumDelta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumDelta_eq_pgd_minus_ngd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumDelta_zero_iff_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "defect_kinds_partition_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "egd_eq_ngd_add_pgd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "egd_eq_length_sub_zdr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "egd_zero_iff_all_zdr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "egd_add_sumDelta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "egd_sub_sumDelta": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancellation_countermodel": [],
+    "ngd_le_local_passes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "failures_eq_ngd_add_lrgr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnt_pos_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ngd_lt_failures_iff_lrgr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dashboard_local_count_countermodel": [],
+    "dashboard_rates_countermodel": [],
+    "delta_determined_by_diag_class": [],
+    "kind_eq_iff_delta_eq": [],
+    "packet_with_local_iff_diag_class": [],
+    "packet_with_global_iff_diag_class": [],
+    "delta_not_determine_local": [],
+    "delta_not_determine_global": [],
+    "delta_plus_local_determines_global": [],
+    "delta_plus_global_determines_local": [],
+    "three_distinct_diag_classes": [],
+    "pigeon_three": [],
+    "no_bool_key_exact": [],
+    "pigeon_four": [],
+    "four_distinct_diag_classes": [],
+    "no_three_valued_key_exact": [],
+    "key4_exact": [
+      "propext"
+    ],
+    "three_legal_defects_leave_range": [],
+    "three_ngd_sum_leaves_range": [],
+    "zero_defect_not_all_pass": [],
+    "delta_zero_iff_aligned": [],
+    "aligned_forces_zero_defects": [],
+    "copied_validator_collapses_with_passing_peer": [],
+    "copied_validator_failing_peer": [],
+    "locally_green_class_transport": [],
+    "delta_green_red": [],
+    "green_mixed_forces_negative_defect": [],
+    "green_mixed_strict_pass_gap": [],
+    "sample_green_mixed_forces_ngd": [],
+    "mixed_needs_class": [],
+    "mixed_needs_mixing": [],
+    "demo_green_mixed": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

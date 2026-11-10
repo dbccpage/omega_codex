@@ -977,6 +977,82 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f).
+    "ProjectionObstruction.DualWitness.CertificateCountermodels": {
+        "namespace": "ProjectionObstruction.DualWitness.CertificateCountermodels.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("ProjectionObstruction.DualWitness.GeneralCertificate",),
+    },
+    "WitnessedDifference.ObserverCoverage": {
+        "namespace": "WitnessedDifference.ObserverCoverage.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.AdaptiveQueryBudget": {
+        "namespace": "WitnessedDifference.AdaptiveQueryBudget.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.FiberMinimaxAcceptor": {
+        "namespace": "WitnessedDifference.FiberMinimaxAcceptor.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ComponentReports",),
+    },
+    "ReportGroundedImprovement": {
+        "namespace": "OmegaCodex.ReportGroundedImprovement.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("ProfilePreorderAndGenerator",),
+    },
+    "WitnessedDifference.SignedGraphBalance": {
+        "namespace": "WitnessedDifference.SignedGraphBalance.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.InvolutionCancellation": {
+        "namespace": "WitnessedDifference.InvolutionCancellation.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.DetectorAdmissionLemmas": {
+        "namespace": "WitnessedDifference.DetectorAdmissionLemmas.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.KernelJoin": {
+        "namespace": "WitnessedDifference.KernelJoin.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ObserverResolution",),
+    },
+    "WitnessedDifference.AnnulusRepairMinimum": {
+        "namespace": "WitnessedDifference.AnnulusRepairMinimum.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.Obstruction",),
+    },
+    "WitnessedDifference.RecordDetermination": {
+        "namespace": "WitnessedDifference.RecordDetermination.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.UniversalImageDescent",),
+    },
+    "WitnessedDifference.TseitinParity": {
+        "namespace": "WitnessedDifference.TseitinParity.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ContextParityCertificates",),
+    },
+    "WitnessedDifference.EvaluatorGluingDefect": {
+        "namespace": "WitnessedDifference.EvaluatorGluingDefect.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.CompletionRelativeObstruction": {
+        "namespace": "WitnessedDifference.CompletionRelativeObstruction.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.CfNegativeMassFixtures": {
+        "namespace": "WitnessedDifference.CfNegativeMassFixtures.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
 }
 
 
@@ -1175,6 +1251,22 @@ RECEIPTS = {
     "ProjectionObstruction.Curvature.CurvatureCochain": "docs/po_curvature_curvature_cochain_verification.json",
     "WitnessedDifference.ToleranceHolonomyBound": "docs/wdp_tolerance_holonomy_bound_verification.json",
     "PricedObservation": "docs/priced_observation_verification.json",
+    # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f).
+    "ProjectionObstruction.DualWitness.CertificateCountermodels": "docs/po_dual_witness_certificate_countermodels_verification.json",
+    "WitnessedDifference.ObserverCoverage": "docs/wdp_observer_coverage_verification.json",
+    "WitnessedDifference.AdaptiveQueryBudget": "docs/wdp_adaptive_query_budget_verification.json",
+    "WitnessedDifference.FiberMinimaxAcceptor": "docs/wdp_fiber_minimax_acceptor_verification.json",
+    "ReportGroundedImprovement": "docs/report_grounded_improvement_verification.json",
+    "WitnessedDifference.SignedGraphBalance": "docs/wdp_signed_graph_balance_verification.json",
+    "WitnessedDifference.InvolutionCancellation": "docs/wdp_involution_cancellation_verification.json",
+    "WitnessedDifference.DetectorAdmissionLemmas": "docs/wdp_detector_admission_lemmas_verification.json",
+    "WitnessedDifference.KernelJoin": "docs/wdp_kernel_join_verification.json",
+    "WitnessedDifference.AnnulusRepairMinimum": "docs/wdp_annulus_repair_minimum_verification.json",
+    "WitnessedDifference.RecordDetermination": "docs/wdp_record_determination_verification.json",
+    "WitnessedDifference.TseitinParity": "docs/wdp_tseitin_parity_verification.json",
+    "WitnessedDifference.EvaluatorGluingDefect": "docs/wdp_evaluator_gluing_defect_verification.json",
+    "WitnessedDifference.CompletionRelativeObstruction": "docs/wdp_completion_relative_obstruction_verification.json",
+    "WitnessedDifference.CfNegativeMassFixtures": "docs/wdp_cf_negative_mass_fixtures_verification.json",
 }
 
 

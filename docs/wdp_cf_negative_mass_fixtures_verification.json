@@ -1,0 +1,136 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
+  "source_sha256": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumL_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_mul": [
+      "propext"
+    ],
+    "sumL_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packing_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_le_neg_part": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nmin_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packing_optimum_of_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nmin_optimum_of_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packing_optimum_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nmin_optimum_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pstar_is_behaviour": [
+      "propext"
+    ],
+    "q58_is_behaviour": [
+      "propext"
+    ],
+    "pstar_packing_feasible": [
+      "propext"
+    ],
+    "q58_packing_feasible": [
+      "propext"
+    ],
+    "pstar_packing_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q58_packing_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pstar_signed_extension": [
+      "propext"
+    ],
+    "q58_signed_extension": [
+      "propext"
+    ],
+    "pstar_nmin_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q58_nmin_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pstar_cf_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q58_cf_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pstar_nmin_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q58_nmin_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pstar_cf_gt_twice_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q58_cf_eq_twice_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ranking_reversal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "entry_flip_breaks_normalisation": [
+      "propext"
+    ],
+    "entry_swap_breaks_no_signalling": [
+      "propext"
+    ],
+    "forged_packing_dual_fails_cover": [
+      "propext"
+    ],
+    "forged_extension_fails_marginals": [
+      "propext"
+    ],
+    "forged_nmin_dual_fails_range": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

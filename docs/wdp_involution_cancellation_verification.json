@@ -1,0 +1,104 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/InvolutionCancellation.lean",
+  "source_sha256": "f54330c5ccd8ad25259a81132c88fda79dbbfa65c1c02ccd5fc7158ce1ea0fc3",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumL_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_pick": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sgn_not": [],
+    "sign_reversing_not_fixed": [],
+    "signed_sum_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signed_sum_survivors": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_gate_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pns_verified": [
+      "propext"
+    ],
+    "pns_identity_refused": [
+      "propext"
+    ],
+    "pns_survivors": [
+      "propext",
+      "Quot.sound"
+    ],
+    "needs_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "needs_weight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "needs_sign_reversal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "needs_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "needs_involutive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "survivors_need_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_needs_nodup_check": [
+      "propext"
+    ],
+    "two_minus_one_minus_one_sum": [
+      "propext"
+    ],
+    "two_minus_one_minus_one_no_pairing": [
+      "propext"
+    ],
+    "two_minus_one_minus_one_no_partial_certificate": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

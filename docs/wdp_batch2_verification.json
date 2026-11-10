@@ -1,15 +1,15 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/WdpBatch2.lean",
-  "source_sha256": "b6c832bd60794cc1e9ca37a537319af5b4ee5b46b0dfbefbd59b8ae85a061ba5",
+  "source_sha256": "2c291ea48df4038b73d765c15f365134c753e8fcd507ab37bd727b0853f4f248",
   "direct_imports": {
     "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/Difference.lean": "50af42c7f401381fae86c4edbe3de9efc0678d22489534b678c32b1f01de6653",
     "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 26,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -74,6 +74,10 @@
       "propext"
     ],
     "rp2_no_integral_repair_for_single_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rp2_single_triangle_not_integer_coboundary": [
       "propext",
       "Quot.sound"
     ],

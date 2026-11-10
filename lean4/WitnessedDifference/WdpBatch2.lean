@@ -405,10 +405,18 @@ theorem rp2_delta1_delta0_zero :
         sumRange 15 (fun e => matEntry rp2Delta1Table t e * matEntry rp2Delta0Table e v) == 0)) = true := by
   decide
 
-/-- Proposition WDP-CH05-P06 (part 2, full row rank `rank_Int δ¹ = 10` and `H²(RP²; Int) = 0`):
-`rp2Delta1Table * rp2DoubleRightInvTable = 2 * I₁₀`, certifying that over `Int`, `δ¹` has a right
-inverse `(1/2) * rp2DoubleRightInvTable`, so `rank_Int δ¹ = 10` and every 2-cochain over `Int` is
-exact (`Φ₂ = 0`). -/
+/-- Proposition WDP-CH05-P06 (part 2, rational right inverse of `δ¹` on `RP²`):
+`rp2Delta1Table * rp2DoubleRightInvTable = 2 * I₁₀`. Over the rationals this gives the right
+inverse `(1/2) * rp2DoubleRightInvTable`, so `δ¹` has rational rank 10 and every rational 2-cochain
+is exact. Over `Int` the identity states only that twice every integer 2-cochain is a coboundary:
+each `2 * e_j` is `δ¹` of column `j` of `rp2DoubleRightInvTable`. It does not give
+`H²(RP²; Int) = 0`. That group is `Z/2` (the standard value, not derived in this module; that the
+table is the coboundary of a triangulation of `RP²` is by construction of the data and is not
+stated as a theorem). Parts 3 to 5 below carry the 2-torsion on this table (the single-triangle
+indicator is not an integer coboundary, while twice it is).
+Corrected 2026-11-10 (LGGR/PFP/CW integration, slice B12): the earlier text of this docstring read
+the identity as a right inverse over `Int` and as `H²(RP²; Int) = 0`. The theorem statement is
+unchanged. -/
 theorem rp2_delta1_double_right_inverse :
     (List.range 10).all (fun i =>
       (List.range 10).all (fun j =>
@@ -438,6 +446,47 @@ theorem rp2_no_integral_repair_for_single_triangle (h : Fin 15 → Int) :
     rp2TotalBoundary h ≠ 1 := by
   unfold rp2TotalBoundary
   omega
+
+/-- Proposition WDP-CH05-P06 (part 5, the table identity behind part 4 and the non-coboundary
+statement; added 2026-11-10 by LGGR/PFP/CW integration slice B12). Write
+`(δ¹ h)(t) = Σ_e rp2Delta1Table[t][e] * h e` for an integer 1-cochain `h : Fin 15 → Int`.
+First conjunct: the sum of `(δ¹ h)(t)` over the 10 triangles equals `rp2TotalBoundary h`. Before
+this theorem `rp2TotalBoundary` was a hand-written expression that no statement tied to
+`rp2Delta1Table`, so part 4 was about that expression only. Second conjunct: no integer 1-cochain
+`h` has `δ¹ h` equal to the single-triangle indicator `e₀ = (1, 0, ..., 0)` on the 10 triangles.
+By part 2 the cochain `2 * e₀` is `δ¹` of an integer 1-cochain (column 0 of
+`rp2DoubleRightInvTable`), so `e₀` is a 2-cochain that is not an integer coboundary while twice it
+is. That `H²(RP²; Int)` is exactly `Z/2` (that the class of `e₀` generates the cokernel of `δ¹`)
+is the standard value and is not derived in this module. -/
+theorem rp2_single_triangle_not_integer_coboundary (h : Fin 15 → Int) :
+    sumRange 10 (fun t => sumRange 15 (fun e =>
+      matEntry rp2Delta1Table t e * (if he : e < 15 then h ⟨e, he⟩ else 0))) =
+        rp2TotalBoundary h ∧
+    ¬ (∀ t, t < 10 → sumRange 15 (fun e =>
+      matEntry rp2Delta1Table t e * (if he : e < 15 then h ⟨e, he⟩ else 0)) =
+        if t = 0 then 1 else 0) := by
+  have h10 : List.range 10 = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] := by decide
+  have h15 : List.range 15 = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] := by decide
+  have hsum : sumRange 10 (fun t => sumRange 15 (fun e =>
+      matEntry rp2Delta1Table t e * (if he : e < 15 then h ⟨e, he⟩ else 0))) =
+        rp2TotalBoundary h := by
+    unfold rp2TotalBoundary sumRange
+    rw [h10, h15]
+    simp [matEntry, rp2Delta1Table]
+    omega
+  refine ⟨hsum, ?_⟩
+  intro hrow
+  have key : ∀ g : Nat → Int, sumRange 10 g =
+      g 0 + (g 1 + (g 2 + (g 3 + (g 4 + (g 5 + (g 6 + (g 7 + (g 8 + (g 9 + 0))))))))) := by
+    intro g
+    unfold sumRange
+    rw [h10]
+    rfl
+  rw [key] at hsum
+  rw [hrow 0 (by decide), hrow 1 (by decide), hrow 2 (by decide), hrow 3 (by decide),
+    hrow 4 (by decide), hrow 5 (by decide), hrow 6 (by decide), hrow 7 (by decide),
+    hrow 8 (by decide), hrow 9 (by decide)] at hsum
+  exact rp2_no_integral_repair_for_single_triangle h (by rw [← hsum]; decide)
 
 end SimplicialAndTorsion
 
