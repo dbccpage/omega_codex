@@ -1,0 +1,75 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+  "source_sha256": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "lsum_congr": [
+      "propext"
+    ],
+    "lsum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lsum_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lsum_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lsum_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_mul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_commutator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_scalar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_ccr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ccr_dim_zero": [],
+    "ccr_c_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_two": [
+      "propext"
+    ],
+    "trace_product_two": [
+      "propext"
+    ],
+    "trace_swap_two": [
+      "propext"
+    ],
+    "commuting_pair_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scalarId_two": [
+      "propext"
+    ],
+    "commutator_nonzero_two": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

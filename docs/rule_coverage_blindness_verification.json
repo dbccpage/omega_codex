@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "source": "lean4/RuleCoverageBlindness.lean",
+  "source_sha256": "d6264c94595882bf3fd61c2636eb965affa1134006d892b1c83030eee40b44b0",
+  "direct_imports": {
+    "lean4/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "covered_context_identifies": [],
+    "full_coverage_no_rule_separation": [
+      "propext"
+    ],
+    "countermodel_explicit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "covered_separable4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "covered_not_rule_separated": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rule_separation_converse_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_rules_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uncovered_rule_still_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sealed_blind_where_covered_bool": [],
+    "sealed_reads_admission_bool": [],
+    "rival_exists_bool": [],
+    "rival_agrees_bool": [],
+    "separatesAt_eq_readsAt_bool": [],
+    "behaviour_determines_separation_bool": [],
+    "sealed_behaviour_bool": [],
+    "admission_only_behaviour_bool": [],
+    "reading4_complete": [
+      "Quot.sound"
+    ],
+    "tables_complete_bool": [
+      "propext"
+    ],
+    "sixteen_readings_four_behaviours_bool": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

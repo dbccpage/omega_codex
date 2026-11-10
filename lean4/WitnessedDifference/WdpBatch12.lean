@@ -44,10 +44,15 @@ structure EngineDecl where
   cont : EngineCont
   deriving DecidableEq, Repr
 
-/-- Number of observables referenced by each of the 9 stake rules `E1..E9`. -/
-def ruleObsCount : StakeMenuRule → Nat
-  | .E1 | .E2 | .E3 | .E4 | .E5 | .E7 => 1
-  | .E6 | .E8 | .E9 => 2
+/-- Number of observables read by each of the 9 stake rules `E1..E9`: the length of
+    `WdpBatch9.ruleObservables`, so only `E6` counts two.
+    Corrected on 2026-11-10 (legacy integration wave 2, slice S25): this was a separate table
+    that also gave `E8` and `E9` two observables each; the source
+    (19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b,
+    `research/second_engine/lean/SecondEngine/Census.lean` `Rule.obs`) gives them one each. See
+    `research/reviews/2026-11-10-wdpbatch9-12-observable-corrections.md`. -/
+def ruleObsCount (r : StakeMenuRule) : Nat :=
+  (ruleObservables r).length
 
 /-- Number of validity clauses (`1` for `V1`, `2` for `V2`). -/
 def validityClauseCount (v : Bool) : Nat :=
@@ -151,6 +156,23 @@ theorem c1_engine_class_144_and_no_initial :
     hasDemandBool freeStake baseR2L = false := by
   refine ⟨by decide, by decide, engineCapCount1_bounds, by decide, by decide,
     by decide, by decide, engine_not_subset_opposite_measure, by decide, by decide⟩
+
+set_option maxRecDepth 200000 in
+/-- Tie counts of the engine declaration census, as the source records them
+    (`count_six_members`, `literal_count_seven_members`, `literal_count2_seven_members` in
+    19L57G1 `research/second_engine/lean/SecondEngine/Census.lean`); finite counts over the
+    declared class, decided:
+    1. `16` of the 144 members attain the least capability count `6` under reading 1
+       (the eight one-observable rules, both measures, `V1`, `HALT`);
+    2. `32` of the 108 seed-literal members attain the least count `7` under reading 1;
+    3. `16` of the 108 seed-literal members attain count `7` when growth counts as two.
+    With the earlier table, which gave `E8` and `E9` two observables, these counts were
+    `12`, `24` and `12`. -/
+theorem engine_census_tie_counts :
+    (allEngines.filter (fun e => engineCapCount1 e == 6)).length = 16 ∧
+    (seedLiteralEngines.filter (fun e => engineCapCount1 e == 7)).length = 32 ∧
+    (seedLiteralEngines.filter (fun e => engineCapCount2 e == 7)).length = 16 := by
+  refine ⟨by decide, by decide, by decide⟩
 
 /-! ## 2. PG-WDP-GENESIS-BRIDGE-OBLIGATIONS (WDP) -/
 

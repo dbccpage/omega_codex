@@ -1,0 +1,143 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/TwoRelationChangeCost.lean",
+  "source_sha256": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 39,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "addStep_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addReach_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addReach_iff_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isMin_unique": [],
+    "addReach_state": [],
+    "size_le_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shortest_attained_by_additions": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shortest_are_additions": [
+      "propext",
+      "Quot.sound"
+    ],
+    "result_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "StepOn.step": [],
+    "ReachOn.reach": [],
+    "ReachOn.trans": [],
+    "ReachOn.single": [],
+    "part_wf": [
+      "propext"
+    ],
+    "part_isOn": [
+      "propext"
+    ],
+    "total_rs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachOn_terms": [],
+    "reachOn_atoms": [],
+    "part_fewest_changes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "part_minimum_same_with_and_without_restriction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_adds_up": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_not_sum_of_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachOn_clear": [
+      "propext"
+    ],
+    "reachOn_collapse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachOn_grow": [],
+    "reach_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_decided_by_part": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonwf_not_a_result": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_term_costs_not_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_shortest_uses_removal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_vs_result": [
+      "propext",
+      "Quot.sound"
+    ],
+    "restricted_step_class_is_smaller": [
+      "propext"
+    ],
+    "reachOn_isOn_atoms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_exact_needs_hp": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

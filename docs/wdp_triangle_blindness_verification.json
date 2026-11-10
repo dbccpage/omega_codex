@@ -1,0 +1,67 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/TriangleBlindness.lean",
+  "source_sha256": "7645f035c797e5bfd31e2457a03c1cb2d620d3278c50509e4f43a85ba202f33f",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "nothing_iff_gradient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blind_triangle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blind_three_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blind_three_not_nothing": [],
+    "arc_not_blind": [],
+    "one_way_not_blind": [],
+    "blind_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blind_four_not_nothing": [],
+    "blind_four_conclusion_not_blind": [],
+    "three_others_small": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_others": [
+      "propext",
+      "Quot.sound"
+    ],
+    "around_repeat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blind_five": [
+      "propext",
+      "Quot.sound"
+    ],
+    "blind_loops_not_nothing": [
+      "propext"
+    ],
+    "cone_decides": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gradient_is_nothing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cone_needs_two_way": [],
+    "cone_needs_loops": [],
+    "two_triples_do_not_decide": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

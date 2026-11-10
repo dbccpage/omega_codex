@@ -834,6 +834,77 @@ MODULES = {
         "allowed_axioms": {"propext"},
         "imports": (),
     },
+    # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+    "WitnessedDifference.TriangleBlindness": {
+        "namespace": "WitnessedDifference.TriangleBlindness.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.TwoRelationChangeCost": {
+        "namespace": "WitnessedDifference.TwoRelationChangeCost.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.PairExcessCost",),
+    },
+    "WitnessedDifference.FamilyKnowledge": {
+        "namespace": "WitnessedDifference.FamilyKnowledge.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.PointedInitiality": {
+        "namespace": "WitnessedDifference.PointedInitiality.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.NineReadings": {
+        "namespace": "WitnessedDifference.NineReadings.",
+        "allowed_axioms": {"propext"},
+        "imports": ("WitnessedDifference.ApartnessSchemaPrices",),
+    },
+    "RuleCoverageBlindness": {
+        "namespace": "OmegaCodex.RuleCoverageBlindness.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("MinimalSeparation",),
+    },
+    "Regime4Renaming": {
+        "namespace": "OmegaCodex.Regime4Renaming.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("MinimalSeparation",),
+    },
+    "WitnessedDifference.DiscreteNoetherLadder": {
+        "namespace": "WitnessedDifference.DiscreteNoetherLadder.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.DiagonalFlip": {
+        "namespace": "WitnessedDifference.DiagonalFlip.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.ObserverRedundancy": {
+        "namespace": "WitnessedDifference.ObserverRedundancy.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.ObserverVisibility": {
+        "namespace": "WitnessedDifference.ObserverVisibility.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.PhaseMultiplicity": {
+        "namespace": "WitnessedDifference.PhaseMultiplicity.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.GaussianIntQuantumReadout",),
+    },
+    "HornSoundnessTransfer": {
+        "namespace": "OmegaCodex.HornSoundnessTransfer.",
+        "allowed_axioms": {"propext"},
+        "imports": ("PrimitiveDifference",),
+    },
+    "WitnessedDifference.FiniteCommutatorTrace": {
+        "namespace": "WitnessedDifference.FiniteCommutatorTrace.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
 }
 
 
@@ -1002,6 +1073,21 @@ RECEIPTS = {
     "RequirementChannel": "docs/requirement_channel_verification.json",
     "AdmissionAcyclicity": "docs/admission_acyclicity_verification.json",
     "WitnessedDifference.CabelloParity": "docs/wdp_cabello_parity_verification.json",
+    # Legacy integration wave 2 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+    "WitnessedDifference.TriangleBlindness": "docs/wdp_triangle_blindness_verification.json",
+    "WitnessedDifference.TwoRelationChangeCost": "docs/wdp_two_relation_change_cost_verification.json",
+    "WitnessedDifference.FamilyKnowledge": "docs/wdp_family_knowledge_verification.json",
+    "WitnessedDifference.PointedInitiality": "docs/wdp_pointed_initiality_verification.json",
+    "WitnessedDifference.NineReadings": "docs/wdp_nine_readings_verification.json",
+    "RuleCoverageBlindness": "docs/rule_coverage_blindness_verification.json",
+    "Regime4Renaming": "docs/regime4_renaming_verification.json",
+    "WitnessedDifference.DiscreteNoetherLadder": "docs/wdp_discrete_noether_ladder_verification.json",
+    "WitnessedDifference.DiagonalFlip": "docs/wdp_diagonal_flip_verification.json",
+    "WitnessedDifference.ObserverRedundancy": "docs/wdp_observer_redundancy_verification.json",
+    "WitnessedDifference.ObserverVisibility": "docs/wdp_observer_visibility_verification.json",
+    "WitnessedDifference.PhaseMultiplicity": "docs/wdp_phase_multiplicity_verification.json",
+    "HornSoundnessTransfer": "docs/horn_soundness_transfer_verification.json",
+    "WitnessedDifference.FiniteCommutatorTrace": "docs/wdp_finite_commutator_trace_verification.json",
 }
 
 

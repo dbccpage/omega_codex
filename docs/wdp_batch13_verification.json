@@ -3,10 +3,10 @@
   "source": "lean4/WitnessedDifference/WdpBatch13.lean",
   "source_sha256": "9591cd1e7f5164483f62b9430976e774cc4fe1ffe7f6071515473caaf08076a3",
   "direct_imports": {
-    "lean4/WitnessedDifference/WdpBatch12.lean": "a7d01372284defee0ab665f348651e0d9d4208777d6901a1f117dc3dd124604a"
+    "lean4/WitnessedDifference/WdpBatch12.lean": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 13,
   "allowed_axioms": [
     "Quot.sound",
