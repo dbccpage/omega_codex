@@ -971,6 +971,12 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
+    "PricedObservation": {
+        "namespace": "OmegaCodex.PricedObservation.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
 }
 
 
@@ -1168,6 +1174,7 @@ RECEIPTS = {
     "WitnessedDifference.RepresentativeCalibration": "docs/wdp_representative_calibration_verification.json",
     "ProjectionObstruction.Curvature.CurvatureCochain": "docs/po_curvature_curvature_cochain_verification.json",
     "WitnessedDifference.ToleranceHolonomyBound": "docs/wdp_tolerance_holonomy_bound_verification.json",
+    "PricedObservation": "docs/priced_observation_verification.json",
 }
 
 
@@ -1260,7 +1267,7 @@ def check(module="PrimitiveDifference"):
     (ROOT / ".lake").mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="omega-lean-", dir=ROOT / ".lake") as temporary:
         path = Path(temporary) / (module.replace(".", "_") + "Census.lean")
-        path.write_text(census, encoding="utf-8")
+        path.write_text(census, encoding="utf-8", newline="")
         result = subprocess.run(["lake", "env", "lean", str(path)], cwd=ROOT, capture_output=True,
                                 text=True, encoding="utf-8", errors="replace")
     if result.returncode:

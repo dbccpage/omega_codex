@@ -78,7 +78,8 @@ real sign of an optimal residual; here the inequality is shown to hold for any b
 Weights are `Int` with `0 <= wmin <= w e` rather than `Nat` with `w e > 0`; the
 positive case is a special case.
 
-Left out: Q-valued and real-valued statements (follow by clearing denominators);
+Left out: Q-valued statements (transfer by clearing denominators is not formalised);
+arbitrary real-valued statements require a separate argument;
 convexity closure of the legacy Theorem 5.3 prose (a minimiser has nonnegative
 directional derivative); the claim that the least-squares projection is the weighted
 least-squares minimiser (only its stationarity data `w_e * r_e` constant is decided,

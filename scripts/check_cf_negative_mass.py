@@ -31,9 +31,9 @@ Definitions.
   c = (0, 1), A = (M, -M).
 - Certification. `wdp.obstruction.solve_standard_lp` returns a primal solution
   and an empty `dual`; the primal is checked by `verify_standard_lp`. The dual
-  certificate is obtained here by solving the dual LP with the same solver (cut
-  generation over the columns of A, inside a box that is checked not to bind)
-  and is verified by this script with exact arithmetic.
+  certificate is obtained by an exact basis solve, falling back to solving the
+  dual LP with the same solver and cut generation over the columns of A.
+  It is verified by this script with exact arithmetic.
   Dual convention (solver sign convention, min c.x, A x = b, x >= 0): y is
   dual feasible when A^T y <= c componentwise (y free), and its value is b.y.
   Weak duality gives c.x >= b.y for every feasible pair, so equal values
