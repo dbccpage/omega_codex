@@ -1,0 +1,209 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RungRoundCounts.lean",
+  "source_sha256": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 51,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "tally_cons": [
+      "propext"
+    ],
+    "tally_cons_none": [
+      "propext"
+    ],
+    "replay_cons_some": [
+      "propext"
+    ],
+    "replay_cons_none": [
+      "propext"
+    ],
+    "step_parts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_kinds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "growths_counted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rest_counted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changes_eq_growths_add_rest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "elems_eq_base_add_changes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tally_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "still_of_no_changes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "growths_rest_from_regimes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changingCount_eq_changes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_return_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recurrence_is_stutter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counts_of_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counts_of_class_genesis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_length_snoc": [
+      "propext"
+    ],
+    "naming_snoc_inst": [
+      "propext",
+      "Quot.sound"
+    ],
+    "naming_snoc_req": [
+      "propext",
+      "Quot.sound"
+    ],
+    "naming_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "after_le_rest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "naming_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tail_forced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pinned_by_requirement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_fixture": [
+      "propext"
+    ],
+    "pinned_fixture": [
+      "propext"
+    ],
+    "tail_needs_empty_base_naming": [
+      "propext"
+    ],
+    "naming_bound_attained": [
+      "propext"
+    ],
+    "no_return_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_return_needs_change": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recurrence_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recurrence_applies": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counts_of_class_instance": [
+      "propext"
+    ],
+    "counts_of_class_applies": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "added_eq_gen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inI_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inF_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inQ_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Ext.refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Ext.trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Ext.step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Ext.replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sortPair_in": [],
+    "elems_iso_of_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counts_of_class_noclean": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recurrence_noclean": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_return_noclean": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

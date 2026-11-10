@@ -977,6 +977,147 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
+    "WitnessedDifference.ProbeAcquisition": {
+        "namespace": "WitnessedDifference.ProbeAcquisition.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.FamilyKnowledge",),
+    },
+    "WitnessedDifference.ScopedAuthorization": {
+        "namespace": "WitnessedDifference.ScopedAuthorization.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.FamilyKnowledge",),
+    },
+    "WitnessedDifference.Regime4Uncollapse": {
+        "namespace": "WitnessedDifference.Regime4Uncollapse.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("Regime4Renaming",),
+    },
+    "WitnessedDifference.PathDependentCost": {
+        "namespace": "WitnessedDifference.PathDependentCost.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.PrefixThreads": {
+        "namespace": "WitnessedDifference.PrefixThreads.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ObserverResolution",),
+    },
+    "WitnessedDifference.SimulationCycleCollapse": {
+        "namespace": "WitnessedDifference.SimulationCycleCollapse.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("InternalMetatheory",),
+    },
+    "WitnessedDifference.FootprintCommutation": {
+        "namespace": "WitnessedDifference.FootprintCommutation.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.GuardedHistoryCoherence",),
+    },
+    "WitnessedDifference.CancellationCertificate": {
+        "namespace": "WitnessedDifference.CancellationCertificate.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.FamilyClosureNaturality": {
+        "namespace": "WitnessedDifference.FamilyClosureNaturality.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.FamilyEmbedding": {
+        "namespace": "WitnessedDifference.FamilyEmbedding.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.FamilyClosureNaturality",),
+    },
+    "WitnessedDifference.NaturalSectionHolonomy": {
+        "namespace": "WitnessedDifference.NaturalSectionHolonomy.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.FamilyClosureNaturality",),
+    },
+    "WitnessedDifference.ChordSquareRepairPrice": {
+        "namespace": "WitnessedDifference.ChordSquareRepairPrice.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.NaturalSectionHolonomy",),
+    },
+    "WitnessedDifference.RungRoundCounts": {
+        "namespace": "WitnessedDifference.RungRoundCounts.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RungIso",),
+    },
+    "WitnessedDifference.GenesisIsoTransport": {
+        "namespace": "WitnessedDifference.GenesisIsoTransport.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RungIso",),
+    },
+    "WitnessedDifference.StakeDemandInertia": {
+        "namespace": "WitnessedDifference.StakeDemandInertia.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RungIso",),
+    },
+    "WitnessedDifference.TwoNessFloor": {
+        "namespace": "WitnessedDifference.TwoNessFloor.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RungIso",),
+    },
+    "WitnessedDifference.SeparationNeedsMention": {
+        "namespace": "WitnessedDifference.SeparationNeedsMention.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RungIso",),
+    },
+    "WitnessedDifference.RungSuccessionCount": {
+        "namespace": "WitnessedDifference.RungSuccessionCount.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RungRoundCounts",),
+    },
+    "WitnessedDifference.BinaryVisibility": {
+        "namespace": "WitnessedDifference.BinaryVisibility.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RungIso",),
+    },
+    "WitnessedDifference.RungAutomorphismMeet": {
+        "namespace": "WitnessedDifference.RungAutomorphismMeet.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.GenesisIsoTransport",),
+    },
+    "WitnessedDifference.LawfulDiagonal": {
+        "namespace": "WitnessedDifference.LawfulDiagonal.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("InternalMetatheory",),
+    },
+    "InterpreterVerdict": {
+        "namespace": "OmegaCodex.InterpreterVerdict.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("InternalMetatheory", "PrimitiveDifference", "WitnessedDifference.LawfulDiagonal"),
+    },
+    "WitnessedDifference.FeedbackRecordCost": {
+        "namespace": "WitnessedDifference.FeedbackRecordCost.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.TwoRelationChangeCost",),
+    },
+    "WitnessedDifference.FeedbackRecordReach": {
+        "namespace": "WitnessedDifference.FeedbackRecordReach.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.FeedbackRecordCost",),
+    },
+    "WitnessedDifference.IdentificationUndo": {
+        "namespace": "WitnessedDifference.IdentificationUndo.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.TwoRelationChangeCost",),
+    },
+    "WitnessedDifference.CarryingMapObstruction": {
+        "namespace": "WitnessedDifference.CarryingMapObstruction.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.IdentificationObstruction",),
+    },
+    "WitnessedDifference.FilledMarkCost": {
+        "namespace": "WitnessedDifference.FilledMarkCost.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.GaugeCostDistance",),
+    },
+    "WitnessedDifference.AdditiveReachContainment": {
+        "namespace": "WitnessedDifference.AdditiveReachContainment.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("InternalMetatheory",),
+    },
 }
 
 
@@ -1175,6 +1316,35 @@ RECEIPTS = {
     "ProjectionObstruction.Curvature.CurvatureCochain": "docs/po_curvature_curvature_cochain_verification.json",
     "WitnessedDifference.ToleranceHolonomyBound": "docs/wdp_tolerance_holonomy_bound_verification.json",
     "PricedObservation": "docs/priced_observation_verification.json",
+    # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d).
+    "WitnessedDifference.ProbeAcquisition": "docs/wdp_probe_acquisition_verification.json",
+    "WitnessedDifference.ScopedAuthorization": "docs/wdp_scoped_authorization_verification.json",
+    "WitnessedDifference.Regime4Uncollapse": "docs/wdp_regime4_uncollapse_verification.json",
+    "WitnessedDifference.PathDependentCost": "docs/wdp_path_dependent_cost_verification.json",
+    "WitnessedDifference.PrefixThreads": "docs/wdp_prefix_threads_verification.json",
+    "WitnessedDifference.SimulationCycleCollapse": "docs/wdp_simulation_cycle_collapse_verification.json",
+    "WitnessedDifference.FootprintCommutation": "docs/wdp_footprint_commutation_verification.json",
+    "WitnessedDifference.CancellationCertificate": "docs/wdp_cancellation_certificate_verification.json",
+    "WitnessedDifference.FamilyClosureNaturality": "docs/wdp_family_closure_naturality_verification.json",
+    "WitnessedDifference.FamilyEmbedding": "docs/wdp_family_embedding_verification.json",
+    "WitnessedDifference.NaturalSectionHolonomy": "docs/wdp_natural_section_holonomy_verification.json",
+    "WitnessedDifference.ChordSquareRepairPrice": "docs/wdp_chord_square_repair_price_verification.json",
+    "WitnessedDifference.RungRoundCounts": "docs/wdp_rung_round_counts_verification.json",
+    "WitnessedDifference.GenesisIsoTransport": "docs/wdp_genesis_iso_transport_verification.json",
+    "WitnessedDifference.StakeDemandInertia": "docs/wdp_stake_demand_inertia_verification.json",
+    "WitnessedDifference.TwoNessFloor": "docs/wdp_two_ness_floor_verification.json",
+    "WitnessedDifference.SeparationNeedsMention": "docs/wdp_separation_needs_mention_verification.json",
+    "WitnessedDifference.RungSuccessionCount": "docs/wdp_rung_succession_count_verification.json",
+    "WitnessedDifference.BinaryVisibility": "docs/wdp_binary_visibility_verification.json",
+    "WitnessedDifference.RungAutomorphismMeet": "docs/wdp_rung_automorphism_meet_verification.json",
+    "WitnessedDifference.LawfulDiagonal": "docs/wdp_lawful_diagonal_verification.json",
+    "InterpreterVerdict": "docs/interpreter_verdict_verification.json",
+    "WitnessedDifference.FeedbackRecordCost": "docs/wdp_feedback_record_cost_verification.json",
+    "WitnessedDifference.FeedbackRecordReach": "docs/wdp_feedback_record_reach_verification.json",
+    "WitnessedDifference.IdentificationUndo": "docs/wdp_identification_undo_verification.json",
+    "WitnessedDifference.CarryingMapObstruction": "docs/wdp_carrying_map_obstruction_verification.json",
+    "WitnessedDifference.FilledMarkCost": "docs/wdp_filled_mark_cost_verification.json",
+    "WitnessedDifference.AdditiveReachContainment": "docs/wdp_additive_reach_containment_verification.json",
 }
 
 

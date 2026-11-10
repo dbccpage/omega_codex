@@ -1,0 +1,124 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+  "source_sha256": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 32,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "isPair_iff": [
+      "propext"
+    ],
+    "asked_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_succ_none": [
+      "propext"
+    ],
+    "run_succ_some": [
+      "propext"
+    ],
+    "run_mono": [
+      "propext"
+    ],
+    "run_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_consistent": [
+      "propext"
+    ],
+    "run_congr": [
+      "propext"
+    ],
+    "merge_agrees": [
+      "propext",
+      "Quot.sound"
+    ],
+    "merge_merges": [],
+    "mem_allPairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_range_n": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allPairs_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allPairs_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_or_witness": [
+      "propext"
+    ],
+    "uncovered_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_acquisition_below_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_acquisition_in_fewer_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_acquisition_below_half_square": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transcripts_silent_below_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lower_bound_instance": [],
+    "run_scripted": [
+      "propext"
+    ],
+    "run_complete": [
+      "propext"
+    ],
+    "sameT_full": [
+      "propext",
+      "Quot.sound"
+    ],
+    "complete_table_acquires": [
+      "propext",
+      "Quot.sound"
+    ],
+    "acquisition_cost_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixed_family_cheap": [],
+    "acquires_implies_fixes": [
+      "propext"
+    ],
+    "empty_transcript_fixes_nothing": [],
+    "classes_two_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "promised_count_refuted": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

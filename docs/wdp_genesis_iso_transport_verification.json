@@ -1,0 +1,134 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/GenesisIsoTransport.lean",
+  "source_sha256": "10c11d548c4fc2e38974ab45d509bb670caa092ceadf504d91ab05783a96ee99",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 34,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "oneOrbit_iso": [
+      "propext"
+    ],
+    "reqMember_iso": [
+      "propext"
+    ],
+    "oneOrbit_symm": [
+      "propext"
+    ],
+    "oneOrbit_trans": [
+      "propext"
+    ],
+    "oneOrbit_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneOrbit_refl_needs_sorted": [
+      "propext"
+    ],
+    "carried_flip_iff": [
+      "propext"
+    ],
+    "demand_carried": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e1_carried": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e3_carried": [
+      "propext"
+    ],
+    "e4_carried": [
+      "propext"
+    ],
+    "e8_carried": [
+      "propext"
+    ],
+    "carried_e3_iff_e4": [
+      "propext"
+    ],
+    "e1_never_demands": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e1_flip_demands": [
+      "propext"
+    ],
+    "e8_quiet_without_reqs": [
+      "propext"
+    ],
+    "e3_e4_differ_on_collapsed_orbit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ruleReading_carried": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ruleReading_observables": [],
+    "readings_use_observables": [
+      "propext"
+    ],
+    "readings_cover_orbit_cells": [
+      "propext"
+    ],
+    "demand_of_readDemand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reqMember_iso_needs_admitted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reqMember_iso_needs_admitted_first": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneOrbit_iso_needs_admitted_first": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneOrbit_iso_needs_admitted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genL_replays": [
+      "propext"
+    ],
+    "genL_one_orbit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "genL_collapsed": [
+      "propext"
+    ],
+    "e4_demands_at_genL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e3_quiet_at_genL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e1_flip_demands_at_genL": [
+      "propext"
+    ],
+    "minima_differ_at_genL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allApart_demand_at_genL": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

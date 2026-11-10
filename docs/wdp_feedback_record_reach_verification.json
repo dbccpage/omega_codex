@@ -1,0 +1,117 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+  "source_sha256": "2c8e3a97175d4bcfd78e8691194292b3a2b4cf9b00d1dab7cef2e44cb19f75c6",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FeedbackRecordCost.lean": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 31,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "oneTerm16_mass": [],
+    "ara16_mass": [],
+    "oneTerm16_add": [],
+    "ara_remove": [],
+    "no_run_ara16_to_oneTerm16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "has_term_criterion_fails16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_way16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_eq_self": [],
+    "glue_fresh": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addTerm_identify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle2_term_route": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle2_assert": [
+      "propext"
+    ],
+    "cycle2_record": [
+      "propext"
+    ],
+    "cycle2_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle2_of_assertion": [
+      "propext"
+    ],
+    "cycles16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unbounded_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unbounded_assert": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ara16_cycles": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_remove_ne16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "term_cycle_route_needs_wf": [
+      "propext"
+    ],
+    "step16_n_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step16_from_empty": [],
+    "reach16_from_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_from_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_return_to_empty16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_cycle_at_empty16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ofSt_wf_iff": [],
+    "results_ninth_iff16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "results_pair16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "results_pair16_instance": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,79 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RungSuccessionCount.lean",
+  "source_sha256": "65afaa74905df4a1e9ab4b6da3a0abb7d5ba7e820e3f43e325761f43264a0302",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungRoundCounts.lean": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "changingCount_eq_size_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changes_eq_size_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changes_path_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changes_from_genesis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changeW_supply": [
+      "propext"
+    ],
+    "admittingCount_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changeW_le_admitting": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changes_le_admitting": [
+      "propext",
+      "Quot.sound"
+    ],
+    "changes_le_admitting_le_every": [
+      "propext",
+      "Quot.sound"
+    ],
+    "every_not_given_base": [
+      "propext"
+    ],
+    "admitting_not_given_base": [
+      "propext"
+    ],
+    "changing_not_of_regime": [
+      "propext"
+    ],
+    "no_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "law_fixture": [
+      "propext"
+    ],
+    "order_fixture": [
+      "propext"
+    ],
+    "no_return_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stutter_returns": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

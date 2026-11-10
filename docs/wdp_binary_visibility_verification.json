@@ -1,0 +1,109 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/BinaryVisibility.lean",
+  "source_sha256": "270c6bf0e1649f5af32b4ac3b35174f2111d4aefb897d019fd60609ca929d032",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 24,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "binary_getD": [
+      "propext"
+    ],
+    "slots_two_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx_binary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx_row": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx_column": [
+      "propext",
+      "Quot.sound"
+    ],
+    "visible_of_ctx": [
+      "propext",
+      "Quot.sound"
+    ],
+    "visible_of_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable_of_visible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable_iff_visible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed_iff_not_visible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iff_gap": [],
+    "rows_columns_of_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "visible_iff_rows_columns": [
+      "propext",
+      "Quot.sound"
+    ],
+    "A_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "A_separable_rev": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairRegime_binary": [
+      "propext"
+    ],
+    "bothLinks_separable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "everyPair_collapsed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "noPair_collapsed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witness_alone_invisible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unary_form_not_visible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ternary_form_not_visible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "visible_needs_admitted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "visible_needs_admitted_rev": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

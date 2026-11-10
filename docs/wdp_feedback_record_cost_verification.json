@@ -1,0 +1,186 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FeedbackRecordCost.lean",
+  "source_sha256": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04",
+  "direct_imports": {
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 56,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "reach16_trans": [],
+    "reach16_single": [],
+    "step16_proj": [],
+    "step16_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_proj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addStep_embed": [],
+    "addReach_embed": [],
+    "step_embed": [],
+    "rise16_step": [],
+    "fall16_step": [],
+    "step16_rise_or_fall": [],
+    "rise16_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fall16_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step16_potential_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_potential_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_potential_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "empty16_potential": [],
+    "run_length_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes16_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_record": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_by_additions": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fewest_changes16": [
+      "propext",
+      "Quot.sound"
+    ],
+    "result16_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachD_reach": [],
+    "reach_reachD": [],
+    "reachD_potential": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_fall_on_shortest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shortest_run_has_no_fall": [
+      "propext",
+      "Quot.sound"
+    ],
+    "leftOne_wf": [
+      "propext"
+    ],
+    "ara16_wf": [
+      "propext"
+    ],
+    "leftOne_potential": [],
+    "ara16_potential": [],
+    "leftOne_admit": [],
+    "admission_not_cheaper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ara16_even_runs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "potential_of_empty_record": [
+      "propext"
+    ],
+    "size_is_cost_iff_empty_record": [
+      "propext",
+      "Quot.sound"
+    ],
+    "size_not_cost_off_empty_record": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonwf_record_not_reached": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonwf_assertion_not_reached": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remove_admit_same": [
+      "propext"
+    ],
+    "remove_admit_other_not_start": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remove_admit_other_not_direct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "remove_admit_other_not_direct_after": [
+      "propext",
+      "Quot.sound"
+    ],
+    "other_direct_needs_membership": [
+      "propext"
+    ],
+    "map_partner_del": [
+      "propext"
+    ],
+    "swap_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swap_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ara16_swap_ne": [],
+    "potential_swap": [
+      "propext"
+    ],
+    "mass_swap": [
+      "propext"
+    ],
+    "exchange_symmetry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step16_mass_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach16_mass_le": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

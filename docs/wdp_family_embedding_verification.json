@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/FamilyEmbedding.lean",
+  "source_sha256": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "recast_rfl": [],
+    "mapPair_recast_val": [],
+    "embedIso_self": [],
+    "hnatural_of_natural": [],
+    "natural_of_hnatural": [],
+    "natural_section_iff_embed": [],
+    "one_object_section_iff": [],
+    "hom_cells": [],
+    "obstructed_no_section": [],
+    "obstructed_H_no_section": [],
+    "clean_natural": [],
+    "clean_has_section": [],
+    "clean_H_has_section": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

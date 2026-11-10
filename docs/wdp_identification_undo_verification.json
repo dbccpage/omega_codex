@@ -1,0 +1,130 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/IdentificationUndo.lean",
+  "source_sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
+  "direct_imports": {
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 33,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "swp_swp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "swp_lt": [],
+    "Renaming.refl": [],
+    "ndist_perm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ndist_map_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ndist_map_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ends_map": [],
+    "ends_perm": [],
+    "bare_iff_not_mem_ends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "glue_same": [
+      "propext"
+    ],
+    "backU_glue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "backV_glue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso_swp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso_backU": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_glue_back": [],
+    "undone_of_bare_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "undone_of_bare_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "undone_of_bare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "undoing_step_is_addTerm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bare_of_undone": [
+      "propext",
+      "Quot.sound"
+    ],
+    "undone_identify_iff_bare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_undo_gives_bare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addition_nothing_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "removal_clearable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "outcomes_exclusive_nl_cl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "outcomes_exclusive_cl_un": [],
+    "removal_only_clearable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "removal_needs_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_clearable_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_uncleared_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identify_same_needs_distinct": [
+      "propext"
+    ],
+    "twoEmpty_identify_restored": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoBetween_not_undone": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
