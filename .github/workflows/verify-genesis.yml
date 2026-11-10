@@ -105,14 +105,14 @@ jobs:
           use-github-cache: "false"
       - name: Check every theorem and its axiom dependencies
         run: |
-          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity LocalStrategyCapacity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer
+          lake build WitnessedDifference AdmissionReplay ProjectionObstruction OmegaCodex OccurrenceLadder RequirementChannel AdmissionAcyclicity LocalStrategyCapacity RuleCoverageBlindness Regime4Renaming HornSoundnessTransfer PricedObservation
           python3 - << 'PY'
           import json
           import sys
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 183, f"Expected 183 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 184, f"Expected 184 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -173,6 +173,12 @@ jobs:
           python3 -m unittest discover -s tests -p test_phase_multiplicity_mutations.py -v
           python3 -m unittest discover -s tests -p test_horn_soundness_transfer_mutations.py -v
           python3 -m unittest discover -s tests -p test_finite_commutator_trace_mutations.py -v
+      - name: Prove PricedObservation (Codex slice C) statement mutations fail and digests match
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_priced_observation_mutations.py -v
+          python3 scripts/priced_observation_digests.py --check
           python3 -m unittest discover -s tests -p test_wdp_batch9_12_observables_mutations.py -v
       - name: Check Omega admission replay against WDP histories
         run: |

@@ -21,7 +21,9 @@ defaultTargets = [
   "LocalStrategyCapacity",
   "RuleCoverageBlindness",
   "Regime4Renaming",
-  "HornSoundnessTransfer"
+  "HornSoundnessTransfer",
+  # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
+  "PricedObservation"
 ]
 
 [[lean_lib]]
@@ -310,4 +312,9 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "HornSoundnessTransfer"
+srcDir = "lean4"
+
+# Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
+[[lean_lib]]
+name = "PricedObservation"
 srcDir = "lean4"

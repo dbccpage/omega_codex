@@ -1,0 +1,332 @@
+{
+  "verified": true,
+  "source": "lean4/PricedObservation.lean",
+  "source_sha256": "4f97f7ac2c76776557ceb91d424c0b3abbd771e164ae919509a23f04b29dcd5b",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 99,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "fin_le_fin": [],
+    "le_inf": [],
+    "le_refl": [],
+    "le_trans": [],
+    "inf_le": [],
+    "natMax_le_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_natMax": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natMax_mem": [
+      "propext"
+    ],
+    "maxList_le_iff": [
+      "propext"
+    ],
+    "le_maxList": [
+      "propext"
+    ],
+    "maxList_ne_inf": [
+      "propext"
+    ],
+    "maxList_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minList_le": [
+      "propext"
+    ],
+    "minList_attained": [],
+    "minList_eq_inf": [
+      "propext"
+    ],
+    "exists_of_all_false": [],
+    "mem_states": [
+      "propext"
+    ],
+    "mem_shelf": [
+      "propext"
+    ],
+    "qconst_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_qconst_ne_nil": [],
+    "mem_branch": [
+      "propext"
+    ],
+    "splits_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "branch_shorter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "branch_eq_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sufficient_iff_hits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sufficientB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sufficient_congr": [],
+    "mem_members": [
+      "propext"
+    ],
+    "members_members": [
+      "propext"
+    ],
+    "cost_members": [
+      "propext"
+    ],
+    "filter_mem_subsets": [
+      "propext",
+      "Quot.sound"
+    ],
+    "members_mem_subsets": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixed_infeasible_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "badPair_iff_separators_nil": [
+      "propext"
+    ],
+    "fixedRow_suff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixedOpt_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixedOpt_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixedOpt_eq_inf_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixedOpt_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "option_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Vf_stable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "V_bellman": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bellman_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "V_of_qconst": [
+      "propext",
+      "Quot.sound"
+    ],
+    "V_of_not_qconst": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natMax_map_add_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wc_ask": [],
+    "wc_branch_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "V_le_wc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "correct_confuses": [
+      "propext"
+    ],
+    "wc_leaf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optTree_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optimalTree_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "V_eq_fin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "V_eq_inf_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_fiber": [
+      "propext"
+    ],
+    "adaptiveOpt_empty": [
+      "propext"
+    ],
+    "adaptiveOpt_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optimalStrategy_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adaptiveOpt_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pathCost_seqTree": [],
+    "correct_seqTree": [
+      "propext"
+    ],
+    "adaptiveOpt_le_fixedOpt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "feasibility_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strategy_exists_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cost.scale_addNat": [],
+    "maxList_scale": [
+      "propext"
+    ],
+    "minList_scale": [
+      "propext"
+    ],
+    "sumPrice_scale": [],
+    "cost_scale": [
+      "propext"
+    ],
+    "sufficient_scale": [],
+    "fixedOpt_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maxList_map_scale": [
+      "propext"
+    ],
+    "option_scale": [
+      "propext"
+    ],
+    "Vf_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "V_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pathCost_scale": [],
+    "natMax_map_mul": [
+      "propext"
+    ],
+    "wc_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "correct_scale": [],
+    "adaptiveOpt_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strategyCost_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Cost.scale_inj": [],
+    "optimalSuite_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_le_scale_iff": [
+      "propext"
+    ],
+    "optimalStrategy_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pick_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optTree_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optimalTree_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_rational_prices": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixedTable_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bellmanTable_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pick_spec": [
+      "propext"
+    ],
+    "fourState_fixed": [
+      "propext"
+    ],
+    "fourState_adaptive": [
+      "propext"
+    ],
+    "fourState_first": [
+      "propext"
+    ],
+    "fano_fixed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "submitted_badPair": [
+      "propext"
+    ],
+    "submitted_infeasible": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
