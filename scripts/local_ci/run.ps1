@@ -45,8 +45,8 @@ function Invoke-Ci([string]$image, [string[]]$ciArgs) {
     --mount "type=bind,src=$repo,dst=/src,readonly" `
     --mount "type=volume,src=omega-ci-work,dst=/work" `
     --mount "type=bind,src=$out,dst=/out" `
-    "omega-ci:$image" @ciArgs
-  return $LASTEXITCODE
+    "omega-ci:$image" @ciArgs | Out-Host   # stream output; keep the return value a single exit code
+  return [int]$LASTEXITCODE
 }
 
 $sha = (git rev-parse $Ref).Trim()
