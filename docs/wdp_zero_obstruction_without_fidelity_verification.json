@@ -1,0 +1,94 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean",
+  "source_sha256": "dcede026364b0ff09f7e376bbcc564b0ea45275cd7e1a9bdf82338c64de806c3",
+  "direct_imports": {
+    "lean4/WitnessedDifference/BalancePreservingEdits.lean": "58422bbdf911c97cac614117d023cdf1f03148fbadf1faef7bc671debbd2c205",
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
+    "lean4/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/BalancePreservingEdits.lean": "58422bbdf911c97cac614117d023cdf1f03148fbadf1faef7bc671debbd2c205",
+    "lean4/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12",
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "phi1_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_gauge_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hol_le_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_hol_le_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual_tight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_is_min": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_zero_iff_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admission_blind": [],
+    "phi1_zero_table": [],
+    "zero_cut_admitted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_cut_faithful_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi1_closeOnUnshared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "faithful_zero_repair_exists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "incomplete_refused": [],
+    "ground_phi1": [],
+    "faithful_fixture": [],
+    "zeroed_fixture": [],
+    "incomplete_fixture": [],
+    "fidelity_not_function_of_phi1": [],
+    "admission_needs_same_completeness": [],
+    "admission_needs_same_phi1": [],
+    "zero_fill_loses_fidelity": [],
+    "refusal_needs_incomplete": [],
+    "keeps_phi1_needs_fidelity": [],
+    "all_shared_keeps_phi1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_shared_no_zero_repair": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

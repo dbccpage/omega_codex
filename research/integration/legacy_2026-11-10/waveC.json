@@ -1,0 +1,3322 @@
+[
+ {
+  "id": "C01",
+  "title": "Group-record plaquette holonomy: identity links, reversal, basepoint shift, gauge conjugation; Q8 and S3 torus seam flat iff ab=ba; S3 sign-blind and product-order countermodels",
+  "priority": "high",
+  "depends_on": "none (cite SU2Curvature, DER-132 walks)",
+  "targets": [
+   "lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean"
+  ],
+  "dedupe": "No group-generic plaquette holonomy on main: SU2Curvature (TFQ-0683) is quaternion trace only; NaturalSectionHolonomy (DER-132) has walks and invertible transports but no conjugation of a closed product and no seam fixture.",
+  "unit_slices": [
+   {
+    "ref": "PFP-26#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Generic-group plaquette holonomy and torus seam fixture",
+    "goal": "Core Lean over a group record: identity links give identity, reversal inverts, basepoint shift and gauge conjugate; decided Q8 3x4 torus seam flat iff ab=ba; skip-is-not-flatness witness.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean",
+     "docs/group_plaquette_holonomy_verification.json",
+     "dag node extending TFQ-0683"
+    ],
+    "dag_attach": [
+     "TFQ-0683"
+    ],
+    "depends_on_omega": [
+     "ProjectionObstruction.Curvature.SU2Curvature"
+    ],
+    "est_decls": 10,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-25#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Finite nonabelian lattice holonomy: gauge conjugation and torus seam flatness",
+    "goal": "Core Lean: table group on Fin n, path product, gauge conjugation of closed-path product, reversal inverse, identity-link lemma, S3/Q8 seam family flat iff ab=ba by decide.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/FiniteLatticeHolonomy.lean",
+     "docs/finite_lattice_holonomy_verification.json",
+     "dag node addition attached to TFQ-0683"
+    ],
+    "dag_attach": [
+     "TFQ-0683",
+     "IMG-07"
+    ],
+    "depends_on_omega": [
+     "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean (cross-reference only; module self-contained)"
+    ],
+    "est_decls": 14,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-44#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "S3 sign-blind plaquette and product-order countermodels",
+    "goal": "Core Lean over an S3 table on Fin 6: a 3-cycle holonomy has sign +1 but is not e; abcd=e with dcba!=e; all by decide. State task (flatness test), class (abelian readouts), cost (none).",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/ProjectionObstruction/Curvature/S3PlaquetteCountermodels.lean",
+     "docs/projection_obstruction_s3_plaquette_verification.json"
+    ],
+    "dag_attach": [
+     "IMG-07"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 7,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-26#3",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Exhaustive seam census check",
+    "goal": "Exact script: all 36 S3 and 64 Q8 seam pairs on the 3x4 torus; confirm 58 flat (2 trivial), 42 non-flat, and that non-flat product is the commutator.",
+    "kind": "check_script",
+    "target_paths": [
+     "research/checks/torus_seam_census.py"
+    ],
+    "dag_attach": [
+     "TFQ-0683"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 0,
+    "value": "low"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-26/plaquette-identity-links",
+    "source": "PFP@8050c66:papers/pfp/010_pfp_holonomy_checks_and_model_pilots/lean4/LatticeDecimation.lean:identity_links_give_identity_product",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "SymbolGame010.identity_links_give_identity_product: for a DiscreteGroup record, links e0=e1=e2=e3=one give e0 e1 e2^-1 e3^-1 = one.",
+    "admissions": [
+     "group supplied as a structure with law fields",
+     "Lean 4.34 rc; no axioms"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:flatness_of_one (quaternion carrier only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-26/plaquette-reversal-and-basepoint",
+    "source": "PFP@8050c66:papers/pfp/010_pfp_holonomy_checks_and_model_pilots/code/tests/test_holonomy_checker.py:test_orientation_reversal_inverts_plaquette_holonomy",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Reversing a plaquette inverts its product; changing the start vertex conjugates it; in S3 and Q8 some products differ from their inverses.",
+    "admissions": [
+     "S3, Q8 tables supplied and validated",
+     "rerun here: 15 of 18 tests pass, 3 parametrised not run"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-26/gauge-conjugates-plaquette",
+    "source": "PFP@8050c66:papers/pfp/010_pfp_holonomy_checks_and_model_pilots/code/tests/test_holonomy_checker.py:test_gauge_transformation_conjugates_plaquette_holonomy",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "A gauge transformation U'_uv = g_u U_uv g_v^-1 conjugates each plaquette product by g at the plaquette's first vertex.",
+    "admissions": [
+     "finite lattice, chosen group tables"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:gauge_conjugation_re, curvature_gauge_invariance (trace only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-26/torus-seam-flat-iff-commute",
+    "source": "PFP@8050c66:papers/pfp/010_pfp_holonomy_checks_and_model_pilots/code/tests/test_holonomy_checker.py:test_flat_cycle_holonomies_commute_on_every_seam_pair; tools/study_capstone.py",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "On the 3x4 torus with seam links a,b: flat iff ab=ba; the non-flat plaquette is b a b^-1 a^-1; all 36 S3 and 64 Q8 pairs give 58 flat (2 trivial) and 42 non-flat.",
+    "admissions": [
+     "seam construction fixed",
+     "58 = 6*3 + 8*5 commuting pairs, consistent with class counts"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-26/skip-does-not-certify-flatness",
+    "source": "PFP@8050c66:papers/pfp/010_pfp_holonomy_checks_and_model_pilots/paper.md:Sec 2.3; code/tests/test_holonomy_checker.py:test_identity_skipping_never_changes_the_result",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "Skipping identity-link plaquettes never changes the verdict; a pure gauge with g_u != g_v leaves no skippable plaquette (base_02: 28/31 non-identity links, gauge-trivial).",
+    "admissions": [
+     "retained C017 case base_02"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-26/flat-torus-gauge-trivial-iff",
+    "source": "PFP@8050c66:papers/pfp/010_pfp_holonomy_checks_and_model_pilots/paper.md:Sec 2.1 (PFP10-07)",
+    "kind": "claim",
+    "status": "prose_only",
+    "statement": "Standard fact: a flat connection on an open lattice is gauge-trivial; on the torus A,B commute and the connection is gauge-trivial iff A=B=e.",
+    "admissions": [
+     "cited references; checked only on the seam families"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-25/p010-group-tables-s3-q8",
+    "source": "PFP@8050c66:papers/pfp/publication/010/claim_ledger.source.md:PFP10-01,PFP10-02",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Package S3 and Q8 tables satisfy the group axioms, are nonabelian of orders 6 and 8, Q8 has a unique element of order 2; non-group tables are refused.",
+    "admissions": [
+     "integer unit quaternions",
+     "full table supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:non_abelian_witness, commutator_is_neg_one"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-25/p010-plaquette-gauge-conjugation",
+    "source": "PFP@8050c66:papers/pfp/publication/010/source.md:Section 2.1",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "For any group G, gauge U'_uv=g_u U_uv g_v^-1 sends a closed-path product hol to g_v0 hol g_v0^-1; reversal inverts hol; changing start vertex conjugates by U_v0v1^-1.",
+    "admissions": [
+     "G a group, links with U_vu=U_uv^-1"
+    ],
+    "omega_counterpart": "add education/3_minimal_symbol_systems/lean4/MssnSimplicialGauge.lean:GroupCarrier, pure_gauge_triangle_is_identity (generic group, triangle, pure gauge only; education, not core)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Nonabelian GroupCarrier record and pure-gauge triangle cancellation already exist outside lean4/ core; conjugation law over paths still missing, so INTEGRATE_LEAN stands."
+     }
+    ]
+   },
+   {
+    "id": "PFP-25/p010-torus-seam-flat-iff-commute",
+    "source": "PFP@8050c66:papers/pfp/publication/010/claim_ledger.source.md:PFP10-12",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "3x4 torus, seam links a (columns) and b (rows), others e: flat iff ab=ba; flat cycle products are (a,b); the one nonflat plaquette has product b a b^-1 a^-1. Exhaustive on S3xS3, Q8xQ8.",
+    "admissions": [
+     "L,M>=3",
+     "seam family only"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "TFQ-0683; IMG-07"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-25/p010-identity-links-lemma",
+    "source": "PFP@8050c66:papers/pfp/publication/010/source.md:Section 2.3",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "identity_links_give_identity_product: four identity links give identity plaquette product; skipping such plaquettes never changes the verdict but cannot show flatness.",
+    "admissions": [
+     "identity law and e^-1=e only"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-25/p010-single-link-two-plaquettes",
+    "source": "PFP@8050c66:papers/pfp/publication/010/claim_ledger.source.md:PFP10-08..PFP10-10",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "A single non-identity interior link gives NOT_FLAT with exactly two nonflat plaquettes; trivial and pure-gauge connections are FLAT_TRIVIAL even with no identity plaquette.",
+    "admissions": [
+     "S3, Q8"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-44/c017-s3-sign-blind-and-order-reversal",
+    "source": "PFP@8050c66:judge_packet/cases/poisoned/pois_09.json (pois_09_s3_commutator_trap_periodic); CHALLENGE.md:15,31",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "S3: a plaquette holonomy that is a 3-cycle has sign +1 yet is not e, so a sign/determinant flatness test is unsound; and a*b*c*d=e does not imply d*c*b*a=e (e.g. a=s,b=r,c=e).",
+    "admissions": [
+     "S3 as Fin 6 multiplication table",
+     "abelian invariant chosen: sign"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": "IMG-07 (non-abelian gauge groupoids, IMAGINED)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "source",
+      "evidence": "pois_01 is pois_01_inv_mismatch_S3; the s3 commutator trap is pois_09."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-26#0",
+    "keep": true,
+    "note": "No Omega counterpart: SU2Curvature is Quat-only, AmplitudeBridge.holonomy_gauge_invariant is abelian U(1). Path free. Use NEW-A01 placeholder; keep PFP10-07 as prose scope, not proved; base_02 skip witness is S3."
+   },
+   {
+    "ref": "PFP-25#0",
+    "keep": false,
+    "note": "Same 010 package and same scope as PFP-26 'Generic-group plaquette holonomy and torus seam fixture' (other target path); conjugation overlaps PFP-31/36 walk covariance. Merge into PFP-26; IMG-07 not discharged."
+   },
+   {
+    "ref": "PFP-44#1",
+    "keep": true,
+    "note": "Claims check (a=s,b=r,c=e gives dcba=r). No S3 holonomy in Omega. IMG-07 is U(1)/SU(2)/SU(3) lattice gauge, not 'nonabelian gauge groupoids'; attach is loose. Paths free."
+   },
+   {
+    "ref": "PFP-26#3",
+    "keep": true,
+    "note": "Low value: duplicates PFP test_flat_cycle_holonomies_commute_on_every_seam_pair (rerun: passes). Counts verified: 6*3+8*5=58, 2 trivial, 42 non-flat. Worth it only for the S3 half the Q8 Lean fixture lacks."
+   }
+  ]
+ },
+ {
+  "id": "C02",
+  "title": "Nonabelian walk transport covariance: regauged walk composite equals g_first^-1 . composite . g_last; one-end-change fixture on Fin 3",
+  "priority": "high",
+  "depends_on": "none; build on NaturalSectionHolonomy.Walk (DER-132) if it fits, otherwise self-contained",
+  "targets": [
+   "lean4/WitnessedDifference/WalkTransportCovariance.lean"
+  ],
+  "dedupe": "DER-132 has transport_append and reverse laws but no regauging covariance; check first that the statement is not a one-line corollary of transport_of_natural, and if it is, cite it and drop the slice.",
+  "unit_slices": [
+   {
+    "ref": "PFP-31#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Nonabelian walk transport covariance",
+    "goal": "Prove for transports t: arrow -> (L -> L) and a change g with two-sided inverses that the regauged walk composite is g_first^-1 then composite then g_last; add a one-end-change countermodel on Fin 3.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+     "docs/walk_transport_covariance_verification.json",
+     "dag node DER-95 (proposed)"
+    ],
+    "dag_attach": [
+     "DER-15",
+     "DER-64"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 9,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-36#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Nonabelian walk transport covariance",
+    "goal": "Core-Lean lemma: for permutation transports on Fin n, regauging each link as g_src^-1 t g_tgt sends a walk composite c to g_first^-1 c g_last, by induction on the walk. Same slice as PFP-31.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+     "docs/walk_transport_covariance_verification.json"
+    ],
+    "dag_attach": [
+     "DER-15"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/AmplitudeBridge.lean"
+    ],
+    "est_decls": 8,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-31/walk-transport-covariance",
+    "source": "PFP@8050c66:walk_transport/lean/WalkTransport.lean:pos_covariance (covariance is a Bool decider def)",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Regauging each permutation transport as g_src^-1 then t then g_tgt moves a walk's composite to g_first^-1 then composite then g_last; checked on a 3-label triangle fixture only.",
+    "admissions": [
+     "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+     "labels Fin 3 as List Nat permutations",
+     "no general theorem: covariance decided per fixture"
+    ],
+    "omega_counterpart": "lean_decl lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:curvature_gauge_invariance (TFQ-0683)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega already has a nonabelian gauge law: quaternion conjugation keeps plaquette Re. It covers one loop, not walk-end covariance. INTEGRATE_LEAN stands; 'Int-only' is wrong."
+     },
+     {
+      "field": "source",
+      "evidence": "WalkTransport.lean:42 'def covariance ... : Bool'; the theorem is pos_covariance at line 179, by decide on the fixture."
+     }
+    ]
+   },
+   {
+    "id": "PFP-31/one-end-relabel-not-gauge",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/walk_relabels/RESTATEMENT.md; walk_transport/RESTATEMENT.md",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "A label change applied at one end of a link only is refused; walk_relabels' instance: convention_price's first moving assignment on the occupancy-3 square moves the member's section class.",
+    "admissions": [
+     "census member from sign_slice and convention_price replayed from the pinned 19L57G1 tree",
+     "six labels = rank orderings"
+    ],
+    "omega_counterpart": "none (cite L57-research-03 in reason only)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Registry L57-research-03/slot-group-sections has omega kind none, verdict INTEGRATE_DOC; no Omega file has it. The mapper's own slice 1 ports it as the Fin 3 countermodel."
+     },
+     {
+      "field": "omega_counterpart",
+      "evidence": "A registry row is a legacy mapping, not an Omega counterpart; grep of lean4/dag/docs for slot_group_sections / edge-end relabel finds nothing."
+     }
+    ]
+   },
+   {
+    "id": "PFP-36/walk-transport-covariance",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_research/level_engine/payload/walk_transport/spec.py; pfp/infrastructure/tower_research/level_engine/payload/walk_transport/RESTATEMENT.md",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "Regauging each permutation transport as g_src^-1 then t then g_tgt moves a walk's composite to g_first^-1 then composite then g_last; checked on a 3-label triangle fixture only.",
+    "admissions": [
+     "Lean certificate text is generated by shared.render but no .lean file is committed in this copy",
+     "labels Fin 3 as List Nat permutations",
+     "no general theorem: covariance decided per fixture"
+    ],
+    "omega_counterpart": "lean_decl lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:curvature_gauge_invariance (single loop, nonabelian)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "SU2Curvature.lean:155 has quaternion conjugation invariance, so 'Int-only' is wrong. It covers one plaquette, not walk-end covariance. INTEGRATE_LEAN stands."
+     }
+    ]
+   },
+   {
+    "id": "PFP-36/one-end-relabel-not-gauge",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_research/level_engine/payload/walk_relabels/spec.py; pfp/infrastructure/tower_research/level_engine/payload/walk_relabels/RESTATEMENT.md",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "A label change applied at one end of a link only is refused; walk_relabels' instance: convention_price's first moving assignment on the occupancy-3 square moves the member's section class.",
+    "admissions": [
+     "census member from sign_slice and convention_price replayed from the pinned 19L57G1 tree",
+     "six labels = rank orderings"
+    ],
+    "omega_counterpart": "none (cite L57-research-03 in reason only)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Registry L57-research-03/slot-group-sections has omega kind none and verdict INTEGRATE_DOC; no Omega lean4/dag file has it. The mapper's slice 2 lists it, so it is not a duplicate. Same fix as PFP-31."
+     },
+     {
+      "field": "omega_counterpart",
+      "evidence": "A registry row is a legacy mapping, not an Omega counterpart. Its own omega field is {kind: none}."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-31#0",
+    "keep": true,
+    "note": "Real gap. target_paths says 'dag node DER-95 (proposed)', which breaks the DAG id rule: use NEW-A01. Also cite TFQ-0683 SU2Curvature, which has single-loop nonabelian gauge invariance. No path collision."
+   },
+   {
+    "ref": "PFP-36#1",
+    "keep": true,
+    "note": "Real gap, no collision. Cite SU2Curvature:curvature_gauge_invariance (single-loop nonabelian), not 'Int-only'. Same slice as PFP-31, so do not duplicate it. Mark the one-end countermodel as a fixture, not a general result."
+   }
+  ]
+ },
+ {
+  "id": "C03",
+  "title": "Discrete Hodge split on finite 2-complexes: adjointness of d0/d1 sums, pairwise orthogonality of d0 p, h, d1^T q; filled triangle Laplacian 3*id (Int scaled by 3); two-hole fixture with b1=2 by an explicit rank certificate",
+  "priority": "high",
+  "depends_on": "none",
+  "targets": [
+   "lean4/WitnessedDifference/DiscreteHodgeSplit.lean"
+  ],
+  "dedupe": "No Hodge, Laplacian or harmonic orthogonality on main (grep). Inner product is an admission; Q fixtures are scaled to Int.",
+  "unit_slices": [
+   {
+    "ref": "PFP-27#5",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Core-only filled-triangle Hodge decomposition",
+    "goal": "Over Int scaled by 3: Laplacian on C^1 of the filled triangle is 3*id, 3g = d alpha + delta beta, components orthogonal, harmonic part zero.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/TriangleHodge.lean"
+    ],
+    "dag_attach": [
+     "TFQ-0692"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.GenesisIncidence"
+    ],
+    "est_decls": 7,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-41#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Filled-triangle discrete Hodge decomposition, core-only",
+    "goal": "Reconstruct Qddc.lean without Mathlib over Int scaled by 3: Laplacian=3 id, 3g = d0 delta1 g + delta2 d1 g, orthogonality, uniqueness.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/TriangleHodge.lean"
+    ],
+    "dag_attach": [
+     "DER-51"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/Obstruction.lean"
+    ],
+    "est_decls": 8,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-31#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Three-way split orthogonality on a finite 2-complex",
+    "goal": "Over Int vectors on finite index sets, prove adjointness of d0/d1 sums and that d0 p, h, d1^T q are pairwise orthogonal when d1 d0=0, d0^T h=0, d1 h=0; instantiate on the two-triangle fixture.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ThreeWaySplitOrthogonality.lean",
+     "docs/three_way_split_orthogonality_verification.json"
+    ],
+    "dag_attach": [
+     "DER-30",
+     "DER-51"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 10,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-36#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Three-way split orthogonality on a finite 2-complex",
+    "goal": "Prove in core Lean over Int/Rat lists: if d1 d0=0, d0^T h=0 and d1 h=0 then d0 p, h, d1^T q are pairwise orthogonal; plus the PFP fixture as a decide example. Same slice as PFP-31.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ThreeWaySplitOrthogonality.lean",
+     "docs/three_way_split_orthogonality_verification.json",
+     "dag node addition (DER) next to DER-91"
+    ],
+    "dag_attach": [
+     "DER-91"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean"
+    ],
+    "est_decls": 10,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-51#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Two-hole discrete Hodge split certificate",
+    "goal": "Core-Lean decide proof that, for V=6, E=9, faces (012),(234), 2f = d0(2p) + d1^T(2q) + 2h with d0^T h=0, d1 h=0, pairwise orthogonal parts, d1 d0=0, and b1=2 by rank.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/HodgeSplitCertificate.lean",
+     "docs/hodge_split_certificate_verification.json",
+     "dag node addition DER-xx attached to TFQ-0546"
+    ],
+    "dag_attach": [
+     "TFQ-0546",
+     "TFQ-0548",
+     "TFQ-0692"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/GenesisIncidence.lean (optional, for the triangle conventions)"
+    ],
+    "est_decls": 12,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-27/qddc-filled-triangle-hodge",
+    "source": "PFP@8050c66:pfp/documentation/qddc_finite_calculus.md:§Carrier; pfp/formal/qddc/Qddc.lean",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Filled triangle C^1 over Q: Laplacian=3*id; g=d alpha+delta beta, harmonic part 0, orthogonal, unique (laplacian_triangle, hodge_reconstruction, harmonic_vanishes, hodge_components_unique).",
+    "admissions": [
+     "Mathlib v4.34.0, Q coefficients",
+     "filled triangle only",
+     "Euclidean inner product declared"
+    ],
+    "omega_counterpart": "GenesisIncidence.lean:filled_rational_betti; archival copy research/recovered_sources/external_sources/anomalon/lean4/pfp/Qddc.lean (Mathlib, not integrated)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Byte copy of laplacian_triangle/hodge_reconstruction/hodge_orthogonal sits in research archive; archival presence is not integration, verdict stays INTEGRATE_LEAN"
+     }
+    ]
+   },
+   {
+    "id": "PFP-41/qddc-filled-triangle-hodge",
+    "source": "PFP@8050c66:pfp/formal/qddc/Qddc.lean:hodge_reconstruction, laplacian_triangle, hodge_orthogonal, harmonic_vanishes, hodge_components_unique",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On the filled oriented triangle over Q, Laplacian = 3*id on C1 and g = d0(delta1 g/3) + delta2(d1 g/3) + 0, orthogonal, with unique components (harmonic part vanishes).",
+    "admissions": [
+     "carrier 3 vertices/3 edges/1 face",
+     "Euclidean star (unit inner product)",
+     "Mathlib tactics abel/ring/linarith"
+    ],
+    "omega_counterpart": "GenesisIncidence.lean:filled_rational_betti (Betti only); Mathlib archive copy research/recovered_sources/external_sources/anomalon/lean4/pfp/Qddc.lean, not integrated",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Matches PFP-27 verify. No Hodge or Laplacian decl in lean4/. Archive presence is not integration, so the verdict stays INTEGRATE_LEAN."
+     }
+    ]
+   },
+   {
+    "id": "PFP-41/qddc-d-squared-zero",
+    "source": "PFP@8050c66:pfp/formal/qddc/Qddc.lean:d_squared_zero, delta_squared_zero",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "d1 (d0 f) = 0 and delta1 (delta2 h) = 0 on the triangle for any additive coefficient group.",
+    "admissions": [
+     "AddCommGroup coefficients",
+     "Mathlib abel"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/Obstruction.lean:tri_d1_d0"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Omega tri_d1_d0 is Int-only and d-side only; no delta1 (delta2 h) = 0 and no generic coefficient group in Omega. Fold into the Hodge slice instead of claiming a duplicate."
+     }
+    ]
+   },
+   {
+    "id": "PFP-31/three-way-split",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/three_way_split/lean/ThreeWaySplit.lean:pos_rims_close,pos_balanced,pos_rebuilds",
+    "kind": "check",
+    "status": "lean_proved",
+    "statement": "A 0/1 side load on a 2-complex splits as d0 p + h + d1^T q with d1 d0=0, d0^T h=0, d1 h=0, parts recomputed from incidence; checked on one fixture complex.",
+    "admissions": [
+     "each theorem restates a Python fixture verdict, re-decided by decide on supplied tables",
+     "complex, levels p, balanced part h and rim weights q all supplied",
+     "existence/uniqueness of the split not claimed"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "education/3_minimal_symbol_systems/levels/level_18_discrete_hodge_decomposition.md"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-31/three-way-orthogonality-unchecked",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/three_way_split/spec.py:module docstring",
+    "kind": "audit",
+    "status": "prose_only",
+    "statement": "Spec and restatement say the three parts are then pairwise orthogonal; no clause or Lean theorem checks or proves it.",
+    "admissions": [
+     "follows from d1 d0=0 and balance by adjointness, but is asserted only"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-36/three-way-split",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_research/level_engine/payload/three_way_split/spec.py; pfp/infrastructure/tower_research/level_engine/payload/three_way_split/RESTATEMENT.md",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "A 0/1 side load on a 2-complex splits as d0 p + h + d1^T q with d1 d0=0, d0^T h=0, d1 h=0, parts recomputed from incidence; checked on one fixture complex.",
+    "admissions": [
+     "Lean certificate text is generated by shared.render but no .lean file is committed in this copy",
+     "complex, levels p, balanced part h and rim weights q all supplied",
+     "existence/uniqueness of the split not claimed"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "education/3_minimal_symbol_systems/levels/level_18_discrete_hodge_decomposition.md"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-36/three-way-orthogonality-unchecked",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_research/level_engine/payload/three_way_split/spec.py:module docstring; three_way_split/RESTATEMENT.md:22",
+    "kind": "audit",
+    "status": "prose_only",
+    "statement": "Spec and restatement say the three parts are then pairwise orthogonal; no clause or Lean theorem checks or proves it.",
+    "admissions": [
+     "follows from d1 d0=0 and balance by adjointness, but is asserted only"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-51/hodge-split-two-hole",
+    "source": "PFP@8050c66:workflows/tasks/calibration_task_bank/tasks/hodge_split/check.py:reference",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Complex: V=6, E=9, faces (012),(234), so b0=1, b1=2, chi=-1. f=[3,-1,2,0,4,1,-2,5,1] splits uniquely as d0p + d1^T q + h with p=(0,3,2,1/2,9/2,4), curl=(0,0,0,1,1,-1,0,0,0), h=(0,0,0,1/2,-1,-1/2,-3/2,3/2,0), |h|^2=6.",
+    "admissions": [
+     "standard edge inner product (unweighted)",
+     "p(0)=0 normalization",
+     "orientation by vertex order"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "TFQ-0546 (exact sequence H1->Q1); lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-51/hodge-small-complexes",
+    "source": "PFP@8050c66:workflows/tasks/hodge_decomposition/run.py:exercise_report (P11.1-P11.3)",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "d1 d0 = 0 on the 2-simplex. On the hollow triangle the cycle (1,1,-1) has zero 1-Laplacian, so it is harmonic. On a filled triangle disjoint from a hollow one, [1,3,2,1,-1,1] has zero coexact part.",
+    "admissions": [
+     "unweighted Laplacian",
+     "continuum imports refused (ref<4>)"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WdpBatch5.lean:boundary_leakage_ne_quotient_on_harmonic_cycle"
+    },
+    "verdict": "REFERENCE",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-27#5",
+    "keep": true,
+    "note": "Path free. Source copy already archived at research/.../anomalon/lean4/pfp/Qddc.lean (Mathlib); reconstruct core-only over Int scaled by 3 and cite PFP 8050c66, not the archive as integrated."
+   },
+   {
+    "ref": "PFP-41#1",
+    "keep": true,
+    "note": "The path is free. This is the same slice as PFP-27's, so merge them into one PR. Include delta1 (delta2 h) = 0 over Int. The source is Mathlib and has no build receipt; cite PFP 8050c66, not the archive copy."
+   },
+   {
+    "ref": "PFP-31#1",
+    "keep": true,
+    "note": "No Omega Hodge orthogonality (only WdpBatch5 harmonic cycle, Cayley orthogonality). The legacy fixture is over ExactRat QN, so an Int module needs a scaled fixture. No collision."
+   },
+   {
+    "ref": "PFP-36#0",
+    "keep": true,
+    "note": "Real gap: no Hodge orthogonality in Omega lean4 and no collision. This is the same slice as PFP-31's, so do it once, citing the v1 copy. The fixture is over Q, so an Int module needs scaling. Use a NEW-A placeholder for the DAG node."
+   },
+   {
+    "ref": "PFP-51#0",
+    "keep": true,
+    "note": "Numbers rechecked (p,curl,h,|h|^2=6,b1=2). No core counterpart; target paths free. Replace 'DER-xx' with NEW-A01. b1=2 needs an explicit rank certificate, not decide on rank. State inner product as admission."
+   }
+  ]
+ },
+ {
+  "id": "C04",
+  "title": "CHSH repair floor in core Int: finite mixtures of the 16 local assignments stay in [-2,2]; |S|-2 <= 8*TV(p,l) for every local l; uncertainty exclusion; isotropic v=3/4 matched certificate",
+  "priority": "high",
+  "depends_on": "none (reuse EmpiricalModel TFQ-0690, EmpiricalRepair)",
+  "targets": [
+   "lean4/WitnessedDifference/ChshRepairFloor.lean"
+  ],
+  "dedupe": "TFQ-0690 has the algebraic CHSH separation only; no total-variation floor. Nat weights over a common denominator D.",
+  "unit_slices": [
+   {
+    "ref": "CW-03#0",
+    "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+    "title": "Bell CHSH repair floor with uncertainty margin (core Int)",
+    "goal": "Core-only CHSH over 16 assignments: finite List mixtures stay in [-2,2], |S|-2 <= 8*TV(p,l) for local l, uncertainty exclusion, and the isotropic v=3/4 matched certificate.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/BellRepairFloor.lean",
+     "docs/wdp_bell_repair_floor_verification.json",
+     "dag node NEW-A01 (DERIVED)"
+    ],
+    "dag_attach": [
+     "TFQ-0690",
+     "TFQ-0596"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.EmpiricalModel",
+     "WitnessedDifference.EmpiricalRepair"
+    ],
+    "est_decls": 14,
+    "value": "high"
+   }
+  ],
+  "results": [
+   {
+    "id": "CW-03/positive-extension-iff-local",
+    "source": "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean:positive_extension_iff_local; Averaging.lean:positive_extension_iff_averaged",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A finite Bell behavior has a positive (nonnegative, normalized) extension over global response assignments iff it has a finite stochastic local model (finite Fine theorem).",
+    "admissions": [
+     "finite setting/outcome types",
+     "setting-independent weights",
+     "Mathlib (vendored), Real, Classical.choice"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:isGlobalSection_iff (4-weight CHSH normalisation only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "CW-03/chsh-tv-repair-floor",
+    "source": "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean:chsh_repair_lower_bound, score_lipschitz, signed_chsh_bound",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For any positive local extension l and table p, max(0,|S(p)|-2)/8 <= uniform-setting TV(p,l); signed tables satisfy the same score-Lipschitz bound.",
+    "admissions": [
+     "uniform setting weights 1/4",
+     "TV with 1/2 factor (dual norm gives 8)",
+     "Mathlib (vendored), Real, Classical.choice"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/ToleranceAdapter.lean:l1_repair (Dist4 marginal repair, different object)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "CW-03/uncertainty-excludes-extension",
+    "source": "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean:uncertainty_excludes_extension, uncertain_repair_lower_bound",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If TV(observed,actual)<=eps and 2+8*eps<|S(observed)|, the actual table has no positive local extension.",
+    "admissions": [
+     "supplied TV uncertainty enclosure eps",
+     "Mathlib (vendored), Real, Classical.choice"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "CW-03/isotropic-exact-repair",
+    "source": "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/code/bell_certificates.py:check, isotropic; code/tests/test_bell_certificates.py",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "checked for v = i/8, i=0..8, plus v=27/50 and forged-witness/uncertainty negative tests",
+    "admissions": [
+     "exact Fraction arithmetic",
+     "chosen visibilities"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "code/tests/test_bell_certificates.py: @pytest.mark.parametrize(\"v\",[Q(i,8) for i in range(9)]); isotropic(Q(27,50)) at line 33."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "CW-03#0",
+    "keep": true,
+    "note": "Source verified (CHSH.lean score_lipschitz, chsh_repair_lower_bound, uncertainty_excludes_extension). Use Nat weights with a common denominator D; Omega's 2-weight Int lemma is degenerate. No path collision."
+   }
+  ]
+ },
+ {
+  "id": "C05",
+  "title": "Contextual fraction in certificate form: every signed normalised extension packs into a local subdistribution of weight >= 1-(m-1)N; weak duality for contextual L1 defect; CF <= 7 N_min on p*, 5x5 and chained 3x3 tables",
+  "priority": "high",
+  "depends_on": "B18 (DER-164) packing_weak_duality and nmin_weak_duality; B01 (DER-150)",
+  "targets": [
+   "lean4/WitnessedDifference/ContextualFractionCertificates.lean"
+  ],
+  "dedupe": "DER-164 decides the p*/Q58 tables; this slice states the general (m-1)N packing bound and reuses DER-164's lemmas for the table bounds (WAVEB_REPORT section 8 item 3). CF is never defined as a sup.",
+  "unit_slices": [
+   {
+    "ref": "CW-03#3",
+    "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+    "title": "Contextual fraction bounded by (m-1) negative mass",
+    "goal": "Core Int/Nat-indexed proof that a signed normalised extension's positive parts pack into a local subdistribution giving CF <= (m-1)*negMass, plus weak duality for CF.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ContextualFractionBound.lean",
+     "dag node NEW-A03 (DERIVED)"
+    ],
+    "dag_attach": [
+     "TFQ-0690"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.EmpiricalRepair"
+    ],
+    "est_decls": 9,
+    "value": "medium"
+   },
+   {
+    "ref": "CW-02#3",
+    "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+    "title": "Contextual l1 defect: weak duality and exact Bell certificates",
+    "goal": "Core-only weak duality for l1 distance to mixtures of deterministic tables, plus Int-scaled primal/dual certificates for defects 0, 2, 4/5 (and 1/25000000) checked by decide.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ContextualDefect.lean",
+     "docs/wdp_contextual_defect_verification.json",
+     "dag node NEW-A04"
+    ],
+    "dag_attach": [
+     "TFQ-0690",
+     "TFQ-0667",
+     "TFQ-0596"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.EmpiricalModel",
+     "WitnessedDifference.EmpiricalRepair"
+    ],
+    "est_decls": 12,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "CW-03/cf-le-m-minus-one-negative-mass",
+    "source": "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContextualFraction.lean:fraction_le_negative_mass, packing_from_signed, packing_weak_duality",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If every column of the 0/1 incidence has m ones and q is a signed normalised extension of p, then CF(p) <= (m-1)*negMass(q).",
+    "admissions": [
+     "m = number of contexts",
+     "0/1 incidence with constant column sums",
+     "Mathlib (vendored), Real, Classical.choice"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "CW-03/family-cf-equals-2n",
+    "source": "CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean:contextual_fraction_exact, negative_mass_exact",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On declared CHSH/Mermin lines: CF=max(0,2v-1) and N_min=max(0,v-1/2) against all real signed extensions, so CF=2N_min there.",
+    "admissions": [
+     "specified line family",
+     "real parameter v in [0,1]",
+     "Mathlib (vendored), Real, Classical.choice"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   },
+   {
+    "id": "CW-02/contextual-l1-weak-duality",
+    "source": "CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/ContextualDuality.lean:weak_duality, zero_gap_certificate_optimal",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For mixtures of deterministic columns A, any y with |y_i|<=1 and z with y.A_g + z <= 0 gives y.e + z <= sum_i |e_i - (A p)_i| for every probability p (over any ordered field).",
+    "admissions": [
+     "Mathlib (vendored, Lean 4.35)",
+     "Fintype index sets",
+     "l1 cost on all context entries"
+    ],
+    "omega_counterpart": "EmpiricalRepair.lean:weak_duality (general standard-form Int LP: Ax=b, x>=0, yA<=c) gives the contextual form after slack encoding",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "EmpiricalRepair.weak_duality is generic; the l1 contextual form is an instance. Verdict INTEGRATE_LEAN kept only as a thin corollary that reuses it, not a parallel proof."
+     }
+    ]
+   },
+   {
+    "id": "CW-02/bell-defect-certificates",
+    "source": "CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/RationalCertificates.lean:classical/pr/near/boundary/triangle_certificate, *_optimal_over_reals; docs/lp_certificates.json",
+    "kind": "check",
+    "status": "lean_proved",
+    "statement": "Exact rational primal/dual certificates: CHSH l1 defect is 0 (classical mixture), 2 (PR box), 4/5 (near-Tsirelson, E=7/10), 1/25000000 (boundary), 2 (triangle 8x12 scenario).",
+    "admissions": [
+     "16 deterministic assignments x 16 entries",
+     "chosen fixtures",
+     "Mathlib (vendored, Lean 4.35) for real optimality"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "CW-03#3",
+    "keep": true,
+    "note": "Source defines fraction = 1 - sSup(weights), so core Lean cannot define CF as a sup. State it as: every signed extension gives a feasible packing of weight >= 1-(m-1)N (certificate form)."
+   },
+   {
+    "ref": "CW-02#3",
+    "keep": true,
+    "note": "Reuse EmpiricalRepair.weak_duality via slack encoding rather than a second duality. 16x16 Int-scaled certificates; boundary fixture (denominator 4e8) may be costly for decide. Real optimality stays cited."
+   }
+  ]
+ },
+ {
+  "id": "C06",
+  "title": "Inequality-form linear certificates over Int: weak duality c.x <= b.y, zero gap gives optimality, Farkas infeasibility, left-null refutation of Ax=b, feasible point plus ray gives unboundedness",
+  "priority": "high",
+  "depends_on": "none (reuse EmpiricalRepair sum lemmas)",
+  "targets": [
+   "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean"
+  ],
+  "dedupe": "No Farkas, ray or infeasibility lemma on main. Not a restatement of EmpiricalRepair.weak_duality, and it does not discharge DualWitnessCertificateCore.weak_duality (L1 gauge objective; DER-115 does that).",
+  "unit_slices": [
+   {
+    "ref": "PFP-49#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Exact linear certificate soundness: left-null, Farkas, LP optimality, ray, flow-cut",
+    "goal": "Over Fin-indexed Int vectors prove: left-null witness refutes Ax=b; Farkas y refutes Ax<=b,x>=0; primal-dual equal values imply optimality; ray implies unboundedness; val(f)<=cap(S).",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/ProjectionObstruction/DualWitness/CertificateSoundness.lean",
+     "docs/dual_witness_certificate_soundness_verification.json"
+    ],
+    "dag_attach": [
+     "DER-30",
+     "DER-55"
+    ],
+    "depends_on_omega": [
+     "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean",
+     "lean4/ProjectionObstruction/DualWitness/WeakDuality.lean"
+    ],
+    "est_decls": 16,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-53#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Inequality-form LP certificate soundness (weak duality, Farkas, ray)",
+    "goal": "Core-only Int lemmas: x>=0,Ax<=b,y>=0,A^T y>=c => c.x<=b.y; zero gap => optimal; y>=0,A^T y>=0,b.y<0 => infeasible; feasible x plus ray => unbounded.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/InequalityLPCertificates.lean",
+     "docs/inequality_lp_certificates_verification.json",
+     "dag node NEW-A01"
+    ],
+    "dag_attach": [
+     "TFQ-0667",
+     "DER-51"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.EmpiricalRepair (sum, sum_le, transpose_pairing)"
+    ],
+    "est_decls": 9,
+    "value": "high"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-49/c051-lp-certificates",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:120-193; reference_solver/simplex.py",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "Max c.x, Ax<=b, x>=0 over Q: OPTIMAL if x,y>=0 feasible, A^T y>=c, c.x=b.y; INFEASIBLE if y>=0, y^T A>=0, y.b<0; UNBOUNDED if x feasible, d>=0, Ad<=0, c.d>0.",
+    "admissions": [
+     "canonical rational strings",
+     "nonnegativity of x built into the form"
+    ],
+    "omega_counterpart": "DiscreteLinearSystem.lean:DualWitnessCertificateCore; WeakDuality.lean:weak_duality_bound (tautology h->h); ZeroGap.lean:certificate_optimality",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "WeakDuality.lean only restates its hypothesis; certificate_optimality uses the assumed field. These are for the L1 gauge problem, not LP Ax<=b. Verdict INTEGRATE_LEAN stands."
+     }
+    ]
+   },
+   {
+    "id": "PFP-49/c054-left-null-inconsistency",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c054_exact_linear_systems/participant_packet/TASK.md:31-34; judge_packet/independent_checker.py",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "If y^T A = 0 and y.b != 0 then Ax=b has no rational solution, since y.b = y^T A x = 0.",
+    "admissions": [
+     "rational entries scaled to integers in Lean form"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean:dotProduct (no soundness lemma)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-49/c052-flow-cut-certificate",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c052_maxflow_mincut_certificates/judge_packet/exact_checker.py:100-176",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "Integer flow 0<=f<=cap with conservation and an s-t cut S with cap(S)=val(f) certifies maximum flow; checker also checks saturated forward and zero backward cut arcs.",
+    "admissions": [
+     "capacities <=10^18 integers",
+     "slackness checks are implied by cap(S)=val(f)"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": "grep max flow/min cut in lean4: 0 hits"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-53/c051-lp-optimal-certificate",
+    "source": "PFP@8050c66:workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:check_solution",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "For max c.x s.t. Ax<=b, x>=0 over Q: x>=0, Ax<=b, y>=0, A^T y>=c and c.x=b.y=value certifies x optimal (inequality-form weak duality plus zero gap).",
+    "admissions": [
+     "Fraction arithmetic",
+     "canonical reduced rational strings",
+     "checker re-derives nothing; certificate supplied by solver"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality (equality-form Ax=b only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-53/c051-farkas-infeasibility",
+    "source": "PFP@8050c66:workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:check_solution (INFEASIBLE)",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "y>=0, A^T y>=0, b.y<0 implies no x>=0 with Ax<=b (Farkas certificate soundness for inequality form).",
+    "admissions": [
+     "Q coefficients; Lean port would clear denominators to Int"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-53/c051-unbounded-ray",
+    "source": "PFP@8050c66:workflows/wf11_dual_certificate_synthesis/pilots/c051_exact_lp_solver_with_duals/judge_packet/exact_checker.py:check_solution (UNBOUNDED)",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Feasible x>=0 with Ax<=b plus ray d>=0, Ad<=0, c.d>0 certifies the LP unbounded: x+t d is feasible for all t>=0 and c.(x+t d) grows without bound.",
+    "admissions": [
+     "Q coefficients",
+     "t ranges over Nat in a Lean port"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-49#1",
+    "keep": true,
+    "note": "Path free, deps exist. Overclaim: LP weak duality does not discharge DualWitnessCertificateCore.weak_duality (L1 gauge objective). Flow-cut uses a graph carrier; consider splitting it off."
+   },
+   {
+    "ref": "PFP-53#0",
+    "keep": true,
+    "note": "No Lean farkas/infeasible/unbounded in Omega; target paths free; EmpiricalRepair sum, sum_le, transpose_pairing exist. State Q->Int denominator clearing as admission; also discharges m114-farkas-soundness."
+   }
+  ]
+ },
+ {
+  "id": "C07",
+  "title": "Combinatorial dual certificates: flow value <= capacity of every s-t cut; assignment potentials with zero gap; Hall violator forbids a perfect assignment; 3x3 cost-5 fixture",
+  "priority": "medium",
+  "depends_on": "C06",
+  "targets": [
+   "lean4/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean"
+  ],
+  "dedupe": "No flow, cut, assignment or Hall lemma on main. Hall pigeonhole by hand on lists, or cite ObserverResolution.pigeonhole_resolution_limit.",
+  "unit_slices": [
+   {
+    "ref": "PFP-53#2",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Combinatorial dual certificates: flow-cut, assignment potentials, Hall violator",
+    "goal": "Core-only Lean on Fin n: flow value <= capacity of any s-t cut; potentials with u_i+v_j<=c_ij and zero gap make sigma min-cost; |N(S)|<|S| forbids a perfect assignment.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/CombinatorialDualCertificates.lean",
+     "docs/combinatorial_dual_certificates_verification.json",
+     "dag node NEW-A03"
+    ],
+    "dag_attach": [
+     "NEW-A01"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.EmpiricalRepair (sum lemmas)"
+    ],
+    "est_decls": 10,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-49#3",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Assignment certificates: Hall violator and dual potentials",
+    "goal": "Prove a row set with |N(S)|<|S| admits no perfect assignment (pigeonhole) and check the 3x3 potential certificate (cost 5) against all 6 permutations by decide.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/AssignmentCertificates.lean",
+     "docs/wdp_assignment_certificates_verification.json"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/ObserverResolution.lean",
+     "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean"
+    ],
+    "est_decls": 8,
+    "value": "low"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-53/c052-maxflow-mincut-certificate",
+    "source": "PFP@8050c66:workflows/wf11_dual_certificate_synthesis/pilots/c052_maxflow_mincut_certificates/judge_packet/exact_checker.py",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Integer flow 0<=f<=cap, conserved off {s,t}, net out of s = value, plus S (s in S, t not) with forward cut arcs saturated, backward zero and cap(S)=value certifies max flow and min cut.",
+    "admissions": [
+     "integer capacities",
+     "arc list indexing",
+     "complementary slackness checked edgewise, redundant given cap(S)=value"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-53/c055-assignment-potentials",
+    "source": "PFP@8050c66:workflows/wf11_dual_certificate_synthesis/pilots/c055_assignment_with_potentials/judge_packet/exact_checker.py:check_exact (OPTIMAL)",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Min assignment: permutation sigma on allowed pairs with integer u,v, u_i+v_j<=c_ij on every allowed (i,j) and sum u+sum v=cost(sigma) certifies sigma optimal.",
+    "admissions": [
+     "null marks forbidden pairs",
+     "integer costs up to 1e18"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-53/c055-hall-violator",
+    "source": "PFP@8050c66:workflows/wf11_dual_certificate_synthesis/pilots/c055_assignment_with_potentials/judge_packet/exact_checker.py:check_exact (NO_PERFECT_ASSIGNMENT)",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Row set S with |N(S)|<|S| (N(S)=columns allowed to some row of S) proves no perfect assignment exists.",
+    "admissions": [
+     "rows and columns Fin n"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-49/c055-potentials-and-hall",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c055_assignment_with_potentials/judge_packet/exact_checker.py:95-197; CHALLENGE.md:9-12",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "u_i+v_j<=c_ij on allowed pairs and sum u+sum v=cost(sigma) certify sigma optimal; a row set S with |N(S)|<|S| certifies no perfect assignment.",
+    "admissions": [
+     "integer costs",
+     "null marks forbidden pair",
+     "max sense accepted in negated or standard dual form"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": "Hall/Hungarian hits in lean4 are unrelated identifiers"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-49/c055-example-fixture",
+    "source": "PFP@8050c66:c055_assignment_with_potentials/CHALLENGE.md:41-44 (as_ex_01, as_ex_04)",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Cost [[4,1,3],[2,0,5],[3,2,2]]: sigma=[1,0,2] cost 5 with u=[3,2,2], v=[0,-2,0]; [[1,-,-],[2,-,-],[1,1,1]]: rows {0,1} have N(S)={0}.",
+    "admissions": [
+     "checked by hand: all 9 dual inequalities and sum 5"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "source",
+      "evidence": "Examples are at :41-44; recomputed: cost 5, all 9 dual inequalities hold, brute-force minimum over 6 permutations is 5."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-53#2",
+    "keep": true,
+    "note": "No flow/cut/assignment/Hall lemma in Omega Lean; paths free. Core has no Fintype/card: Hall pigeonhole must be proved by hand on List/Fin; split it off if large. Depends on slice 1 placeholder."
+   },
+   {
+    "ref": "PFP-49#3",
+    "keep": true,
+    "note": "Path free; pigeonhole_resolution_limit exists in ObserverResolution. Low value, no DAG attach; do last. Fixture verified (cost 5)."
+   }
+  ]
+ },
+ {
+  "id": "C08",
+  "title": "General mod-m torsion certificate: an integer chain with boundary 0 mod m and pairing nonzero mod m is not paired by any integer coboundary; RP^2 instance from WdpBatch2",
+  "priority": "high",
+  "depends_on": "B12 (TFQ-0549 WdpBatch2), B15 check",
+  "targets": [
+   "lean4/WitnessedDifference/TorsionPairingCertificate.lean"
+  ],
+  "dedupe": "WAVEB_REPORT section 8 item 2; not on main (only the RP^2 instance in WdpBatch2 and the Python check B15). New statement, no unit slice: sources are WdpBatch2, Cochain.nonzero_pairing_not_boundary and B15's script.",
+  "unit_slices": [],
+  "results": [],
+  "verifier_notes": []
+ },
+ {
+  "id": "C09",
+  "title": "Z2 toric code on small CW surfaces: decided F2 ranks for the one-vertex torus, 6-vertex RP^2 and a Klein bottle (k=2,1,2); charge-parity emptiness; 2^(E-V+1) count on small connected graphs",
+  "priority": "medium",
+  "depends_on": "C08; ToricSyndromeCorrespondence (TFQ-0622), WdpBatch2",
+  "targets": [
+   "lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean"
+  ],
+  "dedupe": "ToricSyndromeCorrespondence is the L=3 periodic lattice only. General k = dim H^1 stays a Python claim.",
+  "unit_slices": [
+   {
+    "ref": "PFP-47#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Z2 toric code and Gauss-law sector on small CW surfaces",
+    "goal": "Decide-checked F2 ranks for one-vertex torus, 6-vertex RP^2 and a Klein bottle (k=2,1,2), plus charge-parity emptiness and 2^(E-V+1) count on small connected graphs.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ToricCellSurfaces.lean",
+     "docs/wdp_toric_cell_surfaces_verification.json",
+     "dag node addition DER-xx (parents TFQ-0622, DER-51; partial step toward IMG-07)"
+    ],
+    "dag_attach": [
+     "TFQ-0622",
+     "TFQ-0586",
+     "IMG-07",
+     "DER-51"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.ToricSyndromeCorrespondence",
+     "WitnessedDifference.WdpBatch6"
+    ],
+    "est_decls": 14,
+    "value": "high"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-47/toric-k-equals-h1",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/reference_solver/cell_complex.py:solve_degeneracy_query",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "Toric code on a cellulated closed surface: k = E - rank_F2(A_v) - rank_F2(B_p) = dim H^1(S;Z2); sphere 0, torus 2, genus g 2g, RP^2 1, Klein bottle 2; GSD = 2^k.",
+    "admissions": [
+     "CW faces as edge walks",
+     "multiplicities mod 2"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:face_rank"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-47/toric-one-vertex-torus",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/CHALLENGE.md:31",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "One-vertex torus: V=1, E=2, F=1, every A_v and B_p is identity mod 2, so k=2 and GSD=4 on 2 qubits.",
+    "admissions": [
+     "CW complex allowed"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "source",
+      "evidence": "Line 3 is Status; the one-vertex torus edge case (V=1,E=2,F=1,GSD=4) is stated at CHALLENGE.md:31 (CW allowed at :22)."
+     }
+    ]
+   },
+   {
+    "id": "PFP-47/rp2-toric-k1",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/tests/test_reference_solver.py",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Six-vertex RP^2 (V=6,E=15,F=10): star rank 5, plaquette rank 9, k=1; distinguishes F2-homology count from orientable 2g formula.",
+    "admissions": [
+     "F2 coefficients"
+    ],
+    "omega_counterpart": "lean_decl: lean4/WitnessedDifference/WdpBatch2.lean:rp2Delta0Table, rp2Delta1Table, rp2_column_sum_even",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega already encodes the same 6-vertex RP^2 (15x6 delta0, 10x15 delta1, Int rank delta1=10, even column sums). F2 ranks 5/9 and k=1 are absent, so verdict INTEGRATE_LEAN stands."
+     }
+    ]
+   },
+   {
+    "id": "PFP-47/gauss-law-sector-dim",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law/reference_solver/gauss_sector.py:solve_gauss_law_sector",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "On a connected graph, the sector A_v = c_v is empty iff prod c_v = -1 (since prod_v A_v = I), else has dimension 2^(E-V+1) (A_v generate a group of order 2^(V-1)).",
+    "admissions": [
+     "connected graph",
+     "Z2 gauge group"
+    ],
+    "omega_counterpart": "lean4/WitnessedDifference/WdpBatch6.lean:toric_star_syndrome_sum_zero; lean4/WitnessedDifference/WdpBatch2.lean:gauss_law_necessary_zero_sum",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "WdpBatch2 proves the Int Gauss-law necessity (total charge 0) on any edge list; the Z2 parity obstruction is its analogue. 2^(E-V+1) count still new; verdict stands."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-47#0",
+    "keep": true,
+    "note": "No path collision. Add WitnessedDifference.WdpBatch2 to depends_on_omega and reuse rp2Delta1Table mod 2. Replace 'DER-xx' with placeholder NEW-A01 per DAG id rule. General k=dim H^1 stays python_checked."
+   }
+  ]
+ },
+ {
+  "id": "C10",
+  "title": "Coherent non-trivial associator over Z/2: the table xyz satisfies the five-term coherence at all 16 quadruples and is no coboundary of any 2-table",
+  "priority": "high",
+  "depends_on": "none",
+  "targets": [
+   "lean4/WitnessedDifference/Z2Associator.lean"
+  ],
+  "dedupe": "No associator or pentagon on main (grep); only the archival anomalon copy.",
+  "unit_slices": [
+   {
+    "ref": "PFP-30#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Coherent non-trivial associator over Z/2",
+    "goal": "Core-only Lean module: 3-table xyz on Z/2 satisfies the five-term coherence at all 16 quadruples yet is no coboundary of any 2-table (exhaustive, by decide).",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/AssociatorObstruction.lean",
+     "docs/associator_obstruction_verification.json",
+     "dag node addition (DERIVED)"
+    ],
+    "dag_attach": [
+     "DER-55"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 8,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-35#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Coherent non-trivial associator over Z/2",
+    "goal": "Core-Lean module: 3-table xyz on Z/2 satisfies the pentagon at all 16 quadruples and is not a coboundary of any 16 two-argument tables, by decide; cite v1 AssociatorTables.lean at 8050c66.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/AssociatorZ2.lean",
+     "docs/associator_z2_verification.json"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [],
+    "est_decls": 6,
+    "value": "high"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-30/associator-z2-xyz",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/associator_tables/lean/AssociatorTables.lean:pos_coherent,pos_class_exact",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Over Z/2 (self-maps Z/2, trivial action) the 3-table xyz is pentagon-coherent at all 16 quadruples and is not the coboundary of any of the 16 two-argument tables.",
+    "admissions": [
+     "n=m=2 skeletal table",
+     "trivial action",
+     "exhaustive search over 16 tables by decide"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-35/associator-z2-xyz",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_research/level_engine/payload/associator_tables/spec.py; associator_tables/RESTATEMENT.md",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "Over Z/2 (self-maps Z/2, trivial action) the 3-table a(x,y,z)=xyz satisfies the pentagon identity at all 16 quadruples and is not a coboundary of any of the 16 two-argument tables.",
+    "admissions": [
+     "n=m=2 skeletal table",
+     "trivial action",
+     "exhaustive search over 16 tables",
+     "Lean proof only in v1 AssociatorTables.lean:pos_coherent,pos_class_exact"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-30#0",
+    "keep": true,
+    "note": "Verified: table xyz, pos_coherent/pos_class_exact by decide; no Omega lean/dag counterpart (only archival anomalon copy). DER-55 is simplicial, not group H^3; attach loosely or as new node."
+   },
+   {
+    "ref": "PFP-35#0",
+    "keep": true,
+    "note": "Re-verified: xyz is pentagon-coherent on 16 quadruples and not a coboundary of any of 16 b's. No associator/pentagon in Omega lean4/dag/docs. Paths free. Merge with PFP-30 slice, cite v1 lean."
+   }
+  ]
+ },
+ {
+  "id": "C11",
+  "title": "Forward-difference certificates over Omega's Q: order lemmas (lt_irrefl, lt_trans, natQ, qpow), eval_diff, nonneg_from, pos_from, halving_bound, and the rated limit (n+2)/(3n) -> 1/3 with C=2/3 for all n",
+  "priority": "medium",
+  "depends_on": "none (FiniteHermitianization.Q; new lemmas in the new file, FiniteHermitianization unchanged)",
+  "targets": [
+   "lean4/WitnessedDifference/ForwardDifferenceCertificates.lean"
+  ],
+  "dedupe": "No forward-difference material on main. FiniteToContinuum.EnclosureAlgebra works over Int with cleared denominators and does not cover it.",
+  "unit_slices": [
+   {
+    "ref": "PFP-30#3",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Forward-difference positivity and uniform rate certificates",
+    "goal": "Reconstruct nonneg_from (constant d-th difference, nonneg differences at n0 imply p(n)>=0 for n>=n0) over Int polynomials, then the (n+2)/(3n) rate example.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ForwardDifferenceRates.lean"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [],
+    "est_decls": 12,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-32#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Forward-difference induction over Omega Q",
+    "goal": "Reconstruct nonneg_from, pos_from, eval_reverse and halving_bound over FiniteHermitianization's Q, so one decidable check at n0 yields bounds for all n ≥ n0 or every depth k ≥ k0.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ForwardDifferenceBounds.lean",
+     "docs/wdp_forward_difference_bounds_verification.json"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [
+     "WitnessedDifference.FiniteHermitianization"
+    ],
+    "est_decls": 22,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-33#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Forward-difference induction and halving bound over Omega's Q",
+    "goal": "Rebuild eval_diff, nonneg_from/pos_from and eval_reverse/halving_bound on FiniteHermitianization.Q (no ExactRat import). Then prove one rate certificate (|a_n-L|<=C/n) as its instance.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ForwardDifferenceRates.lean",
+     "docs/forward_difference_rates_verification.json"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/FiniteHermitianization.lean"
+    ],
+    "est_decls": 22,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-35#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Forward-difference rated-limit certificate",
+    "goal": "Port nonneg_from plus rated_limits positive ((n+2)/(3n), L=1/3, C=2/3) over Omega's rational Q as a for-all-n theorem.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ForwardDifferenceBound.lean"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/FiniteHermitianization.lean"
+    ],
+    "est_decls": 10,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-30/rated-limit-forward-difference",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/rated_limits/lean/RatedLimits.lean:pos_bound_holds,eval_below,eval_above",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For a_n=P(n)/Q(n), claim |a_n-L|<=C/n for all n>=n0 reduces to two polynomials nonneg on n>=n0, proved by forward differences at n0 (ExactRat nonneg_from); positive (n+2)/(3n), L=1/3, C=2/3.",
+    "admissions": [
+     "ExactRat.QN.nonneg_from from engine/lean/ExactRat/Poly.lean (outside unit)",
+     "exact rational carrier QN"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-30/refined-sums-every-depth",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/refined_sums/lean/RefinedSums.lean:pos_every_depth,pos_sums_exact",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "Left Riemann sums S_k on 2^k cells of a polynomial on [0,1] satisfy |S_k - I| <= C 2^-k at every depth k>=k0, decided by kernel certificate, not by samples.",
+    "admissions": [
+     "ExactRat Poly library",
+     "fixed integrand and constant C"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "REFERENCE",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-32/forward-difference-nonneg-from",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Poly.lean:nonneg_from,pos_from,nonneg_step,eval_diff",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "nonneg_from: if the d-th forward difference of rational polynomial p is constant and p and its first d differences are ≥0 at n0, then eval p n ≥ 0 for all n ≥ n0; pos_from is the strict form.",
+    "admissions": [
+     "Poly = List QN coefficient list",
+     "hypotheses are Bool checks decided at the single point n0",
+     "constAfter checks the d-th difference is a constant list"
+    ],
+    "omega_counterpart": "none in lean4 (unbuilt archive copy, byte-identical: research/recovered_sources/external_sources/anomalon/lean4/ExactRat/Poly.lean)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "diff -q: Poly/Linear/Laws identical to PFP; only Basic differs. Not in lean4 build, so INTEGRATE_LEAN stands; cite as provenance."
+     }
+    ]
+   },
+   {
+    "id": "PFP-32/halving-bound",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Poly.lean:halving_bound,eval_reverse,eval_append",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "halving_bound: if the reversed coefficient lists of c−g and c+g pass nonneg_from from 2^k0, then |g(1/2^k)| ≤ c (as 0≤c−g, 0≤c+g) for every k ≥ k0; via eval_reverse (p.reverse at x = x^(len−1)·p(x⁻¹)).",
+    "admissions": [
+     "dyadic points 1/2^k only",
+     "c and g supplied per level (073 refined_sums)"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-33/poly-forward-difference",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v2/lean/sources/ExactRat/Poly.lean:eval_diff",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For a coefficient-list polynomial p over QN, eval (diff p) x = eval p (x+1) - eval p x (eval_diff). eval_padd, eval_pneg, eval_scale and eval_shift hold for every list and x.",
+    "admissions": [
+     "Horner evaluation over the supplied QN"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-33/poly-nonneg-from",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v2/lean/sources/ExactRat/Poly.lean:nonneg_from,pos_from,nonneg_step,pos_step",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "nonneg_from: if the d-th forward difference of p is constant and p, Dp, ..., D^d p are all >= 0 at n0 (Boolean, decided), then 0 <= p(n) for every natural n >= n0. pos_from is the strict form.",
+    "admissions": [
+     "hypotheses supplied as decide-checked Booleans on fixture data"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-33/poly-halving-bound",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v2/lean/sources/ExactRat/Poly.lean:eval_reverse,halving_bound",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "eval_reverse: for x!=0, eval (reverse p) x = x^(len-1) * eval p (1/x). halving_bound: if the reversed lists of C-g and C+g pass nonneg_from from 2^k0, then |g(1/2^k)| <= C for all k >= k0.",
+    "admissions": [
+     "bound C and polynomial g supplied by the challenge"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-35/rated-limit-forward-difference",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_research/level_engine/payload/rated_limits/spec.py; rated_limits/RESTATEMENT.md",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "For a_n=P(n)/Q(n), |a_n-L|<=C/n for all n>=n0 reduces to two polynomials nonneg from n0, decided via forward differences at n0; positive (n+2)/(3n), L=1/3, C=2/3.",
+    "admissions": [
+     "ExactRat.QN.nonneg_from (v1 engine Lean, outside unit)",
+     "Cauchy bound scan in Python harness"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-35/refined-sums-every-depth",
+    "source": "PFP@8050c66:pfp/infrastructure/tower_research/level_engine/payload/refined_sums/spec.py",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "Left Riemann sums on 2^k cells of a polynomial on [0,1] satisfy |S_k-I|<=C 2^-k at every depth k>=k0, not only at listed meshes; listed-mesh claims are refused.",
+    "admissions": [
+     "S(h) polynomial of degree <= d assumed (Faulhaber), checked at d+1 nodes",
+     "fixed integrand and C"
+    ],
+    "omega_counterpart": {
+     "kind": "doc",
+     "ref": "education/3_minimal_symbol_systems/levels/level_73_continuum_approximation.md"
+    },
+    "verdict": "INTEGRATE_CHECK",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-30#3",
+    "keep": true,
+    "note": "No Omega counterpart. Needs ExactRat QN + nonneg_from/halving_bound reconstructed core-only (outside unit), so est 12 decls is low; refined-sums is REFERENCE yet listed."
+   },
+   {
+    "ref": "PFP-32#0",
+    "keep": true,
+    "note": "Paths free; dep exists. Omega Q lacks lt_irrefl/trichotomy, so add natQ, qpow and a few order lemmas (use ne_of_gt, le_of_mul_le_mul_left). Cite PFP@8050c66 and the identical anomalon archive copy."
+   },
+   {
+    "ref": "PFP-33#0",
+    "keep": true,
+    "note": "Statements verified (Poly.lean eval_diff, nonneg_from, pos_from, eval_reverse, halving_bound). No Omega file or counterpart exists. Q lacks lt_trans/lt_irrefl/trichotomy, so add them. Merge with PFP-30's same-target slice."
+   },
+   {
+    "ref": "PFP-35#1",
+    "keep": true,
+    "note": "No forward-difference/nonneg_from in Omega; RawRat in FiniteHermitianization exists. refined_sums every-depth needs closed form or halving_bound, not covered by nonneg_from; est 10 decls low. Combine with PFP-30/32."
+   }
+  ]
+ },
+ {
+  "id": "C12",
+  "title": "Prefix versus endpoint admissibility for signed histories: PrefixBounded implies EndpointBounded, strict on [0,1,2,1], breach persistence under append, step-vs-endpoint and unsigned-report collisions, coarsening and chord-drop masking",
+  "priority": "high",
+  "depends_on": "none (beside GuardedScheduleTopology DER-57, TFQ-0641)",
+  "targets": [
+   "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean"
+  ],
+  "dedupe": "PrefixThreads (wave 3) is about prefix threads of sequences; GuardedScheduleTopology PrefixSafe is a supply count. Neither states prefix vs endpoint bounds.",
+  "unit_slices": [
+   {
+    "ref": "LGGR-03#0",
+    "commit": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "title": "Prefix versus endpoint admissibility for signed histories",
+    "goal": "Core-only module: PrefixBounded ⇒ EndpointBounded on List Int, strictness on [0,1,2,1], prefix-breach monotonicity under append, (0,1,2) step-vs-endpoint and unsigned-report collision countermodels.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+     "docs/prefix_endpoint_admissibility_verification.json",
+     "dag: new DER node (layer 4_LOCAL_GLOBAL_AND_L1_GEOMETRY)"
+    ],
+    "dag_attach": [
+     "TFQ-0660",
+     "DER-13"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/ComponentReports.lean"
+    ],
+    "est_decls": 10,
+    "value": "high"
+   },
+   {
+    "ref": "LGGR-02#4",
+    "commit": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "title": "History audits: prefix vs endpoint, coarsening and lossy projection",
+    "goal": "Core Lean list module: prefix=>endpoint, strict separation [0,1,2,1], violation persistence (sound early stop), unsigned-report collision, coarsened-stage masking, chord-drop masking, two-point fiber minimax.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/HistoryAudit.lean",
+     "docs/wdp_history_audit_verification.json"
+    ],
+    "dag_attach": [
+     "TFQ-0641",
+     "DER-57"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.WitnessedReasoning",
+     "WitnessedDifference.CochainTransport"
+    ],
+    "est_decls": 14,
+    "value": "low"
+   }
+  ],
+  "results": [
+   {
+    "id": "LGGR-03/prefix-vs-endpoint",
+    "source": "LGGR@0b026fa:lean4/LggrVIII.lean:prefix_implies_endpoint,online_prefix_strictly_stronger_than_endpoint; lean4/LggrVII.lean:every_prefix_strictly_stronger_than_endpoint",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "PrefixBounded B H (all states within B of start) ⇒ EndpointBounded B H for all H; converse fails on [0,1,2,1], B=1.",
+    "admissions": [
+     "List Int histories",
+     "|·| via custom absInt"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-03/prefix-violation-monotone",
+    "source": "LGGR@0b026fa:lean4/LggrVIII.lean:prefix_violation_monotonicity",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If PrefixBounded B H fails then PrefixBounded B (H ++ H') fails for every extension H': early stopping on a prefix breach is sound.",
+    "admissions": [
+     "List Int histories"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-03/local-steps-not-endpoint",
+    "source": "LGGR@0b026fa:lean4/LggrVII.lean:local_steps_do_not_imply_endpoint_bound; lean4/LggrVIII.lean:cross_branch_audit_splice_budget_breach",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "History (0,1,2), B=1: both steps |Δ| ≤ 1 but |x2−x0| = 2 > 1; spliced stage deltas 2,2 each ≤3 yet sum 4 > 3.",
+    "admissions": [
+     "bound B chosen",
+     "Int states"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-03/unsigned-report-collision",
+    "source": "LGGR@0b026fa:lean4/LggrVIII.lean:streaming_unsigned_report_collision; lean4/LggrVII.lean:unsigned_report_collision_good_vs_bad",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Histories [0,1,0] and [0,1,2] have the same unsigned step report [1,1] but differ on endpoint query |x_end−x0| ≤ 1.",
+    "admissions": [
+     "report = step magnitudes"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-03/thresholded-gluing-nonassoc",
+    "source": "LGGR@0b026fa:lean4/LggrVIII.lean:multi_stage_gluing_associativity_and_defect_bound",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Signed sums and && are associative, but thresholded budget gluing with B=2 on deltas (2,2,−2) passes one grouping and fails the left-prefix grouping.",
+    "admissions": [
+     "B=2 chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-02/prefix-vs-endpoint",
+    "source": "LGGR@0b026fa:papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.prefix_implies_endpoint,online_prefix_strictly_stronger_than_endpoint,prefix_violation_monotonicity; LggrVII.lean:every_prefix_strictly_stronger_than_endpoint,local_steps_do_not_imply_endpoint_bound",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Every-prefix |x_k-x_0|<=B implies endpoint-bounded, not conversely ([0,1,2,1], B=1); a prefix violation persists under every extension H++H'; local steps |dx|<=1 do not bound |x_2-x_0|.",
+    "admissions": [
+     "Int histories as List Int",
+     "budget B chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/GuardedScheduleTopology.lean:PrefixSafe (supply-count prefix safety, different predicate)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-02/unsigned-report-collision",
+    "source": "LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:unsigned_report_collision_good_vs_bad; LggrVIII.lean:streaming_unsigned_report_collision",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Histories (0,1,0) and (0,1,2) share unsigned step reports (1,1) but differ on the endpoint query |x_n-x_0|<=1.",
+    "admissions": [
+     "unsigned magnitude report chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/WitnessedReasoning.lean:report_collision"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-02/coarsened-stage-masks-breach",
+    "source": "LGGR@0b026fa:papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.coarsened_macro_stage_masks_internal_prefix_breach,cross_branch_audit_splice_budget_breach",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Coarsening steps 2-3 into one macro step checks only |x1-x0|,|x3-x0|<=B; (0,1,3,1) with B=2 passes it while the internal prefix |3|>2 fails.",
+    "admissions": [
+     "instance chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-02/lossy-projection-masks-obstruction",
+    "source": "LGGR@0b026fa:papers/lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean:LggrVIII.streaming_transport_projection_vs_retraction,non_injective_projection_blocks_retraction",
+    "kind": "countermodel",
+    "status": "lean_proved",
+    "statement": "Dropping the chord h3 maps the non-repairable (1,1,1) to (1,1), which the open chain repairs exactly; (1,1,1) and (1,1,2) collide, so no left inverse exists.",
+    "admissions": [
+     "chord-drop map chosen"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-02/two-point-fiber-minimax",
+    "source": "LGGR@0b026fa:papers/lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean:LggrVII.observer_fiber_two_point_minimax; LggrVIII.lean:streaming_observer_fiber_minimax_monotonicity",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For targets a<=b on one observer fiber and any Int prediction z: |a-z|+|b-z| >= b-a, so one branch has 2|t-z| >= b-a; the midpoint m attains b-a.",
+    "admissions": [
+     "midpoint integral (a+b=2m)",
+     "Int targets"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "LGGR-03#0",
+    "keep": true,
+    "note": "No Omega duplicate. Attach beside TFQ-0641/DER-57 (GuardedScheduleTopology PrefixSafe criterion), not DER-13. Call the (2,2,-2) case a prefix-scope effect, not non-associativity."
+   },
+   {
+    "ref": "LGGR-02#4",
+    "keep": true,
+    "note": "All cited decls exist and are core Int/List. No Omega PrefixBounded/endpoint counterpart (PrefixSafe is supply-count). Targets are free; deps exist."
+   }
+  ]
+ },
+ {
+  "id": "C13",
+  "title": "Side-record minimum: 2^b >= max fibre multiplicity iff a b-bit side code recovers the profile; task-sufficient encoding code-count minimum; codebook cost excluded",
+  "priority": "high",
+  "depends_on": "ProfilePreorderAndGenerator.pigeonhole_inj_le (root module), DER-184 BinaryCoding",
+  "targets": [
+   "lean4/SideRecordMinimum.lean (root lean_lib)"
+  ],
+  "dedupe": "DER-184 states the exact width of an injective letter code; the side-record bound (report plus side bits) and the decodable-encoding count are not on main. Cite DER-184 and RetentionAndRefusal.decodeFin.",
+  "unit_slices": [
+   {
+    "ref": "CW-02#1",
+    "commit": "15df75f8c153e30a7f5902447fef7e310ed10b2d",
+    "title": "Side-record minimum: fixed-length side bits for exact profile recovery",
+    "goal": "Prove 2^b >= max_y m_y iff a b-bit side code with C recovers q, on finite List carriers, using pigeonhole_inj_le; add the 002 exhaustive fixture as decide cases.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/SideRecordMinimum.lean",
+     "docs/wdp_side_record_minimum_verification.json",
+     "dag node NEW-A02"
+    ],
+    "dag_attach": [
+     "DER-26",
+     "TFQ-0626"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.ProposalAdmissionBridge",
+     "ProfilePreorderAndGenerator",
+     "WitnessedDifference.ObserverResolution"
+    ],
+    "est_decls": 10,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-26#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Task-sufficient encoding code-count minimum",
+    "goal": "On a finite list carrier: if a decoder for Q through e exists, distinct values of Q <= distinct values of e; e := Q attains equality. Task Q, class: decodable encodings, cost: attained codes.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/CodeCountMinimum.lean",
+     "docs/code_count_minimum_verification.json"
+    ],
+    "dag_attach": [
+     "DER-11",
+     "DER-24"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.ComponentReports"
+    ],
+    "est_decls": 5,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "CW-02/side-bit-minimum",
+    "source": "CW@15df75f:papers/002_institutions_that_can_know/institutions_that_can_know_monograph.md:Proposition 3; code/institutional_reasoning.py:minimum_fixed_side_bits, side_information_code",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "Prop 3: with unrestricted deterministic encoder and shared table, exact recovery of every answer profile from C(x) and a b-bit side record holds iff 2^b >= max_y m_y; minimum b = ceil(log2 max_y m_y).",
+    "admissions": [
+     "finite nonempty domain",
+     "fixed-length codes",
+     "shared codebook cost excluded",
+     "216 exhaustive Python cases"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "CW-02/profile-and-side-recovery",
+    "source": "CW@15df75f:papers/002_institutions_that_can_know/lean4/Core.lean:profile_recoverable_iff, side_recovery_iff, distinct_answers_require_distinct_side_codes",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "A question profile is recoverable iff each question is fiber constant; (C, side) recovers q iff q is constant on joint fibers; distinct answers in one C-fiber need distinct side codes.",
+    "admissions": [
+     "declared C, side, q on source domain"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/ProposalAdmissionBridge.lean:joint_report_equality_iff, factorization_iff_fiber_constancy"
+    },
+    "verdict": "DUPLICATE",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-26/code-count-minimum",
+    "source": "PFP@8050c66:papers/pfp/012_pfp_the_minimum_theorem/paper.md:Sec 3.A consequences",
+    "kind": "theorem",
+    "status": "prose_only",
+    "statement": "Any encoding admitting a decoder for Q attains at least |Q(X)| codes; encoding by Q attains it. Task Q, class: encodings with decoder, cost: number of attained codes.",
+    "admissions": [
+     "finite X",
+     "cost = image size, not bit length"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/MinimalSeparation.lean:classCount4_le (partial, Regime4 carrier only)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "CW-02#1",
+    "keep": true,
+    "note": "Prop 3 is PROSE_PROOF + 216 Python cases (IK-05); new proof, not port. pigeonhole_inj_le is in lean4/ProfilePreorderAndGenerator.lean (top-level). ObserverResolution dep unjustified. State codebook cost excluded."
+   },
+   {
+    "ref": "PFP-26#1",
+    "keep": true,
+    "note": "Confirmed missing (classCount4_le is Regime4; BridgeObligationReductions only image size <= memory). For a list carrier depend on RetentionAndRefusal decodeFin (DER-11), not ComponentReports which needs a section."
+   }
+  ]
+ },
+ {
+  "id": "C14",
+  "title": "Separated access words force a DFA state lower bound; (a|b)*abb needs 4 states and third-from-end needs 8",
+  "priority": "high",
+  "depends_on": "ProfilePreorderAndGenerator.pigeonhole_inj_le or an own pigeonhole; Computation library",
+  "targets": [
+   "lean4/Computation/SeparatedWordsStateBound.lean"
+  ],
+  "dedupe": "The computation wave (DER-182..194) has rewriting, Turing machines and circuits but no automata (grep DFA, Myhill-Nerode).",
+  "unit_slices": [
+   {
+    "ref": "PFP-49#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Separated access words force a DFA state lower bound",
+    "goal": "Prove pairwise-separated words give an injective map into states, so any DFA for L has >=k states; add (a|b)*abb (4) and third-from-end (8) minimality fixtures.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/SeparatedWordStateBound.lean",
+     "docs/wdp_separated_word_state_bound_verification.json",
+     "dag node addition DER-xx (parent DER-39)"
+    ],
+    "dag_attach": [
+     "DER-39"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/BehavioralQuotient.lean",
+     "lean4/WitnessedDifference/ObserverResolution.lean"
+    ],
+    "est_decls": 10,
+    "value": "high"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-49/c056-separator-state-lower-bound",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c056_dfa_minimization_equivalence/judge_packet/exact_checker.py:_check_minimize; CHALLENGE.md:13",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "If access words w_1..w_k are pairwise separated (a suffix z with exactly one of w_i z, w_j z in L), every complete DFA for L has >= k states; with a k-state DFA for L it is minimal.",
+    "admissions": [
+     "L(M)=L(r) decided by the checker's own construction",
+     "alphabet <=4"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:unequal_classes_have_distinguishing_word (converse only; no state-count bound)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-49/c056-abb-and-third-from-end",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c056_dfa_minimization_equivalence/participant_packet/examples/dfa_ex_01.json; judge_packet/cases/c056_b15_third_from_end.json",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "(a|b)*abb needs exactly 4 states (access '',a,ab,abb); (a|b)*a(a|b)(a|b) needs exactly 8 (access words through length 3), each with pairwise separators.",
+    "admissions": [
+     "reference solver rerun by me: 8 states",
+     "alphabet {a,b}"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-49#0",
+    "keep": true,
+    "note": "Targets free, deps exist. Reuse ProfilePreorderAndGenerator.lean:multi_round_memory_capacity_lower_bound/pigeonhole_inj_le. Replace 'DER-xx' with NEW-Axx placeholder per DAG rule."
+   }
+  ]
+ },
+ {
+  "id": "C15",
+  "title": "Sorting-network obstructions: every 0-1 sorter contains each adjacent comparator, mirror closure, minimum 5 comparators at n=4 by a Bool checker with soundness, and the zero-one principle",
+  "priority": "medium",
+  "depends_on": "none; Computation library",
+  "targets": [
+   "lean4/Computation/SortingNetworkObstructions.lean"
+  ],
+  "dedupe": "No sorting-network material on main (grep). Kernel decide over all 4-wire networks may be slow: use a checker plus a soundness theorem.",
+  "unit_slices": [
+   {
+    "ref": "PFP-50#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Sorting-network obstructions: adjacent comparators, mirror symmetry, n=4 minimum",
+    "goal": "Core-Lean comparator networks on Fin n with Bool inputs; prove every 0-1 sorter contains each (i,i+1); prove mirror closure; decide that 5 is the minimum for n=4.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/SortingNetworkObstructions.lean",
+     "docs/wdp_sorting_network_obstructions_verification.json",
+     "dag node addition DER-xx (structural obstruction plus stated minimum; source PFP@8050c66 c057)"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [],
+    "est_decls": 14,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-50#2",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Zero-one principle for comparator networks",
+    "goal": "Prove that networks commute with monotone maps Nat -> Bool, so sorting all 0-1 inputs implies sorting all Nat inputs.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/SortingNetworkObstructions.lean (second section) or ZeroOnePrinciple.lean"
+    ],
+    "dag_attach": [],
+    "depends_on_omega": [],
+    "est_decls": 10,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-50/sn-adjacent-comparator-necessary",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/exact_checker.py:admissible_infeasibility_codes (FORBIDDEN_ADJACENT_COMPARATOR)",
+    "kind": "theorem",
+    "status": "prose_only",
+    "statement": "Every comparator network sorting all 0-1 inputs on n channels contains each adjacent comparator (i,i+1): input 0^i 1 0 1^(n-i-2) is fixed by every other comparator.",
+    "admissions": [
+     "comparators oriented i<j",
+     "sorting tested on Bool inputs only"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "status",
+      "evidence": "Source only uses it as an admitted proof code (exact_checker.py:154, independent_checker.py:40-44 one-line comment, TASK.md:66). No PFP test checks the lemma; I re-checked n=2..12 here: true."
+     }
+    ]
+   },
+   {
+    "id": "PFP-50/sn-mirror-symmetry",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c057_sorting_network_synthesis/reference_solver/sorting_network.py:synthesize_sorting_network (Strategy 1b); CHALLENGE.md §6 reflect controls",
+    "kind": "theorem",
+    "status": "prose_only",
+    "statement": "The reverse-complement map (i,j) -> (n-1-j,n-1-i) sends sorting networks to sorting networks of the same size.",
+    "admissions": [
+     "comparator orientation restored after reflection"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-50/sn-n4-minimum-5",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/cases/c057_case_01.json, c057_case_25.json; reference_solver/sorting_network.py:KNOWN_OPTIMAL[4]",
+    "kind": "claim",
+    "status": "python_checked",
+    "statement": "Minimum comparators to sort 4 channels is 5: [(0,2),(1,3),(0,1),(2,3),(1,2)] sorts all 16 0-1 inputs; none of the 6^4 four-comparator networks does.",
+    "admissions": [
+     "task: sort all of Bool^4",
+     "class: comparator lists (p<q) on 4 channels",
+     "cost: list length"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-50/sn-zero-one-principle",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c057_sorting_network_synthesis/CHALLENGE.md §2; participant_packet/TASK.md §1",
+    "kind": "theorem",
+    "status": "prose_only",
+    "statement": "A comparator network sorts every integer input iff it sorts all 2^n 0-1 inputs (Knuth TAOCP 3, 5.3.4); cited, not proved, and used to justify the 2^n bit-parallel check.",
+    "admissions": [
+     "literature citation"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-50#0",
+    "keep": true,
+    "note": "No path collision; grep finds no sorting-network work in Omega. Replace 'DER-xx' with a NEW-A01 placeholder (DAG id rule). Kernel decide over 1296 nets x 16 inputs may be slow: use a Bool checker plus soundness."
+   },
+   {
+    "ref": "PFP-50#2",
+    "keep": true,
+    "note": "Choose one target (a section of SortingNetworkObstructions.lean is better than an 'or'). Nothing in Omega already covers it. Feasible in core Lean via threshold maps Nat -> Bool."
+   }
+  ]
+ },
+ {
+  "id": "C16",
+  "title": "Minkowski repair identities over Q: diagonal and skew lines, l1, squared-l2 and linf infima and attainment sets, the (1,-1) repair-mass-2 instance",
+  "priority": "medium",
+  "depends_on": "none",
+  "targets": [
+   "lean4/WitnessedDifference/MinkowskiRepair.lean"
+  ],
+  "dedupe": "DiscreteGaussBonnet mentions Minkowski in another sense. Legacy file has 63 theorems; carry the headline identities (about 19) and record what is left.",
+  "unit_slices": [
+   {
+    "ref": "LGGR-02#1",
+    "commit": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "title": "Rational Minkowski repair identities",
+    "goal": "Port MinkowskiRepair (diag and skew lines; l1, squared-l2, linf infima and attainment sets over Rat) to Omega core Lean 4.33, with the (1,-1) repair-mass-2 instance.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/MinkowskiRepair.lean",
+     "docs/wdp_minkowski_repair_verification.json"
+    ],
+    "dag_attach": [
+     "DER-42"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 19,
+    "value": "high"
+   }
+  ],
+  "results": [
+   {
+    "id": "LGGR-02/diag-minkowski",
+    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lean4/minkowski_repair.lean:MinkowskiRepair.diag_l1_iff,diag_l2_sq_iff,diag_linf_iff,diag_vanish_iff,diag_zero_l1_iff,diag_zero_l2_iff,diag_zero_linf_iff,r2_l1_iff,r2_l2_sq_iff,r2_linf_iff",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On the image {(-a,-a)}, for omega=(a,b) over Q: Phi_1=|a-b|, squared Phi_2=(a-b)^2/2, Phi_inf=|a-b|/2, attainment sets stated exactly; all vanish iff a=b; zero repair is optimal iff ab<=0 (p=1) or b=-a.",
+    "admissions": [
+     "Rat only; real infimum and sqrt prose-only",
+     "one repair line"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-02/skew-minkowski",
+    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lean4/minkowski_repair.lean:MinkowskiRepair.skew_l1_iff,skew_l2_sq_iff,skew_linf_iff,skew_vanish_iff,skew_points_coincide_iff,skew_pair_values",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On the line {(-a,-2a)}: Phi_1=|2a-b|/2 at a=-b/2, squared Phi_2=(2a-b)^2/5 at -(a+2b)/5, Phi_inf=|2a-b|/3 at -(a+b)/3; all vanish and the minimizers coincide iff b=2a.",
+    "admissions": [
+     "Rat only",
+     "single direction (-1,-2)"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-02/repair-mass-two",
+    "source": "LGGR@0b026fa:papers/lggr_v_local_green_global_red/lean4/observer_visibility.lean:ObserverVisibility.QuotientWitness.repair_mass_ge_two,repair_mass_attained,omega_not_exact",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "On the scalar coupled diagram, omega=(1,-1) is not in im D, and inf_alpha |omega - D alpha|_1 = 2, attained at alpha=0.",
+    "admissions": [
+     "diagonal repair line {(-a,-a)}",
+     "L1 cost"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "LGGR-02#1",
+    "keep": true,
+    "note": "Core-only confirmed (Init.Data.Rat.Lemmas, Init.Grind.Ordered.Ring). File has 63 theorem decls (ledger: 19 headline); est_decls is low. lean-toolchain is v4.35.0; recheck grind on 4.33."
+   }
+  ]
+ },
+ {
+  "id": "C17",
+  "title": "Exact adjoint probing: Gram kernel iff, centred directional identity, sign-cube recovery (2^(c+1) queries as a construction, not a minimum)",
+  "priority": "medium",
+  "depends_on": "none (DaggerObserverPairing is the 2-coordinate precursor)",
+  "targets": [
+   "lean4/WitnessedDifference/AdjointProbing.lean"
+  ],
+  "dedupe": "DaggerObserverPairing and ObserverResolution have Gram material on 2 coordinates only.",
+  "unit_slices": [
+   {
+    "ref": "LGGR-02#2",
+    "commit": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "title": "Exact adjoint probing: Gram kernel and sign-cube recovery",
+    "goal": "Port LGGRVI Core.lean (vsum, dot, gram_kernel_iff, centered_directional_identity, sign_cube_recovers) to Lean 4.33 core; drop the tautological GramSystem.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/AdjointProbing.lean",
+     "docs/wdp_adjoint_probing_verification.json"
+    ],
+    "dag_attach": [
+     "DER-69"
+    ],
+    "depends_on_omega": [],
+    "est_decls": 30,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "LGGR-02/vi-gram-kernel",
+    "source": "LGGR@0b026fa:papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean:LGGRVI.gram_kernel_iff,gram_detectable_iff",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For every finite rational matrix Q and x in Q^c, Q^T Q x = 0 iff Q x = 0 (sum of squares over Rat), so Gram probing sees exactly what Q sees.",
+    "admissions": [
+     "Rat entries",
+     "Fin-indexed vsum"
+    ],
+    "omega_counterpart": "lean_decl partial: lean4/WitnessedDifference/DaggerObserverPairing.lean:observerPairing_self_zero_iff_kernel (2-coord Int observer); verdict stays INTEGRATE_LEAN",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega proves <Lx,Lx>=0 iff Lx=0 only for an IVec2-valued observer; the general r x c Rat statement Q^T Q x = 0 iff Q x = 0 is absent. Mapper's 'no Gram-kernel lemma' missed it."
+     }
+    ]
+   },
+   {
+    "id": "LGGR-02/vi-centered-and-sign-cube",
+    "source": "LGGR@0b026fa:papers/lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean:LGGRVI.centered_directional_identity,sign_cube_recovers,sign_average_coordinate",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For step != 0, (E(x+td)-E(x-td))/(2t) = <d, Q^T Q x> with E=|Qx|^2/2; averaging the centered probe times sign_i over the full {+-1}^c cube gives (Q^T Q x)_i exactly.",
+    "admissions": [
+     "full sign cube (2^c queries), not a subsample",
+     "Rat",
+     "energy query oracle supplied"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "LGGR-02#2",
+    "keep": true,
+    "note": "Core-only confirmed; Core.lean has 61 decls vs est 30. Cite DaggerObserverPairing as the 2-coord precursor. 2^(c+1) query cost is a construction, not a stated minimum."
+   }
+  ]
+ },
+ {
+  "id": "C18",
+  "title": "Detector carrier collapse: on a forest every edge cochain is d0 of prefix-sum potentials; in-star exactness at a sink; (d,-d,0) exact and a single-edge defect not exact on a triangle; digon +1/-1 not exact despite zero sum; holonomy-sum basis dependence on K4 (star 1 vs path 3) while Phi1 is basis-free",
+  "priority": "high",
+  "depends_on": "none (GenesisIncidence, GuardedChainTransport.nonzero_pairing_not_exact)",
+  "targets": [
+   "lean4/WitnessedDifference/DetectorCarrierCollapse.lean"
+  ],
+  "dedupe": "Forest exactness: check DER-192 forestRP and DER-64 MarkedGaugeTransport first and import them if they already give it; the multigraph digon and the K4 basis dependence are not on main.",
+  "unit_slices": [
+   {
+    "ref": "PFP-27#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Tree-carrier collapse and cycle-cancellation detector countermodels",
+    "goal": "On a path/forest carrier every edge cochain is d0 of prefix-sum potentials (verdict always Exact); on a 3-cycle a (d,-d,0) defect is exact; a single nonzero defect edge on a triangle is not.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/DetectorCarrierCollapse.lean",
+     "docs/detector_carrier_collapse_verification.json"
+    ],
+    "dag_attach": [
+     "TFQ-0003",
+     "TFQ-0558"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.GenesisIncidence",
+     "LocalGlobalObstruction"
+    ],
+    "est_decls": 6,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-42#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Add in-star exactness lemma to the PFP-27 detector carrier-collapse slice",
+    "goal": "Prove that on a finite directed graph, a 1-cochain equal to d on every in-edge of a sink v and 0 elsewhere is d0(d*delta_v). Pair it with the forest-collapse and single-edge triangle facts as one module.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/DetectorCarrierCollapse.lean (PFP-27 slice)",
+     "docs/detector_carrier_collapse_verification.json"
+    ],
+    "dag_attach": [
+     "TFQ-0003",
+     "TFQ-0558"
+    ],
+    "depends_on_omega": [
+     "LocalGlobalObstruction",
+     "ProjectionObstruction.DualWitness.ZeroGap"
+    ],
+    "est_decls": 3,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-56#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Multigraph edgewise exactness countermodels",
+    "goal": "Core-Lean cochains on a finite multigraph (edge list with src/tgt): digon with +1/-1 is not exact despite zero sum; self-loop exact iff 0; reversal negates.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/MultigraphEdgewiseExactness.lean",
+     "dag node NEW-A01"
+    ],
+    "dag_attach": [
+     "DER-47"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.RootGaugeNormalization"
+    ],
+    "est_decls": 6,
+    "value": "high"
+   },
+   {
+    "ref": "PFP-28#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Holonomy-sum basis dependence countermodel",
+    "goal": "On K4, unit cochain on edge 12: star-tree basis gives |holonomy| sum 1, path-tree basis gives 3, while Phi_1 is basis-free; zero sums coincide with exactness.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/HolonomyBasisDependence.lean"
+    ],
+    "dag_attach": [
+     "DER-47",
+     "TFQ-0632"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/RootGaugeNormalization.lean"
+    ],
+    "est_decls": 5,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-27/da-tree-carrier-collapse",
+    "source": "PFP@8050c66:pfp/documentation/detector_adequacy/prereg_da_001.md:§3; pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "Forest carrier makes every cochain a coboundary so pi returns Exact whenever the extractor runs; D0 green on 2,700/3,000 mutants, non-certifying on H2 (extractor refuses two answer steps).",
+    "admissions": [
+     "carrier chosen by extractor",
+     "pi pinned by SHA-256 (paper 033 TraceValidator)",
+     "n=300 per family, seed from lock commit"
+    ],
+    "omega_counterpart": "partial: lean4/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes (2-step path only); registry L57-research-13/forest-generator-iff (INTEGRATE_LEAN, pending)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "stage_a README: D0 fails A1 on 9 of 10; non-certifying on H2 because every detector refuses two answer steps"
+     },
+     {
+      "field": "omega_counterpart",
+      "evidence": "Omega has path telescoping but no forest-exactness lemma; 19L57G1 natural-section forest slice is the nearest pending integration; verdict stays INTEGRATE_LEAN"
+     }
+    ]
+   },
+   {
+    "id": "PFP-27/da-citation-graph-cancellation",
+    "source": "PFP@8050c66:pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md:Results",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "D1 false green on M3 (deleted citation, relation skipped), H1 (drifted given copy), H6 (lenient length pairing): 900/3,000, ub 0.314. Cycle cancellation is the prereg a-priori rationale only.",
+    "admissions": [
+     "skips unevaluable relations",
+     "lenient list pairing"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "stage_a README Predictions table and summary A1_FALSE_GREEN:M3_deleted_citation/H1_drifted_given_copy/H6_length_mismatch; prereg §3 table gives cancellation as design rationale"
+     }
+    ]
+   },
+   {
+    "id": "PFP-27/da-d2-adequacy-certificate",
+    "source": "PFP@8050c66:pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/stage_a_summary.json; README.md",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "D2_E1_disjoint_triangles met A1-A5 on 15 families (5 clean, M1-M4, H1-H6 held out): 0/3,000 mutants green (pooled ub 0.001), 0/1,500 clean red or refused, 2,100/2,100 red witnesses replayed.",
+    "admissions": [
+     "structured 5-step trace schema",
+     "nonsingular 3x3/4x4 integer systems",
+     "900 of 3,000 mutant verdicts are refusals, not reds",
+     "same author for detector and pre-lock families"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/LocalGlobalObstruction.lean:oq02_vortex_not_in_im_d0 (single defect on a triangle is not exact)"
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-42/e0b-in-star-cancellation",
+    "source": "PFP@8050c66:pfp/use_cases/detector_adequacy/detectors.py:extract_e0b_citation_graph",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "E0b puts defect d_v on every in-edge of v. For a sink v the in-star cochain equals d0(d_v*delta_v). In general omega = sum d_v*in_v is not exact (a non-sink defective v also has out-edges). Why D1 is green on M3/H1/H6 is not shown to be this cancellation.",
+    "admissions": [
+     "defect copied onto all incoming edges by design",
+     "rerun here (omega restored): D1 green 40/40 on M3, H1, H6"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": "same result as PFP-27/da-citation-graph-cancellation"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "extract_e0b_citation_graph adds edges (c,sid) for every defective sid, so cited defective steps carry out-edges; PFP-27.verify: M3/H1/H6 greens come from lenient skip, drifted copy, length pairing"
+     }
+    ]
+   },
+   {
+    "id": "PFP-42/e0-tree-carrier-collapse",
+    "source": "PFP@8050c66:pfp/use_cases/detector_adequacy/detectors.py:extract_e0_tree",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "extract_e0_tree puts one edge per step, to its first citation: a forest carrier. Every 1-cochain on a forest is d0 of a potential, so pi returns Exact (green) on every trace, including all mutants.",
+    "admissions": [
+     "carrier chosen by the extractor",
+     "rerun here: D0 green on 40/40 for M1-M4, H1, H3-H6"
+    ],
+    "omega_counterpart": "partial: lean4/WitnessedDifference/RationalPhaseBoundary.lean:path_coboundary_telescopes (2-step path); registry L57-research-13/forest-generator-iff (pending). Verdict stays INTEGRATE_LEAN",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "Matches PFP-27.verify correction for PFP-27/da-tree-carrier-collapse; no forest-exactness lemma in Omega lean4/. Forest also needs citations to point to earlier steps (in-degree <=1, acyclic)"
+     }
+    ]
+   },
+   {
+    "id": "PFP-56/parallel-cancellation-nonexact",
+    "source": "PFP@8050c66:workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/tests/test_acset_cochain_rewriting.py:test_parallel_cancellation_does_not_establish_exactness",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "Digon u->v with +1/-1 under fixed potential p=0: residuals sum to 0 yet judge refuses (NONZERO_EDGE_RESIDUAL); math fact 'no potential fits' is true but untested.",
+    "admissions": [
+     "multigraph with two parallel edges",
+     "Fraction weights"
+    ],
+    "omega_counterpart": "lean_decl lean4/WitnessedDifference/GuardedChainTransport.lean:Cochain.nonzero_pairing_not_exact",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "test_parallel_cancellation_does_not_establish_exactness uses supplied potentials a=b=0; check_gradient never solves for a potential."
+     },
+     {
+      "field": "omega_counterpart",
+      "evidence": "ChainWindow integer d0 admits parallel columns; digon is an instance with cycle z=(1,-1). Still INTEGRATE_LEAN as explicit instance."
+     }
+    ]
+   },
+   {
+    "id": "PFP-56/self-loop-zero",
+    "source": "PFP@8050c66:workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/tests/test_acset_cochain_rewriting.py:test_self_loop_requires_zero_weight",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "A self-loop u->u is accepted only with cochain 0 under the fixed potential.",
+    "admissions": [
+     "fixed potential"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:normal_preserves_loops"
+    },
+    "verdict": "DUPLICATE",
+    "verifier_corrections": [
+     {
+      "field": "statement",
+      "evidence": "Test checks only the loop; test_orientation_change_is_refused shows a reversed edge with negated weight is REFUSED (topology), not forced."
+     },
+     {
+      "field": "verdict",
+      "evidence": "RootGaugeNormalization.finite_obstruction_certificate_complete includes loop condition e x x = 0 via normal_preserves_loops; a multigraph loop adds nothing."
+     }
+    ]
+   },
+   {
+    "id": "PFP-56/edgewise-gradient-judge",
+    "source": "PFP@8050c66:workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/checker.py:check_gradient",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "Accept iff vertex potentials and oriented edge multiset (kind,src,tgt) are unchanged and every edge u->v has cochain(e) = p(v)-p(u) exactly over Fraction; a supplied fixed potential, no minimisation.",
+    "admissions": [
+     "potential supplied by the source graph, not solved for",
+     "canonical a/b rational strings only",
+     "edge ids may change"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient"
+    },
+    "verdict": "REFERENCE",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-28/holonomy-sum-basis-dependent",
+    "source": "PFP@8050c66:pfp/domain/solvers/simplicial_cochain.py:cycle_holonomy_sum (module docstring)",
+    "kind": "claim",
+    "status": "prose_only",
+    "statement": "Sum of |holonomy| over a chosen fundamental cycle basis is 0 iff the 1-cochain is exact, but its positive values depend on the basis, so it is not Phi_1.",
+    "admissions": [
+     "chosen spanning tree and basis"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean:zero_normal_iff_exact_gradient, finite_obstruction_certificate_complete (zero case)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-28/retraction-loop-proxy-descent",
+    "source": "PFP@8050c66:pfp/domain/solvers/cochain_gradient_hook.py:run_simplicial_retraction_loop",
+    "kind": "audit",
+    "status": "python_checked",
+    "statement": "Simplicial retraction loop measures 'descent' with the basis-dependent cycle holonomy sum (named phi), while its docstring claims to extinguish Phi_1.",
+    "admissions": [
+     "one fixed fundamental cycle basis"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_DOC",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-27#1",
+    "keep": true,
+    "note": "Path free. Lean lemmas formalize carrier rationale only; must not claim they explain Stage A rates (D1 failures came from skipped/drifted/lenient relations). Coordinate with L57-research-13 forest slice."
+   },
+   {
+    "ref": "PFP-42#0",
+    "keep": true,
+    "note": "Path free; fold into PFP-27 DetectorCarrierCollapse. Sink in-star lemma is correct but trivial and sink-only: drop 'general reason D1 cancels'. Add GenesisIncidence dep as in PFP-27."
+   },
+   {
+    "ref": "PFP-56#0",
+    "keep": true,
+    "note": "Narrow to the digon countermodel (+ zero-sum vs exactness). Depend on GuardedChainTransport (nonzero_pairing_not_exact), not RootGaugeNormalization; self-loop part is duplicate. Path free."
+   },
+   {
+    "ref": "PFP-28#1",
+    "keep": true,
+    "note": "Not in Omega (only triangular_holonomy_gauge_invariant). Fix the instance: star at vertex 3 gives 1, path tree 3-1-2-4 gives 3; star at 1 gives 2, path 1-2-3-4 gives 2."
+   }
+  ]
+ },
+ {
+  "id": "C19",
+  "title": "Zero obstruction without proposal fidelity: a repair reaching Phi1=0 that changes declared shared edges, beside a fidelity-preserving repair to 0 and a refused incomplete proposal",
+  "priority": "high",
+  "depends_on": "none (BalancePreservingEdits, DER-51, DER-71)",
+  "targets": [
+   "lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean"
+  ],
+  "dedupe": "Not on main. The triangle model must not claim to reproduce PFP's K4 governor.",
+  "unit_slices": [
+   {
+    "ref": "PFP-19#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Zero obstruction without proposal fidelity",
+    "goal": "Decide-level countermodel: a cochain repair reaching Phi1=0 that changes declared shared edges, beside a fidelity-preserving repair to 0 and a refused incomplete proposal.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/ZeroRepairFidelity.lean",
+     "docs/wdp_zero_repair_fidelity_verification.json",
+     "dag node addition extending DER-51"
+    ],
+    "dag_attach": [
+     "DER-51",
+     "DER-71"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.BalancePreservingEdits"
+    ],
+    "est_decls": 6,
+    "value": "high"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-19/k4-zero-repair-without-fidelity",
+    "source": "PFP@8050c66:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py:geometry (observation native_zero_does_not_establish_shared_edge_fidelity, affected_v4/observations.jsonl)",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "K4 (cycle rank 3): Phi1 8->0 under a repair keeping shared edges ab,bc,da; missing-edge proposal refused (Phi1 stays 8); all-zero claims admitted with Phi1=0 but break shared edges.",
+    "admissions": [
+     "K4 spec and ground claims from original L1SymbolGameGovernor source",
+     "unit l1 weights",
+     "shared-edge set declared"
+    ],
+    "omega_counterpart": {
+     "kind": "dag_node",
+     "ref": "DER-51 (repair quotient; no fidelity constraint stated)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-19#0",
+    "keep": true,
+    "note": "No collision; BalancePreservingEdits exists; DER-51/DER-71 exist. Use NEW-A placeholder for the DAG node. Lean triangle model must not claim to reproduce the K4 L1SymbolGameGovernor."
+   }
+  ]
+ },
+ {
+  "id": "C20",
+  "title": "Complementary slackness forced sign for L1 dual witnesses: term nonnegativity, phi_i = sgn h_i on the support, ||phi||_1 >= 1 from zero slack, Int Cauchy gap and equal-norm trace gap identity",
+  "priority": "medium",
+  "depends_on": "none (beside Obstruction.dual_certificate_lower_bound; cite CertifiedPreservers.cauchy_schwarz)",
+  "targets": [
+   "lean4/WitnessedDifference/ForcedSignSlackness.lean"
+  ],
+  "dedupe": "Obstruction.dual_certificate_lower_bound gives the bound, not the forced sign. Legacy proofs use grind and Classical.choice: re-prove.",
+  "unit_slices": [
+   {
+    "ref": "LGGR-00#2",
+    "commit": "0b026fac77076df047bcc77f2dfd6533d9e91f11",
+    "title": "Complementary slackness forced sign for L1 dual witnesses",
+    "goal": "Prove term nonnegativity, forced sign phi_i=sgn h_i on support and ||phi||_1>=1 from zero slack, plus Int Cauchy gap and equal-norm trace gap identity, without grind/Classical.choice.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/DualWitnessForcedSign.lean",
+     "docs/dual_witness_forced_sign_verification.json"
+    ],
+    "dag_attach": [
+     "DER-51",
+     "DER-50",
+     "TFQ-0548"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/Obstruction.lean"
+    ],
+    "est_decls": 10,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "LGGR-00/xi-dual-forced-sign",
+    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:term_nonneg,slack_nonneg,forced_sign,dual_mass_at_least_one",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If |phi_i|<=1, sum(|h_i| - phi_i h_i)=0 and h != 0, then phi_i = sgn h_i wherever h_i != 0, each term is nonnegative, and ||phi||_1 >= 1.",
+    "admissions": [
+     "integer lists of equal length",
+     "Lean uses grind; axioms include Classical.choice"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-00/xi-cauchy-gap",
+    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:cauchy_gap_nonneg",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For equal-length Int lists, 0 <= sumSq xs * sumSq ys - (dot xs ys)^2 (integer Cauchy-Schwarz gap).",
+    "admissions": [
+     "Int lists"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:cauchy_schwarz"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-00/lift-trace-gap-identity",
+    "source": "LGGR@0b026fa:papers/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:trace_gap_identity",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "If ||a||^2=||b||^2 (equal length Int lists) then ||a-b||^2 * ||a+b||^2 = 4(||a||^2 ||b||^2 - <a,b>^2).",
+    "admissions": [
+     "Int lists",
+     "square-root metric not mechanized"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "LGGR-00/xi-weights",
+    "source": "LGGR@0b026fa:papers/009_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean:weights_sum_to_one,weight_sign_cross,weight_scale_cross",
+    "kind": "theorem",
+    "status": "lean_proved",
+    "statement": "For mass v != 0 the normalized weights |v_i|/mass v sum to 1; they are invariant under negation and positive integer scaling (cross-multiplied).",
+    "admissions": [
+     "core Rat; uses grind"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "LGGR-00#2",
+    "keep": true,
+    "note": "Forced sign and ||phi||_1>=1 are new beside Obstruction.dual_certificate_lower_bound. LGGR proofs use grind and Classical.choice, so re-prove them. Cite CertifiedPreservers.cauchy_schwarz; xi-weights is low value."
+   }
+  ]
+ },
+ {
+  "id": "C21",
+  "title": "Stretch: hollow-sphere L1 dualities one and two degrees up: boundary of Delta^4 Phi3 = |<H,W>|, boundary of Delta^5 degree-4 chain law with Phi4 = 6, two-cavity cancelling-flux obstruction",
+  "priority": "stretch",
+  "depends_on": "HigherSimplicialCohomology",
+  "targets": [
+   "lean4/WitnessedDifference/HollowSphereDualities.lean"
+  ],
+  "dedupe": "HigherSimplicialCohomology stops at the hollow tetrahedron.",
+  "unit_slices": [
+   {
+    "ref": "PFP-05#2",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Pentachoron-boundary degree-3 L1 strong duality",
+    "goal": "Extend HigherSimplicialCohomology: on the boundary of the 4-simplex, Phi3([H]) = |<H,W>| with W=(1,-1,1,-1,1); weak duality, attainment, and the H=(1/5,...) fixture scaled to Int.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (append) or PentachoronDuality.lean"
+    ],
+    "dag_attach": [
+     "DER-55",
+     "IMG-01"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+    ],
+    "est_decls": 5,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-54#0",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Hollow 5-simplex degree-4 chain law and L1 certificate",
+    "goal": "Core-Lean module on the boundary of the 5-simplex: explicit Int d3 (6x15), d3^T v*=0, and for every C, sum |v* - d3 C| >= 6 with equality at C=0 (Phi4 = 6 = 6 * 1).",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/HollowFiveSimplexDegree4.lean",
+     "docs/wdp_hollow_five_simplex_degree4_verification.json",
+     "dag node NEW-A01"
+    ],
+    "dag_attach": [
+     "DER-55",
+     "IMG-01"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.HigherSimplicialCohomology"
+    ],
+    "est_decls": 10,
+    "value": "medium"
+   },
+   {
+    "ref": "PFP-21#2",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Hollow boundary-of-Delta5 Phi4=1 duality",
+    "goal": "Extend the hollow-sphere L1 duality to boundary of Delta5: min ||F - d omega||_1 = |alternating sum| over 3-cochains, Phi4=1 at a unit cell; build after the PFP-05 boundary-of-Delta4 slice.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/HollowFiveSimplexDuality.lean"
+    ],
+    "dag_attach": [
+     "DER-55"
+    ],
+    "depends_on_omega": [
+     "lean4/WitnessedDifference/HigherSimplicialCohomology.lean"
+    ],
+    "est_decls": 8,
+    "value": "low"
+   },
+   {
+    "ref": "PFP-45#1",
+    "commit": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "title": "Two-cavity cancelling-flux obstruction",
+    "goal": "Extend the hollow-tetrahedron module to a disjoint pair of shells: total flux 0 yet each shell pairing nonzero, so B is not exact, with Phi2 equal to the sum of per-shell charges.",
+    "kind": "lean_module",
+    "target_paths": [
+     "lean4/WitnessedDifference/TwoCavityObstruction.lean",
+     "docs/two_cavity_obstruction_verification.json"
+    ],
+    "dag_attach": [
+     "DER-55",
+     "TFQ-0549"
+    ],
+    "depends_on_omega": [
+     "WitnessedDifference.HigherSimplicialCohomology"
+    ],
+    "est_decls": 7,
+    "value": "medium"
+   }
+  ],
+  "results": [
+   {
+    "id": "PFP-05/higher-phi-k-sphere-duals",
+    "source": "PFP@8050c66:education/004_oepfp/math/math_higher_cochains_and_bianchi_obstructions.md:4.1-4.2",
+    "kind": "check",
+    "status": "prose_only",
+    "statement": "Hollow tet: B=(1/4,-1/4,1/4,-1/4), Z=(1,-1,1,-1) give Phi2=1, gap 0; boundary of 4-simplex: H=(1/5,...), W=(1,-1,1,-1,1) give Phi3=1, gap 0.",
+    "admissions": [
+     "face order of boundary",
+     "unit weights"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-54/hollow-5simplex-chain-and-betti",
+    "source": "PFP@8050c66:workflows/wf18_dossier_replay_campaign/pilots/pilot_0000190/misc/source/claim.md:1",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "On the boundary of the 5-simplex (6,15,20,15,6 cells) over Q: d1d0=0, d2d1=0, d3d2=0, ranks (5,10,10,5), Betti (1,0,0,0,1), chi=2; v*=(-1,1,-1,1,-1,1) has d3^T v*=0.",
+    "admissions": [
+     "boundary matrices supplied in input.yaml (orientation chosen)",
+     "field Q"
+    ],
+    "omega_counterpart": "IMG-01; pentachoron_d3_comp_d2_zero; education/.../physics/code/higher_order_regge_cohomology.py (generic Python nilpotence and Betti up to 4-simplices)",
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": [
+     {
+      "field": "omega_counterpart",
+      "evidence": "The Python side (ranks, Betti) is already generic in Omega education code. No Lean or DAG counterpart for the boundary of Delta^5 exists (grep), so INTEGRATE_LEAN stands for the Lean part only."
+     }
+    ]
+   },
+   {
+    "id": "PFP-54/hollow-5simplex-phi4-certificate",
+    "source": "PFP@8050c66:workflows/wf18_dossier_replay_campaign/pilots/pilot_0000190/misc/source/checker.py",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "For G=v*/6 and unit weights on the boundary of the 5-simplex: C*=0 and dual v* give primal = <G,v*> = 1, so Phi4([G])=1 with zero gap; no 3-cochain C makes G exact.",
+    "admissions": [
+     "unit 4-simplex weights",
+     "dual box |v|<=1",
+     "Rust omega_functional::phi4 replay claimed, not in scope"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality (degree-2 analogue on S^2)"
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-21/phi4-hollow-5simplex",
+    "source": "PFP@8050c66:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/native_phi3_phi4_composition_scope.md",
+    "kind": "check",
+    "status": "python_checked",
+    "statement": "verify_phi4: hollow 5-simplex (C3=15,C4=6) Phi4=1 gap 0; declared 'Pontryagin/Chern' carrier (C3=2,C4=1) Phi4=2 gap 0.",
+    "admissions": [
+     "Rust verify_phi4",
+     "declared carriers",
+     "characteristic-class reading is not checked"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-45/cancelling-flux-still-obstructed",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c019_h2_obstruction_extension/judge_packet/cases/poison_cancelling_flux_01.json",
+    "kind": "countermodel",
+    "status": "python_checked",
+    "statement": "Two disjoint hollow tetrahedra with shell pairings +4 and -4: total flux 0, yet B is obstructed (each shell's 2-cycle pairs nonzero); a total-flux test misclassifies it.",
+    "admissions": [
+     "carrier: disjoint union of two hollow tetrahedra",
+     "unit weights"
+    ],
+    "omega_counterpart": {
+     "kind": "none",
+     "ref": ""
+    },
+    "verdict": "INTEGRATE_LEAN",
+    "verifier_corrections": []
+   },
+   {
+    "id": "PFP-45/h2-extension-obstruction-dichotomy",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c019_h2_obstruction_extension/CHALLENGE.md:§3 Mode Q; judge_packet/checkers/h2_obstruction_checker.py",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "On an oriented 2-complex over Q exactly one holds: B = d1 A, or some 2-cycle Z (d2 Z = 0) has <B,Z> != 0, since (im d1)^perp = ker d2 = H_2(K;Q).",
+    "admissions": [
+     "integer boundary maps with d1 d2 = 0 supplied",
+     "exact Fraction arithmetic"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_exact_2cochain_iff_bianchi_zero"
+    },
+    "verdict": "REFERENCE",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Omega's hollow_tet_exact_2cochain_iff_bianchi_zero is one b2=1 complex over Int; PFP states the general Q dichotomy for any 2-complex. Weaker instance, not the same statement."
+     }
+    ]
+   },
+   {
+    "id": "PFP-45/phi2-l1-lp-duality",
+    "source": "PFP@8050c66:workflows/tasks/certified_challenges/c019_h2_obstruction_extension/CHALLENGE.md:§3; participant_packet/examples/ex01.json",
+    "kind": "theorem",
+    "status": "python_checked",
+    "statement": "Phi2(B) = min_A sum w_f|B_f-(d1A)_f| = max{<B,y> : d2 y = 0, |y_f| <= w_f}; hollow tetrahedron B=(1/4,-1/4,1/4,-1/4) gives Phi2 = 1, y = (1,-1,1,-1).",
+    "admissions": [
+     "positive rational face weights supplied",
+     "LP duality cited, checked only by primal = dual replay"
+    ],
+    "omega_counterpart": {
+     "kind": "lean_decl",
+     "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality"
+    },
+    "verdict": "REFERENCE",
+    "verifier_corrections": [
+     {
+      "field": "verdict",
+      "evidence": "Omega hollow_tet_l1_*_duality uses TetChain2 over Int with unit weights; PFP's weighted rational LP and B=(1/4,-1/4,1/4,-1/4) cannot be expressed in that carrier."
+     }
+    ]
+   }
+  ],
+  "verifier_notes": [
+   {
+    "ref": "PFP-05#2",
+    "keep": true,
+    "note": "Confirmed missing. Carrier is the boundary of Delta^4 (no 4-cell), not Delta^4; pent_d3 coefficients equal W and primPentachoron3 concentrates residual on t1234, so reuse is direct."
+   },
+   {
+    "ref": "PFP-54#0",
+    "keep": true,
+    "note": "Verified: ranks (5,10,10,5), Betti (1,0,0,0,1), v* alternating, primal=dual=1. Admit C : Fin 15 -> Int (not Q, no Rat in core). Betti stays Python. Paths free. Extends IMG-01, no discharge."
+   },
+   {
+    "ref": "PFP-21#2",
+    "keep": true,
+    "note": "No Omega Delta5 material (grep). Depends on the not-yet-merged PFP-05 Delta4 duality slice, not on an existing module; keep low priority and defer until that lands."
+   },
+   {
+    "ref": "PFP-45#1",
+    "keep": true,
+    "note": "poison_cancelling_flux_01 verified (pairings +4/-4, Phi2=8 unit weights). Fits Omega's Int TetChain2; dichotomy/LP results are REFERENCE, not reused theorems. Target paths free."
+   }
+  ]
+ },
+ {
+  "id": "C22",
+  "title": "Stretch: rational forms of the Int minima of B01 and B10 (remove the 'Int potentials only' admission by scaling, as B18 does)",
+  "priority": "stretch",
+  "depends_on": "B01 (DER-150), B10 (DER-159), B18 (DER-164)",
+  "targets": [
+   "lean4/WitnessedDifference/RationalRepairMinima.lean"
+  ],
+  "dedupe": "WAVEB_REPORT section 8 item 4. Rational data only; no real-valued claim.",
+  "unit_slices": [],
+  "results": [],
+  "verifier_notes": []
+ },
+ {
+  "id": "C23",
+  "title": "Stretch: minimax over all decoders on a finite history set equals half the maximal fibre width, attained by the midpoint decoder",
+  "priority": "stretch",
+  "depends_on": "B04 (DER-153)",
+  "targets": [
+   "lean4/WitnessedDifference/DecoderMinimax.lean"
+  ],
+  "dedupe": "WAVEB_REPORT section 8 item 5; DER-153 has the per-fibre attainment only.",
+  "unit_slices": [],
+  "results": [],
+  "verifier_notes": []
+ }
+]

@@ -1,0 +1,182 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/SortingNetworkObstructions.lean",
+  "source_sha256": "37298c1d372b73d71f8d689fd07f2c8192bc22ff9520c8b5d13308656e65d9ee",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 48,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "cmpB_fix": [
+      "Quot.sound"
+    ],
+    "runB_fix": [],
+    "sorts_prepend": [],
+    "sorts_replicate": [],
+    "adjInput_true": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adjInput_fixed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adjacent_necessary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmp_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refl_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sorted_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mirror_sorts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mirror_length": [
+      "propext"
+    ],
+    "mirror_oriented": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mirror_inRange": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mirror_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allInputs_cover_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allInputs_cover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sortedB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cmpB_congr": [],
+    "runB_congr": [],
+    "checkOn_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkOn_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_seqs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comp_mem4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "opt4_sorts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "none_of_length_four": [],
+    "no_sorter_le_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "min_size_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_map": [
+      "Quot.sound"
+    ],
+    "mono_min": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mono_max": [
+      "propext",
+      "Quot.sound"
+    ],
+    "run_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "b2nat_and": [],
+    "b2nat_or": [],
+    "zero_one_principle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "opt4_sorts_nat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ex01_sorts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ex05_sorts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "opt4_drop_last_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "opt4_swap_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mirror_opt4_sorts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_sorter_without_01": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adjacent_needs_oriented": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adjacent_needs_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mirror_needs_inRange": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkOn_needs_inRange": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkOn_needs_le": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

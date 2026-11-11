@@ -1,0 +1,215 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/DetectorCarrierCollapse.lean",
+  "source_sha256": "e49a355d57bfa6d1d5e070bcacf7f207e2949e9d00a91caa79444b89222cf0a9",
+  "direct_imports": {
+    "lean4/WitnessedDifference/GuardedChainTransport.lean": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6",
+    "lean4/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce",
+    "lean4/WitnessedDifference/GuardedChainTransport.lean": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 55,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "occB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_occurs": [
+      "propext"
+    ],
+    "pot_cons": [],
+    "pot_old": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pot_head": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peel_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forest_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peel_needs_no_loop": [
+      "propext"
+    ],
+    "digon_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "peel_needs_fresh_end": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e0Edge_spec": [
+      "propext"
+    ],
+    "e0_tree_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e0_tree_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e0_tree_needs_earlier_citations": [
+      "propext",
+      "Quot.sound"
+    ],
+    "in_star_sink_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "in_star_needs_sink": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyc_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyc_cancel_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cyc_single_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gtri_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gtri_exact_iff_kernel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gtri_cancel_literal_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e1_triangle_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e1_defects_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "e1_weights_zero": [
+      "propext"
+    ],
+    "e1_exact_iff_all_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digon_sum_zero": [],
+    "single_edge_exact": [
+      "propext"
+    ],
+    "zero_sum_neither_necessary_nor_sufficient": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digon_cycle_is_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digon_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digon_window_values_sum_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "digon_window_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1Scaled_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_zero_of_exact": [
+      "propext"
+    ],
+    "l1_chords": [],
+    "tree_potential_l1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holSum_zero_iff_each": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_occurs_nil": [],
+    "connPeel_peel": [],
+    "gauge_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holSum_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holSum_iff_needs_connected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holSum_iff_needs_chord_on_tree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "k4_bases_connected": [
+      "propext"
+    ],
+    "k4_holonomy_sums": [],
+    "k4_star3_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "k4_unit_not_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "k4_phi1_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "k4_phi1_attained": [],
+    "k4_reorder": [
+      "propext",
+      "Quot.sound"
+    ],
+    "k4_phi1_basis_free": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
