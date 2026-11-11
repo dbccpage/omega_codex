@@ -45,7 +45,7 @@ Counts below are from a read-only Python pass over `dag/derivation_dag.json` at 
 | Every Lean-backed node needs a theorem list and receipt that agree | ARGUED (script-enforced, not Lean) | `dag/README.md` |
 | Test and audit catalogues: the gap catalog audits all 440 nodes for missing tests; the tripartite audit grades Lean, code and prose facets | ARGUED (catalogues of gaps, not new proofs) | `dag/test_gap_catalog.md`, `dag/tripartite_correspondence_audit.md` |
 
-Stale numbers: `dag/README.md` and the `claim_hygiene_scope` text inside the JSON still say 75 derived, 12 owed, 97 nodes. That was true earlier. The `buckets` block and this count give 368, 62, 440.
+The summary text in `dag/README.md` and in the `claim_hygiene_scope` block of the JSON was brought up to these counts on 2026-11-11 (it had said 75 derived, 12 owed, 97 nodes, which was true earlier). The inventory table in `dag/README.md` still lists only the first 57 Lean modules; the `lean_inventory` block of the JSON lists all 255, with 6623 theorems.
 
 ### The discussion loop
 

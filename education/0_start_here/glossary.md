@@ -21,6 +21,7 @@ REPOSITORY) have [their own page](how_we_know/status_words.md).
 | Counterpart | The one other position. Taking the counterpart twice returns you, and nothing is its own counterpart. | [2](toys/02_two_things_no_names.md) |
 | Countermodel | A small written example showing that something does not follow. | [3](toys/03_what_is_primitive.md) |
 | Counting cost | A sum of absolute amounts, possibly weighted. | [7b](toys/07b_one_way_of_seeing.md) |
+| D2 | The directed relation on two positions: one arrow from the first to the second. | [3](toys/03_what_is_primitive.md) |
 | Decoder | A yes or no function of what was observed. | [2b](toys/02b_the_mirror.md) |
 | Defect | The part of a true motion that an approximation cannot follow. | [8](toys/08_what_a_shadow_eats.md) |
 | Derivation graph | The project's map of what is derived from what, with ids such as DER-102 and OWE-20. | [Reading the map](how_we_know/reading_the_map.md) |
@@ -50,6 +51,7 @@ REPOSITORY) have [their own page](how_we_know/status_words.md).
 | Pointing | The choice of one ordered pair to talk about. | [3](toys/03_what_is_primitive.md) |
 | Price | What you must accept or give up once you take an admission. | [1](toys/01_the_first_mark.md) |
 | Priced observation | Looking costs something, and the cost is counted. | [5b](toys/05b_keeping_and_refusing.md) |
+| Prescribed history | A record of one chosen sequence of challenges, not a theorem. | [11](toys/11_stages_and_the_ledger.md) |
 | Primitive | Cannot be rebuilt from the other pieces, within a stated class. | [3](toys/03_what_is_primitive.md) |
 | Projection | A flattening that keeps one picture and discards the rest. | [8](toys/08_what_a_shadow_eats.md) |
 | Readout | A named way of reading a value off a thing. | [5](toys/05_what_you_may_forget.md), [7b](toys/07b_one_way_of_seeing.md) |
@@ -62,7 +64,8 @@ REPOSITORY) have [their own page](how_we_know/status_words.md).
 | Replay | Rebuilding a state by going through its full history again. | [5b](toys/05b_keeping_and_refusing.md) |
 | Residual, leftover | What a projection cannot show or give back. | [8](toys/08_what_a_shadow_eats.md) |
 | Retention | Keeping a difference available. It is not free. | [7](toys/07_witnessed_difference.md) |
-| S(n) | In the imported folder 2, a stage label of the Genesis story. Not the symmetric group. | [11](toys/11_shuffling_cards.md) |
+| S(n) | Stage n of the Genesis story, as labelled in the imported folder 2. Not the symmetric group. | [11](toys/11_stages_and_the_ledger.md) |
+| S2 | The symmetric relation on two positions: each differs from the other and no side is marked. | [2](toys/02_two_things_no_names.md) |
 | Sign | The character that says minus for an odd number of swaps and plus for an even number. | [4](toys/04_the_sign_character.md) |
 | Slice | One small, agreed, reviewed piece of work. | [Reading the map](how_we_know/reading_the_map.md) |
 | Thread | One choice at each level of refinement, each agreeing with the coarser one. | [9](toys/09_from_dots_to_a_line.md) |
