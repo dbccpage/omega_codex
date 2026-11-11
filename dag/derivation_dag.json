@@ -10,7 +10,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 345,
+      "count": 346,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2396,6 +2396,16 @@
       "source": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
       "receipt": "docs/wdp_cf_negative_mass_fixtures_verification.json",
       "theorems_checked": 33,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RelativePhaseWitness",
+      "source": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+      "receipt": "docs/wdp_relative_phase_witness_verification.json",
+      "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -28180,6 +28190,53 @@
           "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
         ]
       }
+    },
+    {
+      "id": "DER-173",
+      "code": "TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities",
+      "statement": "In lean4/WitnessedDifference/RelativePhaseWitness.lean (new statements for slice P1 of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; prior statements cited and not imported: theory_of_finite_quantum_mechanics@fdf9bbd:lean4/DerivationDagQMClosure.lean, ds_qm063_holonomy_coherent_intensity_and_gauge_invariance and ds_qm060_061_phase_fiber_and_interference_non_descent; the two-alternative statements are formal distinctions and the three-edge bounds are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Two alternatives with Gaussian-integer amplitudes z1, z2 and integer readouts weights = (|z1|^2, |z2|^2) and mix = |z1+z2|^2 (both existing in PhaseMultiplicity) and quad = |z1 + i z2|^2 (new). States that no decoder exists from weights to mix (weights_do_not_determine_mix, data: the existing sign_pair) or from (weights, mix) to quad (weights_and_mix_do_not_determine_quad, data: (3+4i, 5) and (3-4i, 5) with weights (25, 25), mix 80, quad 90 and 10); that mix = w1 + w2 + 2 relCos and quad = w1 + w2 - 2 relSin for every pair, with relCos and relSin the two components of conj(z1) z2 (interference_law, quadrature_law); and that a decoder from (weights, mix, quad) to (2 relCos, 2 relSin) exists (three_readouts_decode_relative_phase). One cycle: two parallel edges with claims x1, x2, read as the 2-cycle with claims x1, -x2, have holonomy x1 - x2 (two_cycle_hol) and unit-weight repair cost minimum |x1 - x2| (two_edge_minimum, the k = 2 instance of CycleL1Minimum.cycle_unit_minimum). Two independent cycles: task: bring three parallel edge residuals to zero by one potential difference; comparison class: every Int potential difference a and every lift of each phase by a multiple of 6, phases in sixths of a turn; cost measure: the unweighted sum of absolute residuals. For the triples (0, 0, 2) and (0, 1, 2) every repair of every lift costs at least 2 and 2 is attained (three_edge_phi_A, three_edge_phi_B); the intensities |u1+u2+u3|^2 over sixth roots of unity in the Eisenstein basis are 3 and 4 (three_path_intensities; the table is checked by sixthRoot_table: period 6, powers of its entry 1, entry 3 equal to -1, all norms 1); so equal minimum cost under every lift comes with different intensity (equal_cost_different_intensity). Finite computation with exact integers in scripts/check_relative_phase_witness.py: both laws on the 2401 pairs of the Gaussian box -3..3, fibre counts of the three report maps (575 fibres of the three readouts, relative data constant on each), the counts 1, 7, 7, 7, 12, 12 of distinct values over twelve relative phases for two paths, and for three paths at orders 6 and 12 the searched cost against the closed form N minus the largest cyclic gap (9 cost values and 16 intensities at order 12). Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers (Gaussian-integer pairs, Eisenstein integers as Int pairs), chosen readouts and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: angles outside the finite grids; that rational or real potentials do no better than Int potentials; that the cost with one orientation bit determines the class on one cycle; graphs other than two or three parallel edges; any statement about a relational variety functional.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+        "lean_module": "WitnessedDifference.RelativePhaseWitness",
+        "receipt_json": "docs/wdp_relative_phase_witness_verification.json",
+        "lean_theorems": [
+          "weights_do_not_determine_mix",
+          "weights_and_mix_do_not_determine_quad",
+          "interference_law",
+          "quadrature_law",
+          "three_readouts_decode_relative_phase",
+          "two_cycle_hol",
+          "two_edge_minimum",
+          "three_edge_phi_A",
+          "three_edge_phi_B",
+          "sixthRoot_table",
+          "three_path_intensities",
+          "equal_cost_different_intensity"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_relative_phase_witness.py",
+          "tests/test_check_relative_phase_witness.py",
+          "tests/test_relative_phase_witness_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_relative_phase_witness.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -35550,6 +35607,48 @@
       "to": "OWE-46",
       "kind": "motivates_bridge",
       "note": "DiscreteNoetherLadder carries the integer tier only and leaves the smooth tier open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-173",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-173",
+      "kind": "requires_admission",
+      "note": "The cost measure is the additive unweighted sum of absolute residuals (S5_additive_cost_target)."
+    },
+    {
+      "from": "TFQ-0626",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "imports ProposalAdmissionBridge and uses FactorsOnImage and equal_report_opposite_decision_no_decoder for the two missing decoders and the existing one"
+    },
+    {
+      "from": "DER-111",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "imports PhaseMultiplicity and uses weights, mix and sign_pair; quad is mix after a quarter turn of the second amplitude"
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "imports CycleL1Minimum and uses hol, cost, pot and cycle_unit_minimum; two_edge_minimum is its k = 2 instance"
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "uses the Gaussian-integer carrier with gmul, gconj, gi, gadd and gnorm through the import of PhaseMultiplicity"
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "uses qabs of Obstruction in threeEdgeCost through the import of CycleL1Minimum"
     }
   ],
   "admissions_catalog": {

@@ -290,7 +290,9 @@ roots = [
   "WitnessedDifference.TseitinParity",
   "WitnessedDifference.EvaluatorGluingDefect",
   "WitnessedDifference.CompletionRelativeObstruction",
-  "WitnessedDifference.CfNegativeMassFixtures"
+  "WitnessedDifference.CfNegativeMassFixtures",
+  # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.
+  "WitnessedDifference.RelativePhaseWitness"
 ]
 
 [[lean_lib]]

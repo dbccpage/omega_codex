@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+  "source_sha256": "3ff864beaa9094350783dd30c632cd7f965f41d1c5b0ead2074c48e34734acd6",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0",
+    "lean4/WitnessedDifference/PhaseMultiplicity.lean": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2",
+    "lean4/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "weights_do_not_determine_mix": [],
+    "weights_and_mix_do_not_determine_quad": [],
+    "interference_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quadrature_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_readouts_decode_relative_phase": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_cycle_hol": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_edge_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_edge_phi_A": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_edge_phi_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_table": [
+      "propext"
+    ],
+    "three_path_intensities": [],
+    "equal_cost_different_intensity": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

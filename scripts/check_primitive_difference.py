@@ -1194,6 +1194,13 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    "WitnessedDifference.RelativePhaseWitness": {
+        "namespace": "WitnessedDifference.RelativePhaseWitness.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ProposalAdmissionBridge",
+                    "WitnessedDifference.PhaseMultiplicity",
+                    "WitnessedDifference.CycleL1Minimum"),
+    },
 }
 
 
@@ -1437,6 +1444,7 @@ RECEIPTS = {
     "WitnessedDifference.EvaluatorGluingDefect": "docs/wdp_evaluator_gluing_defect_verification.json",
     "WitnessedDifference.CompletionRelativeObstruction": "docs/wdp_completion_relative_obstruction_verification.json",
     "WitnessedDifference.CfNegativeMassFixtures": "docs/wdp_cf_negative_mass_fixtures_verification.json",
+    "WitnessedDifference.RelativePhaseWitness": "docs/wdp_relative_phase_witness_verification.json",
 }
 
 

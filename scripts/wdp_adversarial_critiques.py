@@ -8170,3 +8170,63 @@ _LEGACY_WAVE4_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_LEGACY_WAVE4_ADV1)
 ADV2_WDP_NODES.update(_LEGACY_WAVE4_ADV2)
+
+
+# Slice P1 of the three-action-principles study (2026-11-11): one node, new statements.
+_RELATIVE_PHASE_WITNESS_ADV1 = {
+    "DER-173": {
+        "soundness": "Verified across 12 Lean theorems in WitnessedDifference.RelativePhaseWitness under propext and Quot.sound, no Classical.choice. The two laws hold for every Gaussian-integer pair; the lower bounds three_edge_phi_A and three_edge_phi_B quantify over every Int repair and every whole-turn lift. Written and checked in one session by one author; no independent review of the statements has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. The slice plan listed eleven statements; the module has twelve, the extra one being the support statement sixthRoot_table. Against the scratch version in the study package: qabs of Obstruction replaces a local absolute value, sixthRoot is defined on k % 6, and eMul was added for the table check.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, chosen carriers (Gaussian-integer pairs; Eisenstein integers as Int pairs), chosen readouts (weights, mix, quad), supplied data (four pairs, two phase triples), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: angles outside the finite grids; rational or real potentials; completeness of cost plus one orientation bit on one cycle; other graphs; any variety functional.",
+        "missing_unit": "Unit: (1) A Lean statement that the cost with one orientation bit determines the class on one cycle, which is not carried; (2) the three-edge closed form N minus the largest cyclic gap as a Lean statement for every triple, not only two.",
+        "missing_integration": "Integration: Seam test connecting DER-111 and DER-114 to DER-173 on one shared two-path instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_relative_phase_witness_verification.json.",
+        "missing_mutation": "Mutation: Extend the 20 statement mutants in tests/test_relative_phase_witness_mutations.py with mutants of the supplied data pairs and with enumeration mutants of scripts/check_relative_phase_witness.py.",
+    },
+}
+
+_RELATIVE_PHASE_WITNESS_ADV2 = {
+    "DER-173": {
+        "id": "DER-173",
+        "code": "TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities",
+        "current_coverage": {
+            "lean_theorems_count": 12,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_relative_phase_witness.py",
+                "tests/test_check_relative_phase_witness.py",
+                "tests/test_relative_phase_witness_mutations.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 7,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the two laws on Gaussian-integer pairs outside the box -3..3.",
+            "Boundary unit tests at zero amplitudes and at equal phases.",
+            "Property unit tests on random lifts of the two phase triples.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-111, DER-114, DER-62, DER-51 and TFQ-0626.",
+            "Receipt integration tests on docs/wdp_relative_phase_witness_verification.json.",
+            "Admission integration tests for S0_lean_core_host and S5_additive_cost_target.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the finite counts against the tables of the study package.",
+            "Full mutation suite execution via tests/test_relative_phase_witness_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis and data removal tests on the two missing-decoder statements.",
+            "Lean theorem removal tests on WitnessedDifference.RelativePhaseWitness.",
+            "Enumeration mutation tests of scripts/check_relative_phase_witness.py.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_RELATIVE_PHASE_WITNESS_ADV1)
+ADV2_WDP_NODES.update(_RELATIVE_PHASE_WITNESS_ADV2)
