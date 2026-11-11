@@ -1301,6 +1301,11 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("WitnessedDifference.RelativePhaseWitness",),
     },
+    "WitnessedDifference.ExchangeSignCharacter": {
+        "namespace": "WitnessedDifference.ExchangeSignCharacter.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("TorsorAndOperations",),
+    },
     "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy": {
         "namespace": "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy.",
         "allowed_axioms": {"propext", "Quot.sound"},
@@ -1680,6 +1685,7 @@ RECEIPTS = {
     "Computation.FaultToleranceRecurrences": "docs/computation_fault_tolerance_recurrences_verification.json",
     "WitnessedDifference.RelativePhaseWitness": "docs/wdp_relative_phase_witness_verification.json",
     "WitnessedDifference.RelativeHolonomyBridge": "docs/wdp_relative_holonomy_bridge_verification.json",
+    "WitnessedDifference.ExchangeSignCharacter": "docs/wdp_exchange_sign_character_verification.json",
     "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy": "docs/po_curvature_group_plaquette_holonomy_verification.json",
     "WitnessedDifference.WalkTransportCovariance": "docs/wdp_walk_transport_covariance_verification.json",
     "WitnessedDifference.DiscreteHodgeSplit": "docs/wdp_discrete_hodge_split_verification.json",

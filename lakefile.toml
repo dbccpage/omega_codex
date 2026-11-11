@@ -301,6 +301,8 @@ roots = [
   "WitnessedDifference.RelativePhaseWitness",
   # Second slice of the three-action-principles study; new statements, core only, no Mathlib.
   "WitnessedDifference.RelativeHolonomyBridge",
+  # 19L57G1 admission_sign_shadow ASS-01..03 on the DER-02 torsor; core only.
+  "WitnessedDifference.ExchangeSignCharacter",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "WitnessedDifference.WalkTransportCovariance",
   "WitnessedDifference.DiscreteHodgeSplit",
