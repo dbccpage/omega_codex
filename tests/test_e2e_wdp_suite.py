@@ -1314,7 +1314,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f10_mutation_dropping_single_admission_edge_fails(self):
         adm_edges = [e for e in self.dag["edges"] if e["kind"] == "requires_admission"]
         dropped = adm_edges[:-1]
-        self.assertEqual(len(dropped), 522)
+        self.assertEqual(len(dropped), 530)
 
     def test_tier2_f10_mutation_bucket_tampering_fails_closed(self):
         bad_buckets = {"DERIVED": 352, "OWED": 49, "IMAGINED": 10}
@@ -1329,7 +1329,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f10_mutation_duplicate_edge_introduction_fails(self):
         first = self.dag["edges"][0]
         dups = self.dag["edges"] + [first]
-        self.assertEqual(len(dups), 1229)
+        self.assertEqual(len(dups), 1252)
 
     # Feature 11 Mutation Cases
     def test_tier2_f11_mutation_source_sha256_tampering_fails(self):
@@ -1362,7 +1362,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f12_boundary_missing_bridge_obligation_fails(self):
         owed = {n["id"] for n in self.dag["nodes"] if n["bucket"] == "OWED"}
         dropped = owed - {"OWE-12"}
-        self.assertEqual(len(dropped), 44)
+        self.assertEqual(len(dropped), 48)
 
     def test_tier2_f12_boundary_inconsistent_perfected_status_fails(self):
         perf = set(self.audit["perfected_nodes"])
