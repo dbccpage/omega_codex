@@ -31,7 +31,7 @@ Negative cases:
    a Fraction would keep), lengths must be ints, values must be ints, Fractions or
    Intervals (floats and bools raise TypeError), and len(values) must equal len(lengths)
    (a surplus or missing value raises ValueError instead of being ignored);
- - an Extraction with an empty provenance, another method or script, or values it was not
+ - an Extraction with assumptions other than ASSUMPTIONS, an empty provenance, another method or script, or values it was not
    computed from raises ValueError.
 
 Source: atlas/finite_to_continuum/code/wilsonian_extrapolator.py. Not carried: extensive
@@ -90,6 +90,8 @@ class Extraction:
         assumptions = tuple(assumptions)
         if not assumptions or not all(isinstance(a, str) and a for a in assumptions):
             raise ValueError("an extraction must state its assumptions")
+        if assumptions != ASSUMPTIONS:
+            raise ValueError("an extraction carries exactly the canonical ASSUMPTIONS of this method")
         value = F(value) if isinstance(value, int) else value
         provenance = checked_provenance(value, provenance)
         for k, v in (("value", value), ("status", status),
@@ -194,7 +196,7 @@ def cases():
 
 
 EXPECTED = {"exact_recoveries": 40, "interval_cases_sound": 8, "corner_checks": 120,
-            "labelled_extractions": 48, "refused_claims": 19}
+            "labelled_extractions": 48, "refused_claims": 20}
 
 
 def labelled(e, lengths, values, p):
@@ -271,6 +273,11 @@ def run_checks(expected=EXPECTED):
             Extraction(*bad)
         except ValueError:
             refused += 1
+    # review of #48 (5752992), finding 4: the assumptions are fixed, not the caller's prose
+    try:
+        Extraction(F(1), STATUS, ("This is a certified continuum limit",), ())
+    except ValueError:
+        refused += 1
     # review of #43 (1fd6994), finding 4: provenance is not free text. An empty record, another
     # method, another script, or values the apex was not computed from are each refused
     good = neville_at_zero([4, 8], [F(2) + F(5, 16), F(2) + F(5, 64)], 2)

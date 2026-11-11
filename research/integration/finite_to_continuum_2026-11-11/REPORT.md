@@ -120,6 +120,29 @@ said more than the Lean.
   certificate of the constant for polynomial integrands on [0, 1] only; OWE-50 stays OWED for
   the programme's observables, and the declared-bound path is kept.
 
+### Fifth review (external review of #48 at `5752992`), addressed
+
+- Finding 1 (P1): `trapezoid(X2, 4, 0, m2_source="certified")` built a carrier labelled certified
+  whose enclosure `[11/32, 11/32]` misses 1/3. Certification is now checked at construction
+  (`certified_m2_mismatch`), the public `trapezoid()` takes no certification label, and
+  `trapezoid_certified()` is the only public path to a CERTIFIED carrier.
+- Finding 2 (P1): every carrier has a computed `evidence`: CERTIFIED only from
+  `trapezoid_certified`, DECLARED otherwise (all hand-made carriers). `refine` returns a
+  `Refined` (enclosure, evidence, conditions) with the weaker evidence of its inputs, so the
+  reviewer's hand-made constant-0 carrier gives `[1/2, 1/2]` reported DECLARED with that
+  condition, never CERTIFIED. F7 refusals: 19 -> 21; 6 certified and 7 conditional refinements.
+- Finding 3 (P1): for each LEAN_ANCHORED_COMPUTATIONAL_CHECK node the audit generator runs its
+  computational checks on the current bytes and records COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND
+  with the SHA-256 of each check and of the scripts/ modules it imports (taken before and after
+  the run). A failing check refuses the audit; a test checks the committed audit's hashes are
+  current, so a later change to a check or helper is caught. Other `python_checks` entries are
+  COMPUTATIONAL_CHECK_REGISTERED (listed, not executed by the generator).
+- Finding 4 (P2): an `Extraction` must carry exactly `ASSUMPTIONS`. F8 refusals: 19 -> 20.
+- Finding 5 (P2): the test shadow root falls back from symlinks to directory junctions on
+  Windows and to copies for files.
+- Not done: a Lean proof-carrying enclosure `(O, N, v, B, pi)` with `Verify(pi, ...)`. It is a
+  separate slice.
+
 ## Legacy defects found and fixed in the ports
 
 1. `interval_calculus.py` `ln_interval_around_one` with order 1 returns `[0, 0]` for `ln(3/2)`.

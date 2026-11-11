@@ -21,6 +21,13 @@ test, which checks that the Lean statements are not vacuous rather than computin
 The default is computational wherever the file lives (scripts/, tests/, audit/, ...), so moving
 a computation out of scripts/ cannot promote a node.
 
+Execution binding. A computational check listed on a node is only REGISTERED. For a
+LEAN_ANCHORED_COMPUTATIONAL_CHECK node the audit generator calls execute_computational_checks,
+which runs each check on the current bytes and records EXECUTED_AND_BOUND with the SHA-256 of
+the check and of the local modules it imports, taken before and after the run (a change during
+the run, or a non-zero exit, refuses). execution_binding_problems compares a recorded binding
+with the bytes on disk, so an audit whose checks have since changed is detectably stale.
+
 What a pass does not show: that the Lean statement says what the node's prose says. Matching
 prose to a statement is a reading, not a check this module can make.
 """
@@ -28,7 +35,11 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 from pathlib import Path
+import re
+import subprocess
+import sys
 from typing import Any
 
 FORMALLY_CORRESPONDENT = "FORMALLY_CORRESPONDENT"
@@ -127,3 +138,74 @@ def validated_evidence_class(node: dict[str, Any], root: Path) -> str | None:
     if problems:
         raise ValueError("; ".join(problems))
     return node.get("evidence_class")
+
+
+REGISTERED = "COMPUTATIONAL_CHECK_REGISTERED"
+EXECUTED_AND_BOUND = "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND"
+_IMPORT_RE = re.compile(r"^\s*(?:import\s+(\w+)|from\s+(\w+)\s+import)|\bload\(\s*[\"'](\w+)[\"']\s*\)", re.M)
+
+
+def local_imports(check: str, root: Path) -> list[str]:
+    """scripts/ modules a check imports (directly, or one level through scripts/ helpers)."""
+    seen: list[str] = []
+    todo = [check]
+    while todo:
+        text = (root / todo.pop()).read_text(encoding="utf-8")
+        for m in _IMPORT_RE.finditer(text):
+            name = next(g for g in m.groups() if g)
+            rel = f"scripts/{name}.py"
+            if rel != check and rel not in seen and (root / rel).is_file():
+                seen.append(rel)
+                todo.append(rel)
+    return sorted(seen)
+
+
+def _bound_hashes(check: str, root: Path) -> dict[str, str]:
+    return {rel: _sha256(root / rel) for rel in [check, *local_imports(check, root)]}
+
+
+def execute_computational_checks(node: dict[str, Any], root: Path, cache: dict | None = None) -> list[dict[str, Any]]:
+    """Run each computational check of the node on the current bytes; raise ValueError on failure."""
+    records = []
+    for check in computational_checks(node):
+        if cache is not None and check in cache:
+            records.append(cache[check])
+            continue
+        path = root / check
+        if not path.is_file():
+            raise ValueError(f"{node.get('id', '?')}: computational check {check} does not exist")
+        before = _bound_hashes(check, root)
+        env = {**os.environ, "PYTHONDONTWRITEBYTECODE": "1"}
+        proc = subprocess.run([sys.executable, str(path)], cwd=root, env=env, capture_output=True,
+                              text=True, check=False, timeout=900)
+        after = _bound_hashes(check, root)
+        if proc.returncode != 0:
+            raise ValueError(f"{node.get('id', '?')}: computational check {check} failed "
+                             f"(exit {proc.returncode}):\n{proc.stdout[-2000:]}\n{proc.stderr[-2000:]}")
+        if before != after:
+            raise ValueError(f"{node.get('id', '?')}: {check} or its imports changed during execution")
+        rec = {"check": check, "status": EXECUTED_AND_BOUND, "exit_code": 0,
+               "sha256": before[check], "local_imports": {k: v for k, v in before.items() if k != check}}
+        if cache is not None:
+            cache[check] = rec
+        records.append(rec)
+    return records
+
+
+def execution_binding_problems(records: list[dict[str, Any]], root: Path) -> list[str]:
+    """Reasons a recorded execution binding no longer matches the bytes on disk (empty if it does)."""
+    problems = []
+    for rec in records:
+        check = rec.get("check")
+        if rec.get("status") != EXECUTED_AND_BOUND or not isinstance(check, str):
+            problems.append(f"{check!r}: not an executed binding")
+            continue
+        if not (root / check).is_file():
+            problems.append(f"{check}: no longer exists")
+            continue
+        recorded = {check: rec.get("sha256"), **(rec.get("local_imports") or {})}
+        current = _bound_hashes(check, root)
+        if recorded != current:
+            changed = sorted(k for k in set(recorded) | set(current) if recorded.get(k) != current.get(k))
+            problems.append(f"{check}: changed since it was executed ({changed})")
+    return problems

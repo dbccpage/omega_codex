@@ -18,6 +18,11 @@ What is computed (exact rationals throughout).
     A carrier is immutable (every field and its enclosure are fixed at construction), and a
     solver-made carrier records the inputs it was computed from; refine re-derives it from
     them and refuses a carrier that differs, or whose declared M2 is below |f''| at a grid point.
+    Each carrier has a computed evidence status: CERTIFIED only when made by
+    trapezoid_certified (M2 is the polynomial's own bound), DECLARED otherwise, including every
+    hand-made carrier. refine returns a Refined (enclosure, evidence, conditions) whose evidence
+    is the weaker of its two inputs; a refinement with a DECLARED input is conditional on the
+    declared constants it lists, not an established enclosure.
  2. Trapezoid rule on [0, 1], C = M2 / 12 with M2 a declared bound on |f''|. The observable is
     mandatory and must be a PolynomialIntegral (an anonymous function carries no identity and
     is refused); n must be an int >= 1 and M2 exact and non-negative, so a float or a bool is
@@ -46,7 +51,11 @@ Negative cases, each must be refused:
  - an anonymous integrand, M2 = 0.1, n = True, n = 4.0 and n = 0 are refused;
  - setting or deleting any carrier field raises AttributeError (9 attempts); a carrier
    retargeted past that guard, a hand-made carrier claiming trapezoid inputs, and a declared
-   M2 relabelled as certified are refused by refine.
+   M2 relabelled as certified are refused;
+ - a false M2 labelled certified (x^2, M2 = 0) is refused before a carrier exists, and the
+   declared trapezoid() takes no certification label;
+ - a hand-made constant-0 carrier refined against a certified one gives [1/2, 1/2], which
+   misses 1/3, and is reported DECLARED with that condition, never CERTIFIED.
 
 Source: atlas/finite_to_continuum/code/discretization_defect.py (carrier, mesh refinement,
 trapezoid solver). Not carried: Discrete1DHamiltonianSolver, whose O(a^4) remainder
@@ -75,15 +84,23 @@ BOUND = ("trapezoid N = 1..64 on x^2, x^3, x^4, and x^3 - x^2 with certified M2;
          "refinement chain N = 1, 2, 4, ..., 64")
 
 
-class Carrier:
-    """An immutable defect carrier. Every field, the enclosure included, is fixed at construction.
+CERTIFIED = "CERTIFIED"
+DECLARED = "DECLARED"
 
-    A carrier made by a solver also records the inputs it was computed from (for the trapezoid
-    rule: n, M2 and where M2 came from); refine re-derives such a carrier from those inputs and
-    refuses it if any field differs, so the claim stays bound to the computation that made it.
+
+class Carrier:
+    """An immutable defect carrier. Every field, the enclosure and evidence included, is fixed at
+    construction.
+
+    evidence is computed, never passed. A carrier whose inputs record a trapezoid computation is
+    checked against that computation at construction, and a mismatch raises. It is CERTIFIED
+    only when that computation used the polynomial's own M2 bound (trapezoid_certified). Every
+    other carrier is DECLARED: its enclosure holds only if its declared constant is true, which
+    nothing here establishes (OWED: declared regularity).
     """
 
-    __slots__ = ("ident", "observable", "spacing", "value", "order", "constant", "inputs", "enclosure")
+    __slots__ = ("ident", "observable", "spacing", "value", "order", "constant", "inputs",
+                 "enclosure", "evidence")
 
     def __init__(self, ident, observable, spacing, value, order, constant, inputs=None):
         if isinstance(observable, PolynomialIntegral):
@@ -103,10 +120,11 @@ class Carrier:
             raise TypeError("value must be an Interval")
         if inputs is not None:
             inputs = tuple(inputs)
+        evidence = _evidence(ident, observable, spacing, value, order, constant, inputs)
         b = constant * spacing ** order
         for k, v in (("ident", ident), ("observable", observable), ("spacing", spacing),
                      ("value", value), ("order", order), ("constant", constant), ("inputs", inputs),
-                     ("enclosure", ri.Interval(value.lo - b, value.hi + b))):
+                     ("enclosure", ri.Interval(value.lo - b, value.hi + b)), ("evidence", evidence)):
             object.__setattr__(self, k, v)
 
     def __setattr__(self, name, value):
@@ -129,29 +147,82 @@ class Carrier:
         return hash(self._fields())
 
 
+def _trapezoid_value(f, n):
+    h = F(1, n)
+    return h * ((f(F(0)) + f(F(1))) / 2 + sum(f(F(i, n)) for i in range(1, n)))
+
+
+def _evidence(ident, observable, spacing, value, order, constant, inputs):
+    """CERTIFIED or DECLARED; raises ValueError if recorded inputs do not reproduce the fields."""
+    if inputs is None:
+        return DECLARED
+    if not isinstance(observable, PolynomialIntegral):
+        raise ValueError(f"{ident}: recorded inputs without a computable observable")
+    try:
+        args = dict(inputs)
+    except (TypeError, ValueError):
+        raise ValueError(f"{ident}: inputs must be (key, value) pairs") from None
+    if tuple(k for k, _ in inputs) != ("n", "m2", "m2_source"):
+        raise ValueError(f"{ident}: inputs must be exactly n, m2 and m2_source")
+    n, m2, source = ri.exact_int(args["n"], "n"), ri.exact(args["m2"], "m2"), args["m2_source"]
+    if n < 1 or m2 < 0:
+        raise ValueError(f"{ident}: recorded n or m2 out of range")
+    if source == "certified":
+        if m2 != observable.m2_bound:
+            raise ValueError(f"{ident}: certified_m2_mismatch: M2 {m2} is not the bound "
+                             f"{observable.m2_bound} of its polynomial")
+    elif source != "declared":
+        raise ValueError(f"{ident}: unknown m2_source {source!r}")
+    if (ident, spacing, value, order, constant) != (f"trapezoid_N{n}", F(1, n),
+                                                    ri.Interval(_trapezoid_value(observable, n)), 2, m2 / 12):
+        raise ValueError(f"{ident}: carrier differs from the computation its inputs record")
+    return CERTIFIED if source == "certified" else DECLARED
+
+
 def rederived(c):
-    """Raise ValueError unless a solver-made carrier equals a fresh computation from its inputs."""
-    if c.inputs is None:
-        return c
-    if not isinstance(c.observable, PolynomialIntegral):
-        raise ValueError(f"{c.ident}: recorded inputs without a computable observable")
-    args = dict(c.inputs)
-    if set(args) != {"n", "m2", "m2_source"}:
-        raise ValueError(f"{c.ident}: inputs must be exactly n, m2 and m2_source")
-    if args["m2_source"] == "certified":
-        if args["m2"] != c.observable.m2_bound:
-            raise ValueError(f"{c.ident}: certified M2 is not the bound of its polynomial")
-        fresh = trapezoid_certified(c.observable, args["n"])
-    elif args["m2_source"] == "declared":
-        if args["m2"] < c.observable.m2_refuting_floor:
-            raise ValueError(f"{c.ident}: declared M2 {args['m2']} is below |f''| at a grid point "
-                             f"({c.observable.m2_refuting_floor}): the declaration is false")
-        fresh = trapezoid(c.observable, args["n"], args["m2"])
-    else:
-        raise ValueError(f"{c.ident}: unknown m2_source {args['m2_source']!r}")
-    if fresh != c:
-        raise ValueError(f"{c.ident}: carrier differs from the computation its inputs record")
+    """Re-run the construction check on a carrier (it may have been altered past the guard)."""
+    evidence = _evidence(c.ident, c.observable, c.spacing, c.value, c.order, c.constant, c.inputs)
+    if evidence != c.evidence:
+        raise ValueError(f"{c.ident}: recorded evidence {c.evidence!r} is not {evidence!r}")
+    b = c.constant * c.spacing ** c.order
+    if c.enclosure != ri.Interval(c.value.lo - b, c.value.hi + b):
+        raise ValueError(f"{c.ident}: enclosure is not value widened by C a^p")
+    if c.inputs is not None and dict(c.inputs)["m2_source"] == "declared" \
+            and c.constant * 12 < c.observable.m2_refuting_floor:
+        raise ValueError(f"{c.ident}: declared M2 {c.constant * 12} is below |f''| at a grid point "
+                         f"({c.observable.m2_refuting_floor}): the declaration is false")
     return c
+
+
+class Refined:
+    """The result of a mesh refinement: an enclosure and the weaker evidence of its two inputs.
+
+    CERTIFIED only if both carriers are CERTIFIED; otherwise DECLARED, i.e. conditional on the
+    declared constants, which are listed in conditions. Immutable; not equal to an Interval.
+    """
+
+    __slots__ = ("enclosure", "evidence", "conditions")
+
+    def __init__(self, enclosure, coarse, fine):
+        if not isinstance(enclosure, ri.Interval):
+            raise TypeError("enclosure must be an Interval")
+        conditions = tuple(f"{c.ident}: declared constant C = {c.constant} bounds the defect"
+                           for c in (coarse, fine) if c.evidence != CERTIFIED)
+        for k, v in (("enclosure", enclosure), ("evidence", DECLARED if conditions else CERTIFIED),
+                     ("conditions", conditions)):
+            object.__setattr__(self, k, v)
+
+    def __setattr__(self, name, value):
+        raise AttributeError("Refined is immutable")
+
+    def __eq__(self, other):
+        return isinstance(other, Refined) and (self.enclosure, self.evidence, self.conditions) == \
+            (other.enclosure, other.evidence, other.conditions)
+
+    __hash__ = None
+
+    def __repr__(self):
+        return f"Refined({self.enclosure!r}, {self.evidence})"
 
 
 def refine(coarse, fine):
@@ -165,7 +236,7 @@ def refine(coarse, fine):
         raise ValueError("orders differ")
     if not coarse.enclosure.intersects(fine.enclosure):
         raise ValueError("enclosures are disjoint: the declared constant is too small")
-    return coarse.enclosure.intersect(fine.enclosure)
+    return Refined(coarse.enclosure.intersect(fine.enclosure), coarse, fine)
 
 
 class PolynomialIntegral:
@@ -238,8 +309,7 @@ class PolynomialIntegral:
         return "integral_0_1(" + ", ".join(str(c) for c in self._coeffs) + ")"
 
 
-def trapezoid(observable, n, m2, *, m2_source="declared"):
-    """Trapezoid carrier for a PolynomialIntegral; n panels (an int >= 1), M2 an exact bound."""
+def _trapezoid(observable, n, m2, m2_source):
     if not isinstance(observable, PolynomialIntegral):
         raise TypeError("observable must be a PolynomialIntegral (the integrand is the identity)")
     n = ri.exact_int(n, "n")
@@ -248,20 +318,22 @@ def trapezoid(observable, n, m2, *, m2_source="declared"):
         raise ValueError("n must be >= 1")
     if m2 < 0:
         raise ValueError("m2 must be non-negative")
-    if m2_source not in ("declared", "certified"):
-        raise ValueError("m2_source must be 'declared' or 'certified'")
-    f = observable
-    h = F(1, n)
-    t = h * ((f(F(0)) + f(F(1))) / 2 + sum(f(F(i, n)) for i in range(1, n)))
-    return Carrier(f"trapezoid_N{n}", observable, h, ri.Interval(t), 2, m2 / 12,
-                   inputs=(("n", n), ("m2", m2), ("m2_source", m2_source)))
+    return Carrier(f"trapezoid_N{n}", observable, F(1, n), ri.Interval(_trapezoid_value(observable, n)),
+                   2, m2 / 12, inputs=(("n", n), ("m2", m2), ("m2_source", m2_source)))
+
+
+def trapezoid(observable, n, m2):
+    """DECLARED trapezoid carrier for a PolynomialIntegral; n panels (an int >= 1), M2 a declared
+    exact bound on |f''|. There is no way to mark a declared M2 as certified here."""
+    return _trapezoid(observable, n, m2, "declared")
 
 
 def trapezoid_certified(observable, n):
-    """Trapezoid carrier whose M2 is the polynomial's own certified bound, not a declaration."""
+    """CERTIFIED trapezoid carrier: M2 is the polynomial's own bound, never a caller's value.
+    The only public path to a CERTIFIED carrier."""
     if not isinstance(observable, PolynomialIntegral):
         raise TypeError("observable must be a PolynomialIntegral (the integrand is the identity)")
-    return trapezoid(observable, n, observable.m2_bound, m2_source="certified")
+    return _trapezoid(observable, n, observable.m2_bound, "certified")
 
 
 X2 = PolynomialIntegral((0, 0, 1))
@@ -281,7 +353,8 @@ EXPECTED = {
     "understated_misses": 64,
     "carrier_mutations_refused": 9,
     "certified_m2_equals_declared": 3, "certified_contained": 256,
-    "refused_claims": 19,
+    "certified_refinements": 6, "declared_refinements_conditional": 7,
+    "refused_claims": 21,
 }
 
 
@@ -308,7 +381,7 @@ def run_checks(expected=EXPECTED):
         steps += 1
         # the fine enclosure lies inside the coarse one here, so the refined interval must be
         # exactly the fine enclosure, with lower end 1/3 (a hull or a superset fails this)
-        keeps += r == d.enclosure and r.lo == F(1, 3)
+        keeps += isinstance(r, Refined) and r.enclosure == d.enclosure and r.enclosure.lo == F(1, 3)
         ratio += c.defect_bound == 4 * d.defect_bound
     counts.update(refinement_steps=steps, refinement_keeps_value=keeps, defect_ratio_4=ratio)
     under = [trapezoid(X2, n, 1) for n in range(1, 65)]
@@ -403,7 +476,38 @@ def run_checks(expected=EXPECTED):
                        inputs=(("n", 1), ("m2", 1), ("m2_source", "certified"))), trapezoid_certified(X3, 2))
     except ValueError:
         refused += 1
+    # review of #48 (5752992), finding 1: "certified" cannot be a caller's label. A false M2
+    # marked certified (x^2 with M2 = 0 at N = 4 would enclose only 11/32, missing 1/3) is
+    # refused before any carrier exists, and the declared path takes no m2_source at all
+    try:
+        _trapezoid(X2, 4, 0, "certified")
+    except ValueError:
+        refused += 1
+    try:
+        trapezoid(X2, 4, 0, m2_source="certified")  # pylint: disable=unexpected-keyword-arg
+    except TypeError:
+        refused += 1
     counts["refused_claims"] = refused
+    # finding 2: a refinement is CERTIFIED only if both carriers are; the declared chain, and a
+    # hand-made constant-0 carrier [1/2, 1/2] refined against a certified one, stay conditional
+    def attempt(c, d):
+        try:
+            r = refine(c, d)
+        except ValueError:
+            return None
+        return r if isinstance(r, Refined) else None
+
+    cert_chain = [trapezoid_certified(X4, 2 ** k) for k in range(7)]
+    counts["certified_refinements"] = sum(
+        1 for c, d in zip(cert_chain, cert_chain[1:])
+        if (r := attempt(c, d)) and r.evidence == CERTIFIED and r.enclosure.contains(F(1, 5)) and not r.conditions)
+    conditional = sum(1 for c, d in zip(chain, chain[1:])
+                      if (r := attempt(c, d)) and r.evidence == DECLARED and len(r.conditions) == 2)
+    handmade = Carrier("fabricated", X2, F(1, 2), ri.Interval(F(1, 2)), 2, 0)
+    r = attempt(trapezoid_certified(X2, 1), handmade)
+    conditional += bool(r and r.enclosure == ri.Interval(F(1, 2)) and r.evidence == DECLARED
+                        and r.conditions == ("fabricated: declared constant C = 0 bounds the defect",))
+    counts["declared_refinements_conditional"] = conditional
     # certified M2 = sum j (j - 1) |c_j|: equals the declared bound on x^2, x^3, x^4, and the
     # certified carriers enclose the exact integral for N = 1..64 on those and on x^3 - x^2
     counts["certified_m2_equals_declared"] = sum(1 for f, _, m2 in CASES.values() if f.m2_bound == m2)

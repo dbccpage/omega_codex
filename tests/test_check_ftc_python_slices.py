@@ -147,7 +147,7 @@ class DiscretizationDefect(unittest.TestCase):
         # the identity is the polynomial, not a label: equal polynomials are one observable
         same = DD.PolynomialIntegral((F(0), 0, 1, 0))
         self.assertEqual(same, DD.X2)
-        self.assertEqual(DD.refine(DD.trapezoid(same, 1, 2), DD.trapezoid(DD.X2, 2, 2)),
+        self.assertEqual(DD.refine(DD.trapezoid(same, 1, 2), DD.trapezoid(DD.X2, 2, 2)).enclosure,
                          DD.trapezoid(DD.X2, 2, 2).enclosure)
         # no default observable, and an anonymous function is not one
         with self.assertRaises(TypeError):
@@ -213,11 +213,52 @@ class DiscretizationDefect(unittest.TestCase):
             self.assertEqual(dict(c.inputs)["m2_source"], "certified")
         chain = [DD.trapezoid_certified(DD.X4, 2 ** k) for k in range(7)]
         for c, d in zip(chain, chain[1:]):
-            self.assertTrue(DD.refine(c, d).contains(F(1, 5)))
+            r = DD.refine(c, d)
+            self.assertTrue(r.enclosure.contains(F(1, 5)))
+            self.assertEqual(r.evidence, DD.CERTIFIED)
         with self.assertRaises(TypeError):
             DD.trapezoid_certified(lambda x: x, 4)
+        with self.assertRaises(TypeError):  # the declared path takes no certification label
+            DD.trapezoid(DD.X2, 4, 2, m2_source="certified")  # pylint: disable=unexpected-keyword-arg
+
+    def test_certified_label_cannot_be_manufactured(self):
+        # review of #48 (5752992), finding 1: x^2 with M2 = 0 marked certified would enclose only
+        # 11/32 at N = 4, missing 1/3; it is refused before any carrier exists
+        self.assertEqual(DD._trapezoid_value(DD.X2, 4), F(11, 32))
+        with self.assertRaisesRegex(ValueError, "certified_m2_mismatch"):
+            DD._trapezoid(DD.X2, 4, 0, "certified")
+        with self.assertRaisesRegex(ValueError, "certified_m2_mismatch"):
+            DD.Carrier("trapezoid_N4", DD.X2, F(1, 4), ri.Interval(F(11, 32)), 2, 0,
+                       inputs=(("n", 4), ("m2", 0), ("m2_source", "certified")))
         with self.assertRaises(ValueError):
-            DD.trapezoid(DD.X2, 4, 2, m2_source="trust_me")
+            DD._trapezoid(DD.X2, 4, 2, "trust_me")
+        self.assertEqual(DD.trapezoid_certified(DD.X2, 4).evidence, DD.CERTIFIED)
+        self.assertEqual(DD.trapezoid(DD.X2, 4, 2).evidence, DD.DECLARED)
+        # the status cannot be set, and a status forced past the guard is refused by refine
+        c = DD.trapezoid(DD.X2, 4, 2)
+        with self.assertRaises(AttributeError):
+            c.evidence = DD.CERTIFIED
+        object.__setattr__(c, "evidence", DD.CERTIFIED)
+        with self.assertRaisesRegex(ValueError, "recorded evidence"):
+            DD.refine(DD.trapezoid(DD.X2, 2, 2), c)
+
+    def test_handmade_carrier_refinement_is_conditional(self):
+        # finding 2: a hand-made carrier is DECLARED; refining with it is never CERTIFIED
+        a = DD.trapezoid_certified(DD.X2, 1)
+        b = DD.Carrier("fabricated", DD.X2, F(1, 2), ri.Interval(F(1, 2)), 2, 0)
+        self.assertEqual((a.evidence, b.evidence), (DD.CERTIFIED, DD.DECLARED))
+        r = DD.refine(a, b)
+        self.assertEqual(r.enclosure, ri.Interval(F(1, 2)))  # misses 1/3: the declaration is false
+        self.assertEqual(r.evidence, DD.DECLARED)
+        self.assertEqual(r.conditions, ("fabricated: declared constant C = 0 bounds the defect",))
+        self.assertNotEqual(r, r.enclosure)
+        with self.assertRaises(AttributeError):
+            r.evidence = DD.CERTIFIED
+        both = DD.refine(DD.trapezoid_certified(DD.X2, 1), DD.trapezoid_certified(DD.X2, 2))
+        self.assertEqual((both.evidence, both.conditions), (DD.CERTIFIED, ()))
+        self.assertTrue(both.enclosure.contains(F(1, 3)))
+        mixed = DD.refine(DD.trapezoid(DD.X2, 1, 2), DD.trapezoid_certified(DD.X2, 2))
+        self.assertEqual((mixed.evidence, len(mixed.conditions)), (DD.DECLARED, 1))
 
     def test_refuted_declared_m2_is_refused_by_refine(self):
         under = [DD.trapezoid(DD.X2, n, 1) for n in (1, 2)]
@@ -338,9 +379,14 @@ class Neville(unittest.TestCase):
             return NV.Extraction(e.value, e.status, ("unspecified",), e.provenance)
         try:
             NV.neville_at_zero = bare
-            self.assertFalse(NV.run_checks()["ok"])
+            # review of #48, finding 4: replaced assumptions are refused at construction
+            with self.assertRaisesRegex(ValueError, "canonical ASSUMPTIONS"):
+                NV.run_checks()
         finally:
             NV.neville_at_zero = original
+        e = original([4, 8], [F(2) + F(5, 16), F(2) + F(5, 64)], 2)
+        with self.assertRaises(ValueError):
+            NV.Extraction(e.value, NV.STATUS, ("This is a certified continuum limit",), e.provenance)
 
     def test_input_contract(self):
         ok = ([4, 6], [F(1), F(1)])

@@ -52,17 +52,36 @@ def load_generator():
     return mod
 
 
-def shadow_root(tmp: Path, lean_rel: str) -> Path:
-    """A root that links every top-level entry of the repository except lean4/, which is copied,
-    so one Lean source can be edited without touching the checkout."""
+def _link_or_copy(src: Path, dst: Path) -> None:
+    """Symlink if the platform allows it; else a directory junction (Windows, no privilege
+    needed), else a copy for a file. Review of #48, finding 5: symlinks can need privileges."""
+    try:
+        os.symlink(src, dst, target_is_directory=src.is_dir())
+        return
+    except (OSError, NotImplementedError):
+        pass
+    if src.is_dir():
+        if os.name == "nt":
+            import _winapi  # noqa: PLC0415  (Windows only)
+            _winapi.CreateJunction(str(src), str(dst))
+            return
+        raise unittest.SkipTest(f"cannot link {src}: no symlink or junction support")
+    shutil.copy2(src, dst)
+
+
+def shadow_root(tmp: Path, *edited: str, copied: tuple[str, ...] = ("lean4", "scripts")) -> Path:
+    """A root that links every top-level entry of the repository except the `copied` folders,
+    so a file inside them can be edited without touching the checkout."""
     root = tmp / "root"
     root.mkdir()
     for entry in ROOT.iterdir():
-        if entry.name in (".git", "lean4"):
+        if entry.name == ".git" or entry.name in copied:
             continue
-        os.symlink(entry, root / entry.name, target_is_directory=entry.is_dir())
-    shutil.copytree(ROOT / "lean4", root / "lean4")
-    assert (root / lean_rel).is_file()
+        _link_or_copy(entry, root / entry.name)
+    for name in copied:
+        shutil.copytree(ROOT / name, root / name, ignore=shutil.ignore_patterns("__pycache__"))
+    for rel in edited:
+        assert (root / rel).is_file(), rel
     return root
 
 
@@ -148,6 +167,55 @@ class EvidenceClass(unittest.TestCase):
                 gen.build_audit(root=root)
             self.assertRegex("; ".join(ec.evidence_class_problems(node(self.canonical, FORMAL), root)),
                              "stale receipt")
+
+    def test_audit_binds_execution_of_current_python_checks(self):
+        # review of #48 (5752992), finding 3: a Lean-anchored computational claim is reported
+        # only with an execution of its current checks; the committed audit's hashes are current
+        audit = json.loads((ROOT / "dag/tripartite_correspondence_audit.json").read_text(encoding="utf-8"))
+        anchored = [n for n in audit["nodes"] if n.get("evidence_class") == ec.LEAN_ANCHORED_COMPUTATIONAL_CHECK]
+        self.assertEqual(sorted(n["code"] for n in anchored),
+                         sorted(c for c, v in PINNED_CLASSES.items() if v == ec.LEAN_ANCHORED_COMPUTATIONAL_CHECK))
+        for n in anchored:
+            recs = n["computational_execution"]
+            dag_node = node(self.canonical, n["code"])
+            self.assertEqual([r["check"] for r in recs], ec.computational_checks(dag_node))
+            self.assertTrue(all(r["status"] == ec.EXECUTED_AND_BOUND for r in recs))
+            self.assertEqual(ec.execution_binding_problems(recs, ROOT), [], n["id"])
+        for n in audit["nodes"]:
+            if n.get("evidence_class") != ec.LEAN_ANCHORED_COMPUTATIONAL_CHECK:
+                self.assertNotIn("computational_execution", n)
+
+    def test_broken_python_check_refuses_audit_and_staleness_is_detected(self):
+        check = "scripts/check_ftc_discretization_defect.py"
+        gen = load_generator()
+        audit = json.loads((ROOT / "dag/tripartite_correspondence_audit.json").read_text(encoding="utf-8"))
+        recs = next(n for n in audit["nodes"] if n["code"] == ANCHORED)["computational_execution"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = shadow_root(Path(tmp), check)
+            text = (root / check).read_text(encoding="utf-8")
+            broken = text.replace('"x2_contained": 64,', '"x2_contained": 63,', 1)
+            self.assertNotEqual(broken, text)
+            (root / check).write_text(broken, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "check_ftc_discretization_defect.py failed"):
+                gen.build_audit(root=root)
+            self.assertRegex("; ".join(ec.execution_binding_problems(recs, root)), "changed since it was executed")
+            # a change to a helper the check imports is caught as well
+            helper = root / "scripts/ftc_rational_intervals.py"
+            (root / check).write_text(text, encoding="utf-8")
+            helper.write_text(helper.read_text(encoding="utf-8") + "\n# edited\n", encoding="utf-8")
+            self.assertRegex("; ".join(ec.execution_binding_problems(recs, root)), "ftc_rational_intervals")
+
+    def test_shadow_root_without_symlinks(self):
+        # finding 5: where os.symlink is refused, files are copied (and on Windows directories
+        # become junctions, which need no privilege)
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp) / "a.txt"
+            src.write_text("x", encoding="utf-8")
+            with mock.patch.object(os, "symlink", side_effect=OSError("privilege not held")):
+                _link_or_copy(src, Path(tmp) / "b.txt")
+            self.assertEqual((Path(tmp) / "b.txt").read_text(encoding="utf-8"), "x")
+            self.assertFalse((Path(tmp) / "b.txt").is_symlink())
 
     def test_unknown_class_refused(self):
         self.refused(lambda d: node(d, FORMAL).update(evidence_class="VERIFIED_BY_INSPECTION"), "not one of")

@@ -24,7 +24,11 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dag_evidence_class import validated_evidence_class  # noqa: E402
+from dag_evidence_class import (  # noqa: E402
+    LEAN_ANCHORED_COMPUTATIONAL_CHECK,
+    execute_computational_checks,
+    validated_evidence_class,
+)
 from validate_derivation_dag import validate_dag_data  # noqa: E402
 DAG_PATH = ROOT / "dag/derivation_dag.json"
 JSON_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.json"
@@ -226,6 +230,7 @@ def build_audit(
             bridge_deps_by_node.setdefault(e["to"], []).append(e["from"])
 
     audited_nodes: list[dict[str, Any]] = []
+    executed_checks: dict[str, dict[str, Any]] = {}
     perfected_ids: list[str] = []
     cond_perfected_ids: list[str] = []
     non_perfected_ids: list[str] = []
@@ -478,6 +483,10 @@ def build_audit(
         evidence_class = validated_evidence_class(n, root)
         if evidence_class:
             audited_node["evidence_class"] = evidence_class
+        # a Lean-anchored computational claim is reported only with an execution of its current
+        # checks bound to their bytes; a failing or changing check refuses the audit
+        if evidence_class == LEAN_ANCHORED_COMPUTATIONAL_CHECK:
+            audited_node["computational_execution"] = execute_computational_checks(n, root, executed_checks)
         audited_nodes.append(audited_node)
 
     # Collect unique python check scripts across all audited nodes
@@ -609,6 +618,12 @@ def build_audit(
           "`LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Python check relies on; the Python "
           "implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). "
           f"`LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: {', '.join(f'`{i}`' for i in anchored)}.")
+        w("")
+        w("For these nodes the generator executed every computational check on its current bytes and records, under "
+          "`computational_execution` in the JSON, `COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND` with the SHA-256 of the check and "
+          "of the local modules it imports; a failing check refuses the audit, and a check changed afterwards no longer "
+          "matches its recorded hash. Every other `python_checks` entry is `COMPUTATIONAL_CHECK_REGISTERED`: listed, not "
+          "executed by this generator.")
         w("")
     w("---")
     w("")
