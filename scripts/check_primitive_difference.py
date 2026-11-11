@@ -1304,7 +1304,7 @@ MODULES = {
     "WitnessedDifference.ExchangeSignCharacter": {
         "namespace": "WitnessedDifference.ExchangeSignCharacter.",
         "allowed_axioms": {"propext", "Quot.sound"},
-        "imports": ("TorsorAndOperations",),
+        "imports": ("TorsorAndOperations", "FiniteToContinuum.FiniteCyclicDuality"),
     },
     "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy": {
         "namespace": "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy.",

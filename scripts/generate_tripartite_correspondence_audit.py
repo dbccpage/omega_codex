@@ -30,6 +30,7 @@ from dag_evidence_class import (  # noqa: E402
     validated_evidence_class,
 )
 from validate_derivation_dag import validate_dag_data  # noqa: E402
+from gated_execution import node_gated_execution  # noqa: E402
 DAG_PATH = ROOT / "dag/derivation_dag.json"
 JSON_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.json"
 MD_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.md"
@@ -242,6 +243,8 @@ def build_audit(
         "lean_missing": 0,
         "python_verified": 0,
         "python_missing": 0,
+        "gated_nodes": 0,
+        "gated_execution_verified": 0,
         "rust_mechanized": 0,
         "prose_documented": 0,
         "prose_missing": 0,
@@ -335,13 +338,23 @@ def build_audit(
             if not all_py_exist:
                 raise FileNotFoundError(f"Missing python checks for node {nid}: {py_checks}")
             facet_counts["python_verified"] += 1
+            # The audit establishes presence only. It does not run the checks (CI and
+            # validate_derivation_dag.py --run-checks do), so it does not report an exit code.
+            # An environment-gated check (a real-Lean mutation suite) skips in an ungated run and
+            # still exits 0; its execution is read from a receipt bound to the current bytes.
+            gated_summary, gated_records = node_gated_execution(n, nodes, root)
+            facet_counts["gated_nodes"] += gated_summary != "NONE"
+            facet_counts["gated_execution_verified"] += gated_summary == "VERIFIED"
             mech_facet = {
                 "status": "VERIFIED",
                 "language": "python+rust" if rust_mech else "python",
                 "scripts_count": len(py_checks),
                 "scripts": py_checks,
                 "all_scripts_exist": True,
-                "execution_status": "EXIT_ZERO",
+                "presence_status": "ALL_PRESENT",
+                "execution_status": "NOT_EXECUTED_BY_AUDIT",
+                "gated_execution_status": gated_summary,
+                "gated_checks": gated_records,
                 "rust_mechanization": rust_mech,
             }
         else:
@@ -352,7 +365,10 @@ def build_audit(
                 "scripts_count": 0,
                 "scripts": [],
                 "all_scripts_exist": False,
+                "presence_status": "NONE",
                 "execution_status": None,
+                "gated_execution_status": "NONE",
+                "gated_checks": [],
                 "rust_mechanization": None,
             }
 
@@ -393,6 +409,7 @@ def build_audit(
             and mech_facet["status"] == "VERIFIED"
             and prose_facet["status"] == "DOCUMENTED"
             and not open_bridge_deps
+            and mech_facet["gated_execution_status"] != "UNVERIFIED"
         ):
             classification = "PERFECTED"
             is_perfected = True
@@ -404,6 +421,7 @@ def build_audit(
             and lean_facet["status"] == "VERIFIED"
             and mech_facet["status"] == "VERIFIED"
             and prose_facet["status"] == "DOCUMENTED"
+            and mech_facet["gated_execution_status"] != "UNVERIFIED"
         ):
             classification = "CONDITIONALLY_PERFECTED"
             is_perfected = False
@@ -422,6 +440,14 @@ def build_audit(
             is_cond_perfected = False
             non_perfected_ids.append(nid)
 
+            if mech_facet["gated_execution_status"] == "UNVERIFIED":
+                unverified = [f"{r['check']} ({r['status']})" for r in mech_facet["gated_checks"]
+                              if r["status"] != "MUTATION_EXECUTION_VERIFIED"]
+                non_perfection_reasons.append(
+                    "Gated check(s) without a current, clean execution receipt in "
+                    "docs/gated_execution_receipts/: " + ", ".join(unverified) + ". An ungated "
+                    "run skips them and exits 0, so presence is not execution evidence."
+                )
             if nid == "DER-20":
                 non_perfection_reasons.append(
                     "Lacks Lean 4 formalization. Serves as empirical seed-record audit baseline checked solely by Python script scripts/verify_genesis_record.py."
@@ -487,6 +513,7 @@ def build_audit(
         # checks bound to their bytes; a failing or changing check refuses the audit
         if evidence_class == LEAN_ANCHORED_COMPUTATIONAL_CHECK:
             audited_node["computational_execution"] = execute_computational_checks(n, root, executed_checks)
+            mech_facet["execution_status"] = "COMPUTATIONAL_CHECKS_EXECUTED_AND_BOUND"
         audited_nodes.append(audited_node)
 
     # Collect unique python check scripts across all audited nodes
@@ -522,7 +549,8 @@ def build_audit(
             ),
             "narrowest_defensible_claim": (
                 f"All {len(perfected_ids)} perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), "
-                f"executable Python check scripts (and source-bound Rust kernel suites on {facet_counts['rust_mechanized']} nodes) exiting with code 0, "
+                f"registered Python check scripts present on disk (and source-bound Rust kernel suites on {facet_counts['rust_mechanized']} nodes), "
+                "a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), "
                 "dedicated mathematical prose documentation, and zero dependencies on open bridge obligations."
             ),
             "next_test_needed": (
@@ -564,7 +592,7 @@ def build_audit(
     w(f"This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all {len(nodes)} nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:")
     w("")
     w(f"1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` ({total_lean_modules} modules, {total_lean_theorems} theorems).")
-    w(f"2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{{unit,integration,e2e,mutation}}/*.py`, `tests/test_*.py`; {facet_counts['python_verified']} nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs`; {rust_rs_count} Rust source files covering {facet_counts['rust_mechanized']} nodes), verified with exit code 0.")
+    w(f"2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{{unit,integration,e2e,mutation}}/*.py`, `tests/test_*.py`; {facet_counts['python_verified']} nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs`; {rust_rs_count} Rust source files covering {facet_counts['rust_mechanized']} nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, {facet_counts['gated_nodes']} nodes) are read from execution receipts in `docs/gated_execution_receipts/` bound to the current bytes ({facet_counts['gated_execution_verified']} nodes with every gated check verified).")
     w("3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).")
     w("")
     w("## Claim Hygiene Statement")
@@ -594,7 +622,7 @@ def build_audit(
     w("| Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |")
     w("|---|---:|---:|---|")
     w(f"| **Facet 1: Lean 4 Formalization** | {facet_counts['lean_verified']} derived + {facet_counts['lean_partial']} partial | {facet_counts['lean_missing']} missing | {total_lean_theorems} theorems across {total_lean_modules} modules |")
-    w(f"| **Facet 2: Python/Rust Mechanization** | {derived_total} derived + {owed_with_py} owed ({facet_counts['rust_mechanized']} Rust-mechanized) | {facet_counts['python_missing']} missing | {unique_py_count} Python check scripts + {rust_rs_count} Rust files (all exit code 0) |")
+    w(f"| **Facet 2: Python/Rust Mechanization** | {derived_total} derived + {owed_with_py} owed ({facet_counts['rust_mechanized']} Rust-mechanized) | {facet_counts['python_missing']} missing | {unique_py_count} Python check scripts + {rust_rs_count} Rust files (presence; {facet_counts['gated_execution_verified']}/{facet_counts['gated_nodes']} gated nodes with verified execution receipts) |")
     w(f"| **Facet 3: Mathematical Prose** | {len(nodes)} nodes (100%) | 0 missing | Pinned doc references across all nodes |")
     w("")
     w("---")
@@ -604,10 +632,10 @@ def build_audit(
     w("Each node in the derivation DAG is evaluated under three criteria:")
     w("")
     w("1. **Tri-Partite Completeness**: Does the node have an associated constructive Lean 4 formalization, an executable Python/Rust mechanization, and dedicated mathematical prose documentation?")
-    w("2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Do the Python check scripts and Rust test suites execute cleanly with exit code 0?")
+    w("2. **Verification Integrity**: Are the Lean 4 proofs core-compliant (`propext`/`Quot.sound` only, zero `sorry`, zero `Classical.choice`, verified receipt)? Are the Python check scripts present, and does every environment-gated check (which an ungated run skips with exit code 0) have a current execution receipt with zero skipped, failed or errored tests?")
     w("3. **Discharge Unconditionalness**: Is the node's formalization unconditionally derived, or does its mathematical applicability depend on an unclosed open bridge obligation (`requires_admission` edge from an `OWED` bridge node)?")
     w("")
-    w(f"- **`PERFECTED` ({len(perfected_ids)} nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python/Rust checks exit code 0, prose is complete, and zero open bridge obligations are required.")
+    w(f"- **`PERFECTED` ({len(perfected_ids)} nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Python/Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.")
     w(f"- **`CONDITIONALLY_PERFECTED` ({len(cond_perfected_ids)} nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `requires_admission` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).")
     w(f"- **`NON_PERFECTED` ({len(non_perfected_ids)} nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).")
     w("")

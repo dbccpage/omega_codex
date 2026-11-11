@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_admission_acyclicity_mutations.py",
+  "nodes": [
+    "DER-93"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_admission_acyclicity_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:46:41+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/admission_acyclicity_verification.json": "3a75cacb5ff3fd5068f1243c645b5fef6770e4fbd322e26e428e1cdf144197ef",
+    "lean4/AdmissionAcyclicity.lean": "1b869f09b5651c025446256776784f7d7c655fffe369a567cb033ea947e49f7c",
+    "tests/test_admission_acyclicity_mutations.py": "4e4365244ebae49e46b4d73e7a6bc649cd2d0c9907f9d0f429de5006cc829353"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

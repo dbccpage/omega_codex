@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_walk_transport_covariance_mutations.py",
+  "nodes": [
+    "DER-198"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_walk_transport_covariance_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:42:21+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_walk_transport_covariance_verification.json": "128b536d40eb48bb2b9b882d7244e3c636a0cb37b231c5e75525ca68d6321716",
+    "lean4/WitnessedDifference/WalkTransportCovariance.lean": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c",
+    "tests/test_walk_transport_covariance_mutations.py": "a3e02cf87f64a3b7046de4cb2dc99312976f84013d59679634d9c2490c9dd94a"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

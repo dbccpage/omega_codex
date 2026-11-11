@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_report_grounded_improvement_mutations.py",
+  "nodes": [
+    "DER-154"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_report_grounded_improvement_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:59:31+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/report_grounded_improvement_verification.json": "0f7d756010c20a01fa83cb7dee3463dada0cf297215f7942f56ff203bfd2e392",
+    "lean4/ReportGroundedImprovement.lean": "86de237fb9a65ffacd5c62256b0a2d4b6c8c91462bc2fd7f23a686051c938d14",
+    "tests/test_report_grounded_improvement_mutations.py": "7456b0c0fab5b6cfe8198680cded629e26aa16308a3b1de9e96d258ded9ccf93"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

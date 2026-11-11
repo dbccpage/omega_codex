@@ -1,4 +1,5 @@
 import TorsorAndOperations
+import FiniteToContinuum.FiniteCyclicDuality
 
 /-!
 # Characters of the two-point exchange: the sign is not forced by the laws
@@ -21,7 +22,9 @@ What this file does not restate, because the repository already has it:
   `unique_transporter`): DER-02 `c2Act_id`, `c2Act_mul`, `c2Act_transitive`,
   `c2Displacement_unique`;
 * the additive form of the classification: DER-174 `character_is_index` states that the
-  characters of Z/N with values in Z/N are the N index pairings, so at N = 2 there are two.
+  characters of Z/N with values in Z/N are the N index pairings, so at N = 2 there are two;
+  the module imports it and states the correspondence with the exchange characters at N = 2
+  (`der174_character_has_exchange_character` and the `characterIndex` statements).
 New relative to those: the multiplicative form on the DER-02 group with polarity values, the
 statement that the laws allow the trivial character, the conditional sign (the sign follows
 only from a supplied nontriviality), the equivalence of nontriviality with faithfulness and
@@ -48,7 +51,10 @@ physical system, a fermion or an experiment.
 Content.
 * An exchange character is a monoid map from `(C2, c2Mul)` to the polarities. There are
   exactly two, the trivial one and the sign (`character_classification` for at most two,
-  `trivial_and_sign_are_characters` for both being characters and different). The character laws do not exclude the trivial one
+  `trivial_and_sign_are_characters` for both being characters and different). As elements
+  of the structure: every character equals one of the two (`character_eq_trivial_or_sign`,
+  through `ExchangeCharacter.ext`), the two differ (`trivial_ne_sign`), so the type has exactly
+  two elements (`exactly_two_characters`). The character laws do not exclude the trivial one
   (`character_laws_do_not_force_nontrivial`).
 * Only when operational nontriviality is supplied does the exchange `.r` carry the polarity
   `negative`, and then the character is the sign (`nontrivial_exchange_is_negative`,
@@ -155,6 +161,97 @@ theorem trivial_and_sign_are_characters :
       trivialCharacter.map .r = .positive ∧
       signCharacter.map .e = .positive ∧ signCharacter.map .r = .negative :=
   ⟨rfl, rfl, rfl, rfl⟩
+
+/-- Two characters with the same map are equal: the two law fields are propositions, so
+proof irrelevance identifies them once the maps agree (`funext`). -/
+theorem ExchangeCharacter.ext {c d : ExchangeCharacter}
+    (h : ∀ g, c.map g = d.map g) : c = d := by
+  cases c with
+  | mk m₁ i₁ h₁ =>
+    cases d with
+    | mk m₂ i₂ h₂ =>
+      have hm : m₁ = m₂ := funext h
+      subst hm
+      rfl
+
+/-- The type-level classification: every character is the trivial one or the sign. -/
+theorem character_eq_trivial_or_sign (c : ExchangeCharacter) :
+    c = trivialCharacter ∨ c = signCharacter :=
+  (character_classification c).elim
+    (fun h => Or.inl (ExchangeCharacter.ext h))
+    (fun h => Or.inr (ExchangeCharacter.ext h))
+
+theorem trivial_ne_sign : trivialCharacter ≠ signCharacter := fun h => by
+  have e : Polarity.positive = Polarity.negative :=
+    congrArg (fun c => ExchangeCharacter.map c .r) h
+  cases e
+
+/-- `ExchangeCharacter` has exactly two elements. -/
+theorem exactly_two_characters :
+    ∃ a b : ExchangeCharacter, a ≠ b ∧ ∀ c, c = a ∨ c = b :=
+  ⟨trivialCharacter, signCharacter, trivial_ne_sign, character_eq_trivial_or_sign⟩
+
+/-! ### The same two characters as the DER-174 indices at N = 2
+
+DER-174 (`FiniteToContinuum.FiniteCyclicDuality.character_is_index`) states that an additive
+character of Z/N with values in Z/N is `ofIndex N k` for its index `k < N`. At N = 2 the
+index of an exchange character is 0 for the trivial one and 1 for the sign; the index map is
+a bijection onto the indices below 2, and index 1 is exactly operational nontriviality. -/
+
+/-- The DER-174 index of an exchange character: 0 for the trivial one, 1 for the sign. -/
+def characterIndex (c : ExchangeCharacter) : Nat :=
+  match c.map .r with
+  | .positive => 0
+  | .negative => 1
+
+/-- The exchange character of an index mod 2. -/
+def indexCharacter (k : Nat) : ExchangeCharacter :=
+  if k % 2 = 0 then trivialCharacter else signCharacter
+
+theorem characterIndex_lt_two (c : ExchangeCharacter) : characterIndex c < 2 := by
+  unfold characterIndex
+  split <;> decide
+
+theorem indexCharacter_characterIndex (c : ExchangeCharacter) :
+    indexCharacter (characterIndex c) = c := by
+  rcases character_eq_trivial_or_sign c with h | h <;> subst h <;> rfl
+
+theorem characterIndex_indexCharacter (k : Nat) (hk : k < 2) :
+    characterIndex (indexCharacter k) = k := by
+  match k, hk with
+  | 0, _ => rfl
+  | 1, _ => rfl
+
+theorem characterIndex_injective {c d : ExchangeCharacter}
+    (h : characterIndex c = characterIndex d) : c = d := by
+  rw [← indexCharacter_characterIndex c, ← indexCharacter_characterIndex d, h]
+
+theorem characterIndex_eq_one_iff_nontrivial (c : ExchangeCharacter) :
+    characterIndex c = 1 ↔ OperationalNontrivial c := by
+  unfold characterIndex OperationalNontrivial
+  cases h : c.map .r with
+  | positive =>
+      constructor
+      · intro e
+        cases e
+      · intro hn
+        exact absurd rfl hn
+  | negative =>
+      constructor
+      · intro _ e
+        cases e
+      · intro _
+        rfl
+
+/-- Every DER-174 character of Z/2 is the index pairing of one exchange character. -/
+theorem der174_character_has_exchange_character
+    (φ : FiniteToContinuum.FiniteCyclicDuality.Character 2) :
+    ∃ c : ExchangeCharacter, ∀ x,
+      φ.toFun x =
+        (FiniteToContinuum.FiniteCyclicDuality.ofIndex 2 (characterIndex c) (by decide)).toFun x :=
+  ⟨indexCharacter (φ.toFun 1), by
+    rw [characterIndex_indexCharacter _ (φ.lt 1)]
+    exact (FiniteToContinuum.FiniteCyclicDuality.character_is_index (by decide) φ).2⟩
 
 theorem character_laws_do_not_force_nontrivial :
     ¬ OperationalNontrivial trivialCharacter := fun h => h rfl

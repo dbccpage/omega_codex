@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_annulus_repair_minimum_mutations.py",
+  "nodes": [
+    "DER-159"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_annulus_repair_minimum_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:47:09+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_annulus_repair_minimum_verification.json": "d08d55897462466f9844c69664b8e04252f49098453d99b26206e7ceff7ac2c9",
+    "lean4/WitnessedDifference/AnnulusRepairMinimum.lean": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced",
+    "tests/test_annulus_repair_minimum_mutations.py": "a8dcec6b6b8eef0cae8de1d044b208f331fb1e2d0d5dced6945f5d5051ffe698"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

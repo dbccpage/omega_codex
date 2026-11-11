@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_rational_repair_minima_mutations.py",
+  "nodes": [
+    "DER-218"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_rational_repair_minima_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:38:30+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_rational_repair_minima_verification.json": "9f50ae2e81d27582302a2f30491aa1c69ebca2d9b60d738e1d1f9316542e99ac",
+    "lean4/WitnessedDifference/RationalRepairMinima.lean": "1588cd2cf3233d7b38fe2c937e4cf25152c7b0fe3f4bb8cf9a7f8704e88bb3b0",
+    "tests/test_rational_repair_minima_mutations.py": "2ca156f638da46d8da6c57eb8b2f7f590784308ccb3348adbf596191a4aa3439"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
