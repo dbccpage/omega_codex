@@ -21,10 +21,10 @@ class DerivationDagTests(unittest.TestCase):
     def test_canonical_dag_validates(self) -> None:
         summary = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(summary["valid"])
-        self.assertEqual(summary["total_nodes"], 363)
-        self.assertEqual(summary["total_edges"], 1166)
-        self.assertEqual(summary["requires_admission_edges"], 509)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 337, "OWED": 16, "IMAGINED": 10})
+        self.assertEqual(summary["total_nodes"], 400)
+        self.assertEqual(summary["total_edges"], 1228)
+        self.assertEqual(summary["requires_admission_edges"], 523)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 345, "OWED": 45, "IMAGINED": 10})
         self.assertEqual(summary["lean_modules_verified"], 234)
         self.assertEqual(summary["total_lean_theorems"], 5795)
 
