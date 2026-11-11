@@ -2,29 +2,29 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 438 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 361 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 71 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 440 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 361 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 73 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 361 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 55 open bridge obligations (OWE-05 through OWE-17)."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 57 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 438,
+    "total_nodes": 440,
     "perfected_count": 361,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 71,
+    "non_perfected_count": 73,
     "bucket_counts": {
       "DERIVED": 368,
-      "OWED": 60,
+      "OWED": 62,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 367,
       "lean_partial": 3,
-      "lean_missing": 68,
+      "lean_missing": 70,
       "python_verified": 382,
-      "python_missing": 56,
+      "python_missing": 58,
       "rust_mechanized": 42,
-      "prose_documented": 438,
+      "prose_documented": 440,
       "prose_missing": 0
     },
     "lean_formalized_total_theorems": 6623,
@@ -477,7 +477,9 @@
     "OWE-58",
     "OWE-59",
     "OWE-60",
-    "OWE-61"
+    "OWE-61",
+    "OWE-62",
+    "OWE-63"
   ],
   "nodes": [
     {
@@ -36939,12 +36941,14 @@
       "admissions_and_bridges": {
         "unpriced_inputs_or_admissions": [
           "tm_cost_model_laws",
+          "standard_complexity_class_equivalence",
           "p_versus_np_open_question"
         ],
         "defines_admissions": [
           "p_versus_np_open_question"
         ],
         "open_bridge_dependencies": [
+          "OWE-62",
           "OWE-54"
         ]
       }
@@ -37562,6 +37566,136 @@
           "complex_matrix_host_admission"
         ],
         "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-62",
+      "code": "COMP-STANDARD-P-NP-CLASS-EQUIVALENCE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "InP and NP over the Turing cost model coincide with the standard classes P and NP",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-62). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N01",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "tm_cost_model_laws",
+          "standard_complexity_class_equivalence"
+        ],
+        "defines_admissions": [
+          "standard_complexity_class_equivalence"
+        ],
+        "open_bridge_dependencies": [
+          "OWE-54"
+        ]
+      }
+    },
+    {
+      "id": "OWE-63",
+      "code": "COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Halting obstruction for computable deciders: the allowed class is the class of computable predicates",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-63). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N16",
+            "N21"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "fixed_interpreter_in_rewriting_model",
+          "computable_decider_class_bridge"
+        ],
+        "defines_admissions": [
+          "computable_decider_class_bridge"
+        ],
+        "open_bridge_dependencies": [
+          "OWE-55"
+        ]
       }
     },
     {

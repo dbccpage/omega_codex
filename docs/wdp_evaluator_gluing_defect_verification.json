@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
   "source_sha256": "cde38f73e80447a790791f5863a8dd63dab81a8f0742ab2ac9158ed85578335a",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 56,

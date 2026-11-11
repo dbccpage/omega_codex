@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/CompletionRelativeObstruction.lean",
   "source_sha256": "534a6cfc8128ae6a23be0bc67d1001529f78435d64a72277470ab764ded2f552",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 22,

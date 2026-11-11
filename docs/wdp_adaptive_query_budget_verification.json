@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/AdaptiveQueryBudget.lean",
   "source_sha256": "702bff4645863e9d99c92a0be71379497d96a2640cad1d40f96802d2990cedb4",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 17,

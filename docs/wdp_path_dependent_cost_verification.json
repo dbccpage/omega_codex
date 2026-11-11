@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/PathDependentCost.lean",
   "source_sha256": "88d835f9f93772646652ea72545abbdba101fe6e994d300814c1e8a9339cee91",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 35,

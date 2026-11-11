@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/ReconstructionClassification.lean",
   "source_sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 7,

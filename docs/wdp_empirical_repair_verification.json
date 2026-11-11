@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/EmpiricalRepair.lean",
   "source_sha256": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 10,

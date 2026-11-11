@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/ComponentRepair.lean",
   "source_sha256": "423eda7c134a0896f5c0d76279ca46d7757aa4f10f3bfe702467876dc37cf315",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 18,

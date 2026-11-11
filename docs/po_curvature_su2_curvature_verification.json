@@ -3,6 +3,7 @@
   "source": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
   "source_sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 19,

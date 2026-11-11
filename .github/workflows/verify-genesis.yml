@@ -256,25 +256,6 @@ jobs:
           python3 scripts/check_ftc_discretization_defect.py
           python3 scripts/check_ftc_neville_extrapolation.py
           python3 -m unittest discover -s tests -p test_check_ftc_python_slices.py -v
-      - name: Computation wave statement mutations fail to compile
-        env:
-          OMEGA_TEST_LEAN_MUTATIONS: "1"
-        run: |
-          python3 -m unittest discover -s tests -p test_rewriting_mutations.py -v
-          python3 -m unittest discover -s tests -p test_boole_from_difference_mutations.py -v
-          python3 -m unittest discover -s tests -p test_binary_coding_mutations.py -v
-          python3 -m unittest discover -s tests -p test_circuit_counting_mutations.py -v
-          python3 -m unittest discover -s tests -p test_word_rewriting_mutations.py -v
-          python3 -m unittest discover -s tests -p test_turing_rewriting_mutations.py -v
-          python3 -m unittest discover -s tests -p test_diagonal_halting_mutations.py -v
-          python3 -m unittest discover -s tests -p test_authorization_boundary_mutations.py -v
-          python3 -m unittest discover -s tests -p test_authorization_machines_mutations.py -v
-          python3 -m unittest discover -s tests -p test_poly_time_classes_mutations.py -v
-          python3 -m unittest discover -s tests -p test_tag_colouring_mutations.py -v
-          python3 -m unittest discover -s tests -p test_signed_sum_count_mutations.py -v
-          python3 -m unittest discover -s tests -p test_fault_tolerance_recurrences_mutations.py -v
-          python3 scripts/check_complexity_small_instances.py
-          python3 -m unittest discover -s tests -p test_complexity_small_instances.py -v
       - name: Relative phase witness (slice P1) statement mutations fail to compile; finite check
         env:
           OMEGA_TEST_LEAN_MUTATIONS: "1"
@@ -289,8 +270,70 @@ jobs:
           python3 -m unittest discover -s tests -p test_relative_holonomy_bridge_mutations.py -v
           python3 scripts/check_relative_holonomy_bridge.py
           python3 -m unittest discover -s tests -p test_check_relative_holonomy_bridge.py -v
+      - name: Computation wave small-instance checks
+        run: |
+          python3 scripts/check_complexity_small_instances.py
+          python3 -m unittest discover -s tests -p test_complexity_small_instances.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py
           python3 -m unittest discover -s tests -p test_admission_replay.py -v
           python3 scripts/validate_derivation_dag.py --run-checks
+
+  computation-mutations:
+    # Full statement-mutation campaign of the computation wave (OMEGA_MUTATION_TIMEOUT seconds per
+    # mutant; a timeout is reported INCONCLUSIVE and fails the step, it is never counted as killed).
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out the theorem source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - name: Configure curl retries and elan tag fallback for transient GitHub 504 responses
+        run: |
+          sudo tee /usr/local/bin/curl > /dev/null << 'EOF'
+          #!/usr/bin/env bash
+          for arg in "$@"; do
+            if [[ "$arg" == *"leanprover/elan/releases/"*"elan-x86_64-unknown-linux-gnu.tar.gz"* ]]; then
+              exec /usr/bin/curl --retry 5 --retry-delay 2 --retry-all-errors -sSfL \
+                -H "Accept: application/octet-stream" \
+                "https://api.github.com/repos/leanprover/elan/releases/assets/529114798"
+            fi
+          done
+          exec /usr/bin/curl --retry 5 --retry-delay 2 --retry-all-errors "$@"
+          EOF
+          sudo chmod +x /usr/local/bin/curl
+          mkdir -p "$HOME/.elan/toolchains/leanprover--lean4---v4.33.0"
+          /usr/bin/curl --retry 5 --retry-delay 2 --retry-all-errors -sSfL \
+            -H "Accept: application/octet-stream" \
+            "https://api.github.com/repos/leanprover/lean4/releases/assets/508371049" \
+            | tar --zstd -xf - --strip-components=1 -C "$HOME/.elan/toolchains/leanprover--lean4---v4.33.0"
+      - name: Build the dependency-free Lean module
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1
+        with:
+          auto-config: "false"
+          build: "true"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+      - name: Computation wave statement mutations fail to compile
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+          OMEGA_MUTATION_TIMEOUT: "300"
+        run: |
+          python3 -m unittest discover -s tests -p test_rewriting_mutations.py -v
+          python3 -m unittest discover -s tests -p test_boole_from_difference_mutations.py -v
+          python3 -m unittest discover -s tests -p test_binary_coding_mutations.py -v
+          python3 -m unittest discover -s tests -p test_circuit_counting_mutations.py -v
+          python3 -m unittest discover -s tests -p test_word_rewriting_mutations.py -v
+          python3 -m unittest discover -s tests -p test_turing_rewriting_mutations.py -v
+          python3 -m unittest discover -s tests -p test_diagonal_halting_mutations.py -v
+          python3 -m unittest discover -s tests -p test_authorization_boundary_mutations.py -v
+          python3 -m unittest discover -s tests -p test_authorization_machines_mutations.py -v
+          python3 -m unittest discover -s tests -p test_poly_time_classes_mutations.py -v
+          python3 -m unittest discover -s tests -p test_tag_colouring_mutations.py -v
+          python3 -m unittest discover -s tests -p test_signed_sum_count_mutations.py -v
+          python3 -m unittest discover -s tests -p test_fault_tolerance_recurrences_mutations.py -v

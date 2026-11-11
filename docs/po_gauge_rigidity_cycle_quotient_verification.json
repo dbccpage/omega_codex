@@ -3,6 +3,7 @@
   "source": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
   "source_sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 4,

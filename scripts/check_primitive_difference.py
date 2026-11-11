@@ -1608,8 +1608,47 @@ def verify_receipt(actual, expected, module):
     # The oldest primitive-difference receipt predates the empty imports field.
     if actual.get("direct_imports", {}) != expected.get("direct_imports", {}):
         raise RuntimeError("Stored receipt mismatch: direct_imports")
+    if actual.get("import_closure") != expected.get("import_closure"):
+        raise RuntimeError("Stored receipt mismatch: import_closure")
     if _dependency_sets(actual) != _dependency_sets(expected):
         raise RuntimeError("Stored receipt mismatch: theorem names or dependency sets")
+
+
+def import_closure(module):
+    """SHA-256 of every repository Lean source in the transitive import closure of module.
+
+    Imports that do not resolve to a file under lean4/ (Init, Std, Lean) belong to the pinned
+    toolchain and are bound by the toolchain and lean_version fields instead.
+    """
+    seen, stack, out = set(), [module], {}
+    while stack:
+        mod = stack.pop()
+        path = ROOT / "lean4" / (mod.replace(".", "/") + ".lean")
+        if not path.is_file():
+            continue
+        raw = path.read_bytes()
+        if mod != module:
+            out["lean4/" + mod.replace(".", "/") + ".lean"] = hashlib.sha256(raw).hexdigest()
+        for name in lean_imported_modules(raw.decode("utf-8")):
+            if name not in seen:
+                seen.add(name)
+                stack.append(name)
+    return dict(sorted(out.items()))
+
+
+# Lean 4 import commands, with the module-system modifiers `public`, `meta` and `all`
+# (`import X`, `public import X`, `meta import X`, `public meta import X`, `import all X`).
+LEAN_IMPORT_RE = re.compile(r"^[ \t]*(?:public[ \t]+)?(?:meta[ \t]+)?import[ \t]+(?:all[ \t]+)?([^\r\n]*)", re.M)
+
+
+def lean_imported_modules(text):
+    """Module names named by the import commands of a Lean source, in order."""
+    names = []
+    for rest in LEAN_IMPORT_RE.findall(text):
+        for name in rest.split("--", 1)[0].split():
+            if re.fullmatch(r"[A-Za-z_][\w.']*", name) and name not in ("all",):
+                names.append(name)
+    return names
 
 
 def _theorem_full_names(source, prefix):
@@ -1637,6 +1676,10 @@ def check(module="PrimitiveDifference"):
     source_path = ROOT / "lean4" / (module.replace(".", "/") + ".lean")
     prefix = config["namespace"]
     allowed_axioms = config["allowed_axioms"]
+    # Snapshot the module and its whole import closure before the build, so a source changed
+    # during the build or the census cannot be certified with the hashes of other bytes.
+    source_before = hashlib.sha256(source_path.read_bytes()).hexdigest()
+    closure_before = import_closure(module)
     build = subprocess.run(["lake", "build", module], cwd=ROOT, capture_output=True,
                            text=True, encoding="utf-8", errors="replace")
     if build.returncode:
@@ -1672,6 +1715,10 @@ def check(module="PrimitiveDifference"):
         if set(axioms) - allowed_axioms:
             raise RuntimeError("Unexpected theorem dependencies: " + name + " " + repr(axioms))
         dependencies[name] = axioms
+    if (hashlib.sha256(source_path.read_bytes()).hexdigest() != source_before
+            or hashlib.sha256(raw).hexdigest() != source_before
+            or import_closure(module) != closure_before):
+        raise RuntimeError("Lean source or import closure changed during verification")
     version = subprocess.check_output(["lean", "--version"], cwd=ROOT).decode("utf-8").strip()
     toolchain = (ROOT / "lean-toolchain").read_text(encoding="utf-8").strip()
     if toolchain != "leanprover/lean4:v4.33.0" or "version 4.33.0," not in version:
@@ -1683,6 +1730,7 @@ def check(module="PrimitiveDifference"):
                     (ROOT / "lean4" / (name.replace(".", "/") + ".lean")).read_bytes()).hexdigest()
                 for name in config["imports"]
                 if not name.startswith("Init")},
+            "import_closure": closure_before,
             "toolchain": toolchain,
             "lean_version": version, "theorems_checked": len(names),
             "allowed_axioms": sorted(allowed_axioms), "dependencies": dependencies,
