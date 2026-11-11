@@ -1,0 +1,66 @@
+{
+  "verified": true,
+  "source": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+  "source_sha256": "3c6d27166291ff8bb444e2d5af3f069dac440843ee188e03531ccd2a08836df0",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "add_encloses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_encloses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_encloses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_encloses_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "round_down_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "round_up_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "carrier_encloses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refinement_encloses": [
+      "propext"
+    ],
+    "trapScaled_square": [
+      "propext"
+    ],
+    "trapezoid_square_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "understated_constant_misses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neville_two_node_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neville_wrong_power": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

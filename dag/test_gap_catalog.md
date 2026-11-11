@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 400 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 412 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 400 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 412 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 400 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 412 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 400 | 100.0% |
-| Unconditionally Perfected Nodes | 340 | 85.0% |
+| Total Derivation DAG Nodes Audited | 412 | 100.0% |
+| Unconditionally Perfected Nodes | 348 | 84.5% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 4 | 1.0% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 56 | 14.0% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 60 | 14.6% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 1830 | N/A |
-| Total Missing Integration Test Prescriptions | 1427 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1427 | N/A |
-| Total Missing Mutation Test Prescriptions | 1532 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **6216** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 1890 | N/A |
+| Total Missing Integration Test Prescriptions | 1475 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1475 | N/A |
+| Total Missing Mutation Test Prescriptions | 1580 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **6420** | **100.0%** |
 
 ## 2. Systemic Vulnerabilities
 
@@ -4947,7 +4947,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 6_OWED_BRIDGES (40 Nodes)
+### Layer: 6_OWED_BRIDGES (44 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -6870,6 +6870,198 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `OWE-47` — FTC-INTEGER-SELECTION-ON-DYADIC-DUAL: Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread...
+- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177....
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['dyadic_integer_thread_selection_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread_selection_admission stays a named hypothesis until the discharge condition is met.
+- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177.
+- *Boundaries & Assumptions*: Admission: dyadic_integer_thread_selection_admission. Discharge: as stated in the node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['dyadic_integer_thread_selection_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
+- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
+- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
+- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
+- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.
+- [Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-177.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
+- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its source file to the node.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and FTC_OWED.md.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Reclassify OWE-47 as DERIVED without Lean theorems; verify DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
+- [Adversary 2 - Mechanization] Status mutation tests marking OWE-47 DERIVED without Lean formalization.
+
+---
+
+#### `OWE-48` — FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL: Circle Dual U(1) and the Haar Integral of Characters, Integral of e_k Equal to [k = 0]
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_...
+- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-175, DER-176,...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['circle_haar_integral_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_admission stays a named hypothesis until the discharge condition is met.
+- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-175, DER-176, OWE-47, OWE-49.
+- *Boundaries & Assumptions*: Admission: circle_haar_integral_admission. Discharge: as stated in the node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['circle_haar_integral_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
+- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
+- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
+- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
+- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test from DER-175 to OWE-48 confirming that the carried statements named in the node exist in their receipts.
+- [Adversary 2 - Mechanization] Integration tests that OWE-48 is registered in admissions_catalog under circle_haar_integral_admission.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-175, DER-176, OWE-47, OWE-49.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
+- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its source file to the node.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and FTC_OWED.md.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Reclassify OWE-48 as DERIVED without Lean theorems; verify DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting circle_haar_integral_admission.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
+- [Adversary 2 - Mechanization] Status mutation tests marking OWE-48 DERIVED without Lean formalization.
+
+---
+
+#### `OWE-49` — FTC-PRIMITIVE-DYADIC-ROOT-TOWER: A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root...
+- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-176....
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['primitive_dyadic_root_tower_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root_tower_admission stays a named hypothesis until the discharge condition is met.
+- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-176.
+- *Boundaries & Assumptions*: Admission: primitive_dyadic_root_tower_admission. Discharge: as stated in the node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['primitive_dyadic_root_tower_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
+- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
+- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
+- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
+- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test from DER-176 to OWE-49 confirming that the carried statements named in the node exist in their receipts.
+- [Adversary 2 - Mechanization] Integration tests that OWE-49 is registered in admissions_catalog under primitive_dyadic_root_tower_admission.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-176.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
+- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its source file to the node.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and FTC_OWED.md.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Reclassify OWE-49 as DERIVED without Lean theorems; verify DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting primitive_dyadic_root_tower_admission.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
+- [Adversary 2 - Mechanization] Status mutation tests marking OWE-49 DERIVED without Lean formalization.
+
+---
+
+#### `OWE-50` — FTC-DECLARED-REGULARITY-CONSTANTS: Declared Regularity Constants: a Bound on the Defect or Remainder of an Observable
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_c...
+- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-180, DER-181....
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['declared_regularity_constant_admission'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_constant_admission stays a named hypothesis until the discharge condition is met.
+- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-180, DER-181.
+- *Boundaries & Assumptions*: Admission: declared_regularity_constant_admission. Discharge: as stated in the node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['declared_regularity_constant_admission'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
+- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
+- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
+- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
+- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test from DER-180 to OWE-50 confirming that the carried statements named in the node exist in their receipts.
+- [Adversary 2 - Mechanization] Integration tests that OWE-50 is registered in admissions_catalog under declared_regularity_constant_admission.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-180, DER-181.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
+- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its source file to the node.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and FTC_OWED.md.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Reclassify OWE-50 as DERIVED without Lean theorems; verify DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting declared_regularity_constant_admission.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
+- [Adversary 2 - Mechanization] Status mutation tests marking OWE-50 DERIVED without Lean formalization.
+
+---
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -7362,7 +7554,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (49 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (54 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -9683,6 +9875,243 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+---
+
+#### `DER-176` — FTC-DYADIC-CHARACTER-SUM-STABILIZATION: Normalized Character Sums Equal [k = 0] at Every Level Above the Frequency, Given Primitive Roots of Unity
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in t...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.DyadicCharacterStabilization with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-176.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_dyadic_character_stabilization_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_character_stabilization_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.DyadicCharacterStabilization.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
+#### `DER-177` — FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION: Compatible Character Threads of the Dyadic Tower Include the Inverse-of-Three Thread, Which Is the Thread of No Integer
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_f...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.DyadicDualThreads with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-177.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_dyadic_dual_threads_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_dual_threads_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.DyadicDualThreads.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
+#### `DER-179` — FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES: Certified Rational Interval Enclosures of pi, exp, ln and sqrt, with Two Legacy Logarithm Defects Fixed
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_ftc_interval_calculus.py', 'tests/test_check_ftc_python_slices.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 6 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 6 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 2.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-179.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
+#### `DER-180` — FTC-DISCRETIZATION-DEFECT-CARRIERS: Discretization Defect Carriers Enclose the Exact Value Whenever the Declared Constant Is a True Bound; the Trapezoid Error on x^2 Is Exactly h^2/6
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_ftc_discretization_defect.py', 'tests/test_check_ftc_python_slices.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 5 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 5 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-180.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
+#### `DER-181` — FTC-NEVILLE-EXTRAPOLATION-EXACTNESS: Neville Extrapolation in L^-p Is Exact on Polynomial Data and Encloses the Corner Extrapolants of Interval Data; Its Output Is an Uncertified Proxy
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_ftc_neville_extrapolation.py', 'tests/test_check_ftc_python_slices.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 2 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 2 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-181.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
 
 ---
 
@@ -16173,7 +16602,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (47 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (50 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -18260,6 +18689,150 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `DER-174` — FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY: Finite Cyclic Duality: Additive Characters of Z/N and of Z/N1 x Z/N2 Correspond to Index Pairings, and Characters Separate Points
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.FiniteCyclicDuality with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-174.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_finite_cyclic_duality_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_finite_cyclic_duality_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.FiniteCyclicDuality.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
+#### `DER-175` — FTC-EXACT-CHARACTER-ORTHOGONALITY: Exact Character Orthogonality over Scalars without Zero Divisors, with a Group-Ring Negative Control
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 17 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/t...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 3.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.CharacterOrthogonality with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-175.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_character_orthogonality_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_character_orthogonality_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.CharacterOrthogonality.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
+#### `DER-178` — FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES: Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 7 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_ftc_lean_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 7 Lean theorems in FiniteToContinuum.CochainSymmetry under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_...
+- Prose vs code gap: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt....
+- Mechanization vulnerability: Node binds only to Lean meta-validation scripts; no standalone Python numerical simulation or executable calculation.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 7 Lean theorems in FiniteToContinuum.CochainSymmetry under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.
+- *Prose vs Code*: Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.
+- *Boundaries & Assumptions*: Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Binds exclusively to Lean meta-validation scripts; zero runtime Python simulation.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest period or level
+- [Adversary 1 - Formal Soundness] a Python cross-check of each Lean fixture.
+- [Adversary 2 - Mechanization] Unit tests at the smallest period, level or mesh.
+- [Adversary 2 - Mechanization] Boundary unit tests at zero frequency and at the period.
+- [Adversary 2 - Mechanization] Property unit tests on random inputs within the stated bound.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.CochainSymmetry with the upstream module it imports or extends on one shared instance.
+- [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-178.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/ftc_cochain_symmetry_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_cochain_symmetry_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.CochainSymmetry.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (3 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -18807,6 +19380,18 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-44` | `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-45` | `HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-46` | `SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-47` | `FTC-INTEGER-SELECTION-ON-DYADIC-DUAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-48` | `FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-49` | `FTC-PRIMITIVE-DYADIC-ROOT-TOWER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-50` | `FTC-DECLARED-REGULARITY-CONSTANTS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

@@ -1,0 +1,93 @@
+{
+  "verified": true,
+  "source": "lean4/FiniteToContinuum/FiniteCyclicDuality.lean",
+  "source_sha256": "a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pair_lt": [],
+    "pair_symm": [],
+    "pair_add_left": [
+      "propext"
+    ],
+    "pair_add_right": [
+      "propext"
+    ],
+    "pair_mod_left": [
+      "propext"
+    ],
+    "pair_mod_right": [
+      "propext"
+    ],
+    "pair_one": [],
+    "pair_period": [
+      "propext"
+    ],
+    "nondegenerate": [],
+    "Character.map_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Character.eq_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "character_is_index": [
+      "propext",
+      "Quot.sound"
+    ],
+    "index_injective": [
+      "propext"
+    ],
+    "index_additive": [
+      "propext"
+    ],
+    "points_separated": [
+      "propext"
+    ],
+    "pair2_axis1": [
+      "propext"
+    ],
+    "pair2_axis2": [
+      "propext"
+    ],
+    "nondegenerate2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "points_separated2": [
+      "propext"
+    ],
+    "split_axes": [],
+    "period_forces_multiple": [
+      "propext"
+    ],
+    "character2_is_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Character.period": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair2_symm": [],
+    "pair2_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "character2_is_bounded_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "index2_injective": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
