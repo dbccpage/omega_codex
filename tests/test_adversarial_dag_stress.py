@@ -51,10 +51,10 @@ class AdversarialDagStressBase(unittest.TestCase):
         revert_fn(self.data)
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
-        self.assertEqual(recovered["total_nodes"], 440)
-        self.assertEqual(recovered["total_edges"], 1319)
-        self.assertEqual(recovered["requires_admission_edges"], 556)
-        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 368, "OWED": 62, "IMAGINED": 10})
+        self.assertEqual(recovered["total_nodes"], 441)
+        self.assertEqual(recovered["total_edges"], 1322)
+        self.assertEqual(recovered["requires_admission_edges"], 557)
+        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 369, "OWED": 62, "IMAGINED": 10})
         # Exact deep equality audit: data must be identical to canonical
         self.assertEqual(self.data, self.canonical_data)
 

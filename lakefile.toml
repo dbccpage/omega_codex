@@ -298,7 +298,9 @@ roots = [
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.
   "WitnessedDifference.RelativePhaseWitness",
   # Second slice of the three-action-principles study; new statements, core only, no Mathlib.
-  "WitnessedDifference.RelativeHolonomyBridge"
+  "WitnessedDifference.RelativeHolonomyBridge",
+  # 19L57G1 admission_sign_shadow ASS-01..03 on the DER-02 torsor; core only.
+  "WitnessedDifference.ExchangeSignCharacter"
 ]
 
 [[lean_lib]]
