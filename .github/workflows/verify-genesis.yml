@@ -308,6 +308,13 @@ jobs:
           python3 -m unittest discover -s tests -p test_hollow_sphere_dualities_mutations.py -v
           python3 -m unittest discover -s tests -p test_rational_repair_minima_mutations.py -v
           python3 -m unittest discover -s tests -p test_decoder_minimax_mutations.py -v
+      - name: LGGR/PFP/CW wave D environment axiom census and receipt gate controls
+        env:
+          OMEGA_TEST_AXIOM_CENSUS: "1"
+          OMEGA_TEST_GATE_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_check_environment_axiom_census.py -v
+          python3 -m unittest discover -s tests -p test_check_gate_mutation_controls.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py
