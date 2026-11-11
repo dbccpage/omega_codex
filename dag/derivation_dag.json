@@ -2714,7 +2714,9 @@
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_wdp_layer6_suites.py"
+          "tests/test_wdp_layer6_suites.py",
+          "scripts/check_cayley_menger_volume.py",
+          "scripts/check_regge_rational_turn.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -3058,7 +3060,8 @@
       "artifacts": {
         "python_checks": [
           "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py",
+          "scripts/check_record_reading_lift.py"
         ],
         "doc_refs": [
           "audit/2026-11-05_minimal_chain/4_priced_containers.md",
@@ -5779,7 +5782,8 @@
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_wdp_layer6_suites.py"
+          "tests/test_wdp_layer6_suites.py",
+          "scripts/check_spanning_forest_phi1.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -6773,7 +6777,8 @@
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_wdp_layer6_suites.py"
+          "tests/test_wdp_layer6_suites.py",
+          "scripts/check_tree_dominant_chord.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -10236,7 +10241,8 @@
           "scripts/check_primitive_difference.py",
           "scripts/check_wave2_and_po.py",
           "scripts/check_cycle_balance_phi1.py",
-          "tests/test_cycle_balance_phi1.py"
+          "tests/test_cycle_balance_phi1.py",
+          "scripts/check_dossier_homology.py"
         ],
         "doc_refs": [
           "docs/research_map.md",
@@ -24059,7 +24065,8 @@
         ],
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "tests/test_action_sufficiency_mutations.py"
+          "tests/test_action_sufficiency_mutations.py",
+          "scripts/check_acquisition_minimax.py"
         ],
         "doc_refs": [
           "docs/research_map.md"

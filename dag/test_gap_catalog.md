@@ -154,7 +154,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-53` — WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT: Tetrahedral Bianchi Identity, Cochain Curvature vs. Regge Deficit Split, Combinatorial Discrete Gauss-Bonnet, and Lattice Light-Cone Calibration
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
+- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py', 'scripts/check_cayley_menger_volume.py', 'scripts/check_regge_rational_turn.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.DiscreteGaussBonnet. CRITICAL STRUCTURAL FINDING: Discrete Gauss-Bonnet (theorem discrete_gauss_bonnet_t...
@@ -829,7 +829,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-51` — WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY: Witnessed-Difference Repair Quotient Q^1 = C^1 / im(d0), First Cohomology H^1 = ker(kappa), Exact Sequence 0 -> H^1 -> Q^1 -> im(d1) -> 0, Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py', 'scripts/check_spanning_forest_phi1.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.Obstruction. Establishes obstruction cohomology, weak duality, and strong duality for 1-cochains and 2-c...
@@ -2351,7 +2351,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `OWE-04` — M1-M3-UNFREEZING-MECHANISMS: Post-Seal Unfreezing Mechanisms: Multiplicity, Indexed Family, or Dynamics (M1-M3)
 
 - **Layer**: `0_HOST_AND_ADMISSIONS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
-- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/4_frozen_checks.py', 'audit/2026-11-05_minimal_chain/10_post_seal_checks.py']`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['audit/2026-11-05_minimal_chain/4_frozen_checks.py', 'audit/2026-11-05_minimal_chain/10_post_seal_checks.py', 'scripts/check_record_reading_lift.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Carries 0 Lean 4 theorems. Catalogs three post-seal unfreezing mechanisms: carrier multiplicity |alpha| >= 3 (M1), indexed family of contexts (M2), and step/his...
@@ -4574,7 +4574,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-117` — CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11: Choice-Free Action Sufficiency on Listed Carriers, Helly-2 Failure, and Acting Cost 1 versus Identification Cost 11 on One Fixture
 
 - **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 25 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_action_sufficiency_mutations.py']`
+- **Current Coverage**: 25 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_action_sufficiency_mutations.py', 'scripts/check_acquisition_minimax.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 25 Lean theorems in WitnessedDifference.ActionSufficiency under propext and Quot.sound, no Classical.choice (axiom tally {"none": 4, "{Quot.soun...
@@ -8519,7 +8519,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-64` — WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE: Marked Gauge Transport over Rooted Spanning Trees and Fundamental Cycle Holonomy Invariance
 
 - **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 19 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py']`
+- **Current Coverage**: 19 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_admission_replay.py', 'tests/test_wdp_layer6_suites.py', 'scripts/check_tree_dominant_chord.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 19 Lean theorems in MarkedGaugeTransport.lean. Analyzes gauge transport along rooted spanning trees and fundamental cycle holonomies on Source-2...
@@ -12096,7 +12096,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `TFQ-0549` — PGW-WDP-DEGREE-K-TORSION-BALANCE: Wdp Degree K Torsion Balance
 
 - **Layer**: `6_WDP_CANONICAL_CHAPTER` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py', 'scripts/check_cycle_balance_phi1.py', 'tests/test_cycle_balance_phi1.py']`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_wave2_and_po.py', 'scripts/check_cycle_balance_phi1.py', 'tests/test_cycle_balance_phi1.py', 'scripts/check_dossier_homology.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 27 Lean theorem(s) in WitnessedDifference.WdpBatch2 with zero sorry and zero Classical.choice. Formalizes Wdp Degree K Torsion Balance over fini...

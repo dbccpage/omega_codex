@@ -33,7 +33,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
 | **Facet 1: Lean 4 Formalization** | 367 derived + 3 partial | 70 missing | 6623 theorems across 255 modules |
-| **Facet 2: Python/Rust Mechanization** | 368 derived + 14 owed (42 Rust-mechanized) | 58 missing | 155 Python check scripts + 5 Rust files (all exit code 0) |
+| **Facet 2: Python/Rust Mechanization** | 368 derived + 14 owed (42 Rust-mechanized) | 58 missing | 162 Python check scripts + 5 Rust files (all exit code 0) |
 | **Facet 3: Mathematical Prose** | 440 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
@@ -480,7 +480,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 | `OWE-01` | `S0-HOST-SUBSTRATE` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | `scripts/check_primitive_difference.py`, `tests/test_wdp_earlier_layers_suites.py` | Supplied host substrate admission (OWE-01). Functions as an admitted foundation rather than a derived theorem. |
 | `OWE-02` | `S1-INHABITED-OFFDIAGONAL-PAIR` | `SUPPLIED_HOST_ADMISSION` | `TorsorAndOperations` (1 thms) | `audit/2026-11-05_minimal_chain/2_mark_checks.py` | Supplied host substrate admission (OWE-02). Functions as an admitted foundation rather than a derived theorem. |
 | `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | `audit/2026-11-05_minimal_chain/10_post_seal_checks.py` | Supplied host substrate admission (OWE-03). Functions as an admitted foundation rather than a derived theorem. |
-| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `UNFREEZING_CHOICE` | None (0 thms) | `audit/2026-11-05_minimal_chain/4_frozen_checks.py`, `audit/2026-11-05_minimal_chain/10_post_seal_checks.py` | Post-seal unfreezing mechanism choice (OWE-04). Represents an extrinsic operational selection rather than a derived theorem. |
+| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `UNFREEZING_CHOICE` | None (0 thms) | `audit/2026-11-05_minimal_chain/4_frozen_checks.py`, `audit/2026-11-05_minimal_chain/10_post_seal_checks.py`, `scripts/check_record_reading_lift.py` | Post-seal unfreezing mechanism choice (OWE-04). Represents an extrinsic operational selection rather than a derived theorem. |
 | `OWE-56` | `COMP-C4-UNBOUNDED-SUPPLY-IMPORT` | `SUPPLIED_HOST_ADMISSION` | None (0 thms) | None | Supplied host substrate admission (OWE-56). Functions as an admitted foundation rather than a derived theorem. |
 
 ### Group 3.3: OWED Open Bridge Obligations (57 Nodes)
@@ -567,14 +567,14 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Python Checks | Classification |
 |---|---|---|---|---|---:|---|---|
 | `DER-52` | `WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.LocalCompatibility` | 15 | 3 scripts | `PERFECTED` |
-| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DiscreteGaussBonnet` | 15 | 3 scripts | `PERFECTED` |
+| `DER-53` | `WDP-DISCRETE-GAUSS-BONNET-AND-REGGE-CURVATURE-SPLIT` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DiscreteGaussBonnet` | 15 | 5 scripts | `PERFECTED` |
 | `DER-54` | `WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteWindowObstruction` | 24 | 3 scripts | `PERFECTED` |
 | `DER-55` | `WDP-HIGHER-SIMPLICIAL-COHOMOLOGY-AND-PENTACHORON-EXACTNESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.HigherSimplicialCohomology` | 21 | 3 scripts | `PERFECTED` |
 | `DER-56` | `WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.BridgeObligationReductions` | 38 | 4 scripts | `PERFECTED` |
 | `OWE-01` | `S0-HOST-SUBSTRATE` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 2 scripts | `NON_PERFECTED` |
 | `OWE-02` | `S1-INHABITED-OFFDIAGONAL-PAIR` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `TorsorAndOperations` | 1 | 1 scripts | `NON_PERFECTED` |
 | `OWE-03` | `S2-S5-SYMMETRY-COMPOSITION-RETENTION-COST` | `OWED` | `SUPPLIED_HOST_ADMISSION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `OWED` | `UNFREEZING_CHOICE` | `-` | 0 | 2 scripts | `NON_PERFECTED` |
+| `OWE-04` | `M1-M3-UNFREEZING-MECHANISMS` | `OWED` | `UNFREEZING_CHOICE` | `-` | 0 | 3 scripts | `NON_PERFECTED` |
 | `DER-01` | `N03-N09-PRIMITIVE-DIFFERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `PrimitiveDifference` | 26 | 2 scripts | `PERFECTED` |
 | `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `TorsorAndOperations` | 27 | 2 scripts | `PERFECTED` |
 | `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `TorsorAndOperations` | 9 | 1 scripts | `PERFECTED` |
@@ -625,7 +625,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 | `DER-48` | `WDP-SPARSE-CHAIN-TRANSPORT-OPERATOR-BOUNDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.SparseChainTransportBounds` | 45 | 3 scripts | `PERFECTED` |
 | `DER-49` | `WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.TrotterCharPoly` | 33 | 4 scripts | `PERFECTED` |
 | `DER-50` | `WDP-BATCH9-PRIMAL-DUAL-REPAIR-SYNTHESIS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch9` | 19 | 3 scripts | `PERFECTED` |
-| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 3 scripts | `PERFECTED` |
+| `DER-51` | `WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.Obstruction` | 31 | 4 scripts | `PERFECTED` |
 | `OWE-05` | `PG-R-GAP-DIAMOND-TO-ROOT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-06` | `PG-R-GAP-GENESIS-TO-WINDOW` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-07` | `N21-N22-INTERNAL-WITNESSING-AND-PERSISTENCE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -651,7 +651,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 | `DER-61` | `WDP-DAGGER-OBSERVER-PAIRING-AND-ADJOINT-INVOLUTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DaggerObserverPairing` | 16 | 3 scripts | `PERFECTED` |
 | `DER-62` | `WDP-GAUSSIAN-INT-QUANTUM-READOUT-AND-FINITE-MODEL-DISCHARGES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GaussianIntQuantumReadout` | 24 | 3 scripts | `PERFECTED` |
 | `DER-63` | `WDP-COMPLEX-TENSOR-BALANCING-AND-PHASE-EQUIVALENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ComplexTensorBalancing` | 14 | 3 scripts | `PERFECTED` |
-| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MarkedGaugeTransport` | 19 | 3 scripts | `PERFECTED` |
+| `DER-64` | `WDP-MARKED-GAUGE-TRANSPORT-AND-TREE-DEFECT-INVARIANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MarkedGaugeTransport` | 19 | 4 scripts | `PERFECTED` |
 | `DER-65` | `WDP-MERON-THERMO-LIMIT-CONSTANTS-AND-WILSON-ACTION-BOUNDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.MeronThermoLimitConstants` | 18 | 3 scripts | `PERFECTED` |
 | `DER-66` | `WDP-FINITE-CONSTRAINT-REPRESENTATION-AND-CANONICAL-COVER` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.FiniteConstraintRepresentation` | 26 | 3 scripts | `PERFECTED` |
 | `DER-67` | `WDP-DYADIC-PRESENTATION-AND-REFINEMENT-TOWER-PROJECTIVE-LIMITS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.DyadicPresentation` | 15 | 3 scripts | `PERFECTED` |
@@ -704,7 +704,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 | `TFQ-0557` | `PGW-WDP-SYNTHESIS-TRUNK-TIERS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `AdmissionReplay` | 41 | 2 scripts | `PERFECTED` |
 | `TFQ-0536` | `PGW-WDP-FAILED-SAMENESS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
 | `TFQ-0547` | `PGW-WDP-TRICHOTOMY-BOUNDS` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
-| `TFQ-0549` | `PGW-WDP-DEGREE-K-TORSION-BALANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 27 | 4 scripts | `PERFECTED` |
+| `TFQ-0549` | `PGW-WDP-DEGREE-K-TORSION-BALANCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 27 | 5 scripts | `PERFECTED` |
 | `TFQ-0571` | `PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch2` | 26 | 2 scripts | `PERFECTED` |
 | `TFQ-0572` | `PGW-WDP-OUT-2-GUARDED-SWAP-COHERENCE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
 | `TFQ-0573` | `PGW-WDP-OUT-3-REALIZABLE-FUTURE-OBSERVATION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.WdpBatch3` | 33 | 2 scripts | `PERFECTED` |
@@ -881,7 +881,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 | `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.CycleL1Minimum` | 43 | 2 scripts | `PERFECTED` |
 | `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.DualWitness.GeneralCertificate` | 18 | 2 scripts | `PERFECTED` |
 | `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ContextParityCertificates` | 25 | 2 scripts | `PERFECTED` |
-| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ActionSufficiency` | 25 | 2 scripts | `PERFECTED` |
+| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ActionSufficiency` | 25 | 3 scripts | `PERFECTED` |
 | `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.UniversalImageDescent` | 12 | 2 scripts | `PERFECTED` |
 | `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RepresentativeCalibration` | 28 | 2 scripts | `PERFECTED` |
 | `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `ProjectionObstruction.Curvature.CurvatureCochain` | 18 | 2 scripts | `PERFECTED` |
@@ -1019,7 +1019,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 - **Coverage**: 367 of 368 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
 ### 5.2 Python & Rust Mechanization Facet
-- **Python Check Scripts**: 155 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 382 nodes.
+- **Python Check Scripts**: 162 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 382 nodes.
 - **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (5 Rust files total, covering 42 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.
 - **Coverage**: 368 of 368 DERIVED nodes possess executable Python check scripts (42 also mechanized in Rust). 14 of 62 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.

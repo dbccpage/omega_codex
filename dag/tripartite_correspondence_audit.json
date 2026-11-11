@@ -29,7 +29,7 @@
     },
     "lean_formalized_total_theorems": 6623,
     "lean_formalized_total_modules": 255,
-    "python_unique_check_scripts": 155,
+    "python_unique_check_scripts": 162,
     "python_mechanized_nodes_count": 382,
     "rust_verified": true,
     "rust_files_present": 5,
@@ -619,11 +619,13 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 3,
+          "scripts_count": 5,
           "scripts": [
             "scripts/check_primitive_difference.py",
             "scripts/check_admission_replay.py",
-            "tests/test_wdp_layer6_suites.py"
+            "tests/test_wdp_layer6_suites.py",
+            "scripts/check_cayley_menger_volume.py",
+            "scripts/check_regge_rational_turn.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -1209,10 +1211,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
-            "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+            "audit/2026-11-05_minimal_chain/10_post_seal_checks.py",
+            "scripts/check_record_reading_lift.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -5730,11 +5733,12 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python+rust",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "scripts/check_primitive_difference.py",
             "scripts/check_admission_replay.py",
-            "tests/test_wdp_layer6_suites.py"
+            "tests/test_wdp_layer6_suites.py",
+            "scripts/check_spanning_forest_phi1.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -7642,11 +7646,12 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 3,
+          "scripts_count": 4,
           "scripts": [
             "scripts/check_primitive_difference.py",
             "scripts/check_admission_replay.py",
-            "tests/test_wdp_layer6_suites.py"
+            "tests/test_wdp_layer6_suites.py",
+            "scripts/check_tree_dominant_chord.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -12059,12 +12064,13 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 4,
+          "scripts_count": 5,
           "scripts": [
             "scripts/check_primitive_difference.py",
             "scripts/check_wave2_and_po.py",
             "scripts/check_cycle_balance_phi1.py",
-            "tests/test_cycle_balance_phi1.py"
+            "tests/test_cycle_balance_phi1.py",
+            "scripts/check_dossier_homology.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",
@@ -27338,10 +27344,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 3,
           "scripts": [
             "scripts/check_primitive_difference.py",
-            "tests/test_action_sufficiency_mutations.py"
+            "tests/test_action_sufficiency_mutations.py",
+            "scripts/check_acquisition_minimax.py"
           ],
           "all_scripts_exist": true,
           "execution_status": "EXIT_ZERO",

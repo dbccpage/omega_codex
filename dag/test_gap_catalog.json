@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 440 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T08:54:14.842508+00:00",
+  "generated_at": "2026-11-11T10:21:27.920898+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -223,7 +223,9 @@
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_wdp_layer6_suites.py"
+          "tests/test_wdp_layer6_suites.py",
+          "scripts/check_cayley_menger_volume.py",
+          "scripts/check_regge_rational_turn.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
@@ -670,7 +672,8 @@
         "lean_theorems_count": 0,
         "python_checks": [
           "audit/2026-11-05_minimal_chain/4_frozen_checks.py",
-          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py"
+          "audit/2026-11-05_minimal_chain/10_post_seal_checks.py",
+          "scripts/check_record_reading_lift.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
@@ -3926,7 +3929,8 @@
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_wdp_layer6_suites.py"
+          "tests/test_wdp_layer6_suites.py",
+          "scripts/check_spanning_forest_phi1.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
@@ -5544,7 +5548,8 @@
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_admission_replay.py",
-          "tests/test_wdp_layer6_suites.py"
+          "tests/test_wdp_layer6_suites.py",
+          "scripts/check_tree_dominant_chord.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
@@ -8751,7 +8756,8 @@
           "scripts/check_primitive_difference.py",
           "scripts/check_wave2_and_po.py",
           "scripts/check_cycle_balance_phi1.py",
-          "tests/test_cycle_balance_phi1.py"
+          "tests/test_cycle_balance_phi1.py",
+          "scripts/check_dossier_homology.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
@@ -19156,7 +19162,8 @@
         "lean_theorems_count": 25,
         "python_checks": [
           "scripts/check_primitive_difference.py",
-          "tests/test_action_sufficiency_mutations.py"
+          "tests/test_action_sufficiency_mutations.py",
+          "scripts/check_acquisition_minimax.py"
         ],
         "standalone_python_mechanization": true,
         "meta_validation_only": false,
