@@ -80,6 +80,30 @@ class T(unittest.TestCase):
         self.assertEqual(m.intensity6_eisenstein((0, 0, 2)), 3)
         self.assertEqual(m.intensity6_eisenstein((0, 1, 2)), 4)
 
+    def test_fixed_lift_minima_differ_while_global_minima_agree(self):
+        # the reading "equal minima under each fixed lift" is refused: first phase lifted
+        # by one turn gives labels (6, 0, 2) and (6, 1, 2) with minima 6 and 5, by an
+        # independent rule (the best common value of three labels is their median)
+        self.assertEqual(RES["fixed_lift_minima_first_phase_one_turn"], [6, 5])
+        for labels, want in (([6, 0, 2], 6), ([6, 1, 2], 5)):
+            med = sorted(labels)[1]
+            self.assertEqual(sum(abs(x - med) for x in labels), want)
+            self.assertEqual(m.fixed_lift_minimum(labels, [0]), want)
+        t = [0]
+        self.assertEqual(m.lifted_cost_search((0, 0, 2), 6, t), 2)
+        self.assertEqual(m.lifted_cost_search((0, 1, 2), 6, t), 2)
+        self.assertEqual(RES["refused_claims"], 6)
+
+    def test_three_readouts_do_not_fix_the_pair_up_to_units(self):
+        p, q = ((5, 0), (5, 0)), ((3, 4), (3, 4))
+        r3 = lambda t: (m.weights(t), m.mix(t), m.quad(t))
+        self.assertEqual(r3(p), ((25, 25), 100, 50))
+        self.assertEqual(r3(q), r3(p))
+        self.assertEqual(m.rel(p), m.rel(q))
+        units = ((1, 0), (0, 1), (-1, 0), (0, -1))
+        self.assertNotIn(q, {(m.gmul(u, p[0]), m.gmul(u, p[1])) for u in units})
+        self.assertEqual(RES["equal_readouts_outside_unit_orbit"], 1)
+
     def test_intensity_against_rational_cosines(self):
         # third path for order 6: |sum|^2 = 3 + 2 * sum of cos of pairwise differences,
         # with cos(k * 60 degrees) in {1, 1/2, -1/2, -1}
@@ -101,7 +125,8 @@ class T(unittest.TestCase):
 
     def test_mutation(self):
         for key in ("weights_mix_fibres_quad_not_constant", "two_path_distinct_intensity",
-                    "n12_distinct_intensity", "witness_B", "refused_claims"):
+                    "n12_distinct_intensity", "witness_B", "refused_claims",
+                    "fixed_lift_minima_first_phase_one_turn"):
             mut = dict(m.EXPECTED)
             mut[key] = mut[key] + 1 if isinstance(mut[key], int) else [mut[key][0] + 1] + mut[key][1:]
             r = m.run_checks(expected=mut)

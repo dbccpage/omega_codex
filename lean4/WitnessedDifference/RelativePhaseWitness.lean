@@ -40,15 +40,19 @@ the second amplitude). The relative phase data are the two components of `conj z
 * `interference_law`, `quadrature_law`: `mix = w1 + w2 + 2 relCos` and
   `quad = w1 + w2 - 2 relSin`, for every pair.
 * `three_readouts_decode_relative_phase`: a decoder from `(weights, mix, quad)` to
-  `(2 relCos, 2 relSin)` exists. So what the first two statements lose is the relative
-  phase data and nothing else.
+  `(2 relCos, 2 relSin)` exists. It returns twice each component and uses no division.
+  With the two laws, `(weights, mix, quad)` and `(weights, 2 relCos, 2 relSin)` determine
+  each other. Nothing is stated about what the three readouts leave open about the pair
+  itself.
 
 One cycle. Two parallel edges with claims `x1`, `x2` are the 2-cycle with claims
 `x1`, `-x2` (the second edge is traversed backwards).
 * `two_cycle_hol`: its holonomy is `x1 - x2`.
 * `two_edge_minimum`: the unit-weight repair cost has minimum `|x1 - x2|`, an instance of
-  the existing `cycle_unit_minimum` at `k = 2`. The minimum is even in `x1 - x2`: it does
-  not see the sign that `relSin` sees.
+  the existing `cycle_unit_minimum` at `k = 2`. The minimum is even in `x1 - x2`. Read
+  with `x1 - x2` as a relative phase, an even function does not carry the sign that
+  `relSin` carries; that comparison is a reading, because the module has no map from
+  claims to amplitudes.
 
 Two independent cycles. Three parallel edges between two vertices, with phases in units
 of a sixth of a turn. A repair is one integer `a` (the potential difference of the two
@@ -61,8 +65,12 @@ vertices); a lift adds a whole number of turns (`6 * n`) to an edge.
   is why lifts do not enter it.
 * `three_path_intensities`: the unnormalised intensities `|u1 + u2 + u3|^2` of the two
   triples are `3` and `4`.
-* `equal_cost_different_intensity`: the two triples have the same minimum cost under
-  every lift and different intensities.
+* `equal_cost_different_intensity`: the two triples have the same minimum cost `2` and
+  different intensities. The minimum is taken over all whole-turn lifts and all repairs
+  together. The statement does not compare the triples lift by lift, and lift by lift
+  the minima over `a` can differ: with the first phase lifted by one turn the labels are
+  `(6, 0, 2)` and `(6, 1, 2)`, with minima `6` and `5` (finite check, not a theorem
+  here).
 
 Task, comparison class and cost measure of the lower bounds. Task: bring all edge
 residuals to zero by one potential difference. Comparison class: every `Int` potential
@@ -88,7 +96,13 @@ Not carried: any statement for angles outside the finite grids; that rational or
 potentials do no better than `Int` potentials (the minimum of a sum of absolute values of
 integers is attained at an integer median; stated here, not formalised); that the cost
 together with one orientation bit determines the class on one cycle (a written argument
-in the research package); graphs other than two or three parallel edges.
+in the research package); graphs other than two or three parallel edges; a map between
+the amplitude carriers and the integer claims of the cycle statements, and a common
+relative-holonomy space through which the readouts and the cost both factor (the study
+reads cycle holonomy as that common datum; this module does not construct it); the closed
+form `N` minus the largest cyclic gap for the three-edge minimum (finite check at orders
+6 and 12 only); a decoder to `(relCos, relSin)` without the factor 2; what the three
+readouts leave open about the pair.
 -/
 
 namespace WitnessedDifference.RelativePhaseWitness
@@ -151,7 +165,8 @@ theorem quadrature_law (p : GaussianInt × GaussianInt) :
   have h3 : -b * c = -(b * c) := Int.neg_mul b c
   omega
 
-/-- Completion: sector weights, `mix` and `quad` together decode the relative phase data. -/
+/-- Sector weights, `mix` and `quad` together decode twice each relative phase component
+(the decoder uses no division). -/
 theorem three_readouts_decode_relative_phase :
     FactorsOnImage (fun p => (weights p, mix p, quad p))
       (fun p => (2 * relCos p, 2 * relSin p)) := by
@@ -246,8 +261,9 @@ def intensity3 (k : Nat × Nat × Nat) : Int :=
 theorem three_path_intensities : intensity3 (0, 0, 2) = 3 ∧ intensity3 (0, 1, 2) = 4 := by
   decide
 
-/-- Two phase triples on three parallel edges with the same minimum repair cost under every
-lift by whole turns, and different intensities. -/
+/-- Two phase triples on three parallel edges with the same minimum repair cost and
+different intensities. The minimum is over all lifts by whole turns and all repairs
+together (`2` for both); the statement does not compare the triples lift by lift. -/
 theorem equal_cost_different_intensity :
     (∀ n1 n2 n3 a : Int,
         2 ≤ threeEdgeCost (0 + 6 * n1) (0 + 6 * n2) (2 + 6 * n3) a ∧

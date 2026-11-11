@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 401 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T02:14:27.932239+00:00",
+  "generated_at": "2026-11-11T03:50:57.765121+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -139,11 +139,11 @@
     "non_perfected_nodes": 56,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 1835,
+    "total_missing_unit_tests": 1838,
     "total_missing_integration_tests": 1431,
     "total_missing_end_to_end_tests": 1431,
     "total_missing_mutation_tests": 1536,
-    "total_missing_test_items": 6233
+    "total_missing_test_items": 6236
   },
   "nodes": {
     "DER-52": {
@@ -24381,7 +24381,7 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 12 Lean theorems in WitnessedDifference.RelativePhaseWitness under propext and Quot.sound, no Classical.choice. The two laws hold for every Gaussian-integer pair; the lower bounds three_edge_phi_A and three_edge_phi_B quantify over every Int repair and every whole-turn lift. Written and checked in one session by one author; no independent review of the statements has been run.",
+        "soundness_critique": "Verified across 12 Lean theorems in WitnessedDifference.RelativePhaseWitness under propext and Quot.sound, no Classical.choice. The two laws hold for every Gaussian-integer pair; the lower bounds three_edge_phi_A and three_edge_phi_B quantify over every Int repair and every whole-turn lift. Written and checked in one session by one author. An adversarial reading of the sources on 2026-11-11 (no independent compile) left the twelve theorem statements unchanged and found the prose overstated at four points, corrected in the docstring, the doc and the node statement: the equal minimum of the two triples is over all lifts and repairs together and fails lift by lift (labels (6, 0, 2) and (6, 1, 2): 6 and 5); the common holonomy datum of the study is a reading and is not constructed here; the decoder returns twice each component and says nothing about the fibre of the three readouts; the lift range of the finite check rests on a written argument, not on the closed form.",
         "prose_vs_code": "Node statement follows the module docstring. The slice plan listed eleven statements; the module has twelve, the extra one being the support statement sixthRoot_table. Against the scratch version in the study package: qabs of Obstruction replaces a local absolute value, sixthRoot is defined on k % 6, and eMul was added for the table check.",
         "boundaries_and_assumptions": "Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, chosen carriers (Gaussian-integer pairs; Eisenstein integers as Int pairs), chosen readouts (weights, mix, quad), supplied data (four pairs, two phase triples), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: angles outside the finite grids; rational or real potentials; completeness of cost plus one orientation bit on one cycle; other graphs; any variety functional."
       },
@@ -24398,7 +24398,10 @@
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] A Lean statement that the cost with one orientation bit determines the class on one cycle, which is not carried",
-        "[Adversary 1 - Formal Soundness] the three-edge closed form N minus the largest cyclic gap as a Lean statement for every triple, not only two.",
+        "[Adversary 1 - Formal Soundness] the three-edge closed form N minus the largest cyclic gap as a Lean statement for every triple, not only two",
+        "[Adversary 1 - Formal Soundness] a relative-holonomy space for three paths with Lean statements that cost and intensity both factor through it and that the intensity does not factor through the minimum cost",
+        "[Adversary 1 - Formal Soundness] the fixed-lift minima 6 and 5 as a Lean statement",
+        "[Adversary 1 - Formal Soundness] a decoder to (relCos, relSin) without the factor 2.",
         "[Adversary 2 - Mechanization] Unit tests of the two laws on Gaussian-integer pairs outside the box -3..3.",
         "[Adversary 2 - Mechanization] Boundary unit tests at zero amplitudes and at equal phases.",
         "[Adversary 2 - Mechanization] Property unit tests on random lifts of the two phase triples."

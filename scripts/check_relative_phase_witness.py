@@ -21,11 +21,23 @@ What is computed (exact integers throughout, no floating point).
     N minus the largest cyclic gap; distinct cost values, distinct intensities, and how
     many intensities share one cost value. For N = 6 the intensity is recomputed in the
     Eisenstein basis (1, omega) used by the Lean module and the two paths are compared.
+ 4. Two controls on how the Lean statements may be read. Fixed lift: for the triples
+    (0, 0, 2) and (0, 1, 2) with the first phase lifted by one turn, the labels are
+    (6, 0, 2) and (6, 1, 2) and the minima over the common value a alone are 6 and 5, so
+    the equal minimum 2 of the two triples is an equality of minima over all lifts and
+    common values together, not lift by lift. Readout fibre: the pairs (5, 5) and
+    (3 + 4i, 3 + 4i) have the same three readouts and are not related by one of the four
+    Gaussian units, so the three readouts do not fix the pair up to those units.
 
 Task, comparison class, cost measure of the repair cost. Task: make the integer phase
 labels on the edges of a bundle of parallel paths equal to one common value. Comparison
-class: all integer common values a, and all lifts x_i = k_i + N n_i of the phase labels
-(n_i in -1..1 searched; the closed form shows wider lifts do not lower the cost).
+class: all integer common values a, and all lifts x_i = k_i + N n_i of the phase labels.
+Searched: n_i in -1..1 and a in -N..2N. Written argument that this covers every integer
+lift and common value (not a Lean statement): adding N to a and 1 to every n_i changes no
+residual, so 0 <= a < N can be assumed; then -N < k_i - a < N for labels 0 <= k_i < N, so
+each |k_i + N n_i - a| is smallest at some n_i in -1..1. The closed form N minus the
+largest cyclic gap is compared with this search at orders 6 and 12 only; it is not shown
+for other orders.
 Cost measure: sum over edges of |x_i - a| in units of one N-th of a turn. For two edges
 this is the unit-weight cycle cost of WitnessedDifference.CycleL1Minimum on the two-edge
 cycle with claims (x1, -x2).
@@ -33,22 +45,25 @@ cycle with claims (x1, -x2).
 Negative cases, each must be refused: a decoder from weights to mix; a decoder from
 (weights, mix) to quad; a decoder from (weights, mix, quad) to Re z1; a claimed cost 1 for
 the triple (0, 0, 2) with lifts by whole turns of 6; the rule "equal cost gives equal
-intensity" on the named triples. One control shows the lift lattice is part of the
-statement: with lifts by 3 (half turns) the triple (0, 0, 2) does reach cost 1.
+intensity" on the named triples; the rule "the two named triples have equal minima over
+the common value under each fixed lift". One control shows the lift lattice is part of
+the statement: with lifts by 3 (half turns) the triple (0, 0, 2) does reach cost 1.
 
 Source: new code for slice P1 of the study "Three action principles, one witness?"
 (2026-11-11). Nothing is copied from a legacy repository.
 
 Bound: Gaussian box -3..3; twelfth roots for two paths; orders 6 and 12 for three paths;
-lifts n_i in -1..1; common values a in -N..2N.
+lifts n_i in -1..1; common values a in -N..2N; one named lift and one named pair of
+Gaussian-integer pairs for the two reading controls.
 
 Cost of this check: "work units" = pairs, fibre visits and search steps performed (a
 count of loop steps, reported in "cost"); it is not a bound for other sizes.
 
 A pass shows: at the stated bounds, zero disagreements with the two laws, the fibre
 counts below, the counts 1, 7, 7, 7, 12, 12 for two paths, and for three paths equal
-cost with different intensity on the named triples. A pass does not show: anything
-outside the bounds, anything about amplitudes that are not Gaussian integers or roots of
+cost with different intensity on the named triples, minima 6 and 5 under the named fixed
+lift, and equal readouts on the named pairs outside one unit orbit. A pass does not show:
+anything outside the bounds, the closed form at other orders, anything about amplitudes that are not Gaussian integers or roots of
 unity of these orders, any statement about a continuum, or that the cost is a physical
 action.
 
@@ -103,8 +118,10 @@ EXPECTED = {
     "n6_eisenstein_vs_cyclotomic_disagreements": 0,
     "witness_A": [2, 3], "witness_B": [2, 4],
     "half_turn_lift_cost_of_A": 1,
-    "refused_claims": 5,
-    "cost": 191007,
+    "fixed_lift_minima_first_phase_one_turn": [6, 5],
+    "equal_readouts_outside_unit_orbit": 1,
+    "refused_claims": 6,
+    "cost": 191022,
 }
 
 
@@ -266,6 +283,18 @@ def lifted_cost_search(ks, n, tally, lift=None):
     return best
 
 
+def fixed_lift_minimum(xs, tally):
+    """Minimum of sum |x_i - a| over every integer a, for fixed labels xs. Outside the
+    interval from min(xs) to max(xs) the sum only grows, so that interval is searched."""
+    best = None
+    for a in range(min(xs), max(xs) + 1):
+        tally[0] += 1
+        c = edge_cost(xs, a)
+        if best is None or c < best:
+            best = c
+    return best
+
+
 def lifted_cost_closed(ks, n):
     pts = sorted(k % n for k in ks)
     gaps = [pts[i + 1] - pts[i] for i in range(len(pts) - 1)] + [pts[0] + n - pts[-1]]
@@ -374,8 +403,21 @@ def controls(pts, tally):
     # negative 5: the rule "equal cost gives equal intensity"
     if ca == cb and ia != ib:
         refused += 1
+    # negative 6: the rule "equal minima over the common value under each fixed lift".
+    # First phase lifted by one turn: labels (6, 0, 2) and (6, 1, 2).
+    fa = fixed_lift_minimum([a_triple[0] + 6, a_triple[1], a_triple[2]], tally)
+    fb = fixed_lift_minimum([b_triple[0] + 6, b_triple[1], b_triple[2]], tally)
+    out["fixed_lift_minima_first_phase_one_turn"] = [fa, fb]
+    if ca == cb and fa != fb:
+        refused += 1
     out["refused_claims"] = refused
-    out["negatives_refused"] = refused == 5
+    out["negatives_refused"] = refused == 6
+    # reading control: equal three readouts on two pairs outside one orbit of the four
+    # Gaussian units (they differ by the common phase (3 + 4i)/5, which is not in the carrier)
+    p, q = ((5, 0), (5, 0)), ((3, 4), (3, 4))
+    orbit = {(gmul(u, p[0]), gmul(u, p[1])) for u in ((1, 0), (0, 1), (-1, 0), (0, -1))}
+    out["equal_readouts_outside_unit_orbit"] = int(r3(p) == r3(q) and q not in orbit)
+    tally[0] += 2
     # the lift lattice is part of the statement: half-turn lifts reach cost 1
     out["half_turn_lift_cost_of_A"] = lifted_cost_search(a_triple, 6, tally, lift=3)
     return out
@@ -388,7 +430,8 @@ def run_checks(expected=EXPECTED):
     for n in (6, 12):
         counts.update(three_path_census(n, tally))
     ctl = controls(pts, tally)
-    for key in ("witness_A", "witness_B", "half_turn_lift_cost_of_A", "refused_claims"):
+    for key in ("witness_A", "witness_B", "half_turn_lift_cost_of_A", "refused_claims",
+                "fixed_lift_minima_first_phase_one_turn", "equal_readouts_outside_unit_orbit"):
         counts[key] = ctl[key]
     counts["cost"] = tally[0]
     mismatches = [
