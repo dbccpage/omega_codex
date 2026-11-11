@@ -1,0 +1,1559 @@
+{
+ "unit": "linalg_homology-1",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "For T03 this unit offers the Lean-side certificates that main lacks: a rank certificate by split identities (M = UV, LU = VR = I_r) and an SNF certificate (U A V = D with unimodularity shown by inverse tables, plus a torsion cocycle row), together with an algorithm-independent determinantal-divisor oracle and a universal-coefficient count |H^1(X; Z/n)| = n^(z-r) prod gcd(d_i, n) whose tested copy, with RP^2 and Klein bottle, is the PFP twin of gauge_fixing.rs. The SNF algorithm itself duplicates the B15 Python on main. This unit has no Bockstein, homological perturbation or Z/3 source; those files are in linalg_homology-0. For T16 the unit supplies only an exact Schur-complement PSD decision that returns no witness; the LDL^T factors, the non-PSD witness and its Lean identity must be built new. Other items: FiniteGroupoid isotropy coordinates (T06), the macro-word simulation and swap-independence notions (T01), pentagon gauge transport and orbit-closure soundness (T17), the Weyl line partition (T13), the parity-cycle no-joint-measure clause (T14), a curved cup-product DGA that generalises DER-120 to all degrees, an FD-closure criterion for lossless joins, and small countermodels (tensor Moebius sign, quartic Sorkin I_3 = 36, Neville interval dependency). Holonomy, tree gauge, connection Laplacian, Regge/SO(4) and Hodge material is REFERENCE for waves C/D.",
+ "results": [
+  {
+   "id": "linalg_homology-1/snf-algorithm",
+   "statement": "Smith normal form over Z: for an integer m x n matrix A, elementary (Bezout and subtract) row/column operations give integer U (m x m), V (n x n) with U A V = D, D diagonal with positive d_1 | d_2 | ... | d_r and zeros after the rank r. Python variant clears rational denominators by the lcm s and returns D/s.",
+   "kind": "exact_check",
+   "source_claims": "Rust: 'owned dense result whose transforms were tracked and replayed'; Python header: claim smith-normal-form:v1, U and V unimodular, 8 mutants killed.",
+   "seen": "Read both in full. Rust finish() replays U*A*V = D and checks diagonal shape and divisibility (SmithDiagonal::new_checked) at runtime; unimodularity of U, V is NOT checked at runtime (only in #[cfg(test)] via determinant). Python checks U*A*V = D and det(U), det(V) = +-1 at runtime. All arithmetic exact (BigInt / Fraction). Tests not run by me.",
+   "sources": [
+    "TFQM:code/rust/src/linear_algebra/smith_form.rs:147",
+    "TFQM:code/rust/src/linear_algebra/smith_form.rs:477",
+    "TFQM:code/python/src/linear_algebra/smith_form.py:407",
+    "PFP:code/rust/core_linear_algebra/src/smith_normal_form.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/smith_form.py",
+   "omega_counterpart": {
+    "kind": "script",
+    "ref": "scripts/check_cycle_balance_phi1.py:snf + verify_snf (B15)",
+    "gap": "Omega's Python already computes U A V = D with det(U), det(V) = +-1, product identity, diagonality, signs and the divisibility chain, plus a mod-M torsion cocycle witness and RP^2 / Moore Z/2 fixtures. Nothing algorithmic is missing."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega main already has an exact SNF with the same certificate checks (scripts/check_cycle_balance_phi1.py:148 snf, :197 verify_snf). The Python TFQM copy is the better of the two sources (runtime unimodularity check); the Rust copy has the better Bezout pivoting but leaves unimodularity to tests.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "No Lean needed for the algorithm; T03 Lean checks supplied certificates, it does not run elimination."
+  },
+  {
+   "id": "linalg_homology-1/snf-determinantal-divisor-grid",
+   "statement": "Independent oracle for SNF of 2x3 integer matrices: for all 3^6 = 729 matrices with entries in {-1,0,1}, d_1 = gcd of the entries and d_1 d_2 = gcd of the three 2x2 minors (determinantal divisors), with |det U| = |det V| = 1; and 2x2 fixtures diag(2,3) -> (1,6), [[2,4],[6,8]] -> (2,4), triangle incidence -> (1,1).",
+   "kind": "exact_check",
+   "source_claims": "Rust test smith_grid_matches_determinantal_divisors_and_unimodular_transforms; other tests pin small fixtures.",
+   "seen": "Read the test in full. The oracle is independent of the elimination code (minors computed directly in i64). Exact. I did not run it.",
+   "sources": [
+    "TFQM:code/rust/src/linear_algebra/smith_form.rs:1517",
+    "TFQM:code/rust/src/linear_algebra/smith_form.rs:1085",
+    "TFQM:code/rust/src/linear_algebra/smith_form.rs:1145"
+   ],
+   "best_copy": "TFQM:code/rust/src/linear_algebra/smith_form.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "scripts/check_cycle_balance_phi1.py:_valid_cases.snf_random",
+    "gap": "Omega checks 40 random matrices against verify_snf and the education SNF; it has no determinantal-divisor oracle (gcd of k x k minors), which is an algorithm-independent check of the invariant factors."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Cheap, exact, algorithm-independent oracle (Smith's theorem: d_1...d_k = gcd of k x k minors) that strengthens the T03 Python emitter; complements the existing random test rather than duplicating it.",
+   "slice": "T03",
+   "owner": "this plan",
+   "lean_notes": "Python only (stdlib, math.gcd). The minors identity itself could be decided in Lean on the emitted fixtures, but the general determinantal-divisor theorem needs determinant theory and is not proposed for core Lean."
+  },
+  {
+   "id": "linalg_homology-1/snf-certificate-lean",
+   "statement": "Core-only Lean checker for a supplied SNF certificate on an integer table A (m x n): integer tables U, U', V, V', D with U U' = I_m, V V' = I_n (unimodularity by explicit inverse, not by determinant), U A V = D, D diagonal with d_i | d_{i+1}; consequence stated in Lean: for a torsion row i with d_i > 1, the row u_i of U satisfies u_i A = 0 (mod d_i) and is a cocycle witness that a chain z with u_i.z != 0 (mod d_i) is not in the integer image of A. Instances: RP^2 (invariant factors 1^9, 2), Klein bottle (H_1 = Z + Z/2), and one Z/3 instance.",
+   "kind": "theorem",
+   "source_claims": "Not stated in Lean anywhere in this unit. The Rust and Python sources replay U A V = D numerically; the PFP twin tests (tests/core_holonomy/gauge_fixing_tests.rs, unit linalg_homology-0) build projective-plane and Klein-bottle cell complexes. No Z/3 instance appears in any file of this unit.",
+   "seen": "The checks the Lean slice needs are exactly the runtime checks of smith_form.py plus an inverse certificate in place of the determinant. Klein bottle and RP^2 complexes exist in PFP; a Z/3 complex must be built (e.g. the Moore cell complex with boundary [3], or a lens-space 2-skeleton).",
+   "sources": [
+    "TFQM:code/rust/src/linear_algebra/smith_form.rs:477",
+    "TFQM:code/python/src/linear_algebra/smith_form.py:401",
+    "PFP:code/rust/core_holonomy/src/gauge_fixing.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/smith_form.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch2.lean:rp2_delta1_double_right_inverse, rp2_column_sum_even, rp2_single_triangle_not_integer_coboundary; scripts/check_cycle_balance_phi1.py:verify_cocycle_witness",
+    "gap": "Omega Lean has only RP^2 table facts (delta1 * 2R = 2 I, even column sums, e_0 not an integer coboundary) and says the Z/2 value 'is not derived in this module'; the script's docstring says the torsion case 'is checked here only; it is not claimed as a Lean statement'. Missing: a general certificate predicate, unimodularity by inverse, the torsion cocycle lemma, full RP^2 invariant factors, Klein bottle, any Z/3 instance."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "This is the genuinely new part of T03 relative to main: the B15 Python SNF exists, but no Lean statement checks U A V = D with unimodular U, V or derives a torsion witness from it.",
+   "slice": "T03",
+   "owner": "this plan",
+   "lean_notes": "Integer tables as List (List Int) with the existing matEntry/sumRange helpers of WdpBatch2; identities by decide on RP^2 (10 x 15) and Klein bottle (small cell complex); the torsion-witness lemma is a short general proof over Int (u A = d w and u.z not divisible by d, so z not in image) with omega/Int.emod lemmas. No Mathlib, no determinant needed. Watch decide cost on 15 x 15 products; use Nat.decEq on folded sums or native_decide-free kernel reduction as WdpBatch2 already does."
+  },
+  {
+   "id": "linalg_homology-1/rank-certificate-soundness",
+   "statement": "Over Q: if M (m x n) = U V with U m x r, V r x n, and there are L (r x m), R (n x r) with L U = I_r and V R = I_r, then rank M = r (upper bound from the factorization, lower bound because L M R = I_r).",
+   "kind": "theorem",
+   "source_claims": "Rust: 'For M=UV, LU=I_r and VR=I_r, rank(M)=r ... the checker uses matrix identities only'. Lean (Mathlib): valid_rank, admit_success_rank, plus refusal-path lemmas runChecks_ok_iff, explicit_failure, failed_predicate.",
+   "seen": "Read both in full. The Lean proof is correct as written but uses Mathlib Matrix.rank, Matrix.rank_mul_le_left/right and `classical` decide (noncomputable). The Rust producer uses RREF plus Gram-inverse left inverses and the checker replays the three identities exactly (BigRational). Tests include a 729-case 2x3 minor-rank oracle.",
+   "sources": [
+    "TFQM:code/rust/src/homology/rank_certificate.rs:207",
+    "TFQM:code/rust/src/homology/rank_certificate.rs:307",
+    "TFQM:code/rust/quality/category_homology/proofs/RankCertificate.lean:valid_rank"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/RankCertificate.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:provedRank, d1_rank_nullity, cycle_rational_betti",
+    "gap": "GenesisIncidence proves ranks for one fixed 3-edge complex by hand; Omega has no general rank-certificate soundness and no Python rank certificate (rank_exact in check_cycle_balance_phi1.py is elimination without a certificate)."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Plan T03 names it (LU = VR = I); the split-identity certificate is the right replacement for elimination inside Lean, and the source states the identities precisely.",
+   "slice": "T03",
+   "owner": "this plan",
+   "lean_notes": "Core Lean has no Matrix.rank. Feasible statements: (a) decide the three identities on concrete rational tables using Omega's Q (WitnessedDifference/Core.lean, rat_ring); (b) a general lemma L (U V) R = I_r from associativity on Fin-indexed sums; (c) 'rank' defined as the size of a certificate, with uniqueness of r needing a Steinitz-type argument (I_r factoring through s dimensions forces r <= s), which is real work over Q. Recommend (a)+(b) and state (c) as OWED unless a slice worker builds elimination."
+  },
+  {
+   "id": "linalg_homology-1/rank-certificate-producer-checker",
+   "statement": "Producer/checker split: an untrusted candidate (U, V, L, R) is admitted only after the three identities replay; the matrix is bound by a hash, zero rank handled without dense loops; refusal is typed and the first error is preserved.",
+   "kind": "definition",
+   "source_claims": "Rust module doc and Lean admit_success / first_error_preserved.",
+   "seen": "Read in full; engineering of the checker (budgets, hashing, refusal order). The Lean refusal lemmas are list-of-Except bookkeeping.",
+   "sources": [
+    "TFQM:code/rust/src/homology/rank_certificate.rs:98",
+    "TFQM:code/rust/quality/category_homology/proofs/RankCertificate.lean:admit_success"
+   ],
+   "best_copy": "TFQM:code/rust/src/homology/rank_certificate.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Not mathematics beyond rank-certificate-soundness."
+   },
+   "verdict": "SKIP",
+   "reason": "Budget/hash/refusal-order bookkeeping; the mathematical content is in rank-certificate-soundness.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/rational-betti-formula",
+   "statement": "For Q-linear maps upper: V2 -> V1, lower: V1 -> V0 with lower o upper = 0 and V1 finite-dimensional: range upper <= ker lower, rank lower + rank upper <= dim V1, and dim(ker lower / range upper) = dim V1 - rank lower - rank upper.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib theorems range_in_cycles, rank_sum_bound, betti_dimension; header says returned ranks need the separate split-map certificate and no torsion is claimed.",
+   "seen": "Read in full; correct Mathlib proof via quotKerEquivRange and finrank_quotient.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/SimplicialHomology.lean:betti_dimension"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/SimplicialHomology.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GenesisIncidence.lean:betti, cycle_rational_betti, filled_rational_betti",
+    "gap": "Omega defines betti as dim - rank - rank on Nat for one complex and proves ranks there; no general rank-nullity over Q."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Needs linear-algebra dimension theory (finrank, quotients) that core Lean lacks; in Omega the certificate route of T03 (rank-certificate-soundness on concrete complexes) gives the same Betti numbers without it.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "General statement infeasible core-only without building finite-dimensional vector space theory; cite as the target the certificates instantiate."
+  },
+  {
+   "id": "linalg_homology-1/flat-cyclic-class-count-uct",
+   "statement": "For a finite 2-dimensional cell complex X with spanning forest, z off-tree edges and face-boundary matrix M (faces x off-tree edges) with Smith invariant factors d_1..d_r: the number of gauge classes of flat Z/n connections equals |H^1(X; Z/n)| = |Hom(H_1(X), Z/n)| = n^(z - r) * prod_i gcd(d_i, n). Instances: RP^2 gives gcd(2, n); Klein bottle gives n * gcd(2, n); torus n^2; sphere and disk 1.",
+   "kind": "exact_check",
+   "source_claims": "TFQM: no docstring and no test anywhere in TFQM code (grep finds only the contract yaml). PFP twin documents it as H^1(X; Z_n) = Hom(H_1(X; Z), Z_n) and tests it for n = 1..6 against closed forms and against brute-force enumeration of all n^E connections and n^V gauges, including RP^2 and Klein bottle.",
+   "seen": "Read the TFQM function in full; the formula is correct (the off-tree coordinates give a basis of the cycle group, so M presents H_1; residue gcd(d mod n, n) = gcd(d, n), and residue 0 contributes n). The PFP tests were seen via grep and a 70-line read of tests/core_holonomy/gauge_fixing_tests.rs (unit linalg_homology-0); not run.",
+   "sources": [
+    "TFQM:code/rust/src/holonomy/gauge_fixing.rs:1027",
+    "TFQM:code/rust/src/holonomy/gauge_fixing.rs:1068",
+    "PFP:code/rust/core_holonomy/src/gauge_fixing.rs:1",
+    "PFP:code/rust/tests/core_holonomy/gauge_fixing_tests.rs:1068"
+   ],
+   "best_copy": "PFP:code/rust/core_holonomy/src/gauge_fixing.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no universal-coefficient count, no H^1 with Z/n coefficients of a 2-complex, and no Klein bottle. The graph case n^(b_1) is the holonomy_bridge census (waves C/D material)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "This is the UCT content T03 asks for, in its finite counting form, with an independent brute-force oracle already designed in PFP; it reuses the B15 SNF. It is abelian cohomology counting, not non-abelian holonomy, but the waves C/D thread should be told because it reads like a gauge statement.",
+   "slice": "T03",
+   "owner": "this plan",
+   "lean_notes": "Python check first (SNF from B15 + brute force for n <= 4 on RP^2, Klein bottle, torus). A Lean instance (RP^2, n = 2: exactly 2 classes) is decidable on Fin-valued cochains but enumeration of 2^15 cochains is too large for decide; prefer stating the count through the T03 SNF certificate."
+  },
+  {
+   "id": "linalg_homology-1/tree-gauge-gl-d",
+   "statement": "Exact GL(d) tree gauge on a cell complex: spanning forest, cycle rank, gauge transform A_e -> g_t A_e g_s^-1, pure-gauge verdict with a cycle witness, gauge-equivalence decision, Curved / FlatNontrivial / GaugeTrivial verdict from face and cycle holonomies.",
+   "kind": "definition",
+   "source_claims": "Module functions tree_gauge, gauge_equivalence, holonomy_verdict.",
+   "seen": "Read in full (1101 lines; the walk/face-boundary code read, the gauge-equivalence body skimmed). Exact scalar matrices.",
+   "sources": [
+    "TFQM:code/rust/src/holonomy/gauge_fixing.rs:755",
+    "TFQM:code/rust/src/holonomy/gauge_fixing.rs:938",
+    "PFP:code/rust/core_holonomy/src/gauge_fixing.rs:1"
+   ],
+   "best_copy": "PFP:code/rust/core_holonomy/src/gauge_fixing.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64, Int tables only)",
+    "gap": "No GL(d,Q) tree gauge or gauge-equivalence decision on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian holonomy / tree gauge is owned by the waves C/D thread (C-NONAB).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/rational-gauge-quotient-classifier",
+   "statement": "On a checked rational cochain complex C0 -d0-> C1 -d1-> C2 with d1 d0 = 0: a 1-cochain a is classified as Zero, ExactRepairable (with a potential p, d0 p = a, replayed), ClosedNonExact (nonzero H^1 coordinates) or NonClosed (d1 a != 0); class and curvature are invariant under a -> a + d0 p; commuting cochain maps transport classes and curvature.",
+   "kind": "definition",
+   "source_claims": "Replayed receipts with AuthorityEffect None; no tests in the file.",
+   "seen": "Read in full. Exact BigRational; every branch replays its witness.",
+   "sources": [
+    "TFQM:code/rust/src/holonomy/gauge_quotient.rs:320",
+    "TFQM:code/rust/src/holonomy/gauge_quotient.rs:138",
+    "PFP:code/rust/core_holonomy/src/gauge_quotient.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/holonomy/gauge_quotient.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteWindowObstruction.lean:sector_trichotomy (DER-54); lean4/WitnessedDifference/Obstruction.lean:kappa_exact_sequence (DER-51); lean4/WitnessedDifference/CochainTransport.lean:repair_transport",
+    "gap": "Omega has the abstract trichotomy and exact sequence; only the rational-matrix instantiation is absent, which is a computation, not a result."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The classifier is DER-54's Exact / ActiveClosureFailure / ClosedResidual trichotomy plus DER-51's exact sequence, instantiated on rational matrices; transport of classes is CochainTransport.repair_transport.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/connection-laplacian-and-perturbation",
+   "statement": "Connection Laplacian L of a discrete connection (block matrix with weighted degree on the diagonal and -w U_uv off it); Hermiticity, kernel dimension (flat sections), 'spectral gap' = trivial kernel; Weyl perturbation certificate with operator-norm bound max_weighted_degree * epsilon and 'gap survives' iff unperturbed gap > 2 * bound.",
+   "kind": "definition",
+   "source_claims": "Perturbation certificate presented as a Weyl bound.",
+   "seen": "Read in full. Exact arithmetic for L, rank and quadratic form; the norm bound max_degree * eps is asserted, not derived in the code, and the perturbed operator is never built or checked; 'unperturbed_gap' is caller-supplied.",
+   "sources": [
+    "TFQM:code/rust/src/holonomy/laplacian.rs:202",
+    "TFQM:code/rust/src/holonomy/laplacian.rs:144",
+    "PFP:code/rust/core_holonomy/src/laplacian.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/holonomy/laplacian.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-48 lean4/WitnessedDifference/SparseChainTransportBounds.lean (L1/Linf operator norms)",
+    "gap": "No connection Laplacian on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Connection Laplacian of a non-abelian connection belongs to the holonomy material of waves C/D; the perturbation part is an unproved bound.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/signed-transport-balance-certificate",
+   "statement": "Signed graph (symmetric rational coefficients, sign = edge parity): either a spanning-forest switching gauge realizing every edge parity, or a simple closed walk of odd parity (negative cycle); the certificate is verified independently; two realizing gauges differ by a constant per component.",
+   "kind": "theorem",
+   "source_claims": "Certificate replay; Harary balance.",
+   "seen": "Read in full. Exact; BFS with conflict-cycle extraction; verifier rechecks forest prefix consistency and every edge.",
+   "sources": [
+    "TFQM:code/rust/src/holonomy/signed_transport.rs:273",
+    "PFP:code/rust/core_holonomy/src/signed_transport.rs:1",
+    "PFP:code/rust/pfp/src/signed_transport.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/holonomy/signed_transport.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed, gauge_or_odd_closed_walk, odd_closed_walk_no_gauge",
+    "gap": "The per-component relative-gauge constancy is not stated separately on main; trivial from gauge_walk_parity."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "SignedGraphBalance (merged since the intake) states the same trichotomy: a gauge exists iff every closed walk is even, else an odd closed walk.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/regge-deficit-turns",
+   "statement": "Declared hinge stars with rational dihedral turns in (0, 1/2): deficit turn 1 - sum of turns; checked d2 d1 = 0; the declared deficit equals the cochain curvature d1 a modulo integer turns at every hinge; for an integral 3-chain the boundary cycle pairs to zero with the curvature and to an integer with the deficits.",
+   "kind": "exact_check",
+   "source_claims": "Receipt scope DeclaredRationalHingeTurns.",
+   "seen": "Read in full (730 lines). Exact BigRational; the 'holonomy' is the deficit mod 1, supplied as data, not computed from geometry.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/regge_deficit_holonomy.rs:267",
+    "TFQM:code/rust/src/general_relativity/regge_deficit_holonomy.rs:376",
+    "PFP:code/rust/core_general_relativity/src/regge_deficit_holonomy.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/regge_deficit_holonomy.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean (DER-53: tetrahedral_bianchi_identity, obl_r03_* split)",
+    "gap": "Omega has the Bianchi identity and the cochain-curvature / Regge-deficit split; the mod-turn correspondence receipt is new but is bookkeeping on declared data."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Regge material goes to REFERENCE per plan section 5, and deficit holonomy is holonomy material (waves C/D).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/so4-boundary-word-cancellation",
+   "statement": "SO(4,Q) edge transports: the ordered boundary word of the faces of a closed 3-chain freely cancels at a common basepoint, so the product of face holonomies is the identity.",
+   "kind": "exact_check",
+   "source_claims": "Refusal UncancelledBoundaryWord.",
+   "seen": "Read the validation and stack-cancellation code; exact.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/regge_deficit_holonomy.rs:560"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/regge_deficit_holonomy.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
+    "gap": "Non-abelian Bianchi via free cancellation not on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian holonomy (C-NONAB).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/tensor-inclusion-exclusion-wrong-sign",
+   "statement": "On k sites with normalized references rho_j (trace 1) and retained projectors P_S X = (tr_{not S} X) (x) rho_{not S}: the highest-order component is sum_S (-1)^(k-|S|) P_S, which annihilates the product reference rho = rho_0 (x) ... (x) rho_{k-1}; the variant id - sum_{proper S} (-1)^(k-|S|) P_S has the wrong sign and returns 2 rho on rho for k = 2 (two-site fixture rho_0 = diag(1/2,1/2), rho_1 = diag(1/3,2/3); the (0,1) entry of the wrong-sign image of E_01 is 3/2).",
+   "kind": "countermodel",
+   "source_claims": "Python: claim tensor-wrong-sign:v1, 8 mutants. Rust: inclusion_exclusion_with_limits and highest_order_with_limits for general k.",
+   "seen": "Read both in full. Checked by hand for k = 2: P_empty rho = P_0 rho = P_1 rho = rho, so the wrong-sign expression gives rho - rho + rho + rho = 2 rho. Exact rationals. Rust file has no tests in it; Python tests in code/python/tests/test_tensor_proj.py (not read, not in unit).",
+   "sources": [
+    "TFQM:code/rust/src/linear_algebra/tensor_proj.rs:669",
+    "TFQM:code/rust/src/linear_algebra/tensor_proj.rs:607",
+    "TFQM:code/python/src/linear_algebra/tensor_proj.py:209",
+    "PFP:code/rust/core_linear_algebra/src/exact_field/tensor_projector.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/linear_algebra/tensor_proj.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/HigherCell/Core.lean, Theorem41_Idempotence.lean:theorem41_normal_annihilates_tangent",
+    "gap": "Omega's HigherCell is abstract (additive trace/embedding hypotheses); it has no concrete inclusion-exclusion sign statement or wrong-sign countermodel."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A sign error in the Moebius formula is a natural mutant; a decided 4 x 4 rational instance records that the sign is forced. Small and exact.",
+   "slice": "NEW:tensor-moebius-sign",
+   "owner": "this plan",
+   "lean_notes": "Two-site instance over Omega's Q on 4 x 4 tables, decide/rfl; the general-k statement (Moebius inversion on the subset lattice with P_S P_T = P_{S cap T}) is feasible core-only by induction on k but larger; start with the instance plus the abstract two-projector identity."
+  },
+  {
+   "id": "linalg_homology-1/psd-schur-decision",
+   "statement": "Exact PSD decision for a rational symmetric matrix by repeated Schur complements on a positive diagonal pivot: refuse if some diagonal entry is negative, or a zero diagonal entry has a nonzero entry in its row; when no positive pivot remains (all diagonal zero) accept. This is LDL^T with diagonal pivoting.",
+   "kind": "exact_check",
+   "source_claims": "validate_psd: 'Exact rational Schur complements, including singular zero-pivot cases'; refusals are labelled NEGATIVE_EIGENVALUE.",
+   "seen": "Read both copies in full. Correct for symmetric input: a negative Schur diagonal or a zero diagonal with a nonzero off-diagonal entry each certify indefiniteness. Neither copy returns L, D, the inertia, or a witness vector; refusal is a string. Rust pivots only on block[0][0] (skips a zero row, refuses a negative), Python picks the first positive diagonal.",
+   "sources": [
+    "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:354",
+    "TFQM:code/rust/src/linear_algebra/entropy_dichotomy.rs:102"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no PSD decision procedure in lean4/ or scripts/ (FiniteHermitianization takes PSD forms as hypotheses; WdpBatch13 records a negative eigenvalue only as denominator arithmetic on a hard-coded test vector, not computed from the matrix)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Supplies the decision procedure for T16's Choi PSD check; the T16 kernel must extend it to emit L, D and, on failure, a witness x (see non-psd-witness).",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Python stdlib Fractions. The PFP LDL^T source named in T16 (core_linear_algebra/src/exact_field/ordered.rs) is in unit linalg_homology-0, not here."
+  },
+  {
+   "id": "linalg_homology-1/non-psd-witness",
+   "statement": "From a failing Schur step one can build x in Q^n with x^T A x < 0: if the k-th pivot d_k < 0 then x = L^-T e_k gives x^T A x = d_k; if a Schur complement S has S_ii = 0 and S_ij != 0 then x = e_j - t e_i with t = (S_jj + 1) / (2 S_ij) gives x^T S x = -1 < 0, lifted back through L^-T. The witness check is one rational identity (sum_ij x_i A_ij x_j = c with c < 0).",
+   "kind": "theorem",
+   "source_claims": "Not in the source: both copies refuse with a message and discard the witness.",
+   "seen": "Derived by me from the two refusal branches of validate_psd; not seen in any file of this unit.",
+   "sources": [
+    "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:338",
+    "TFQM:code/rust/src/linear_algebra/entropy_dichotomy.rs:104"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:wdp_meron_m3_gate_e_obstruction_and_margin_bypass",
+    "gap": "Omega's only non-PSD record checks 706440 = 4*21*841*10, |v|^2 = 8 and 88305*8 = 706440; it never evaluates v^T G v from G. A general 'x^T A x = c < 0 implies not PSD' lemma plus decided instances is missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exactly the 'LDL^T non-PSD witness as a Lean rational identity' of T16; core-only and cheap once the emitter exists.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Lemma over Omega's Q: (exists x, quadForm A x < 0) -> not (forall y, 0 <= quadForm A y), trivial. Instances by decide/rat_ring on emitted tables (e.g. the Choi matrix of a non-CP map such as the transpose on a qubit, x = |01> - |10>, x^T J x = -2). Inertia (Sylvester) from A = L D L^T is a larger proof; state the identity A = L D L^T by decide and leave Sylvester as OWED."
+  },
+  {
+   "id": "linalg_homology-1/entropy-purity-and-baker-verdict",
+   "statement": "For an admitted rational density (symmetric, trace 1, PSD by Schur, from a frozen fixture class S1..S8 with dimension <= 5): purity PURE iff tr rho^2 = 1, with S = 0; otherwise the verdict REFUSED_TRANSCENDENTAL rests on Baker's theorem (linear forms in logarithms of algebraic numbers), cited as input A1.",
+   "kind": "open_claim",
+   "source_claims": "Header: 'Verdicts that name Baker input A1 are conditional on that cited input. This file does not prove transcendence'. Origin cites lean4/EntropyDichotomy.lean (outside this unit).",
+   "seen": "Read in full (1513 lines; JSON validation, wire parsing and CLI skimmed). Purity is exact; the transcendence clause is a citation, honestly labelled.",
+   "sources": [
+    "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:775",
+    "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:809",
+    "TFQM:code/rust/src/linear_algebra/entropy_dichotomy.rs:706"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "OWE-59 (Shannon entropy needs a real-number host)",
+    "gap": "No entropy statement on main; transcendence needs Baker, far outside core Lean."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The verdict is conditional on Baker's theorem; only the trivial purity test is finite.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not feasible core-only (transcendence theory)."
+  },
+  {
+   "id": "linalg_homology-1/entropy-dyadic-enclosure",
+   "statement": "Rational enclosure of S(rho) = -sum lambda ln lambda of width <= 2^-k for admitted rational densities: Yun squarefree factorization, Sturm sequences isolating each eigenvalue cluster in dyadic intervals with multiplicities, ln q by the atanh series 2 sum z^(2j-1)/(2j-1), z = (q-1)/(q+1), with tail bound 2 z^(2m+1) / ((2m+1)(1 - z^2)) and range reduction by powers of 2, and a uniform modulus for -x ln x on each cluster.",
+   "kind": "exact_check",
+   "source_claims": "'Return a rational enclosure of S with width <= 2^-k, never membership'; budgets refuse rather than guess.",
+   "seen": "Read the log, Sturm and cluster code in full; checked the atanh tail bound and the range reduction by hand. Exact Fractions throughout.",
+   "sources": [
+    "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:839",
+    "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:902",
+    "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:1064",
+    "TFQM:code/rust/src/linear_algebra/entropy_dichotomy.rs:869",
+    "TFQM:code/rust/src/linear_algebra/entropy_dichotomy.rs:1109"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No certified log or entropy enclosure on main (OWE-59 open)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Fits T18 (certified entropy enclosures, interval output); this copy adds Sturm root isolation for irrational spectra, which the T18 sources named in the plan (entropy_exact.rs, log_form.rs) may not have; the T18 worker should compare and keep one.",
+   "slice": "T18",
+   "owner": "this plan",
+   "lean_notes": "Python reference kernel with an independent re-checker; no Lean (needs real logarithms)."
+  },
+  {
+   "id": "linalg_homology-1/spectral-factor-binding",
+   "statement": "For an admitted density over a cyclotomic carrier Q(zeta_N) with real subfield E = Q(sqrt d): factor the characteristic polynomial into E-irreducible factors, and bind each isolated real eigenvalue to exactly one factor (Sturm count 1 in its interval), with distinct-root counts exhausting each factor's degree and the weighted count equal to the dimension.",
+   "kind": "exact_check",
+   "source_claims": "'No splitting degree, multiplicative dependence, or new admission'.",
+   "seen": "Read in full (validation-heavy; core logic lines 124-355). Exact; depends on sibling modules field_factors, poly_roots, cyclo_density not in this unit.",
+   "sources": [
+    "TFQM:code/python/src/linear_algebra/spectral_factors.py:331",
+    "TFQM:code/rust/src/linear_algebra/spectral_factors.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/spectral_factors.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Support kernel for the entropy dichotomy; nothing on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Serves only the Baker-conditional entropy dichotomy, which stays outside Omega's finite core.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/cubic-quartic-splitting-degree",
+   "statement": "Galois group and splitting degree over E = Q(sqrt d) of an irreducible cubic (C3 iff discriminant square, else S3) or quartic via the resolvent cubic y^3 - b y^2 + (ac - 4d) y - (a^2 d - 4bd + c^2): irreducible resolvent -> A4/S4 by discriminant; three roots -> V4; one root r -> C4 iff D (a^2 - 4(b - r)) and D (r^2 - 4d) are both squares in E, else D4. Witness: x^3 - 2 over Q has degree 6.",
+   "kind": "exact_check",
+   "source_claims": "Resolvent classification; claim splitting-degree:v1; 8 mutants.",
+   "seen": "Read in full. Resolvent cubic and cubic discriminant formulas checked by hand. The C4/D4 test multiplies each quadratic discriminant by D and asks for a square in E; the Kappe-Warren criterion asks whether both quadratics split over E(sqrt D), which also holds when a discriminant is itself a square in E. I did not verify that this case cannot occur for an irreducible quartic.",
+   "sources": [
+    "TFQM:code/python/src/linear_algebra/splitting_deg.py:319",
+    "TFQM:code/python/src/linear_algebra/splitting_deg.py:217",
+    "TFQM:code/rust/src/linear_algebra/splitting_deg.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/linear_algebra/splitting_deg.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Galois-group computation on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Off the plan's slices; only feeds the entropy dichotomy's splitting-field metadata.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/u1-cochain-gauge-classification",
+   "statement": "On a finite connected graph G with spanning tree, C^1(G; mu_N) / gauge = Hom(H_1(G), mu_N) = mu_N^(b_1): every cochain is gauge-equivalent to exactly one tree-gauged cochain, cotree values are fundamental-cycle holonomies, holonomy of any closed walk factorizes through them, and relative report phase U(p1) conj(U(p2)) is a gauge-invariant holonomy. Census: on the diamond with chord (b_1 = 2, N = 3) the 3^5 cochains form 3^2 classes of size 3^3; on a triangle with N = 2 same invariants iff gauge-equivalent.",
+   "kind": "theorem",
+   "source_claims": "Note marks Theorems 3.1, 4.2-4.5 PROVED (argument in text) and COMPUTED (enumeration); section 8 says a Lean statement is missing.",
+   "seen": "Read both in full. Proof sketch in the note is correct; enumeration is exact in Q(zeta_N).",
+   "sources": [
+    "TFQM:code/python/src/qm/holonomy_bridge.py:245",
+    "TFQM:dag/derivations/10_finite_qm_core/sources/phase_fiber_holonomy_bridge_finite_map.md:44",
+    "TFQM:code/rust/src/qm/campaigns/holonomy_bridge.rs:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/10_finite_qm_core/sources/phase_fiber_holonomy_bridge_finite_map.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant (TFQ-0615); lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64)",
+    "gap": "Main has gauge invariance for one phase loop and Int tree gauge; no mu_N classification for general graphs."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tree gauge and gauge invariance of holonomy are waves C/D (C-NONAB) material; the abelian count is the graph case of flat-cyclic-class-count-uct (T03).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/peres-mermin-parity-holonomy",
+   "statement": "Two-qubit Pauli magic square: each of the six contexts commutes internally and multiplies to +I or -I, the product of the six signs is -1, while any +-1 value assignment gives +1.",
+   "kind": "exact_check",
+   "source_claims": "Computed exactly over Q(i).",
+   "seen": "Read in full; exact.",
+   "sources": [
+    "TFQM:code/python/src/qm/holonomy_bridge.py:467"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/holonomy_bridge.py",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean (DER-116, Mermin-Peres)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-116 carries the Mermin-Peres parity obstruction.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/sorkin-i3-quadratic-vs-quartic",
+   "statement": "For three amplitudes, the quadratic readout |sum c|^2 has I_2 != 0 and Sorkin I_3 = 0; the quartic readout |sum c|^4 has I_3 = 36 on three unit amplitudes (81 - 3*16 + 3).",
+   "kind": "countermodel",
+   "source_claims": "Exact in Q(zeta_12).",
+   "seen": "Read in full; quartic value checked by hand.",
+   "sources": [
+    "TFQM:code/python/src/qm/holonomy_bridge.py:348",
+    "TFQM:code/python/src/qm/holonomy_bridge.py:337"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/holonomy_bridge.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/Interference.lean:sorkin_I3_biadditive; lean4/WitnessedDifference/AmplitudeBridge.lean:quarticReadout_phaseBlind",
+    "gap": "I_3 = 0 for biadditive readouts is on main; the decided quartic I_3 = 36 countermodel is not."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One decided Int identity that shows I_3 = 0 fails for the p = 4 readout; supports T08 (only p = 2 is context-free / interference-hierarchy-free).",
+   "slice": "T08",
+   "owner": "this plan",
+   "lean_notes": "Int arithmetic, decide."
+  },
+  {
+   "id": "linalg_homology-1/weyl-commutator-and-clock-tower",
+   "statement": "Weyl pair on C^4: X Z X^-1 Z^-1 = zeta_12^9 I = -i I (central mu_4 holonomy), diagonal pairs give I, F Z F^dagger = X^-1; clocks of orders 3, 6, 12 square to the coarser clock; a five-row ledger of imports QM-207..211 (finite invariant, completion step, residual import).",
+   "kind": "exact_check",
+   "source_claims": "Exact; ledger is text.",
+   "seen": "Read in full.",
+   "sources": [
+    "TFQM:code/python/src/qm/holonomy_bridge.py:426",
+    "TFQM:code/python/src/qm/holonomy_bridge.py:510",
+    "TFQM:code/python/src/qm/holonomy_bridge.py:557"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/holonomy_bridge.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (d = 2 only)",
+    "gap": "d = 4 commutator and the clock tower absent; ledger is commentary."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Commutator holonomy is holonomy material (waves C/D); the clock tower and ledger are commentary on imports already recorded in QuantumImports.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/groupoid-isotropy-coordinates",
+   "statement": "In a groupoid, connectors px : R -> X, py : R -> Y give a bijection Hom(X, Y) = Aut(R), f -> px f py^-1, compatible with identity and composition (coordinate px pz (f g) = coordinate px py f . coordinate py pz g); if Aut(R) is a subsingleton all parallel arrows are equal; admitted inverse laws f inv f = 1, inv f f = 1 on a category give a groupoid.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib, #print axioms listed; 'no complex groupoid-algebra simplicity theorem'.",
+   "seen": "Read in full. Proofs correct; Mathlib CategoryTheory, `classical` in checks, noncomputable coordinateEquiv.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean:coordinateEquiv",
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean:coordinate_composition",
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean:thin_from_root",
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean:groupoidOfLaws"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/TorsorAndOperations.lean:c2Displacement_unique",
+    "gap": "Main has the C2 torsor only; no groupoid structure or isotropy coordinates."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Named by plan T06 (finite connected groupoid as tables, generalising c2Displacement_unique); statements are small and the proofs are associativity rewriting.",
+   "slice": "T06",
+   "owner": "this plan",
+   "lean_notes": "Rebuild on table data (Fin n objects, arrow lists, comp/inv functions with law hypotheses) instead of Mathlib Category; coordinateEquiv as a pair of functions with two inverse lemmas. No choice needed."
+  },
+  {
+   "id": "linalg_homology-1/word-reachability-closure",
+   "statement": "In a group: run x (u ++ v) = run (run x u) v; reachable elements (words over generators from 1) are closed under multiplication; a set S containing 1, closed under right multiplication by generators and consisting of reachable elements equals the reachable set (closed exploration is exact); a finite submonoid of a group is closed under inverses.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib theorems closed_exploration_exact, finite_inverse.",
+   "seen": "Read in full; correct. finite_inverse uses Finite.surjective_of_injective (classical).",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/BraidTensorActions.lean:closed_exploration_exact",
+    "TFQM:code/rust/quality/category_homology/proofs/BraidTensorActions.lean:finite_inverse"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/BraidTensorActions.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No orbit-enumeration soundness lemma on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives the soundness of BFS enumeration of a finitely generated image (e.g. braid-group images used by T17); small.",
+   "slice": "T17",
+   "owner": "this plan",
+   "lean_notes": "closed_exploration_exact is core-feasible on List-represented sets with DecidableEq. finite_inverse needs a pigeonhole on a finite carrier: replace by 'x^k = 1 for some k found by enumeration', decidable on concrete tables."
+  },
+  {
+   "id": "linalg_homology-1/tensor-outer-pair-conjugation",
+   "statement": "With flip23 (i,j,k) -> (i,k,j) as a permutation matrix F, F (R on sites 1,2) F = R on sites 1,3; also projective normalization v/pivot reconstructs v and is scale-invariant.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib.",
+   "seen": "Read in full; elementary.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/BraidTensorActions.lean:outer_pair_conjugation"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/BraidTensorActions.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index bookkeeping for braid actions on triple tensors; useful only inside a T17 module if that worker needs it.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/pentagon-gauge-transport",
+   "statement": "With gauge factor g(a,b,c,d) = (a b)/(c d) over a field: g is nonzero for nonzero arguments, g(c,d,a,b) g(a,b,c,d) x = x, g is multiplicative, and the two-term/three-term pentagon is preserved by vertex gauge: g(u2,u3,u4,u10) g(u1,u10,u5,u6) = g(u1,u2,u7,u9) g(u9,u3,u8,u6) g(u7,u8,u4,u5) for nonzero u4..u10; the product of the two unit-channel F entries is gauge invariant.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib (field_simp).",
+   "seen": "Read in full. Both sides of pentagon_transport equal u1 u2 u3 / (u4 u5 u6) after cancellation, which I checked by hand.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/CategoryReplay.lean:pentagon_transport",
+    "TFQM:code/rust/quality/category_homology/proofs/CategoryReplay.lean:gauge_undo"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/CategoryReplay.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No F-symbol or pentagon statement on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gauge freedom of F-symbols is part of T17's pentagon work (two associators on Z2 'up to gauge' needs it).",
+   "slice": "T17",
+   "owner": "this plan",
+   "lean_notes": "Over Omega's Q with Q.div lemmas and rat_ring: clear denominators, ring identity. The budget lemmas (bounded_cube etc.) are boilerplate."
+  },
+  {
+   "id": "linalg_homology-1/modular-phase-arithmetic",
+   "statement": "z^(b mod ord z) = z^b; ord(z^r) = ord z / gcd(r, ord z); bilinear phases over ZMod L are additive and satisfy the polarization identity phase(x-y,x-y) - phase(x,x) - phase(y,y) = -(phase(x,y) + phase(y,x)); right multiplication by a diagonal twist matrix scales columns.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib.",
+   "seen": "Read in full; textbook identities.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/ModularCatalog.lean:quadratic_balancing",
+    "TFQM:code/rust/quality/category_homology/proofs/ModularCatalog.lean:reduced_phase_order"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/ModularCatalog.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Generic group/ring identities with no modular-data content of their own; a T17 worker can cite them.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/su2-quantum-integer-recurrence",
+   "statement": "[n]_q = (q^n - t^n)/(q - t) satisfies [n+2] = (q + t)[n+1] - [n] when q t = 1, [0] = 0, [1] = 1, [2] = q + t; bounded SU(2)_k index arithmetic and braiding parity.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib; 'no q-6j/pentagon theorem'.",
+   "seen": "Read in full; correct and elementary.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/SU2Racah.lean:quantum_recurrence"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/SU2Racah.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index bounds are boilerplate and the recurrence is a one-line identity; useful only if T17 takes up SU(2)_k fusion.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/weyl-direction-partition-bound",
+   "statement": "On K^2 the form u1 v2 - u2 v1 is alternating; over a field every nonzero point lies on exactly one direction in Option K (|P^1(K)| = |K| + 1), lines are isotropic; k pairwise disjoint bundles of size d - 1 in (Fin d)^2 avoiding a point satisfy k (d - 1) <= d^2 - 1, hence k <= d + 1 for d >= 2.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib; header says operator bundles are not eigenbases and no completeness theorem in composite dimension.",
+   "seen": "Read in full; correct. The k <= d+1 bound is a counting bound on disjoint subsets, not a MUB theorem.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/WeylBundles.lean:unique_direction",
+    "TFQM:code/rust/quality/category_homology/proofs/WeylBundles.lean:bundle_mass_bound",
+    "TFQM:code/rust/quality/category_homology/proofs/WeylBundles.lean:basis_count_bound"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/WeylBundles.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness",
+    "gap": "Main has d = 2 MUBs only; no Lagrangian-line partition or counting bound."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The line partition of (Z/p)^2 minus 0 into p + 1 isotropic lines is the combinatorial skeleton of the Weyl construction in T13 (odd-prime MUBs).",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "Core-feasible for Fin p with p decided (p = 3, 5, 7) by decide; the general field version needs Fintype cardinalities, so state it over Fin p with List counting. basis_count_bound is pure Nat arithmetic (Nat.le_of_mul_le_mul_right)."
+  },
+  {
+   "id": "linalg_homology-1/future-equivalence-witness",
+   "statement": "FutureEq x y := for all words w, observe x w = observe y w is an equivalence; a word with different observations refutes it (witness_sound); unequal states can share futures.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib (List only).",
+   "seen": "Read in full.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteIndependence.lean:witness_sound"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteIndependence.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean:BehavioralEq, unequal_classes_have_distinguishing_word",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "BehavioralQuotient already has observational equivalence over words and the distinguishing-word statement.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/swap-independence-classifier",
+   "statement": "For a partial step function: if both orders a b and b a are defined at s then a, b and both two-step results are enabled; the classifier returns unavailable (not enabled), independent (future-equivalent endpoints) or distinguished (with a word witness), and a resource refusal of the search is preserved.",
+   "kind": "definition",
+   "source_claims": "Lean/Mathlib.",
+   "seen": "Read in full; the classifier is an if-then-else and the lemmas are rfl/simp.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteIndependence.lean:final_orders_enable_singles",
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteIndependence.lean:classify"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteIndependence.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/BehavioralQuotient.lean",
+    "gap": "Main lacks the state-relative swap (trace independence) notion that T01's trace quotient needs."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "T01 lists finite_independence among its sources; this file states the precise notion (independence = future equivalence of the two swapped endpoints), cheap to carry.",
+   "slice": "T01",
+   "owner": "this plan",
+   "lean_notes": "Core-only directly (Option.bind, Lists); no Mathlib needed."
+  },
+  {
+   "id": "linalg_homology-1/macro-word-simulation",
+   "statement": "If every source step commutes with the map and the encoding into target words, (source s a).map f = run target (f s) (encode a), then for every word w, (run source s w).map f = run target (f s) (w.flatMap encode), undefined steps included; an extension mode keeps every defined step, never drops or changes one, and may add availability.",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib (List only).",
+   "seen": "Read in full; proof by induction with Option case split; correct.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteSimulation.lean:exact_macro_words",
+    "TFQM:code/rust/quality/category_homology/proofs/FiniteSimulation.lean:extension_does_not_drop"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FiniteSimulation.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RelationalRetention.lean (bisimulation)",
+    "gap": "Main has bisimulation, not step-to-macro-word simulation of partial dynamics or the refinement-extension order."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fits T01 (partial dynamics, totalisation, trace quotient): it says when a partial machine is implemented by another, word by word.",
+   "slice": "T01",
+   "owner": "this plan",
+   "lean_notes": "Core-only directly; List.flatMap and Option.bind lemmas exist in core."
+  },
+  {
+   "id": "linalg_homology-1/fd-closure-and-lossless-join",
+   "statement": "For a set of functional dependencies: closure(x) = intersection of closed supersets is extensive, least, closed, monotone, idempotent; every replay derivation stays inside the closure and a replay ending in a closed set equals the closure (accepted_exact); if left union right covers all attributes and the rows satisfy left cap right -> left, the join of the two projections equals the relation (Heath's sufficient condition).",
+   "kind": "theorem",
+   "source_claims": "Lean/Mathlib (Set); header: 'the converse database criterion require separate evidence'.",
+   "seen": "Read in full; correct.",
+   "sources": [
+    "TFQM:code/rust/quality/category_homology/proofs/FunctionalDependencies.lean:accepted_exact",
+    "TFQM:code/rust/quality/category_homology/proofs/FunctionalDependencies.lean:lossless_left"
+   ],
+   "best_copy": "TFQM:code/rust/quality/category_homology/proofs/FunctionalDependencies.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:lossless_split_iff_no_spurious",
+    "gap": "Main has lossless iff no spurious tuple; no FD closure operator or FD-implies-lossless criterion."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A sufficient, checkable criterion for the lossless split that FiniteConstraintRepresentation already defines; closure-replay soundness is a clean certificate pattern.",
+   "slice": "NEW:fd-closure-lossless-join",
+   "owner": "this plan",
+   "lean_notes": "Core-only with predicates A -> Prop for sets; closure as a Prop-valued intersection is fine without choice; funext and Or-elimination only."
+  },
+  {
+   "id": "linalg_homology-1/curved-cochain-dga",
+   "statement": "Matrix-valued cochains on strict chains of a finite poset (value at chain x0 < ... < xn is a dim(x0) x dim(xn) rational matrix) with cup (f cup g)(s) = f(s[0..p]) g(s[p..]) and internal differential deleting interior vertices: cup is associative with unit, b^2 = 0, b is a graded derivation; for a 1-cochain A the covariant differential d_A f = A cup f + b f -+ f cup A satisfies d_A^2 f = K cup f - f cup K with curvature K = b A + A cup A, d_A K = 0 (Bianchi), d_A is a graded derivation, and the graded bracket satisfies graded Jacobi; for a flat part F and residual r, K(F + r) = F cup r + r cup F + r cup r + b r.",
+   "kind": "theorem",
+   "source_claims": "Test file: 'Independent finite controls for the strict-chain operator algebra'; non-vacuity asserted for degrees <= 4.",
+   "seen": "Read in full. Tests compare against an independent endpoint/interior expansion on posets of up to 8 elements with rational fixtures; exact BigRational. Not run.",
+   "sources": [
+    "PFP:code/rust/tests/core_homology/restriction_dga.rs:89",
+    "PFP:code/rust/tests/core_homology/restriction_dga.rs:122",
+    "PFP:code/rust/tests/core_homology/restriction_dga.rs:318",
+    "PFP:code/rust/tests/core_homology/observed_incidence.rs:67"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/restriction_dga.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean:delta2_delta1_eq_commutator_of_additive, triple_d1_d0_eq_curvature, quad_delta2_curvature_eq_zero (DER-120)",
+    "gap": "DER-120 has degree-0/1 forms (d1 d0 = K on a triple, delta2 K = 0 on a quad, delta2 delta1 = commutator); no cup product, no all-degree d_A^2 = [K, -], no graded Leibniz or associativity."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Generalises DER-120 to every degree with the cup product made explicit; the tests pin the sign conventions. Not holonomy and not Hodge.",
+   "slice": "NEW:curved-cochain-dga",
+   "owner": "this plan",
+   "lean_notes": "Core-only over an abstract associative ring (structure with add, mul, neg and laws, as HigherCell does) to avoid matrices; chains as strictly increasing List Nat; the sign bookkeeping is the work (graded Leibniz with (-1)^p). Medium-large; start with associativity, b^2 = 0 (reuse DER-91's eraseIdx pairing) and d_A^2 f = K cup f - f cup K."
+  },
+  {
+   "id": "linalg_homology-1/curvature-gauge-covariance-and-flat-extension",
+   "statement": "Gauge g (invertible matrices per vertex, with supplied inverses h) intertwines cup, internal and covariant differentials and maps curvature to curvature; cover maps extend uniquely to a flat 1-cochain iff all saturated paths between each pair have equal products, else a PathDependent refusal names two unequal paths.",
+   "kind": "theorem",
+   "source_claims": "Tests in restriction_dga.rs.",
+   "seen": "Read in full; exact.",
+   "sources": [
+    "PFP:code/rust/tests/core_homology/restriction_dga.rs:204",
+    "PFP:code/rust/tests/core_homology/restriction_dga.rs:266",
+    "PFP:code/rust/tests/core_homology/restriction_dga.rs:405"
+   ],
+   "best_copy": "PFP:code/rust/tests/core_homology/restriction_dga.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gauge covariance and flatness = path independence are non-abelian holonomy statements (C-NONAB).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/block-embedding-and-observed-2cells",
+   "statement": "Corner lift of heterogeneous blocks into one square matrix algebra is faithful and multiplicative, vertex idempotents are orthogonal, cup equals block product; observed comparison 2-cells have units, vertical and horizontal composition and the interchange law, and horizontal composition needs the mixed term beta alpha: (g0 + beta)(f0 + alpha) - g0 f0 = g0 alpha + beta f0 + beta alpha.",
+   "kind": "exact_check",
+   "source_claims": "Tests.",
+   "seen": "Read in full; exact rationals.",
+   "sources": [
+    "PFP:code/rust/tests/core_homology/observed_incidence.rs:45",
+    "PFP:code/rust/tests/core_homology/observed_incidence.rs:158",
+    "PFP:code/rust/tests/core_homology/observed_incidence.rs:200"
+   ],
+   "best_copy": "PFP:code/rust/tests/core_homology/observed_incidence.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Representation bookkeeping; the mixed-term identity is a one-line ring identity; the cup check is evidence for curved-cochain-dga.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/exact-hodge-certificate",
+   "statement": "Exact rational Hodge decomposition flow = d0 alpha + d1^T beta + h with h harmonic: filled triangle (2/3,-1/3,-1/3) + (1/3,1/3,1/3) + 0; unfilled cycle harmonic (1/3,1/3,1/3); a self-loop carries the harmonic part; swapped, perturbed (1e-12) or reassigned components are refused; constant shifts of alpha are accepted.",
+   "kind": "exact_check",
+   "source_claims": "Tests named 'false green kill'.",
+   "seen": "Read in full; checked the triangle values by hand.",
+   "sources": [
+    "PFP:code/rust/tests/core_solvers/hodge_false_green_kill.rs:34",
+    "PFP:code/rust/tests/core_solvers/hodge_false_green_kill.rs:181"
+   ],
+   "best_copy": "PFP:code/rust/core_solvers/src/cert_hodge_decomp.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch5.lean (harmonic parts)",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Hodge decomposition is owned by waves C/D (C-HODGE).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/e7a-ground-energy-bound",
+   "statement": "For H = delta^T delta + V with V = diag(v) >= 0 on a connected carrier with Fiedler value lambda_2, mean load mu and peak v_max: lambda_0(H) >= lambda_2 mu / (lambda_2 + mu + v_max) and lambda_0 <= mu.",
+   "kind": "open_claim",
+   "source_claims": "Test doc: 'Checking instances is not proving the proposition (OBL-4: no Lean leg)'.",
+   "seen": "Read in full. Checked in f64 with 1e-10 tolerance on five carriers (C3, C4 x2, C6, P4) and an asymptotic C4 sequence. The upper bound lambda_0 <= mu is the Rayleigh quotient of the constant vector; the lower bound is unproved in the source.",
+   "sources": [
+    "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs:373"
+   ],
+   "best_copy": "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Float evidence for an unproved spectral bound outside the plan; an exact check would be 'H - b I is PSD' by the T16 LDL^T kernel, which a later slice could add.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not for Lean now."
+  },
+  {
+   "id": "linalg_homology-1/c4-selection-dependence",
+   "statement": "On the oriented 4-cycle with class of omega = (1,1,1,1), two l1-minimal representatives give different operators: uniform selection V = 2 I gives lambda_0 = 2; concentrated (4,0,0,0) gives V' = diag(4,4,0,0) and psi = (0,0,1,1) has Rayleigh value 2/2 = 1, so lambda_0 <= 1 < 2.",
+   "kind": "countermodel",
+   "source_claims": "Typed obligation OBL-2: the operator depends on the selection.",
+   "seen": "Read; values checked by hand (exact rationals although the test uses f64).",
+   "sources": [
+    "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs:267"
+   ],
+   "best_copy": "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct and exact by hand, but it concerns PFP's obstruction Hamiltonian, which Omega does not carry.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/q-solver-float-spectra",
+   "statement": "Float checks: path spectra 2 - 2 cos(k pi/n), spectrum invariance under orthogonal conjugation, nonzero spectra of d0 d0^T and d0^T d0 agree, down-Laplacian flow contracts im d0 by e^(-t mu_1), S.8 weighted change of variables, Rayleigh minimum, excited/ground ratio bound, mod-2 shadow orientation-free.",
+   "kind": "exact_check",
+   "source_claims": "Conformance tests.",
+   "seen": "Read in full; f64 with tolerances; textbook linear algebra.",
+   "sources": [
+    "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs:59",
+    "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs:513",
+    "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs:601",
+    "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs:735"
+   ],
+   "best_copy": "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "f64 checks of textbook spectral facts; nothing exact to integrate.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/refinement-spectrum-rate",
+   "statement": "Uniform cycle (and cell-centred Neumann path) Laplacian of resolution N: N^2 (2 - 2 cos(2 pi k / N)) lies below (2 pi k)^2 within (2 pi k)^4 / (12 N^2); the error ratio under doubling is 4 within 0.2%; two resolutions compared against the common target.",
+   "kind": "exact_check",
+   "source_claims": "'proved quadratic interval'.",
+   "seen": "Read in full; f64 with a floating-point slack; the bound follows from the alternating Taylor series of cos, not re-derived in the test.",
+   "sources": [
+    "PFP:code/rust/tests/core_solvers/refinement_spectrum_conformance.rs:14",
+    "PFP:code/rust/tests/core_solvers/refinement_spectrum_conformance.rs:28"
+   ],
+   "best_copy": "PFP:code/rust/core_solvers/src/solver_spectrum_periodic.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No spectral convergence rate in FiniteToContinuum."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Float diagnostics of a textbook second-order rate; an exact version needs rational cos enclosures that no slice plans.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/neville-polynomial-exactness",
+   "statement": "Neville-Aitken interpolation at a rational point reproduces a polynomial of degree < n exactly from n samples at arbitrary rational nodes; recursive interval propagation encloses every corner of the sample box; enclosures nest by intersection of remainder intervals; a hidden or missing remainder bound is refused; no limit is inferred.",
+   "kind": "exact_check",
+   "source_claims": "'Exact finite checks ... no analytic limit is inferred'.",
+   "seen": "Read in full; exact BigRational.",
+   "sources": [
+    "PFP:code/rust/tests/core_solvers/test_neville_aitken_enclosure.rs:79",
+    "PFP:code/rust/tests/core_solvers/test_neville_aitken_enclosure.rs:101"
+   ],
+   "best_copy": "PFP:code/rust/core_solvers/src/solver_neville_aitken_enclosure.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-181: lean4/FiniteToContinuum/EnclosureAlgebra.lean:neville_two_node_exact, neville_wrong_power; scripts/check_ftc_neville_extrapolation.py",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-181 already checks exactness on polynomial data and corner enclosure of interval data.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/neville-interval-dependency-gap",
+   "statement": "Interval dependency in recursive Neville: nodes 0, 2, 1, samples in [-1,1], evaluation at 3: recursive interval propagation gives [-13, 13] while the tight Lagrange enclosure sum |L_i(3)| = 1 + 3 + 3 gives [-7, 7]; a designated target 10 lies in the recursive box but not the tight one, so the independent Lagrange replay refuses it.",
+   "kind": "countermodel",
+   "source_claims": "Test independent_lagrange_replay_refuses_a_target_hidden_by_interval_dependency.",
+   "seen": "Read; the Lagrange weights 1, 3, -3 at x = 3 checked by hand.",
+   "sources": [
+    "PFP:code/rust/tests/core_solvers/test_neville_aitken_enclosure.rs:118",
+    "PFP:code/rust/tests/core_solvers/test_neville_aitken_enclosure.rs:141"
+   ],
+   "best_copy": "PFP:code/rust/tests/core_solvers/test_neville_aitken_enclosure.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-181 (scripts/check_ftc_neville_extrapolation.py)",
+    "gap": "DER-181 checks that the apex contains all corner extrapolants; it does not record that recursive interval Neville over-encloses (width 26 vs 14) or that a replay must use the tight Lagrange form."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "A small exact countermodel that sharpens DER-181's 'uncertified proxy' statement: recursive interval arithmetic is sound but not tight.",
+   "slice": "NEW:neville-dependency-countermodel",
+   "owner": "this plan",
+   "lean_notes": "Python addition to check_ftc_neville_extrapolation.py; a Lean Int instance (sum of |L_i| = 7 vs 13) is decidable if wanted."
+  },
+  {
+   "id": "linalg_homology-1/tfq0337-retraction-injectivity",
+   "statement": "A chain-map retraction (down o up = id commuting with differentials) makes the induced map on homology injective; the two-point complex into the edge and the boundary circle into the filled triangle admit no chain retraction fixing the original; H_0 of the two-point graph counts undirected components, loops do not lower it.",
+   "kind": "theorem",
+   "source_claims": "Record node, status SOURCE_RECORD; cites atlas Lean files Homology.lean, Paper.lean, Paper001.lean.",
+   "seen": "Read in full. Statement only; the cited Lean and 'external:sha256' certifiers are not in this unit. Section 6 is generated receipt text (model name, PASS, numerology), not mathematics.",
+   "sources": [
+    "TFQM:dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md:13"
+   ],
+   "best_copy": "TFQM:dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CochainTransport.lean:retraction_reflects_repair",
+    "gap": "The two no-retraction instances are not stated on main; they follow from injectivity plus H_0 ranks."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "retraction_reflects_repair is the injectivity statement (a class repaired upstairs was repaired downstairs).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/tfq2502-parity-cycle-section",
+   "statement": "On an n-cycle with edge parities b, a section g (g_i xor g_(i+1 mod n) = b_i for all i) exists iff the holonomy b_0 xor ... xor b_(n-1) is 0.",
+   "kind": "theorem",
+   "source_claims": "Status PROVED_LEAN in LggrFiniteResults (outside this unit), Lean 4.34/4.35 axiom receipt cited.",
+   "seen": "Read in full (44 lines); Lean not in this unit.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md:15"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed; lean4/WitnessedDifference/LocalCompatibility.lean:three_window_frustrated_parity_obstruction",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The cycle is a special signed graph; gauge_iff_even_closed covers every n.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "linalg_homology-1/tfq2502-no-joint-measure",
+   "statement": "If the cycle holonomy is 1, no finitely supported Nat-weighted measure on assignments Nat -> Bool with positive total mass has, for every i < n, zero weight on edge-value pairs whose xor differs from b_i.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (no_joint_measure_when_holonomy_one in LggrFiniteResults); arc-cover and noncontextual-fraction clauses stay computed.",
+   "seen": "Read the statement; the proof is not in this unit. It follows from the section clause: every assignment in the support would be a section.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md:15"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean; lean4/WitnessedDifference/ContextParityCertificates.lean (DER-116)",
+    "gap": "Main has no 'no joint measure with parity-supported marginals' clause."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The measure form is the contextuality reading T14 needs (empirical model with no global distribution), and it is a short corollary of SignedGraphBalance.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Measure as a List of (assignment, weight) pairs; support lemma plus gauge_iff_even_closed; core-only."
+  },
+  {
+   "id": "linalg_homology-1/tfq1136-hinge-telescoping",
+   "statement": "A telescoping product of pure-gauge frame factors is I_4; Lambda(1/2) Lambda(1/3) Lambda(-1/3) has 4x4 trace 16/3 (boost-plane trace 10/3, rational-parameter boosts) invariant under tetrad conjugation; three telescoping conjugated factors around a declared 3-cell multiply to I_4.",
+   "kind": "exact_check",
+   "source_claims": "Source record claims PROVED_LEAN; the node's own audit says the Lean is h1 h2 h2^-1 h1^-1 = I by inverses and the trace is Python-only.",
+   "seen": "Read in full (63 lines); the cited Lean and Rust implementation are not in this checkout.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1136_dfm_hinge_holonomy_witness.md:13"
+   ],
+   "best_copy": "TFQM:dag/derivations/24_dressing_field/tfq_1136_dfm_hinge_holonomy_witness.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-53 lean4/WitnessedDifference/DiscreteGaussBonnet.lean; lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Telescoping identity true by inverses plus trace invariance under conjugation; no complex, edge lengths or deficits, as the node itself says.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  }
+ ],
+ "files": [
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_homology/observed_incidence.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/block-embedding-and-observed-2cells",
+    "linalg_homology-1/curved-cochain-dga"
+   ],
+   "twin": null,
+   "reading_note": "read in full; generated l4_boundary block ignored"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_homology/restriction_dga.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/curved-cochain-dga",
+    "linalg_homology-1/curvature-gauge-covariance-and-flat-extension"
+   ],
+   "twin": null,
+   "reading_note": "read in full; generated l4_boundary block ignored; module itself (core_homology/src/restriction_dga.rs) is in unit linalg_homology-0"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_solvers/hodge_false_green_kill.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/exact-hodge-certificate"
+   ],
+   "twin": null,
+   "reading_note": "read in full; boilerplate ignored"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_solvers/q_solver_conformance.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/e7a-ground-energy-bound",
+    "linalg_homology-1/c4-selection-dependence",
+    "linalg_homology-1/q-solver-float-spectra"
+   ],
+   "twin": null,
+   "reading_note": "read in full; replay-trace test (lines 199-255) skimmed as engineering"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_solvers/refinement_spectrum_conformance.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/refinement-spectrum-rate"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_solvers/test_neville_aitken_enclosure.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "linalg_homology-1/neville-polynomial-exactness",
+    "linalg_homology-1/neville-interval-dependency-gap"
+   ],
+   "twin": null,
+   "reading_note": "read in full (lines 1-470 closely, tail is refusal tests and boilerplate)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/linear_algebra/entropy_dichotomy.py",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "linalg_homology-1/psd-schur-decision",
+    "linalg_homology-1/non-psd-witness",
+    "linalg_homology-1/entropy-purity-and-baker-verdict",
+    "linalg_homology-1/entropy-dyadic-enclosure"
+   ],
+   "twin": "TFQM:code/rust/src/linear_algebra/entropy_dichotomy.rs",
+   "reading_note": "1513 lines: math kernels (charpoly, PSD, roots, dependence, log/Sturm/cluster enclosures) read in full; JSON validation, interval-record validation and CLI (lines ~1218-1513) skimmed"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/linear_algebra/smith_form.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "linalg_homology-1/snf-algorithm",
+    "linalg_homology-1/snf-certificate-lean"
+   ],
+   "twin": "TFQM:code/rust/src/linear_algebra/smith_form.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/linear_algebra/spectral_factors.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/spectral-factor-binding"
+   ],
+   "twin": "TFQM:code/rust/src/linear_algebra/spectral_factors.rs",
+   "reading_note": "read in full; JSON typing helpers skimmed"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/linear_algebra/splitting_deg.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/cubic-quartic-splitting-degree"
+   ],
+   "twin": "TFQM:code/rust/src/linear_algebra/splitting_deg.rs",
+   "reading_note": "read in full; validator (lines 359-533) skimmed"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/linear_algebra/tensor_proj.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/tensor-inclusion-exclusion-wrong-sign"
+   ],
+   "twin": "TFQM:code/rust/src/linear_algebra/tensor_proj.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/holonomy_bridge.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/u1-cochain-gauge-classification",
+    "linalg_homology-1/peres-mermin-parity-holonomy",
+    "linalg_homology-1/sorkin-i3-quadratic-vs-quartic",
+    "linalg_homology-1/weyl-commutator-and-clock-tower"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/holonomy_bridge.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/BraidTensorActions.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/word-reachability-closure",
+    "linalg_homology-1/tensor-outer-pair-conjugation"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/CategoryReplay.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/pentagon-gauge-transport"
+   ],
+   "twin": null,
+   "reading_note": "read in full; budget lemmas are boilerplate"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/FiniteGroupoid.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/groupoid-isotropy-coordinates"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/FiniteIndependence.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/future-equivalence-witness",
+    "linalg_homology-1/swap-independence-classifier"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/FiniteSimulation.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/macro-word-simulation"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/FunctionalDependencies.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/fd-closure-and-lossless-join"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/ModularCatalog.lean",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/modular-phase-arithmetic"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/RankCertificate.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/rank-certificate-soundness",
+    "linalg_homology-1/rank-certificate-producer-checker"
+   ],
+   "twin": "TFQM:code/rust/src/homology/rank_certificate.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/SU2Racah.lean",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/su2-quantum-integer-recurrence"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/SimplicialHomology.lean",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/rational-betti-formula"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/quality/category_homology/proofs/WeylBundles.lean",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/weyl-direction-partition-bound"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/regge_deficit_holonomy.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/regge-deficit-turns",
+    "linalg_homology-1/so4-boundary-word-cancellation"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/regge_deficit_holonomy.rs",
+   "reading_note": "read in full (accessors and budget checks skimmed)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/holonomy/gauge_fixing.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "linalg_homology-1/flat-cyclic-class-count-uct",
+    "linalg_homology-1/tree-gauge-gl-d"
+   ],
+   "twin": "PFP:code/rust/core_holonomy/src/gauge_fixing.rs",
+   "reading_note": "1101 lines: walk/face code, connection, Laplacian assembly, verdict and Smith class count read in full; tree_gauge/gauge_equivalence bodies (lines 600-915) skimmed. PFP twin is better: conventions doc header and tests (incl. RP^2, Klein bottle, brute force) in tests/core_holonomy/gauge_fixing_tests.rs"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/holonomy/gauge_quotient.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "linalg_homology-1/rational-gauge-quotient-classifier"
+   ],
+   "twin": "PFP:code/rust/core_holonomy/src/gauge_quotient.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/holonomy/laplacian.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/connection-laplacian-and-perturbation"
+   ],
+   "twin": "PFP:code/rust/core_holonomy/src/laplacian.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/holonomy/signed_transport.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "linalg_homology-1/signed-transport-balance-certificate"
+   ],
+   "twin": "PFP:code/rust/core_holonomy/src/signed_transport.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/homology/rank_certificate.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/rank-certificate-soundness",
+    "linalg_homology-1/rank-certificate-producer-checker"
+   ],
+   "twin": null,
+   "reading_note": "lines 1-520 read in full; RREF/inverse kernels and tests (520-1023) read via signatures, doc comments and assertions"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/linear_algebra/entropy_dichotomy.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "linalg_homology-1/psd-schur-decision",
+    "linalg_homology-1/entropy-purity-and-baker-verdict",
+    "linalg_homology-1/entropy-dyadic-enclosure"
+   ],
+   "twin": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py",
+   "reading_note": "1647 lines: validate_psd, verdict and enclosure signatures read; spectrum, dependence, CLI and test helpers skimmed by signature; Python twin read as the primary copy"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/linear_algebra/smith_form.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "linalg_homology-1/snf-algorithm",
+    "linalg_homology-1/snf-determinantal-divisor-grid",
+    "linalg_homology-1/snf-certificate-lean"
+   ],
+   "twin": "PFP:code/rust/core_linear_algebra/src/smith_normal_form.rs",
+   "reading_note": "read in full (1896 lines incl. tests)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/linear_algebra/tensor_proj.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/tensor-inclusion-exclusion-wrong-sign"
+   ],
+   "twin": "PFP:code/rust/core_linear_algebra/src/exact_field/tensor_projector.rs",
+   "reading_note": "public API, inclusion-exclusion, highest-order and differential code read in full; layout/partial-trace index helpers skimmed"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "linalg_homology-1/tfq0337-retraction-injectivity"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/sources/phase_fiber_holonomy_bridge_finite_map.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "linalg_homology-1/u1-cochain-gauge-classification"
+   ],
+   "twin": "TFQM:atlas/finite_quantum_mechanics/python/finite_qm/use_cases/holonomy_bridge_control.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1136_dfm_hinge_holonomy_witness.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "linalg_homology-1/tfq1136-hinge-telescoping"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "linalg_homology-1/tfq2502-parity-cycle-section",
+    "linalg_homology-1/tfq2502-no-joint-measure"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "TFQM:code/rust/src/linear_algebra/smith_form.rs:331",
+   "claim": "SmithNormalForm is 'an owned dense result whose transforms were tracked and replayed' (unimodular U, V)",
+   "finding": "finish() replays U*A*V = D and the divisibility chain, but never checks that U and V are unimodular; that is checked only in #[cfg(test)] by determinant. Unimodularity holds by construction (elementary operations), not by runtime check. The Python twin does check det = +-1."
+  },
+  {
+   "source": "TFQM:code/rust/src/linear_algebra/smith_form.rs:1",
+   "claim": "Catalog/intake: 'none (no SNF in lean4/ or scripts/)'",
+   "finding": "Stale: scripts/check_cycle_balance_phi1.py (B15) on main 76df7a9 has an exact SNF with det and divisibility checks and RP^2 / Moore torsion fixtures."
+  },
+  {
+   "source": "TFQM:code/rust/src/holonomy/gauge_fixing.rs:1068",
+   "claim": "flat_cyclic_gauge_classes counts flat Z/n classes via Smith form",
+   "finding": "No test in the TFQM tree (grep finds only the contract yaml). The PFP twin has the tests (closed forms and brute force incl. RP^2, Klein bottle); integrate from PFP."
+  },
+  {
+   "source": "TFQM:code/rust/src/holonomy/laplacian.rs:202",
+   "claim": "Weyl perturbation certificate: operator_norm_bound = max_weighted_degree * transport_epsilon, gap_survives iff unperturbed_gap > 2 * bound",
+   "finding": "The norm bound is asserted, not derived; the perturbed operator is never built, and unperturbed_gap is caller-supplied, so gap_survives is a comparison of supplied numbers. has_spectral_gap only means kernel dimension 0; no gap value is computed."
+  },
+  {
+   "source": "TFQM:code/rust/quality/category_homology/proofs/WeylBundles.lean:basis_count_bound",
+   "claim": "Catalog: 'MUB basis_count_bound k<=d+1'",
+   "finding": "The theorem bounds k pairwise disjoint subsets of size d-1 in (Fin d)^2 minus one point; it is a counting lemma, not a MUB bound. The file header itself says operator bundles are not eigenbases."
+  },
+  {
+   "source": "TFQM:code/rust/quality/category_homology/proofs/RankCertificate.lean:identityChecks",
+   "claim": "'Exact mathematical and explicit-refusal model of the Rust rank checker'",
+   "finding": "Uses Mathlib and `classical` decide (noncomputable); not core Lean and not extracted from Rust (the header says so). Must be reconstructed, not copied, under core-only rules."
+  },
+  {
+   "source": "PFP:code/rust/tests/core_solvers/q_solver_conformance.rs:373",
+   "claim": "E.7a lower bound and E.7b sandwich conformance",
+   "finding": "f64 checks on five instances with 1e-10 tolerance; E.7a is unproved (the test says OBL-4 has no Lean leg). The 'E.7b width identity' upper/lower = 1 + (mu + v_max)/lambda_2 is an algebraic tautology of the definitions checked in floats."
+  },
+  {
+   "source": "PFP:code/rust/tests/core_solvers/refinement_spectrum_conformance.rs:14",
+   "claim": "'cycle_closed_form_is_inside_the_proved_quadratic_interval'",
+   "finding": "The interval is checked in f64 with a floating-point slack; nothing exact. The bound is the standard Taylor estimate, not proved in the test."
+  },
+  {
+   "source": "PFP:code/rust/tests/core_homology/restriction_dga.rs:427",
+   "claim": "l1_optimality_does_not_select_a_unique_representative",
+   "finding": "Literal-only test: checks |1 - t| + |t| = 1 for five rationals t; it does not involve the restriction DGA."
+  },
+  {
+   "source": "TFQM:dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md:58",
+   "claim": "Verification receipt: 'deepseek/deepseek-v4.1-flash | status = PASS', 'Finite Shadow Exact Witness: 4*idx(49) + 3*stage_rank(1) + route_degree(3) == 202', 'R_raw(103) - G_cob(51) - S_decoy(1) == 51'",
+   "finding": "Generated receipt text: a model-run PASS and arithmetic on index numbers, not a check of the homology statement. Cited certifiers are external sha256 ids not in the checkout; cited Lean files are in atlas paths outside this unit."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1136_dfm_hinge_holonomy_witness.md:6",
+   "claim": "Source record DFM-P3.9-HINGE claimed status PROVED_LEAN",
+   "finding": "The node's own audit: the Lean bianchi_loop is h1 h2 h2^-1 h1^-1 = I (true by inverses) and the trace 16/3 is Python-only; no curvature on a real 3-cell. The Rust implementation behind the shim is not in the checkout."
+  },
+  {
+   "source": "TFQM:code/python/src/linear_algebra/splitting_deg.py:217",
+   "claim": "C4 iff D (a^2 - 4(b - r)) and D (r^2 - 4d) are both squares in E",
+   "finding": "Kappe-Warren asks that both quadratics split over E(sqrt D); a discriminant that is itself a nonzero square in E also splits. Not verified here whether that case can arise for an irreducible quartic with one resolvent root; flag for any reuse."
+  },
+  {
+   "source": "TFQM:code/python/src/linear_algebra/entropy_dichotomy.py:1",
+   "claim": "Origin: lean4/EntropyDichotomy.lean theorem entropy_dichotomy_general_dimension",
+   "finding": "The Python kernel admits only a frozen fixture class S1..S8 with dimension <= 5 and conductors {1,3,4,5,8}; the 'general dimension' name belongs to the Lean file, and the transcendence verdict is conditional on Baker (labelled A1). Honest in the header, but the verdict string REFUSED_TRANSCENDENTAL reads stronger than 'conditional on Baker'."
+  }
+ ]
+}

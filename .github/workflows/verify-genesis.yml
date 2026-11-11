@@ -112,7 +112,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 280, f"Expected 280 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 287, f"Expected 287 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -315,6 +315,49 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p test_check_environment_axiom_census.py -v
           python3 -m unittest discover -s tests -p test_check_gate_mutation_controls.py -v
+      - name: PrimitivePassage statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_primitive_passage_mutations.py -v
+      - name: SinkTotalisedDynamics statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_sink_totalised_dynamics_mutations.py -v
+      - name: SignatureCensus statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_signature_census.py
+          python3 -m unittest discover -s tests -p test_signature_census.py -v
+          python3 -m unittest discover -s tests -p test_signature_census_mutations.py -v
+      - name: SmithCertificate statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_snf_certificates.py
+          python3 -m unittest discover -s tests -p test_smith_certificate_mutations.py -v
+          python3 -m unittest discover -s tests -p test_snf_certificates.py -v
+      - name: F2WitnessTrichotomy statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_f2_degree_tower.py
+          python3 -m unittest discover -s tests -p test_f2_degree_tower.py -v
+          python3 -m unittest discover -s tests -p test_f2_witness_trichotomy_mutations.py -v
+      - name: GammaReconciliation statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_gamma_reconciliation.py
+          python3 -m unittest discover -s tests -p test_gamma_reconciliation.py -v
+          python3 -m unittest discover -s tests -p test_gamma_reconciliation_mutations.py -v
+      - name: GroupoidCoordinates statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_groupoid_coordinates_mutations.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py
