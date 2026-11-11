@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
   "source_sha256": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 27,

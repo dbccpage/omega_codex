@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
   "source_sha256": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 17,

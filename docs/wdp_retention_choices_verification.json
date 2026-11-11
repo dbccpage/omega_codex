@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/RetentionChoices.lean",
   "source_sha256": "3d3c1590856e6da728104dafa8978fbcf9b57c4ffad8aad1bc48010e361b72b4",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 17,

@@ -80,6 +80,32 @@ def check_node_id_references(text: str, valid_ids: set[str], context: str) -> No
             )
 
 
+LEAN_IMPORT_RE = re.compile(r"^[ \t]*(?:public[ \t]+)?(?:meta[ \t]+)?import[ \t]+(?:all[ \t]+)?([^\r\n]*)", re.M)
+
+
+def lean_import_closure_files(root: Path, module: str) -> list[str]:
+    """Repository Lean sources in the transitive import closure of module (module excluded).
+
+    Same reading of import commands as scripts/check_primitive_difference.py (public, meta and
+    all modifiers included); tests/test_lean_receipts.py checks that the two agree.
+    """
+    seen, stack, out = {module}, [module], []
+    while stack:
+        mod = stack.pop()
+        rel = "lean4/" + mod.replace(".", "/") + ".lean"
+        path = root / rel
+        if not path.is_file():
+            continue
+        if mod != module:
+            out.append(rel)
+        for rest in LEAN_IMPORT_RE.findall(path.read_text(encoding="utf-8")):
+            for name in rest.split("--", 1)[0].split():
+                if re.fullmatch(r"[A-Za-z_][\w.']*", name) and name not in seen:
+                    seen.add(name)
+                    stack.append(name)
+    return sorted(out)
+
+
 def validate_dag_data(
     data: dict[str, Any],
     root: Path = ROOT,
@@ -159,6 +185,29 @@ def validate_dag_data(
                 raise ValueError(f"Receipt {rec_rel} references missing direct_import: {imp_rel}")
             if sha256_file(imp_path) != imp_sha:
                 raise ValueError(f"Receipt {rec_rel} direct_import SHA-256 mismatch for {imp_rel}")
+        # The receipt binds every repository source in the transitive import closure, not only
+        # the direct imports: a definition changed two imports down must invalidate it.
+        closure = receipt.get("import_closure")
+        if not isinstance(closure, dict):
+            raise ValueError(f"Receipt {rec_rel} must record import_closure for {mod}")
+        for imp_rel in direct_imports:
+            if imp_rel not in closure:
+                raise ValueError(f"Receipt {rec_rel} import_closure omits direct import {imp_rel}")
+        # The recorded closure must be the closure of the current sources, file for file: an
+        # entry dropped from the receipt (or a file added to the import graph) fails here.
+        expected_closure = lean_import_closure_files(root, mod)
+        omitted = sorted(set(expected_closure) - set(closure))
+        if omitted:
+            raise ValueError(f"Receipt {rec_rel} import_closure omits transitive import {omitted[0]}")
+        extra = sorted(set(closure) - set(expected_closure))
+        if extra:
+            raise ValueError(f"Receipt {rec_rel} import_closure lists {extra[0]}, which is not imported")
+        for imp_rel, imp_sha in closure.items():
+            imp_path = root / imp_rel
+            if not imp_path.is_file():
+                raise ValueError(f"Receipt {rec_rel} references missing import_closure source: {imp_rel}")
+            if sha256_file(imp_path) != imp_sha:
+                raise ValueError(f"Receipt {rec_rel} import_closure SHA-256 mismatch for {imp_rel}")
         allowed_axioms = set(receipt.get("allowed_axioms", []))
         if allowed_axioms & FORBIDDEN_AXIOMS:
             raise ValueError(f"Receipt {rec_rel} allows forbidden axioms: {sorted(allowed_axioms & FORBIDDEN_AXIOMS)}")

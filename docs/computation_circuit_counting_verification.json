@@ -3,6 +3,7 @@
   "source": "lean4/Computation/CircuitCounting.lean",
   "source_sha256": "e10700755eb52daa81aef66f8466b4b590acd299b1c1d9a388f510019c94f29d",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 44,

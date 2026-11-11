@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
   "source_sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 14,

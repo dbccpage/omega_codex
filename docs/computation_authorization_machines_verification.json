@@ -3,6 +3,7 @@
   "source": "lean4/Computation/AuthorizationMachines.lean",
   "source_sha256": "6e8312fbc804530b2c0b65f00e9e3196c8c12a226099b77316d466f6e36a5b13",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 51,

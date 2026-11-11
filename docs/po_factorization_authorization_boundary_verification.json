@@ -3,6 +3,7 @@
   "source": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
   "source_sha256": "a4acbe3b6174807b8ca5ac186852a0a62f1679b6a137359e7a956413ccf9c872",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 7,

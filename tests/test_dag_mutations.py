@@ -41,10 +41,10 @@ class DagMutationAndRecoveryBase(unittest.TestCase):
         revert_fn(self.data)
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
-        self.assertEqual(recovered["total_nodes"], 439)
-        self.assertEqual(recovered["total_edges"], 1317)
-        self.assertEqual(recovered["requires_admission_edges"], 554)
-        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 369, "OWED": 60, "IMAGINED": 10})
+        self.assertEqual(recovered["total_nodes"], 441)
+        self.assertEqual(recovered["total_edges"], 1322)
+        self.assertEqual(recovered["requires_admission_edges"], 557)
+        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 369, "OWED": 62, "IMAGINED": 10})
 
 
 class DagAcyclicityMutationTests(DagMutationAndRecoveryBase):
@@ -532,12 +532,12 @@ class DagJunctionAndBridgeResilienceTests(DagMutationAndRecoveryBase):
                 )
 
     def test_preservation_of_all_184_admission_edges_and_zero_drift(self) -> None:
-        """All 554 admission edges exist, map to OWED providers, and match declared admissions."""
+        """All 557 admission edges exist, map to OWED providers, and match declared admissions."""
         summary = validator.validate_dag_data(self.data, root=ROOT)
-        self.assertEqual(summary["requires_admission_edges"], 554)
+        self.assertEqual(summary["requires_admission_edges"], 557)
 
         adm_edges = [e for e in self.data["edges"] if e.get("kind") == "requires_admission"]
-        self.assertEqual(len(adm_edges), 554)
+        self.assertEqual(len(adm_edges), 557)
 
         node_by_id = {n["id"]: n for n in self.data["nodes"]}
         for edge in adm_edges:
@@ -568,7 +568,7 @@ class DagJunctionAndBridgeResilienceTests(DagMutationAndRecoveryBase):
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Bucket count mismatch for OWED: declared=60, actual=59",
+            r"Bucket count mismatch for OWED: declared=62, actual=61",
         )
 
     def test_substrate_admission_token_removal_fails_and_recovers(self) -> None:

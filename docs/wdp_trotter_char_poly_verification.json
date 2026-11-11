@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/TrotterCharPoly.lean",
   "source_sha256": "9ad3748f71e0ff1a1814017673c8cdcf730fa12b3d20cd05856060f269625eff",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 33,

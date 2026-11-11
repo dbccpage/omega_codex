@@ -3,6 +3,7 @@
   "source": "lean4/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean",
   "source_sha256": "b251e896e5e4e492f841b9f82f76754694e74599b08603d094a27e28f1084bbe",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 14,

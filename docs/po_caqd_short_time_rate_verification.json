@@ -5,6 +5,12 @@
   "direct_imports": {
     "lean4/ProjectionObstruction/CAQD/ErrorBound.lean": "08280df99a811fe8b7f81fee8a5cc77b427838c0be65e01fab304e4064f3f76b"
   },
+  "import_closure": {
+    "lean4/ProjectionObstruction/CAQD/Core.lean": "369c36c00bf5970acd9ab67ee03b073b75d9c95b781823bd123532c4e5490f96",
+    "lean4/ProjectionObstruction/CAQD/Duhamel.lean": "8391db380b45133c4606e0f7fb6fa57779ab15761a451e5ec43095b6384282a3",
+    "lean4/ProjectionObstruction/CAQD/ErrorBound.lean": "08280df99a811fe8b7f81fee8a5cc77b427838c0be65e01fab304e4064f3f76b",
+    "lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean": "3b481b392f1e67d5f798dac0a0ae00d379e4a7cfcc3cb8f6d6166ee28bcb1ab9"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 3,

@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/DistinctImageCompletion.lean",
   "source_sha256": "9df1252bb86e5987dff0866d4d943b01a36848fdb4e371616accc7520815a58a",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 12,

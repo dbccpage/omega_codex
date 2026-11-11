@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/RepresentativeCalibration.lean",
   "source_sha256": "642d64d41ab2e25eb270d575cafa93d1ef10ae8f2699714761d0ed6f77eb9b17",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 28,
