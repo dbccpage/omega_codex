@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 400 derived results (checked by 8166 constructive Lean 4.33.0 theorems across 287 modules with 100% theorem coverage and Python 3 standard-library check scripts), 63 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 401 derived results (checked by 8201 constructive Lean 4.33.0 theorems across 288 modules with 100% theorem coverage and Python 3 standard-library check scripts), 63 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 58 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 473-node derivation DAG is explicitly typed as DERIVED (400), OWED (63), or IMAGINED (10), all 8166 theorems across 287 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 474-node derivation DAG is explicitly typed as DERIVED (401), OWED (63), or IMAGINED (10), all 8201 theorems across 288 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 400,
+      "count": 401,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2927,6 +2927,16 @@
       "receipt": "docs/wdp_pointing_floor_verification.json",
       "theorems_checked": 41,
       "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.Beginning",
+      "source": "lean4/WitnessedDifference/Beginning.lean",
+      "receipt": "docs/wdp_beginning_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
         "propext"
       ]
     }
@@ -33420,6 +33430,76 @@
           "docs/wdp_pointing_floor.md"
         ]
       }
+    },
+    {
+      "id": "DER-333",
+      "code": "WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
+      "statement": "In lean4/WitnessedDifference/Beginning.lean (the statements of research/cosmos_beginning/CosmosBeginningChecks.lean, the check file of the note research/cosmos_beginning/FIRST_50_STEPS.md of 2026-11-11, taken over with their proofs, with the definitions qRel, endS, endT and glue of DER-331 not restated and six controls added; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated; 'beginning' names the first position in an order of dependence, not a moment). (1) Support. For a quiver (a sort of occurrences with two end maps into a sort of places), a place that is the end of no occurrence is related to nothing, and related places are ends (unoccupied_unrelated, related_are_ends); a place is an end exactly when the gluing map reaches it (isEnd_iff_glue, supported_iff_glue_onto); the ends modulo 'glued to the same place' map injectively to the places, and onto them exactly when every place is an end (ofEnds_injective, ofEnds_onto_iff_supported); support can fail (support_can_fail). (2) Re-housing. Along an injective map of places the quiver relation between images is the relation between originals, irreflexivity holds of the one exactly when it holds of the other, a place outside the image is no end, and support is kept exactly when the map reaches every place (rehouse_rel, rehouse_irrefl, rehouse_outside, rehouse_supported_iff); a map that sends the two ends of one occurrence to one place makes a loop there, so the injectivity is used (merge_makes_loop, collapse_not_rehousing). (3) The one-occurrence object. With unglued ends the gluing is the identity, every place is an end and no pair is related both ways, for every occurrence sort (own_ends_glue_id, own_ends_supported, own_ends_asymm). The pointed relation oneOcc on Unit x Bool, pointed at the two ends of the one token, has exactly one morphism into every pointed witnessed relation in the class of DER-102 (oneOcc_initial); its points differ and its relation holds from the first to the second and nowhere else (oneOcc_ne, oneOcc_edge_iff); it is isomorphic to d2 of DER-102 by mutually inverse morphisms (oneOcc_iso_d2). With two occurrences there are two distinct morphisms into s2, so uniqueness fails (twoOccA_ne_twoOccB, twoOcc_not_initial). (4) The bill. Forced bill fact is defined as: the fact holds in every model of the bill; one model of the bill in which the fact fails refutes it (not_forced_of_model). With the bill 'the relation of a pointed witnessed relation is irreflexive', oneOcc is a model without a third place and without a second edge (oneOcc_bill, oneOcc_no_third, oneOcc_no_second_edge), so neither is Forced (third_not_forced, second_edge_not_forced); s2 and a three-point object are models that have them, so neither is excluded (bill_leaves_open); the bill does give that the designated points differ and that every morphism from oneOcc into a model is injective (ne_forced, beginning_embeds). (5) A supplied step. If a relation on states strictly raises a Nat count, it has no loop and relates no pair both ways, and the pointed relation on the two states of one step is a model of the bill into which every morphism from oneOcc is injective (step_oneway, step_carries_beginning); the hypothesis is satisfiable and its strictness is used (succ_step_raises, loop_step_not_oneway). Admissions: S0_lean_core_host, including Bool, Unit, Prod, Option, Quot, Nat and Fin; the occurrence sort with one term is here Unit with its term, and the unglued-ends representation Oc x Bool is the chosen definition of DER-331; injectivity of a re-housing map, a step relation and a count that it strictly raises enter as hypotheses. Not claimed: any minimum (no comparison class or cost measure is fixed under which the bill is least; initiality is stated in the class of DER-102 only); a derivation of two-ness (the inequality used is false != true of the host); an occurrence from inside; an operational specification or a performed witnessing; that a step exists or must happen; a ranking of the symmetric pair against the one-way pair (no class of maps other than that of DER-102 is in this node); the statements of item 4 over quivers with the unglued-ends condition.",
+      "research_map_refs": [
+        "N03",
+        "N04"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/Beginning.lean",
+        "lean_module": "WitnessedDifference.Beginning",
+        "receipt_json": "docs/wdp_beginning_verification.json",
+        "lean_theorems": [
+          "related_are_ends",
+          "unoccupied_unrelated",
+          "isEnd_iff_glue",
+          "supported_iff_glue_onto",
+          "ofEnds_injective",
+          "ofEnds_onto_iff_supported",
+          "support_can_fail",
+          "rehouse_rel",
+          "rehouse_outside",
+          "rehouse_irrefl",
+          "merge_makes_loop",
+          "collapse_not_rehousing",
+          "rehouse_supported_iff",
+          "own_ends_glue_id",
+          "own_ends_supported",
+          "own_ends_asymm",
+          "oneOcc_initial",
+          "oneOcc_ne",
+          "oneOcc_edge_iff",
+          "oneOcc_iso_d2",
+          "twoOccA_ne_twoOccB",
+          "twoOcc_not_initial",
+          "not_forced_of_model",
+          "oneOcc_bill",
+          "oneOcc_no_third",
+          "oneOcc_no_second_edge",
+          "third_not_forced",
+          "second_edge_not_forced",
+          "bill_leaves_open",
+          "ne_forced",
+          "beginning_embeds",
+          "step_oneway",
+          "step_carries_beginning",
+          "succ_step_raises",
+          "loop_step_not_oneway"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_beginning.py",
+          "tests/test_check_beginning.py",
+          "tests/test_beginning_mutations.py",
+          "tests/test_first_50_steps_note.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_beginning.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -42284,6 +42364,24 @@
       "to": "DER-331",
       "kind": "derives",
       "note": "imports PointedInitiality and uses PtdRel and Hom: the independence of the pointing is stated as the absence of a morphism between two pointed relations"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-333",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host); the two distinct constructors of Bool are the two unglued ends, and Unit, Prod, Option, Quot, Nat and Fin are used as host types."
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-333",
+      "kind": "derives",
+      "note": "uses, through the import of PointingFloor, PtdRel, Hom, Initial, comp, idH, d2, s2 and wideObj of PointedInitiality and its statements d2_initial, initial_unique, initial_a_ne_b, initial_edge_iff and wideObj_irrefl: the one-occurrence object is stated to be initial in that class and isomorphic to d2"
+    },
+    {
+      "from": "DER-331",
+      "to": "DER-333",
+      "kind": "derives",
+      "note": "imports PointingFloor and uses qRel, endS, endT, glue, quiver_token, quiver_irrefl_iff and own_ends_noloop: support, re-housing and the one-occurrence object are stated for the quiver relation and the unglued-ends representation defined there"
     }
   ],
   "admissions_catalog": {

@@ -330,7 +330,9 @@ roots = [
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
-  "WitnessedDifference.PointingFloor"
+  "WitnessedDifference.PointingFloor",
+  # The beginning as one occurrence with unglued ends (research/cosmos_beginning); core only.
+  "WitnessedDifference.Beginning"
 ]
 
 [[lean_lib]]
