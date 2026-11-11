@@ -1,13 +1,13 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
-  "source_sha256": "6401aa33d2eff593944e1d53b17b45b3e7bb1b57b3c0ec07b9e1fedf843cd0bd",
+  "source_sha256": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2",
   "direct_imports": {
     "lean4/WitnessedDifference/RelativePhaseWitness.lean": "c7816aab7bf8b387e0a11416264aa94bfde5dbf9662d048c1ea97bb510b5dbb8"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 37,
+  "theorems_checked": 43,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -135,6 +135,15 @@
       "propext",
       "Quot.sound"
     ],
+    "root24_order": [],
+    "intensity24_order6": [],
+    "intensity24_pair": [],
+    "minCost24_is_min": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minCost24_pair": [],
+    "min_cost_does_not_factor_through_intensity_order24": [],
     "three_readouts_decode_relative_phase_exact": [
       "propext",
       "Quot.sound"
