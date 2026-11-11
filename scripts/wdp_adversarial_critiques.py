@@ -8171,6 +8171,1716 @@ _LEGACY_WAVE4_ADV2 = {
 ADV1_WDP_CRITIQUES.update(_LEGACY_WAVE4_ADV1)
 ADV2_WDP_NODES.update(_LEGACY_WAVE4_ADV2)
 
+# --- finite-to-continuum integration (register_ftc_nodes.py) begin ---
+_FTC_ADV1 = {
+    "DER-174": {
+        "soundness": "Verified across 27 Lean theorems in FiniteToContinuum.FiniteCyclicDuality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.FiniteCyclicDuality with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_finite_cyclic_duality_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "DER-175": {
+        "soundness": "Verified across 17 Lean theorems in FiniteToContinuum.CharacterOrthogonality under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.CharacterOrthogonality with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_character_orthogonality_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "DER-176": {
+        "soundness": "Verified across 27 Lean theorems in FiniteToContinuum.DyadicCharacterStabilization under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.DyadicCharacterStabilization with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_character_stabilization_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "DER-177": {
+        "soundness": "Verified across 12 Lean theorems in FiniteToContinuum.DyadicDualThreads under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.DyadicDualThreads with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_dual_threads_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "DER-178": {
+        "soundness": "Verified across 7 Lean theorems in FiniteToContinuum.CochainSymmetry under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.CochainSymmetry with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_cochain_symmetry_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "DER-179": {
+        "soundness": "Verified across 6 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "DER-180": {
+        "soundness": "Verified across 5 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "DER-181": {
+        "soundness": "Verified across 2 Lean theorems in FiniteToContinuum.EnclosureAlgebra under propext and Quot.sound, no Classical.choice; the statement mutants in tests/test_ftc_lean_mutations.py fail to compile. Ported from atlas/finite_to_continuum in one session by one author and reviewed by one independent reader.",
+        "prose_vs_code": "Node statement follows the module docstring and the check script docstring; the theorem names listed are those of the receipt.",
+        "boundaries_assumptions": "Admission: S0_lean_core_host. Not carried: the items named OPEN/OWED in the statement, each with its own OWED node where one is owed.",
+        "missing_unit": "Unit: (1) boundary instances at the smallest period or level; (2) a Python cross-check of each Lean fixture.",
+        "missing_integration": "Integration: Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
+    },
+    "OWE-47": {
+        "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread_selection_admission stays a named hypothesis until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177.",
+        "boundaries_assumptions": "Admission: dyadic_integer_thread_selection_admission. Discharge: as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-47 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-48": {
+        "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission circle_haar_integral_admission stays a named hypothesis until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-175, DER-176, OWE-47, OWE-49.",
+        "boundaries_assumptions": "Admission: circle_haar_integral_admission. Discharge: as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-175 to OWE-48 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-48 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-49": {
+        "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission primitive_dyadic_root_tower_admission stays a named hypothesis until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-176.",
+        "boundaries_assumptions": "Admission: primitive_dyadic_root_tower_admission. Discharge: as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-176 to OWE-49 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-49 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-50": {
+        "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission declared_regularity_constant_admission stays a named hypothesis until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-180, DER-181.",
+        "boundaries_assumptions": "Admission: declared_regularity_constant_admission. Discharge: as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-180 to OWE-50 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-50 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    }
+}
+_FTC_ADV2 = {
+    "DER-174": {
+        "id": "DER-174",
+        "code": "FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Finite Cyclic Duality: Additive Characters of Z/N and of Z/N1 x Z/N2 Correspond to Index Pairings, and Characters Separate Points",
+        "current_coverage": {
+            "lean_theorems_count": 27,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": True,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-174.",
+            "Receipt integration tests on docs/ftc_finite_cyclic_duality_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.FiniteCyclicDuality.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "DER-175": {
+        "id": "DER-175",
+        "code": "FTC-EXACT-CHARACTER-ORTHOGONALITY",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Exact Character Orthogonality over Scalars without Zero Divisors, with a Group-Ring Negative Control",
+        "current_coverage": {
+            "lean_theorems_count": 17,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": True,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 3
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-175.",
+            "Receipt integration tests on docs/ftc_character_orthogonality_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.CharacterOrthogonality.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "DER-176": {
+        "id": "DER-176",
+        "code": "FTC-DYADIC-CHARACTER-SUM-STABILIZATION",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Normalized Character Sums Equal [k = 0] at Every Level Above the Frequency, Given Primitive Roots of Unity",
+        "current_coverage": {
+            "lean_theorems_count": 27,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": True,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-176.",
+            "Receipt integration tests on docs/ftc_dyadic_character_stabilization_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.DyadicCharacterStabilization.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "DER-177": {
+        "id": "DER-177",
+        "code": "FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Compatible Character Threads of the Dyadic Tower Include the Inverse-of-Three Thread, Which Is the Thread of No Integer",
+        "current_coverage": {
+            "lean_theorems_count": 12,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": True,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-177.",
+            "Receipt integration tests on docs/ftc_dyadic_dual_threads_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.DyadicDualThreads.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "DER-178": {
+        "id": "DER-178",
+        "code": "FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries",
+        "current_coverage": {
+            "lean_theorems_count": 7,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": True,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-178.",
+            "Receipt integration tests on docs/ftc_cochain_symmetry_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.CochainSymmetry.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "DER-179": {
+        "id": "DER-179",
+        "code": "FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Certified Rational Interval Enclosures of pi, exp, ln and sqrt, with Two Legacy Logarithm Defects Fixed",
+        "current_coverage": {
+            "lean_theorems_count": 6,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_ftc_interval_calculus.py",
+                "tests/test_check_ftc_python_slices.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-179.",
+            "Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "DER-180": {
+        "id": "DER-180",
+        "code": "FTC-DISCRETIZATION-DEFECT-CARRIERS",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Discretization Defect Carriers Enclose the Exact Value Whenever the Declared Constant Is a True Bound; the Trapezoid Error on x^2 Is Exactly h^2/6",
+        "current_coverage": {
+            "lean_theorems_count": 5,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_ftc_discretization_defect.py",
+                "tests/test_check_ftc_python_slices.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-180.",
+            "Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "DER-181": {
+        "id": "DER-181",
+        "code": "FTC-NEVILLE-EXTRAPOLATION-EXACTNESS",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Neville Extrapolation in L^-p Is Exact on Polynomial Data and Encloses the Corner Extrapolants of Interval Data; Its Output Is an Uncertified Proxy",
+        "current_coverage": {
+            "lean_theorems_count": 2,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_ftc_neville_extrapolation.py",
+                "tests/test_check_ftc_python_slices.py",
+                "tests/test_ftc_lean_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests at the smallest period, level or mesh.",
+            "Boundary unit tests at zero frequency and at the period.",
+            "Property unit tests on random inputs within the stated bound."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from the nodes with edges into DER-181.",
+            "Receipt integration tests on docs/ftc_enclosure_algebra_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the Lean fixtures against the source module outputs.",
+            "Full mutation suite execution via tests/test_ftc_lean_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on every theorem.",
+            "Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.",
+            "Enumeration mutation tests of the check scripts."
+        ]
+    },
+    "OWE-47": {
+        "id": "OWE-47",
+        "code": "FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission.",
+            "Upstream integration tests from DER-177.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its source file to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-47 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-48": {
+        "id": "OWE-48",
+        "code": "FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Circle Dual U(1) and the Haar Integral of Characters, Integral of e_k Equal to [k = 0]",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-48 is registered in admissions_catalog under circle_haar_integral_admission.",
+            "Upstream integration tests from DER-175, DER-176, OWE-47, OWE-49.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its source file to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting circle_haar_integral_admission.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-48 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-49": {
+        "id": "OWE-49",
+        "code": "FTC-PRIMITIVE-DYADIC-ROOT-TOWER",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-49 is registered in admissions_catalog under primitive_dyadic_root_tower_admission.",
+            "Upstream integration tests from DER-176.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its source file to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting primitive_dyadic_root_tower_admission.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-49 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-50": {
+        "id": "OWE-50",
+        "code": "FTC-DECLARED-REGULARITY-CONSTANTS",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Declared Regularity Constants: a Bound on the Defect or Remainder of an Observable",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-50 is registered in admissions_catalog under declared_regularity_constant_admission.",
+            "Upstream integration tests from DER-180, DER-181.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its source file to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting declared_regularity_constant_admission.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-50 DERIVED without Lean formalization."
+        ]
+    }
+}
+ADV1_WDP_CRITIQUES.update(_FTC_ADV1)
+ADV2_WDP_NODES.update(_FTC_ADV2)
+# --- finite-to-continuum integration (register_ftc_nodes.py) end ---
+
+# Computation wave (atlas/computation_complexity_pvnp), appended by research/integration/computation_2026-11-11/register_computation_nodes.py.
+_COMPUTATION_WAVE_ADV1 = {
+    "DER-182": {
+        "soundness": "Verified across 5 Lean theorems in Computation.Rewriting under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 3, \"{propext}\": 2}). Main statements: Reach.single, Reach.trans, Reach.head, Step.context, Reach.context. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: new derivation, no legacy Lean.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: see module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.Rewriting; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-182.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_rewriting_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_rewriting_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-183": {
+        "soundness": "Verified across 24 Lean theorems in Computation.BooleFromDifference under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 10, \"{}\": 8, \"{Quot.sound, propext}\": 6}). Main statements: toBool_counterpart, boole_laws, and_not_xor_expressible, not_monotone_expressible, shannon_expansion, nand_complete, budget_closed, revEmbed_involutive. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: new derivation, no legacy Lean.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: see module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.BooleFromDifference; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-01 to DER-183.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_boole_from_difference_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_boole_from_difference_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-184": {
+        "soundness": "Verified across 19 Lean theorems in Computation.BinaryCoding under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 4, \"{Quot.sound, propext}\": 14, \"{}\": 1}). Main statements: code_exists_iff, exact_width_pow, encWord_injective, decWord_encWord, width_zero_collapses. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: new derivation, no legacy Lean.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: see module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.BinaryCoding; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-26 to DER-184.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_binary_coding_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_binary_coding_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-185": {
+        "soundness": "Verified across 44 Lean theorems in Computation.CircuitCounting under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 11, \"{Quot.sound, propext}\": 28, \"{}\": 5}). Main statements: shannon_counting, shannon_counting_bound, shannon_counting_fn, pad_to_exact, mem_circuits, length_circuits, circuitCount_le, nodup_bitLists. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: No legacy Lean exists for this slice. Relative to the plan row: the circuit carries a declared output wire (so padding to exactly s gates preserves the table), hence the count is (prod (n+i)^2)(n+s) and the bound is (n+s)^(2s+1), not (n+s)^(2s); the pigeonhole is a local lemma because core List.Nodup.length_le_of_subset depends on Classical.choice; the asymptotic 2^n/n form and Lupanov's upper bound are imported, not stated.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: nand_straight_line_model; truth_table_order.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.CircuitCounting; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-185.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_circuit_counting_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_circuit_counting_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-186": {
+        "soundness": "Verified across 91 Lean theorems in Computation.WordRewriting under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 45, \"{propext}\": 31, \"{}\": 15}). Main statements: unarySep_iff, pairwiseSeparated_iff, canonicalRegime_pairwise, canonicalRegime_forms_length, canonicalRegime_four_pairwise_decide, canonicalRegime_replay, canonicalHistory_length, collapsed_of_no_forms. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: Finset/Fintype/Relation.ReflTransGen replaced by lists and explicit inductive closures; reachN stabilisation replaced by the layer search with fuel the number of bounded words and a loop-removal plus constructive pigeonhole argument (core List.Nodup.length_le_of_subset uses Classical.choice); succB gives no successors to over-long words (legacy sB does not test the source length), so the search list is exactly ReachB (unchanged from the legacy) and decideReachB_iff needs no a.length <= L hypothesis; Closed/closedB carry the start guard a.length <= L, so verdict_unreachable_sound, closed_reach, closed_bounds_reach, not_closed_of_unbounded and verdict_ne_unreachable_of_unbounded hold with no start-bound hypothesis; the verdict differs from the legacy only for |a| > L, where it is reachable only for b = a and boundExceeded otherwise: on [t,t] -> [f] at L = 1 the new verdict for [f] is boundExceeded, the legacy one reachable (long_start_shrink_verdict), and the price is that a stuck long start never gets unreachable; verdict_boundExceeded_witness gains the disjunct L < a.length; canonicalRegime_replay added (the legacy states separation of the raw canonical regime only); card_wordsLE r",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: S0_lean_core_host; EventSemantics (legacy custody copy of stepE); DeclaredRules (finite rule list over a mark type with DecidableEq); EnumeratedAlphabet (letters list; completeness and Nodup as explicit hypotheses where used); DeclaredBound (word-length bound L); SuppliedBirths (b n is an input of the recurrence).",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.WordRewriting; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-182 to DER-186.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_word_rewriting_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_word_rewriting_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-187": {
+        "soundness": "Verified across 62 Lean theorems in Computation.TuringRewriting under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 11, \"{propext}\": 26, \"{Quot.sound, propext}\": 25}). Main statements: rep_exists, rep_unique, cfgWord_injective, step_congr, halts_congr, word_step_fwd, word_step_bwd, step_fwd. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: Mathlib Turing.TM0/Tape/ListBlank replaced by an own core TM0 on cell lists with the relation CfgEq (trailing blanks) in place of the ListBlank quotient; rep_unique concludes CfgEq instead of equality of Mathlib configurations, with cfgWord_injective for unpadded words and step_congr/halts_congr added to show the step respects the convention; card_sym (Fintype.card) restated as allMarks_length + mem_allMarks + allMarks_nodup over explicit lists; ruleList takes explicit enumerations and its completeness carries coverage hypotheses; runner_not_closed / runner_unboundedSupply (GenesisComputation Closed, UnboundedSupply) restated as the local ReachBounded; added word_step_deterministic, irreducible_iff_halted, runner_never_halts, writeOne_irreducible blankEq_pad/blankEq_least/Equivalence packaging, and five countermodels.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: S0_lean_core_host; declared TM0 machine model with list tapes and blank default; blank convention CfgEq (equality up to trailing blanks); word encoding with two end markers; explicit enumerations gs, qs in place of Fintype.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.TuringRewriting; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-182 to DER-187.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_turing_rewriting_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_turing_rewriting_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-188": {
+        "soundness": "Verified across 35 Lean theorems in Computation.DiagonalHalting under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 1, \"{}\": 29, \"{propext}\": 5}). Main statements: pair_halting_no_allowed_decider, self_halting_no_allowed_decider, unit_full_countermodel, row_system_self_countermodel, row_system_pair_countermodel, bool_system_decided_outside_class, no_decider_transport, transport_needs_closure_fixture. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: Legacy: Lean 4.35 + Mathlib, class fixed to Computable, system fixed to Nat.Partrec.Code, halting taken at a fixed input n with the code varying (fun c => (eval c n).Dom), diagonal discharged by Mathlib's ComputablePred.halting_problem (uses Classical.choice), TM0 simulation via Mathlib compilers, start words chosen by Classical.choose. Here: core Lean 4.33, abstract program system and allowed classes; the self form is self-application on quote e and the two-argument form ranges over quoted codes; the diagonal content is the explicit premise Realises plus negation or flipped-diagonal closure (each shown needed by a countermodel); the pointwise diagonal is a lemma, disclosed as classically equivalent to the conclusion; the simulation iff is a hypothesis (C05 supplies it for TM0); the legacy computable_closed_under_computable_reduction (closure discharged from computability of the map) is not carried and became the hypothesis hclos; the fixed interpreter is owed as fixed_interpreter_in_rewriting_model. The rewriting bridge is the transport theorem applied to NFReach and uses nothing specific about Reach or Irreducible beyond the simulation iff. Not carried: used_marks_finite, used_st",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host, fixed_interpreter_in_rewriting_model. Named modelling inputs: S0_lean_core_host; Realises with closure under negation (self form) or under the flipped diagonal (two-argument form): hypotheses of the headlines; closure of the allowed word-decider class under precomposition with the start-word map (hypothesis hclos and part of the owed admission; legacy OPEN startWord_computable); fixed_interpreter_in_rewriting_model (OWED, plan item O05): Realises, negation closure, simulation iff, start-map closure; contains no undecidability statement.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.DiagonalHalting; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-182, DER-108 to DER-188.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_diagonal_halting_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_diagonal_halting_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-189": {
+        "soundness": "Verified across 52 Lean theorems in Computation.AuthorizationBoundary under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 48, \"{Quot.sound, propext}\": 4}). Main statements: OmegaCodex.Computation.AuthorizationBoundary.total_authorization_requires_adequacy, OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization, OmegaCodex.Computation.AuthorizationBoundary.identity_report_decides, OmegaCodex.Computation.AuthorizationBoundary.self_receipt_blocks_authorization, OmegaCodex.Computation.AuthorizationBoundary.complete_receipt_decides_toy_contract, OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_true_iff, OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_decides_iff, OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_decides_of_sound_complete. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: Decides and NoTotalDecider restated (legacy GlobalLift.lean, slice C06); PDBridge.lean imports the TFQM module Core (lean4/Core.lean, present at fdf9bbd6, core Lean only, deleted only in the local working tree; it supplies ProjectionFiber.Core.PrimitiveDifference, ResidualQuotient, classOf and classOf_eq_iff, while ProjectionFiber.J011 with pdSetoid, pdProj and collapsePD is defined in PDBridge.lean itself); the bridge is carried over OmegaCodex.ZeroEquivalence.Kernel, which has the same five fields, with pdProj = classOf and the duplicate FactorsThrough merged; copying the fields, ZeroRel agrees by Iff.rfl, the residual quotients by rfl, and the carried and legacy main theorems imply each other (checked against the legacy files compiled under Lean 4.33); new: acceptance_bit_decides_iff and its converse, identity_report_decides (by definition), can_authorize_site_independent (by definition, Iff.rfl), separatedComplete and coLocatedCollapsed with site_relation_irrelevant_all_corners (site part by definition), the five closed_two_sided_needs_*, four sound_complete_needs_* and two acceptance_complete_needs_* countermodels, extensions_differ (fixture evaluation), pd_quotient_decision_e",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: Lean core host; Bool verdict carrier; decision class allowed and premise NoTotalDecider allowed valid supplied as inputs (no Rice or halting theorem here; transport is C06); declared validity predicates, reports, site labels, policies and extensions of the fixtures; OmegaCodex.ZeroEquivalence.Kernel as the carrier of the primitive difference quotient (DER-05).",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.AuthorizationBoundary; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-05 to DER-189.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_authorization_boundary_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_authorization_boundary_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-190": {
+        "soundness": "Verified across 51 Lean theorems in Computation.AuthorizationMachines under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 35, \"{propext}\": 16}). Main statements: OmegaCodex.Computation.AuthorizationMachines.DirectTM.step_halted_iff_declared_halt, OmegaCodex.Computation.AuthorizationMachines.DirectTM.execute_halted_of_declared_halt, OmegaCodex.Computation.AuthorizationMachines.DirectTM.syntactic_halt_does_not_select_direct_machine_policy, OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeRules_encodeRules, OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine_encodeMachine, OmegaCodex.Computation.AuthorizationMachines.TokenCode.encodeMachine_injective, OmegaCodex.Computation.AuthorizationMachines.TokenCode.encodeMachine_length, OmegaCodex.Computation.AuthorizationMachines.TokenCode.empty_machine_code_is_rejected. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: simp replaced by case analysis, rfl or noConfusion, except four simp only calls (execute_halted_of_declared_halt twice, decodeRules_encodeRules, decodeMachine_encodeMachine; axioms checked: propext only); full_configuration_report_admits_marked_cell_decider restated to read through fullConfigurationReport (legacy: exists decide with decide c = accepts c, which does not mention the report; the restated form still holds by definition, closed by rfl); blank_symbol_is_not_option_absence carried unchanged and marked as Option constructor disjointness with no model content; new: encodeMachine_injective, encodeRules_length, encodeMachine_length, read_report_decides_content_on_halt, verify_ignores_selfPass, issued_receipt_replays_own_submission; namespaces DirectTM, TokenCode, TapeControl, TapeTransition, Replay replace the legacy long namespaces; id replaced by an explicit lambda.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: Lean core host; Nat tokens, Int head positions, total tapes Int -> TapeSymbol; left-biased rule lookup and fuel-bounded evaluator; declared rule lists, contracts, adapters, policies, trust roots and submissions of the fixtures; structural equality in replay (no digest, custody or cryptographic claim).",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.AuthorizationMachines; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-190.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_authorization_machines_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_authorization_machines_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-191": {
+        "soundness": "Verified across 81 Lean theorems in Computation.PolyTimeClasses under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 13, \"{propext}\": 18, \"{Quot.sound, propext}\": 48, \"{Quot.sound}\": 2}). Main statements: polyBounded_add, polyBounded_mul, polyBounded_comp, comp_bound_of_mono, comp_bound_needs_mono, two_pow_not_polyBounded, generators_decide_the_class, polyBounded_iff_dominated. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: 19L57G1 Budgets.lean is carried in full (every result there is core-portable; its import NaturalSections is not used): PolyBounded is restated with the constants in the order c, k; polyBounded_add, polyBounded_const, polyBounded_id and the pointwise composition lemma with its non-monotone countermodel are new; the legacy word 'forced' for the operations is not used (the legacy itself withdrew it). Atlas section 2 and Prop 6.1 are prose and are restated over a declared cost model with named laws; the Turing machine instance is owed (tm_cost_model_laws). The NP witness bound is the explicit polynomial c (|x|+1)^k, not an arbitrary polynomially bounded function, because NP transport needs the verifier to check the witness length and an arbitrary Nat -> Nat bound need not be computable. Prop 6.1 assumes both round trips and size bounds; only g after f the identity is used and the size bounds follow from size_law. Atlas section 2's verifier/branching equivalence is carried only as choice replay for an abstract finite-branching step system (choice_replay_iff_branching_reach): no polynomial replay time, no bit size, no link to NP or CostModel. Atlas section 3 and Prop 2.1: the certificate",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host, tm_cost_model_laws. Named modelling inputs: S0_lean_core_host; declared cost model laws (CostModel: comp_out, comp_cost, size_law; PairLen: pair_len; Projection: proj_out, proj_poly; PairTransport: pmap_out, pmap_poly, guard_out, guard_poly); OWED tm_cost_model_laws (PLAN O04): the TM0 step count satisfies these laws with polynomial overhead; run is total, so the instance must use clocked or halting programs.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.PolyTimeClasses; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-182 to DER-191.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_poly_time_classes_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_poly_time_classes_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-192": {
+        "soundness": "Verified across 78 Lean theorems in Computation.TagColouring under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 10, \"{propext}\": 15, \"{Quot.sound, propext}\": 53}). Main statements: tag_iff_colourable, tagAsColour_proper, colourAsTag_tag, apex_forward, apex_reverse, apex_iff, apex_length, twoColB_iff. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: The atlas states the tag criterion and Prop 4.3 as Prose; here both are theorems for every edge list with explicit maps. The atlas one-bit procedure is breadth-first two-colouring with an O(n+m) time claim; here an exhaustive procedure (twoColB) and a one-pass gauge check on paths built by an edge-by-edge class merge (forestRP, in place of breadth-first search) are stated correct both ways; no time bound is a theorem. The atlas apex remark adds q-3 mutually adjacent apex vertices; here one apex step is stated (iteration not carried). The checks sample random graphs on at most 6 or 7 vertices; here the identities hold for all edge lists and only the small fixtures are decided. Vertices at or above n carry no palette bound, a carrier choice recorded in the docstring with countermodels where WF is needed. Prop 4.2 (switching normal form and class count) is not carried here; balance is used only through DER-155.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: S0_lean_core_host; chosen carrier (Nat vertices, Nat x Nat edges, Nat colours, List Bool tags, Bool switchings read by getD _ false; DER-155 Edge records with c = true for negative); RootPaths (DER-155) is a hypothesis only of oneBit_check_iff (arbitrary supplied paths, needed: check_needs_rootPaths); it is discharged for every edge list by forestRP_rootPaths; karp_np_completeness (owed item O03, imported, not carried: q-colouring for q >= 3 and MAX-CUT are NP-complete, Karp 1972; Garey, Johnson and Stockmeyer 1976).",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.TagColouring; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-155 to DER-192.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_tag_colouring_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_tag_colouring_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-193": {
+        "soundness": "Verified across 60 Lean theorems in Computation.SignedSumCount under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 25, \"{Quot.sound, propext}\": 34, \"{}\": 1}). Main statements: cnf_width, cnf_width_four, cnf_vars, cnf_length, cnf_length_le, cnf_sat_iff, cnf_sat_iff_forced, extensions_count. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: The note's clause bound 8m + 1 is loose: the construction has at most 8m - 1 clauses (attained by x0x1x2) and the exact count sum_j (|mono_j|+1) + 4m - 1 is stated. Width is stated as max (degree + 1) 3 in general, degree being the syntactic degree (longest monomial list, repeated indices counted), with a degree-4 countermodel to the width-4 bound. The note's bijection is carried as: each model is determined by its x part, and the counts are equal; no explicit bijection is stated. The note's remark that a constant term only changes the sign is not carried. The note's 'no constant term' hypothesis is not needed (the empty monomial is forced true) and is not assumed. Index well-formedness is explicit, with countermodels. The checks test 80 random instances with n <= 4 and m <= 3; the Lean statements hold for every n and every polynomial. Imported hardness and the reported ETH material are not carried.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: S0_lean_core_host; chosen encoding: Nat indices, Nat x Bool literals, List Bool assignments read by lookup with default false, the checks script's variable layout; explicit enumeration allVecs of Boolean vectors; signed sum carried in Int; imported (docstring only): Dickson / Ehrenfeucht-Karpinski 1990 degree-2 case; Dawson et al. 2005 and Montanaro 2017 #P-hardness of degree 3 and the Hadamard-CCZ reading.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.SignedSumCount; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-193.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_signed_sum_count_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_signed_sum_count_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "DER-194": {
+        "soundness": "Verified across 68 Lean theorems in Computation.FaultToleranceRecurrences under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 6, \"{Quot.sound, propext}\": 59, \"{propext}\": 3}). Main statements: bounded_iff, backlog_linear, backlog_scale, backlog_bounded_iff, no_bounded_backlog_if_unit_gain, supply_bounded_iff, no_supply_linear_growth, rounds_le_budget. Independent adversarial review; its findings were fixed in the slice or recorded in the wave report.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatements against the legacy source: Carrier: cleared denominators (Int for the queue, Nat numerator/denominator pairs for the recurrences) instead of Rat, because core Lean 4.33 Rat lemmas and grind depend on Classical.choice; statements are over Q only. Limits restated as explicit bounds (TendsToZero with 1/Q, Diverges with natural B). Hypotheses dropped as unneeded: 0 <= q0 in the queue dichotomy, all sign/size hypotheses in the concatenation iff and trichotomy (the rational reading needs E, F > 0, notably for super_diverges, whose E*F = 0 case is a pair-sequence artefact); backlog_linear needs 0 <= d not 0 < d; sub_bound and super_bound need r <= 1 and r >= 1. Supply and viability (supply_bounded_iff, model_viable_iff, conditional_viability) are in drift form H L D <= R (H - G) K, dropping the legacy q0 >= 0, g < 1, kappa > 0; this reads as r >= lambda/((1 - g) kappa) only under g < 1, kappa > 0. Added: E k > 0 for the overhead criterion and the double-exponential case (countermodels threshold_region_needs_pos_den, dexp_needs_pos_den), y k > 0 for error profiles. AmpBounded uses a natural U (an existence statement, equivalent over Q by rounding up); the bounded-overhead statements use a rational bound Dn/Dd and th",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Named modelling inputs: S0_lean_core_host; ClearedDenominators: Int/Nat numerator-denominator statements read as the stated rational (Q) statements; positive scaling of the queue carried by backlog_scale; the passage from a rational M to a natural U in AmpBounded (existence statement) argued in the module docstring, not formalised.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.FaultToleranceRecurrences; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-194.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_fault_tolerance_recurrences_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_fault_tolerance_recurrences_mutations.py with mutants that drop each remaining hypothesis in turn."
+    },
+    "OWE-51": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, p_versus_np_open_question stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-54, DER-191.",
+        "boundaries_assumptions": "Admissions: tm_cost_model_laws, p_versus_np_open_question. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from OWE-54, DER-191 to OWE-51 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-51 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-52": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: cook_levin_import stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-193, DER-191.",
+        "boundaries_assumptions": "Admissions: cook_levin_import. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-193, DER-191 to OWE-52 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-52 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-53": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: karp_np_completeness stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-192.",
+        "boundaries_assumptions": "Admissions: karp_np_completeness. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-192 to OWE-53 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-53 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-54": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-187.",
+        "boundaries_assumptions": "Admissions: tm_cost_model_laws. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-187 to OWE-54 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-54 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-55": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: fixed_interpreter_in_rewriting_model stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-187.",
+        "boundaries_assumptions": "Admissions: fixed_interpreter_in_rewriting_model. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-187 to OWE-55 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-55 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-56": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: unbounded_fresh_mark_supply stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-186, DER-187.",
+        "boundaries_assumptions": "Admissions: unbounded_fresh_mark_supply. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-186, DER-187 to OWE-56 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-56 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-57": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: fixed_interpreter_in_rewriting_model, tm0_output_form_open stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-55, DER-188.",
+        "boundaries_assumptions": "Admissions: fixed_interpreter_in_rewriting_model, tm0_output_form_open. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from OWE-55, DER-188 to OWE-57 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-57 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-58": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: phi1_coefficient_dichotomy stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-192.",
+        "boundaries_assumptions": "Admissions: phi1_coefficient_dichotomy. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-192 to OWE-58 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-58 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-59": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: real_analysis_host_admission stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-46, DER-184, DER-185.",
+        "boundaries_assumptions": "Admissions: real_analysis_host_admission. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from OWE-46, DER-184, DER-185 to OWE-59 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-59 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-60": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: finite_quantum_gate_model stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-183.",
+        "boundaries_assumptions": "Admissions: finite_quantum_gate_model. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-183 to OWE-60 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-60 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-61": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: complex_matrix_host_admission stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from DER-194.",
+        "boundaries_assumptions": "Admissions: complex_matrix_host_admission. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from DER-194 to OWE-61 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-61 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    }
+}
+_COMPUTATION_WAVE_ADV2 = {
+    "DER-182": {
+        "id": "DER-182",
+        "code": "COMP-WORD-REWRITING-BASE",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Word Rewriting over Admitted Marks: One Step, Reach, Contexts",
+        "current_coverage": {
+            "lean_theorems_count": 5,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_rewriting_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 4
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of Rewriting in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/computation_rewriting_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_rewriting_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of Rewriting.",
+            "Lean theorem removal tests on Computation.Rewriting.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-183": {
+        "id": "DER-183",
+        "code": "COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Boole from the Primitive Difference: Two-Slot Carrier as Bool, Shannon Expansion, NAND Completeness and the Reversible Embedding",
+        "current_coverage": {
+            "lean_theorems_count": 24,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_boole_from_difference_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of BooleFromDifference in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-01.",
+            "Receipt integration tests on docs/computation_boole_from_difference_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_boole_from_difference_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of BooleFromDifference.",
+            "Lean theorem removal tests on Computation.BooleFromDifference.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-184": {
+        "id": "DER-184",
+        "code": "COMP-BINARY-CODING-EXACT-WIDTH",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Binary Coding of Marks: Injective Word Codes and the Exact Fixed Width N <= 2^w",
+        "current_coverage": {
+            "lean_theorems_count": 19,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_binary_coding_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of BinaryCoding in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-26.",
+            "Receipt integration tests on docs/computation_binary_coding_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_binary_coding_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of BinaryCoding.",
+            "Lean theorem removal tests on Computation.BinaryCoding.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-185": {
+        "id": "DER-185",
+        "code": "COMP-SHANNON-CIRCUIT-COUNTING",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Shannon Circuit Counting: Fewer NAND Circuits Than Truth Tables Leaves a Function Uncomputed",
+        "current_coverage": {
+            "lean_theorems_count": 44,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_circuit_counting_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of CircuitCounting in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/computation_circuit_counting_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_circuit_counting_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of CircuitCounting.",
+            "Lean theorem removal tests on Computation.CircuitCounting.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-186": {
+        "id": "DER-186",
+        "code": "COMP-WORDS-REWRITING-BOUNDED-REACH",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Words and Rewriting over Admitted Marks: Separated Alphabets, Renaming, One-Hole Contexts, Decided Bounded Reach with a Sound Verdict, and Supply Growth",
+        "current_coverage": {
+            "lean_theorems_count": 91,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_word_rewriting_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of WordRewriting in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-182.",
+            "Receipt integration tests on docs/computation_word_rewriting_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_word_rewriting_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of WordRewriting.",
+            "Lean theorem removal tests on Computation.WordRewriting.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-187": {
+        "id": "DER-187",
+        "code": "COMP-TURING-MACHINES-BY-REWRITING",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Turing Machines by Word Rewriting: TM0 Step Simulation Both Ways, Halting as Irreducible Reach, Finite Rule List and the Right-Runner",
+        "current_coverage": {
+            "lean_theorems_count": 62,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_turing_rewriting_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 5
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of TuringRewriting in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-182.",
+            "Receipt integration tests on docs/computation_turing_rewriting_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_turing_rewriting_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of TuringRewriting.",
+            "Lean theorem removal tests on Computation.TuringRewriting.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-188": {
+        "id": "DER-188",
+        "code": "COMP-DIAGONAL-HALTING-OBSTRUCTION",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "DERIVED_CONDITIONALLY",
+        "title": "Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge",
+        "current_coverage": {
+            "lean_theorems_count": 35,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_diagonal_halting_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of DiagonalHalting in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-182, DER-108.",
+            "Receipt integration tests on docs/computation_diagonal_halting_verification.json.",
+            "Admission integration tests for S0_lean_core_host, fixed_interpreter_in_rewriting_model."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_diagonal_halting_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of DiagonalHalting.",
+            "Lean theorem removal tests on Computation.DiagonalHalting.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-189": {
+        "id": "DER-189",
+        "code": "COMP-AUTHORIZATION-BOUNDARY",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Authorization Boundary: Report Factorization, Closed Two-Sided Verdicts and Finite Extensions",
+        "current_coverage": {
+            "lean_theorems_count": 52,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_authorization_boundary_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of AuthorizationBoundary in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-05.",
+            "Receipt integration tests on docs/computation_authorization_boundary_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_authorization_boundary_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of AuthorizationBoundary.",
+            "Lean theorem removal tests on Computation.AuthorizationBoundary.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-190": {
+        "id": "DER-190",
+        "code": "COMP-AUTHORIZATION-MACHINES",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding",
+        "current_coverage": {
+            "lean_theorems_count": 51,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_authorization_machines_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of AuthorizationMachines in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/computation_authorization_machines_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_authorization_machines_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of AuthorizationMachines.",
+            "Lean theorem removal tests on Computation.AuthorizationMachines.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-191": {
+        "id": "DER-191",
+        "code": "COMP-P-NP-OVER-DECLARED-COST-MODEL",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "DERIVED_CONDITIONALLY",
+        "title": "Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates",
+        "current_coverage": {
+            "lean_theorems_count": 81,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_poly_time_classes_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of PolyTimeClasses in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-182.",
+            "Receipt integration tests on docs/computation_poly_time_classes_verification.json.",
+            "Admission integration tests for S0_lean_core_host, tm_cost_model_laws."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_poly_time_classes_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of PolyTimeClasses.",
+            "Lean theorem removal tests on Computation.PolyTimeClasses.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-192": {
+        "id": "DER-192",
+        "code": "COMP-TAGS-COLOURINGS-MAX-CUT",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Tags Are 2^b-Colourings, the Apex Step, One-Bit Tags by Gauge Check, and Frustration Equals |E| Minus Max Cut",
+        "current_coverage": {
+            "lean_theorems_count": 78,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_tag_colouring_mutations.py",
+                "scripts/check_complexity_small_instances.py",
+                "tests/test_complexity_small_instances.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of TagColouring in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-155.",
+            "Receipt integration tests on docs/computation_tag_colouring_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_tag_colouring_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of TagColouring.",
+            "Lean theorem removal tests on Computation.TagColouring.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-193": {
+        "id": "DER-193",
+        "code": "COMP-SIGNED-SUM-MODEL-COUNT",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Signed Sums of F2 Polynomials Are Model Counts of a Parsimonious CNF",
+        "current_coverage": {
+            "lean_theorems_count": 60,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_signed_sum_count_mutations.py",
+                "scripts/check_complexity_small_instances.py",
+                "tests/test_complexity_small_instances.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of SignedSumCount in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/computation_signed_sum_count_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_signed_sum_count_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of SignedSumCount.",
+            "Lean theorem removal tests on Computation.SignedSumCount.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-194": {
+        "id": "DER-194",
+        "code": "QCV-FAULT-TOLERANCE-RECURRENCES",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Fault-Tolerance Recurrences: Net-Rate Backlog Dichotomy, Concatenation Threshold Trichotomy, Overhead Growth Criterion and Viability Conjunction over Cleared Denominators",
+        "current_coverage": {
+            "lean_theorems_count": 68,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_fault_tolerance_recurrences_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of FaultToleranceRecurrences in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/computation_fault_tolerance_recurrences_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_fault_tolerance_recurrences_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of FaultToleranceRecurrences.",
+            "Lean theorem removal tests on Computation.FaultToleranceRecurrences.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "OWE-51": {
+        "id": "OWE-51",
+        "code": "COMP-P-VERSUS-NP-OPEN",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "P versus NP relative to a Turing cost model: open",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-51 is registered in admissions_catalog under tm_cost_model_laws.",
+            "Upstream integration tests from OWE-54, DER-191.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting tm_cost_model_laws.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-51 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-52": {
+        "id": "OWE-52",
+        "code": "COMP-COOK-LEVIN-IMPORT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Cook-Levin: SAT is NP-complete under the Turing cost model (imported)",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-52 is registered in admissions_catalog under cook_levin_import.",
+            "Upstream integration tests from DER-193, DER-191.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting cook_levin_import.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-52 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-53": {
+        "id": "OWE-53",
+        "code": "COMP-KARP-COLOURING-MAXCUT-IMPORT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "q-colouring (q at least 3) and MAX-CUT are NP-complete (imported)",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-53 is registered in admissions_catalog under karp_np_completeness.",
+            "Upstream integration tests from DER-192.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting karp_np_completeness.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-53 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-54": {
+        "id": "OWE-54",
+        "code": "COMP-TM-COST-MODEL-LAWS",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Turing step counts satisfy the declared cost-model laws with polynomial overhead",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-54 is registered in admissions_catalog under tm_cost_model_laws.",
+            "Upstream integration tests from DER-187.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting tm_cost_model_laws.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-54 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-55": {
+        "id": "OWE-55",
+        "code": "COMP-C6-FIXED-INTERPRETER-IMPORT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "A fixed interpreter machine in the rewriting model (host import)",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 2
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-55 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.",
+            "Upstream integration tests from DER-187.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting fixed_interpreter_in_rewriting_model.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-55 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-56": {
+        "id": "OWE-56",
+        "code": "COMP-C4-UNBOUNDED-SUPPLY-IMPORT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "SUPPLIED_HOST_ADMISSION",
+        "title": "Unbounded fresh-mark supply for unbounded computation (host admission)",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-56 is registered in admissions_catalog under unbounded_fresh_mark_supply.",
+            "Upstream integration tests from DER-186, DER-187.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting unbounded_fresh_mark_supply.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-56 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-57": {
+        "id": "OWE-57",
+        "code": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Output decoding of the fixed interpreter at the TM0 level: open",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-57 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.",
+            "Upstream integration tests from OWE-55, DER-188.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting fixed_interpreter_in_rewriting_model.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-57 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-58": {
+        "id": "OWE-58",
+        "code": "COMP-PHI1-COEFFICIENT-DICHOTOMY",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-58 is registered in admissions_catalog under phi1_coefficient_dichotomy.",
+            "Upstream integration tests from DER-192.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting phi1_coefficient_dichotomy.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-58 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-59": {
+        "id": "OWE-59",
+        "code": "COMP-SHANNON-ENTROPY-REAL-HOST",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Shannon entropy and the coding theorems need a real-number host",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-59 is registered in admissions_catalog under real_analysis_host_admission.",
+            "Upstream integration tests from OWE-46, DER-184, DER-185.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting real_analysis_host_admission.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-59 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-60": {
+        "id": "OWE-60",
+        "code": "COMP-BQP-QUANTUM-CIRCUIT-BRANCH",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Uniform quantum circuits and BQP as a conditional branch",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-60 is registered in admissions_catalog under finite_quantum_gate_model.",
+            "Upstream integration tests from DER-183.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting finite_quantum_gate_model.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-60 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-61": {
+        "id": "OWE-61",
+        "code": "QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-61 is registered in admissions_catalog under complex_matrix_host_admission.",
+            "Upstream integration tests from DER-194.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting complex_matrix_host_admission.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-61 DERIVED without Lean formalization."
+        ]
+    }
+}
+ADV1_WDP_CRITIQUES.update(_COMPUTATION_WAVE_ADV1)
+ADV2_WDP_NODES.update(_COMPUTATION_WAVE_ADV2)
+
 
 # Slice P1 of the three-action-principles study (2026-11-11): one node, new statements.
 _RELATIVE_PHASE_WITNESS_ADV1 = {

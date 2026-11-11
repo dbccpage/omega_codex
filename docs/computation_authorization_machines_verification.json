@@ -1,0 +1,99 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/AuthorizationMachines.lean",
+  "source_sha256": "6e8312fbc804530b2c0b65f00e9e3196c8c12a226099b77316d466f6e36a5b13",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 51,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "blank_symbol_is_not_option_absence": [],
+    "step_halted_iff_declared_halt": [
+      "propext"
+    ],
+    "execute_halted_of_declared_halt": [
+      "propext"
+    ],
+    "write_and_halt_transition_writes_mark": [],
+    "write_and_halt_transition_reaches_declared_halt": [],
+    "empty_rule_fixture_is_stuck": [
+      "propext"
+    ],
+    "looping_fixture_exhausts_bounded_fuel": [
+      "propext"
+    ],
+    "write_and_halt_executes_to_syntactic_halt": [
+      "propext"
+    ],
+    "syntactic_halt_does_not_select_direct_machine_policy": [
+      "propext"
+    ],
+    "decodeTapeSymbol_encodeTapeSymbol": [],
+    "decodeMove_encodeMove": [],
+    "decodeRules_encodeRules": [
+      "propext"
+    ],
+    "decodeMachine_encodeMachine": [
+      "propext"
+    ],
+    "encodeMachine_injective": [
+      "propext"
+    ],
+    "encodeRules_length": [
+      "propext"
+    ],
+    "encodeMachine_length": [
+      "propext"
+    ],
+    "empty_machine_code_is_rejected": [
+      "propext"
+    ],
+    "truncated_rule_code_is_rejected": [
+      "propext"
+    ],
+    "invalid_symbol_tag_is_rejected": [
+      "propext"
+    ],
+    "invalid_move_tag_is_rejected": [
+      "propext"
+    ],
+    "blank_is_a_declared_tape_cell": [],
+    "halting_presentations_share_control_report": [],
+    "read_is_syntactic_selection": [],
+    "unread_report_forgets_scanned_cell": [],
+    "same_read_token_allows_distinct_semantic_adapters": [],
+    "shared_halt_control_splits_content_contract": [],
+    "syntactic_halt_does_not_select_terminal_policy": [],
+    "same_halt_control_blocks_control_only_decider": [],
+    "unread_report_blocks_content_decider": [],
+    "read_report_decides_content_on_halt": [
+      "propext"
+    ],
+    "transition_exposes_advance_stay_and_halt": [],
+    "transition_output_satisfies_clean_terminal_contract": [],
+    "transition_preserves_clean_terminal_contract": [],
+    "marked_contract_countertrace": [],
+    "transition_does_not_preserve_marked_cell_contract": [],
+    "shared_stay_control_splits_marked_cell_contract": [],
+    "shared_stay_control_blocks_control_only_contract_decider": [],
+    "full_configuration_report_adequate_for_marked_cell_contract": [],
+    "full_configuration_report_admits_marked_cell_decider": [],
+    "control_report_not_adequate_for_marked_cell_contract": [],
+    "trusted_checker_matches_true_contract": [],
+    "self_pass_cannot_authorize_invalid_content": [],
+    "checker_substitution_is_binding_rejected": [],
+    "contract_version_substitution_is_binding_rejected": [],
+    "schema_version_substitution_is_binding_rejected": [],
+    "issued_receipt_replays_exact_submission": [],
+    "replay_rejects_payload_substitution": [],
+    "replayed_status_requires_bound_submission": [],
+    "terminal_policy_is_not_selected_by_verification": [],
+    "verify_ignores_selfPass": [],
+    "issued_receipt_replays_own_submission": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

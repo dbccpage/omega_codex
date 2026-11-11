@@ -1,0 +1,100 @@
+# Finite to continuum integration, 2026-11-11
+
+Source: `atlas/finite_to_continuum` (11 sources, each with a `.contract.score.yaml`).
+Result: 8 DERIVED nodes (F1 to F8), 4 OWED nodes (G1 to G4), 23 edges, 6 core-only Lean modules
+(103 theorems, 49 statement mutants), 3 stdlib Python checks (16 tests). Ids as assigned against main c63603b with DER-173
+reserved for PR #40: see `ids.json`.
+
+| Slice | Id | Carrier | Lean theorems | Python |
+|---|---|---|---|---|
+| F1 Finite cyclic duality | DER-174 | `FiniteToContinuum.FiniteCyclicDuality` | 27 | |
+| F2 Exact character orthogonality | DER-175 | `FiniteToContinuum.CharacterOrthogonality` | 17 | |
+| F3 Dyadic character stabilization | DER-176 | `FiniteToContinuum.DyadicCharacterStabilization` | 27 | |
+| F4 Dyadic dual threads | DER-177 | `FiniteToContinuum.DyadicDualThreads` | 12 | |
+| F5 Cochain symmetry | DER-178 | `FiniteToContinuum.CochainSymmetry` | 7 | |
+| F6 Interval enclosures | DER-179 | `FiniteToContinuum.EnclosureAlgebra` (anchor) | 6 | `check_ftc_interval_calculus.py` |
+| F7 Defect carriers | DER-180 | same anchor | 5 | `check_ftc_discretization_defect.py` |
+| F8 Neville extrapolation | DER-181 | same anchor | 2 | `check_ftc_neville_extrapolation.py` |
+| G1 Integer selection on the dyadic dual | OWE-47 | admission `dyadic_integer_thread_selection_admission` | | |
+| G2 Circle dual and Haar integral | OWE-48 | `circle_haar_integral_admission` | | |
+| G3 Primitive 2^n-root tower | OWE-49 | `primitive_dyadic_root_tower_admission` | | |
+| G4 Declared regularity constants | OWE-50 | `declared_regularity_constant_admission` | | |
+
+Derivations: `docs/ftc_finite_to_continuum.md`. OWED table: `FTC_OWED.md`.
+
+## Main finding
+
+The compatible character threads of the dyadic tower are the 2-adic integers. No finite level separates
+the integer threads from the others: the inverse-of-three thread is a thread of no integer, yet
+every finite prefix of it is a natural number's (F4). So the finite tower does not select Z, and "the dual is Z, hence its dual is the
+circle U(1)" is a priced input (G1), not a consequence. Stage 2 of the legacy programme already
+called it a modelling declaration; F4 states exactly what is declared.
+
+## Change from the agreed plan
+
+F6 to F8 were planned as Python-only nodes. The audit generator accepts a Python-only DERIVED
+node only for DER-20 (hard-coded), so instead of editing the generator a small Lean anchor
+module, `EnclosureAlgebra`, carries the exact algebra the three checks rely on (interval
+sum, difference, product, outward rounding; defect enclosure and refinement; the trapezoid error
+`1/(6 N^2)` on `x^2` by induction; Neville two-node exactness). No generator source was edited.
+
+## Review
+
+Three independent readers (one per group of slices) read every module, check and node text
+against the legacy sources. They found no unsound enclosure (fuzzed against a 120-digit
+oracle). Fixed after review: F3 claimed eventual equality of unnormalized sums (only the
+normalized sums are constant; normalized statements added); the pi checks could not detect a
+shifted pi and the host witness was vacuous (independent reference digits added); the trapezoid
+sum was not defined in Lean and two anchor fixtures were bare numerals (now defined, and both
+statements are general); the cochain symmetry zero law was redundant and is now derived;
+two-dimensional duality lacked its injective half and the converse construction (added); an
+integer thread was not a `Thread` (added); refinement and one refusal count were vacuous
+(tightened); mutants killed only by name resolution were replaced, and the test now rejects
+them; two thematic edges without an import were dropped; node texts were corrected where they
+said more than the Lean.
+
+## Legacy defects found and fixed in the ports
+
+1. `interval_calculus.py` `ln_interval_around_one` with order 1 returns `[0, 0]` for `ln(3/2)`.
+2. Same function, `-1 < u < 0`: the lower end is an upper bound. On a point the constructor
+   raises; on an interval such as `[-1/2, 1/2]` it returns a false enclosure with no error.
+3. `CharacterOrthogonality.lean` and `continuous_haar_limit.py` loops that never evaluate a
+   character; `discrete_sum_at_level` returns the indicator `[k = 0]` by definition.
+4. `continuous_haar_limit.py` and `meron_wilsonian_bridge.py` do not import as shipped.
+
+## Source files and their coverage (for the delete decision)
+
+Proposed for deletion (16 files: 8 sources and their custody yaml):
+
+| File | Carried by |
+|---|---|
+| `code/pontryagin_duality.py` (+ yaml) | stages 0, 1: F1, F2; stage 2: F4 + G1; stage 3: G2; stage 4 normalization: G2; stage 5 host amplitudes: F6 (HOST_VALUE). Stage 6 (experimental float host for alpha, refused by the file itself) and the prose line on R being self-dual are not carried. |
+| `code/coda_2d_pontryagin.py` (+ yaml) | F1 (two factors), F6 (9/pi^2 host value) |
+| `code/continuous_haar_limit.py` (+ yaml) | F3, G2, G3 |
+| `code/discretization_defect.py` (+ yaml) | F7, G4. Not carried: `Discrete1DHamiltonianSolver`, whose remainder formula has no derivation in the file. |
+| `code/interval_calculus.py` (+ yaml) | F6 (port with defects 1 and 2 fixed) |
+| `code/wilsonian_extrapolator.py` (+ yaml) | F8, G4 |
+| `lean4/CharacterOrthogonality.lean` (+ yaml) | F2 (core-only, premise made explicit) |
+| `lean4/finite_presentation.lean` (+ yaml) | F5 |
+
+Proposed to keep (6 files):
+
+| File | Why |
+|---|---|
+| `lean4/circle_haar.lean` (+ yaml) | The only machine-checked statement of the Haar integral (Mathlib). G2 points to it until G2 is discharged. |
+| `code/meron_source_response.py`, `code/meron_wilsonian_bridge.py` (+ yaml) | Not carried: they need a Meron model module that is not in the folder. They belong with the WDP Meron material. |
+
+## Re-running after another merge
+
+1. Check out main's `dag/derivation_dag.json` and `scripts/wdp_adversarial_critiques.py` (or
+   merge main), then
+   `python3 research/integration/finite_to_continuum_2026-11-11/register_ftc_nodes.py --reserve <ids held by open PRs>`.
+   The script removes its own earlier rows and block first, so it is safe to re-run.
+2. Regenerate: `python3 -W ignore scripts/generate_tripartite_correspondence_audit.py`, then
+   `python3 -W ignore scripts/generate_test_gap_catalog.py`; restore CRLF on the files that
+   have it on main.
+3. If #41 merged first, its receipts carry an `import_closure` field that the validator requires:
+   run `python3 research/integration/computation_2026-11-11/add_import_closure.py` (or rebuild the
+   six `docs/ftc_*_verification.json` receipts with the new checker). Avoid OWE-62 and OWE-63 too.
+4. Update the count literals in the six DAG test files and the module count in
+   `.github/workflows/verify-genesis.yml`, then run local CI.

@@ -1,0 +1,228 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/SignedSumCount.lean",
+  "source_sha256": "29e89b7a822d61dbde696d461aa58b8cfc8fc79ddbe2c4faf9d244b5ce4cae43",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 60,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "cnfSat_append": [
+      "propext"
+    ],
+    "monoClauses_eval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "monoClauses_sat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "yBlock_sat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorClauses_sat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zBlock_sat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitClause_sat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lookup_append_left": [
+      "propext"
+    ],
+    "lookup_append_right": [
+      "propext"
+    ],
+    "lookup_eq_getElem": [
+      "propext"
+    ],
+    "ext_lookup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lookup_forcedY": [
+      "propext"
+    ],
+    "lookup_forcedZ": [
+      "propext"
+    ],
+    "length_forcedY": [
+      "propext"
+    ],
+    "length_forcedZ": [
+      "propext"
+    ],
+    "prefXor_zero": [
+      "propext"
+    ],
+    "prefXor_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prefXor_last": [
+      "propext"
+    ],
+    "all_congr_mem": [
+      "propext"
+    ],
+    "zs_rec_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_eq_prefXor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnf_sat_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnf_sat_iff_forced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_allVecs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allVecs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "count_allVecs": [
+      "propext"
+    ],
+    "countP_allVecs_add": [
+      "propext"
+    ],
+    "countP_eq_sum_indicator": [
+      "propext"
+    ],
+    "sum_map_congr_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extensions_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "models_eq_zeros": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signed_sum_list": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signedSum_eq_zeros": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signedSum_eq_models": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_le_degree": [
+      "propext"
+    ],
+    "monoClauses_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "yBlock_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "xorClauses_shape": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnf_width": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnf_width_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnf_vars": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_yBlock": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_zBlock_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnf_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_le_four": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cnf_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "x012_cnf": [],
+    "x012_counts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mixed_counts": [
+      "propext"
+    ],
+    "empty_poly": [
+      "propext"
+    ],
+    "constant_monomial": [
+      "propext"
+    ],
+    "needs_wellFormed": [
+      "propext"
+    ],
+    "needs_length_x": [
+      "propext"
+    ],
+    "needs_wellFormed_vars": [
+      "propext",
+      "Quot.sound"
+    ],
+    "needs_wellFormed_parsimony": [
+      "propext"
+    ],
+    "needs_length_y": [
+      "propext"
+    ],
+    "needs_length_z": [
+      "propext"
+    ],
+    "needs_length_x_ext": [
+      "propext"
+    ],
+    "needs_length_a": [
+      "propext"
+    ],
+    "degree_four_exceeds": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
