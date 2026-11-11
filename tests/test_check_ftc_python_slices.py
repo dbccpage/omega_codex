@@ -1,0 +1,153 @@
+"""Tests for the three finite-to-continuum Python checks (FINITE_COMPUTATION at the stated bounds).
+
+Besides the expected counts, each check is run against a broken variant of its own code;
+the broken variant must fail, or the check would not carry the content it claims.
+"""
+from __future__ import annotations
+
+import importlib.util
+import sys
+import unittest
+from fractions import Fraction as F
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import ftc_rational_intervals as ri  # noqa: E402
+
+
+def load(name):
+    spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / f"{name}.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+IC = load("check_ftc_interval_calculus")
+DD = load("check_ftc_discretization_defect")
+NV = load("check_ftc_neville_extrapolation")
+
+
+class IntervalCalculus(unittest.TestCase):
+    def test_passes(self):
+        res = IC.run_checks()
+        self.assertTrue(res["ok"], res["mismatches"])
+        self.assertEqual(res["host_status"], "HOST_VALUE")
+
+    def test_fixed_log_defects(self):
+        with self.assertRaises(ValueError):
+            ri.ln1p_alternating(F(1, 2), order=1)
+        lo, hi = ri.ln1p_alternating(F(-1, 2))
+        self.assertLess(lo, hi)
+        self.assertTrue(ri.exp_interval(ri.Interval(lo, hi)).contains(F(1, 2)))
+
+    def test_floats_refused(self):
+        for bad in (0.1, True):
+            with self.assertRaises(TypeError):
+                ri.Interval(bad)
+
+    def test_broken_pi_is_caught(self):
+        original = ri.pi_interval
+        try:
+            ri.pi_interval = lambda terms=12: ri.Interval(F(314, 100), F(315, 100) + F(terms, 10 ** 9))
+            self.assertFalse(IC.run_checks()["ok"])
+        finally:
+            ri.pi_interval = original
+
+    def test_broken_exp_is_caught(self):
+        original = ri.exp_point
+        try:
+            ri.exp_point = lambda x, order=20: (lambda b: (b[0], b[0]))(original(x, order))
+            self.assertFalse(IC.run_checks()["ok"])
+        finally:
+            ri.exp_point = original
+
+    def test_shifted_or_narrow_wrong_pi_is_caught(self):
+        original = ri.pi_interval
+        try:
+            for shift in (F(1, 10 ** 4), F(-1, 10 ** 4)):
+                ri.pi_interval = lambda terms=12, s=shift: (lambda p: ri.Interval(p.lo + s, p.hi + s))(original(terms))
+                self.assertFalse(IC.run_checks()["ok"])
+            ri.pi_interval = lambda terms=12: ri.Interval(F(31416, 10000) - F(1, 10 ** 20), F(31416, 10000) + F(1, 10 ** 20))
+            self.assertFalse(IC.run_checks()["ok"])
+        finally:
+            ri.pi_interval = original
+
+    def test_straddling_ln1p_interval(self):
+        lo = ri.ln1p_interval(ri.Interval(F(-1, 2), F(1, 2))).lo
+        self.assertLessEqual(ri.exp_point(lo, 40)[1], F(1, 2))
+
+    def test_ln_order_validated(self):
+        for bad in (0, -1):
+            with self.assertRaises(ValueError):
+                ri.ln_point(F(3), bad)
+        with self.assertRaises(TypeError):
+            ri.ln_point(F(3), True)
+
+    def test_round_out_contains(self):
+        lo, hi = ri.round_out(F(1, 3), F(2, 3), bits=4)
+        self.assertLessEqual(lo, F(1, 3))
+        self.assertGreaterEqual(hi, F(2, 3))
+
+
+class DiscretizationDefect(unittest.TestCase):
+    def test_passes(self):
+        res = DD.run_checks()
+        self.assertTrue(res["ok"], res["mismatches"])
+
+    def test_tight_x_squared(self):
+        c = DD.trapezoid(lambda x: x * x, 8, 2)
+        self.assertEqual(c.value.lo - F(1, 3), F(1, 384))
+        self.assertEqual(c.enclosure.lo, F(1, 3))
+
+    def test_wrong_constant_breaks_check(self):
+        original = DD.trapezoid
+
+        def under(f, n, m2):
+            return original(f, n, F(m2) / 4)
+        try:
+            DD.trapezoid = under
+            self.assertFalse(DD.run_checks()["ok"])
+        finally:
+            DD.trapezoid = original
+
+
+    def test_hull_refinement_is_caught(self):
+        original = DD.refine
+
+        def hull(coarse, fine):
+            original(coarse, fine)
+            a, b = coarse.enclosure, fine.enclosure
+            return ri.Interval(min(a.lo, b.lo), max(a.hi, b.hi))
+        try:
+            DD.refine = hull
+            self.assertFalse(DD.run_checks()["ok"])
+        finally:
+            DD.refine = original
+
+
+class Neville(unittest.TestCase):
+    def test_passes(self):
+        res = NV.run_checks()
+        self.assertTrue(res["ok"], res["mismatches"])
+        self.assertEqual(res["extraction_status"], "UNCERTIFIED_EXTRACTION_PROXY")
+
+    def test_two_node_formula(self):
+        # f + c / L^2 at L = 4, 8: (64 g8 - 16 g4) / 48 = f
+        g = lambda l: F(2) + F(5, l * l)
+        self.assertEqual(NV.neville_at_zero([4, 8], [g(4), g(8)], 2), F(2))
+
+    def test_wrong_recurrence_is_caught(self):
+        original = NV.neville_at_zero
+
+        def wrong(lengths, values, p):
+            return original(lengths, values, p + 1) if len(lengths) > 2 else original(lengths, values, p)
+        try:
+            NV.neville_at_zero = wrong
+            self.assertFalse(NV.run_checks()["ok"])
+        finally:
+            NV.neville_at_zero = original
+
+
+if __name__ == "__main__":
+    unittest.main()

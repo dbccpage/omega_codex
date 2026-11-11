@@ -1,0 +1,108 @@
+{
+  "verified": true,
+  "source": "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean",
+  "source_sha256": "8f397ba1a52db871c043321a640011e7c587a83dbed3f5912c8bf17be4825e81",
+  "direct_imports": {
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "one_mul": [],
+    "pow_add": [
+      "propext"
+    ],
+    "one_pow": [
+      "propext"
+    ],
+    "pow_mul": [
+      "propext"
+    ],
+    "pow_mod": [
+      "propext"
+    ],
+    "expo_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expo_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "freq_trivial_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "freq_sum_nonmultiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "freq_sum_multiple": [
+      "propext",
+      "Quot.sound"
+    ],
+    "alias_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalized_alias_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "level_bound": [],
+    "dyadic_stabilization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_normalized_stabilization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_stabilization_from_abs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_four": [],
+    "sum_add": [
+      "propext"
+    ],
+    "sum_zero": [
+      "propext"
+    ],
+    "poly_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_polynomial_stabilization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dyadic_polynomial_normalized": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_one_primitive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_integer_fourth_root": [
+      "propext"
+    ],
+    "fourth_root_of_dyadic": [
+      "propext"
+    ],
+    "no_integer_dyadic_root": [
+      "propext"
+    ],
+    "int_level_one_sums": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

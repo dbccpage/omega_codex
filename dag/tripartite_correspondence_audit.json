@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 400 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 340 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 56 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 412 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 348 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 60 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 340 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 41 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 348 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 45 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 400,
-    "perfected_count": 340,
+    "total_nodes": 412,
+    "perfected_count": 348,
     "conditionally_perfected_count": 4,
-    "non_perfected_count": 56,
+    "non_perfected_count": 60,
     "bucket_counts": {
-      "DERIVED": 345,
-      "OWED": 45,
+      "DERIVED": 353,
+      "OWED": 49,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 344,
+      "lean_verified": 352,
       "lean_partial": 3,
-      "lean_missing": 53,
-      "python_verified": 359,
-      "python_missing": 41,
+      "lean_missing": 57,
+      "python_verified": 367,
+      "python_missing": 45,
       "rust_mechanized": 42,
-      "prose_documented": 400,
+      "prose_documented": 412,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 5795,
-    "lean_formalized_total_modules": 234,
-    "python_unique_check_scripts": 129,
-    "python_mechanized_nodes_count": 359,
+    "lean_formalized_total_theorems": 5898,
+    "lean_formalized_total_modules": 240,
+    "python_unique_check_scripts": 134,
+    "python_mechanized_nodes_count": 367,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -375,7 +375,15 @@
     "DER-169",
     "DER-170",
     "DER-171",
-    "DER-172"
+    "DER-172",
+    "DER-174",
+    "DER-175",
+    "DER-176",
+    "DER-177",
+    "DER-178",
+    "DER-179",
+    "DER-180",
+    "DER-181"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -439,7 +447,11 @@
     "OWE-43",
     "OWE-44",
     "OWE-45",
-    "OWE-46"
+    "OWE-46",
+    "OWE-47",
+    "OWE-48",
+    "OWE-49",
+    "OWE-50"
   ],
   "nodes": [
     {
@@ -34366,6 +34378,879 @@
         ],
         "defines_admissions": [
           "real_analysis_host_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-174",
+      "code": "FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Finite Cyclic Duality: Additive Characters of Z/N and of Z/N1 x Z/N2 Correspond to Index Pairings, and Characters Separate Points",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.FiniteCyclicDuality",
+          "source_file": "lean4/FiniteToContinuum/FiniteCyclicDuality.lean",
+          "receipt_file": "docs/ftc_finite_cyclic_duality_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "pair_lt",
+            "pair_symm",
+            "pair_add_left",
+            "pair_add_right",
+            "pair_mod_left",
+            "pair_mod_right",
+            "pair_one",
+            "pair_period",
+            "nondegenerate",
+            "Character.map_zero",
+            "Character.eq_pair",
+            "character_is_index",
+            "index_injective",
+            "index_additive",
+            "points_separated",
+            "pair2_axis1",
+            "pair2_axis2",
+            "nondegenerate2",
+            "points_separated2",
+            "split_axes",
+            "period_forces_multiple",
+            "character2_is_pairing",
+            "Character.period",
+            "pair2_symm",
+            "pair2_mod",
+            "character2_is_bounded_pairing",
+            "index2_injective"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-175",
+      "code": "FTC-EXACT-CHARACTER-ORTHOGONALITY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Exact Character Orthogonality over Scalars without Zero Divisors, with a Group-Ring Negative Control",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.CharacterOrthogonality",
+          "source_file": "lean4/FiniteToContinuum/CharacterOrthogonality.lean",
+          "receipt_file": "docs/ftc_character_orthogonality_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 17,
+          "theorems": [
+            "zero_add",
+            "add_right_cancel",
+            "mul_zero",
+            "neg_unique",
+            "mul_neg_one",
+            "shift_sum",
+            "periodic_shift",
+            "mul_sum",
+            "translate",
+            "nontrivial_sum_zero",
+            "trivial_sum",
+            "normalized_trivial",
+            "normalized_nontrivial",
+            "int_no_zero_divisors",
+            "sign_character_sum_zero",
+            "gaussian_z4_sums",
+            "group_ring_cancellation_fails"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-176",
+      "code": "FTC-DYADIC-CHARACTER-SUM-STABILIZATION",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Normalized Character Sums Equal [k = 0] at Every Level Above the Frequency, Given Primitive Roots of Unity",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.DyadicCharacterStabilization",
+          "source_file": "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean",
+          "receipt_file": "docs/ftc_dyadic_character_stabilization_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "one_mul",
+            "pow_add",
+            "one_pow",
+            "pow_mul",
+            "pow_mod",
+            "expo_lt",
+            "expo_zero_iff",
+            "freq_trivial_iff",
+            "freq_sum_nonmultiple",
+            "freq_sum_multiple",
+            "alias_free",
+            "normalized_alias_free",
+            "level_bound",
+            "dyadic_stabilization",
+            "dyadic_normalized_stabilization",
+            "dyadic_stabilization_from_abs",
+            "add_four",
+            "sum_add",
+            "sum_zero",
+            "poly_sum",
+            "dyadic_polynomial_stabilization",
+            "dyadic_polynomial_normalized",
+            "neg_one_primitive",
+            "no_integer_fourth_root",
+            "fourth_root_of_dyadic",
+            "no_integer_dyadic_root",
+            "int_level_one_sums"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "OQ-05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-177",
+      "code": "FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Compatible Character Threads of the Dyadic Tower Include the Inverse-of-Three Thread, Which Is the Thread of No Integer",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.DyadicDualThreads",
+          "source_file": "lean4/FiniteToContinuum/DyadicDualThreads.lean",
+          "receipt_file": "docs/ftc_dyadic_dual_threads_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "restriction_is_reduction",
+            "order_eq_pow",
+            "fiber",
+            "two_pow_succ",
+            "third_spec",
+            "eq_zero_of_all_pow_dvd",
+            "third_not_integer",
+            "integer_thread_compat",
+            "integer_thread_bounds",
+            "third_thread_not_integer",
+            "prefix_agrees_with_natural",
+            "third_prefix_is_natural"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N25",
+            "N26",
+            "OQ-05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-178",
+      "code": "FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.CochainSymmetry",
+          "source_file": "lean4/FiniteToContinuum/CochainSymmetry.lean",
+          "receipt_file": "docs/ftc_cochain_symmetry_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 7,
+          "theorems": [
+            "symmetry_fixes_zero2",
+            "symmetry_preserves_cocycles",
+            "symmetry_preserves_coboundaries",
+            "difference_symmetry_preserves_kernel",
+            "coboundary_is_cocycle",
+            "reflection_preserves_a_cocycle",
+            "noncommuting_map_breaks_cocycle"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N26"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-179",
+      "code": "FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Certified Rational Interval Enclosures of pi, exp, ln and sqrt, with Two Legacy Logarithm Defects Fixed",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.EnclosureAlgebra",
+          "source_file": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+          "receipt_file": "docs/ftc_enclosure_algebra_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "add_encloses",
+            "neg_encloses",
+            "sub_encloses",
+            "mul_encloses_nonneg",
+            "round_down_le",
+            "round_up_ge"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_ftc_interval_calculus.py",
+            "tests/test_check_ftc_python_slices.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-180",
+      "code": "FTC-DISCRETIZATION-DEFECT-CARRIERS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Discretization Defect Carriers Enclose the Exact Value Whenever the Declared Constant Is a True Bound; the Trapezoid Error on x^2 Is Exactly h^2/6",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.EnclosureAlgebra",
+          "source_file": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+          "receipt_file": "docs/ftc_enclosure_algebra_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "carrier_encloses",
+            "refinement_encloses",
+            "trapScaled_square",
+            "trapezoid_square_error",
+            "understated_constant_misses"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_ftc_discretization_defect.py",
+            "tests/test_check_ftc_python_slices.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-181",
+      "code": "FTC-NEVILLE-EXTRAPOLATION-EXACTNESS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Neville Extrapolation in L^-p Is Exact on Polynomial Data and Encloses the Corner Extrapolants of Interval Data; Its Output Is an Uncertified Proxy",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "FiniteToContinuum.EnclosureAlgebra",
+          "source_file": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+          "receipt_file": "docs/ftc_enclosure_algebra_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "neville_two_node_exact",
+            "neville_wrong_power"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_ftc_neville_extrapolation.py",
+            "tests/test_check_ftc_python_slices.py",
+            "tests/test_ftc_lean_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/ftc_finite_to_continuum.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-47",
+      "code": "FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-47). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N26",
+            "OQ-05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "dyadic_integer_thread_selection_admission"
+        ],
+        "defines_admissions": [
+          "dyadic_integer_thread_selection_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-48",
+      "code": "FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Circle Dual U(1) and the Haar Integral of Characters, Integral of e_k Equal to [k = 0]",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-48). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "circle_haar_integral_admission"
+        ],
+        "defines_admissions": [
+          "circle_haar_integral_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-49",
+      "code": "FTC-PRIMITIVE-DYADIC-ROOT-TOWER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-49). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "OQ-05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "primitive_dyadic_root_tower_admission"
+        ],
+        "defines_admissions": [
+          "primitive_dyadic_root_tower_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-50",
+      "code": "FTC-DECLARED-REGULARITY-CONSTANTS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Declared Regularity Constants: a Bound on the Defect or Remainder of an Observable",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-50). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "declared_regularity_constant_admission"
+        ],
+        "defines_admissions": [
+          "declared_regularity_constant_admission"
         ],
         "open_bridge_dependencies": []
       }
