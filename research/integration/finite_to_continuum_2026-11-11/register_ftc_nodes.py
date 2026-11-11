@@ -232,7 +232,11 @@ NODES = {
             "enclosure contains the exact integral for N = 1..64; for x^2 it is tight and for x^3 the error is h^2/4; "
             "refinement along N = 1, 2, 4, .., 64 returns exactly the finer enclosure, whose lower end is 1/3, and the "
             "defect bound shrinks by 4 per halving; the understated constant misses at all 64 levels and its refinement "
-            "is refused; seven malformed claims raise. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that a "
+            "is refused; ten malformed claims raise, among them two carriers of different declared observables: each "
+            "carrier names the one exact value it is about, and refinement refuses carriers whose names differ, since "
+            "carriers about 0 with enclosure [-1, 1] and about 2 with enclosure [1, 3] are each valid and meet in {1}, "
+            "which contains neither value (refinement_encloses assumes the same value in both enclosures; equal names "
+            "are a declaration of that premise, not a check of it). Admissions: S0_lean_core_host. OPEN/OWED, not carried: that a "
             "declared constant is a true bound for any other observable (OWED {G4}); the harmonic solver of the source, "
             "whose remainder formula has no derivation there; any continuum limit."
         ),
@@ -251,7 +255,9 @@ NODES = {
             "(neville_wrong_power). The check: Neville's tableau at x = 0 returns f exactly on 40 polynomials of degree "
             "< n in x = L^-p (n = 2..5 nodes, p = 1, 2, lengths from {4, 6, 8, 12, 16}); on the 8 interval cases checked "
             "the apex contains the extrapolant of all 120 corner choices; wrong-power data and too few nodes for the "
-            "degree do not return f; one node, a repeated length and a non-positive length raise. Every output is "
+            "degree do not return f; one node, a repeated length and a non-positive length raise, and the input "
+            "contract is exact: p must be an int >= 1 (0, -1, 1/2, a float or a bool are refused, since 6 ** 0.5 is a "
+            "float), lengths and values must be exact, and there must be one value per length. Every output is "
             "labelled UNCERTIFIED_EXTRACTION_PROXY: the value at x = 0 of the interpolating polynomial, not a certified "
             "limit. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that an observable has a polynomial "
             "finite-size expansion, or the size of its remainder (OWED {G4}); extensive data and the finite-size "
@@ -263,17 +269,26 @@ NODES = {
     "G1": dict(
         code="FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
         admission="dyadic_integer_thread_selection_admission",
-        title="Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+        title="Integer Selection on the Dyadic Dual: the Discrete Route (Dual Z_2, Integer Threads a Proper Subgroup) or the Topological Route (Circle Topology, Completion U(1))",
         statement=(
-            "OWED: The compatible character threads of the dyadic tower form the 2-adic integers; {F4} carries that the "
-            "inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural "
-            "number, so the finite tower alone does not pick out Z. Reading the dual as Z, and hence its own dual as the "
-            "circle U(1), needs a further priced input: either a selection of the integer threads, or a topology on the "
-            "direct limit Z[1/2]/Z under which the continuous dual is Z. Written argument: atlas/finite_obstruction_"
-            "calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 "
-            "and lane_e_character_duality_completion.md. Discharge: a Lean statement naming the selection or the "
-            "topology as a hypothesis, with a countermodel showing it is needed. Admission: "
-            "dyadic_integer_thread_selection_admission."
+            "OWED: Two different constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group "
+            "A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character "
+            "threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a "
+            "proper subgroup Z of Z_2; {F4} carries that the inverse-of-three thread is a thread of no integer while "
+            "every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. "
+            "Selecting the integer threads is an extra datum, and even then the dual of the discrete Z is U(1), a group "
+            "the discrete route does not produce. (b) Topological route. Give A the topology it inherits as the dyadic "
+            "roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup "
+            "and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this "
+            "topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply "
+            "to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the "
+            "characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to "
+            "the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route. "
+            "Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/"
+            "cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for "
+            "(a), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as the "
+            "countermodel; for (b), the topology, the continuous dual and the completion as named hypotheses or "
+            "constructions. Admission: dyadic_integer_thread_selection_admission."
         ),
         refs=["N23", "N26", "OQ-05"],
     ),
@@ -381,6 +396,14 @@ def receipt(key):
     return mod, f"lean4/{mod.replace('.', '/')}.lean", rel, rec
 
 
+# The audit's PERFECTED says that each facet passes, not that the facets correspond. F1-F5: the
+# node's claim is the Lean statement itself. F6-F8: the Lean anchor holds the exact algebra the
+# Python check relies on; the Python implementation (in particular the transcendental
+# enclosures) is not shown correct in Lean, and its checks are sampled.
+EVIDENCE_CLASS = {f"F{i}": "FORMALLY_CORRESPONDENT" for i in range(1, 6)} | {
+    f"F{i}": "LEAN_ANCHORED_COMPUTATIONAL_CHECK" for i in range(6, 9)}
+
+
 def build(dag, reserved):
     der = next_ids(dag, "DER-", 8, reserved)
     owe = next_ids(dag, "OWE-", 4, reserved)
@@ -410,6 +433,7 @@ def build(dag, reserved):
                 "status_detail": "LEAN4_AND_PYTHON_VERIFIED", "layer": spec["layer"],
                 "title": spec["title"], "statement": sub(spec["statement"]),
                 "research_map_refs": spec["refs"],
+                "evidence_class": EVIDENCE_CLASS[key],
                 "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
                 "defines_admissions": [],
                 "artifacts": {"lean_file": src, "lean_module": mod, "receipt_json": rel,

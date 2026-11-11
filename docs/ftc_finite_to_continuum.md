@@ -22,7 +22,11 @@ declaration is: no finite level separates the integer threads of the dyadic towe
 others, since the inverse-of-three thread is the thread of no integer while each finite prefix
 of it is a natural number's. That the threads form the 2-adic integers is the written argument
 of the source note, not a constructed object here. Reading the dual as Z, and its dual as U(1),
-is a priced input (G1). Stages 3 and 4 (the circle and its Haar integral) are owed (G2); F3
+is a priced input (G1), on either of two routes that must not be conflated. Discrete: the dual
+of the discrete Pruefer group `A = Z[1/2]/Z` is `Z_2`, whose dual is `A` again; the integers
+are a proper subgroup of `Z_2`. Topological: with the circle topology on `A`, continuous
+characters extend to the completion `U(1)` and are indexed by Z, but `A` is not locally compact,
+so reflexivity does not apply to `A`; the dual of Z is the completion `U(1)`. Stages 3 and 4 (the circle and its Haar integral) are owed (G2); F3
 carries their finite shadow, normalized character sums equal to `[k = 0]` at every level above
 the frequency, under a hypothesis of primitive roots (owed as G3). Stage 5 numbers are enclosed
 as host values (F6), not derived. Stage 6 is not carried.
@@ -78,7 +82,7 @@ whichever satisfies `3 t = 1 mod 2^(n+1)` (`third_spec`). If an integer m had
 (`eq_zero_of_all_pow_dvd`), and 3 does not divide 1 (`third_not_integer`,
 `third_thread_not_integer`). Yet every finite prefix of a thread is the prefix of a natural
 number's thread. Consequence: no finite level distinguishes integer threads from the rest;
-integer selection is owed (G1). The written argument, including the topology on Z[1/2]/Z of its
+integer selection is owed (G1, discrete route). The written argument, including the topology on Z[1/2]/Z of its
 section 3 and the `-1/3` family of its section 4, is in
 `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md`;
 the Lean carries the first point of section 4 with the `+1/3` thread.
@@ -118,6 +122,12 @@ The trapezoid sum is defined in Lean (scaled by `2 N^3`, `trapScaled`); on `x^2`
 tight, and with `M2 = 1` it misses `1/3` at every N (`understated_constant_misses`). The
 constant itself is not derived for any observable (G4).
 
+`refinement_encloses` assumes one value `x` in both enclosures. The check carries that premise
+as a declared observable on each carrier and refuses to refine carriers of different
+observables: a carrier about 0 with enclosure `[-1, 1]` and one about 2 with `[1, 3]` are both
+valid, and their intersection `{1}` contains neither value. Equal names declare the common
+referent; they do not establish it.
+
 ## F8 Neville extrapolation (`scripts/check_ftc_neville_extrapolation.py`; Lean anchor)
 
 With `x = L^-p`, Neville's tableau at `x = 0` is exact on data that are polynomials of degree
@@ -126,8 +136,18 @@ less than the number of nodes. The two-node case, `(A2 g2 - A1 g1)/(A2 - A1) = f
 check covers 2 to 5 nodes. On interval data the check confirms, for 8 cases, that the apex
 contains every corner extrapolant; since the extrapolant is affine in the data, the corners
 bound every choice inside the boxes. Soundness for other data rests on the inclusion property of
-interval arithmetic. The output is labelled `UNCERTIFIED_EXTRACTION_PROXY`. That the data have
+interval arithmetic. The input contract is exact: `p` must be an int at least 1 (a fractional
+`p` would make `L ** p` a float, whose binary value a Fraction keeps), and there must be one
+exact value per length. The output is labelled `UNCERTIFIED_EXTRACTION_PROXY`. That the data have
 such an expansion is the regularity input owed as G4.
+
+## Evidence class of F6 to F8
+
+F1 to F5 are `FORMALLY_CORRESPONDENT`: the claim is the Lean statement. F6 to F8 are
+`LEAN_ANCHORED_COMPUTATIONAL_CHECK`: the Lean anchor holds the exact algebra the checks rely on,
+the Python implementations are not shown correct in Lean, and the transcendental enclosures rest
+on their written certificates and the sampled checks. The audit records the class beside the
+PERFECTED classification, which only says that each facet passes.
 
 ## Not carried from the source
 

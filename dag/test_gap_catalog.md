@@ -6870,7 +6870,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-#### `OWE-47` — FTC-INTEGER-SELECTION-ON-DYADIC-DUAL: Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It
+#### `OWE-47` — FTC-INTEGER-SELECTION-ON-DYADIC-DUAL: Integer Selection on the Dyadic Dual: the Discrete Route (Dual Z_2, Integer Threads a Proper Subgroup) or the Topological Route (Circle Topology, Completion U(1))
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`

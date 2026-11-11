@@ -3,9 +3,15 @@
 
 What is computed (exact rationals throughout).
  1. Carriers. A carrier holds a discrete value (an interval), a spacing a > 0, an order
-    p >= 1 and a declared constant C >= 0; its continuum enclosure is the discrete
-    interval widened by C a^p. Mesh refinement takes a coarse and a finer carrier of the
-    same order, requires the two enclosures to meet and returns their intersection.
+    p >= 1, a declared constant C >= 0 and a declared observable (a non-empty name for the
+    one exact value the carrier is about); its continuum enclosure is the discrete interval
+    widened by C a^p. Mesh refinement takes a coarse and a finer carrier of the same order
+    and the same declared observable, requires the two enclosures to meet and returns their
+    intersection. The observable is the common-referent premise of refinement_encloses
+    (the same x in both enclosures): two valid carriers of different values, e.g. [-1, 1]
+    about 0 and [1, 3] about 2, meet in {1}, which contains neither value, so refinement
+    refuses carriers whose declared observables differ. Equal names are a declaration, not
+    a proof that the two carriers concern the same quantity.
  2. Trapezoid rule on [0, 1], C = M2 / 12 with M2 a declared bound on |f''|.
     - f(x) = x^2, M2 = 2: the error T_N - 1/3 equals h^2 / 6 = (M2 / 12) h^2 exactly for
       every N = 1..64, so the enclosure contains 1/3 and is tight (1/3 is its lower end).
@@ -21,7 +27,9 @@ Negative cases, each must be refused:
  - with that constant, refinement from N = 1 to N = 4 finds disjoint enclosures and raises;
  - a non-positive spacing, an order 0, a negative constant, and a "coarse" carrier finer
    than the "fine" one each raise ValueError;
- - carriers of different orders cannot be refined together.
+ - carriers of different orders cannot be refined together;
+ - carriers of different declared observables cannot be refined together (the [-1, 1] and
+   [1, 3] pair above), and an empty or non-string observable raises.
 
 Source: atlas/finite_to_continuum/code/discretization_defect.py (carrier, mesh refinement,
 trapezoid solver). Not carried: Discrete1DHamiltonianSolver, whose O(a^4) remainder
@@ -50,7 +58,9 @@ BOUND = "trapezoid N = 1..64 on x^2, x^3, x^4; refinement chain N = 1, 2, 4, ...
 
 
 class Carrier:
-    def __init__(self, ident, spacing, value, order, constant):
+    def __init__(self, ident, observable, spacing, value, order, constant):
+        if not isinstance(observable, str) or not observable:
+            raise ValueError("observable must be a non-empty name")
         spacing = ri.exact(spacing, "spacing")
         constant = ri.exact(constant, "constant")
         order = ri.exact_int(order, "order")
@@ -62,7 +72,7 @@ class Carrier:
             raise ValueError("constant must be non-negative")
         if not isinstance(value, ri.Interval):
             raise TypeError("value must be an Interval")
-        self.ident, self.spacing, self.value = ident, spacing, value
+        self.ident, self.observable, self.spacing, self.value = ident, observable, spacing, value
         self.order, self.constant = order, constant
 
     @property
@@ -76,6 +86,8 @@ class Carrier:
 
 
 def refine(coarse, fine):
+    if coarse.observable != fine.observable:
+        raise ValueError("carriers declare different observables: no common referent")
     if coarse.spacing <= fine.spacing:
         raise ValueError("coarse spacing must exceed fine spacing")
     if coarse.order != fine.order:
@@ -85,10 +97,10 @@ def refine(coarse, fine):
     return coarse.enclosure.intersect(fine.enclosure)
 
 
-def trapezoid(f, n, m2):
+def trapezoid(f, n, m2, observable="integral_0_1_x2"):
     h = F(1, n)
     t = h * ((f(F(0)) + f(F(1))) / 2 + sum(f(F(i, n)) for i in range(1, n)))
-    return Carrier(f"trapezoid_N{n}", h, ri.Interval(t), 2, F(m2) / 12)
+    return Carrier(f"trapezoid_N{n}", observable, h, ri.Interval(t), 2, F(m2) / 12)
 
 
 CASES = {
@@ -102,14 +114,14 @@ EXPECTED = {
     "x2_tight": 64, "x3_error_is_h2_over_4": 64,
     "refinement_steps": 6, "refinement_keeps_value": 6, "defect_ratio_4": 6,
     "understated_misses": 64,
-    "refused_claims": 7,
+    "refused_claims": 10,
 }
 
 
 def run_checks(expected=EXPECTED):
     counts = {}
     for name, (f, exact_value, m2) in CASES.items():
-        carriers = [trapezoid(f, n, m2) for n in range(1, 65)]
+        carriers = [trapezoid(f, n, m2, "integral_0_1_" + name) for n in range(1, 65)]
         counts[f"{name}_contained"] = sum(1 for c in carriers if c.enclosure.contains(exact_value))
         if name == "x2":
             counts["x2_tight"] = sum(1 for c in carriers
@@ -138,8 +150,8 @@ def run_checks(expected=EXPECTED):
         refine(under[0], under[3])
     except ValueError:
         refused += 1
-    for args in (("bad", 0, ri.Interval(0), 2, 1), ("bad", 1, ri.Interval(0), 0, 1),
-                 ("bad", 1, ri.Interval(0), 2, -1)):
+    for args in (("bad", "o", 0, ri.Interval(0), 2, 1), ("bad", "o", 1, ri.Interval(0), 0, 1),
+                 ("bad", "o", 1, ri.Interval(0), 2, -1), ("bad", "", 1, ri.Interval(0), 2, 1)):
         try:
             Carrier(*args)
         except ValueError:
@@ -149,12 +161,24 @@ def run_checks(expected=EXPECTED):
     except ValueError:
         refused += 1
     try:
-        refine(Carrier("p1", F(1, 2), ri.Interval(0), 1, 1), Carrier("p2", F(1, 4), ri.Interval(0), 2, 1))
+        refine(Carrier("p1", "o", F(1, 2), ri.Interval(0), 1, 1), Carrier("p2", "o", F(1, 4), ri.Interval(0), 2, 1))
     except ValueError:
         refused += 1
     try:
-        Carrier("float", 0.5, ri.Interval(0), 2, 1)
+        Carrier("float", "o", 0.5, ri.Interval(0), 2, 1)
     except TypeError:
+        refused += 1
+    # two valid carriers of different values (0 in [-1, 1], 2 in [1, 3]) meet in {1}
+    a = Carrier("A", "value_zero", F(1, 2), ri.Interval(F(-1, 2), F(1, 2)), 1, 1)
+    b = Carrier("B", "value_two", F(1, 4), ri.Interval(F(5, 4), F(11, 4)), 1, 1)
+    assert a.enclosure == ri.Interval(-1, 1) and b.enclosure == ri.Interval(1, 3)
+    try:
+        refine(a, b)
+    except ValueError:
+        refused += 1
+    try:
+        refine(chain[1], trapezoid(CASES["x3"][0], 4, 6, "integral_0_1_x3"))
+    except ValueError:
         refused += 1
     counts["refused_claims"] = refused
     mismatches = [{"count": k, "expected": expected.get(k), "got": v}

@@ -103,8 +103,8 @@ class DiscretizationDefect(unittest.TestCase):
     def test_wrong_constant_breaks_check(self):
         original = DD.trapezoid
 
-        def under(f, n, m2):
-            return original(f, n, F(m2) / 4)
+        def under(f, n, m2, observable="integral_0_1_x2"):
+            return original(f, n, F(m2) / 4, observable)
         try:
             DD.trapezoid = under
             self.assertFalse(DD.run_checks()["ok"])
@@ -125,6 +125,32 @@ class DiscretizationDefect(unittest.TestCase):
         finally:
             DD.refine = original
 
+    def test_refinement_refuses_different_observables(self):
+        # both carriers are valid for their own values (0 and 2); their enclosures meet in {1}
+        a = DD.Carrier("A", "value_zero", F(1, 2), ri.Interval(F(-1, 2), F(1, 2)), 1, 1)
+        b = DD.Carrier("B", "value_two", F(1, 4), ri.Interval(F(5, 4), F(11, 4)), 1, 1)
+        self.assertTrue(a.enclosure.contains(0) and b.enclosure.contains(2))
+        self.assertEqual(a.enclosure.intersect(b.enclosure), ri.Interval(1))
+        with self.assertRaises(ValueError):
+            DD.refine(a, b)
+        with self.assertRaises(ValueError):
+            DD.Carrier("C", "", F(1, 2), ri.Interval(0), 1, 1)
+
+    def test_refinement_ignoring_observables_is_caught(self):
+        original = DD.refine
+
+        def blind(coarse, fine):
+            if coarse.spacing <= fine.spacing or coarse.order != fine.order:
+                raise ValueError("shape")
+            if not coarse.enclosure.intersects(fine.enclosure):
+                raise ValueError("disjoint")
+            return coarse.enclosure.intersect(fine.enclosure)
+        try:
+            DD.refine = blind
+            self.assertFalse(DD.run_checks()["ok"])
+        finally:
+            DD.refine = original
+
 
 class Neville(unittest.TestCase):
     def test_passes(self):
@@ -136,6 +162,24 @@ class Neville(unittest.TestCase):
         # f + c / L^2 at L = 4, 8: (64 g8 - 16 g4) / 48 = f
         g = lambda l: F(2) + F(5, l * l)
         self.assertEqual(NV.neville_at_zero([4, 8], [g(4), g(8)], 2), F(2))
+
+    def test_input_contract(self):
+        ok = ([4, 6], [F(1), F(1)])
+        for p in (0, -1):
+            with self.assertRaises(ValueError):
+                NV.neville_at_zero(*ok, p)
+        for p in (F(1, 2), 0.5, True, "2"):
+            with self.assertRaises(TypeError):
+                NV.neville_at_zero(*ok, p)
+        with self.assertRaises(ValueError):
+            NV.neville_at_zero([4, 6], [F(1), F(1), F(1)], 2)
+        with self.assertRaises(ValueError):
+            NV.neville_at_zero([4, 6, 8], [F(1), F(1)], 2)
+        for v in (0.5, True, "1"):
+            with self.assertRaises(TypeError):
+                NV.neville_at_zero([4, 6], [F(1), v], 2)
+        with self.assertRaises(TypeError):
+            NV.neville_at_zero([4.0, 6], [F(1), F(1)], 2)
 
     def test_wrong_recurrence_is_caught(self):
         original = NV.neville_at_zero

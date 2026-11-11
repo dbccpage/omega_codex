@@ -8607,7 +8607,7 @@ _FTC_ADV2 = {
         "layer": "6_OWED_BRIDGES",
         "bucket": "OWED",
         "status_detail": "OPEN_PROOF_OBLIGATION",
-        "title": "Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+        "title": "Integer Selection on the Dyadic Dual: the Discrete Route (Dual Z_2, Integer Threads a Proper Subgroup) or the Topological Route (Circle Topology, Completion U(1))",
         "current_coverage": {
             "lean_theorems_count": 0,
             "python_checks": [],

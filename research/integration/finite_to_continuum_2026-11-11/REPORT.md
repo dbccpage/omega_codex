@@ -53,6 +53,21 @@ integer thread was not a `Thread` (added); refinement and one refusal count were
 them; two thematic edges without an import were dropped; node texts were corrected where they
 said more than the Lean.
 
+### Second review (Jeremy, 2026-11-11), all addressed
+
+- G1 now separates the discrete route (dual Z_2, integers a proper subgroup, bidual A) from the
+  topological route (circle topology, continuous dual Z, completion U(1); A is not locally
+  compact, so reflexivity does not apply to A).
+- `refine` refuses carriers of different declared observables (counterexample: [-1, 1] about 0
+  and [1, 3] about 2 meet in {1}); the Lean `refinement_encloses` already assumed one value.
+- `neville_at_zero` validates p (int >= 1, no float, Fraction or bool), exact values, and one
+  value per length; 8 new refusals.
+- F1-F5 carry `evidence_class: FORMALLY_CORRESPONDENT`, F6-F8
+  `LEAN_ANCHORED_COMPUTATIONAL_CHECK`; the audit generator passes the field through and names
+  the anchored nodes (the only generator change).
+- Each Lean mutant compile has a 300 s limit; a timeout fails the test as INCONCLUSIVE.
+- A combined #41 + #42 test merge was built and run locally (see the PR).
+
 ## Legacy defects found and fixed in the ports
 
 1. `interval_calculus.py` `ln_interval_around_one` with order 1 returns `[0, 0]` for `ln(3/2)`.
