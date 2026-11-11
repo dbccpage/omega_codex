@@ -1,0 +1,285 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/TagColouring.lean",
+  "source_sha256": "d41727879806d6e7cffbf23cde7b0998cfac470ea21ccff0fa3a8339b11d1189",
+  "direct_imports": {
+    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 78,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "b2n_le": [],
+    "bits_length": [
+      "propext"
+    ],
+    "val_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "b2n_mod": [
+      "propext"
+    ],
+    "val_bits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bits_val": [
+      "propext",
+      "Quot.sound"
+    ],
+    "val_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "enc_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tagAsColour_proper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "colourAsTag_tag": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tag_iff_colourable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apex_length": [
+      "propext"
+    ],
+    "apex_forward": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apex_reverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "apex_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allAssign_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allAssign": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tab_length": [
+      "propext"
+    ],
+    "tab_getD": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tab_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bne_b2n": [],
+    "two_vals": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoColB_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoColB_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoColB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneBit_decide": [
+      "propext",
+      "Quot.sound"
+    ],
+    "colourable_two_iff_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaugeCheckB_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneBit_check_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "onGraph_cons": [],
+    "mergeRP_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forestRP_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forestRP_rootPaths": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rootPaths_exist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneBit_forest_check": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oneBit_iff_even_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gauge_iff_negCount_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cut_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_add_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negCount_allNeg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldr_min_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frustration_allNeg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldr_min_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldr_min_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldr_max_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldr_max_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allAssign_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negCount_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frustration_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frustration_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maxCut_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maxCut_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negCount_congr": [],
+    "cutSize_congr": [],
+    "maxCut_ge_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "frustration_le_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_twoColB": [
+      "propext"
+    ],
+    "tri_no_one_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_two_bit": [
+      "propext"
+    ],
+    "tri_negSign": [],
+    "tri_no_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "c4_twoColB": [
+      "propext"
+    ],
+    "c4_one_bit": [],
+    "tri_frustration": [
+      "propext"
+    ],
+    "tri_maxCut": [
+      "propext"
+    ],
+    "k4_frustration": [
+      "propext"
+    ],
+    "k4_maxCut": [
+      "propext"
+    ],
+    "c4_frustration": [
+      "propext"
+    ],
+    "tri_colourable_zero": [],
+    "twoColB_needs_wf": [
+      "propext"
+    ],
+    "gauge_link_needs_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triPath_rootPaths": [
+      "propext",
+      "Quot.sound"
+    ],
+    "check_needs_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "check_needs_rootPaths": [],
+    "forest_check_needs_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "c4_forest_check": [],
+    "maxCut_ge_all_needs_wf": [
+      "propext"
+    ],
+    "frustration_le_all_needs_wf": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

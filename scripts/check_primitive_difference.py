@@ -1224,6 +1224,78 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    "Computation.Rewriting": {
+        "namespace": "OmegaCodex.Computation.Rewriting.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "Computation.BooleFromDifference": {
+        "namespace": "OmegaCodex.Computation.BooleFromDifference.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('PrimitiveDifference',),
+    },
+    "Computation.BinaryCoding": {
+        "namespace": "OmegaCodex.Computation.BinaryCoding.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('ProfilePreorderAndGenerator',),
+    },
+    "Computation.CircuitCounting": {
+        "namespace": "OmegaCodex.Computation.CircuitCounting.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "Computation.WordRewriting": {
+        "namespace": "OmegaCodex.Computation.WordRewriting.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('Computation.Rewriting',),
+    },
+    "Computation.TuringRewriting": {
+        "namespace": "OmegaCodex.Computation.TuringRewriting.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('Computation.Rewriting',),
+    },
+    "Computation.DiagonalHalting": {
+        "namespace": "OmegaCodex.Computation.DiagonalHalting.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('Computation.Rewriting', 'WitnessedDifference.DiagonalFlip'),
+    },
+    "Computation.AuthorizationBoundary": {
+        "namespace": "OmegaCodex.Computation.AuthorizationBoundary.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('ZeroEquivalence',),
+    },
+    "Computation.AuthorizationMachines": {
+        "namespace": "OmegaCodex.Computation.AuthorizationMachines.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "Computation.PolyTimeClasses": {
+        "namespace": "OmegaCodex.Computation.PolyTimeClasses.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('Computation.Rewriting',),
+    },
+    "Computation.TagColouring": {
+        "namespace": "OmegaCodex.Computation.TagColouring.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ('WitnessedDifference.SignedGraphBalance',),
+    },
+    "Computation.SignedSumCount": {
+        "namespace": "OmegaCodex.Computation.SignedSumCount.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "Computation.FaultToleranceRecurrences": {
+        "namespace": "OmegaCodex.Computation.FaultToleranceRecurrences.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
+    "WitnessedDifference.RelativePhaseWitness": {
+        "namespace": "WitnessedDifference.RelativePhaseWitness.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ProposalAdmissionBridge",
+                    "WitnessedDifference.PhaseMultiplicity",
+                    "WitnessedDifference.CycleL1Minimum"),
+    },
 }
 
 
@@ -1473,6 +1545,20 @@ RECEIPTS = {
     "FiniteToContinuum.DyadicDualThreads": "docs/ftc_dyadic_dual_threads_verification.json",
     "FiniteToContinuum.CochainSymmetry": "docs/ftc_cochain_symmetry_verification.json",
     "FiniteToContinuum.EnclosureAlgebra": "docs/ftc_enclosure_algebra_verification.json",
+    "Computation.Rewriting": "docs/computation_rewriting_verification.json",
+    "Computation.BooleFromDifference": "docs/computation_boole_from_difference_verification.json",
+    "Computation.BinaryCoding": "docs/computation_binary_coding_verification.json",
+    "Computation.CircuitCounting": "docs/computation_circuit_counting_verification.json",
+    "Computation.WordRewriting": "docs/computation_word_rewriting_verification.json",
+    "Computation.TuringRewriting": "docs/computation_turing_rewriting_verification.json",
+    "Computation.DiagonalHalting": "docs/computation_diagonal_halting_verification.json",
+    "Computation.AuthorizationBoundary": "docs/computation_authorization_boundary_verification.json",
+    "Computation.AuthorizationMachines": "docs/computation_authorization_machines_verification.json",
+    "Computation.PolyTimeClasses": "docs/computation_poly_time_classes_verification.json",
+    "Computation.TagColouring": "docs/computation_tag_colouring_verification.json",
+    "Computation.SignedSumCount": "docs/computation_signed_sum_count_verification.json",
+    "Computation.FaultToleranceRecurrences": "docs/computation_fault_tolerance_recurrences_verification.json",
+    "WitnessedDifference.RelativePhaseWitness": "docs/wdp_relative_phase_witness_verification.json",
 }
 
 

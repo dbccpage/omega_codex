@@ -1,0 +1,283 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/PolyTimeClasses.lean",
+  "source_sha256": "f415237d4e3d4b8b31f1af0bdafe182f0e3fbc6aa850e22505694b2e62990b4b",
+  "direct_imports": {
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 81,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "powBound_mono": [],
+    "polyBounded_powBound": [],
+    "polyBounded_const": [],
+    "polyBounded_id": [
+      "propext"
+    ],
+    "polyBounded_of_le": [],
+    "polyBounded_add": [
+      "propext"
+    ],
+    "polyBounded_mul": [
+      "propext"
+    ],
+    "polyBounded_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comp_bound_of_mono": [],
+    "comp_bound_needs_mono": [
+      "propext"
+    ],
+    "linear_polyBounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gen_linear_polyBounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gen_congr": [
+      "Quot.sound"
+    ],
+    "pow_in_gen_linear": [
+      "Quot.sound"
+    ],
+    "sq_le_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "self_lt_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_escapes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_not_polyBounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "generators_decide_the_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyBounded_iff_dominated": [
+      "propext",
+      "Quot.sound"
+    ],
+    "linear_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gen_linear_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "polyBounded_without_gen_linear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "out_comp": [],
+    "polyProg_size": [
+      "propext"
+    ],
+    "comp_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inP_congr": [],
+    "inP_preimage": [
+      "propext",
+      "Quot.sound"
+    ],
+    "p_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "np_congr": [],
+    "np_preimage": [
+      "propext",
+      "Quot.sound"
+    ],
+    "np_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "p_sub_np": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verifier_poly_in_x": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dbl_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dec_tpair": [
+      "propext"
+    ],
+    "dec_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fnModel_all_in_P": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_allWords": [
+      "propext",
+      "Quot.sound"
+    ],
+    "len_allWords": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fnModel_PEqualsNP": [
+      "propext",
+      "Quot.sound"
+    ],
+    "MProg.eval_size": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minModel_out_shape": [],
+    "minModel_not_inP": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minModel_const_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minModel_id_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transport_needs_round_trip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "p_sub_np_needs_projection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SProg.out_le_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "synModel_all_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encNat_app": [
+      "propext"
+    ],
+    "encWord_app": [
+      "propext"
+    ],
+    "SProg.enc_app": [
+      "propext"
+    ],
+    "synDiag_not_NP": [
+      "propext",
+      "Quot.sound"
+    ],
+    "np_transport_needs_round_trip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_of_getElem_some": [
+      "propext"
+    ],
+    "getElem_some_of_mem": [
+      "propext"
+    ],
+    "NReachLe.mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replayN_sound": [
+      "propext"
+    ],
+    "replayN_complete": [
+      "propext"
+    ],
+    "choice_replay_iff_branching_reach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "branching_bound_needed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachLe.mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ReachLe.toReach": [],
+    "ReachLe.tail": [],
+    "reach_iff_exists_reachLe": [],
+    "check_iff": [
+      "propext"
+    ],
+    "applyAt_step": [
+      "propext"
+    ],
+    "applyAt_of_step": [
+      "propext"
+    ],
+    "replay_sound": [
+      "propext"
+    ],
+    "replay_complete": [
+      "propext"
+    ],
+    "cert_iff_reachLe": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachLe_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intermediate_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_bound_needs_rhs_bound": [],
+    "replay_complete_small": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepWork_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replayWork_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkWork_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "checkWork_poly": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

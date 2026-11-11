@@ -10,11 +10,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 353,
+      "count": 367,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 49,
+      "count": 60,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -2456,6 +2456,146 @@
       "source": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
       "receipt": "docs/ftc_enclosure_algebra_verification.json",
       "theorems_checked": 13,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.Rewriting",
+      "source": "lean4/Computation/Rewriting.lean",
+      "receipt": "docs/computation_rewriting_verification.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.BooleFromDifference",
+      "source": "lean4/Computation/BooleFromDifference.lean",
+      "receipt": "docs/computation_boole_from_difference_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.BinaryCoding",
+      "source": "lean4/Computation/BinaryCoding.lean",
+      "receipt": "docs/computation_binary_coding_verification.json",
+      "theorems_checked": 19,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.CircuitCounting",
+      "source": "lean4/Computation/CircuitCounting.lean",
+      "receipt": "docs/computation_circuit_counting_verification.json",
+      "theorems_checked": 44,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.WordRewriting",
+      "source": "lean4/Computation/WordRewriting.lean",
+      "receipt": "docs/computation_word_rewriting_verification.json",
+      "theorems_checked": 91,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.TuringRewriting",
+      "source": "lean4/Computation/TuringRewriting.lean",
+      "receipt": "docs/computation_turing_rewriting_verification.json",
+      "theorems_checked": 62,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.DiagonalHalting",
+      "source": "lean4/Computation/DiagonalHalting.lean",
+      "receipt": "docs/computation_diagonal_halting_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.AuthorizationBoundary",
+      "source": "lean4/Computation/AuthorizationBoundary.lean",
+      "receipt": "docs/computation_authorization_boundary_verification.json",
+      "theorems_checked": 52,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.AuthorizationMachines",
+      "source": "lean4/Computation/AuthorizationMachines.lean",
+      "receipt": "docs/computation_authorization_machines_verification.json",
+      "theorems_checked": 51,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.PolyTimeClasses",
+      "source": "lean4/Computation/PolyTimeClasses.lean",
+      "receipt": "docs/computation_poly_time_classes_verification.json",
+      "theorems_checked": 81,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.TagColouring",
+      "source": "lean4/Computation/TagColouring.lean",
+      "receipt": "docs/computation_tag_colouring_verification.json",
+      "theorems_checked": 78,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.SignedSumCount",
+      "source": "lean4/Computation/SignedSumCount.lean",
+      "receipt": "docs/computation_signed_sum_count_verification.json",
+      "theorems_checked": 60,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.FaultToleranceRecurrences",
+      "source": "lean4/Computation/FaultToleranceRecurrences.lean",
+      "receipt": "docs/computation_fault_tolerance_recurrences_verification.json",
+      "theorems_checked": 68,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RelativePhaseWitness",
+      "source": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+      "receipt": "docs/wdp_relative_phase_witness_verification.json",
+      "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -28733,6 +28873,1463 @@
           "research/integration/finite_to_continuum_2026-11-11/FTC_OWED.md"
         ]
       }
+    },
+    {
+      "id": "DER-182",
+      "code": "COMP-WORD-REWRITING-BASE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Word Rewriting over Admitted Marks: One Step, Reach, Contexts",
+      "statement": "In lean4/Computation/Rewriting.lean (core-only restatement of the rewriting relation of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean, Step, Reach and inRules; layer operational specification, no physical reading): for a declared rule relation R on words over a mark type, one step replaces an occurrence of a left side l by its right side r inside u ++ l ++ v (Step), Reach is its reflexive transitive closure grown at the end, inRules reads a finite rule list as a relation and Irreducible means no step applies. Carried: one step is a reach (Reach.single), reaches compose (Reach.trans), a step can be put in front of a reach (Reach.head), and steps and reaches are preserved under putting the words into a context (Step.context, Reach.context). The shared base of the computation slices; the legacy definitions are kept, with Mathlib's ReflTransGen replaced by an own inductive. Admission: the declared rule relation, an input of every statement.",
+      "research_map_refs": [
+        "N02",
+        "N12"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/Rewriting.lean",
+        "lean_module": "Computation.Rewriting",
+        "receipt_json": "docs/computation_rewriting_verification.json",
+        "lean_theorems": [
+          "Reach.single",
+          "Reach.trans",
+          "Reach.head",
+          "Step.context",
+          "Reach.context"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_rewriting_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_182_rewriting.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-183",
+      "code": "COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Boole from the Primitive Difference: Two-Slot Carrier as Bool, Shannon Expansion, NAND Completeness and the Reversible Embedding",
+      "statement": "In lean4/Computation/BooleFromDifference.lean (new core-only derivation on the two-slot carrier of DER-01 for the route of atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md sections 1 and 5; no legacy Lean; layer formal distinction and structural obstruction, no physical reading): on any type with a fixed-point-free involution c and a point a such that every element is a or c a (admission two_slot_carrier), reading a as false gives maps toBool and ofBool that are mutually inverse (toBool_ofBool, ofBool_toBool) and send c to not (toBool_counterpart); without the two-slot hypothesis the transfer fails (toBool_counterpart_needs_two_slot), and the carrier of DER-01 is such a carrier (primitive_difference_two_slot). The Boolean laws hold by cases (boole_laws). Formulas in the difference of DER-01 and constants denote affine functions (xorForm_affine), conjunction is not affine (andFn_not_affine), so the difference alone does not express and (and_not_xor_expressible); formulas in and, or and constants are monotone (monoForm_monotone), so they do not express not (not_monotone_expressible). With an admitted NAND (admission admitted_conjunction): the multiplexer evaluates as stated (eval_mux), Shannon expansion f = (x and f1) or (not x and f0) holds (shannon_expansion), and every n-input Boolean function has a NAND formula of size at most budget n with budget 0 = 3 and budget (n+1) = 2 budget n + 7 (nand_complete), that is 10 2^n - 7 (budget_closed); the size bound is an upper bound for this construction, not a minimum. The map (x, y) to (x, y xor f x) is a self-inverse injection that reads f in its second slot (revEmbed_involutive, revEmbed_injective, revEmbed_reads_f). Helper statements: cons_zero, cons_succ, cons_eta (own vector cons, Fin.cons is not core), NandForm.eval_lift, NandForm.size_lift, ite_bool_select.",
+      "research_map_refs": [
+        "N03",
+        "N04",
+        "N05",
+        "N06"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/BooleFromDifference.lean",
+        "lean_module": "Computation.BooleFromDifference",
+        "receipt_json": "docs/computation_boole_from_difference_verification.json",
+        "lean_theorems": [
+          "toBool_ofBool",
+          "ofBool_toBool",
+          "toBool_counterpart",
+          "toBool_counterpart_needs_two_slot",
+          "primitive_difference_two_slot",
+          "boole_laws",
+          "xorForm_affine",
+          "andFn_not_affine",
+          "and_not_xor_expressible",
+          "monoForm_monotone",
+          "not_monotone_expressible",
+          "cons_zero",
+          "cons_succ",
+          "cons_eta",
+          "NandForm.eval_lift",
+          "NandForm.size_lift",
+          "eval_mux",
+          "shannon_expansion",
+          "ite_bool_select",
+          "nand_complete",
+          "budget_closed",
+          "revEmbed_involutive",
+          "revEmbed_injective",
+          "revEmbed_reads_f"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_boole_from_difference_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_183_boole_from_difference.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-184",
+      "code": "COMP-BINARY-CODING-EXACT-WIDTH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Binary Coding of Marks: Injective Word Codes and the Exact Fixed Width N <= 2^w",
+      "statement": "In lean4/Computation/BinaryCoding.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean COMP-C8 codeWidth, bits, bits_injective, enc, encodeWord, decode_encode, encodeWord_injective, encodeMarks, encodeMarks_injective and the COMP-C8 minimality fence, with atlas/computation_complexity_pvnp/computation_proofs.md section 1.9; layer operational specification and structural obstruction, no physical reading): numbers below 2^w have w-bit codes computed by division (toBits, ofBits) with ofBits_toBits, toBits_ofBits, ofBits_lt, toBits_length, bitval and toBits_injective, using an own mod_two_mul (core Nat.mod_mul depends on Classical.choice). Floor, with task injective coding of N letters, comparison class fixed-width letter codes into Bool strings and cost measure the width w: an injective code of N letters at width w exists iff N <= 2^w (code_exists_of_le, le_of_code, code_exists_iff), so at N = 2^k the exact width is k (exact_width_pow) and the legacy width clog N + 1 is one more than needed for letter codes. For a supplied letter index below 2^w with a partial inverse (admission letter_enumeration), the word code is a monoid map (encWord_nil, encWord_append), has length w |word| (encWord_length), is decoded by a fuel-bounded decoder (decFuel_encWord, decWord_encWord) and is injective (encWord_injective); width 0 collapses words over one letter (width_zero_collapses), so for words the legacy width 1 at one letter is the least that decodes; relabelling the two digits by any injective map keeps the word code injective (encWord_marks_injective, admission two_separated_marks). Counting form only: no entropy or probability statement (that is owed, OWE-59).",
+      "research_map_refs": [
+        "N09",
+        "N10",
+        "N11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/BinaryCoding.lean",
+        "lean_module": "Computation.BinaryCoding",
+        "receipt_json": "docs/computation_binary_coding_verification.json",
+        "lean_theorems": [
+          "toBits_length",
+          "mod_two_mul",
+          "bitval",
+          "ofBits_toBits",
+          "ofBits_lt",
+          "toBits_ofBits",
+          "toBits_injective",
+          "code_exists_of_le",
+          "le_of_code",
+          "code_exists_iff",
+          "exact_width_pow",
+          "encWord_append",
+          "encWord_length",
+          "decFuel_encWord",
+          "decWord_encWord",
+          "encWord_injective",
+          "width_zero_collapses",
+          "encWord_nil",
+          "encWord_marks_injective"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_binary_coding_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_184_binary_coding.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-185",
+      "code": "COMP-SHANNON-CIRCUIT-COUNTING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Shannon Circuit Counting: Fewer NAND Circuits Than Truth Tables Leaves a Function Uncomputed",
+      "statement": "In lean4/Computation/CircuitCounting.lean (core-only new derivation of the counting argument of Shannon 1949, Bell System Technical Journal 28; no legacy Lean, no file of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d is reconstructed, the atlas from_first_mark_to_quantum_computing.md mentions circuits only in section 5; layer structural obstruction, no physical reading): a NAND straight-line circuit on n inputs with s gates is a gate list and a declared output wire, gate i reading two wires below n + i and writing wire n + i with not (w a and w b), output a wire below n + s (WF, evalL, eval on Fin n -> Bool as in the Boole slice); there are no constant wires, so at n = 0 no circuit is well formed (no_wf_zero) and the n = 0 case is vacuous, the claims are meant for n >= 1; gates are ordered pairs with a = b allowed, so the count is exact for this model and over-counts NAND-equivalent circuits by about 2^s, which only weakens the bound; the explicit list circuits n s contains exactly the well-formed circuits (mem_circuits) and has length circuitCount n s = (prod over i < s of (n+i)^2) * (n+s) (length_circuits, gateCount), bounded by (n+s)^(2s+1) (gateCount_le, circuitCount_le); truth tables are the Bool lists of length 2^n, listed by tables n with length 2^(2^n) and no duplicates (length_tables, nodup_bitLists, mem_bitLists); a circuit with at most s gates pads to one with exactly s gates and the same truth table (pad_to_exact, pad_preserves_eval). Main statement: if circuitCount n s < 2^(2^n), some truth table of length 2^n is the table of no circuit with at most s gates (shannon_counting), by a choice-free pigeonhole (nodup_length_le_of_subset); the same under the explicit bound (n+s)^(2s+1) < 2^(2^n) (shannon_counting_bound) and with a function (Fin n -> Bool) -> Bool that differs on some input from every such circuit (shannon_counting_fn, via map_lookupD). Task compute a given n-input Boolean function on every input, comparison class NAND straight-line circuits with at most s gates, cost gate count. Decided instances: circuitCount 4 2 = 2400 < 65536 and 6^5 < 65536, so some 4-input function needs at least 3 gates (count_4_2, bound_4_2, four_input_needs_three), the count fails at n = 4, s = 3 (count_4_3); at n = 5 the exact count 2286144000 < 2^32 reaches s = 5 while the bound reaches only s = 4 (count_5_5, five_input_needs_six); over the whole enumeration of 12 one-gate circuits on 2 inputs none computes xor (xor_no_one_gate). Countermodel for the counting hypothesis: at n = 1, s = 3 there are 144 circuits and every one of the 4 tables is computed (all_one_input_tables_computed), so the conclusion of shannon_counting fails there (counting_conclusion_fails_1_3). The asymptotic 2^n/n form (Shannon 1949) and the matching upper bound (Lupanov 1958) are imported, not derived.",
+      "research_map_refs": [
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/CircuitCounting.lean",
+        "lean_module": "Computation.CircuitCounting",
+        "receipt_json": "docs/computation_circuit_counting_verification.json",
+        "lean_theorems": [
+          "length_rm",
+          "mem_rm",
+          "nodup_length_le_of_subset",
+          "length_bitLists",
+          "mem_map_cons_iff",
+          "nil_not_mem_map_cons",
+          "mem_bitLists",
+          "nodup_map_cons",
+          "nodup_bitLists",
+          "length_tables",
+          "length_tableOf",
+          "runGates_append",
+          "runGates_prefix",
+          "length_runGates",
+          "getD_append_left",
+          "gatesOK_append",
+          "gatesOK_replicate",
+          "pad_WF",
+          "pad_preserves_eval",
+          "pad_to_exact",
+          "length_flatMap_const",
+          "length_pairs",
+          "mem_pairs",
+          "length_gateLists",
+          "mem_gateLists",
+          "length_circuits",
+          "mem_circuits",
+          "gateCount_le",
+          "circuitCount_le",
+          "shannon_counting",
+          "shannon_counting_bound",
+          "map_lookupD",
+          "ofFn_of_length",
+          "shannon_counting_fn",
+          "count_4_2",
+          "bound_4_2",
+          "count_4_3",
+          "count_5_5",
+          "four_input_needs_three",
+          "five_input_needs_six",
+          "xor_no_one_gate",
+          "all_one_input_tables_computed",
+          "counting_conclusion_fails_1_3",
+          "no_wf_zero"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_circuit_counting_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_185_circuit_counting.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-186",
+      "code": "COMP-WORDS-REWRITING-BOUNDED-REACH",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Words and Rewriting over Admitted Marks: Separated Alphabets, Renaming, One-Hole Contexts, Decided Bounded Reach with a Sound Verdict, and Supply Growth",
+      "statement": "In lean4/Computation/WordRewriting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean sections C1 to C4, following atlas/computation_complexity_pvnp/computation_proofs.md sections 1.0 to 1.5 and 1.10; Step, Reach and inRules imported from Computation.Rewriting; layer operational specification, with a formal distinction (unary separation) and a structural obstruction (no closed bound for a regime reaching every length)): C1: on the legacy custody copy of the Genesis event semantics stepE, data i, j of a regime are unarily separated if some admitted unary form has an instance at exactly one of them; the test is a search over the explicit list of form indices and is decidable (unarySep_iff, pairwiseSeparated_iff); for every n the canonical regime with n data, n-1 unary forms and the instances (i,[i]) for i < n-1 is pairwise separated (canonicalRegime_pairwise, canonicalRegime_forms_length; n = 4 also decided, canonicalRegime_four_pairwise_decide) and is reached by stepE from the empty regime through the explicit history of n datum admissions, n-1 unary form admissions and the n-1 diagonal instances, of length n + 2(n-1) (canonicalRegime_replay, canonicalHistory_length); a regime with no forms collapses every pair (collapsed_of_no_forms, two_data_without_forms_collapsed). C2: a letter map carries steps and reaches to steps and reaches under the image rules (Step.map_step, Reach.map_reach); for an injective map every step or reach from a renamed word is the image of one from the source and a reach between renamed words comes from a reach (Step.exists_step_of_map, Reach.exists_reach_of_map, Reach.of_map), and the constant map on Bool shows injectivity is needed (of_map_needs_injective). A Genesis context List (Option a) has exactly one hole iff it is u, hole, v (oneHole_iff_split, holes_ofSplit), the split is unique (ofSplit_injective) and plugging d gives u ++ [d] ++ v (plug1_ofSplit, plug1_ofSplit_context). C3: for a list of letters, wordsLE letters L is an explicit list whose members are the words of length at most L when every letter is listed (mem_wordsLE), of length powSum k L = sum_{i<=L} k^i with k the number of listed letters (length_wordsLE, powSum_eq_sum), and duplicate-free for a duplicate-free alphabet (wordsLE_nodup; a repeated letter gives duplicates, wordsLE_dup_letter); the successor list of a finite rule list is exactly the one-step relation (mem_succList); bounded reach is decided by an explicit Bool search, the endpoints of bounded walks with at most N+1 nodes for N the number of bounded words, correct both ways over a complete enumeration with no bound hypothesis on the start (decideReachB_iff, mem_reachSet), sufficiency by loop removal and a constructive pigeonhole (Walk.nodup_shortcut, nodup_length_le_of_subset), and an incomplete enumeration misses a two-step reach (decideReachB_needs_complete); the closure test includes the start guard |a| <= L, so a start longer than L is never closed; the three-valued verdict is sound for every start: reachable gives a reach (verdict_reachable_sound, no hypothesis), unreachable gives no reach at any length when the alphabet is complete (verdict_unreachable_sound, no bound hypothesis on the start; countermodel verdict_unreachable_needs_complete), boundExceeded means |a| > L or comes with a word on the search list, a bounded reach to it and a step to a word longer than L (verdict_boundExceeded_witness); at L = 1 the start [t,t] with the one rule [t,t] -> [f] reaches [f] with no bounded reach and gets boundExceeded (long_start_shrink_verdict), and a growing Bool regime whose search list has no successor beyond L = 1 < |a| = 2 gets boundExceeded, not unreachable, on a reachable target (long_start_grow_verdict); inside the bound the search list holds only listed words (reachSet_subset_wordsLE; the start bound is needed, reachSet_subset_needs_bound); every reach is a bounded reach at some bound L >= |a| (Reach.exists_bound), and a closed search makes reach and bounded reach agree (reach_iff_reachB_of_closed). If a regime reaches words of every length from a, it is closed at no bound and its verdict is never unreachable (not_closed_of_unbounded, verdict_ne_unreachable_of_unbounded; growRules_unbounded), and a growing Nat regime closed under an empty letter list shows completeness is needed (not_closed_needs_complete). C4: k datum admissions raise the data count by exactly k, so every count is reached from the empty regime (replay_admitDatum_replicate, genesis_unbounded_admission), and no event or history lowers it (stepE_data_mono, replayE_data_mono); for natural sequences with s(n+1) = s n - d n + b n and d n < b n, s n >= s 0 + n (supply_growth), the births b n are an input, and with d = b = 0 the bound fails (supply_growth_needs_births); with d <= s and d <= b the step is exactly s + (b - d) (supply_step_exact, each hypothesis with a countermodel). Differences from the legacy: Finset closure replaced by a list search with fuel and loop removal; succB gives no successor to a word longer than L and the closure test carries the start guard, so the decision and the unreachable verdict need no bound hypothesis on the start, and for a start longer than L the verdict is boundExceeded unless b = a, where the legacy verdict can be reachable (through an unbounded first step) or unreachable; the legacy hypothesis d n <= s n of supply_growth is dropped because the conclusion does not need it under truncated subtraction; Finset.card statements are restated as list lengths and Nodup. Admissions: Lean core host, the Genesis event semantics stepE (declared custody copy), a declared rule list over a mark type with decidable equality, an enumerated alphabet (completeness and no-duplicates as explicit hypotheses where used), a declared length bound, supplied births. No minimum is claimed: n-1 forms is the cost of the construction, and the fuel is sufficient, not least. OPEN/OWED: unbounded fresh-mark supply stays the declared property UnboundedSupply (O06); the right-runner instance is slice C05; the identity convention, Mark2, the context counts and the atlas 1.3 arity count |u|+|v| = a-1 are not carried.",
+      "research_map_refs": [
+        "N02",
+        "N12",
+        "N22"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/WordRewriting.lean",
+        "lean_module": "Computation.WordRewriting",
+        "receipt_json": "docs/computation_word_rewriting_verification.json",
+        "lean_theorems": [
+          "unarySep_iff",
+          "pairwiseSeparated_iff",
+          "canonicalRegime_forms_length",
+          "canonicalRegime_insts_length",
+          "getD_replicate_one",
+          "mem_diag",
+          "canonicalRegime_pairwise",
+          "canonicalRegime_four_pairwise_decide",
+          "collapsed_of_no_forms",
+          "two_data_without_forms_collapsed",
+          "separated_not_collapsed",
+          "Step.map_step",
+          "Reach.map_reach",
+          "Step.exists_step_of_map",
+          "Reach.exists_reach_of_map",
+          "Reach.of_map",
+          "of_map_needs_injective",
+          "plug1_ofSplit",
+          "holes_map_some",
+          "holes_ofSplit",
+          "holes_cons_none",
+          "holes_cons_some",
+          "exists_allSome",
+          "oneHole_iff_split",
+          "ofSplit_injective",
+          "plug1_ofSplit_context",
+          "length_le_of_mem_wordsLE",
+          "mem_wordsLE_of_length_le",
+          "mem_wordsLE",
+          "powSum_eq_sum",
+          "one_add_mul_powSum",
+          "sum_map_const",
+          "length_wordsLE",
+          "nodup_flatMap_cons",
+          "wordsLE_nodup",
+          "wordsLE_dup_letter",
+          "mem_succList",
+          "ReachB.trans_bounded",
+          "ReachB.head_bounded",
+          "ReachB.reach",
+          "ReachB.mono_bound",
+          "ReachB.length_le",
+          "Reach.exists_bound",
+          "stepB_iff_mem_succB",
+          "Walk.snoc",
+          "Walk.suffix",
+          "Walk.nodup_shortcut",
+          "Walk.length_pos",
+          "nodup_length_le_of_subset",
+          "mem_layer",
+          "reachB_iff_walk",
+          "walk_nodes_bounded",
+          "walk_of_long",
+          "reachB_of_mem_reachSet",
+          "mem_reachSet",
+          "decideReachB_iff",
+          "reachSet_subset_wordsLE",
+          "closedB_iff",
+          "exists_of_all_false",
+          "closed_reach",
+          "reach_iff_reachB_of_closed",
+          "verdict_reachable_sound",
+          "verdict_unreachable_sound",
+          "verdict_boundExceeded_witness",
+          "decideReachB_needs_complete",
+          "verdict_unreachable_needs_complete",
+          "closed_bounds_reach",
+          "not_closed_of_unbounded",
+          "verdict_ne_unreachable_of_unbounded",
+          "boolLetters_complete",
+          "reach_replicate",
+          "growRules_unbounded",
+          "long_start_grow_verdict",
+          "long_start_shrink_verdict",
+          "reachSet_subset_needs_bound",
+          "not_closed_needs_complete",
+          "replayE_cons",
+          "replay_admitDatum_replicate",
+          "genesis_unbounded_admission",
+          "stepE_data_mono",
+          "replayE_data_mono",
+          "replayE_append",
+          "replay_admitForm_replicate",
+          "replay_diag",
+          "canonicalHistory_length",
+          "canonicalRegime_replay",
+          "supply_step_exact",
+          "supply_step_needs_discharge_bound",
+          "supply_step_needs_births_cover",
+          "supply_growth",
+          "supply_growth_needs_births"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_word_rewriting_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_186_word_rewriting.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-187",
+      "code": "COMP-TURING-MACHINES-BY-REWRITING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Turing Machines by Word Rewriting: TM0 Step Simulation Both Ways, Halting as Irreducible Reach, Finite Rule List and the Right-Runner",
+      "statement": "In lean4/Computation/TuringRewriting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisCompTM.lean, with atlas/computation_complexity_pvnp/computation_proofs.md section 1.6 and the runner part of section 1.5; layer operational specification, no physical reading): for an own core TM0 model (tape alphabet Gamma with declared blank default, states Lambda, Machine = Lambda -> Gamma -> Option (Lambda x Stmt) with Stmt = write b | moveLeft | moveRight, configurations with a state, a head symbol and left and right cell lists nearest first, a move past the end of a list reading a blank) and the blank convention CfgEq (same state and head, each half equal up to trailing blanks, l ++ b^n = l' ++ b^m), BlankEq is an equivalence generated by padding, the least equivalence relating l and l ++ b^n (blankEq_pad, blankEq_least, blankEq_equivalence, cfgEq_equivalence); the machine step respects CfgEq (step_congr, step_congr_none) and halting is invariant under it (halts_congr). Over the marks Gamma + Lambda + {lend, rend} the configuration word is lend left^rev q a right rend (cfgWord); every configuration has a word (rep_exists), a word represents at most one configuration up to CfgEq (rep_unique) and the unpadded word determines the list configuration (cfgWord_injective), and the represented set is a whole CfgEq class (rep_congr). The rules (Rules) are q a -> q' b for write, q a c -> a q' c and q a rend -> a q' blank rend for move right, c q a -> q' c a and lend q a -> lend q' blank a for move left; a machine step is one rewrite step from every representing word (word_step_fwd, step_fwd), every rewrite step from a representing word is the machine step and lands on a word representing the next configuration (word_step_bwd, step_bwd), the rewriting is deterministic on configuration words (word_step_deterministic), and a represented word is irreducible iff the machine has no transition (irreducible_iff_halted); the same for the closures (reaches_fwd, reach_bwd), and the machine halts from c iff some word reachable from a word representing c is irreducible (halts_iff). For explicit lists gs, qs covering Gamma and Lambda, the finite rule list ruleList is equivalent to Rules as inRules and for reach (mem_ruleList_sound without hypotheses, mem_ruleList_complete, inRules_ruleList_iff, reach_ruleList_iff), and the mark list has length |gs| + |qs| + 2, contains every mark and is duplicate-free when gs and qs are (allMarks_length, mem_allMarks, allMarks_nodup). The right-runner (one state over Bool, always move right) reaches from the blank tape a word of length n + 4 for every n (runner_reach, runnerWord_length, runner_unbounded), so no length bound L holds on its reach set, also for its finite rule list (runner_not_reachBounded, runner_ruleList_not_reachBounded), and it never halts (runner_never_halts); positive control: writeOne halts from the blank tape and reaches an irreducible word (writeOne_halts, writeOne_irreducible). Countermodels: halts_iff needs the representation hypothesis (halts_iff_needs_rep: the empty word is irreducible for the runner, which never halts), so does step_bwd (step_bwd_needs_rep), completeness of the rule list needs the symbol cover and the state cover (ruleList_needs_cover, ruleList_needs_state_cover), and rep_unique cannot conclude equality: one word represents the list configurations with left [] and [blank] (rep_unique_not_eq). Differences from the source: Mathlib Turing.TM0, Tape and ListBlank are replaced by the own list model with the relation CfgEq in place of the quotient tape, so rep_unique concludes CfgEq rather than equality; Fintype.card in card_sym is replaced by explicit enumerations; the legacy runner_not_closed and runner_unboundedSupply (stated with the bounded-search Closed and UnboundedSupply) are restated as the local ReachBounded, which a closed bounded reach set implies. Admissions: Lean core host, the declared machine model and blank, the blank convention CfgEq, the word encoding with two end markers, explicit enumerations. No minimum is claimed; the mark count is an exact count of the declared mark type. OPEN/OWED: the link of ReachBounded to the bounded verdict of the word-rewriting slice, a fixed interpreter machine in the rewriting model (O05), the TM0 step-count cost model (O04).",
+      "research_map_refs": [
+        "N02",
+        "N33"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/TuringRewriting.lean",
+        "lean_module": "Computation.TuringRewriting",
+        "receipt_json": "docs/computation_turing_rewriting_verification.json",
+        "lean_theorems": [
+          "BlankEq.rfl_of",
+          "BlankEq.symm_of",
+          "BlankEq.trans_of",
+          "BlankEq.cons",
+          "BlankEq.headD_tail",
+          "CfgEq.rfl_of",
+          "CfgEq.symm_of",
+          "CfgEq.trans_of",
+          "blankEq_equivalence",
+          "cfgEq_equivalence",
+          "blankEq_pad",
+          "blankEq_least",
+          "step_congr",
+          "step_congr_none",
+          "reaches_congr",
+          "halts_congr",
+          "noSt_map_sym",
+          "noSt_prefix",
+          "noSt_suffix",
+          "split_st",
+          "cfgWord_eq",
+          "map_sym_inj",
+          "cfgWord_injective",
+          "rep_exists",
+          "rep_unique",
+          "rep_congr",
+          "word_step_fwd",
+          "snoc_inj",
+          "prefix_snoc",
+          "word_step_bwd",
+          "word_step_deterministic",
+          "step_fwd",
+          "step_bwd",
+          "irreducible_iff_halted",
+          "reaches_fwd",
+          "reach_bwd",
+          "halts_iff",
+          "allMarks_length",
+          "mem_allMarks",
+          "nodup_map_of_inj",
+          "allMarks_nodup",
+          "mem_ruleList_sound",
+          "mem_ruleList_complete",
+          "inRules_ruleList_iff",
+          "step_mono",
+          "reach_mono",
+          "reach_ruleList_iff",
+          "runnerWord_length",
+          "runner_cfg_step",
+          "runner_step",
+          "runner_reach",
+          "runner_unbounded",
+          "runner_not_reachBounded",
+          "runner_ruleList_not_reachBounded",
+          "runner_never_halts",
+          "writeOne_halts",
+          "writeOne_irreducible",
+          "halts_iff_needs_rep",
+          "step_bwd_needs_rep",
+          "ruleList_needs_cover",
+          "ruleList_needs_state_cover",
+          "rep_unique_not_eq"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_turing_rewriting_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_187_turing_rewriting.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-188",
+      "code": "COMP-DIAGONAL-HALTING-OBSTRUCTION",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge",
+      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/DiagonalHalting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisCompUniv.lean, lean4/AuthIncompleteness/GlobalLift.lean and lean4/AuthIncompleteness/MathlibBridge.lean, atlas computation_proofs.md sections 1.7, 1.8, 3.1; layer structural obstruction, conditional, no concrete machine model): for a declared program system (codes, inputs, a halting predicate halts : Code -> Input -> Prop, a coding quote of codes as inputs) and a declared class of allowed Bool deciders, the diagonal premise is Realises (every allowed predicate g on codes is a row c |-> halts e (quote c) of some code e, rows as in DER-108). Headlines: under Realises and closure of the class under the flipped diagonal diagFlip not of allowed pair deciders, no allowed pair decider is correct even only on quoted codes (QuotedDecides), and only this two-argument form is derived from the imported diagFlip_ne_row of DER-108 (pair_halting_no_allowed_decider); the self form uses its own two-line diagonal: under Realises and closure under negation no allowed decider decides self-halting halts e (quote e) (self_halting_no_allowed_decider). Each premise is needed: a one-code always-halting system with the full class meets both closures, fails Realises and has deciders of both forms (unit_full_countermodel, unit_full_not_realises, unit_system_decided, unit_system_pair_decided; unit_system_not_realises for a one-element class); a system halting exactly on input true with classes {id} and {fun _ c => c} meets Realises, fails negation closure and diagonal closure, and has allowed deciders of both forms (row_system_self_countermodel, row_system_pair_countermodel, built from row_system_realises, row_system_not_neg_closed, row_system_not_diag_closed, row_system_decided, row_system_pair_decided). Nonvacuity and class-relativity: a two-code system meets Realises and negation closure for the constant deciders, so no constant decider decides its self-halting, while fun e => !e outside the class does (bool_system_realises, bool_system_neg_closed, bool_system_no_const_decider, bool_system_decided_outside_class). The intermediate PointwiseDiagonal (every allowed d has a code e with self-halting iff d e = false) is pointwise the statement that d does not decide self-halting and is classically equivalent to the conclusion; it is a lemma (pointwise_diagonal_of_realises, no_decider_of_pointwise_diagonal), not an admission. Class-relative transport (AUTHF, restated): if h x <-> valid (m x) and allowed validity deciders precompose with m into the allowed source class, no allowed source decider gives no allowed validity decider (total_decider_pullback, no_decider_transport); closure is needed (transport_needs_closure_fixture) and the iff is needed (transport_needs_iff_fixture); transport along e |-> (e, quote e) gives two-argument halting (pair_halting_no_allowed_decider_of_self). Rewriting bridge: NFReach R w is some irreducible word (Computation.Rewriting Irreducible) Reach-able from w; nfReach_no_allowed_decider is the transport theorem applied with valid := NFReach R and m := s and uses nothing specific about Reach or Irreducible beyond the simulation iff hp x <-> NFReach R (s x) (the C05 simulation shape, a hypothesis); it holds verbatim for any predicate on words. Under the owed admission fixed_interpreter_in_rewriting_model (Realises, negation closure, the simulation iff SelfHalts e <-> NFReach R (s e), and closure of the word class under the start map; it states no undecidability) NFReach R has no allowed decider (nfReach_undecidable_of_fixed_interpreter). Fixtures: no rules makes NFReach decided by the constant true (empty_rules_nfReach_decided); a toy instance with one looping rule over Unit marks meets the owed admission for constant deciders while fun w => w.isEmpty decides NFReach (bool_fixed_interpreter_fixture, loop_nfReach_iff, loop_rules_nfReach_decided_outside_class). The start-map and simulation parts of the owed admission are each needed for its conclusion (o05_start_closure_needed: full word class, start-map closure fails, isEmpty decides; o05_sim_needed: no rules, the simulation iff fails, the constant true decides). The composition with C05 (its halts_iff supplies the simulation part for Rules M) is not stated in this module, which does not import C05, and is left to integration; NFReach, the bridge and the transport are universe-polymorphic in the mark and carrier types, ProgramSystem has Code and Input in Type. Differences from the source: the legacy fixes Mathlib's Computable class and Nat.Partrec.Code, fixes an input n and varies the code, and discharges the diagonal by the imported ComputablePred.halting_problem; here system and class are abstract, the self form uses self-application on quote e, and the diagonal content is the explicit premise Realises plus a closure; the legacy computable_closed_under_computable_reduction is not carried (closure is the hypothesis hclos); the legacy TM0 simulation iff is a hypothesis; the finite-marks statements, the TM2 output form and halting_transport_instance are not carried. Relation to DER-17: diagonal_non_exhaustion is the evaluator form of the same diagonal, cited and not imported. No minimum or lower bound is claimed. Admissions: Lean core host, Realises with negation or diagonal closure, closure of the word class under the start map. OPEN/OWED: fixed_interpreter_in_rewriting_model (O05), a program system over the rewriting model meeting these premises and the simulation iff, which TFQM obtains from Mathlib's Partrec and the TM2 to TM1 to TM0 compilers.",
+      "research_map_refs": [
+        "N16",
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "fixed_interpreter_in_rewriting_model"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/DiagonalHalting.lean",
+        "lean_module": "Computation.DiagonalHalting",
+        "receipt_json": "docs/computation_diagonal_halting_verification.json",
+        "lean_theorems": [
+          "pair_halting_no_allowed_decider",
+          "pointwise_diagonal_of_realises",
+          "no_decider_of_pointwise_diagonal",
+          "self_halting_no_allowed_decider",
+          "unit_system_decided",
+          "unit_system_pair_decided",
+          "unit_system_not_realises",
+          "unit_full_not_realises",
+          "unit_full_countermodel",
+          "row_system_realises",
+          "row_system_not_neg_closed",
+          "row_system_decided",
+          "row_system_not_diag_closed",
+          "row_system_pair_decided",
+          "row_system_self_countermodel",
+          "row_system_pair_countermodel",
+          "bool_system_realises",
+          "bool_system_neg_closed",
+          "bool_system_no_const_decider",
+          "bool_system_decided_outside_class",
+          "total_decider_pullback",
+          "no_decider_transport",
+          "transport_needs_closure_fixture",
+          "transport_needs_iff_fixture",
+          "pair_halting_no_allowed_decider_of_self",
+          "nfReach_no_allowed_decider",
+          "nfReach_undecidable_of_fixed_interpreter",
+          "empty_rules_nfReach_decided",
+          "loop_nonempty_reducible",
+          "loop_reach_nonempty",
+          "loop_nfReach_iff",
+          "bool_fixed_interpreter_fixture",
+          "loop_rules_nfReach_decided_outside_class",
+          "o05_start_closure_needed",
+          "o05_sim_needed"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_diagonal_halting_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_188_diagonal_halting.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-189",
+      "code": "COMP-AUTHORIZATION-BOUNDARY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Authorization Boundary: Report Factorization, Closed Two-Sided Verdicts and Finite Extensions",
+      "statement": "In lean4/Computation/AuthorizationBoundary.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/AuthIncompleteness/Core.lean, Terminal.lean, Externality.lean, PDModels.lean, PDBridge.lean, and atlas computation_complexity_pvnp/computation_proofs.md sections 3.0, 3.2, 3.3 items 1 and 2, 3.4 item 2; layer structural obstruction with finite fixtures, no physical, organizational or LLM reading): a decision reading only a report is totally correct only if validity is constant on report fibers (total_authorization_requires_adequacy), so one fiber with two validity values blocks every report-only decision (split_fiber_blocks_total_authorization), while the identity report decides every validity (identity_report_decides, by definition); the one-bit packet with the receipt into Unit is blocked (self_receipt_blocks_authorization) and the complete receipt decides (complete_receipt_decides_toy_contract, by definition, since the receipt is the validity bit). For a terminalizer into authorized, rejected, unresolved, the acceptance bit (true exactly at authorized, acceptance_bit_true_iff) decides validity iff the terminalizer is acceptance-sound and acceptance-complete (acceptance_bit_decides_iff); a rejection-sound closed terminalizer is acceptance-complete (closed_two_sided_terminalization_is_acceptance_complete); hence under the supplied premise NoTotalDecider allowed valid and allowed (acceptanceBit t), t is not both sound and complete (no_total_decider_blocks_sound_complete_authorization) and not acceptance-sound, rejection-sound and closed (no_total_decider_blocks_closed_two_sided_terminalization); each of the five hypotheses is needed, by countermodels on Bool with the class of all deciders, the empty class, or the class holding only the bit of a constant terminalizer (closed_two_sided_needs_no_decider, _allowed_bit, _acceptance_sound, _rejection_sound, _closed), and likewise each of the four hypotheses of the sound-and-complete theorem (sound_complete_needs_no_decider, _allowed_bit, _acceptance_sound, _acceptance_complete) and each of the two of the acceptance-completeness theorem, by reject-all and leave-all-unresolved (acceptance_complete_needs_rejection_sound, _closed); on Bool with validity the bit, true to authorized and false to rejected has all four properties (finite_closed_terminalizer_remains_possible). By definition, report-only authorization of a presentation does not depend on its site labels, because CanAuthorize does not read the site fields (can_authorize_site_independent, Iff.rfl); hence, again by definition as far as the sites go, all four corners hold: same site and complete report authorizes, distinct sites and collapsed report does not, distinct sites and complete report authorizes, same site and collapsed report does not (physical_separation_neither_needed_nor_sufficient_for_toy_authorization, site_relation_irrelevant_all_corners); the only content is the report adequacy of the complete report and the split fiber of the collapsed one. Over the Bool primitive the identity and rejecting extensions differ in validity and terminal value at the same point (primitive_interface_has_distinct_authorization_extensions, extensions_differ; fixture evaluation: the extensions read only the carrier type of the primitive, not mark or zero, so this is not a fact about difference structure). Over the zero-equivalence kernel of DER-05 a decision reading only the residual class exists iff validity is constant on ZeroRel classes (pd_quotient_decision_exists_iff; its if direction holds by definition via Quotient.lift), and the collapse kernel on Bool blocks it (collapse_pd_blocks_report_only_authorization). Differences from the source: Decides and NoTotalDecider restated locally (the transport theorems of GlobalLift.lean are C06); PDBridge carried over OmegaCodex.ZeroEquivalence.Kernel instead of its TFQM import Core (lean4/Core.lean, present at the pin and core-only; ProjectionFiber.J011 is defined in PDBridge.lean itself), whose PrimitiveDifference has the same five fields, so the carried statements and the legacy ones are definitionally interchangeable; the converse of the acceptance-bit theorem, the identity-report theorem, site independence with the two missing corners, the eleven necessity countermodels, extensions_differ and the quotient iff are new; fixture evaluations are kept and marked. Admissions: Lean core host, Bool verdicts, the decision class and the no-decider premise as supplied inputs (no Rice or halting theorem), the declared fixtures, ZeroEquivalence.Kernel. No minimum is claimed.",
+      "research_map_refs": [
+        "N28",
+        "N29",
+        "N11"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/AuthorizationBoundary.lean",
+        "lean_module": "Computation.AuthorizationBoundary",
+        "receipt_json": "docs/computation_authorization_boundary_verification.json",
+        "lean_theorems": [
+          "total_authorization_requires_adequacy",
+          "split_fiber_blocks_total_authorization",
+          "identity_report_decides",
+          "self_receipt_splits_validity",
+          "self_receipt_blocks_authorization",
+          "complete_receipt_decides_toy_contract",
+          "acceptance_bit_true_iff",
+          "acceptance_bit_decides_of_sound_complete",
+          "sound_complete_of_acceptance_bit_decides",
+          "acceptance_bit_decides_iff",
+          "no_total_decider_blocks_sound_complete_authorization",
+          "closed_two_sided_terminalization_is_acceptance_complete",
+          "no_total_decider_blocks_closed_two_sided_terminalization",
+          "bool_terminalization_acceptance_sound",
+          "bool_terminalization_acceptance_complete",
+          "bool_terminalization_rejection_sound",
+          "bool_terminalization_closed",
+          "finite_closed_terminalizer_remains_possible",
+          "decides_bool_validity_at_false",
+          "decides_bool_validity_at_true",
+          "closed_two_sided_needs_no_decider",
+          "closed_two_sided_needs_allowed_bit",
+          "closed_two_sided_needs_acceptance_sound",
+          "closed_two_sided_needs_rejection_sound",
+          "closed_two_sided_needs_closed",
+          "sound_complete_needs_no_decider",
+          "sound_complete_needs_allowed_bit",
+          "sound_complete_needs_acceptance_sound",
+          "sound_complete_needs_acceptance_complete",
+          "acceptance_complete_needs_rejection_sound",
+          "acceptance_complete_needs_closed",
+          "can_authorize_requires_adequacy",
+          "can_authorize_site_independent",
+          "coLocatedComplete_same_site",
+          "coLocatedComplete_can_authorize",
+          "separatedCollapsed_distinct_sites",
+          "separatedCollapsed_split_fiber",
+          "separatedCollapsed_cannot_authorize",
+          "physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+          "site_relation_irrelevant_all_corners",
+          "boolPrimitive_has_two_marks",
+          "boolPrimitive_marks_the_pair",
+          "same_primitive_extensions_split_validity",
+          "same_primitive_extensions_split_policy",
+          "extensions_differ",
+          "primitive_interface_has_distinct_authorization_extensions",
+          "pd_quotient_total_decision_requires_zeroRel_constancy",
+          "pd_quotient_split_blocks_report_only_authorization",
+          "pd_quotient_decision_if_zeroRel_constant",
+          "pd_quotient_decision_exists_iff",
+          "collapse_pd_zeroRel_splits_validity",
+          "collapse_pd_blocks_report_only_authorization"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_authorization_boundary_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_189_authorization_boundary.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-190",
+      "code": "COMP-AUTHORIZATION-MACHINES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding",
+      "statement": "In lean4/Computation/AuthorizationMachines.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/AuthIncompleteness/DirectTM.lean, TokenCode.lean, TapeControl.lean, TapeTransition.lean, Replay.lean, and atlas computation_complexity_pvnp/computation_proofs.md sections 3.3 items 3 and 4, 3.4 items 1, 3 and 4, 3.5; layer operational specification with finite structural obstructions; no Turing completeness, no fixed interpreter, no halting, Rice or P versus NP statement): for a direct machine with a halt state, a left-biased finite rule list and a total tape Int -> {blank, marked}, one step returns halted iff the configuration state is the halt state (step_halted_iff_declared_halt), and then the fuel-bounded evaluator returns halted at every fuel (execute_halted_of_declared_halt); fixtures write a mark, get stuck with no rule, and exhaust fuel; a halted result gets true from acceptHalted and false from leaveAllOpen (syntactic_halt_does_not_select_direct_machine_policy). With a machine encoded as its halt-state token followed by one five-token frame per rule, decoding inverts encoding on symbols, moves, rule lists and machines (decodeRules_encodeRules, decodeMachine_encodeMachine), so the encoder is injective and has length 5 * rules + 1 (encodeMachine_injective, encodeMachine_length), and the decoder rejects [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3] (four fixture evaluations). In the tape-control model the control-only report and the always-unread report each take one value on two halting presentations that the content contract separates, so neither decides it (same_halt_control_blocks_control_only_decider, unread_report_blocks_content_decider), while the reading observer does on halting presentations (read_report_decides_content_on_halt); the same read token gets opposite verdicts from two adapters and halt gets opposite values from two policies (fixture evaluations). On the four-configuration table every successor is accepted by the clean-terminal contract, so it is preserved (transition_preserves_clean_terminal_contract), the marked-cell contract is not (transition_does_not_preserve_marked_cell_contract, running marked to running blank), the identity report is adequate for it and the control report is not since halted blank and halted marked both report stay (full_configuration_report_adequate_for_marked_cell_contract, control_report_not_adequate_for_marked_cell_contract, shared_stay_control_blocks_control_only_contract_decider). In the finite replay model a replayed status implies the observed submission equals the bound one (replayed_status_requires_bound_submission), a receipt issued for a submission replays it for every root (issued_receipt_replays_own_submission), verification ignores the self-pass field for every root and submission (verify_ignores_selfPass), substitution fixtures are binding-rejected, and a verified result gets authorized or open from the two policies (terminal_policy_is_not_selected_by_verification). Replay equality is structural, not a digest. Differences from the source: simp replaced by case analysis, rfl or noConfusion, except four simp only calls; full_configuration_report_admits_marked_cell_decider is changed to read through the report (the legacy statement did not mention it) and holds by definition, the report being the identity; blank_symbol_is_not_option_absence is carried but is Option constructor disjointness with no model content; encodeMachine_injective, encodeMachine_length, read_report_decides_content_on_halt, verify_ignores_selfPass and issued_receipt_replays_own_submission are new; fixture evaluations kept and marked. Admissions: Lean core host, Nat tokens, Int heads, total tapes, left-biased lookup, the fuel bound, the declared fixtures. No minimum is claimed.",
+      "research_map_refs": [
+        "N08",
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/AuthorizationMachines.lean",
+        "lean_module": "Computation.AuthorizationMachines",
+        "receipt_json": "docs/computation_authorization_machines_verification.json",
+        "lean_theorems": [
+          "blank_symbol_is_not_option_absence",
+          "step_halted_iff_declared_halt",
+          "execute_halted_of_declared_halt",
+          "write_and_halt_transition_writes_mark",
+          "write_and_halt_transition_reaches_declared_halt",
+          "empty_rule_fixture_is_stuck",
+          "looping_fixture_exhausts_bounded_fuel",
+          "write_and_halt_executes_to_syntactic_halt",
+          "syntactic_halt_does_not_select_direct_machine_policy",
+          "decodeTapeSymbol_encodeTapeSymbol",
+          "decodeMove_encodeMove",
+          "decodeRules_encodeRules",
+          "decodeMachine_encodeMachine",
+          "encodeMachine_injective",
+          "encodeRules_length",
+          "encodeMachine_length",
+          "empty_machine_code_is_rejected",
+          "truncated_rule_code_is_rejected",
+          "invalid_symbol_tag_is_rejected",
+          "invalid_move_tag_is_rejected",
+          "blank_is_a_declared_tape_cell",
+          "halting_presentations_share_control_report",
+          "read_is_syntactic_selection",
+          "unread_report_forgets_scanned_cell",
+          "same_read_token_allows_distinct_semantic_adapters",
+          "shared_halt_control_splits_content_contract",
+          "syntactic_halt_does_not_select_terminal_policy",
+          "same_halt_control_blocks_control_only_decider",
+          "unread_report_blocks_content_decider",
+          "read_report_decides_content_on_halt",
+          "transition_exposes_advance_stay_and_halt",
+          "transition_output_satisfies_clean_terminal_contract",
+          "transition_preserves_clean_terminal_contract",
+          "marked_contract_countertrace",
+          "transition_does_not_preserve_marked_cell_contract",
+          "shared_stay_control_splits_marked_cell_contract",
+          "shared_stay_control_blocks_control_only_contract_decider",
+          "full_configuration_report_adequate_for_marked_cell_contract",
+          "full_configuration_report_admits_marked_cell_decider",
+          "control_report_not_adequate_for_marked_cell_contract",
+          "trusted_checker_matches_true_contract",
+          "self_pass_cannot_authorize_invalid_content",
+          "checker_substitution_is_binding_rejected",
+          "contract_version_substitution_is_binding_rejected",
+          "schema_version_substitution_is_binding_rejected",
+          "issued_receipt_replays_exact_submission",
+          "replay_rejects_payload_substitution",
+          "replayed_status_requires_bound_submission",
+          "terminal_policy_is_not_selected_by_verification",
+          "verify_ignores_selfPass",
+          "issued_receipt_replays_own_submission"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_authorization_machines_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_190_authorization_machines.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-191",
+      "code": "COMP-P-NP-OVER-DECLARED-COST-MODEL",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates",
+      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/PolyTimeClasses.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/natural_sections/lean/NaturalSections/Budgets.lean and of the prose of atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md sections 2-4 and p_vs_np_and_eth_from_genesis.md Propositions 2.1 and 6.1, which have no Lean; builds on the shared base Computation.Rewriting (TFQM@fdf9bbd6 Step, Reach, inRules); layer operational specification, no physical reading): the budgets f with f n <= c (n+1)^k for some c, k (PolyBounded) are closed under sum, pointwise product and composition (polyBounded_add, polyBounded_mul, polyBounded_comp; composition needs no monotonicity, composing pointwise bounds does: comp_bound_of_mono, countermodel comp_bound_needs_mono), and 2^n is not polynomially bounded (two_pow_not_polyBounded; growth comparison against all c (n+1)^k, measure the pointwise value, not a lower bound for any task); the 19L57G1 results are carried: Gen Linear is polynomially bounded and reaches every (n+1)^k, PolyBounded is exactly the domination closure of Gen Linear (polyBounded_iff_dominated), the parity budget is polynomially bounded but outside Gen Linear (polyBounded_without_gen_linear); generators_decide_the_class is a summary conjunction whose middle conjunct holds by definition. Over a declared cost model (CostModel: programs, a total run giving an output word and a step count on List Bool, the laws comp_out, comp_cost (additive with linear overhead kappa) and size_law) P is the languages decided (output [true]) within c (|w|+1)^k steps and NP, for a pairing function, the languages with x in L iff some y with |y| <= c (|x|+1)^k has V (pair x y) for a P-verifier V. The pairing laws are split so each theorem takes only what it uses: PairLen (pair_len) for verifier_poly_in_x, Projection (proj_out, proj_poly) for p_sub_np, PairTransport (pmap_out, pmap_poly, guard_out, guard_poly) for np_preimage and np_transport. Polynomial time gives polynomial output size (polyProg_size), composition stays polynomial (comp_poly), P and NP are closed under preimages along polynomial programs (inP_preimage, np_preimage), P is contained in NP (p_sub_np), the verifier time is polynomial in |x| on admissible witnesses (verifier_poly_in_x), and for polynomial programs f, g with g after f the identity, membership of L in P (respectively NP) is equivalent to membership of L' = L after g (p_transport, np_transport; atlas Prop 6.1, one round trip, size bounds derived). The round trip is needed: transport_needs_round_trip (P, in minModel) and np_transport_needs_round_trip (NP, in synModel, whose diagonal language synDiag is outside NP: synDiag_not_NP); the polynomiality hypotheses hf, hg are not shown to be needed, since in minModel and synModel every program is polynomial (synModel_all_poly) and in fnModel every decidable language is in P (fnModel_all_in_P). The projection law is needed for P in NP (p_sub_np_needs_projection). PEqualsNP M pair is NP subset P within the declared model; it is model-relative and holds in the degenerate fnModel (fnModel_PEqualsNP), so it is not the Clay question; the Turing-machine question needs the owed instance tm_cost_model_laws (O04) and is open, and no theorem here bears on it. The Turing machine instance of the laws is OWED (tm_cost_model_laws); since run is total, that instance must use clocked or halting programs. For an abstract step system with successor lists of length at most b, an accepting run of length at most t exists iff some choice sequence in Fin b of length at most t, replayed deterministically, accepts (choice_replay_iff_branching_reach: choice replay only, with no time bound for the replay, no bit size of the choice sequence and no link to NP or CostModel); the branching bound is needed (branching_bound_needed). For a finite rule list RL, a certificate of (position, rule index) steps is checked by a Bool checker that accepts iff its replay goes from a to b (check_iff); the certificate-check part of atlas Prop 2.1, with NP membership not stated: a certificate of length at most t is accepted iff a reaches b in at most t steps (cert_iff_reachLe), the complete certificate has positions at most |a| + t c and indices below |RL| (replay_complete_small, a numeric bound on entries), every intermediate word has length at most |a| + t c when c bounds the right sides (intermediate_length, reachLe_length; needed: length_bound_needs_rhs_bound), and the checker work in the declared measure checkWork (task: check a certificate of at most t steps; measure: per step a scan of the current word, the rule sides and the rule-list walk, plus one final comparison; upper bound) is at most t (|a| + t c + K) + |a| + t c + |b| + 1 with K = L + c + |RL| + 1 (checkWork_bound) and at most (L + 3c + |RL| + 3)(|a| + |b| + t + 1)^2 (checkWork_poly). Differences from the sources: PolyBounded is written with c before k; the NP witness bound is an explicit polynomial so that a guard law is computable; Prop 6.1 uses only g after f the identity; the atlas certificate lists intermediate words, here they are recomputed by replay; Cook-Levin and NP-completeness (Prop 2.2) are not stated.",
+      "research_map_refs": [
+        "N01",
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "tm_cost_model_laws"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/PolyTimeClasses.lean",
+        "lean_module": "Computation.PolyTimeClasses",
+        "receipt_json": "docs/computation_poly_time_classes_verification.json",
+        "lean_theorems": [
+          "powBound_mono",
+          "polyBounded_powBound",
+          "polyBounded_const",
+          "polyBounded_id",
+          "polyBounded_of_le",
+          "polyBounded_add",
+          "polyBounded_mul",
+          "polyBounded_comp",
+          "comp_bound_of_mono",
+          "comp_bound_needs_mono",
+          "linear_polyBounded",
+          "gen_linear_polyBounded",
+          "gen_congr",
+          "pow_in_gen_linear",
+          "sq_le_two_pow",
+          "self_lt_two_pow",
+          "two_pow_escapes",
+          "two_pow_not_polyBounded",
+          "generators_decide_the_class",
+          "polyBounded_iff_dominated",
+          "linear_mono",
+          "gen_linear_mono",
+          "polyBounded_without_gen_linear",
+          "out_comp",
+          "polyProg_size",
+          "comp_poly",
+          "inP_congr",
+          "inP_preimage",
+          "p_transport",
+          "np_congr",
+          "np_preimage",
+          "np_transport",
+          "p_sub_np",
+          "verifier_poly_in_x",
+          "dbl_length",
+          "dec_tpair",
+          "dec_length",
+          "fnModel_all_in_P",
+          "mem_allWords",
+          "len_allWords",
+          "fnModel_PEqualsNP",
+          "MProg.eval_size",
+          "minModel_out_shape",
+          "minModel_not_inP",
+          "minModel_const_poly",
+          "minModel_id_poly",
+          "transport_needs_round_trip",
+          "p_sub_np_needs_projection",
+          "SProg.out_le_steps",
+          "synModel_all_poly",
+          "encNat_app",
+          "encWord_app",
+          "SProg.enc_app",
+          "synDiag_not_NP",
+          "np_transport_needs_round_trip",
+          "mem_of_getElem_some",
+          "getElem_some_of_mem",
+          "NReachLe.mono",
+          "replayN_sound",
+          "replayN_complete",
+          "choice_replay_iff_branching_reach",
+          "branching_bound_needed",
+          "ReachLe.mono",
+          "ReachLe.toReach",
+          "ReachLe.tail",
+          "reach_iff_exists_reachLe",
+          "check_iff",
+          "applyAt_step",
+          "applyAt_of_step",
+          "replay_sound",
+          "replay_complete",
+          "cert_iff_reachLe",
+          "step_length",
+          "reachLe_length",
+          "intermediate_length",
+          "length_bound_needs_rhs_bound",
+          "replay_complete_small",
+          "stepWork_le",
+          "replayWork_le",
+          "checkWork_bound",
+          "checkWork_poly"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_poly_time_classes_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_191_poly_time_classes.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-192",
+      "code": "COMP-TAGS-COLOURINGS-MAX-CUT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Tags Are 2^b-Colourings, the Apex Step, One-Bit Tags by Gauge Check, and Frustration Equals |E| Minus Max Cut",
+      "statement": "In lean4/Computation/TagColouring.lean (core-only reconstruction of OmegaCodex@416cd75994001b7f4e0c30de1b728c6dbdd88215:atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md Sec 3 Prop 3.1 and Sec 4.2 Prop 4.3 (Prop 4.2, switching normal form and class count, cited and not carried), and atlas/computation_complexity_pvnp/checks/complexity_checks.py check_tags, check_frustration_maxcut; TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d has no copy and no Lean; layer formal distinction and structural obstruction, no complexity or running-time claim): on n vertices (Nat below n) with an edge list (loops and repeated edges allowed; vertices at or above n carry no palette bound in either notion), a b-bit tag t (bit lists of length b on every v < n, unequal on every edge) exists iff a proper 2^b-colouring exists, with explicit maps tagAsColour (little-endian value below n, 2^b plus a bijective base-2 code above) and colourAsTag (the b low bits below n, a false-run of length b+1+c v above), no hypothesis (tag_iff_colourable, tagAsColour_proper, colourAsTag_tag); adding one apex vertex n adjacent to every v < n (n new edges, apex_length) turns k-colourability on n vertices into (k+1)-colourability on n+1 vertices, both directions, no hypothesis (apex_forward, apex_reverse, apex_iff). One-bit tags: the exhaustive procedure twoColB over the explicit list allAssign n of all 2^n bit lists is correct both ways when every endpoint is below n (twoColB_iff, oneBit_decide); through DER-155, with negSign the all-negative signing, 2-colourability is a Z/2 gauge (colourable_two_iff_gauge), and under DER-155's RootPaths the one-pass check gaugeCheckB of the candidate parity (path v) decides one-bit tags both ways (oneBit_check_iff); root paths are constructed for every edge list by an edge-by-edge class merge (forestRP, mergeRP_inv, forestRP_rootPaths, rootPaths_exist), so with all endpoints below n alone the check on the constructed paths decides one-bit tags (oneBit_forest_check) and a one-bit tag exists iff every closed walk of the all-negative signing is even (oneBit_iff_even_closed). Frustration: s is a gauge iff no edge is negative after switching at s (gauge_iff_negCount_zero); for every switching s, the number of negative edges of the all-negative signing after switching equals |E| minus the cut size of s (neg_add_cut, negCount_allNeg); over allAssign n, with frustration a foldr min and maxCut a foldr max, frustration n (negSign es) = |E| - maxCut n es (frustration_allNeg), the minimum is a lower bound and attained (frustration_le, frustration_attained), covers every switching when all endpoints are below n (frustration_le_all), and the maximum is an upper bound and attained (maxCut_ge, maxCut_attained) and bounds every switching when all endpoints are below n (maxCut_ge_all), so the identity holds with min and max over every s : Nat -> Bool; task fewest negative edges after switching, comparison class the 2^n switchings in allAssign n, cost the number of negative edges, unit weights, F2 coefficients. Decided fixtures: the triangle has no one-bit tag (tri_no_one_bit) and a two-bit tag (tri_two_bit), its all-negative signing is DER-155's triOdd with no gauge (tri_negSign, tri_no_gauge); the 4-cycle has a one-bit tag (c4_one_bit, c4_twoColB, c4_forest_check); triangle frustration 1 and max cut 2, K4 frustration 2 and max cut 4, 4-cycle frustration 0. Negative fixtures: on n = 0 the triangle is 2-colourable while twoColB is false and the all-negative triangle has no gauge (twoColB_needs_wf, gauge_link_needs_wf); with RootPaths-satisfying paths the n = 0 triangle has a one-bit tag but fails the check and has an odd closed walk (check_needs_wf); empty paths on one edge fail the check although a one-bit tag exists (check_needs_rootPaths); on n = 0 the enumeration misses the switching that clears the edge (0,1) (frustration_le_all_needs_wf) and the cut of (0,1) (maxCut_ge_all_needs_wf); on n = 0 the constructed forest check fails on the triangle although a one-bit tag exists (forest_check_needs_wf). Imported, not carried: NP-completeness of q-colouring for q >= 3 (hence 2-bit tags) and of MAX-CUT (karp_np_completeness, O03).",
+      "research_map_refs": [
+        "N07",
+        "N08",
+        "N27",
+        "RT-04"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/TagColouring.lean",
+        "lean_module": "Computation.TagColouring",
+        "receipt_json": "docs/computation_tag_colouring_verification.json",
+        "lean_theorems": [
+          "b2n_le",
+          "bits_length",
+          "val_lt",
+          "b2n_mod",
+          "val_bits",
+          "bits_val",
+          "val_inj",
+          "enc_inj",
+          "tagAsColour_proper",
+          "colourAsTag_tag",
+          "tag_iff_colourable",
+          "apex_length",
+          "apex_forward",
+          "apex_reverse",
+          "apex_iff",
+          "allAssign_length",
+          "mem_allAssign",
+          "tab_length",
+          "tab_getD",
+          "tab_mem",
+          "bne_b2n",
+          "two_vals",
+          "twoColB_sound",
+          "twoColB_complete",
+          "twoColB_iff",
+          "oneBit_decide",
+          "colourable_two_iff_gauge",
+          "gaugeCheckB_iff",
+          "oneBit_check_iff",
+          "onGraph_cons",
+          "mergeRP_inv",
+          "forestRP_inv",
+          "forestRP_rootPaths",
+          "rootPaths_exist",
+          "oneBit_forest_check",
+          "oneBit_iff_even_closed",
+          "gauge_iff_negCount_zero",
+          "cut_le",
+          "neg_add_cut",
+          "negCount_allNeg",
+          "foldr_min_sub",
+          "frustration_allNeg",
+          "foldr_min_le",
+          "foldr_min_attained",
+          "foldr_max_ge",
+          "foldr_max_attained",
+          "allAssign_ne",
+          "negCount_le",
+          "frustration_le",
+          "frustration_attained",
+          "maxCut_ge",
+          "maxCut_attained",
+          "negCount_congr",
+          "cutSize_congr",
+          "maxCut_ge_all",
+          "frustration_le_all",
+          "tri_twoColB",
+          "tri_no_one_bit",
+          "tri_two_bit",
+          "tri_negSign",
+          "tri_no_gauge",
+          "c4_twoColB",
+          "c4_one_bit",
+          "tri_frustration",
+          "tri_maxCut",
+          "k4_frustration",
+          "k4_maxCut",
+          "c4_frustration",
+          "tri_colourable_zero",
+          "twoColB_needs_wf",
+          "gauge_link_needs_wf",
+          "triPath_rootPaths",
+          "check_needs_wf",
+          "check_needs_rootPaths",
+          "forest_check_needs_wf",
+          "c4_forest_check",
+          "maxCut_ge_all_needs_wf",
+          "frustration_le_all_needs_wf"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_tag_colouring_mutations.py",
+          "scripts/check_complexity_small_instances.py",
+          "tests/test_complexity_small_instances.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_192_tag_colouring.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-193",
+      "code": "COMP-SIGNED-SUM-MODEL-COUNT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Signed Sums of F2 Polynomials Are Model Counts of a Parsimonious CNF",
+      "statement": "In lean4/Computation/SignedSumCount.lean (core-only reconstruction of omega_codex@416cd75:atlas/computation_complexity_pvnp/p_vs_np_and_eth_from_genesis.md Sec 5.3 Prop 5.1 and atlas/computation_complexity_pvnp/checks/complexity_checks.py sign_sum, cnf_for_zero_set, count_models, check_sign_sum_reduction; TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d holds no Lean or Python for this proposition; layer formal distinction, no complexity or physical reading): for an F2 polynomial p given as a list of m monomials (lists of variable indices) on n variables, the CNF cnf n p of the checks script over n + 2m variables (y_j forced to the j-th monomial product by not y_j or x_i and y_j or the negated x_i, z_0 = y_0 and z_j = z_{j-1} xor y_j by four width-3 clauses, the unit clause not z_{m-1}, no clause when m = 0) has every clause of width at most max (degree p + 1) 3, where degree p is the syntactic degree (the length of the longest monomial list, repeated indices counted), so at most 4 for syntactic degree at most 3 (cnf_width, cnf_width_four), every literal below n + 2m for well-formed p (cnf_vars), exactly sum_j (|mono_j| + 1) + (4m - 1) clauses for m >= 1 and none for m = 0 (cnf_length), hence at most 8m - 1 and so at most the note's 8m + 1 for syntactic degree at most 3 (cnf_length_le); for x of length n and parts ys, zs of length m, x ++ ys ++ zs satisfies cnf n p iff ys and zs are the forced values and p(x) = false (cnf_sat_iff, cnf_sat_iff_forced), so every model is determined by its x part and each x has exactly one satisfying extension when p(x) = false and none when p(x) = true (extensions_count); no explicit bijection between models and zeros is stated, what is carried is this determination plus equal counts; over the explicit enumeration allVecs, in which each vector of length k occurs exactly once (mem_allVecs, count_allVecs, length_allVecs), #models(cnf n p) = #{x : p x = false} (models_eq_zeros) and the signed sum S(p) = sum_x (-1)^{p x} in Int equals 2 #zeros - 2^n = 2 #models - 2^n (signedSum_eq_zeros, signedSum_eq_models). Fixtures (decided): the CNF of x0x1x2 equals the checks script's output literal for literal (x012_cnf), with 5 variables, 7 clauses, a width-4 clause, 7 models and S = 6 (x012_counts); x0x1x2 + x0x1 + x2 has 9 variables, 20 clauses, 3 models, S = -2 (mixed_counts); m = 0 (empty_poly); the empty monomial, value 1, is handled with no model and S = -2 (constant_monomial). Negative fixtures: an index >= n gives 2 models against 1 zero (needs_wellFormed), a satisfying assignment with a y part other than the forced one (needs_wellFormed_parsimony) and a literal beyond the declared variables (needs_wellFormed_vars); a longer x breaks parsimony (needs_length_x) and gives a zero with 2 satisfying extensions (needs_length_x_ext); a y or z part of the wrong length satisfies the CNF without being forced (needs_length_y, needs_length_z); an assignment longer than n + 2m satisfies the CNF without the forced form (needs_length_a); syntactic degree 4 gives a width-5 clause and 8 clauses for m = 1 (degree_four_exceeds). Differences from the source: the note's 8m + 1 is loose, the construction has at most 8m - 1, attained by x0x1x2, and the exact count is stated; the width is stated as max (degree + 1) 3 in general, with degree the syntactic degree, which is stricter than the polynomial degree on monomials with repeated indices; the note's bijection is carried as determination of each model by its x part plus equal counts; no constant-term hypothesis is needed; well-formedness of indices is an explicit hypothesis; the statements hold for all n, not only the 80 random instances of the checks. No minimum is claimed: the counts are upper bounds on the size of this one construction. Imported, cited only: degree-2 signed sums in polynomial time (Dickson; Ehrenfeucht-Karpinski 1990), #P-hardness of degree-3 signed sums and their Hadamard-CCZ amplitude reading (Dawson et al. 2005; Montanaro 2017). The reported ETH refutation and Conditional 5.2 are not used. The note's remark that a constant term only changes the sign is not carried. Admissions: Lean core host, chosen encoding (Nat indices, Nat x Bool literals, List Bool assignments read with default false, the checks script's variable layout), explicit enumeration allVecs, Int signed sum. OPEN/OWED: any counting algorithm and its cost, the imported hardness results.",
+      "research_map_refs": [
+        "N30",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/SignedSumCount.lean",
+        "lean_module": "Computation.SignedSumCount",
+        "receipt_json": "docs/computation_signed_sum_count_verification.json",
+        "lean_theorems": [
+          "cnfSat_append",
+          "monoClauses_eval",
+          "monoClauses_sat",
+          "yBlock_sat",
+          "xorClauses_sat",
+          "zBlock_sat",
+          "unitClause_sat",
+          "lookup_append_left",
+          "lookup_append_right",
+          "lookup_eq_getElem",
+          "ext_lookup",
+          "lookup_forcedY",
+          "lookup_forcedZ",
+          "length_forcedY",
+          "length_forcedZ",
+          "prefXor_zero",
+          "prefXor_succ",
+          "prefXor_last",
+          "all_congr_mem",
+          "zs_rec_iff",
+          "eval_eq_prefXor",
+          "cnf_sat_iff",
+          "cnf_sat_iff_forced",
+          "length_allVecs",
+          "mem_allVecs",
+          "count_allVecs",
+          "countP_allVecs_add",
+          "countP_eq_sum_indicator",
+          "sum_map_congr_mem",
+          "extensions_count",
+          "models_eq_zeros",
+          "signed_sum_list",
+          "signedSum_eq_zeros",
+          "signedSum_eq_models",
+          "length_le_degree",
+          "monoClauses_mem",
+          "yBlock_mem",
+          "xorClauses_shape",
+          "cnf_width",
+          "cnf_width_four",
+          "cnf_vars",
+          "length_yBlock",
+          "length_zBlock_aux",
+          "cnf_length",
+          "sum_le_four",
+          "cnf_length_le",
+          "x012_cnf",
+          "x012_counts",
+          "mixed_counts",
+          "empty_poly",
+          "constant_monomial",
+          "needs_wellFormed",
+          "needs_length_x",
+          "needs_wellFormed_vars",
+          "needs_wellFormed_parsimony",
+          "needs_length_y",
+          "needs_length_z",
+          "needs_length_x_ext",
+          "needs_length_a",
+          "degree_four_exceeds"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_signed_sum_count_mutations.py",
+          "scripts/check_complexity_small_instances.py",
+          "tests/test_complexity_small_instances.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_193_signed_sum_count.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-194",
+      "code": "QCV-FAULT-TOLERANCE-RECURRENCES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Fault-Tolerance Recurrences: Net-Rate Backlog Dichotomy, Concatenation Threshold Trichotomy, Overhead Growth Criterion and Viability Conjunction over Cleared Denominators",
+      "statement": "In lean4/Computation/FaultToleranceRecurrences.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/QcRepairQueue.lean, lean4/QcConcatenation.lean, lean4/QcSelfObstruction.lean and atlas/computation_complexity_pvnp/computation_proofs.md sections 2.1-2.5; layer formal distinction; the models are declared recurrences, not physics, and nothing is said about any device, code or noise model): all quantities are rationals carried with cleared denominators (Int for the queue, Nat numerator/denominator pairs for the recurrences; core Rat lemmas depend on Classical.choice in Lean 4.33), and limits are explicit bounds (TendsToZero num den: for every Q > 0 eventually Q * num k < den k; Diverges: for every natural B eventually B * den k < num k). Repair queue: q_{t+1} = max 0 (q_t + d) is bounded iff d <= 0 for every start (bounded_iff), exactly linear q_t = q_0 + t d for q_0 >= 0, d >= 0 (backlog_linear; backlog_linear_needs_nonneg_start shows q_0 >= 0 is needed), and positive scaling commutes with it (backlog_scale); with lambda = L/D, mu = Mu/D, g = G/H the scaled drift H L + G Mu - H Mu gives bounded iff H L <= (H - G) Mu (backlog_bounded_iff), no mu >= 0 bounds it when G >= H, H > 0, L > 0 (no_bounded_backlog_if_unit_gain), with mu = kappa r the condition is H L D <= R (H - G) K, which reads as r >= lambda/((1 - g) kappa) only under g < 1, kappa > 0 (supply_bounded_iff, drift form), and with r = 0 the backlog is Q + t H D L (no_supply_linear_growth); a mark budget B with per-round use at least rmin allows T rounds only if T rmin <= B (rounds_le_budget, budget_exhausted). Linear recurrence p_{k+1} = a p_k: p_k = a^k p_0 and p_k >= p_0 for a >= 1, so it does not tend to zero for p_0 > 0 (lin_closed, lin_ge_initial, lin_not_tendsToZero); the pair count a(a-1)/2 is monotone and positive for a >= 2 (pairCount_mono, threshold_decreases_with_repair). Concatenation p_{k+1} = c p_k^2 with c = C/E, p_0 = P/F, r = (C P)/(E F): C num_k = (C P)^(2^k) and E den_k = (E F)^(2^k) (conc_closed); for r <= 1, c p_k <= r^(k+1) (sub_bound); for r <= 1/2, p_k <= (1/2)^(2^k)/c (sub_half_bound); r < 1 gives TendsToZero (sub_tendsToZero); r = 1 gives p_k = 1/c (fixed_point); r >= 1 gives the Bernoulli bound c p_k >= 1 + 2^k (r - 1) (super_bound) and r > 1 gives Diverges (super_diverges; the rational reading needs E, F > 0); the trichotomy (threshold_trichotomy) and TendsToZero iff C P < E F with no further hypothesis (tendsToZero_iff_below_threshold). Level-dependent overhead c_k = C k / E k: num_k = P^(2^k) A_k with A_k = sqRec C 1 k / sqRec E 1 k (concv_eq_amp); for E k > 0, some p_0 > 0 has p_k -> 0 iff A_k <= U^(2^k) for one natural U (threshold_region_iff, region_empty_iff; threshold_region_needs_pos_den shows E k > 0 is needed); the criterion holds for a rational bound c_k <= D = Dn/Dd (ampBounded_of_bounded, with p_k -> 0 for max D 1 * p_0 < 1, the legacy threshold, bounded_overhead_tendsToZero, bounded_overhead_rational_instance at c = 3/2, p_0 = 3/5), for c_k <= A B^(k+1) (ampBounded_of_geom) and for c_k = (k+1)^2 (ampBounded_poly); it fails for c_k >= a b^(2^k) with a = an/ad > 0, b = bn/bd > 1 (dexp_lower, dexp_not_ampBounded, dexp_region_empty; dexp_needs_pos_den shows E k > 0 is needed). Viability: for E k > 0, bounded backlog with supply and a nonempty threshold region holds iff the supply drift condition H L D <= R (H - G) K and the overhead criterion hold (model_viable_iff; no g < 1, kappa > 0 assumed, so this is not the division form); without supply or with unit gain the backlog is unbounded (not_viable_without_supply, not_viable_unit_gain); a profile with p_{k+1} >= c_k p_k^2 stays above the recurrence (level_error_ge) and under a double-exponential overhead does not tend to zero (not_viable_dexp_profile); conversely a profile with p_{k+1} <= c_k p_k^2 stays below it (level_error_le), giving the conditional certificate (conditional_viability) whose hypotheses are jointly met by declared toy numbers (conditional_viability_instance). Differences from the source: cleared denominators instead of Rat; legacy hypotheses 0 <= q0, g < 1, kappa > 0 dropped (drift form) and sign hypotheses of the threshold iff dropped; natural U in place of rational M in AmpBounded (existence, equivalent by rounding up); the trichotomy's first disjunct carries c p_k <= r^(k+1) (exact closed form in conc_closed); level_error_le compares with the exact recurrence, not conc (max C 1); legacy explicit_level, conditional_viability_explicit, sub_strictAnti_step, concv_le_conc_of_bounded and fresh_supply_threshold not carried; the block-size cases (blockExp_le, ampBounded_of_sizes, sizes_not_ampBounded) and sections 2.6-2.7 (QcEntropySink.lean, complex matrices) are not carried. Admissions: S0_lean_core_host; ClearedDenominators (reading Int/Nat statements as the rational ones). OWED: sections 2.6-2.7 trace distance and Bloch decay; the block-size overhead cases.",
+      "research_map_refs": [
+        "N22",
+        "N23"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/FaultToleranceRecurrences.lean",
+        "lean_module": "Computation.FaultToleranceRecurrences",
+        "receipt_json": "docs/computation_fault_tolerance_recurrences_verification.json",
+        "lean_theorems": [
+          "backlog_succ",
+          "backlog_ge_linear",
+          "backlog_le_of_drift_nonpos",
+          "backlog_nonneg",
+          "backlog_linear",
+          "backlog_linear_needs_nonneg_start",
+          "bounded_iff",
+          "max0_mul",
+          "backlog_scale",
+          "backlog_bounded_iff",
+          "no_bounded_backlog_if_unit_gain",
+          "supply_bounded_iff",
+          "no_supply_linear_growth",
+          "le_hsum",
+          "rounds_le_budget",
+          "budget_exhausted",
+          "two_pow_ge_succ",
+          "lt_of_mul_lt_mul_left_nat",
+          "pow_ratio_anti",
+          "pow_gap",
+          "pow_gap_eventually",
+          "bernoulli",
+          "lin_closed",
+          "lin_ge_initial",
+          "lin_not_tendsToZero",
+          "pairCount_mono",
+          "pairCount_pos",
+          "threshold_decreases_with_repair",
+          "sqRec_succ",
+          "sqRec_pos",
+          "conc_closed",
+          "sub_bound",
+          "sub_half_bound",
+          "sub_tendsToZero",
+          "fixed_point",
+          "super_bound",
+          "sqRec_const_zero_den",
+          "super_diverges",
+          "tendsToZero_iff_below_threshold",
+          "threshold_trichotomy",
+          "concv_eq_amp",
+          "ampBounded_region",
+          "region_ampBounded",
+          "threshold_region_iff",
+          "threshold_region_needs_pos_den",
+          "region_empty_iff",
+          "amp_le_of_bounded",
+          "ampBounded_of_bounded",
+          "bounded_overhead_tendsToZero",
+          "bounded_overhead_rational_instance",
+          "amp_le_of_geom",
+          "ampBounded_of_geom",
+          "sq_le_two_pow_aux",
+          "sq_succ_le_two_pow",
+          "ampBounded_poly",
+          "dexpExp_two_mul",
+          "dexp_lower",
+          "dexp_not_ampBounded",
+          "dexp_region_empty",
+          "dexp_needs_pos_den",
+          "level_error_ge",
+          "level_error_le",
+          "model_viable_iff",
+          "not_viable_without_supply",
+          "not_viable_unit_gain",
+          "not_viable_dexp_profile",
+          "conditional_viability",
+          "conditional_viability_instance"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_fault_tolerance_recurrences_mutations.py"
+        ],
+        "doc_refs": [
+          "dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md",
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-51",
+      "code": "COMP-P-VERSUS-NP-OPEN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "P versus NP relative to a Turing cost model: open",
+      "statement": "OPEN: whether every language with a polynomial-time verifier and polynomially bounded certificates also has a polynomial-time decider (NP is contained in P), for the deterministic Turing machine cost model. This is the Clay Millennium problem as officially stated (claymath.org/millennium/p-vs-np); it is neither derived nor refuted here, and no node of this DAG depends on its answer. Carried today: the definitions and the inclusion P in NP relative to a declared cost model, the verifier and branching characterisations, and transport along polynomial faithful translations (Computation.PolyTimeClasses); the proposition PEqualsNP (NP contained in P within a declared model) is defined there with no theorem about its truth. The atlas readings (a certificate as an exogenous payment, replay as the polynomial check) describe the question and do not bear on its answer. A subexponential algorithm for an NP-complete problem would not by itself give a polynomial one; the reported 2026 refutation of the Exponential Time Hypothesis is unchecked and is not a premise. Source: atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md section 4 and p_vs_np_and_eth_from_genesis.md sections 2.2, 5. Discharge: none expected; the node records the open question and its exact premises.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "tm_cost_model_laws",
+        "p_versus_np_open_question"
+      ],
+      "defines_admissions": [
+        "p_versus_np_open_question"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-52",
+      "code": "COMP-COOK-LEVIN-IMPORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Cook-Levin: SAT is NP-complete under the Turing cost model (imported)",
+      "statement": "IMPORTED (Cook 1971; Levin 1973), not derived here: every language in NP reduces in polynomial time to SAT, by a tableau with polynomially many variables and clauses encoding configurations and local transition constraints at the stated time bound, and SAT is in NP. The Omega route needs it only to read the tag, max-cut and signed-sum results against NP-completeness; none of those theorems depends on it. Also imported: step-bounded string rewriting with a unary step bound is NP-complete for suitable fixed rule lists (Book and Otto 1993), which needs the nondeterministic machine simulation that is not formalized here; length-bounded reach is PSPACE-complete for suitable rule lists. Source: atlas from_first_mark_to_quantum_computing.md section 3; p_vs_np_and_eth_from_genesis.md Prop 2.2. Discharge: a core Lean tableau reduction from a declared nondeterministic step-counted machine to CNF satisfiability with a polynomial size bound.",
+      "research_map_refs": [
+        "N01"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "cook_levin_import"
+      ],
+      "defines_admissions": [
+        "cook_levin_import"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-53",
+      "code": "COMP-KARP-COLOURING-MAXCUT-IMPORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "q-colouring (q at least 3) and MAX-CUT are NP-complete (imported)",
+      "statement": "IMPORTED (Karp 1972; Garey, Johnson and Stockmeyer 1976), not derived here: 3-colourability is NP-complete, hence by the apex reduction q-colourability for every fixed q >= 3, in particular a b-bit tag for b >= 2; MAX-CUT is NP-hard, hence the frustration index of signed graphs is NP-hard to compute. Under ETH (also imported, Impagliazzo, Paturi and Zane 2001) 3-colouring of graphs with O(n) edges needs 2^Omega(n) time; that conditional is recorded and not used. Carried in Lean: the reductions themselves (tag iff 2^b-colouring, apex k to k+1, frustration of the all-negative signing equals edges minus maximum cut) in Computation.TagColouring. Source: p_vs_np_and_eth_from_genesis.md Prop 3.1, Conditional 3.2, Prop 4.3. Discharge: core Lean reductions from SAT (with O02) to 3-colouring and MAX-CUT with polynomial size bounds.",
+      "research_map_refs": [
+        "N07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "karp_np_completeness"
+      ],
+      "defines_admissions": [
+        "karp_np_completeness"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-54",
+      "code": "COMP-TM-COST-MODEL-LAWS",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Turing step counts satisfy the declared cost-model laws with polynomial overhead",
+      "statement": "OWED: Computation.PolyTimeClasses defines P and NP relative to a declared cost model whose laws (composition with additive cost, output size bounded by cost, a projection program) are named fields of a structure. That the core TM0 machine of Computation.TuringRewriting, with the number of machine steps as cost and binary input coding, satisfies those laws with polynomial overhead is not derived. Until it is, every P or NP statement in this DAG is relative to the declared model, not to Turing machines. The same holds for the simulation overhead between rewriting steps and machine steps and for binary coding of marks (atlas section 1: binary coding does not by itself preserve time costs). Source: atlas from_first_mark_to_quantum_computing.md sections 1-2. Discharge: a core Lean instance of the cost-model structure for TM0 with explicit polynomial bounds for sequencing and for the input/output codings.",
+      "research_map_refs": [
+        "N01",
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "tm_cost_model_laws"
+      ],
+      "defines_admissions": [
+        "tm_cost_model_laws"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-55",
+      "code": "COMP-C6-FIXED-INTERPRETER-IMPORT",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A fixed interpreter machine in the rewriting model (host import)",
+      "statement": "OWED host admission: a single TM0 machine M0 over one finite mark set that halts on the encoded pair of a program c and input n exactly when evaluation of c on n terminates. TFQM@fdf9bbd6 lean4/GenesisCompUniv.lean obtains it from Mathlib's Kleene evaluator (Nat.Partrec.Code), the ToPartrec code and the TM2 to TM1 to TM0 compilers (univCode_eval, tm2_computes_eval, halts_iff_eval_dom, card_G1 = 1250 tape marks, used_state_marks_finite); none of this is core Lean, so Omega does not carry it. Computation.DiagonalHalting states the halting obstruction for any program system with the named closure admission, and the rewriting corollary given a simulation of the shape carried by Computation.TuringRewriting; with this admission discharged, normal-form reach of the rules of M0 has no computable decider (COMP-C7). Source: atlas computation_proofs.md sections 1.7, 1.8. Discharge: a core Lean interpreter for a declared program language compiled to TM0, or an explicit import boundary to Mathlib's computability library.",
+      "research_map_refs": [
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "fixed_interpreter_in_rewriting_model"
+      ],
+      "defines_admissions": [
+        "fixed_interpreter_in_rewriting_model"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-56",
+      "code": "COMP-C4-UNBOUNDED-SUPPLY-IMPORT",
+      "bucket": "OWED",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Unbounded fresh-mark supply for unbounded computation (host admission)",
+      "statement": "OWED host admission: an inexhaustible supply of fresh blank marks, one per tape extension. A finite alphabet is compatible with unbounded word length, but a fixed finite configuration set is not an unbounded machine; Computation.TuringRewriting shows the right-runner needs a new blank at every step and Computation.WordRewriting that a regime reaching every length is closed at no bound, and the supply recurrence there takes the births as an input. The closed Genesis system saturates (PGW-ENDOGENOUS-DEMANDS-EXOGENOUS-PAYMENTS in the legacy); permissive event semantics do not generate the supply. Every unbounded computation result downstream inherits this admission. Source: atlas computation_proofs.md sections 1.5, 1.10; from_first_mark_to_quantum_computing.md section 1. Discharge: none planned; the node prices the admission.",
+      "research_map_refs": [
+        "N22"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "unbounded_fresh_mark_supply"
+      ],
+      "defines_admissions": [
+        "unbounded_fresh_mark_supply"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-57",
+      "code": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Output decoding of the fixed interpreter at the TM0 level: open",
+      "statement": "OPEN: that the TM0 machine compiled from the TM2 interpreter halts with a tape from which the value of the program can be read off (the output form), not only that it halts exactly when the value is defined. The legacy carries the halting equivalence and the TM2-level output (tm2_computes_eval) but records the TM0 output form as open (TFQM COMP-C6-TM0-OUTPUT-FORM-OPEN); halting equivalence alone must not be quoted as the stronger output theorem. Source: atlas from_first_mark_to_quantum_computing.md section 1. Discharge: an output-decoding theorem for the TM1 to TM0 compiler.",
+      "research_map_refs": [
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "fixed_interpreter_in_rewriting_model",
+        "tm0_output_form_open"
+      ],
+      "defines_admissions": [
+        "tm0_output_form_open"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-58",
+      "code": "COMP-PHI1-COEFFICIENT-DICHOTOMY",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes",
+      "statement": "OWED (conjecture plus imports): for finite cochain windows (graph and 2-complex incidence matrices with integer weights), exact Phi1 over Z or Q is computed in polynomial time, and exact Phi1 over Z/p is NP-hard on 2-complexes for every prime p. Carried elsewhere: the weighted l1 duality and KKT certificate (legacy PGW-SN-E08, L1-FRAMEWORK-KKT-CERT); over F2 with unit weights on graphs, Phi1 of the all-negative signing equals edges minus maximum cut (Computation.TagColouring), so NP-hard by OWE-53. Imported, not derived: linear programming in polynomial time (Khachiyan 1979); total unimodularity of graph incidence matrices gives integral optima (Schrijver 1986, section 19). Checked on small instances only: integer Phi1 equals an integer dual certificate (scripts/check_complexity_small_instances.py). Conjectured: the Z/p case on 2-complexes for p > 2. The reading that the sign problem is hard where bookkeeping passes from Z to Z/2 is a reading, not a theorem. Source: p_vs_np_and_eth_from_genesis.md Prop 4.4, Conjecture 4.5. Discharge: reductions for each p on 2-complexes, and a core LP-duality certificate check over Q.",
+      "research_map_refs": [
+        "N26",
+        "RT-04"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "phi1_coefficient_dichotomy"
+      ],
+      "defines_admissions": [
+        "phi1_coefficient_dichotomy"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-59",
+      "code": "COMP-SHANNON-ENTROPY-REAL-HOST",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Shannon entropy and the coding theorems need a real-number host",
+      "statement": "OWED: Shannon entropy H(p) = -sum p_i log2 p_i, the source coding theorem (expected code length at least H, achievable within one bit) and the noisy channel coding theorem. Carried today in core Lean: the counting (Hartley) form, an injective fixed-width binary code of N letters exists exactly at width w with N <= 2^w (Computation.BinaryCoding), Shannon expansion and NAND completeness (Computation.BooleFromDifference), and the circuit-counting obstruction (Computation.CircuitCounting). The probabilistic and asymptotic statements need real logarithms and limits, which core Lean does not supply; they belong with the finite-to-continuum bridge. Source: route of integration_computation/PLAN.md (Boole to Shannon); not in the legacy Lean. Discharge: a declared real-analysis host admission and Kraft's inequality first (Kraft is rational and could be carried in core).",
+      "research_map_refs": [
+        "N09"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "real_analysis_host_admission"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-60",
+      "code": "COMP-BQP-QUANTUM-CIRCUIT-BRANCH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Uniform quantum circuits and BQP as a conditional branch",
+      "statement": "OWED: qubit systems, an efficiently specified finite gate set, ancillas, computational-basis measurement with the Born rule, uniform polynomial-size circuit families, and BQP (accept with probability at least 2/3 on yes instances, at most 1/3 on no instances), with an error metric (operator norm) under which L gates each within epsilon/L give total error at most epsilon by telescoping. Carried today: the reversible embedding (x, y) to (x, y xor f x) is a self-inverse bijection (Computation.BooleFromDifference), so a classical reversible circuit is a permutation; a permutation matrix is unitary under the standard inner product, which is a further step not carried. Phases, superposition, tensor products and the probability rule are new premises (IMG-04), not forced by the classical route. Neither a finite gate simulation nor a factoring algorithm decides whether NP is in BQP or whether P = NP. Source: atlas from_first_mark_to_quantum_computing.md sections 5-6. Discharge: after IMG-04, a declared finite gate model with exact Q(i) matrices and a rational operator-norm bound for the telescoping lemma.",
+      "research_map_refs": [
+        "N23"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "finite_quantum_gate_model"
+      ],
+      "defines_admissions": [
+        "finite_quantum_gate_model"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-61",
+      "code": "QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices",
+      "statement": "OWED: for d x d complex matrices, depolarizing at rate p multiplies the trace distance of equal-trace states by exactly (1 - p), unitaries preserve it, and along a history with rates p_i the distance is multiplied by prod (1 - p_i) <= (1 - p)^t <= 1/(1 + p t); on rational Bloch vectors with rational rotations the squared distance is multiplied by prod (1 - p_i)^2 and (v.sigma)^2 = (v.v) I. TFQM@fdf9bbd6 lean4/QcEntropySink.lean carries these with Mathlib (tn_conj, depol_dist, run_dist, run_dist_le, decay_le_inv, sqDist_runB, blochMat_sq); the supremum over the unitary group is not core Lean. The scalar parts ((1-p)^t <= 1/(1+pt) by Bernoulli) are rational and could be carried in core. The models are recurrences, not a physical device. Source: atlas computation_proofs.md sections 2.6, 2.7. Discharge: a declared complex-matrix host, or a core restatement on rational Bloch vectors only.",
+      "research_map_refs": [
+        "N22",
+        "N23"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "complex_matrix_host_admission"
+      ],
+      "defines_admissions": [
+        "complex_matrix_host_admission"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-173",
+      "code": "TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities",
+      "statement": "In lean4/WitnessedDifference/RelativePhaseWitness.lean (new statements for slice P1 of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; prior statements cited and not imported: theory_of_finite_quantum_mechanics@fdf9bbd:lean4/DerivationDagQMClosure.lean, ds_qm063_holonomy_coherent_intensity_and_gauge_invariance and ds_qm060_061_phase_fiber_and_interference_non_descent; the two-alternative statements are formal distinctions and the three-edge bounds are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Two alternatives with Gaussian-integer amplitudes z1, z2 and integer readouts weights = (|z1|^2, |z2|^2) and mix = |z1+z2|^2 (both existing in PhaseMultiplicity) and quad = |z1 + i z2|^2 (new). States that no decoder exists from weights to mix (weights_do_not_determine_mix, data: the existing sign_pair) or from (weights, mix) to quad (weights_and_mix_do_not_determine_quad, data: (3+4i, 5) and (3-4i, 5) with weights (25, 25), mix 80, quad 90 and 10); that mix = w1 + w2 + 2 relCos and quad = w1 + w2 - 2 relSin for every pair, with relCos and relSin the two components of conj(z1) z2 (interference_law, quadrature_law); and that a decoder from (weights, mix, quad) to (2 relCos, 2 relSin) exists (three_readouts_decode_relative_phase). One cycle: two parallel edges with claims x1, x2, read as the 2-cycle with claims x1, -x2, have holonomy x1 - x2 (two_cycle_hol) and unit-weight repair cost minimum |x1 - x2| (two_edge_minimum, the k = 2 instance of CycleL1Minimum.cycle_unit_minimum). Two independent cycles: task: minimise the sum of the absolute residuals of three parallel edges over the admitted repairs and lifts (the residuals all reach zero only when the three phases are equal modulo 6); comparison class: every Int potential difference a and every lift of each phase by a multiple of 6, phases in sixths of a turn; cost measure: the unweighted sum of absolute residuals. For the triples (0, 0, 2) and (0, 1, 2) every repair of every lift costs at least 2 and 2 is attained (three_edge_phi_A, three_edge_phi_B); the intensities |u1+u2+u3|^2 over sixth roots of unity in the Eisenstein basis are 3 and 4 (three_path_intensities; the table is checked by sixthRoot_table: period 6, powers of its entry 1, entry 3 equal to -1, all norms 1); so the two triples have equal minimum cost 2, the minimum taken over all whole-turn lifts and all repairs together, and different intensity (equal_cost_different_intensity); this is not a lift-by-lift comparison: with the first phase lifted by one turn the labels are (6, 0, 2) and (6, 1, 2) and the minima over the repair alone are 6 and 5 (finite check). Finite computation with exact integers in scripts/check_relative_phase_witness.py: both laws on the 2401 pairs of the Gaussian box -3..3, fibre counts of the three report maps (575 fibres of the three readouts, relative data constant on each), the counts 1, 7, 7, 7, 12, 12 of distinct values over twelve relative phases for two paths, and for three paths at orders 6 and 12 the searched cost against the closed form N minus the largest cyclic gap (9 cost values and 16 intensities at order 12), and two reading controls: the fixed-lift minima 6 and 5, and equal readouts on (5, 5) and (3+4i, 3+4i), which are not related by a Gaussian unit. Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers (Gaussian-integer pairs, Eisenstein integers as Int pairs), chosen readouts and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: angles outside the finite grids; that rational or real potentials do no better than Int potentials; that the cost with one orientation bit determines the class on one cycle; graphs other than two or three parallel edges; any statement about a relational variety functional; a map between the amplitude carrier and the integer claims, and a common relative-holonomy space through which readouts and cost both factor (the study's reading of cycle holonomy as the common datum is not a statement of this module); the closed form N minus the largest cyclic gap as a Lean statement; a decoder to (relCos, relSin) without the factor 2; what the three readouts leave open about the pair.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+        "lean_module": "WitnessedDifference.RelativePhaseWitness",
+        "receipt_json": "docs/wdp_relative_phase_witness_verification.json",
+        "lean_theorems": [
+          "weights_do_not_determine_mix",
+          "weights_and_mix_do_not_determine_quad",
+          "interference_law",
+          "quadrature_law",
+          "three_readouts_decode_relative_phase",
+          "two_cycle_hol",
+          "two_edge_minimum",
+          "three_edge_phi_A",
+          "three_edge_phi_B",
+          "sixthRoot_table",
+          "three_path_intensities",
+          "equal_cost_different_intensity"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_relative_phase_witness.py",
+          "tests/test_check_relative_phase_witness.py",
+          "tests/test_relative_phase_witness_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_relative_phase_witness.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -36241,6 +37838,336 @@
       "to": "OWE-48",
       "kind": "motivates_bridge",
       "note": "the dual Z selected by OWE-47 has the circle as its dual"
+    },
+    {
+      "from": "OWE-46",
+      "to": "OWE-59",
+      "kind": "requires_admission",
+      "note": "OWE-59 names real_analysis_host_admission, provided by OWE-46."
+    },
+    {
+      "from": "OWE-55",
+      "to": "OWE-57",
+      "kind": "requires_admission",
+      "note": "OWE-57 names fixed_interpreter_in_rewriting_model, provided by OWE-55."
+    },
+    {
+      "from": "OWE-54",
+      "to": "OWE-51",
+      "kind": "requires_admission",
+      "note": "OWE-51 names tm_cost_model_laws, provided by OWE-54."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-194",
+      "kind": "requires_admission",
+      "note": "DER-194 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-193",
+      "kind": "requires_admission",
+      "note": "DER-193 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-192",
+      "kind": "requires_admission",
+      "note": "DER-192 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-54",
+      "to": "DER-191",
+      "kind": "requires_admission",
+      "note": "DER-191 names tm_cost_model_laws, provided by OWE-54."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-191",
+      "kind": "requires_admission",
+      "note": "DER-191 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-190",
+      "kind": "requires_admission",
+      "note": "DER-190 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-189",
+      "kind": "requires_admission",
+      "note": "DER-189 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-55",
+      "to": "DER-188",
+      "kind": "requires_admission",
+      "note": "DER-188 names fixed_interpreter_in_rewriting_model, provided by OWE-55."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-188",
+      "kind": "requires_admission",
+      "note": "DER-188 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-187",
+      "kind": "requires_admission",
+      "note": "DER-187 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-186",
+      "kind": "requires_admission",
+      "note": "DER-186 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-185",
+      "kind": "requires_admission",
+      "note": "DER-185 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-184",
+      "kind": "requires_admission",
+      "note": "DER-184 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-183",
+      "kind": "requires_admission",
+      "note": "DER-183 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-182",
+      "kind": "requires_admission",
+      "note": "DER-182 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-183",
+      "kind": "derives",
+      "note": "imports PrimitiveDifference and uses counterpart, counterpart_involution, counterpart_ne and difference on the two-slot carrier."
+    },
+    {
+      "from": "DER-26",
+      "to": "DER-184",
+      "kind": "derives",
+      "note": "imports ProfilePreorderAndGenerator and uses pigeonhole_inj_le for the width floor."
+    },
+    {
+      "from": "DER-183",
+      "to": "DER-185",
+      "kind": "extends_to",
+      "note": "NAND formulas of the Boole node are counted as straight-line circuits here; cited, not imported."
+    },
+    {
+      "from": "DER-182",
+      "to": "DER-186",
+      "kind": "derives",
+      "note": "imports Computation.Rewriting and uses Step, Reach and Irreducible."
+    },
+    {
+      "from": "DER-182",
+      "to": "DER-187",
+      "kind": "derives",
+      "note": "imports Computation.Rewriting and uses Step, Reach and Irreducible."
+    },
+    {
+      "from": "DER-182",
+      "to": "DER-188",
+      "kind": "derives",
+      "note": "imports Computation.Rewriting and uses Step, Reach and Irreducible."
+    },
+    {
+      "from": "DER-108",
+      "to": "DER-188",
+      "kind": "derives",
+      "note": "imports DiagonalFlip and uses diagFlip and diagFlip_ne_row for the two-argument headline."
+    },
+    {
+      "from": "DER-17",
+      "to": "DER-188",
+      "kind": "extends_to",
+      "note": "the interpreter diagonal non-exhaustion of InternalMetatheory has the same diagonal shape; cited, not imported."
+    },
+    {
+      "from": "DER-187",
+      "to": "DER-188",
+      "kind": "extends_to",
+      "note": "the rewriting bridge takes a simulation iff of the shape carried by the Turing node as a hypothesis; cited, not imported."
+    },
+    {
+      "from": "DER-05",
+      "to": "DER-189",
+      "kind": "derives",
+      "note": "imports ZeroEquivalence and carries the bridge over Kernel, its quotient and class map."
+    },
+    {
+      "from": "TFQ-0684",
+      "to": "DER-189",
+      "kind": "extends_to",
+      "note": "the evaluator-authorization factorization obstruction is the same boundary in the projection-obstruction carrier; cited, not imported."
+    },
+    {
+      "from": "DER-189",
+      "to": "DER-190",
+      "kind": "extends_to",
+      "note": "machine-level fixtures for the boundary statements; cited, not imported."
+    },
+    {
+      "from": "DER-187",
+      "to": "DER-190",
+      "kind": "extends_to",
+      "note": "a direct machine model next to the TM0 of the Turing node; cited, not imported."
+    },
+    {
+      "from": "DER-182",
+      "to": "DER-191",
+      "kind": "derives",
+      "note": "imports Computation.Rewriting and uses Step, Reach and Irreducible."
+    },
+    {
+      "from": "DER-155",
+      "to": "DER-192",
+      "kind": "derives",
+      "note": "imports SignedGraphBalance and uses its Edge records, switchings and RootPaths for the one-bit tag check."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-193",
+      "kind": "extends_to",
+      "note": "F2 sums are the difference of DER-01 iterated; cited, not imported."
+    },
+    {
+      "from": "DER-191",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "P and NP are defined relative to the declared cost model; the open question is stated, not answered."
+    },
+    {
+      "from": "DER-193",
+      "to": "OWE-52",
+      "kind": "motivates_bridge",
+      "note": "the signed-sum CNF is read against NP-completeness only through the imported Cook-Levin theorem."
+    },
+    {
+      "from": "DER-191",
+      "to": "OWE-52",
+      "kind": "motivates_bridge",
+      "note": "step-bounded rewriting certificates are checked; NP membership and hardness are imported."
+    },
+    {
+      "from": "DER-192",
+      "to": "OWE-53",
+      "kind": "motivates_bridge",
+      "note": "the reductions are carried; NP-completeness of colouring and MAX-CUT is imported."
+    },
+    {
+      "from": "DER-187",
+      "to": "OWE-54",
+      "kind": "motivates_bridge",
+      "note": "the TM0 model whose step counts the owed cost-model instance needs."
+    },
+    {
+      "from": "DER-187",
+      "to": "OWE-55",
+      "kind": "motivates_bridge",
+      "note": "the simulation shape the fixed interpreter would instantiate."
+    },
+    {
+      "from": "DER-186",
+      "to": "OWE-56",
+      "kind": "motivates_bridge",
+      "note": "a regime reaching every length is closed at no bound; births are an input."
+    },
+    {
+      "from": "DER-187",
+      "to": "OWE-56",
+      "kind": "motivates_bridge",
+      "note": "the right-runner needs a fresh blank at every step."
+    },
+    {
+      "from": "DER-188",
+      "to": "OWE-57",
+      "kind": "motivates_bridge",
+      "note": "halting equivalence alone is carried; the output form is open."
+    },
+    {
+      "from": "DER-192",
+      "to": "OWE-58",
+      "kind": "motivates_bridge",
+      "note": "frustration of the all-negative signing equals edges minus maximum cut over F2."
+    },
+    {
+      "from": "DER-184",
+      "to": "OWE-59",
+      "kind": "motivates_bridge",
+      "note": "the counting form of coding is carried; entropy needs real logarithms."
+    },
+    {
+      "from": "DER-185",
+      "to": "OWE-59",
+      "kind": "motivates_bridge",
+      "note": "the circuit-counting obstruction is the counting form of the Shannon bound."
+    },
+    {
+      "from": "DER-183",
+      "to": "OWE-60",
+      "kind": "motivates_bridge",
+      "note": "the reversible embedding is a self-inverse bijection; unitarity is a further step."
+    },
+    {
+      "from": "DER-194",
+      "to": "OWE-61",
+      "kind": "motivates_bridge",
+      "note": "the rational recurrences are carried; trace-distance decay needs complex matrices."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-173",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-173",
+      "kind": "requires_admission",
+      "note": "The cost measure is the additive unweighted sum of absolute residuals (S5_additive_cost_target)."
+    },
+    {
+      "from": "TFQ-0626",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "imports ProposalAdmissionBridge and uses FactorsOnImage and equal_report_opposite_decision_no_decoder for the two missing decoders and the existing one"
+    },
+    {
+      "from": "DER-111",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "imports PhaseMultiplicity and uses weights, mix and sign_pair; quad is mix after a quarter turn of the second amplitude"
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "imports CycleL1Minimum and uses hol, cost, pot and cycle_unit_minimum; two_edge_minimum is its k = 2 instance"
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "uses the Gaussian-integer carrier with gmul, gconj, gi, gadd and gnorm through the import of PhaseMultiplicity"
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-173",
+      "kind": "derives",
+      "note": "uses qabs of Obstruction in threeEdgeCost through the import of CycleL1Minimum"
     }
   ],
   "admissions_catalog": {
@@ -36307,6 +38234,16 @@
     "dyadic_integer_thread_selection_admission": "OWE-47",
     "circle_haar_integral_admission": "OWE-48",
     "primitive_dyadic_root_tower_admission": "OWE-49",
-    "declared_regularity_constant_admission": "OWE-50"
+    "declared_regularity_constant_admission": "OWE-50",
+    "p_versus_np_open_question": "OWE-51",
+    "cook_levin_import": "OWE-52",
+    "karp_np_completeness": "OWE-53",
+    "tm_cost_model_laws": "OWE-54",
+    "fixed_interpreter_in_rewriting_model": "OWE-55",
+    "unbounded_fresh_mark_supply": "OWE-56",
+    "tm0_output_form_open": "OWE-57",
+    "phi1_coefficient_dichotomy": "OWE-58",
+    "finite_quantum_gate_model": "OWE-60",
+    "complex_matrix_host_admission": "OWE-61"
   }
 }
