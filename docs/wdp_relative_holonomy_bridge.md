@@ -206,3 +206,12 @@ without the upper or without the lower bound, an additive norm, a shift by one s
 many, root norm 2, norm preservation without the unit hypothesis, and a shift on two
 paths only. Its docstring lists five variants that are absent because
 the changed statement is still true.
+
+A failed compile alone does not say why the mutant failed. For 18 of the 37 mutants the
+test also shows that the mutated statement elaborates and is false: it appends to the
+mutant an `example : False` that applies the mutated theorem to a named counterexample
+(for instance `hCost_nonneg (7, 7)` for the untyped variant, `gapCostN_nonneg 6 (-10) 0`
+without the lower bound) and requires every error to lie before that block. A wrong
+counterexample, or a mutant whose statement does not parse, fails the test; this was
+checked by injecting both. The other 19 mutants change a definition, a modulus or a bound
+inside a longer statement, and their evidence is the failed compile only.
