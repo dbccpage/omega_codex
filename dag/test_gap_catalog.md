@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 445 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 448 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 445 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 448 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 445 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 448 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 445 | 100.0% |
-| Unconditionally Perfected Nodes | 368 | 82.7% |
+| Total Derivation DAG Nodes Audited | 448 | 100.0% |
+| Unconditionally Perfected Nodes | 369 | 82.4% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 71 | 16.0% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 73 | 16.3% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2048 | N/A |
-| Total Missing Integration Test Prescriptions | 1601 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1595 | N/A |
-| Total Missing Mutation Test Prescriptions | 1700 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **6944** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2062 | N/A |
+| Total Missing Integration Test Prescriptions | 1613 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1606 | N/A |
+| Total Missing Mutation Test Prescriptions | 1711 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **6992** | **100.0%** |
 
 ## 2. Systemic Vulnerabilities
 
@@ -2436,7 +2436,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (10 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (11 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -2869,6 +2869,50 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of HornSoundnessTransfer.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on HornSoundnessTransfer.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-330` — ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_exchange_sign_character.py', 'tests/test_check_exchange_sign_character.py', 'tests/test_exchange_sign_character_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every ch...
+- Prose vs code gap: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character, every label and every map of three points on the declared carriers. 20 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative, rotateThree, the identity); a witness that uses a placeholder is rejected. A second adversarial review (2026-11-11) found a false citation for the three-point statements, now carried here, and unlisted source statements, now listed. An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.
+- *Prose vs Code*: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label and the existence and difference of the two labels; docs/wdp_exchange_sign_character.md lists the correspondence.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed. Not carried or left open: a Codex source for nontriviality from an independent observation; the count and mixing statements of the source file; a double cover with loops.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] The multiplicative classification against DER-174 at N = 2 as one Lean statement
+- [Adversary 1 - Formal Soundness] characters of C2 with values in a group with more than two elements.
+- [Adversary 2 - Mechanization] Unit tests of the two characters against the C2 multiplication table.
+- [Adversary 2 - Mechanization] Boundary unit tests of relative labels at both basepoints.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-02 and DER-174 to DER-330 on the sign character read from both basepoints.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-02 and DER-01.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_exchange_sign_character_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Python enumeration against the Lean theorem list.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.
+- [Adversary 2 - Mechanization] Mutants of the relative value definition.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter.
 
 ---
 
@@ -5069,7 +5113,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 6_OWED_BRIDGES (55 Nodes)
+### Layer: 6_OWED_BRIDGES (57 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -7190,20 +7234,20 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, p_versus_n...
-- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-54, DER-191....
+- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, standard_c...
+- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-62, OWE-54, DER-191....
 - Mechanization vulnerability: Missing dedicated executable Python property tests.
-- Admissions dependency: Relies on unpriced inputs ['tm_cost_model_laws', 'p_versus_np_open_question'].
+- Admissions dependency: Relies on unpriced inputs ['tm_cost_model_laws', 'standard_complexity_class_equivalence', 'p_versus_np_open_question'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, p_versus_np_open_question stays a named admission until the discharge condition is met.
-- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-54, DER-191.
-- *Boundaries & Assumptions*: Admissions: tm_cost_model_laws, p_versus_np_open_question. Discharge as stated in the node.
+- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, standard_complexity_class_equivalence, p_versus_np_open_question stays a named admission until the discharge condition is met.
+- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-62, OWE-54, DER-191.
+- *Boundaries & Assumptions*: Admissions: tm_cost_model_laws, standard_complexity_class_equivalence, p_versus_np_open_question. Discharge as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['tm_cost_model_laws', 'p_versus_np_open_question'].
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['tm_cost_model_laws', 'standard_complexity_class_equivalence', 'p_versus_np_open_question'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -7213,9 +7257,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test from OWE-54, DER-191 to OWE-51 confirming that the carried statements named in the node exist in their receipts.
+- [Adversary 1 - Formal Soundness] Seam test from OWE-62, OWE-54, DER-191 to OWE-51 confirming that the carried statements named in the node exist in their receipts.
 - [Adversary 2 - Mechanization] Integration tests that OWE-51 is registered in admissions_catalog under tm_cost_model_laws.
-- [Adversary 2 - Mechanization] Upstream integration tests from OWE-54, DER-191.
+- [Adversary 2 - Mechanization] Upstream integration tests from OWE-62, OWE-54, DER-191.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
 **Missing End-to-End Tests**:
@@ -7346,7 +7390,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 1, Outgoing edges: 2.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['tm_cost_model_laws'].
 
 **Missing Unit Tests**:
@@ -7394,7 +7438,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 1, Outgoing edges: 2.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['fixed_interpreter_in_rewriting_model'].
 
 **Missing Unit Tests**:
@@ -7709,6 +7753,102 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission catalog mutation tests deleting complex_matrix_host_admission.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-61 DERIVED without Lean formalization.
+
+---
+
+#### `OWE-62` — COMP-STANDARD-P-NP-CLASS-EQUIVALENCE: InP and NP over the Turing cost model coincide with the standard classes P and NP
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, standard_c...
+- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-54, DER-191....
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['tm_cost_model_laws', 'standard_complexity_class_equivalence'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, standard_complexity_class_equivalence stays a named admission until the discharge condition is met.
+- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-54, DER-191.
+- *Boundaries & Assumptions*: Admissions: tm_cost_model_laws, standard_complexity_class_equivalence. Discharge as stated in the node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['tm_cost_model_laws', 'standard_complexity_class_equivalence'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
+- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
+- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
+- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
+- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test from OWE-54, DER-191 to OWE-62 confirming that the carried statements named in the node exist in their receipts.
+- [Adversary 2 - Mechanization] Integration tests that OWE-62 is registered in admissions_catalog under tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Upstream integration tests from OWE-54, DER-191.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
+- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its atlas source to the node.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave report OWED table.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Reclassify OWE-62 as DERIVED without Lean theorems; verify DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting tm_cost_model_laws.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
+- [Adversary 2 - Mechanization] Status mutation tests marking OWE-62 DERIVED without Lean formalization.
+
+---
+
+#### `OWE-63` — COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE: Halting obstruction for computable deciders: the allowed class is the class of computable predicates
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: fixed_interpreter_in_rewriting...
+- Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-55, DER-188....
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['fixed_interpreter_in_rewriting_model', 'computable_decider_class_bridge'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: fixed_interpreter_in_rewriting_model, computable_decider_class_bridge stays a named admission until the discharge condition is met.
+- *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-55, DER-188.
+- *Boundaries & Assumptions*: Admissions: fixed_interpreter_in_rewriting_model, computable_decider_class_bridge. Discharge as stated in the node.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['fixed_interpreter_in_rewriting_model', 'computable_decider_class_bridge'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
+- [Adversary 1 - Formal Soundness] a Python check of that instance where the item is finite.
+- [Adversary 2 - Mechanization] Unit tests of the owed statement at its smallest instance.
+- [Adversary 2 - Mechanization] Boundary unit tests on the carried neighbours the statement cites.
+- [Adversary 2 - Mechanization] Counterexample unit tests searching small instances for a countermodel.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test from OWE-55, DER-188 to OWE-63 confirming that the carried statements named in the node exist in their receipts.
+- [Adversary 2 - Mechanization] Integration tests that OWE-63 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Upstream integration tests from OWE-55, DER-188.
+- [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.
+- [Adversary 2 - Mechanization] End-to-end ledger audit tracing the item from its atlas source to the node.
+- [Adversary 2 - Mechanization] DAG validation end-to-end tests with the node present.
+- [Adversary 2 - Mechanization] Ledger consistency end-to-end tests between the node and the wave report OWED table.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Reclassify OWE-63 as DERIVED without Lean theorems; verify DAG validation fails closed.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting fixed_interpreter_in_rewriting_model.
+- [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
+- [Adversary 2 - Mechanization] Status mutation tests marking OWE-63 DERIVED without Lean formalization.
 
 ---
 
@@ -20194,7 +20334,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 6, Outgoing edges: 1.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 2.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'fixed_interpreter_in_rewriting_model'].
 
 **Missing Unit Tests**:
@@ -20335,7 +20475,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 3, Outgoing edges: 2.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 3.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'tm_cost_model_laws'].
 
 **Missing Unit Tests**:
@@ -20946,8 +21086,11 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-59` | `COMP-SHANNON-ENTROPY-REAL-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-60` | `COMP-BQP-QUANTUM-CIRCUIT-BRANCH` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-62` | `COMP-STANDARD-P-NP-CLASS-EQUIVALENCE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
+| `OWE-63` | `COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
 | `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 6 | 4 | 4 | 4 | **18** |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 21 | NO | 4 | 4 | 3 | 3 | **14** |
 | `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 71 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |

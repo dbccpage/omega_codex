@@ -3,18 +3,18 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 75 derived results (checked by 1276 constructive Lean 4.33.0 theorems across 54 modules with 100% theorem coverage and Python 3 standard-library check scripts), 12 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 8 open bridge obligations (OWE-05 through OWE-10, OWE-12, OWE-13) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 97-node derivation DAG is explicitly typed as DERIVED (75), OWED (12), or IMAGINED (10), all 1276 theorems across 54 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 376 derived results (checked by 7045 constructive Lean 4.33.0 theorems across 263 modules with 100% theorem coverage and Python 3 standard-library check scripts), 62 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 57 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 448-node derivation DAG is explicitly typed as DERIVED (376), OWED (62), or IMAGINED (10), all 7045 theorems across 263 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 375,
+      "count": 376,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
-      "count": 60,
+      "count": 62,
       "definition": "Explicitly priced host substrate admissions (S0-S5), unfreezing mechanism choices (M1-M3), and open bridge obligations where a claim in the historical or target chain requires a premise not forced by prior derived nodes alone."
     },
     "IMAGINED": {
@@ -2606,6 +2606,16 @@
       "source": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
       "receipt": "docs/wdp_relative_holonomy_bridge_verification.json",
       "theorems_checked": 43,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ExchangeSignCharacter",
+      "source": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
+      "receipt": "docs/wdp_exchange_sign_character_verification.json",
+      "theorems_checked": 21,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -29403,7 +29413,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge",
-      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/DiagonalHalting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisCompUniv.lean, lean4/AuthIncompleteness/GlobalLift.lean and lean4/AuthIncompleteness/MathlibBridge.lean, atlas computation_proofs.md sections 1.7, 1.8, 3.1; layer structural obstruction, conditional, no concrete machine model): for a declared program system (codes, inputs, a halting predicate halts : Code -> Input -> Prop, a coding quote of codes as inputs) and a declared class of allowed Bool deciders, the diagonal premise is Realises (every allowed predicate g on codes is a row c |-> halts e (quote c) of some code e, rows as in DER-108). Headlines: under Realises and closure of the class under the flipped diagonal diagFlip not of allowed pair deciders, no allowed pair decider is correct even only on quoted codes (QuotedDecides), and only this two-argument form is derived from the imported diagFlip_ne_row of DER-108 (pair_halting_no_allowed_decider); the self form uses its own two-line diagonal: under Realises and closure under negation no allowed decider decides self-halting halts e (quote e) (self_halting_no_allowed_decider). Each premise is needed: a one-code always-halting system with the full class meets both closures, fails Realises and has deciders of both forms (unit_full_countermodel, unit_full_not_realises, unit_system_decided, unit_system_pair_decided; unit_system_not_realises for a one-element class); a system halting exactly on input true with classes {id} and {fun _ c => c} meets Realises, fails negation closure and diagonal closure, and has allowed deciders of both forms (row_system_self_countermodel, row_system_pair_countermodel, built from row_system_realises, row_system_not_neg_closed, row_system_not_diag_closed, row_system_decided, row_system_pair_decided). Nonvacuity and class-relativity: a two-code system meets Realises and negation closure for the constant deciders, so no constant decider decides its self-halting, while fun e => !e outside the class does (bool_system_realises, bool_system_neg_closed, bool_system_no_const_decider, bool_system_decided_outside_class). The intermediate PointwiseDiagonal (every allowed d has a code e with self-halting iff d e = false) is pointwise the statement that d does not decide self-halting and is classically equivalent to the conclusion; it is a lemma (pointwise_diagonal_of_realises, no_decider_of_pointwise_diagonal), not an admission. Class-relative transport (AUTHF, restated): if h x <-> valid (m x) and allowed validity deciders precompose with m into the allowed source class, no allowed source decider gives no allowed validity decider (total_decider_pullback, no_decider_transport); closure is needed (transport_needs_closure_fixture) and the iff is needed (transport_needs_iff_fixture); transport along e |-> (e, quote e) gives two-argument halting (pair_halting_no_allowed_decider_of_self). Rewriting bridge: NFReach R w is some irreducible word (Computation.Rewriting Irreducible) Reach-able from w; nfReach_no_allowed_decider is the transport theorem applied with valid := NFReach R and m := s and uses nothing specific about Reach or Irreducible beyond the simulation iff hp x <-> NFReach R (s x) (the C05 simulation shape, a hypothesis); it holds verbatim for any predicate on words. Under the owed admission fixed_interpreter_in_rewriting_model (Realises, negation closure, the simulation iff SelfHalts e <-> NFReach R (s e), and closure of the word class under the start map; it states no undecidability) NFReach R has no allowed decider (nfReach_undecidable_of_fixed_interpreter). Fixtures: no rules makes NFReach decided by the constant true (empty_rules_nfReach_decided); a toy instance with one looping rule over Unit marks meets the owed admission for constant deciders while fun w => w.isEmpty decides NFReach (bool_fixed_interpreter_fixture, loop_nfReach_iff, loop_rules_nfReach_decided_outside_class). The start-map and simulation parts of the owed admission are each needed for its conclusion (o05_start_closure_needed: full word class, start-map closure fails, isEmpty decides; o05_sim_needed: no rules, the simulation iff fails, the constant true decides). The composition with C05 (its halts_iff supplies the simulation part for Rules M) is not stated in this module, which does not import C05, and is left to integration; NFReach, the bridge and the transport are universe-polymorphic in the mark and carrier types, ProgramSystem has Code and Input in Type. Differences from the source: the legacy fixes Mathlib's Computable class and Nat.Partrec.Code, fixes an input n and varies the code, and discharges the diagonal by the imported ComputablePred.halting_problem; here system and class are abstract, the self form uses self-application on quote e, and the diagonal content is the explicit premise Realises plus a closure; the legacy computable_closed_under_computable_reduction is not carried (closure is the hypothesis hclos); the legacy TM0 simulation iff is a hypothesis; the finite-marks statements, the TM2 output form and halting_transport_instance are not carried. Relation to DER-17: diagonal_non_exhaustion is the evaluator form of the same diagonal, cited and not imported. No minimum or lower bound is claimed. Admissions: Lean core host, Realises with negation or diagonal closure, closure of the word class under the start map. OPEN/OWED: fixed_interpreter_in_rewriting_model (O05), a program system over the rewriting model meeting these premises and the simulation iff, which TFQM obtains from Mathlib's Partrec and the TM2 to TM1 to TM0 compilers.",
+      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/DiagonalHalting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisCompUniv.lean, lean4/AuthIncompleteness/GlobalLift.lean and lean4/AuthIncompleteness/MathlibBridge.lean, atlas computation_proofs.md sections 1.7, 1.8, 3.1; layer structural obstruction, conditional, no concrete machine model): for a declared program system (codes, inputs, a halting predicate halts : Code -> Input -> Prop, a coding quote of codes as inputs) and a declared class of allowed Bool deciders, the diagonal premise is Realises (every allowed predicate g on codes is a row c |-> halts e (quote c) of some code e, rows as in DER-108). Headlines: under Realises and closure of the class under the flipped diagonal diagFlip not of allowed pair deciders, no allowed pair decider is correct even only on quoted codes (QuotedDecides), and only this two-argument form is derived from the imported diagFlip_ne_row of DER-108 (pair_halting_no_allowed_decider); the self form uses its own two-line diagonal: under Realises and closure under negation no allowed decider decides self-halting halts e (quote e) (self_halting_no_allowed_decider). Each premise is needed: a one-code always-halting system with the full class meets both closures, fails Realises and has deciders of both forms (unit_full_countermodel, unit_full_not_realises, unit_system_decided, unit_system_pair_decided; unit_system_not_realises for a one-element class); a system halting exactly on input true with classes {id} and {fun _ c => c} meets Realises, fails negation closure and diagonal closure, and has allowed deciders of both forms (row_system_self_countermodel, row_system_pair_countermodel, built from row_system_realises, row_system_not_neg_closed, row_system_not_diag_closed, row_system_decided, row_system_pair_decided). Nonvacuity and class-relativity: a two-code system meets Realises and negation closure for the constant deciders, so no constant decider decides its self-halting, while fun e => !e outside the class does (bool_system_realises, bool_system_neg_closed, bool_system_no_const_decider, bool_system_decided_outside_class). The intermediate PointwiseDiagonal (every allowed d has a code e with self-halting iff d e = false) is pointwise the statement that d does not decide self-halting and is classically equivalent to the conclusion; it is a lemma (pointwise_diagonal_of_realises, no_decider_of_pointwise_diagonal), not an admission. Class-relative transport (AUTHF, restated): if h x <-> valid (m x) and allowed validity deciders precompose with m into the allowed source class, no allowed source decider gives no allowed validity decider (total_decider_pullback, no_decider_transport); closure is needed (transport_needs_closure_fixture) and the iff is needed (transport_needs_iff_fixture); transport along e |-> (e, quote e) gives two-argument halting (pair_halting_no_allowed_decider_of_self). Rewriting bridge: NFReach R w is some irreducible word (Computation.Rewriting Irreducible) Reach-able from w; nfReach_no_allowed_decider is the transport theorem applied with valid := NFReach R and m := s and uses nothing specific about Reach or Irreducible beyond the simulation iff hp x <-> NFReach R (s x) (the C05 simulation shape, a hypothesis); it holds verbatim for any predicate on words. Under the owed admission fixed_interpreter_in_rewriting_model (Realises, negation closure, the simulation iff SelfHalts e <-> NFReach R (s e), and closure of the word class under the start map; it states no undecidability) NFReach R has no allowed decider (nfReach_undecidable_of_fixed_interpreter). Fixtures: no rules makes NFReach decided by the constant true (empty_rules_nfReach_decided); a toy instance with one looping rule over Unit marks meets the owed admission for constant deciders while fun w => w.isEmpty decides NFReach (bool_fixed_interpreter_fixture, loop_nfReach_iff, loop_rules_nfReach_decided_outside_class). The start-map and simulation parts of the owed admission are each needed for its conclusion (o05_start_closure_needed: full word class, start-map closure fails, isEmpty decides; o05_sim_needed: no rules, the simulation iff fails, the constant true decides). The composition with C05 (its halts_iff supplies the simulation part for Rules M) is not stated in this module, which does not import C05, and is left to integration; NFReach, the bridge and the transport are universe-polymorphic in the mark and carrier types, ProgramSystem has Code and Input in Type. Differences from the source: the legacy fixes Mathlib's Computable class and Nat.Partrec.Code, fixes an input n and varies the code, and discharges the diagonal by the imported ComputablePred.halting_problem; here system and class are abstract, the self form uses self-application on quote e, and the diagonal content is the explicit premise Realises plus a closure; the legacy computable_closed_under_computable_reduction is not carried (closure is the hypothesis hclos); the legacy TM0 simulation iff is a hypothesis; the finite-marks statements, the TM2 output form and halting_transport_instance are not carried. Relation to DER-17: diagonal_non_exhaustion is the evaluator form of the same diagonal, cited and not imported. No minimum or lower bound is claimed. Admissions: Lean core host, Realises with negation or diagonal closure, closure of the word class under the start map. OPEN/OWED: fixed_interpreter_in_rewriting_model (O05), a program system over the rewriting model meeting these premises and the simulation iff, which TFQM obtains from Mathlib's Partrec and the TM2 to TM1 to TM0 compilers. The obstruction is relative to the declared class of allowed deciders: bool_fixed_interpreter_fixture meets the owed bundle with constant deciders while isEmpty decides the predicate outside that class. Reading it as non-computability of normal-form reach needs the computable-class bridge (OWE-63); it is not unconditional undecidability.",
       "research_map_refs": [
         "N16",
         "N21"
@@ -29639,7 +29649,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates",
-      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/PolyTimeClasses.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/natural_sections/lean/NaturalSections/Budgets.lean and of the prose of atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md sections 2-4 and p_vs_np_and_eth_from_genesis.md Propositions 2.1 and 6.1, which have no Lean; builds on the shared base Computation.Rewriting (TFQM@fdf9bbd6 Step, Reach, inRules); layer operational specification, no physical reading): the budgets f with f n <= c (n+1)^k for some c, k (PolyBounded) are closed under sum, pointwise product and composition (polyBounded_add, polyBounded_mul, polyBounded_comp; composition needs no monotonicity, composing pointwise bounds does: comp_bound_of_mono, countermodel comp_bound_needs_mono), and 2^n is not polynomially bounded (two_pow_not_polyBounded; growth comparison against all c (n+1)^k, measure the pointwise value, not a lower bound for any task); the 19L57G1 results are carried: Gen Linear is polynomially bounded and reaches every (n+1)^k, PolyBounded is exactly the domination closure of Gen Linear (polyBounded_iff_dominated), the parity budget is polynomially bounded but outside Gen Linear (polyBounded_without_gen_linear); generators_decide_the_class is a summary conjunction whose middle conjunct holds by definition. Over a declared cost model (CostModel: programs, a total run giving an output word and a step count on List Bool, the laws comp_out, comp_cost (additive with linear overhead kappa) and size_law) P is the languages decided (output [true]) within c (|w|+1)^k steps and NP, for a pairing function, the languages with x in L iff some y with |y| <= c (|x|+1)^k has V (pair x y) for a P-verifier V. The pairing laws are split so each theorem takes only what it uses: PairLen (pair_len) for verifier_poly_in_x, Projection (proj_out, proj_poly) for p_sub_np, PairTransport (pmap_out, pmap_poly, guard_out, guard_poly) for np_preimage and np_transport. Polynomial time gives polynomial output size (polyProg_size), composition stays polynomial (comp_poly), P and NP are closed under preimages along polynomial programs (inP_preimage, np_preimage), P is contained in NP (p_sub_np), the verifier time is polynomial in |x| on admissible witnesses (verifier_poly_in_x), and for polynomial programs f, g with g after f the identity, membership of L in P (respectively NP) is equivalent to membership of L' = L after g (p_transport, np_transport; atlas Prop 6.1, one round trip, size bounds derived). The round trip is needed: transport_needs_round_trip (P, in minModel) and np_transport_needs_round_trip (NP, in synModel, whose diagonal language synDiag is outside NP: synDiag_not_NP); the polynomiality hypotheses hf, hg are not shown to be needed, since in minModel and synModel every program is polynomial (synModel_all_poly) and in fnModel every decidable language is in P (fnModel_all_in_P). The projection law is needed for P in NP (p_sub_np_needs_projection). PEqualsNP M pair is NP subset P within the declared model; it is model-relative and holds in the degenerate fnModel (fnModel_PEqualsNP), so it is not the Clay question; the Turing-machine question needs the owed instance tm_cost_model_laws (O04) and is open, and no theorem here bears on it. The Turing machine instance of the laws is OWED (tm_cost_model_laws); since run is total, that instance must use clocked or halting programs. For an abstract step system with successor lists of length at most b, an accepting run of length at most t exists iff some choice sequence in Fin b of length at most t, replayed deterministically, accepts (choice_replay_iff_branching_reach: choice replay only, with no time bound for the replay, no bit size of the choice sequence and no link to NP or CostModel); the branching bound is needed (branching_bound_needed). For a finite rule list RL, a certificate of (position, rule index) steps is checked by a Bool checker that accepts iff its replay goes from a to b (check_iff); the certificate-check part of atlas Prop 2.1, with NP membership not stated: a certificate of length at most t is accepted iff a reaches b in at most t steps (cert_iff_reachLe), the complete certificate has positions at most |a| + t c and indices below |RL| (replay_complete_small, a numeric bound on entries), every intermediate word has length at most |a| + t c when c bounds the right sides (intermediate_length, reachLe_length; needed: length_bound_needs_rhs_bound), and the checker work in the declared measure checkWork (task: check a certificate of at most t steps; measure: per step a scan of the current word, the rule sides and the rule-list walk, plus one final comparison; upper bound) is at most t (|a| + t c + K) + |a| + t c + |b| + 1 with K = L + c + |RL| + 1 (checkWork_bound) and at most (L + 3c + |RL| + 3)(|a| + |b| + t + 1)^2 (checkWork_poly). Differences from the sources: PolyBounded is written with c before k; the NP witness bound is an explicit polynomial so that a guard law is computable; Prop 6.1 uses only g after f the identity; the atlas certificate lists intermediate words, here they are recomputed by replay; Cook-Levin and NP-completeness (Prop 2.2) are not stated.",
+      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/PolyTimeClasses.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/natural_sections/lean/NaturalSections/Budgets.lean and of the prose of atlas/computation_complexity_pvnp/from_first_mark_to_quantum_computing.md sections 2-4 and p_vs_np_and_eth_from_genesis.md Propositions 2.1 and 6.1, which have no Lean; builds on the shared base Computation.Rewriting (TFQM@fdf9bbd6 Step, Reach, inRules); layer operational specification, no physical reading): the budgets f with f n <= c (n+1)^k for some c, k (PolyBounded) are closed under sum, pointwise product and composition (polyBounded_add, polyBounded_mul, polyBounded_comp; composition needs no monotonicity, composing pointwise bounds does: comp_bound_of_mono, countermodel comp_bound_needs_mono), and 2^n is not polynomially bounded (two_pow_not_polyBounded; growth comparison against all c (n+1)^k, measure the pointwise value, not a lower bound for any task); the 19L57G1 results are carried: Gen Linear is polynomially bounded and reaches every (n+1)^k, PolyBounded is exactly the domination closure of Gen Linear (polyBounded_iff_dominated), the parity budget is polynomially bounded but outside Gen Linear (polyBounded_without_gen_linear); generators_decide_the_class is a summary conjunction whose middle conjunct holds by definition. Over a declared cost model (CostModel: programs, a total run giving an output word and a step count on List Bool, the laws comp_out, comp_cost (additive with linear overhead kappa) and size_law) P is the languages decided (output [true]) within c (|w|+1)^k steps and NP, for a pairing function, the languages with x in L iff some y with |y| <= c (|x|+1)^k has V (pair x y) for a P-verifier V. The pairing laws are split so each theorem takes only what it uses: PairLen (pair_len) for verifier_poly_in_x, Projection (proj_out, proj_poly) for p_sub_np, PairTransport (pmap_out, pmap_poly, guard_out, guard_poly) for np_preimage and np_transport. Polynomial time gives polynomial output size (polyProg_size), composition stays polynomial (comp_poly), P and NP are closed under preimages along polynomial programs (inP_preimage, np_preimage), P is contained in NP (p_sub_np), the verifier time is polynomial in |x| on admissible witnesses (verifier_poly_in_x), and for polynomial programs f, g with g after f the identity, membership of L in P (respectively NP) is equivalent to membership of L' = L after g (p_transport, np_transport; atlas Prop 6.1, one round trip, size bounds derived). The round trip is needed: transport_needs_round_trip (P, in minModel) and np_transport_needs_round_trip (NP, in synModel, whose diagonal language synDiag is outside NP: synDiag_not_NP); the polynomiality hypotheses hf, hg are not shown to be needed, since in minModel and synModel every program is polynomial (synModel_all_poly) and in fnModel every decidable language is in P (fnModel_all_in_P). The projection law is needed for P in NP (p_sub_np_needs_projection). PEqualsNP M pair is NP subset P within the declared model; it is model-relative and holds in the degenerate fnModel (fnModel_PEqualsNP), so it is not the Clay question; the Turing-machine question needs the owed instance tm_cost_model_laws (O04) and is open, and no theorem here bears on it. The Turing machine instance of the laws is OWED (tm_cost_model_laws); since run is total, that instance must use clocked or halting programs. For an abstract step system with successor lists of length at most b, an accepting run of length at most t exists iff some choice sequence in Fin b of length at most t, replayed deterministically, accepts (choice_replay_iff_branching_reach: choice replay only, with no time bound for the replay, no bit size of the choice sequence and no link to NP or CostModel); the branching bound is needed (branching_bound_needed). For a finite rule list RL, a certificate of (position, rule index) steps is checked by a Bool checker that accepts iff its replay goes from a to b (check_iff); the certificate-check part of atlas Prop 2.1, with NP membership not stated: a certificate of length at most t is accepted iff a reaches b in at most t steps (cert_iff_reachLe), the complete certificate has positions at most |a| + t c and indices below |RL| (replay_complete_small, a numeric bound on entries), every intermediate word has length at most |a| + t c when c bounds the right sides (intermediate_length, reachLe_length; needed: length_bound_needs_rhs_bound), and the checker work in the declared measure checkWork (task: check a certificate of at most t steps; measure: per step a scan of the current word, the rule sides and the rule-list walk, plus one final comparison; upper bound) is at most t (|a| + t c + K) + |a| + t c + |b| + 1 with K = L + c + |RL| + 1 (checkWork_bound) and at most (L + 3c + |RL| + 3)(|a| + |b| + t + 1)^2 (checkWork_poly). Differences from the sources: PolyBounded is written with c before k; the NP witness bound is an explicit polynomial so that a guard law is computable; Prop 6.1 uses only g after f the identity; the atlas certificate lists intermediate words, here they are recomputed by replay; Cook-Levin and NP-completeness (Prop 2.2) are not stated. Reading InP and NP of this module as the standard classes P and NP needs the Turing instance of the laws (OWE-54) and, separately, the class equivalence (OWE-62); fnModel_PEqualsNP shows that the laws alone do not give it.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -30068,6 +30078,7 @@
       ],
       "unpriced_inputs_or_admissions": [
         "tm_cost_model_laws",
+        "standard_complexity_class_equivalence",
         "p_versus_np_open_question"
       ],
       "defines_admissions": [
@@ -30147,7 +30158,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Turing step counts satisfy the declared cost-model laws with polynomial overhead",
-      "statement": "OWED: Computation.PolyTimeClasses defines P and NP relative to a declared cost model whose laws (composition with additive cost, output size bounded by cost, a projection program) are named fields of a structure. That the core TM0 machine of Computation.TuringRewriting, with the number of machine steps as cost and binary input coding, satisfies those laws with polynomial overhead is not derived. Until it is, every P or NP statement in this DAG is relative to the declared model, not to Turing machines. The same holds for the simulation overhead between rewriting steps and machine steps and for binary coding of marks (atlas section 1: binary coding does not by itself preserve time costs). Source: atlas from_first_mark_to_quantum_computing.md sections 1-2. Discharge: a core Lean instance of the cost-model structure for TM0 with explicit polynomial bounds for sequencing and for the input/output codings.",
+      "statement": "OWED: Computation.PolyTimeClasses defines P and NP relative to a declared cost model whose laws are named fields of structures (CostModel: composition with additive cost, output size bounded by cost; PairLen, Projection, PairTransport for the pairing). This node owes three concrete parts for the core TM0 machine of Computation.TuringRewriting (DER-187): (a) machine cost semantics: a clocked or provably halting evaluator (run in the module is total, so programs must carry a step budget), the number of machine steps as cost, and a binary input and output coding of words with polynomial overhead; (b) TM0 programs for sequencing, pairing, projection and the guard used by the verifier, each with an explicit polynomial step bound; (c) an instance of CostModel and of the pairing laws built from (a) and (b). Discharging (c) does not identify InP and NP with the standard classes: fnModel of the same module meets every law while every decidable language is in InP (fnModel_PEqualsNP), so the laws alone collapse distinctions that matter; the class equivalence is the separate obligation OWE-62. The same holds for the overhead between rewriting steps and machine steps (atlas section 1: binary coding does not by itself preserve time costs). Source: atlas from_first_mark_to_quantum_computing.md sections 1-2. Discharge: core Lean statements (a), (b), (c) with explicit polynomial bounds.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -30176,7 +30187,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A fixed interpreter machine in the rewriting model (host import)",
-      "statement": "OWED host admission: a single TM0 machine M0 over one finite mark set that halts on the encoded pair of a program c and input n exactly when evaluation of c on n terminates. TFQM@fdf9bbd6 lean4/GenesisCompUniv.lean obtains it from Mathlib's Kleene evaluator (Nat.Partrec.Code), the ToPartrec code and the TM2 to TM1 to TM0 compilers (univCode_eval, tm2_computes_eval, halts_iff_eval_dom, card_G1 = 1250 tape marks, used_state_marks_finite); none of this is core Lean, so Omega does not carry it. Computation.DiagonalHalting states the halting obstruction for any program system with the named closure admission, and the rewriting corollary given a simulation of the shape carried by Computation.TuringRewriting; with this admission discharged, normal-form reach of the rules of M0 has no computable decider (COMP-C7). Source: atlas computation_proofs.md sections 1.7, 1.8. Discharge: a core Lean interpreter for a declared program language compiled to TM0, or an explicit import boundary to Mathlib's computability library.",
+      "statement": "OWED host admission: a single TM0 machine M0 over one finite mark set that halts on the encoded pair of a program c and input n exactly when evaluation of c on n terminates. TFQM@fdf9bbd6 lean4/GenesisCompUniv.lean obtains it from Mathlib's Kleene evaluator (Nat.Partrec.Code), the ToPartrec code and the TM2 to TM1 to TM0 compilers (univCode_eval, tm2_computes_eval, halts_iff_eval_dom, card_G1 = 1250 tape marks, used_state_marks_finite); none of this is core Lean, so Omega does not carry it. Computation.DiagonalHalting (DER-188) states the obstruction relative to a declared class of allowed deciders: the predicate fixed_interpreter_in_rewriting_model bundles Realises, negation closure, the simulation iff and start-map closure for that class. Meeting the bundle for some class is not ordinary undecidability: bool_fixed_interpreter_fixture meets it with the class of constant deciders while normal-form reach of that rule is decided by isEmpty outside the class (loop_rules_nfReach_decided_outside_class). The discharge must therefore instantiate the bundle for the concrete interpreter M0 with the class of computable predicates; the passage to non-computability is the separate obligation OWE-63, and no result of DER-188 may be quoted as unconditional undecidability before both are met. Source: atlas computation_proofs.md sections 1.7, 1.8. Discharge: a core Lean interpreter for a declared program language compiled to TM0, or an explicit import boundary to Mathlib's computability library.",
       "research_map_refs": [
         "N21"
       ],
@@ -30204,7 +30215,7 @@
       "status_detail": "SUPPLIED_HOST_ADMISSION",
       "layer": "6_OWED_BRIDGES",
       "title": "Unbounded fresh-mark supply for unbounded computation (host admission)",
-      "statement": "OWED host admission: an inexhaustible supply of fresh blank marks, one per tape extension. A finite alphabet is compatible with unbounded word length, but a fixed finite configuration set is not an unbounded machine; Computation.TuringRewriting shows the right-runner needs a new blank at every step and Computation.WordRewriting that a regime reaching every length is closed at no bound, and the supply recurrence there takes the births as an input. The closed Genesis system saturates (PGW-ENDOGENOUS-DEMANDS-EXOGENOUS-PAYMENTS in the legacy); permissive event semantics do not generate the supply. Every unbounded computation result downstream inherits this admission. Source: atlas computation_proofs.md sections 1.5, 1.10; from_first_mark_to_quantum_computing.md section 1. Discharge: none planned; the node prices the admission.",
+      "statement": "OWED host admission: an inexhaustible supply of fresh blank marks, one per tape extension, for realised machines. The carried theorems need no such supply: Lean's inductive List already contains words of every finite length, so the statements of Computation.WordRewriting (DER-186) and Computation.TuringRewriting (DER-187) are about that abstract word model and do not name this admission. What they show is where a realisation would need it: the right-runner needs a new blank at every step, a regime reaching every length is closed at no bound, and the supply recurrence takes the births as an input. The admission attaches to claims about realised machines or resource provision (a physical or Genesis-internal supply of marks), not to the abstract list theorems; the closed Genesis system saturates (PGW-ENDOGENOUS-DEMANDS-EXOGENOUS-PAYMENTS in the legacy), and permissive event semantics do not generate the supply. No DERIVED node of this wave makes such a realisation claim. Source: atlas computation_proofs.md sections 1.5, 1.10; from_first_mark_to_quantum_computing.md section 1. Discharge: none planned; the node prices the admission for future realisation claims.",
       "research_map_refs": [
         "N22"
       ],
@@ -30367,6 +30378,66 @@
       }
     },
     {
+      "id": "OWE-62",
+      "code": "COMP-STANDARD-P-NP-CLASS-EQUIVALENCE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "InP and NP over the Turing cost model coincide with the standard classes P and NP",
+      "statement": "OWED: with the Turing instance of the cost-model laws (OWE-54) in hand, two equivalences for every language L of binary words: InP of the Turing model holds for L exactly when L is in P in the standard sense (a deterministic Turing machine deciding L in time polynomial in the input length), and NP of the Turing model with its pairing holds for L exactly when L is in NP in the standard sense (a polynomial-time verifier with certificates of polynomial length). The second direction needs the witness encoding, polynomial pairing and projection, realisation of the verifier as a machine program, and uniformity (one machine for all input lengths). Adversarial test for any discharge: the same structure instantiated by fnModel of Computation.PolyTimeClasses (DER-191) meets every law while every decidable language is in InP (fnModel_PEqualsNP), so a discharge has to use properties of the Turing instance beyond the laws. Instantiating the CostModel structure does not discharge this node. Source: review of PR #41 (2026-11-11), ASK-01. Discharge: both equivalences as core Lean theorems for the Turing instance.",
+      "research_map_refs": [
+        "N01",
+        "N24"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "tm_cost_model_laws",
+        "standard_complexity_class_equivalence"
+      ],
+      "defines_admissions": [
+        "standard_complexity_class_equivalence"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-63",
+      "code": "COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Halting obstruction for computable deciders: the allowed class is the class of computable predicates",
+      "statement": "OWED: for the concrete fixed interpreter of OWE-55, with the allowed class taken to be the computable predicates on codes (computable by a machine of a declared model, not a class chosen for the theorem), core Lean statements of Realises for that class, its closure under negation and under the start-word map, and the simulation iff, so that the theorem nfReach_undecidable_of_fixed_interpreter of Computation.DiagonalHalting (DER-188) yields: normal-form reach of the rules of the interpreter has no computable decider. The premises must be discharged for the concrete interpreter, not assumed through the abstract structure: bool_fixed_interpreter_fixture meets the abstract bundle with constant deciders while the predicate is decided outside that class. Until this node is met, the result of DER-188 is a class-relative obstruction and is not to be promoted to unconditional undecidability. Source: review of PR #41 (2026-11-11), ASK-02. Discharge: the four premises as core Lean theorems for the concrete interpreter and the computable class.",
+      "research_map_refs": [
+        "N16",
+        "N21"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "fixed_interpreter_in_rewriting_model",
+        "computable_decider_class_bridge"
+      ],
+      "defines_admissions": [
+        "computable_decider_class_bridge"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "python_checks": [],
+        "doc_refs": [
+          "research/integration/computation_2026-11-11/REPORT.md"
+        ]
+      }
+    },
+    {
       "id": "DER-173",
       "code": "TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST",
       "bucket": "DERIVED",
@@ -30488,6 +30559,61 @@
         "doc_refs": [
           "docs/research_map.md",
           "docs/wdp_relative_holonomy_bridge.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-330",
+      "code": "ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
+      "statement": "In lean4/WitnessedDifference/ExchangeSignCharacter.lean (a core-only reconstruction of part of 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, file research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean, claim ledger entries ASS-01 to ASS-03; restated on the C2 torsor of DER-02 instead of the source's own carrier; formal distinctions over declared two-element carriers, none an operational specification or a performed witnessing, and none a statement about a physical system, a fermion or an experiment). An exchange character is a map from the DER-02 group (C2, c2Mul) to the polarities {positive, negative} that sends e to positive and products to products. There are exactly two, the trivial character and the sign (character_classification, trivial_and_sign_are_characters), and the character laws allow the trivial one (character_laws_do_not_force_nontrivial). If operational nontriviality (the exchange r is not sent to positive) is supplied, r is sent to negative, the character is the sign, and the integer calibration gives -1 (nontrivial_exchange_is_negative, nontrivial_character_unique, nontrivial_exchange_toInt, with toInt_mul). Operational nontriviality is equivalent to faithfulness of the character, through DER-02 c2_faithful_injective (operational_nontrivial_iff_faithful), and, for every basepoint, to the value of the counterpart relative to the basepoint differing from the value of the basepoint, where relative values are the character of c2Displacement (operational_nontrivial_iff_labels_separate). A relative label on Bool (the counterpart negates the label) is one of at most two (relative_label_classification), both exist and differ (falsePositive_isRelativeLabel, falseNegative_isRelativeLabel, falsePositive_ne_falseNegative), the value positive at false fixes it (relative_label_unique_after_basepoint), and global negation preserves the property (global_neg_preserves_relative); the sign read from either basepoint is such a label, and the two readings differ by global negation (sign_exchange_relative, sign_relative_is_label, sign_global_basepoint_flip). The two equivalences relate two readings of one supplied character; they are not evidence that nontriviality has been witnessed. No theorem of the module uses the multiplicativity field: on these carriers the identity law alone fixes the two maps. Finite computation in scripts/check_exchange_sign_character.py, independent of Lean: all 4 maps from C2 to {+1, -1} give exactly the trivial and the sign character (the identity law alone gives the same two), nontriviality agrees with injectivity and with label separation at both basepoints, all 4 maps from Bool to {+1, -1} give exactly 2 relative labels related by negation and 1 after the basepoint value, and no fixed-point-free involution of three points exists. Not restated because already in the repository: the free transitive action and the unique displacement (DER-02), the additive classification of characters of Z/N (DER-174 character_is_index), the involution and fixed-point freeness of the counterpart (DER-01 counterpart_involution, counterpart_ne). Also carried from the source, since no module of the repository states it: on three points a rotation is not an involution, every involution has a fixed point, and no fixed-point-free involution exists (three_cycle_is_not_involution, three_involution_has_fixed_point, no_free_three_involution). Admissions: S0_lean_core_host and the DER-02 carrier; operational nontriviality and a basepoint value enter only as hypotheses; toInt is a chosen calibration. OPEN/OWED, not carried: a source inside the Codex for operational nontriviality, that is, a connector from an observation independent of the character (ASS-11 of the source keeps the end-to-end connector open); the occurrence count, the count calibration, the pair correspondence and the mixing readouts of the same source file; any statement about a double cover with loops.",
+      "research_map_refs": [
+        "N04",
+        "N08"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
+        "lean_module": "WitnessedDifference.ExchangeSignCharacter",
+        "receipt_json": "docs/wdp_exchange_sign_character_verification.json",
+        "lean_theorems": [
+          "toInt_mul",
+          "character_classification",
+          "trivial_and_sign_are_characters",
+          "character_laws_do_not_force_nontrivial",
+          "nontrivial_exchange_is_negative",
+          "nontrivial_character_unique",
+          "nontrivial_exchange_toInt",
+          "operational_nontrivial_iff_faithful",
+          "operational_nontrivial_iff_labels_separate",
+          "sign_exchange_relative",
+          "sign_global_basepoint_flip",
+          "sign_relative_is_label",
+          "relative_label_classification",
+          "relative_label_unique_after_basepoint",
+          "falsePositive_isRelativeLabel",
+          "falseNegative_isRelativeLabel",
+          "falsePositive_ne_falseNegative",
+          "global_neg_preserves_relative",
+          "three_cycle_is_not_involution",
+          "three_involution_has_fixed_point",
+          "no_free_three_involution"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_exchange_sign_character.py",
+          "tests/test_check_exchange_sign_character.py",
+          "tests/test_exchange_sign_character_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_exchange_sign_character.md"
         ]
       }
     },
@@ -38636,6 +38762,18 @@
       "note": "the integers selected by OWE-47 and given the discrete topology (OWE-47 a2) have the circle as their dual"
     },
     {
+      "from": "OWE-55",
+      "to": "OWE-63",
+      "kind": "requires_admission",
+      "note": "OWE-63 names fixed_interpreter_in_rewriting_model, provided by OWE-55."
+    },
+    {
+      "from": "OWE-54",
+      "to": "OWE-62",
+      "kind": "requires_admission",
+      "note": "OWE-62 names tm_cost_model_laws, provided by OWE-54."
+    },
+    {
       "from": "OWE-46",
       "to": "OWE-59",
       "kind": "requires_admission",
@@ -38646,6 +38784,12 @@
       "to": "OWE-57",
       "kind": "requires_admission",
       "note": "OWE-57 names fixed_interpreter_in_rewriting_model, provided by OWE-55."
+    },
+    {
+      "from": "OWE-62",
+      "to": "OWE-51",
+      "kind": "requires_admission",
+      "note": "OWE-51 names standard_complexity_class_equivalence, provided by OWE-62."
     },
     {
       "from": "OWE-54",
@@ -38924,6 +39068,18 @@
       "note": "the rational recurrences are carried; trace-distance decay needs complex matrices."
     },
     {
+      "from": "DER-191",
+      "to": "OWE-62",
+      "kind": "motivates_bridge",
+      "note": "the classes are defined relative to the declared model; fnModel meets the laws and collapses them."
+    },
+    {
+      "from": "DER-188",
+      "to": "OWE-63",
+      "kind": "motivates_bridge",
+      "note": "the obstruction is relative to the declared class of allowed deciders."
+    },
+    {
       "from": "OWE-01",
       "to": "DER-173",
       "kind": "requires_admission",
@@ -39012,6 +39168,24 @@
       "to": "DER-195",
       "kind": "derives",
       "note": "uses qabs of Obstruction, unfolded in the cost bounds"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-330",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-330",
+      "kind": "derives",
+      "note": "imports TorsorAndOperations and uses C2, c2Mul, c2Displacement and c2_faithful_injective: characters are maps on the DER-02 group and relative values are characters of the displacement"
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-330",
+      "kind": "derives",
+      "note": "uses counterpart of PrimitiveDifference in the relative labels; difference enters through c2Displacement; DER-01 counterpart_involution and counterpart_ne carry the source's exchange laws"
     },
     {
       "from": "OWE-01",
@@ -39287,6 +39461,8 @@
     "tm0_output_form_open": "OWE-57",
     "phi1_coefficient_dichotomy": "OWE-58",
     "finite_quantum_gate_model": "OWE-60",
-    "complex_matrix_host_admission": "OWE-61"
+    "complex_matrix_host_admission": "OWE-61",
+    "standard_complexity_class_equivalence": "OWE-62",
+    "computable_decider_class_bridge": "OWE-63"
   }
 }

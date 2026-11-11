@@ -5,6 +5,9 @@
   "direct_imports": {
     "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc"
   },
+  "import_closure": {
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 27,

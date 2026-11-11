@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/ObserverRedundancy.lean",
   "source_sha256": "4fd2cc767b0091147cb3224d94c5fa83921394b3e21e62dd81f0c0d70d503235",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 35,

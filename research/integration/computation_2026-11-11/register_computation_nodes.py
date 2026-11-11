@@ -305,17 +305,33 @@ def main():
     text = text.replace(f"assert len(checker.MODULES) == {old}, f\"Expected {old} registered modules",
                         f"assert len(checker.MODULES) == {new}, f\"Expected {new} registered modules")
     text = text.replace("InterpreterVerdict ReportGroundedImprovement\n", "InterpreterVerdict ReportGroundedImprovement Computation\n", 1)
-    step = ("      - name: Computation wave statement mutations fail to compile\n        env:\n"
-            "          OMEGA_TEST_LEAN_MUTATIONS: \"1\"\n        run: |\n")
-    for n in derived:
-        if n["mutation_test"]:
-            step += f"          python3 -m unittest discover -s tests -p {Path(n['mutation_test']).name} -v\n"
-    step += ("          python3 scripts/check_complexity_small_instances.py\n"
-             "          python3 -m unittest discover -s tests -p test_complexity_small_instances.py -v\n")
+    # The mutation campaign runs in its own job, apart from the fast theorem and receipt checks,
+    # and only on manual dispatch or on pushes to main, to keep pull-request runs short.
+    head = text.index("  primitive-difference:\n")
+    setup_end = text.index("      - name: Check every theorem and its axiom dependencies\n", head)
+    setup = text[head:setup_end].replace("  primitive-difference:\n", "", 1)
+    setup = re.sub(r"    timeout-minutes: \d+\n", "", setup, count=1)
+    setup = re.sub(r"    runs-on: [^\n]*\n", "", setup, count=1)
+    fast = ("      - name: Computation wave small-instance checks\n        run: |\n"
+            "          python3 scripts/check_complexity_small_instances.py\n"
+            "          python3 -m unittest discover -s tests -p test_complexity_small_instances.py -v\n")
     anchor = "      - name: Check Omega admission replay against WDP histories\n"
     if anchor not in text:
         raise SystemExit("workflow anchor missing")
-    text = text.replace(anchor, step + anchor, 1)
+    text = text.replace(anchor, fast + anchor, 1)
+    job = ("\n  computation-mutations:\n"
+           "    # Full statement-mutation campaign of the computation wave (OMEGA_MUTATION_TIMEOUT seconds per\n"
+           "    # mutant; a timeout is reported INCONCLUSIVE and fails the step, it is never counted as killed).\n"
+           "    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')\n"
+           "    runs-on: ubuntu-latest\n    timeout-minutes: 40\n" + setup +
+           "      - name: Computation wave statement mutations fail to compile\n        env:\n"
+           "          OMEGA_TEST_LEAN_MUTATIONS: \"1\"\n          OMEGA_MUTATION_TIMEOUT: \"300\"\n        run: |\n")
+    for n in derived:
+        if n["mutation_test"]:
+            job += f"          python3 -m unittest discover -s tests -p {Path(n['mutation_test']).name} -v\n"
+    job += ("          python3 scripts/check_complexity_small_instances.py\n"
+            "          python3 -m unittest discover -s tests -p test_complexity_small_instances.py -v\n")
+    text = text.rstrip("\n") + "\n" + job
     wf.write_text(text, encoding="utf-8")
     (HERE / "ids.json").write_text(json.dumps(ids, indent=2) + "\n", encoding="utf-8")
     print("registered", len(derived), "derived and", len(owed), "owed nodes; modules", old, "->", new)

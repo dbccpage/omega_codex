@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
   "source_sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 9,

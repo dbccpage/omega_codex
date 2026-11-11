@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean",
   "source_sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 24,

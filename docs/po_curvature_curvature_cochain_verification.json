@@ -6,6 +6,10 @@
     "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e",
     "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean": "36e3d49bf73c14792c33530a4a7562c4b02a2706f562fe76bf677cf33ee3db1c"
   },
+  "import_closure": {
+    "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e",
+    "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean": "36e3d49bf73c14792c33530a4a7562c4b02a2706f562fe76bf677cf33ee3db1c"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 18,

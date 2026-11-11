@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/ComplexGrowth.lean",
   "source_sha256": "14bbbe2b01df9e12fa315a7a6cfa9cd52493c9640c2bbdcafebb04d53c7bf9d2",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 12,
