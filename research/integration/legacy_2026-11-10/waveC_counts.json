@@ -1,0 +1,24 @@
+{
+  "before": {
+    "nodes": 440,
+    "edges": 1319,
+    "admission": 556,
+    "derived": 368,
+    "modules": 255,
+    "theorems": 6623,
+    "wdp_files": 189,
+    "perfected": 361,
+    "scripts": 155
+  },
+  "after": {
+    "nodes": 463,
+    "edges": 1436,
+    "admission": 582,
+    "derived": 391,
+    "modules": 278,
+    "theorems": 7693,
+    "wdp_files": 206
+  },
+  "n_new": 23,
+  "new_scripts": 0
+}

@@ -1,0 +1,202 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/AdjointProbing.lean",
+  "source_sha256": "c32daa889cafe45413dae745ccab4870c00bbde8b90909ed45d94aca616f4a2f",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 50,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "vsum_zero_fun": [
+      "propext"
+    ],
+    "vsum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsum_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsum_mul_left": [
+      "propext"
+    ],
+    "vsum_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsum_nonneg": [
+      "propext"
+    ],
+    "int_sq_nonneg": [],
+    "vsum_sq_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vsum_kronecker": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gram_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adjoint_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gram_apply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_applyGram_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gram_kernel_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gram_detectable_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulVec_shiftPlus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulVec_shiftMinus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "centered_cleared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "centered_directional_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "basis_probe_recovers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSum_mul_left": [
+      "propext"
+    ],
+    "signSum_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSum_vsum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSum_prod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_average_coordinate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sign_cube_recovers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signCube_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signCube_entries": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signSum_congr_cube": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probeQueries_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shiftPlus_eq_shiftMinus_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signCube_neg_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minusQueries_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "probeQueries_mem_minus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recover_reads_only_queries": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recover_reads_only_minus_queries": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recover_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixture_gram_value": [
+      "propext"
+    ],
+    "fixture_probe_value": [
+      "propext"
+    ],
+    "fixture_recovers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_step_probe_fails": [
+      "propext"
+    ],
+    "fixture_queries_repeat": [
+      "propext"
+    ],
+    "zero_oracle_recovers_zero": [
+      "propext"
+    ],
+    "negative_entry_sum": [
+      "propext"
+    ],
+    "mod_two_gram_kernel_fails": [
+      "propext"
+    ],
+    "diagonal_subsample_fails": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

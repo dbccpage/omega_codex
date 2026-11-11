@@ -1,0 +1,142 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/SeparatedWordsStateBound.lean",
+  "source_sha256": "999a2e73ac27fa4034e58d3df0a72a56518c970c7fb0950391e929d498b5a8af",
+  "direct_imports": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 38,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "run_append": [],
+    "accepts_append": [],
+    "same_state_same_residual": [
+      "propext"
+    ],
+    "separated_states_distinct": [
+      "propext"
+    ],
+    "separated_states_not_behavioral": [
+      "propext"
+    ],
+    "access_map_injective": [
+      "propext"
+    ],
+    "state_bound_of_code": [
+      "propext",
+      "Quot.sound"
+    ],
+    "state_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_smaller_dfa": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minimum_of_separated": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separation_from_dfa": [
+      "propext"
+    ],
+    "pairwise_of_table": [
+      "propext"
+    ],
+    "pairwise_of_candidates": [
+      "propext"
+    ],
+    "ends_iff_reverse": [
+      "propext"
+    ],
+    "abb_step": [
+      "propext"
+    ],
+    "abb_window": [
+      "propext"
+    ],
+    "abb_accept_window": [
+      "propext"
+    ],
+    "abb_recognizes": [
+      "propext"
+    ],
+    "abb_access": [
+      "propext"
+    ],
+    "abb_separators": [
+      "propext"
+    ],
+    "abb_pairwise": [
+      "propext"
+    ],
+    "abb_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abb_no_three_state": [
+      "propext",
+      "Quot.sound"
+    ],
+    "abb_states_not_behavioral": [
+      "propext"
+    ],
+    "abb_b_same_state_as_empty": [
+      "propext"
+    ],
+    "third_step": [
+      "propext"
+    ],
+    "third_window": [
+      "propext"
+    ],
+    "third_accept_window": [
+      "propext"
+    ],
+    "third_recognizes": [
+      "propext"
+    ],
+    "third_access": [
+      "propext"
+    ],
+    "third_separators": [
+      "propext"
+    ],
+    "third_pairwise": [
+      "propext"
+    ],
+    "third_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "third_no_seven_state": [
+      "propext",
+      "Quot.sound"
+    ],
+    "state_bound_needs_recognition": [
+      "propext"
+    ],
+    "state_bound_needs_separation": [
+      "propext"
+    ],
+    "state_bound_needs_code_injective": [
+      "propext"
+    ],
+    "residual_needs_recognition": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
