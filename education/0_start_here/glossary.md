@@ -32,6 +32,7 @@ REPOSITORY) have [their own page](how_we_know/status_words.md).
 | Frame function | A weight on directions that adds up to one on every set of mutually perpendicular directions. | [13](toys/13_finite_quantum_next_door.md) |
 | Gauge | A relabelling that changes nothing you can observe. | [6](toys/06_locally_fine_globally_stuck.md) |
 | Genesis | The derivation that starts from the mark `<>` and adds one primitive at a time; also the name of the source repository 19L57G1. | [12](toys/12_the_genesis_ladder.md) |
+| History (H_n) | Every receipt issued up to a stage. It only grows. | [11](toys/11_stages_and_the_ledger.md) |
 | Holonomy | What is left over when you walk once around a loop and add up the steps. | [6](toys/06_locally_fine_globally_stuck.md) |
 | Host | The framework supplied from outside (here Lean's type theory), which the mark does not derive. | [1](toys/01_the_first_mark.md) |
 | Idempotent | Doing it twice is the same as doing it once. | [8](toys/08_what_a_shadow_eats.md) |
@@ -46,18 +47,21 @@ REPOSITORY) have [their own page](how_we_know/status_words.md).
 | Non-identification | Two worlds give the same observation, so no function of it answers correctly in both. | [2b](toys/02b_the_mirror.md) |
 | Obstruction | A proved reason that no overall answer exists. | [6](toys/06_locally_fine_globally_stuck.md) |
 | Occurrence | One particular happening of a relation, as against the relation merely holding. | [3b](toys/03b_the_flip_and_the_ladder.md) |
+| Open list (W_n) | The obstructions unresolved at a stage. Its size is s_n. | [11](toys/11_stages_and_the_ledger.md) |
 | Orientation | An arrow goes one way and not back. | [3](toys/03_what_is_primitive.md) |
 | Parity | Whether a count is odd or even. | [4](toys/04_the_sign_character.md), [6](toys/06_locally_fine_globally_stuck.md) |
 | Pointing | The choice of one ordered pair to talk about. | [3](toys/03_what_is_primitive.md) |
+| Prescribed history | A record of one chosen sequence of challenges, not a theorem. | [11](toys/11_stages_and_the_ledger.md) |
 | Price | What you must accept or give up once you take an admission. | [1](toys/01_the_first_mark.md) |
 | Priced observation | Looking costs something, and the cost is counted. | [5b](toys/05b_keeping_and_refusing.md) |
-| Prescribed history | A record of one chosen sequence of challenges, not a theorem. | [11](toys/11_stages_and_the_ledger.md) |
 | Primitive | Cannot be rebuilt from the other pieces, within a stated class. | [3](toys/03_what_is_primitive.md) |
 | Projection | A flattening that keeps one picture and discards the rest. | [8](toys/08_what_a_shadow_eats.md) |
 | Readout | A named way of reading a value off a thing. | [5](toys/05_what_you_may_forget.md), [7b](toys/07b_one_way_of_seeing.md) |
+| Realization | A model that illustrates a stage and has no authority to extend it. | [11](toys/11_stages_and_the_ledger.md) |
 | Receipt | A file pinning exactly which source text and theorems were checked. | [Reading the map](how_we_know/reading_the_map.md) |
 | Reciprocity | Independence in one direction implies it in the other; an admitted move in the counting-cost work. | [7b](toys/07b_one_way_of_seeing.md) |
 | Refusal | A specified step that returns "no next state". A property of written rules, not a performed act. | [5b](toys/05b_keeping_and_refusing.md) |
+| Register | One of the two books kept per stage: the open list and the history. | [11](toys/11_stages_and_the_ledger.md) |
 | Regime | What has been admitted so far; a system whose power is only its declared rules. | [1](toys/01_the_first_mark.md), [12](toys/12_the_genesis_ladder.md) |
 | Relation | The set of all arrows on the paper. | [3](toys/03_what_is_primitive.md) |
 | Relative label | A plus or minus attached to a position, meaningful only relative to a basepoint. | [4](toys/04_the_sign_character.md) |
@@ -68,6 +72,7 @@ REPOSITORY) have [their own page](how_we_know/status_words.md).
 | S2 | The symmetric relation on two positions: each differs from the other and no side is marked. | [2](toys/02_two_things_no_names.md) |
 | Sign | The character that says minus for an odd number of swaps and plus for an even number. | [4](toys/04_the_sign_character.md) |
 | Slice | One small, agreed, reviewed piece of work. | [Reading the map](how_we_know/reading_the_map.md) |
+| Stage | A step in the told Genesis history, labelled S(n). | [11](toys/11_stages_and_the_ledger.md) |
 | Thread | One choice at each level of refinement, each agreeing with the coarser one. | [9](toys/09_from_dots_to_a_line.md) |
 | Token, type | One printing of a word, as against the word itself. | [3b](toys/03b_the_flip_and_the_ladder.md) |
 | Torsor | A set where you know how to get from any member to any other, with no member marked as the start. | [2](toys/02_two_things_no_names.md) |

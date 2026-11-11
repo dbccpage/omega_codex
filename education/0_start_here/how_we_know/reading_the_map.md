@@ -35,7 +35,7 @@ Counts below are from a read-only Python pass over `dag/derivation_dag.json` at 
 
 | Fact | Status | Where |
 |---|---|---|
-| The graph has 440 nodes: 368 DERIVED, 62 OWED, 10 IMAGINED | ARGUED (a count, not a theorem); matches the `buckets` block of the same file | `dag/derivation_dag.json` |
+| The graph has 464 nodes: 392 DERIVED, 62 OWED, 10 IMAGINED | ARGUED (a count, not a theorem); matches the `buckets` block of the same file | `dag/derivation_dag.json` |
 | `status_detail` splits as: LEAN4_AND_PYTHON_VERIFIED 361, PYTHON_STDLIB_VERIFIED 1, DERIVED_CONDITIONALLY 6, OPEN_PROOF_OBLIGATION 57, SUPPLIED_HOST_ADMISSION 4, UNFREEZING_CHOICE 1, PLANNED_STAGE 10 | ARGUED (a count) | same file |
 | The six conditional nodes are DER-12, DER-22, DER-23, DER-82, DER-188, DER-191 | ARGUED (a count) | same file |
 | There are 14 layers, from `0_HOST_AND_ADMISSIONS` through `6_*`, `7_IMAGINED_COSMOS_EXTENSION`, `8_ONE_WAY_OF_SEEING_SEAM` to `9_COMPUTATION_AND_COMPLEXITY` | ARGUED (a count) | same file |
@@ -43,9 +43,9 @@ Counts below are from a read-only Python pass over `dag/derivation_dag.json` at 
 | A validator checks the graph is acyclic, receipts match sources, and every admission has a provider | ARGUED (script check, not Lean) | `scripts/validate_derivation_dag.py`, described in `dag/README.md` |
 | Receipt of `PrimitiveDifference`: 26 theorems, allowed axiom `propext`, toolchain `leanprover/lean4:v4.33.0` | ARGUED (recorded by the checker script; Lean accepted the theorems when it ran) | `docs/primitive_difference_verification.json` |
 | Every Lean-backed node needs a theorem list and receipt that agree | ARGUED (script-enforced, not Lean) | `dag/README.md` |
-| Test and audit catalogues: the gap catalog audits all 440 nodes for missing tests; the tripartite audit grades Lean, code and prose facets | ARGUED (catalogues of gaps, not new proofs) | `dag/test_gap_catalog.md`, `dag/tripartite_correspondence_audit.md` |
+| Test and audit catalogues: the gap catalog audits all 464 nodes for missing tests; the tripartite audit grades Lean, code and prose facets | ARGUED (catalogues of gaps, not new proofs) | `dag/test_gap_catalog.md`, `dag/tripartite_correspondence_audit.md` |
 
-The summary text in `dag/README.md` and in the `claim_hygiene_scope` block of the JSON was brought up to these counts on 2026-11-11 (it had said 75 derived, 12 owed, 97 nodes, which was true earlier). The inventory table in `dag/README.md` still lists only the first 57 Lean modules; the `lean_inventory` block of the JSON lists all 255, with 6623 theorems.
+The summary text in `dag/README.md` and in the `claim_hygiene_scope` block of the JSON was brought up to these counts on 2026-11-11 at main `2deba4b` (it had said 75 derived, 12 owed, 97 nodes, which was true earlier), and a test, `tests/test_dag_scope_counts.py`, now fails when the summary text and the JSON disagree. The inventory table in `dag/README.md` is an older partial list of 57 Lean modules; the `lean_inventory` block of the JSON lists all 279, with 7714 theorems.
 
 ### The discussion loop
 

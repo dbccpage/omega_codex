@@ -1,0 +1,27 @@
+# lake env lean on a copy of InvolutionPrimitiveTrial.lean with one #print axioms line per theorem (all 26) ; Lean 4.33.0 core ; omega_codex 2deba4b ; 2026-11-11 ; exit status 0 ; no errors, no warnings
+'InvolutionTrial.trivialModel_is_id' does not depend on any axioms
+'InvolutionTrial.subsingleton_invol_id' does not depend on any axioms
+'InvolutionTrial.moved_gives_two' does not depend on any axioms
+'InvolutionTrial.ne_id_iff' depends on axioms: [Quot.sound]
+'InvolutionTrial.moved_or_fixed' depends on axioms: [propext]
+'InvolutionTrial.moved_of_ne_id_list' depends on axioms: [propext, Quot.sound]
+'InvolutionTrial.moves_irrefl' does not depend on any axioms
+'InvolutionTrial.moves_symm' does not depend on any axioms
+'InvolutionTrial.moves_witnessed' does not depend on any axioms
+'InvolutionTrial.transp_invol' depends on axioms: [propext]
+'InvolutionTrial.transp_moves' depends on axioms: [propext]
+'InvolutionTrial.wir_gives_invol' depends on axioms: [propext]
+'InvolutionTrial.D2_irrefl' does not depend on any axioms
+'InvolutionTrial.D2_witnessed' does not depend on any axioms
+'InvolutionTrial.D2_preserver_is_id' does not depend on any axioms
+'InvolutionTrial.D2_not_symm' does not depend on any axioms
+'InvolutionTrial.cross_twice' depends on axioms: [propext, Quot.sound]
+'InvolutionTrial.once_is_a_difference' does not depend on any axioms
+'InvolutionTrial.nf_two_values' depends on axioms: [propext, Quot.sound]
+'InvolutionTrial.char_classification' depends on axioms: [propext]
+'InvolutionTrial.both_characters' does not depend on any axioms
+'InvolutionTrial.again_not_decodable' does not depend on any axioms
+'InvolutionTrial.invariant_recognition_collapses' does not depend on any axioms
+'InvolutionTrial.right_inverse_is_s' does not depend on any axioms
+'InvolutionTrial.nf_model_law' does not depend on any axioms
+'InvolutionTrial.nf_model_nontrivial' does not depend on any axioms
