@@ -27,7 +27,7 @@
       "prose_documented": 441,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 6638,
+    "lean_formalized_total_theorems": 6644,
     "lean_formalized_total_modules": 256,
     "python_unique_check_scripts": 158,
     "python_mechanized_nodes_count": 383,
@@ -37906,7 +37906,7 @@
           "source_file": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
           "receipt_file": "docs/wdp_exchange_sign_character_verification.json",
           "receipt_verified": true,
-          "theorems_count": 15,
+          "theorems_count": 21,
           "theorems": [
             "toInt_mul",
             "character_classification",
@@ -37922,7 +37922,13 @@
             "sign_relative_is_label",
             "relative_label_classification",
             "relative_label_unique_after_basepoint",
-            "global_neg_preserves_relative"
+            "falsePositive_isRelativeLabel",
+            "falseNegative_isRelativeLabel",
+            "falsePositive_ne_falseNegative",
+            "global_neg_preserves_relative",
+            "three_cycle_is_not_involution",
+            "three_involution_has_fixed_point",
+            "no_free_three_involution"
           ],
           "allowed_axioms": [
             "Quot.sound",

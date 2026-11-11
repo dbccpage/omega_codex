@@ -12,22 +12,23 @@ What is computed (exhaustive over the stated finite sets).
     same two, so on this carrier the identity law alone fixes the count.
  2. Conditional sign. Among the characters, those with f(r) != +1: expected exactly the
     sign, with f(r) = -1. Nontriviality against injectivity: expected to agree on every
-    character, and on every one of the 4 maps.
+    character. (Over all 4 maps they do not agree: {e: -1, r: -1} is nontrivial and not
+    injective. The identity law is what makes them agree.)
  3. Label separation. For each character and each basepoint b in {False, True}, the value
     of x relative to b is f(displacement(b, x)), displacement = r iff b != x. Nontriviality
     against "the value at not b differs from the value at b": expected to agree on all
     2 x 2 cases.
  4. Relative labels. All 4 maps Bool -> {+1, -1} with label(not x) = -label(x): expected
     exactly 2, related by global negation; with label(False) = +1: expected exactly 1.
-    The sign read from basepoint False and from basepoint True: both labels, and they
-    differ by global negation.
+    The sign read from basepoint False and from basepoint True: both labels, each with
+    value +1 at its own basepoint, and they differ by global negation.
 
 Controls. Without the negation clause the two maps that satisfy label(not x) = label(x)
 are the constant ones, so the basepoint fixes nothing that relates them by negation. On
-three points no fixed-point-free involution exists (0 of 6 permutations), matching the
-refusal in LocalGlobalObstruction. tests/test_check_exchange_sign_character.py breaks the
-group law, the polarity product and the label rule one at a time and requires the run to
-fail.
+three points no fixed-point-free involution exists (0 of 6 permutations), matching
+three_involution_has_fixed_point of the Lean module. tests/test_check_exchange_sign_character.py
+breaks the group law, the polarity product, the label rule, the displacement and the codomain
+one at a time and requires the run to fail.
 
 Label: FINITE_COMPUTATION. This is a finite check on the declared carriers, not a proof of
 anything beyond them.
@@ -52,8 +53,12 @@ def maps(domain, codomain):
         yield dict(zip(domain, values))
 
 
+def pol_mul(a, b):
+    return a * b
+
+
 def is_character(f):
-    return f["e"] == 1 and all(f[c2_mul(g, h)] == f[g] * f[h] for g in C2 for h in C2)
+    return f["e"] == 1 and all(f[c2_mul(g, h)] == pol_mul(f[g], f[h]) for g in C2 for h in C2)
 
 
 def displacement(base, x):
@@ -107,6 +112,7 @@ def run_checks():
         "labels_related_by_negation": len(labels) == 2 and all(
             labels[0][x] == -labels[1][x] for x in (False, True)),
         "sign_labels_from_both_basepoints": all(is_relative_label(sign_from[b]) for b in (False, True)),
+        "sign_positive_at_its_basepoint": all(sign_from[b][b] == 1 for b in (False, True)),
         "basepoint_flip_is_global_negation": flip,
         "labels_without_negation_are_constant": all(lab[False] == lab[True] for lab in no_neg),
     }

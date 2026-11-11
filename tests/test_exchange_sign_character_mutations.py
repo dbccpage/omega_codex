@@ -13,7 +13,8 @@ that applies the mutated theorem itself to a concrete counterexample (the trivia
 character, the sign character, a constant label, the label falseNegative). The mutated
 theorem enters the environment even though its proof fails, so the example type-checks
 only if the mutated statement elaborates as written and the named instance refutes it. The
-test then requires every error of the mutant to lie before the appended block.
+test then requires every error of the mutant to lie before the appended block, and rejects
+a witness that is or uses a placeholder (no `sorry` warning at or after the block).
 
 Variants that are deliberately absent because the changed statement is still true:
 - exchanging the two disjuncts of character_classification or of
@@ -99,6 +100,26 @@ MUTATIONS = {
         "theorem toInt_mul (a b : Polarity) : toInt (mul a b) = toInt a * toInt b := by\n",
         "theorem toInt_mul (a b : Polarity) : toInt (mul a b) = toInt a + toInt b := by\n",
     ],
+    "M16_the_two_labels_equal": [
+        "theorem falsePositive_ne_falseNegative : falsePositive ≠ falseNegative := fun h => by\n",
+        "theorem falsePositive_ne_falseNegative : falsePositive = falseNegative := fun h => by\n",
+    ],
+    "M17_constant_label_is_relative": [
+        "theorem falsePositive_isRelativeLabel : IsRelativeLabel falsePositive := by\n",
+        "theorem falsePositive_isRelativeLabel : IsRelativeLabel (fun _ => Polarity.positive) := by\n",
+    ],
+    "M18_fixed_point_without_involution": [
+        "    (hinv : ∀ h, f (f h) = h) : ∃ h, f h = h := by\n",
+        "    : ∃ h, f h = h := by\n",
+    ],
+    "M19_three_cycle_of_order_three_not_identity": [
+        "    ∃ h : ThreeHistory, rotateThree (rotateThree h) ≠ h :=\n",
+        "    ∃ h : ThreeHistory, rotateThree (rotateThree (rotateThree h)) ≠ h :=\n",
+    ],
+    "M20_no_involution_of_three_points": [
+        "    ¬ ∃ f : ThreeHistory → ThreeHistory, (∀ h, f (f h) = h) ∧ (∀ h, f h ≠ h) :=\n",
+        "    ¬ ∃ f : ThreeHistory → ThreeHistory, (∀ h, f (f h) = h) :=\n",
+    ],
 }
 
 # Counterexamples, checked inside the mutant against the mutated theorem itself.
@@ -135,6 +156,16 @@ WITNESSES = {
     "M14_sign_character_positive_on_exchange":
         "absurd trivial_and_sign_are_characters.2.2.2 (by decide)",
     "M15_toInt_additive": "absurd (Polarity.toInt_mul .positive .positive) (by decide)",
+    "M16_the_two_labels_equal":
+        "absurd (congrFun falsePositive_ne_falseNegative false) (by decide)",
+    "M17_constant_label_is_relative":
+        "absurd (falsePositive_isRelativeLabel false) (by decide)",
+    "M18_fixed_point_without_involution":
+        "match three_involution_has_fixed_point rotateThree with "
+        "| ⟨h, hh⟩ => by cases h <;> cases hh",
+    "M19_three_cycle_of_order_three_not_identity":
+        "match three_cycle_is_not_involution with | ⟨h, hh⟩ => hh (by cases h <;> rfl)",
+    "M20_no_involution_of_three_points": "no_free_three_involution ⟨id, fun _ => rfl⟩",
 }
 
 WITNESS_HEADER = (
@@ -144,6 +175,8 @@ WITNESS_HEADER = (
     "open OmegaCodex.TorsorAndOperations\n"
 )
 ERROR_LINE = re.compile(r"ExchangeSignCharacterMutant\.lean:(\d+):\d+: error")
+PLACEHOLDER_LINE = re.compile(
+    r"ExchangeSignCharacterMutant\.lean:(\d+):\d+: warning: declaration uses [`']sorry[`']")
 
 
 
@@ -186,6 +219,14 @@ class ExchangeSignCharacterMutationTests(unittest.TestCase):
                 self.assertLess(max(lines), block_start,
                                 label + ": the witness does not refute the mutated "
                                 "statement (inconclusive)\n" + out)
+                late = [int(n) for n in PLACEHOLDER_LINE.findall(out)
+                        if int(n) >= block_start]
+                self.assertFalse(late, label + ": the witness uses a placeholder\n" + out)
+
+    def test_witnesses_name_no_placeholder(self):
+        for label, term in WITNESSES.items():
+            with self.subTest(label=label):
+                self.assertNotRegex(term, r"\bsorry\b|\badmit\b", label)
 
     def _compile(self, text):
         tmp = Path(tempfile.mkdtemp())

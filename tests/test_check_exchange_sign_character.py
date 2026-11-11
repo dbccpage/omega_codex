@@ -48,6 +48,15 @@ class ExchangeSignCharacterCheckTests(unittest.TestCase):
         with mock.patch.object(m, "displacement", lambda b, x: "r" if x else "e"):
             self.assertFalse(m.run_checks()["ok"])
 
+    def test_inverted_displacement_is_refused(self):
+        with mock.patch.object(m, "displacement", lambda b, x: "r" if b == x else "e"):
+            self.assertFalse(m.run_checks()["ok"])
+
+    def test_wrong_polarity_product_is_refused(self):
+        # (-1)(-1) = -1: the sign stops being a character
+        with mock.patch.object(m, "pol_mul", lambda a, b: -1 if -1 in (a, b) else 1):
+            self.assertFalse(m.run_checks()["ok"])
+
     def test_three_polarities_are_refused(self):
         with mock.patch.object(m, "POL", (1, -1, 0)):
             self.assertFalse(m.run_checks()["ok"])

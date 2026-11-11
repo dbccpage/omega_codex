@@ -10095,13 +10095,13 @@ ADV2_WDP_NODES.update(_RELATIVE_HOLONOMY_BRIDGE_ADV2)
 # 19L57G1 admission_sign_shadow ASS-01..03 (2026-11-11): one node, reconstruction.
 _EXCHANGE_SIGN_CHARACTER_ADV1 = {
     "DER-330": {
-        "soundness": "Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character and every label on the declared carriers. 15 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative). An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.",
-        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not restated, since DER-02 and LocalGlobalObstruction carry them; one statement is added (operational_nontrivial_iff_faithful); docs/wdp_exchange_sign_character.md lists the correspondence.",
+        "soundness": "Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character, every label and every map of three points on the declared carriers. 20 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative, rotateThree, the identity); a witness that uses a placeholder is rejected. A second adversarial review (2026-11-11) found a false citation for the three-point statements, now carried here, and unlisted source statements, now listed. An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label and the existence and difference of the two labels; docs/wdp_exchange_sign_character.md lists the correspondence.",
         "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed. Not carried or left open: a Codex source for nontriviality from an independent observation; the count and mixing statements of the source file; a double cover with loops.",
         "missing_unit": "Unit: (1) The multiplicative classification against DER-174 at N = 2 as one Lean statement; (2) characters of C2 with values in a group with more than two elements.",
         "missing_integration": "Integration: Seam test connecting DER-02 and DER-174 to DER-330 on the sign character read from both basepoints.",
         "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.",
-        "missing_mutation": "Mutation: Extend the 15 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.",
+        "missing_mutation": "Mutation: Extend the 20 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.",
     },
 }
 
@@ -10114,7 +10114,7 @@ _EXCHANGE_SIGN_CHARACTER_ADV2 = {
         "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
         "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
         "current_coverage": {
-            "lean_theorems_count": 15,
+            "lean_theorems_count": 21,
             "python_checks": [
                 "scripts/check_primitive_difference.py",
                 "scripts/check_exchange_sign_character.py",
@@ -10137,10 +10137,10 @@ _EXCHANGE_SIGN_CHARACTER_ADV2 = {
         ],
         "missing_end_to_end_tests": [
             "End-to-end receipt regeneration and verification.",
-            "Full mutation suite execution via tests/test_exchange_sign_character_mutations.py.",
+            "Cross-check of the Python enumeration against the Lean theorem list.",
         ],
         "missing_mutation_tests": [
-            "Hypothesis removal tests on the conditional sign statements.",
+            "Mutants of the relative value definition.",
             "Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter.",
         ],
     },

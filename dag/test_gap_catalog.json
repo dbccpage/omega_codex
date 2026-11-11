@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 441 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T10:05:35.003113+00:00",
+  "generated_at": "2026-11-11T10:15:09.124481+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -26836,7 +26836,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
       "current_coverage": {
-        "lean_theorems_count": 15,
+        "lean_theorems_count": 21,
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_exchange_sign_character.py",
@@ -26850,8 +26850,8 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character and every label on the declared carriers. 15 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative). An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.",
-        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not restated, since DER-02 and LocalGlobalObstruction carry them; one statement is added (operational_nontrivial_iff_faithful); docs/wdp_exchange_sign_character.md lists the correspondence.",
+        "soundness_critique": "Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character, every label and every map of three points on the declared carriers. 20 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative, rotateThree, the identity); a witness that uses a placeholder is rejected. A second adversarial review (2026-11-11) found a false citation for the three-point statements, now carried here, and unlisted source statements, now listed. An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label and the existence and difference of the two labels; docs/wdp_exchange_sign_character.md lists the correspondence.",
         "boundaries_and_assumptions": "Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed. Not carried or left open: a Codex source for nontriviality from an independent observation; the count and mixing statements of the source file; a double cover with loops."
       },
       "adversary_2_findings": {
@@ -26861,8 +26861,8 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every ch...",
-        "Prose vs code gap: Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not ...",
+        "Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every ch...",
+        "Prose vs code gap: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and ...",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [
@@ -26880,11 +26880,11 @@
       "missing_end_to_end_tests": [
         "[Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.",
         "[Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.",
-        "[Adversary 2 - Mechanization] Full mutation suite execution via tests/test_exchange_sign_character_mutations.py."
+        "[Adversary 2 - Mechanization] Cross-check of the Python enumeration against the Lean theorem list."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.",
-        "[Adversary 2 - Mechanization] Hypothesis removal tests on the conditional sign statements.",
+        "[Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.",
+        "[Adversary 2 - Mechanization] Mutants of the relative value definition.",
         "[Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter."
       ]
     }
