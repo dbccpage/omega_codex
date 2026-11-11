@@ -28,6 +28,8 @@ defaultTargets = [
   "InterpreterVerdict",
   # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "ReportGroundedImprovement",
+  # Finite-to-continuum atlas integration (atlas/finite_to_continuum); core only, no Mathlib.
+  "FiniteToContinuum",
   # Computation wave (atlas/computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
   "Computation"
 ]
@@ -388,6 +390,18 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "ReportGroundedImprovement"
 srcDir = "lean4"
+
+[[lean_lib]]
+name = "FiniteToContinuum"
+srcDir = "lean4"
+roots = [
+  "FiniteToContinuum.FiniteCyclicDuality",
+  "FiniteToContinuum.CharacterOrthogonality",
+  "FiniteToContinuum.DyadicCharacterStabilization",
+  "FiniteToContinuum.DyadicDualThreads",
+  "FiniteToContinuum.CochainSymmetry",
+  "FiniteToContinuum.EnclosureAlgebra"
+]
 
 # Computation wave (atlas/computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
 [[lean_lib]]
