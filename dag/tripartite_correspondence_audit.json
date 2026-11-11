@@ -35044,7 +35044,7 @@
       "code": "FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Integer Selection on the Dyadic Dual: the Discrete Route (Dual Z_2, Integer Threads a Proper Subgroup) or the Topological Route (Circle Topology, Completion U(1))",
+      "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -35094,10 +35094,12 @@
       },
       "admissions_and_bridges": {
         "unpriced_inputs_or_admissions": [
-          "dyadic_integer_thread_selection_admission"
+          "dyadic_integer_thread_selection_admission",
+          "integer_thread_discrete_topology_admission"
         ],
         "defines_admissions": [
-          "dyadic_integer_thread_selection_admission"
+          "dyadic_integer_thread_selection_admission",
+          "integer_thread_discrete_topology_admission"
         ],
         "open_bridge_dependencies": []
       }

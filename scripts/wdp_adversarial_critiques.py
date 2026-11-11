@@ -8246,9 +8246,9 @@ _FTC_ADV1 = {
         "missing_mutation": "Mutation: Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node."
     },
     "OWE-47": {
-        "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread_selection_admission stays a named hypothesis until the discharge condition is met.",
+        "soundness": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission stay named hypotheses until the discharge condition is met.",
         "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177.",
-        "boundaries_assumptions": "Admission: dyadic_integer_thread_selection_admission. Discharge: as stated in the node.",
+        "boundaries_assumptions": "Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission. Discharge: as stated in the node.",
         "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
         "missing_integration": "Integration: Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.",
         "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
@@ -8607,7 +8607,7 @@ _FTC_ADV2 = {
         "layer": "6_OWED_BRIDGES",
         "bucket": "OWED",
         "status_detail": "OPEN_PROOF_OBLIGATION",
-        "title": "Integer Selection on the Dyadic Dual: the Discrete Route (Dual Z_2, Integer Threads a Proper Subgroup) or the Topological Route (Circle Topology, Completion U(1))",
+        "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
         "current_coverage": {
             "lean_theorems_count": 0,
             "python_checks": [],
@@ -8622,7 +8622,7 @@ _FTC_ADV2 = {
             "Counterexample unit tests searching small instances for a countermodel."
         ],
         "missing_integration_tests": [
-            "Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission.",
+            "Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
             "Upstream integration tests from DER-177.",
             "Tripartite audit integration tests that the node is classified NON_PERFECTED."
         ],
@@ -8632,7 +8632,7 @@ _FTC_ADV2 = {
             "Ledger consistency end-to-end tests between the node and FTC_OWED.md."
         ],
         "missing_mutation_tests": [
-            "Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission.",
+            "Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
             "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
             "Status mutation tests marking OWE-47 DERIVED without Lean formalization."
         ]

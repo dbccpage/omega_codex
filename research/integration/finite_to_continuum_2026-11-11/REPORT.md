@@ -15,7 +15,7 @@ reserved for PR #40: see `ids.json`.
 | F6 Interval enclosures | DER-179 | `FiniteToContinuum.EnclosureAlgebra` (anchor) | 6 | `check_ftc_interval_calculus.py` |
 | F7 Defect carriers | DER-180 | same anchor | 5 | `check_ftc_discretization_defect.py` |
 | F8 Neville extrapolation | DER-181 | same anchor | 2 | `check_ftc_neville_extrapolation.py` |
-| G1 Integer selection on the dyadic dual | OWE-47 | admission `dyadic_integer_thread_selection_admission` | | |
+| G1 Integer selection on the dyadic dual | OWE-47 | admissions `dyadic_integer_thread_selection_admission`, `integer_thread_discrete_topology_admission` | | |
 | G2 Circle dual and Haar integral | OWE-48 | `circle_haar_integral_admission` | | |
 | G3 Primitive 2^n-root tower | OWE-49 | `primitive_dyadic_root_tower_admission` | | |
 | G4 Declared regularity constants | OWE-50 | `declared_regularity_constant_admission` | | |
@@ -67,6 +67,28 @@ said more than the Lean.
   the anchored nodes (the only generator change).
 - Each Lean mutant compile has a 300 s limit; a timeout fails the test as INCONCLUSIVE.
 - A combined #41 + #42 test merge was built and run locally (see the PR).
+
+### Third review (external review of #43, 2026-11-11), all addressed
+
+- SK-01: `trapezoid()` defaulted every integrand to one observable name, so `x^2` at N = 1 and
+  `x^3` at N = 2 (each valid) were refined to `[1/3, 7/16]`, which misses `1/4`. The observable
+  is now mandatory and is a `PolynomialIntegral`, an immutable specification of the integrand by
+  exact coefficients that the rule itself evaluates; the counterexample is a refused claim.
+- SK-02: `F(m2) / 12` turned `m2 = 0.1` into its binary approximation and `n = True` was one
+  panel. `n` goes through `ri.exact_int` (and must be >= 1), `m2` through `ri.exact` (and must
+  be >= 0). F7 refusals: 10 -> 16.
+- ASK-03: `neville_at_zero()` returns an immutable `Extraction` (value, status
+  `UNCERTIFIED_EXTRACTION_PROXY`, assumptions, provenance), never a bare value; the check counts
+  48 labelled extractions. F8 refusals: 13 -> 15.
+- ASK-04: `evidence_class` is constrained by `scripts/dag_evidence_class.py` (two values, with
+  witness conditions on the node's Lean receipt and computational checks). The DAG validator
+  refuses an unwitnessed class and the audit generator no longer copies it on trust.
+  `tests/test_dag_evidence_class.py` promotes F7 to `FORMALLY_CORRESPONDENT` and expects refusal.
+- RL-05: in G1, selecting `Z` inside `Z_2` and giving it the discrete topology are two
+  admissions. With the inherited 2-adic topology the dual of `Z` is `A = Z[1/2]/Z`; with the
+  discrete topology it is `U(1)`. OWE-47 now defines both admissions, with separate discharges.
+- `register_ftc_nodes.py --in-place` rewrites these rows' texts keeping the ids of `ids.json`
+  and their positions; after #41 merged, a strip and re-append would have renumbered G1 to G4.
 
 ## Legacy defects found and fixed in the ports
 

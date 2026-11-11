@@ -23,6 +23,8 @@ import sys
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dag_evidence_class import validated_evidence_class  # noqa: E402
 DAG_PATH = ROOT / "dag/derivation_dag.json"
 JSON_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.json"
 MD_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.md"
@@ -465,9 +467,12 @@ def build_audit(
                 "open_bridge_dependencies": open_bridge_deps,
             },
         }
-        if n.get("evidence_class"):
-            # optional: what the passing facets establish together (see EVIDENCE_CLASS_NOTES)
-            audited_node["evidence_class"] = n["evidence_class"]
+        # optional: what the passing facets establish together. Not copied on trust: the class
+        # must be witnessed by the node's artifacts (scripts/dag_evidence_class.py), or the
+        # generator stops instead of writing an audit that repeats the claim.
+        evidence_class = validated_evidence_class(n, ROOT)
+        if evidence_class:
+            audited_node["evidence_class"] = evidence_class
         audited_nodes.append(audited_node)
 
     # Collect unique python check scripts across all audited nodes

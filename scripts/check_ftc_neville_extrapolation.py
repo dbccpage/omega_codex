@@ -11,8 +11,14 @@ What is computed.
     the data, the corners bound every choice inside the boxes) for 8 cases, one for each
     n = 2..5 and p = 1, 2. Soundness for other data rests on the inclusion property of the
     interval operations, not on this check.
- 3. Status. The check output is labelled UNCERTIFIED_EXTRACTION_PROXY: the apex is the value
-    at x = 0 of the interpolating polynomial, not a certified thermodynamic limit.
+ 3. Status. neville_at_zero returns an Extraction, never a bare number: the apex (a Fraction
+    or an Interval) together with the status UNCERTIFIED_EXTRACTION_PROXY, the assumptions
+    under which it would be the limit, and its provenance (method, script, p, lengths and
+    values). The apex is the value at x = 0 of the interpolating polynomial, not a certified
+    thermodynamic limit, and a caller that wants the number must read .value, past the label.
+    An Extraction is immutable, does no arithmetic and equals only an Extraction. The check
+    output carries the same status, and the check counts that every extraction it makes
+    (40 exact, 8 interval) carries it.
 
 Negative cases:
  - data with the wrong power (g = f + c L^-3 extrapolated with p = 2) do not return f;
@@ -55,7 +61,58 @@ LENGTHS = (4, 6, 8, 12, 16)
 COEFFS = (F(5, 7), F(-3), F(11, 2), F(1, 9), F(-13, 4), F(2), F(7, 3))
 
 
+SCRIPT = "scripts/check_ftc_neville_extrapolation.py"
+ASSUMPTIONS = (
+    "the data are a polynomial of degree < n in x = L^-p, n the number of lengths; not checked "
+    "here (declared regularity, OWED G4)",
+    "no bound on the remainder of data that are not such a polynomial is given or used",
+    "the value is the interpolating polynomial at x = 0, not a certified limit",
+)
+
+
+class Extraction:
+    """An extrapolated value that keeps its epistemic status across function boundaries.
+
+    Immutable; equal only to an Extraction with the same fields; no arithmetic.
+    """
+
+    __slots__ = ("value", "status", "assumptions", "provenance")
+
+    def __init__(self, value, status, assumptions, provenance):
+        if status != STATUS:
+            raise ValueError(f"an extraction here is {STATUS}, not {status!r}")
+        if isinstance(value, bool) or not isinstance(value, (F, int, ri.Interval)):
+            raise TypeError("value must be a Fraction or an Interval")
+        assumptions = tuple(assumptions)
+        if not assumptions or not all(isinstance(a, str) and a for a in assumptions):
+            raise ValueError("an extraction must state its assumptions")
+        for k, v in (("value", F(value) if isinstance(value, int) else value), ("status", status),
+                     ("assumptions", assumptions), ("provenance", tuple(provenance))):
+            object.__setattr__(self, k, v)
+
+    def __setattr__(self, name, value):
+        raise AttributeError("Extraction is immutable")
+
+    def _key(self):
+        return (self.value, self.status, self.assumptions, self.provenance)
+
+    def __eq__(self, other):
+        return isinstance(other, Extraction) and self._key() == other._key()
+
+    __hash__ = None
+
+    def __repr__(self):
+        return f"Extraction({self.value!r}, {self.status})"
+
+
 def neville_at_zero(lengths, values, p):
+    """Extrapolate to x = 0; returns an Extraction labelled UNCERTIFIED_EXTRACTION_PROXY."""
+    value, prov = _neville_value(lengths, values, p)
+    return Extraction(value, STATUS, ASSUMPTIONS,
+                      (("method", "neville_tableau_at_x0"), ("script", SCRIPT)) + prov)
+
+
+def _neville_value(lengths, values, p):
     """T_{i,k} = (L_{i+k}^p T_{i+1,k-1} - L_i^p T_{i,k-1}) / (L_{i+k}^p - L_i^p)."""
     if isinstance(p, bool) or not isinstance(p, int):
         raise TypeError(f"p must be an int, got {type(p).__name__}")
@@ -78,7 +135,7 @@ def neville_at_zero(lengths, values, p):
     for k in range(1, len(ls)):
         col = [(col[i + 1] * F(ls[i + k] ** p) - col[i] * F(ls[i] ** p)) /
                F(ls[i + k] ** p - ls[i] ** p) for i in range(len(ls) - k)]
-    return col[0]
+    return col[0], (("p", p), ("lengths", tuple(lengths)), ("values", tuple(values)))
 
 
 def poly(coeffs, l, p):
@@ -98,30 +155,40 @@ def cases():
 
 
 EXPECTED = {"exact_recoveries": 40, "interval_cases_sound": 8, "corner_checks": 120,
-            "refused_claims": 13}
+            "labelled_extractions": 48, "refused_claims": 15}
+
+
+def labelled(e, lengths, p):
+    return (isinstance(e, Extraction) and e.status == STATUS and e.assumptions == ASSUMPTIONS
+            and dict(e.provenance).get("lengths") == tuple(lengths) and dict(e.provenance).get("p") == p)
 
 
 def run_checks(expected=EXPECTED):
     cs = cases()
-    exact_ok = sum(1 for n, p, c, ls in cs
-                   if neville_at_zero(ls, [poly(c, l, p) for l in ls], p) == c[0])
+    exact_ok = tagged = 0
+    for n, p, c, ls in cs:
+        e = neville_at_zero(ls, [poly(c, l, p) for l in ls], p)
+        tagged += labelled(e, ls, p)
+        exact_ok += e.value == c[0]
     sound = corners = 0
     for n, p, c, ls in cs[::5]:
         radius = F(1, 1000)
         data = [ri.Interval(poly(c, l, p) - radius, poly(c, l, p) + radius) for l in ls]
-        apex = neville_at_zero(ls, data, p)
+        e = neville_at_zero(ls, data, p)
+        tagged += labelled(e, ls, p)
+        apex = e.value
         ok = True
         for pick in itertools.product((0, 1), repeat=len(ls)):
             pts = [d.lo if b == 0 else d.hi for d, b in zip(data, pick)]
             corners += 1
-            ok &= apex.contains(neville_at_zero(ls, pts, p))
+            ok &= apex.contains(neville_at_zero(ls, pts, p).value)
         sound += ok
     refused = 0
     ls = [4, 6, 8]
-    if neville_at_zero(ls, [F(5, 7) + F(3, l ** 3) for l in ls], 2) != F(5, 7):
+    if neville_at_zero(ls, [F(5, 7) + F(3, l ** 3) for l in ls], 2).value != F(5, 7):
         refused += 1
     c = [F(5, 7), F(1), F(1), F(1)]
-    if neville_at_zero(ls, [poly(c, l, 2) for l in ls], 2) != F(5, 7):
+    if neville_at_zero(ls, [poly(c, l, 2) for l in ls], 2).value != F(5, 7):
         refused += 1
     for bad in (([4], [F(1)]), ([4, 4], [F(1), F(1)]), ([0, 4], [F(1), F(1)])):
         try:
@@ -147,8 +214,15 @@ def run_checks(expected=EXPECTED):
         neville_at_zero([4, 6], [F(1), 0.5], 2)
     except TypeError:
         refused += 1
+    # the label cannot be dropped or replaced: an extraction claiming another status, or none
+    # of its assumptions, is refused at construction
+    for bad in ((F(1), "CERTIFIED_LIMIT", ASSUMPTIONS, ()), (F(1), STATUS, (), ())):
+        try:
+            Extraction(*bad)
+        except ValueError:
+            refused += 1
     counts = {"exact_recoveries": exact_ok, "interval_cases_sound": sound,
-              "corner_checks": corners, "refused_claims": refused}
+              "corner_checks": corners, "labelled_extractions": tagged, "refused_claims": refused}
     mismatches = [{"count": k, "expected": expected.get(k), "got": v}
                   for k, v in sorted(counts.items()) if expected.get(k) != v]
     res = {"ok": not mismatches, "mismatches": mismatches, "label": LABEL, "bound": BOUND,
