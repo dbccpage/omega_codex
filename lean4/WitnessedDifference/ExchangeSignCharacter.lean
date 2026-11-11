@@ -52,6 +52,13 @@ Content.
   from either basepoint gives one of the two (`sign_relative_is_label`,
   `sign_global_basepoint_flip`).
 
+Reading of the two equivalences. `operational_nontrivial_iff_faithful` and
+`operational_nontrivial_iff_labels_separate` relate readings of one supplied character. They
+are not evidence that nontriviality has been witnessed: a connector from an observation that
+does not already contain the character stays open. On these carriers
+`character_classification` uses only the identity law, not multiplicativity, so it is a
+finite classification, not a derivation of the sign.
+
 Admissions: the host logic (S0_lean_core_host) and the DER-02 carrier; for the conditional
 statements, operational nontriviality and a basepoint value enter as hypotheses. The integer
 calibration `toInt` is a chosen map.

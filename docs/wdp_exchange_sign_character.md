@@ -4,7 +4,11 @@ Module: `lean4/WitnessedDifference/ExchangeSignCharacter.lean`, DAG node DER-330
 Receipt: `docs/wdp_exchange_sign_character_verification.json` (15 theorems; none uses an
 axiom).
 Mutations: `tests/test_exchange_sign_character_mutations.py` (15 statement mutants that
-must fail to compile).
+must fail to compile; each mutated statement is also refuted inside the mutant by a named
+counterexample, so a mutant cannot count as rejected only because a proof lost a variable).
+Finite check: `scripts/check_exchange_sign_character.py`, label FINITE_COMPUTATION, with
+`tests/test_check_exchange_sign_character.py`. It enumerates all maps on the two carriers
+in Python, independently of Lean.
 
 Source: 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, file
 `research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean`. The claim registry of
@@ -23,6 +27,11 @@ not sent to `positive`) is supplied. That supplied condition is the same as the
 character being faithful, and the same as a point and its counterpart getting different
 values relative to a basepoint. Relative labels come in exactly two, related by one global
 negation, and a label is fixed only once a basepoint value is chosen.
+
+The two equivalences relate readings of one supplied character. They are not evidence
+that nontriviality has been witnessed. On these carriers the classification uses only the
+identity law, not multiplicativity, so it is a finite classification and not a derivation
+of the sign.
 
 In one sentence: the involution supplies a two-way choice of sign, and nothing in its laws
 chooses the nontrivial one.
@@ -53,7 +62,8 @@ node adds the multiplicative form on the DER-02 group, the conditional sign and 
 
 ## What stays open
 
-* A source inside the Codex for operational nontriviality. The source tree keeps its
+* A source inside the Codex for operational nontriviality, that is, a connector from an
+  observation that does not already contain the character. The source tree keeps its
   end-to-end connector open (its ledger entry ASS-11; status
   BRIDGE_PRODUCERS_PROVED_END_TO_END_OPEN).
 * The count, calibration and mixing statements of the same source file.

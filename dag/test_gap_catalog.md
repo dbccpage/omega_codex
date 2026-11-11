@@ -2835,18 +2835,17 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-330` — ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_exchange_sign_character_mutations.py']`
+- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_exchange_sign_character.py', 'tests/test_check_exchange_sign_character.py', 'tests/test_exchange_sign_character_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every ch...
 - Prose vs code gap: Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not ...
-- Mechanization vulnerability: Missing dedicated executable Python property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character and every label on the declared carriers. Checked before registration: 15 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.
+- *Soundness*: Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character and every label on the declared carriers. 15 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative). An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.
 - *Prose vs Code*: Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not restated, since DER-02 and LocalGlobalObstruction carry them; one statement is added (operational_nontrivial_iff_faithful); docs/wdp_exchange_sign_character.md lists the correspondence.
-- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. Not carried or left open: a Codex source for nontriviality; the count and mixing statements of the source file; a double cover with loops.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed. Not carried or left open: a Codex source for nontriviality from an independent observation; the count and mixing statements of the source file; a double cover with loops.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.

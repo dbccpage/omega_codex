@@ -6,12 +6,22 @@ claims. The unmutated source is compiled first as a control: without it a broken
 reject every mutant. Gated like the other real-Lean mutation tests. The module imports
 TorsorAndOperations, so the library build must exist under .lake/build/lib/lean.
 
+Two kinds of evidence. A nonzero return code shows only that the mutant does not compile,
+not why: a mutant that drops a hypothesis also breaks the proof that uses it. So every
+mutant also has a WITNESSES entry. The test appends to the mutant one `example : False`
+that applies the mutated theorem itself to a concrete counterexample (the trivial
+character, the sign character, a constant label, the label falseNegative). The mutated
+theorem enters the environment even though its proof fails, so the example type-checks
+only if the mutated statement elaborates as written and the named instance refutes it. The
+test then requires every error of the mutant to lie before the appended block.
+
 Variants that are deliberately absent because the changed statement is still true:
 - exchanging the two disjuncts of character_classification or of
   relative_label_classification (a disjunction is symmetric);
 - choosing the other basepoint in sign_relative_is_label (both basepoints give a label).
 """
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -91,6 +101,51 @@ MUTATIONS = {
     ],
 }
 
+# Counterexamples, checked inside the mutant against the mutated theorem itself.
+WITNESSES = {
+    "M1_negative_squares_to_negative":
+        "absurd (Polarity.toInt_mul .negative .negative) (by decide)",
+    "M2_only_the_sign_character":
+        "absurd (character_classification trivialCharacter .r) (by decide)",
+    "M3_laws_force_nontrivial": "character_laws_do_not_force_nontrivial rfl",
+    "M4_negative_without_nontriviality":
+        "absurd (nontrivial_exchange_is_negative trivialCharacter) (by decide)",
+    "M5_sign_unique_without_nontriviality":
+        "absurd (nontrivial_character_unique trivialCharacter .r) (by decide)",
+    "M6_sign_toInt_plus_one":
+        "absurd (nontrivial_exchange_toInt signCharacter (by intro h; cases h)) (by decide)",
+    "M7_nontrivial_iff_not_faithful":
+        "(operational_nontrivial_iff_faithful signCharacter).1 (by intro h; cases h) "
+        "(fun a b h => by cases a <;> cases b <;> first | rfl | cases h)",
+    "M8_nontrivial_iff_labels_agree":
+        "absurd ((operational_nontrivial_iff_labels_separate signCharacter false).1 "
+        "(by intro h; cases h)) (by decide)",
+    "M9_sign_relative_preserved_by_counterpart":
+        "absurd (sign_exchange_relative false false) (by decide)",
+    "M10_basepoint_flip_without_negation":
+        "absurd (sign_global_basepoint_flip false) (by decide)",
+    "M11_relative_label_without_negation":
+        "(relative_label_classification (fun _ => .positive) (fun _ => rfl)).elim "
+        "(fun h => absurd (h true) (by decide)) (fun h => absurd (h false) (by decide))",
+    "M12_label_unique_without_basepoint":
+        "absurd (relative_label_unique_after_basepoint falseNegative "
+        "(by intro x; cases x <;> rfl) false) (by decide)",
+    "M13_global_neg_without_relative_hypothesis":
+        "absurd (global_neg_preserves_relative (fun _ => .positive) false) (by decide)",
+    "M14_sign_character_positive_on_exchange":
+        "absurd trivial_and_sign_are_characters.2.2.2 (by decide)",
+    "M15_toInt_additive": "absurd (Polarity.toInt_mul .positive .positive) (by decide)",
+}
+
+WITNESS_HEADER = (
+    "\n-- witness block\n"
+    "namespace WitnessedDifference.ExchangeSignCharacter\n"
+    "open OmegaCodex.PrimitiveDifference\n"
+    "open OmegaCodex.TorsorAndOperations\n"
+)
+ERROR_LINE = re.compile(r"ExchangeSignCharacterMutant\.lean:(\d+):\d+: error")
+
+
 
 @unittest.skipUnless(os.environ.get("OMEGA_TEST_LEAN_MUTATIONS") == "1",
                      "set OMEGA_TEST_LEAN_MUTATIONS=1 to compile real Lean mutations")
@@ -111,6 +166,26 @@ class ExchangeSignCharacterMutationTests(unittest.TestCase):
                 self.assertEqual(self.original.count(old), 1, label)
                 result = self._compile(self.original.replace(old, new, 1))
                 self.assertNotEqual(result.returncode, 0, label + " still compiles")
+
+    def test_every_mutant_has_a_witness(self):
+        self.assertEqual(set(WITNESSES), set(MUTATIONS))
+
+    def test_witnessed_mutants_are_false_statements(self):
+        for label, term in WITNESSES.items():
+            with self.subTest(label=label):
+                old, new = MUTATIONS[label]
+                mutant = self.original.replace(old, new, 1)
+                block_start = mutant.count("\n") + 2
+                text = (mutant + WITNESS_HEADER + "example : False :=\n  " + term +
+                        "\nend WitnessedDifference.ExchangeSignCharacter\n")
+                result = self._compile(text)
+                out = result.stdout + result.stderr
+                lines = [int(n) for n in ERROR_LINE.findall(out)]
+                self.assertNotEqual(result.returncode, 0, label + " still compiles")
+                self.assertTrue(lines, label + ": no located error\n" + out)
+                self.assertLess(max(lines), block_start,
+                                label + ": the witness does not refute the mutated "
+                                "statement (inconclusive)\n" + out)
 
     def _compile(self, text):
         tmp = Path(tempfile.mkdtemp())

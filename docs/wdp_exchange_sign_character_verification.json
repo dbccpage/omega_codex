@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
-  "source_sha256": "0169f38979b77f88dfd5d48192f688c6f4683583e7d3b91c6a3c629097c7bea9",
+  "source_sha256": "a72d25388cf685d0a0782225308951c26d28beba1e6ee865830f76167011a82a",
   "direct_imports": {
     "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb"
   },

@@ -29,7 +29,7 @@
     },
     "lean_formalized_total_theorems": 6638,
     "lean_formalized_total_modules": 256,
-    "python_unique_check_scripts": 156,
+    "python_unique_check_scripts": 158,
     "python_mechanized_nodes_count": 383,
     "rust_verified": true,
     "rust_files_present": 5,
@@ -37802,9 +37802,11 @@
         "mechanization": {
           "status": "VERIFIED",
           "language": "python",
-          "scripts_count": 2,
+          "scripts_count": 4,
           "scripts": [
             "scripts/check_primitive_difference.py",
+            "scripts/check_exchange_sign_character.py",
+            "tests/test_check_exchange_sign_character.py",
             "tests/test_exchange_sign_character_mutations.py"
           ],
           "all_scripts_exist": true,

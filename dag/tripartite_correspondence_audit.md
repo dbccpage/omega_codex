@@ -33,7 +33,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
 | **Facet 1: Lean 4 Formalization** | 368 derived + 3 partial | 68 missing | 6638 theorems across 256 modules |
-| **Facet 2: Python/Rust Mechanization** | 369 derived + 14 owed (42 Rust-mechanized) | 56 missing | 156 Python check scripts + 5 Rust files (all exit code 0) |
+| **Facet 2: Python/Rust Mechanization** | 369 derived + 14 owed (42 Rust-mechanized) | 56 missing | 158 Python check scripts + 5 Rust files (all exit code 0) |
 | **Facet 3: Mathematical Prose** | 439 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
@@ -1003,7 +1003,7 @@ The 71 non-perfected nodes are categorized into four distinct groups:
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelativePhaseWitness` | 12 | 4 scripts | `PERFECTED` |
 | `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.RelativeHolonomyBridge` | 43 | 4 scripts | `PERFECTED` |
-| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ExchangeSignCharacter` | 15 | 2 scripts | `PERFECTED` |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.ExchangeSignCharacter` | 15 | 4 scripts | `PERFECTED` |
 
 ---
 
@@ -1017,7 +1017,7 @@ The 71 non-perfected nodes are categorized into four distinct groups:
 - **Coverage**: 368 of 369 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
 ### 5.2 Python & Rust Mechanization Facet
-- **Python Check Scripts**: 156 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 383 nodes.
+- **Python Check Scripts**: 158 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 383 nodes.
 - **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (5 Rust files total, covering 42 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.
 - **Coverage**: 369 of 369 DERIVED nodes possess executable Python check scripts (42 also mechanized in Rust). 14 of 60 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.
