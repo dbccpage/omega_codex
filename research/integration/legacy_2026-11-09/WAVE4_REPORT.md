@@ -163,7 +163,7 @@ Job `primitive-difference`:
 | 13 | Check Omega admission replay against WDP histories | 0 | 254.5 |
 
 - `python3 scripts/validate_derivation_dag.py --run-checks`: exit code 0, 242 s. Run on the final DAG, registries, scripts and tests (only this report changed afterwards): 400 nodes (345 DERIVED, 45 OWED, 10 IMAGINED), 1228 edges, 523 requires_admission edges, 234 Lean modules, 5795 theorems, 129 Python checks executed.
-- `python3 -m unittest discover -s tests -v`: exit code 0, 241.6 s. Step 3 of the offline job: 889 tests, OK, 172 skipped. All 172 skips are the real Lean mutation tests, which the Lean job runs (steps 5 to 12). The clone has full history, so the three shallow-clone failures of test_verify_genesis_record do not occur. The 122 test cases of the 11 new test files are part of this run.
+- `python3 -m unittest discover -s tests -v`: exit code 0, 241.6 s. Step 3 of the offline job: 889 tests, OK, 172 skipped. All 172 skips are the real Lean mutation tests, which the Lean job runs (steps 5 to 12). The clone has full history, so the three shallow-clone failures of test_verify_genesis_record do not occur. The 120 test cases of the 11 new test files are part of this run.
 
 Per-script record for S54 (run by the integrator, separately from the unit tests): each of the 11 scripts exits 0 and prints PASS; each test file passes; with one expected value changed at a time the script fails for every changed value (1 changed value at a time; 12 of 433 values for the natural-section census, all values for the other ten).
 
