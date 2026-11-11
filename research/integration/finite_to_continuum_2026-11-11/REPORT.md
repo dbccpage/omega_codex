@@ -101,7 +101,9 @@ said more than the Lean.
 
 ## Source files and their coverage (for the delete decision)
 
-Proposed for deletion (16 files: 8 sources and their custody yaml):
+Deleted on 2026-11-11 with the owner's approval (16 files: 8 sources and their custody yaml).
+The source paths named in the ports' docstrings and in the node texts refer to the files as they
+were at main 100541f, the last commit that has them:
 
 | File | Carried by |
 |---|---|
@@ -114,7 +116,7 @@ Proposed for deletion (16 files: 8 sources and their custody yaml):
 | `lean4/CharacterOrthogonality.lean` (+ yaml) | F2 (core-only, premise made explicit) |
 | `lean4/finite_presentation.lean` (+ yaml) | F5 |
 
-Proposed to keep (6 files):
+Kept (6 files):
 
 | File | Why |
 |---|---|
