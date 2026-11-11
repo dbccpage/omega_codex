@@ -1,0 +1,274 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PrimitivePassage.lean",
+  "source_sha256": "0320d63162e11b7ca4d79bd43db62b76ff6f5bdd3a501380393d2c5dcb121ff0",
+  "direct_imports": {
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 64,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "zeroP_cons": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obstP_factors": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obst_of_gates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gates_of_obst": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obstP_reads_three_stores": [
+      "propext",
+      "Quot.sound"
+    ],
+    "undeclared_gates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obs_gates_not_both_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strict_gate_entails_declared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obst_requires_observation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obst_agrees_when_declared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obst_policies_agree_when_declared": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obst_policies_differ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obst_conditions_independent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_zero_independent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_declared_independent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_protection_independent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_retention_independent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_of_disabled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "availability_invisible_in_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retention_persists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "assertion_persists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retention_requires_assertion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "asserted_offdiag_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "asserted_offdiag": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retained_sub_asserted_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retained_sub_asserted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "protected_sub_retained_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "protected_sub_retained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retention_gate_entailed_on_reachable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_witnesses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_zero_independent_reachable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_declared_independent_reachable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gate_protection_independent_reachable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "asserted_irrefl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kernel_enters_preretained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retention_not_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retention_completes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witness_no_protection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepCol_irrefl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepCol_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepCol_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "menu_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepCol_singleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extension_always_available": [
+      "propext",
+      "Quot.sound"
+    ],
+    "repair_exhausted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_rule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "proposal_not_execution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_gates_execution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refusal_object_inert": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refusal_not_terminal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_halted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "terminal_absorbing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extension_resolves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nextFamilyP_stop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obstructed_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nextFamilyP_nonempty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nextFamilyP_complete_repair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nextFamilyP_complete_ext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refine_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unlicensed_fixture": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

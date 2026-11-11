@@ -1,0 +1,1459 @@
+{
+ "unit": "gauge_field-1",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "Mostly field-theory controls (QED, electroweak, QCD) and exact-rational GR scaffolding. Little of it is new to Omega. The strongest items are four exact finite statements Omega lacks. (1) The Frobenius-Mednykh surface-group count, which the source only types as literals; a brute-force replay confirms Q8 40/2176 and S3 18/486. (2) The weighted matrix-tree and 2-forest identities behind the Symanzik polynomials. (3) Ising F-symbols derived from SU(2)_2 Racah coefficients, with exact orthogonality, as a T17 cross-check. (4) Tetrahedron bivector closure as a corollary of boundary nilpotency, which joins the planned pentachoron simplicity slice. The GR 'Bianchi' sums are boundary-of-boundary identities that hold for any weights; they are neither Regge's Bianchi identity nor Omega's TFQ-0682 operator identity. The QM-223 dossier's K5 configuration-space ranks are wrong: they are 15/14, not 7/6, which corrects a sibling map. The U(1) half-angle obstruction is a duplicate of AmplitudeBridge, and the holonomy, tree-gauge and dressing content goes to waves C/D.",
+ "results": [
+  {
+   "id": "gauge_field-1/so4q-pythagorean-hinge-holonomy",
+   "statement": "The block matrix diag(R(3/5,4/5), I_2) lies in SO(4,Q); its inverse is its transpose; the hinge holonomy of a word of SO(4,Q) transitions is their left-to-right ordered product (empty word = identity).",
+   "kind": "definition",
+   "source_claims": "Exact SO(4,Q) chart transitions and hinge holonomy (PFP doc comment adds: the deficit 2pi - sum theta is not computed).",
+   "seen": "Read in full (44 lines). Constructors and a fold; no tests in the file; So4::try_new performs the orthogonality/determinant check in linear_algebra::regge_exact (not in this unit).",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/exact_regge/connection.rs:12",
+    "TFQM:code/rust/src/general_relativity/exact_regge/connection.rs:21",
+    "PFP:code/rust/core_general_relativity/src/exact_regge/connection.rs:62"
+   ],
+   "best_copy": "PFP:code/rust/core_general_relativity/src/exact_regge/connection.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean (TFQ-0683, quaternion holonomy); TFQ-0623 RationalUnitaryReachability (3-4-5 rotation)",
+    "gap": "No SO(4,Q) carrier; the content is a non-abelian ordered-product holonomy."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian holonomy as an ordered product belongs to C-NONAB; the only number is the 3-4-5 rotation already on main via TFQ-0623.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/pentatope-chart-gluing",
+   "statement": "Given pentatope charts (5 labelled vertices with Q^4 coordinates each), gluing is accepted iff every shared edge has the same squared length in every chart; the complex's f-vector and Euler characteristic V-E+T-Tet+P are computed (one pentatope: 5,10,10,5,1, chi=1; two pentatopes sharing an edge: 8,19,20,10,2, chi=1); nondegeneracy = nonzero signed 4-volume plus nonzero Cayley-Menger volumes for every triangle, tetrahedron and pentatope.",
+   "kind": "definition",
+   "source_claims": "Exact simplicial 4-manifold from pentatope charts.",
+   "seen": "Read in full (456 lines, 5 unit tests with literal f-vectors). The counts are computed from BTreeSets; the tests assert literals that I checked by hand (8-19+20-10+2=1). No link or manifold condition is checked anywhere.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/exact_regge/manifold.rs:54",
+    "TFQM:code/rust/src/general_relativity/exact_regge/manifold.rs:141",
+    "TFQM:code/rust/src/general_relativity/exact_regge/manifold.rs:210",
+    "TFQM:code/rust/src/general_relativity/exact_regge/manifold.rs:331",
+    "PFP:code/rust/core_general_relativity/src/exact_regge/manifold.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/exact_regge/manifold.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55: f-vector and Euler characteristics of the 4-simplex and its boundary)",
+    "gap": "No glued multi-chart 4D complex or edge-length consistency; the single-simplex counts are on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A data structure for a GR thread, not consumed by any slice; its one finite fact (f-vector of a 4-simplex) is DER-55.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/freudenthal-16-refinement",
+   "statement": "For a nondegenerate rational 4-simplex, the 16 Freudenthal (edgewise) children are the images of the monotone lattice paths in the doubled reference simplex {2>=x0>=x1>=x2>=x3>=0} under barycentric maps; each child is reoriented to the parent's sign; the regge_4d binary (not in this unit) checks that the signed child volumes sum exactly to the parent volume.",
+   "kind": "exact_check",
+   "source_claims": "Freudenthal refinement into 16 pieces with exact volume conservation.",
+   "seen": "Read in full (127 lines). No tests in the file; the volume-sum check lives in general_relativity/bin/regge_4d.rs:144-162 (outside this unit), which I only grepped. The equal-volume statement (each child = parent/16) is not checked.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/exact_regge/refinement.rs:8",
+    "TFQM:code/rust/src/general_relativity/exact_regge/refinement.rs:51",
+    "PFP:code/rust/core_general_relativity/src/exact_regge/refinement.rs:28"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/exact_regge/refinement.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct exact geometry but no Omega node or slice uses simplicial refinement of 4-simplices; FiniteToContinuum refines on dyadic grids, not simplices.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/hinge-bivector-simplicity-tautology",
+   "statement": "For each triangle (i,j,k) of a pentatope chart, B = (r_j - r_i) ^ (r_k - r_i) / 2 satisfies B ^ B = 0 (is simple).",
+   "kind": "exact_check",
+   "source_claims": "Simplicity constraint: hinge bivectors in a pentatope are simple, exact.",
+   "seen": "Read in full (61 lines). Every bivector checked is built as a wedge of two vectors, so B ^ B = 0 holds by construction; the check cannot fail on admitted input.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/exact_regge/simplicity.rs:15",
+    "TFQM:code/rust/src/general_relativity/exact_regge/simplicity.rs:37",
+    "PFP:code/rust/core_general_relativity/src/exact_regge/simplicity.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/exact_regge/simplicity.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "The non-trivial simplicity census (15 of 45 hinge-pair sums non-simple) is planned under NEW:pentachoron-bivector-simplicity from wdp_functional-1."
+   },
+   "verdict": "SKIP",
+   "reason": "Tautological: a decomposable bivector is simple. The non-vacuous content (cross-simplicity of sums) is already mapped in wdp_functional-1.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/bivector-closure-and-weighted-boundary-nilpotency",
+   "statement": "In Q^4 (and Q^3), with face bivector phi[a,b,c] = (x_b - x_a) ^ (x_c - x_a)/2: (i) for every tetrahedron the alternating sum of its four face bivectors is 0 (closure / Gauss constraint, the cross-product form in Q^3); (ii) for a 4-simplex with arbitrary rational weights w_h on its 10 triangles, sum_{tets t} (-1)^t sum_{faces f of t} (-1)^f w_f phi(f) = 0. Both follow from boundary-of-boundary = 0: phi = psi o boundary with psi(ij) = x_i ^ x_j / 2, and in (ii) each weighted face occurs twice with opposite signs.",
+   "kind": "theorem",
+   "source_claims": "ReggeFourSimplex::tetrahedron_bianchi / boundary_bianchi are 'weighted tetra/boundary Bianchi sums'; CauchySlice::constraints().gauss is the Gauss closure.",
+   "seen": "Read in full (469 lines). No tests in the TFQM file; the PFP test simplex_boundary_bianchi_is_oriented_boundary_nilpotency (tests/core_general_relativity/finite_physics.rs:59) asserts the zero matrices and names it as boundary nilpotency, and the Cauchy-slice test asserts master = 0 on a flat slice. I verified (i) and (ii) by the factorisation argument above.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:61",
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:75",
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:109",
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:268",
+    "PFP:code/rust/core_general_relativity/src/simplicial_dynamics.rs",
+    "PFP:code/rust/tests/core_general_relativity/finite_physics.rs:59"
+   ],
+   "best_copy": "PFP:code/rust/core_general_relativity/src/simplicial_dynamics.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (DER-53); lean4/WitnessedDifference/HigherSimplicialCohomology.lean (DER-55 pentachoron d3 d4 = 0); lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682)",
+    "gap": "Main has the scalar cochain identities; it has no bivector-valued face map and no closure statement."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Adds the bivector closure as a corollary of boundary nilpotency, beside the hinge-pair simplicity census of the same slice; it also shows that the 'weighted Bianchi' is weight-independent.",
+   "slice": "NEW:pentachoron-bivector-simplicity",
+   "owner": "this plan",
+   "lean_notes": "Integer coordinates on the coordinate 4-simplex suffice for a decide instance; the general statement is a polynomial identity in 15-20 integer variables, provable with Omega's int_ring style normalisation. No Mathlib; avoid exterior-algebra libraries, use the 6 Plucker coordinates."
+  },
+  {
+   "id": "gauge_field-1/boundary-bianchi-is-not-regge-bianchi",
+   "statement": "boundary_bianchi vanishes for every choice of hinge weights, so it does not constrain deficit angles; it is not the Regge-Bianchi identity (which concerns the product of hinge rotations around an edge). Omega's TFQ-0682 regge_bianchi_identity_unconditional is a different statement again: cancellation of a linear operator coboundary on Int -> Int maps. Neither should be cited as the other.",
+   "kind": "theorem",
+   "source_claims": "Source calls the weighted sums 'Bianchi'; the input catalogue suggests a 'bivector Bianchi' beside DER-53.",
+   "seen": "Checked by reading both: simplicial_dynamics.rs:109-124 and ReggeBianchi.lean:16-33 (proof: rw [h_linear]; omega).",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:109",
+    "PFP:code/rust/core_general_relativity/src/simplicial_dynamics.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "TFQ-0682; DER-53",
+    "gap": "Wording only."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Keeps a misnamed identity from being registered as an extension of TFQ-0682/DER-53.",
+   "slice": "T20",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/cauchy-slice-constraints-and-relaxation",
+   "statement": "CauchySlice on <= 32 vertices / 64 tetrahedra: Cayley SO(3,Q) edge holonomies, a 'vector constraint' e x axis(M), a 'scalar constraint' (3 - tr M)|e|^2, a master constraint (sum of squares), a curvature variance, a greedy relaxation step that accepts a Cayley update only if |3 - tr| does not grow, an evolve step and a 'scalar anomaly' bracket.",
+   "kind": "definition",
+   "source_claims": "Gauss/vector/scalar plus master constraints, relaxation; scalar_anomaly as a constraint bracket.",
+   "seen": "Read in full. The constraints are ad hoc definitions, not derived; scalar_anomaly computes (n s_u)(m s_v) - (m s_v)(n s_u), which is 0 for every input because Q is commutative.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:268",
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:332",
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:388",
+    "PFP:code/rust/core_general_relativity/src/simplicial_dynamics.rs",
+    "TFQM:code/rust/src/qm/simplicial_grav.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "SKIP",
+   "reason": "Ad hoc definitions with a vacuous 'anomaly' bracket; no finite theorem.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/central-force-momentum-identities",
+   "statement": "bianchi(): for pairwise central forces w (x_v - x_u) the total force and total torque r^f vanish; emit_angular moves r^p from body to radiation, conserving the sum.",
+   "kind": "exact_check",
+   "source_claims": "Named bianchi.",
+   "seen": "Read in full. Both identities hold by construction (equal and opposite central forces; add and subtract the same matrix).",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:413",
+    "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:449"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "SKIP",
+   "reason": "Newton's third law by construction; the name 'bianchi' promises more.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/metric-hinge-transport-gauge-covariance",
+   "statement": "From a certified deficit enclosure on a metric hinge star, each dihedral angle whose cosine and sine are rational gives an exact normal rotation in SO(4,Q) (otherwise refused); the hinge holonomy is the cyclic product from a basepoint, reversal gives the transpose, frame gauge F_i gives links F_{i+1} L_i F_i^T and holonomy F_b W F_b^T (asserted at runtime), and the observed defect is W - I.",
+   "kind": "definition",
+   "source_claims": "Certified deficit enclosure plus exact rational normal rotations and SO(4) links; gauged holonomy and observed defect vs deficit.",
+   "seen": "Read in full (133 lines). Exact arithmetic; the enclosure comes from certified_dihedral (not in this unit). PFP has a 269-line test file (tests/core_general_relativity/metric_hinge_transport.rs) that I did not read in full.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/metric_hinge_transport.rs:53",
+    "TFQM:code/rust/src/general_relativity/metric_hinge_transport.rs:95",
+    "TFQM:code/rust/src/general_relativity/metric_hinge_transport.rs:115",
+    "PFP:code/rust/core_general_relativity/src/metric_hinge_transport.rs",
+    "PFP:code/rust/tests/core_general_relativity/metric_hinge_transport.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_general_relativity/src/metric_hinge_transport.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean (TFQ-0683); DER-195 RelativeHolonomyBridge (abelian)",
+    "gap": "No SO(4) hinge transport; the content is gauge covariance of a non-abelian holonomy."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gauge covariance of non-abelian holonomy is C-NONAB.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/su2-level2-racah-ising-f",
+   "statement": "With q = exp(i pi/4) ([2] = sqrt2, [3] = 1, [4] = 0) and twice-spin labels {0,1,2}: admissibility, quantum dimensions (1, sqrt2, 1), quantum factorials and the Racah 6j sum are exact in Q(sqrt2) once the square-root prefactor is kept as data; the normalised Ising F-symbols F^{abc}_d[e,f] = (-1)^{(a+b+c+d)/2} sqrt(d_e d_f Delta) * Racah lie in Q(sqrt2), and every F-block is real orthogonal (sum_f F[e,f] F[e',f] = delta_ee'). The raw 6j {0,1,1;1,0,0} needs 2^(-1/4) (squared value sqrt2/2) while F^{011}_0[1,0] = 1.",
+   "kind": "exact_check",
+   "source_claims": "Exact SU(2)_2/Ising recoupling in Q(sqrt2); AUTHORITY_FENCE says not PROVED.",
+   "seen": "Read in full (205 lines; no tests in TFQM). The PFP test (finite_physics.rs:185-245) loops over all 81 (a,b,c,d) sectors and checks F F^T = I exactly; I read that test, did not run it.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/spin_foam.rs:147",
+    "TFQM:code/rust/src/general_relativity/spin_foam.rs:207",
+    "TFQM:code/rust/src/general_relativity/spin_foam.rs:263",
+    "PFP:code/rust/core_general_relativity/src/spin_foam.rs",
+    "PFP:code/rust/tests/core_general_relativity/finite_physics.rs:185"
+   ],
+   "best_copy": "PFP:code/rust/core_general_relativity/src/spin_foam.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "No fusion data, F-symbols or Q(sqrt2) carrier on main."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Gives an independent derivation of the Ising F-symbols (from quantum Racah) to cross-check the fusion_categories catalogue entry in T17's Python Ising check; orthogonality over all sectors is exact over Q(sqrt2) with integer pairs.",
+   "slice": "T17",
+   "owner": "this plan",
+   "lean_notes": "Python only (Q(sqrt2) as integer/rational pairs); the Lean part of T17 stays on Z2."
+  },
+  {
+   "id": "gauge_field-1/spin-foam-amplitude-product",
+   "statement": "SpinFoam::tetrahedral_amplitude multiplies the Racah coefficients of a declared list of <= 4096 tetrahedral label sextuples.",
+   "kind": "definition",
+   "source_claims": "'SpinFoam' amplitude; Budget error says 'finite state sum exceeds its operation budget'.",
+   "seen": "Read in full: there is no sum over labels, no face/edge weights and no triangulation; the amplitude is a product of independently supplied 6j values.",
+   "sources": [
+    "TFQM:code/rust/src/general_relativity/spin_foam.rs:287",
+    "TFQM:code/rust/src/general_relativity/spin_foam.rs:317"
+   ],
+   "best_copy": "TFQM:code/rust/src/general_relativity/spin_foam.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "SKIP",
+   "reason": "The name promises a state sum the code does not compute.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/mednykh-frobenius-surface-count",
+   "statement": "For a finite group G and genus g >= 1, N_g(G) = #{(a1,b1,...,ag,bg) in G^{2g} : prod [a_i,b_i] = 1} = |G| * sum_R (|G|/dim R)^{2g-2}. Instances: g=1 gives |G| * k(G) (Q8: 40, S3: 18, Sigma(1080): 18360); g=2 gives Q8: 2176, S3: 486, 2I: 3309120.",
+   "kind": "census",
+   "source_claims": "TFQ-1051: open obligation, 'no Lean, Rust or Python evidence exists'. The fqcd test asserts (40, 18360, 2176, 3309120, 2100161520).",
+   "seen": "The Rust values at strong_coupling_area_law.rs:767-771 are literal products (8*5, 1080*17, 8*272, ...), not counts. I brute-forced Q8 and S3 in a scratch stdlib script: Q8 g1 = 40, g2 = 2176; S3 g1 = 18, g2 = 486, matching the formula. The TFQM Lean theorems (StrongCouplingAreaLaw.lean:1234, 1474) use Mathlib and were not read in full.",
+   "sources": [
+    "TFQM:dag/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md:12",
+    "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:407",
+    "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:725",
+    "TFQM:lean4/FQCD/StrongCouplingAreaLaw.lean:1474"
+   ],
+   "best_copy": "TFQM:dag/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/FiniteToContinuum/CharacterOrthogonality.lean (DER-175, cyclic characters only); fermion_lie-0 plans commuting-pair counts under NEW:finite-group-tables",
+    "gap": "No surface-group homomorphism count and no non-abelian character sum on main."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "An exact finite statement with a cheap brute-force replay (|G|^{2g} tuples, 4096 for Q8 at g=2) against the character side; it extends the commuting-pair count (g=1) already planned, and replaces the source's literals with counts.",
+   "slice": "NEW:finite-group-tables",
+   "owner": "this plan",
+   "lean_notes": "Python first. A Lean decide on Q8 at g=2 (4096 tuples over an 8-element table) is feasible in core but slow; g=1 is easy. The general theorem needs column orthogonality and is not core-feasible now."
+  },
+  {
+   "id": "gauge_field-1/finite-subgroup-character-invariants",
+   "statement": "Normalised character moments (1/|G|) sum_g chi(g)^3 and chi^4 for S3, Q8, S4, A5, 2T, 2O, 2I, Delta(27), Delta(54), Sigma(72x3), Sigma(216x3), Sigma(168), Sigma(1080), plus 'freezing' defect bounds and coupling gaps.",
+   "kind": "census",
+   "source_claims": "Cubic/quartic character invariants and SU(3) crystal hierarchy (TFQ-1052 area-law support).",
+   "seen": "Read all 505 test lines; inspected the implementation: each invariant is a hand-typed class-size x character-value sum (e.g. s3 returns rat(6,6), q8 rat(0,8)); no group is constructed. The 'freezing' bounds are orderings of literal rationals.",
+   "sources": [
+    "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:132",
+    "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:204",
+    "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:153",
+    "TFQM:code/python/src/fqcd/strong_coupling_area_law.py"
+   ],
+   "best_copy": "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Values are plausible textbook character data but are literals; a computed version would belong with NEW:finite-group-tables if ever wanted.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/strong-coupling-area-law-arithmetic",
+   "statement": "Coordination number 2d(d-1); beta0(N,d) = [8 e Delta (N-1)]^{-1} bracketed by 19/7 < e < 193/71; minimal area L*T and perimeter 2(L+T); sum_{A>=a} (1/5)^A = (1/5)^a / (4/5) <= (1/4)^a; collar contraction 2^{-E}; 2D 'decimation' value dim^{1-A} alpha^A; Creutz ratios.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-1052 strong-coupling area law witness (CONDITIONAL).",
+   "seen": "Read in full. Elementary rational arithmetic; the cluster bound is (4/5)^a <= 4/5. The overview record itself says the Lean area-law theorems take the cluster bounds as structure fields.",
+   "sources": [
+    "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:42",
+    "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:98",
+    "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:148",
+    "TFQM:dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md:28"
+   ],
+   "best_copy": "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "SKIP",
+   "reason": "No Wilson measure is constructed; the checked inequalities are trivial.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/wilson-dirac-gamma5-and-determinants",
+   "statement": "gamma5 D_W gamma5 = D_W^dagger on a finite periodic lattice (open target TFQ-1050); Rust returns det values from the closed form s^8 - 4 s^4 (s = m+2) and squares them for two flavours; chemical-potential, Nielsen-Ninomiya, Ginsparg-Wilson and theta-vacuum rows.",
+   "kind": "open_claim",
+   "source_claims": "TFQ-1050 OPEN; Lean covers a 4-component rational kernel under an adjointness hypothesis (Mathlib).",
+   "seen": "Read the record in full and the Rust function: the 'determinant' is a typed polynomial formula, not a determinant of an assembled matrix. FermionSignWilsonDiracGamma5.lean imports Mathlib.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.md:12",
+    "TFQM:code/rust/tests/fqcd_strong_coupling_area_law_test.rs:418",
+    "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:785",
+    "TFQM:lean4/FermionSignWilsonDiracGamma5.lean"
+   ],
+   "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "The operator identity is open and field-theoretic; same verdict as fermion_lie-1/wilson-dirac-gamma5.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/m2-gauge-cochain-complex",
+   "statement": "On a declared packet in M_2(Q(i)): C^0 = anti-Hermitian generators (4 real coordinates), C^1 = Born-defect scalars plus Hermitian defects per effect and state, d0(X) = commutators [X, E] and [X, rho] with zeros in the Born slots; shape or budget violations are refusals; positivity is not tested.",
+   "kind": "definition",
+   "source_claims": "COMPUTATIONAL_CONTROL; Lean, Rust and Python all marked 'absent: not located'.",
+   "seen": "Read in full (66 lines). The Rust code does exist (vendor/engine/engine_quantum_physics/src/gauge_cochain_complex.rs and PFP core_quantum_physics/src/gauge_cochain_complex.rs), so the 'absent' marks are stale; I did not read that code.",
+   "sources": [
+    "TFQM:dag/derivations/14_finite_gauge/tfq_0052_each_language_must_carry_on_a_declared_m_2_q_i_packet_d0_of_an.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/14_finite_gauge/tfq_0052_each_language_must_carry_on_a_declared_m_2_q_i_packet_d0_of_an.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Infinitesimal non-abelian gauge action; no finite theorem stated.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/u1-gaussian-edge-connection",
+   "statement": "A U(1) connection is a unit Gaussian rational A_(u,v) on each oriented edge; (D_A psi)(u,v) = psi(v) - A_(u,v) psi(u); vertex gauge A' = g(v) A conj(g(u)) makes D_A covariant; closed-walk holonomy is gauge invariant and open-walk transport is endpoint-covariant; a real cochain becomes a connection only via a declared lossy exponential.",
+   "kind": "theorem",
+   "source_claims": "COMPUTATIONAL_CONTROL; cites Lean in DerivationDagQMClosure.lean and H011*.lean and hashed Rust.",
+   "seen": "Read in full (100 lines). Section 6 is a generated receipt with stage-shadow integers (397, 106) and a model-gate PASS hash; I ignored it as boilerplate.",
+   "sources": [
+    "TFQM:dag/derivations/14_finite_gauge/tfq_0053_each_language_must_carry_a_unit_gaussian_edge_connection_covariant_difference_vertex.md:12",
+    "TFQM:vendor/engine/engine_quantum_physics/src/u1_graph_connection.rs",
+    "PFP:code/rust/core_quantum_physics/src/u1_graph_connection.rs"
+   ],
+   "best_copy": "TFQM:dag/derivations/14_finite_gauge/tfq_0053_each_language_must_carry_a_unit_gaussian_edge_connection_covariant_difference_vertex.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:holonomy_gauge_invariant, amp_gauge, walk_holonomy_gauge_invariant (TFQ-0615); DER-64 MarkedGaugeTransport",
+    "gap": "Main's walk theorem uses connections that are integer powers of (3+4i)/5; arbitrary unit Gaussian edge phases and D_A are not stated."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gauge invariance of holonomy is C-NONAB scope even in the abelian case; main already has the phaseU-power version.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/u1-half-angle-obstruction",
+   "statement": "In Q(i), u = (3+4i)/5 has no square root on the unit circle, n -> u^n is injective, hence no homomorphism (Q,+) -> unit Gaussian rationals sends 1 to u; the circle group is not constructed on the finite host.",
+   "kind": "theorem",
+   "source_claims": "GAP record; Lean, Rust, Python 'absent'.",
+   "seen": "Read in full (68 lines). Compared with main: AmplitudeBridge.lean proves all three parts universally.",
+   "sources": [
+    "TFQM:dag/derivations/14_finite_gauge/tfq_0055_each_language_must_carry_no_rational_homomorphism_supplies_the_missing_square_root.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/14_finite_gauge/tfq_0055_each_language_must_carry_no_rational_homomorphism_supplies_the_missing_square_root.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:exponentiation_obstruction (phaseU_no_square_root, phaseU_zpow_ne_one, no_rational_exponentiation); node TFQ-0615",
+    "gap": "none"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Main has the identical statement, proved without windows (same verdict as qm_python-1/u1-half-angle-and-power-injectivity).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/dirac-clifford-admission-and-inversion",
+   "statement": "A declared family of square gamma matrices over Q(i) with diagonal metric eta in {+1,-1} is admitted iff {gamma^mu, gamma^nu} = 2 eta^{mu nu} I for every pair (first failing pair named); slash(p)^2 = (p.p) I; the solution space of (slash p - m I) has dimension N - rank; the Dirac adjoint gamma0 gamma^mu* gamma0 = gamma^mu is checked separately because anticommutators do not imply it; S_F(p)^{-1} = slash p - m I and S_F = (slash p + m I)/(p^2 - m^2) when p^2 != m^2.",
+   "kind": "exact_check",
+   "source_claims": "COMPUTATIONAL_CONTROL (TFQ-0056/0057); Lean absent.",
+   "seen": "Read both records in full. The claim that the adjoint is independent of the anticommutators is stated, but no countermodel is given in these records.",
+   "sources": [
+    "TFQM:dag/derivations/15_finite_qed/tfq_0056_each_language_must_carry_clifford_admission_slash_square_exact_solution_rank_and_a.md:12",
+    "TFQM:dag/derivations/15_finite_qed/tfq_0057_each_language_must_carry_rational_dirac_inversion_on_an_admitted_gamma_family.md:12",
+    "TFQM:dag/derivations/15_finite_qed/dirac_ward_takahashi_finite_map.md:13"
+   ],
+   "best_copy": "TFQM:dag/derivations/15_finite_qed/tfq_0056_each_language_must_carry_clifford_admission_slash_square_exact_solution_rank_and_a.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "T12 slice (CAR/Clifford, fermion_lie-0/clifford-families-volume-chirality)",
+    "gap": "No 4x4 Dirac family or propagator inversion on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Field-theory carrier; the Clifford checks T12 needs are already mapped from fermion_lie-0/1.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/spanning-tree-dressing-two-point",
+   "statement": "On the 4-vertex diamond, dressing Psi_v = u_T(v)^{-1} psi_v by the unit-Gaussian path holonomy along a spanning tree T makes the two-point <Psi_y, Psi_x> invariant under root-fixing vertex gauges for all 8 spanning trees; changing tree multiplies it by a fundamental-cycle holonomy.",
+   "kind": "exact_check",
+   "source_claims": "QM-215 Layer 1; TFQ-0057.",
+   "seen": "Read in full; executable evidence is cited by hash and by atlas Python, not read here.",
+   "sources": [
+    "TFQM:dag/derivations/15_finite_qed/dirac_ward_takahashi_finite_map.md:16",
+    "TFQM:dag/derivations/15_finite_qed/tfq_0057_each_language_must_carry_rational_dirac_inversion_on_an_admitted_gamma_family.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/15_finite_qed/dirac_ward_takahashi_finite_map.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-64 MarkedGaugeTransport (rooted spanning trees, fundamental-cycle holonomy invariance)",
+    "gap": "No spinor dressing."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tree gauge / dressing field content.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/ward-takahashi-integrand-and-soft-photon",
+   "statement": "In M_4(Q(i)) at every rational loop momentum k: q_mu I_Lambda^mu(p+q,p;k) = I_Sigma(p,k) - I_Sigma(p+q,k); the source further claims the differential identity and Z1 = Z2, and a 12-digit interval enclosure 0.997892261461 of the Kulish-Faddeev factor at v = 3/5, 2 dE/m = 1/2.",
+   "kind": "exact_check",
+   "source_claims": "QM-215 / TFQ-0063 COMPUTATIONAL_CONTROL.",
+   "seen": "Read both records in full; code not in this unit. qm_python-1 reports that the Python twin checks the integrand identity at one rational point and does not compute Z1 = Z2.",
+   "sources": [
+    "TFQM:dag/derivations/15_finite_qed/dirac_ward_takahashi_finite_map.md:17",
+    "TFQM:dag/derivations/15_finite_qed/tfq_0063_each_language_must_carry_at_every_rational_loop_momentum_q_contracted_into.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/15_finite_qed/tfq_0063_each_language_must_carry_at_every_rational_loop_momentum_q_contracted_into.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Field theory; the integrand identity is an instance check (same verdict as qm_python-1/ward-takahashi).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/weighted-matrix-tree-and-two-forest",
+   "statement": "For a connected multigraph with positive rational edge weights: U_G(alpha) = sum over spanning trees of prod_{e not in T} alpha_e equals the scaled principal minor of the weighted Laplacian (diamond: 8 trees, U(1,...,1) = 8, U(1,2,3,5,7) = 101; triangle U = a1+a2+a3); with conserved external momenta, the 2-forest sum F0 equals U_G times the Kirchhoff-Schur complement q^T L^{-1} q (bubble, triangle with 3 two-forests, diamond with 10), and det of the loop-intersection matrix equals U_G.",
+   "kind": "exact_check",
+   "source_claims": "QM-214 / TFQ-0058 / TFQ-0061: COMPUTATIONAL_CONTROL, 'exact over Q'; Lean absent.",
+   "seen": "Read all three in full. I checked U(1,2,3,5,7) = 101 by hand for the diamond with chord (0,2) (118 - 2 - 15). The source code is cited by hash/atlas path and was not read.",
+   "sources": [
+    "TFQM:dag/derivations/15_finite_qed/symanzik_two_forest_bphz_finite_map.md:7",
+    "TFQM:dag/derivations/15_finite_qed/tfq_0058_each_language_must_carry_u_g_equals_the_scaled_principal_minor_of_the.md:12",
+    "TFQM:dag/derivations/15_finite_qed/tfq_0061_each_language_must_carry_2_forest_f0_equals_the_schur_complement_on_the.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/15_finite_qed/symanzik_two_forest_bphz_finite_map.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Main has cycle spaces and rooted trees (DER-64, CycleQuotient) but no weighted matrix-tree theorem or 2-forest polynomial."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "An exact finite graph identity that is independent of QED and absent from main; a stdlib Fraction check enumerates trees/2-forests and compares with a rational determinant on small graphs.",
+   "slice": "NEW:weighted-matrix-tree",
+   "owner": "this plan",
+   "lean_notes": "Python only; Lean for general graphs needs determinants (not core-feasible cheaply). A decide instance on the diamond is possible but adds little."
+  },
+  {
+   "id": "gauge_field-1/tree-routing-and-bphz-toy",
+   "statement": "A spanning tree fixes the unique tree-supported momentum routing with d0^T p_T = q; tree change shifts p_T by a cycle; Zimmermann forests: 4 on the nested 2-loop self-energy, 6 non-overlapping when two subgraphs share an edge; the 4-forest subtraction of a toy Hepp-sector integrand leaves z^2 at the origin.",
+   "kind": "exact_check",
+   "source_claims": "QM-214 parts (b), (c).",
+   "seen": "Read in full; toy integrand, code not in unit.",
+   "sources": [
+    "TFQM:dag/derivations/15_finite_qed/symanzik_two_forest_bphz_finite_map.md:11",
+    "TFQM:dag/derivations/15_finite_qed/symanzik_two_forest_bphz_finite_map.md:13"
+   ],
+   "best_copy": "TFQM:dag/derivations/15_finite_qed/symanzik_two_forest_bphz_finite_map.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-64 MarkedGaugeTransport",
+    "gap": "Tree change as cycle shift is tree-gauge content."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tree routing is tree-gauge content; BPHZ is a toy rational function.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/kravchuk-and-so4-hydrogen-spectra",
+   "statement": "For N = 2j in {1..4}, rational ladder matrices satisfy sl(2) brackets, C2 = j(j+1) I and G-adjointness without square roots; Kravchuk polynomials are binomially orthogonal; on V_j (x) V_j, L.K = 0, C2(so4) = (n^2-1) I, Pauli Hamiltonian -1/n^2; 2S/2P projectors with traces 1, 3; fine-structure and contact coefficients; interval enclosures of physical frequencies.",
+   "kind": "exact_check",
+   "source_claims": "QM-217 / TFQ-0067 COMPUTATIONAL_CONTROL.",
+   "seen": "Read both in full; code (vendor/engine/.../algebraic_bound_state_spectra.rs) not in unit.",
+   "sources": [
+    "TFQM:dag/derivations/15_finite_qed/sources/algebraic_bound_state_spectra_finite_map.md:7",
+    "TFQM:dag/derivations/15_finite_qed/tfq_0067_each_language_must_carry_kravchuk_brackets_and_spacing_balmer_values_1_n_2_on.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/15_finite_qed/sources/algebraic_bound_state_spectra_finite_map.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct exact Lie-algebra facts with no consumer slice; physical enclosures are off-plan (qm_python-1 skipped the replay).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/hermitian-cayley-s-matrix",
+   "statement": "For Hermitian K in M_n(Q(i)), n <= 128: S = (I + iK)(I - iK)^{-1} is unitary, T = (S - I)/(2i); non-Hermitian K and non-unitary S are refused.",
+   "kind": "theorem",
+   "source_claims": "TFQ-0071 COMPUTATIONAL_CONTROL; Lean absent.",
+   "seen": "Read in full; s_matrix.rs not in unit.",
+   "sources": [
+    "TFQM:dag/derivations/15_finite_qed/tfq_0071_each_language_must_carry_hermitian_k_yields_a_unitary_cayley_s_on.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/15_finite_qed/tfq_0071_each_language_must_carry_hermitian_k_yields_a_unitary_cayley_s_on.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/HigherSimplicialCohomology.lean:cayley_orthogonality_general (DER-55, 2x2 integer Cayley step)",
+    "gap": "No n x n Hermitian-to-unitary Cayley over Q(i)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "General Cayley unitarity is not consumed by any slice; field-theory framing.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/su2-doublet-dressing",
+   "statement": "For a rational doublet Phi over Q(i) with |Phi|^2 = r^2, u(Phi) has det 1, is unitary, is left-equivariant and dresses Phi to (0, r); dressed links and left doublets are invariant under local SU(2) and carry only Q = T3 + Y.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0075 COMPUTATIONAL_CONTROL; Lean absent.",
+   "seen": "Read in full; code cited by hash.",
+   "sources": [
+    "TFQM:dag/derivations/16_finite_electroweak/tfq_0075_each_language_must_carry_for_a_rational_doublet_of_radius_r_u_phi.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/16_finite_electroweak/tfq_0075_each_language_must_carry_for_a_rational_doublet_of_radius_r_u_phi.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Dressing field content.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/electroweak-rational-controls",
+   "statement": "Neutral mass-square matrix (v^2/4)[[g^2,-gg'],[-gg',g'^2]] has det 0 and trace m_Z^2; rational photon/Z projectors; rho_EW = 1 for nonzero rational (g,g'), 1/2 for a Y=1 triplet. Anomaly polynomials vanish at N_c = 3, fail at N_c = 1 by -1/3 and 1/2; with Y_u,d = Y_Q +- delta the cubic gives delta^2 = 1/4.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0076 / TFQ-0078 COMPUTATIONAL_CONTROL; Lean absent.",
+   "seen": "Read both in full; polynomial identities over Q, code not in unit.",
+   "sources": [
+    "TFQM:dag/derivations/16_finite_electroweak/tfq_0076_each_language_must_carry_det_of_the_neutral_mass_matrix_is_0.md:12",
+    "TFQM:dag/derivations/16_finite_electroweak/tfq_0078_each_language_must_carry_the_four_anomaly_polynomials_vanish_at_n_c.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/16_finite_electroweak/tfq_0076_each_language_must_carry_det_of_the_neutral_mass_matrix_is_0.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Field-theory controls, exact but not consumed by any slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/tree-qed-weak-hadronic-identities",
+   "statement": "Klein-Nishina ratio identities (forward 1, Thomson (1+u^2)/2, normalisation), Moller(s,t,u) = Bhabha(u,t,s) with an s<->t counterexample at (5,-2,-3), gamma5 = diag(-1,-1,1,1) with chiral projector algebra, f0 = (1-x)(1-7x-7x^2+x^3), ABJ S(N_c) = N_c/3 with ratio 9, Gell-Mann-Okubo octet/decuplet relations as identities in (M0,M1,M2).",
+   "kind": "theorem",
+   "source_claims": "QM-226/227/228 DONE: Rust, Python and core-only Lean FiniteQFTAndGravity.lean.",
+   "seen": "Read the map and the four records in full; confirmed FiniteQFTAndGravity.lean has no imports and the cited theorems (kn_forward .. gmo_omega_from_spacing) exist, proved by grind; not built. The TFQ-0079/0081/0082 records mark Lean 'absent', which is stale.",
+   "sources": [
+    "TFQM:dag/derivations/16_finite_electroweak/sources/qed_weak_hadronic_finite_map.md:17",
+    "TFQM:dag/derivations/16_finite_electroweak/tfq_0079_each_language_must_carry_weyl_gamma5_square_and_trace_chiral_projector_algebra.md:12",
+    "TFQM:dag/derivations/16_finite_electroweak/tfq_0081_each_language_must_carry_s_n_c_n_c_3_the_values_1_and_1_3.md:12",
+    "TFQM:dag/derivations/16_finite_electroweak/tfq_0082_each_language_must_carry_the_octet_and_decuplet_relations_as_polynomial_identities.md:12",
+    "TFQM:lean4/FiniteQFTAndGravity.lean:19"
+   ],
+   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Physics polynomial identities; no slice; same verdict as qm_python-1/qed-hadronic-replays.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/ckm-cayley-jarlskog",
+   "statement": "A skew-Hermitian A in M_3(Q(i)) gives V = (I - A)(I + A)^{-1} with V^dag V = V V^dag = I exactly, exact d-b triangle closure, and Jarlskog J != 0 (a CP-violating exact rational unitary); |V_us|^2, |V_cb|^2 within 10% of Wolfenstein values at lambda = 9/40, A = 4/5.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0080 OPEN_OBLIGATION: Rust and Python only; Lean 3x3 Cayley missing.",
+   "seen": "Read in full; code cited by hash. qm_python-1 records J = 5184/78125 for the Python twin.",
+   "sources": [
+    "TFQM:dag/derivations/16_finite_electroweak/tfq_0080_rust_and_python_must_carry_exact_two_sided_unitarity_d_b_triangle_closure_and.md:12",
+    "TFQM:dag/derivations/16_finite_electroweak/sources/qed_weak_hadronic_finite_map.md:86"
+   ],
+   "best_copy": "TFQM:dag/derivations/16_finite_electroweak/tfq_0080_rust_and_python_must_carry_exact_two_sided_unitarity_d_b_triangle_closure_and.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Field-theory control; the only general content (Cayley unitarity) is covered by the hermitian-cayley result.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/b2-two-stage-dressing",
+   "statement": "Invertible upper-triangular 2x2 matrices over Q as triples: unique factorisation x = torusProj(x) * unipotentPart(x), unipotents normal; on the 4-vertex/5-edge graph with a fixed tree, stage-one unipotent dressing makes tree edges diagonal and preserves torus projections; stage two yields T(target)^{-1} U_e T(source); for a 1-cochain over a commutative ring, b(bA) = 0, bK + A cup K - K cup A = 0 and gauge covariance.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN in B2SemidirectDressing.lean, with an explicit list of what is not proved.",
+   "seen": "Read the record in full and listed the Lean declarations; the module imports Mathlib (Rat lemmas, ring, norm_num). The record is honest about its gaps.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0016_add_a_lean_replay_of_the_two_stage_dressing_or_leave_qm_213_as.md:12",
+    "TFQM:lean4/B2SemidirectDressing.lean:159"
+   ],
+   "best_copy": "TFQM:lean4/B2SemidirectDressing.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (DER-53) for the commutative b(bA) = 0 part",
+    "gap": "No Borel factorisation or dressing on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian tree dressing; the commutative Bianchi part is DER-53.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "Mathlib port would be routine (ring on Q triples) if waves C/D want it."
+  },
+  {
+   "id": "gauge_field-1/su3-weighted-gell-mann-fierz-casimir",
+   "statement": "Generalised Gell-Mann families on C^N (N = 2..8) stored as sqrt(r_a) times exact Q(i) matrices; for su(3) with weights (1,...,1,1/3) on T8~ = diag(1,1,-2)/2: Killing orthogonality, Jacobi on 56 triples, C_F = 4/3, C_A = 3, 81-entry Fierz identity; channel factors -4/3, 1/6, 1/3, -2/3.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0018/0021/0022 COMPUTATIONAL_CONTROL; Lean has only a scalar slice.",
+   "seen": "Read all records and QM-221 part A in full; TFQ-0022 itself warns that the Lean slice does not walk the 81 quadruples.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0018_treat_c_n_as_a_declared_label_space_before_any_graph_attachment.md:12",
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0021_record_channel_factors_as_casimir_arithmetic_not_as_composites.md:12",
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0022_keep_the_81_entry_fierz_replay_in_rust_and_python_do_not_equate.md:12",
+    "TFQM:dag/derivations/17_finite_qcd/sources/qcd_beta0_wilson_confinement_finite_map.md:9"
+   ],
+   "best_copy": "TFQM:code/rust/src/lie_theory/su_n.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Exact Lie-algebra identities with no consumer (same verdict as fermion_lie-1/su-n-gell-mann and qm_python-1/su3-fierz-casimir).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/qcd-beta-coefficients",
+   "statement": "beta0(3,nf) = 11 - 2nf/3 > 0 iff nf < 33/2 (values 11, 9, 23/3, 7, 1/3, -1/3 at nf = 0,3,5,6,16,17); beta1(3,nf) = 102 - 38nf/3, and -beta0/beta1 = 1/302 at nf = 16.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0028/0029; Lean qcd_beta0_asymptotic_freedom_window, qcd_beta1_and_banks_zaks_fixed_point in core FiniteQM.lean.",
+   "seen": "Read both records; read the Lean theorems (FiniteQM.lean:614-631, grind on Rat, no imports).",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0028_state_the_beta0_window_as_rational_arithmetic_and_repeat_the_map_s_withheld.md:12",
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0029_keep_1_302_as_a_ratio_of_rational_loop_coefficients.md:12",
+    "TFQM:lean4/FiniteQM.lean:614"
+   ],
+   "best_copy": "TFQM:lean4/FiniteQM.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Rational evaluation of textbook loop coefficients; no slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/creutz-area-vs-perimeter",
+   "statement": "With W_area = b^{RT} and W_perim = b^{2(R+T)}, the multiplicative Creutz ratio equals b and 1 respectively (b != 0); on the 3x3 grid graph, |E| - (|V|-1) = 4 plaquette holonomies remain after tree gauge.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0024; QM-221 part C 'confinement witness'.",
+   "seen": "Read in full; Lean wilson_creutz_ratio_area_vs_perimeter and wilson_lattice_3x3_dfm_betti_identity (FiniteQM.lean:633, 642) are literal arithmetic.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0024_describe_the_creutz_rows_as_a_comparison_of_two_closed_formulae.md:12",
+    "TFQM:dag/derivations/17_finite_qcd/sources/qcd_beta0_wilson_confinement_finite_map.md:27",
+    "TFQM:lean4/FiniteQM.lean:633"
+   ],
+   "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0024_describe_the_creutz_rows_as_a_comparison_of_two_closed_formulae.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "SKIP",
+   "reason": "Ratio of two closed formulae, as TFQ-0024 says; no Wilson measure.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/lattice-dirac-doubling",
+   "statement": "Naive symmetric-difference lattice Dirac symbol i sum gamma_mu sin k_mu vanishes at all corners {0,pi}^d; on even periodic lattices 2^d species; the Wilson term m + 2rc lifts corners with c >= 1; carrier dimension > 128 refused.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0026 OPEN_OBLIGATION; abstract says no Lean theorem, section 3 lists LatticeDiracDoubling.lean.",
+   "seen": "Read in full; LatticeDiracDoubling.lean exists and imports Mathlib; not read beyond imports.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0026_add_python_and_lean_replays_of_the_declared_doubling_count_or_leave.md:12",
+    "TFQM:lean4/LatticeDiracDoubling.lean"
+   ],
+   "best_copy": "TFQM:lean4/LatticeDiracDoubling.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Field-theory control; counts are elementary.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/conf2-exchange-torsion",
+   "statement": "Discretised unordered 2-point configuration complex UD_2(G) (vertices: 2-subsets, edges: one-token hops, squares: disjoint edge pairs): P3 b1 = 0; K_{1,3} b1 = 1; C4 (6,8,2) b1_Q = 1; K4 (6,12,3) b1_Q = 4; K5 (10,30,15) with rank_Q d2 = 15, rank_F2 d2 = 14, so b1_Q = 6, b1_F2 = 7 and H1 has a Z/2 summand (UD_2(K5) is a closed non-orientable surface, chi = -5).",
+   "kind": "census",
+   "source_claims": "TFQ-0036: Rust test and Lean graph_conf2_exchange_betti_and_character_collapse record K5 b1_Q = 6, b1_F2 = 7, torsion 1.",
+   "seen": "I recomputed the boundary ranks in a scratch exact-arithmetic script: K5 rank_Q 15, rank_F2 14; K4 3/3; C4 2/2. The Lean theorem (FiniteQM.lean:1068) only does integer arithmetic on hard-coded ranks.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0036_report_the_rust_and_lean_k5_torsion_rank_not_the_opening_paragraph_s.md:12",
+    "TFQM:dag/derivations/17_finite_qcd/pauli_spin_statistics_graph_finite_map.md:13",
+    "TFQM:lean4/FiniteQM.lean:1068"
+   ],
+   "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0036_report_the_rust_and_lean_k5_torsion_rank_not_the_opening_paragraph_s.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "scripts/check_cycle_balance_phi1.py (exact SNF); OWE-20",
+    "gap": "No configuration complex on main."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same result as qm_python-1/conf2-exchange-torsion-census; this unit confirms the rank 15/14 values, which contradicts tfqm_other-0's reading (rank_Q 7).",
+   "slice": "NEW:conf2-exchange-torsion",
+   "owner": "this plan",
+   "lean_notes": "Python with the existing SNF script; a Lean decide on a 30x15 matrix rank is possible but not needed."
+  },
+  {
+   "id": "gauge_field-1/conf2-k5-dossier-error",
+   "statement": "The QM-223 dossier's K5 paragraph (rank_Q d2 = 7, rank_F2 = 6, b1 = 14) is wrong: the 15 squares of UD_2(K5) form a closed surface, so rank_Q d2 = 15 and rank_F2 d2 = 14 (b1_Q = 6). The torsion conclusion (Z/2) survives; the Betti numbers do not.",
+   "kind": "countermodel",
+   "source_claims": "Dossier states rank 7/6; TFQ-0036 says to report the Rust/Lean numbers 'not the opening paragraph's'.",
+   "seen": "Recomputed (see conf2-exchange-torsion). The sibling map tfqm_other-0/tfq0038-conf2-k5-rank-mismatch takes rank_Q 7 as correct; that direction is wrong.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/pauli_spin_statistics_graph_finite_map.md:13",
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0036_report_the_rust_and_lean_k5_torsion_rank_not_the_opening_paragraph_s.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0036_report_the_rust_and_lean_k5_torsion_rank_not_the_opening_paragraph_s.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Errata row so neither the wrong dossier numbers nor the sibling map's reversal reach Omega.",
+   "slice": "T20",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/identical-particle-controls",
+   "statement": "Same-orbital Slater 2x2 determinant ab - ba = 0, swap ratios -1/+1, HBT coincidence (ab+ba)^2 = 2((ab)^2+(ba)^2), Jordan-Wigner nilpotency and CAR on finite Fock space, shell capacities 2n^2 and Madelung closures 2,10,18,36,54,86,118.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0037; Lean slater_determinant_pauli_exclusion_and_swap_antisymmetry (core FiniteQM.lean).",
+   "seen": "Read in full. The Slater/HBT identities are two-variable ring identities; the shell numbers are literal sums.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0037_keep_slater_car_and_shell_capacities_on_the_identical_particle_side_of_the.md:12",
+    "TFQM:dag/derivations/17_finite_qcd/pauli_spin_statistics_graph_finite_map.md:15"
+   ],
+   "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0037_keep_slater_car_and_shell_capacities_on_the_identical_particle_side_of_the.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "T12 slice (CAR/Jordan-Wigner, mapped from fermion_lie-0/1)",
+    "gap": "none beyond T12"
+   },
+   "verdict": "REFERENCE",
+   "reason": "CAR is already planned in T12; the rest is trivial or chemistry.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/z2-lattice-gauge-gauss-count",
+   "statement": "For an F2 chain complex, the physical (Gauss-law) X-label states number 2^{|E| - rank(edge boundary)}; a plaquette flip acts only on physical labels; exact rational open transverse-field Ising matrices for 1-8 sites.",
+   "kind": "exact_check",
+   "source_claims": "TFQ-0041 COMPUTATIONAL_CONTROL; Lean absent.",
+   "seen": "Read in full; code cited by hash.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_0041_keep_the_z2_many_body_benchmark_off_the_su_3_wilson_claim.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/17_finite_qcd/tfq_0041_keep_the_z2_many_body_benchmark_off_the_su_3_wilson_claim.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+    "gap": "Main has Z2 syndromes, not the Gauss-sector count."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The count is rank-nullity over F2 (T03/T04 territory) and adds nothing specific.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-1/fqcd-open-targets-overview",
+   "statement": "Stage overview: finite transfer-matrix gap (open), Wilson-Dirac gamma5 hermiticity (open), Mednykh (open), strong-coupling area law (conditional: cluster bounds are Lean structure fields), finite-group freezing fence and an announcement (source records only).",
+   "kind": "open_claim",
+   "source_claims": "AuthorityEffect None; explicitly not a proof.",
+   "seen": "Read in full; careful and honest about premises.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md:11",
+    "TFQM:dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md:28"
+   ],
+   "best_copy": "TFQM:dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "n/a"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Useful scoping text if Omega ever opens an IMG-07 lattice node; nothing to integrate now.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  }
+ ],
+ "files": [
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/exact_regge/connection.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/so4q-pythagorean-hinge-holonomy"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/exact_regge/connection.rs",
+   "reading_note": "read in full; PFP twin adds a doc comment and L4 boilerplate only"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/exact_regge/manifold.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/pentatope-chart-gluing"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/exact_regge/manifold.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/exact_regge/refinement.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/freudenthal-16-refinement"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/exact_regge/refinement.rs",
+   "reading_note": "read in full; volume-sum check is in bin/regge_4d.rs (grepped only)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/exact_regge/simplicity.rs",
+   "verdict": "SKIP",
+   "result_ids": [
+    "gauge_field-1/hinge-bivector-simplicity-tautology"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/exact_regge/simplicity.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/metric_hinge_transport.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/metric-hinge-transport-gauge-covariance"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/metric_hinge_transport.rs",
+   "reading_note": "read in full; PFP test file not read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/simplicial_dynamics.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-1/bivector-closure-and-weighted-boundary-nilpotency",
+    "gauge_field-1/boundary-bianchi-is-not-regge-bianchi",
+    "gauge_field-1/cauchy-slice-constraints-and-relaxation",
+    "gauge_field-1/central-force-momentum-identities"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/simplicial_dynamics.rs",
+   "reading_note": "read in full; PFP twin has the tests (finite_physics.rs), read the relevant ones"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/general_relativity/spin_foam.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-1/su2-level2-racah-ising-f",
+    "gauge_field-1/spin-foam-amplitude-product"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/spin_foam.rs",
+   "reading_note": "read in full; PFP test finite_physics.rs:185-245 read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/tests/fqcd_strong_coupling_area_law_test.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/mednykh-frobenius-surface-count",
+    "gauge_field-1/finite-subgroup-character-invariants",
+    "gauge_field-1/strong-coupling-area-law-arithmetic",
+    "gauge_field-1/wilson-dirac-gamma5-and-determinants"
+   ],
+   "twin": "TFQM:code/python/tests/test_fqcd_strong_coupling_area_law.py",
+   "reading_note": "read in full (505 lines); spot-read the implementation strong_coupling_area_law.rs (1504 lines) for the invariants, Mednykh tower, Wilson-Dirac and beta0 functions only"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/14_finite_gauge/tfq_0052_each_language_must_carry_on_a_declared_m_2_q_i_packet_d0_of_an.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/m2-gauge-cochain-complex"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/14_finite_gauge/tfq_0053_each_language_must_carry_a_unit_gaussian_edge_connection_covariant_difference_vertex.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/u1-gaussian-edge-connection"
+   ],
+   "twin": null,
+   "reading_note": "read in full; section 6 receipt is boilerplate"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/14_finite_gauge/tfq_0055_each_language_must_carry_no_rational_homomorphism_supplies_the_missing_square_root.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "gauge_field-1/u1-half-angle-obstruction"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-1/mednykh-frobenius-surface-count"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/dirac_ward_takahashi_finite_map.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/ward-takahashi-integrand-and-soft-photon",
+    "gauge_field-1/spanning-tree-dressing-two-point",
+    "gauge_field-1/dirac-clifford-admission-and-inversion"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/sources/algebraic_bound_state_spectra_finite_map.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/kravchuk-and-so4-hydrogen-spectra"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/symanzik_two_forest_bphz_finite_map.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-1/weighted-matrix-tree-and-two-forest",
+    "gauge_field-1/tree-routing-and-bphz-toy"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/tfq_0056_each_language_must_carry_clifford_admission_slash_square_exact_solution_rank_and_a.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/dirac-clifford-admission-and-inversion"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/tfq_0057_each_language_must_carry_rational_dirac_inversion_on_an_admitted_gamma_family.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/dirac-clifford-admission-and-inversion",
+    "gauge_field-1/spanning-tree-dressing-two-point"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/tfq_0058_each_language_must_carry_u_g_equals_the_scaled_principal_minor_of_the.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-1/weighted-matrix-tree-and-two-forest"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/tfq_0061_each_language_must_carry_2_forest_f0_equals_the_schur_complement_on_the.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-1/weighted-matrix-tree-and-two-forest"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/tfq_0063_each_language_must_carry_at_every_rational_loop_momentum_q_contracted_into.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/ward-takahashi-integrand-and-soft-photon"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/tfq_0067_each_language_must_carry_kravchuk_brackets_and_spacing_balmer_values_1_n_2_on.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/kravchuk-and-so4-hydrogen-spectra"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/15_finite_qed/tfq_0071_each_language_must_carry_hermitian_k_yields_a_unitary_cayley_s_on.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/hermitian-cayley-s-matrix"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/sources/qed_weak_hadronic_finite_map.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/tree-qed-weak-hadronic-identities",
+    "gauge_field-1/ckm-cayley-jarlskog"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/tfq_0075_each_language_must_carry_for_a_rational_doublet_of_radius_r_u_phi.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/su2-doublet-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/tfq_0076_each_language_must_carry_det_of_the_neutral_mass_matrix_is_0.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/electroweak-rational-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/tfq_0078_each_language_must_carry_the_four_anomaly_polynomials_vanish_at_n_c.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/electroweak-rational-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/tfq_0079_each_language_must_carry_weyl_gamma5_square_and_trace_chiral_projector_algebra.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/tree-qed-weak-hadronic-identities"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/tfq_0080_rust_and_python_must_carry_exact_two_sided_unitarity_d_b_triangle_closure_and.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/ckm-cayley-jarlskog"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/tfq_0081_each_language_must_carry_s_n_c_n_c_3_the_values_1_and_1_3.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/tree-qed-weak-hadronic-identities"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/16_finite_electroweak/tfq_0082_each_language_must_carry_the_octet_and_decuplet_relations_as_polynomial_identities.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/tree-qed-weak-hadronic-identities"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/fqcd-open-targets-overview",
+    "gauge_field-1/mednykh-frobenius-surface-count"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/pauli_spin_statistics_graph_finite_map.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "gauge_field-1/conf2-exchange-torsion",
+    "gauge_field-1/conf2-k5-dossier-error",
+    "gauge_field-1/identical-particle-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/sources/qcd_beta0_wilson_confinement_finite_map.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/su3-weighted-gell-mann-fierz-casimir",
+    "gauge_field-1/qcd-beta-coefficients",
+    "gauge_field-1/creutz-area-vs-perimeter"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0016_add_a_lean_replay_of_the_two_stage_dressing_or_leave_qm_213_as.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/b2-two-stage-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full; Lean module declarations listed, imports checked"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0018_treat_c_n_as_a_declared_label_space_before_any_graph_attachment.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/su3-weighted-gell-mann-fierz-casimir"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0021_record_channel_factors_as_casimir_arithmetic_not_as_composites.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/su3-weighted-gell-mann-fierz-casimir"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0022_keep_the_81_entry_fierz_replay_in_rust_and_python_do_not_equate.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/su3-weighted-gell-mann-fierz-casimir"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0024_describe_the_creutz_rows_as_a_comparison_of_two_closed_formulae.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "gauge_field-1/creutz-area-vs-perimeter"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0026_add_python_and_lean_replays_of_the_declared_doubling_count_or_leave.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/lattice-dirac-doubling"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0028_state_the_beta0_window_as_rational_arithmetic_and_repeat_the_map_s_withheld.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/qcd-beta-coefficients"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0029_keep_1_302_as_a_ratio_of_rational_loop_coefficients.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/qcd-beta-coefficients"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0036_report_the_rust_and_lean_k5_torsion_rank_not_the_opening_paragraph_s.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-1/conf2-exchange-torsion",
+    "gauge_field-1/conf2-k5-dossier-error"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0037_keep_slater_car_and_shell_capacities_on_the_identical_particle_side_of_the.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/identical-particle-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_0041_keep_the_z2_many_body_benchmark_off_the_su_3_wilson_claim.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/z2-lattice-gauge-gauss-count"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-1/wilson-dirac-gamma5-and-determinants"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "TFQM:code/rust/src/general_relativity/exact_regge/manifold.rs:26",
+   "claim": "SimplicialManifold4D: 'exact simplicial 4-manifold'",
+   "finding": "No link or manifold condition is checked; the accepted test fixture glues two pentatopes along a single edge, which is not a 4-manifold."
+  },
+  {
+   "source": "TFQM:code/rust/src/general_relativity/exact_regge/simplicity.rs:37",
+   "claim": "all_hinges_simple checks the simplicity constraint",
+   "finding": "Every bivector is formed as a wedge of two vectors, so B ^ B = 0 holds by construction; the check cannot fail."
+  },
+  {
+   "source": "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:109",
+   "claim": "boundary_bianchi / tetrahedron_bianchi are weighted Bianchi sums",
+   "finding": "boundary_bianchi is 0 for every choice of hinge weights (boundary of boundary); it is not the Regge-Bianchi identity and does not constrain deficits."
+  },
+  {
+   "source": "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:399",
+   "claim": "scalar_anomaly returns a constraint-algebra bracket",
+   "finding": "bracket = (n s_u)(m s_v) - (m s_v)(n s_u) is identically 0 over Q; the 'anomaly' is vacuous."
+  },
+  {
+   "source": "TFQM:code/rust/src/general_relativity/simplicial_dynamics.rs:413",
+   "claim": "fn bianchi",
+   "finding": "Computes total force and torque of equal-and-opposite central forces, zero by construction."
+  },
+  {
+   "source": "TFQM:code/rust/src/general_relativity/spin_foam.rs:287",
+   "claim": "SpinFoam amplitude; SpinFoamError::Budget 'finite state sum exceeds its operation budget'",
+   "finding": "No state sum over labels and no face/edge weights: the amplitude is a product of supplied 6j coefficients."
+  },
+  {
+   "source": "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:153",
+   "claim": "Exact cubic/quartic character invariants of S3, Q8, ..., Sigma(1080)",
+   "finding": "Each value is a hand-typed class-size x character sum (s3 returns rat(6,6)); no group or character table is constructed."
+  },
+  {
+   "source": "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:767",
+   "claim": "Mednykh/Pachner tower values (40, 18360, 2176, 3309120, 2100161520)",
+   "finding": "Literal products 8*5, 1080*17, 8*272, ...; no homomorphisms are counted. The values I could check (Q8 g=1,2) are right by brute force."
+  },
+  {
+   "source": "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:785",
+   "claim": "Wilson-Dirac single and two-flavour determinants",
+   "finding": "det_single is the closed form s^8 - 4 s^4, not the determinant of an assembled operator."
+  },
+  {
+   "source": "TFQM:code/rust/src/fqcd/strong_coupling_area_law.rs:75",
+   "claim": "'Certified rational approximation to beta_0' with e ~ 1359/500",
+   "finding": "A point approximation, not a certified value (the bounds function is the certified one)."
+  },
+  {
+   "source": "TFQM:dag/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md:19",
+   "claim": "No Lean, Rust or Python evidence exists in this checkout; cites lean4/FiniteGroupPachner.lean",
+   "finding": "Rust literals and Mathlib Lean theorems naming Mednykh exist (StrongCouplingAreaLaw.lean:1234, 1474); the cited FiniteGroupPachner.lean is about facet skeletons, not the Mednykh count. The record is stale both ways."
+  },
+  {
+   "source": "TFQM:dag/derivations/17_finite_qcd/pauli_spin_statistics_graph_finite_map.md:13",
+   "claim": "K5: rank_Q(d2) = 7, rank_F2(d2) = 6, b1^(2) = 14",
+   "finding": "Wrong: exact recomputation gives rank_Q 15, rank_F2 14, b1_Q = 6 (closed non-orientable surface). The Rust test and FiniteQM.lean literals are the correct ones; tfqm_other-0's map has this backwards."
+  },
+  {
+   "source": "TFQM:dag/derivations/17_finite_qcd/tfq_0026_add_python_and_lean_replays_of_the_declared_doubling_count_or_leave.md:12",
+   "claim": "FiniteQM.lean has no lattice Dirac theorem (abstract)",
+   "finding": "The same record's section 3 lists ten theorems in lean4/LatticeDiracDoubling.lean (a Mathlib module), which exists; the abstract and evidence list disagree."
+  },
+  {
+   "source": "TFQM:dag/derivations/14_finite_gauge/tfq_0052_each_language_must_carry_on_a_declared_m_2_q_i_packet_d0_of_an.md:48",
+   "claim": "Rust: absent: no local rust twin located",
+   "finding": "gauge_cochain_complex.rs exists at vendor/engine/engine_quantum_physics/src/ and PFP code/rust/core_quantum_physics/src/; same for u1_graph_connection.rs cited in TFQ-0053."
+  },
+  {
+   "source": "TFQM:dag/derivations/16_finite_electroweak/tfq_0079_each_language_must_carry_weyl_gamma5_square_and_trace_chiral_projector_algebra.md:37",
+   "claim": "Lean 4 Theorems: absent: not located (also TFQ-0081, TFQ-0082)",
+   "finding": "lean4/FiniteQFTAndGravity.lean (core-only, no imports) carries gamma5_squared, chiral_projectors, abj_factor_*, gmo_* ; the record is stale."
+  },
+  {
+   "source": "TFQM:dag/derivations/17_finite_qcd/sources/qcd_beta0_wilson_confinement_finite_map.md:27",
+   "claim": "Wilson-loop Creutz confinement witness",
+   "finding": "A comparison of two assumed closed formulae for W, as TFQ-0024 itself says; nothing about a lattice measure is computed."
+  },
+  {
+   "source": "TFQM:dag/derivations/14_finite_gauge/tfq_0053_each_language_must_carry_a_unit_gaussian_edge_connection_covariant_difference_vertex.md:100",
+   "claim": "Verified Model & Gate Receipt status = PASS; stage_route_shadow_invariant 397",
+   "finding": "Generated receipt with arithmetic on node indices and a model-gate hash; not evidence for the U(1) connection claims."
+  }
+ ]
+}

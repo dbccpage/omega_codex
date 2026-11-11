@@ -1,0 +1,190 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SmithCertificate.lean",
+  "source_sha256": "0a7a21a46e50c7a59519be988c6c4b0ce2a5cf31f3bcddeb59ce926f4e5d5552",
+  "direct_imports": {
+    "lean4/WitnessedDifference/WdpBatch2.lean": "2c291ea48df4038b73d765c15f365134c753e8fcd507ab37bd727b0853f4f248"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 50,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumTo_congr": [],
+    "sumTo_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_mul_left": [
+      "propext"
+    ],
+    "sumTo_zero": [],
+    "sumTo_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_single": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_dvd": [
+      "propext"
+    ],
+    "mv_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mv_congr": [],
+    "mv_congr_mat": [],
+    "mv_idm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mv_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mv_smul": [
+      "propext"
+    ],
+    "not_in_image_mod_of_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_in_image_of_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_weight_not_coboundary_mod2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "image_iff_diag_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mv_diag": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diag_image_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "image_iff_divisibility": [
+      "propext",
+      "Quot.sound"
+    ],
+    "row_annihilates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cert_witness_not_in_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_tr": [
+      "propext"
+    ],
+    "cert_transpose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cert_diag_transpose": [],
+    "rank_split_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bockstein_representative_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rp2_cell_cert": [
+      "propext"
+    ],
+    "klein_cell_cert": [
+      "propext"
+    ],
+    "torus_cell_cert": [
+      "propext"
+    ],
+    "moore3_cert": [
+      "propext"
+    ],
+    "rp2_cell_h1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "klein_cell_h1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus_cell_h1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "moore3_h1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "moore3_invisible_mod2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cell_torsion_witnesses": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rp2_snf_cert": [
+      "propext"
+    ],
+    "rp2_invariant_factors": [
+      "propext"
+    ],
+    "rp2_inverses_two_sided": [
+      "propext"
+    ],
+    "rp2_h2_criterion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rp2_h2_two_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rp2_d2_cert": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rp2_h1_torsion_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rp2_bockstein_nonzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cell_bockstein_values": [
+      "propext"
+    ],
+    "moore4_bockstein_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flat_class_counts": [
+      "propext"
+    ],
+    "rank_cert_instance": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

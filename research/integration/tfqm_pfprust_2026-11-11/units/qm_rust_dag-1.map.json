@@ -1,0 +1,1474 @@
+{
+ "unit": "qm_rust_dag-1",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "45 TFQM finite-QM derivation files (core, dynamics, structure, information, tensor composition). The strongest new material is countermodel-shaped and lands in wave T2: explicit tensor-assumption countermodels and the real/quaternionic local-tomography parameter count (T11), a non-quadratic parity frame function on Q^3 plus nine-ray tomography (T09), the vector-model CHSH bound with l1/l-infinity PR controls (T07), and a cleared-denominator no-cloning statement (T10). Much of the remaining content duplicates DER-62, DER-115, DER-116, DER-173 and AmplitudeBridge, or is continuum Mathlib work (Gleason with continuity, Hilbert lift, general reconstruction) kept as REFERENCE. Several cited Lean theorems are literal arithmetic (Cabello 146, five-import matrix, Busch, Gauss companion) and are listed as overclaims. Nothing in this unit addresses the Born power rule (T08) beyond the quartic rival already in DER-85.",
+ "results": [
+  {
+   "id": "qm_rust_dag-1/gleason-d2-rational-binary-frame",
+   "statement": "On Q^2 the binary ray function f(v)=1 on a chosen half of each orthogonal pair (v, v-perp), extended scale-invariantly, satisfies f(v)+f(v-perp)=1 on every orthonormal-direction frame yet has no quadratic representation f(v)=<v,Av>/<v,v>; four test rays (1,0),(0,1),(1,1),(1,2) already contradict any symmetric A.",
+   "kind": "countermodel",
+   "source_claims": "Lean GleasonRationalPlane.lean (Rat, grind) PROVED_LEAN",
+   "seen": "source statement and Lean module read; four-ray contradiction re-derived by hand",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1014_fq_gleason_d2_rational_plane_obstruction.md:13",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1014_fq_gleason_d2_rational_plane_obstruction.md:19"
+   ],
+   "best_copy": "TFQM:code/lean4/GleasonRationalPlane.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "oc:OmegaCodex/QuantumImports.lean",
+    "gap": "Omega has only the quartic-versus-square readout toy (import4) and IMG-04 frame_additivity_admission undischarged; no frame-function countermodel at all."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Dimension-2 failure of Gleason is the base case of the T09 rational Gleason countermodel module; tiny, core-only over a Rat-free integer encoding of rays.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "Encode rays as primitive integer pairs; frame function as Bool by sign of first nonzero coordinate after orthogonal pairing; contradiction is four linear equations in the 3 entries of A, cleared denominators, decide."
+  },
+  {
+   "id": "qm_rust_dag-1/gleason-q3-parity-exotic",
+   "statement": "On primitive integer rays of Q^3 the function exotic(v)=(1+sgn(v))/3, where sgn(v) is the pair sign of the two odd coordinates when exactly two are odd (-1 if congruent mod 4, +1 otherwise) and 0 when not, takes values 0,1/3,2/3, sums to 1 on every orthogonal triple, and is not quadratic (seven-ray contradiction).",
+   "kind": "countermodel",
+   "source_claims": "REFUTED status for unrestricted rational Gleason; Lean BornRationalRayObstruction.lean (Mathlib)",
+   "seen": "source and Lean statement read; frame additivity reasoning (orthogonal primitive triple has exactly one all-odd-free pattern mod 2, signs resolved mod 4) checked on paper, not executed",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md:16",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md:19"
+   ],
+   "best_copy": "TFQM:code/lean4/BornRationalRayObstruction.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "oc:OmegaCodex/QuantumImports.lean",
+    "gap": "No frame functions in Omega. IMG-04 lists rational Gleason as imagined; this is the explicit countermodel that shows continuity/completeness is load-bearing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Strongest finite Gleason result in the unit: a genuine non-quadratic frame function on Q^3, reducible to a residue computation; core Lean feasible.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "Reduce frame additivity to residues of the orthogonal triple mod 4 (or mod 8 if needed; confirm before writing); prove the finite residue lemma by decide over (Z/4)^9 patterns constrained by orthogonality mod 4, then lift. Non-quadratic: seven explicit rays, linear algebra over Int with cleared 3."
+  },
+  {
+   "id": "qm_rust_dag-1/gleason-qi3-3adic-exotic",
+   "statement": "On Q(i)^3 the function exoticQi3=(1+s3)/3, built from a 3-adic residual s3 in {-1,0,1}, is a nonnegative frame function that is not quadratic; Q(i)^3 also has no 0/1-valued frame function and no exotic extension from the Q^3 parity model.",
+   "kind": "countermodel",
+   "source_claims": "REFUTED; Lean BornGaussianTomographyReduction.lean (8595 lines, Mathlib) exoticQi3_isNonnegFrameFunction, no_zero_one_frame_function, no_exotic_extension",
+   "seen": "statements and definitions (s3 line 1795, v3Rat 1413, exoticQi3 2241) read; not re-executed",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md:37",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md:62"
+   ],
+   "best_copy": "TFQM:code/lean4/BornGaussianTomographyReduction.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "oc:OmegaCodex/QuantumImports.lean",
+    "gap": "Absent from Omega; the general Q(i)^3 proof depends on Mathlib p-adic valuation machinery."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact Python enumeration over a bounded set of Gaussian-integer orthogonal triples gives a cheap certificate; full Lean port is too heavy for core.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "If ported, only the finite restriction: verify frame additivity on an enumerated finite triple set and the non-quadratic witness rays by decide; universal statement stays REFERENCE."
+  },
+  {
+   "id": "qm_rust_dag-1/born-nine-ray-tomography",
+   "statement": "A Hermitian 3x3 form over Q(i) is determined by its values on nine explicit rays (tomography_unique, rayProj_nine_rays_span_hermForm3); consequently a frame function that agrees with a quadratic one on those rays and is additive is quadratic on their span.",
+   "kind": "theorem",
+   "source_claims": "Lean BornGaussianTomographyReduction.lean tomography_unique",
+   "seen": "statement read, nine rays not re-checked by me",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md:62",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1060_fq_born_qi3_continuum_completion.md:1"
+   ],
+   "best_copy": "TFQM:code/lean4/BornGaussianTomographyReduction.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/FiniteStateEffectReadout.lean (TFQ-0619, dimension 2 only)",
+    "gap": "Omega has qubit state-effect readout only; no 3x3 Hermitian tomography."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small linear-algebra fact (9 real parameters, 9 rays, nonzero determinant) that anchors the Born quadratic form in T09/T08.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "State as: the 9x9 integer matrix of ray functionals on Herm3 coordinates has nonzero determinant; decide over Int."
+  },
+  {
+   "id": "qm_rust_dag-1/gleason-continuity-owed",
+   "statement": "With uniform ray continuity (and in the C^3 continuum) every frame function in dimension 3 is quadratic; on Q(i)^3 the passage from pointwise to uniform continuity is open.",
+   "kind": "open_claim",
+   "source_claims": "1056/1059 CONDITIONAL with Mathlib proofs using Classical.choice; 1057 OPEN_OBLIGATION; 1060 Born completion conditional",
+   "seen": "read; not checked",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1056_fq_gleason_qi3_uniform_ray_continuity.md:1",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1057_fq_gleason_qi3_pointwise_to_uniform.md:3",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1059_fq_gleason_c3_continuous_frame_functions.md:1",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1060_fq_born_qi3_continuum_completion.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/10_finite_qm_core/tfq_1056_fq_gleason_qi3_uniform_ray_continuity.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "OWED: Gleason with continuity (plan OWED list)",
+    "gap": "Not finite; Omega core-only forbids Classical.choice."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Continuum Gleason needs analysis and choice; record as owed boundary of T09, with the open pointwise-to-uniform question listed under T20.",
+   "slice": "T20",
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/cabello-146-census",
+   "statement": "The Cabello 18-ray/9-basis frame polytope has 146 vertices (2 + 72 + 72 by one decomposition, 50 + 96 by another).",
+   "kind": "census",
+   "source_claims": "COMPUTATIONAL_CONTROL; Lean theorems cited",
+   "seen": "Lean theorems read: both prove literal sums (2+72+72=146, 50+96=146); rust dag_witnesses.rs hard-codes the same numbers; frame_polytope.rs vertex enumerator not run",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1016_fq_cabello_frame_polytope_146.md:1",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1016_fq_cabello_frame_polytope_146.md:33",
+    "TFQM:code/rust/src/dag_witnesses.rs:334",
+    "TFQM:code/rust/src/dag_witnesses.rs:1239"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/frame_function_polytope.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/CabelloParity.lean (DER-94, no 0/1 valuation)",
+    "gap": "Omega has the parity no-go but no polytope census; the 146 count is not independently checked anywhere."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Worth a fresh exact vertex enumeration (Python, fractions) before any Lean; current Lean is literal arithmetic.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "If the check confirms 146, a Lean certificate would list vertices and verify feasibility plus tightness by decide; large, defer."
+  },
+  {
+   "id": "qm_rust_dag-1/gap-tensor-uniqueness",
+   "statement": "Conditional summary: under declared imports the composite is the tensor product; finite content is that product vectors have 2x2 coefficient determinant 0 while a Bell vector has nonzero determinant.",
+   "kind": "theorem",
+   "source_claims": "CONDITIONAL",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1019_fq_gap_tensor_uniqueness.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/10_finite_qm_core/tfq_1019_fq_gap_tensor_uniqueness.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "oc:OmegaCodex/GaussianIntQuantumReadout.lean product_state_schmidt_det_zero, bell_state_nonfactorizable (DER-62)",
+    "gap": "none for the finite part"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Finite determinant split already in DER-62; the uniqueness claim itself is conditional and belongs to T11 doc text.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/continuum-hilbert-lift",
+   "statement": "Construction of a continuum Hilbert space lift of the finite model via Mathlib completion (seven modules).",
+   "kind": "theorem",
+   "source_claims": "CONDITIONAL/Mathlib",
+   "seen": "read; Lean not checked",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1021_fq_continuum_hilbert_lift_construction.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/10_finite_qm_core/tfq_1021_fq_continuum_hilbert_lift_construction.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/FiniteToContinuum (DER-174..181)",
+    "gap": "Omega bridge is a different finite-to-continuum story; Mathlib completion not portable to core."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Continuum construction, Mathlib-dependent, outside finite core.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/gauss-matrix-algebra",
+   "statement": "Every Z[i]-linear map on Z[i]^n (finite, enumerated basis) is given by a unique Gaussian-integer matrix, and the adjoint with respect to the sesquilinear form is the conjugate transpose.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN; HilbertWalkGleasonFin.lean finite_gauss_matrix_algebra plus a DerivationDagQMClosure companion",
+   "seen": "both cited theorems read: the HilbertWalkGleasonFin one is a real representation theorem (matOf/applyMat/adj/sesq); the companion is literal arithmetic (3*3+4*4=25)",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1037_gp_fin_gauss_matrix_algebra.md:3",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1037_gp_fin_gauss_matrix_algebra.md:36",
+    "TFQM:code/lean4/HilbertWalkGleasonFin.lean:350"
+   ],
+   "best_copy": "TFQM:code/lean4/HilbertWalkGleasonFin.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/GaussianIntQuantumReadout.lean GMatrix2, mdagger (2x2 only)",
+    "gap": "Omega has 2x2 only; general n is standard linear algebra."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard fact; Omega's 2x2 instance suffices for current slices; port only if a later slice needs n>2 adjoint lemmas.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "If needed, a Fin n generalisation of mdagger with adjoint identity; no new mathematics."
+  },
+  {
+   "id": "qm_rust_dag-1/local-tomography-field-selection",
+   "statement": "With K(d,n)=n+d*C(n,2) real parameters for n x n Hermitian matrices over the real (d=1), complex (d=2) or quaternionic (d=4) algebra, local tomography K(d,2)^2=K(d,4) holds iff d in {0,2}; real case 9 vs 10, quaternionic 36 vs 28; complex 16=16. Real witness: Y tensor Y is a real symmetric observable orthogonal to all products of real symmetric local observables.",
+   "kind": "theorem",
+   "source_claims": "ComplexFieldSelection.lean: K, real_count, quaternion_count, unrestricted_selection, real_product_orthogonality; tfq_1048 itself is IMPORTED_ASSUMPTION (Schur-type irreducible family gives injective observation)",
+   "seen": "Lean statements read; counts re-derived by hand (4+6d=(2+d)^2 iff d^2-2d=0)",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1048_fq_operational_local_tomography.md:3",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_1048_fq_operational_local_tomography.md:13",
+    "TFQM:code/lean4/ComplexFieldSelection.lean:1"
+   ],
+   "best_copy": "TFQM:code/lean4/ComplexFieldSelection.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "oc:OmegaCodex/QuantumImports.lean",
+    "gap": "QuantumImports has no tomography or field-selection witness; IMG-04/IMG-05 list local tomography as imagined."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exactly the drop-one countermodel for the complex-field import: real and quaternionic QM fail local tomography by a parameter count, and the real failure has an explicit operator witness.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Nat lemma by decide/omega: K 1 2*K 1 2=9, K 1 4=10, K 4 2*K 4 2=36, K 4 4=28, K 2 2*K 2 2=K 2 4; the iff over Nat via (2+d)^2=4+6d -> d*(d-2)=0. Real witness: 4x4 integer matrices, trace(YY * (A tensor B))=0 for A,B in a symmetric basis, decide."
+  },
+  {
+   "id": "qm_rust_dag-1/chsh-vector-tsirelson-sos",
+   "statement": "For vectors y0,y1 in an inner-product space and unit-bounded functionals, |S| <= ||y0+y1|| + ||y0-y1||; the parallelogram law gives S^2 <= 8; l1 and l-infinity norms reach S=4 (explicit PR-box controls: l1 y=(1,0),(0,1) with f=v1+v2,v1-v2; l-inf y=(1,1),(1,-1) with f=v1,v2).",
+   "kind": "theorem",
+   "source_claims": "PROVED (Lean CHSHNormAdmission.lean, Mathlib, chsh_sq_le_eight, l1_pr_witness, l1_fails_parallelogram)",
+   "seen": "read; controls re-computed by hand",
+   "sources": [
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md:38",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md:53",
+    "TFQM:dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md:59"
+   ],
+   "best_copy": "TFQM:code/lean4/CHSHNormAdmission.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/Recovery.lean chsh_sq_le_eight_of_bitClause (DER-84); oc:OmegaCodex/ComponentQuantum.lean sos_identity, bs_quad_le",
+    "gap": "Omega has the operator SOS only for the fixed ZZ+XX Bell operator and a bit-clause s^2<=8; no vector-model statement over Z^n and no norm-dependence controls."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Gives T07 a clean general finite statement: Tsirelson as the parallelogram law, plus the two norm countermodels that hit the PR value 4.",
+   "slice": "T07",
+   "owner": "this plan",
+   "lean_notes": "Over Int vectors (Fin n -> Int) with squared norms: (S)^2 <= 2(|y0+y1|^2+|y0-y1|^2)=4(|y0|^2+|y1|^2) via Lagrange/SOS identity; avoid square roots by squaring. l1/l-inf controls as decide on 2-vectors."
+  },
+  {
+   "id": "qm_rust_dag-1/inner-derivation-hamiltonian",
+   "statement": "Every derivation of M_n is inner: S=sum_j delta(E_j1)E_1j satisfies delta=[S,.]; a *-derivation gives H=iS anti-Hermitian part, so generators of finite automorphism flows are Hamiltonians.",
+   "kind": "theorem",
+   "source_claims": "dynamics note and tfq_2619 PROVED (Lean algebraic_commutator_derivation_leibniz_and_scalar_gauge)",
+   "seen": "proof re-derived; cited Lean proves only the converse (commutators are derivations, 2x2)",
+   "sources": [
+    "TFQM:dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md:1",
+    "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_2619_dyn_algebraic_hamilton.md:28"
+   ],
+   "best_copy": "TFQM:dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "oc:OmegaCodex/QuantumImports.lean",
+    "gap": "Omega has no derivation statement; Noether charge only (DER-62 discrete_noether_charge_conserved)."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small, standard but load-bearing for the time-evolution import; d=2 over Gaussian rationals fits core Lean.",
+   "slice": "NEW:inner-derivation",
+   "owner": "this plan",
+   "lean_notes": "2x2 over GaussRat: given linear delta with Leibniz on basis E_ij, define S and check delta(E_kl)=[S,E_kl] on 4 basis elements; prove by matrix extensionality over Int coefficients (delta given by its values on the basis)."
+  },
+  {
+   "id": "qm_rust_dag-1/classical-hamilton-noether",
+   "statement": "Classical Hamiltonian flow and Noether momentum conservation; finite Lean shows only free-flow symplectic matrix.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (scope overstated)",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_2618_dyn_classical_hamilton_noether.md:28"
+   ],
+   "best_copy": "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_2618_dyn_classical_hamilton_noether.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Continuum mechanics; not in scope."
+   },
+   "verdict": "SKIP",
+   "reason": "Continuum classical mechanics; the finite Lean content is a trivial matrix identity.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/swap-half-step",
+   "statement": "The swap S on two points has no real square root (R=aI+bS gives 4a^4+1=0) and no stochastic square root, but V=((1+i)I+(1-i)S)/2 over Q(i) satisfies V^2=S: the half step of the classical toggle needs the complex fibre.",
+   "kind": "countermodel",
+   "source_claims": "PROVED (written)",
+   "seen": "V^2=S re-computed by hand",
+   "sources": [
+    "TFQM:dag/derivations/11_finite_qm_dynamics/sources/clock_tower_finite_map.md:19"
+   ],
+   "best_copy": "TFQM:dag/derivations/11_finite_qm_dynamics/sources/clock_tower_finite_map.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/QuantumImports.lean import7 (Bool toggle); oc:OmegaCodex/AmplitudeBridge.lean phaseU_no_square_root; ClassicalCorner (Gaussian-integer unitaries are monomial)",
+    "gap": "Omega shows the Bool toggle has no Bool square root but has no positive witness that Q(i) supplies one, nor the real-matrix impossibility."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean drop-one witness for the continuous-time/complex import; 2x2 Gaussian-rational arithmetic, decide.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "GaussRat 2x2: V*V=S by decide (denominator 2); real impossibility: for a,b:Int-rational, (aI+bS)^2=S forces 2ab=1 and a^2+b^2=0, contradiction; stochastic case same with nonnegativity."
+  },
+  {
+   "id": "qm_rust_dag-1/clock-tower-cyclotomic",
+   "statement": "Finite spectral theorem for U^m=I via projectors P_k=(1/m)sum zeta^{-kj}U^j, and a Q(zeta_24) clock tower of commuting unitaries.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "read; not re-checked",
+   "sources": [
+    "TFQM:dag/derivations/11_finite_qm_dynamics/sources/clock_tower_finite_map.md:27"
+   ],
+   "best_copy": "TFQM:dag/derivations/11_finite_qm_dynamics/sources/clock_tower_finite_map.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Cyclotomic fields absent from Omega core."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard discrete Fourier spectral decomposition; cyclotomic arithmetic beyond current core needs.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/schrodinger-norm-conservation",
+   "statement": "For Hermitian H the discrete Schrodinger evolution conserves the l2 norm sum|psi_v|^2; phase around a cycle is gauge invariant.",
+   "kind": "theorem",
+   "source_claims": "PROVED/mechanized claims; claim index C2 calls it L1 mass conservation",
+   "seen": "read; L1 label contradicts the body",
+   "sources": [
+    "TFQM:dag/derivations/11_finite_qm_dynamics/sources/qm_033_schrodinger_finite_shadow.md:49",
+    "TFQM:dag/derivations/11_finite_qm_dynamics/sources/qm_033_schrodinger_finite_shadow.md:128",
+    "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_0244_discrete_schrodinger_cochain_on_a_finite_graph.md:11",
+    "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_0244_discrete_schrodinger_cochain_on_a_finite_graph.md:31"
+   ],
+   "best_copy": "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_0244_discrete_schrodinger_cochain_on_a_finite_graph.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "oc:OmegaCodex/AmplitudeBridge.lean walk_holonomy_gauge_invariant; GaussianIntQuantumReadout discrete_noether_charge_conserved",
+    "gap": "Omega has the gauge invariance and a discrete conserved charge; l2 conservation of a Cayley step is standard."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already covered in substance; nothing new beyond the label error.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/decoherence-sum-rule",
+   "statement": "For class operators C_j with sum C_j^dag C_j=I, D_jk=Tr(C_j rho C_k^dag) is PSD with sum_j D_jj=1; for a coarse-grained set S, mu(S)-sum_{j in S}D_jj=2 sum_{j<k in S} Re D_jk; a Diosi-type tensor example (i b_A)(i b_B)=-b_A b_B shows weak decoherence (Re D=0) is not preserved under composition.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written); claims medium decoherence is the minimal condition preserved under tensor composition",
+   "seen": "identities re-derived; minimality not shown by the source",
+   "sources": [
+    "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_0248_finite_history_decoherence_matrix.md:11",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md:254",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md:321"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "No decoherence functional in Omega."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small exact identities plus a 2x2 tensor counterexample give a finite consistent-histories module; distinct from existing slices.",
+   "slice": "NEW:decoherence-sum-rule",
+   "owner": "this plan",
+   "lean_notes": "m=2 histories over GaussRat 2x2 matrices: sum rule by ring on explicit entries; weak-not-tensor-stable witness: two 2x2 systems with D_12 = i b, product off-diagonal -b^2 real nonzero, decide."
+  },
+  {
+   "id": "qm_rust_dag-1/fqp-interference-holonomy",
+   "statement": "Sections 1.1-1.4: phase lives in the fibre and returns as a cross term; total weight does not determine interfered weight; abelian holonomy and gauge invariance of triangle holonomy.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:34",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:57",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:72",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:104"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "oc:OmegaCodex/RelativePhaseWitness.lean interference_law, weights_do_not_determine_mix (DER-173); AmplitudeBridge quadReadout_phaseBlind, walk_holonomy_gauge_invariant",
+    "gap": "none"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already in Omega.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/fqp-tables-witness-chsh-mp",
+   "statement": "Sections 1.5, 2.1-2.3, 2.5, 3.1: populations miss coherence, product tables, witness soundness, CHSH/PR box, Mermin-Peres, l1 core of trace distance.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:120",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:148",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:171",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:194",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:240",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:268"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-62, DER-115, DER-116, TFQ-0690 EmpiricalModel, ComponentQuantum deterministic_chsh/pr_box_not_deterministic, ClassicalCorner hadamard_separates_fibre",
+    "gap": "none"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Each item has an Omega counterpart.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/quantum-no-signalling-partial-trace",
+   "statement": "Section 2.4: a local unitary or channel on B leaves the reduced state rho_A (partial trace over B) unchanged, so local operations do not signal.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "proof checked",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:219"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/Composition.lean noSignalling_right (classical tables only)",
+    "gap": "Omega's no-signalling is for classical/empirical tables; no partial trace on operators."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small 4x4 statement that belongs with the T11 local-tomography and tensor countermodel module.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "2x2 tensor 2x2 over GaussRat: ptraceB((I tensor U) rho (I tensor U)^dag)=ptraceB rho for unitary U, by entry computation with U^dag U=I hypothesis."
+  },
+  {
+   "id": "qm_rust_dag-1/stochastic-l1-contraction",
+   "statement": "Section 3.3 (and qm_081 C5): a column-stochastic matrix contracts the l1 norm of signed vectors: ||Tx||_1 <= ||x||_1.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "proof checked",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:310"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/ClassicalCorner.lean (stochastic maps preserve states)",
+    "gap": "Omega has preservation of probability vectors, not l1 contraction of differences."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Basic data-processing inequality for the classical corner of T16; short proof by triangle inequality.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Over Int or Rat with Fin n sums; triangle inequality for |.| on Int and column sums 1, nonnegative entries."
+  },
+  {
+   "id": "qm_rust_dag-1/channel-population-shadow",
+   "statement": "Section 3.4: different channels (Hadamard conjugation then dephasing vs depolarising mix) can induce the same population transition matrix T, so the classical shadow does not determine the channel.",
+   "kind": "countermodel",
+   "source_claims": "PROVED (written)",
+   "seen": "example checked by hand",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:322"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/InstrumentAdapter.lean povm_does_not_determine_the_instrument",
+    "gap": "Omega shows POVM does not fix instrument; channel-shadow non-injectivity is the companion and is absent."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact check together with the tfq_2611 measure-and-prepare lift; small Lean afterwards if T16 wants it.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "2x2 Kraus lists; equal diagonal action, different off-diagonal action on |+><+|, decide."
+  },
+  {
+   "id": "qm_rust_dag-1/majorana-braid",
+   "statement": "Section 4.3: for Majorana operators gamma1,gamma2 with gamma_i^2=1 anticommuting, B=(1+gamma1 gamma2)/sqrt2 satisfies B gamma1 B^-1=-gamma2 and B^2=gamma1 gamma2 (the parity-type element P); the scaled form Bs=sqrt2*B avoids sqrt2.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "identities re-derived in scaled form (2B^2 relations)",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:435"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex CARResponseWitness (CAR relations, no braid)",
+    "gap": "No braid operator in Omega."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fits T12 CAR/Majorana as a small 2x2 integer-matrix identity once scaled by sqrt2.",
+   "slice": "T12",
+   "owner": "this plan",
+   "lean_notes": "Use gamma1=X, gamma2=Y-type integer/Gaussian 2x2 matrices; Bs=I+gamma1 gamma2, Bs*gamma1=-gamma2*Bs, Bs*Bs=2*(gamma1 gamma2), decide (identities re-derived by hand)."
+  },
+  {
+   "id": "qm_rust_dag-1/fqp-qec-lattice-relative-state",
+   "statement": "Sections 3.2, 3.5, 3.6, 4.1, 4.2: diagonal half-trace norm scaling, cochains on packets, relative states, syndrome correctable weight, Q8 plaquette and Regge/LQG kinematic shadows.",
+   "kind": "theorem",
+   "source_claims": "mixed; source admits Q8 computation is not in the cited Lean",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:287",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:345",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:362",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:389",
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md:409"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Non-abelian lattice gauge parts belong to later waves."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Either standard (QEC, relative states) or non-abelian gauge material; Q8 plaquette belongs to waves C/D.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/mermin-peres-cochain",
+   "statement": "Mermin-Peres square has no noncontextual +-1 assignment: the parity constraint system has rank 5 over F2, every 5 of 6 constraints are satisfiable, and the 512-assignment census gives 16 per syndrome.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN (Lean names differ from disk)",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md:1",
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_0250_mermin_peres_contextuality_on_a_finite_cochain.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "oc:OmegaCodex/ContextParityCertificates.lean mermin_peres_no_assignment, mermin_peres_even_control (DER-116)",
+    "gap": "Census refinement (16 per syndrome) not in Omega but adds nothing structural."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already in DER-116.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/ancilla-capacity",
+   "statement": "For a density matrix with spectrum v and ancilla dimension m: maximal reachable purity, minimal rank sum ceil(rank/m), operator norm bound w and distance 1-w; separable purity equals Tr rho^2; worked examples diag(9,4,1)/14 and I6/6 tables.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "examples re-computed by hand (85/98, 1/14, 5/14, 9/49, 1/7; I6/6 table)",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_ancilla_capacity.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_ancilla_capacity.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Absent from Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact Python check of the formulas on the worked examples; low priority, no plan slice.",
+   "slice": "NEW:ancilla-capacity",
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/groupoid-algebra-small",
+   "statement": "Finite groupoid algebra C[G] is simple iff G is connected and thin; an idempotent z^2=z!=1 forces any faithful quotient F to send z to 1; the twisted C2xC2 algebra U_ab U_cd=(-1)^{bc}U_{a+c,b+d} is M2; the C2 sign character has kernel spanned by e+s; sign descent holds iff all loops are +1.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "twisted Pauli product and kernel checked by hand",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_finite_history_groupoid.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_finite_history_groupoid.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "SignedGraphBalance (sign descent)",
+    "gap": "Omega has signed-graph balance; no groupoid algebra."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The small explicit counterexamples (twisted C2xC2 gives M2, sign-character kernel) fit T06 finite groupoid tables.",
+   "slice": "T06",
+   "owner": "this plan",
+   "lean_notes": "4x4 multiplication table over Int with sign cocycle; isomorphism to M2 via explicit basis, decide."
+  },
+  {
+   "id": "qm_rust_dag-1/path-algebra-wedderburn",
+   "statement": "Finite path algebra decomposes as a direct sum of M_{N_x}; worked example: 9 paths with endpoint counts (6,2,1) gives dimension 41.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written)",
+   "seen": "example dimension 36+4+1=41 checked",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_finite_path_algebra.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_finite_path_algebra.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "SemiringTransport (path counting)",
+    "gap": "Wedderburn statement standard."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard structure theorem; no finite obstruction content.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/separability-witness-soundness",
+   "statement": "A linear functional nonnegative on a declared family is nonnegative on its convex hull, so a negative value witnesses non-membership.",
+   "kind": "theorem",
+   "source_claims": "PROVED",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_0257_separability_witness_relative_to_a_declared_family.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/tfq_0257_separability_witness_relative_to_a_declared_family.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-115, DER-62",
+    "gap": "none"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already in Omega.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/monotonicity-not-trace-norm",
+   "statement": "Monotonicity under CPTP maps does not single out the trace distance; witness is the scaled family c*D.",
+   "kind": "countermodel",
+   "source_claims": "PROVED (Lean scaleMetric_monotone); qm_081 claims a machine-checked non-vacuous seal",
+   "seen": "read; the counterexample is only rescaling, and qm_081's Lean model is j:V->N with halving, unrelated to CPTP",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_0264_monotonicity_does_not_select_the_trace_norm.md:11",
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_0264_monotonicity_does_not_select_the_trace_norm.md:26",
+    "TFQM:dag/derivations/13_finite_qm_information/sources/qm_081_trace_norm_cptp_transport_audit.md:41",
+    "TFQM:dag/derivations/13_finite_qm_information/sources/qm_081_trace_norm_cptp_transport_audit.md:121"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/tfq_0264_monotonicity_does_not_select_the_trace_norm.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Trivial rescaling."
+   },
+   "verdict": "SKIP",
+   "reason": "Rescaling non-selection is trivial and the mechanised version is vacuous with respect to CPTP maps.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/five-import-proxy-matrix",
+   "statement": "Five diagnostic import proxies are mutually independent (5x5 separation matrix); Born trace versus quartic readout on (3/5,4/5) gives 81/625 vs 337/625.",
+   "kind": "countermodel",
+   "source_claims": "PROVED_LEAN (five_import_mutual_independence)",
+   "seen": "Lean read: records with literal fields, I1 proxy hard-codes 8 vs 9; quartic numbers re-computed",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_1013_fq_five_import_proxy_separation.md:13",
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_1013_fq_five_import_proxy_separation.md:32"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/tfq_1013_fq_five_import_proxy_separation.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "oc:OmegaCodex/QuantumImports.lean (8 toy unforced witnesses); DER-85 quartic_rival_not_conserved; DER-80",
+    "gap": "Omega already has genuine drop-one toys for its imports; the TFQM matrix is literal."
+   },
+   "verdict": "SKIP",
+   "reason": "Separation matrix is literal data, not a proof; the quartic part duplicates DER-85. T11 should build real countermodels instead (see local-tomography-field-selection, swap-half-step, tensor countermodels).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/busch-effect-frame",
+   "statement": "Busch-type IC-POVM versus polyhedral frame cone, and Galois-conjugate negativity versus SOS.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN (literal rational arithmetic)",
+   "seen": "Lean read: grind on let-bound rationals, source line 16 admits no general Busch theorem",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md:16",
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md:34"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-85 (Galois/quartic rival)",
+    "gap": "No general Busch theorem anywhere."
+   },
+   "verdict": "SKIP",
+   "reason": "Fixed numeric evaluations only; general Busch Gleason would be T09 doc mention at most.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/bilinear-product-bool",
+   "statement": "On Bool x Bool, a bilinear embedding of local tables that is recoverable and product-compatible is unique (the Kronecker product).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (BilinearProduct.lean BilinearKroneckerEmbed)",
+   "seen": "statement read",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_1018_fq_tensor_lu_rival_exclusion.md:1"
+   ],
+   "best_copy": "TFQM:code/lean4/BilinearProduct.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/Composition.lean dumpRight_not_recoverable",
+    "gap": "Omega shows a rival composite loses information; no positive uniqueness."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small positive companion to the T11 tensor import countermodels.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only: functions Bool x Bool -> Int, bilinearity on basis, decide over basis images."
+  },
+  {
+   "id": "qm_rust_dag-1/weyl-commutant-scalar",
+   "statement": "For every field K and n>=1, a matrix commuting with a clock matrix with distinct eigenvalues and with the cyclic shift is scalar; hence the finite Weyl representation is irreducible.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (WeylCommutant.lean clock_shift_commutant_scalar)",
+   "seen": "statement and proof idea read",
+   "sources": [
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_1020_fq_weyl_finite_schrodinger_irreducibility.md:13",
+    "TFQM:dag/derivations/12_finite_qm_structure/tfq_1020_fq_weyl_finite_schrodinger_irreducibility.md:16"
+   ],
+   "best_copy": "TFQM:code/lean4/WeylCommutant.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/GaussianIntQuantumReadout.lean xz_anticommutation (d=2 only)",
+    "gap": "Omega has qubit X/Z anticommutation only; no commutant argument."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Commutant scalarity is the core lemma behind odd-prime Weyl/MUB work in T13.",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "Over Int with clock eigenvalues as distinct integers (or Z/p): commuting with diag forces diagonal, commuting with shift forces constant diagonal; Fin (n+1) indices, core-only if TFQM proof avoids Mathlib field lemmas (check)."
+  },
+  {
+   "id": "qm_rust_dag-1/cptp-trace-norm-geometry",
+   "statement": "qm_080: spectral identification of trace distance under unitary invariance and TV reduction; trace-norm quotient duality via Sion; single-cycle defect equals ||S(delta)||.",
+   "kind": "theorem",
+   "source_claims": "PROVED (written; numpy float replay)",
+   "seen": "read in full; replay is floating point",
+   "sources": [
+    "TFQM:dag/derivations/13_finite_qm_information/sources/qm_080_cptp_trace_norm_geometry_and_quantum_dual_witnesses.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/13_finite_qm_information/sources/qm_080_cptp_trace_norm_geometry_and_quantum_dual_witnesses.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-115 scalar box duality; CycleL1Minimum",
+    "gap": "Omega has the scalar box version and single-cycle minimum; the operator duality needs Sion."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Minimax/operator analysis outside core; finite pieces already present.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/measure-prepare-lift",
+   "statement": "A classical channel K(j|i) lifts to the quantum channel with Kraus operators sqrt(K(j|i))|j><i|, whose population shadow is K.",
+   "kind": "theorem",
+   "source_claims": "CONDITIONAL sketch",
+   "seen": "checked",
+   "sources": [
+    "TFQM:dag/derivations/13_finite_qm_information/tfq_2611_qi_classical_channel_lift.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/13_finite_qm_information/tfq_2611_qi_classical_channel_lift.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/InstrumentAdapter.lean (2x2 Kraus instruments)",
+    "gap": "No classical-to-quantum lift in Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact check when K entries are rational squares; pairs with channel-population-shadow in T16.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Choose K with square entries (e.g. 1/4, 9/16...) so Kraus are rational; decide."
+  },
+  {
+   "id": "qm_rust_dag-1/no-cloning-pair",
+   "statement": "No unitary U with fixed blank e clones two normalized vectors psi, phi with 0<|<psi,phi>|<1: unitarity gives <psi,phi>=<psi,phi>^2. Cleared integer instance psi=(5,0), phi=(3,4): overlap 15 with norms 25 gives 15*25 != 15^2.",
+   "kind": "theorem",
+   "source_claims": "CONDITIONAL sketch",
+   "seen": "proof checked; integer instance computed",
+   "sources": [
+    "TFQM:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md:1",
+    "TFQM:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md:10"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/no_cloning.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/CertifiedPreservers.lean transition, cauchy_schwarz, transition_bounds; QuantumImports import6 (isometry cannot merge orthogonal)",
+    "gap": "Omega has inner-product preservers but no cloning statement."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "T10 target exactly; the cleared-denominator form avoids division and builds on CertifiedPreservers.",
+   "slice": "T10",
+   "owner": "this plan",
+   "lean_notes": "Over GaussianInt vectors: if inner(Upsi,Uphi)=inner(psi,phi) for isometry and cloning gives inner(psi,phi)*inner(e,e)=inner(psi,phi)^2... with normSq psi=normSq phi=N, conclude overlap in {0,N} up to phase; concrete (5,0),(3,4) witness by decide. Family version (clonable iff pairwise orthogonal or equal) from PFP no_cloning.rs."
+  },
+  {
+   "id": "qm_rust_dag-1/entanglement-collision-witness",
+   "statement": "Bell state and the classical mixture (|00><00|+|11><11|)/2 have the same computational-basis table; the uniform-table state (|00>+|01>+|10>-|11>)/2 is entangled; |++> is excluded by the 4-projector functional phi=-Re rho_{00,11}; the witness F=I/2-rho_B gives Tr(F rho_B)=-1/2 and Tr(F rho_C)=0.",
+   "kind": "countermodel",
+   "source_claims": "PROVED (written)",
+   "seen": "all values re-computed; source's Tr(F rho_C)=1/4 is wrong (its own note gives 0)",
+   "sources": [
+    "TFQM:dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md:95",
+    "TFQM:dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md:96",
+    "TFQM:dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md:169",
+    "TFQM:dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md:225"
+   ],
+   "best_copy": "TFQM:dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-62 bell_state_nonfactorizable; DER-115",
+    "gap": "Omega has nonfactorizability but not table collision nor an explicit witness separating Bell from its dephased mixture."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact 4x4 Gaussian-rational identities; joins the tfq_0413 module for T11.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "4x4 integer matrices scaled by 2 or 4; trace products by decide."
+  },
+  {
+   "id": "qm_rust_dag-1/tensor-assumption-countermodels",
+   "statement": "Drop-one countermodels for tensor composition: B=|Phi+><Phi+| and W=Gamma(B)=SWAP/2 give <01-10|W|01-10>=-1 (partial transpose not positive); the controlled shift C maps |+><+| x |0><0| to B and C^dag W C is negative on |-,1>; the twisted shift is separated from C by |+i><+i| x 2 (0 vs 1/2), dephased variant 1/2 vs 1/4; hidden doubled coordinates (rho,0),(0,rho) break tomographic injectivity.",
+   "kind": "countermodel",
+   "source_claims": "PROVED (Lean sep_local, bp_local, twisted_local, twisted_eq_image, twisted_self_dual, twist_reversible; Mathlib)",
+   "seen": "all listed numeric values re-computed by hand",
+   "sources": [
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md:25",
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md:61",
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md:68"
+   ],
+   "best_copy": "TFQM:dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "oc:OmegaCodex/QuantumImports.lean",
+    "gap": "QuantumImports has no tensor countermodel; IMG-05 lists tensor composition as imagined."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Strongest T11 material: each tensor-reconstruction assumption gets an explicit exact countermodel over Gaussian integers.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only 4x4 GaussianInt matrices (scale by 2): partial transpose, SWAP, controlled shift; each value by decide. Do not port the Mathlib cone/continuity lemmas."
+  },
+  {
+   "id": "qm_rust_dag-1/tensor-reconstruction-conditional",
+   "statement": "Under tomographic coordinates J, cone orbit kernel, controlled-shift reversibility, generated effect cone with saturation and finite POVM availability, the composite state cone is J(PSD) and effects are [0,I]: the conditional tensor reconstruction.",
+   "kind": "theorem",
+   "source_claims": "PROVED (Lean, Mathlib, general dimension)",
+   "seen": "read; Lean not checked",
+   "sources": [
+    "TFQM:dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md:1",
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0411_tensor_cone_orbit_kernel.md:1",
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md:1",
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md:1",
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "IMG-05 (imagined); FiniteStateEffectReadout (dim 2)",
+    "gap": "Omega has no general-dimension reconstruction; Mathlib proofs not portable."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Write the conditional reconstruction as a doc note under IMG-05 naming which assumption each tfq_0413 countermodel drops.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "qm_rust_dag-1/two-qubit-tomographic-basis",
+   "statement": "Products of local projector bases span the two-qubit Hermitian space (16 functionals, nonsingular), calibrating J.",
+   "kind": "exact_check",
+   "source_claims": "PROVED (Lean)",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Absent."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact 16x16 determinant check is cheap and supports the T11 complex local-tomography count.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "16x16 integer determinant by decide if needed."
+  },
+  {
+   "id": "qm_rust_dag-1/binary-effect-interval",
+   "statement": "Binary effects compatible with a state cone are exactly the operator interval [0,I].",
+   "kind": "theorem",
+   "source_claims": "PROVED (Lean, Mathlib)",
+   "seen": "read",
+   "sources": [
+    "TFQM:dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/FiniteStateEffectReadout.lean (TFQ-0619, dim 2)",
+    "gap": "Omega has the qubit case."
+   },
+   "verdict": "REFERENCE",
+   "reason": "General dimension statement; qubit case in Omega.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  }
+ ],
+ "files": [
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1014_fq_gleason_d2_rational_plane_obstruction.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/gleason-d2-rational-binary-frame"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1016_fq_cabello_frame_polytope_146.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_rust_dag-1/cabello-146-census"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/frame_function_polytope.rs (681 lines; same codebase as TFQM rust frame_polytope.rs, either copy)",
+   "reading_note": "read in full; cited Lean and rust lines spot-read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1019_fq_gap_tensor_uniqueness.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_rust_dag-1/gap-tensor-uniqueness"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1021_fq_continuum_hilbert_lift_construction.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/continuum-hilbert-lift"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1037_gp_fin_gauss_matrix_algebra.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/gauss-matrix-algebra"
+   ],
+   "twin": null,
+   "reading_note": "read in full; cited Lean read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1048_fq_operational_local_tomography.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/local-tomography-field-selection"
+   ],
+   "twin": null,
+   "reading_note": "read in full; ComplexFieldSelection.lean read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/gleason-q3-parity-exotic",
+    "qm_rust_dag-1/gleason-qi3-3adic-exotic",
+    "qm_rust_dag-1/born-nine-ray-tomography"
+   ],
+   "twin": null,
+   "reading_note": "read in full; Lean sources spot-read at cited definitions"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1056_fq_gleason_qi3_uniform_ray_continuity.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/gleason-continuity-owed"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1057_fq_gleason_qi3_pointwise_to_uniform.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/gleason-continuity-owed"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1059_fq_gleason_c3_continuous_frame_functions.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/gleason-continuity-owed"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_1060_fq_born_qi3_continuum_completion.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/gleason-continuity-owed",
+    "qm_rust_dag-1/born-nine-ray-tomography"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/chsh-vector-tsirelson-sos"
+   ],
+   "twin": "TFQM:code/python/src/qm/chsh_norm_admission.py (275 lines, float; Lean copy better)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "qm_rust_dag-1/inner-derivation-hamiltonian"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/11_finite_qm_dynamics/sources/clock_tower_finite_map.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/swap-half-step",
+    "qm_rust_dag-1/clock-tower-cyclotomic"
+   ],
+   "twin": "TFQM:code/python/finite_qm/use_cases/clock_tower_control.py (float demo)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/11_finite_qm_dynamics/sources/qm_033_schrodinger_finite_shadow.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_rust_dag-1/schrodinger-norm-conservation"
+   ],
+   "twin": null,
+   "reading_note": "read in full; P* syndrome blocks are boilerplate"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/11_finite_qm_dynamics/tfq_0244_discrete_schrodinger_cochain_on_a_finite_graph.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_rust_dag-1/schrodinger-norm-conservation"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/11_finite_qm_dynamics/tfq_0248_finite_history_decoherence_matrix.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/decoherence-sum-rule"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/decoherence_functional.rs (192 lines; float, the written proof is the better copy)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/11_finite_qm_dynamics/tfq_2618_dyn_classical_hamilton_noether.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_rust_dag-1/classical-hamilton-noether"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/11_finite_qm_dynamics/tfq_2619_dyn_algebraic_hamilton.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/inner-derivation-hamiltonian"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/fqp-interference-holonomy",
+    "qm_rust_dag-1/fqp-tables-witness-chsh-mp",
+    "qm_rust_dag-1/quantum-no-signalling-partial-trace",
+    "qm_rust_dag-1/stochastic-l1-contraction",
+    "qm_rust_dag-1/channel-population-shadow",
+    "qm_rust_dag-1/majorana-braid",
+    "qm_rust_dag-1/fqp-qec-lattice-relative-state"
+   ],
+   "twin": null,
+   "reading_note": "read in full (454 lines)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/decoherence-sum-rule"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/decoherence_functional.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_rust_dag-1/mermin-peres-cochain"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/sources/qm_ancilla_capacity.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_rust_dag-1/ancilla-capacity"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/ancilla_capacity.rs (with tests; the written proofs are the better copy)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/sources/qm_finite_history_groupoid.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/groupoid-algebra-small"
+   ],
+   "twin": "TFQM:code/rust/src/lie_theory/finite_groupoid_algebra.rs = PFP:code/rust/core_lie_theory/src/finite_groupoid_algebra.rs (one codebase)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/sources/qm_finite_path_algebra.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/path-algebra-wedderburn"
+   ],
+   "twin": "TFQM:code/rust/src/lie_theory/finite_path_algebra.rs = PFP:code/rust/core_lie_theory/src/finite_path_algebra.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/tfq_0250_mermin_peres_contextuality_on_a_finite_cochain.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_rust_dag-1/mermin-peres-cochain"
+   ],
+   "twin": null,
+   "reading_note": "read in full; P* boilerplate"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/tfq_0257_separability_witness_relative_to_a_declared_family.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_rust_dag-1/separability-witness-soundness"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/tfq_0264_monotonicity_does_not_select_the_trace_norm.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_rust_dag-1/monotonicity-not-trace-norm"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/tfq_1013_fq_five_import_proxy_separation.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_rust_dag-1/five-import-proxy-matrix"
+   ],
+   "twin": null,
+   "reading_note": "read in full; cited Lean read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_rust_dag-1/busch-effect-frame"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/busch_effects.rs (1051) = TFQM code/rust/src/campaigns/busch_effects.rs; python busch_effects.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/tfq_1018_fq_tensor_lu_rival_exclusion.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/bilinear-product-bool"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/12_finite_qm_structure/tfq_1020_fq_weyl_finite_schrodinger_irreducibility.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/weyl-commutant-scalar"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/13_finite_qm_information/sources/qm_080_cptp_trace_norm_geometry_and_quantum_dual_witnesses.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/cptp-trace-norm-geometry"
+   ],
+   "twin": null,
+   "reading_note": "read in full (1140 lines)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/13_finite_qm_information/sources/qm_081_trace_norm_cptp_transport_audit.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_rust_dag-1/monotonicity-not-trace-norm",
+    "qm_rust_dag-1/stochastic-l1-contraction"
+   ],
+   "twin": null,
+   "reading_note": "read in full; C5 contraction mapped to stochastic-l1-contraction"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/13_finite_qm_information/tfq_2611_qi_classical_channel_lift.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_rust_dag-1/measure-prepare-lift"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/no-cloning-pair"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/no_cloning.rs (237 lines; states the family version and exact t(1-t) obstruction, better statement; has a float BUZEK_HILLERY constant)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/entanglement-collision-witness"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/entanglement.rs (+tests)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "qm_rust_dag-1/tensor-reconstruction-conditional"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs; TFQM code/python tensor_composition.py (150, float)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_rust_dag-1/two-qubit-tomographic-basis"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/tomography.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/tfq_0411_tensor_cone_orbit_kernel.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "qm_rust_dag-1/tensor-reconstruction-conditional"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "qm_rust_dag-1/tensor-reconstruction-conditional"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_rust_dag-1/tensor-assumption-countermodels"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs (1326 lines)",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "qm_rust_dag-1/tensor-reconstruction-conditional"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_rust_dag-1/binary-effect-interval"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "qm_rust_dag-1/tensor-reconstruction-conditional"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "TFQM:dag/derivations/10_finite_qm_core/tfq_1016_fq_cabello_frame_polytope_146.md:33",
+   "claim": "cabello_18_9_two_regular_and_146_census certifies the 146-vertex frame polytope",
+   "finding": "The Lean theorem proves the literal sum 2+72+72=146; a second theorem proves 50+96=146; rust dag_witnesses.rs:334 and :1239 hard-code the same numbers. Two inconsistent decompositions, no enumeration checked."
+  },
+  {
+   "source": "TFQM:dag/derivations/10_finite_qm_core/tfq_1037_gp_fin_gauss_matrix_algebra.md:36",
+   "claim": "Second cited Lean theorem certifies the Gauss matrix algebra",
+   "finding": "The DerivationDagQMClosure companion is literal arithmetic (3*3+4*4=25); only HilbertWalkGleasonFin.lean:350 is a real theorem."
+  },
+  {
+   "source": "TFQM:dag/derivations/11_finite_qm_dynamics/sources/qm_033_schrodinger_finite_shadow.md:128",
+   "claim": "QM_033-C2 [DERIVED] L1 total probability mass conservation",
+   "finding": "The body (line 49) and the math conserve the l2 norm; L1 is wrong."
+  },
+  {
+   "source": "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_2619_dyn_algebraic_hamilton.md:28",
+   "claim": "algebraic_commutator_derivation_leibniz_and_scalar_gauge mechanizes the inner-derivation theorem",
+   "finding": "It proves only the converse (a commutator is a derivation) for 2x2."
+  },
+  {
+   "source": "TFQM:dag/derivations/11_finite_qm_dynamics/tfq_2618_dyn_classical_hamilton_noether.md:28",
+   "claim": "classical Hamilton/Noether conservation mechanized",
+   "finding": "Lean covers only a free-flow symplectic matrix identity."
+  },
+  {
+   "source": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md:254",
+   "claim": "Medium decoherence is the minimal condition preserved under tensor composition",
+   "finding": "The source only shows weak decoherence is not preserved; minimality is not proved. Diosi citation (line 331) unverified; omega_engine paths cited do not exist."
+  },
+  {
+   "source": "TFQM:dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md:225",
+   "claim": "Tr(F rho_C)=1/4 > 0",
+   "finding": "With F=I/2-rho_B the value is 1/2-1/2=0; the source's own note on line 227 gives 0."
+  },
+  {
+   "source": "TFQM:dag/derivations/13_finite_qm_information/sources/qm_081_trace_norm_cptp_transport_audit.md:121",
+   "claim": "Mechanized non-vacuous seal of CPTP non-selection",
+   "finding": "Lean model is j:V->N with a halving step on N; it has no CPTP content."
+  },
+  {
+   "source": "TFQM:dag/derivations/12_finite_qm_structure/tfq_0264_monotonicity_does_not_select_the_trace_norm.md:26",
+   "claim": "finite counterexample to trace-norm selection",
+   "finding": "Only scalar rescaling c*D; trivial."
+  },
+  {
+   "source": "TFQM:dag/derivations/12_finite_qm_structure/tfq_1013_fq_five_import_proxy_separation.md:32",
+   "claim": "five_import_mutual_independence proves independence of five imports",
+   "finding": "Records with literal fields (I1 proxy hard-codes 8 vs 9, others 15=15); no model-theoretic independence."
+  },
+  {
+   "source": "TFQM:dag/derivations/12_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md:34",
+   "claim": "busch_ic_povm_vs_polyhedral_frame_cone",
+   "finding": "Fixed rational evaluations by grind; source line 16 itself concedes no general Busch theorem."
+  },
+  {
+   "source": "TFQM:dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md:79",
+   "claim": "Bell.Quantum.sum_difference_bound read-only dependency",
+   "finding": "Cites a path on a local Windows drive in another repo; not available at the pinned commit."
+  },
+  {
+   "source": "TFQM:dag/derivations/13_finite_qm_information/sources/qm_080_cptp_trace_norm_geometry_and_quantum_dual_witnesses.md:1",
+   "claim": "numerical replay confirms the duality",
+   "finding": "Replay is floating-point numpy, not exact."
+  }
+ ]
+}

@@ -1,0 +1,1477 @@
+{
+ "unit": "contextuality-0",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "This unit is the contextuality and finite-probability core of TFQM Rust, the PFP core_finite_probability and core_measurement crates, and the 14 FOC-035 observer-presheaf DAG notes. Omega at 76df7a9 already holds the main certificate machinery that T14 needs: the NCF packing LP and its weak duality (CfNegativeMassFixtures, DER-164), the box-and-annihilator L1 dual certificate (DER-115) and generic LP weak duality (EmpiricalRepair), the even-degree context parity certificate (DER-116), cycle parity (SignedGraphBalance, DER-155) and the generic glue lemma (ObserverDescent, DER-43). What Omega lacks, and this unit supplies, is: the constructive Fine converse for 2x2 binary scenarios (bell_separator_extension.rs), general-scenario NCF and L1 receipt checkers, the F2 Cech decision, the arc-cover countermodel, maximal-cover descent and the noisy-PR NCF instance. Most T14 items are therefore thin instances or short generic lemmas on top of existing Omega declarations. TFQM checks/independent/foc035_observer_presheaf.py is the best Python seed for them. T18 (entropy) is small: the atanh series already exists in Omega scripts/ftc_rational_intervals.py (DER-179), so entropy_exact.rs is a duplicate core plus a wrapper, and LogForm exact entropy equality is the only new T18 content. Side results with no plan slice are: local-tomography dimension identity and the real Y(x)Y witness (T11), the Cabello frame-polytope census, the gcd context obstruction, (3+4i)/5 infinite order, signed-instrument descent, and small measurement-chain lemmas.",
+ "results": [
+  {
+   "id": "contextuality-0/fine-converse-2x2",
+   "statement": "Let p be binary pair data for the 2x2 Bell scenario: four contexts (A_x,B_y), x,y in {0,1}, each a normalized nonnegative rational distribution on {0,1}^2, with no-signalling marginals. A global joint distribution P on {0,1}^4 with these four pair marginals exists if and only if all 8 CHSH facet expressions (FACET_MASKS 1,2,4,7,8,11,13,14) are <= 2. Constructively: for y in {0,1} the Frechet bounds on t = P(A0=1,A1=1,B_y=b) give an interval I_y for the separator r = P(A0=1,A1=1). If I_0 and I_1 meet, pick r in both, split each side into a triple law on (A0,A1,B_y), and glue the two triples conditionally on (A0,A1): P = left*right/q, with 0/0 = 0. The result is a joint extension. If they do not meet, some facet exceeds 2.",
+   "kind": "theorem",
+   "source_claims": "The module doc and the catalog say: 'Constructive Fine theorem for 2x2 binary pair data: separator interval, split triples, conditional gluing gives exact joint extension iff all 8 CHSH facets <=2, else violating facet mask.'",
+   "seen": "Read in full (317 lines). caps (line 93) computes Frechet bounds [max(0,u+v-w), min(u,v)]. separator_intervals (line 109) intersects them. split_triple (line 122) and conditional_glue (line 149) build the joint. construct_extension (line 174) replays the result with verify_extension (line 69) against the pair data. When the intersection is empty, it searches chsh_facets for a value > 2 and returns Err InconsistentReduction if none is found. So the direction 'empty intersection implies a facet violation' is checked at run time, not proved in the code. Tests cover all 16x16 deterministic pair mixtures at weights 1/7 and 2/5 (extension found and verified), all 8 PR-box variants (facet value 4 returned), a uniform model with separator 0 and a non-unique extension, malformed-input refusals, and a 10^100 denominator. The Python twin code/python/src/qm/bell_separator_extension.py has the same algorithm.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs:93",
+    "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs:109",
+    "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs:149",
+    "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs:174",
+    "PFP:code/rust/core_finite_probability/src/joint_table.rs:695"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_noncontextual, chsh_deterministic_le, noncontextual_iff_global_table; lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:bell_chsh_deterministic_bound",
+    "gap": "Omega has only the easy direction: a mixture of deterministic tables satisfies CHSH <= 2. chsh_le_two_of_noncontextual covers only a 2-term mixture of one CHSH expression. noncontextual_iff_global_table is the tautology S<=2 <-> not 2<S. Missing: all 8 facets, the converse (facets <= 2 implies a global extension), and the explicit gluing construction."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "This is the centre of T14 ('constructive Fine converse for 2x2 (8 facets) in Lean'). The algorithm is finite and linear apart from one division in the glue, and the Rust tests already exercise both directions on the full deterministic grid and on PR boxes.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Split the proof in two. (a) A linear lemma over Int-scaled data (16 cell weights with a common denominator, nonnegative, normalized, no-signalling): max(L0,L1) <= min(U0,U1) iff the 8 facet inequalities hold. Each side is a conjunction of Fréchet-bound comparisons, so omega should close it with about 16 Int variables, possibly after case splits on the max/min. (b) Gluing: avoid Rat division by scaling. Work with N = q-scaled weights, or state the glue as P(a0,a1,b0,b1)*q(a0,a1) = left*right and prove the marginal equations by ring-free Int arithmetic over a finite sum on Fin 2^4. Use decide for the 8 PR-box obstruction instances. Core only. No Mathlib and no Classical.choice, since r can be chosen as the explicit lower endpoint max(L0,L1). Reuse EmpiricalModel's GlobalAssignment for the deterministic side. Medium effort."
+  },
+  {
+   "id": "contextuality-0/frechet-bounds",
+   "statement": "For distributions pa on n points and pb on m points, every coupling w of (pa,pb) satisfies max(0, pa_i + pb_j - 1) <= w_ij <= min(pa_i, pb_j). Both bounds are attained by some coupling. More generally, for the triple caps used in the Fine construction, t lies in [max(0,u+v-w), min(u,v)].",
+   "kind": "theorem",
+   "source_claims": "joint_table.rs says frechet_bounds gives the attained Frechet-Hoeffding bounds on every cell. bell_separator_extension.rs uses the same bounds as caps.",
+   "seen": "PFP joint_table.rs frechet_bounds (line 695) computes both bounds per cell, and tests construct couplings attaining them. bell_separator_extension.rs caps (line 93) is the three-term version. Both read in full.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/joint_table.rs:695",
+    "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs:93"
+   ],
+   "best_copy": "PFP:code/rust/core_finite_probability/src/joint_table.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "There is no Frechet, coupling or minor lemma in lean4."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "This is a sub-lemma that the Fine converse proof needs. It is cheap, and it is stated here so the Fine slice can cite it.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Int-scaled, linear. omega closes the bounds for fixed cell index once nonnegativity and the marginal equations are hypotheses. Attainment is not needed for T14. Core only."
+  },
+  {
+   "id": "contextuality-0/l1-hull-dual-receipt",
+   "statement": "Given generators g_1..g_k in Q^E (deterministic global sections pushed to contexts) and a target e, the L1 defect d = min over c in the simplex of ||e - G c||_1 is certified by a primal c with residual r = e - Gc and a dual pair (y,z) with ||y||_inf <= 1, y.g_i + z <= 0 for all i, and y.e + z = ||r||_1. The certificate is valid: for every c in the simplex, y.e + z <= y.(e - Gc) <= ||e - Gc||_1.",
+   "kind": "exact_check",
+   "source_claims": "lp.rs: l1_distance_to_convex_hull returns a receipt with coefficients, residual and dual witness, and verify_l1_defect_receipt independently re-checks it with a zero gap.",
+   "seen": "Read in full (197 lines). The LP is min sum(s+t) s.t. Gc - s + t = target, 1^T c = 1 (line 64). verify_l1_defect_receipt (line 150) checks the simplex conditions on c, the residual, |y_i| <= 1, y.g + z <= 0 for every generator, and y.target + z == ||residual||_1. The weak-duality argument above is correct and I checked it by hand. Only one small test exists in the file. model.rs l1_defect (line 822) wraps it.",
+   "sources": [
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/lp.rs:64",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/lp.rs:150",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:822"
+   ],
+   "best_copy": "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/lp.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle, dotProduct_le_weightedL1 (DER-115); lean4/WitnessedDifference/EmpiricalRepair.lean:weak_duality",
+    "gap": "The generic weak-duality lemmas exist. Missing are the affine offset z for the simplex constraint, and the instance pipeline from an empirical scenario to generators. There is no general-scenario L1 defect checker in scripts."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "This is T14's 'empirical-presheaf LP dual witness ... built on EmpiricalRepair.weak_duality and DER-115'. A stdlib Fraction checker for the receipt is small. The Lean side needs only the DER-115 lemma plus the offset.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "If wanted in Lean, it is a corollary of weak_duality_of_box_cocycle with one extra row (1^T c = 1) carrying z. Int-scaled. Core only."
+  },
+  {
+   "id": "contextuality-0/ncf-packing-receipt",
+   "statement": "For an empirical model e on a finite scenario with maximal contexts, the noncontextual fraction NCF(e) = max 1^T b subject to M b <= e and b >= 0, where M is the incidence of deterministic global assignments into context cells. A receipt (b, beta) with b feasible, beta >= 0, M^T beta >= 1 and e.beta = 1^T b certifies NCF exactly.",
+   "kind": "exact_check",
+   "source_claims": "model.rs noncontextual_fraction computes NCF by LP and verifies primal and dual, returning a receipt.",
+   "seen": "Read in full (1003 lines; this file has no tests of its own). noncontextual_fraction (line 738) builds the packing LP and checks M b <= e, b >= 0, M^T beta >= 1, beta >= 0 and equal objectives. This is the same LP and the same certificate shape as Omega DER-164 packing_weak_duality.",
+   "sources": [
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:738"
+   ],
+   "best_copy": "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality, packing_optimum_of_certificate, PackingOptimum (DER-164)",
+    "gap": "The general lemma exists and is instantiated only on the 3-party 64-cell p* and Q_{5/8}. There is no 2x2 noisy-PR instance and no general-scenario Python generator of incidence plus receipts (scripts/check_cf_negative_mass.py is fixture-specific)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T14 needs a general receipt checker that emits PackingOptimum fixtures for new scenarios such as noisy PR and n-cycles. The Lean lemma is already present, so only the checker and instances are new.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "No new general Lean. Each instance is a PackingOptimum fixture decided with decide, as in DER-164."
+  },
+  {
+   "id": "contextuality-0/global-section-iff-ncf-one",
+   "statement": "(B3(1)) For an empirical model e on a finite scenario the following are equivalent: e has a global section (a probability distribution on global assignments marginalizing to e); e lies in the convex hull of the deterministic models; NCF(e) = 1.",
+   "kind": "theorem",
+   "source_claims": "tfq_2503 states the equivalence with a prose proof and cites the observer-presheaf atlas note.",
+   "seen": "Read in full. The proof is the standard one: a packing b with 1^T b = 1 and M b <= e forces M b = e, because both sides have total mass 1 per context. I checked the argument and it is correct. The cited atlas path is absent in TFQM at this pin but present in Omega.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2503_ops_ncf_lhv_equivalence.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2503_ops_ncf_lhv_equivalence.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality; atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md",
+    "gap": "The Omega ledger records the claim, and the packing LP exists in Lean, but the equivalence is not a Lean theorem."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is short and generic over index lists, it reuses the DER-164 setting, and T14 needs it to read NCF receipts as LHV decisions.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "State it over the DER-164 List Nat index carrier with Int-scaled weights (common denominator D, mass D per context). The key step, 'Mb <= e and sum per context equal implies Mb = e', is a finite sum argument: list induction on cells plus omega. No Rat and no choice."
+  },
+  {
+   "id": "contextuality-0/strong-iff-ncf-zero",
+   "statement": "(B3(3)) e is strongly contextual (no global assignment is supported by e in every context, G(e) empty) if and only if NCF(e) = 0.",
+   "kind": "theorem",
+   "source_claims": "tfq_2504 gives a prose proof: if g is in G(e), then b = min over contexts of e(g|C) times delta_g is feasible and positive; conversely, any feasible b with positive mass on g forces g into G(e).",
+   "seen": "Read in full. The proof is correct, and I checked both directions by hand. epistemic_observer and model.rs is_strongly_contextual (line 631) implement the G(e) test, and the PR-box test gives Strong with NCF 0.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2504_ops_strong_contextuality_ncf_zero.md:1",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:610",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:631"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2504_ops_strong_contextuality_ncf_zero.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual; lean4/WitnessedDifference/CfNegativeMassFixtures.lean",
+    "gap": "Omega has strong contextuality only for the PR box (one decided instance). There is no general strong-iff-NCF0 theorem."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is generic and short, and it links the support test to the packing LP that Omega already has.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Over the same Int-scaled index-list carrier. The forward direction needs an explicit min over a list of Int, which is constructive. The reverse direction is pointwise. Core only."
+  },
+  {
+   "id": "contextuality-0/noisy-pr-ncf",
+   "statement": "On the Bell scenario let e_lam = (1-lam) PR + lam U, where U puts 1/4 on every local outcome pair. Then NCF(e_lam) = 1/2 at lam = 1/4 and NCF = 1 at lam = 1/2 (2*lam at both points). The L1 defect to conv(A) is positive at lam = 1/4 and 0 at lam = 1/2, and the global support has all 16 deterministic assignments at both points. The node explicitly does not claim the closed form 2*lam for all lam < 1/2.",
+   "kind": "exact_check",
+   "source_claims": "tfq_2505 states NCF values for two lambda values with LP primal and dual certificates, recomputed by the independent check.",
+   "seen": "Read in full. By hand: the CHSH value of e_lam is 4(1-lam), so CF = (S-2)/2 gives NCF = 1 - CF = 2*lam for lam <= 1/2, which agrees with both stated values. The global support is 16 because every cell is positive for lam > 0. The node states only the two instances, with LP certificates recomputed by the independent check, which I did not run.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:PackingOptimum",
+    "gap": "No 2-party noisy PR instance exists. DER-164 has only 3-party fixtures."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is the natural first PackingOptimum instance for the Bell scenario: 16 assignments x 16 cells, decided by decide. It pairs with the Fine converse.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Two PackingOptimum fixtures (one per lambda), Int-scaled by a common denominator, decided by decide on 16x16 incidence. The receipts come from the T14 checker."
+  },
+  {
+   "id": "contextuality-0/maximal-cover-descent",
+   "statement": "For the cover by maximal contexts, the set S(M) of compatible (matching) families of supported local sections that glue equals the global support G(e): a family of locally supported sections agreeing on overlaps glues to a global assignment exactly when that assignment is supported in every context.",
+   "kind": "theorem",
+   "source_claims": "tfq_2506 states maximal-cover descent, S(M) = G(e), with a prose proof.",
+   "seen": "Read in full. The proof uses the fact that a maximal-context cover covers every measurement, so a matching family determines a unique global assignment. That is correct. The Omega generic glue lemma covers the 'glue iff union admissible' step.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2506_ops_maximal_cover_descent.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2506_ops_maximal_cover_descent.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean:constrained_glue_iff_union_admissible, glued_report_unique, sheaf_iff_existence_and_separated (DER-43)",
+    "gap": "The generic glue and uniqueness lemmas exist. The specialisation to supports of an empirical model, giving S(M) = G(e), is missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "T14 names maximal-cover descent explicitly. It is a short corollary of DER-43.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Instantiate ObserverDescent with admissibility 'supported in every context'. The proof uses glued_report_unique and the cover property. Core only."
+  },
+  {
+   "id": "contextuality-0/arc-cover-countermodel",
+   "statement": "For a non-maximal arc cover, matching families of supported sections need not glue: on the stated instance the arc cover has 4 matching families, of which 2 glue and 2 have no gluing. Thus non-gluing on a sub-cover (NGE) is not the same as contextuality on the maximal cover.",
+   "kind": "countermodel",
+   "source_claims": "tfq_2507 states the arc-cover witness with counts, recomputed by the independent check.",
+   "seen": "Read in full. I recounted the instance by hand: 4 families, 2 glue, 2 do not. That matches the node. TFQM checks/independent/foc035_observer_presheaf.py recomputes it (I read it but did not run it).",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ObserverDescent.lean (equality-constraint countermodel)",
+    "gap": "Omega's countermodel is for a different constraint. There is no arc-cover instance."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "T14 names arc-cover descent. It is a small decidable countermodel that sharpens maximal-cover descent.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Finite Bool assignments, enumerate the families, decide. Core only."
+  },
+  {
+   "id": "contextuality-0/nge-not-contextuality-reading",
+   "statement": "Reading and consequence note: a non-gluing witness on a sub-cover does not establish contextuality. Only the maximal cover decides strong contextuality (via S(M) = G(e)).",
+   "kind": "definition",
+   "source_claims": "tfq_2508 states the consequence of 2506 and 2507.",
+   "seen": "Read in full. It is prose that follows from the two previous results. There is no new mathematics.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2508_ops_nge_not_contextuality.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2508_ops_nge_not_contextuality.md",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md",
+    "gap": "The Omega atlas note covers the reading. No DAG node in Omega states it."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "It is the interpretive sentence the T14 slice should carry next to the two Lean results.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/cech-coboundary",
+   "statement": "(B5) On the nerve of the maximal-context cover with Q^E-valued cochains: delta1 delta0 = 0; for an empirical model e read as a 0-cochain, delta0 e = 0 iff e is no-signalling; Phi_1([omega]) = min over alpha of ||omega - delta0 alpha||_1 is invariant under omega -> omega - delta0 beta. Instances: the Bell nerve is a 4-cycle with no triple; on the cover {0,1},{0,2},{0,3}, delta1 delta0 = 0 for a non-constant alpha; on the Bell nerve, the unit cochain on one edge has Phi_1 = 2 with a sup-norm-1 dual witness annihilating im(delta0).",
+   "kind": "theorem",
+   "source_claims": "tfq_2509 states B5 with exact recomputed instances.",
+   "seen": "Read in full. delta1 delta0 = 0 and coboundary invariance of Phi_1 are immediate from linearity, and 'delta0 e = 0 iff NS' is the definition of no-signalling on overlaps. model.rs delta0 (line 306), delta1 (line 319) and cech_quotient_defect (line 871) implement them.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2509_ops_cech_coboundary.md:12",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:306",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:871"
+   ],
+   "best_copy": "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle (annihilator dual)",
+    "gap": "There is no Cech delta0/delta1 on an empirical-model nerve in Omega, and no Phi_1 instance."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "The instances belong in the T14 check. The Phi_1 dual witness is exactly a DER-115 certificate, so it reuses Omega's lemma.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Optional Lean lemma 'delta0 e = 0 iff pairwise overlap marginals agree' over Int-scaled data. Also delta1 delta0 = 0 on a fixed nerve, by unfolding and omega."
+  },
+  {
+   "id": "contextuality-0/zero-cocycle-blind",
+   "statement": "The zero-cocycle test is blind to contextuality: the PR box is no-signalling, so delta0 e = 0, yet it is strongly contextual. The 0-cochain test therefore cannot detect contextuality.",
+   "kind": "countermodel",
+   "source_claims": "tfq_2510 states that the zero-cocycle test does not separate contextual from noncontextual models.",
+   "seen": "Read in full. This follows from the PR box being no-signalling (Omega EmpiricalModel already has the PR box).",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2510_ops_zero_cocycle_blind.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2510_ops_zero_cocycle_blind.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual",
+    "gap": "Omega has the PR box facts, but not the statement that delta0 PR = 0."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "It is a one-line consequence. Document it in T14 and add the check instance.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/parity-cycle-ncf",
+   "statement": "For n = 3, 4, 5 and each of the 2^n parity targets t on the n-cycle of binary measurements (each context uniform on its parity-t_i pairs), let h = xor of the t_i. Then |G| = 2 if h = 0 and 0 if h = 1. The arc cover has exactly 2 matching families, both gluing if h = 0 and neither gluing if h = 1. NCF = 1 if h = 0 and 0 if h = 1. That makes 56 cases.",
+   "kind": "census",
+   "source_claims": "tfq_2511 states the 56-case census, recomputed by the independent check.",
+   "seen": "Read in full. The |G| clause is the general cycle-parity fact. The NCF clause follows from B3(1) and B3(3) combined with |G|. TFQM lean4/LggrFiniteResults.lean section_exists_iff_holonomy_zero proves the |G| clause for all n in TFQM. That is an abelian Z/2 cycle, not C-NONAB.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:cycle_parity_iff, cycle_gauge_iff_xor (DER-155)",
+    "gap": "The |G| clause is covered for all n by cycle_parity_iff. The arc-cover and NCF clauses are missing."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "The arc-cover and NCF parts are a small exact census for the T14 check. The |G| part is DUPLICATE of DER-155 and should cite it.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "No new general Lean. If wanted, the NCF clause follows from cycle_parity_iff plus the strong-iff-ncf-zero and global-section-iff-ncf-one lemmas."
+  },
+  {
+   "id": "contextuality-0/vorobev-acyclic-gluing",
+   "statement": "(Vorob'ev) If the context hypergraph is acyclic (GYO-reducible, with a join tree), every no-signalling model has a global section, given by the product formula: the product of context marginals divided by the separator marginals along the join tree.",
+   "kind": "theorem",
+   "source_claims": "tfq_2514 cites Vorob'ev with a proof sketch. model.rs acyclic_global_section implements the product formula and verifies the marginals.",
+   "seen": "2514 read in full: the theorem is cited and only sketched. model.rs join_tree (line 366) is GYO elimination, and acyclic_global_section (line 884) divides by the parent separator marginal (0/0 = 0) and then checks every context marginal. The construction is checked per instance, not proved in general.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2514_ops_vorobev_theorem.md:1",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:366",
+    "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs:884"
+   ],
+   "best_copy": "TFQM:code/rust/src/sheaf_theory/empirical_presheaf/model.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "There is no GYO or join-tree gluing in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The general theorem is a cited classical result and its general Lean proof is out of proportion to T14. Acyclic instances (for example the 2517 K-row sub-cover {ab, ab'}) can go into the T14 check as examples of verified product sections.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/underdetermination-a2",
+   "statement": "(Lemma A2) If one of the components K (cover), Adm (admissible polytope), norm or Term (terminal rule) is left undeclared, no evaluation's receipt is invariant across all admissible completions. PR-box witnesses: Bell cover defect 2 vs acyclic sub-cover {ab,ab'} defect 0; noncontextual polytope 2 vs no-signalling polytope 0; l1 gives 2 vs 2*l1 gives 4; two terminal rules give OpenObstruction vs ExactRepair.",
+   "kind": "countermodel",
+   "source_claims": "tfq_2517 states Lemma A2 with four witness rows.",
+   "seen": "Read in full. The K and Adm rows are substantive instances of the T14 machinery: the Bell-cover L1 defect, the acyclic sub-cover, and the PR box being NS. The norm and Term rows are arithmetic or definitional: scaling a norm, or choosing a rule.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md",
+    "gap": "The Omega atlas holds the ledger. No check of the K and Adm rows exists."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "It documents why a receipt must declare its cover and polytope. The K and Adm rows can be T14 check cases. The norm and Term rows add nothing to check.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/axis3-relabeling",
+   "statement": "(Axis 3, conditional) Under NS-14 (renamings commute with steps and replay), CL-13 (conserved charge constant on reachable states) and the premise that the verdict reads only a renaming-invariant export (V = Vbar o Exp), V(sigma H) = V(H).",
+   "kind": "theorem",
+   "source_claims": "tfq_2526 states it with the one-line composition proof.",
+   "seen": "Read in full. Under hypothesis (iii) the proof is the trivial composition Vbar(Exp(sigma H)) = Vbar(Exp H). NS-14 and CL-13 are cited and are not in TFQM at this pin.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2526_ops_axis3_relabeling.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2526_ops_axis3_relabeling.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Not checked further, because it is not a T14 or T18 topic."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The mathematical content is a one-step composition, and its hypotheses live elsewhere.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/axis3-wide-refuted",
+   "statement": "The wide Axis 3 ('V(sigma H) = V(H) for any verdict that is a function of internal receipts and conserved charges') is false. Countermodel: states a and b; sigma swaps them; the only transition swaps them; the only conserved charge is constant 0; V(H) = 'first token is a'. Then V((a)) = true and V((b)) = false.",
+   "kind": "countermodel",
+   "source_claims": "tfq_2528 states the countermodel, recomputed by the independent check.",
+   "seen": "Read in full. I checked the countermodel by hand and it is correct.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2528_ops_refuted_axis3_wide.md:12"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2528_ops_refuted_axis3_wide.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "There is no relabeling-invariance countermodel in Omega."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is a tiny decidable countermodel that blocks an overclaim pattern (verdicts on internal receipts are not automatically renaming-invariant). Low priority.",
+   "slice": "NEW:axis3-relabel-countermodel",
+   "owner": "this plan",
+   "lean_notes": "Two-element inductive, a swap, one-step histories, decide. Core only."
+  },
+  {
+   "id": "contextuality-0/pushforward-functor",
+   "statement": "Pushforward of finite measures along functions is functorial: push id = id, push (g o f) = push g o push f, mass is preserved, and weightAt of a pushforward is the sum over the fibre. Matching families agree on overlap weights.",
+   "kind": "theorem",
+   "source_claims": "tfq_2501 states the pushforward functor and says it is Lean-checked in TFQM lean4/LggrFiniteResults.lean.",
+   "seen": "Read 2501 in full and checked that TFQM lean4/LggrFiniteResults.lean declares push_id, push_comp, mass_push, weightAt_push, matching_on_overlap and matching_weights_on_overlap (Nat weights). I did not build it.",
+   "sources": [
+    "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2501_ops_pushforward_functor_lean.md:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2501_ops_pushforward_functor_lean.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:presheaf_marginalization_commutes",
+    "gap": "Omega has only a 4-variable omega fact. There is no general pushforward functor on finite measures."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is a small port. It gives T14 a generic marginalization functor on which the NCF and descent lemmas can sit.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Port from TFQM lean4/LggrFiniteResults.lean. Check that it uses no Mathlib and no Classical: the source uses DecidableEq and List-based Meas. Core only."
+  },
+  {
+   "id": "contextuality-0/cech-f2-parity-decision",
+   "statement": "For a degree-two binary context cover with parity targets, the F2 linear system (local affine parity sections plus overlap agreement) has a solution iff the discrepancy b lies in im(delta0). The all-ones character annihilates im(delta0), so the pairing XOR of all targets = 1 is an obstruction. The code reports n - rank(delta0) as 'h1_dimension' and finds a global section by elimination when one exists.",
+   "kind": "exact_check",
+   "source_claims": "cech_f2.rs: 'Cech F2 H^1' certificate with incidence rank, delta0 rank, augmented rank, H1 dimension and obstruction pairing.",
+   "seen": "Read in full (245 lines). rank over F2 (line 24). certify (line 196) builds delta0, takes ranks, and sets obstruction_pairing = XOR of discrepancies (line 222) and h1_dimension = n - rank(delta0) (line 235). The only test is Mermin-Peres: ranks (5,8,9), pairing 1, plus a zero control. 'h1_dimension' is the cokernel dimension of the linearised delta0 in the overlap space for this cover, not a general Cech H^1.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/cech_f2.rs:24",
+    "TFQM:code/rust/src/finite_probability/cech_f2.rs:196",
+    "TFQM:code/rust/src/finite_probability/cech_f2.rs:222"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/cech_f2.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:parity_certificate_sound (DER-116); lean4/WitnessedDifference/SignedGraphBalance.lean:cycle_parity_iff (DER-155)",
+    "gap": "The pairing obstruction is the F2 form of DER-116's even-degree parity certificate. Omega has no F2 rank or elimination decision for general degree-two covers, and no check that emits it."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "This is T14's 'Cech F2 H^1 in Python'. It decides solvability both ways, while DER-116 is only the sound obstruction direction. Name the reported dimension honestly (coker of delta0), not H^1.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "No new Lean. The obstruction direction is DER-116."
+  },
+  {
+   "id": "contextuality-0/epistemic-verdict",
+   "statement": "A combined verdict for an empirical model: GlobalSection (verified joint), Strong (G empty, with a descent summary and an F2 parity cut over supports), Logical (a supported section with no extension), or Probabilistic (L1 defect > 0 with a dual receipt). It also reports nerve_h1_dim of the cover and keeps a SHA-256 hash-chained ledger.",
+   "kind": "definition",
+   "source_claims": "epistemic_observer.rs classifies models and records ledger entries.",
+   "seen": "Read in full (753 lines). Tests: PR box gives Strong with cut {0,1,2,3} and nerve_h1 = 1. A classical mixture gives GlobalSection with nerve_h1 = 1 as well. Near-Tsirelson same-outcome 17/20 (S = 2.8) gives Probabilistic. nerve_h1_dimension (line 220) depends only on the cover, so it does not separate models. The tests show this, but the field sits inside every verdict.",
+   "sources": [
+    "TFQM:code/rust/src/sheaf_theory/epistemic_observer.rs:191",
+    "TFQM:code/rust/src/sheaf_theory/epistemic_observer.rs:220"
+   ],
+   "best_copy": "TFQM:code/rust/src/sheaf_theory/epistemic_observer.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "There is no combined classifier. Its parts map to the T14 results above."
+   },
+   "verdict": "REFERENCE",
+   "reason": "It is a wrapper over the NCF, L1, support and F2 pieces, which are mapped separately. The ledger and hashing are infrastructure. The three test models are good fixtures for the T14 check.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/marginal-compat-no-signalling",
+   "statement": "compatible(p) holds iff for every pair of contexts the marginals on their overlap agree, which is no-signalling on pairwise overlaps.",
+   "kind": "definition",
+   "source_claims": "The input catalog calls it 'finite rational marginal compatibility' (and the intake catalog says exact global-section feasibility).",
+   "seen": "Both copies read in full. TFQM compatible (line 123) checks only pairwise overlap marginal equality. It does not decide global-section feasibility: the PR box passes compatible yet has no global section.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs:123",
+    "PFP:code/rust/core_finite_probability/src/marginal_compatibility.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean (CHSH no-signalling marginals)",
+    "gap": "Only the CHSH scenario. The general version is the delta0 e = 0 lemma in contextuality-0/cech-coboundary."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "It is the same content as the no-signalling clause of cech-coboundary (delta0 e = 0), and partly of EmpiricalModel.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/l1-repair-lp-builder",
+   "statement": "repair_program builds (but does not solve) an LP that finds the nearest no-signalling model in minimax-over-contexts L1 distance.",
+   "kind": "definition",
+   "source_claims": "The catalog says 'minimax L1 repair as LP'.",
+   "seen": "TFQM line 160 builds the matrix. Neither copy solves the LP or certifies an optimum.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs:160"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no NS-repair LP."
+   },
+   "verdict": "REFERENCE",
+   "reason": "It is an unsolved LP formulation with no certificate. The certified L1 receipt in lp.rs is the result to integrate.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/iid-l1-sampling-bound",
+   "statement": "For n iid samples from a distribution on k outcomes, P(||p_hat - p||_1 >= r) <= min(1, (k-1)/(n r^2)), and the bound is 0 for r >= 2 (since ||.||_1 <= 2). Joint failure over several contexts is bounded by the union bound, min(1, sum).",
+   "kind": "theorem",
+   "source_claims": "iid_l1_sampling_bound returns the rational failure bound, and joint_sampling_failure applies the union bound.",
+   "seen": "TFQM line 275 and line 298. The code only evaluates the formula, and the inequality is not proved there. I checked by hand that the formula is a valid bound. Chebyshev gives P(||p_hat-p||_1 >= r) <= E||p_hat-p||_1^2 / r^2. Cauchy-Schwarz over k cells gives E||p_hat-p||_1^2 <= k * sum_i Var(p_hat_i) = k(1 - sum p_i^2)/n, and this is <= (k-1)/n since sum p_i^2 >= 1/k. The test gives 400 trials, k = 2, r = 1/10, bound 1/4, and the union of two is 1/2.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs:275",
+    "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs:298"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "There is no sampling or concentration bound in Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "It connects finite-sample data to the exact contextuality receipts. A check of the formula is cheap. A proof needs real probability, so only document it and check the formula.",
+   "slice": "NEW:iid-l1-sampling-bound",
+   "owner": "this plan",
+   "lean_notes": "A real proof needs expectation over sample space and Markov's inequality. That is avoidable only for a fixed small n by enumeration. Keep it as a check and a documented statement."
+  },
+  {
+   "id": "contextuality-0/gcd-context-obstruction",
+   "statement": "Let a finite family of contexts over rays have degree coefficients deg(r) (the number of contexts containing ray r), let d = gcd of the degrees, and let N be the number of contexts. If d does not divide N, there is no {0,1} (or Nat) valuation assigning exactly one ray per context. The proof counts sum_C sum_{r in C} v(r) = sum_r deg(r) v(r) = N, while the middle sum is divisible by d.",
+   "kind": "theorem",
+   "source_claims": "cabello_obstruction.rs computes parity(frames,n) with degree coefficients, divisor gcd, rhs = number of contexts and remainder, and certifies an indefinite normalized matrix plus an even control.",
+   "seen": "Read in full (186 lines). parity (line 19) computes the gcd and the remainder. certify (line 130) checks frame normalisation and a negative quadratic witness. The tests are small literal instances. The Python twin is code/python/src/qm/cabello_obstruction.py.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/cabello_obstruction.rs:19",
+    "TFQM:code/rust/src/finite_probability/cabello_obstruction.rs:130"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/cabello_obstruction.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:parity_certificate_sound, double_count_degree (DER-116); lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (DER-94)",
+    "gap": "DER-116 is the d = 2 case: all degrees even and N odd. The gcd-d generalisation is missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is a one-lemma generalisation of DER-116 that reuses double_count_degree. It covers obstructions with every degree a multiple of 3 and similar cases.",
+   "slice": "NEW:gcd-context-obstruction",
+   "owner": "this plan",
+   "lean_notes": "Reuse double_count_degree. Replace 'even' with 'd divides' using Nat.dvd lemmas in core (Nat.dvd_add, Nat.dvd_mul_right). Lists of Nat. No Mathlib."
+  },
+  {
+   "id": "contextuality-0/cabello-frame-polytope-census",
+   "statement": "For the 18-ray, 9-frame Cabello set in R^4, the frame-function polytope (weights in [0,1], each frame summing to 1) has 146 vertices found among the C(18,9) = 48620 candidate bases. Each vertex reconstructs to a unique symmetric 4x4 matrix and none is PSD. 26 vertices have lambda_min = -1/2 (class at_minus_half: all eigenvalues >= -1/2 and det(rho + I/2) = 0) and 120 have all eigenvalues > -1/4 (class above_minus_quarter) while still having a negative eigenvalue. Each vertex has an integer negative quadratic witness v^T rho v < 0.",
+   "kind": "census",
+   "source_claims": "evidence/results/FQ-CABELLO-FRAME-POLYTOPE-146/reviews/20261019_next_ten_audit/review_result.json reports 48620 bases checked, 146 vertices, 26 at -1/2, 120 above -1/4, and 146 negative witnesses.",
+   "seen": "cabello_certificates.rs read in full (244 lines). It provides the vertex census, the spectral class, an integer witness search up to radius 8, and integer scaling (certify at line 185; spectral class at line 100). frame_polytope.rs (692 lines) supplies the vertices and LDL^T. The Rust tests do not run the Cabello set, so the census numbers rest on the evidence JSON. I did not recompute them. Python twin: code/python/src/qm/cabello_frame.py.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/cabello_certificates.rs:185",
+    "TFQM:code/rust/src/finite_probability/frame_polytope.rs:553",
+    "TFQM:code/rust/src/finite_probability/cabello_certificates.rs:100"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/cabello_certificates.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CabelloParity.lean (DER-94)",
+    "gap": "DER-94 is the Nat-valuation parity obstruction only, and it says explicitly that it is not Gleason-type. There is no frame-function polytope or vertex census."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "It is a genuine Gleason-adjacent census: no vertex of the Cabello frame polytope is a quantum state. That sits close to T09's rational Gleason countermodel. It must be recomputed by an independent stdlib Fraction check before it is cited.",
+   "slice": "NEW:cabello-frame-polytope",
+   "owner": "this plan",
+   "lean_notes": "Per-vertex Lean is possible (decide the negative witness v^T A v < 0 over Int) but 146 instances are heavy. Keep it as a check."
+  },
+  {
+   "id": "contextuality-0/frame-polytope-machinery",
+   "statement": "Frame systems over integer rays: incidence rank, projector-span rank d(d+1)/2 implies a unique symmetric state_of; density_state_of via LDL^T inertia; vertices of degree-two full-row-rank systems as unicyclic odd-cycle bases (even cycles are singular).",
+   "kind": "definition",
+   "source_claims": "frame_polytope.rs is a 'local port of an external source'.",
+   "seen": "Read in full (692 lines). It has no tests in the file. projector_span_rank (line 243), state_of (line 340), vertices (line 553), eigenvalues_at_least (line 666).",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/frame_polytope.rs:243",
+    "TFQM:code/rust/src/finite_probability/frame_polytope.rs:553"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/frame_polytope.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "None."
+   },
+   "verdict": "REFERENCE",
+   "reason": "It is machinery for the census above, and it has no tests of its own.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/local-tomography-dimension-identity",
+   "statement": "Let K_d(n) = n + d*n(n-1)/2 be the real dimension of n x n Hermitian matrices over the division algebra of real dimension d (d = 1 real, 2 complex, 4 quaternion). Then 4(K_d(nm) - K_d(n) K_d(m)) = d(2-d) nm(n-1)(m-1). So for n, m >= 2, K_d(nm) = K_d(n) K_d(m) iff d = 2.",
+   "kind": "theorem",
+   "source_claims": "complex_selection.rs states that dimension multiplicativity selects complex QM, and tests the identity.",
+   "seen": "Read in full (324 lines). dimension (line 128). The identity is asserted in tests over a range of n, m and d. It is a polynomial identity and I checked the algebra by hand: 4K_d(nm) - 4K_d(n)K_d(m) expands to d(2-d)nm(n-1)(m-1).",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/complex_selection.rs:128"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/complex_selection.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two",
+    "gap": "Omega proves it only for n = m = 2. The general identity for all n, m is missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is T11's local-tomography slice and a strict generalisation of an existing Omega theorem.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Prove the identity over Int: unfold K_d with the n(n-1)/2 division removed (state it as 2K_d(n) = 2n + d n(n-1)). Nat ring normalisation without Mathlib is the hard part. Use Int and Nat.mul_comm, Nat.mul_assoc and distributivity rewrites by hand. Then the iff for n, m >= 2 uses nonzero factors and d(2-d) = 0 iff d in {0,2}. Medium effort without ring."
+  },
+  {
+   "id": "contextuality-0/real-yy-tomography-witness",
+   "statement": "Over real QM, with Y = [[0,-1],[1,0]], the two-qubit states rho_pm = (I (x) I pm Y (x) Y)/4 are both real PSD and give equal expectations on every product of local real-symmetric observables, but differ on Y (x) Y (expectations +1 and -1). Real QM therefore fails local tomography.",
+   "kind": "countermodel",
+   "source_claims": "complex_selection.rs constructs the real witness Y(x)Y.",
+   "seen": "Read in full. The tests check PSD, equality on local symmetric products, and the difference on Y (x) Y. span_report gives (1,3,10,9,9,0), (2,4,16,16,16,0) and (4,6,28,31,28,6).",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/complex_selection.rs:141"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/complex_selection.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "There is no real-QM local tomography countermodel in Omega Lean (grep found WdpBatch8 realification only, which is scalar)."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "T11 asks for the separation of complex from real QM. This is a decidable 4x4 integer witness.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Work with 4 x 4 Int matrices scaled by 4. Check trace pairings against a basis of local symmetric products (3 x 3 = 9 products) by decide. For PSD, give explicit Gram factors, or note that the eigenvalues are 0 and 1/2 and give the projector form. Core only."
+  },
+  {
+   "id": "contextuality-0/quaternion-span-ranks",
+   "statement": "The span ranks of local products in the d = 1, 2, 4 cases: (1,3,10,9,9,0), (2,4,16,16,16,0), (4,6,28,31,28,6). Quaternion local products are not Hermitian, so the quaternion composite lacks a local-product basis.",
+   "kind": "exact_check",
+   "source_claims": "span_report gives these tuples.",
+   "seen": "Read in full. These are test literals. I did not recompute them.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/complex_selection.rs:141"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/complex_selection.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "None."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "It is the quaternion part of T11. A rank computation over Fraction is cheap.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/entropy-atanh-enclosure",
+   "statement": "For a rational distribution x, S(x) = -sum x_i ln x_i lies in [lo, hi] with lo = -sum x_i * s_i and hi = lo + sum x_i * tail_i. Here s_i is the M-term partial sum of 2 atanh((y-1)/(y+1)) for ln x_i, and tail_i = 2|z|^(2M+1)/((2M+1)(1-z^2)) bounds the remainder. It also gives purity, power sums and a PURE/MIXED decision for a supplied spectrum.",
+   "kind": "exact_check",
+   "source_claims": "entropy_exact.rs gives a certified entropy enclosure. A comment mentions Baker, and 'von Neumann entropy' means entropy of a supplied spectrum.",
+   "seen": "Read in full (123 lines). The enclosure direction is correct: the series terms are all the same sign, so the partial sum underestimates |ln| and the tail bound overestimates. The only test checks ln 2 in (2/3, 1). Nothing uses Baker's theorem. It is the same series and tail as Omega scripts/ftc_rational_intervals.py _atanh_log (line 211).",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/entropy_exact.rs:28"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/entropy_exact.rs",
+   "omega_counterpart": {
+    "kind": "script",
+    "ref": "scripts/ftc_rational_intervals.py:_atanh_log, ln_point (DER-179)",
+    "gap": "The series core is already in Omega. Only the entropy wrapper (sum of x ln x enclosures, purity and power sums) is missing."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T18's 'certified entropy enclosures' is a thin wrapper over DER-179 ln_point. The series itself is DUPLICATE. The plan already lists T18 as a cut candidate.",
+   "slice": "T18",
+   "owner": "this plan",
+   "lean_notes": "Not for Lean. OWE-59 (Shannon needs a real host) stays owed."
+  },
+  {
+   "id": "contextuality-0/logform-entropy-equality",
+   "statement": "Shannon, relative, Renyi (integer order), min, joint, conditional and total-correlation entropies of rational distributions are exact Q-linear combinations sum gamma_q ln q over primes q. Two such forms are equal as real numbers iff their coefficient vectors are equal, because the ln of the primes are Q-linearly independent by unique factorisation. Order between forms is decided by certified enclosures, or refused (SignUndecided).",
+   "kind": "exact_check",
+   "source_claims": "log_form.rs: exact entropy forms, enclosure to 2^-bits via ln_enclosure, and compare that refuses rather than guesses.",
+   "seen": "PFP log_form.rs read in full (852 lines). The TFQM twin is 716 lines. enclosure (line 241), compare (line 280), shannon_entropy_form (line 316). The independence argument is correct: sum gamma_q ln q = 0 with rational gamma gives prod q^(N gamma_q) = 1 after clearing denominators, so all gamma_q = 0 by unique factorisation. Pinned tests include S(3/4,1/4) = 2 ln 2 - (3/4) ln 3 and 40-digit references. entropy_form_laws.rs exercises chain rule equality, I = D(P || PaPb) and total correlation = 0 iff independence, all as exact form equalities.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/log_form.rs:241",
+    "PFP:code/rust/core_finite_probability/src/log_form.rs:280",
+    "PFP:code/rust/core_finite_probability/src/log_form.rs:316"
+   ],
+   "best_copy": "PFP:code/rust/core_finite_probability/src/log_form.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "There is no entropy in Omega Lean. scripts have only the ln enclosure (DER-179)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "It is the only genuinely new T18 content. It decides entropy equalities exactly (a 'prime-exponent vector' check), and enclosures handle the inequalities, reusing DER-179.",
+   "slice": "T18",
+   "owner": "this plan",
+   "lean_notes": "The equality decision could be Lean (factor-exponent vectors as Int lists), but it is not needed for T18. The coding theorems remain OWE-59."
+  },
+  {
+   "id": "contextuality-0/entropy-laws-census",
+   "statement": "On exhaustive small grids: Shannon entropy is strictly Schur-concave (more than 100 strictly ordered pairs); entropy strictly increases along T-transform chains; Renyi H_0 >= H_1 >= ... >= H_4 >= H_inf with equality exactly on uniform-on-support; D(p||q) >= 2 TV^2 (Pinsker); D and I do not increase under stochastic maps (data processing); H(A,B) = H(A) + H(B|A) exactly; H(B|A) = 0 iff B is a function of A; total correlation = 0 iff the table factorises.",
+   "kind": "census",
+   "source_claims": "entropy_form_laws.rs says every inequality is certified by LogForm.compare at 512 bits, and a refusal fails the test.",
+   "seen": "Read in full (580 lines; tail is the vacuous l4 boundary module). Grids are (6,3),(12,3),(8,4),(10,5) for Schur concavity, and all 2x2 / 2x3 / 3x2 tables with weights 0..2. These are certified instance checks, not proofs.",
+   "sources": [
+    "PFP:code/rust/tests/core_finite_probability/entropy_form_laws.rs:116",
+    "PFP:code/rust/tests/core_finite_probability/entropy_form_laws.rs:242"
+   ],
+   "best_copy": "PFP:code/rust/tests/core_finite_probability/entropy_form_laws.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "None."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "These are regression cases for the T18 check (exact equalities plus enclosure-certified inequalities). Keep only a few if T18 is cut down.",
+   "slice": "T18",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/realification-centralizer",
+   "statement": "Let J = [[0,-1],[1,0]]. A real 2x2 matrix M with M^2 = -I that commutes with J is +-J. Block realification R(A) = [[P,-Q],[Q,P]] of complex A = P + iQ is multiplicative, intertwines i with J, sends conjugate transpose to transpose and has trace 2 Re tr A. A real matrix is in the image of R iff it commutes with J (block form).",
+   "kind": "theorem",
+   "source_claims": "pfp_realification_j.rs replays the realification facts and jcensus counts integer roots of -I (10 with entries bounded by 2, 26 with bound 7), with only +-J commuting with J.",
+   "seen": "Read in full (464 lines). It uses i128 rationals, so overflow is possible in general. Census counts are test literals. The centralizer fact follows by hand: commuting with J forces M = aI + bJ, and (aI+bJ)^2 = (a^2 - b^2)I + 2abJ = -I gives a = 0, b = +-1. Python twin: code/python/src/qm/pfp_realification_j.py.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/pfp_realification_j.rs:386"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/pfp_realification_j.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch8.lean:realify2x2_mul_and_transpose_hom, realify2x2_trace_and_hermitian_balance",
+    "gap": "Omega has only the scalar (1x1 complex to 2x2 real) case. The matrix-block realification and the centralizer lemma are missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is small and decidable over Int. It is useful next to T11 as the 'complex structure is a commuting J' fact. Low priority.",
+   "slice": "NEW:realification-matrix",
+   "owner": "this plan",
+   "lean_notes": "Centralizer lemma over Int with 4 variables: omega after expansion, or nlinarith-free case analysis on a^2 - b^2 = -1 and ab = 0. Block realification for n x n is a Fin-indexed sum proof, so do 2x2 complex first."
+  },
+  {
+   "id": "contextuality-0/realification-jcensus",
+   "statement": "Integer 2x2 matrices with M^2 = -I and entries bounded by B: 10 for B = 2 and 26 for B = 7. Only +-J commute with J.",
+   "kind": "census",
+   "source_claims": "jcensus test literals.",
+   "seen": "Read in the test module. I did not recompute the counts.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/pfp_realification_j.rs:386"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/pfp_realification_j.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "None."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The counts add nothing beyond the centralizer lemma.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/pythagorean-infinite-order",
+   "statement": "z = (3+4i)/5 has infinite order on the unit circle: for every k >= 1, (3+4i)^k is not equal to 5^k times a unit of Z[i]. Proof: 3+4i = (2+i)^2 is coprime to 2-i, while 5^k u is divisible by 2-i. Equivalently, the 5-adic valuation of 2 Re z^k is -k.",
+   "kind": "theorem",
+   "source_claims": "pfp_u1_selector_segment.rs labels (3/5, 4/5) 'infinite order' and reports valuations -1..-6.",
+   "seen": "Read in full (306 lines). order_of (line 71) searches only n <= 12 (ORDER_BOUND) and returns 0 for 'not found', which the output reads as infinite. Valuations are computed for 6 powers only (POWERS). So the code shows 'no order up to 12', not infinite order. The general statement does hold: 3+4i = (2+i)^2 and 5 = (2+i)(2-i), so (3+4i)^k = (2+i)^(2k) is not divisible by 2-i, while 5^k u is.",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs:9",
+    "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs:71"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean (uses phase 3/5 + 4i/5)",
+    "gap": "The phase is used but there is no torsion or infinite-order theorem anywhere in Omega Lean."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is a clean core-provable fact: rational phases are not automatically roots of unity. It fixes the bounded-search overclaim.",
+   "slice": "NEW:rational-circle-torsion",
+   "owner": "this plan",
+   "lean_notes": "Represent Gaussian integers as Int pairs with (a,b)(c,d) = (ac-bd, ad+bc). Invariant: (3+4i)^k == 3+4i mod 5 componentwise for all k >= 1, because (3+4i)^2 = -7+24i == 3+4i mod 5. So the components are (3,4) mod 5, which is nonzero, while 5^k u is (0,0) mod 5. The induction step is omega on Int mod 5. Core only, no Mathlib."
+  },
+  {
+   "id": "contextuality-0/rational-circle-torsion-mu4",
+   "statement": "The torsion of the rational unit circle is mu_4 = {+-1, +-i}. A Cayley point ((n^2 - m^2)/c, 2mn/c) has finite order iff it is in mu_4.",
+   "kind": "open_claim",
+   "source_claims": "The test 'unit_points_are_the_only_torsion_among_cayley_points' covers |m|, |n| <= 9. Census bound 3 gives 16 points with 4 in mu_4; bound 6 gives 48 with 4.",
+   "seen": "All orders are from the n <= 12 search. The general fact is true (Niven-type), but the code does not prove it. ffcircle counts finite-field circle sizes p - (-1/p).",
+   "sources": [
+    "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs:265",
+    "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs:167"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "None."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The general statement needs Niven or cyclotomic arguments. The instance in pythagorean-infinite-order is enough for the plan. Half-angle (2x = k) cases are already noted in AmplitudeBridge by the plan.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/instrument-forget-law",
+   "statement": "For finite classical instruments K: X -> (O1 x Y) and L: Y -> (O2 x Z) with exact rational stochastic entries, the composed instrument satisfies U(L o K) = U(K) U(L), where U forgets outcomes. Adaptive composition (the continuation chosen by the outcome) is not of this product form, and a countermodel shows this. Postselection on one party's outcome changes the other marginal.",
+   "kind": "theorem",
+   "source_claims": "classical_instrument.rs: composition, U(L o K) = U(L)U(K), coarse-graining, adaptive control, conditional boxes with no-signalling vs LHV checks.",
+   "seen": "PFP copy read in full (841 lines). The TFQM twin is 719 lines with the same logic. compose (line 252) re-checks the forget law. compose_adaptive (line 275) has a counterexample test. The tests replay the laws on instances.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/classical_instrument.rs:197",
+    "PFP:code/rust/core_finite_probability/src/classical_instrument.rs:252",
+    "PFP:code/rust/core_finite_probability/src/classical_instrument.rs:275"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/classical_instrument.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ClassicalPackage.lean:Instrument, isKernel_mul (TFQ-0687)",
+    "gap": "Omega has only 2x2 Mat2Q kernels and Bool-outcome instruments. The general n-ary forget law and the adaptive countermodel are missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is a natural generalisation of TFQ-0687, but it is outside T14 and T18. Low priority.",
+   "slice": "NEW:classical-instrument-composition",
+   "owner": "this plan",
+   "lean_notes": "Fin-indexed sums over Int-scaled entries. The forget law is a finite sum interchange. Core only, but the sum lemmas over Fin must be written by hand without Mathlib's Finset.sum_comm."
+  },
+  {
+   "id": "contextuality-0/pr-box-facts",
+   "statement": "The PR box is no-signalling, has no support-compatible deterministic assignment, and has CHSH = 4.",
+   "kind": "exact_check",
+   "source_claims": "classical_instrument.rs ConditionalBox: PR box, signalling_witness, support_compatible_assignments (empty), chsh.",
+   "seen": "PFP classical_instrument.rs, support_compatible_assignments at line 539 and chsh at line 614.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/classical_instrument.rs:539",
+    "PFP:code/rust/core_finite_probability/src/classical_instrument.rs:614"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/classical_instrument.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:prBox_stronglyContextual, chsh_prBox; lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean:pr_box_chsh_parameter, pr_box_non_lhv",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already has these in Lean.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/joint-table-suite",
+   "statement": "Bipartite exact joint tables: marginals, conditionals, product defect; seven agreeing independence decisions (rank one iff all 2x2 minors vanish, and so on) on all small tables; a 2x2 chi-square closed form; dependence TV does not increase under local maps; the north-west corner coupling has support < n+m.",
+   "kind": "exact_check",
+   "source_claims": "joint_table.rs catalog: 24 tests covering these.",
+   "seen": "PFP copy read in full (1312 lines). The TFQM twin is 1182 lines. The claims are correct standard facts, checked on instances.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/joint_table.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/joint_table.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "None."
+   },
+   "verdict": "REFERENCE",
+   "reason": "These are standard finite-probability facts with no plan slice. Only the Frechet part is used, by T14.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/majorization-hlp",
+   "statement": "Exact majorization preorder with a 4-way compare; Nielsen's LOCC criterion as a function of Schmidt vectors; a thermal ladder; Hardy-Littlewood-Polya: p majorizes q iff q = Dp for doubly stochastic D, realised by a chain of fewer than n T-transforms with 0 < lambda < 1; doubly stochastic images are majorized.",
+   "kind": "exact_check",
+   "source_claims": "majorization.rs implements these with tests.",
+   "seen": "PFP copy read in full (834 lines). compare (line 174), t_transform_chain (line 329). The TFQM twin and PFP core_quantum_physics/src/majorization.rs carry the same content.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/majorization.rs:174",
+    "PFP:code/rust/core_finite_probability/src/majorization.rs:329"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/majorization.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No majorization in Omega (grep majoriz)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "There is no plan slice. It would only support Schur concavity inside T18, which the plan may cut.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/markov-chain-suite",
+   "statement": "Exact finite Markov chains: iterative Tarjan SCC, period as the gcd of BFS level differences, closed classes, stationary laws by exact solve plus replay, absorption probabilities via (I-Q)^-1, hitting and return times (Kac), time reversal, the Dobrushin coefficient and mixing time. The laws file checks these against oracles, including the Markov chain tree theorem by exhaustive parent maps, gambler's ruin closed forms and birth-death reversibility.",
+   "kind": "exact_check",
+   "source_claims": "markov_chain.rs and markov_chain_laws.rs.",
+   "seen": "markov_chain.rs read in full apart from boilerplate (1116 lines). markov_chain_laws.rs: I read the outline and the tree-theorem oracle (line 156). is_primitive coincides with is_aperiodic for irreducible chains, which is correct but redundant.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/markov_chain.rs:581",
+    "PFP:code/rust/tests/core_finite_probability/markov_chain_laws.rs:156"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/markov_chain.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/FiniteRouting.lean:fixed_point_stationary; lean4/WitnessedDifference/ClassicalPackage.lean (TFQ-0687)",
+    "gap": "There are no periods, classes or tree theorem in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "There is no plan slice. The tree theorem would be the only candidate for a future check.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/signed-instrument-descent",
+   "statement": "Let a signed normalized valuation w on hidden points have a report map r: points -> reports. A classical report state exists iff every block mass sum_{r(x)=k} w_x is >= 0. A signed hidden instrument (one transfer matrix per outcome) descends to a classical Markov instrument on reports iff, for each outcome, the row sums into each target block agree on every source block (lumpability) and the induced report transitions are nonnegative. Then the forgetting map is stochastic. Also |sum w f| <= ||f||_inf (1 + 2N), where N is the Jordan negative mass.",
+   "kind": "theorem",
+   "source_claims": "signed_representation.rs and signed_representation_classification.rs: classical quotient exactly under descent plus positivity; a nontrivial signed hidden model has a classical instrument.",
+   "seen": "signed_representation.rs read in full (342 lines). negativity (line 95), expectation_negativity_bound (line 117), report_state (line 144), SignedInstrumentQuotient::try_new (line 280). The classification tests (183 lines, read in full) cover the shear [[2,-1],[1,0]] with one report (it descends) and with two reports (NegativeReportTransition), a NotDescending example, and the hidden (2,-1,1) model with reports (0,0,1) giving the fair state (1/2,1/2). The module's own test module is a vacuous l4 boundary block.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/signed_representation.rs:144",
+    "PFP:code/rust/core_finite_probability/src/signed_representation.rs:280",
+    "PFP:code/rust/tests/core_finite_probability/signed_representation_classification.rs:21"
+   ],
+   "best_copy": "PFP:code/rust/core_finite_probability/src/signed_representation.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ClassicalPackage.lean:signed_cancellation_fixture_rejected (TFQ-0687); lean4/WitnessedDifference/ClassicalCorner.lean (TFQ-0686); CfNegativeMassFixtures nmin (DER-164)",
+    "gap": "Omega has single fixtures and the negative-mass LP. The general descent criterion (lumpability plus positivity iff classical quotient) is missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is the general form of TFQ-0686 and TFQ-0687's signed witness: when a quasi-probability model is observationally classical. It is close to the DER-164 negative mass in T14 but not in the plan text. Low to medium priority.",
+   "slice": "NEW:signed-instrument-descent",
+   "owner": "this plan",
+   "lean_notes": "Int-scaled weights. The report-state part is a block-sum lemma by list induction. The descent part is the lumpability criterion, a finite sum over blocks. Core only."
+  },
+  {
+   "id": "contextuality-0/stochastic-markov-category",
+   "statement": "Finite row-stochastic kernels form a Markov category: associative composition, identities, the tensor interchange law, and the copy/discard comonoid (counit, coassociativity, cocommutativity). A kernel commutes with copy iff it is deterministic. Pullback is adjoint to pushforward. The Bayesian inverse reproduces the joint. TV(pM, qM) <= delta(M) TV(p,q), with equality on point masses.",
+   "kind": "exact_check",
+   "source_claims": "stochastic_map.rs, 32 tests.",
+   "seen": "Read the body in full (lines 1-567) and the test outline (lines 640-1356). The tail is l4 boundary boilerplate. The tests replay the laws on fixtures and grids. The Dobrushin bound is tested on grids, not proved.",
+   "sources": [
+    "PFP:code/rust/core_finite_probability/src/stochastic_map.rs:313",
+    "PFP:code/rust/core_finite_probability/src/stochastic_map.rs:405",
+    "PFP:code/rust/core_finite_probability/src/stochastic_map.rs:494"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/stochastic_map.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ClassicalPackage.lean:isKernel_mul, mixture_of_functions; ClassicalCorner.lean",
+    "gap": "Omega has only 2x2 kernels."
+   },
+   "verdict": "REFERENCE",
+   "reason": "These are standard facts with no plan slice. 'Commutes with copy iff deterministic' is the only nontrivial one and could join NEW:classical-instrument-composition later.",
+   "slice": "",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "contextuality-0/affine-calibration-error",
+   "statement": "If |t - x| <= r and a stage realises y = (a + da)t + b + db + e with |da| <= alpha, |db| <= beta and |e| <= eta, then |y - (ax + b)| <= (|a| + alpha) r + alpha|x| + beta + eta. Applying this stage by stage gives an enclosure for any chain, even with adversarially correlated errors. For a nominal update the exact supremum of |(a' - a)t + (b' - b)| over |t - x| <= r is |(a' - a)x + (b' - b)| + |a' - a| r.",
+   "kind": "theorem",
+   "source_claims": "affine_calibration.rs gives exact affine calibration composition with error bounds propagated as rational intervals.",
+   "seen": "Read in full (371 lines). propagate implements the bound, and the triangle-inequality derivation in the doc comment is correct, as I checked by hand. The tests include correlated sequential realisations inside every enclosure, and attainment of the update supremum at an endpoint.",
+   "sources": [
+    "PFP:code/rust/core_measurement/src/affine_calibration.rs:156",
+    "PFP:code/rust/core_measurement/src/affine_calibration.rs:211"
+   ],
+   "best_copy": "PFP:code/rust/core_measurement/src/affine_calibration.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/Measurement.lean:CalibrationChain (TFQ-0590)",
+    "gap": "Omega's CalibrationChain is structural only. Quantitative error propagation is missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It fills the quantitative gap in TFQ-0590 with a short lemma. It is outside contextuality, so priority is low.",
+   "slice": "NEW:affine-calibration-error",
+   "owner": "this plan",
+   "lean_notes": "Over Int (scaled rationals). The products da*t are nonlinear, so omega alone will not do. Use Int.natAbs_mul and Int.natAbs_add_le, or prove it over Int with explicit case splits on signs. Chain induction is direct. Core only."
+  },
+  {
+   "id": "contextuality-0/chain-clock-telescoping",
+   "statement": "For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies.",
+   "kind": "theorem",
+   "source_claims": "finite_chain_clock.rs says summation and telescoping prove interval bounds and coarsening and refinement stability. It explicitly does not derive a clock.",
+   "seen": "Read in full (504 lines). The interval bound is telescoping plus the triangle inequality, which is correct. coarsen rebuilds with ChainClock::new, which re-validates each block budget. That re-check holds by the same telescoping.",
+   "sources": [
+    "PFP:code/rust/core_measurement/src/finite_chain_clock.rs:250"
+   ],
+   "best_copy": "PFP:code/rust/core_measurement/src/finite_chain_clock.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/Succession.lean:exact_duration_path_independent",
+    "gap": "Omega has exact path independence only. Budgeted interval bounds and coarsening stability are missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is a short generalisation of Succession from exact to budgeted readings. Low priority, outside T14 and T18.",
+   "slice": "NEW:chain-clock-telescoping",
+   "owner": "this plan",
+   "lean_notes": "Lists of Int, induction on the interval, and Int.natAbs_add_le for the triangle step. omega closes the linear parts. Core only."
+  }
+ ],
+ "files": [
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/classical_instrument.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/instrument-forget-law",
+    "contextuality-0/pr-box-facts"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/classical_instrument.rs",
+   "reading_note": "Read in full (841 lines). It is the same logic as the TFQM twin (719 lines) with added boilerplate. TFQM is the cleaner copy. The forget law is low-priority Lean, and the PR-box facts duplicate Omega."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/joint_table.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/frechet-bounds",
+    "contextuality-0/joint-table-suite"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/joint_table.rs",
+   "reading_note": "Read in full (1312 lines; the TFQM twin is 1182). Only the Frechet bounds feed T14. The rest is REFERENCE."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/log_form.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/logform-entropy-equality"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/log_form.rs",
+   "reading_note": "Read in full (852 lines; the TFQM twin is 716). This is the main new T18 content. The PFP copy is better documented and its tests are referenced by entropy_form_laws.rs."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/majorization.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/majorization-hlp"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/majorization.rs",
+   "reading_note": "Read in full (834 lines). It is also present as PFP core_quantum_physics/src/majorization.rs. There is no plan slice."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/marginal_compatibility.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "contextuality-0/marginal-compat-no-signalling",
+    "contextuality-0/l1-repair-lp-builder",
+    "contextuality-0/iid-l1-sampling-bound"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/marginal_compatibility.rs",
+   "reading_note": "Read in full (402 lines). It is the same code as TFQM plus doc comments and boilerplate. The TFQM copy is cleaner and is used as best copy. 'Compatibility' is pairwise no-signalling only."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/markov_chain.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/markov-chain-suite"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/markov_chain.rs",
+   "reading_note": "Read in full apart from the l4 boilerplate (1116 lines; the TFQM twin is 978). There is no plan slice."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/signed_representation.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/signed-instrument-descent"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/signed_representation.rs",
+   "reading_note": "Read in full (342 lines; the TFQM twin is 237). Its in-file test module is a vacuous l4 boundary block with 'Mutation Accounting killed=6'. The real tests are in signed_representation_classification.rs. The PFP copy is best because the tests target it."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_finite_probability/src/stochastic_map.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/stochastic-markov-category"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/stochastic_map.rs",
+   "reading_note": "Read the body in full (lines 1-567) and the 32-test outline (lines 640-1356). The l4 boundary struct at lines 568-640 and the tail are boilerplate."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_measurement/src/affine_calibration.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/affine-calibration-error"
+   ],
+   "twin": null,
+   "reading_note": "Read in full (371 lines). The bound is correct. It is low priority and outside contextuality."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_measurement/src/finite_chain_clock.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/chain-clock-telescoping"
+   ],
+   "twin": null,
+   "reading_note": "Read in full (504 lines). Telescoping and coarsening are correct. It is low priority and outside contextuality."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_finite_probability/entropy_form_laws.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/entropy-laws-census",
+    "contextuality-0/logform-entropy-equality"
+   ],
+   "twin": null,
+   "reading_note": "Read in full (580 lines; lines 477-580 are the vacuous l4 boundary block). These are certified-instance entropy laws, useful as T18 regression cases."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_finite_probability/markov_chain_laws.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/markov-chain-suite"
+   ],
+   "twin": null,
+   "reading_note": "I read the outline and the tree-theorem oracle (774 lines). It ends in the l4 boilerplate. The oracles are independent of the module, which is good evidence, but there is no plan slice."
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_finite_probability/signed_representation_classification.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/signed-instrument-descent"
+   ],
+   "twin": null,
+   "reading_note": "Read in full (183 lines). Three real tests (lines 7-78), then the vacuous l4 boundary block with 'Mutation Accounting killed=6'."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/bell_separator_extension.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/fine-converse-2x2",
+    "contextuality-0/frechet-bounds"
+   ],
+   "twin": "TFQM:code/python/src/qm/bell_separator_extension.py",
+   "reading_note": "Read in full (317 lines). This is the strongest T14 Lean target. The Rust copy is better (exhaustive tests). The facet-violation direction is checked at run time only."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/cabello_certificates.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/cabello-frame-polytope-census"
+   ],
+   "twin": "TFQM:code/python/src/qm/cabello_frame.py",
+   "reading_note": "Read in full (244 lines). The census numbers (146 vertices, 26 / 120) appear only in the evidence JSON, not in the tests. They must be recomputed."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/cabello_obstruction.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/gcd-context-obstruction"
+   ],
+   "twin": "TFQM:code/python/src/qm/cabello_obstruction.py",
+   "reading_note": "Read in full (186 lines). The gcd parity is a generalisation of DER-116. The tests are small literals."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/cech_f2.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/cech-f2-parity-decision"
+   ],
+   "twin": "TFQM:code/python/src/qm/cech_f2.py",
+   "reading_note": "Read in full (245 lines). It is written in a dense one-line style, and the only test is Mermin-Peres. 'h1_dimension' is coker(delta0), not a general H^1."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/complex_selection.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/local-tomography-dimension-identity",
+    "contextuality-0/real-yy-tomography-witness",
+    "contextuality-0/quaternion-span-ranks"
+   ],
+   "twin": "TFQM:code/python/src/qm/complex_selection.py",
+   "reading_note": "Read in full (324 lines). These are T11 results and generalise WdpBatch10 beyond n = m = 2."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/entropy_exact.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/entropy-atanh-enclosure"
+   ],
+   "twin": "TFQM:code/python/src/qm/entropy_exact.py",
+   "reading_note": "Read in full (123 lines). The series core duplicates Omega DER-179 _atanh_log. 'Baker' appears only in a comment. The single test is loose."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/frame_polytope.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/frame-polytope-machinery"
+   ],
+   "twin": "TFQM:code/python/src/qm/cabello_frame.py",
+   "reading_note": "Read in full (692 lines). It says it is a 'local port of an external source' and has no tests. It is machinery for the Cabello census."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/marginal_compatibility.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/iid-l1-sampling-bound",
+    "contextuality-0/marginal-compat-no-signalling",
+    "contextuality-0/l1-repair-lp-builder"
+   ],
+   "twin": "PFP:code/rust/core_finite_probability/src/marginal_compatibility.rs",
+   "reading_note": "Read in full (338 lines). It is the best copy. Only the sampling-bound formula is worth a check. Compatibility is no-signalling (DUPLICATE) and the repair LP is unsolved (REFERENCE)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/pfp_realification_j.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/realification-centralizer",
+    "contextuality-0/realification-jcensus"
+   ],
+   "twin": "TFQM:code/python/src/qm/pfp_realification_j.py",
+   "reading_note": "Read in full (464 lines). It uses i128 rationals, so it is not overflow-safe. The centralizer lemma is small, low-priority Lean."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/finite_probability/pfp_u1_selector_segment.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/pythagorean-infinite-order",
+    "contextuality-0/rational-circle-torsion-mu4"
+   ],
+   "twin": "TFQM:code/python/src/qm/pfp_u1_selector_segment.py",
+   "reading_note": "Read in full (306 lines). 'Infinite order' comes from an n <= 12 search, which is an overclaim. A Lean proof for (3+4i)/5 is easy."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/sheaf_theory/empirical_presheaf/lp.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/l1-hull-dual-receipt"
+   ],
+   "twin": null,
+   "reading_note": "Read in full (197 lines). The receipt is valid weak duality and matches DER-115 plus an affine offset. There is one small test."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/sheaf_theory/empirical_presheaf/model.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/ncf-packing-receipt",
+    "contextuality-0/cech-coboundary",
+    "contextuality-0/vorobev-acyclic-gluing",
+    "contextuality-0/strong-iff-ncf-zero"
+   ],
+   "twin": null,
+   "reading_note": "Read in full (1003 lines). It has no tests of its own (epistemic_observer tests exercise it). It is the main seed for the T14 check, together with TFQM checks/independent/foc035_observer_presheaf.py, which is not in this unit."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/src/sheaf_theory/epistemic_observer.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/epistemic-verdict"
+   ],
+   "twin": null,
+   "reading_note": "Read in full (753 lines). It is a wrapper classifier plus a hash-chained ledger. nerve_h1_dim depends only on the cover. Its three test models are good T14 check fixtures."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2501_ops_pushforward_functor_lean.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/pushforward-functor"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. The Lean lives in TFQM lean4/LggrFiniteResults.lean; I checked its declarations but did not build it. It cites an atlas path absent in TFQM but present in Omega."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2503_ops_ncf_lhv_equivalence.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/global-section-iff-ncf-one"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. The prose proof is correct."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2504_ops_strong_contextuality_ncf_zero.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/strong-iff-ncf-zero"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. The prose proof is correct in both directions."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/noisy-pr-ncf"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. Two instance values, which I checked by hand against CF = (S-2)/2."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2506_ops_maximal_cover_descent.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/maximal-cover-descent"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. It is a corollary of Omega DER-43 constrained_glue_iff_union_admissible."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/arc-cover-countermodel"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. I recounted it by hand: 4 families, 2 glue."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2508_ops_nge_not_contextuality.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "contextuality-0/nge-not-contextuality-reading"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. It is a prose consequence of 2506 and 2507."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2509_ops_cech_coboundary.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/cech-coboundary"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. The algebra is immediate. The instances belong in the T14 check."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2510_ops_zero_cocycle_blind.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "contextuality-0/zero-cocycle-blind"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. It is a one-line consequence of PR being no-signalling."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "contextuality-0/parity-cycle-ncf"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. The |G| clause duplicates Omega DER-155 cycle_parity_iff for all n. The arc-cover and NCF clauses are new census items."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2514_ops_vorobev_theorem.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/vorobev-acyclic-gluing"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. Vorob'ev's theorem is cited with a sketch only. The instances can go in the check."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "contextuality-0/underdetermination-a2"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. The K and Adm rows are substantive. The norm and Term rows are arithmetic or definitional."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2526_ops_axis3_relabeling.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "contextuality-0/axis3-relabeling"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. Under its hypotheses the proof is trivial composition. NS-14 and CL-13 are cited but not present."
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/35_foc035_observer_presheaf/tfq_2528_ops_refuted_axis3_wide.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "contextuality-0/axis3-wide-refuted"
+   ],
+   "twin": null,
+   "reading_note": "Read in full. It is a two-state swap countermodel, which I checked by hand."
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "PFP:code/rust/core_finite_probability/src/marginal_compatibility.rs (and intake catalog)",
+   "claim": "Exact global-section feasibility / marginal compatibility",
+   "finding": "compatible() checks only pairwise overlap marginal agreement, which is no-signalling. The PR box passes. Global-section feasibility is the NCF = 1 or Fine test, which lives elsewhere. repair_program builds an LP but never solves or certifies it."
+  },
+  {
+   "source": "TFQM:code/rust/src/finite_probability/cech_f2.rs",
+   "claim": "Cech F2 H^1 with h1_dimension",
+   "finding": "h1_dimension = n - rank(delta0) is the cokernel dimension of the linearised delta0 in the overlap space of a degree-two cover, not a general Cech H^1. The only test is Mermin-Peres."
+  },
+  {
+   "source": "TFQM:code/rust/src/sheaf_theory/epistemic_observer.rs",
+   "claim": "Verdicts carry nerve_h1_dim",
+   "finding": "nerve_h1_dim depends only on the cover: the PR box (Strong) and a classical mixture (GlobalSection) both report 1. It carries no contextuality information, though the tests are honest about this."
+  },
+  {
+   "source": "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs",
+   "claim": "Extension iff all 8 CHSH facets <= 2",
+   "finding": "Correct as mathematics, but the code checks the 'empty separator interval implies a facet violation' direction at run time (Err InconsistentReduction if none is found). It is not derived. The Lean slice must prove it."
+  },
+  {
+   "source": "TFQM:code/rust/src/finite_probability/cabello_certificates.rs",
+   "claim": "146-vertex Cabello frame-polytope census, none PSD",
+   "finding": "The numbers come from evidence/results/FQ-CABELLO-FRAME-POLYTOPE-146/.../review_result.json only. The Rust tests do not run the Cabello set. They need recomputation before citing."
+  },
+  {
+   "source": "TFQM:code/rust/src/finite_probability/pfp_u1_selector_segment.rs",
+   "claim": "(3/5,4/5) has infinite order; only mu_4 is torsion",
+   "finding": "order_of searches n <= 12 and returns 0, which is printed as infinite. Valuations are checked for 6 powers. It is a bounded search presented as an infinite-order label. The fact is true, but it is not shown by the code."
+  },
+  {
+   "source": "TFQM:code/rust/src/finite_probability/entropy_exact.rs",
+   "claim": "Baker-style exact entropy; von Neumann entropy",
+   "finding": "Nothing uses Baker's theorem (it appears only in a comment). 'von Neumann' means Shannon entropy of a user-supplied spectrum. The only test is the loose ln 2 in (2/3, 1). The series core duplicates Omega DER-179."
+  },
+  {
+   "source": "TFQM:code/rust/src/finite_probability/pfp_realification_j.rs",
+   "claim": "Exact replay",
+   "finding": "Uses i128 rationals with no overflow guard on every path, so it is exact only for small inputs."
+  },
+  {
+   "source": "TFQM:code/rust/src/finite_probability/frame_polytope.rs",
+   "claim": "Local port of an external source",
+   "finding": "692 lines with no tests in the file. Its correctness rests on downstream use in cabello_certificates."
+  },
+  {
+   "source": "PFP:code/rust/core_finite_probability/src/signed_representation.rs, stochastic_map.rs, entropy_form_laws.rs, signed_representation_classification.rs, affine_calibration.rs, finite_chain_clock.rs",
+   "claim": "Mutation Accounting: killed=6, survived=0 ...",
+   "finding": "The header sits on a generated BoundaryRecord/l4 boundary block that tests an unrelated capacity counter. It says nothing about the module's own logic."
+  },
+  {
+   "source": "TFQM:dag/derivations/35_foc035_observer_presheaf/*.md",
+   "claim": "Cites atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/...",
+   "finding": "The cited atlas path is absent in TFQM at this pin. It exists in Omega (claim_ledger.md and the FOC-035 note)."
+  },
+  {
+   "source": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md",
+   "claim": "Four witness rows for Lemma A2",
+   "finding": "The norm row (scaling the norm by 2) and the Term row (choosing a different terminal rule) are definitional and not evidence of underdetermination in any substantive sense. Only the K and Adm rows use model content."
+  },
+  {
+   "source": "TFQM:dag/derivations/35_foc035_observer_presheaf/tfq_2514_ops_vorobev_theorem.md",
+   "claim": "Vorob'ev theorem node",
+   "finding": "The theorem is cited with a sketch. The Rust product construction verifies marginals per instance but proves nothing in general."
+  }
+ ]
+}

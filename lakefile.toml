@@ -298,7 +298,15 @@ roots = [
   # Slice P1 of the three-action-principles study; new statements, core only, no Mathlib.
   "WitnessedDifference.RelativePhaseWitness",
   # Second slice of the three-action-principles study; new statements, core only, no Mathlib.
-  "WitnessedDifference.RelativeHolonomyBridge"
+  "WitnessedDifference.RelativeHolonomyBridge",
+  # Wave T1 of the TFQM and PFP Rust integration; new statements, core only, no Mathlib.
+  "WitnessedDifference.PrimitivePassage",
+  "WitnessedDifference.SinkTotalisedDynamics",
+  "WitnessedDifference.SignatureCensus",
+  "WitnessedDifference.SmithCertificate",
+  "WitnessedDifference.F2WitnessTrichotomy",
+  "WitnessedDifference.GammaReconciliation",
+  "WitnessedDifference.GroupoidCoordinates"
 ]
 
 [[lean_lib]]

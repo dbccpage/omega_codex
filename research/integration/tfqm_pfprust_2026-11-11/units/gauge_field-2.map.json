@@ -1,0 +1,1722 @@
+{
+ "unit": "gauge_field-2",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "This unit is mostly field-theory, gravity and dressing-field records. Most of them are exact, but they are labelled versions of elementary algebra. What Omega can use now: the [[5,1,3]] census and its cleaning lemma, which TFQM already has as import-free decide files (NEW:five-qubit-code); the six-Pauli-state no-cloning countermodel (T10); the connectivity of linear extensions under adjacent incomparable swaps, which has a prose proof and no Lean proof anywhere (T01); the entangling-phase determinant family, which extends DER-62; the cup-product Bianchi identity bK + A cup K - K cup A = 0 (NEW:curved-cochain-dga); and the Standard Model anomaly traces as functions of N_c, which IMG-07 names. The Fibonacci Racah-gauge metric unitarity, the ribbon catalog, the classical 6j Biedenharn-Elliott identity and the level-2 Ising pentagon all go to T17 as Python checks. Tree and Borel dressing, tree change, and the Gribov and SU(3) diamond instances go to waves C/D. The Regge-named file contains no Regge content, so it does not overlap TFQ-0682 or DER-53.",
+ "results": [
+  {
+   "id": "gauge_field-2/fqcd-area-law-conditional",
+   "statement": "For a finite gauge group G and a nontrivial irreducible representation, |<W_R(C)>| <= K exp(-sigma Area(C)) for rectangular loops at 0 <= beta < beta_0, stated for abstract expectation structures whose cluster-expansion bound (abelian), center-protected bound and spanning minimality (non-abelian) are structure fields; a 2D character-decimation formula is unfolded.",
+   "kind": "open_claim",
+   "source_claims": "Status CONDITIONAL. The record itself says Lean establishes only geometric consequences of supplied cluster bounds and does not construct the Wilson measure or derive its character expansion.",
+   "seen": "Read the record in full. Lean module lean4/FQCD/StrongCouplingAreaLaw.lean (2864 lines) imports Mathlib.Analysis (exp, log). Not opened beyond imports.",
+   "sources": [
+    "TFQM:dag/derivations/17_finite_qcd/tfq_1052_fqcd_strong_coupling_area_law.md:13",
+    "TFQM:dag/derivations/17_finite_qcd/tfq_1052_fqcd_strong_coupling_area_law.md:19"
+   ],
+   "best_copy": "TFQM:lean4/FQCD/StrongCouplingAreaLaw.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "IMG-07 (imagined)",
+    "gap": "Omega has no Wilson measure, character expansion or area law."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The theorem carries its main estimate as premises and uses real exp/log from Mathlib; it is a QCD control with no exact finite statement of its own. Cite under IMG-07 as an open obligation.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not feasible core-only: real exponentials, Mathlib analysis; the content is the premises."
+  },
+  {
+   "id": "gauge_field-2/fibonacci-racah-weighted-unitarity",
+   "statement": "Over Q(phi) (pairs a + b phi with phi^2 = phi + 1): the level-3 SU(2)_k Racah-gauge F-matrix on the Fibonacci subcategory (labels 0, 2 with 2 x 2 = 0 + 2) is not Euclidean orthonormal ((F^T F)_00 != 1, (F^T F)_02 != 0, F_02 != F_20) but satisfies F^T G F = G for the diagonal tree-weight metric G, with det F = -1; phi (phi - 1) = 1.",
+   "kind": "exact_check",
+   "source_claims": "PROVED in TFQM Lean AnyonRibbonRacahGauge.lean (Mathlib Rat, norm_num) and 5933 exact checks in checks/independent/tfq-0044.py.",
+   "seen": "Read the record and the Lean statement of racah_level3_fibonacci_f_matrix_weighted_metric_unitarity: entries are explicit QPhi pairs, the identity is three QPhi equations. Not re-run.",
+   "sources": [
+    "TFQM:dag/derivations/18_finite_topological/tfq_0044_do_not_treat_su_2_k_as_a_color_fusion_category_su3_level_rs_is_absent.md:11",
+    "TFQM:dag/derivations/18_finite_topological/tfq_0044_do_not_treat_su_2_k_as_a_color_fusion_category_su3_level_rs_is_absent.md:32"
+   ],
+   "best_copy": "TFQM:code/rust/src/fusion_categories/su2_level.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No fusion category, F-symbol or Q(phi) scalar in Omega (DER-85 has only a + b sqrt 2)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "An exact finite statement about the Racah gauge that the plan's Fibonacci check needs anyway: the gauge is not unitary in the Euclidean form but is unitary for the tree-weight metric. Fits T17 beside the Fibonacci pentagon check.",
+   "slice": "T17",
+   "owner": "this plan",
+   "lean_notes": "Python first as the plan says; a Lean version is small (QPhi as Int pairs scaled by a common denominator, decide), no Mathlib needed."
+  },
+  {
+   "id": "gauge_field-2/su2k-su3-scope-fences",
+   "statement": "For k = 1..6: su2LevelRank k = k + 1, root order 8(k + 2), central charge 3k/(k + 2), k + 1 < (k + 1)(k + 2)/2; C_F = 4/3 and C_A = 3 are not SU(2)_k quantum dimensions; SU(2)_k labels are self-dual, SU(3)_k weights are not; budget and field-refusal predicates; a scope-ledger audit.",
+   "kind": "definition",
+   "source_claims": "PROVED in Lean as 'fences'.",
+   "seen": "Statements as listed in the record; these are evaluations of closed formulas at k = 1..6 and ledger records.",
+   "sources": [
+    "TFQM:dag/derivations/18_finite_topological/tfq_0044_do_not_treat_su_2_k_as_a_color_fusion_category_su3_level_rs_is_absent.md:29"
+   ],
+   "best_copy": "TFQM:lean4/AnyonRibbonRacahGauge.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Literal evaluations of formulas and scope-ledger fences; no mathematical content Omega lacks.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/modular-genus-degeneracy-scope",
+   "statement": "ModularData::verified is built from an AnyonModel and gives the ground-state degeneracy at genus g from S and T; the normalized relation (ST)^3 = S^2 needs a root that need not lie in the coefficient field, so only in-field relations are checked.",
+   "kind": "definition",
+   "source_claims": "COMPUTATIONAL_CONTROL; the record is a scope note (genus count is topological, not a QCD vacuum degeneracy).",
+   "seen": "Read in full. The record states no checked identity; the code is in modular.rs, not in this unit.",
+   "sources": [
+    "TFQM:dag/derivations/18_finite_topological/tfq_0047_keep_genus_degeneracy_on_the_topological_branch_and_away_from_a_qcd.md:11"
+   ],
+   "best_copy": "TFQM:code/rust/src/fusion_categories/modular.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no modular data."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Scope note only; the useful remark (the (ST)^3 normalization needs an out-of-field root) belongs in the T17 write-up as a caution.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/ribbon-catalog-dims-twists",
+   "statement": "Exact ribbon catalog: total squared dimensions Ising 4, semion 2, pointed Z2 x Z2 4; D(Z_n) has rank n^2 (4, 9, 16 for n = 2, 3, 4); topological spin parities on Z2 x Z2 are [0,0,0,1] for the toric code D(Z_2) and [0,1,1,1] for the three-fermion model; a coefficient field without the needed root of unity is refused (FieldTooSmall), e.g. Cyclotomic<8> for Ising, Fibonacci and SU(2)_3; in SU(3)_2, d_(1,0)^2 = d_(0,1) + d_(2,0) = 1 + phi.",
+   "kind": "exact_check",
+   "source_claims": "Lean RibbonCategoryCatalog.lean (Mathlib) and 1357 checks in checks/independent/tfq-0050.py; catalog.rs is the implementation.",
+   "seen": "Read the record and the Lean statement of the SU(3)_2 lemma: Lean has d^2 = <1,1> = 1 + phi, the record text says 1 + 2 phi (doc error, see overclaims). Other values are standard and consistent.",
+   "sources": [
+    "TFQM:dag/derivations/18_finite_topological/tfq_0050_either_add_an_exact_su_3_fusion_file_or_leave_that_obligation_open.md:11",
+    "TFQM:dag/derivations/18_finite_topological/tfq_0050_either_add_an_exact_su_3_fusion_file_or_leave_that_obligation_open.md:29"
+   ],
+   "best_copy": "PFP:code/rust/core_fusion_categories/src/catalog.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No fusion data in Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact small fusion data (dimensions, twists, field admission) that a T17 Python check can recompute from fusion rules; the toric vs three-fermion twist contrast is a clean pair of fixtures.",
+   "slice": "T17",
+   "owner": "this plan",
+   "lean_notes": "Python stdlib with Fraction and a Q(phi) pair type; Lean not needed."
+  },
+  {
+   "id": "gauge_field-2/su3-level-k-absent-open",
+   "statement": "No su3_level.rs exists beside su2_level.rs, so no SU(3)_k fusion category is constructed; the absence is an open obligation, not an impossibility theorem; SU(3)_k Weyl alcove counts for k = 1..6 differ from rank 9 of D(Z_3).",
+   "kind": "open_claim",
+   "source_claims": "OPEN_OBLIGATION.",
+   "seen": "Read in full; honest classification.",
+   "sources": [
+    "TFQM:dag/derivations/18_finite_topological/tfq_0050_either_add_an_exact_su_3_fusion_file_or_leave_that_obligation_open.md:11",
+    "TFQM:dag/derivations/18_finite_topological/tfq_0044_do_not_treat_su_2_k_as_a_color_fusion_category_su3_level_rs_is_absent.md:11"
+   ],
+   "best_copy": "TFQM:dag/derivations/18_finite_topological/tfq_0050_either_add_an_exact_su_3_fusion_file_or_leave_that_obligation_open.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Records an open item; T17 should state that SU(3)_k is not covered.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/distinguishability-report-fibers",
+   "statement": "For a finite X, q : X -> R and A, B subsets of X: some f : R -> {0,1} is 0 on q(A) and 1 on q(B) iff q(A) and q(B) are disjoint; then the indicator of B is constant on the fibres of q over A union B.",
+   "kind": "theorem",
+   "source_claims": "Lean FrontierDistinguishability.lean, both directions plus a bitmask check for |X| <= 4, |R| <= 3.",
+   "seen": "Read the written proof; it is a two-line set argument.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:40"
+   ],
+   "best_copy": "TFQM:lean4/FrontierDistinguishability.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/MinimalSeparation.lean; DER-04, DER-46",
+    "gap": "Omega separates by readouts throughout; this exact lemma is not named but is immediate."
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial set lemma; Omega's separation machinery already covers its use.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/pauli-six-state-cloning",
+   "statement": "Over Q(i) for the six Pauli eigenstates of a qubit: (a) the measure-and-prepare map in each Pauli basis clones that basis (trace preservation checked for Z only); (b) |0><0| + |1><1| = |+><+| + |-><-|, and the two clone sums differ by -1/2 at (00,11) and (11,00), so no additive map clones all of |0>, |1>, |+>, |->; (c) squared overlaps are 1, 0 or 1/2 by equal, antipodal or otherwise, and exactly 10 of the 64 subsets (empty, 6 singletons, 3 antipodal pairs) are pairwise equal-or-orthogonal, the maximal ones being the three bases; x <= x^2 on [0,1] forces x in {0,1}.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (FrontierNoCloning.lean, Lean 4.35 with Mathlib Rat and linarith). Complete positivity, trace preservation of X and Y maps, fidelity monotonicity and the semantic equivalence are listed as not proved.",
+   "seen": "Read the proof (b) and (c): correct. The record's own Python note says '13 subsets' while listing 1 + 6 + 3 = 10 (overclaims). Lean: 0 sorry, 16 decide.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:68",
+    "TFQM:dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md:13",
+    "TFQM:dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md:42"
+   ],
+   "best_copy": "TFQM:lean4/FrontierNoCloning.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no cloning result (QuantumImports admits the quantum boundary)."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A finite, exact no-cloning statement with a countermodel (additive maps cannot clone two complementary bases) that pairs with the T10 Gaussian-integer pair statement (qm_rust_dag-1/no-cloning-pair, fermion_lie-0/no-cloning-linearity-witness). Part (b) clears denominators to Int (multiply by 4).",
+   "slice": "T10",
+   "owner": "this plan",
+   "lean_notes": "Core-only: 4 x 4 Int matrices after scaling by 2 or 4, decide for (b) and the 64-subset census; drop Mathlib linarith (omega suffices for x <= x^2 on Int-scaled rationals)."
+  },
+  {
+   "id": "gauge_field-2/entangling-phase-det",
+   "statement": "For u in Q(i), psi_u = (1,1,1,u)/2 has coefficient matrix M_u with det M_u = (u - 1)/4; psi_u is a product iff u = 1; 4|det M_u|^2 = |u - 1|^2/4 (= 1/5 at u = (3+4i)/5); det(A M B^T) = det A det M det B for all 2 x 2 A, B over Q(i), so local operations keep det M = 0; diag(1,1,1,u) maps psi_1 to psi_u.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (FrontierEntanglingPhase.lean, Mathlib ring); statement (d), a linear separating functional on density matrices, is explicitly not proved.",
+   "seen": "Read the proof; arithmetic correct (|u-1|^2 = 4/5 at u = (3+4i)/5).",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:119",
+    "TFQM:dag/derivations/30_constructor_theory/tfq_2014_ct_entangling_phase_finite_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierEntanglingPhase.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:product_state_schmidt_det_zero, bell_state_nonfactorizable (DER-62)",
+    "gap": "Omega has det = 0 for products and the Bell state over Int; missing: the one-parameter family psi_u (product iff u = 1), det multiplicativity under local operations A tensor B, and the phase-gate step."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Extends DER-62 with the statement that local operations cannot create a nonzero Schmidt determinant while one nonlocal diagonal phase can; exact over Gaussian integers after scaling.",
+   "slice": "NEW:entangling-phase-det",
+   "owner": "this plan",
+   "lean_notes": "Core-only over GaussianInt (already in GaussianIntQuantumReadout); det multiplicativity of 2 x 2 matrices is a polynomial identity: use grind or explicit Int.mul lemmas, no ring tactic in core."
+  },
+  {
+   "id": "gauge_field-2/spacelike-poset-net",
+   "statement": "On a finite strict poset, spacelike (distinct and incomparable) is symmetric, irreflexive and not transitive (witness on the N poset 0<2, 1<2, 1<3). For site-factorized operators A : P -> M (M a monoid), localized in O when A_x = 1 off O: isotony O1 subset O2; if O1 and O2 are pairwise spacelike they are disjoint and localized operators commute sitewise.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (CausalOrder.lean, FrontierPosetNet.lean) for elementary tensors only; full matrix algebras not covered.",
+   "seen": "Read the proofs; both are support-disjointness arguments. The record and the proof note give different non-transitivity witnesses on the same N poset; both are valid.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:165",
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:188",
+    "TFQM:dag/derivations/31_causal_qft/tfq_2104_cqft_finite_poset_net_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierPosetNet.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "IMG-02 (imagined causal diamonds)",
+    "gap": "No causal-order or local-net module in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but shallow: commutation comes from disjoint supports, with no dynamics. Worth citing under IMG-02, not worth a slice of its own.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Would be decide-sized if wanted."
+  },
+  {
+   "id": "gauge_field-2/product-no-signalling",
+   "statement": "If P(a,b|x,y) = P_A(a|x) P_B(b|y) with sum_b P_B(b|y) = 1, the A-marginal does not depend on y; the one-outcome table a = y signals.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (NoSignallingCore.lean) with Nat weights.",
+   "seen": "Read the proof; one-line distributivity.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:217"
+   ],
+   "best_copy": "TFQM:lean4/NoSignallingCore.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/Composition.lean:noSignalling_right, noSignalling_left; CfNegativeMassFixtures.lean:entry_swap_breaks_no_signalling",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega already proves no-signalling of product composites and has a signalling countermodel.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/finite-cyclic-separating",
+   "statement": "For a dA x dB amplitude matrix Omega over a semiring: a left inverse L Omega = I makes Omega cyclic for the A operators and separating for the complement; if dB <= dA, cyclic implies a left inverse; a nonzero right-kernel vector makes Omega non-separating. Instances on |000>, GHZ and W.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (FrontierRsCyclicity.lean, Mathlib BigOperators); several converses and the 'not cyclic' conclusions are listed as not proved.",
+   "seen": "Read the proof; correct. The Reeh-Schlieder link is an analogy, as the source says.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:234",
+    "TFQM:dag/derivations/31_causal_qft/tfq_2107_cqft_rs_finite_cyclicity_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierRsCyclicity.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no cyclic or separating vector statement."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Elementary linear algebra with a QFT label; the equivalence is incomplete in Lean and has no consumer in Omega's spine.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/linear-extension-swap-connectivity",
+   "statement": "Let A_x (x in a finite strict poset P) lie in a monoid with A_x A_y = A_y A_x for spacelike x, y. (a) The ordered product along a listing is unchanged by an adjacent spacelike swap, hence by any chain of them. (b) Any two linear extensions of P are joined by a chain of adjacent spacelike swaps through linear extensions (move the first element of one to the front of the other; induct on |P|), so the product is the same for every linear extension. On the diamond C2 the two extensions differ by one swap; with X, Z at the spacelike points the two products differ by sign -1, so the hypothesis is needed; N has 5 linear extensions.",
+   "kind": "theorem",
+   "source_claims": "(a) PROVED_LEAN in general (FrontierLinearExtension.lean); (b) proved in prose only; connectivity in Lean only for C2.",
+   "seen": "Read the prose proof of (b): correct (the moved element is minimal, so each crossed element is incomparable to it and each intermediate listing stays a linear extension).",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:271",
+    "TFQM:dag/derivations/31_causal_qft/tfq_2110_cqft_ordered_product_linear_extension_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierLinearExtension.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/SinkTotalisedDynamics.lean:independent_swap_answer (state-relative swap of independent steps)",
+    "gap": "Omega has the swap step for independent steps; missing: the connectivity of all linear extensions of a finite poset under adjacent incomparable swaps, and the resulting independence of the ordered product."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Part (b) is a genuine finite theorem with a written proof and no Lean proof anywhere; it is the poset form of the trace-quotient statement T01 builds on, and the X, Z sign is its countermodel.",
+   "slice": "T01",
+   "owner": "this plan",
+   "lean_notes": "Core-only: lists, List.Perm-free induction on length; monoid as a structure; C2 and N fixtures by decide."
+  },
+  {
+   "id": "gauge_field-2/ordering-fraction-grid",
+   "statement": "Ordering fraction r = 2R/(N(N-1)); for the n x n product-order grid, if R(n) = (n(n+1)/2)^2 - n^2 then 4R(n) = n^2 (n-1)(n+3) and r = (n+3)/(2(n+1)) = 1/2 + 1/(n+1); a nearest-dimension selector against the table f(1..4) = 1, 1/2, 8/35, 1/10; Hasse covers lie in every generating subrelation.",
+   "kind": "exact_check",
+   "source_claims": "PROVED_LEAN for the algebra on a posited count; the grid count is a Lean definition, not derived; f(d) values are a table.",
+   "seen": "Recomputed r(n) for n = 2..6 in scratch: 5/6, 3/4, 7/10, 2/3, 9/14, matching.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:306",
+    "TFQM:dag/derivations/31_causal_qft/tfq_2113_cqft_myrheim_meyer_ordering_fraction_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierMyrheimMeyer.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Arithmetic on a posited count and a tabled heuristic; the covering lemma is one line. No structural content for Omega.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/five-qubit-perfect-tensor",
+   "statement": "For the [[5,1,3]] code (generators XZZXI and cyclic shifts, logicals XXXXX, ZZZZZ), Pauli operators modulo phase as F2 symplectic vectors: the Choi state's six generators (g tensor I, Xbar tensor X, Zbar tensor Z) commute and generate 64 elements with weight distribution 1, 45, 18 in weights 0, 4, 6; hence every 3|3 cut has trivial supported subgroup (entropy 3 bits by S(A) = |A| - log2 |G_A|) and the 48 nontrivial logical operators have minimum weight 3. Prose: the weight-3 bound follows from the weight-4 bound of the Choi group without enumerating the normalizer.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN by enumeration (FrontierFiveQubitPerfectTensor.lean); the stabilizer entropy dictionary is textbook and not formalised.",
+   "seen": "Read the proofs and the Lean theorem statements: the file has no imports, 0 sorry, 6 decide. Not re-run. PFP stabilizer_code_distance.rs computes [[5,1,3]] distance and weight enumerators as tests.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:359",
+    "TFQM:dag/derivations/32_ads_cft/tfq_2208_ads_five_qubit_perfect_tensor_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierFiveQubitPerfectTensor.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (F2 syndrome correspondence for the toric code)",
+    "gap": "Omega has F2 symplectic syndrome machinery for one code family; no [[5,1,3]] code, weight enumerator or perfect-tensor statement."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact F2 census with a short structural argument; the TFQM Lean file is already import-free and decide-based, so the port is cheap. The AdS reading is dropped.",
+   "slice": "NEW:five-qubit-code",
+   "owner": "this plan",
+   "lean_notes": "Core-only already (no imports); check that decide on 1024 Paulis stays inside 4.33 defaults; keep entropies as the integer |A| - rank, no logs."
+  },
+  {
+   "id": "gauge_field-2/five-qubit-logical-reconstruction",
+   "statement": "For [[5,1,3]]: all 105 non-identity Paulis of weight 1 or 2 anticommute with some generator (two-qubit erasure is correctable); no pair of qubits supports a nontrivial logical; every one of the 10 triples supports a representative of each of the three nontrivial logical classes. Prose (cleaning lemma): restriction of S to the complementary pair is onto its 16-element Pauli group because its symplectic complement is trivial.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN by enumeration (FrontierLogicalReconstruction.lean).",
+   "seen": "Read the proof; correct. Lean file has no imports, 3 decide.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:389",
+    "TFQM:dag/derivations/32_ads_cft/tfq_2210_ads_logical_reconstruction_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierLogicalReconstruction.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same slice as the perfect tensor; the cleaning-lemma argument is a clean F2 statement worth having next to the census.",
+   "slice": "NEW:five-qubit-code",
+   "owner": "this plan",
+   "lean_notes": "Import-free decide; reuse the Pauli-vector type of the perfect-tensor file."
+  },
+  {
+   "id": "gauge_field-2/happy-patch-mincut",
+   "statement": "On a six-tensor HaPPY patch with hand-entered 20 boundary generators (commuting, rank 20): S(A) <= mincut(A) on all 380 contiguous intervals, equality on 340, S = mincut - 1 on 40.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN for the hand-encoded generators; derivation of the generators from the contraction is not proved.",
+   "seen": "Read the record; the generators are input data, so the census is about a declared stabilizer, not the contracted network.",
+   "sources": [
+    "TFQM:dag/derivations/32_ads_cft/tfq_2209_ads_happy_entropy_mincut_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierHappyMincut.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "The 40 failures of equality are an interesting finite fact, but the object is hand-entered and the min-cut is a side assignment, not a derived cut. Cite only.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/area-spectrum-radical-basis",
+   "statement": "In the formal Q-module with basis (sqrt2, sqrt3, sqrt6, sqrt15, sqrt35)/2, the 210 multisets of at most four punctures with twice-spin k <= 6 give 209 distinct vectors (208 nonzero); the only collision is four spin-1/2 punctures against one spin-3 puncture; the single-puncture squared area k(k+2)/4 is strictly increasing with minimum 3/4.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN by enumeration plus a prose proof; real-area equality needs Besicovitch linear independence, not in Lean.",
+   "seen": "Recomputed the 210/209 count in scratch with the vector formula of the proof: confirmed.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:422",
+    "TFQM:dag/derivations/33_loop_quantum_gravity/tfq_2304_lqg_area_spectrum_exact_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierAreaSpectrum.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-85 (lean4/OmegaCodex/Bridge.lean, pair scalars a + b sqrt 2)",
+    "gap": "Omega has one quadratic surd; no multi-radical module."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A census on formal vectors whose physical reading needs an external theorem; low value for Omega.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/pushforward-functor",
+   "statement": "Pushforward of a finitely supported Nat-weighted measure (a list of value-weight pairs) satisfies id_* = id, (g o f)_* = g_* o f_*, preserves mass, and weight at b is the total weight of the preimage.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (LggrFiniteResults.lean).",
+   "seen": "Read the proof; it is List.map's functor laws.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:471"
+   ],
+   "best_copy": "TFQM:lean4/LggrFiniteResults.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/Probability.lean",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "List.map laws; nothing to integrate.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/parity-cycle-section-holonomy",
+   "statement": "On a cycle with F2 edge parities b_i and holonomy h = sum b_i: a section g with g_i + g_(i+1) = b_i exists iff h = 0; if h = 1 no positive-mass measure has parity-supported edge marginals; on the all-odd triangle each assignment satisfies at most two of three constraints, so satisfied weight <= 2m < 3m.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (LggrFiniteResults.lean).",
+   "seen": "Read the proof; correct.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md:492"
+   ],
+   "best_copy": "TFQM:lean4/LggrFiniteResults.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean:gauge_iff_even_closed (general graphs); DER-116, DER-164 for the measure clause",
+    "gap": "The triangle 2m bound is a one-line instance of the frustration count already in DER-192."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the general-graph form (an F2 gauge exists iff every closed walk is even); the cycle is a special case.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/ppn-deflection-perihelion",
+   "statement": "PPN factors (1 + gamma)/2 and (2 + 2 gamma - beta)/3 at (1,1) and gamma = 0; GR deflection twice Newtonian; Mercury advance 3888000 GM/(a(1-e^2)c^2) arcsec per orbit; Minkowski trace of e k k is e eta(k,k); solar-limb values inside pi-interval enclosures.",
+   "kind": "exact_check",
+   "source_claims": "DONE; Lean FiniteQFTAndGravity.lean for the scalar identities; the arcsecond values in Rust and Python only.",
+   "seen": "Read in full. These are standard formulas evaluated at declared inputs. The file says (line 41) that the Regge discretization named in the goal title is not implemented. Checked against Omega's ReggeBianchi.lean (TFQ-0682) and DiscreteGaussBonnet.lean (DER-53): this file contains no Regge or Bianchi content at all, so there is nothing to compare.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:17",
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:41",
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:50"
+   ],
+   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "TFQ-0682, DER-53 (no overlap; this file has no Regge content)",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Formula evaluation at declared physical constants, no derivation; GR endpoint checks are off topic for Omega.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/ghz-mermin-bound",
+   "statement": "Over Q(i): A1 = XYY, A2 = YXY, A3 = YYX, B = XXX commute, are Hermitian involutions, A1 A2 A3 = -B; GHZ (1,0,...,0,1) has eigenvalues -1, -1, -1, +1 and Mermin operator B - A1 - A2 - A3 eigenvalue 4; every +-1 assignment gives |x1x2x3 - x1y2y3 - y1x2y3 - y1y2x3| <= 2 (64 cases).",
+   "kind": "exact_check",
+   "source_claims": "Lean for the site identities and the 64-case bound; 8 x 8 eigenvector checks in Rust and Python only.",
+   "seen": "Read; standard and correct.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:56"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/regge_gravity_ghz_chern_control.py",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean:ghz_no_sign_assignment (DER-116); CfNegativeMassFixtures (DER-164)",
+    "gap": "Omega states the parity obstruction rather than the <= 2 bound; the bound is a 64-case decide that adds nothing."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "GHZ/Mermin is on main via DER-116 and DER-164 (same verdict as qm_python-1/ghz-mermin-qi).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/page-wootters-history-and-clock-dressing",
+   "statement": "Over Q(i): (i) with U = W diag(1,i) W^dagger, W = (1/5)[[3,4i],[4i,3]], U U^dagger = I and U^4 = I; with the lowering shift S, the history sum_t |t> tensor U^t psi0 is annihilated by I tensor U - S tensor I and the raising shift fails; (ii) with W = S_C tensor U_S, Pi = (1/4) sum W^k is a rank-2 Hermitian idempotent with (I - W) Pi = 0, and D = sum_t |t><t| tensor U_S^t satisfies D^dagger W D = S_C tensor I; (iii) in general, U_S unitary with U_S^N = I gives D^dagger W D = S_C tensor I_d and D^dagger maps every history state in ker(I - W) to (sum_t |t>) tensor psi0.",
+   "kind": "theorem",
+   "source_claims": "Rust and Python only (the record TFQ-1116 is PROVED_PROSE; the general block identity is written in the dossier).",
+   "seen": "Read the three sources; (iii) is a block computation with wrap-around from U^N = I, correct. TFQ-1116 notes a docs file writes (I_C - S_C) tensor I_S, inconsistent with code.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:60",
+    "TFQM:dag/derivations/24_dressing_field/sources/page_wootters_tsirelson_wigner_finite_map.md:8",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1116_dfm_clock_dressing_intertwiner.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no clock-system constraint."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same verdict as qm_python-1/page-wootters-qi-constraint: exact but a relational-time control with no Omega consumer; the general intertwiner (iii) is the citable part.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/pythagorean-phase-damping",
+   "statement": "For p^2 + r^2 = q^2, K0 = diag(1, p/q), K1 = diag(0, r/q) satisfy K0^dagger K0 + K1^dagger K1 = I; the channel keeps populations and multiplies coherence by p/q; three steps of the (3,4,5) channel on rho_+ give off-diagonal 27/250.",
+   "kind": "exact_check",
+   "source_claims": "Lean in FiniteQFTAndGravity.lean, one theorem per step.",
+   "seen": "Read; correct (rho_+ off-diagonal 1/2 times (3/5)^3 = 27/250).",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:64"
+   ],
+   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:kraus_h_orthogonal",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "A single diagonal Kraus pair; T16 has the general exact channel kernel and better sources. Usable as a T16 fixture if wanted.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/qwz-haldane-chern-parity",
+   "statement": "2 C1(m) = sgn(m+2) - 2 sgn(m) + sgn(m-2) gives C1 = +1, -1, 0, 0 at m = -1, 1, +-3, odd at m = +-2; Haldane regime decided by comparing M^2 with 27 t2^2 s^2.",
+   "kind": "exact_check",
+   "source_claims": "Lean chern_table, chern_gap_closings_odd, chern_parity.",
+   "seen": "Read; the sign formula is entered, not derived from a Berry curvature or a lattice computation.",
+   "sources": [
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:33",
+    "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:68"
+   ],
+   "best_copy": "TFQM:lean4/FiniteQFTAndGravity.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Evaluation of a declared sign formula; no finite Chern computation.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/ew-doublet-dressing",
+   "statement": "For Phi = (a+ib, c+id) over Q with a^2+b^2+c^2+d^2 = r^2, r != 0, u(Phi) = (1/r)[[conj phi0, phi+],[-conj phi+, phi0]] is in SU(2) and u(Phi)^dagger Phi = (0, r); u(g Phi) = g u(Phi).",
+   "kind": "theorem",
+   "source_claims": "Lean checks the four real components and the real-doublet case; complex unitarity, det = 1 and covariance are prose only (dressing_field_proofs 3.1). The electroweak map claims all of it as checked.",
+   "seen": "Verified the algebra by hand: the second column of u is Phi/r, the first is epsilon conj(Phi)/r, so covariance and u^dagger Phi = (0, r) hold.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:20",
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:209",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1119_dfm_ew_doublet_reduction.md:13"
+   ],
+   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "IMG-07 (imagined)",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Electroweak control; exact but it is the standard SU(2) completion of a unit vector with a physics label. Cite under IMG-07.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/weinberg-projectors-rho",
+   "statement": "For rational g, g', v with Delta = g^2 + g'^2 != 0: P_gamma = n n^T/Delta, P_Z = m m^T/Delta with n = (g', g), m = (g, -g') are complementary orthogonal idempotents, M^2 P_gamma = 0 for M^2 = (v^2/4) m m^T, sin^2 + cos^2 = 1, and M_W^2/(M_Z^2 cos^2) = 1 when g, v != 0.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (weinberg_projectors_complete_orthogonal_idempotent, ew_custodial_rho_eq_one by grind over Rat).",
+   "seen": "Read the proof; correct. M_W, M_Z and rho are defined by these formulas, as the source says.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:27",
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:233",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1120_dfm_weinberg_projectors_rho.md:13"
+   ],
+   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "IMG-07",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "The content is that x x^T/(x.x) and its orthogonal complement are projectors; rho = 1 is a definition. Cite only.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/sm-anomaly-traces-nc",
+   "statement": "With Y_Q = 1/6, Y_u = 2/3, Y_d = -1/3, Y_L = -1/2, Y_e = -1 and N_c colours: 2Y_Q - Y_u - Y_d = 0; N_c(2Y_Q - Y_u - Y_d) + 2Y_L - Y_e = 0; N_c Y_Q + Y_L = (N_c - 3)/6; N_c(2Y_Q^3 - Y_u^3 - Y_d^3) + 2Y_L^3 - Y_e^3 = (3 - N_c)/4. The last two vanish iff N_c = 3. Under Y_Q = 1/(2N_c), Y_u,d = Y_Q +- delta the cubic condition reduces to delta^2 = 1/4.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN for every rational N_c (sm_anomaly_polynomials_general_nc, grind). The dossier prints the cubic as (3/4)(3 - N_c), which the proof note and TFQ-1121 correct.",
+   "seen": "Recomputed in scratch with Fraction: N_c = 1, 2, 3 give SU(2)^2U(1) = -1/3, -1/6, 0 and cubic 1/2, 1/4, 0, matching (3 - N_c)/4 and the electroweak map's N_c = 1 values.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:39",
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:259",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1121_dfm_sm_anomaly_nc_three.md:13"
+   ],
+   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "IMG-07 (text names 'anomaly cancellation checks', imagined)",
+    "gap": "No anomaly trace in Omega."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The one exact finite statement in the field-theory controls that an Omega node already asks for (IMG-07 text). It must be stated as polynomial identities in declared charges, not as a triangle-diagram computation.",
+   "slice": "NEW:sm-anomaly-traces",
+   "owner": "this plan",
+   "lean_notes": "Core-only: scale by 108 to Int, or use core Rat with grind as the TFQM file does (import-free); N_c as an Int parameter, iff by omega."
+  },
+  {
+   "id": "gauge_field-2/gell-mann-nishijima-charges",
+   "statement": "Q = T3 + Y gives (Q_u, Q_d, Q_nu, Q_e) = (2/3, -1/3, 0, -1), Q(p) = 1, Q(n) = 0, Q(p) + Q(e) = 0.",
+   "kind": "exact_check",
+   "source_claims": "Checked in Rust, Python and Lean (FiniteQM.lean Part III).",
+   "seen": "Read; rational additions.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:36"
+   ],
+   "best_copy": "TFQM:lean4/FiniteQM.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Rational additions with physics labels.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/artificial-vs-substantial-criterion",
+   "statement": "On the punctured diamond (4 vertices, 5 edges, one face) with B_2(Q) labels: a pure-gauge connection h(t)h(s)^-1 is neutralized on all edges by a vertex dressing; a connection with trivial face holonomy but cycle holonomy [[2,3],[0,1/2]] != I has no neutralizing vertex dressing, a tree dressing concentrates the holonomy on one chord, and tree change T1 -> T2 conjugates the chord value while keeping trace 5/2 and det 1; on poset P5 a flat-cover extension succeeds or fails with a path-dependence certificate.",
+   "kind": "countermodel",
+   "source_claims": "Computed in Rust and Python (QM-213 note). The title promises a 'cohomological criterion'.",
+   "seen": "Read in full. No cohomology group is computed; the criterion is 'all closed walks trivial', i.e. the graph dressing theorem. Trace 5/2 and det 1 of [[2,3],[0,1/2]] check.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/hierarchical_nonabelian_dfm_finite_map.md:15"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-121 (locally green, globally red witness), DER-133, DER-64",
+    "gap": "Omega has abelian and natural-section forms; no non-abelian Borel instance."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian holonomy and tree gauge: out of scope for this plan.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/borel-two-stage-dressing",
+   "statement": "B_2(Q) (invertible upper-triangular 2 x 2): pi = diagonal part is a homomorphism with kernel N (unit upper-triangular), x = pi(x) n(x) uniquely; on a rooted tree with T(v) = U(v) T(parent v) = D(v) n(v), u_N(v) = D n^-1 D^-1 = [[1, -b/d2],[0,1]] in N makes tree edges diagonal and keeps pi of every label; u_T = D^-1 gives u_T u_N = T^-1 and reproduces the one-shot tree dressing; countermodels: [[0,1],[0,1]] has no factorization and 'set d2 = 1' is not a homomorphism ([[2,1],[0,3]]^2 corner 5 vs 3). Diamond instance: pure gauge goes to I, chord defect survives.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (DressingFieldHierarchicalBorel.lean and B2SemidirectDressing.lean, both with Mathlib); TFQ-1106 diamond instance in Python only.",
+   "seen": "Read the proof; correct. TFQ-1106's cited Lean theorem is the triangle Mat2 identity and says nothing about B_2.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/hierarchical_nonabelian_dfm_finite_map.md:29",
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:93",
+    "TFQM:dag/derivations/24_dressing_field/tfq_0400_dfm_hierarchical_borel.md:11",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1106_dfm_borel_two_stage_diamond.md:14"
+   ],
+   "best_copy": "TFQM:lean4/DressingFieldHierarchicalBorel.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Dressing fields and non-abelian tree gauge belong to waves C/D (same verdict as tfqm_other-0/borel-two-stage-dressing).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "Feasible core-only over Rat if waves C/D want it; two Mathlib copies exist, keep one."
+  },
+  {
+   "id": "gauge_field-2/cochain-bianchi-noncommutative",
+   "statement": "For a 1-cochain A on triples of a ring R, with (bA)(u,v,w) = -A(u,w), (A cup A)(u,v,w) = A(u,v)A(v,w), K = bA + A cup A: b(bA) = 0 and bK + A cup K - K cup A = 0 on quadruples; the computation never swaps factors, so it holds for non-commutative coefficients (Lean states it for commutative R). Endpoint dressing A^g(x,y) = g(x)A(x,y)gbar(y) with g gbar = 1 gives K(A^g) = g(u) K(A) gbar(w); source-only dressing breaks this (A01 = A12 = 1, A02 = 0, g(1) = 2: 2 vs 1).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (b_squared_zero, discrete_bianchi_identity, curvature_gauge_covariance, source_only_dressing_breaks_curvature) over commutative rings.",
+   "seen": "Read the proof: every term of bK + A cup K - K cup A cancels without commuting factors; correct.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:170",
+    "TFQM:dag/derivations/24_dressing_field/hierarchical_nonabelian_dfm_finite_map.md:39",
+    "TFQM:dag/derivations/24_dressing_field/tfq_0400_dfm_hierarchical_borel.md:11"
+   ],
+   "best_copy": "TFQM:lean4/DressingFieldHierarchicalBorel.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean:regge_bianchi_identity_unconditional (TFQ-0682); CurvatureCochain.lean:quad_delta2_curvature_eq_zero (DER-120); DiscreteGaussBonnet.lean:tetrahedral_bianchi_identity (DER-53)",
+    "gap": "Omega's Bianchi identities are additive: delta2 K = 0 for Int-valued restriction maps with K = r r - r. The multiplicative cochain form K = bA + A cup A with its non-commutative Bianchi bK + A cup K - K cup A = 0 is not on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Checked against ReggeBianchi.lean as asked: TFQ-0682 is the operator coboundary of an additive restriction system and does not cover the cup-product Bianchi. This identity belongs with linalg_homology-1/curved-cochain-dga; state it for a non-commutative coefficient structure, which the proof allows. The gauge-covariance clause goes to waves C/D.",
+   "slice": "NEW:curved-cochain-dga",
+   "owner": "this plan",
+   "lean_notes": "Core-only: a structure with mul, add, neg and the ring laws needed (no commutativity); the Bianchi proof is rewriting with associativity and distributivity; countermodel by decide over Int."
+  },
+  {
+   "id": "gauge_field-2/graph-dressing-neutralization",
+   "statement": "For a connection U : E -> H on a finite graph (H any group, dressed U^u_e = u(t) U_e u(s)^-1): a neutralizing dressing exists iff every closed walk has transport 1 iff every non-forest edge residual T_t^-1 U_e T_s is 1; the rooted dressing T^-1 then neutralizes everything; two neutralizers differ by a constant on each component.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (FiniteGraphDressing.lean: neutralizable_iff_closed_walks_forest, tree_dressing_iff, neutralizers_constant; Mathlib group tactic).",
+   "seen": "Read the proofs (record and proofs 1.1); telescoping argument, correct.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:37",
+    "TFQM:dag/derivations/24_dressing_field/tfq_0398_dfm_general_graph_dressing.md:11"
+   ],
+   "best_copy": "TFQM:lean4/FiniteGraphDressing.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean:section_iff_generators, section_iff_loops_fixed (DER-132); MarkedGaugeTransport (DER-64, abelian)",
+    "gap": "Omega has the forest-generator and loop criteria for natural sections over a bundle of pairs and the abelian tree gauge; the group-valued vertex-gauge form is missing."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian tree gauge and holonomy: owner waves C/D.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "Python and Rust twins at checks/finite_graph_dressing/ (S3 carrier)."
+  },
+  {
+   "id": "gauge_field-2/tree-change-covariance",
+   "statement": "For dressings u = T^-1, u' = T'^-1 from two rooted forests and C(v) = T'_v^-1 T_v, residuals satisfy R'_e = C(t) R_e C(s)^-1; based-loop transport is conjugated by C(v), so conjugacy classes and traces are invariant; a gauge g changes residuals by conjugation with g(root).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (change_dressing).",
+   "seen": "Read; two-line cancellation.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_0399_dfm_tree_change.md:11",
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:49"
+   ],
+   "best_copy": "TFQM:lean4/FiniteGraphDressing.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-64 (abelian fundamental-cycle invariance)",
+    "gap": "Non-abelian form missing."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gauge invariance of holonomy, non-abelian: waves C/D.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/tree-chord-triangle",
+   "statement": "On the triangle with tree edges 01, 12 and chord 02, for rational 2 x 2 matrices with right inverses and an anchored gauge (1, G1, G2), the rooted tree dressing sends tree links to I and the chord to U02 U12^-1 U01^-1.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (spanning_tree_nonabelian_mat2_factorization); the general coordinate bijection H^(|E|-|V|+1) is stated in the dossier without proof.",
+   "seen": "Read; one fixed graph, calc proof as described.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1100_dfm_tree_chord_coordinates.md:13",
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:72"
+   ],
+   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-64",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tree gauge, non-abelian: waves C/D.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/abelian-retraction-diamond",
+   "statement": "On the diamond graph (4 vertices, 5 edges, b1 = 2) with connection (3,-5,2,11,-4)/7 and one rational gauge, for each of the 8 spanning trees the tree projector Pi_T vanishes on tree edges and Pi_T(A + d0 lambda) = Pi_T(A).",
+   "kind": "exact_check",
+   "source_claims": "COMPUTATIONAL_CONTROL (Python Fraction).",
+   "seen": "Read; fixed-instance check of the abelian tree gauge.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1102_dfm_abelian_retraction_diamond.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64); RootGaugeNormalization.lean (DER-47)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves the general abelian statement (tree-edge potentials annihilated, cycle holonomy preserved).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/symanzik-u-matrix-tree-diamond",
+   "statement": "On the diamond with alpha = (2,3,5,7,11): each of the 8 tree-change chord-coordinate matrices has det +-1, det(C_T diag(alpha) C_T^T) = U_G(alpha) = 247 for every tree, U_G(1,...,1) = 8.",
+   "kind": "exact_check",
+   "source_claims": "COMPUTATIONAL_CONTROL; the general matrix-tree theorem is cited.",
+   "seen": "Read; one instance.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1103_dfm_tree_change_glz_symanzik_u.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no matrix-tree theorem."
+   },
+   "verdict": "REFERENCE",
+   "reason": "One instance of a classical theorem. If Omega ever wants Kirchhoff, it should prove it, not import this fixture.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/two-forest-f0-diamond",
+   "statement": "On the diamond with alpha = (2,3,5,7,11) and fixed momenta in Q^2: 10 two-forests, F_0 = 31153, and for each of the 8 trees the tree-routed completed square equals F_0 with det L_T = 247.",
+   "kind": "exact_check",
+   "source_claims": "COMPUTATIONAL_CONTROL; the general parametric identity is cited.",
+   "seen": "Read; one instance, d = 2.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1108_dfm_two_forest_f0_diamond.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Feynman-parametric fixture; no Omega consumer.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/bphz-toy-kernel",
+   "statement": "For K(z; lambda) = (1 + z lambda)/(lambda(1 + lambda)) at z = 3/5, the four-term subtraction equals (z/(1+l1))(z/(1+l2)) at 9 rational points; value z^2 at (0,0).",
+   "kind": "exact_check",
+   "source_claims": "COMPUTATIONAL_CONTROL.",
+   "seen": "Read; the value at zero is computed as z*z, not as a limit (the record says so).",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1109_dfm_bphz_sector_kernel.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Distributivity on one toy kernel at sample points; the 'regular value' is a literal.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/dressed-correlator-u1",
+   "statement": "On the diamond with five unit Gaussian-rational phases and one unit gauge, the bare product conj(psi3) psi1 changes under the gauge while the tree-dressed product is unchanged for each of the 8 trees.",
+   "kind": "exact_check",
+   "source_claims": "COMPUTATIONAL_CONTROL; scalar fields, no gamma^0.",
+   "seen": "Read; fixed instance.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1112_dfm_dressed_correlator_diamond.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-64",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gauge invariance of a dressed bilinear: a special case of the dressing theorem, owner waves C/D.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/clifford-ward-takahashi",
+   "statement": "In M_4(Q(i)), S_F^-1(p+q) - S_F^-1(p) = qslash, hence S_F(p+q) qslash S_F(p) = S_F(p) - S_F(p+q) whenever both propagators are non-singular.",
+   "kind": "theorem",
+   "source_claims": "PROVED_PROSE; exact check at one (p, q, m).",
+   "seen": "Read; follows from linearity of pslash.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1113_dfm_clifford_ward_takahashi.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "QED control; the identity is linearity of the slash map.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/ckm-quartet-rephasing",
+   "statement": "Mixing matrix as a connection on K_(n,n): (n-1)^2 independent cycles; for unit Gaussian rationals the quartet v_ij v_kl conj(v_il) conj(v_kj) is invariant under rephasing; for n = 2 with orthogonal rows it equals -|v12|^2 |v22|^2 (real); the Pythagorean 3 x 3 witness (c = 3/5, s = 4/5, e^(i delta) = i) has plaquette Im = +-5184/78125.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN for single-vertex rephasing, the two-generation identity and one 3 x 3 instance; the dossier claims PROVED_LEAN for the three-generation witness although full unitarity is not checked.",
+   "seen": "Read the proofs; 5184/78125 = (3/5)^4 (4/5)^3 is the Jarlskog product at this point.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:287",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1125_dfm_jarlskog_quartet_invariance.md:13",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1126_dfm_cabibbo_cp_phase_zero.md:13",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1127_dfm_jarlskog_pythagorean_witness.md:13"
+   ],
+   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-64 (abelian cycle holonomy invariance under vertex gauge)",
+    "gap": "The quartet is an abelian 4-cycle holonomy; Omega has the general abelian invariance."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Flavour-physics control; its mathematical core (rephasing invariance of a cycle product) is already general on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/gribov-klein-four-copies",
+   "statement": "On the diamond, the 64 anchored maps V -> K4 (diagonal +-1 matrices in SU(3)) applied to the trivial connection give 64 configurations with Hermitian links and zero discrete Landau divergence; Hessian Tr(U (H^(23))^2) is -2 vs +2 at the identity; tree dressing sends all 64 to the trivial configuration.",
+   "kind": "countermodel",
+   "source_claims": "COMPUTATIONAL_CONTROL (Python); the cited Lean theorem is diagonal-entry arithmetic.",
+   "seen": "Read; the collapse holds because every copy is pure gauge (the record says so).",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1130_dfm_su3_gribov_copies_diamond.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gauge-fixing vs dressing, non-abelian: waves C/D.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/su3-tree-dressing-diamond",
+   "statement": "On the diamond with five non-commuting Pythagorean SU(3, Q(i)) links and one anchored gauge, for each of the 8 trees the dressing sets tree links to I3 and the dressed configuration is gauge-unchanged.",
+   "kind": "exact_check",
+   "source_claims": "COMPUTATIONAL_CONTROL (Python); the cited Lean theorem is in the commutative group of nonzero rationals on a triangle.",
+   "seen": "Read; fixed instance of the general dressing theorem.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1131_dfm_su3_tree_dressing_diamond.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian tree dressing instance: waves C/D.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/boost-plane-rational",
+   "statement": "For beta in Q with beta^2 != 1, Lambda(beta) = (1/(1-beta^2))[[1+beta^2, 2beta],[2beta, 1+beta^2]] has det 1, Lambda(beta) Lambda(-beta) = I, Lambda^T eta Lambda = eta for eta = diag(1,-1), and e^T eta e is unchanged under e -> Lambda(-beta) e.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (lorentz_boost_preserves_minkowski_and_det_one, cartan_regge_tetrad_dressed_metric_invariance).",
+   "seen": "Read the proof; p^2 - q^2 = 1. Despite the name 'cartan_regge', there is no Regge content.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:321",
+    "TFQM:dag/derivations/24_dressing_field/tfq_1134_dfm_boost_plane_lean.md:13"
+   ],
+   "best_copy": "TFQM:lean4/RaveraDfmFiniteToContinuum.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no Lorentz group statement."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Rational boost block; if fermion_lie-0's NEW:thomas-wigner-rational slice is built it can absorb this 2 x 2 lemma, otherwise cite.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/dressed-affine-transport",
+   "statement": "For invertible rational tetrads and Omega in SO+(1,3; Q), Gamma = e_sigma^-1 Omega e_sigma' is unchanged under independent frame changes and satisfies Gamma^T g_sigma Gamma = g_sigma'.",
+   "kind": "theorem",
+   "source_claims": "PROVED_PROSE; one 4 x 4 instance in Python.",
+   "seen": "Read; two-line cancellation.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/tfq_1135_dfm_dressed_affine_transport.md:13"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/ravera_dfm.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "GR-flavoured frame identity, no Omega consumer.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/zeta8-tsirelson-sos",
+   "statement": "In Q(zeta8) = Q[z]/(z^4+1) with s2 = z - z^3 (s2^2 = 2), for A0 = Z tensor I, A1 = X tensor I, B0,1 = I tensor (Z +- X)/s2: B_CHSH^2 = 4I - [A0,A1][B0,B1] and 2 s2 I - B_CHSH = s2^-1 (W1^dagger W1 + W2^dagger W2) with W1 = s2^-1(A0 + A1) - B0, W2 = s2^-1(A0 - A1) - B1; Phi+ attains 2 s2.",
+   "kind": "theorem",
+   "source_claims": "Python and Rust (QM-218).",
+   "seen": "Read; standard SOS, correct.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/sources/page_wootters_tsirelson_wigner_finite_map.md:15"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/page_wootters_tsirelson_wigner_control.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity (ZZ + XX case only)",
+    "gap": "Omega lacks the full CHSH SOS with 1/sqrt 2."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same result as qm_python-1/zeta8-chsh-sos-certificate (T07); count it once in T07.",
+   "slice": "T07",
+   "owner": "this plan",
+   "lean_notes": "Core-only: Q(zeta8) as 4-tuples of Int over a common denominator, 4 x 4 matrices, decide or explicit entry equations."
+  },
+  {
+   "id": "gauge_field-2/z3-discrete-wigner",
+   "statement": "On (Z_3)^2 over Q(zeta3), A(q,p)_(x,y) = [x + y = 2q mod 3] omega^(p(x-y)) are Hermitian involutions with trace 1, tr(A A') = 3 delta, (1/3) sum A = I, line marginals are rank-1 projectors; |0> has W in {0, 1/3}; |0> - |1> has W(2,0) = -1/3 and negativity 2/3.",
+   "kind": "exact_check",
+   "source_claims": "Python and Rust (QM-218).",
+   "seen": "Recomputed W(2,0) = -1/3 by hand and the negativity 2/3 numerically in scratch (floating sanity check only).",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/sources/page_wootters_tsirelson_wigner_finite_map.md:18"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/page_wootters_tsirelson_wigner_control.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "IMG-05",
+    "gap": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Same as qm_python-1/z3-discrete-wigner-negativity (T11); count once.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/sqrt2-interval",
+   "statement": "sqrt 2 lies in [1414213562373095048801688, ...689]/10^24 by lo^2 <= 2 <= hi^2; enclosures of 2 sqrt 2, 2 sqrt 2 - 2 and sqrt 2/2.",
+   "kind": "exact_check",
+   "source_claims": "Python and Rust.",
+   "seen": "Read; endpoint squaring.",
+   "sources": [
+    "TFQM:dag/derivations/24_dressing_field/sources/page_wootters_tsirelson_wigner_finite_map.md:23"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/page_wootters_tsirelson_wigner_control.py",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-179 (FiniteToContinuum/EnclosureAlgebra.lean, certified sqrt enclosures)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Certified rational enclosures of sqrt are on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/classical-6j-racah-be",
+   "statement": "Classical Wigner 6j with twice-spins <= 6 as S sqrt(P) (Racah single sum S over exact integer factorials, P a product of four triangle factors): S invariant under the four generators of the 24 tetrahedral symmetries on all 3418 admissible tuples; orthogonality sum_x (x+1)(y+1){a b x; c d y}{a b x; c d y'} = delta on 1928 tuples with x <= 6; Biedenharn-Elliott identity on all 814 admissible 9-tuples with twice-spins <= 3 plus four instances up to 6.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN by decide (FrontierClassical6j.lean, no imports, maxHeartbeats 3.2e6); BE for 4..6 exhaustively, invariance of P and the whole group are listed as not proved.",
+   "seen": "Read the record and the Lean header lines; not re-run.",
+   "sources": [
+    "TFQM:dag/derivations/33_loop_quantum_gravity/tfq_2308_lqg_6j_exact_and_pentagon_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierClassical6j.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No recoupling theory in Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "The classical (q = 1) pentagon for SU(2) recoupling; it belongs in T17 beside the fusion pentagons as the exact-rational case. A Python check over the same ranges is cheap.",
+   "slice": "T17",
+   "owner": "this plan",
+   "lean_notes": "Lean decide is import-free but needs very high heartbeats; keep it in Python unless T17 wants a Lean instance."
+  },
+  {
+   "id": "gauge_field-2/ponzano-regge-allowed-region",
+   "statement": "For twice-spins <= 8 with lengths (2j+1)/2, the 13691 admissible 6-tuples split by the sign of 288 V^2 (3 x 3 Gram form) into 10884 positive, 2807 negative, 0 zero; three witnesses with exact 288 V^2 and 6j^2.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN for the counts; Gram-vs-Cayley-Menger identity and the mod-8 non-vanishing claim are not Lean theorems.",
+   "seen": "Read the record.",
+   "sources": [
+    "TFQM:dag/derivations/33_loop_quantum_gravity/tfq_2309_lqg_pr_allowed_region_target.md:13"
+   ],
+   "best_copy": "TFQM:lean4/FrontierPrAllowedRegion.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Classification feeding an imported asymptotic formula; no Omega consumer.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "gauge_field-2/tv-level2-ising-pentagon",
+   "statement": "At q = exp(i pi/4), labels 0, 1/2, 1, the transcribed normalized F-table isingF over Q(sqrt2) (values 0, +-1, +-sqrt2/2): quantum dimensions (1, sqrt2, 1) with d1^2 - d0 = d2; 36 nonzero entries of 729; orthogonality for all admissible labels; pentagon identity on all 3^9 = 19683 label assignments.",
+   "kind": "census",
+   "source_claims": "PROVED_LEAN for the transcribed table (FrontierTvLevel2Pentagon.lean); the table is not derived from the q-Racah sum nor linked to spin_foam.rs.",
+   "seen": "Read the record and the Lean statements (decide). The table is the Ising F-symbols in SU(2)_2 labelling.",
+   "sources": [
+    "TFQM:dag/derivations/33_loop_quantum_gravity/tfq_2311_lqg_tv_level2_pentagon_target.md:13"
+   ],
+   "best_copy": "PFP:code/rust/core_general_relativity/src/spin_foam.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No F-symbols in Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "This is the Ising pentagon the plan puts in T17 (Python). The source of truth should be the Rust ising_f (PFP and TFQM copies), not the transcribed Lean table.",
+   "slice": "T17",
+   "owner": "this plan",
+   "lean_notes": "A Lean decide over 19683 cases with Q(sqrt2) pairs is feasible but heavy; optional."
+  }
+ ],
+ "files": [
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/17_finite_qcd/tfq_1052_fqcd_strong_coupling_area_law.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/fqcd-area-law-conditional"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/18_finite_topological/tfq_0044_do_not_treat_su_2_k_as_a_color_fusion_category_su3_level_rs_is_absent.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-2/fibonacci-racah-weighted-unitarity",
+    "gauge_field-2/su2k-su3-scope-fences",
+    "gauge_field-2/su3-level-k-absent-open"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/anyon_model.rs",
+   "reading_note": "read in full; Lean statement of the weighted-unitarity theorem opened"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/18_finite_topological/tfq_0047_keep_genus_degeneracy_on_the_topological_branch_and_away_from_a_qcd.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/modular-genus-degeneracy-scope"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/18_finite_topological/tfq_0050_either_add_an_exact_su_3_fusion_file_or_leave_that_obligation_open.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-2/ribbon-catalog-dims-twists",
+    "gauge_field-2/su3-level-k-absent-open"
+   ],
+   "twin": "PFP:code/rust/core_fusion_categories/src/catalog.rs",
+   "reading_note": "read in full; RibbonCategoryCatalog.lean SU(3)_2 lemma opened to check the 1 + phi value"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/distinguishability-report-fibers",
+    "gauge_field-2/pauli-six-state-cloning",
+    "gauge_field-2/entangling-phase-det",
+    "gauge_field-2/spacelike-poset-net",
+    "gauge_field-2/product-no-signalling",
+    "gauge_field-2/finite-cyclic-separating",
+    "gauge_field-2/linear-extension-swap-connectivity",
+    "gauge_field-2/ordering-fraction-grid",
+    "gauge_field-2/five-qubit-perfect-tensor",
+    "gauge_field-2/five-qubit-logical-reconstruction",
+    "gauge_field-2/area-spectrum-radical-basis",
+    "gauge_field-2/pushforward-functor",
+    "gauge_field-2/parity-cycle-section-holonomy"
+   ],
+   "twin": null,
+   "reading_note": "read in full (529 lines)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "gauge_field-2/ppn-deflection-perihelion",
+    "gauge_field-2/ghz-mermin-bound",
+    "gauge_field-2/page-wootters-history-and-clock-dressing",
+    "gauge_field-2/pythagorean-phase-damping",
+    "gauge_field-2/qwz-haldane-chern-parity"
+   ],
+   "twin": null,
+   "reading_note": "read in full; contains no Regge discretization (its line 41 says so), so the requested check against ReggeBianchi.lean (TFQ-0682) and DiscreteGaussBonnet.lean (DER-53) finds no overlap"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/ew-doublet-dressing",
+    "gauge_field-2/weinberg-projectors-rho",
+    "gauge_field-2/gell-mann-nishijima-charges",
+    "gauge_field-2/sm-anomaly-traces-nc"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/hierarchical_nonabelian_dfm_finite_map.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/artificial-vs-substantial-criterion",
+    "gauge_field-2/borel-two-stage-dressing",
+    "gauge_field-2/cochain-bianchi-noncommutative"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/sources/dressing_field_proofs.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/graph-dressing-neutralization",
+    "gauge_field-2/tree-change-covariance",
+    "gauge_field-2/tree-chord-triangle",
+    "gauge_field-2/borel-two-stage-dressing",
+    "gauge_field-2/cochain-bianchi-noncommutative",
+    "gauge_field-2/ew-doublet-dressing",
+    "gauge_field-2/weinberg-projectors-rho",
+    "gauge_field-2/sm-anomaly-traces-nc",
+    "gauge_field-2/ckm-quartet-rephasing",
+    "gauge_field-2/boost-plane-rational"
+   ],
+   "twin": null,
+   "reading_note": "read in full (343 lines)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/sources/page_wootters_tsirelson_wigner_finite_map.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/page-wootters-history-and-clock-dressing",
+    "gauge_field-2/zeta8-tsirelson-sos",
+    "gauge_field-2/z3-discrete-wigner",
+    "gauge_field-2/sqrt2-interval"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_0398_dfm_general_graph_dressing.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/graph-dressing-neutralization"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_0399_dfm_tree_change.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/tree-change-covariance"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_0400_dfm_hierarchical_borel.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/borel-two-stage-dressing",
+    "gauge_field-2/cochain-bianchi-noncommutative"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1100_dfm_tree_chord_coordinates.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/tree-chord-triangle"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1102_dfm_abelian_retraction_diamond.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "gauge_field-2/abelian-retraction-diamond"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1103_dfm_tree_change_glz_symanzik_u.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/symanzik-u-matrix-tree-diamond"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1106_dfm_borel_two_stage_diamond.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/borel-two-stage-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1108_dfm_two_forest_f0_diamond.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/two-forest-f0-diamond"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1109_dfm_bphz_sector_kernel.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "gauge_field-2/bphz-toy-kernel"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1112_dfm_dressed_correlator_diamond.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/dressed-correlator-u1"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1113_dfm_clifford_ward_takahashi.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/clifford-ward-takahashi"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1116_dfm_clock_dressing_intertwiner.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/page-wootters-history-and-clock-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1119_dfm_ew_doublet_reduction.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/ew-doublet-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1120_dfm_weinberg_projectors_rho.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/weinberg-projectors-rho"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1121_dfm_sm_anomaly_nc_three.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/sm-anomaly-traces-nc"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1125_dfm_jarlskog_quartet_invariance.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/ckm-quartet-rephasing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1126_dfm_cabibbo_cp_phase_zero.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/ckm-quartet-rephasing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1127_dfm_jarlskog_pythagorean_witness.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/ckm-quartet-rephasing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1130_dfm_su3_gribov_copies_diamond.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/gribov-klein-four-copies"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1131_dfm_su3_tree_dressing_diamond.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/su3-tree-dressing-diamond"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1134_dfm_boost_plane_lean.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/boost-plane-rational"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/24_dressing_field/tfq_1135_dfm_dressed_affine_transport.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/dressed-affine-transport"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/pauli-six-state-cloning"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/no_cloning.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/30_constructor_theory/tfq_2014_ct_entangling_phase_finite_target.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/entangling-phase-det"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/31_causal_qft/tfq_2104_cqft_finite_poset_net_target.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/spacelike-poset-net"
+   ],
+   "twin": "PFP:code/rust/core_homology/src/finite_poset.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/31_causal_qft/tfq_2107_cqft_rs_finite_cyclicity_target.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/finite-cyclic-separating"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/31_causal_qft/tfq_2110_cqft_ordered_product_linear_extension_target.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/linear-extension-swap-connectivity"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/31_causal_qft/tfq_2113_cqft_myrheim_meyer_ordering_fraction_target.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "gauge_field-2/ordering-fraction-grid"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/32_ads_cft/tfq_2208_ads_five_qubit_perfect_tensor_target.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/five-qubit-perfect-tensor"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/stabilizer_code_distance.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/32_ads_cft/tfq_2209_ads_happy_entropy_mincut_target.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/happy-patch-mincut"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/32_ads_cft/tfq_2210_ads_logical_reconstruction_target.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "gauge_field-2/five-qubit-logical-reconstruction"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/stabilizer_code_distance.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/33_loop_quantum_gravity/tfq_2304_lqg_area_spectrum_exact_target.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/area-spectrum-radical-basis"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/33_loop_quantum_gravity/tfq_2308_lqg_6j_exact_and_pentagon_target.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-2/classical-6j-racah-be"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/spin_foam.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/33_loop_quantum_gravity/tfq_2309_lqg_pr_allowed_region_target.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "gauge_field-2/ponzano-regge-allowed-region"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/33_loop_quantum_gravity/tfq_2311_lqg_tv_level2_pentagon_target.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "gauge_field-2/tv-level2-ising-pentagon"
+   ],
+   "twin": "PFP:code/rust/core_general_relativity/src/spin_foam.rs",
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "TFQM:dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md:42",
+   "claim": "exactly 13 subsets (1 empty, 6 singletons, 3 antipodal pairs) have pairwise overlaps in {0, 1}",
+   "finding": "1 + 6 + 3 = 10; the statement (line 13) and the proof note say 10. The Python note is wrong."
+  },
+  {
+   "source": "TFQM:dag/derivations/18_finite_topological/tfq_0050_either_add_an_exact_su_3_fusion_file_or_leave_that_obligation_open.md:35",
+   "claim": "d_(1,0)^2 = d_(0,1) + d_(2,0) = 1 + 2 phi in QPhi",
+   "finding": "The Lean theorem states <1,1> = 1 + phi (RibbonCategoryCatalog.lean:189), which is the correct SU(3)_2 value; 1 + 2 phi is phi^3."
+  },
+  {
+   "source": "TFQM:dag/derivations/17_finite_qcd/tfq_1052_fqcd_strong_coupling_area_law.md:40",
+   "claim": "Lean theorems abelian_strong_coupling_area_law, center_protected_3d_strong_coupling_area_law",
+   "finding": "The names promise area laws; the record itself says the cluster bounds and spanning minimality are structure fields, so the theorems are consequences of premises. Status CONDITIONAL is honest; the names are not."
+  },
+  {
+   "source": "TFQM:dag/derivations/19_finite_qg/sources/regge_gravity_ghz_chern_finite_map.md:7",
+   "claim": "Status DONE; the goal title names Regge gravity",
+   "finding": "Line 41 says the Regge discretization is not implemented; only PPN endpoint formulas at declared inputs are. No Regge or Bianchi content exists to compare with Omega's ReggeBianchi.lean (TFQ-0682) or DER-53."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:49",
+   "claim": "Lean theorems ew_dfm_goldstone_elimination_on_sphere ... in FiniteQM.lean#L517-L681",
+   "finding": "The declarations exist but at lean4/FiniteQM.lean:412 and :551 (stale line anchors); the same theorems are duplicated in atlas/finite_quantum_mechanics/lean/FiniteQM.lean and lean4/RaveraDfmFiniteToContinuum.lean."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md:23",
+   "claim": "u(Phi) satisfies det = 1, unitarity and left SU(2) equivariance u(g Phi) = g u(Phi), checked",
+   "finding": "Lean checks only the four real components of u^dagger Phi = (0, r) and the real-doublet case; dressing_field_proofs.md:230 says complex unitarity, det = 1 and covariance are not in Lean."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/hierarchical_nonabelian_dfm_finite_map.md:5",
+   "claim": "an exact finite cohomological criterion separating artificial from substantial gauge symmetry",
+   "finding": "No cohomology group is computed; the criterion used is 'all closed-walk holonomies trivial'. TFQ-0400 (line 17) says the record does not identify an obstruction with a computed cohomology group."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/sources/dressing_field_proofs.md:280",
+   "claim": "the dossier prints the cubic trace as (3/4)(3 - N_c)",
+   "finding": "Source self-correction confirmed: the cubic trace is (3 - N_c)/4 (recomputed: 1/2, 1/4, 0 at N_c = 1, 2, 3)."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1130_dfm_su3_gribov_copies_diamond.md:19",
+   "claim": "Lean su3_diagonal_klein_four_landau_gribov_copies (dossier claims PROVED_LEAN)",
+   "finding": "Source audit confirmed: the Lean term is arithmetic on diagonal entries, its Landau term is zero by definition and it mentions no graph or SU(3); only the Python replay is substantive."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1131_dfm_su3_tree_dressing_diamond.md:19",
+   "claim": "Lean spanning_tree_dfm_eliminates_gribov_copies for SU(3) (dossier claims PROVED_LEAN)",
+   "finding": "Source audit confirmed: the Lean theorem is on a triangle in the commutative group of nonzero rationals."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1106_dfm_borel_two_stage_diamond.md:20",
+   "claim": "cites spanning_tree_nonabelian_mat2_factorization for the Borel two-stage diamond",
+   "finding": "That theorem is the triangle Mat2 residual identity and says nothing about B_2(Q), N or T."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1127_dfm_jarlskog_pythagorean_witness.md:6",
+   "claim": "dossier claimed status PROVED_LEAN for the three-generation witness",
+   "finding": "Lean checks three row norms, one orthogonality and three quartets on one instance; full unitarity is not checked in Lean or Python."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1109_dfm_bphz_sector_kernel.md:19",
+   "claim": "BPHZ UV boundary regular value z^2",
+   "finding": "Computed as z*z, not as a limit; the identity is distributivity on one toy kernel."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1116_dfm_clock_dressing_intertwiner.md:19",
+   "claim": "D^dagger W D = S_C tensor I_d",
+   "finding": "ravera_dfm_docs.md writes (I_C - S_C) tensor I_S, inconsistent with the dossier and the code (flagged by the source)."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1119_dfm_ew_doublet_reduction.md:19",
+   "claim": "dossier cites electroweak_su2_dressing_unitary_and_reduces_doublet, weinberg_rational_projectors_and_custodial_rho_one, sm_anomaly_polynomials_vanish_iff_nc_eq_three",
+   "finding": "None of these declaration names exists in RaveraDfmFiniteToContinuum.lean (flagged in TFQ-1119, 1120, 1121); the real names differ."
+  },
+  {
+   "source": "TFQM:dag/derivations/33_loop_quantum_gravity/tfq_2309_lqg_pr_allowed_region_target.md:18",
+   "claim": "module header claims 288 V^2 != 0 for every shifted-spin tuple via a congruence mod 8",
+   "finding": "Only the count 0 for twice-spins <= 8 is a Lean theorem."
+  },
+  {
+   "source": "TFQM:dag/derivations/33_loop_quantum_gravity/tfq_2311_lqg_tv_level2_pentagon_target.md:18",
+   "claim": "quantum pentagon identity at q = exp(i pi/4)",
+   "finding": "The Lean table is transcribed, not derived from the q-Racah sum, and the module imports two files it does not use; the identity is proved for the table only."
+  },
+  {
+   "source": "TFQM:dag/derivations/24_dressing_field/tfq_1134_dfm_boost_plane_lean.md:38",
+   "claim": "Lean cartan_regge_tetrad_dressed_metric_invariance",
+   "finding": "The name says Cartan-Regge; the statement is 2 x 2 boost invariance of e^T eta e. No Regge content."
+  }
+ ]
+}
