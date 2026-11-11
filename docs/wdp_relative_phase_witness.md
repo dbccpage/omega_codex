@@ -88,8 +88,10 @@ Support.
 
 ## Task, comparison class, cost measure
 
-Task: bring all edge residuals to zero by one potential difference. Comparison class:
-every integer potential difference and every lift of each phase by a whole number of turns
+Task: minimise the sum of the absolute edge residuals over the admitted repairs and lifts.
+The residuals all reach zero only when the claims agree (equal labels on two edges, equal
+phases modulo 6 on three); otherwise the minimum is positive. Comparison class: every
+integer potential difference and every lift of each phase by a whole number of turns
 (three edges), or every integer potential on the 2-cycle (two edges). Cost measure: the
 unweighted sum of absolute residuals.
 

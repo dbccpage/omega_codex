@@ -72,8 +72,10 @@ vertices); a lift adds a whole number of turns (`6 * n`) to an edge.
   `(6, 0, 2)` and `(6, 1, 2)`, with minima `6` and `5` (finite check, not a theorem
   here).
 
-Task, comparison class and cost measure of the lower bounds. Task: bring all edge
-residuals to zero by one potential difference. Comparison class: every `Int` potential
+Task, comparison class and cost measure of the lower bounds. Task: minimise the sum of
+the absolute edge residuals over the admitted repairs and lifts. The residuals all reach
+zero only when the claims agree (equal labels on two edges, equal phases modulo `6` on
+three); otherwise the minimum is positive. Comparison class: every `Int` potential
 difference `a` and every lift of each phase by a multiple of `6` (three parallel edges),
 or every `Int` potential on the 2-cycle (two parallel edges). Cost measure: the
 unweighted sum of the absolute residuals.
