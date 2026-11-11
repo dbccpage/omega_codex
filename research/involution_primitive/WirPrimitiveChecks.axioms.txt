@@ -1,0 +1,86 @@
+# lake env lean WirPrimitiveChecks.lean ; Lean 4.33.0 core ; omega_codex f74d69d ; 2026-11-11 ; exit status 0 ; no errors, no warnings
+'WirPrimitiveChecks.boolComp_em' does not depend on any axioms
+'WirPrimitiveChecks.boolComp_uniqueChoice' does not depend on any axioms
+'WirPrimitiveChecks.boolComp_of_em_uniqueChoice' does not depend on any axioms
+'WirPrimitiveChecks.boolComp_iff' does not depend on any axioms
+'WirPrimitiveChecks.located_of_boolComp' does not depend on any axioms
+'WirPrimitiveChecks.lvlR_edge' does not depend on any axioms
+'WirPrimitiveChecks.lvlR_irrefl' does not depend on any axioms
+'WirPrimitiveChecks.lvlR_read' does not depend on any axioms
+'WirPrimitiveChecks.lvlS_read' does not depend on any axioms
+'WirPrimitiveChecks.lvlR_cotrans' does not depend on any axioms
+'WirPrimitiveChecks.encO_a' does not depend on any axioms
+'WirPrimitiveChecks.encO_f' does not depend on any axioms
+'WirPrimitiveChecks.encS_bs' does not depend on any axioms
+'WirPrimitiveChecks.twoR_irrefl' depends on axioms: [propext]
+'WirPrimitiveChecks.encTwo_bc' depends on axioms: [propext]
+'WirPrimitiveChecks.cell_bc_bl_em' depends on axioms: [propext]
+'WirPrimitiveChecks.char_of_located_lvlR' does not depend on any axioms
+'WirPrimitiveChecks.char_of_located_lvlS' does not depend on any axioms
+'WirPrimitiveChecks.cell_a_bl_iff' does not depend on any axioms
+'WirPrimitiveChecks.cell_bs_bl_iff' does not depend on any axioms
+'WirPrimitiveChecks.cell_bc_bl_iff' depends on axioms: [propext]
+'WirPrimitiveChecks.cell_f_bl_iff' does not depend on any axioms
+'WirPrimitiveChecks.open_cells_give_em' depends on axioms: [propext]
+'WirPrimitiveChecks.edge_holds' does not depend on any axioms
+'WirPrimitiveChecks.edge_least' does not depend on any axioms
+'WirPrimitiveChecks.edge_irrefl_iff' does not depend on any axioms
+'WirPrimitiveChecks.edge_oneway_iff' does not depend on any axioms
+'WirPrimitiveChecks.irrefl_iff_no_loop_map' does not depend on any axioms
+'WirPrimitiveChecks.pointing_of_single_edge' does not depend on any axioms
+'WirPrimitiveChecks.edge_located_iff' does not depend on any axioms
+'WirPrimitiveChecks.edge_located_schema_em' depends on axioms: [propext]
+'WirPrimitiveChecks.rebuild_a_iff' does not depend on any axioms
+'WirPrimitiveChecks.rebuild_o_iff' does not depend on any axioms
+'WirPrimitiveChecks.imp_o_w' does not depend on any axioms
+'WirPrimitiveChecks.imp_o_d' does not depend on any axioms
+'WirPrimitiveChecks.o_excludes_bs' does not depend on any axioms
+'WirPrimitiveChecks.oLoop_o' depends on axioms: [propext]
+'WirPrimitiveChecks.oLoop_not_a' depends on axioms: [propext]
+'WirPrimitiveChecks.d2_no_back' depends on axioms: [propext]
+'WirPrimitiveChecks.d2Bare_o' depends on axioms: [propext]
+'WirPrimitiveChecks.d2Merged_o' depends on axioms: [propext]
+'WirPrimitiveChecks.s2_back' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_o_a' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_o_bs' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_o_bc' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_o_bl' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_o_c' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_o_e' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_o_f' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_w_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_a_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_bs_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_bc_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_bl_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_c_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_d_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_e_o' depends on axioms: [propext]
+'WirPrimitiveChecks.nimp_f_o' depends on axioms: [propext]
+'WirPrimitiveChecks.k5_padoa' depends on axioms: [propext]
+'WirPrimitiveChecks.k5_padoa_off_diagonal' depends on axioms: [propext]
+'WirPrimitiveChecks.path_irrefl' depends on axioms: [propext]
+'WirPrimitiveChecks.path_no_edge_from_two' depends on axioms: [propext]
+'WirPrimitiveChecks.path_no_edge_into_zero' depends on axioms: [propext]
+'WirPrimitiveChecks.k2_padoa' depends on axioms: [propext]
+'WirPrimitiveChecks.uhom_ext' does not depend on any axioms
+'WirPrimitiveChecks.not_ne_self' does not depend on any axioms
+'WirPrimitiveChecks.no_initial_unordered' depends on axioms: [propext]
+'WirPrimitiveChecks.uhom_ordered_of_oneway' does not depend on any axioms
+'WirPrimitiveChecks.d2_initial_unordered_oneway' depends on axioms: [Quot.sound]
+'WirPrimitiveChecks.quiver_token' does not depend on any axioms
+'WirPrimitiveChecks.quiver_irrefl_iff' does not depend on any axioms
+'WirPrimitiveChecks.own_ends_noloop' does not depend on any axioms
+'WirPrimitiveChecks.own_ends_bit_readout' does not depend on any axioms
+'WirPrimitiveChecks.own_ends_a_o' does not depend on any axioms
+'WirPrimitiveChecks.quiver_is_glued' does not depend on any axioms
+'WirPrimitiveChecks.irrefl_iff_glue_separates' does not depend on any axioms
+'WirPrimitiveChecks.deck_invol' does not depend on any axioms
+'WirPrimitiveChecks.deck_fpf' does not depend on any axioms
+'WirPrimitiveChecks.half_symm' does not depend on any axioms
+'WirPrimitiveChecks.half_never_oneway' does not depend on any axioms
+'WirPrimitiveChecks.half_irrefl_iff' does not depend on any axioms
+'WirPrimitiveChecks.half_self_irrefl_iff' does not depend on any axioms
+'WirPrimitiveChecks.half_a' does not depend on any axioms
+'WirPrimitiveChecks.half_law_admits_reflexive' does not depend on any axioms
+'WirPrimitiveChecks.half_of_quiver' does not depend on any axioms

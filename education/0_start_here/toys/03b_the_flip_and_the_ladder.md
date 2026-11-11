@@ -27,16 +27,16 @@ The switch matches the mathematics in "twice is back". It does not match in one 
 
 ## What the project actually establishes
 
-Part one, the flip. The involution trial and its Lean file live in the project Library, not in the repository.
+Part one, the flip. The involution trial and its Lean file are kept as a research record in [research/involution_primitive](../../../research/involution_primitive/README.md). They are not a registered node.
 
 | Statement | Status | Where |
 |---|---|---|
-| The involution is derived, not primitive. It is the symmetry of the witnessed difference, and the law alone admits the do-nothing flip | PROVED in the Library trial file (21 theorems, no `Classical.choice`), verdict in prose ARGUED | Library, `involution_FINDINGS.md`. NOT YET IN THE REPOSITORY |
-| A flip needs a carrier and two distinct relata before it can move anything; going the other way, two different dots plus decidable equality give a flip | PROVED (trial file, `wir_gives_invol`) | Library. NOT YET IN THE REPOSITORY |
+| The involution is derived, not primitive. It is the symmetry of the witnessed difference, and the law alone admits the do-nothing flip | PROVED in the research trial file (21 theorems, no `Classical.choice`), verdict in prose ARGUED | [FINDINGS.md](../../../research/involution_primitive/FINDINGS.md), research record |
+| A flip needs a carrier and two distinct relata before it can move anything; going the other way, two different dots plus decidable equality give a flip | PROVED (trial file, `wir_gives_invol`) | [InvolutionPrimitiveTrial.lean](../../../research/involution_primitive/InvolutionPrimitiveTrial.lean), research record |
 | The oriented two-point card is initial, the symmetric one is not, and the swap preserves the symmetric relation but is not a pointed morphism | PROVED, `d2_initial`, `s2_not_initial`, `swap_not_hom_s2` (DER-102) | `lean4/WitnessedDifference/PointedInitiality.lean` |
-| Most of the trial's mathematics was already in the older Genesis files; only the framing and the double-cover link were new | ARGUED in the Library audit | Library, `involution_EXISTING_WORK_AUDIT.md`. NOT YET IN THE REPOSITORY |
-| In the later primitive verdict the flip comes back as derived: its relation is symmetric, never one-way | PROVED (`half_symm`, `half_never_oneway`) in the Library check file | Library, `WirPrimitiveChecks.lean`. NOT YET IN THE REPOSITORY |
-| Which sign (boson-like or fermion-like) a flip carries is not chosen by its laws | ADMITTED (needs an imported nontriviality), reference-only in the Library audit | Library audit |
+| Most of the trial's mathematics was already in the older Genesis files; only the framing and the double-cover link were new | ARGUED in the audit | [EXISTING_WORK_AUDIT.md](../../../research/involution_primitive/EXISTING_WORK_AUDIT.md), research record |
+| In the later primitive verdict the flip comes back as derived: its relation is symmetric, never one-way | PROVED (`half_symm`, `half_never_oneway`) in the research check file | [WirPrimitiveChecks.lean](../../../research/involution_primitive/WirPrimitiveChecks.lean), research record |
+| Which sign (boson-like or fermion-like) a flip carries is not chosen by its laws | ADMITTED (needs an imported nontriviality), reference-only in the audit | [EXISTING_WORK_AUDIT.md](../../../research/involution_primitive/EXISTING_WORK_AUDIT.md) |
 
 Part two, the ladder. This one is in the repository (DER-86). The module `lean4/OccurrenceLadder.lean` has 91 declarations, 54 of them theorems, with axioms within `propext` and `Quot.sound` (the doc's own count). The ladder has five steps:
 
@@ -85,4 +85,4 @@ Take a card with two dots and two arrows, left to right and right to left. Flip 
 - [Pointed initiality](../../../lean4/WitnessedDifference/PointedInitiality.lean)
 - [Derivation graph, DER-86 and DER-102](../../../dag/derivation_dag.json)
 - [Previous page, what is primitive](03_what_is_primitive.md)
-- The involution findings, the existing-work audit and the primitive verdict (folder `involution_primitive`): project Library, not in the repository.
+- [The involution findings, the existing-work audit and the primitive verdict](../../../research/involution_primitive/README.md), a research record, not registered nodes
