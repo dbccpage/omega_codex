@@ -1,0 +1,1424 @@
+{
+ "unit": "pfp_contracts-0",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "44 PFP governance contracts (five pairs are byte-identical copies under math/ and contracts_oe/) and one core_mub process packet, giving 39 results. As the plan assumes, they are indexes: they state laws and bind Rust symbols and test names, and compute nothing; most results point to Rust modules already mapped in other units, and six fusion-category results point to modules owned by gauge_field-0, which is not yet mapped (plan T17). Three laws are in no mapped module and not on main: spanning-forest attainment of graph Phi1 (solver_graph_phi1_distance.rs, which actually replays a dual, contrary to its contract), the F2 Alexander-Whitney Leibniz rule (cup_product.rs), and lift non-exactification (DDC-TAPE-09), plus a derivation note that No Free Decrease follows from the T04 step rules. Every Lean citation here is stale: the PFP pin has no lean4 directory, the Ddc.* theorems exist in no repo, and the proved_in_lean primitive-difference results are in TFQM lean4/PrimitiveDifference.lean and Omega ZeroEquivalence, which makes those contracts DUPLICATE. Other findings: the character-sum contract states the Gauss-sum norm law for characteristic 2, where it is false; one log_form required test is missing; and the MUB(6) wall packet depends on crates and a PSD artifact that are absent.",
+ "results": [
+  {
+   "id": "pfp_contracts-0/mub6-wall-index",
+   "statement": "d = 6 MUB wall: for the canonical triple {Z2xZ3, X2xQ0, Y2xQ1} over K = Q(zeta24)(sqrt5), max over unit v of the wall functional f equals W = (88 + 3 sqrt6)/100; lower bound by an exact attainment f(v*) = W, upper bound by a 441 x 441 PSD certificate Q loaded as an external artifact.",
+   "kind": "open_claim",
+   "source_claims": "Packet line 15: 'proved on the Rust rail' (mub::wall::attainment, mub::wall::certificate). Section 15 (line 220): PaperER006.MUB6Wall.mub6_wall_upper is conditional on an ExactUpperCertificate, does not construct it or reflect the PSD artifact, and prints propext, Classical.choice, Quot.sound; aggregate terminal StabilizedSurvivor.",
+   "seen": "Read in full. Neither engine/crates/mub nor core_mub nor any lean4 directory exists at the PFP pin, and the PSD artifact Q is described as gitignored and read from outside. Nothing here can be replayed. The nearest code is TFQM code/rust/src/mub (deep_run/mod.rs:461 states f(v*) = W for the pinned carrier); TFQM lean4/ExtensionCurvatureObstruction.lean:153 defines W and marks it 'cited; not derived'.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/09_core_packets/core_mub_packet.md:15",
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/09_core_packets/core_mub_packet.md:220",
+    "TFQM:code/rust/src/mub/deep_run/mod.rs:461",
+    "TFQM:lean4/ExtensionCurvatureObstruction.lean:153"
+   ],
+   "best_copy": "TFQM:code/rust/src/mub/deep_run/mod.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none on main (Omega has only qubit MUB(2), DER-62); mapped neighbours: mub_numbertheory-0/d6-known-mu-triples-cyc24 (REFERENCE), mub_numbertheory-0/d6-seed-local-box-exclusion (REFERENCE), wdp_functional-1/mub6-conj2-replay (REFERENCE)",
+    "gap": "everything: no Lean statement, no replayable certificate"
+   },
+   "verdict": "REFERENCE",
+   "reason": "A process packet, not a proof. The upper bound depends on an external 441-size PSD artifact absent from the pin; the plan (section 7, choice 2) keeps MUB(6) out. Cite it in the T20 overclaims record only.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not feasible core-only: needs Q(zeta24)(sqrt5) arithmetic and a 441x441 PSD certificate; the source's own Lean shadow uses Mathlib and Classical.choice."
+  },
+  {
+   "id": "pfp_contracts-0/binary-hamming-phi1",
+   "statement": "Over F2, for d0 : F2^n -> F2^m and r in F2^m: Phi1(r) = min_x |r + d0 x|_H by exhaustive search over F2^n when n <= 20; for n > 20 answer only 0 (r in im d0, by elimination) or |r|_H when |r|_H <= 1, else refuse. Gamma2(r) = |d1 r|_H. Integer face closure = c_ab + c_bc + c_ca with checked i64 arithmetic.",
+   "kind": "definition",
+   "source_claims": "Contract status mathematical_wip, ShapeOnly. wip line 90: n > 20 fallback, ExhaustiveSearchTooLarge, is_in_image and checked_total overflow have no dedicated unit test.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_functional::binary_degree (179 lines); the three required tests exist (binary_degree.rs:139,154,164) and are literal fixtures. checked_face([3,4,-2]) = 5 shows the face closure is the sum of the three edge values, not a product (the contract's 'ab + bc + ca' names edges).",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/binary_degree_functional.contract.yaml:40",
+    "PFP:code/rust/core_functional/src/binary_degree.rs:139",
+    "PFP:code/rust/core_functional/src/gamma2.rs:545",
+    "TFQM:code/rust/src/functional/binary_degree.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/wdp/ddc/degree_tower.rs",
+   "omega_counterpart": {
+    "kind": "script",
+    "ref": "scripts/check_f2_degree_tower.py:phi, in_image (MAX_EXHAUSTIVE_DOMAIN_DIM = 20, same fallback); lean4/WitnessedDifference/F2WitnessTrichotomy.lean:unit_packet, simplex_packets",
+    "gap": "none for the Hamming Phi1; the n > 20 weight-one branch is in the script"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's script reconstructs exactly this functional, citing TFQM binary_degree.rs, with the same bound 20 and the same fallback; F2WitnessTrichotomy carries the weight-one minimum in Lean.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/decoherence-functional-index",
+   "statement": "D(j,k) = Tr(C_j rho C_k*) on a declared finite rational complex carrier.",
+   "kind": "definition",
+   "source_claims": "Contract states only the definition; required_tests is empty.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_functional::decoherence (443 lines), mapped in wdp_functional-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/decoherence.contract.yaml:31",
+    "PFP:code/rust/core_functional/src/decoherence.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_functional/src/decoherence.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "wdp_functional-0/decoherence-functional (REFERENCE); qm_rust_dag-1/decoherence-sum-rule (INTEGRATE_LEAN)",
+    "gap": "no decoherence functional on main"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index only; the module is mapped as wdp_functional-0/decoherence-functional and the sum rule as qm_rust_dag-1/decoherence-sum-rule.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/gamma-reconciliation-index",
+   "statement": "Gamma_raw(x) = ||Dx||_{1,w}, Gamma_quot(x) = min_u ||Dx + Au||_{1,w}. They agree for every x iff D^T K_w = D^T B_w (B_w the weight box, K_w = B_w cap ker A^T), checked as a table of 2^m sign vertices (m <= 16); zero tests agree iff im D cap im A = 0; Farkas certificate for a failed vertex yields an explicit value gap.",
+   "kind": "theorem",
+   "source_claims": "wip line 107: the two equivalences are written proofs in the module documentation, not machine-checked.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_functional::gamma_reconciliation (727 lines); all six required tests exist (refusals_are_typed at gamma_reconciliation.rs:707). Mapped in wdp_functional-0 and wdp_functional-1.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/gamma_reconciliation.contract.yaml:41",
+    "PFP:code/rust/core_functional/src/gamma_reconciliation.rs",
+    "TFQM:code/rust/src/functional/gamma_reconciliation.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_functional/src/gamma_reconciliation.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "wdp_functional-0/gamma-vertex-farkas-criterion (INTEGRATE_CHECK T05); wdp_functional-1/gamma-vertex-table-sufficiency, gamma-farkas-value-gap; Omega lean4/WitnessedDifference/ComponentRepair.lean:countermodel_values_differ (TFQ-0659)",
+    "gap": "general vertex criterion, as recorded in those results"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index only; the laws are those of the mapped module and are already assigned to T05.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/graph-phi1-forest-attainment",
+   "statement": "On a finite graph (V, E) with rational edge claims c and weights w > 0, Phi1([c]) = min_{g in Q^V} sum_e w_e |c_uv - (g_v - g_u)| is attained at a gauge that makes every edge of some spanning forest residual-free (zero on each component root); so the minimum over all spanning forests (plus the zero gauge) equals Phi1 (DDC-TAPE-11, 'Prop 3.2'). solve_graph_phi1 enumerates forests up to 100000 and refuses beyond.",
+   "kind": "theorem",
+   "source_claims": "graph_phi1 contract lines 51-52: enumeration is exhaustive; equality with the quotient infimum 'rests on the LP basic-solution fact' and the module 'does not replay that argument or emit a dual witness'. tie_r contract line 45 states the attainment as DDC-TAPE-11 citing an unnamed 'Prop 3.2'.",
+   "seen": "Contract read in full; module checked at the cited lines. The contract is stale and understates the code: certify_graph_phi1 (solver_graph_phi1_distance.rs:128-149) solves the dual with solve_exact_phi1 and replays the forest minimiser through Phi1Functional::evaluate_exact_witness, so the returned value is a replayed primal-dual value. Tests pin forest counts 8 (b1 = 2) and 54 (b1 = 4) (lines 407, 438); refusal tests the wip calls missing do exist (lines 571, 613). The test module is duplicated (tests at 345 and 454 have the same names). The attainment law itself is standard LP (an optimal basic solution has |V| - c tight independent rows, i.e. a spanning forest); the code checks it per instance, it does not prove it.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/graph_phi1_quotient_distance.contract.yaml:51",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/graph_phi1_quotient_distance.contract.yaml:51",
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml:45",
+    "PFP:code/rust/core_solvers/src/solver_graph_phi1_distance.rs:128",
+    "PFP:code/rust/core_solvers/src/solver_graph_phi1_distance.rs:407"
+   ],
+   "best_copy": "PFP:code/rust/core_solvers/src/solver_graph_phi1_distance.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CycleL1Minimum.lean (DER-114: weighted L1 minimum on a k-cycle only); lean4/WitnessedDifference/SignedGraphBalance.lean (DER-155) explicitly leaves spanning-forest construction out; scripts/check_cycle_balance_phi1.py (cycle balance, no forest enumeration)",
+    "gap": "no general graph statement that Phi1 is attained at a spanning-forest-tight gauge, and no forest-enumeration check; the module is in no mapped unit"
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Law not found in any mapped module (solver_graph_phi1_distance.rs is in no unit). A stdlib Fraction script that enumerates spanning forests and compares with a dual certificate on the triangle, the b1 = 2 planar graph (8 forests) and the kagome trimer (54 forests) is direct, and it cross-checks DER-114.",
+   "slice": "NEW:graph-phi1-forest",
+   "owner": "this plan",
+   "lean_notes": "A general Lean proof needs LP vertex theory; avoid. Fixed instances (triangle, 4-cycle) can be done with decide over Int after scaling; the general law should stay a Python check."
+  },
+  {
+   "id": "pfp_contracts-0/phi1-exact-simplex-solver",
+   "statement": "For an L1 presentation (B, w > 0) and omega in Q^m: two exact two-phase simplex runs (Bland's rule) give alpha and a dual y with B^T y = 0, |y_i| <= w_i and sum w_i |omega - B alpha|_i = <omega, y>, i.e. zero duality gap; every result is replayed by the shared Phi1 verifier.",
+   "kind": "exact_check",
+   "source_claims": "wip: worst case exponential; Infeasible/Unbounded refusals unreachable for admitted presentations and untested.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_solvers::solver_lp_phi1_quotient (1482 lines; solve_exact_phi1 at line 92); the five required tests exist, including the cross-check against forest enumeration (line 1246). Module is in no mapped unit; contract read in full, module checked for symbols and tests only.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/phi1_exact_certificate_solver.contract.yaml:38",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/phi1_exact_certificate_solver.contract.yaml:38",
+    "PFP:code/rust/core_solvers/src/solver_lp_phi1_quotient.rs:92"
+   ],
+   "best_copy": "PFP:code/rust/core_solvers/src/solver_lp_phi1_quotient.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle (DER-115, weak duality); genesis_computation-0/lp-strong-duality-farkas (INTEGRATE_LEAN NEW:lp-strong-duality)",
+    "gap": "no exact LP solver on main; strong duality is already planned under NEW:lp-strong-duality"
+   },
+   "verdict": "REFERENCE",
+   "reason": "A solver is a producer of certificates; Omega's pattern is to verify certificates (DER-115) and strong duality is already slated (genesis_computation-0/lp-strong-duality-farkas). Cite as the producer for T05/NEW:graph-phi1-forest fixtures.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/phi2-index",
+   "statement": "Phi2([B]) = min_A ||B - d1 A||_{1,w}; replay of r = B - d1 A, d1^T y = 0, |y_f| <= w_f and sum w_f |r_f| = reported = <B, y>; weak duality; d1 d0 = 0 when d0 is supplied.",
+   "kind": "exact_check",
+   "source_claims": "Contract lines 48-56; hollow tetrahedron acceptance test.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_functional::phi2; mapped in wdp_functional-0. Both contract copies are byte-identical.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/phi2_quotient_obstruction.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/phi2_quotient_obstruction.contract.yaml:40",
+    "PFP:code/rust/core_functional/src/phi2.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_functional/src/phi2.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "wdp_functional-0/phi2-hollow-tet -> lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality (DER-55); DER-115",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The mapped module result is DUPLICATE of DER-55/DER-115; the contract adds nothing.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/phi3-certificate-replay",
+   "statement": "Phi3([H]) = min_B ||H - d2 B||_{1,nu}: replay of a primal-dual witness (d2^T u = 0, |u_c| <= nu_c, equal values); Gamma3(B) = ||d2 B||_{1,nu} vanishes on B = d1 A when d2 d1 = 0; acceptance test is a b3 = 1 certificate on the hollow 4-simplex with both chain laws checked.",
+   "kind": "exact_check",
+   "source_claims": "Contract wip: many refusals untested; d0 without d1 is silently ignored (Phi4 refuses the same shape).",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_functional::phi3 (937 lines); required tests exist (phi3.rs:815, 845). The 'Bianchi identity' is d2 d1 = 0 on supplied matrices, as the contract itself says. Module is in no mapped unit; TFQM twin code/rust/src/functional/phi3.rs.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/phi3_quotient_obstruction.contract.yaml:41",
+    "PFP:code/rust/core_functional/src/phi3.rs:815",
+    "TFQM:code/rust/src/functional/phi3.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_functional/src/phi3.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle (DER-115, degree-agnostic box-cocycle weak duality)",
+    "gap": "the hollow 4-simplex b3 = 1 instance is not on main (DER-55 is degree 2)"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same weak-duality shape as Phi2/Phi4, which earlier units marked DUPLICATE of DER-115; the degree changes only the matrix. The 4-simplex instance is a fixture, not a new law.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/phi4-index",
+   "statement": "Phi4([G]) = min_C ||G - d3 C||_{1,mu} replay with d3 d2 = 0 always checked; Gamma4(C) = ||d3 C||_{1,mu}; an unchecked pairing <P, v>.",
+   "kind": "exact_check",
+   "source_claims": "wip line 108: the only acceptance test replays a zero flux on a synthetic d3 with all-zero d2.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_functional::phi4; mapped in wdp_functional-1.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/phi4_quotient_obstruction.contract.yaml:41",
+    "PFP:code/rust/core_functional/src/phi4.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_functional/src/phi4.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "wdp_functional-1/phi4-weak-duality -> lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle (DER-115)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Index of a module already mapped DUPLICATE; the 'Pontryagin pairing' is a dot product, as the contract fences.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/ddc-no-free-decrease",
+   "statement": "Theorem 11.6 (No Free Decrease): a lawful DDC step that lowers Phi1 or Gamma2 has letter D (descent) or Lambda (lift). Theorem 11.7: from Gamma2 > 0 and a non-terminal control, a tape with no D and no Lambda keeps Gamma2 > 0 and never terminalizes.",
+   "kind": "open_claim",
+   "source_claims": "Cited as Lean theorems Ddc.no_free_decrease and Ddc.open_needs_priced_move; 'Unpriced decrease is mathematically impossible.'",
+   "seen": "Read both copies in full (byte-identical; TFQM vendor/engine copies differ only in layout). No .lean file in PFP (no lean4 directory at the pin), TFQM or Omega declares any Ddc.* name. No required_tests. The content is a consequence of the per-letter step rules (E needs an exact state, R keeps Phi and Gamma, C may not lower them, T needs Gamma = 0), i.e. it holds by the definition of 'lawful'. Those rules are executable in PFP pfp/src/ddc.rs:verify_tape (line 368) and TFQM wdp/ddc/op_verification.rs.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml:44",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/quotient_transport.contract.yaml:44",
+    "PFP:code/rust/pfp/src/ddc.rs:368",
+    "TFQM:code/rust/src/wdp/ddc/op_verification.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/wdp/ddc/op_verification.rs",
+   "omega_counterpart": {
+    "kind": "script",
+    "ref": "scripts/check_f2_degree_tower.py per-operation checker (ResidualProjection keeps phi and gamma; ContextExposure may not lower them; Terminalize needs gamma = 0; Lift needs a licence; Descent needs a loss ledger); mapped as wdp_functional-1/op-verification-negative-fixtures (INTEGRATE_CHECK T04)",
+    "gap": "the one-line derivation 'only D and Lambda can lower Phi or Gamma, by the step rules' is not written down; the cited Lean theorems do not exist anywhere"
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Write the derivation note beside the T04 checker: No Free Decrease and 'open obstructions need a priced move' follow by induction on the tape from the step rules already checked on main. Record that Ddc.* Lean names are absent so they are not cited as proofs.",
+   "slice": "T04",
+   "owner": "this plan",
+   "lean_notes": "If wanted in Lean: an induction over a List of letters with a step predicate; core-only, a few lines once the step relation is stated."
+  },
+  {
+   "id": "pfp_contracts-0/lift-non-exactification",
+   "statement": "DDC-TAPE-09: let restriction r : C1' -> C1 and r0 : C0' -> C0 satisfy r d0' = d0 r0. If the lifted residual x' is exact (x' = d0' a) and r x' = x, then x = d0 (r0 a) is exact. So a lift cannot turn a non-exact residual exact. DDC-L-01: zero-padding preserves l1 norms and old inner products.",
+   "kind": "theorem",
+   "source_claims": "Cited as Ddc.L_cannot_exactify and Ddc.L_pad_preserves_l1 (Lean); no code bound.",
+   "seen": "Read in full. The Lean names exist in no repo. The statement is a correct three-line argument (contrapositive of a commuting square); DDC-L-01 is immediate. No Rust test is named.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml:46",
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml:48",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/quotient_transport.contract.yaml:48"
+   ],
+   "best_copy": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "searched lean4/ for lift/restriction exactness lemmas: RelativeHolonomyBridge (DER-195) and CurvatureCochain treat lifts of phases, not exactness transport; scripts/check_f2_degree_tower.py only requires a licence and a closed non-exact state for Lift",
+    "gap": "the exactness-transport lemma itself"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Law not found in any mapped module or on main. It is the reason the T04 checker may demand a non-exact state before a Lift, and it is a short core-only lemma over any additive group.",
+   "slice": "T04",
+   "owner": "this plan",
+   "lean_notes": "Core-only over Int (or any AddCommGroup-free setting with functions Fin n -> Int): hypotheses as pointwise equalities, proof by rewriting; no Mathlib, no choice."
+  },
+  {
+   "id": "pfp_contracts-0/descent-loss-ledger-laws",
+   "statement": "DDC-D-01..04: lost mass L = sum |x_dropped| >= 0; L = 0 iff the dropped tail is zero; the coordinate projection D is idempotent; L > 0 never yields LOSSLESS_DESCENT and a lawful D step books a ledger. Plus a SHA-256 digest custody rule.",
+   "kind": "definition",
+   "source_claims": "Cited as Ddc.D_lossless_iff, Ddc.D_projection_idempotent, Ddc.D_needs_ledger (Lean).",
+   "seen": "Read both copies in full. The Lean names exist nowhere. D-01..D-03 are immediate facts about coordinate projection and sums of absolute values; D-04 and Law 6 are rules, not theorems; the digest rule is custody, not mathematics. No required_tests.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/transport_loss_ledger.contract.yaml:49",
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml:49",
+    "PFP:code/rust/pfp/src/ddc.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/wdp/ddc/op_verification.rs",
+   "omega_counterpart": {
+    "kind": "script",
+    "ref": "scripts/check_f2_degree_tower.py ('Descent needs a loss ledger'; must change the carrier); lean4/WitnessedDifference/FiniteConstraintRepresentation.lean:lossless_split_iff_no_spurious (a different lossless notion)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The only non-trivial content (descent requires a ledger) is a checker rule already on main; the rest is elementary and not worth a slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/residual-splitting-index",
+   "statement": "Q^m = R + W_H with R = im d0, C_H = B(U + HQ), L_H = (N - BH)Q = I - C_H; Phi1(x) <= ||L_H x||_{1,w} <= ||L_H||_{1,w} Phi1(x).",
+   "kind": "theorem",
+   "source_claims": "wip line 93: parametrisation and distortion bound are written proofs, not machine-checked.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_functional::residual_splitting; four required tests exist; mapped in wdp_functional-0 and wdp_functional-1.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/residual_splitting.contract.yaml:40",
+    "PFP:code/rust/core_functional/src/residual_splitting.rs",
+    "TFQM:code/rust/src/functional/residual_splitting.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_functional/src/residual_splitting.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "wdp_functional-0/residual-splitting-distortion (INTEGRATE_LEAN T05); wdp_functional-1/residual-splitting-contractivity (INTEGRATE_CHECK T05); linalg_homology-0/contractive-complement-four-thirds (T05)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index only; the distortion sandwich is already assigned to T05.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/tier-canonical-selection",
+   "statement": "TieR: with a deterministic selection among the minimal-norm residuals of a class [x] in Q^1 (spanning-forest construction by BFS/DFS from sorted roots, potential zero on each root), residual projection R(x) = x - d0 alpha* is a function with R(R(x)) = R(x), R(x + d0 alpha) = R(x), [R(x)] = [x] and Gamma2(R(x)) = Gamma2(x); Xi may only break ties among equal primary diagnostics.",
+   "kind": "definition",
+   "source_claims": "Contract status active; no required_tests, no rust_binding.",
+   "seen": "Read both copies in full (byte-identical). No Rust type or function named TieR or tie_r implements this (grep of code/rust outside governance finds only unrelated hits). The laws hold whenever the selection depends only on the class, which a forest-gauge enumeration does (forest residuals are class-invariant); that is not stated in the contract.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml:46",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/tie_r.contract.yaml:46"
+   ],
+   "best_copy": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CycleL1Minimum.lean:tie_two_minimisers (DER-114: minimiser is not unique); wdp_functional-0/phi1-minimiser-nonunique (DUPLICATE)",
+    "gap": "no canonical selector or its idempotence on main"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Law not found in any mapped module, but it is elementary once the selector is a function of the class, and no code implements it. Cite beside NEW:graph-phi1-forest; do not integrate separately.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/primitive-difference-kernel",
+   "statement": "For a primitive difference delta : A -> A -> B with predicate Zero: ZeroRel(x,y) := Zero(delta x y) is an equivalence (PD-L0); ResidualQuotient is the quotient (PD-L1); delta factors through the quotient iff DeltaCongruent (PD-L2), and not otherwise (PD-L3); local-green-global-red pair obstruction. PD-L4..L7: the same on a finite sub-carrier {x // S x}, and finite class representatives enumerate the classes without repetition.",
+   "kind": "theorem",
+   "source_claims": "PD-L0, PD-L2, PD-L3 'proved_in_lean' (lean4/PrimitiveDifference.lean, 'Root of lean_lib MssnSnTower in lean4/lakefile.lean'); PD-L4..L7 'lean_source_missing' with prior_status proved_in_lean.",
+   "seen": "Read in full (262 lines). The PFP pin has no lean4 directory, so the anchor cannot be seen in this repo. The same theorems are in TFQM lean4/PrimitiveDifference.lean:33 (zeroRel_equivalence), :96 (deltaFactor_exists_iff_deltaCongruent), :431 (localGreenGlobalRed_pair_obstruction). The Rust kernel (core_homotopy_type_theory/src/primitive_difference.rs, 802 lines) has all 14 required tests. PD-L4, L6, L7 are the general theorems applied to the subtype carrier; only PD-L5 (List representatives Nodup and onto the classes) is a separate small lemma.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/primitive_difference.yaml:211",
+    "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/primitive_difference.yaml:228",
+    "PFP:code/rust/core_homotopy_type_theory/src/primitive_difference.rs",
+    "TFQM:lean4/PrimitiveDifference.lean:96",
+    "TFQM:code/rust/src/homotopy_type_theory/primitive_difference.rs"
+   ],
+   "best_copy": "TFQM:lean4/PrimitiveDifference.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ZeroEquivalence.lean:zeroRel_equivalence, ResidualQuotient, classOf, deltaFactor_exists_iff_deltaCongruent, binary_no_factor_of_witness, localGreenGlobalRed_pair_obstruction (DER-05; kernel DER-01)",
+    "gap": "PD-L5 finite representative enumeration only; PD-L4/L6/L7 are instances of the general theorems on a subtype"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega's ZeroEquivalence is stated for an arbitrary carrier, so it already covers the finite sub-carrier forms by instantiation.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "PD-L5 would be a core-only List lemma (Nodup of classOf images) if ever needed."
+  },
+  {
+   "id": "pfp_contracts-0/cochain-coboundary-zero",
+   "statement": "Cochain primitive difference: delta(x,y) = x - y on C^1 and Zero(d) := d in im(d0), decided exactly over Q by rank augmentation; CPD-L1b: NotInImage is returned only when v is not a coboundary (Rouche-Capelli).",
+   "kind": "definition",
+   "source_claims": "CPD-L0 and CPD-L1 'proved_in_lean' (CoreCore.cochainDifference, cochainDifference_zero_iff_mem_range, with Mathlib LinearMap; axioms propext, Classical.choice, Quot.sound) via a '2026-09-29 scratch replay, not committed'; CPD-L1b 'rust_verified_not_yet_in_lean'.",
+   "seen": "Read in full (117 lines). The Lean anchor lean4/original_lean_20260809/finite_cochain_complex.lean is absent (no lean4 directory at the pin) and the contract says it never built in-tree. The four required tests exist in core_homology/src/cochain_primitive_difference.rs. CPD-L1 uses Mathlib and Classical.choice, so it could not enter Omega as stated.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/cochain_primitive_difference.yaml:93",
+    "PFP:code/rust/core_homology/src/cochain_primitive_difference.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/cochain_primitive_difference.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "finite_automata-0/cochain-l1-quotient-certificate (DUPLICATE: repair witness d0 s = omega or separator v^T d0 = 0, v^T omega != 0, DER-115); lean4/WitnessedDifference/F2WitnessTrichotomy.lean (F2 trichotomy); lean4/ZeroEquivalence.lean:Kernel",
+    "gap": "no named Kernel instance with Zero := in-range-of-d0 over Q; completeness is carried by the separator certificate instead of rank"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The constructive separator certificate on main is the choice-free form of CPD-L1b; instantiating Kernel with Zero := exact is a one-line definition, not a result.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/elementary-enclosures-index",
+   "statement": "Certified rational enclosures of pi, ln, exp, sqrt, sin, cos: every returned interval contains the image, has the declared width, and series truncation uses a derived tail bound.",
+   "kind": "exact_check",
+   "source_claims": "wip: 'no theorem-prover discharge is asserted'.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_kernel::elementary; the two required tests are in tests/core_kernel/exact_enclosures.rs. Mapped in finite_automata-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/analysis/certified_elementary_enclosures.contract.yaml:39",
+    "PFP:code/rust/core_kernel/src/elementary.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_kernel/src/elementary.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "finite_automata-0/transcendental-enclosures (INTEGRATE_CHECK T18); scripts/ftc_rational_intervals.py",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module already assigned to T18.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/fusion-ring-laws",
+   "statement": "Fusion ring on labels 0..r-1 (r <= 32) with N_ab^c >= 0: unit, associativity sum_e N_ab^e N_ec^d = sum_f N_bc^f N_af^d, unique dual with N_{a a*}^0 = 1, Frobenius reciprocity N_ab^c = N_{a* c}^b = N_{c b*}^a; FP dimension = largest real root of det(x - N_a) (integer, quadratic surd, or Sturm-isolated).",
+   "kind": "definition",
+   "source_claims": "Status exact_rational_classifier_implemented; 'Lean counterparts are not written'.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_fusion_categories::fusion_ring; six required tests exist in core_fusion_categories/src/fusion_ring.rs. Module is in unit gauge_field-0, which has no map yet; no mapped module states these laws, so they are 'not found in any mapped module' only because that unit is pending. The plan already names T17 for fusion rings, pentagon and hexagon.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/fusion_ring.contract.yaml:46",
+    "PFP:code/rust/core_fusion_categories/src/fusion_ring.rs",
+    "TFQM:code/rust/src/fusion_categories/fusion_ring.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_fusion_categories/src/fusion_ring.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "searched lean4/ and scripts/ for pentagon, Fibonacci, Verlinde, hexagon (only unrelated 'hexagon' in ToleranceHolonomyBound): none",
+    "gap": "all"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index; content to be mapped by gauge_field-0 under T17.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Fusion tables of rank <= 3 are decide-sized in core Lean."
+  },
+  {
+   "id": "pfp_contracts-0/fusion-pentagon-and-gauge",
+   "statement": "Multiplicity-free fusion category over an exact number field: F-blocks exactly at admissible labels and invertible; pentagon [F^{fcd}_e]_{gl}[F^{abl}_e]_{fk} = sum_h [F^{abc}_g]_{fh}[F^{ahd}_e]_{gk}[F^{bcd}_k]_{hl}; gauge action preserves it; canonical unit-normalising gauge; d_a d_{a*} F F = 1; FS indicator nu_a = d_a [F^{aaa}_a]_00. Exactly two associators on Z2 satisfy the pentagon; perturbed Fibonacci/Ising F fail at exactly the independent tuples (Ising: 12). Bounded traversal checks every admissible pentagon element (pointed rank 32).",
+   "kind": "exact_check",
+   "source_claims": "fusion_category: mathematical_wip; checked_fusion_coherence: exact_rational_classifier_implemented; 'Lean counterparts (pentagon, hexagon, zigzag) are not written'.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_fusion_categories::fusion_category (both contracts); required tests exist, e.g. the_two_associators_of_z2_satisfy_the_pentagon_and_nothing_else_does at fusion_category.rs:1202. Module is in unit gauge_field-0, which has no map yet; no mapped module states these laws, so they are 'not found in any mapped module' only because that unit is pending. The plan already names T17 for fusion rings, pentagon and hexagon.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/higher_category_theory/fusion_category.contract.yaml:41",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/checked_fusion_coherence.contract.yaml:41",
+    "PFP:code/rust/core_fusion_categories/src/fusion_category.rs:1202",
+    "TFQM:code/rust/src/fusion_categories/fusion_category.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_fusion_categories/src/fusion_category.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none on main (pentagon appears only in research/recovered_sources archival material)",
+    "gap": "all"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index; the Z2 two-associator statement is the plan's T17 Lean target and belongs to gauge_field-0's mapping.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Z2 pentagon: F in {+1,-1}, decide over Int."
+  },
+  {
+   "id": "pfp_contracts-0/braided-hexagon-twist",
+   "statement": "R-symbols on a commutative multiplicity-free fusion category satisfy both hexagons (and they are independent: a perturbed R can satisfy one and fail the other); twist theta_a = (1/d_a) sum_c N_aa^c d_c R^{aa}_c; balancing R^{ab}_c R^{ba}_c = theta_c/(theta_a theta_b); exact braid representations with the full twist scalar; catalog Ising, Fibonacci, semion, toric code, three-fermion, D(Z_n), cyclic pointed.",
+   "kind": "exact_check",
+   "source_claims": "'Lean counterparts are not written'; Fibonacci in algebraic gauge only.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_fusion_categories::braided; seven required tests exist in tests/core_fusion_categories/{anyon_models,ising}.rs. Module is in unit gauge_field-0, which has no map yet; no mapped module states these laws, so they are 'not found in any mapped module' only because that unit is pending. The plan already names T17 for fusion rings, pentagon and hexagon.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/braided_fusion_category.contract.yaml:46",
+    "PFP:code/rust/core_fusion_categories/src/braided.rs",
+    "TFQM:code/rust/src/fusion_categories/braided.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_fusion_categories/src/braided.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none on main; fermion_lie-0/braid-adjoint-signed-permutation (Majorana braid action, a different object)",
+    "gap": "all"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index; hexagon content is the T17 Python side, pending gauge_field-0.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/modular-data-in-field",
+   "statement": "For a ribbon fusion category over K: S~_ab = sum_c N_{a b*}^c d_c theta_c/(theta_a theta_b) symmetric with S~^2 = D^2 C and S~ conj(S~)^T = D^2 I; (S~ T)^3 = p_+ S~^2 with p_+ = sum d_a^2 theta_a (in-field form); Verlinde; Gauss-Milgram p_+^2/D^2 a root of unity fixing c mod 4 (mod 8 when D in K and positive); Bantay FS indicators; genus-g GSD = sum (D^2/d_a^2)^(g-1).",
+   "kind": "exact_check",
+   "source_claims": "modular_data and modular_tensor_category: 'Lean counterparts are not written'; MTC contract corrects a former (ST)^3 = S^2 statement.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Both contracts bind core_fusion_categories::modular and share five required tests. The in-field relation (S~T)^3 = p_+ S~^2 is the standard unnormalised form. Module is in unit gauge_field-0, which has no map yet; no mapped module states these laws, so they are 'not found in any mapped module' only because that unit is pending. The plan already names T17 for fusion rings, pentagon and hexagon.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/modular_data.contract.yaml:45",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/modular_tensor_category.contract.yaml:41",
+    "PFP:code/rust/core_fusion_categories/src/modular.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_fusion_categories/src/modular.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none on main",
+    "gap": "all"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index; pending gauge_field-0 (T17 neighbourhood).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/su2-level-racah",
+   "statement": "For SU(2)_k, k = 1..6, over a field containing zeta_{8(k+2)}: the q-Racah formula gives F and R data that replay pentagon, both hexagons, quantum dimensions and ribbon balance; Verlinde and Gauss-Milgram with c = 3k/(k+2) mod 4; a non-orthonormal gauge with positive metrics F^dagger G_left F = G_right; level 3 contains a Fibonacci subcategory.",
+   "kind": "census",
+   "source_claims": "'No mechanized theorem discharge'; levels beyond 6 refused.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_fusion_categories::su2_level; three required tests exist. Module is in unit gauge_field-0, which has no map yet; no mapped module states these laws, so they are 'not found in any mapped module' only because that unit is pending. The plan already names T17 for fusion rings, pentagon and hexagon.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/su2_level.contract.yaml:40",
+    "PFP:code/rust/core_fusion_categories/src/su2_level.rs",
+    "TFQM:code/rust/src/fusion_categories/su2_level.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_fusion_categories/src/su2_level.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none on main",
+    "gap": "all"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index; pending gauge_field-0.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/yang-baxter-replay",
+   "statement": "Exact residuals of the constant braid equation, the additive spectral and the multiplicative spectral Yang-Baxter equations on a tensor-cube carrier; Yang's rational R and the six-vertex R satisfy them; oversized embeddings (base 16) refuse before dense products.",
+   "kind": "exact_check",
+   "source_claims": "'No mechanized theorem discharge'.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_fusion_categories::yang_baxter; four required tests exist. Module is in unit gauge_field-0, which has no map yet; no mapped module states these laws, so they are 'not found in any mapped module' only because that unit is pending. The plan already names T17 for fusion rings, pentagon and hexagon.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/resource_checked_yang_baxter.contract.yaml:41",
+    "PFP:code/rust/core_fusion_categories/src/yang_baxter.rs",
+    "TFQM:code/rust/src/fusion_categories/yang_baxter.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_fusion_categories/src/yang_baxter.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none on main",
+    "gap": "all"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index; pending gauge_field-0.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/bockstein-index",
+   "statement": "Mod-2 Bockstein via integral lift: vanishes on tori and the tetrahedron boundary, isomorphism H^1 -> H^2 on RP2 (Sq^1 x = x^2), rank 1 on the Klein bottle.",
+   "kind": "exact_check",
+   "source_claims": "Contract wip: core_homology::bockstein_homomorphism is a label shell; beta o beta not exercised.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_homology::integral_chain_complex::bockstein_*; four required tests exist. Mapped in linalg_homology-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/cohomology/bockstein_homomorphism.contract.yaml:41",
+    "PFP:code/rust/core_homology/src/integral_chain_complex.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/integral_chain_complex.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "linalg_homology-0/bockstein-instances (INTEGRATE_LEAN T03)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module already assigned to T03. The 'Sq^1 x = x^2' remark needs the cup product of the next result.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/f2-cup-leibniz",
+   "statement": "Alexander-Whitney cup product over F2 on ordered simplices: (a cup b)[v0..v(p+q)] = a[v0..vp] b[vp..v(p+q)], and the cochain Leibniz rule delta(a cup b) = delta a cup b + a cup delta b holds over F2.",
+   "kind": "exact_check",
+   "source_claims": "'Executable finite laws remain local implementation evidence'; no Lean.",
+   "seen": "Contract read in full; module core_homology/src/cup_product.rs (226 lines) read. The single test checks the Leibniz rule exhaustively for every 0-cochain a and 1-cochain b on the 3-simplex (16 x 64 = 1024 pairs) with exact F2 vectors, plus two refusals. Only degrees (0,1) are tested. The same test name is listed as the contract's negative test. Module is in no mapped unit; no TFQM twin.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/homology/exact_f2_cup_product.contract.yaml:41",
+    "PFP:code/rust/core_homology/src/cup_product.rs:106",
+    "PFP:code/rust/core_homology/src/cup_product.rs:186"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/cup_product.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "searched lean4/ and scripts/ for cup and Alexander-Whitney: only unrelated word hits; linalg_homology-0/restriction-dga-curved (REFERENCE) has a poset-chain cup, not simplicial F2",
+    "gap": "cup product and its Leibniz rule"
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Law not found in any mapped module or on main. It completes the T03 Bockstein story (Sq^1 x = x^2 on RP2 needs x cup x) and is decide-sized on small simplices.",
+   "slice": "NEW:f2-cup-product",
+   "owner": "this plan",
+   "lean_notes": "Core-only: represent cochains as Bool functions on sorted vertex lists of Fin 4; Leibniz on Delta^3 for degrees (0,1) and (1,1) by decide (at most 2^6 x 2^6 cases); a general proof over ordered simplices is longer but needs no Mathlib."
+  },
+  {
+   "id": "pfp_contracts-0/integral-chain-index",
+   "statement": "Integral chain complex with d d = 0 over Z (i128, overflow refused); H_k = Z^(n_k - rank d_k - rank d_{k+1}) + torsion from SNF of d_{k+1}; UCT dim H^k(F2) = rank H_k + t_k + t_{k-1}; RP2 Z/2, one-face Z/2 and Z/3 (invisible to F2), Klein bottle Z + Z/2, tori torsion-free.",
+   "kind": "exact_check",
+   "source_claims": "status active.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_homology::integral_chain_complex; eight required tests exist. Mapped in linalg_homology-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/homology/integral_chain_complex.contract.yaml:41",
+    "PFP:code/rust/core_homology/src/integral_chain_complex.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/integral_chain_complex.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "linalg_homology-0/torsion-cell-complexes (INTEGRATE_LEAN T03), linalg_homology-0/uct-f2-from-integral (INTEGRATE_CHECK T03)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module assigned to T03.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/pauli-symplectic-index",
+   "statement": "Admitted binary matrices preserve the symplectic form; Clifford conjugation gives the binary image of X/Z generators; |Sp(2,F2)| = 6, |Sp(4,F2)| = 720; the one-qubit H/S group has 192 elements, 6 symplectic images, fibres of 32.",
+   "kind": "census",
+   "source_claims": "mathematical_wip.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_lie_theory::pauli_symplectic; four required tests in tests/core_lie_theory/clifford_regression.rs. Mapped in fermion_lie-0 and fermion_lie-1.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/lie_theory/exact_pauli_symplectic_clifford.contract.yaml:42",
+    "PFP:code/rust/core_lie_theory/src/pauli_symplectic.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_lie_theory/src/pauli_symplectic.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "fermion_lie-0/binary-symplectic-closure (INTEGRATE_LEAN NEW:clifford-symplectic), fermion_lie-0/one-qubit-clifford-192 (INTEGRATE_CHECK NEW:clifford-symplectic)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/weyl-heisenberg-index",
+   "statement": "D(a,b) = tau^(ab) X^a Z^b with ZX = omega XZ: D(a,b)D(c,e) = tau^(bc-ae) D(a+c,b+e), D(a,b)* = D(-a,-b); displacements form a complete orthogonal operator basis; signed coordinates reduced before multiplication; d in 2..128.",
+   "kind": "theorem",
+   "source_claims": "mathematical_wip.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_lie_theory::heisenberg; six required tests in tests/core_lie_theory/heisenberg.rs. Mapped in fermion_lie-0/1.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/lie_theory/exact_weyl_heisenberg.contract.yaml:41",
+    "PFP:code/rust/core_lie_theory/src/heisenberg.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_lie_theory/src/heisenberg.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "fermion_lie-0/weyl-heisenberg-displacement-laws (INTEGRATE_LEAN T13); Omega GaussianIntQuantumReadout.lean:xz_anticommutation (d = 2)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module assigned to T13.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/char-p-ccr-index",
+   "statement": "On F_p[x]/(x^p), p prime in 2..31, D (derivative) and X (multiplication) satisfy [D,X] = I, consistent with Tr(I) = p = 0 in F_p.",
+   "kind": "countermodel",
+   "source_claims": "mathematical_wip.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_lie_theory::heisenberg::prime_characteristic_ccr; one required test. Mapped in fermion_lie-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/lie_theory/prime_characteristic_ccr.contract.yaml:40",
+    "PFP:code/rust/core_lie_theory/src/heisenberg.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_lie_theory/src/heisenberg.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "fermion_lie-0/char-p-ccr-countermodel (INTEGRATE_LEAN NEW:char-p-ccr); lean4/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr (DER-113)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/ldlt-inertia-index",
+   "statement": "Over an ordered field (or Hermitian with ordered fixed field): Sylvester inertia invariance; PSD iff n = 0; pivoting-free LDL^T completes iff PSD, else returns v with v* A v < 0 (negative pivot, or zero pivot with nonzero Schur column, v* A v = -1); minor criteria; Q(i) inertia is half the realification's.",
+   "kind": "theorem",
+   "source_claims": "wip line 134: no Lean statement of Sylvester's law.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_linear_algebra::exact_field::ordered; nine required tests exist in ordered.rs. Mapped in linalg_homology-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/linear_algebra/ordered_field_ldlt.contract.yaml:47",
+    "PFP:code/rust/core_linear_algebra/src/exact_field/ordered.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_linear_algebra/src/exact_field/ordered.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "linalg_homology-0/ldlt-non-psd-witness (INTEGRATE_LEAN T16), linalg_homology-0/congruence-inertia-certificate (INTEGRATE_CHECK T16); linalg_homology-1/non-psd-witness",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module assigned to T16.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/snf-index",
+   "statement": "Smith triple (U, S, V) over Z: det U, det V = +-1, S diagonal with the divisibility chain (a zero forces later zeros), U A V = S exactly.",
+   "kind": "definition",
+   "source_claims": "Contract has no rust_binding and no required_tests; wip lists open serialization and convention points.",
+   "seen": "Read in full. The contract binds no symbol; the input description's link to core_homology/smith_normal_form.rs is not in the file. Mapped module: linalg_homology-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/linear_algebra/smith_normal_form.contract.yaml:51",
+    "PFP:code/rust/core_homology/src/smith_normal_form.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/smith_normal_form.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "linalg_homology-0/snf-unimodular-certificate (INTEGRATE_LEAN T03); scripts/check_cycle_balance_phi1.py:snf, verify_snf",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index; certificate shape already planned in T03.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/character-sum-index",
+   "statement": "Over GF(q), q = p^k, with psi(x) = zeta_p^Tr(x) in an exact cyclotomic field: sum_x psi(cx) = 0 for c != 0, and |sum_x psi(ax^2 + bx)|^2 = q for a != 0 (the Weyl-MUB identities).",
+   "kind": "theorem",
+   "source_claims": "Contract line 41 states the norm identity for every GF(q) without restricting p.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_number_theory::character_sums; the four required tests cover prime and odd prime-power fields only (p = 7, 11, 13; q = 25, 27, 49). For p = 2 the map x -> ax^2 + bx is additive, so the sum is q or 0 and the stated norm law fails. Mapped in mub_numbertheory-0 as odd q.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/number_theory/character_sum.contract.yaml:41",
+    "PFP:code/rust/core_number_theory/src/character_sums.rs",
+    "PFP:code/rust/tests/core_number_theory/finite_field_character_sums.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_number_theory/src/character_sums.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "mub_numbertheory-0/gauss-sum-norm-odd-q (INTEGRATE_CHECK T13); lean4/FiniteToContinuum/CharacterOrthogonality.lean:nontrivial_sum_zero (DER-175)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module (T13); the contract's law needs 'p odd' (overclaim recorded).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/cyclotomic-index",
+   "statement": "Q(zeta_n) for n <= MAX_CONDUCTOR: Galois action sigma_j o sigma_k = sigma_jk, trace and norm as orbit sum/product and matrix trace/determinant, real subfield Psi_n, q-integers, g_p^2 = (-1)^((p-1)/2) p, sqrt(d) in Q(zeta_n) iff conductor of Q(sqrt d) divides n.",
+   "kind": "theorem",
+   "source_claims": "wip: no Lean counterpart for the Gauss-sum sign or the conductor criterion.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_number_theory::cyclotomic_field; eighteen required tests exist in the module. Mapped in mub_numbertheory-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/number_theory/cyclotomic_field.contract.yaml:41",
+    "PFP:code/rust/core_number_theory/src/cyclotomic_field.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_number_theory/src/cyclotomic_field.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "mub_numbertheory-0/cyclotomic-sqrt-conductor (NEW:cyclotomic-sqrt-conductor), mub_numbertheory-0/cyclotomic-real-embedding-signs (NEW:sturm-root-isolation)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/log-form-index",
+   "statement": "Entropies of rational distributions as exact Q-combinations of ln of primes (S, D, Renyi integer order, joint, conditional, total correlation), certified enclosures, strict Schur-concavity, MI = D(P_AB || P_A x P_B), Pinsker, data processing.",
+   "kind": "exact_check",
+   "source_claims": "mathematical_wip; Baker-type transcendence cited, not computed.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_finite_probability::log_form. Nineteen of twenty required tests exist; the_factorisation_bound_is_a_typed_refusal_not_a_wrong_entropy is not defined anywhere under code/rust. Mapped in contextuality-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/probability/log_linear_entropy_form.contract.yaml:43",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/probability/log_linear_entropy_form.contract.yaml:86",
+    "PFP:code/rust/core_finite_probability/src/log_form.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_finite_probability/src/log_form.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "contextuality-0/logform-entropy-equality (INTEGRATE_CHECK T18), contextuality-0/entropy-laws-census",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module assigned to T18.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/majorization-index",
+   "statement": "Majorization by partial sums cross-checked with subset and hinge definitions; constructive Hardy-Littlewood-Polya chain of at most n-1 T-transforms with doubly stochastic product; thermal ladders; Nielsen as a pure statement.",
+   "kind": "theorem",
+   "source_claims": "status active.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_finite_probability::majorization; fourteen required tests exist. Mapped in contextuality-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/probability/majorization.contract.yaml:42",
+    "PFP:code/rust/core_finite_probability/src/majorization.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_finite_probability/src/majorization.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "contextuality-0/majorization-hlp (REFERENCE)",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/markov-index",
+   "statement": "Finite Markov chains: classes, period, Wielandt bound (n-1)^2+1, dim ker(P^T - I) = number of closed classes, Markov chain tree theorem, Kac, gambler's ruin, Dobrushin bound, reversibility.",
+   "kind": "theorem",
+   "source_claims": "status active.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_finite_probability::markov_chain; twenty-two required tests exist. Mapped in contextuality-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/probability/stationary_distribution.contract.yaml:43",
+    "PFP:code/rust/core_finite_probability/src/markov_chain.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_finite_probability/src/markov_chain.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "contextuality-0/markov-chain-suite (REFERENCE); lean4/WitnessedDifference/FiniteRouting.lean:fixed_point_stationary",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/char2-spread-mub-index",
+   "statement": "In dimension q = 2^k, joint spectral projectors of the commuting Pauli classes of a symplectic spread resolve the identity and give q + 1 MUBs.",
+   "kind": "theorem",
+   "source_claims": "mathematical_wip; required test and negative test are the same test name.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_quantum_physics::mub::char_two (build_char_two_mub_d2/d4). Mapped in pfp_quantum-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/binary_spread_mub_construction.contract.yaml:40",
+    "PFP:code/rust/core_quantum_physics/src/mub/char_two.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/mub/char_two.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "pfp_quantum-0/mub-char-two-and-composite-controls (REFERENCE); mub_numbertheory-2/char2-d4-isotropic-line-partition (INTEGRATE_LEAN NEW:mub-char2-d4)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/busch-index",
+   "statement": "Busch effects 0 <= E <= I decided by full Hermitian inertia at a declared real place (cyclotomic Galois embedding by an isolated real root); scoped effect additivity and trace-state recovery.",
+   "kind": "exact_check",
+   "source_claims": "mathematical_wip; 'finite checks do not prove the unbounded Busch or Gleason theorem'.",
+   "seen": "Contract is an index: it states laws and binds symbols and test names; it computes nothing. Bound to core_quantum_physics::busch_effects; one shared test (also listed as the negative test). Mapped in pfp_quantum-0.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/busch_effects_ordered_inertia.contract.yaml:41",
+    "PFP:code/rust/core_quantum_physics/src/busch_effects.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/busch_effects.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "pfp_quantum-0/busch-cubic-frame (REFERENCE); qm_rust_dag-0/galois-twist-embedding-relative-positivity (INTEGRATE_CHECK NEW:embedding-relative-positivity); qm_rust_dag-0/d2-cubic-projective-countermodel (T08)",
+    "gap": "as recorded there"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of a mapped module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "pfp_contracts-0/chsh-square-sos",
+   "statement": "For Hermitian involutions A0, A1, B0, B1 (local dimension <= 16): B^2 = 4I - [A0,A1] (x) [B0,B1]; two replayed sums of squares give -2sqrt2 I <= B <= 2sqrt2 I; Born boxes from a state are normalised and nonnegative; the NPA level-1 1+AB moment matrix is an exact PSD Gram matrix.",
+   "kind": "exact_check",
+   "source_claims": "mathematical_wip; the module doc (finite_chsh_correlations.rs:28) says 'the Tsirelson value is not derived'.",
+   "seen": "Contract read in full; symbols located in core_quantum_physics/src/finite_chsh_correlations.rs (chsh_operator 396, verify_chsh_square_identity 408, tsirelson_certificate 478, npa_level_one_ab_moment 725). The shared test (measurement_exact_laws.rs:115) builds the certificate over Q(zeta8), checks the SOS and corrupts a factor and a state. The module doc's 'not derived' line is stale against tsirelson_certificate. This module is in no unit; the same identity is mapped from composition_quantum_bound.rs.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/chsh_square_sos_moment.contract.yaml:40",
+    "PFP:code/rust/core_quantum_physics/src/finite_chsh_correlations.rs:478",
+    "PFP:code/rust/tests/core_quantum_physics/measurement_exact_laws.rs:115"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/finite_chsh_correlations.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "pfp_quantum-0/operator-sos-tsirelson (INTEGRATE_LEAN T07); qm_python-1/zeta8-chsh-sos-certificate (T07); lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity, bs_quad_le (TFQ-0661, ZZ+XX only)",
+    "gap": "general operator SOS, as recorded under T07"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Same identity and SOS as the T07 result already mapped; this module is a second copy (with an extra NPA level-1 Gram check) to cite as a twin.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  }
+ ],
+ "files": [
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/09_core_packets/core_mub_packet.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/mub6-wall-index"
+   ],
+   "twin": "TFQM:vendor/engine/engine_contracts/corpus/contract_canonical_definitions/09_core_packets/omega_mub_packet.md",
+   "reading_note": "read in full (222 lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/binary_degree_functional.contract.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/binary-hamming-phi1"
+   ],
+   "twin": "TFQM:code/rust/src/functional/binary_degree.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/decoherence.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/decoherence-functional-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/gamma_reconciliation.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/gamma-reconciliation-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/graph_phi1_quotient_distance.contract.yaml",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_contracts-0/graph-phi1-forest-attainment"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/graph_phi1_quotient_distance.contract.yaml",
+   "reading_note": "read in full; byte-identical to the contracts_oe copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/phi1_exact_certificate_solver.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/phi1-exact-simplex-solver"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/phi1_exact_certificate_solver.contract.yaml",
+   "reading_note": "read in full; byte-identical to the contracts_oe copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/phi2_quotient_obstruction.contract.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/phi2-index"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/phi2_quotient_obstruction.contract.yaml",
+   "reading_note": "read in full; byte-identical to the contracts_oe copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/phi3_quotient_obstruction.contract.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/phi3-certificate-replay"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/phi4_quotient_obstruction.contract.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/phi4-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_contracts-0/ddc-no-free-decrease",
+    "pfp_contracts-0/lift-non-exactification",
+    "pfp_contracts-0/descent-loss-ledger-laws"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/quotient_transport.contract.yaml",
+   "reading_note": "read in full; byte-identical to the contracts_oe copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/residual_splitting.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/residual-splitting-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/tier-canonical-selection",
+    "pfp_contracts-0/graph-phi1-forest-attainment"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/tie_r.contract.yaml",
+   "reading_note": "read in full; byte-identical to the contracts_oe copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contract_canonical_definitions/math/transport_loss_ledger.contract.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/descent-loss-ledger-laws"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/transport_loss_ledger.contract.yaml",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/base/primitive_difference/cochain_primitive_difference.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/cochain-coboundary-zero"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/base/primitive_difference/primitive_difference.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/primitive-difference-kernel"
+   ],
+   "twin": "TFQM:lean4/PrimitiveDifference.lean",
+   "reading_note": "read in full (262 lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/analysis/certified_elementary_enclosures.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/elementary-enclosures-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/category_theory/braided_fusion_category.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/braided-hexagon-twist"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/category_theory/checked_fusion_coherence.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/fusion-pentagon-and-gauge"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/category_theory/fusion_ring.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/fusion-ring-laws"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/category_theory/modular_data.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/modular-data-in-field"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/modular_tensor_category.contract.yaml",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/category_theory/modular_tensor_category.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/modular-data-in-field"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/category_theory/modular_data.contract.yaml",
+   "reading_note": "read in full; overlaps modular_data on the same module and tests"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/category_theory/resource_checked_yang_baxter.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/yang-baxter-replay"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/category_theory/su2_level.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/su2-level-racah"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/cohomology/bockstein_homomorphism.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/bockstein-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/quotient_transport.contract.yaml",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_contracts-0/ddc-no-free-decrease",
+    "pfp_contracts-0/lift-non-exactification",
+    "pfp_contracts-0/descent-loss-ledger-laws"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml",
+   "reading_note": "read in full; byte-identical to the math/ copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/discrete_deformation_algebra/tie_r.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/tier-canonical-selection",
+    "pfp_contracts-0/graph-phi1-forest-attainment"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml",
+   "reading_note": "read in full; byte-identical to the math/ copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/higher_category_theory/fusion_category.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/fusion-pentagon-and-gauge"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/homology/exact_f2_cup_product.contract.yaml",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_contracts-0/f2-cup-leibniz"
+   ],
+   "twin": null,
+   "reading_note": "read in full; module cup_product.rs read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/homology/integral_chain_complex.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/integral-chain-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/lie_theory/exact_pauli_symplectic_clifford.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/pauli-symplectic-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/lie_theory/exact_weyl_heisenberg.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/weyl-heisenberg-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/lie_theory/prime_characteristic_ccr.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/char-p-ccr-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/linear_algebra/ordered_field_ldlt.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/ldlt-inertia-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/linear_algebra/smith_normal_form.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/snf-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/number_theory/character_sum.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/character-sum-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/number_theory/cyclotomic_field.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/cyclotomic-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/graph_phi1_quotient_distance.contract.yaml",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_contracts-0/graph-phi1-forest-attainment"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/graph_phi1_quotient_distance.contract.yaml",
+   "reading_note": "read in full; byte-identical to the math/ copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/phi1_exact_certificate_solver.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/phi1-exact-simplex-solver"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/phi1_exact_certificate_solver.contract.yaml",
+   "reading_note": "read in full; byte-identical to the math/ copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/obstruction_theory/phi2_quotient_obstruction.contract.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-0/phi2-index"
+   ],
+   "twin": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/phi2_quotient_obstruction.contract.yaml",
+   "reading_note": "read in full; byte-identical to the math/ copy"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/probability/log_linear_entropy_form.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/log-form-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/probability/majorization.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/majorization-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/probability/stationary_distribution.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/markov-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/binary_spread_mub_construction.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/char2-spread-mub-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/busch_effects_ordered_inertia.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/busch-index"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/chsh_square_sos_moment.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-0/chsh-square-sos"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs",
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "PFP:code/rust/governance/contracts/contract_canonical_definitions/09_core_packets/core_mub_packet.md:15",
+   "claim": "The d=6 wall theorem max f = W is 'proved on the Rust rail' (mub::wall::attainment and mub::wall::certificate over the loaded PSD certificate Q).",
+   "finding": "Neither engine/crates/mub nor core_mub exists at the PFP pin, and Q (441 x 441) is a gitignored external artifact, so nothing can be replayed. The packet's own section 15 (line 220) says the Lean module is only conditional on an ExactUpperCertificate and uses Classical.choice; PaperER006/MUB6Wall.lean is also absent at the pin. Keep out of Omega except as a T20 overclaim record."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/cochain_primitive_difference.yaml:97",
+   "claim": "CPD-L0 and CPD-L1 status proved_in_lean (CoreCore.cochainDifference, cochainDifference_zero_iff_mem_range).",
+   "finding": "Stale: the anchor lean4/original_lean_20260809/finite_cochain_complex.lean is absent (the PFP pin has no lean4 directory), and the contract itself says it never built in-tree and the 2026-09-29 replay was not committed. CPD-L1 uses Mathlib LinearMap and prints Classical.choice, so it is not core-only."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/base/primitive_difference/primitive_difference.yaml:31",
+   "claim": "Lean anchor lean4/PrimitiveDifference.lean, root of lean_lib MssnSnTower in lean4/lakefile.lean; PD-L0, PD-L2, PD-L3 proved_in_lean.",
+   "finding": "Stale for this repo: there is no lean4 directory at the PFP pin. The theorems do exist in TFQM lean4/PrimitiveDifference.lean:33, 96, 431 and on Omega main in lean4/ZeroEquivalence.lean. PD-L4..L7 are honestly marked lean_source_missing; their 'prior_status: proved_in_lean' cannot be checked anywhere."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/quotient_transport.contract.yaml:44",
+   "claim": "Theorem 11.6 No Free Decrease (Ddc.no_free_decrease), Theorem 11.7 (Ddc.open_needs_priced_move), Ddc.L_pad_preserves_l1, Ddc.L_cannot_exactify; 'Unpriced decrease is mathematically impossible.'",
+   "finding": "No Ddc.* declaration exists in any .lean file of PFP, TFQM or Omega. No Free Decrease holds by the definition of the lawful step rules, not as a separate theorem. The identical copy at contracts_oe/mathematics/discrete_deformation_algebra/quotient_transport.contract.yaml:44 has the same finding."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/transport_loss_ledger.contract.yaml:50",
+   "claim": "DDC-D-02..04 cited as Lean theorems Ddc.D_lossless_iff, Ddc.D_projection_idempotent, Ddc.D_needs_ledger.",
+   "finding": "The Lean names are declared nowhere. D-02/D-03 are elementary; D-04 is a rule. The 'cryptographic custody' law is bookkeeping, not mathematics."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/tie_r.contract.yaml:45",
+   "claim": "DDC-TAPE-11 spanning forest enumeration computes Phi1 exactly (Prop 3.2); TieR makes R idempotent.",
+   "finding": "'Prop 3.2' names no document in the repo, and no Rust code implements TieR (status 'active', no rust_binding, no tests). The forest attainment is checked per instance by solver_graph_phi1_distance.rs, not proved."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/graph_phi1_quotient_distance.contract.yaml:52",
+   "claim": "The module does not replay optimality or emit a dual witness; DuplicateVertex, UnknownEndpoint, SelfEdge, InvalidRational and EnumerationLimit have no dedicated unit test.",
+   "finding": "Stale against the code, which is stronger: certify_graph_phi1 (solver_graph_phi1_distance.rs:128-149) solves the dual with solve_exact_phi1 and replays through Phi1Functional::evaluate_exact_witness; tests enumeration_limit_refuses_instead_of_returning_partial_minimum (:571) and rejects_unknown_endpoint_self_edge_and_bad_rational (:613) exist. The module also has two test modules with the same test names (:345 and :454)."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/number_theory/character_sum.contract.yaml:41",
+   "claim": "|sum_x psi(a x^2 + b x)|^2 = q for every a != 0 and every b, over GF(q), q = p^k.",
+   "finding": "False for p = 2: x -> ax^2 + bx is additive in characteristic 2, so the sum is q or 0. The tests cover odd p only; the law needs 'p odd' (as the mapped result mub_numbertheory-0/gauss-sum-norm-odd-q states)."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/probability/log_linear_entropy_form.contract.yaml:86",
+   "claim": "Required test the_factorisation_bound_is_a_typed_refusal_not_a_wrong_entropy.",
+   "finding": "No function of that name exists under code/rust; the other nineteen required tests exist."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/finite_chsh_correlations.rs:28",
+   "claim": "Module doc: 'No bound is derived for boxes without a joint table; the Tsirelson value is not derived.'",
+   "finding": "Stale doc: the same module's tsirelson_certificate (line 478) constructs and replays the two SOS factors for 2 sqrt2, which the chsh_square_sos_moment contract binds."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/homology/exact_f2_cup_product.contract.yaml:58",
+   "claim": "negative_tests: alexander_whitney_product_obeys_the_cochain_leibniz_rule_over_f2.",
+   "finding": "The negative test is the positive test's name; the same pattern is in binary_spread_mub_construction (:58), busch_effects_ordered_inertia (:66) and chsh_square_sos_moment (:64). The cup test only covers degrees (0,1) on the 3-simplex."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/linear_algebra/smith_normal_form.contract.yaml:1",
+   "claim": "Contract for Smith normal form (input catalog: binds core_homology/smith_normal_form.rs).",
+   "finding": "The contract has no rust_binding and no required_tests; it binds no code. Its laws are the standard SNF definition."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contract_canonical_definitions/math/decoherence.contract.yaml:46",
+   "claim": "Contract for the exact decoherence functional.",
+   "finding": "required_tests is empty and every law restates the definition; evidence comes only from the mapped module."
+  }
+ ]
+}

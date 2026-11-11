@@ -1,0 +1,291 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/GammaReconciliation.lean",
+  "source_sha256": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
+    "lean4/WitnessedDifference/ComponentRepair.lean": "423eda7c134a0896f5c0d76279ca46d7757aa4f10f3bfe702467876dc37cf315"
+  },
+  "import_closure": {
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
+    "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+    "lean4/WitnessedDifference/ComponentRepair.lean": "423eda7c134a0896f5c0d76279ca46d7757aa4f10f3bfe702467876dc37cf315"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 76,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "finSum_zero": [],
+    "finSum_mul_left": [
+      "propext"
+    ],
+    "finSum_mul_right": [
+      "propext"
+    ],
+    "finSum_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natAbs_finSum_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finSum_pos_of_pos_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotProduct_comm": [
+      "propext"
+    ],
+    "dotProduct_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotProduct_smul_right": [
+      "propext"
+    ],
+    "dotProduct_zero_right": [],
+    "dotProduct_mulVecT": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulVec_zero": [
+      "Quot.sound"
+    ],
+    "mulVec_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulVec_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulVec_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulVec_mulVec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sgnW_box": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dotProduct_sgnW_signOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_dual_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vertex_table_sufficiency": [
+      "propext",
+      "Quot.sound"
+    ],
+    "vertex_table_raw_eq_quot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "farkas_value_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "farkas_excludes_extension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_test_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_tests_agree_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "raw_descent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_descent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eq_sgn2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dup_raw": [],
+    "dup_quot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dup_weighted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dup_farkas_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dup_no_vertex_table": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dup_mixed_vertex_extends": [],
+    "opp_table_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "opp_raw_eq_quot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sufficiency_needs_box": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sufficiency_needs_annihilation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identity_zero_test_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identity_no_raw_descent": [],
+    "identity_quotient_descent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ofNat_natAbs_eq_qabs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weightedL1_mulVec_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual_sandwich": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sandwich_needs_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line2_entry_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line2_identities": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line2_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line2_colSum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line2_contractive_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line2_half_sandwich": [
+      "propext",
+      "Quot.sound"
+    ],
+    "line2_two_distortion_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_norm_seven": [],
+    "line2_transport": [],
+    "four_thirds_relaxation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_contractive_complement_line3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_thirds_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "four_thirds_attained": [],
+    "farkas13_replays": [],
+    "farkas13_tampered": [],
+    "weightedL1_double": [
+      "propext"
+    ],
+    "premium_span_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "premium_closed_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closure_premium": [
+      "propext",
+      "Quot.sound"
+    ],
+    "premium_span_attained_unscaled": [
+      "propext"
+    ],
+    "nat_strict_decrease_impossible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_two_pow_self": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_cell_run_strict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_cell_no_uniform_decrement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_curl_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_phi": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_run_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_run_strict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tri_coboundary_edit_refused": [
+      "propext"
+    ],
+    "strict_decrease_does_not_terminate": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -320,7 +320,15 @@ roots = [
   "WitnessedDifference.ForcedSignSlackness",
   "WitnessedDifference.HollowSphereDualities",
   "WitnessedDifference.RationalRepairMinima",
-  "WitnessedDifference.DecoderMinimax"
+  "WitnessedDifference.DecoderMinimax",
+  # Wave T1 of the TFQM and PFP Rust integration; new statements, core only, no Mathlib.
+  "WitnessedDifference.PrimitivePassage",
+  "WitnessedDifference.SinkTotalisedDynamics",
+  "WitnessedDifference.SignatureCensus",
+  "WitnessedDifference.SmithCertificate",
+  "WitnessedDifference.F2WitnessTrichotomy",
+  "WitnessedDifference.GammaReconciliation",
+  "WitnessedDifference.GroupoidCoordinates"
 ]
 
 [[lean_lib]]

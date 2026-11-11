@@ -1,0 +1,81 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SignatureCensus.lean",
+  "source_sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FunctionalClassification.lean": "b05a0472fe59d5d1130692ad0fd9a1c2b17cfcf8ed77873889f542ca552e1e40"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/FunctionalClassification.lean": "b05a0472fe59d5d1130692ad0fd9a1c2b17cfcf8ed77873889f542ca552e1e40"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 29,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "retention_witness_check": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rcrit_of_constraints": [],
+    "retention_count": [],
+    "retention_trivial_unique": [],
+    "false_of_iff": [],
+    "eq_false_of_iff": [],
+    "all_eq_of_trivial": [],
+    "identity_of_inactive": [],
+    "recognized_injective": [],
+    "observable_of_recognized": [],
+    "minimal_of_observable": [],
+    "inactive_minimal_iff": [],
+    "reversible_of_inactive": [],
+    "trivial_signature": [],
+    "retention_necessary": [],
+    "minimal_of_distinguishing": [
+      "propext"
+    ],
+    "not_minimal_of_const": [
+      "propext"
+    ],
+    "bool_iff_of_beq": [
+      "propext"
+    ],
+    "rmatches_of_rcheck": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retention_witness_matches": [
+      "propext",
+      "Quot.sound"
+    ],
+    "retention_census": [
+      "propext",
+      "Quot.sound"
+    ],
+    "functional_witness_check": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fcrit_of_constraints": [],
+    "functional_count": [],
+    "functional_exclusions_disjoint": [],
+    "functional_necessary": [],
+    "fmatches_of_fcheck": [
+      "propext",
+      "Quot.sound"
+    ],
+    "functional_witness_matches": [
+      "propext",
+      "Quot.sound"
+    ],
+    "functional_census": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

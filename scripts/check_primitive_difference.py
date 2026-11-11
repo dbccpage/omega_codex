@@ -1421,6 +1421,44 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ('WitnessedDifference.ComponentReports', 'WitnessedDifference.FiberMinimaxAcceptor'),
     },
+    "WitnessedDifference.PrimitivePassage": {
+        "namespace": "WitnessedDifference.PrimitivePassage.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("PrimitiveDifference",),
+    },
+    "WitnessedDifference.SinkTotalisedDynamics": {
+        "namespace": "WitnessedDifference.SinkTotalisedDynamics.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.BehavioralQuotient",
+                    "WitnessedDifference.FiniteDistinction",
+                    "WitnessedDifference.GuardedHistoryCoherence"),
+    },
+    "WitnessedDifference.SignatureCensus": {
+        "namespace": "WitnessedDifference.SignatureCensus.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.FunctionalClassification",),
+    },
+    "WitnessedDifference.SmithCertificate": {
+        "namespace": "WitnessedDifference.SmithCertificate.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.WdpBatch2",),
+    },
+    "WitnessedDifference.F2WitnessTrichotomy": {
+        "namespace": "WitnessedDifference.F2WitnessTrichotomy.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.FiniteWindowObstruction",),
+    },
+    "WitnessedDifference.GammaReconciliation": {
+        "namespace": "WitnessedDifference.GammaReconciliation.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("ProjectionObstruction.DualWitness.GeneralCertificate",
+                    "WitnessedDifference.ComponentRepair"),
+    },
+    "WitnessedDifference.GroupoidCoordinates": {
+        "namespace": "WitnessedDifference.GroupoidCoordinates.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("TorsorAndOperations",),
+    },
 }
 
 
@@ -1709,6 +1747,13 @@ RECEIPTS = {
     "WitnessedDifference.HollowSphereDualities": "docs/wdp_hollow_sphere_dualities_verification.json",
     "WitnessedDifference.RationalRepairMinima": "docs/wdp_rational_repair_minima_verification.json",
     "WitnessedDifference.DecoderMinimax": "docs/wdp_decoder_minimax_verification.json",
+    "WitnessedDifference.PrimitivePassage": "docs/wdp_primitive_passage_verification.json",
+    "WitnessedDifference.SinkTotalisedDynamics": "docs/wdp_sink_totalised_dynamics_verification.json",
+    "WitnessedDifference.SignatureCensus": "docs/wdp_signature_census_verification.json",
+    "WitnessedDifference.SmithCertificate": "docs/wdp_smith_certificate_verification.json",
+    "WitnessedDifference.F2WitnessTrichotomy": "docs/wdp_f2_witness_trichotomy_verification.json",
+    "WitnessedDifference.GammaReconciliation": "docs/wdp_gamma_reconciliation_verification.json",
+    "WitnessedDifference.GroupoidCoordinates": "docs/wdp_groupoid_coordinates_verification.json",
 }
 
 

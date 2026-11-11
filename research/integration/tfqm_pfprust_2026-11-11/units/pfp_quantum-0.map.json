@@ -1,0 +1,1558 @@
+{
+ "unit": "pfp_quantum-0",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "PFP core_quantum_physics gives Omega two things it lacks. The first is an exact Q(i) CPTP kernel for T16: weighted Kraus, Choi with an LDL-or-negative-vector PSD decision, Stinespring (weighted, and split by four squares), and instrument dilation; Omega has only DP-8 fixtures. The second is the general operator-SOS Tsirelson identity for T07, beyond Omega's ZZ+XX sos_identity. Smaller new items are a sharp 3/4 classical-storage bound (NEW:classical-storage-bound), Mermin operator signs that close the gap DER-116 names (NEW:mermin-operator-signs), trace-norm uniqueness by difference transport, and the rebit local-tomography witness (T11, merged with TFQM twins). Many files duplicate Omega interference, phase, CCR and parity results or are covered by qm_* twins. mub/odd_prime_weyl.rs, which the plan names for T13, computes nothing, so T13 must use mub/odd_prime.rs and odd_prime_power_weyl.rs.",
+ "results": [
+  {
+   "id": "pfp_quantum-0/operator-sos-tsirelson",
+   "statement": "For Hermitian involutions A0,A1 on H_A and B0,B1 on H_B (A_i^2=I, B_j^2=I), with C_A=[A0,A1], C_B=[B0,B1] and S=A0(B0+B1)+A1(B0-B1) on H_A tensor H_B: S^2 = 4I - C_A tensor C_B, and 8I - S^2 = 1/2[(2I+iC_A) tensor (2I-iC_B) + (2I-iC_A) tensor (2I+iC_B)] with 2I +- iC_A = (A0 +- iA1)^*(A0 +- iA1). Hence S^2 <= 8I and every CHSH value is at most 2*sqrt2. The PR box (CHSH 4) is refused, and a rational Q(i) instance gives CHSH 14/5 with S^2 = 196/25.",
+   "kind": "theorem",
+   "source_claims": "Module doc states the operator SOS bound for tensor models; QuantumChshCertificate::from_tensor_model computes the variance and operator slacks.",
+   "seen": "Read in full. from_tensor_model checks squared == 4I - C_A tensor C_B and is_psd(8I - S^2) on the given instance only; the abstract identity is in the doc, not in code. I checked the SOS algebra by hand. The external test code/rust/tests/core_quantum_physics/composition_quantum_bound.rs checks the 14/5 instance and refuses the PR box. The in-module test is a vacuous l4 mutation stub.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs:45",
+    "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs:184",
+    "PFP:code/rust/tests/core_quantum_physics/composition_quantum_bound.rs:1"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/ComponentQuantum.lean sos_identity, bs_quad_le; ReconstructionClassification line 3",
+    "gap": "Omega has only the ZZ+XX case (sos_identity/bs_quad_le). ReconstructionClassification says the general rational positivity/Tsirelson operator theorem is NOT mechanized. The *-ring SOS for an arbitrary pair of commuting involution pairs is missing."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "This is the operator-level Tsirelson certificate that T07 needs. Twins: qm_python-1/zeta8-chsh-sos-certificate (T07, an instance over Z[zeta8]) and qm_rust_dag-1/chsh-vector-tsirelson-sos (T07, vector form). This PFP file holds the general operator identity; those twins are the instance and the vector form. CW-03 tsirelson-and-two-qubit stays a Mathlib REFERENCE.",
+   "slice": "T07",
+   "owner": "this plan",
+   "lean_notes": "Prove the identity in a commutative-free setting: a ring with involution where Alice operators commute with Bob operators, A_i^2=1, B_j^2=1, rationals with i. It is ring_nf-style algebra; core-only works if the ring is written as concrete 4x4 Q(i) matrices for a decide-checked instance, plus an abstract lemma over a structure with mul/add/star. Avoid Mathlib C*-algebras."
+  },
+  {
+   "id": "pfp_quantum-0/matrix-unit-hidden-multiplicity",
+   "statement": "Given two commuting families of matrix units on a finite space, classify_commuting_matrix_units computes the hidden multiplicity r with H = H_A tensor H_B tensor C^r; r=1 is the tensor carrier.",
+   "kind": "exact_check",
+   "source_claims": "Doc says this classifies commuting factor pairs.",
+   "seen": "Read; computes on instances only, with no general statement proved.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs:184"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No commuting-algebra structure theorem in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A finite structure-theorem helper; T11 can cite it, but it carries no new theorem.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not needed."
+  },
+  {
+   "id": "pfp_quantum-0/exact-kraus-choi-stinespring-kernel",
+   "statement": "Over Q(i): a weighted Kraus channel (K_k, w_k), w_k in Q_{>0}, with sum w_k K_k^* K_k = I is CPTP. Its Choi matrix J (index i*d_out+r) is Hermitian PSD with Tr_out J = I. Conversely any J passing exact LDL PSD + partial-trace checks yields a weighted Kraus family (minimal, rank = Choi rank). Composition, adjoint, complementary channel, same_channel, and four-square splitting to unit-weight Kraus operators are exact. The Stinespring isometry V = sum sqrt(w_k) K_k tensor |k> exists over Q(i) when every w_k is a rational square, else the weighted form V^*(I tensor G)V = I is used.",
+   "kind": "exact_check",
+   "source_claims": "Module docs present this as the exact channel kernel; 1779 lines with in-module tests.",
+   "seen": "Read in full. Exact tests: dep(1/5)|0><0| = diag(9/10,1/10); amplitude damping 9/25; Choi vs Kraus agreement; dep(q) o dep(p) = dep(p+q-pq); transpose-Choi (SWAP) refused with negative vector (0,1,-1,0) value -2; diag(0,2,-1) leading-minor trap decided; a TP defect of 1e-30 refused; stinespring_isometry refuses irrational sqrt weights.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/exact_channel.rs:177",
+    "PFP:code/rust/core_quantum_physics/src/exact_channel.rs:601",
+    "PFP:code/rust/core_quantum_physics/src/exact_channel.rs:655",
+    "PFP:code/rust/core_quantum_physics/src/exact_channel.rs:669",
+    "PFP:code/rust/core_quantum_physics/src/exact_channel.rs:1119",
+    "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs:17"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/exact_channel.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/ComponentQuantum.lean (DP-8 choi_transpose_negative, choi_transpose_tp, leading_minor_trap, kraus_h_orthogonal, three_copies_complete, mod_three_descent); QuantumImports (Stinespring named only)",
+    "gap": "Omega has DP-8 fixtures only: no general Kraus/Choi correspondence, no composition or Stinespring dilation, no partial trace."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "This is the T16 exact CPTP kernel: the checker certifies Choi PSD by LDL witness or a negative vector, plus Tr_out J = I, all over Q(i). It is the best copy across both repos. qm_python-0/ldlt-psd-or-negative-witness is the PSD sub-step twin.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Lean side: state 'Kraus completeness implies Choi PSD and TP' for concrete small d by decide on Q(i) entries (Int pairs with common denominator). A general proof needs finite sums of conjugations; feasible core-only with Fin n -> Fin n -> GaussRat, without Mathlib Matrix. Keep the checker in Rust/Python as the replayed certificate."
+  },
+  {
+   "id": "pfp_quantum-0/unit-kraus-needs-two-over-qi",
+   "statement": "H = [[1,1+i],[1-i,-1]] has H^*H = 3I, so the channel rho -> H rho H^*/3 is a rank-1 CPTP map. It has no single unit-weight Kraus operator over Q(i), because 3 is not a sum of two rational squares. Two operators ((1+i)/3)H and (1/3)H suffice.",
+   "kind": "countermodel",
+   "source_claims": "Test in exact_channel.rs.",
+   "seen": "Read; exact test; matches Omega DP-8.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/exact_channel.rs:1713"
+   ],
+   "best_copy": "oc:OmegaCodex/ComponentQuantum.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "oc:OmegaCodex/ComponentQuantum.lean kraus_h_orthogonal, three_copies_complete, mod_three_descent",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Already in Omega DP-8; the transpose-negative and leading-minor tests of exact_channel are also DP-8.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Done in Omega."
+  },
+  {
+   "id": "pfp_quantum-0/weighted-stinespring",
+   "statement": "WeightedStinespring.from_channel builds V from the minimal Kraus family. verify checks V^*(I tensor G)V = I with G = diag(w_k). apply is the G-weighted partial trace of V rho V^*. ordinary_isometry splits each w_k by four squares to give an ordinary isometry over Q(i).",
+   "kind": "exact_check",
+   "source_claims": "Doc: 'Choi rank = minimal environment dimension over C'.",
+   "seen": "Read in full; only boilerplate tests. The minimality claim is stated, not computed as a minimum (rank is the LDL rank of Choi).",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs:6",
+    "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs:17"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "oc:OmegaCodex/QuantumImports.lean",
+    "gap": "Omega names Stinespring only as an import label."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Part of the T16 kernel (dilation step). The Python twin cptp_channel.py was SKIP (float) in qm_python-0, so this exact Rust copy is the better one.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Check-side only; Lean can state V^*V = I for a decide-checked 2-qubit example."
+  },
+  {
+   "id": "pfp_quantum-0/instrument-dilation",
+   "statement": "For an exact instrument {M_o} with rectangular Kraus groups and sum_o M_o^* trace-preserving: projecting the Stinespring environment onto outcome o's Kraus indices and tracing gives exactly M_o. Post-states are normalised by the rational probability p_o.",
+   "kind": "exact_check",
+   "source_claims": "Doc states the dilation-outcome identity.",
+   "seen": "Read in full; exact tests on small instruments.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/exact_instrument.rs:213"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/exact_instrument.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/InstrumentAdapter.lean; oc:OmegaCodex/InstrumentRepeatability.lean",
+    "gap": "Omega instruments are 2x2 over Int with no dilation, rectangular Kraus groups or general outcome map."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T16 asks for instruments in the exact channel kernel; this is the exact generalisation of InstrumentAdapter.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "A decide-level Lean instance (qubit Z-measurement instrument) can link to InstrumentAdapter; general version is check-side."
+  },
+  {
+   "id": "pfp_quantum-0/exact-density-matrix-ops",
+   "statement": "ExactDensityMatrix over Q(i) is closed under tensor product, both partial traces, convex mixture, unitary conjugation and channel application. Purity is Tr rho^2 = sum p_i^2 + coherence_weight. |+><+| and I/2 have the same population shadow, but coherence weights 1/2 and 0.",
+   "kind": "exact_check",
+   "source_claims": "Doc says operations are exact; fidelity and Bures are f64 diagnostics.",
+   "seen": "Read in full; PopulationShadow f64 part skimmed.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/density_matrix.rs:100",
+    "PFP:code/rust/core_quantum_physics/src/density_matrix.rs:320"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/density_matrix.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/RelativePhaseWitness.lean weights_do_not_determine_mix; oc:OmegaCodex/InstrumentAdapter.lean",
+    "gap": "The shadow point is in Omega; no exact density-matrix type or partial trace."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T16 infrastructure (states for the channel kernel). The shadow/coherence fact is DUPLICATE of RelativePhaseWitness. Twin: qm_rust_dag-1/channel-population-shadow (T16).",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "No Lean beyond what RelativePhaseWitness has."
+  },
+  {
+   "id": "pfp_quantum-0/exact-psd-decision",
+   "statement": "decide_psd(A) for Hermitian A over Q(i) returns either a congruence S^*AS = diag(d) with all d >= 0 (PSD certificate) or a vector v with v^*Av < 0, value replayed. It handles zero pivots (diag(0,2,-1) trap). spectral_resolution gives Lagrange projectors for split spectra.",
+   "kind": "exact_check",
+   "source_claims": "Module doc.",
+   "seen": "Read; exact tests include the trap.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/exact_hermitian.rs:214"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/exact_hermitian.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/ComponentQuantum.lean leading_minor_trap",
+    "gap": "Omega has the trap fixture only, no general decision procedure."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "This PSD oracle backs the T16 checker. Twin: qm_python-0/ldlt-psd-or-negative-witness (T16), which is the same algorithm in Python; this Rust copy is over Q(i), not only over Q.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Checker only; the Lean trap is DUPLICATE."
+  },
+  {
+   "id": "pfp_quantum-0/classical-storage-three-quarters",
+   "statement": "For every measure-and-prepare qubit channel N(rho) = sum_l Tr(E_l rho) sigma_l (E_l >= 0, sum E_l = I, sigma_l states), the average survival over the four X/Z eigenstates S = 1/4 sum_{s in {+-x,+-z}} <s|N(|s><s|)|s> satisfies S <= 3/4, attained by Z measurement. Exactly, 3/4 - S = sum_l d_l/8 with d_l = w_l - f_X(l) s_X(l) - f_Z(l) s_Z(l) >= 0 (w_l = Tr E_l, f and s the Bloch components of E_l and sigma_l), by Cauchy-Schwarz on 2-vectors.",
+   "kind": "theorem",
+   "source_claims": "Module doc states the sharp bound and the identity.",
+   "seen": "Read in full; I re-derived the identity by hand; tests are exact on instances.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/classical_storage.rs:11",
+    "PFP:code/rust/core_quantum_physics/src/classical_storage.rs:71"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/classical_storage.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No storage/BB84 bound in Omega."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "It is a small, sharp, exact separation of quantum storage (identity channel, S=1) from classical storage (S <= 3/4). The proof is one Cauchy-Schwarz inequality on rational 2-vectors.",
+   "slice": "NEW:classical-storage-bound",
+   "owner": "this plan",
+   "lean_notes": "Carrier Rat (or Int after clearing denominators); per-outcome inequality f_X s_X + f_Z s_Z <= w_l via |f| <= w and |s| <= 1, then sum. Core-only, no Mathlib; finite sums over a List of outcomes."
+  },
+  {
+   "id": "pfp_quantum-0/difference-transport-trace-norm",
+   "statement": "For trace-zero Hermitian X and Y on C^d with ||Y||_1 <= ||X||_1, the measure-and-prepare map N(rho) = Tr(P rho) A + Tr((I-P) rho) B (P the positive-part projector of X, A and B states built from Y's Jordan parts) is CPTP and sends X to Y. Its Choi matrix is P^T tensor A + (I-P)^T tensor B. Hence any CPTP-monotone, positively homogeneous functional on trace-zero differences is c*||.||_1.",
+   "kind": "theorem",
+   "source_claims": "Doc states the construction and the uniqueness consequence.",
+   "seen": "Read; one exact test (apply and choi_is_cptp on an instance).",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/difference_transport_channel.rs:19",
+    "PFP:code/rust/core_quantum_physics/src/difference_transport_channel.rs:74"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/difference_transport_channel.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No distinguishability-metric selection in Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "It fixes the trace norm up to scale among monotone homogeneous metrics. It is consistent with qm_rust_dag-1/monotonicity-not-trace-norm (SKIP), which only says that monotonicity alone fixes the norm up to scale. Attach the check to the T16 kernel.",
+   "slice": "NEW:trace-norm-uniqueness",
+   "owner": "this plan",
+   "lean_notes": "Lean: only a decide instance for d=2 rational Bloch vectors; general needs spectral decomposition (avoid)."
+  },
+  {
+   "id": "pfp_quantum-0/no-cloning-pair",
+   "statement": "For unit vectors psi, phi with t = |<psi|phi>|^2, a linear isometry psi tensor e -> psi tensor psi, phi tensor e -> phi tensor phi forces t = t^2, so t(1-t) = 0 is the exact obstruction. cloning_witness checks the Gram condition. Broadcasting is refused for non-commuting pairs (the Barnum et al. theorem is cited, not proved).",
+   "kind": "theorem",
+   "source_claims": "Doc: 'verifies ... cannot be cloned by any linear unitary'.",
+   "seen": "Read in full; it computes t(1-t) and the Gram check only; tests are f64; BUZEK_HILLERY is an f64 constant and the universal cloning fidelity is a hard-coded formula.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/no_cloning.rs:5",
+    "PFP:code/rust/core_quantum_physics/src/no_cloning.rs:55"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/no_cloning.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No no-cloning in Omega."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "T10 asks for no-cloning. Twin: qm_rust_dag-1/no-cloning-pair (T10) already picked this PFP file as best_copy; here only its status is confirmed. Drop the broadcasting and fidelity parts.",
+   "slice": "T10",
+   "owner": "this plan",
+   "lean_notes": "Gram argument over Q(i): <psi|phi> = <psi|phi>^2 for inner products in GaussRat gives z(1-z)=0, so z in {0,1}; core-only, a ring lemma."
+  },
+  {
+   "id": "pfp_quantum-0/bipartite-ppt-witness-toolkit",
+   "statement": "BipartiteOperator over Q(i): partial traces, partial transpose, is_ppt; decomposable witnesses W = Q^{T_B}; product-decomposition verification; separable-ball test (purity <= 1/(d-1), Gurvits-Barnum cited); realignment / operator Schmidt rank; reduction criterion; CCNR and negativity enclosures; UnextendibleProductBasis checks unextendibility by exhaustive subset spanning.",
+   "kind": "exact_check",
+   "source_claims": "Doc lists criteria; the Gurvits-Barnum ball is cited.",
+   "seen": "Read; 843 lines, no in-module tests.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/bipartite_operator.rs:166",
+    "PFP:code/rust/core_quantum_physics/src/bipartite_operator.rs:595"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/bipartite_operator.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No partial transpose or PPT in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A toolbox with no tests; the Tiles UPB result it feeds is covered by twin qm_python-0/tiles-upb-ppt-entangled (NEW:tiles-upb-ppt), which also covers higher_dim.rs.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/rebit-local-tomography-witness",
+   "statement": "Real QM fails local tomography: for real 2x2 tensor 2x2 the real span of product Hermitians has dimension 9 versus 10 for real symmetric 4x4, and the deficiency is C(m,2)C(n,2) (skew tensor skew). Witness Delta = J tensor J = -Y tensor Y: states rho+- = I/4 +- Delta/8 agree on all product effects, and (I+Delta)/2 separates them. Complex spans are full at 2x2, 2x3, 3x3.",
+   "kind": "theorem",
+   "source_claims": "Module doc; the file also admits that associativity_dims and complex_product are vacuous (always true).",
+   "seen": "Docs, signatures and tests read; bodies skimmed (1326 lines). Rank computations are exact.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs:1",
+    "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs:512",
+    "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs:923"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/WdpBatch10.lean composite_dimension_multiplicativity_selects_d_eq_two",
+    "gap": "Omega counts dimensions; it has no rebit witness pair."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "T11 complex-selection witness. Twins: qm_python-0/real-qm-local-tomography-witness (T11, better self-contained copy) and qm_rust_dag-1/tensor-assumption-countermodels (T11, cites this file). Merge with them; do not add a separate module.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "4x4 Int matrices; decide that Tr((I+Delta)/2 rho+-) differ and Tr(E tensor F rho+) = Tr(E tensor F rho-) on a spanning basis of real symmetric 2x2 products (9 products)."
+  },
+  {
+   "id": "pfp_quantum-0/cech-contextuality-and-fraction",
+   "statement": "Cech nerve complex over Z2 for a measurement cover: the Cabello cover X1 has a nonzero H^1 class (no global section), and the product cover X2 has the global section (1,1,0,0). BinaryEmpiricalModel contextual fraction is computed by LP packing with dual replay.",
+   "kind": "exact_check",
+   "source_claims": "Doc claims a Cech obstruction plus contextual fraction.",
+   "seen": "Read; only the vacuous l4 test is in-module; fixture outputs come from external tests.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/contextuality_obstruction.rs:11",
+    "PFP:code/rust/core_quantum_physics/src/contextuality_obstruction.rs:634"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/contextuality_obstruction.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/CabelloParity.lean cabello_valuation_obstruction (DER-94); CfNegativeMassFixtures (DER-164)",
+    "gap": "Cabello parity and fraction fixtures exist; the general Cech H^1 routine is missing."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T14 wants the general F2 H^1 computation. Twin qm_python-1/cech-f2-mermin-square (T14) is the better copy (tested). Cabello parity is DUPLICATE of DER-94, and the contextual fraction is DUPLICATE/partial of DER-164.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Check-side."
+  },
+  {
+   "id": "pfp_quantum-0/bell-extension-farkas",
+   "statement": "For a finite Bell scenario, the empirical model has a local hidden-variable extension iff an LP over deterministic response functions is feasible; otherwise a Farkas certificate (a Bell inequality) is returned and replayed.",
+   "kind": "exact_check",
+   "source_claims": "Doc; warns that supported_assignments must be complete.",
+   "seen": "Read; exact LP with certificate.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/finite_bell_extension.rs:180"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/finite_bell_extension.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/EmpiricalModel.lean; DER-115",
+    "gap": "Omega has the models and CHSH bound, not the general Farkas extension checker."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T14. Twin qm_python-1/bell-joint-law-certificate (T14), whose best copy is TFQM bell_joint_extension.rs; this PFP file is the same codebase.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "Check-side."
+  },
+  {
+   "id": "pfp_quantum-0/mermin-operator-signs",
+   "statement": "On C^2 tensor C^2 over Z[i], the nine Pauli products XI, IX, XX / IY, YI, YY / XY, YX, ZZ are Hermitian involutions; each row and column commutes pairwise; row products are +I, +I, +I, column products +I, +I, -I. These signs are the parity packet that DER-116 takes as data.",
+   "kind": "exact_check",
+   "source_claims": "Doc says the table derives the parity packet from operator products.",
+   "seen": "Read in full; exact 4x4 products in tests.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/pauli_context_table.rs:30"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/pauli_context_table.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/ContextParityCertificates.lean mermin_peres_no_assignment (DER-116)",
+    "gap": "DER-116 says it leaves out deriving the parity data from operator products. The no-assignment part is DUPLICATE, as twins qm_python-0/mermin-peres-parity and qm_rust_dag-1/mermin-peres-cochain say."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Small: it closes the gap DER-116 names by linking operators to signs, so the Omega parity obstruction acquires a quantum realisation.",
+   "slice": "NEW:mermin-operator-signs",
+   "owner": "this plan",
+   "lean_notes": "4x4 matrices over Int x Int (Gaussian integers), 9 involution checks, 18 commutation checks, 6 product checks, all by decide. Core-only."
+  },
+  {
+   "id": "pfp_quantum-0/parity-packet-trichotomy",
+   "statement": "For an F2 incidence d0 : C^0 -> C^1 and sign vector s: either s = d0 x (a preimage, i.e. a global assignment) or there is a separator y with d0^T y = 0 and <y,s> = 1. The module also gives a violation histogram, minimal unsatisfiable subsets, the context graph and admit_with_d1.",
+   "kind": "exact_check",
+   "source_claims": "Doc.",
+   "seen": "Read; exact F2 elimination with tests.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/parity_context_packet.rs:19",
+    "PFP:code/rust/core_quantum_physics/src/parity_context_packet.rs:545"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/parity_context_packet.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/FiniteWindowObstruction.lean sector_trichotomy (DER-54); ContextParityCertificates (DER-116)",
+    "gap": "The abstract trichotomy exists; there is no F2 rank checker."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "The checker half of T04/T14: it produces the certificates that sector_trichotomy consumes.",
+   "slice": "T04",
+   "owner": "this plan",
+   "lean_notes": "Check-side."
+  },
+  {
+   "id": "pfp_quantum-0/noisy-born-pairing-rival",
+   "statement": "The pairing (E,rho) -> Tr(E N(rho)), with N the Hadamard-symmetric channel with Kraus operators I/3, 2X/3, 2Z/3, passes the same finite operational checks as the Born pairing (normalisation, positivity, frame additivity on the tested frames), so those checks do not select Born.",
+   "kind": "countermodel",
+   "source_claims": "pairing_audit row noisy_born_row; a seven-row registry (classical, square bit, Spekkens, real/complex/quaternionic qubit, nonlinear control).",
+   "seen": "Docs and signatures read; this row's computation was read; exact.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/pairing_audit.rs:1120"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/pairing_audit.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Born non-selection rival in Omega."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T11 Born-rule non-selection (TFQ-0579). The rest of the registry is REFERENCE; qm_python-0/rival-axiom-matrix-and-naimark was SKIP.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "A Lean instance needs only 2x2 Rat matrices; optional."
+  },
+  {
+   "id": "pfp_quantum-0/odd-prime-mub-projector-algebra",
+   "statement": "Exact complete MUB sets: d=3 (4 bases, 12 projectors over Cyc24) and d=5 (6 bases, 30 projectors), with |<a|b>|^2 = 1/d between bases checked exactly. Prime-power constructions for d = 9, 25, 27, 49 are in odd_prime_power_controls.rs. odd_prime_power_weyl.rs computes trace uniformity and Gauss-norm linear reductions over GF(p^k).",
+   "kind": "exact_check",
+   "source_claims": "Labels ProofSchemaVerified.",
+   "seen": "Read in full; the exact projector checks are real computations.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/mub/odd_prime.rs:306",
+    "PFP:code/rust/core_quantum_physics/src/mub/odd_prime_power_weyl.rs:8",
+    "PFP:code/rust/core_quantum_physics/src/mub/odd_prime_power_controls.rs:10"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/mub/odd_prime.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/GaussianIntQuantumReadout.lean mub2_three_bases",
+    "gap": "Omega has the d=2 set only."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "T13 source. The plan names mub/odd_prime_weyl.rs, but that file computes nothing (see overclaims), so T13 should use mub/odd_prime.rs, odd_prime_power_weyl.rs, odd_prime_power_controls.rs and TFQM character_sums. Twin qm_python-0/qutrit-mubs-and-wigner (T13, INTEGRATE_LEAN for d=3).",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "d=3 over Q(zeta3) as Int pairs: decide the 4x3x3 overlap table; d=5 needs Q(zeta5), so leave it check-side."
+  },
+  {
+   "id": "pfp_quantum-0/mub-system-small-d",
+   "statement": "MubSystem: complete sets for d=2,3,4; d=6 has only 3 bases, with explicit refusals; 2-design check; Wootters-Fields state reconstruction; Clifton-Kent d=4.",
+   "kind": "exact_check",
+   "source_claims": "Doc.",
+   "seen": "Read in full.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/mub.rs:107"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/mub.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/GaussianIntQuantumReadout.lean mub2_three_bases",
+    "gap": "d=2 is DUPLICATE; d=3 is covered above."
+   },
+   "verdict": "REFERENCE",
+   "reason": "T13 infrastructure; nothing new beyond the odd-prime result.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/mub-char-two-and-composite-controls",
+   "statement": "Characteristic-2 MUB controls (d=2,4; Weyl board spread up to exponent 15; Hilbert transport; projector algebra), prime controls d=2,3,4,7,11,13, and composite d=6 three bases with min(B1,B2).",
+   "kind": "census",
+   "source_claims": "Doc.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/mub/char_two.rs",
+    "PFP:code/rust/core_quantum_physics/src/mub/char_two_weyl_board.rs",
+    "PFP:code/rust/core_quantum_physics/src/mub/prime_controls.rs",
+    "PFP:code/rust/core_quantum_physics/src/mub/composite.rs"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/mub/char_two_weyl_board.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Controls for T13; MUB(6) is out of scope.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/mub6-non-cyclic-falser",
+   "statement": "All 720 Tao and 144 Petrescu candidate extensions in d=6 are falsified; the conclusion string is scoped to those families.",
+   "kind": "census",
+   "source_claims": "Doc (properly scoped).",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/mub/non_cyclic_falser.rs:4"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/mub/non_cyclic_falser.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "MUB(6) is outside the plan.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/weyl-commutant-scalar",
+   "statement": "At d=3 the commutant of the clock and shift Weyl operators is one-dimensional (scalars).",
+   "kind": "exact_check",
+   "source_claims": "commutator.rs.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/commutator.rs"
+   ],
+   "best_copy": "TFQM:code/lean4/WeylCommutant.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Twin qm_rust_dag-1/weyl-commutant-scalar (T13) already maps the Lean copy; this Rust copy adds nothing.",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "See twin."
+  },
+  {
+   "id": "pfp_quantum-0/ccr-trace-obstruction",
+   "statement": "No pair of finite matrices has [A,B] = cI with c != 0 (trace obstruction); continuum.rs repeats the point.",
+   "kind": "theorem",
+   "source_claims": "Doc.",
+   "seen": "Read; the test checks 7 sample 3x3 pairs (see overclaims).",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/commutator.rs:333",
+    "PFP:code/rust/core_quantum_physics/src/continuum.rs"
+   ],
+   "best_copy": "oc:OmegaCodex/FiniteCommutatorTrace.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "oc:OmegaCodex/FiniteCommutatorTrace.lean no_ccr (DER-113)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-113; twin qm_python-0/commutator-trace-ccr DUPLICATE.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Done."
+  },
+  {
+   "id": "pfp_quantum-0/ccr-defect-frontier",
+   "statement": "A lower bound on ||[A,B] - iI|| for finite matrices (norm approximation frontier).",
+   "kind": "theorem",
+   "source_claims": "Doc.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/norm_approximation_frontier.rs:29"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/norm_frontier.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Twin qm_python-0/ccr-defect-lower-bound (NEW:ccr-defect-note) is the better copy.",
+   "slice": "NEW:ccr-defect-note",
+   "owner": "this plan",
+   "lean_notes": "Doc only."
+  },
+  {
+   "id": "pfp_quantum-0/interference-and-phase-duplicates",
+   "statement": "Two-path interference P = |a|^2 + |b|^2 + 2Re(a conj b); weights do not determine the mix; Sorkin I2 cross term, I3 = 0; Cayley/tau phase law; toggle with no real square root; complex structure selection (orientation reversal changes the Hermitian pairing; roots of -1); finite Schrodinger step; dynamics dichotomy.",
+   "kind": "theorem",
+   "source_claims": "Docs of coherent_interference, complex_structure_selector, dynamics, finite_schrodinger_step, dynamics_dichotomy.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/coherent_interference.rs",
+    "PFP:code/rust/core_quantum_physics/src/complex_structure_selector.rs",
+    "PFP:code/rust/core_quantum_physics/src/dynamics.rs",
+    "PFP:code/rust/core_quantum_physics/src/finite_schrodinger_step.rs",
+    "PFP:code/rust/core_quantum_physics/src/dynamics_dichotomy.rs"
+   ],
+   "best_copy": "oc:OmegaCodex/RelativePhaseWitness.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "RelativePhaseWitness interference_law, weights_do_not_determine_mix; Interference sorkin_I2_cross, I3; CertifiedPreservers phase, square_minus_one_roots, rational_scalar_hom_two_branches; GaussianIntQuantumReadout orientation_reversal_changes_hermitian_pairing; QuantumImports import7_unforced; AmplitudeBridge",
+    "gap": "A general-n diagonal interference identity is not in Omega; this is a minor gap."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "All already in Omega; twins qm_rust_dag-1/fqp-interference-holonomy, qm_python-1/u1-cayley-and-analytic-extras, qm_rust_dag-1/schrodinger-norm-conservation are DUPLICATE as well.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Done."
+  },
+  {
+   "id": "pfp_quantum-0/clock-swap-square-root-zi",
+   "statement": "Over Z[i] there is M with M^2 = 4X (a scaled square root of the swap/NOT), unlike over Z.",
+   "kind": "exact_check",
+   "source_claims": "dynamics.rs.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/dynamics.rs:6"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/clock_tower_control.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Twin qm_python-0/clock-swap-square-root (T11, INTEGRATE_LEAN) covers it; finite_report_dynamics.rs swap interpolants over Z[i] belong there too.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "See twin."
+  },
+  {
+   "id": "pfp_quantum-0/ancilla-capacity",
+   "statement": "With a finite ancilla, the grouped marginal spectrum majorizes all extension spectra and the extension-purity / pure-marginal distance bounds are sharp, attained by block purification.",
+   "kind": "theorem",
+   "source_claims": "Doc.",
+   "seen": "Read in full.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/ancilla_capacity.rs:7"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_ancilla_capacity.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Twin qm_rust_dag-1/ancilla-capacity (NEW:ancilla-capacity); the TFQM md is the better statement copy and this Rust is its check.",
+   "slice": "NEW:ancilla-capacity",
+   "owner": "this plan",
+   "lean_notes": "See twin."
+  },
+  {
+   "id": "pfp_quantum-0/no-signalling-partial-trace",
+   "statement": "Local operations on B do not change rho_A: Tr_B[(I tensor U) rho (I tensor U)^*] = Tr_B rho, and similarly for channels.",
+   "kind": "theorem",
+   "source_claims": "Function named prove_partial_trace_uniqueness.",
+   "seen": "Read; instance checks.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/no_signalling.rs:153"
+   ],
+   "best_copy": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Twin qm_rust_dag-1/quantum-no-signalling-partial-trace (T11, INTEGRATE_LEAN) carries it.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "See twin."
+  },
+  {
+   "id": "pfp_quantum-0/operational-axiom-selection",
+   "statement": "State-space dimension counts (DUPLICATE of WdpBatch10), Naimark dilation of a POVM via Choi + four-square splitting over Q(i), and Jordan-Lie identities checked on instances.",
+   "kind": "exact_check",
+   "source_claims": "Doc.",
+   "seen": "Read in full.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/operational_axiom_selection.rs:76"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/operational_axiom_selection.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/WdpBatch10.lean",
+    "gap": "Naimark dilation is absent from Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Dimension counts DUPLICATE (qm_python-0/dimension-count-selection). Naimark belongs with the T16 kernel as a use of it; Jordan-Lie is instance-only.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "None separately."
+  },
+  {
+   "id": "pfp_quantum-0/finegraining-irrational-wall",
+   "statement": "Rational fine-graining needs N* = lcm of denominators; the conductor-5 weight w = (5 - sqrt5)/10 has no rational fine-graining.",
+   "kind": "theorem",
+   "source_claims": "Doc.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/branch_finegraining.rs:285"
+   ],
+   "best_copy": "TFQM:lean4/RationalSector.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Twin qm_python-0/rational-finegraining-irrational-wall REFERENCE.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/busch-cubic-frame",
+   "statement": "In d=2 the frame function (1 + n_z^3)/2 on projectors is non-Born (Busch effects and Galois twist).",
+   "kind": "countermodel",
+   "source_claims": "Doc cites lean4/research_programs/003_quantum_foundations/.../qm_wave7_completion.lean dim_two_forces_busch_route.",
+   "seen": "Read; the cited Lean file is not in the PFP snapshot.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/busch_effects.rs:773",
+    "PFP:code/rust/core_quantum_physics/src/busch_effects.rs:888"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/busch_effects.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Twins qm_python-0/busch-galois-twist-and-recovery REFERENCE and qm_rust_dag-0/galois-twist-embedding-relative-positivity; embedding_relativity.rs is also covered there (DER-80).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/ks-and-finite-geometry-census",
+   "statement": "Peres 33 rays (72 orthogonal pairs, 16 frames, uncolourable), Cabello 18 rays/9 bases (63 pairs), E8 frame degree 135, Sorkin p=2 zero and p=3 coefficient 6, Meyer Pythagorean parity colouring, Cabello frame-function polytope.",
+   "kind": "census",
+   "source_claims": "Docs of finite_geometry, kochen_specker, frame_function_polytope.",
+   "seen": "Read; frame_function_polytope.rs has no real tests and the number 146 does not appear in it.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/finite_geometry.rs:404",
+    "PFP:code/rust/core_quantum_physics/src/kochen_specker.rs:266",
+    "PFP:code/rust/core_quantum_physics/src/frame_function_polytope.rs:41"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/finite_geometry.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:OmegaCodex/CabelloParity.lean (DER-94); Interference",
+    "gap": "Cabello and Sorkin are in Omega; there is no 3-d KS ray set."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Covered by twins: qm_rust_dag-0/peres33-ks-uncolourable (NEW:peres-33-ks), qm_rust_dag-1/cabello-146-census (T14), qm_python-0/cabello-positivity-gap-witness (T09) and qm_python-0/parity-frame-function-rational-s2 (T09).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "See twins."
+  },
+  {
+   "id": "pfp_quantum-0/heisenberg-schroedinger",
+   "statement": "The Heisenberg and Schrodinger pictures agree, Tr(A U rho U^*) = Tr(U^* A U rho), and a finite Weyl representation is unique.",
+   "kind": "theorem",
+   "source_claims": "Doc.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/heisenberg_representation_uniqueness.rs:13",
+    "PFP:code/rust/core_quantum_physics/src/heisenberg_picture.rs"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/heisenberg_unique.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Twin qm_python-0/heisenberg-schroedinger-law (T13).",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "See twin."
+  },
+  {
+   "id": "pfp_quantum-0/structure-references",
+   "statement": "Finite algebraic QFT nets (isotony, locality, Haag duality on the tensor net), dagger Frobenius algebras (special scalars 2 and 3), dagger-category cups and caps, the even fermion algebra (dim 8, center dim 2), microcausality checker, gauge cochain d1 d0 = 0, cochain repair code (torus H^1 dim 2, CSS distance, exact ML vs min-weight decoding), Dirac gamma admission and lattice doubling, the Hermitian spectral import (golden [[1,1],[1,0]] has no rational spectrum), and the CPTP trajectory verifier (purity monitor, report collision horizons, budgeted purification, ln enclosures).",
+   "kind": "definition",
+   "source_claims": "Various docs.",
+   "seen": "Read; cptp_trajectory_verifier.rs (2040 lines) docs, signatures and tests read, bodies skimmed.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/algebraic_qft.rs",
+    "PFP:code/rust/core_quantum_physics/src/frobenius_algebra.rs",
+    "PFP:code/rust/core_quantum_physics/src/classical_structure.rs",
+    "PFP:code/rust/core_quantum_physics/src/dagger_category.rs",
+    "PFP:code/rust/core_quantum_physics/src/local_operator_algebra.rs",
+    "PFP:code/rust/core_quantum_physics/src/commuting_observables.rs",
+    "PFP:code/rust/core_quantum_physics/src/gauge_cochain_complex.rs",
+    "PFP:code/rust/core_quantum_physics/src/cochain_repair_code.rs",
+    "PFP:code/rust/core_quantum_physics/src/dirac_gamma_admission.rs",
+    "PFP:code/rust/core_quantum_physics/src/lattice_dirac_doubling.rs",
+    "PFP:code/rust/core_quantum_physics/src/hermitian_spectral.rs",
+    "PFP:code/rust/core_quantum_physics/src/cptp_trajectory_verifier.rs:380"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/cochain_repair_code.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-51/DER-54 ToricSyndromeCorrespondence; DER-120; DaggerObserverPairing",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Structural background with no T-slice theorem; the ln enclosures belong to T18 if anywhere.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/holonomy-tree-gauge",
+   "statement": "holonomy_interference.rs: tree gauge fixing and gauge invariance of loop holonomy; interference expansion.",
+   "kind": "theorem",
+   "source_claims": "Doc.",
+   "seen": "Read.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/holonomy_interference.rs:9"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/holonomy_interference.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "oc:WitnessedDifference/AmplitudeBridge.lean walk_holonomy_gauge_invariant; DER-173",
+    "gap": "Owned by C-NONAB."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Out of scope (C-NONAB); the interference expansion is DUPLICATE of DER-173.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "None."
+  },
+  {
+   "id": "pfp_quantum-0/decoherence-shape-only",
+   "statement": "decoherence_functional.rs defines HistoryFamilyShape only; it does not compute a decoherence functional D.",
+   "kind": "definition",
+   "source_claims": "Catalog implies a decoherence functional.",
+   "seen": "Read in full.",
+   "sources": [
+    "PFP:code/rust/core_quantum_physics/src/decoherence_functional.rs:10"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/decoherence_functional.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Nothing computed.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "None."
+  }
+ ],
+ "files": [
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/algebraic_qft.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/ancilla_capacity.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/ancilla-capacity"
+   ],
+   "twin": "TFQM:dag/derivations/12_finite_qm_structure/sources/qm_ancilla_capacity.md",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/bipartite_operator.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/bipartite-ppt-witness-toolkit"
+   ],
+   "twin": "TFQM:code/python/src/qm/higher_entangle.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/branch_finegraining.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/finegraining-irrational-wall"
+   ],
+   "twin": "TFQM:lean4/RationalSector.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/busch_effects.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/busch-cubic-frame"
+   ],
+   "twin": "TFQM:code/python/src/qm/busch_effects.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/classical_storage.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_quantum-0/classical-storage-three-quarters"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/classical_structure.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/cochain_repair_code.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/coherent_interference.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_quantum-0/interference-and-phase-duplicates"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/commutator.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_quantum-0/ccr-trace-obstruction",
+    "pfp_quantum-0/weyl-commutant-scalar"
+   ],
+   "twin": "TFQM:code/lean4/WeylCommutant.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/commuting_observables.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/complex_structure_selector.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_quantum-0/interference-and-phase-duplicates"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/composition_quantum_bound.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_quantum-0/operator-sos-tsirelson",
+    "pfp_quantum-0/matrix-unit-hidden-multiplicity"
+   ],
+   "twin": "TFQM:code/lean4/CHSHNormAdmission.lean",
+   "reading_note": "read in full; external test file read too"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/composition_tomography.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_quantum-0/rebit-local-tomography-witness"
+   ],
+   "twin": "TFQM:code/python/src/qm/complex_selection.py",
+   "reading_note": "1326 lines: docs, signatures and tests read; bodies skimmed"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/contextuality_obstruction.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/cech-contextuality-and-fraction"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/cech_f2.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/continuum.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_quantum-0/ccr-trace-obstruction"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/weighted-stinespring"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/cptp_trajectory_verifier.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "2040 lines: docs, signatures and tests read; bodies skimmed"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/dagger_category.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/decoherence_functional.rs",
+   "verdict": "SKIP",
+   "result_ids": [
+    "pfp_quantum-0/decoherence-shape-only"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/density_matrix.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/exact-density-matrix-ops"
+   ],
+   "twin": null,
+   "reading_note": "read in full; f64 PopulationShadow diagnostics skimmed"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/difference_transport_channel.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/difference-transport-trace-norm"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/dirac_gamma_admission.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/dynamics.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_quantum-0/interference-and-phase-duplicates",
+    "pfp_quantum-0/clock-swap-square-root-zi"
+   ],
+   "twin": "TFQM:code/python/src/qm/clock_tower_control.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/dynamics_dichotomy.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_quantum-0/interference-and-phase-duplicates"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/embedding_relativity.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/busch-cubic-frame"
+   ],
+   "twin": "TFQM:code/python/src/qm/embedding_relativity.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/exact_channel.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/exact-kraus-choi-stinespring-kernel",
+    "pfp_quantum-0/unit-kraus-needs-two-over-qi"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/exact_hermitian.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/exact-psd-decision"
+   ],
+   "twin": "TFQM:code/python/src/qm/born_effect_valuation.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/exact_instrument.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/instrument-dilation"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/finite_bell_extension.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/bell-extension-farkas"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/bell_joint_extension.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/finite_geometry.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/ks-and-finite-geometry-census"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/finite_report_dynamics.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/clock-swap-square-root-zi"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/finite_schrodinger_step.rs",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_quantum-0/interference-and-phase-duplicates"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/frame_function_polytope.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/ks-and-finite-geometry-census"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/frobenius_algebra.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/gauge_cochain_complex.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/heisenberg_picture.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/heisenberg-schroedinger"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/heisenberg_representation_uniqueness.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/heisenberg-schroedinger"
+   ],
+   "twin": "TFQM:code/python/src/qm/heisenberg_unique.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/hermitian_spectral.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/higher_dim.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/bipartite-ppt-witness-toolkit"
+   ],
+   "twin": "TFQM:code/python/src/qm/higher_entangle.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/holonomy_interference.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/holonomy-tree-gauge"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/kochen_specker.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/ks-and-finite-geometry-census"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/lattice_dirac_doubling.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/local_operator_algebra.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/structure-references"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/mub-system-small-d"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/algebra.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/odd-prime-mub-projector-algebra"
+   ],
+   "twin": null,
+   "reading_note": "read in full (verifier infrastructure)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/char_two.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/mub-char-two-and-composite-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/char_two_weyl_board.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/mub-char-two-and-composite-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/composite.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/mub-char-two-and-composite-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/hilbert_transport.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/mub-char-two-and-composite-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/non_cyclic_falser.rs",
+   "verdict": "SKIP",
+   "result_ids": [
+    "pfp_quantum-0/mub6-non-cyclic-falser"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/odd_prime.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/odd-prime-mub-projector-algebra"
+   ],
+   "twin": "TFQM:code/python/src/qm/expressibility.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/odd_prime_power_controls.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/odd-prime-mub-projector-algebra"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/odd_prime_power_weyl.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/odd-prime-mub-projector-algebra"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/odd_prime_weyl.rs",
+   "verdict": "SKIP",
+   "result_ids": [
+    "pfp_quantum-0/odd-prime-mub-projector-algebra"
+   ],
+   "twin": null,
+   "reading_note": "read in full; computes nothing beyond primality, see overclaims"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/prime_controls.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/mub-char-two-and-composite-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/projector_algebra.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/mub-char-two-and-composite-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/mub/spectral_lift.rs",
+   "verdict": "SKIP",
+   "result_ids": [
+    "pfp_quantum-0/mub-char-two-and-composite-controls"
+   ],
+   "twin": null,
+   "reading_note": "read in full; counting only"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/no_cloning.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_quantum-0/no-cloning-pair"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/no_signalling.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/no-signalling-partial-trace"
+   ],
+   "twin": "TFQM:dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/norm_approximation_frontier.rs",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "pfp_quantum-0/ccr-defect-frontier"
+   ],
+   "twin": "TFQM:code/python/src/qm/norm_frontier.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/operational_axiom_selection.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_quantum-0/operational-axiom-selection"
+   ],
+   "twin": "TFQM:code/python/src/qm/axiom_selection.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/pairing_audit.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/noisy-born-pairing-rival"
+   ],
+   "twin": null,
+   "reading_note": "1373 lines: docs and signatures read, noisy_born_row and tests read"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/parity_context_packet.rs",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "pfp_quantum-0/parity-packet-trichotomy"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/core_quantum_physics/src/pauli_context_table.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "pfp_quantum-0/mermin-operator-signs"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/mub/odd_prime_weyl.rs:14",
+   "claim": "Status ProofSchemaVerified for odd-prime Weyl MUBs; the catalog says |Gauss sum|^2 = p is checked.",
+   "finding": "The status is set after only primality and gcd(2,p)=1. The counts p^2(p-1) and p^3(p-1) are closed forms compared with themselves in tests; checked_identities are strings; no Gauss sum is computed. The plan's T13 source should move to mub/odd_prime.rs and odd_prime_power_weyl.rs."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/composition_quantum_bound.rs:337",
+   "claim": "Mutation Accounting: killed=6",
+   "finding": "l4_mutation_checks is vacuous; the real checks are in the external test file."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/contextuality_obstruction.rs:816",
+   "claim": "Mutation-tested module",
+   "finding": "The only in-module test is a vacuous l4 stub."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/cptp_trajectory_verifier.rs:1254",
+   "claim": "contextual_fraction_lower = 47/125",
+   "finding": "The value is a literal passed in and tested by string match. baker_applies = nontrivial_count >= 2 (line 1144) is a label, and claim_status Authorized (line 883) is hard-coded."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/cptp_trajectory_verifier.rs:380",
+   "claim": "Lemma Q.3: a unital step does not increase Tr rho^2",
+   "finding": "Asserted in doc and monitored numerically; not proved in code."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/no_cloning.rs:5",
+   "claim": "verifies that non-orthogonal states cannot be cloned by any linear unitary",
+   "finding": "Only t(1-t) and a Gram check are computed on instances; tests are f64; the universal cloning fidelity is hard-coded and BUZEK_HILLERY is an f64 constant."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/busch_effects.rs:888",
+   "claim": "cites lean4/research_programs/003_quantum_foundations/.../qm_wave7_completion.lean dim_two_forces_busch_route",
+   "finding": "The cited Lean file is not in the PFP snapshot."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/commutator.rs:333",
+   "claim": "no_pair_of_three_by_three_matrices_has_a_nonzero_scalar_commutator",
+   "finding": "The test checks 7 sample matrices; the general fact is the trace argument (DER-113)."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/no_signalling.rs:153",
+   "claim": "prove_partial_trace_uniqueness",
+   "finding": "The function checks instances; the name claims a proof."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs:923",
+   "claim": "associativity_dims / complex_product checks",
+   "finding": "The file itself admits these always return true."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/decoherence_functional.rs:10",
+   "claim": "decoherence functional (catalog)",
+   "finding": "Only HistoryFamilyShape is defined; no D is computed."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/branch_finegraining.rs:285",
+   "claim": "search_smallest_irrational_conductor",
+   "finding": "It stops at the first n with phi(n) > 2 and uses assert! inside a pub fn; it is not a search over weights."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/mub/spectral_lift.rs:23",
+   "claim": "LiftSchemaVerified",
+   "finding": "Counting only, like odd_prime_weyl."
+  },
+  {
+   "source": "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs:6",
+   "claim": "Choi rank = minimal environment dimension over C",
+   "finding": "Stated; the code uses the Choi LDL rank, and minimality is not checked."
+  }
+ ]
+}
