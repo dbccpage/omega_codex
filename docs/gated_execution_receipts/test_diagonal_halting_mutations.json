@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_diagonal_halting_mutations.py",
+  "nodes": [
+    "DER-188"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_diagonal_halting_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:49:24+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/computation_diagonal_halting_verification.json": "9bef802094aee784ee1d9abf93ebb881a2262b3f3b13b7460a8d19ca35f34c78",
+    "lean4/Computation/DiagonalHalting.lean": "934605299c5ee6849b49cb634dec9aea78e1b6b5305ac7cabaf440be003429ac",
+    "tests/test_diagonal_halting_mutations.py": "afd0689459f8d0926560f9cc8be882890941aaf72855e0b349ba46bb1bec0be0"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_rung_round_counts_mutations.py",
+  "nodes": [
+    "DER-134"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_rung_round_counts_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:01:56+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_rung_round_counts_verification.json": "b9cab1c0cc41e5f2eb97c5f0d7497aea04cfc7b6ab5483dcca3c01a18fbb4484",
+    "lean4/WitnessedDifference/RungRoundCounts.lean": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8",
+    "tests/test_rung_round_counts_mutations.py": "85e4ed8aceb19183f3b179880df5fa356a6fff8a9e00101e2da16f38b33673ec"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

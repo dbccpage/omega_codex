@@ -10095,13 +10095,13 @@ ADV2_WDP_NODES.update(_RELATIVE_HOLONOMY_BRIDGE_ADV2)
 # 19L57G1 admission_sign_shadow ASS-01..03 (2026-11-11): one node, reconstruction.
 _EXCHANGE_SIGN_CHARACTER_ADV1 = {
     "DER-330": {
-        "soundness": "Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character, every label and every map of three points on the declared carriers. 20 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative, rotateThree, the identity); a witness that uses a placeholder is rejected. A second adversarial review (2026-11-11) found a false citation for the three-point statements, now carried here, and unlisted source statements, now listed. An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.",
-        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label and the existence and difference of the two labels; docs/wdp_exchange_sign_character.md lists the correspondence.",
-        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed. Not carried or left open: a Codex source for nontriviality from an independent observation; the count and mixing statements of the source file; a double cover with loops.",
-        "missing_unit": "Unit: (1) The multiplicative classification against DER-174 at N = 2 as one Lean statement; (2) characters of C2 with values in a group with more than two elements.",
-        "missing_integration": "Integration: Seam test connecting DER-02 and DER-174 to DER-330 on the sign character read from both basepoints.",
-        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.",
-        "missing_mutation": "Mutation: Extend the 20 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.",
+        "soundness": "Verified across 31 Lean theorems in WitnessedDifference.ExchangeSignCharacter under propext and Quot.sound (the structure extensionality uses funext). The classification quantifies over every character, every label and every map of three points on the declared carriers, and holds at type level: every character equals the trivial one or the sign, the two differ, and they are the two DER-174 index pairings at N = 2. 26 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample; a witness that uses a placeholder is rejected. The gated mutation run is bound to an execution receipt (docs/gated_execution_receipts/test_exchange_sign_character_mutations.json). Two adversarial reviews (2026-11-11) found the mathematical core sound; the third asked for the type-level classification, an OWED node for the operational bridge and execution evidence for the gated suite, all carried.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label, the existence and difference of the two labels, the type-level classification and the DER-174 index correspondence; docs/wdp_exchange_sign_character.md lists the correspondence.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed; the connector from an observation that does not contain the character is the open obligation OWE-110. Not carried: the count and mixing statements of the source file; a double cover with loops.",
+        "missing_unit": "Unit: (1) Characters of C2 with values in a group with more than two elements.",
+        "missing_integration": "Integration: (1) Admission test for OWE-110: an observation input that does not contain a preselected character must return an explicit unresolved obligation, not the sign.",
+        "missing_e2e": "End-to-End: (1) Cross-check of the Python enumeration of scripts/check_exchange_sign_character.py against the Lean theorem list of the receipt.",
+        "missing_mutation": "Mutation: (1) Mutants of the polarity negation Polarity.neg.",
     },
 }
 
@@ -10114,7 +10114,7 @@ _EXCHANGE_SIGN_CHARACTER_ADV2 = {
         "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
         "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
         "current_coverage": {
-            "lean_theorems_count": 21,
+            "lean_theorems_count": 31,
             "python_checks": [
                 "scripts/check_primitive_difference.py",
                 "scripts/check_exchange_sign_character.py",
@@ -10123,27 +10123,57 @@ _EXCHANGE_SIGN_CHARACTER_ADV2 = {
             ],
             "standalone_python_mechanization": True,
             "meta_validation_only": False,
-            "incoming_edge_count": 3,
-            "outgoing_edge_count": 0,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 1,
         },
+        # Existing tests, not missing ones: the C2 table and both-basepoint label checks are in
+        # scripts/check_exchange_sign_character.py (refusal tests in
+        # tests/test_check_exchange_sign_character.py); receipt regeneration, verification and
+        # theorem removal are scripts/check_primitive_difference.py --verify-receipt; mutants of
+        # relativeValue are M8-M10 and M26. Their execution evidence is reported per node by the
+        # audit (gated_checks), not here.
         "missing_unit_tests": [
-            "Unit tests of the two characters against the C2 multiplication table.",
-            "Boundary unit tests of relative labels at both basepoints.",
+            "Characters with values in a group with more than two elements.",
         ],
         "missing_integration_tests": [
-            "Upstream integration tests from DER-02 and DER-01.",
-            "Receipt integration tests on docs/wdp_exchange_sign_character_verification.json.",
-            "Admission integration tests for S0_lean_core_host.",
+            "Python seam test from DER-02 c2Mul and DER-01 counterpart to the enumeration of check_exchange_sign_character.py.",
         ],
         "missing_end_to_end_tests": [
-            "End-to-end receipt regeneration and verification.",
             "Cross-check of the Python enumeration against the Lean theorem list.",
         ],
         "missing_mutation_tests": [
-            "Mutants of the relative value definition.",
-            "Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter.",
+            "Mutants of Polarity.neg and Polarity.toInt.",
         ],
     },
+}
+_EXCHANGE_SIGN_CHARACTER_ADV1["OWE-110"] = {
+    "soundness": "Open obligation, no Lean statement yet. It records that DER-330 classifies supplied characters and does not determine which character an observation realises; the equivalences of DER-330 read one supplied character and do not discharge it.",
+    "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_exchange_sign_character.md; no module or check exists for it. DER-330 motivates it through a motivates_bridge edge and does not require it.",
+    "boundaries_assumptions": "Admission: exchange_observation_character_connector, defined here. Supplying the sign, nontriviality, faithfulness or label separation as an input does not discharge it.",
+    "missing_unit": "Unit: (1) An observation type whose values do not contain a character, with a map to ExchangeCharacter defined without the desired value.",
+    "missing_integration": "Integration: (1) Seam from the observation map to DER-330 operational_nontrivial_iff_faithful.",
+    "missing_e2e": "End-to-End: (1) Admission run in which an observation that does not determine the character returns an explicit unresolved result instead of the sign.",
+    "missing_mutation": "Mutation: (1) A connector that defaults to the sign must be refused.",
+}
+_EXCHANGE_SIGN_CHARACTER_ADV2["OWE-110"] = {
+    "id": "OWE-110",
+    "code": "ASS-OBSERVATION-TO-CHARACTER-CONNECTOR",
+    "layer": "6_OWED_BRIDGES",
+    "bucket": "OWED",
+    "status_detail": "OPEN_PROOF_OBLIGATION",
+    "title": "Operational bridge for the exchange sign: an observation that does not contain the character determines which character it realises",
+    "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": False,
+        "meta_validation_only": False,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0,
+    },
+    "missing_unit_tests": ["Observation-to-character map on a declared finite observation type."],
+    "missing_integration_tests": ["Integration with DER-330 on the trivial and the sign character."],
+    "missing_end_to_end_tests": ["Unresolved-result path for an observation that does not determine the character."],
+    "missing_mutation_tests": ["Connector that returns the sign by default."],
 }
 ADV1_WDP_CRITIQUES.update(_EXCHANGE_SIGN_CHARACTER_ADV1)
 ADV2_WDP_NODES.update(_EXCHANGE_SIGN_CHARACTER_ADV2)

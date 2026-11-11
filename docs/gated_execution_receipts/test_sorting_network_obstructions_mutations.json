@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_sorting_network_obstructions_mutations.py",
+  "nodes": [
+    "DER-211"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_sorting_network_obstructions_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:46:07+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/computation_sorting_network_obstructions_verification.json": "bb05f15949e7eac900effd1884b95510f86df022a1905d8c5958bc4b4fe73602",
+    "lean4/Computation/SortingNetworkObstructions.lean": "37298c1d372b73d71f8d689fd07f2c8192bc22ff9520c8b5d13308656e65d9ee",
+    "tests/test_sorting_network_obstructions_mutations.py": "25fe00c7749e407596232abee5101348b97d4e2b55b63013a008f4be0dff7853"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

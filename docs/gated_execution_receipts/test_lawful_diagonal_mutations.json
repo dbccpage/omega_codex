@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_lawful_diagonal_mutations.py",
+  "nodes": [
+    "DER-142"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_lawful_diagonal_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:54:25+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_lawful_diagonal_verification.json": "aa3b26cc8c7252cda9442d9cb0c265cae28a53c06756fb4483f7c5342bb456df",
+    "lean4/WitnessedDifference/LawfulDiagonal.lean": "c8ea990dc35720c5515aa70bf9335928af858a3f7dd609a0f852a35c56eedbd0",
+    "tests/test_lawful_diagonal_mutations.py": "c40373370805ccd679da3cb1ac10207dfdb0598ff5eb3c2d53fdb191e262b870"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

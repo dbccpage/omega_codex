@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_rung_automorphism_meet_mutations.py",
+  "nodes": [
+    "DER-141"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_rung_automorphism_meet_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:02:30+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_rung_automorphism_meet_verification.json": "20c9fa81b829c829ca65273107f9dca41c7d9c82f2135c5ed2b2254872bf31ff",
+    "lean4/WitnessedDifference/RungAutomorphismMeet.lean": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db",
+    "tests/test_rung_automorphism_meet_mutations.py": "515ded3a4645d920c3bb31720fee3ee9f526becfa1982d3e4f0a17fa6a09bb0a"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_combinatorial_certificates_mutations.py",
+  "nodes": [
+    "DER-203"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_combinatorial_certificates_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:34:11+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/po_dual_witness_combinatorial_certificates_verification.json": "1519b38623649ea033c89ac5b10b031b2f850fdbfd730687167003ac0e188a59",
+    "lean4/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean": "53442d6b3b091785197831b5df97f2661afc13766a5a9d2415ff48ecc9d4636e",
+    "tests/test_combinatorial_certificates_mutations.py": "7d8d9d05eb1cf85803011bfa9fbcb67e569d0a9806489923d43664f7785ec589"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -108,9 +108,9 @@ class TestGapCatalogValidationTests(unittest.TestCase):
 
     def test_covers_all_78_derivation_dag_nodes(self) -> None:
         dag_node_ids = [n["id"] for n in self.dag_data["nodes"]]
-        self.assertEqual(len(dag_node_ids), 472)
+        self.assertEqual(len(dag_node_ids), 473)
         catalog_node_ids = list(self.catalog_data["nodes"].keys())
-        self.assertEqual(len(catalog_node_ids), 472)
+        self.assertEqual(len(catalog_node_ids), 473)
         self.assertEqual(set(dag_node_ids), set(catalog_node_ids))
 
     def test_node_schema_completeness(self) -> None:
@@ -162,8 +162,11 @@ class TestGapCatalogValidationTests(unittest.TestCase):
             with self.subTest(node_id=nid):
                 for cat_name in ["missing_unit_tests", "missing_integration_tests", "missing_end_to_end_tests", "missing_mutation_tests"]:
                     items = node[cat_name]
-                    has_adv1 = any("[Adversary 1 - Formal Soundness]" in item for item in items)
-                    has_adv2 = any("[Adversary 2 - Mechanization]" in item for item in items)
+                    # an execution request for an existing check moves to
+                    # existing_tests_execution_evidence; it still counts for its adversary
+                    moved = [r["item"] for r in node.get("existing_tests_execution_evidence", [])]
+                    has_adv1 = any("[Adversary 1 - Formal Soundness]" in item for item in items + moved)
+                    has_adv2 = any("[Adversary 2 - Mechanization]" in item for item in items + moved)
                     self.assertTrue(has_adv1, f"Node {nid} {cat_name} missing Adversary 1 items")
                     self.assertTrue(has_adv2, f"Node {nid} {cat_name} missing Adversary 2 items")
 
@@ -222,7 +225,7 @@ class TestGapCatalogValidationTests(unittest.TestCase):
         nodes = self.catalog_data["nodes"]
 
         self.assertEqual(census["total_nodes_audited"], len(nodes))
-        self.assertEqual(census["total_nodes_audited"], 472)
+        self.assertEqual(census["total_nodes_audited"], 473)
 
         calc_perfected = sum(1 for n in nodes.values() if n["tripartite_status"] == "PERFECTED")
         calc_cond = sum(1 for n in nodes.values() if n["tripartite_status"] == "CONDITIONALLY_PERFECTED")
@@ -231,7 +234,7 @@ class TestGapCatalogValidationTests(unittest.TestCase):
         self.assertEqual(census["perfected_nodes"], calc_perfected)
         self.assertEqual(census["conditionally_perfected_nodes"], calc_cond)
         self.assertEqual(census["non_perfected_nodes"], calc_non_perf)
-        self.assertEqual(calc_perfected + calc_cond + calc_non_perf, 472)
+        self.assertEqual(calc_perfected + calc_cond + calc_non_perf, 473)
 
         calc_meta_only = sum(1 for n in nodes.values() if n["current_coverage"]["meta_validation_only"])
         self.assertEqual(census["nodes_missing_standalone_python_mechanization"], calc_meta_only)

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_turing_rewriting_mutations.py",
+  "nodes": [
+    "DER-187"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_turing_rewriting_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:03:54+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/computation_turing_rewriting_verification.json": "0057914923fcff694a480e30fa85e79fdd33099a6503c82d929ea6c5a5a23c0a",
+    "lean4/Computation/TuringRewriting.lean": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
+    "tests/test_turing_rewriting_mutations.py": "0cc0b51afa90f87736986ea657dbf8bccd5dfc5dbdf1d861b58cddc87d61c57c"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -47,6 +47,62 @@ def assert_claim_hygiene(text: str, context: str) -> None:
         raise ValueError(f"Claim hygiene violation in {context}: forbidden term(s) {matches}")
 
 
+_EXECUTION_WORDS = re.compile(r"\b(?:execution|executed|executing|run|runs|running)\b", re.IGNORECASE)
+VERIFIED_EXECUTION = "MUTATION_EXECUTION_VERIFIED"
+
+
+def split_existing_execution_items(items: list[str], node_checks: list[str]) -> tuple[list[str], list[dict]]:
+    """Separate missing tests from existing tests whose execution evidence is in question.
+
+    An item that names one of the node's own registered checks and asks for its execution
+    ("Full mutation suite execution via tests/x.py") does not describe a missing test: the test
+    exists. It is moved out of the missing lists and reported with the execution state of the
+    named checks. Every other item, including a request to extend an existing suite, stays
+    missing.
+    """
+    missing: list[str] = []
+    existing: list[dict] = []
+    for item in items:
+        named = [c for c in node_checks if c in item]
+        if named and _EXECUTION_WORDS.search(item):
+            existing.append({"item": item, "checks": named})
+        else:
+            missing.append(item)
+    return missing, existing
+
+
+def execution_evidence(existing: list[dict], audit_node: dict, node_checks: list[str]) -> list[dict]:
+    """Execution state per existing check, read from the audit's gated_checks.
+
+    A gated check (an environment-gated real-Lean mutation suite) is verified only by a current,
+    clean receipt. An ungated check is registered, not executed by the audit: CI and
+    validate_derivation_dag.py --run-checks run it, and no receipt is kept for it.
+    """
+    gated = {r["check"]: r for r in audit_node.get("facets", {}).get("mechanization", {}).get("gated_checks", [])}
+    rows: list[dict] = []
+    seen: set[str] = set()
+    for entry in existing:
+        for check in entry["checks"]:
+            rec = gated.get(check)
+            rows.append({
+                "check": check,
+                "item": entry["item"],
+                "execution_status": rec["status"] if rec else "UNGATED_NOT_EXECUTED_BY_AUDIT",
+                "sufficient": bool(rec) and rec["status"] == VERIFIED_EXECUTION,
+            })
+            seen.add(check)
+    # a gated check is listed even when no adversary item names it: a skipped run is the gap
+    for check, rec in gated.items():
+        if check in node_checks and check not in seen:
+            rows.append({
+                "check": check,
+                "item": "Gated suite execution evidence.",
+                "execution_status": rec["status"],
+                "sufficient": rec["status"] == VERIFIED_EXECUTION,
+            })
+    return rows
+
+
 def parse_adv1_items(text: str, prefix: str) -> list[str]:
     cleaned = re.sub(rf"^{prefix}:\s*", "", text, flags=re.IGNORECASE).strip()
     if "(1)" in cleaned and "(2)" in cleaned:
@@ -335,6 +391,8 @@ def synthesize_catalog():
     tot_integ = 0
     tot_e2e = 0
     tot_mut = 0
+    tot_evidence_sufficient = 0
+    tot_evidence_insufficient = 0
 
     for node in dag["nodes"]:
         nid = node["id"]
@@ -383,10 +441,14 @@ def synthesize_catalog():
             for item in adv2_c.get("missing_mutation_tests", [])
         ]
 
-        combined_unit = adv1_unit_items + adv2_unit_items
-        combined_integ = adv1_integ_items + adv2_integ_items
-        combined_e2e = adv1_e2e_items + adv2_e2e_items
-        combined_mut = adv1_mut_items + adv2_mut_items
+        node_checks = list(node.get("artifacts", {}).get("python_checks", []))
+        combined_unit, ex_u = split_existing_execution_items(adv1_unit_items + adv2_unit_items, node_checks)
+        combined_integ, ex_i = split_existing_execution_items(adv1_integ_items + adv2_integ_items, node_checks)
+        combined_e2e, ex_e = split_existing_execution_items(adv1_e2e_items + adv2_e2e_items, node_checks)
+        combined_mut, ex_m = split_existing_execution_items(adv1_mut_items + adv2_mut_items, node_checks)
+        evidence = execution_evidence(ex_u + ex_i + ex_e + ex_m, audit_node, node_checks)
+        tot_evidence_sufficient += sum(1 for r in evidence if r["sufficient"])
+        tot_evidence_insufficient += sum(1 for r in evidence if not r["sufficient"])
 
         tot_unit += len(combined_unit)
         tot_integ += len(combined_integ)
@@ -453,6 +515,7 @@ def synthesize_catalog():
             "missing_integration_tests": combined_integ,
             "missing_end_to_end_tests": combined_e2e,
             "missing_mutation_tests": combined_mut,
+            "existing_tests_execution_evidence": evidence,
         }
 
     catalog = {
@@ -504,6 +567,8 @@ def synthesize_catalog():
             "total_missing_end_to_end_tests": tot_e2e,
             "total_missing_mutation_tests": tot_mut,
             "total_missing_test_items": tot_unit + tot_integ + tot_e2e + tot_mut,
+            "existing_tests_with_sufficient_execution_evidence": tot_evidence_sufficient,
+            "existing_tests_with_insufficient_execution_evidence": tot_evidence_insufficient,
         },
         "nodes": synthesized_nodes,
     }
@@ -546,7 +611,16 @@ def generate_markdown(catalog: dict) -> str:
     md.append(f"| Total Missing Integration Test Prescriptions | {census['total_missing_integration_tests']} | N/A |")
     md.append(f"| Total Missing End-to-End Test Prescriptions | {census['total_missing_end_to_end_tests']} | N/A |")
     md.append(f"| Total Missing Mutation Test Prescriptions | {census['total_missing_mutation_tests']} | N/A |")
-    md.append(f"| **Grand Total Cataloged Test Prescriptions** | **{census['total_missing_test_items']}** | **100.0%** |\n")
+    md.append(f"| **Grand Total Cataloged Test Prescriptions** | **{census['total_missing_test_items']}** | **100.0%** |")
+    md.append(f"| Existing Tests, Execution Evidence Sufficient (verified receipt) | {census['existing_tests_with_sufficient_execution_evidence']} | not missing |")
+    md.append(f"| Existing Tests, Execution Evidence Insufficient | {census['existing_tests_with_insufficient_execution_evidence']} | not missing |\n")
+    md.append(
+        "Missing tests and existing tests are counted apart. An adversary item that names one of the "
+        "node's own registered checks and asks for its execution is not a missing test; it is listed "
+        "under the node's existing tests with the execution state the audit reads for that check "
+        "(`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in "
+        "`docs/gated_execution_receipts/`).\n"
+    )
 
     md.append("## 2. Systemic Vulnerabilities\n")
     for v in systemic:
@@ -603,6 +677,12 @@ def generate_markdown(catalog: dict) -> str:
             md.append("\n**Missing Mutation Tests**:")
             for item in n["missing_mutation_tests"]:
                 md.append(f"- {item}")
+
+            if n["existing_tests_execution_evidence"]:
+                md.append("\n**Existing Tests: Execution Evidence**:")
+                for row in n["existing_tests_execution_evidence"]:
+                    verdict = "sufficient" if row["sufficient"] else "insufficient"
+                    md.append(f"- `{row['check']}`: `{row['execution_status']}` ({verdict})")
 
             md.append("\n---\n")
 

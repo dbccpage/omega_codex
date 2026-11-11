@@ -4,7 +4,8 @@ Each mutation changes a definition or a theorem statement so that a statement of
 becomes false. A mutation that still compiles means the theorem did not carry the content it
 claims. The unmutated source is compiled first as a control: without it a broken build would
 reject every mutant. Gated like the other real-Lean mutation tests. The module imports
-TorsorAndOperations, so the library build must exist under .lake/build/lib/lean.
+TorsorAndOperations and FiniteToContinuum.FiniteCyclicDuality, so the library build must
+exist under .lake/build/lib/lean.
 
 Two kinds of evidence. A nonzero return code shows only that the mutant does not compile,
 not why: a mutant that drops a hypothesis also breaks the proof that uses it. So every
@@ -120,6 +121,30 @@ MUTATIONS = {
         "    ¬ ∃ f : ThreeHistory → ThreeHistory, (∀ h, f (f h) = h) ∧ (∀ h, f h ≠ h) :=\n",
         "    ¬ ∃ f : ThreeHistory → ThreeHistory, (∀ h, f (f h) = h) :=\n",
     ],
+    "M21_trivial_equals_sign": [
+        "theorem trivial_ne_sign : trivialCharacter ≠ signCharacter := fun h => by\n",
+        "theorem trivial_ne_sign : trivialCharacter = signCharacter := fun h => by\n",
+    ],
+    "M22_every_character_is_the_sign": [
+        "    c = trivialCharacter ∨ c = signCharacter :=\n",
+        "    c = signCharacter :=\n",
+    ],
+    "M23_index_zero_iff_nontrivial": [
+        "    characterIndex c = 1 ↔ OperationalNontrivial c := by\n",
+        "    characterIndex c = 0 ↔ OperationalNontrivial c := by\n",
+    ],
+    "M24_index_round_trip_without_bound": [
+        "theorem characterIndex_indexCharacter (k : Nat) (hk : k < 2) :\n",
+        "theorem characterIndex_indexCharacter (k : Nat) :\n",
+    ],
+    "M25_der174_characters_all_index_zero": [
+        "        (FiniteToContinuum.FiniteCyclicDuality.ofIndex 2 (characterIndex c) (by decide)).toFun x :=\n",
+        "        (FiniteToContinuum.FiniteCyclicDuality.ofIndex 2 0 (by decide)).toFun x :=\n",
+    ],
+    "M26_relative_value_ignores_displacement": [
+        "  c.map (c2Displacement base x)\n",
+        "  c.map .e\n",
+    ],
 }
 
 # Counterexamples, checked inside the mutant against the mutated theorem itself.
@@ -166,6 +191,23 @@ WITNESSES = {
     "M19_three_cycle_of_order_three_not_identity":
         "match three_cycle_is_not_involution with | ⟨h, hh⟩ => hh (by cases h <;> rfl)",
     "M20_no_involution_of_three_points": "no_free_three_involution ⟨id, fun _ => rfl⟩",
+    "M21_trivial_equals_sign":
+        "absurd (congrArg (fun c => ExchangeCharacter.map c .r) trivial_ne_sign) (by decide)",
+    "M22_every_character_is_the_sign":
+        "absurd (congrArg (fun c => ExchangeCharacter.map c .r) "
+        "(character_eq_trivial_or_sign trivialCharacter)) (by decide)",
+    "M23_index_zero_iff_nontrivial":
+        "absurd ((characterIndex_eq_one_iff_nontrivial signCharacter).2 "
+        "(by intro h; cases h)) (by decide)",
+    "M24_index_round_trip_without_bound":
+        "absurd (characterIndex_indexCharacter 2) (by decide)",
+    "M25_der174_characters_all_index_zero":
+        "match der174_character_has_exchange_character "
+        "(FiniteToContinuum.FiniteCyclicDuality.ofIndex 2 1 (by decide)) with "
+        "| ⟨_, h⟩ => absurd (h 1) (by decide)",
+    "M26_relative_value_ignores_displacement":
+        "absurd ((operational_nontrivial_iff_labels_separate signCharacter false).1 "
+        "(by intro h; cases h)) (by decide)",
 }
 
 WITNESS_HEADER = (
