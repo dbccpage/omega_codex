@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_scoped_authorization_mutations.py",
+  "nodes": [
+    "DER-123"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_scoped_authorization_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:01:13+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_scoped_authorization_verification.json": "e5242f5a553a712c1c38a2cbe79e9c30e23487d011374af52be72309ed1a3b89",
+    "lean4/WitnessedDifference/ScopedAuthorization.lean": "9cbeb944045ad74dc491f1929acf96047511fe0050eefaa12419dddde5560972",
+    "tests/test_scoped_authorization_mutations.py": "e6bed4a91401f1ec3588b5ab8d4a61bab783c82af4f7ac6a35e3941b60925235"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

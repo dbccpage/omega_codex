@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_identification_undo_mutations.py",
+  "nodes": [
+    "DER-146"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_identification_undo_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:54:51+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_identification_undo_verification.json": "e9f75990e0472a8c1b2e4d6acf983767ae28eb49176f9a1f96dad756e4024003",
+    "lean4/WitnessedDifference/IdentificationUndo.lean": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
+    "tests/test_identification_undo_mutations.py": "472aefa698ec2b04718973395529c5889533df6c04420c6ba96a4dbfa92fc2e0"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

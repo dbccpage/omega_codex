@@ -1,12 +1,19 @@
 # Exchange sign character (19L57G1 admission_sign_shadow, ASS-01 to ASS-03)
 
 Module: `lean4/WitnessedDifference/ExchangeSignCharacter.lean`, DAG node DER-330.
-Receipt: `docs/wdp_exchange_sign_character_verification.json` (21 theorems; none uses an
-axiom).
-Mutations: `tests/test_exchange_sign_character_mutations.py` (20 statement mutants that
+Receipt: `docs/wdp_exchange_sign_character_verification.json` (31 theorems; 24 use no
+axiom, 7 use `Quot.sound` and/or `propext` through `funext`, the structure extensionality
+`ExchangeCharacter.ext` and `Nat` arithmetic of DER-174).
+Mutations: `tests/test_exchange_sign_character_mutations.py` (26 statement mutants that
 must fail to compile; each mutated statement is also refuted inside the mutant by a named
 counterexample, so a mutant cannot count as rejected only because a proof lost a variable,
-and a witness that uses a placeholder is rejected).
+and a witness that uses a placeholder is rejected). The suite is gated by
+`OMEGA_TEST_LEAN_MUTATIONS=1` and skips without it, still exiting 0; its run is bound to
+`docs/gated_execution_receipts/test_exchange_sign_character_mutations.json` (command,
+environment, commit, Lean version, tests run and skipped, SHA-256 of the suite, the module
+and its receipt), written by `scripts/gated_execution.py record`. The audit reads that
+receipt and reports `MUTATION_EXECUTION_VERIFIED` only while the bound bytes are unchanged
+and no test was skipped.
 Finite check: `scripts/check_exchange_sign_character.py`, label FINITE_COMPUTATION, with
 `tests/test_check_exchange_sign_character.py`. It enumerates all maps on the two carriers
 in Python, independently of Lean.
@@ -22,7 +29,11 @@ trivial one.
 ## What the node says
 
 The exchange group of DER-02 has exactly two characters with values in the polarities:
-the trivial one and the sign. The character laws allow the trivial one, so they do not
+the trivial one and the sign. This holds as elements of the structure, not only pointwise:
+every character equals one of the two (`character_eq_trivial_or_sign`, from
+`character_classification` through `ExchangeCharacter.ext`, which uses `funext` and proof
+irrelevance of the two law fields), the two differ (`trivial_ne_sign`), and so the type has
+exactly two elements (`exactly_two_characters`). The character laws allow the trivial one, so they do not
 produce the sign. The sign follows only when operational nontriviality (the exchange is
 not sent to `positive`) is supplied. That supplied condition is the same as the
 character being faithful, and the same as a point and its counterpart getting different
@@ -68,15 +79,24 @@ chooses the nontrivial one.
 | `ReportSection`, `ObserverFamily`, `NaturalChoice`, `AdapterKernel`, `adapter_yields_natural_choice`, `flip_family_has_no_natural_choice`, `report_section_does_not_determine_natural_choice`, `flip_family_has_no_adapter_kernel`, `empty_report_has_no_section`, `natural_choice_does_not_determine_report_section` | left out | registry entry `section-type-mismatch`, REFERENCE, near DER-15 |
 
 Related node: DER-174 `character_is_index` states the additive form (characters of Z/N
-with values in Z/N are the N index pairings). At N = 2 that is the same count of two. This
-node adds the multiplicative form on the DER-02 group, the conditional sign and the labels.
+with values in Z/N are the N index pairings). The module imports it and states the
+correspondence at N = 2: `characterIndex` sends the trivial character to 0 and the sign to
+1; it is a bijection onto the indices below 2 (`characterIndex_lt_two`,
+`indexCharacter_characterIndex`, `characterIndex_indexCharacter`,
+`characterIndex_injective`); index 1 is exactly operational nontriviality
+(`characterIndex_eq_one_iff_nontrivial`); and every DER-174 character of Z/2 is the index
+pairing of one exchange character (`der174_character_has_exchange_character`). This node
+adds the multiplicative form on the DER-02 group, the conditional sign and the labels.
 
 ## What stays open
 
 * A source inside the Codex for operational nontriviality, that is, a connector from an
-  observation that does not already contain the character. The source tree keeps its
-  end-to-end connector open (its ledger entry ASS-11; status
-  BRIDGE_PRODUCERS_PROVED_END_TO_END_OPEN).
+  observation that does not already contain the character. This is the DAG node OWE-110
+  (OPEN_PROOF_OBLIGATION, edge DER-330 -> OWE-110 `motivates_bridge`): DER-330 is a
+  classification over supplied characters and does not require it, and nothing that
+  supplies the sign, nontriviality, faithfulness or label separation as an input
+  discharges it. The source tree keeps its end-to-end connector open (its ledger entry
+  ASS-11; status BRIDGE_PRODUCERS_PROVED_END_TO_END_OPEN).
 * The count, calibration and mixing statements of the same source file.
 * A nontrivial double cover. The exchange is the deck symmetry of a two-sheeted cover;
   a cover that is not a product needs a base with loops (DER-15, DER-155, OWE-20).

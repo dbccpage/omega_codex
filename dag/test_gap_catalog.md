@@ -1,29 +1,33 @@
-# Two-Person Adversarial Test Gap Catalog across 471 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 472 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 471 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 472 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 471 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 472 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 471 | 100.0% |
-| Unconditionally Perfected Nodes | 392 | 83.2% |
+| Total Derivation DAG Nodes Audited | 472 | 100.0% |
+| Unconditionally Perfected Nodes | 392 | 83.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 73 | 15.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 74 | 15.7% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2177 | N/A |
-| Total Missing Integration Test Prescriptions | 1705 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1698 | N/A |
-| Total Missing Mutation Test Prescriptions | 1803 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7383** | **100.0%** |
+| Total Missing Integration Test Prescriptions | 1704 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1553 | N/A |
+| Total Missing Mutation Test Prescriptions | 1804 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7238** | **100.0%** |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 133 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 29 | not missing |
+
+Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
 ## 2. Systemic Vulnerabilities
 
@@ -911,13 +915,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_general_boundary_cancellation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 BoundaryCancellation.lean.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_general_boundary_cancellation_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Drop the sign factor in coeffN and verify the cancellation theorem is rejected.
 - [Adversary 2 - Mechanization] Sign factor removal tests.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GeneralBoundaryCancellation.
 - [Adversary 2 - Mechanization] Countermodel perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_general_boundary_cancellation_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -958,13 +964,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_cycle_l1_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cycle_l1_minimum_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_cycle_l1_minimum_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CycleL1Minimum.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.CycleL1Minimum.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_cycle_l1_minimum_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1005,13 +1013,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_tolerance_holonomy_bound_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tolerance_holonomy_bound_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 16 statement mutants in tests/test_tolerance_holonomy_bound_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ToleranceHolonomyBound.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ToleranceHolonomyBound.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_tolerance_holonomy_bound_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1052,13 +1062,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_footprint_commutation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_footprint_commutation_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 25 statement mutants in tests/test_footprint_commutation_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FootprintCommutation.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FootprintCommutation.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_footprint_commutation_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1099,13 +1111,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_family_closure_naturality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_closure_naturality_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 23 statement mutants in tests/test_family_closure_naturality_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FamilyClosureNaturality.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FamilyClosureNaturality.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_family_closure_naturality_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1146,13 +1160,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_family_embedding_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_embedding_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 13 statement mutants in tests/test_family_embedding_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FamilyEmbedding.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FamilyEmbedding.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_family_embedding_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1193,13 +1209,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_natural_section_holonomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_natural_section_holonomy_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 21 statement mutants in tests/test_natural_section_holonomy_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of NaturalSectionHolonomy.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.NaturalSectionHolonomy.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_natural_section_holonomy_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1240,13 +1258,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_chord_square_repair_price_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_chord_square_repair_price_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 16 statement mutants in tests/test_chord_square_repair_price_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ChordSquareRepairPrice.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ChordSquareRepairPrice.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_chord_square_repair_price_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1287,13 +1307,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_observer_coverage_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_coverage_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 17 statement mutants in tests/test_observer_coverage_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ObserverCoverage.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ObserverCoverage.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_observer_coverage_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1334,13 +1356,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_involution_cancellation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_involution_cancellation_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 21 statement mutants in tests/test_involution_cancellation_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of InvolutionCancellation.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.InvolutionCancellation.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_involution_cancellation_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1381,13 +1405,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_evaluator_gluing_defect_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_evaluator_gluing_defect_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 27 statement mutants in tests/test_evaluator_gluing_defect_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of EvaluatorGluingDefect.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.EvaluatorGluingDefect.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_evaluator_gluing_defect_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1428,13 +1454,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_cf_negative_mass_fixtures_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cf_negative_mass_fixtures_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_cf_negative_mass_fixtures_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CfNegativeMassFixtures.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.CfNegativeMassFixtures.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_cf_negative_mass_fixtures_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1472,16 +1500,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_natural_section_holonomy_census.py and tests/test_check_natural_section_holonomy_census.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_natural_section_holonomy_census.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_natural_section_holonomy_census.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_natural_section_holonomy_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_natural_section_holonomy_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_natural_section_holonomy_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -1519,16 +1550,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_chord_square_repair_census.py and tests/test_check_chord_square_repair_census.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_chord_square_repair_census.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_chord_square_repair_census.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_chord_square_repair_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_chord_square_repair_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_chord_square_repair_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -1569,13 +1603,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_discrete_hodge_split_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_discrete_hodge_split_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_discrete_hodge_split_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DiscreteHodgeSplit.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DiscreteHodgeSplit.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_discrete_hodge_split_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1616,13 +1652,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_chsh_repair_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_chsh_repair_floor_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_chsh_repair_floor_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ChshRepairFloor.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ChshRepairFloor.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_chsh_repair_floor_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1663,13 +1701,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_contextual_fraction_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_contextual_fraction_certificates_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_contextual_fraction_certificates_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ContextualFractionCertificates.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ContextualFractionCertificates.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_contextual_fraction_certificates_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1710,13 +1750,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_prefix_endpoint_admissibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_prefix_endpoint_admissibility_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_prefix_endpoint_admissibility_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of PrefixEndpointAdmissibility.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PrefixEndpointAdmissibility.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_prefix_endpoint_admissibility_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1757,13 +1799,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_minkowski_repair_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_minkowski_repair_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_minkowski_repair_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of MinkowskiRepair.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.MinkowskiRepair.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_minkowski_repair_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1804,13 +1848,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_zero_obstruction_without_fidelity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_zero_obstruction_without_fidelity_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_zero_obstruction_without_fidelity_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ZeroObstructionWithoutFidelity.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ZeroObstructionWithoutFidelity.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_zero_obstruction_without_fidelity_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1851,13 +1897,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_forced_sign_slackness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forced_sign_slackness_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_forced_sign_slackness_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ForcedSignSlackness.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ForcedSignSlackness.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_forced_sign_slackness_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1898,13 +1946,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_hollow_sphere_dualities_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_hollow_sphere_dualities_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_hollow_sphere_dualities_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of HollowSphereDualities.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.HollowSphereDualities.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_hollow_sphere_dualities_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -1945,6 +1995,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Add refutation-form mutants for the hypotheses of farkas_value_gap (hu, hl, hcomb), and run the Python guard-removal sweep as a test.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GammaReconciliation.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_gamma_reconciliation_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2323,13 +2376,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/requirement_channel_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 EndogenousDemand.lean.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_requirement_channel_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Remove the duplicate guard from SuccessfulRequire and verify the replay iff is rejected.
 - [Adversary 2 - Mechanization] Guard removal tests.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on RequirementChannel.
 - [Adversary 2 - Mechanization] Event kind perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_requirement_channel_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2370,13 +2425,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/admission_acyclicity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 sources.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_admission_acyclicity_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Replace mutants M3 and M7, which fail on unknown identifiers, with mutants that elaborate and are rejected on the false statement.
 - [Adversary 2 - Mechanization] Mutants that keep proofs elaborating so False statements are rejected.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on AdmissionAcyclicity.
 - [Adversary 2 - Mechanization] Weight definition perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_admission_acyclicity_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2417,13 +2474,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_diagonal_flip_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_diagonal_flip_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 11 statement mutants in tests/test_diagonal_flip_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DiagonalFlip.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DiagonalFlip.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_diagonal_flip_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2464,13 +2523,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_lawful_diagonal_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_lawful_diagonal_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 11 statement mutants in tests/test_lawful_diagonal_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of LawfulDiagonal.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.LawfulDiagonal.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_lawful_diagonal_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2511,13 +2572,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/interpreter_verdict_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_interpreter_verdict_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 30 statement mutants in tests/test_interpreter_verdict_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of InterpreterVerdict.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on InterpreterVerdict.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_interpreter_verdict_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2558,13 +2621,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_additive_reach_containment_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_additive_reach_containment_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 34 statement mutants in tests/test_additive_reach_containment_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of AdditiveReachContainment.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.AdditiveReachContainment.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_additive_reach_containment_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -2605,13 +2670,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_kernel_join_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_kernel_join_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 14 statement mutants in tests/test_kernel_join_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of KernelJoin.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.KernelJoin.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_kernel_join_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -3144,13 +3211,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_pointed_initiality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointed_initiality_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 12 statement mutants in tests/test_pointed_initiality_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of PointedInitiality.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointedInitiality.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_pointed_initiality_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -3191,13 +3260,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_nine_readings_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_nine_readings_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 12 statement mutants in tests/test_nine_readings_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of NineReadings.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.NineReadings.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_nine_readings_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -3238,7 +3309,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/horn_soundness_transfer_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_horn_soundness_transfer_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_horn_soundness_transfer_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
@@ -3246,49 +3316,49 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Lean theorem removal tests on HornSoundnessTransfer.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
+**Existing Tests: Execution Evidence**:
+- `tests/test_horn_soundness_transfer_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
 ---
 
 #### `DER-330` — ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 21 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_exchange_sign_character.py', 'tests/test_check_exchange_sign_character.py', 'tests/test_exchange_sign_character_mutations.py']`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_exchange_sign_character.py', 'tests/test_check_exchange_sign_character.py', 'tests/test_exchange_sign_character_mutations.py', 'tests/test_gated_execution.py']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every ch...
+- Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.ExchangeSignCharacter under propext and Quot.sound (the structure extensionality uses funext). The class...
 - Prose vs code gap: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and ...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character, every label and every map of three points on the declared carriers. 20 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative, rotateThree, the identity); a witness that uses a placeholder is rejected. A second adversarial review (2026-11-11) found a false citation for the three-point statements, now carried here, and unlisted source statements, now listed. An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.
-- *Prose vs Code*: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label and the existence and difference of the two labels; docs/wdp_exchange_sign_character.md lists the correspondence.
-- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed. Not carried or left open: a Codex source for nontriviality from an independent observation; the count and mixing statements of the source file; a double cover with loops.
+- *Soundness*: Verified across 31 Lean theorems in WitnessedDifference.ExchangeSignCharacter under propext and Quot.sound (the structure extensionality uses funext). The classification quantifies over every character, every label and every map of three points on the declared carriers, and holds at type level: every character equals the trivial one or the sign, the two differ, and they are the two DER-174 index pairings at N = 2. 26 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample; a witness that uses a placeholder is rejected. The gated mutation run is bound to an execution receipt (docs/gated_execution_receipts/test_exchange_sign_character_mutations.json). Two adversarial reviews (2026-11-11) found the mathematical core sound; the third asked for the type-level classification, an OWED node for the operational bridge and execution evidence for the gated suite, all carried.
+- *Prose vs Code*: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label, the existence and difference of the two labels, the type-level classification and the DER-174 index correspondence; docs/wdp_exchange_sign_character.md lists the correspondence.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed; the connector from an observation that does not contain the character is the open obligation OWE-110. Not carried: the count and mixing statements of the source file; a double cover with loops.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 1.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] The multiplicative classification against DER-174 at N = 2 as one Lean statement
-- [Adversary 1 - Formal Soundness] characters of C2 with values in a group with more than two elements.
-- [Adversary 2 - Mechanization] Unit tests of the two characters against the C2 multiplication table.
-- [Adversary 2 - Mechanization] Boundary unit tests of relative labels at both basepoints.
+- [Adversary 1 - Formal Soundness] (1) Characters of C2 with values in a group with more than two elements.
+- [Adversary 2 - Mechanization] Characters with values in a group with more than two elements.
 
 **Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test connecting DER-02 and DER-174 to DER-330 on the sign character read from both basepoints.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-02 and DER-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_exchange_sign_character_verification.json.
-- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+- [Adversary 1 - Formal Soundness] (1) Admission test for OWE-110: an observation input that does not contain a preselected character must return an explicit unresolved obligation, not the sign.
+- [Adversary 2 - Mechanization] Python seam test from DER-02 c2Mul and DER-01 counterpart to the enumeration of check_exchange_sign_character.py.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.
-- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 1 - Formal Soundness] (1) Cross-check of the Python enumeration of scripts/check_exchange_sign_character.py against the Lean theorem list of the receipt.
 - [Adversary 2 - Mechanization] Cross-check of the Python enumeration against the Lean theorem list.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.
-- [Adversary 2 - Mechanization] Mutants of the relative value definition.
-- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter.
+- [Adversary 1 - Formal Soundness] (1) Mutants of the polarity negation Polarity.neg.
+- [Adversary 2 - Mechanization] Mutants of Polarity.neg and Polarity.toInt.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_exchange_sign_character_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -3330,6 +3400,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] 27 statement mutations fail to compile (tests/test_groupoid_coordinates_mutations.py), each with the declaration where the first error must land. 8 are decide mutants (wrong S3 table entry, S3 claimed abelian, wrong Hom count, C3 and pair3 thinness flipped, monoid made a group, C3 inverse fixed, permuted coordinates): the first error is a decide failure, so the kernel evaluates the mutated finite statement to false. 19 are refute mutants (swapped composition order, dropped connectors in both criteria, dropped root hypothesis, dropped emptiness, dropped inverse equation, dropped second relation, dropped arrow typing in table_coord_isotropy and table_coord_injective, coordinate_identity with two connectors, coordinate_change_connectors with inv a, inverted reconstruct laws, flipped admission, negated C2 thinness, negated RootThin side, discrete2 thinness, displacement as identity): each carries an example (H : mutated statement) : False with a fixture counterexample, all compiled against the unmutated module. Not yet covered: changing the values of comp on non-composable pairs, which must leave every statement true.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GroupoidCoordinates.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_groupoid_coordinates_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -3568,13 +3641,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_apartness_schema_prices_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 ContactBridge sources.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_apartness_schema_prices_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Swap WLEM for LEM in the cotransitivity iff and verify the mutant is rejected.
 - [Adversary 2 - Mechanization] WLEM to LEM swap tests.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ApartnessSchemaPrices.
 - [Adversary 2 - Mechanization] Observer definition perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_apartness_schema_prices_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -4733,13 +4808,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_local_to_global_confluence_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 InternalQuotienting.lean.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_local_to_global_confluence_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Replace mutants M1, M4, M6, M7 and M8, which fail on dropped hypothesis names, with mutants that elaborate and are rejected on the false statement.
 - [Adversary 2 - Mechanization] Mutants that keep proofs elaborating so False statements are rejected.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.LocalToGlobalConfluence.
 - [Adversary 2 - Mechanization] Fixture step perturbation tests on Fin 4.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_local_to_global_confluence_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -4780,13 +4857,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_obstruction_readings_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_obstruction_readings_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 18 statement mutants in tests/test_obstruction_readings_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ObstructionReadings.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ObstructionReadings.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_obstruction_readings_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -4827,13 +4906,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_obstruction_protocol_witnesses_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_obstruction_protocol_witnesses_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 18 statement mutants in tests/test_obstruction_protocol_witnesses_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ObstructionProtocolWitnesses.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ObstructionProtocolWitnesses.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_obstruction_protocol_witnesses_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -4874,13 +4955,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/local_strategy_capacity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_local_strategy_capacity_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_local_strategy_capacity_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of LocalStrategyCapacity.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on LocalStrategyCapacity.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_local_strategy_capacity_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -4921,13 +5004,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_family_knowledge_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_knowledge_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 13 statement mutants in tests/test_family_knowledge_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FamilyKnowledge.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FamilyKnowledge.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_family_knowledge_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -4968,13 +5053,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/rule_coverage_blindness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rule_coverage_blindness_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 10 statement mutants in tests/test_rule_coverage_blindness_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RuleCoverageBlindness.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on RuleCoverageBlindness.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_rule_coverage_blindness_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5015,13 +5102,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/regime4_renaming_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_regime4_renaming_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 12 statement mutants in tests/test_regime4_renaming_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of Regime4Renaming.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Regime4Renaming.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_regime4_renaming_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5062,13 +5151,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_observer_redundancy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_redundancy_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 11 statement mutants in tests/test_observer_redundancy_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ObserverRedundancy.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ObserverRedundancy.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_observer_redundancy_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5109,13 +5200,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_action_sufficiency_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_action_sufficiency_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 14 statement mutants in tests/test_action_sufficiency_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ActionSufficiency.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ActionSufficiency.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_action_sufficiency_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5156,13 +5249,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_probe_acquisition_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_probe_acquisition_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 12 statement mutants in tests/test_probe_acquisition_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ProbeAcquisition.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ProbeAcquisition.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_probe_acquisition_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5203,13 +5298,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_regime4_uncollapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_regime4_uncollapse_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 22 statement mutants in tests/test_regime4_uncollapse_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of Regime4Uncollapse.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Regime4Uncollapse.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_regime4_uncollapse_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5250,13 +5347,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_adaptive_query_budget_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_adaptive_query_budget_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 21 statement mutants in tests/test_adaptive_query_budget_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of AdaptiveQueryBudget.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.AdaptiveQueryBudget.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_adaptive_query_budget_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5297,13 +5396,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/report_grounded_improvement_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_report_grounded_improvement_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 16 statement mutants in tests/test_report_grounded_improvement_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ReportGroundedImprovement.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on ReportGroundedImprovement.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_report_grounded_improvement_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5341,16 +5442,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_obstruction_readings_census.py and tests/test_check_obstruction_readings_census.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_obstruction_readings_census.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_obstruction_readings_census.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_obstruction_readings_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_obstruction_readings_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_obstruction_readings_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -5388,16 +5492,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_sharp_observer_census.py and tests/test_check_sharp_observer_census.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_sharp_observer_census.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_sharp_observer_census.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_sharp_observer_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_sharp_observer_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_sharp_observer_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -5435,16 +5542,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_probe_acquisition_census.py and tests/test_check_probe_acquisition_census.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_probe_acquisition_census.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_probe_acquisition_census.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_probe_acquisition_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_probe_acquisition_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_probe_acquisition_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -5485,13 +5595,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/side_record_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_side_record_minimum_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_side_record_minimum_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SideRecordMinimum.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on SideRecordMinimum.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_side_record_minimum_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5534,9 +5646,12 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Extend the 37 statement mutants in tests/test_sink_totalised_dynamics_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SinkTotalisedDynamics.
 
+**Existing Tests: Execution Evidence**:
+- `tests/test_sink_totalised_dynamics_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
 ---
 
-### Layer: 6_OWED_BRIDGES (57 Nodes)
+### Layer: 6_OWED_BRIDGES (58 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -8275,6 +8390,45 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `OWE-110` — ASS-OBSERVATION-TO-CHARACTER-CONNECTOR: Operational bridge for the exchange sign: an observation that does not contain the character determines which character it realises
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement yet. It records that DER-330 classifies supplied characters and does not determine which character an observation realises; t...
+- Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_exchange_sign_character.md; no module or check exists for it. DER-330 motivates it through a motivates_bridge ...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['exchange_observation_character_connector'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement yet. It records that DER-330 classifies supplied characters and does not determine which character an observation realises; the equivalences of DER-330 read one supplied character and do not discharge it.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_exchange_sign_character.md; no module or check exists for it. DER-330 motivates it through a motivates_bridge edge and does not require it.
+- *Boundaries & Assumptions*: Admission: exchange_observation_character_connector, defined here. Supplying the sign, nontriviality, faithfulness or label separation as an input does not discharge it.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['exchange_observation_character_connector'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) An observation type whose values do not contain a character, with a map to ExchangeCharacter defined without the desired value.
+- [Adversary 2 - Mechanization] Observation-to-character map on a declared finite observation type.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Seam from the observation map to DER-330 operational_nontrivial_iff_faithful.
+- [Adversary 2 - Mechanization] Integration with DER-330 on the trivial and the sign character.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Admission run in which an observation that does not determine the character returns an explicit unresolved result instead of the sign.
+- [Adversary 2 - Mechanization] Unresolved-result path for an observation that does not determine the character.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) A connector that defaults to the sign must be refused.
+- [Adversary 2 - Mechanization] Connector that returns the sign by default.
+
+---
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -10041,19 +10195,21 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Seam test checking that DER-70 aggregate potential agrees with DER-88 phi on states with one relation.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-70 and DER-37.
 - [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pair_excess_cost_verification.json.
-- [Adversary 2 - Mechanization] Integration tests running scripts/check_pair_excess_counts.py against Lean fixtures.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Run scripts/check_pair_excess_counts.py and the receipt verification for WitnessedDifference.PairExcessCost in one pipeline.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against H3V7N5QF Twentysecond sources.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pair_excess_cost_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Perturb the excess definition by one unit and verify fewest_changes fails to compile.
 - [Adversary 2 - Mechanization] Excess definition perturbation tests.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PairExcessCost.
 - [Adversary 2 - Mechanization] Seed-22 total perturbation tests in tests/test_pair_excess_counts.py.
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_pair_excess_counts.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `scripts/check_pair_excess_counts.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_pair_excess_cost_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10094,13 +10250,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_gauge_cost_distance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_gauge_cost_distance_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 24 statement mutants in tests/test_gauge_cost_distance_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of GaugeCostDistance.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GaugeCostDistance.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_gauge_cost_distance_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10141,13 +10299,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_two_relation_change_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_two_relation_change_cost_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 16 statement mutants in tests/test_two_relation_change_cost_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TwoRelationChangeCost.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.TwoRelationChangeCost.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_two_relation_change_cost_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10188,13 +10348,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_iso_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_iso_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 13 statement mutants in tests/test_rung_iso_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RungIso.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RungIso.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_rung_iso_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10235,13 +10397,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_representative_calibration_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_representative_calibration_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_representative_calibration_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RepresentativeCalibration.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RepresentativeCalibration.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_representative_calibration_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10282,13 +10446,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_prefix_threads_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_prefix_threads_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_prefix_threads_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of PrefixThreads.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PrefixThreads.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_prefix_threads_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10329,13 +10495,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_simulation_cycle_collapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_simulation_cycle_collapse_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 23 statement mutants in tests/test_simulation_cycle_collapse_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SimulationCycleCollapse.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SimulationCycleCollapse.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_simulation_cycle_collapse_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10376,13 +10544,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_cancellation_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cancellation_certificate_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 18 statement mutants in tests/test_cancellation_certificate_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CancellationCertificate.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.CancellationCertificate.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_cancellation_certificate_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10423,13 +10593,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_round_counts_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_round_counts_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 22 statement mutants in tests/test_rung_round_counts_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RungRoundCounts.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RungRoundCounts.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_rung_round_counts_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10470,13 +10642,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_genesis_iso_transport_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_genesis_iso_transport_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 29 statement mutants in tests/test_genesis_iso_transport_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of GenesisIsoTransport.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GenesisIsoTransport.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_genesis_iso_transport_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10517,13 +10691,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_stake_demand_inertia_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_stake_demand_inertia_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 22 statement mutants in tests/test_stake_demand_inertia_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of StakeDemandInertia.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.StakeDemandInertia.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_stake_demand_inertia_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10564,13 +10740,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_two_ness_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_two_ness_floor_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 27 statement mutants in tests/test_two_ness_floor_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TwoNessFloor.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.TwoNessFloor.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_two_ness_floor_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10611,13 +10789,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_separation_needs_mention_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_separation_needs_mention_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 16 statement mutants in tests/test_separation_needs_mention_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SeparationNeedsMention.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SeparationNeedsMention.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_separation_needs_mention_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10658,13 +10838,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_succession_count_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_succession_count_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_rung_succession_count_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RungSuccessionCount.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RungSuccessionCount.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_rung_succession_count_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10705,13 +10887,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_binary_visibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_binary_visibility_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 21 statement mutants in tests/test_binary_visibility_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of BinaryVisibility.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.BinaryVisibility.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_binary_visibility_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10752,13 +10936,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rung_automorphism_meet_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_automorphism_meet_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 33 statement mutants in tests/test_rung_automorphism_meet_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RungAutomorphismMeet.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RungAutomorphismMeet.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_rung_automorphism_meet_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10799,13 +10985,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_feedback_record_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_feedback_record_cost_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 22 statement mutants in tests/test_feedback_record_cost_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FeedbackRecordCost.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FeedbackRecordCost.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_feedback_record_cost_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10846,13 +11034,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_feedback_record_reach_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_feedback_record_reach_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 17 statement mutants in tests/test_feedback_record_reach_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FeedbackRecordReach.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FeedbackRecordReach.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_feedback_record_reach_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10893,13 +11083,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_identification_undo_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_identification_undo_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 19 statement mutants in tests/test_identification_undo_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of IdentificationUndo.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.IdentificationUndo.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_identification_undo_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10940,13 +11132,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_filled_mark_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_filled_mark_cost_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 28 statement mutants in tests/test_filled_mark_cost_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FilledMarkCost.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FilledMarkCost.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_filled_mark_cost_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -10987,13 +11181,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_detector_admission_lemmas_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_detector_admission_lemmas_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 35 statement mutants in tests/test_detector_admission_lemmas_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DetectorAdmissionLemmas.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DetectorAdmissionLemmas.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_detector_admission_lemmas_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11031,16 +11227,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_orbit_periodicity_census.py and tests/test_check_orbit_periodicity_census.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_orbit_periodicity_census.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_orbit_periodicity_census.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_orbit_periodicity_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_orbit_periodicity_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_orbit_periodicity_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -11078,16 +11277,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_identification_undo_census.py and tests/test_check_identification_undo_census.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_identification_undo_census.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_identification_undo_census.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_identification_undo_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_identification_undo_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_identification_undo_census.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -11129,13 +11331,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_character_stabilization_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.DyadicCharacterStabilization.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11177,13 +11381,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_dyadic_dual_threads_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.DyadicDualThreads.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11224,13 +11430,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11271,13 +11479,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11318,13 +11528,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11365,13 +11577,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_forward_difference_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forward_difference_certificates_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_forward_difference_certificates_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ForwardDifferenceCertificates.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ForwardDifferenceCertificates.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_forward_difference_certificates_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11412,13 +11626,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_adjoint_probing_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_adjoint_probing_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_adjoint_probing_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of AdjointProbing.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.AdjointProbing.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_adjoint_probing_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11459,13 +11675,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_signature_census_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signature_census_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 27 statement mutants in tests/test_signature_census_mutations.py with mutants on each remaining witness table entry.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorems of SignatureCensus.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SignatureCensus.
 - [Adversary 2 - Mechanization] Witness table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_signature_census_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -11505,7 +11723,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests checking S0_lean_core_host and S5_additive_cost_target edges on DER-83.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Full execution of scripts/check_omega_codex_seam.py verifying S1, S2, S3, S6, and B1 checks.
 - [Adversary 2 - Mechanization] End-to-end verification tracing from sector decomposition to two-sector counting account readout tables in Python and Lean.
 - [Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching docs/omega_codex_core_verification.json against live Lean #print axioms output.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests verifying parity between Core.lean theorems and check_omega_codex_seam.py.
@@ -11515,6 +11732,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Probe bound mutation tests allowing probe coordinates > 1 and verifying pairing_le_countCost fails closed.
 - [Adversary 2 - Mechanization] Table entry mutation tests setting e = 2 in prob4 and verifying nonnegativity fails closed.
 - [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Core in tests/test_lean_receipts.py.
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_omega_codex_seam.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -11599,8 +11819,6 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Glossary recurrence integration tests verifying Q1 vs H1, positive-weight separation, gauge normalization vs re-presentation, and nonnegative counting readout weights.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems.
-- [Adversary 2 - Mechanization] End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.
 - [Adversary 2 - Mechanization] Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean, Recovery.lean, DaggerObserverPairing.lean, and GaussianIntQuantumReadout.lean into Bridge.lean.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests auditing 02_glossary.md, 03_master_chain.md, and 04_module_map.md against Bridge.lean.
 
@@ -11609,6 +11827,10 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Conservation scaling mutation tests applying rt2_double once instead of twice and verifying rejection.
 - [Adversary 2 - Mechanization] Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.
 - [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py.
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_omega_codex_seam.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `scripts/check_omega_codex_seam.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -17805,13 +18027,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_universal_image_descent_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_universal_image_descent_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 11 statement mutants in tests/test_universal_image_descent_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of UniversalImageDescent.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.UniversalImageDescent.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_universal_image_descent_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -17852,13 +18076,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_scoped_authorization_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_scoped_authorization_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 22 statement mutants in tests/test_scoped_authorization_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ScopedAuthorization.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ScopedAuthorization.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_scoped_authorization_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -17899,13 +18125,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_path_dependent_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_path_dependent_cost_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 24 statement mutants in tests/test_path_dependent_cost_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of PathDependentCost.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PathDependentCost.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_path_dependent_cost_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -17946,13 +18174,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_record_determination_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_record_determination_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 16 statement mutants in tests/test_record_determination_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RecordDetermination.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RecordDetermination.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_record_determination_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19328,13 +19558,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for docs/wdp_cabello_parity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against atlas quantum.py tables.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cabello_parity_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Duplicate one ray in a second context and verify cabello_valuation_obstruction is rejected.
 - [Adversary 2 - Mechanization] Ray duplication tests.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.CabelloParity.
 - [Adversary 2 - Mechanization] Context table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_cabello_parity_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19375,13 +19607,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_triangle_blindness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_triangle_blindness_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 10 statement mutants in tests/test_triangle_blindness_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TriangleBlindness.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.TriangleBlindness.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_triangle_blindness_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19422,13 +19656,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_discrete_noether_ladder_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_discrete_noether_ladder_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_discrete_noether_ladder_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DiscreteNoetherLadder.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DiscreteNoetherLadder.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_discrete_noether_ladder_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19469,13 +19705,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_observer_visibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_visibility_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 14 statement mutants in tests/test_observer_visibility_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ObserverVisibility.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ObserverVisibility.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_observer_visibility_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19516,13 +19754,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_phase_multiplicity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_phase_multiplicity_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 11 statement mutants in tests/test_phase_multiplicity_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of PhaseMultiplicity.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PhaseMultiplicity.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_phase_multiplicity_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19563,13 +19803,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_finite_commutator_trace_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_finite_commutator_trace_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 9 statement mutants in tests/test_finite_commutator_trace_mutations.py with mutants that drop each hypothesis of the main theorem in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FiniteCommutatorTrace.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FiniteCommutatorTrace.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_finite_commutator_trace_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19610,13 +19852,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_general_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_dual_witness_general_certificate_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 12 statement mutants in tests/test_po_dual_witness_general_certificate_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of GeneralCertificate.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.DualWitness.GeneralCertificate.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_po_dual_witness_general_certificate_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19657,13 +19901,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_context_parity_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_context_parity_certificates_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 12 statement mutants in tests/test_context_parity_certificates_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ContextParityCertificates.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ContextParityCertificates.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_context_parity_certificates_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19704,13 +19950,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_curvature_curvature_cochain_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_curvature_cochain_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 13 statement mutants in tests/test_po_curvature_cochain_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CurvatureCochain.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.Curvature.CurvatureCochain.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_po_curvature_cochain_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19751,13 +19999,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_certificate_countermodels_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_dual_witness_certificate_countermodels_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 27 statement mutants in tests/test_po_dual_witness_certificate_countermodels_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CertificateCountermodels.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.DualWitness.CertificateCountermodels.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_po_dual_witness_certificate_countermodels_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19798,13 +20048,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_fiber_minimax_acceptor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_fiber_minimax_acceptor_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 24 statement mutants in tests/test_fiber_minimax_acceptor_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FiberMinimaxAcceptor.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.FiberMinimaxAcceptor.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_fiber_minimax_acceptor_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19845,13 +20097,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_signed_graph_balance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signed_graph_balance_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_signed_graph_balance_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SignedGraphBalance.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SignedGraphBalance.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_signed_graph_balance_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19892,13 +20146,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_annulus_repair_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_annulus_repair_minimum_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 18 statement mutants in tests/test_annulus_repair_minimum_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of AnnulusRepairMinimum.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.AnnulusRepairMinimum.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_annulus_repair_minimum_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19939,13 +20195,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_tseitin_parity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tseitin_parity_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 19 statement mutants in tests/test_tseitin_parity_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TseitinParity.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.TseitinParity.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_tseitin_parity_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -19986,13 +20244,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_completion_relative_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_completion_relative_obstruction_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 17 statement mutants in tests/test_completion_relative_obstruction_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CompletionRelativeObstruction.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.CompletionRelativeObstruction.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_completion_relative_obstruction_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20030,16 +20290,19 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] DAG validation run with checks covering scripts/check_exchange_sign_index.py and tests/test_check_exchange_sign_index.py.
 - [Adversary 2 - Mechanization] End-to-end run of the script, its test and DAG validation with checks.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy receipts named in the statement.
-- [Adversary 2 - Mechanization] Full expected-count mutation run via tests/test_check_exchange_sign_index.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the expected-count mutations in tests/test_check_exchange_sign_index.py with mutations of the enumeration itself (a dropped case, a widened class).
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+**Existing Tests: Execution Evidence**:
+- `scripts/check_exchange_sign_index.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_exchange_sign_index.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
+- `tests/test_check_exchange_sign_index.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -20081,13 +20344,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_finite_cyclic_duality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.FiniteCyclicDuality.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20129,13 +20394,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_character_orthogonality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.CharacterOrthogonality.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20177,13 +20444,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/ftc_cochain_symmetry_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_ftc_lean_mutations.py with hypothesis-removal mutants for every theorem of the node.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.CochainSymmetry.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_ftc_lean_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20227,13 +20496,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_relative_phase_witness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_phase_witness_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_relative_phase_witness_mutations.py with mutants of the supplied data pairs and with enumeration mutants of scripts/check_relative_phase_witness.py.
 - [Adversary 2 - Mechanization] Hypothesis and data removal tests on the two missing-decoder statements.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RelativePhaseWitness.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_phase_witness.py.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_relative_phase_witness_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20275,13 +20546,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_relative_holonomy_bridge_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_holonomy_bridge_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 44 statement mutants in tests/test_relative_holonomy_bridge_mutations.py with mutants of the supplied data and with enumeration mutants of scripts/check_relative_holonomy_bridge.py.
 - [Adversary 2 - Mechanization] Hypothesis and data removal tests on the two missing-decoder statements.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RelativeHolonomyBridge.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_holonomy_bridge.py.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_relative_holonomy_bridge_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20322,13 +20595,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_curvature_group_plaquette_holonomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_group_plaquette_holonomy_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_group_plaquette_holonomy_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of GroupPlaquetteHolonomy.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.Curvature.GroupPlaquetteHolonomy.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_group_plaquette_holonomy_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20369,13 +20644,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_walk_transport_covariance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_walk_transport_covariance_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_walk_transport_covariance_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of WalkTransportCovariance.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.WalkTransportCovariance.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_walk_transport_covariance_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20416,13 +20693,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_linear_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_linear_certificates_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_linear_certificates_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of LinearCertificates.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.DualWitness.LinearCertificates.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_linear_certificates_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20463,13 +20742,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_combinatorial_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_combinatorial_certificates_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_combinatorial_certificates_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CombinatorialCertificates.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.DualWitness.CombinatorialCertificates.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_combinatorial_certificates_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20510,13 +20791,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_torsion_pairing_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_torsion_pairing_certificate_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_torsion_pairing_certificate_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TorsionPairingCertificate.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.TorsionPairingCertificate.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_torsion_pairing_certificate_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20557,13 +20840,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_toric_code_small_surfaces_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_toric_code_small_surfaces_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_toric_code_small_surfaces_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ToricCodeSmallSurfaces.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ToricCodeSmallSurfaces.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_toric_code_small_surfaces_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20604,13 +20889,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_z2_associator_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_z2_associator_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_z2_associator_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of Z2Associator.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Z2Associator.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_z2_associator_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20651,13 +20938,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_detector_carrier_collapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_detector_carrier_collapse_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_detector_carrier_collapse_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DetectorCarrierCollapse.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DetectorCarrierCollapse.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_detector_carrier_collapse_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20698,13 +20987,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rational_repair_minima_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rational_repair_minima_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_rational_repair_minima_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RationalRepairMinima.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RationalRepairMinima.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_rational_repair_minima_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20745,13 +21036,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_decoder_minimax_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_decoder_minimax_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_decoder_minimax_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DecoderMinimax.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DecoderMinimax.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_decoder_minimax_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20794,6 +21087,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] 23 statement mutations in tests/test_smith_certificate_mutations.py, each a false statement; the test checks that each fails first inside its target declaration and not on a missing name or field. Dropped hypotheses are weakened to P ∨ True under the same name (annihilation, left inverse field, nilpotence, column parity, right inverse, Diag in image_iff_divisibility, hL in rank_split_identity); others: rows past the diagonal, wrong RP^2 factor and table entry, wrong criterion row, Z/4 Bockstein flipped, Klein free row dropped, wrong Z/4 count, dropped scale, Z/3 table replaced by the Z/4 table in moore3_invisible_mod2, three times the loop a boundary, cocycle edge removed, loop not a cycle, RP^2 cell Bockstein zero, witness hypothesis negated, 2 e0 claimed not a coboundary in rp2_h2_two_classes, transforms swapped in cert_transpose. Missing: a mutation of the Python emitter that returns a non-inverse L and is caught only by the Lean replay.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.SmithCertificate.
 
+**Existing Tests: Execution Evidence**:
+- `tests/test_smith_certificate_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
 ---
 
 #### `DER-254` — PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR: F2 Witness Trichotomy with Separator and F2 Duality; Weight-One Repair Cost in Lean, Degree-Tower Values by Python Check
@@ -20833,6 +21129,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] The 26 statement mutants in tests/test_f2_witness_trichotomy_mutations.py each name their failing declaration and carry a decide failure or a compiled refutation; extend with mutants on the window construction fields (d0_add, chain) and on findPair.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.F2WitnessTrichotomy.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_f2_witness_trichotomy_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20875,13 +21174,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Full occurrence ladder replay from L0 record admission through L6 regime composition.
 - [Adversary 2 - Mechanization] End-to-end occurrence ladder evaluation from L0 record capture through L6 composition.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests matching OccurrenceLadder.lean against DER-86 prose manuscript.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_occurrence_ladder_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Perturb L1 survival threshold or L4 feedback step in test_occurrence_ladder_mutations.py; verify non-collapse checks fail closed.
 - [Adversary 2 - Mechanization] Survival threshold mutation tests perturbing L1 filtering rules.
 - [Adversary 2 - Mechanization] Feedback loop mutation tests omitting L4 self-recording state updates.
 - [Adversary 2 - Mechanization] Lean theorem removal mutation tests on OccurrenceLadder in tests/test_occurrence_ladder_mutations.py.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_occurrence_ladder_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20922,13 +21223,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_identification_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against H3V7N5QF Basic.lean statements.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_identification_obstruction_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Replace mutants M3 and M7, which fail on an unbound hypothesis name, with mutants whose proofs still elaborate so the false statement itself is rejected.
 - [Adversary 2 - Mechanization] Mutants that keep proofs elaborating so False statements are rejected.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.IdentificationObstruction.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_identification_obstruction_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -20969,13 +21272,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_carrying_map_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_carrying_map_obstruction_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the 17 statement mutants in tests/test_carrying_map_obstruction_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CarryingMapObstruction.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.CarryingMapObstruction.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_carrying_map_obstruction_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21018,6 +21323,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Extend the 28 statement mutants in tests/test_primitive_passage_mutations.py with mutants that drop each remaining hypothesis in turn, and assert that the first error falls in the targeted declaration.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PrimitivePassage.
 
+**Existing Tests: Execution Evidence**:
+- `tests/test_primitive_passage_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
 ---
 
 ### Layer: 9_COMPUTATION_AND_COMPLEXITY (15 Nodes)
@@ -21059,13 +21367,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rewriting_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_rewriting_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of Rewriting.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.Rewriting.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_rewriting_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21106,13 +21416,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_boole_from_difference_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_boole_from_difference_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_boole_from_difference_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of BooleFromDifference.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.BooleFromDifference.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_boole_from_difference_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21153,13 +21465,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_binary_coding_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_binary_coding_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_binary_coding_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of BinaryCoding.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.BinaryCoding.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_binary_coding_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21200,13 +21514,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_circuit_counting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_circuit_counting_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_circuit_counting_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CircuitCounting.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.CircuitCounting.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_circuit_counting_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21247,13 +21563,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_word_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_word_rewriting_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_word_rewriting_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of WordRewriting.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.WordRewriting.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_word_rewriting_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21294,13 +21612,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_turing_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_turing_rewriting_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_turing_rewriting_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TuringRewriting.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.TuringRewriting.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_turing_rewriting_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21341,13 +21661,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_diagonal_halting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_diagonal_halting_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_diagonal_halting_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DiagonalHalting.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.DiagonalHalting.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_diagonal_halting_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21388,13 +21710,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_authorization_boundary_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_authorization_boundary_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_authorization_boundary_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of AuthorizationBoundary.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.AuthorizationBoundary.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_authorization_boundary_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21435,13 +21759,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_authorization_machines_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_authorization_machines_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_authorization_machines_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of AuthorizationMachines.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.AuthorizationMachines.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_authorization_machines_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21482,13 +21808,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_poly_time_classes_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_poly_time_classes_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_poly_time_classes_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of PolyTimeClasses.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.PolyTimeClasses.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_poly_time_classes_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21529,13 +21857,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_tag_colouring_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tag_colouring_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_tag_colouring_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TagColouring.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.TagColouring.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_tag_colouring_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21576,13 +21906,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_signed_sum_count_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signed_sum_count_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_signed_sum_count_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SignedSumCount.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.SignedSumCount.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_signed_sum_count_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21623,13 +21955,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_fault_tolerance_recurrences_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_fault_tolerance_recurrences_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_fault_tolerance_recurrences_mutations.py with mutants that drop each remaining hypothesis in turn.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of FaultToleranceRecurrences.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.FaultToleranceRecurrences.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_fault_tolerance_recurrences_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21670,13 +22004,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_separated_words_state_bound_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_separated_words_state_bound_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_separated_words_state_bound_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SeparatedWordsStateBound.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.SeparatedWordsStateBound.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_separated_words_state_bound_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21717,13 +22053,15 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_sorting_network_obstructions_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
-- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_sorting_network_obstructions_mutations.py.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_sorting_network_obstructions_mutations.py with mutants of the main theorems no mutant touches.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SortingNetworkObstructions.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.SortingNetworkObstructions.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_sorting_network_obstructions_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -21828,9 +22166,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `DER-73` | `WDP-BATCH-11-OBSTRUCTION-AND-WINDOW-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-74` | `WDP-BATCH-12-HIGHER-COHOMOLOGY-AND-CURVATURE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 71 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 71 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 34 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 40 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 40 | NO | 5 | 4 | 2 | 4 | **15** |
 | `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `NON_PERFECTED` | 3 | NO | 6 | 4 | 4 | 4 | **18** |
 | `OWE-14` | `WDP-RECIPROCITY-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-15` | `WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -22015,93 +22353,93 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `TFQ-0700` | `WDP-CH13-TOLERANCE-ADAPTER-PSEUDOMETRIC` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 25 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0701` | `WDP-STANDALONE-TRANSFER-LAWS` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 6 | NO | 4 | 3 | 3 | 3 | **13** |
 | `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 4 | 3 | 3 | 3 | **13** |
-| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 54 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 94 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 16 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 83 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 181 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 39 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-103` | `L57-NINE-READINGS-MATRIX` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 146 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 63 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 112 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 32 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 49 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 49 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 34 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 36 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 67 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 46 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 103 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 84 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 42 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-168` | `FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-169` | `FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 8 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-170` | `FINITE-COMPUTATION-CHORD-SQUARE-REPAIR-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-171` | `FINITE-COMPUTATION-PROBE-ACQUISITION-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-172` | `FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 11 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 54 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 13 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 94 | NO | 5 | 3 | 2 | 4 | **14** |
+| `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 8 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-92` | `REQUIREMENT-CHANNEL-ON-INTERNAL-METATHEORY-WORLD` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 10 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-93` | `OMEGA-REGIME4-ADMISSION-ACYCLICITY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-94` | `L57-CABELLO-18-RAY-PARITY-OBSTRUCTION` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 16 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-95` | `H3V-OBSTRUCTION-READINGS-M1-M2-REFUSE-PERFORM-RENAME-COST` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 83 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-96` | `H3V-OBSTRUCTION-PROTOCOL-WITNESSES-REFUSAL-MEMORY-GUARD-BYPASS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 28 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-97` | `H3V-SEED23-COST-N-PLUS-LEAST-SHIFT-SUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 181 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-98` | `H3V-TRIANGLE-BLINDNESS-AND-CONE-DECIDING-SETS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 19 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-99` | `H3V-TWO-RELATION-CHANGE-COST-EQUALS-SIZE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 39 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-100` | `L57-COLOURED-WINDOW-CAPACITY-AND-FINITE-LOCAL-STRATEGY-CLASS-EXCLUSION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 45 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-101` | `L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 60 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-102` | `L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 24 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-103` | `L57-NINE-READINGS-MATRIX` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 146 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-104` | `L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 19 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-105` | `L57-REGIME4-RENAMING-ISO4-TRANSPORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 63 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-106` | `L57-RUNG-REGIME-ISO-COUNTS-AND-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 112 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-107` | `L57-DISCRETE-NOETHER-LADDER-INT-IDENTITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 41 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-108` | `L57-GENERIC-DIAGFLIP-FIXED-POINT-FREE-DIAGONAL` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 12 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-109` | `L57-SEAT-REDUNDANCY-ROBUSTNESS-THRESHOLD` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 35 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-110` | `L57-OBSERVER-VISIBILITY-UNBOUNDED-ALL-GREEN-GAP` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 26 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-111` | `L57-PHASE-MULTIPLICITY-REVERSAL-ORBIT-COUNT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-112` | `L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 25 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-113` | `L57-FINITE-COMMUTATOR-TRACE-ALL-N` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-114` | `PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 43 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-115` | `PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-116` | `WDP-CONTEXT-PARITY-CERTIFICATES-GENERIC` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-117` | `CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 25 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-118` | `WDP-ALL-ALONG-IMAGE-ADJUNCTION` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 12 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-119` | `LGGR-REPRESENTATIVE-CALIBRATION-MINIMUM-PROBES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-120` | `PO-CURVATURE-CURVATURE-COCHAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-121` | `LGGR-TOLERANCE-SUM-HOLONOMY-BOUND-LOCAL-GREEN-GLOBAL-RED` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 18 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-122` | `L57-PROBE-ACQUISITION-COST-EXACT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 32 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-123` | `L57-SCOPED-AUTHORIZATION-ASSERT-DEMUR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 35 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-124` | `L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 49 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-125` | `L57-PATH-DEPENDENT-COST-ADDITIVE-VS-EXACT` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 35 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-126` | `L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 43 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-127` | `L57-SIMULATION-CYCLE-COLLAPSE-COUNTER-ENCODING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 41 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-128` | `L57-FOOTPRINT-COMMUTATION-ADAPTER` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 52 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-129` | `L57-CANCELLATION-CERTIFICATE-DOMINATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 28 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-130` | `L57-FAMILY-CLOSURE-NATURALITY-BASE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 28 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-131` | `L57-FAMILY-EMBEDDING-SECTION-IFF` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 13 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-132` | `L57-NATURAL-SECTION-HOLONOMY-FOREST-CRITERION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 49 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-133` | `L57-CHORD-SQUARE-REPAIR-PRICE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 53 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-134` | `L57-RUNG-ROUND-COUNTS-GROWTH-REST-SPLIT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 51 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-135` | `L57-GENESIS-ISO-TRANSPORT-ORBIT-READINGS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 34 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-136` | `L57-STAKE-DEMAND-INERTIA-WF-CONTEXTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-137` | `L57-TWO-NESS-FLOOR-AND-STEP-KEEP` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 36 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-138` | `L57-SEPARATION-NEEDS-MENTIONING-INSTANCE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 17 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-139` | `L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 17 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-140` | `L57-BINARY-VISIBILITY-ROWS-COLUMNS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 24 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-141` | `L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 67 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-142` | `L57-LAWFUL-DIAGONAL-SUPPORT-ESCAPE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 13 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-143` | `L57-INTERPRETER-VERDICT-BOUNDARY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 46 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-144` | `H3V-FEEDBACK-RECORD-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 56 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-145` | `H3V-FEEDBACK-RECORD-REACH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 31 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-146` | `H3V-IDENTIFICATION-UNDO-BARE-CRITERION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 33 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-147` | `H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 25 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-148` | `H3V-FILLED-MARK-COST` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 103 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-149` | `H3V-ADDITIVE-REACH-CONTAINMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 84 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 20 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-157` | `PFP-DETECTOR-ADMISSION-LEMMAS-A-B-C` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 42 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-158` | `CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 20 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 20 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 56 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-166` | `FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 2 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-167` | `FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 10 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-168` | `FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 4 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-169` | `FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 8 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-170` | `FINITE-COMPUTATION-CHORD-SQUARE-REPAIR-CENSUS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 11 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-171` | `FINITE-COMPUTATION-PROBE-ACQUISITION-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 3 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-172` | `FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 11 | NO | 5 | 4 | 2 | 4 | **15** |
 | `OWE-18` | `PROBE-ACQUISITION-TRANSCRIPT-EVALUATOR-CONVERSE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-19` | `PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-20` | `EXCHANGE-MATRIX-LINEAR-FOREST-REPHASING-CRITERION` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -22131,31 +22469,31 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-44` | `LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-45` | `HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-46` | `SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-174` | `FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-175` | `FTC-EXACT-CHARACTER-ORTHOGONALITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 17 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-176` | `FTC-DYADIC-CHARACTER-SUM-STABILIZATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 27 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-177` | `FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 12 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-178` | `FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 7 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-179` | `FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-180` | `FTC-DISCRETIZATION-DEFECT-CARRIERS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 5 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-181` | `FTC-NEVILLE-EXTRAPOLATION-EXACTNESS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 2 | NO | 5 | 4 | 3 | 4 | **16** |
 | `OWE-47` | `FTC-INTEGER-SELECTION-ON-DYADIC-DUAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-48` | `FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-49` | `FTC-PRIMITIVE-DYADIC-ROOT-TOWER` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-50` | `FTC-DECLARED-REGULARITY-CONSTANTS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-182` | `COMP-WORD-REWRITING-BASE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 5 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 24 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 19 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 44 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 91 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 52 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 51 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 81 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 78 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 60 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 68 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-182` | `COMP-WORD-REWRITING-BASE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 5 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-183` | `COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 24 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-184` | `COMP-BINARY-CODING-EXACT-WIDTH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 19 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-185` | `COMP-SHANNON-CIRCUIT-COUNTING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 44 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-186` | `COMP-WORDS-REWRITING-BOUNDED-REACH` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 91 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-187` | `COMP-TURING-MACHINES-BY-REWRITING` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 62 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-188` | `COMP-DIAGONAL-HALTING-OBSTRUCTION` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 35 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-189` | `COMP-AUTHORIZATION-BOUNDARY` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 52 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-190` | `COMP-AUTHORIZATION-MACHINES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 51 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-191` | `COMP-P-NP-OVER-DECLARED-COST-MODEL` | `9_COMPUTATION_AND_COMPLEXITY` | `CONDITIONALLY_PERFECTED` | 81 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-192` | `COMP-TAGS-COLOURINGS-MAX-CUT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 78 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-193` | `COMP-SIGNED-SUM-MODEL-COUNT` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 60 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-194` | `QCV-FAULT-TOLERANCE-RECURRENCES` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 68 | NO | 5 | 4 | 3 | 4 | **16** |
 | `OWE-51` | `COMP-P-VERSUS-NP-OPEN` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-52` | `COMP-COOK-LEVIN-IMPORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-53` | `COMP-KARP-COLOURING-MAXCUT-IMPORT` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -22169,39 +22507,40 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-62` | `COMP-STANDARD-P-NP-CLASS-EQUIVALENCE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-63` | `COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
-| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 6 | 4 | 4 | 4 | **18** |
-| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 21 | NO | 4 | 4 | 3 | 3 | **14** |
-| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 75 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 85 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 61 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 48 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 55 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 37 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 3 | 4 | **19** |
+| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 6 | 4 | 3 | 4 | **17** |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 31 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 75 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 85 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 61 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 50 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 29 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 53 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 38 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 48 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 50 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 55 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 3 | 4 | **16** |
+| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 37 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-250` | `PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-251` | `TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 71 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-252` | `TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 29 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-253` | `WDP-SMITH-CERTIFICATE-TORSION-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 50 | NO | 4 | 3 | 2 | 2 | **11** |
 | `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 76 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
+| `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

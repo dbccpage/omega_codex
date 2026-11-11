@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_po_curvature_cochain_mutations.py",
+  "nodes": [
+    "DER-120"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_po_curvature_cochain_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:57:29+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/po_curvature_curvature_cochain_verification.json": "d3e87781337844368f7c5a4d927bb8da7bbfb595b871bc86efe5cbf9940fe1f4",
+    "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419",
+    "tests/test_po_curvature_cochain_mutations.py": "9cd7b491bf7f5e50025bb792a5e91a9609563df7f2396668342ef7bddb598333"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

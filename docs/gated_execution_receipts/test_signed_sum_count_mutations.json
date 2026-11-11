@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_signed_sum_count_mutations.py",
+  "nodes": [
+    "DER-193"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_signed_sum_count_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:04:23+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/computation_signed_sum_count_verification.json": "eb5ebde32ce9635c30f8190c501d4a41f651f72e3ffc77169b3a0a2679bb2ef6",
+    "lean4/Computation/SignedSumCount.lean": "29e89b7a822d61dbde696d461aa58b8cfc8fc79ddbe2c4faf9d244b5ce4cae43",
+    "tests/test_signed_sum_count_mutations.py": "0fd72f8fdd6549bc4370716b7ca27a7b82af89272fcaa11c9305518b3f95fd02"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_po_dual_witness_certificate_countermodels_mutations.py",
+  "nodes": [
+    "DER-150"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_po_dual_witness_certificate_countermodels_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:58:32+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/po_dual_witness_certificate_countermodels_verification.json": "3e46076d95badf19aad296e751969ff3f3de70decaa7a2b7aa95d946b7fc4e86",
+    "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c",
+    "tests/test_po_dual_witness_certificate_countermodels_mutations.py": "9e5b3af75c991501aacfb1aa9358c6f9f71659776f26876589e6478614994e77"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_groupoid_coordinates_mutations.py",
+  "nodes": [
+    "DER-256"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_groupoid_coordinates_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "7d31e877ce64279cff4ee1ec1333dc1ad01d44bc",
+  "worktree_clean_for_bound_files": false,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T22:06:40+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_groupoid_coordinates_verification.json": "b03c8e785b7c822162974bbe0993e6c8d8388f7c1cffc6af889c45bec51090cc",
+    "lean4/WitnessedDifference/GroupoidCoordinates.lean": "d9658abf8a033fdc0be3f28648729b3984a1ede053a3d6d4763a58dc8db13af5",
+    "tests/test_groupoid_coordinates_mutations.py": "6d50aedb792fb3dd69ecb02f499dca22d3667581446952f436ba3bb0e339954e"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

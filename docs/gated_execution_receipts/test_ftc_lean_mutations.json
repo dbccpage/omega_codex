@@ -1,0 +1,52 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_ftc_lean_mutations.py",
+  "nodes": [
+    "DER-174",
+    "DER-175",
+    "DER-176",
+    "DER-177",
+    "DER-178",
+    "DER-179",
+    "DER-180",
+    "DER-181"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_ftc_lean_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:52:21+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/ftc_character_orthogonality_verification.json": "366d53e3bc07722627bdbf36b203bb38be04b653c178b29470b3d5b5631af780",
+    "docs/ftc_cochain_symmetry_verification.json": "4f65ce39783caedffed49ddf33ad2ffda48709ddba8a364dc2abd20009e45959",
+    "docs/ftc_dyadic_character_stabilization_verification.json": "7fb262e00381ccbfc4daec75f8650b4dfe5a970e29ac1f2c981449b3dc6c60d9",
+    "docs/ftc_dyadic_dual_threads_verification.json": "337e970cd754b535ee9f3b444f416f8a479c16840e53156972c471c10d8edc29",
+    "docs/ftc_enclosure_algebra_verification.json": "6f1fb97ed7574d49aa10d4b7abbe7a85a36ee58510a270e0a05108c52320c4a4",
+    "docs/ftc_finite_cyclic_duality_verification.json": "a3df951f46a559900c27e056c6b5fd3c6e2a123e08e54fea45da6f87d298ae66",
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "0feeeb94ca816d93beab209a6a600ee1a919d0f4f76a18c257e31a58b55789bc",
+    "lean4/FiniteToContinuum/CochainSymmetry.lean": "4a21ad2c30a1eae953d55f53aea552bf585b6faec9e5bc35c674659c787f7ac7",
+    "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean": "8f397ba1a52db871c043321a640011e7c587a83dbed3f5912c8bf17be4825e81",
+    "lean4/FiniteToContinuum/DyadicDualThreads.lean": "50950716f6f3c799ea62d3e1d37ad7ab8cb3a24e8759f2f778cde219c63e179b",
+    "lean4/FiniteToContinuum/EnclosureAlgebra.lean": "3c6d27166291ff8bb444e2d5af3f069dac440843ee188e03531ccd2a08836df0",
+    "lean4/FiniteToContinuum/FiniteCyclicDuality.lean": "a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696",
+    "tests/test_ftc_lean_mutations.py": "fadb3fb79729432399439494e4ef643432a09f3fd5aa586cf7eae2257fafa70b"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

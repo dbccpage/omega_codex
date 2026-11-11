@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_gauge_cost_distance_mutations.py",
+  "nodes": [
+    "DER-97"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_gauge_cost_distance_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:57:45+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_gauge_cost_distance_verification.json": "19e5ce6d637bd730bd71a3461041307050be748dc5e92fdd6535e98aa679d0ce",
+    "lean4/WitnessedDifference/GaugeCostDistance.lean": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21",
+    "tests/test_gauge_cost_distance_mutations.py": "a33516af2bfab10d6cb5bfcac3ac41954105b41e742a2f47f7b32c461d3012c3"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

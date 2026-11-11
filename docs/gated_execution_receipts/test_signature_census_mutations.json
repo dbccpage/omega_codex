@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_signature_census_mutations.py",
+  "nodes": [
+    "DER-252"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_signature_census_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "7d31e877ce64279cff4ee1ec1333dc1ad01d44bc",
+  "worktree_clean_for_bound_files": false,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T22:05:22+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_signature_census_verification.json": "cb430420c7f0bf11bdfe5ffa46d668ed57af5b27700f31263b2c473b4940a52c",
+    "lean4/WitnessedDifference/SignatureCensus.lean": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301",
+    "tests/test_signature_census_mutations.py": "8de356bd9424e977bc7c858769bd93a19da5ae5053cfe1e05288d21dcae079c8"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

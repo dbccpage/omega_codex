@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_observer_coverage_mutations.py",
+  "nodes": [
+    "DER-151"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_observer_coverage_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:55:25+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_observer_coverage_verification.json": "aa712b754ed9c1421195358bff2edc8832a4e4773f1964204fcd70114152a266",
+    "lean4/WitnessedDifference/ObserverCoverage.lean": "c64e485b716c3823ee4cbee3949176b81d3c67aabac6b90ccaccf1c75082b47d",
+    "tests/test_observer_coverage_mutations.py": "5592636fb6c183879c499a2095ce9924f3e967cdd2e3600d9483929462db6da9"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

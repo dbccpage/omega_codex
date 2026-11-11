@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_rule_coverage_blindness_mutations.py",
+  "nodes": [
+    "DER-104"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_rule_coverage_blindness_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:59:54+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/rule_coverage_blindness_verification.json": "6f14d627992cd909b708b38eb63591dc8a2c4b97da95f1dd99309ffb1d655700",
+    "lean4/RuleCoverageBlindness.lean": "d6264c94595882bf3fd61c2636eb965affa1134006d892b1c83030eee40b44b0",
+    "tests/test_rule_coverage_blindness_mutations.py": "438f637503d3dacf2d624077531f2c75934c16d34f19462e182fe4c59bbb1e96"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
