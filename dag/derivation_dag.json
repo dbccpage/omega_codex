@@ -10,7 +10,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 367,
+      "count": 368,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2596,6 +2596,16 @@
       "source": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
       "receipt": "docs/wdp_relative_phase_witness_verification.json",
       "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.RelativeHolonomyBridge",
+      "source": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+      "receipt": "docs/wdp_relative_holonomy_bridge_verification.json",
+      "theorems_checked": 37,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -30332,6 +30342,78 @@
           "docs/wdp_relative_phase_witness.md"
         ]
       }
+    },
+    {
+      "id": "DER-195",
+      "code": "TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity",
+      "statement": "In lean4/WitnessedDifference/RelativeHolonomyBridge.lean (new statements for the second slice of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; built on RelativePhaseWitness, DER-173, which states cost bounds and intensities for two phase triples and constructs no common space; the factorisation statements, the missing decoder, the table and the readout identities are formal distinctions and the minimum statements are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Three parallel edges with integer phases; task: minimise the sum of the absolute residuals over the admitted repairs and lifts (the residuals all reach zero only when the three phases are equal modulo N); comparison class: every Int potential difference a and every lift of each phase by an integer multiple of N; cost measure: the unweighted sum of absolute residuals. Every order N > 0: with gapCostN N d1 d2 equal to N minus the largest cyclic gap of the points 0, d1, d2, every repair of every lift of the phases (0, d1, d2) costs at least gapCostN N d1 d2, with no range assumed for d1, d2 (gapCostN_lower, using mul_trichotomy), and for 0 <= d1, d2 < N the value is attained (gapCostN_attained); for every integer phase triple the minimum over all lifts and repairs is gapCostN of the two differences to the first phase reduced modulo N (min_cost_is_gapCostN, using cost_shift); for 0 <= d1, d2 < N the value is not negative (gapCostN_nonneg), and outside that range it can be (gapCostN 6 7 7 = -1). Order 6: the classes form the typed carrier RelativeHolonomy6 = Fin 6 x Fin 6, so the class functions accept no pair outside the 36 classes; relHol6 sends a phase triple in sixths of a turn to the two differences modulo 6; its components are the holonomies of the 2-cycles of edge 2 against edge 1 and edge 3 against edge 1 reduced modulo 6 (relHol6_cast, relHol6_is_cycle_holonomy_mod_six), every class is relHol6 of its representative (0, d1, d2), so the image is the 36 pairs with both entries below 6 (relHol6_image), and two triples have the same relative holonomy exactly when they differ by one common shift of the three phases and whole turns on single edges (relHol6_eq_iff). The minimum repair cost of a triple is hCost of its relative holonomy and one function on the image returns it (min_cost_is_hCost_of_relHol6, min_cost_factors_through_relHol6), and it is not negative (hCost_nonneg); the intensity |u1+u2+u3|^2 over sixth roots of unity is invariant under a common phase shift, because the shifted sum is sixthRoot s times the sum, the Eisenstein norm is multiplicative and every sixth root has norm 1 (intensity3_shift, from eNorm_mul, eMul_assoc, eMul_eAdd, sixthRoot_succ, sixthRoot_add, sixthRoot_norm, eNorm_unit_mul), so it is hIntensity of the relative holonomy (intensity_is_hIntensity_of_relHol6, intensity_factors_through_relHol6, with sixthRoot_mod, intensity3_residues, relHol6_residues; intensity_on_residues on the 216 residue triples is a corollary, not an evaluation). No decoder exists from the minimum cost to the intensity, on triples and on classes (intensity_does_not_factor_through_min_cost, hIntensity_does_not_factor_through_hCost; data: the triples (0, 0, 2) and (0, 1, 2), cost 2 both, intensities 3 and 4). Every triple lies in one row of the table cost 0, 1, 2, 3, 4 against intensity 9, 7, 3 or 4, 1, 0 (cost_intensity_table_order6, from cost_intensity_table_on_classes), so at order 6 the minimum cost is a function of the intensity (min_cost_factors_through_intensity_order6) and the cost loses one distinction, between the intensities 3 and 4. The lift-by-lift reading of DER-173 is refused as a Lean statement: with the first phase lifted by one turn the minima over the repair alone are 6 and 5 (fixed_lift_minima_differ). Readouts of Gaussian-integer pairs: a decoder from (weights, mix, quad) to (relCos, relSin) exists and halves an even integer (three_readouts_decode_relative_phase_exact); relCos^2 + relSin^2 = w1 w2 (relative_data_norm); (mix - w1 - w2)^2 + (w1 + w2 - quad)^2 = 4 w1 w2 (readout_coherence); no pair has weights (1, 1), mix 2 and quad 3 (readout_tuple_refused). Finite computation with exact integers in scripts/check_relative_holonomy_bridge.py: the gap formula against exhaustive search on the 650 classes of orders 1 to 12; constancy of cost and intensity on the 36 fibres of relHol6 over 1728 triples; fibres against shift orbits on 46656 pairs of residue triples; the table rows with 1, 6, 6, 6, 15 and 2 classes; in exact cyclotomic arithmetic the minimum cost is a function of the intensity at every order below 24 and not at order 24, where the classes (0, 8) and (3, 9) have equal intensity 3 and costs 8 and 9; the halved decoder and both identities on the 2401 pairs of the Gaussian box -3..3; eleven refused claims. Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers and readouts of DER-173, chosen class representative (0, d1, d2) and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: the intensity and both factorisation statements at orders other than 6; the order 24 comparison as a Lean statement; a map between Gaussian-integer pairs and integer claims on two paths; that rational or real potentials do no better than Int potentials; the converse of the coherence identity, which fails at the tuple (3, 3, 12, 6); graphs other than three parallel edges; any statement about a continuum or a relational variety functional.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+        "lean_module": "WitnessedDifference.RelativeHolonomyBridge",
+        "receipt_json": "docs/wdp_relative_holonomy_bridge_verification.json",
+        "lean_theorems": [
+          "fixed_lift_minima_differ",
+          "mul_trichotomy",
+          "gapCostN_lower",
+          "gapCostN_attained",
+          "cost_shift",
+          "min_cost_is_gapCostN",
+          "gapCostN_nonneg",
+          "relHol6_cast",
+          "relHol6_is_cycle_holonomy_mod_six",
+          "relHol6_image",
+          "relHol6_eq_iff",
+          "hCost_nonneg",
+          "min_cost_is_hCost_of_relHol6",
+          "min_cost_factors_through_relHol6",
+          "sixthRoot_mod",
+          "intensity3_residues",
+          "eNorm_mul",
+          "eMul_assoc",
+          "eMul_eAdd",
+          "sixthRoot_succ",
+          "sixthRoot_add",
+          "sixthRoot_norm",
+          "eNorm_unit_mul",
+          "intensity3_shift",
+          "relHol6_residues",
+          "intensity_is_hIntensity_of_relHol6",
+          "intensity_on_residues",
+          "intensity_factors_through_relHol6",
+          "intensity_does_not_factor_through_min_cost",
+          "hIntensity_does_not_factor_through_hCost",
+          "cost_intensity_table_on_classes",
+          "cost_intensity_table_order6",
+          "min_cost_factors_through_intensity_order6",
+          "three_readouts_decode_relative_phase_exact",
+          "relative_data_norm",
+          "readout_coherence",
+          "readout_tuple_refused"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_relative_holonomy_bridge.py",
+          "tests/test_check_relative_holonomy_bridge.py",
+          "tests/test_relative_holonomy_bridge_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_relative_holonomy_bridge.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -38170,6 +38252,54 @@
       "to": "DER-173",
       "kind": "derives",
       "note": "uses qabs of Obstruction in threeEdgeCost through the import of CycleL1Minimum"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-195",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-195",
+      "kind": "requires_admission",
+      "note": "The cost measure is the additive unweighted sum of absolute residuals (S5_additive_cost_target)."
+    },
+    {
+      "from": "DER-173",
+      "to": "DER-195",
+      "kind": "derives",
+      "note": "imports RelativePhaseWitness and uses threeEdgeCost, sixthRoot, intensity3, quad, relCos, relSin, interference_law, quadrature_law and two_cycle_hol; states its lift-by-lift control as fixed_lift_minima_differ"
+    },
+    {
+      "from": "TFQ-0626",
+      "to": "DER-195",
+      "kind": "derives",
+      "note": "uses FactorsOnImage, ReportImage, imageReport and equal_report_opposite_decision_no_decoder of ProposalAdmissionBridge for the three factorisations and the two missing decoders"
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-195",
+      "kind": "derives",
+      "note": "uses hol and pot of CycleL1Minimum: the components of relHol6 are 2-cycle holonomies reduced modulo 6"
+    },
+    {
+      "from": "DER-111",
+      "to": "DER-195",
+      "kind": "derives",
+      "note": "uses weights and mix of PhaseMultiplicity in the exact decoder and the coherence identity"
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-195",
+      "kind": "derives",
+      "note": "uses the Gaussian-integer carrier with gmul, gconj and gnorm in relative_data_norm"
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-195",
+      "kind": "derives",
+      "note": "uses qabs of Obstruction, unfolded in the cost bounds"
     }
   ],
   "admissions_catalog": {
