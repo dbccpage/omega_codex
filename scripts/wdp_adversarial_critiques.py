@@ -11572,3 +11572,60 @@ _TFQM_PFPRUST_T1_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_TFQM_PFPRUST_T1_ADV1)
 ADV2_WDP_NODES.update(_TFQM_PFPRUST_T1_ADV2)
+
+
+# Pointing floor (2026-11-11): one node, from the check file of the referee answer.
+_POINTING_FLOOR_ADV1 = {
+    "DER-331": {
+        "soundness": "Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 33 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renamed OneWay and is not a reading of DER-103; docs/wdp_pointing_floor.md lists every statement with the axioms the receipt reports.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool; carrier, ordered pair and a != b as parameters and hypotheses; a sort of occurrences with one term. Not carried or left open: any minimum; two-ness as derived; the pointing as data; irreflexivity without a readout; the Bool-valued relation.",
+        "missing_unit": "Unit: (1) The unshared-ends setting against DER-102 as an object with its unique map from the two-point witness; (2) the independence of the pointing on a carrier with an automorphism exchanging two edges, where a morphism exists.",
+        "missing_integration": "Integration: Seam test connecting DER-103 and DER-102 to DER-331 on the readings of the unshared-ends setting, and to DER-330 on the three-point refusal of a free involution.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_pointing_floor_verification.json.",
+        "missing_mutation": "Mutation: Extend the 33 statement mutants in tests/test_pointing_floor_mutations.py with mutants of the Setting fields of the three settings defined here.",
+    },
+}
+
+_POINTING_FLOOR_ADV2 = {
+    "DER-331": {
+        "id": "DER-331",
+        "code": "WIR-POINTING-FLOOR-ONE-TOKEN-READING-A",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
+        "current_coverage": {
+            "lean_theorems_count": 37,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_pointing_floor.py",
+                "tests/test_check_pointing_floor.py",
+                "tests/test_pointing_floor_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the least relation on carriers of size four.",
+            "Boundary unit tests of the quiver statements on the quiver with no occurrence.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-103 and DER-102.",
+            "Receipt integration tests on docs/wdp_pointing_floor_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_pointing_floor_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the statements with a != b as a hypothesis.",
+            "Lean theorem removal tests on WitnessedDifference.PointingFloor.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_POINTING_FLOOR_ADV1)
+ADV2_WDP_NODES.update(_POINTING_FLOOR_ADV2)

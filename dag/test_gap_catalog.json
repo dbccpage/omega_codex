@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 471 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T13:22:06.537949+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 472 Derivation DAG Nodes",
+  "generated_at": "2026-11-11T21:33:45.286041+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 471 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 472 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 471,
-    "perfected_nodes": 392,
+    "total_nodes_audited": 472,
+    "perfected_nodes": 393,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 73,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2177,
-    "total_missing_integration_tests": 1705,
-    "total_missing_end_to_end_tests": 1698,
-    "total_missing_mutation_tests": 1803,
-    "total_missing_test_items": 7383
+    "total_missing_unit_tests": 2181,
+    "total_missing_integration_tests": 1709,
+    "total_missing_end_to_end_tests": 1701,
+    "total_missing_mutation_tests": 1806,
+    "total_missing_test_items": 7397
   },
   "nodes": {
     "DER-52": {
@@ -28725,6 +28725,68 @@
         "[Adversary 1 - Formal Soundness] 27 statement mutations fail to compile (tests/test_groupoid_coordinates_mutations.py), each with the declaration where the first error must land. 8 are decide mutants (wrong S3 table entry, S3 claimed abelian, wrong Hom count, C3 and pair3 thinness flipped, monoid made a group, C3 inverse fixed, permuted coordinates): the first error is a decide failure, so the kernel evaluates the mutated finite statement to false. 19 are refute mutants (swapped composition order, dropped connectors in both criteria, dropped root hypothesis, dropped emptiness, dropped inverse equation, dropped second relation, dropped arrow typing in table_coord_isotropy and table_coord_injective, coordinate_identity with two connectors, coordinate_change_connectors with inv a, inverted reconstruct laws, flipped admission, negated C2 thinness, negated RootThin side, discrete2 thinness, displacement as identity): each carries an example (H : mutated statement) : False with a fixture counterexample, all compiled against the unmutated module. Not yet covered: changing the values of comp on non-composable pairs, which must leave every statement true.",
         "[Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.GroupoidCoordinates."
       ]
+    },
+    "DER-331": {
+      "id": "DER-331",
+      "code": "WIR-POINTING-FLOOR-ONE-TOKEN-READING-A",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
+      "current_coverage": {
+        "lean_theorems_count": 37,
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_pointing_floor.py",
+          "tests/test_check_pointing_floor.py",
+          "tests/test_pointing_floor_mutations.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 33 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renamed OneWay and is not a reading of DER-103; docs/wdp_pointing_floor.md lists every statement with the axioms the receipt reports.",
+        "boundaries_and_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool; carrier, ordered pair and a != b as parameters and hypotheses; a sort of occurrences with one term. Not carried or left open: any minimum; two-ness as derived; the pointing as data; irreflexivity without a readout; the Bool-valued relation."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general...",
+        "Prose vs code gap: Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renam...",
+        "Mechanization vulnerability: Missing dedicated executable Python property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] The unshared-ends setting against DER-102 as an object with its unique map from the two-point witness",
+        "[Adversary 1 - Formal Soundness] the independence of the pointing on a carrier with an automorphism exchanging two edges, where a morphism exists.",
+        "[Adversary 2 - Mechanization] Unit tests of the least relation on carriers of size four.",
+        "[Adversary 2 - Mechanization] Boundary unit tests of the quiver statements on the quiver with no occurrence."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test connecting DER-103 and DER-102 to DER-331 on the readings of the unshared-ends setting, and to DER-330 on the three-point refusal of a free involution.",
+        "[Adversary 2 - Mechanization] Upstream integration tests from DER-103 and DER-102.",
+        "[Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pointing_floor_verification.json.",
+        "[Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_pointing_floor_verification.json.",
+        "[Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.",
+        "[Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointing_floor_mutations.py."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Extend the 33 statement mutants in tests/test_pointing_floor_mutations.py with mutants of the Setting fields of the three settings defined here.",
+        "[Adversary 2 - Mechanization] Hypothesis removal tests on the statements with a != b as a hypothesis.",
+        "[Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointingFloor."
+      ]
     }
   }
-}
+}

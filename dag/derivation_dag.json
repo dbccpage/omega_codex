@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 399 derived results (checked by 8115 constructive Lean 4.33.0 theorems across 286 modules with 100% theorem coverage and Python 3 standard-library check scripts), 62 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 400 derived results (checked by 8152 constructive Lean 4.33.0 theorems across 287 modules with 100% theorem coverage and Python 3 standard-library check scripts), 62 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
     "does_not_support": "Any claim that the 57 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 471-node derivation DAG is explicitly typed as DERIVED (399), OWED (62), or IMAGINED (10), all 8115 theorems across 286 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 472-node derivation DAG is explicitly typed as DERIVED (400), OWED (62), or IMAGINED (10), all 8152 theorems across 287 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 399,
+      "count": 400,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2916,6 +2916,16 @@
       "source": "lean4/WitnessedDifference/GroupoidCoordinates.lean",
       "receipt": "docs/wdp_groupoid_coordinates_verification.json",
       "theorems_checked": 47,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PointingFloor",
+      "source": "lean4/WitnessedDifference/PointingFloor.lean",
+      "receipt": "docs/wdp_pointing_floor_verification.json",
+      "theorems_checked": 37,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -33296,6 +33306,77 @@
           "docs/research_map.md"
         ]
       }
+    },
+    {
+      "id": "DER-331",
+      "code": "WIR-POINTING-FLOOR-ONE-TOKEN-READING-A",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
+      "statement": "In lean4/WitnessedDifference/PointingFloor.lean (sections C, D and F and the statement k5_padoa of research/involution_primitive/WirPrimitiveChecks.lean, the check file of the referee answer of 2026-11-11, taken over with their proofs; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated). (1) For a carrier and an ordered pair (a, b), the relation edge a b that relates a to b and nothing else is contained in every relation relating a to b (edge_least, edge_holds); its irreflexivity, the absence of the edge back, and a != b are one proposition (edge_irrefl_iff, edge_oneway_iff); so reading A of DER-103 holds of the setting rebuilt from carrier and pair exactly when a != b, and likewise the one-way property (rebuild_a_iff, rebuild_oneway_iff). (2) The pointing is not fixed by carrier, relation and irreflexivity: the path 0 -> 1 -> 2 pointed at its first and at its second edge shares all three and has no morphism of DER-102 in either direction (k2_padoa). (3) Irreflexivity is not recovered from the asserted edge, endpoint inequality and one-way-ness together: two settings on Fin 2 with the same pointing have all three, one with a loop and one without, and their relations differ at one diagonal place only (k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, vertex sort Oc x Bool, one token gives reading A and the one-way property with nothing else supplied (own_ends_a_o); the inequality used is false != true of the host (own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) For half-occurrences with a partner map, the involution law makes the relation symmetric and excludes a one-way pair (half_symm, half_never_oneway); with the halves as vertices irreflexivity is fixed-point-freeness (half_self_irrefl_iff), which gives reading A without the involution law (half_a) and which the involution law alone does not give (half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free involution, and its half relation is the symmetric closure of the quiver relation (deck_invol, deck_fixed_point_free, half_of_quiver). Admissions: S0_lean_core_host, including Bool with two distinct constructors; the carrier, the ordered pair and a != b of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the sort Oc with one term in items 4 and 5 as parameters. Not claimed: any minimum (no comparison class or cost measure is fixed under which one token is least); a derivation of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is the propositional half); a formulation of irreflexivity without a readout; the Bool-valued relation and its price (OWE-44); the one-way property as a tenth reading of DER-103.",
+      "research_map_refs": [
+        "N03",
+        "N05"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PointingFloor.lean",
+        "lean_module": "WitnessedDifference.PointingFloor",
+        "receipt_json": "docs/wdp_pointing_floor_verification.json",
+        "lean_theorems": [
+          "edge_holds",
+          "edge_least",
+          "edge_irrefl_iff",
+          "edge_oneway_iff",
+          "irrefl_iff_no_loop_map",
+          "pointing_of_single_edge",
+          "rebuild_a_iff",
+          "rebuild_oneway_iff",
+          "oLoop_oneway",
+          "oLoop_not_a",
+          "oLoop_d",
+          "d2_no_back",
+          "d2Bare_oneway",
+          "d2Bare_d",
+          "k5_padoa",
+          "k5_padoa_off_diagonal",
+          "path_irrefl",
+          "path_no_edge_from_two",
+          "path_no_edge_into_zero",
+          "k2_padoa",
+          "quiver_token",
+          "quiver_irrefl_iff",
+          "own_ends_noloop",
+          "own_ends_bit_readout",
+          "own_ends_a_o",
+          "quiver_is_glued",
+          "irrefl_iff_glue_separates",
+          "not_ne_self",
+          "deck_invol",
+          "deck_fixed_point_free",
+          "half_symm",
+          "half_never_oneway",
+          "half_irrefl_iff",
+          "half_self_irrefl_iff",
+          "half_a",
+          "half_law_allows_reflexive",
+          "half_of_quiver"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_pointing_floor.py",
+          "tests/test_check_pointing_floor.py",
+          "tests/test_pointing_floor_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_pointing_floor.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -42130,6 +42211,24 @@
       "to": "DER-256",
       "kind": "extends_to",
       "note": "the two-position C2 torsor of the pair-quotient bridge is the one-component, trivial-isotropy case of the groupoid coordinates; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-331",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host); the two distinct constructors of Bool are the inequality of the unshared ends."
+    },
+    {
+      "from": "DER-103",
+      "to": "DER-331",
+      "kind": "derives",
+      "note": "imports NineReadings and uses Setting, the readings W, A and D, D_iff_ne and the fixture d2Bare: the rebuilt, unshared-ends and half-occurrence settings are Settings and the statements are about reading A"
+    },
+    {
+      "from": "DER-102",
+      "to": "DER-331",
+      "kind": "derives",
+      "note": "imports PointedInitiality and uses PtdRel and Hom: the independence of the pointing is stated as the absence of a morphism between two pointed relations"
     }
   ],
   "admissions_catalog": {
