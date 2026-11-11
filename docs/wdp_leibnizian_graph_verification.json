@@ -1,0 +1,39 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+  "source_sha256": "6db35df6cd568e45ec6570d6cc34f9b5c15366a29b4c84e131015ff9ddeeee3d",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "within_zero": [],
+    "within_succ": [],
+    "within_add": [],
+    "IsAut.inv": [],
+    "IsAut.within": [],
+    "nbhdIso_zero": [],
+    "aut_gives_nbhdIso": [],
+    "nbhdIso_gives_aut": [],
+    "bound_all": [],
+    "connected_covers": [],
+    "leibnizian_asymmetric": [],
+    "asymmetric_leibnizian": [],
+    "leibnizian_iff_asymmetric": [],
+    "isK_pos": [],
+    "isK_unique": [],
+    "isR_pos": [],
+    "harm_le": [
+      "propext"
+    ],
+    "variety_le": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
