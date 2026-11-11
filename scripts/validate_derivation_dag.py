@@ -21,6 +21,9 @@ import sys
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dag_evidence_class import evidence_class_problems  # noqa: E402
+
 DEFAULT_DAG_PATH = ROOT / "dag/derivation_dag.json"
 
 ALLOWED_BUCKETS = {"DERIVED", "OWED", "IMAGINED"}
@@ -318,6 +321,11 @@ def validate_dag_data(
                 raise ValueError(
                     f"DERIVED node {nid} must declare 'S0_lean_core_host' in unpriced_inputs_or_admissions"
                 )
+
+        # evidence_class is optional; when present it must be witnessed by the node's artifacts
+        ec_problems = evidence_class_problems(node, root)
+        if ec_problems:
+            raise ValueError("; ".join(ec_problems))
 
         node_by_id[nid] = node
         seen_codes.add(code)

@@ -181,6 +181,8 @@ MUTATIONS = {
 }
 
 
+# per-compile limit; each module compiles in a few seconds
+TIMEOUT = 300
 NAME_ONLY = ("Unknown identifier", "unknown identifier", "Invalid field", "Unknown constant")
 
 
@@ -197,8 +199,12 @@ class FiniteToContinuumMutationTests(unittest.TestCase):
         try:
             path = tmp / f"{name}Mutant.lean"
             path.write_text(text, encoding="utf-8")
-            return subprocess.run(["lean", str(path)], cwd=ROOT, env=self.env,
-                                  capture_output=True, text=True, encoding="utf-8")
+            try:
+                return subprocess.run(["lean", str(path)], cwd=ROOT, env=self.env,
+                                      capture_output=True, text=True, encoding="utf-8",
+                                      timeout=TIMEOUT)
+            except subprocess.TimeoutExpired:
+                return None
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
@@ -206,6 +212,7 @@ class FiniteToContinuumMutationTests(unittest.TestCase):
         for name in MUTATIONS:
             with self.subTest(module=name):
                 result = self._compile(name, (DIR / f"{name}.lean").read_text(encoding="utf-8"))
+                self.assertIsNotNone(result, f"{name}: compile exceeded {TIMEOUT} s")
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
     def test_mutations_fail_to_compile(self):
@@ -219,6 +226,8 @@ class FiniteToContinuumMutationTests(unittest.TestCase):
             results = list(pool.map(lambda j: (j[1], self._compile(j[0], j[2])), jobs))
         for label, result in results:
             with self.subTest(label=label):
+                # a timeout is INCONCLUSIVE, never a kill: it fails the test
+                self.assertIsNotNone(result, f"{label}: INCONCLUSIVE, compile exceeded {TIMEOUT} s")
                 self.assertNotEqual(result.returncode, 0, label + " still compiles")
                 out = result.stdout + result.stderr
                 # a mutant killed only by name resolution says nothing about the statement

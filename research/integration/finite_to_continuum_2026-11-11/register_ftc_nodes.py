@@ -9,6 +9,9 @@ merge of another branch it renumbers in place:
 
     python3 research/integration/finite_to_continuum_2026-11-11/register_ftc_nodes.py --reserve DER-173
 
+With --in-place it keeps the ids of ids.json and rewrites only the texts of its rows where they
+stand (for a DAG where later merges have appended other nodes after these).
+
 It edits dag/derivation_dag.json and scripts/wdp_adversarial_critiques.py, and writes the id
 map to research/integration/finite_to_continuum_2026-11-11/ids.json. Generators and count
 literals in tests are updated separately (see REPORT.md).
@@ -162,7 +165,7 @@ NODES = {
             "(prefix_agrees_with_natural, third_prefix_is_natural). So the finite tower does not single out the "
             "integers among its dual threads, and reading the dual as Z, hence its dual as the circle, is a further "
             "choice. Admissions: S0_lean_core_host. OPEN/OWED, not carried: the 2-adic integers as a completed object, "
-            "the topology on Z[1/2]/Z, and the selection of integer threads (OWED {G1})."
+            "the topology on Z[1/2]/Z, the selection of integer threads, and the discrete topology on them, two separate admissions (OWED {G1})."
         ),
         refs=["N23", "N25", "N26", "OQ-05"],
     ),
@@ -232,7 +235,15 @@ NODES = {
             "enclosure contains the exact integral for N = 1..64; for x^2 it is tight and for x^3 the error is h^2/4; "
             "refinement along N = 1, 2, 4, .., 64 returns exactly the finer enclosure, whose lower end is 1/3, and the "
             "defect bound shrinks by 4 per halving; the understated constant misses at all 64 levels and its refinement "
-            "is refused; seven malformed claims raise. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that a "
+            "is refused; sixteen malformed claims raise, among them two carriers of different declared observables: each "
+            "carrier names the one exact value it is about, and refinement refuses carriers whose observables differ, since "
+            "carriers about 0 with enclosure [-1, 1] and about 2 with enclosure [1, 3] are each valid and meet in {1}, "
+            "which contains neither value (refinement_encloses assumes the same value in both enclosures; equal names "
+            "are a declaration of that premise, not a check of it). A trapezoid carrier has no name: its observable is "
+            "a PolynomialIntegral, an immutable specification of the integrand by exact coefficients, which the rule "
+            "evaluates, so x^2 at N = 1 and x^3 at N = 2, each valid and meeting in [1/3, 7/16] (which misses 1/4), are "
+            "two observables and their refinement is refused; an anonymous integrand, M2 = 0.1, n = True, n = 4.0 and "
+            "n = 0 are refused before any arithmetic. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that a "
             "declared constant is a true bound for any other observable (OWED {G4}); the harmonic solver of the source, "
             "whose remainder formula has no derivation there; any continuum limit."
         ),
@@ -251,9 +262,15 @@ NODES = {
             "(neville_wrong_power). The check: Neville's tableau at x = 0 returns f exactly on 40 polynomials of degree "
             "< n in x = L^-p (n = 2..5 nodes, p = 1, 2, lengths from {4, 6, 8, 12, 16}); on the 8 interval cases checked "
             "the apex contains the extrapolant of all 120 corner choices; wrong-power data and too few nodes for the "
-            "degree do not return f; one node, a repeated length and a non-positive length raise. Every output is "
+            "degree do not return f; one node, a repeated length and a non-positive length raise, and the input "
+            "contract is exact: p must be an int >= 1 (0, -1, 1/2, a float or a bool are refused, since 6 ** 0.5 is a "
+            "float), lengths and values must be exact, and there must be one value per length. Every output is "
             "labelled UNCERTIFIED_EXTRACTION_PROXY: the value at x = 0 of the interpolating polynomial, not a certified "
-            "limit. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that an observable has a polynomial "
+            "limit. The label travels with the value: neville_at_zero returns an immutable Extraction holding the "
+            "value, the status, the assumptions (polynomial expansion in L^-p, no remainder bound) and the provenance "
+            "(method, script, p, lengths, values), never a bare number; all 48 extractions of the check carry it, an "
+            "Extraction with another status or with no assumptions is refused, and 15 malformed claims raise in all. "
+            "Admissions: S0_lean_core_host. OPEN/OWED, not carried: that an observable has a polynomial "
             "finite-size expansion, or the size of its remainder (OWED {G4}); extensive data and the finite-size "
             "residuals of the source; the Meron numbers of the source bridge, whose model module is not in the source "
             "folder."
@@ -262,18 +279,40 @@ NODES = {
     ),
     "G1": dict(
         code="FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
-        admission="dyadic_integer_thread_selection_admission",
-        title="Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+        admission=["dyadic_integer_thread_selection_admission", "integer_thread_discrete_topology_admission"],
+        title="Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
         statement=(
-            "OWED: The compatible character threads of the dyadic tower form the 2-adic integers; {F4} carries that the "
-            "inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural "
-            "number, so the finite tower alone does not pick out Z. Reading the dual as Z, and hence its own dual as the "
-            "circle U(1), needs a further priced input: either a selection of the integer threads, or a topology on the "
-            "direct limit Z[1/2]/Z under which the continuous dual is Z. Written argument: atlas/finite_obstruction_"
-            "calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 "
-            "and lane_e_character_duality_completion.md. Discharge: a Lean statement naming the selection or the "
-            "topology as a hypothesis, with a countermodel showing it is needed. Admission: "
-            "dyadic_integer_thread_selection_admission."
+            "OWED: Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group "
+            "A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character "
+            "threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a "
+            "proper subgroup Z of Z_2; {F4} carries that the inverse-of-three thread is a thread of no integer while "
+            "every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. "
+            "Reaching U(1) from here takes two separate admissions. (a1) Selection "
+            "(dyadic_integer_thread_selection_admission): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic "
+            "topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A "
+            "character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when "
+            "chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is "
+            "trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at "
+            "each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so "
+            "chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes "
+            "no dual. (a2) Retopologization (integer_thread_discrete_topology_admission): give the selected Z the "
+            "discrete topology. Every character is then continuous, and the dual is U(1). This step, not the "
+            "selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the "
+            "topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is "
+            "uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters "
+            "are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact "
+            "Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for "
+            "(b): the topology, the characterization of the continuous characters as Z, and the completion of A to "
+            "U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced "
+            "input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: "
+            "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/"
+            "cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for "
+            "(a1), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as "
+            "the countermodel; for (a2), a statement that the characters of Z continuous for the 2-adic topology are "
+            "those trivial on some 2^n Z (finite at each n), with the discrete topology as a separately named "
+            "hypothesis under which the dual is U(1); for (b), the topology, the continuous dual and the completion as "
+            "named hypotheses or constructions. Admissions: dyadic_integer_thread_selection_admission and "
+            "integer_thread_discrete_topology_admission."
         ),
         refs=["N23", "N26", "OQ-05"],
     ),
@@ -347,8 +386,13 @@ DERIVES = [  # (from, to, kind, note)
     ("F8", "G4", "motivates_bridge", "the extrapolant is a limit only under a polynomial expansion with bounded remainder"),
     ("G1", "OWE-10", "motivates_bridge", "integer selection on the dyadic dual is one face of the continuum completion admission"),
     ("G3", "G2", "motivates_bridge", "a primitive root tower is the algebraic side of the circle characters"),
-    ("G1", "G2", "motivates_bridge", "the dual Z selected by G1 has the circle as its dual"),
+    ("G1", "G2", "motivates_bridge", "the integers selected by G1 and given the discrete topology (G1 a2) have the circle as their dual"),
 ]
+
+
+def admissions_of(spec):
+    a = spec["admission"]
+    return list(a) if isinstance(a, (list, tuple)) else [a]
 
 
 def strip_previous(dag, crit_text):
@@ -358,7 +402,7 @@ def strip_previous(dag, crit_text):
     dag["edges"] = [e for e in dag["edges"] if e["from"] not in old and e["to"] not in old]
     mods = {m for m, _ in MODULES.values()}
     dag["lean_inventory"] = [r for r in dag["lean_inventory"] if r["module"] not in mods]
-    adms = {v["admission"] for v in NODES.values() if "admission" in v}
+    adms = {a for v in NODES.values() if "admission" in v for a in admissions_of(v)}
     dag["admissions_catalog"] = {k: v for k, v in dag["admissions_catalog"].items() if k not in adms}
     if MARK_BEGIN in crit_text:
         a = crit_text.index(MARK_BEGIN)
@@ -381,10 +425,19 @@ def receipt(key):
     return mod, f"lean4/{mod.replace('.', '/')}.lean", rel, rec
 
 
-def build(dag, reserved):
-    der = next_ids(dag, "DER-", 8, reserved)
-    owe = next_ids(dag, "OWE-", 4, reserved)
-    ids = {f"F{i + 1}": der[i] for i in range(8)} | {f"G{i + 1}": owe[i] for i in range(4)}
+# The audit's PERFECTED says that each facet passes, not that the facets correspond. F1-F5: the
+# node's claim is the Lean statement itself. F6-F8: the Lean anchor holds the exact algebra the
+# Python check relies on; the Python implementation (in particular the transcendental
+# enclosures) is not shown correct in Lean, and its checks are sampled.
+EVIDENCE_CLASS = {f"F{i}": "FORMALLY_CORRESPONDENT" for i in range(1, 6)} | {
+    f"F{i}": "LEAN_ANCHORED_COMPUTATIONAL_CHECK" for i in range(6, 9)}
+
+
+def build(dag, reserved, ids=None):
+    if ids is None:
+        der = next_ids(dag, "DER-", 8, reserved)
+        owe = next_ids(dag, "OWE-", 4, reserved)
+        ids = {f"F{i + 1}": der[i] for i in range(8)} | {f"G{i + 1}": owe[i] for i in range(4)}
     sub = lambda s: re.sub(r"\{([FG]\d)\}", lambda m: ids[m.group(1)], s)  # noqa: E731
 
     for key in MODULES:
@@ -410,6 +463,7 @@ def build(dag, reserved):
                 "status_detail": "LEAN4_AND_PYTHON_VERIFIED", "layer": spec["layer"],
                 "title": spec["title"], "statement": sub(spec["statement"]),
                 "research_map_refs": spec["refs"],
+                "evidence_class": EVIDENCE_CLASS[key],
                 "unpriced_inputs_or_admissions": ["S0_lean_core_host"],
                 "defines_admissions": [],
                 "artifacts": {"lean_file": src, "lean_module": mod, "receipt_json": rel,
@@ -422,12 +476,13 @@ def build(dag, reserved):
                 "status_detail": "OPEN_PROOF_OBLIGATION", "layer": "6_OWED_BRIDGES",
                 "title": spec["title"], "statement": sub(spec["statement"]),
                 "research_map_refs": spec["refs"],
-                "unpriced_inputs_or_admissions": [spec["admission"]],
-                "defines_admissions": [spec["admission"]],
+                "unpriced_inputs_or_admissions": admissions_of(spec),
+                "defines_admissions": admissions_of(spec),
                 "artifacts": {"lean_file": None, "lean_module": None, "receipt_json": None,
                               "lean_theorems": [], "python_checks": [], "doc_refs": [OWED_DOC]},
             }
-            dag["admissions_catalog"][spec["admission"]] = nid
+            for adm in admissions_of(spec):
+                dag["admissions_catalog"][adm] = nid
         dag["nodes"].append(node)
     for a, b, kind, note in DERIVES:
         dag["edges"].append({"from": ids.get(a, a), "to": ids.get(b, b), "kind": kind,
@@ -470,12 +525,15 @@ def critiques(dag, ids):
                 ["Hypothesis removal tests on every theorem.", f"Lean theorem removal tests on {a['lean_module']}.", "Enumeration mutation tests of the check scripts."],
             )
         else:
-            adm = n["defines_admissions"][0]
+            adm = " and ".join(n["defines_admissions"])
+            many = len(n["defines_admissions"]) > 1
+            adm_phrase = (f"the admissions {adm} stay named hypotheses" if many
+                          else f"the admission {adm} stays a named hypothesis")
             srcs = sorted(e["from"] for e in dag["edges"] if e["to"] == nid)
             adv1[nid] = {
-                "soundness": f"Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission {adm} stays a named hypothesis until the discharge condition is met.",
+                "soundness": f"Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: {adm_phrase} until the discharge condition is met.",
                 "prose_vs_code": f"Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from {', '.join(srcs)}.",
-                "boundaries_assumptions": f"Admission: {adm}. Discharge: as stated in the node.",
+                "boundaries_assumptions": f"Admission{'s' if many else ''}: {adm}. Discharge: as stated in the node.",
                 "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
                 "missing_integration": f"Integration: Seam test from {srcs[0]} to {nid} confirming that the carried statements named in the node exist in their receipts.",
                 "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
@@ -499,17 +557,68 @@ def critiques(dag, ids):
     return body
 
 
+def update_in_place(dag, crit):
+    """Rewrite the registered rows with the current texts, keeping ids, order and positions.
+
+    For a DAG where other branches have since appended their own nodes after these: a strip and
+    re-append would renumber (the next free OWE id has moved) and reorder. The ids come from
+    ids.json; the node, edge and inventory rows are replaced where they stand, and the critique
+    block is rewritten between its markers.
+    """
+    ids = json.loads((HERE / "ids.json").read_text(encoding="utf-8"))
+    mine = set(ids.values())
+    scratch = json.loads(json.dumps(dag))
+    strip_previous(scratch, "")
+    before = len(scratch["edges"])
+    build(scratch, [], ids)
+    new_nodes = {n["id"]: n for n in scratch["nodes"] if n["id"] in mine}
+    new_edges = scratch["edges"][before:]
+    new_inv = {r["module"]: r for r in scratch["lean_inventory"] if r["module"] in {m for m, _ in MODULES.values()}}
+    dag["nodes"] = [new_nodes[n["id"]] if n["id"] in mine else n for n in dag["nodes"]]
+    old_edge_pos = [i for i, e in enumerate(dag["edges"]) if e["from"] in mine or e["to"] in mine]
+    if [(dag["edges"][i]["from"], dag["edges"][i]["to"], dag["edges"][i]["kind"]) for i in old_edge_pos] != \
+            [(e["from"], e["to"], e["kind"]) for e in new_edges]:
+        raise SystemExit("edge set changed: in-place update covers texts only; strip and re-run instead")
+    for i, e in zip(old_edge_pos, new_edges):
+        dag["edges"][i] = e
+    dag["lean_inventory"] = [new_inv.get(r["module"], r) for r in dag["lean_inventory"]]
+    adms = {a for v in NODES.values() if "admission" in v for a in admissions_of(v)}
+    mine_catalog = {k: v for k, v in scratch["admissions_catalog"].items() if k in adms}
+    catalog = {}
+    for k, v in dag["admissions_catalog"].items():
+        if k in adms:
+            catalog.update(mine_catalog)  # all of these rows, at the position of the first old one
+            continue
+        catalog[k] = v
+    catalog.update(mine_catalog)
+    dag["admissions_catalog"] = catalog
+    counts = {k: 0 for k in dag["buckets"]}
+    for n in dag["nodes"]:
+        counts[n["bucket"]] += 1
+    for k, v in counts.items():
+        dag["buckets"][k]["count"] = v
+    a = crit.index(MARK_BEGIN)
+    b = crit.index(MARK_END) + len(MARK_END)
+    block = critiques(dag, ids).strip("\n")
+    return ids, crit[:a] + block + crit[b:]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--reserve", nargs="*", default=[], help="ids held by open pull requests")
+    ap.add_argument("--in-place", action="store_true",
+                    help="keep the ids of ids.json and the rows' positions; rewrite texts only")
     args = ap.parse_args()
     raw = DAG.read_bytes()
     eol = "\r\n" if b"\r\n" in raw[:200] else "\n"
     dag = json.loads(raw.decode("utf-8"))
     crit = CRIT.read_text(encoding="utf-8")
-    crit = strip_previous(dag, crit)
-    ids = build(dag, args.reserve)
-    crit = crit.rstrip("\n") + critiques(dag, ids)
+    if args.in_place:
+        ids, crit = update_in_place(dag, crit)
+    else:
+        crit = strip_previous(dag, crit)
+        ids = build(dag, args.reserve)
+        crit = crit.rstrip("\n") + critiques(dag, ids)
     DAG.write_bytes((json.dumps(dag, indent=2, ensure_ascii=False) + "\n").replace("\n", eol).encode("utf-8"))
     CRIT.write_text(crit, encoding="utf-8")
     (HERE / "ids.json").write_text(json.dumps(ids, indent=2) + "\n", encoding="utf-8")

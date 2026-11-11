@@ -28403,6 +28403,7 @@
         "N23",
         "N30"
       ],
+      "evidence_class": "FORMALLY_CORRESPONDENT",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28463,6 +28464,7 @@
         "N30",
         "N31"
       ],
+      "evidence_class": "FORMALLY_CORRESPONDENT",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28512,6 +28514,7 @@
         "N23",
         "OQ-05"
       ],
+      "evidence_class": "FORMALLY_CORRESPONDENT",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28566,13 +28569,14 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Compatible Character Threads of the Dyadic Tower Include the Inverse-of-Three Thread, Which Is the Thread of No Integer",
-      "statement": "In lean4/FiniteToContinuum/DyadicDualThreads.lean (new statements for stage 2 of atlas/finite_to_continuum/code/pontryagin_duality.py, which records the passage to an unbounded period as a modelling choice, and for the first point of section 4 of atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md, that no finite prefix separates integer threads from the others, written there and not mechanized; section 3 there, the topology argument, and the family sum_{2r<n} 4^r of section 4, which is -1/3, are not carried). Along the dyadic tower Z/2^n -> Z/2^(n+1), m -> 2m of DER-67, restricting the character of index k at level n+1 gives the character of index k mod 2^n at level n (restriction_is_reduction, order_eq_pow, from tower_pairing and pairing_restriction of DER-67). A compatible choice of one index per level is a Thread. Every integer, negative ones included, gives a thread (integer_thread_compat, integer_thread_bounds, intThread). The inverse-of-three thread, 3 t n = 1 mod 2^n at every level, is a thread (third_spec, with the helpers fiber and two_pow_succ), and it is the thread of no integer (eq_zero_of_all_pow_dvd, third_not_integer, third_thread_not_integer); yet each finite prefix of every thread, this one included, agrees with the thread of a natural number (prefix_agrees_with_natural, third_prefix_is_natural). So the finite tower does not single out the integers among its dual threads, and reading the dual as Z, hence its dual as the circle, is a further choice. Admissions: S0_lean_core_host. OPEN/OWED, not carried: the 2-adic integers as a completed object, the topology on Z[1/2]/Z, and the selection of integer threads (OWED OWE-47).",
+      "statement": "In lean4/FiniteToContinuum/DyadicDualThreads.lean (new statements for stage 2 of atlas/finite_to_continuum/code/pontryagin_duality.py, which records the passage to an unbounded period as a modelling choice, and for the first point of section 4 of atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md, that no finite prefix separates integer threads from the others, written there and not mechanized; section 3 there, the topology argument, and the family sum_{2r<n} 4^r of section 4, which is -1/3, are not carried). Along the dyadic tower Z/2^n -> Z/2^(n+1), m -> 2m of DER-67, restricting the character of index k at level n+1 gives the character of index k mod 2^n at level n (restriction_is_reduction, order_eq_pow, from tower_pairing and pairing_restriction of DER-67). A compatible choice of one index per level is a Thread. Every integer, negative ones included, gives a thread (integer_thread_compat, integer_thread_bounds, intThread). The inverse-of-three thread, 3 t n = 1 mod 2^n at every level, is a thread (third_spec, with the helpers fiber and two_pow_succ), and it is the thread of no integer (eq_zero_of_all_pow_dvd, third_not_integer, third_thread_not_integer); yet each finite prefix of every thread, this one included, agrees with the thread of a natural number (prefix_agrees_with_natural, third_prefix_is_natural). So the finite tower does not single out the integers among its dual threads, and reading the dual as Z, hence its dual as the circle, is a further choice. Admissions: S0_lean_core_host. OPEN/OWED, not carried: the 2-adic integers as a completed object, the topology on Z[1/2]/Z, the selection of integer threads, and the discrete topology on them, two separate admissions (OWED OWE-47).",
       "research_map_refs": [
         "N23",
         "N25",
         "N26",
         "OQ-05"
       ],
+      "evidence_class": "FORMALLY_CORRESPONDENT",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28617,6 +28621,7 @@
         "N23",
         "N26"
       ],
+      "evidence_class": "FORMALLY_CORRESPONDENT",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28656,6 +28661,7 @@
         "N23",
         "N24"
       ],
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28691,11 +28697,12 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Discretization Defect Carriers Enclose the Exact Value Whenever the Declared Constant Is a True Bound; the Trapezoid Error on x^2 Is Exactly h^2/6",
-      "statement": "Finite computation with exact rationals in scripts/check_ftc_discretization_defect.py (port of the carrier and mesh refinement of atlas/finite_to_continuum/code/discretization_defect.py), anchored by Lean statements over Int in lean4/FiniteToContinuum/EnclosureAlgebra.lean: a value within B of v lies in [v - B, v + B], and a value in two enclosures lies in their intersection (carrier_encloses, refinement_encloses); the trapezoid sum on [0, 1] with N panels, defined and scaled by 2 N^3 (trapScaled), is N^2 + 2 (0^2 + ... + (N-1)^2) for x^2 (trapScaled_square), its error against 1/3 is exactly 1/(6 N^2) = (M2/12) h^2 with M2 = 2 for every N (trapezoid_square_error, by induction), and with the understated constant M2 = 1 the enclosure misses 1/3 at every N >= 1 (understated_constant_misses). The check: for x^2, x^3, x^4 with M2 = 2, 6, 12 the enclosure contains the exact integral for N = 1..64; for x^2 it is tight and for x^3 the error is h^2/4; refinement along N = 1, 2, 4, .., 64 returns exactly the finer enclosure, whose lower end is 1/3, and the defect bound shrinks by 4 per halving; the understated constant misses at all 64 levels and its refinement is refused; seven malformed claims raise. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that a declared constant is a true bound for any other observable (OWED OWE-50); the harmonic solver of the source, whose remainder formula has no derivation there; any continuum limit.",
+      "statement": "Finite computation with exact rationals in scripts/check_ftc_discretization_defect.py (port of the carrier and mesh refinement of atlas/finite_to_continuum/code/discretization_defect.py), anchored by Lean statements over Int in lean4/FiniteToContinuum/EnclosureAlgebra.lean: a value within B of v lies in [v - B, v + B], and a value in two enclosures lies in their intersection (carrier_encloses, refinement_encloses); the trapezoid sum on [0, 1] with N panels, defined and scaled by 2 N^3 (trapScaled), is N^2 + 2 (0^2 + ... + (N-1)^2) for x^2 (trapScaled_square), its error against 1/3 is exactly 1/(6 N^2) = (M2/12) h^2 with M2 = 2 for every N (trapezoid_square_error, by induction), and with the understated constant M2 = 1 the enclosure misses 1/3 at every N >= 1 (understated_constant_misses). The check: for x^2, x^3, x^4 with M2 = 2, 6, 12 the enclosure contains the exact integral for N = 1..64; for x^2 it is tight and for x^3 the error is h^2/4; refinement along N = 1, 2, 4, .., 64 returns exactly the finer enclosure, whose lower end is 1/3, and the defect bound shrinks by 4 per halving; the understated constant misses at all 64 levels and its refinement is refused; sixteen malformed claims raise, among them two carriers of different declared observables: each carrier names the one exact value it is about, and refinement refuses carriers whose observables differ, since carriers about 0 with enclosure [-1, 1] and about 2 with enclosure [1, 3] are each valid and meet in {1}, which contains neither value (refinement_encloses assumes the same value in both enclosures; equal names are a declaration of that premise, not a check of it). A trapezoid carrier has no name: its observable is a PolynomialIntegral, an immutable specification of the integrand by exact coefficients, which the rule evaluates, so x^2 at N = 1 and x^3 at N = 2, each valid and meeting in [1/3, 7/16] (which misses 1/4), are two observables and their refinement is refused; an anonymous integrand, M2 = 0.1, n = True, n = 4.0 and n = 0 are refused before any arithmetic. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that a declared constant is a true bound for any other observable (OWED OWE-50); the harmonic solver of the source, whose remainder formula has no derivation there; any continuum limit.",
       "research_map_refs": [
         "N23",
         "N24"
       ],
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28730,11 +28737,12 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "title": "Neville Extrapolation in L^-p Is Exact on Polynomial Data and Encloses the Corner Extrapolants of Interval Data; Its Output Is an Uncertified Proxy",
-      "statement": "Finite computation with exact rationals in scripts/check_ftc_neville_extrapolation.py (port of atlas/finite_to_continuum/code/wilsonian_extrapolator.py), anchored by Lean statements over Int in lean4/FiniteToContinuum/EnclosureAlgebra.lean: for data A_i g_i = f A_i + c the two-node tableau numerator A2 g2 - A1 g1 equals f (A2 - A1) (neville_two_node_exact); data f + c / L^3 with c different from 0, extrapolated as if the power were 1, do not return f for any two lengths 0 < L1 < L2 (neville_wrong_power). The check: Neville's tableau at x = 0 returns f exactly on 40 polynomials of degree < n in x = L^-p (n = 2..5 nodes, p = 1, 2, lengths from {4, 6, 8, 12, 16}); on the 8 interval cases checked the apex contains the extrapolant of all 120 corner choices; wrong-power data and too few nodes for the degree do not return f; one node, a repeated length and a non-positive length raise. Every output is labelled UNCERTIFIED_EXTRACTION_PROXY: the value at x = 0 of the interpolating polynomial, not a certified limit. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that an observable has a polynomial finite-size expansion, or the size of its remainder (OWED OWE-50); extensive data and the finite-size residuals of the source; the Meron numbers of the source bridge, whose model module is not in the source folder.",
+      "statement": "Finite computation with exact rationals in scripts/check_ftc_neville_extrapolation.py (port of atlas/finite_to_continuum/code/wilsonian_extrapolator.py), anchored by Lean statements over Int in lean4/FiniteToContinuum/EnclosureAlgebra.lean: for data A_i g_i = f A_i + c the two-node tableau numerator A2 g2 - A1 g1 equals f (A2 - A1) (neville_two_node_exact); data f + c / L^3 with c different from 0, extrapolated as if the power were 1, do not return f for any two lengths 0 < L1 < L2 (neville_wrong_power). The check: Neville's tableau at x = 0 returns f exactly on 40 polynomials of degree < n in x = L^-p (n = 2..5 nodes, p = 1, 2, lengths from {4, 6, 8, 12, 16}); on the 8 interval cases checked the apex contains the extrapolant of all 120 corner choices; wrong-power data and too few nodes for the degree do not return f; one node, a repeated length and a non-positive length raise, and the input contract is exact: p must be an int >= 1 (0, -1, 1/2, a float or a bool are refused, since 6 ** 0.5 is a float), lengths and values must be exact, and there must be one value per length. Every output is labelled UNCERTIFIED_EXTRACTION_PROXY: the value at x = 0 of the interpolating polynomial, not a certified limit. The label travels with the value: neville_at_zero returns an immutable Extraction holding the value, the status, the assumptions (polynomial expansion in L^-p, no remainder bound) and the provenance (method, script, p, lengths, values), never a bare number; all 48 extractions of the check carry it, an Extraction with another status or with no assumptions is refused, and 15 malformed claims raise in all. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that an observable has a polynomial finite-size expansion, or the size of its remainder (OWED OWE-50); extensive data and the finite-size residuals of the source; the Meron numbers of the source bridge, whose model module is not in the source folder.",
       "research_map_refs": [
         "N23",
         "N24"
       ],
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
       "unpriced_inputs_or_admissions": [
         "S0_lean_core_host"
       ],
@@ -28765,18 +28773,20 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
-      "statement": "OWED: The compatible character threads of the dyadic tower form the 2-adic integers; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reading the dual as Z, and hence its own dual as the circle U(1), needs a further priced input: either a selection of the integer threads, or a topology on the direct limit Z[1/2]/Z under which the continuous dual is Z. Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: a Lean statement naming the selection or the topology as a hypothesis, with a countermodel showing it is needed. Admission: dyadic_integer_thread_selection_admission.",
+      "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
+      "statement": "OWED: Three constructions must be kept apart. (a) Discrete route. For the discrete Pruefer group A = Z[1/2]/Z, the direct limit of the dyadic tower, the dual is the compact group of compatible character threads, the 2-adic integers Z_2, and the dual of Z_2 is A again, not U(1). The integer threads form a proper subgroup Z of Z_2; DER-177 carries that the inverse-of-three thread is a thread of no integer while every finite prefix of it agrees with a natural number, so the finite tower alone does not pick out Z. Reaching U(1) from here takes two separate admissions. (a1) Selection (dyadic_integer_thread_selection_admission): choose the subgroup Z of Z_2. Selected, Z carries the 2-adic topology it inherits, in which the subgroups 2^n Z are the neighbourhoods of 0 and Z is dense in Z_2. A character chi of Z is continuous there exactly when chi(2^n) = chi(1)^(2^n) tends to 1, that is, when chi(1) is a root of unity of order a power of 2 (write chi(1) = exp(2 pi i t): for t = m / 2^k, chi is trivial on 2^k Z; for t not a dyadic rational the binary digits of t change infinitely often, and at each change, digits n + 1 and n + 2 differing, the fractional part of 2^n t lies in [1/4, 3/4], so chi(2^n) stays away from 1); so the continuous dual of the selected Z is A again, and selection alone changes no dual. (a2) Retopologization (integer_thread_discrete_topology_admission): give the selected Z the discrete topology. Every character is then continuous, and the dual is U(1). This step, not the selection, produces the circle, and it does not follow from (a1). (b) Topological route. Give A the topology it inherits as the dyadic roots of unity inside the circle. A continuous character of A is uniformly continuous on a dense subgroup and extends to the completion U(1), so the continuous characters are indexed by Z. But A with this topology is not locally compact, so the reflexivity of locally compact Pontryagin duality does not apply to A: the dual of the discrete Z is the completion U(1), not A. Owed for (b): the topology, the characterization of the continuous characters as Z, and the completion of A to U(1) with its relation to the dual of Z. Reading the dual as Z and its dual as U(1) is therefore a priced input on either route, and on the discrete route it costs both (a1) and (a2). Written argument: atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md sections 3-4 and lane_e_character_duality_completion.md. Discharge: for (a1), a Lean statement naming the integer selection as a hypothesis, with the inverse-of-three thread as the countermodel; for (a2), a statement that the characters of Z continuous for the 2-adic topology are those trivial on some 2^n Z (finite at each n), with the discrete topology as a separately named hypothesis under which the dual is U(1); for (b), the topology, the continuous dual and the completion as named hypotheses or constructions. Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
       "research_map_refs": [
         "N23",
         "N26",
         "OQ-05"
       ],
       "unpriced_inputs_or_admissions": [
-        "dyadic_integer_thread_selection_admission"
+        "dyadic_integer_thread_selection_admission",
+        "integer_thread_discrete_topology_admission"
       ],
       "defines_admissions": [
-        "dyadic_integer_thread_selection_admission"
+        "dyadic_integer_thread_selection_admission",
+        "integer_thread_discrete_topology_admission"
       ],
       "artifacts": {
         "lean_file": null,
@@ -37911,7 +37921,7 @@
       "from": "OWE-47",
       "to": "OWE-48",
       "kind": "motivates_bridge",
-      "note": "the dual Z selected by OWE-47 has the circle as its dual"
+      "note": "the integers selected by OWE-47 and given the discrete topology (OWE-47 a2) have the circle as their dual"
     },
     {
       "from": "OWE-46",
@@ -38354,6 +38364,7 @@
     "decidable_carrier_equality_admission": "OWE-45",
     "real_analysis_host_admission": "OWE-46",
     "dyadic_integer_thread_selection_admission": "OWE-47",
+    "integer_thread_discrete_topology_admission": "OWE-47",
     "circle_haar_integral_admission": "OWE-48",
     "primitive_dyadic_root_tower_admission": "OWE-49",
     "declared_regularity_constant_admission": "OWE-50",

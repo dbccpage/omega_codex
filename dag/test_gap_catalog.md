@@ -6870,26 +6870,26 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-#### `OWE-47` — FTC-INTEGER-SELECTION-ON-DYADIC-DUAL: Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It
+#### `OWE-47` — FTC-INTEGER-SELECTION-ON-DYADIC-DUAL: Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread...
+- Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_threa...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177....
 - Mechanization vulnerability: Missing dedicated executable Python property tests.
-- Admissions dependency: Relies on unpriced inputs ['dyadic_integer_thread_selection_admission'].
+- Admissions dependency: Relies on unpriced inputs ['dyadic_integer_thread_selection_admission', 'integer_thread_discrete_topology_admission'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread_selection_admission stays a named hypothesis until the discharge condition is met.
+- *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission stay named hypotheses until the discharge condition is met.
 - *Prose vs Code*: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177.
-- *Boundaries & Assumptions*: Admission: dyadic_integer_thread_selection_admission. Discharge: as stated in the node.
+- *Boundaries & Assumptions*: Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission. Discharge: as stated in the node.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 2.
-- *Admission Traceability*: Declared unpriced admissions: ['dyadic_integer_thread_selection_admission'].
+- *Admission Traceability*: Declared unpriced admissions: ['dyadic_integer_thread_selection_admission', 'integer_thread_discrete_topology_admission'].
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -6900,7 +6900,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.
-- [Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission.
+- [Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-177.
 - [Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED.
 
@@ -6912,7 +6912,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Reclassify OWE-47 as DERIVED without Lean theorems; verify DAG validation fails closed.
-- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission.
+- [Adversary 2 - Mechanization] Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.
 - [Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.
 - [Adversary 2 - Mechanization] Status mutation tests marking OWE-47 DERIVED without Lean formalization.
 
