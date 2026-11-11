@@ -59,7 +59,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 392, "OWED": 62, "IMAGINED": 10})
         self.assertEqual(summary["lean_formalized_total_theorems"], 7714)
         self.assertEqual(summary["lean_formalized_total_modules"], 279)
-        self.assertEqual(summary["python_unique_check_scripts"], 181)
+        self.assertEqual(summary["python_unique_check_scripts"], 188)
         self.assertTrue(summary["rust_verified"])
         self.assertEqual(summary["rust_files_present"], 5)
         self.assertEqual(summary["rust_mechanized_nodes_count"], 42)
