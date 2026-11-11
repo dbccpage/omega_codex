@@ -29,9 +29,12 @@ What is computed (exact integers throughout, no floating point).
     (3 + 4i, 3 + 4i) have the same three readouts and are not related by one of the four
     Gaussian units, so the three readouts do not fix the pair up to those units.
 
-Task, comparison class, cost measure of the repair cost. Task: make the integer phase
-labels on the edges of a bundle of parallel paths equal to one common value. Comparison
-class: all integer common values a, and all lifts x_i = k_i + N n_i of the phase labels.
+Task, comparison class, cost measure of the repair cost. Task: on a bundle of parallel
+paths with integer phase labels, minimise the sum of the distances |x_i - a| of the labels
+from one common value, over the admitted common values and lifts. The labels all equal
+one common value only when the phases agree modulo N; otherwise the minimum is positive.
+Comparison class: all integer common values a, and all lifts x_i = k_i + N n_i of the
+phase labels.
 Searched: n_i in -1..1 and a in -N..2N. Written argument that this covers every integer
 lift and common value (not a Lean statement): adding N to a and 1 to every n_i changes no
 residual, so 0 <= a < N can be assumed; then -N < k_i - a < N for labels 0 <= k_i < N, so
