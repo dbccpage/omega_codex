@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 363 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 332 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 27 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 400 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 340 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 56 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 332 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 12 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 340 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 41 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 363,
-    "perfected_count": 332,
+    "total_nodes": 400,
+    "perfected_count": 340,
     "conditionally_perfected_count": 4,
-    "non_perfected_count": 27,
+    "non_perfected_count": 56,
     "bucket_counts": {
-      "DERIVED": 337,
-      "OWED": 16,
+      "DERIVED": 345,
+      "OWED": 45,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 336,
+      "lean_verified": 344,
       "lean_partial": 3,
-      "lean_missing": 24,
-      "python_verified": 351,
-      "python_missing": 12,
+      "lean_missing": 53,
+      "python_verified": 359,
+      "python_missing": 41,
       "rust_mechanized": 42,
-      "prose_documented": 363,
+      "prose_documented": 400,
       "prose_missing": 0
     },
     "lean_formalized_total_theorems": 5795,
     "lean_formalized_total_modules": 234,
-    "python_unique_check_scripts": 113,
-    "python_mechanized_nodes_count": 351,
+    "python_unique_check_scripts": 129,
+    "python_mechanized_nodes_count": 359,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -367,7 +367,15 @@
     "DER-161",
     "DER-162",
     "DER-163",
-    "DER-164"
+    "DER-164",
+    "DER-165",
+    "DER-166",
+    "DER-167",
+    "DER-168",
+    "DER-169",
+    "DER-170",
+    "DER-171",
+    "DER-172"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -402,7 +410,36 @@
     "OWE-17",
     "OWE-14",
     "OWE-15",
-    "OWE-16"
+    "OWE-16",
+    "OWE-18",
+    "OWE-19",
+    "OWE-20",
+    "OWE-21",
+    "OWE-22",
+    "OWE-23",
+    "OWE-24",
+    "OWE-25",
+    "OWE-26",
+    "OWE-27",
+    "OWE-28",
+    "OWE-29",
+    "OWE-30",
+    "OWE-31",
+    "OWE-32",
+    "OWE-33",
+    "OWE-34",
+    "OWE-35",
+    "OWE-36",
+    "OWE-37",
+    "OWE-38",
+    "OWE-39",
+    "OWE-40",
+    "OWE-41",
+    "OWE-42",
+    "OWE-43",
+    "OWE-44",
+    "OWE-45",
+    "OWE-46"
   ],
   "nodes": [
     {
@@ -31936,6 +31973,2400 @@
           "S0_lean_core_host"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-165",
+      "code": "FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Bounded census (at most 3 terms): M1/M2 obstruction readings, refuse/perform closures, written vs class",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ObstructionReadings",
+          "source_file": "lean4/WitnessedDifference/ObstructionReadings.lean",
+          "receipt_file": "docs/wdp_obstruction_readings_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "hasXrx_iff_not_loopFree",
+            "m1_imp_m2",
+            "m1_iff_m2_of_loopFree",
+            "loopy_disagree",
+            "Reach17.loopFree",
+            "no_xrx_unobstructed",
+            "refusal_does_not_enter",
+            "perform_first_givenA",
+            "identify_given_eq"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_obstruction_readings_census.py",
+            "tests/test_check_obstruction_readings_census.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-166",
+      "code": "FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Bounded census: two-occupant exchange rephasing on all 1,098 labelled graphs with 2 to 5 sites",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.SignedGraphBalance",
+          "source_file": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+          "receipt_file": "docs/wdp_signed_graph_balance_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "odd_closed_walk_no_gauge",
+            "even_of_gauge"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_exchange_sign_index.py",
+            "tests/test_check_exchange_sign_index.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28",
+            "N29",
+            "N30",
+            "N31",
+            "OQ-02",
+            "RT-04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-167",
+      "code": "FINITE-COMPUTATION-SHARP-OBSERVER-KNOWLEDGE-AND-WINDOW-CAPACITY-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Bounded census: sharp observers, family knowledge on 3-4 points, window-distinct colourings for k<=4, d<=2",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.FamilyKnowledge",
+          "source_file": "lean4/WitnessedDifference/FamilyKnowledge.lean",
+          "receipt_file": "docs/wdp_family_knowledge_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "knows_member",
+            "knows_mono",
+            "knows_comp",
+            "not_knows_iff_witness",
+            "knows_iff_information_eq",
+            "information_append_of_knows",
+            "information_lt_of_not_knows",
+            "information_mono",
+            "information_le_carrier",
+            "aggregates_inert_knows"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_sharp_observer_census.py",
+            "tests/test_check_sharp_observer_census.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N15",
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-168",
+      "code": "FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Bounded census: orbit preperiod and period on a 3-datum setting (192 runs) and all maps on n <= 5 points",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PrefixThreads",
+          "source_file": "lean4/WitnessedDifference/PrefixThreads.lean",
+          "receipt_file": "docs/wdp_prefix_threads_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "orbit_eventually_periodic",
+            "cycle_period_sum_ge",
+            "cycle_period_sum_eq",
+            "cycle_fixture_four"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_orbit_periodicity_census.py",
+            "tests/test_check_orbit_periodicity_census.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N23",
+            "N25",
+            "N26"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-169",
+      "code": "FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Bounded census: natural sections, holonomy criterion vs section search, hop-fixture group orders",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.NaturalSectionHolonomy",
+          "source_file": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+          "receipt_file": "docs/wdp_natural_section_holonomy_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "section_iff_loops_fixed",
+            "section_iff_generators",
+            "chainFlip_const_natural",
+            "squareFlip_no_natural_section",
+            "starFlip_no_natural_section",
+            "square3_no_section",
+            "star3_has_section",
+            "adjacency_separation_two_labels"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_natural_section_holonomy_census.py",
+            "tests/test_check_natural_section_holonomy_census.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-170",
+      "code": "FINITE-COMPUTATION-CHORD-SQUARE-REPAIR-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Bounded census: chord-square sections, outer-blind cases, gauge classes and repair price over Z_N, N <= 4",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ChordSquareRepairPrice",
+          "source_file": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+          "receipt_file": "docs/wdp_chord_square_repair_price_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "section_iff_faces_flat",
+            "outer_flux_eq_sum",
+            "outer_zero_but_obstructed",
+            "repair_mass_zero_iff_faces_flat",
+            "repair_mass_zero_iff_section",
+            "repair_mass_le_one_iff",
+            "repair_mass_le_two",
+            "z3_outer_zero_obstructed",
+            "z3_price_zero_exact",
+            "z3_price_one_exact",
+            "z3_price_two_exact"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_chord_square_repair_census.py",
+            "tests/test_check_chord_square_repair_census.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N28",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-171",
+      "code": "FINITE-COMPUTATION-PROBE-ACQUISITION-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Bounded census (n <= 6): exact equality-probe game values for all, exactly-N and at-most-N class families",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ProbeAcquisition",
+          "source_file": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "receipt_file": "docs/wdp_probe_acquisition_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "uncovered_pair",
+            "lower_bound",
+            "empty_transcript_fixes_nothing"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_probe_acquisition_census.py",
+            "tests/test_check_probe_acquisition_census.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N15",
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-172",
+      "code": "FINITE-COMPUTATION-IDENTIFICATION-UNDO-CENSUS",
+      "bucket": "DERIVED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Bounded census: identification undone by one change vs bare criterion, states n<=4, <=3 assertions",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.IdentificationUndo",
+          "source_file": "lean4/WitnessedDifference/IdentificationUndo.lean",
+          "receipt_file": "docs/wdp_identification_undo_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "undone_identify_iff_bare",
+            "undone_of_bare",
+            "bare_of_undone",
+            "exact_undo_gives_bare",
+            "addition_nothing_left",
+            "removal_clearable",
+            "identify_clearable_iff",
+            "identify_uncleared_iff",
+            "outcomes_exclusive_nl_cl",
+            "outcomes_exclusive_cl_un",
+            "twoEmpty_identify_restored"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_identification_undo_census.py",
+            "tests/test_check_identification_undo_census.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_REPORT.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "M3_step_history_dynamics"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-18",
+      "code": "PROBE-ACQUISITION-TRANSCRIPT-EVALUATOR-CONVERSE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Evaluator computed from a partition-fixing probe transcript, sharp for every consistent actor",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-18). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N15",
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "transcript_evaluator_converse_admission"
+        ],
+        "defines_admissions": [
+          "transcript_evaluator_converse_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-19",
+      "code": "PROBE-ACQUISITION-AT-MOST-N-CLASSES-COUNT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Probe acquisition count under an at-most-N-classes promise: N(N-1)/2 + (n-N)(N-1) for every n and N",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-19). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N15",
+            "N16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "at_most_n_probe_count_admission"
+        ],
+        "defines_admissions": [
+          "at_most_n_probe_count_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-20",
+      "code": "EXCHANGE-MATRIX-LINEAR-FOREST-REPHASING-CRITERION",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Two-occupant exchange matrix is diagonally sign-rephasable iff every component is a path or isolated vertex",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-20). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28",
+            "N29",
+            "N30",
+            "N31",
+            "OQ-02",
+            "RT-04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "exchange_linear_forest_admission"
+        ],
+        "defines_admissions": [
+          "exchange_linear_forest_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-21",
+      "code": "RUNG-REGIME-DEMAND-DECISION-PROCEDURE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Decision procedure for a stake demand at a rung regime over its finitely many well-formed contexts",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-21). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "demand_decidability_admission"
+        ],
+        "defines_admissions": [
+          "demand_decidability_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-22",
+      "code": "UNARY-BOOLEAN-SEPARATION-CONVERSE-ARITY-ONE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Converse of the unary Boolean separation check for rung regimes whose forms all have arity one",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-22). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "unary_check_converse_admission"
+        ],
+        "defines_admissions": [
+          "unary_check_converse_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-23",
+      "code": "STAKE-RULES-E2-E5-E6-E7-E9-READINGS-ISO-INVARIANCE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-23). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "stake_rule_readings_admission"
+        ],
+        "defines_admissions": [
+          "stake_rule_readings_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-24",
+      "code": "ENGINE-CLASS-SIMULATION-MORPHISM-INITIAL-MEMBER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Behavioural simulation between engine declarations and whether the 144-member class has an initial member",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-24). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N29",
+            "N30",
+            "RT-04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "engine_simulation_morphism_admission"
+        ],
+        "defines_admissions": [
+          "engine_simulation_morphism_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-25",
+      "code": "RULE-LABEL-MAP-CAPABILITY-FINER-COUNT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Label-map capability separating stake rules that read one observable (finer capability count)",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-25). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "rule_label_map_capability_admission"
+        ],
+        "defines_admissions": [
+          "rule_label_map_capability_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-26",
+      "code": "FEEDBACK-RECORD-CARRYING-CRITERION-SUFFICIENCY",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Sufficiency of the carrying criterion for reachability between feedback record states",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-26). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "carrying_criterion_sufficiency_admission"
+        ],
+        "defines_admissions": [
+          "carrying_criterion_sufficiency_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-27",
+      "code": "RUNG-REGIME-CLASS-COUNT-REPRESENTATIVE-LIST-LENGTH",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Class count of a rung regime as a number: equal length of any two representative lists",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-27). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "N29",
+            "N30"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "class_count_representative_length_admission"
+        ],
+        "defines_admissions": [
+          "class_count_representative_length_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-28",
+      "code": "NATURAL-SECTION-HOLONOMY-WITHOUT-ROOT-CHOICE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-28). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "holonomy_root_choice_admission"
+        ],
+        "defines_admissions": [
+          "holonomy_root_choice_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-29",
+      "code": "FAMILY-EMBEDDING-HETEROGENEOUS-CROSSING-CARRIERS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Natural Sections Across Arrows Between Objects of Different Carrier Types (Heterogeneous Crossing)",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-29). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "heterogeneous_crossing_carrier_admission"
+        ],
+        "defines_admissions": [
+          "heterogeneous_crossing_carrier_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-30",
+      "code": "FAMILY-CLOSURE-PRESISO-RECORD-EQUALITY-LAWS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Record-level laws on presentation isomorphisms: equality of PresIso records for refl, symm and trans",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-30). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "presentation_record_equality_admission"
+        ],
+        "defines_admissions": [
+          "presentation_record_equality_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-31",
+      "code": "FAMILY-CLOSURE-WITH-RELATIONS-AMONG-ARROWS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Closure and naturality for a declared family with relations among its arrows",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-31). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "family_arrow_relations_admission"
+        ],
+        "defines_admissions": [
+          "family_arrow_relations_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-32",
+      "code": "FAMILY-CLOSURE-OF-A-HETEROGENEOUS-FAMILY",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Closure of a heterogeneous family and its naturality equivalence",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-32). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "heterogeneous_family_closure_admission"
+        ],
+        "defines_admissions": [
+          "heterogeneous_family_closure_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-33",
+      "code": "FAMILY-CLOSURE-FIXED-POINT-OBSTRUCTION-WITNESS-INVARIANCE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Invariance of the fixed-point obstruction witness data under closing a family",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-33). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N11",
+            "N17",
+            "N18"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "obstruction_witness_under_closure_admission"
+        ],
+        "defines_admissions": [
+          "obstruction_witness_under_closure_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-34",
+      "code": "TRANSLATION-EVENT-LIST-SELECTION-RULE",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Selection Rule or Canonicity for the Target Event Lists of a Commuting Translation Between Step Systems",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-34). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N14",
+            "N15"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "translation_event_list_selection_admission"
+        ],
+        "defines_admissions": [
+          "translation_event_list_selection_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-35",
+      "code": "RECORD-STATE-TO-AGGREGATE-TOTALS-MAP",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Map From the Leftover-Record State to Aggregate Totals Compatible With the Change Steps and Potential",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-35). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "record_totals_map_admission"
+        ],
+        "defines_admissions": [
+          "record_totals_map_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-36",
+      "code": "LEFTOVER-CLASSIFICATION-TOTALITY",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Totality of the Three-Outcome Leftover Classification After an Identification or Removal",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-36). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "undone_excluded_middle_admission"
+        ],
+        "defines_admissions": [
+          "undone_excluded_middle_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-37",
+      "code": "SHIFT-SUM-TO-PHI1-CARRIER-TRANSLATION",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Carrier Translation Between the Least Shift Sum Over Ordered Pairs and Phi_1 on Edge Cochains",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-37). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28",
+            "OQ-02"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "ordered_pair_edge_cochain_translation_admission"
+        ],
+        "defines_admissions": [
+          "ordered_pair_edge_cochain_translation_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-38",
+      "code": "SPLIT-NUMBER-CLIQUE-SIZE-LOWER-BOUND",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Clique-Size Lower Bound on the Split Number of a State of the Carrying-Map Change System",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-38). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N08"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "split_colouring_domain_admission"
+        ],
+        "defines_admissions": [
+          "split_colouring_domain_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-39",
+      "code": "STAKE-UNIFORM-NECESSITY-FOR-TWO-WAY-DEMAND-TRANSPORT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Whether two-way demand transport along every rung isomorphism forces a uniform stake",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-39). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "stake_weaker_than_uniform_admission"
+        ],
+        "defines_admissions": [
+          "stake_weaker_than_uniform_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-40",
+      "code": "EXHAUSTION-STEP-KEEP-ON-RUNG-REGIMES",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Exhaustion and distinguishing kept by supply, requirement, form and rule events on rung regimes",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-40). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N12",
+            "N30",
+            "N32"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "exhaustion_step_keep_admission"
+        ],
+        "defines_admissions": [
+          "exhaustion_step_keep_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-41",
+      "code": "OBSTRUCTION-READINGS-COST-BOUND-ATTAINMENT-EVERY-TARGET",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Attainment of the unobstructed change-count bound for every loop-free well-formed target",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-41). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "cost_bound_attainment_admission"
+        ],
+        "defines_admissions": [
+          "cost_bound_attainment_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-42",
+      "code": "TWO-RELATION-COST-ADDITIVITY-WITH-GIVEN-NAMES",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Additivity of change cost per relation on states with two given names, and reachability by the r part",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-42). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N27",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "eighth_seed_named_forms_admission"
+        ],
+        "defines_admissions": [
+          "eighth_seed_named_forms_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-43",
+      "code": "WINDOW-CAPACITY-THRESHOLD-MATCHING-CONSTRUCTION",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Matching construction one below the colour-window capacity threshold at every alphabet size and radius",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-43). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N21",
+            "N22"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "de_bruijn_window_sequence_admission"
+        ],
+        "defines_admissions": [
+          "de_bruijn_window_sequence_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-44",
+      "code": "LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The four implications into the located reading Bl of the nine readings, in core logic",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-44). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "located_relation_admission"
+        ],
+        "defines_admissions": [
+          "located_relation_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-45",
+      "code": "HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Converse of the above-point identification for Horn clause sets without decidable equality",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-45). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N03"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "decidable_carrier_equality_admission"
+        ],
+        "defines_admissions": [
+          "decidable_carrier_equality_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-46",
+      "code": "SMOOTH-TIER-OF-DISCRETE-NOETHER-LADDER",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Smooth tier of the Noether ladder: invariance and stationarity over real configurations",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-46). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/legacy_2026-11-09/WAVE4_OWED.md"
+          ],
+          "research_map_refs": [
+            "N29",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "real_analysis_host_admission"
+        ],
+        "defines_admissions": [
+          "real_analysis_host_admission"
+        ],
         "open_bridge_dependencies": []
       }
     }

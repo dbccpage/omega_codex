@@ -5301,3 +5301,7 @@ The proved-in-Lean figure is the three censuses added: 101 + 21 + 1706 = 1828 di
 | prose-only ledger rows | 285 |
 | imported aliases | 14 |
 | declaration sites not resolved | 0 |
+
+## Integration ledger
+
+`research/integration/legacy_2026-11-09/ledgers/H3V7N5QF_ledger.md` lists 45 items of this repository at `e38945d` with, for each, the source path, what Omega carries (DAG node and theorem), what Omega does not carry, and the price (admissions, an OWED node, a bounded finite computation, or NONCLAIM). The marks in this inventory describe the legacy repository; the ledger describes Omega. The ledger changes no entry of this inventory.

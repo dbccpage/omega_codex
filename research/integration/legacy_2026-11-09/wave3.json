@@ -16,7 +16,7 @@
     "target_paths": [
      "lean4/WitnessedDifference/ProbeAcquisitionCost.lean",
      "docs/probe_acquisition_cost_verification.json",
-     "dag node DER-86"
+     "dag node DER-122"
     ],
     "dag_attach": [
      "DER-08",
@@ -37,7 +37,7 @@
     "target_paths": [
      "lean4/WitnessedDifference/ProbeAcquisition.lean",
      "docs/wdp_probe_acquisition_verification.json",
-     "dag node DER-86 (new)"
+     "dag node DER-122 (new)"
     ],
     "dag_attach": [
      "DER-40",
@@ -1166,7 +1166,7 @@
     "target_paths": [
      "lean4/WitnessedDifference/SimulationCycleCollapse.lean",
      "docs/simulation_cycle_collapse_verification.json",
-     "dag node addition DER-86 (or next free id)"
+     "dag node addition DER-127 (or next free id)"
     ],
     "dag_attach": [
      "DER-59",
@@ -1678,7 +1678,7 @@
     "target_paths": [
      "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
      "docs/family_closure_naturality_verification.json",
-     "dag node DER-86 (new) child of DER-15"
+     "dag node DER-130 (new) child of DER-15"
     ],
     "dag_attach": [
      "DER-15",
@@ -1940,7 +1940,7 @@
     "target_paths": [
      "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
      "docs/wdp_natural_section_holonomy_verification.json",
-     "dag node DER-86 (extends DER-15)"
+     "dag node DER-132 (extends DER-15)"
     ],
     "dag_attach": [
      "DER-15",
@@ -3416,7 +3416,7 @@
     "target_paths": [
      "lean4/WitnessedDifference/FeedbackRecordCost.lean",
      "docs/wdp_feedback_record_cost_verification.json",
-     "dag node DER-86 (pair-level refinement of DER-70)"
+     "dag node DER-144 (pair-level refinement of DER-70)"
     ],
     "dag_attach": [
      "DER-70"
