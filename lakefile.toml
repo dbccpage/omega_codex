@@ -330,7 +330,9 @@ roots = [
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
-  "WitnessedDifference.PointingFloor"
+  "WitnessedDifference.PointingFloor",
+  # 19L57G1 research/s9_obligations MorphismClasses: 32 classes of maps, initiality; core only.
+  "WitnessedDifference.MorphismClasses"
 ]
 
 [[lean_lib]]

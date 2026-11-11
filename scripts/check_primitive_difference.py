@@ -1465,6 +1465,11 @@ MODULES = {
         "imports": ("WitnessedDifference.NineReadings",
                     "WitnessedDifference.PointedInitiality"),
     },
+    "WitnessedDifference.MorphismClasses": {
+        "namespace": "WitnessedDifference.MorphismClasses.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.PointedInitiality",),
+    },
 }
 
 
@@ -1761,6 +1766,7 @@ RECEIPTS = {
     "WitnessedDifference.GammaReconciliation": "docs/wdp_gamma_reconciliation_verification.json",
     "WitnessedDifference.GroupoidCoordinates": "docs/wdp_groupoid_coordinates_verification.json",
     "WitnessedDifference.PointingFloor": "docs/wdp_pointing_floor_verification.json",
+    "WitnessedDifference.MorphismClasses": "docs/wdp_morphism_classes_verification.json",
 }
 
 
