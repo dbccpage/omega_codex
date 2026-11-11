@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 472 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T21:33:45.286041+00:00",
+  "generated_at": "2026-11-11T22:08:25.092297+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -28735,7 +28735,7 @@
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
       "current_coverage": {
-        "lean_theorems_count": 37,
+        "lean_theorems_count": 41,
         "python_checks": [
           "scripts/check_primitive_difference.py",
           "scripts/check_pointing_floor.py",
@@ -28749,7 +28749,7 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 33 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.",
+        "soundness_critique": "Verified across 41 Lean theorems in WitnessedDifference.PointingFloor; 29 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3); the allowed set of the module is propext alone. The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 37 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.",
         "prose_vs_code": "Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renamed OneWay and is not a reading of DER-103; docs/wdp_pointing_floor.md lists every statement with the axioms the receipt reports.",
         "boundaries_and_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool; carrier, ordered pair and a != b as parameters and hypotheses; a sort of occurrences with one term. Not carried or left open: any minimum; two-ness as derived; the pointing as data; irreflexivity without a readout; the Bool-valued relation."
       },
@@ -28760,7 +28760,7 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general...",
+        "Formal limitation: Verified across 41 Lean theorems in WitnessedDifference.PointingFloor; 29 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3); the allowed...",
         "Prose vs code gap: Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renam...",
         "Mechanization vulnerability: Missing dedicated executable Python property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
@@ -28783,7 +28783,7 @@
         "[Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointing_floor_mutations.py."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] Extend the 33 statement mutants in tests/test_pointing_floor_mutations.py with mutants of the Setting fields of the three settings defined here.",
+        "[Adversary 1 - Formal Soundness] Extend the 37 statement mutants in tests/test_pointing_floor_mutations.py with mutants of the Setting fields of the three settings defined here.",
         "[Adversary 2 - Mechanization] Hypothesis removal tests on the statements with a != b as a hypothesis.",
         "[Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointingFloor."
       ]

@@ -1,9 +1,11 @@
 # The pointing floor: what one supplied pair, or one supplied token, already gives
 
 Module: `lean4/WitnessedDifference/PointingFloor.lean`, DAG node DER-331.
-Receipt: `docs/wdp_pointing_floor_verification.json` (37 theorems; 25 use no axiom, 12 use
+Receipt: `docs/wdp_pointing_floor_verification.json` (41 theorems; 29 use no axiom, 12 use
 `propext` only, all of those through `decide` on `Fin 2` or `Fin 3` or through `D_iff_ne`).
-Mutations: `tests/test_pointing_floor_mutations.py` (33 statement mutants that must fail to
+The checker's allowed set for this module is `propext` alone, so a later use of `Quot.sound`
+fails the receipt.
+Mutations: `tests/test_pointing_floor_mutations.py` (37 statement mutants that must fail to
 compile; each mutated statement is also refuted inside the mutant by a named counterexample,
 and a witness that uses a placeholder is rejected).
 Finite check: `scripts/check_pointing_floor.py`, label FINITE_COMPUTATION, with
@@ -31,19 +33,26 @@ something occurred, was recorded or was witnessed is not stated.
    have the asserted edge, distinct endpoints and no edge back; one has a loop and one has
    none. They differ at one diagonal place only.
 4. **Occurrence first.** Give every occurrence its own two ends, vertex sort `Oc × Bool`.
-   Then one token gives reading A and the one-way property with nothing else supplied. The
+   Given the host with `Bool`, an occurrence sort and one token, no additional relation or
+   pointing need be supplied for this constructed setting: it has reading A and the one-way
+   property. This is a conditional sufficiency statement. The sort, the token and the
+   representation `Oc × Bool` are parameters and a chosen definition, not a construction of
+   two-ness, of an occurrence or of the representation, and not a performed witnessing. The
    inequality used is `false ≠ true` of the host. Every quiver relation is the image of this
    one under the gluing of ends, and irreflexivity says the gluing never joins the two ends
    of one occurrence.
 5. **The involution comes after.** The swap of the two ends is a fixed-point-free
    involution, defined from the quiver. Its half-occurrence relation is the symmetric
-   closure of the quiver relation, so the direction is what that passage forgets. A
+   closure of the quiver relation. The half relation does not determine the direction: a
+   quiver and its reverse have the same half relation, and the one-occurrence quiver from
+   `false` to `true` and its reverse have quiver relations that are not equivalent. A
    half-occurrence structure with the involution law never has a one-way pair; with the
    halves as vertices, no-loops is fixed-point-freeness, which the involution law alone does
    not give (the identity is an involution).
 
-In one sentence: with the host's two Booleans, one token is enough for reading A; the
-relation, the direction and the involution are all definable from it, and the pointing and
+In one sentence: given the host's two Booleans and the unshared-ends representation, one
+token is sufficient for reading A of the constructed setting; its relation, direction and
+involution are all defined from it, and the pointing and
 the no-loop law are each independent of what remains.
 
 ## Supplied, not derived
@@ -103,6 +112,10 @@ the no-loop law are each independent of what remains.
 | `half_a` | `(∀ k, i k ≠ k) → A (halfSetting H i h)` | none |
 | `half_law_allows_reflexive` | the identity satisfies the involution law and `hRel id id x x` for every `x` | none |
 | `half_of_quiver` | `hRel deck (glue s t) x y ↔ qRel s t x y ∨ qRel s t y x` | none |
+| `quiver_reverse_iff` | `qRel t s x y ↔ qRel s t y x` | none |
+| `half_reverse_iff` | `hRel deck (glue s t) x y ↔ hRel deck (glue t s) x y` | none |
+| `fwd_rev_quiver_differ` | `qRel fwdS fwdT false true ∧ ¬ qRel fwdT fwdS false true` | none |
+| `direction_not_recovered` | `(∀ x y, hRel deck (glue fwdS fwdT) x y ↔ hRel deck (glue fwdT fwdS) x y) ∧ ¬ (∀ x y, qRel fwdS fwdT x y ↔ qRel fwdT fwdS x y)` | none |
 
 The axiom column is the checker's output in the receipt, not a reading of the proofs.
 
@@ -110,7 +123,8 @@ The axiom column is the checker's output in the receipt, not a reading of the pr
 
 Taken over with proofs: sections C (least relation, rebuilt setting), D (the two
 independence pairs) and F (quivers, unshared ends, half-occurrences) of the check file, plus
-`k5_padoa` and its fixtures. Left in the check file and not registered: section A and B
+`k5_padoa` and its fixtures. Added after the review of PR #60 and not in the check file:
+`quiver_reverse_iff`, `half_reverse_iff`, `fwd_rev_quiver_differ`, `direction_not_recovered`. Left in the check file and not registered: section A and B
 restatements of DER-103, section E (Boolean comprehension and the four OPEN cells of reading
 Bl), and `edge_located_iff`. Renamed: `O` to `OneWay`, `deck_fpf` to `deck_fixed_point_free`,
 `rebuild_o_iff`, `oLoop_o`, `d2Bare_o` to the `oneway` forms, and one statement name changed

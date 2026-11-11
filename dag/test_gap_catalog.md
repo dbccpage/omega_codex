@@ -3336,16 +3336,16 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-331` — WIR-POINTING-FLOOR-ONE-TOKEN-READING-A: The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 37 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_pointing_floor.py', 'tests/test_check_pointing_floor.py', 'tests/test_pointing_floor_mutations.py']`
+- **Current Coverage**: 41 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_pointing_floor.py', 'tests/test_check_pointing_floor.py', 'tests/test_pointing_floor_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general...
+- Formal limitation: Verified across 41 Lean theorems in WitnessedDifference.PointingFloor; 29 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3); the allowed...
 - Prose vs code gap: Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renam...
 - Mechanization vulnerability: Missing dedicated executable Python property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 33 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.
+- *Soundness*: Verified across 41 Lean theorems in WitnessedDifference.PointingFloor; 29 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3); the allowed set of the module is propext alone. The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 37 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.
 - *Prose vs Code*: Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renamed OneWay and is not a reading of DER-103; docs/wdp_pointing_floor.md lists every statement with the axioms the receipt reports.
 - *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host with Bool; carrier, ordered pair and a != b as parameters and hypotheses; a sort of occurrences with one term. Not carried or left open: any minimum; two-ness as derived; the pointing as data; irreflexivity without a readout; the Bool-valued relation.
 
@@ -3372,7 +3372,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointing_floor_mutations.py.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Extend the 33 statement mutants in tests/test_pointing_floor_mutations.py with mutants of the Setting fields of the three settings defined here.
+- [Adversary 1 - Formal Soundness] Extend the 37 statement mutants in tests/test_pointing_floor_mutations.py with mutants of the Setting fields of the three settings defined here.
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the statements with a != b as a hypothesis.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PointingFloor.
 
@@ -22247,7 +22247,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 64 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 76 | NO | 3 | 3 | 2 | 2 | **10** |
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
-| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 37 | NO | 4 | 4 | 3 | 3 | **14** |
+| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 3 | 3 | **14** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

@@ -2,7 +2,7 @@
 
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 472 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (287 modules, 8152 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts in `docs/*_verification.json` (287 modules, 8156 theorems).
 2. **Facet 2: Code Mechanization** — Python 3 check scripts and 4-tier test suites (`scripts/*.py`, `code/python/tests/{unit,integration,e2e,mutation}/*.py`, `tests/test_*.py`; 414 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 5 Rust source files covering 42 nodes), verified with exit code 0.
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `docs/*.md`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
@@ -32,7 +32,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 399 derived + 3 partial | 70 missing | 8152 theorems across 287 modules |
+| **Facet 1: Lean 4 Formalization** | 399 derived + 3 partial | 70 missing | 8156 theorems across 287 modules |
 | **Facet 2: Python/Rust Mechanization** | 400 derived + 14 owed (42 Rust-mechanized) | 58 missing | 206 Python check scripts + 5 Rust files (all exit code 0) |
 | **Facet 3: Mathematical Prose** | 472 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
@@ -454,7 +454,7 @@ The following 393 nodes possess complete, verified Lean 4 formalizations, execut
 | `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `WitnessedDifference.F2WitnessTrichotomy` | 64 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GammaReconciliation` | 76 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.GroupoidCoordinates` | 47 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
-| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointingFloor` | 37 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
+| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.PointingFloor` | 41 | `scripts/check_primitive_difference.py` | `docs/research_map.md` |
 
 ---
 
@@ -1069,7 +1069,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 | `DER-254` | `PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.F2WitnessTrichotomy` | 64 | 4 scripts | `PERFECTED` |
 | `DER-255` | `WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GammaReconciliation` | 76 | 4 scripts | `PERFECTED` |
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.GroupoidCoordinates` | 47 | 2 scripts | `PERFECTED` |
-| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PointingFloor` | 37 | 4 scripts | `PERFECTED` |
+| `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `DERIVED` | `LEAN4_AND_PYTHON_VERIFIED` | `WitnessedDifference.PointingFloor` | 41 | 4 scripts | `PERFECTED` |
 
 ---
 
@@ -1077,7 +1077,7 @@ The 73 non-perfected nodes are categorized into four distinct groups:
 
 ### 5.1 Lean 4.33.0 Formalization Facet
 - **Total Modules Bound**: 287 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 8152 theorems checked in constructive core Lean 4.33.0.
+- **Total Theorems Audited**: 8156 theorems checked in constructive core Lean 4.33.0.
 - **Axiom Audit**: Verified `#print axioms` across all 287 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt in `docs/*_verification.json` matching the source file SHA-256 and direct import hashes.
 - **Coverage**: 399 of 400 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.

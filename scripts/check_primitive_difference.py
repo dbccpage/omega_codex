@@ -1461,7 +1461,7 @@ MODULES = {
     },
     "WitnessedDifference.PointingFloor": {
         "namespace": "WitnessedDifference.PointingFloor.",
-        "allowed_axioms": {"propext", "Quot.sound"},
+        "allowed_axioms": {"propext"},
         "imports": ("WitnessedDifference.NineReadings",
                     "WitnessedDifference.PointedInitiality"),
     },

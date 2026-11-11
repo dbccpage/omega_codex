@@ -33,8 +33,9 @@ Content.
 * Occurrence first. A quiver is a sort of occurrences with source and target maps into a
   vertex sort; its relation is "some occurrence runs from `x` to `y`" (`qRel`,
   `quiver_token`). Irreflexivity is the no-loop law, stated with the identity of the vertex
-  sort (`quiver_irrefl_iff`). With unshared ends, vertex sort `Oc × Bool`, one token gives
-  reading A and the one-way property with nothing else supplied (`own_ends_a_o`); the
+  sort (`quiver_irrefl_iff`). With unshared ends, vertex sort `Oc × Bool`: given the host with `Bool`, an
+  occurrence sort and one token, no additional relation or pointing need be supplied for
+  this constructed setting to have reading A and the one-way property (`own_ends_a_o`); the
   inequality used is `false ≠ true` of the host, and the relation is witnessed by that one
   bit (`own_ends_bit_readout`). Every quiver relation is the image of the unshared-ends
   relation under the gluing of ends (`quiver_is_glued`), and irreflexivity says that the
@@ -47,7 +48,10 @@ Content.
   (`half_law_allows_reflexive`). The deck swap of the unshared ends is a fixed-point-free
   involution (`deck_invol`, `deck_fixed_point_free`), and its half relation is the symmetric
   closure of the quiver relation (`half_of_quiver`): the involution is defined from the
-  quiver, and the direction is what that passage forgets.
+  quiver. The passage does not determine the direction: a quiver and its reverse have the
+  same half relation (`half_reverse_iff`), and the one-occurrence quiver from `false` to
+  `true` and its reverse have different quiver relations (`fwd_rev_quiver_differ`,
+  `direction_not_recovered`).
 
 Supplied, not derived: the host (Lean core, with `Bool` and its two distinct constructors);
 in the first block a carrier and an ordered pair, with `a ≠ b` as a hypothesis where it is
@@ -248,9 +252,12 @@ def ownEndsSetting (Oc : Type) (o : Oc) : Setting where
   prot := fun _ _ => False
   Ops := fun _ => False
 
-/-- **A sort of occurrences with one token gives reading A and the one-way property with
-nothing else supplied**: carrier, pointing, relation, edge, irreflexivity and one-way-ness
-are all defined; the inequality used is `false ≠ true` in the host's `Bool`. -/
+/-- **Given the host with `Bool`, an occurrence sort and one token, no additional relation
+or pointing need be supplied for this constructed setting**: it has reading A and the
+one-way property. Carrier, pointing, relation, edge, irreflexivity and one-way-ness are all
+defined; the inequality used is `false ≠ true` in the host's `Bool`. The sort, the token
+and the unshared-ends representation `Oc × Bool` are parameters and a chosen definition;
+nothing here is a performed witnessing. -/
 theorem own_ends_a_o (Oc : Type) (o : Oc) :
     A (ownEndsSetting Oc o) ∧ OneWay (ownEndsSetting Oc o) := by
   have hw : qRel endS endT (endS o) (endT o) := quiver_token endS endT o
@@ -348,8 +355,8 @@ theorem half_law_allows_reflexive {H : Type} :
   ⟨fun _ => rfl, fun x => ⟨x, rfl, rfl⟩⟩
 
 /-- **The half-occurrence relation built from a quiver by the deck swap is the symmetric
-closure of the quiver relation**: the involution is defined from the quiver, and the
-direction is what the passage forgets. -/
+closure of the quiver relation**: the involution is defined from the quiver. That the
+direction is not determined by the half relation is `direction_not_recovered` below. -/
 theorem half_of_quiver {Oc V : Type} (s t : Oc → V) (x y : V) :
     hRel deck (glue s t) x y ↔ qRel s t x y ∨ qRel s t y x := by
   constructor
@@ -362,5 +369,38 @@ theorem half_of_quiver {Oc V : Type} (s t : Oc → V) (x y : V) :
     rcases h with ⟨o, hs, ht⟩ | ⟨o, hs, ht⟩
     · exact ⟨(o, false), hs, ht⟩
     · exact ⟨(o, true), ht, hs⟩
+
+/-! ## The half relation does not determine the direction -/
+
+/-- The relation of the reversed quiver (source and target exchanged) is the converse. -/
+theorem quiver_reverse_iff {Oc V : Type} (s t : Oc → V) (x y : V) :
+    qRel t s x y ↔ qRel s t y x :=
+  ⟨fun h => h.elim fun o ho => ⟨o, ho.2, ho.1⟩, fun h => h.elim fun o ho => ⟨o, ho.2, ho.1⟩⟩
+
+/-- A quiver and its reverse have the same half relation. -/
+theorem half_reverse_iff {Oc V : Type} (s t : Oc → V) (x y : V) :
+    hRel deck (glue s t) x y ↔ hRel deck (glue t s) x y :=
+  (half_of_quiver s t x y).trans (Or.comm.trans ((or_congr (quiver_reverse_iff s t x y).symm
+    (quiver_reverse_iff s t y x).symm).trans (half_of_quiver t s x y).symm))
+
+/-- Source map of the one-occurrence quiver from `false` to `true`. -/
+def fwdS : Unit → Bool := fun _ => false
+
+/-- Target map of the one-occurrence quiver from `false` to `true`. -/
+def fwdT : Unit → Bool := fun _ => true
+
+/-- The one-occurrence quiver from `false` to `true` and its reverse have different quiver
+relations: the forward one relates `false` to `true`, the reverse one does not. -/
+theorem fwd_rev_quiver_differ : qRel fwdS fwdT false true ∧ ¬ qRel fwdT fwdS false true :=
+  ⟨⟨(), rfl, rfl⟩, fun h => h.elim fun _ ho => Bool.noConfusion (show true = false from ho.1)⟩
+
+/-- **The half relation of the deck swap does not determine the quiver relation**: the
+forward and the reversed one-occurrence quiver on `Bool` have the same half relation and
+quiver relations that are not equivalent. -/
+theorem direction_not_recovered :
+    (∀ x y, hRel deck (glue fwdS fwdT) x y ↔ hRel deck (glue fwdT fwdS) x y) ∧
+    ¬ (∀ x y, qRel fwdS fwdT x y ↔ qRel fwdT fwdS x y) :=
+  ⟨half_reverse_iff fwdS fwdT,
+    fun h => fwd_rev_quiver_differ.2 ((h false true).mp fwd_rev_quiver_differ.1)⟩
 
 end WitnessedDifference.PointingFloor

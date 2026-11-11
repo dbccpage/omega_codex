@@ -31,6 +31,11 @@ What is computed (exhaustive over the stated finite sets).
     involutions without fixed point, expected 0; maps without fixed point whose relation
     has a one-way pair, expected 8 (every fixed-point-free map of three points). The identity
     is an involution whose relation is reflexive.
+ 6. The half relation does not determine the direction. For every quiver of item 4 the
+    reversed quiver (source and target exchanged) has the converse relation and the same
+    half relation. The one-occurrence quiver from 0 to 1 on two vertices and its reverse
+    have different relations and equal half relations. Count: enumerated quivers whose
+    relation differs from that of the reverse, expected 84 of 112 (8 with one occurrence, 76 with two).
 
 Scope: finite enumeration on carriers of size at most 3. It supports the Lean statements on
 these instances and proves nothing about other carriers. Label FINITE_COMPUTATION.
@@ -180,6 +185,32 @@ def check_quivers():
     return quivers, tokens, ok_irrefl, ok_glued, ok_half, ok_own
 
 
+def deck_half_rel(s, t):
+    ends = [(o, bit) for o in range(len(s)) for bit in (False, True)]
+    return half_rel(deck, lambda e: glue(s, t, e), ends)
+
+
+def check_direction_not_recovered():
+    ok_converse = ok_same_half = True
+    differing = 0
+    for count in OCCURRENCE_COUNTS:
+        for n in CARRIER_SIZES:
+            for s in all_maps(count, n):
+                for t in all_maps(count, n):
+                    rel, rev = q_rel(s, t), q_rel(t, s)
+                    if rev != frozenset((y, x) for x, y in rel):
+                        ok_converse = False
+                    if deck_half_rel(s, t) != deck_half_rel(t, s):
+                        ok_same_half = False
+                    if rel != rev:
+                        differing += 1
+    fwd_s, fwd_t = (0,), (1,)
+    fixture = (q_rel(fwd_s, fwd_t) != q_rel(fwd_t, fwd_s)
+               and (0, 1) in q_rel(fwd_s, fwd_t) and (0, 1) not in q_rel(fwd_t, fwd_s)
+               and deck_half_rel(fwd_s, fwd_t) == deck_half_rel(fwd_t, fwd_s))
+    return differing, ok_converse, ok_same_half, fixture
+
+
 def check_halves():
     ok_irrefl = ok_symm = ok_identity = True
     maps = 0
@@ -218,7 +249,9 @@ def run_checks():
     homs_12, homs_21, homs_self, path_irrefl = check_pointing_not_recovered()
     quivers, tokens, q_irrefl, q_glued, q_half, q_own = check_quivers()
     maps, free_inv3, free3, free3_one_way, h_irrefl, h_symm, h_identity = check_halves()
+    differing, d_converse, d_same_half, d_fixture = check_direction_not_recovered()
     counts = {
+        "quivers_differing_from_reverse": differing,
         "pointed_pairs": pairs,
         "one_way_pointed_relations_on_two": k5_candidates,
         "of_which_without_loop": k5_without_loop,
@@ -233,6 +266,7 @@ def run_checks():
         "free_maps_on_three_with_one_way_pair": free3_one_way,
     }
     expected = {
+        "quivers_differing_from_reverse": 84,
         "pointed_pairs": 14,
         "one_way_pointed_relations_on_two": 4,
         "of_which_without_loop": 1,
@@ -247,6 +281,9 @@ def run_checks():
         "free_maps_on_three_with_one_way_pair": 8,
     }
     checks = {
+        "reverse_quiver_has_converse_relation": d_converse,
+        "reverse_quiver_has_same_half_relation": d_same_half,
+        "forward_and_reverse_fixture_differ_with_equal_halves": d_fixture,
         "edge_is_least": least,
         "edge_irreflexive_iff_distinct": edge_irrefl,
         "edge_one_way_iff_distinct": edge_oneway,

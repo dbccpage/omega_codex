@@ -27,7 +27,7 @@
       "prose_documented": 472,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 8152,
+    "lean_formalized_total_theorems": 8156,
     "lean_formalized_total_modules": 287,
     "python_unique_check_scripts": 206,
     "python_mechanized_nodes_count": 414,
@@ -41433,7 +41433,7 @@
           "source_file": "lean4/WitnessedDifference/PointingFloor.lean",
           "receipt_file": "docs/wdp_pointing_floor_verification.json",
           "receipt_verified": true,
-          "theorems_count": 37,
+          "theorems_count": 41,
           "theorems": [
             "edge_holds",
             "edge_least",
@@ -41471,10 +41471,13 @@
             "half_self_irrefl_iff",
             "half_a",
             "half_law_allows_reflexive",
-            "half_of_quiver"
+            "half_of_quiver",
+            "quiver_reverse_iff",
+            "half_reverse_iff",
+            "fwd_rev_quiver_differ",
+            "direction_not_recovered"
           ],
           "allowed_axioms": [
-            "Quot.sound",
             "propext"
           ],
           "zero_sorry": true,

@@ -19,6 +19,8 @@ a witness that is or uses a placeholder (no `sorry` warning at or after the bloc
 
 Variants that are deliberately absent because the changed statement is still true:
 - exchanging the two disjuncts of half_of_quiver (a disjunction is symmetric);
+- changing half_reverse_iff alone (every false variant found also breaks half_of_quiver,
+  which M24 and M33 cover);
 - dropping the involution law from half_a (the theorem never had it);
 - changing half_law_allows_reflexive to another involution with a fixed point;
 - pointing oLoop the other way round is a different fixture, not a mutant of a statement.
@@ -167,6 +169,22 @@ MUTATIONS = {
         "    hRel deck (glue s t) x y ↔ qRel s t x y ∨ qRel s t y x := by\n",
         "    hRel deck (glue s t) x y ↔ qRel s t x y := by\n",
     ],
+    "M34_reversed_quiver_has_the_same_relation": [
+        "    qRel t s x y ↔ qRel s t y x :=\n",
+        "    qRel t s x y ↔ qRel s t x y :=\n",
+    ],
+    "M35_reversed_fixture_also_relates": [
+        "theorem fwd_rev_quiver_differ : qRel fwdS fwdT false true ∧ ¬ qRel fwdT fwdS false true :=\n",
+        "theorem fwd_rev_quiver_differ : qRel fwdS fwdT false true ∧ qRel fwdT fwdS false true :=\n",
+    ],
+    "M36_direction_recovered_from_halves": [
+        "    ¬ (∀ x y, qRel fwdS fwdT x y ↔ qRel fwdT fwdS x y) :=\n",
+        "    (∀ x y, qRel fwdS fwdT x y ↔ qRel fwdT fwdS x y) :=\n",
+    ],
+    "M37_fixture_with_a_loop": [
+        "def fwdT : Unit → Bool := fun _ => true\n",
+        "def fwdT : Unit → Bool := fun _ => false\n",
+    ],
 }
 
 # Counterexamples, checked inside the mutant against the mutated theorem itself.
@@ -237,6 +255,14 @@ WITNESSES = {
         "(half_a Unit (fun k => k) ()).2 () ⟨(), rfl, rfl⟩",
     "M33_half_relation_keeps_the_direction":
         "match (half_of_quiver (fun _ : Unit => false) (fun _ => true) true false).1 ⟨((), true), rfl, rfl⟩ with | ⟨_, hs, _⟩ => Bool.noConfusion (show false = true from hs)",
+    "M34_reversed_quiver_has_the_same_relation":
+        "match (quiver_reverse_iff (fun _ : Unit => false) (fun _ => true) false true).2 ⟨(), rfl, rfl⟩ with | ⟨_, hs, _⟩ => Bool.noConfusion (show true = false from hs)",
+    "M35_reversed_fixture_also_relates":
+        "fwd_rev_quiver_differ.2.elim fun _ ho => Bool.noConfusion (show true = false from ho.1)",
+    "M36_direction_recovered_from_halves":
+        "((direction_not_recovered.2 false true).1 ⟨(), rfl, rfl⟩).elim fun _ ho => Bool.noConfusion (show true = false from ho.1)",
+    "M37_fixture_with_a_loop":
+        "fwd_rev_quiver_differ.1.elim fun _ ho => Bool.noConfusion (show false = true from ho.2)",
 }
 
 WITNESS_HEADER = (

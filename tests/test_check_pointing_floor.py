@@ -70,6 +70,20 @@ class PointingFloorCheckTests(unittest.TestCase):
         with mock.patch.object(m, "is_symmetric", lambda rel: True):
             self.assertFalse(m.run_checks()["ok"])
 
+    def test_direction_counts(self):
+        self.assertEqual(m.run_checks()["quivers_differing_from_reverse"], 84)
+
+    def test_relation_that_forgets_the_direction_is_refused(self):
+        # a quiver relation closed under converse: forward and reverse no longer differ
+        sym = lambda s, t: frozenset((s[o], t[o]) for o in range(len(s))) | \
+            frozenset((t[o], s[o]) for o in range(len(s)))
+        with mock.patch.object(m, "q_rel", sym):
+            self.assertFalse(m.run_checks()["ok"])
+
+    def test_half_relation_that_keeps_the_direction_is_refused(self):
+        with mock.patch.object(m, "deck_half_rel", lambda s, t: m.q_rel(s, t)):
+            self.assertFalse(m.run_checks()["ok"])
+
     def test_larger_carrier_changes_the_counts(self):
         with mock.patch.object(m, "CARRIER_SIZES", (1, 2)):
             self.assertFalse(m.run_checks()["ok"])

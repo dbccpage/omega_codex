@@ -6,6 +6,12 @@ the checker tables were added by hand before this script (stage 1 of the templat
 Usage: python3 floor_register.py <repo root> [node id]
 Then run the two generators and restore CRLF on the three audit files.
 The node id defaults to DER-331.
+
+One-off migration record for DER-331, not a template. bump_literals replaces every
+whole-number token equal to an old aggregate count in six test files, so an unrelated
+literal with the same value is changed too; its diff was read by hand for this run. A later
+slice should update the counts by key, not reuse this function. The constants below were
+brought in line with the node after the review of PR #60 (41 theorems, 37 mutants).
 """
 import json
 import re
@@ -54,8 +60,7 @@ STATEMENT = (
     "(k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source "
     "and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly "
     "when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, "
-    "vertex sort Oc x Bool, one token gives reading A and the one-way property with nothing "
-    "else supplied (own_ends_a_o); the inequality used is false != true of the host "
+    "vertex sort Oc x Bool, given the S0 host with Bool, an occurrence sort and one token, no additional relation or pointing need be supplied for this constructed setting to have reading A and the one-way property (own_ends_a_o); the inequality used is false != true of the host "
     "(own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the "
     "unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never "
     "joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) "
@@ -65,10 +70,10 @@ STATEMENT = (
     "without the involution law (half_a) and which the involution law alone does not give "
     "(half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free "
     "involution, and its half relation is the symmetric closure of the quiver relation "
-    "(deck_invol, deck_fixed_point_free, half_of_quiver). Admissions: S0_lean_core_host, "
+    "(deck_invol, deck_fixed_point_free, half_of_quiver). The half relation does not determine the direction: a quiver and its reverse have the same half relation (quiver_reverse_iff, half_reverse_iff), and the one-occurrence quiver from false to true on Bool and its reverse have quiver relations that are not equivalent (fwd_rev_quiver_differ, direction_not_recovered). Admissions: S0_lean_core_host, "
     "including Bool with two distinct constructors; the carrier, the ordered pair and a != b "
     "of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the "
-    "sort Oc with one term in items 4 and 5 as parameters. Not claimed: any minimum (no "
+    "sort Oc with one term in items 4 and 5 as parameters, with the unshared-ends representation Oc x Bool as a chosen definition; own_ends_a_o is a conditional sufficiency statement and not a construction of two-ness, of an occurrence or of the representation. Not claimed: any minimum (no "
     "comparison class or cost measure is fixed under which one token is least); a derivation "
     "of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is "
     "the propositional half); a formulation of irreflexivity without a readout; the "
@@ -91,10 +96,9 @@ EDGES = [
 
 ADV1 = {
     "soundness": (
-        "Verified across 37 Lean theorems in WitnessedDifference.PointingFloor; 25 report no "
-        "axioms and 12 report propext only (fixtures on Fin 2 and Fin 3). The general "
+        "Verified across 41 Lean theorems in WitnessedDifference.PointingFloor; 29 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3); the allowed set of the module is propext alone. The general "
         "statements quantify over every carrier, relation, quiver and partner map. Checked "
-        "before registration: 33 statement mutants fail to compile and each mutated statement "
+        "before registration: 37 statement mutants fail to compile and each mutated statement "
         "is refuted inside the mutant by a named counterexample. The statements were compiled "
         "in the check file before; no independent review of this module has been run."),
     "prose_vs_code": (
@@ -119,7 +123,7 @@ ADV1 = {
         "End-to-End: Receipt regeneration plus DAG validation run covering "
         "docs/wdp_pointing_floor_verification.json."),
     "missing_mutation": (
-        "Mutation: Extend the 33 statement mutants in tests/test_pointing_floor_mutations.py "
+        "Mutation: Extend the 37 statement mutants in tests/test_pointing_floor_mutations.py "
         "with mutants of the Setting fields of the three settings defined here."),
 }
 
@@ -131,7 +135,7 @@ ADV2 = {
     "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
     "title": TITLE,
     "current_coverage": {
-        "lean_theorems_count": 37,
+        "lean_theorems_count": 41,
         "python_checks": PY_CHECKS,
         "standalone_python_mechanization": False,
         "meta_validation_only": False,
