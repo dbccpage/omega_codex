@@ -15,7 +15,20 @@ Variants that are deliberately absent because the changed statement is still tru
 - a wrong entry in costOfIntensity6 (the statement that uses the table is an existence
   statement and stays true; only its proof would break);
 - unreduced differences in the lower bound of min_cost_is_gapCostN (still a lower bound).
+
+Two kinds of evidence. A nonzero return code shows only that the mutant does not compile;
+it does not show why. For the mutants in WITNESSES the test also shows that the mutated
+statement elaborates and is false: it appends to the mutant one `example : False` that
+applies the mutated theorem itself to a concrete counterexample and closes the goal with
+`decide` (or with an existing no-decoder lemma). The mutated theorem enters the
+environment even though its proof fails, so the example type-checks only if the mutated
+statement elaborates as written and the named instance of it is refuted. The test then
+requires every error of the mutant to lie before the appended block. A mutant whose
+statement did not elaborate, or whose counterexample is wrong, fails the test instead of
+counting as rejected. The other mutants change a definition, a modulus or a bound inside a
+longer statement; for them the evidence is the failed compile only.
 """
+import re
 import os
 from pathlib import Path
 import shutil
@@ -178,11 +191,91 @@ MUTATIONS = {
         "    intensity3 (k.1 + s, k.2.1 + s, k.2.2 + s) = intensity3 k := by\n",
         "    intensity3 (k.1 + s, k.2.1 + s, k.2.2) = intensity3 k := by\n"
     ],
+    "M38_reduction_with_the_wrong_sign": [
+        "  ⟨-z.c7, z.c0, z.c1, z.c2, z.c3 + z.c7, z.c4, z.c5, z.c6⟩\n",
+        "  ⟨-z.c7, z.c0, z.c1, z.c2, z.c3 - z.c7, z.c4, z.c5, z.c6⟩\n"
+    ],
+    "M39_root_of_order_twelve": [
+        "    root24Pow 24 = cyc24Const 1 ∧\n",
+        "    root24Pow 12 = cyc24Const 1 ∧\n"
+    ],
+    "M40_order6_through_the_wrong_power": [
+        "    intensity24 (0, 4 * d1.val, 4 * d2.val) = cyc24Const (hIntensity (d1, d2)) := by\n",
+        "    intensity24 (0, 3 * d1.val, 3 * d2.val) = cyc24Const (hIntensity (d1, d2)) := by\n"
+    ],
+    "M41_pair_intensities_differ": [
+        "    intensity24 (0, 0, 8) = cyc24Const 3 ∧ intensity24 (0, 3, 9) = cyc24Const 3 := by\n",
+        "    intensity24 (0, 0, 8) = cyc24Const 3 ∧ intensity24 (0, 3, 9) = cyc24Const 4 := by\n"
+    ],
+    "M42_pair_costs_equal": [
+        "theorem minCost24_pair : minCost24 (0, 0, 8) = 8 ∧ minCost24 (0, 3, 9) = 9 := by\n",
+        "theorem minCost24_pair : minCost24 (0, 0, 8) = 8 ∧ minCost24 (0, 3, 9) = 8 := by\n"
+    ],
+    "M44_order24_lifts_by_half_turns":
+        "absurd ((minCost24_is_min (0, 0, 12)).1 0 0 (-1) 0) (by decide)",
+    "M43_cost_decoded_from_intensity_order24": [
+        "    ¬ FactorsOnImage intensity24 minCost24 :=\n",
+        "    FactorsOnImage intensity24 minCost24 :=\n"
+    ],
+    "M44_order24_lifts_by_half_turns": [
+        "        minCost24 k ≤ threeEdgeCost (k.1 + 24 * n1) (k.2.1 + 24 * n2) (k.2.2 + 24 * n3) a) ∧\n",
+        "        minCost24 k ≤ threeEdgeCost (k.1 + 24 * n1) (k.2.1 + 24 * n2) (k.2.2 + 12 * n3) a) ∧\n"
+    ],
     "M27_refuse_a_realised_tuple": [
         "    ¬ ∃ p : GaussianInt × GaussianInt, weights p = (1, 1) ∧ mix p = 2 ∧ quad p = 3 := by\n",
         "    ¬ ∃ p : GaussianInt × GaussianInt, weights p = (1, 1) ∧ mix p = 2 ∧ quad p = 4 := by\n"
     ]
 }
+
+
+# Counterexamples, checked inside the mutant against the mutated theorem itself.
+WITNESSES = {
+    "M1_fixed_lift_A_bound_seven": "absurd (fixed_lift_minima_differ.1 2) (by decide)",
+    "M2_fixed_lift_minima_equal": "absurd (fixed_lift_minima_differ.2.2.1 2) (by decide)",
+    "M3_fixed_lift_B_attains_six": "absurd fixed_lift_minima_differ.2.2.2 (by decide)",
+    "M4_multiples_never_zero": "absurd (mul_trichotomy 1 0 (by decide)) (by decide)",
+    "M13_image_representative_shifted": "absurd (relHol6_image (0, 0)) (by decide)",
+    "M19_intensity_decoded_from_cost":
+        "absurd intensity_does_not_factor_through_min_cost "
+        "(equal_report_opposite_decision_no_decoder _ intensity3 (0, 0, 2) (0, 1, 2) "
+        "(by decide) (by decide))",
+    "M20_class_intensity_decoded_from_class_cost":
+        "absurd hIntensity_does_not_factor_through_hCost "
+        "(equal_report_opposite_decision_no_decoder hCost hIntensity (0, 2) (1, 2) "
+        "(by decide) (by decide))",
+    "M21_cost_two_fixes_the_intensity":
+        "absurd (cost_intensity_table_order6 (0, 0, 2)) (by decide)",
+    "M22_table_row_three": "absurd (cost_intensity_table_order6 (0, 0, 3)) (by decide)",
+    "M29_cost_positive_on_every_class": "absurd (hCost_nonneg (0, 0)) (by decide)",
+    "M30_nonneg_on_untyped_pairs": "absurd (hCost_nonneg (7, 7)) (by decide)",
+    "M31_gap_nonneg_without_upper_bound":
+        "absurd (gapCostN_nonneg 6 0 100 (by decide) (by decide) (by decide)) (by decide)",
+    "M37_gap_nonneg_without_lower_bound":
+        "absurd (gapCostN_nonneg 6 (-10) 0 (by decide) (by decide) (by decide)) (by decide)",
+    "M32_norm_additive": "absurd (eNorm_mul (1, 0) (1, 0)) (by decide)",
+    "M33_shift_by_one_more_sixth": "absurd (sixthRoot_add 0 0) (by decide)",
+    "M34_sixth_root_norm_two": "absurd (sixthRoot_norm 0) (by decide)",
+    "M35_any_factor_keeps_the_norm": "absurd (eNorm_unit_mul (2, 0) (1, 0)) (by decide)",
+    "M36_shift_on_two_paths_only": "absurd (intensity3_shift (0, 0, 0) 3) (by decide)",
+    "M39_root_of_order_twelve": "absurd root24_order.1 (by decide)",
+    "M40_order6_through_the_wrong_power": "absurd (intensity24_order6 0 1) (by decide)",
+    "M41_pair_intensities_differ": "absurd intensity24_pair.2 (by decide)",
+    "M42_pair_costs_equal": "absurd minCost24_pair.2 (by decide)",
+    "M44_order24_lifts_by_half_turns":
+        "absurd ((minCost24_is_min (0, 0, 12)).1 0 0 (-1) 0) (by decide)",
+    "M43_cost_decoded_from_intensity_order24":
+        "absurd min_cost_does_not_factor_through_intensity_order24 "
+        "(equal_report_opposite_decision_no_decoder intensity24 minCost24 (0, 0, 8) (0, 3, 9) "
+        "(by decide) (by decide))",
+}
+
+WITNESS_HEADER = (
+    "\n-- witness block\n"
+    "namespace WitnessedDifference.RelativeHolonomyBridge\n"
+    "open WitnessedDifference.ProposalAdmissionBridge\n"
+    "open WitnessedDifference.RelativePhaseWitness\n"
+)
+ERROR_LINE = re.compile(r"RelativeHolonomyBridgeMutant\.lean:(\d+):\d+: error")
 
 
 @unittest.skipUnless(os.environ.get("OMEGA_TEST_LEAN_MUTATIONS") == "1",
@@ -204,6 +297,26 @@ class RelativeHolonomyBridgeMutationTests(unittest.TestCase):
                 self.assertEqual(self.original.count(old), 1, label)
                 result = self._compile(self.original.replace(old, new, 1))
                 self.assertNotEqual(result.returncode, 0, label + " still compiles")
+
+    def test_witness_labels_name_mutations(self):
+        self.assertTrue(set(WITNESSES) <= set(MUTATIONS), set(WITNESSES) - set(MUTATIONS))
+
+    def test_witnessed_mutants_are_false_statements(self):
+        for label, term in WITNESSES.items():
+            with self.subTest(label=label):
+                old, new = MUTATIONS[label]
+                mutant = self.original.replace(old, new, 1)
+                block_start = mutant.count("\n") + 2
+                text = (mutant + WITNESS_HEADER + "example : False :=\n  " + term +
+                        "\nend WitnessedDifference.RelativeHolonomyBridge\n")
+                result = self._compile(text)
+                out = result.stdout + result.stderr
+                lines = [int(n) for n in ERROR_LINE.findall(out)]
+                self.assertNotEqual(result.returncode, 0, label + " still compiles")
+                self.assertTrue(lines, label + ": no located error\n" + out)
+                self.assertLess(max(lines), block_start,
+                                label + ": the witness does not refute the mutated "
+                                "statement (inconclusive)\n" + out)
 
     def _compile(self, text):
         tmp = Path(tempfile.mkdtemp())

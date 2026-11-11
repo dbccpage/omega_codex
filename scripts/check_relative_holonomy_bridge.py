@@ -74,7 +74,9 @@ cost_intensity_table_order6, min_cost_factors_through_intensity_order6,
 three_readouts_decode_relative_phase_exact, relative_data_norm, readout_coherence,
 readout_tuple_refused. Differences: the Lean statements hold for every order, every
 integer phase triple, every integer lift and every Gaussian-integer pair; here they are
-counted at the bounds above. Item 3 is not a Lean statement at any order other than 6.
+counted at the bounds above. Item 3 is a Lean statement at order 6 and, for the named
+pair (0, 0, 8), (0, 3, 9), at order 24 (min_cost_does_not_factor_through_intensity_order24);
+the census over orders 1..24 is not.
 
 AuthorityEffect: None; finite integer check. Arithmetic is int only.
 """
