@@ -9940,3 +9940,63 @@ _RELATIVE_PHASE_WITNESS_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_RELATIVE_PHASE_WITNESS_ADV1)
 ADV2_WDP_NODES.update(_RELATIVE_PHASE_WITNESS_ADV2)
+
+
+# Second slice of the three-action-principles study (2026-11-11): one node, new statements.
+_RELATIVE_HOLONOMY_BRIDGE_ADV1 = {
+    "DER-195": {
+        "soundness": "Verified across 27 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantify over every Int repair and every lift by a multiple of N, for every N > 0 and every integer phase triple; the order 6 statements quantify over every natural phase triple, with two evaluations over 216 residue triples and 36 classes. Checked before registration: the lower bound holds with no range hypotheses, each range hypothesis of the attained statement is needed, and the statements were written after two adversarial readings of DER-173. Written and checked in one session by one author; no independent review of these statements has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and for every integer triple, the lower bound carries no range hypotheses, and five statements were added (the tie to hol, the image, the fibres, the cost as one function on the image, the table); docs/wdp_relative_holonomy_bridge.md lists the differences.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, carriers and readouts of DER-173, chosen class representative (0, d1, d2), supplied data (two triples, two lifted label triples, one refused tuple), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: the intensity side at orders other than 6; the order 24 comparison; a map between amplitude pairs and integer claims; rational or real potentials; the converse of the coherence identity; other graphs; any variety functional.",
+        "missing_unit": "Unit: (1) The intensity as a function of the relative holonomy at an order other than 6, which needs a cyclotomic carrier of that order; (2) a Lean statement of the order 24 pair with equal intensity and different cost, now a finite check; (3) the minimum over rational potentials.",
+        "missing_integration": "Integration: Seam test connecting DER-173 and DER-114 to DER-195 on the named triples (0, 0, 2) and (0, 1, 2), from cycle holonomy to class to cost and intensity.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_relative_holonomy_bridge_verification.json.",
+        "missing_mutation": "Mutation: Extend the 28 statement mutants in tests/test_relative_holonomy_bridge_mutations.py with mutants of the supplied data and with enumeration mutants of scripts/check_relative_holonomy_bridge.py.",
+    },
+}
+
+_RELATIVE_HOLONOMY_BRIDGE_ADV2 = {
+    "DER-195": {
+        "id": "DER-195",
+        "code": "TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity",
+        "current_coverage": {
+            "lean_theorems_count": 27,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_relative_holonomy_bridge.py",
+                "tests/test_check_relative_holonomy_bridge.py",
+                "tests/test_relative_holonomy_bridge_mutations.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 8,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the gap formula against search at orders above 12.",
+            "Boundary unit tests at coincident phases and at order 1.",
+            "Property unit tests of relHol6 on phase triples above two periods.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-173, DER-114, DER-111, DER-62, DER-51 and TFQ-0626.",
+            "Receipt integration tests on docs/wdp_relative_holonomy_bridge_verification.json.",
+            "Admission integration tests for S0_lean_core_host and S5_additive_cost_target.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-check of the finite counts against the tables of the study package.",
+            "Full mutation suite execution via tests/test_relative_holonomy_bridge_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis and data removal tests on the two missing-decoder statements.",
+            "Lean theorem removal tests on WitnessedDifference.RelativeHolonomyBridge.",
+            "Enumeration mutation tests of scripts/check_relative_holonomy_bridge.py.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_RELATIVE_HOLONOMY_BRIDGE_ADV1)
+ADV2_WDP_NODES.update(_RELATIVE_HOLONOMY_BRIDGE_ADV2)

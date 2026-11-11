@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 437 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 438 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 437 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 438 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 437 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 438 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 437 | 100.0% |
-| Unconditionally Perfected Nodes | 360 | 82.4% |
+| Total Derivation DAG Nodes Audited | 438 | 100.0% |
+| Unconditionally Perfected Nodes | 361 | 82.4% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.4% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 71 | 16.2% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2018 | N/A |
-| Total Missing Integration Test Prescriptions | 1575 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1575 | N/A |
-| Total Missing Mutation Test Prescriptions | 1680 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **6848** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2024 | N/A |
+| Total Missing Integration Test Prescriptions | 1579 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1579 | N/A |
+| Total Missing Mutation Test Prescriptions | 1684 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **6866** | **100.0%** |
 
 ## 2. Systemic Vulnerabilities
 
@@ -17130,7 +17130,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (51 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (52 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -19411,6 +19411,54 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `DER-195` — TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY: Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_relative_holonomy_bridge.py', 'tests/test_check_relative_holonomy_bridge.py', 'tests/test_relative_holonomy_bridge_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 27 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantif...
+- Prose vs code gap: Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and f...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantify over every Int repair and every lift by a multiple of N, for every N > 0 and every integer phase triple; the order 6 statements quantify over every natural phase triple, with two evaluations over 216 residue triples and 36 classes. Checked before registration: the lower bound holds with no range hypotheses, each range hypothesis of the attained statement is needed, and the statements were written after two adversarial readings of DER-173. Written and checked in one session by one author; no independent review of these statements has been run.
+- *Prose vs Code*: Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and for every integer triple, the lower bound carries no range hypotheses, and five statements were added (the tie to hol, the image, the fibres, the cost as one function on the image, the table); docs/wdp_relative_holonomy_bridge.md lists the differences.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, carriers and readouts of DER-173, chosen class representative (0, d1, d2), supplied data (two triples, two lifted label triples, one refused tuple), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: the intensity side at orders other than 6; the order 24 comparison; a map between amplitude pairs and integer claims; rational or real potentials; the converse of the coherence identity; other graphs; any variety functional.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 8, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] The intensity as a function of the relative holonomy at an order other than 6, which needs a cyclotomic carrier of that order
+- [Adversary 1 - Formal Soundness] a Lean statement of the order 24 pair with equal intensity and different cost, now a finite check
+- [Adversary 1 - Formal Soundness] the minimum over rational potentials.
+- [Adversary 2 - Mechanization] Unit tests of the gap formula against search at orders above 12.
+- [Adversary 2 - Mechanization] Boundary unit tests at coincident phases and at order 1.
+- [Adversary 2 - Mechanization] Property unit tests of relHol6 on phase triples above two periods.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-173 and DER-114 to DER-195 on the named triples (0, 0, 2) and (0, 1, 2), from cycle holonomy to class to cost and intensity.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-173, DER-114, DER-111, DER-62, DER-51 and TFQ-0626.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_relative_holonomy_bridge_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host and S5_additive_cost_target.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_relative_holonomy_bridge_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_holonomy_bridge_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the 28 statement mutants in tests/test_relative_holonomy_bridge_mutations.py with mutants of the supplied data and with enumeration mutants of scripts/check_relative_holonomy_bridge.py.
+- [Adversary 2 - Mechanization] Hypothesis and data removal tests on the two missing-decoder statements.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RelativeHolonomyBridge.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_holonomy_bridge.py.
+
+---
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (3 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -20608,6 +20656,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-60` | `COMP-BQP-QUANTUM-CIRCUIT-BRANCH` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
+| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 6 | 4 | 4 | 4 | **18** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

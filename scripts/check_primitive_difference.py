@@ -1296,6 +1296,11 @@ MODULES = {
                     "WitnessedDifference.PhaseMultiplicity",
                     "WitnessedDifference.CycleL1Minimum"),
     },
+    "WitnessedDifference.RelativeHolonomyBridge": {
+        "namespace": "WitnessedDifference.RelativeHolonomyBridge.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.RelativePhaseWitness",),
+    },
 }
 
 
@@ -1559,6 +1564,7 @@ RECEIPTS = {
     "Computation.SignedSumCount": "docs/computation_signed_sum_count_verification.json",
     "Computation.FaultToleranceRecurrences": "docs/computation_fault_tolerance_recurrences_verification.json",
     "WitnessedDifference.RelativePhaseWitness": "docs/wdp_relative_phase_witness_verification.json",
+    "WitnessedDifference.RelativeHolonomyBridge": "docs/wdp_relative_holonomy_bridge_verification.json",
 }
 
 
