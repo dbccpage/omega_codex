@@ -19414,16 +19414,16 @@ This catalog synthesizes the independent adversarial investigations conducted by
 #### `DER-195` — TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY: Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity
 
 - **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 37 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_relative_holonomy_bridge.py', 'tests/test_check_relative_holonomy_bridge.py', 'tests/test_relative_holonomy_bridge_mutations.py']`
+- **Current Coverage**: 43 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_relative_holonomy_bridge.py', 'tests/test_check_relative_holonomy_bridge.py', 'tests/test_relative_holonomy_bridge_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantif...
+- Formal limitation: Verified across 43 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantif...
 - Prose vs code gap: Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and f...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 37 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantify over every Int repair and every lift by a multiple of N, for every N > 0 and every integer phase triple; the order 6 statements quantify over every natural phase triple, the class functions take the typed carrier RelativeHolonomy6 = Fin 6 x Fin 6, and the intensity factorisation follows from phase-shift invariance (multiplicativity of the Eisenstein norm and unit norm of every sixth root); one evaluation remains, the table over the 36 classes. Checked before registration: the lower bound holds with no range hypotheses, each range hypothesis of the attained statement is needed, and the statements were written after two adversarial readings of DER-173. Written and checked in one session by one author; no independent review of these statements has been run.
-- *Prose vs Code*: Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and for every integer triple, the lower bound carries no range hypotheses, and five statements were added (the tie to hol, the image, the fibres, the cost as one function on the image, the table); docs/wdp_relative_holonomy_bridge.md lists the differences. After the review of 2026-11-11: typed carrier with hCost_nonneg and gapCostN_nonneg, and eight algebraic statements behind intensity3_shift.
+- *Soundness*: Verified across 43 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantify over every Int repair and every lift by a multiple of N, for every N > 0 and every integer phase triple; the order 6 statements quantify over every natural phase triple, the class functions take the typed carrier RelativeHolonomy6 = Fin 6 x Fin 6, and the intensity factorisation follows from phase-shift invariance (multiplicativity of the Eisenstein norm and unit norm of every sixth root); evaluations remain for the table over the 36 classes and for the order 24 carrier (the order of x, the agreement with the order 6 intensity on 36 representatives, and the named pair). The statement mutants with a named counterexample are refuted inside the mutant against the mutated theorem itself; the others rest on a failed compile. Checked before registration: the lower bound holds with no range hypotheses, each range hypothesis of the attained statement is needed, and the statements were written after two adversarial readings of DER-173. Written and checked in one session by one author; no independent review of these statements has been run.
+- *Prose vs Code*: Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and for every integer triple, the lower bound carries no range hypotheses, and five statements were added (the tie to hol, the image, the fibres, the cost as one function on the image, the table); docs/wdp_relative_holonomy_bridge.md lists the differences. After the review of 2026-11-11: typed carrier with hCost_nonneg and gapCostN_nonneg, and eight algebraic statements behind intensity3_shift. After the review of #49: the order 24 pair as Lean statements on the carrier Z[x]/(x^8 - x^4 + 1).
 - *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, carriers and readouts of DER-173, chosen class representative (0, d1, d2), supplied data (two triples, two lifted label triples, one refused tuple), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: the intensity side at orders other than 6; the order 24 comparison; a map between amplitude pairs and integer claims; rational or real potentials; the converse of the coherence identity; other graphs; any variety functional.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
@@ -19432,8 +19432,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
 
 **Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] The intensity as a function of the relative holonomy at an order other than 6, which needs a cyclotomic carrier of that order
-- [Adversary 1 - Formal Soundness] a Lean statement of the order 24 pair with equal intensity and different cost, now a finite check
+- [Adversary 1 - Formal Soundness] The intensity as a function of the relative holonomy at an order other than 6
+- [Adversary 1 - Formal Soundness] the comparison of cost and intensity at every order, beyond the order 24 pair
 - [Adversary 1 - Formal Soundness] the minimum over rational potentials.
 - [Adversary 2 - Mechanization] Unit tests of the gap formula against search at orders above 12.
 - [Adversary 2 - Mechanization] Boundary unit tests at coincident phases and at order 1.
@@ -19452,7 +19452,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_holonomy_bridge_mutations.py.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Extend the 37 statement mutants in tests/test_relative_holonomy_bridge_mutations.py with mutants of the supplied data and with enumeration mutants of scripts/check_relative_holonomy_bridge.py.
+- [Adversary 1 - Formal Soundness] Extend the 44 statement mutants in tests/test_relative_holonomy_bridge_mutations.py with mutants of the supplied data and with enumeration mutants of scripts/check_relative_holonomy_bridge.py.
 - [Adversary 2 - Mechanization] Hypothesis and data removal tests on the two missing-decoder statements.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RelativeHolonomyBridge.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_holonomy_bridge.py.
@@ -20656,7 +20656,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-60` | `COMP-BQP-QUANTUM-CIRCUIT-BRANCH` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
-| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 37 | NO | 6 | 4 | 4 | 4 | **18** |
+| `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 6 | 4 | 4 | 4 | **18** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

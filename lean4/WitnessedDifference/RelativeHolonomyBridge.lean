@@ -99,8 +99,22 @@ Phase-shift invariance of the intensity.
   and `4`.
 * `min_cost_factors_through_intensity_order6`: at order 6 the minimum cost is a function
   of the intensity (`costOfIntensity6`). This is a fact about order 6. The finite check
-  finds the same for every order below `24` and a failure at order `24`; neither is a
-  statement of this module.
+  finds the same for every order below `24` and a failure at order `24`; the failure at
+  order 24 is stated below for one named pair.
+
+Order 24 (added 2026-11-11 after the review of #49).
+* `Cyc24`, `root24`: the carrier `Z[x]/(x^8 - x^4 + 1)` with the class of `x` as the chosen
+  primitive 24th root. `root24_order`: that class has order exactly 24.
+* `intensity24 k`: `∑_{i,j} x^(k_i - k_j)` in the carrier. `intensity24_order6`: on the
+  representatives `(0, 4 d1, 4 d2)` it is the integer `hIntensity (d1, d2)`, so the new
+  carrier computes the same observable as the order 6 carrier.
+* `minCost24`, `minCost24_is_min`: the minimum repair cost at order 24, an instance of
+  `min_cost_is_gapCostN`.
+* `intensity24_pair`, `minCost24_pair`: `(0, 0, 8)` and `(0, 3, 9)` have intensity 3
+  both and minimum costs 8 and 9.
+* `min_cost_does_not_factor_through_intensity_order24`: at order 24 the minimum cost is not
+  a function of the intensity. With `intensity_does_not_factor_through_min_cost`, neither
+  functional determines the other in general; the order 6 converse is a fact of order 6.
 
 Readouts of Gaussian-integer pairs.
 * `three_readouts_decode_relative_phase_exact`: a decoder from `(weights, mix, quad)` to
@@ -124,17 +138,18 @@ Admissions, by name:
 * `S0_lean_core_host`: Lean 4.33 core as host logic.
 * `S5_additive_cost_target`: the cost measure is the additive sum of absolute residuals.
 * Chosen carriers and readouts: those of `RelativePhaseWitness` (Eisenstein integers for
-  sixth roots of unity, `GaussianInt` pairs, `weights`, `mix`, `quad`).
+  sixth roots of unity, `GaussianInt` pairs, `weights`, `mix`, `quad`), and
+  `Z[x]/(x^8 - x^4 + 1)` for 24th roots. That this polynomial is the 24th cyclotomic
+  polynomial is not proved here; `root24_order` shows only that `x` has order 24 in it.
 * Chosen representative of a class: `(0, d1, d2)`.
-* Supplied data: the triples `(0, 0, 2)`, `(0, 1, 2)`; the lifted labels `(6, 0, 2)`,
+* Supplied data: the triples `(0, 0, 2)`, `(0, 1, 2)`, `(0, 0, 8)`, `(0, 3, 9)`; the lifted labels `(6, 0, 2)`,
   `(6, 1, 2)`; the tuple `(1, 1, 2, 3)`. They are given, not derived.
 * Imported reading, not derived here: that amplitudes of alternatives add and that a
   readout is a squared modulus.
 
-Not carried: the intensity at orders other than `6` (the cost side is for every order;
-the intensity side and both factorisation statements are at order 6 only, because the
-carrier is the Eisenstein integers); that at order `24` the minimum cost is not a function
-of the intensity (finite check); a map between `GaussianInt` pairs and integer claims on
+Not carried: the intensity at orders other than `6` and `24` (the cost side is for every
+order; the intensity factorisation statements are at order 6 only, and at order 24 only
+the named pair is stated); the comparison of cost and intensity for every order; a map between `GaussianInt` pairs and integer claims on
 two paths; that rational or real potentials do no better than `Int` potentials; the
 converse of the coherence identity; graphs other than three parallel edges; any
 statement about a continuum or a relational variety functional.
@@ -554,6 +569,93 @@ theorem min_cost_factors_through_intensity_order6 :
   show costOfIntensity6 (intensity3 k) = hCost (relHol6 k)
   rcases cost_intensity_table_order6 k with ⟨hc, hi⟩ | ⟨hc, hi⟩ | ⟨hc, hi | hi⟩ | ⟨hc, hi⟩ |
     ⟨hc, hi⟩ <;> rw [hc, hi] <;> rfl
+
+/-! ## Order 24: the minimum cost is not a function of the intensity -/
+
+/-- Elements `c0 + c1 x + ... + c7 x^7` of `Z[x]/(x^8 - x^4 + 1)`, the 24th cyclotomic
+polynomial. The class of `x` is the chosen primitive 24th root of unity. -/
+structure Cyc24 where
+  c0 : Int
+  c1 : Int
+  c2 : Int
+  c3 : Int
+  c4 : Int
+  c5 : Int
+  c6 : Int
+  c7 : Int
+deriving DecidableEq
+
+/-- Sum. -/
+def cyc24Add (z w : Cyc24) : Cyc24 :=
+  ⟨z.c0 + w.c0, z.c1 + w.c1, z.c2 + w.c2, z.c3 + w.c3, z.c4 + w.c4, z.c5 + w.c5,
+   z.c6 + w.c6, z.c7 + w.c7⟩
+
+/-- Multiplication by `x`, with `x^8 = x^4 - 1`. -/
+def cyc24MulX (z : Cyc24) : Cyc24 :=
+  ⟨-z.c7, z.c0, z.c1, z.c2, z.c3 + z.c7, z.c4, z.c5, z.c6⟩
+
+/-- The integer `n` in the carrier. -/
+def cyc24Const (n : Int) : Cyc24 := ⟨n, 0, 0, 0, 0, 0, 0, 0⟩
+
+/-- `x^k`. -/
+def root24Pow : Nat → Cyc24
+  | 0 => cyc24Const 1
+  | k + 1 => cyc24MulX (root24Pow k)
+
+/-- The root for a phase of `k` 24ths of a turn. -/
+def root24 (k : Nat) : Cyc24 := root24Pow (k % 24)
+
+/-- The class of `x` has order exactly `24`: `x^24 = 1` and no smaller positive power is
+`1`. -/
+theorem root24_order :
+    root24Pow 24 = cyc24Const 1 ∧
+    ∀ k : Fin 24, k.val ≠ 0 → root24Pow k.val ≠ cyc24Const 1 := by
+  decide
+
+/-- Intensity of three unit amplitudes with phases in 24ths of a turn, as the element
+`∑_{i,j} x^(k_i - k_j)` of the carrier (`x^(-k)` is written `x^(24 - k mod 24)`). Under the
+imported reading this is `|x^k1 + x^k2 + x^k3|^2`, with the conjugate of a root its
+inverse. -/
+def intensity24 (k : Nat × Nat × Nat) : Cyc24 :=
+  let ks := [k.1, k.2.1, k.2.2]
+  ks.foldr (fun i acc => ks.foldr (fun j acc' => cyc24Add (root24 (i + (24 - j % 24))) acc')
+    acc) (cyc24Const 0)
+
+set_option maxRecDepth 20000 in
+/-- The carrier agrees with the order 6 intensity: `x^4` is a primitive sixth root, and on
+the representatives `(0, 4 d1, 4 d2)` of the 36 classes `intensity24` is the integer
+`hIntensity (d1, d2)`. -/
+theorem intensity24_order6 : ∀ d1 d2 : Fin 6,
+    intensity24 (0, 4 * d1.val, 4 * d2.val) = cyc24Const (hIntensity (d1, d2)) := by
+  decide
+
+/-- The triples `(0, 0, 8)` and `(0, 3, 9)` have the same intensity, the integer `3`. -/
+theorem intensity24_pair :
+    intensity24 (0, 0, 8) = cyc24Const 3 ∧ intensity24 (0, 3, 9) = cyc24Const 3 := by
+  decide
+
+/-- Minimum repair cost at order 24: `24` minus the largest cyclic gap of the differences. -/
+def minCost24 (k : Nat × Nat × Nat) : Int :=
+  gapCostN 24 (((k.2.1 : Int) - k.1) % 24) (((k.2.2 : Int) - k.1) % 24)
+
+/-- `minCost24` is the minimum over every lift by whole turns and every repair. -/
+theorem minCost24_is_min (k : Nat × Nat × Nat) :
+    (∀ n1 n2 n3 a : Int,
+        minCost24 k ≤ threeEdgeCost (k.1 + 24 * n1) (k.2.1 + 24 * n2) (k.2.2 + 24 * n3) a) ∧
+    ∃ n1 n2 n3 a : Int,
+        threeEdgeCost (k.1 + 24 * n1) (k.2.1 + 24 * n2) (k.2.2 + 24 * n3) a = minCost24 k :=
+  min_cost_is_gapCostN 24 k.1 k.2.1 k.2.2 (by decide)
+
+/-- The minimum costs of the two triples are `8` and `9`. -/
+theorem minCost24_pair : minCost24 (0, 0, 8) = 8 ∧ minCost24 (0, 3, 9) = 9 := by
+  decide
+
+/-- At order 24 the minimum repair cost is not a function of the intensity. Compare
+`min_cost_factors_through_intensity_order6`: at order 6 it is. -/
+theorem min_cost_does_not_factor_through_intensity_order24 :
+    ¬ FactorsOnImage intensity24 minCost24 :=
+  equal_report_opposite_decision_no_decoder intensity24 minCost24 (0, 0, 8) (0, 3, 9)
+    (intensity24_pair.1.trans intensity24_pair.2.symm) (by decide)
 
 /-! ## Readouts of Gaussian-integer pairs: exact decoder and coherence identity -/
 

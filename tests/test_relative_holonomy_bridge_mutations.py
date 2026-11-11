@@ -191,6 +191,36 @@ MUTATIONS = {
         "    intensity3 (k.1 + s, k.2.1 + s, k.2.2 + s) = intensity3 k := by\n",
         "    intensity3 (k.1 + s, k.2.1 + s, k.2.2) = intensity3 k := by\n"
     ],
+    "M38_reduction_with_the_wrong_sign": [
+        "  ⟨-z.c7, z.c0, z.c1, z.c2, z.c3 + z.c7, z.c4, z.c5, z.c6⟩\n",
+        "  ⟨-z.c7, z.c0, z.c1, z.c2, z.c3 - z.c7, z.c4, z.c5, z.c6⟩\n"
+    ],
+    "M39_root_of_order_twelve": [
+        "    root24Pow 24 = cyc24Const 1 ∧\n",
+        "    root24Pow 12 = cyc24Const 1 ∧\n"
+    ],
+    "M40_order6_through_the_wrong_power": [
+        "    intensity24 (0, 4 * d1.val, 4 * d2.val) = cyc24Const (hIntensity (d1, d2)) := by\n",
+        "    intensity24 (0, 3 * d1.val, 3 * d2.val) = cyc24Const (hIntensity (d1, d2)) := by\n"
+    ],
+    "M41_pair_intensities_differ": [
+        "    intensity24 (0, 0, 8) = cyc24Const 3 ∧ intensity24 (0, 3, 9) = cyc24Const 3 := by\n",
+        "    intensity24 (0, 0, 8) = cyc24Const 3 ∧ intensity24 (0, 3, 9) = cyc24Const 4 := by\n"
+    ],
+    "M42_pair_costs_equal": [
+        "theorem minCost24_pair : minCost24 (0, 0, 8) = 8 ∧ minCost24 (0, 3, 9) = 9 := by\n",
+        "theorem minCost24_pair : minCost24 (0, 0, 8) = 8 ∧ minCost24 (0, 3, 9) = 8 := by\n"
+    ],
+    "M44_order24_lifts_by_half_turns":
+        "absurd ((minCost24_is_min (0, 0, 12)).1 0 0 (-1) 0) (by decide)",
+    "M43_cost_decoded_from_intensity_order24": [
+        "    ¬ FactorsOnImage intensity24 minCost24 :=\n",
+        "    FactorsOnImage intensity24 minCost24 :=\n"
+    ],
+    "M44_order24_lifts_by_half_turns": [
+        "        minCost24 k ≤ threeEdgeCost (k.1 + 24 * n1) (k.2.1 + 24 * n2) (k.2.2 + 24 * n3) a) ∧\n",
+        "        minCost24 k ≤ threeEdgeCost (k.1 + 24 * n1) (k.2.1 + 24 * n2) (k.2.2 + 12 * n3) a) ∧\n"
+    ],
     "M27_refuse_a_realised_tuple": [
         "    ¬ ∃ p : GaussianInt × GaussianInt, weights p = (1, 1) ∧ mix p = 2 ∧ quad p = 3 := by\n",
         "    ¬ ∃ p : GaussianInt × GaussianInt, weights p = (1, 1) ∧ mix p = 2 ∧ quad p = 4 := by\n"
@@ -227,6 +257,16 @@ WITNESSES = {
     "M34_sixth_root_norm_two": "absurd (sixthRoot_norm 0) (by decide)",
     "M35_any_factor_keeps_the_norm": "absurd (eNorm_unit_mul (2, 0) (1, 0)) (by decide)",
     "M36_shift_on_two_paths_only": "absurd (intensity3_shift (0, 0, 0) 3) (by decide)",
+    "M39_root_of_order_twelve": "absurd root24_order.1 (by decide)",
+    "M40_order6_through_the_wrong_power": "absurd (intensity24_order6 0 1) (by decide)",
+    "M41_pair_intensities_differ": "absurd intensity24_pair.2 (by decide)",
+    "M42_pair_costs_equal": "absurd minCost24_pair.2 (by decide)",
+    "M44_order24_lifts_by_half_turns":
+        "absurd ((minCost24_is_min (0, 0, 12)).1 0 0 (-1) 0) (by decide)",
+    "M43_cost_decoded_from_intensity_order24":
+        "absurd min_cost_does_not_factor_through_intensity_order24 "
+        "(equal_report_opposite_decision_no_decoder intensity24 minCost24 (0, 0, 8) (0, 3, 9) "
+        "(by decide) (by decide))",
 }
 
 WITNESS_HEADER = (
