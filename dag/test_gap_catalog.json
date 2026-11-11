@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 436 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T05:40:42.614454+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 437 Derivation DAG Nodes",
+  "generated_at": "2026-11-11T05:46:34.947595+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 436 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 437 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 436,
-    "perfected_nodes": 359,
+    "total_nodes_audited": 437,
+    "perfected_nodes": 360,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 71,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2010,
-    "total_missing_integration_tests": 1571,
-    "total_missing_end_to_end_tests": 1571,
-    "total_missing_mutation_tests": 1676,
-    "total_missing_test_items": 6828
+    "total_missing_unit_tests": 2018,
+    "total_missing_integration_tests": 1575,
+    "total_missing_end_to_end_tests": 1575,
+    "total_missing_mutation_tests": 1680,
+    "total_missing_test_items": 6848
   },
   "nodes": {
     "DER-52": {
@@ -26573,6 +26573,73 @@
         "[Adversary 2 - Mechanization] Admission catalog mutation tests deleting complex_matrix_host_admission.",
         "[Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "[Adversary 2 - Mechanization] Status mutation tests marking OWE-61 DERIVED without Lean formalization."
+      ]
+    },
+    "DER-173": {
+      "id": "DER-173",
+      "code": "TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities",
+      "current_coverage": {
+        "lean_theorems_count": 12,
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_relative_phase_witness.py",
+          "tests/test_check_relative_phase_witness.py",
+          "tests/test_relative_phase_witness_mutations.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 7,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 12 Lean theorems in WitnessedDifference.RelativePhaseWitness under propext and Quot.sound, no Classical.choice. The two laws hold for every Gaussian-integer pair; the lower bounds three_edge_phi_A and three_edge_phi_B quantify over every Int repair and every whole-turn lift. Written and checked in one session by one author. An adversarial reading of the sources on 2026-11-11 (no independent compile) left the twelve theorem statements unchanged and found the prose overstated at four points, corrected in the docstring, the doc and the node statement: the equal minimum of the two triples is over all lifts and repairs together and fails lift by lift (labels (6, 0, 2) and (6, 1, 2): 6 and 5); the common holonomy datum of the study is a reading and is not constructed here; the decoder returns twice each component and says nothing about the fibre of the three readouts; the lift range of the finite check rests on a written argument, not on the closed form.",
+        "prose_vs_code": "Node statement follows the module docstring. The slice plan listed eleven statements; the module has twelve, the extra one being the support statement sixthRoot_table. Against the scratch version in the study package: qabs of Obstruction replaces a local absolute value, sixthRoot is defined on k % 6, and eMul was added for the table check.",
+        "boundaries_and_assumptions": "Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, chosen carriers (Gaussian-integer pairs; Eisenstein integers as Int pairs), chosen readouts (weights, mix, quad), supplied data (four pairs, two phase triples), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: angles outside the finite grids; rational or real potentials; completeness of cost plus one orientation bit on one cycle; other graphs; any variety functional."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 7, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 12 Lean theorems in WitnessedDifference.RelativePhaseWitness under propext and Quot.sound, no Classical.choice. The two laws hold for every Gaus...",
+        "Prose vs code gap: Node statement follows the module docstring. The slice plan listed eleven statements; the module has twelve, the extra one being the support statement sixthRoot...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] A Lean statement that the cost with one orientation bit determines the class on one cycle, which is not carried",
+        "[Adversary 1 - Formal Soundness] the three-edge closed form N minus the largest cyclic gap as a Lean statement for every triple, not only two",
+        "[Adversary 1 - Formal Soundness] a relative-holonomy space for three paths with Lean statements that cost and intensity both factor through it and that the intensity does not factor through the minimum cost",
+        "[Adversary 1 - Formal Soundness] the fixed-lift minima 6 and 5 as a Lean statement",
+        "[Adversary 1 - Formal Soundness] a decoder to (relCos, relSin) without the factor 2.",
+        "[Adversary 2 - Mechanization] Unit tests of the two laws on Gaussian-integer pairs outside the box -3..3.",
+        "[Adversary 2 - Mechanization] Boundary unit tests at zero amplitudes and at equal phases.",
+        "[Adversary 2 - Mechanization] Property unit tests on random lifts of the two phase triples."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test connecting DER-111 and DER-114 to DER-173 on one shared two-path instance.",
+        "[Adversary 2 - Mechanization] Upstream integration tests from DER-111, DER-114, DER-62, DER-51 and TFQ-0626.",
+        "[Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_relative_phase_witness_verification.json.",
+        "[Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host and S5_additive_cost_target."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_relative_phase_witness_verification.json.",
+        "[Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.",
+        "[Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.",
+        "[Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_phase_witness_mutations.py."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_relative_phase_witness_mutations.py with mutants of the supplied data pairs and with enumeration mutants of scripts/check_relative_phase_witness.py.",
+        "[Adversary 2 - Mechanization] Hypothesis and data removal tests on the two missing-decoder statements.",
+        "[Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RelativePhaseWitness.",
+        "[Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_phase_witness.py."
       ]
     }
   }

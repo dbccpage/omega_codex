@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 436 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 359 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 71 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 437 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 360 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 71 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 359 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 360 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 55 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 436,
-    "perfected_count": 359,
+    "total_nodes": 437,
+    "perfected_count": 360,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 71,
     "bucket_counts": {
-      "DERIVED": 366,
+      "DERIVED": 367,
       "OWED": 60,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 365,
+      "lean_verified": 366,
       "lean_partial": 3,
       "lean_missing": 68,
-      "python_verified": 380,
+      "python_verified": 381,
       "python_missing": 56,
       "rust_mechanized": 42,
-      "prose_documented": 436,
+      "prose_documented": 437,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 6568,
-    "lean_formalized_total_modules": 253,
-    "python_unique_check_scripts": 149,
-    "python_mechanized_nodes_count": 380,
+    "lean_formalized_total_theorems": 6580,
+    "lean_formalized_total_modules": 254,
+    "python_unique_check_scripts": 152,
+    "python_mechanized_nodes_count": 381,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -394,7 +394,8 @@
     "DER-190",
     "DER-192",
     "DER-193",
-    "DER-194"
+    "DER-194",
+    "DER-173"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -37480,6 +37481,85 @@
         "defines_admissions": [
           "complex_matrix_host_admission"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-173",
+      "code": "TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RelativePhaseWitness",
+          "source_file": "lean4/WitnessedDifference/RelativePhaseWitness.lean",
+          "receipt_file": "docs/wdp_relative_phase_witness_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 12,
+          "theorems": [
+            "weights_do_not_determine_mix",
+            "weights_and_mix_do_not_determine_quad",
+            "interference_law",
+            "quadrature_law",
+            "three_readouts_decode_relative_phase",
+            "two_cycle_hol",
+            "two_edge_minimum",
+            "three_edge_phi_A",
+            "three_edge_phi_B",
+            "sixthRoot_table",
+            "three_path_intensities",
+            "equal_cost_different_intensity"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_relative_phase_witness.py",
+            "tests/test_check_relative_phase_witness.py",
+            "tests/test_relative_phase_witness_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_relative_phase_witness.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     }

@@ -1289,6 +1289,13 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": (),
     },
+    "WitnessedDifference.RelativePhaseWitness": {
+        "namespace": "WitnessedDifference.RelativePhaseWitness.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.ProposalAdmissionBridge",
+                    "WitnessedDifference.PhaseMultiplicity",
+                    "WitnessedDifference.CycleL1Minimum"),
+    },
 }
 
 
@@ -1551,6 +1558,7 @@ RECEIPTS = {
     "Computation.TagColouring": "docs/computation_tag_colouring_verification.json",
     "Computation.SignedSumCount": "docs/computation_signed_sum_count_verification.json",
     "Computation.FaultToleranceRecurrences": "docs/computation_fault_tolerance_recurrences_verification.json",
+    "WitnessedDifference.RelativePhaseWitness": "docs/wdp_relative_phase_witness_verification.json",
 }
 
 
