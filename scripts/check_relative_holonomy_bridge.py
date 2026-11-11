@@ -68,7 +68,7 @@ physical action.
 Lean module: WitnessedDifference.RelativeHolonomyBridge. Theorems whose statements these
 counts instantiate at the finite bound: fixed_lift_minima_differ, gapCostN_lower,
 gapCostN_attained, min_cost_is_gapCostN, relHol6_image, relHol6_eq_iff,
-min_cost_is_hCost_of_relHol6,
+min_cost_is_hCost_of_relHol6, hCost_nonneg, intensity3_shift,
 intensity_is_hIntensity_of_relHol6, intensity_does_not_factor_through_min_cost,
 cost_intensity_table_order6, min_cost_factors_through_intensity_order6,
 three_readouts_decode_relative_phase_exact, relative_data_norm, readout_coherence,

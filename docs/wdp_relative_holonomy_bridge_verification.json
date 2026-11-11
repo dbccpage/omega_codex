@@ -1,13 +1,13 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
-  "source_sha256": "bdfdf1552e5157a5c47f80633fb8c91188e3fc24bdb8f7e857002766c605c14f",
+  "source_sha256": "6401aa33d2eff593944e1d53b17b45b3e7bb1b57b3c0ec07b9e1fedf843cd0bd",
   "direct_imports": {
     "lean4/WitnessedDifference/RelativePhaseWitness.lean": "c7816aab7bf8b387e0a11416264aa94bfde5dbf9662d048c1ea97bb510b5dbb8"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 27,
+  "theorems_checked": 37,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -37,6 +37,10 @@
       "propext",
       "Quot.sound"
     ],
+    "gapCostN_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
     "relHol6_cast": [
       "propext",
       "Quot.sound"
@@ -50,6 +54,10 @@
       "Quot.sound"
     ],
     "relHol6_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hCost_nonneg": [
       "propext",
       "Quot.sound"
     ],
@@ -67,7 +75,37 @@
     "intensity3_residues": [
       "propext"
     ],
-    "intensity_on_residues": [],
+    "eNorm_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMul_eAdd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_norm": [
+      "propext"
+    ],
+    "eNorm_unit_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intensity3_shift": [
+      "propext",
+      "Quot.sound"
+    ],
     "relHol6_residues": [
       "propext",
       "Quot.sound"
@@ -76,12 +114,18 @@
       "propext",
       "Quot.sound"
     ],
+    "intensity_on_residues": [
+      "propext",
+      "Quot.sound"
+    ],
     "intensity_factors_through_relHol6": [
       "propext",
       "Quot.sound"
     ],
     "intensity_does_not_factor_through_min_cost": [],
-    "hIntensity_does_not_factor_through_hCost": [],
+    "hIntensity_does_not_factor_through_hCost": [
+      "propext"
+    ],
     "cost_intensity_table_on_classes": [],
     "cost_intensity_table_order6": [
       "propext",

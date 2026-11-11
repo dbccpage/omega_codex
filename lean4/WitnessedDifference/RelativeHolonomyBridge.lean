@@ -51,26 +51,45 @@ adds an integer multiple of `N` to an edge; a repair is one integer `a`.
 * `min_cost_is_gapCostN`: for every `N > 0` and every integer phase triple, the minimum
   over all lifts and repairs exists and equals `gapCostN` of the two differences modulo
   `N`.
+* `gapCostN_nonneg`: for `0 ≤ d1, d2 < N` the value is not negative, because it is
+  attained by a sum of absolute values. Outside that range it can be negative
+  (`gapCostN 6 7 7 = -1`), which is why the order 6 class functions take a typed carrier.
 
 The common space at order 6.
-* `relHol6 k`: the two differences `k2 - k1`, `k3 - k1` modulo `6`, as naturals.
+* `RelativeHolonomy6 := Fin 6 × Fin 6`: the carrier of the classes. The bound below `6`
+  is part of the type, so `hCost` and `hIntensity` accept no pair outside the 36 classes.
+* `relHol6 k`: the two differences `k2 - k1`, `k3 - k1` modulo `6`, in the carrier.
 * `relHol6_cast`, `relHol6_is_cycle_holonomy_mod_six`: its components are the holonomies
   (existing `hol`) of the two 2-cycles formed by edge 2 against edge 1 and edge 3 against
   edge 1, reduced modulo `6`.
-* `relHol6_image`: the image of `relHol6` is exactly the `36` pairs with both entries
-  below `6`.
+* `relHol6_image`: every class `h` of the carrier is `relHol6` of its representative
+  `(0, h.1, h.2)`; with the bound in the type, the image of `relHol6` is exactly the `36`
+  pairs with both entries below `6`.
 * `relHol6_eq_iff`: two triples have the same relative holonomy exactly when they differ
   by one common shift of the three phases and whole turns on single edges. So the
   projection discards that and nothing else.
 * `hCost`, `hIntensity`: the cost `gapCostN 6` and the intensity of the representative
-  `(0, d1, d2)` of a class.
+  `(0, d1, d2)` of a class. `hCost_nonneg`: the cost of every class is at least `0`.
 * `min_cost_is_hCost_of_relHol6`, `min_cost_factors_through_relHol6`: the minimum repair
   cost of a triple, over all lifts and repairs, is `hCost` of its relative holonomy; so
   there is a function on the image of `relHol6` that returns the minimum.
 * `intensity_is_hIntensity_of_relHol6`, `intensity_factors_through_relHol6`: the
   intensity is `hIntensity` of the relative holonomy. Support: `sixthRoot_mod`,
-  `intensity3_residues`, `intensity_on_residues` (all `216` residue triples, by
-  evaluation), `relHol6_residues`.
+  `intensity3_residues`, `relHol6_residues`, and the phase-shift invariance below.
+  `intensity_on_residues` (the `216` residue triples) is now a corollary; no case is
+  evaluated.
+
+Phase-shift invariance of the intensity.
+* `eNorm_mul`: the Eisenstein norm is multiplicative, `N(z w) = N(z) N(w)`.
+* `eMul_assoc`, `eMul_eAdd`: multiplication is associative and distributes over the sum.
+* `sixthRoot_succ`, `sixthRoot_add`: adding `s` sixths of a turn multiplies by
+  `sixthRoot s`, for every index (from the table of `RelativePhaseWitness.sixthRoot_table`
+  and induction, not from a product table).
+* `sixthRoot_norm`, `eNorm_unit_mul`: every sixth root has norm `1`, and multiplication by
+  an element of norm `1` keeps the norm.
+* `intensity3_shift`: `I(k1 + s, k2 + s, k3 + s) = I(k1, k2, k3)`. The shifted sum is
+  `sixthRoot s` times the sum. The argument uses only that the common factor has norm `1`
+  and that the norm is multiplicative; the six roots enter through their table and norms.
 * `intensity_does_not_factor_through_min_cost`, `hIntensity_does_not_factor_through_hCost`:
   no decoder from the minimum cost to the intensity, on triples and on classes (data:
   the triples `(0, 0, 2)`, `(0, 1, 2)`; the classes `(0, 2)`, `(1, 2)`).
@@ -271,38 +290,52 @@ theorem min_cost_is_gapCostN (N k1 k2 k3 : Int) (hN : 0 < N) :
     rw [cost_shift, Int.sub_add_cancel, Int.sub_add_cancel, Int.add_sub_cancel]
     exact h
 
+/-- The minimum is never negative: for `0 ≤ d1, d2 < N`, `gapCostN N d1 d2` is attained by
+a sum of absolute values. -/
+theorem gapCostN_nonneg (N d1 d2 : Int)
+    (h1 : 0 ≤ d1) (h1' : d1 < N) (h2 : 0 ≤ d2) (h2' : d2 < N) : 0 ≤ gapCostN N d1 d2 := by
+  obtain ⟨n1, n2, n3, a, h⟩ := gapCostN_attained N d1 d2 h1 h1' h2 h2'
+  rw [← h]
+  unfold threeEdgeCost qabs
+  split <;> split <;> split <;> omega
+
 /-! ## The relative holonomy space at order 6 -/
+
+/-- The carrier of relative holonomy classes at order 6: two residues modulo a whole turn.
+The bound is in the type, so no pair outside the 36 classes can be passed to `hCost` or
+`hIntensity`. A numeral at `Fin 6` is read modulo `6` by Lean's `OfNat` instance, so
+`((7 : Fin 6), (7 : Fin 6))` names the class `(1, 1)`; a pair of naturals needs a proof of
+both bounds to enter. -/
+abbrev RelativeHolonomy6 := Fin 6 × Fin 6
 
 /-- Relative holonomy of a phase triple in sixths of a turn: the differences of the second
 and third phase to the first, modulo a whole turn. -/
-def relHol6 (k : Nat × Nat × Nat) : Nat × Nat :=
-  ((k.2.1 + 6 - k.1 % 6) % 6, (k.2.2 + 6 - k.1 % 6) % 6)
+def relHol6 (k : Nat × Nat × Nat) : RelativeHolonomy6 :=
+  (⟨(k.2.1 + 6 - k.1 % 6) % 6, Nat.mod_lt _ (by decide)⟩,
+   ⟨(k.2.2 + 6 - k.1 % 6) % 6, Nat.mod_lt _ (by decide)⟩)
 
 /-- The components of `relHol6` as integer differences modulo `6`. -/
 theorem relHol6_cast (k : Nat × Nat × Nat) :
-    ((relHol6 k).1 : Int) = ((k.2.1 : Int) - k.1) % 6 ∧
-    ((relHol6 k).2 : Int) = ((k.2.2 : Int) - k.1) % 6 := by
+    ((relHol6 k).1.val : Int) = ((k.2.1 : Int) - k.1) % 6 ∧
+    ((relHol6 k).2.val : Int) = ((k.2.2 : Int) - k.1) % 6 := by
   unfold relHol6
-  constructor <;> omega
+  constructor <;> simp only <;> omega
 
 /-- The components of `relHol6` are the holonomies of the two 2-cycles formed by edge 2
 against edge 1 and by edge 3 against edge 1, reduced modulo `6`. -/
 theorem relHol6_is_cycle_holonomy_mod_six (k : Nat × Nat × Nat) :
-    ((relHol6 k).1 : Int) = hol 2 (pot [(k.2.1 : Int), -(k.1 : Int)]) % 6 ∧
-    ((relHol6 k).2 : Int) = hol 2 (pot [(k.2.2 : Int), -(k.1 : Int)]) % 6 := by
+    ((relHol6 k).1.val : Int) = hol 2 (pot [(k.2.1 : Int), -(k.1 : Int)]) % 6 ∧
+    ((relHol6 k).2.val : Int) = hol 2 (pot [(k.2.2 : Int), -(k.1 : Int)]) % 6 := by
   rw [two_cycle_hol, two_cycle_hol]
   exact relHol6_cast k
 
-/-- The image of `relHol6` is the set of pairs with both entries below `6`. -/
-theorem relHol6_image (h : Nat × Nat) : (∃ k, relHol6 k = h) ↔ (h.1 < 6 ∧ h.2 < 6) := by
-  constructor
-  · rintro ⟨k, rfl⟩
-    unfold relHol6
-    exact ⟨Nat.mod_lt _ (by decide), Nat.mod_lt _ (by decide)⟩
-  · rintro ⟨h1, h2⟩
-    refine ⟨(0, h.1, h.2), ?_⟩
-    unfold relHol6
-    apply Prod.ext <;> simp only <;> omega
+/-- Every class of the carrier is the relative holonomy of a phase triple, namely of its
+representative `(0, d1, d2)`. With the bound in the type this is the statement that the
+image of `relHol6` is the 36 pairs with both entries below `6`. -/
+theorem relHol6_image (h : RelativeHolonomy6) : relHol6 (0, h.1.val, h.2.val) = h := by
+  obtain ⟨⟨d1, h1⟩, ⟨d2, h2⟩⟩ := h
+  unfold relHol6
+  apply Prod.ext <;> apply Fin.ext <;> simp only <;> omega
 
 /-- Two phase triples have the same relative holonomy exactly when they differ by one
 common shift of the three phases and whole turns on single edges. -/
@@ -317,13 +350,19 @@ theorem relHol6_eq_iff (k k' : Nat × Nat × Nat) :
     rw [h] at a1 a2
     refine ⟨(k'.1 : Int) - k.1, ?_, ?_, ?_⟩ <;> omega
   · rintro ⟨s, h1, h2, h3⟩
-    apply Prod.ext <;> omega
+    apply Prod.ext <;> apply Fin.ext <;> omega
 
 /-- Minimum repair cost of a class: `6` minus the largest cyclic gap. -/
-def hCost (h : Nat × Nat) : Int := gapCostN 6 h.1 h.2
+def hCost (h : RelativeHolonomy6) : Int := gapCostN 6 h.1.val h.2.val
 
 /-- Intensity of the class representative `(0, d1, d2)`. -/
-def hIntensity (h : Nat × Nat) : Int := intensity3 (0, h.1, h.2)
+def hIntensity (h : RelativeHolonomy6) : Int := intensity3 (0, h.1.val, h.2.val)
+
+/-- The minimum repair cost of a class is not negative. -/
+theorem hCost_nonneg (h : RelativeHolonomy6) : 0 ≤ hCost h := by
+  unfold hCost
+  exact gapCostN_nonneg 6 _ _ (Int.natCast_nonneg _) (by have := h.1.isLt; omega)
+    (Int.natCast_nonneg _) (by have := h.2.isLt; omega)
 
 /-- The minimum repair cost of a phase triple, over every lift by whole turns and every
 repair, is `hCost` of its relative holonomy: a lower bound for every lift and repair, and
@@ -364,26 +403,106 @@ theorem intensity3_residues (k : Nat × Nat × Nat) :
   unfold intensity3
   simp only [sixthRoot_mod]
 
-set_option maxRecDepth 20000 in
-/-- On all `216` residue triples the intensity is `hIntensity` of the relative holonomy. -/
-theorem intensity_on_residues : ∀ r1 r2 r3 : Fin 6,
-    intensity3 (r1.val, r2.val, r3.val) = hIntensity (relHol6 (r1.val, r2.val, r3.val)) := by
-  decide
+/-! ## Phase-shift invariance of the intensity, from multiplicativity of the norm -/
+
+/-- The Eisenstein norm is multiplicative: `N(z w) = N(z) N(w)`. -/
+theorem eNorm_mul (z w : Eis) : eNorm (eMul z w) = eNorm z * eNorm w := by
+  obtain ⟨a, b⟩ := z
+  obtain ⟨c, d⟩ := w
+  simp only [eNorm, eMul]
+  simp only [Int.mul_add, Int.sub_eq_add_neg, Int.mul_neg, Int.neg_add, Int.neg_neg,
+    Int.mul_comm, Int.mul_left_comm]
+  omega
+
+/-- Multiplication of Eisenstein integers is associative. -/
+theorem eMul_assoc (x y z : Eis) : eMul (eMul x y) z = eMul x (eMul y z) := by
+  obtain ⟨a, b⟩ := x
+  obtain ⟨c, d⟩ := y
+  obtain ⟨e, f⟩ := z
+  simp only [eMul]
+  apply Prod.ext
+  · simp only [Int.mul_add, Int.sub_eq_add_neg, Int.mul_neg, Int.neg_add, Int.neg_neg,
+      Int.mul_comm, Int.mul_left_comm]
+    omega
+  · simp only [Int.mul_add, Int.sub_eq_add_neg, Int.mul_neg, Int.neg_add, Int.neg_neg,
+      Int.mul_comm, Int.mul_left_comm]
+    omega
+
+/-- Multiplication distributes over the sum. -/
+theorem eMul_eAdd (u z w : Eis) : eMul u (eAdd z w) = eAdd (eMul u z) (eMul u w) := by
+  obtain ⟨a, b⟩ := u
+  obtain ⟨c, d⟩ := z
+  obtain ⟨e, f⟩ := w
+  simp only [eMul, eAdd]
+  apply Prod.ext <;> simp only [Int.mul_add] <;> omega
+
+/-- One more sixth of a turn is multiplication by `sixthRoot 1`, for every index. -/
+theorem sixthRoot_succ (k : Nat) : sixthRoot (k + 1) = eMul (sixthRoot 1) (sixthRoot k) := by
+  have hk : k % 6 < 6 := Nat.mod_lt _ (by decide)
+  have step := sixthRoot_table.2.1 (k % 6) hk
+  have e : (k % 6 + 1) % 6 = (k + 1) % 6 := by omega
+  rw [← sixthRoot_mod (k % 6 + 1), e, sixthRoot_mod, sixthRoot_mod] at step
+  exact step
+
+/-- Adding `s` sixths of a turn is multiplication by `sixthRoot s`. -/
+theorem sixthRoot_add (k s : Nat) : sixthRoot (k + s) = eMul (sixthRoot s) (sixthRoot k) := by
+  induction s with
+  | zero =>
+    obtain ⟨a, b⟩ := sixthRoot k
+    show (a, b) = ((1 : Int) * a - 0 * b, 1 * b + 0 * a - 0 * b)
+    apply Prod.ext <;> simp only <;> omega
+  | succ s ih =>
+    rw [← Nat.add_assoc, sixthRoot_succ, ih, ← eMul_assoc, ← sixthRoot_succ]
+
+/-- Every sixth root has norm `1`. -/
+theorem sixthRoot_norm (k : Nat) : eNorm (sixthRoot k) = 1 := by
+  rw [← sixthRoot_mod]
+  exact sixthRoot_table.2.2.2 (k % 6) (Nat.mod_lt _ (by decide))
+
+/-- Multiplication by an element of norm `1` keeps the norm. -/
+theorem eNorm_unit_mul (u z : Eis) (hu : eNorm u = 1) : eNorm (eMul u z) = eNorm z := by
+  rw [eNorm_mul, hu, Int.one_mul]
+
+/-- A common phase shift leaves the intensity unchanged:
+`I(k1 + s, k2 + s, k3 + s) = I(k1, k2, k3)`. The sum of the shifted amplitudes is
+`sixthRoot s` times the sum, and `sixthRoot s` has norm `1`. -/
+theorem intensity3_shift (k : Nat × Nat × Nat) (s : Nat) :
+    intensity3 (k.1 + s, k.2.1 + s, k.2.2 + s) = intensity3 k := by
+  unfold intensity3
+  simp only [sixthRoot_add _ s]
+  rw [← eMul_eAdd, ← eMul_eAdd]
+  exact eNorm_unit_mul _ _ (sixthRoot_norm s)
 
 /-- `relHol6` depends on the three phases modulo `6`. -/
 theorem relHol6_residues (k : Nat × Nat × Nat) :
     relHol6 (k.1 % 6, k.2.1 % 6, k.2.2 % 6) = relHol6 k := by
   unfold relHol6
-  apply Prod.ext <;> simp only <;> omega
+  apply Prod.ext <;> apply Fin.ext <;> simp only <;> omega
 
-/-- The intensity of a phase triple is `hIntensity` of its relative holonomy. -/
+/-- The intensity of a phase triple is `hIntensity` of its relative holonomy. Proof: the
+triple and the representative `(0, d1, d2)` of its class, shifted by `k1 mod 6`, agree
+modulo `6`, and the shift does not change the intensity (`intensity3_shift`). -/
 theorem intensity_is_hIntensity_of_relHol6 (k : Nat × Nat × Nat) :
     intensity3 k = hIntensity (relHol6 k) := by
-  have h := intensity_on_residues ⟨k.1 % 6, Nat.mod_lt _ (by decide)⟩
-    ⟨k.2.1 % 6, Nat.mod_lt _ (by decide)⟩ ⟨k.2.2 % 6, Nat.mod_lt _ (by decide)⟩
-  simp only at h
-  rw [intensity3_residues, relHol6_residues] at h
-  exact h
+  have e1 : (0 + k.1 % 6) % 6 = k.1 % 6 := by omega
+  have e2 : ((relHol6 k).1.val + k.1 % 6) % 6 = k.2.1 % 6 := by
+    unfold relHol6; simp only; omega
+  have e3 : ((relHol6 k).2.val + k.1 % 6) % 6 = k.2.2 % 6 := by
+    unfold relHol6; simp only; omega
+  calc intensity3 k = intensity3 (k.1 % 6, k.2.1 % 6, k.2.2 % 6) := (intensity3_residues k).symm
+    _ = intensity3 ((0 + k.1 % 6) % 6, ((relHol6 k).1.val + k.1 % 6) % 6,
+          ((relHol6 k).2.val + k.1 % 6) % 6) := by rw [e1, e2, e3]
+    _ = intensity3 (0 + k.1 % 6, (relHol6 k).1.val + k.1 % 6, (relHol6 k).2.val + k.1 % 6) :=
+          intensity3_residues (0 + k.1 % 6, (relHol6 k).1.val + k.1 % 6,
+            (relHol6 k).2.val + k.1 % 6)
+    _ = hIntensity (relHol6 k) :=
+          intensity3_shift (0, (relHol6 k).1.val, (relHol6 k).2.val) (k.1 % 6)
+
+/-- On all `216` residue triples the intensity is `hIntensity` of the relative holonomy. A
+corollary of `intensity_is_hIntensity_of_relHol6`; no case is evaluated. -/
+theorem intensity_on_residues : ∀ r1 r2 r3 : Fin 6,
+    intensity3 (r1.val, r2.val, r3.val) = hIntensity (relHol6 (r1.val, r2.val, r3.val)) :=
+  fun r1 r2 r3 => intensity_is_hIntensity_of_relHol6 (r1.val, r2.val, r3.val)
 
 /-- The intensity is a function of the relative holonomy. -/
 theorem intensity_factors_through_relHol6 : FactorsOnImage relHol6 intensity3 :=
@@ -403,12 +522,11 @@ theorem hIntensity_does_not_factor_through_hCost : ¬ FactorsOnImage hCost hInte
 set_option maxRecDepth 20000 in
 /-- Every class lies in one row of the table of cost against intensity. -/
 theorem cost_intensity_table_on_classes : ∀ d1 d2 : Fin 6,
-    (hCost (d1.val, d2.val) = 0 ∧ hIntensity (d1.val, d2.val) = 9) ∨
-    (hCost (d1.val, d2.val) = 1 ∧ hIntensity (d1.val, d2.val) = 7) ∨
-    (hCost (d1.val, d2.val) = 2 ∧
-      (hIntensity (d1.val, d2.val) = 3 ∨ hIntensity (d1.val, d2.val) = 4)) ∨
-    (hCost (d1.val, d2.val) = 3 ∧ hIntensity (d1.val, d2.val) = 1) ∨
-    (hCost (d1.val, d2.val) = 4 ∧ hIntensity (d1.val, d2.val) = 0) := by
+    (hCost (d1, d2) = 0 ∧ hIntensity (d1, d2) = 9) ∨
+    (hCost (d1, d2) = 1 ∧ hIntensity (d1, d2) = 7) ∨
+    (hCost (d1, d2) = 2 ∧ (hIntensity (d1, d2) = 3 ∨ hIntensity (d1, d2) = 4)) ∨
+    (hCost (d1, d2) = 3 ∧ hIntensity (d1, d2) = 1) ∨
+    (hCost (d1, d2) = 4 ∧ hIntensity (d1, d2) = 0) := by
   decide
 
 /-- Every phase triple lies in one row of the table: minimum cost `0, 1, 2, 3, 4` against
@@ -419,10 +537,7 @@ theorem cost_intensity_table_order6 (k : Nat × Nat × Nat) :
     (hCost (relHol6 k) = 2 ∧ (intensity3 k = 3 ∨ intensity3 k = 4)) ∨
     (hCost (relHol6 k) = 3 ∧ intensity3 k = 1) ∨
     (hCost (relHol6 k) = 4 ∧ intensity3 k = 0) := by
-  have hlt1 : (relHol6 k).1 < 6 := by unfold relHol6; exact Nat.mod_lt _ (by decide)
-  have hlt2 : (relHol6 k).2 < 6 := by unfold relHol6; exact Nat.mod_lt _ (by decide)
-  have h := cost_intensity_table_on_classes ⟨(relHol6 k).1, hlt1⟩ ⟨(relHol6 k).2, hlt2⟩
-  simp only at h
+  have h := cost_intensity_table_on_classes (relHol6 k).1 (relHol6 k).2
   rw [intensity_is_hIntensity_of_relHol6 k]
   exact h
 

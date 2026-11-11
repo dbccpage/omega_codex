@@ -70,28 +70,28 @@ MUTATIONS = {
         "        ((k3 - k1) % N + N * (n3 + (k3 - k1) / N)) a := by\n"
     ],
     "M11_second_difference_to_the_second_phase": [
-        "  ((k.2.1 + 6 - k.1 % 6) % 6, (k.2.2 + 6 - k.1 % 6) % 6)\n",
-        "  ((k.2.1 + 6 - k.1 % 6) % 6, (k.2.2 + 6 - k.2.1 % 6) % 6)\n"
+        "   ⟨(k.2.2 + 6 - k.1 % 6) % 6, Nat.mod_lt _ (by decide)⟩)\n",
+        "   ⟨(k.2.2 + 6 - k.2.1 % 6) % 6, Nat.mod_lt _ (by decide)⟩)\n"
     ],
     "M12_cycle_holonomy_mod_three": [
-        "    ((relHol6 k).1 : Int) = hol 2 (pot [(k.2.1 : Int), -(k.1 : Int)]) % 6 ∧\n",
-        "    ((relHol6 k).1 : Int) = hol 2 (pot [(k.2.1 : Int), -(k.1 : Int)]) % 3 ∧\n"
+        "    ((relHol6 k).1.val : Int) = hol 2 (pot [(k.2.1 : Int), -(k.1 : Int)]) % 6 ∧\n",
+        "    ((relHol6 k).1.val : Int) = hol 2 (pot [(k.2.1 : Int), -(k.1 : Int)]) % 3 ∧\n"
     ],
-    "M13_image_misses_a_class": [
-        "theorem relHol6_image (h : Nat × Nat) : (∃ k, relHol6 k = h) ↔ (h.1 < 6 ∧ h.2 < 6) := by\n",
-        "theorem relHol6_image (h : Nat × Nat) : (∃ k, relHol6 k = h) ↔ (h.1 < 5 ∧ h.2 < 6) := by\n"
+    "M13_image_representative_shifted": [
+        "theorem relHol6_image (h : RelativeHolonomy6) : relHol6 (0, h.1.val, h.2.val) = h := by\n",
+        "theorem relHol6_image (h : RelativeHolonomy6) : relHol6 (1, h.1.val, h.2.val) = h := by\n"
     ],
     "M28_fibres_larger_than_the_orbits": [
         "        ((k'.2.2 : Int) - k.2.2 - s) % 6 = 0 := by\n",
         "        ((k'.2.2 : Int) - k.2.2 - s) % 3 = 0 := by\n"
     ],
     "M14_class_cost_of_order_twelve": [
-        "def hCost (h : Nat × Nat) : Int := gapCostN 6 h.1 h.2\n",
-        "def hCost (h : Nat × Nat) : Int := gapCostN 12 h.1 h.2\n"
+        "def hCost (h : RelativeHolonomy6) : Int := gapCostN 6 h.1.val h.2.val\n",
+        "def hCost (h : RelativeHolonomy6) : Int := gapCostN 12 h.1.val h.2.val\n"
     ],
     "M15_class_intensity_drops_a_difference": [
-        "def hIntensity (h : Nat × Nat) : Int := intensity3 (0, h.1, h.2)\n",
-        "def hIntensity (h : Nat × Nat) : Int := intensity3 (0, 0, h.2)\n"
+        "def hIntensity (h : RelativeHolonomy6) : Int := intensity3 (0, h.1.val, h.2.val)\n",
+        "def hIntensity (h : RelativeHolonomy6) : Int := intensity3 (0, 0, h.2.val)\n"
     ],
     "M16_half_turn_lifts": [
         "        hCost (relHol6 k) ≤\n"
@@ -139,6 +139,44 @@ MUTATIONS = {
     "M26_coherence_factor_two": [
         "      4 * ((weights p).1 * (weights p).2) := by\n",
         "      2 * ((weights p).1 * (weights p).2) := by\n"
+    ],
+    "M29_cost_positive_on_every_class": [
+        "theorem hCost_nonneg (h : RelativeHolonomy6) : 0 ≤ hCost h := by\n",
+        "theorem hCost_nonneg (h : RelativeHolonomy6) : 1 ≤ hCost h := by\n"
+    ],
+    "M30_nonneg_on_untyped_pairs": [
+        "theorem hCost_nonneg (h : RelativeHolonomy6) : 0 ≤ hCost h := by\n"
+        "  unfold hCost\n",
+        "theorem hCost_nonneg (h : Nat × Nat) : 0 ≤ gapCostN 6 h.1 h.2 := by\n"
+        "  show 0 ≤ gapCostN 6 h.1 h.2\n"
+    ],
+    "M31_gap_nonneg_without_upper_bound": [
+        "    (h1 : 0 ≤ d1) (h1' : d1 < N) (h2 : 0 ≤ d2) (h2' : d2 < N) : 0 ≤ gapCostN N d1 d2 := by\n",
+        "    (h1 : 0 ≤ d1) (h1' : d1 < N) (h2 : 0 ≤ d2) : 0 ≤ gapCostN N d1 d2 := by\n"
+    ],
+    "M37_gap_nonneg_without_lower_bound": [
+        "    (h1 : 0 ≤ d1) (h1' : d1 < N) (h2 : 0 ≤ d2) (h2' : d2 < N) : 0 ≤ gapCostN N d1 d2 := by\n",
+        "    (h1' : d1 < N) (h2 : 0 ≤ d2) (h2' : d2 < N) : 0 ≤ gapCostN N d1 d2 := by\n"
+    ],
+    "M32_norm_additive": [
+        "theorem eNorm_mul (z w : Eis) : eNorm (eMul z w) = eNorm z * eNorm w := by\n",
+        "theorem eNorm_mul (z w : Eis) : eNorm (eMul z w) = eNorm z + eNorm w := by\n"
+    ],
+    "M33_shift_by_one_more_sixth": [
+        "theorem sixthRoot_add (k s : Nat) : sixthRoot (k + s) = eMul (sixthRoot s) (sixthRoot k) := by\n",
+        "theorem sixthRoot_add (k s : Nat) : sixthRoot (k + s) = eMul (sixthRoot (s + 1)) (sixthRoot k) := by\n"
+    ],
+    "M34_sixth_root_norm_two": [
+        "theorem sixthRoot_norm (k : Nat) : eNorm (sixthRoot k) = 1 := by\n",
+        "theorem sixthRoot_norm (k : Nat) : eNorm (sixthRoot k) = 2 := by\n"
+    ],
+    "M35_any_factor_keeps_the_norm": [
+        "theorem eNorm_unit_mul (u z : Eis) (hu : eNorm u = 1) : eNorm (eMul u z) = eNorm z := by\n",
+        "theorem eNorm_unit_mul (u z : Eis) : eNorm (eMul u z) = eNorm z := by\n"
+    ],
+    "M36_shift_on_two_paths_only": [
+        "    intensity3 (k.1 + s, k.2.1 + s, k.2.2 + s) = intensity3 k := by\n",
+        "    intensity3 (k.1 + s, k.2.1 + s, k.2.2) = intensity3 k := by\n"
     ],
     "M27_refuse_a_realised_tuple": [
         "    ¬ ∃ p : GaussianInt × GaussianInt, weights p = (1, 1) ∧ mix p = 2 ∧ quad p = 3 := by\n",

@@ -1,7 +1,7 @@
 # Relative holonomy bridge (second slice of the three-principles study)
 
 Module: `lean4/WitnessedDifference/RelativeHolonomyBridge.lean`, DAG node DER-195.
-Receipt: `docs/wdp_relative_holonomy_bridge_verification.json` (27 theorems; axioms used
+Receipt: `docs/wdp_relative_holonomy_bridge_verification.json` (37 theorems; axioms used
 are `propext` and `Quot.sound` only).
 Finite check: `scripts/check_relative_holonomy_bridge.py`, label FINITE_COMPUTATION.
 
@@ -47,8 +47,9 @@ The common space at order 6.
 7. `relHol6_cast`: the components of `relHol6 k` are `(k2 - k1) % 6` and `(k3 - k1) % 6`.
 8. `relHol6_is_cycle_holonomy_mod_six`: they are the holonomies (existing `hol`) of the
    2-cycles formed by edge 2 against edge 1 and by edge 3 against edge 1, modulo 6.
-9. `relHol6_image`: a pair is in the image of `relHol6` exactly when both entries are
-   below 6. So there are 36 classes.
+9. `relHol6_image`: every class `h` of the carrier `RelativeHolonomy6 = Fin 6 × Fin 6`
+   is `relHol6 (0, h.1, h.2)`. With the bound in the type, the image of `relHol6` is
+   exactly the 36 pairs with both entries below 6.
 10. `relHol6_eq_iff`: two triples have the same relative holonomy exactly when they differ
     by one common shift of the three phases and whole turns on single edges.
 11. `min_cost_is_hCost_of_relHol6`: the minimum repair cost of a triple, over every
@@ -56,7 +57,8 @@ The common space at order 6.
 12. `min_cost_factors_through_relHol6`: one function on the image of `relHol6` returns,
     for every triple, a lower bound of every lift and repair that is attained.
 13. `intensity_is_hIntensity_of_relHol6`: the intensity of a triple is
-    `hIntensity (relHol6 k)`.
+    `hIntensity (relHol6 k)`. Proof: the triple and the class representative shifted by
+    `k1 mod 6` agree modulo 6, and a common shift does not change the intensity (30).
 14. `intensity_factors_through_relHol6`: `FactorsOnImage relHol6 intensity3`.
 15. `intensity_does_not_factor_through_min_cost`:
     `¬ FactorsOnImage (fun k => hCost (relHol6 k)) intensity3`. Data: `(0, 0, 2)` and
@@ -85,8 +87,40 @@ Support (theorems of the module that the statements above use).
 
 23. `sixthRoot_mod`, 24. `intensity3_residues`, 25. `relHol6_residues`: the root table,
     the intensity and `relHol6` depend on the phases modulo 6.
-26. `intensity_on_residues`: statement 13 on all 216 residue triples, by evaluation.
+26. `intensity_on_residues`: statement 13 on all 216 residue triples, a corollary of 13.
+    Before the review of 2026-11-11 it was proved by evaluating the 216 cases and 13 was
+    derived from it; the dependency now runs the other way.
 27. `cost_intensity_table_on_classes`: statement 17 on the 36 classes, by evaluation.
+
+The typed carrier (added after the review of 2026-11-11).
+
+28. `gapCostN_nonneg`: for `0 ≤ d1, d2 < N`, `0 ≤ gapCostN N d1 d2`, because the value is
+    attained (4) by a sum of absolute values. Outside that range it can be negative:
+    `gapCostN 6 7 7 = -1`, while the class of `(7, 7)` is `(1, 1)` with cost 1.
+29. `hCost_nonneg`: `0 ≤ hCost h` for every class `h`. `hCost` and `hIntensity` take
+    `RelativeHolonomy6 = Fin 6 × Fin 6`, so no pair outside the 36 classes can be passed
+    to them. A pair of naturals enters only with a proof of both bounds. A numeral at
+    `Fin 6` is read modulo 6 by Lean's `OfNat` instance, so the literal `((7 : Fin 6), 7)`
+    names the class `(1, 1)` and not an inadmissible pair.
+
+Phase-shift invariance of the intensity (added after the review of 2026-11-11).
+
+30. `intensity3_shift`: `I(k1 + s, k2 + s, k3 + s) = I(k1, k2, k3)` for every triple and
+    every shift. The shifted sum is `sixthRoot s` times the sum, and that factor has norm
+    1. It uses:
+31. `eNorm_mul`: `N(z w) = N(z) N(w)` for Eisenstein integers;
+32. `eMul_assoc`, 33. `eMul_eAdd`: associativity and distributivity of the product;
+34. `sixthRoot_succ`, 35. `sixthRoot_add`: `sixthRoot (k + s) = sixthRoot s * sixthRoot k`
+    for every `k` and `s`, by induction on `s` from the step `k ↦ k + 1` of
+    `RelativePhaseWitness.sixthRoot_table`;
+36. `sixthRoot_norm`: every sixth root has norm 1 (the six entries of the same table);
+37. `eNorm_unit_mul`: multiplication by an element of norm 1 keeps the norm.
+
+The only finite evaluations left in the module are the six norms and the six steps of the
+root table (in DER-173), the two data comparisons of 15 and 16, and the 36-class table
+27. The argument for 30 uses the roots only through "unit norm" and "adding indices
+multiplies roots"; it is written for sixth roots because the carrier is the Eisenstein
+integers.
 
 ## What the statements say together
 
@@ -165,6 +199,10 @@ python3 -m unittest tests.test_check_relative_holonomy_bridge
 OMEGA_TEST_LEAN_MUTATIONS=1 python3 -m unittest tests.test_relative_holonomy_bridge_mutations
 ```
 
-The mutation test compiles the unmutated source first, then 28 false variants; each
-variant must fail to compile. Its docstring lists five variants that are absent because
+The mutation test compiles the unmutated source first, then 37 false variants; each
+variant must fail to compile. Nine were added after the review of 2026-11-11: positive
+cost on every class, nonnegativity on untyped pairs (false at `(7, 7)`), nonnegativity
+without the upper or without the lower bound, an additive norm, a shift by one sixth too
+many, root norm 2, norm preservation without the unit hypothesis, and a shift on two
+paths only. Its docstring lists five variants that are absent because
 the changed statement is still true.
