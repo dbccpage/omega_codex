@@ -34496,7 +34496,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-175",
@@ -34578,7 +34579,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-176",
@@ -34669,7 +34671,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-177",
@@ -34747,7 +34750,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-178",
@@ -34818,7 +34822,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-179",
@@ -34890,7 +34895,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
     },
     {
       "id": "DER-180",
@@ -34961,7 +34967,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
     },
     {
       "id": "DER-181",
@@ -35029,14 +35036,15 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
     },
     {
       "id": "OWE-47",
       "code": "FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+      "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -35086,10 +35094,12 @@
       },
       "admissions_and_bridges": {
         "unpriced_inputs_or_admissions": [
-          "dyadic_integer_thread_selection_admission"
+          "dyadic_integer_thread_selection_admission",
+          "integer_thread_discrete_topology_admission"
         ],
         "defines_admissions": [
-          "dyadic_integer_thread_selection_admission"
+          "dyadic_integer_thread_selection_admission",
+          "integer_thread_discrete_topology_admission"
         ],
         "open_bridge_dependencies": []
       }

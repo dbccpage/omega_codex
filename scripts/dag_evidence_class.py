@@ -1,0 +1,97 @@
+"""Constrained schema for the optional `evidence_class` field of derivation DAG nodes.
+
+The field says what the passing facets of a DERIVED node establish together. A node may not
+promote itself by metadata alone: each class has witness conditions checked against the
+node's artifacts and its Lean receipt, and a node that declares a class it does not meet is
+refused.
+
+Classes:
+- FORMALLY_CORRESPONDENT: the node's claim is the Lean statement itself. Witnesses: a Lean
+  file, module and verified receipt for that file; every listed theorem is in the receipt's
+  dependency census; and no standalone computational check (a `scripts/*.py` other than the
+  DAG-wide meta check), since a claim that rests on a Python computation is not the Lean
+  statement.
+- LEAN_ANCHORED_COMPUTATIONAL_CHECK: a Lean anchor holds the exact algebra a Python check
+  relies on; the Python implementation is not shown correct in Lean. Witnesses: the same Lean
+  receipt conditions, and at least one standalone computational check that exists on disk.
+
+What a pass does not show: that the Lean statement says what the node's prose says. Matching
+prose to a statement is a reading, not a check this module can make.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+FORMALLY_CORRESPONDENT = "FORMALLY_CORRESPONDENT"
+LEAN_ANCHORED_COMPUTATIONAL_CHECK = "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
+ALLOWED = (FORMALLY_CORRESPONDENT, LEAN_ANCHORED_COMPUTATIONAL_CHECK)
+# DAG-wide checks that validate the DAG itself; they are not a computation of the node's claim.
+META_CHECKS = frozenset({"scripts/check_primitive_difference.py"})
+
+
+def computational_checks(node: dict[str, Any]) -> list[str]:
+    checks = node.get("artifacts", {}).get("python_checks", []) or []
+    return [c for c in checks
+            if isinstance(c, str) and c.startswith("scripts/") and c.endswith(".py") and c not in META_CHECKS]
+
+
+def evidence_class_problems(node: dict[str, Any], root: Path) -> list[str]:
+    """Return the reasons the node's declared evidence_class is not witnessed (empty if it is)."""
+    if "evidence_class" not in node:
+        return []
+    cls = node["evidence_class"]
+    nid = node.get("id", "?")
+    if cls not in ALLOWED:
+        return [f"{nid}: evidence_class {cls!r} is not one of {list(ALLOWED)}"]
+    problems: list[str] = []
+    if node.get("bucket") != "DERIVED":
+        problems.append(f"{nid}: evidence_class is only for DERIVED nodes, not {node.get('bucket')!r}")
+    art = node.get("artifacts", {}) or {}
+    lean_file, module, receipt_rel = art.get("lean_file"), art.get("lean_module"), art.get("receipt_json")
+    theorems = art.get("lean_theorems") or []
+    if not (lean_file and module and receipt_rel):
+        problems.append(f"{nid}: {cls} needs lean_file, lean_module and receipt_json")
+    elif not theorems:
+        problems.append(f"{nid}: {cls} needs at least one Lean theorem")
+    else:
+        if not (root / lean_file).is_file():
+            problems.append(f"{nid}: Lean file {lean_file} does not exist")
+        receipt_path = root / receipt_rel
+        if not receipt_path.is_file():
+            problems.append(f"{nid}: receipt {receipt_rel} does not exist")
+        else:
+            try:
+                receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+            except ValueError as exc:
+                return problems + [f"{nid}: receipt {receipt_rel} is not JSON ({exc})"]
+            if receipt.get("verified") is not True:
+                problems.append(f"{nid}: receipt {receipt_rel} is not verified")
+            if receipt.get("source") != lean_file:
+                problems.append(f"{nid}: receipt {receipt_rel} is for {receipt.get('source')!r}, not {lean_file}")
+            deps = receipt.get("dependencies")
+            if not isinstance(deps, dict):
+                problems.append(f"{nid}: receipt {receipt_rel} has no dependency census")
+            else:
+                missing = [t for t in theorems if t not in deps]
+                if missing:
+                    problems.append(f"{nid}: theorems not in the receipt census: {missing}")
+    comp = computational_checks(node)
+    if cls == FORMALLY_CORRESPONDENT and comp:
+        problems.append(f"{nid}: FORMALLY_CORRESPONDENT but the claim rests on computational checks {comp}")
+    if cls == LEAN_ANCHORED_COMPUTATIONAL_CHECK:
+        if not comp:
+            problems.append(f"{nid}: LEAN_ANCHORED_COMPUTATIONAL_CHECK needs a computational check script")
+        for c in comp:
+            if not (root / c).is_file():
+                problems.append(f"{nid}: computational check {c} does not exist")
+    return problems
+
+
+def validated_evidence_class(node: dict[str, Any], root: Path) -> str | None:
+    """The node's evidence_class if witnessed, None if absent; raises ValueError otherwise."""
+    problems = evidence_class_problems(node, root)
+    if problems:
+        raise ValueError("; ".join(problems))
+    return node.get("evidence_class")
