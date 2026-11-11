@@ -1,0 +1,87 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/BinaryCoding.lean",
+  "source_sha256": "ab1bf8e6870f33f3b2bddbbac47bcbc85fa98f71bf7631c947c6444a02bac34e",
+  "direct_imports": {
+    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "toBits_length": [
+      "propext"
+    ],
+    "mod_two_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bitval": [
+      "propext"
+    ],
+    "ofBits_toBits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ofBits_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toBits_ofBits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "toBits_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "code_exists_of_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_of_code": [
+      "propext",
+      "Quot.sound"
+    ],
+    "code_exists_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_width_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encWord_append": [
+      "propext"
+    ],
+    "encWord_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decFuel_encWord": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decWord_encWord": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encWord_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "width_zero_collapses": [
+      "propext"
+    ],
+    "encWord_nil": [],
+    "encWord_marks_injective": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

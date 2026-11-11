@@ -1,0 +1,267 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/FaultToleranceRecurrences.lean",
+  "source_sha256": "02cc52549f44ca1519e00bb7d7896dc8b3c15d019d5f5273f24355b1b53b59a5",
+  "direct_imports": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 68,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "backlog_succ": [],
+    "backlog_ge_linear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "backlog_le_of_drift_nonpos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "backlog_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "backlog_linear": [
+      "propext",
+      "Quot.sound"
+    ],
+    "backlog_linear_needs_nonneg_start": [],
+    "bounded_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "max0_mul": [
+      "propext"
+    ],
+    "backlog_scale": [
+      "propext"
+    ],
+    "backlog_bounded_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_bounded_backlog_if_unit_gain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "supply_bounded_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_supply_linear_growth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_hsum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rounds_le_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_exhausted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_pow_ge_succ": [],
+    "lt_of_mul_lt_mul_left_nat": [],
+    "pow_ratio_anti": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pow_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pow_gap_eventually": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bernoulli": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lin_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lin_ge_initial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lin_not_tendsToZero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairCount_mono": [
+      "propext"
+    ],
+    "pairCount_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threshold_decreases_with_repair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqRec_succ": [],
+    "sqRec_pos": [],
+    "conc_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_half_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_tendsToZero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixed_point": [
+      "propext",
+      "Quot.sound"
+    ],
+    "super_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqRec_const_zero_den": [
+      "propext",
+      "Quot.sound"
+    ],
+    "super_diverges": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tendsToZero_iff_below_threshold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threshold_trichotomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concv_eq_amp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ampBounded_region": [
+      "propext",
+      "Quot.sound"
+    ],
+    "region_ampBounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threshold_region_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threshold_region_needs_pos_den": [
+      "propext",
+      "Quot.sound"
+    ],
+    "region_empty_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "amp_le_of_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ampBounded_of_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_overhead_tendsToZero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_overhead_rational_instance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "amp_le_of_geom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ampBounded_of_geom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_le_two_pow_aux": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_succ_le_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ampBounded_poly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dexpExp_two_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dexp_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dexp_not_ampBounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dexp_region_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dexp_needs_pos_den": [
+      "propext",
+      "Quot.sound"
+    ],
+    "level_error_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "level_error_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "model_viable_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_viable_without_supply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_viable_unit_gain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_viable_dexp_profile": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditional_viability": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditional_viability_instance": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

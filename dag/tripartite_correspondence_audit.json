@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 400 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 340 nodes as unconditionally perfected, 4 nodes as conditionally perfected, and 56 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 424 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 351 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 67 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 340 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 41 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 351 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 51 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 400,
-    "perfected_count": 340,
-    "conditionally_perfected_count": 4,
-    "non_perfected_count": 56,
+    "total_nodes": 424,
+    "perfected_count": 351,
+    "conditionally_perfected_count": 6,
+    "non_perfected_count": 67,
     "bucket_counts": {
-      "DERIVED": 345,
-      "OWED": 45,
+      "DERIVED": 358,
+      "OWED": 56,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 344,
+      "lean_verified": 357,
       "lean_partial": 3,
-      "lean_missing": 53,
-      "python_verified": 359,
-      "python_missing": 41,
+      "lean_missing": 64,
+      "python_verified": 372,
+      "python_missing": 52,
       "rust_mechanized": 42,
-      "prose_documented": 400,
+      "prose_documented": 424,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 5795,
-    "lean_formalized_total_modules": 234,
-    "python_unique_check_scripts": 129,
-    "python_mechanized_nodes_count": 359,
+    "lean_formalized_total_theorems": 6465,
+    "lean_formalized_total_modules": 247,
+    "python_unique_check_scripts": 144,
+    "python_mechanized_nodes_count": 372,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -375,13 +375,26 @@
     "DER-169",
     "DER-170",
     "DER-171",
-    "DER-172"
+    "DER-172",
+    "DER-182",
+    "DER-183",
+    "DER-184",
+    "DER-185",
+    "DER-186",
+    "DER-187",
+    "DER-189",
+    "DER-190",
+    "DER-192",
+    "DER-193",
+    "DER-194"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
     "DER-22",
     "DER-23",
-    "DER-82"
+    "DER-82",
+    "DER-188",
+    "DER-191"
   ],
   "non_perfected_nodes": [
     "OWE-01",
@@ -439,7 +452,18 @@
     "OWE-43",
     "OWE-44",
     "OWE-45",
-    "OWE-46"
+    "OWE-46",
+    "OWE-51",
+    "OWE-52",
+    "OWE-53",
+    "OWE-54",
+    "OWE-55",
+    "OWE-56",
+    "OWE-57",
+    "OWE-58",
+    "OWE-59",
+    "OWE-60",
+    "OWE-61"
   ],
   "nodes": [
     {
@@ -34366,6 +34390,2210 @@
         ],
         "defines_admissions": [
           "real_analysis_host_admission"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-182",
+      "code": "COMP-WORD-REWRITING-BASE",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Word Rewriting over Admitted Marks: One Step, Reach, Contexts",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.Rewriting",
+          "source_file": "lean4/Computation/Rewriting.lean",
+          "receipt_file": "docs/computation_rewriting_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "Reach.single",
+            "Reach.trans",
+            "Reach.head",
+            "Step.context",
+            "Reach.context"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_rewriting_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_182_rewriting.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N02",
+            "N12"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-183",
+      "code": "COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Boole from the Primitive Difference: Two-Slot Carrier as Bool, Shannon Expansion, NAND Completeness and the Reversible Embedding",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.BooleFromDifference",
+          "source_file": "lean4/Computation/BooleFromDifference.lean",
+          "receipt_file": "docs/computation_boole_from_difference_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 24,
+          "theorems": [
+            "toBool_ofBool",
+            "ofBool_toBool",
+            "toBool_counterpart",
+            "toBool_counterpart_needs_two_slot",
+            "primitive_difference_two_slot",
+            "boole_laws",
+            "xorForm_affine",
+            "andFn_not_affine",
+            "and_not_xor_expressible",
+            "monoForm_monotone",
+            "not_monotone_expressible",
+            "cons_zero",
+            "cons_succ",
+            "cons_eta",
+            "NandForm.eval_lift",
+            "NandForm.size_lift",
+            "eval_mux",
+            "shannon_expansion",
+            "ite_bool_select",
+            "nand_complete",
+            "budget_closed",
+            "revEmbed_involutive",
+            "revEmbed_injective",
+            "revEmbed_reads_f"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_boole_from_difference_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_183_boole_from_difference.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N04",
+            "N05",
+            "N06"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-184",
+      "code": "COMP-BINARY-CODING-EXACT-WIDTH",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Binary Coding of Marks: Injective Word Codes and the Exact Fixed Width N <= 2^w",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.BinaryCoding",
+          "source_file": "lean4/Computation/BinaryCoding.lean",
+          "receipt_file": "docs/computation_binary_coding_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 19,
+          "theorems": [
+            "toBits_length",
+            "mod_two_mul",
+            "bitval",
+            "ofBits_toBits",
+            "ofBits_lt",
+            "toBits_ofBits",
+            "toBits_injective",
+            "code_exists_of_le",
+            "le_of_code",
+            "code_exists_iff",
+            "exact_width_pow",
+            "encWord_append",
+            "encWord_length",
+            "decFuel_encWord",
+            "decWord_encWord",
+            "encWord_injective",
+            "width_zero_collapses",
+            "encWord_nil",
+            "encWord_marks_injective"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_binary_coding_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_184_binary_coding.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N09",
+            "N10",
+            "N11"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-185",
+      "code": "COMP-SHANNON-CIRCUIT-COUNTING",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Shannon Circuit Counting: Fewer NAND Circuits Than Truth Tables Leaves a Function Uncomputed",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.CircuitCounting",
+          "source_file": "lean4/Computation/CircuitCounting.lean",
+          "receipt_file": "docs/computation_circuit_counting_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 44,
+          "theorems": [
+            "length_rm",
+            "mem_rm",
+            "nodup_length_le_of_subset",
+            "length_bitLists",
+            "mem_map_cons_iff",
+            "nil_not_mem_map_cons",
+            "mem_bitLists",
+            "nodup_map_cons",
+            "nodup_bitLists",
+            "length_tables",
+            "length_tableOf",
+            "runGates_append",
+            "runGates_prefix",
+            "length_runGates",
+            "getD_append_left",
+            "gatesOK_append",
+            "gatesOK_replicate",
+            "pad_WF",
+            "pad_preserves_eval",
+            "pad_to_exact",
+            "length_flatMap_const",
+            "length_pairs",
+            "mem_pairs",
+            "length_gateLists",
+            "mem_gateLists",
+            "length_circuits",
+            "mem_circuits",
+            "gateCount_le",
+            "circuitCount_le",
+            "shannon_counting",
+            "shannon_counting_bound",
+            "map_lookupD",
+            "ofFn_of_length",
+            "shannon_counting_fn",
+            "count_4_2",
+            "bound_4_2",
+            "count_4_3",
+            "count_5_5",
+            "four_input_needs_three",
+            "five_input_needs_six",
+            "xor_no_one_gate",
+            "all_one_input_tables_computed",
+            "counting_conclusion_fails_1_3",
+            "no_wf_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_circuit_counting_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_185_circuit_counting.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-186",
+      "code": "COMP-WORDS-REWRITING-BOUNDED-REACH",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Words and Rewriting over Admitted Marks: Separated Alphabets, Renaming, One-Hole Contexts, Decided Bounded Reach with a Sound Verdict, and Supply Growth",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.WordRewriting",
+          "source_file": "lean4/Computation/WordRewriting.lean",
+          "receipt_file": "docs/computation_word_rewriting_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 91,
+          "theorems": [
+            "unarySep_iff",
+            "pairwiseSeparated_iff",
+            "canonicalRegime_forms_length",
+            "canonicalRegime_insts_length",
+            "getD_replicate_one",
+            "mem_diag",
+            "canonicalRegime_pairwise",
+            "canonicalRegime_four_pairwise_decide",
+            "collapsed_of_no_forms",
+            "two_data_without_forms_collapsed",
+            "separated_not_collapsed",
+            "Step.map_step",
+            "Reach.map_reach",
+            "Step.exists_step_of_map",
+            "Reach.exists_reach_of_map",
+            "Reach.of_map",
+            "of_map_needs_injective",
+            "plug1_ofSplit",
+            "holes_map_some",
+            "holes_ofSplit",
+            "holes_cons_none",
+            "holes_cons_some",
+            "exists_allSome",
+            "oneHole_iff_split",
+            "ofSplit_injective",
+            "plug1_ofSplit_context",
+            "length_le_of_mem_wordsLE",
+            "mem_wordsLE_of_length_le",
+            "mem_wordsLE",
+            "powSum_eq_sum",
+            "one_add_mul_powSum",
+            "sum_map_const",
+            "length_wordsLE",
+            "nodup_flatMap_cons",
+            "wordsLE_nodup",
+            "wordsLE_dup_letter",
+            "mem_succList",
+            "ReachB.trans_bounded",
+            "ReachB.head_bounded",
+            "ReachB.reach",
+            "ReachB.mono_bound",
+            "ReachB.length_le",
+            "Reach.exists_bound",
+            "stepB_iff_mem_succB",
+            "Walk.snoc",
+            "Walk.suffix",
+            "Walk.nodup_shortcut",
+            "Walk.length_pos",
+            "nodup_length_le_of_subset",
+            "mem_layer",
+            "reachB_iff_walk",
+            "walk_nodes_bounded",
+            "walk_of_long",
+            "reachB_of_mem_reachSet",
+            "mem_reachSet",
+            "decideReachB_iff",
+            "reachSet_subset_wordsLE",
+            "closedB_iff",
+            "exists_of_all_false",
+            "closed_reach",
+            "reach_iff_reachB_of_closed",
+            "verdict_reachable_sound",
+            "verdict_unreachable_sound",
+            "verdict_boundExceeded_witness",
+            "decideReachB_needs_complete",
+            "verdict_unreachable_needs_complete",
+            "closed_bounds_reach",
+            "not_closed_of_unbounded",
+            "verdict_ne_unreachable_of_unbounded",
+            "boolLetters_complete",
+            "reach_replicate",
+            "growRules_unbounded",
+            "long_start_grow_verdict",
+            "long_start_shrink_verdict",
+            "reachSet_subset_needs_bound",
+            "not_closed_needs_complete",
+            "replayE_cons",
+            "replay_admitDatum_replicate",
+            "genesis_unbounded_admission",
+            "stepE_data_mono",
+            "replayE_data_mono",
+            "replayE_append",
+            "replay_admitForm_replicate",
+            "replay_diag",
+            "canonicalHistory_length",
+            "canonicalRegime_replay",
+            "supply_step_exact",
+            "supply_step_needs_discharge_bound",
+            "supply_step_needs_births_cover",
+            "supply_growth",
+            "supply_growth_needs_births"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_word_rewriting_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_186_word_rewriting.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N02",
+            "N12",
+            "N22"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-187",
+      "code": "COMP-TURING-MACHINES-BY-REWRITING",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Turing Machines by Word Rewriting: TM0 Step Simulation Both Ways, Halting as Irreducible Reach, Finite Rule List and the Right-Runner",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.TuringRewriting",
+          "source_file": "lean4/Computation/TuringRewriting.lean",
+          "receipt_file": "docs/computation_turing_rewriting_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 62,
+          "theorems": [
+            "BlankEq.rfl_of",
+            "BlankEq.symm_of",
+            "BlankEq.trans_of",
+            "BlankEq.cons",
+            "BlankEq.headD_tail",
+            "CfgEq.rfl_of",
+            "CfgEq.symm_of",
+            "CfgEq.trans_of",
+            "blankEq_equivalence",
+            "cfgEq_equivalence",
+            "blankEq_pad",
+            "blankEq_least",
+            "step_congr",
+            "step_congr_none",
+            "reaches_congr",
+            "halts_congr",
+            "noSt_map_sym",
+            "noSt_prefix",
+            "noSt_suffix",
+            "split_st",
+            "cfgWord_eq",
+            "map_sym_inj",
+            "cfgWord_injective",
+            "rep_exists",
+            "rep_unique",
+            "rep_congr",
+            "word_step_fwd",
+            "snoc_inj",
+            "prefix_snoc",
+            "word_step_bwd",
+            "word_step_deterministic",
+            "step_fwd",
+            "step_bwd",
+            "irreducible_iff_halted",
+            "reaches_fwd",
+            "reach_bwd",
+            "halts_iff",
+            "allMarks_length",
+            "mem_allMarks",
+            "nodup_map_of_inj",
+            "allMarks_nodup",
+            "mem_ruleList_sound",
+            "mem_ruleList_complete",
+            "inRules_ruleList_iff",
+            "step_mono",
+            "reach_mono",
+            "reach_ruleList_iff",
+            "runnerWord_length",
+            "runner_cfg_step",
+            "runner_step",
+            "runner_reach",
+            "runner_unbounded",
+            "runner_not_reachBounded",
+            "runner_ruleList_not_reachBounded",
+            "runner_never_halts",
+            "writeOne_halts",
+            "writeOne_irreducible",
+            "halts_iff_needs_rep",
+            "step_bwd_needs_rep",
+            "ruleList_needs_cover",
+            "ruleList_needs_state_cover",
+            "rep_unique_not_eq"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_turing_rewriting_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_187_turing_rewriting.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N02",
+            "N33"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-188",
+      "code": "COMP-DIAGONAL-HALTING-OBSTRUCTION",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Diagonal Halting Obstruction for Declared Program Systems, Class-Relative Transport, and the Normal-Form Reach Bridge",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-55. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming requires_admission edge(s) from OWED provider(s): OWE-55."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.DiagonalHalting",
+          "source_file": "lean4/Computation/DiagonalHalting.lean",
+          "receipt_file": "docs/computation_diagonal_halting_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 35,
+          "theorems": [
+            "pair_halting_no_allowed_decider",
+            "pointwise_diagonal_of_realises",
+            "no_decider_of_pointwise_diagonal",
+            "self_halting_no_allowed_decider",
+            "unit_system_decided",
+            "unit_system_pair_decided",
+            "unit_system_not_realises",
+            "unit_full_not_realises",
+            "unit_full_countermodel",
+            "row_system_realises",
+            "row_system_not_neg_closed",
+            "row_system_decided",
+            "row_system_not_diag_closed",
+            "row_system_pair_decided",
+            "row_system_self_countermodel",
+            "row_system_pair_countermodel",
+            "bool_system_realises",
+            "bool_system_neg_closed",
+            "bool_system_no_const_decider",
+            "bool_system_decided_outside_class",
+            "total_decider_pullback",
+            "no_decider_transport",
+            "transport_needs_closure_fixture",
+            "transport_needs_iff_fixture",
+            "pair_halting_no_allowed_decider_of_self",
+            "nfReach_no_allowed_decider",
+            "nfReach_undecidable_of_fixed_interpreter",
+            "empty_rules_nfReach_decided",
+            "loop_nonempty_reducible",
+            "loop_reach_nonempty",
+            "loop_nfReach_iff",
+            "bool_fixed_interpreter_fixture",
+            "loop_rules_nfReach_decided_outside_class",
+            "o05_start_closure_needed",
+            "o05_sim_needed"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_diagonal_halting_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_188_diagonal_halting.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N16",
+            "N21"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "fixed_interpreter_in_rewriting_model"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": [
+          "OWE-55"
+        ]
+      }
+    },
+    {
+      "id": "DER-189",
+      "code": "COMP-AUTHORIZATION-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Authorization Boundary: Report Factorization, Closed Two-Sided Verdicts and Finite Extensions",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.AuthorizationBoundary",
+          "source_file": "lean4/Computation/AuthorizationBoundary.lean",
+          "receipt_file": "docs/computation_authorization_boundary_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 52,
+          "theorems": [
+            "total_authorization_requires_adequacy",
+            "split_fiber_blocks_total_authorization",
+            "identity_report_decides",
+            "self_receipt_splits_validity",
+            "self_receipt_blocks_authorization",
+            "complete_receipt_decides_toy_contract",
+            "acceptance_bit_true_iff",
+            "acceptance_bit_decides_of_sound_complete",
+            "sound_complete_of_acceptance_bit_decides",
+            "acceptance_bit_decides_iff",
+            "no_total_decider_blocks_sound_complete_authorization",
+            "closed_two_sided_terminalization_is_acceptance_complete",
+            "no_total_decider_blocks_closed_two_sided_terminalization",
+            "bool_terminalization_acceptance_sound",
+            "bool_terminalization_acceptance_complete",
+            "bool_terminalization_rejection_sound",
+            "bool_terminalization_closed",
+            "finite_closed_terminalizer_remains_possible",
+            "decides_bool_validity_at_false",
+            "decides_bool_validity_at_true",
+            "closed_two_sided_needs_no_decider",
+            "closed_two_sided_needs_allowed_bit",
+            "closed_two_sided_needs_acceptance_sound",
+            "closed_two_sided_needs_rejection_sound",
+            "closed_two_sided_needs_closed",
+            "sound_complete_needs_no_decider",
+            "sound_complete_needs_allowed_bit",
+            "sound_complete_needs_acceptance_sound",
+            "sound_complete_needs_acceptance_complete",
+            "acceptance_complete_needs_rejection_sound",
+            "acceptance_complete_needs_closed",
+            "can_authorize_requires_adequacy",
+            "can_authorize_site_independent",
+            "coLocatedComplete_same_site",
+            "coLocatedComplete_can_authorize",
+            "separatedCollapsed_distinct_sites",
+            "separatedCollapsed_split_fiber",
+            "separatedCollapsed_cannot_authorize",
+            "physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+            "site_relation_irrelevant_all_corners",
+            "boolPrimitive_has_two_marks",
+            "boolPrimitive_marks_the_pair",
+            "same_primitive_extensions_split_validity",
+            "same_primitive_extensions_split_policy",
+            "extensions_differ",
+            "primitive_interface_has_distinct_authorization_extensions",
+            "pd_quotient_total_decision_requires_zeroRel_constancy",
+            "pd_quotient_split_blocks_report_only_authorization",
+            "pd_quotient_decision_if_zeroRel_constant",
+            "pd_quotient_decision_exists_iff",
+            "collapse_pd_zeroRel_splits_validity",
+            "collapse_pd_blocks_report_only_authorization"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_authorization_boundary_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_189_authorization_boundary.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N28",
+            "N29",
+            "N11"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-190",
+      "code": "COMP-AUTHORIZATION-MACHINES",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.AuthorizationMachines",
+          "source_file": "lean4/Computation/AuthorizationMachines.lean",
+          "receipt_file": "docs/computation_authorization_machines_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 51,
+          "theorems": [
+            "blank_symbol_is_not_option_absence",
+            "step_halted_iff_declared_halt",
+            "execute_halted_of_declared_halt",
+            "write_and_halt_transition_writes_mark",
+            "write_and_halt_transition_reaches_declared_halt",
+            "empty_rule_fixture_is_stuck",
+            "looping_fixture_exhausts_bounded_fuel",
+            "write_and_halt_executes_to_syntactic_halt",
+            "syntactic_halt_does_not_select_direct_machine_policy",
+            "decodeTapeSymbol_encodeTapeSymbol",
+            "decodeMove_encodeMove",
+            "decodeRules_encodeRules",
+            "decodeMachine_encodeMachine",
+            "encodeMachine_injective",
+            "encodeRules_length",
+            "encodeMachine_length",
+            "empty_machine_code_is_rejected",
+            "truncated_rule_code_is_rejected",
+            "invalid_symbol_tag_is_rejected",
+            "invalid_move_tag_is_rejected",
+            "blank_is_a_declared_tape_cell",
+            "halting_presentations_share_control_report",
+            "read_is_syntactic_selection",
+            "unread_report_forgets_scanned_cell",
+            "same_read_token_allows_distinct_semantic_adapters",
+            "shared_halt_control_splits_content_contract",
+            "syntactic_halt_does_not_select_terminal_policy",
+            "same_halt_control_blocks_control_only_decider",
+            "unread_report_blocks_content_decider",
+            "read_report_decides_content_on_halt",
+            "transition_exposes_advance_stay_and_halt",
+            "transition_output_satisfies_clean_terminal_contract",
+            "transition_preserves_clean_terminal_contract",
+            "marked_contract_countertrace",
+            "transition_does_not_preserve_marked_cell_contract",
+            "shared_stay_control_splits_marked_cell_contract",
+            "shared_stay_control_blocks_control_only_contract_decider",
+            "full_configuration_report_adequate_for_marked_cell_contract",
+            "full_configuration_report_admits_marked_cell_decider",
+            "control_report_not_adequate_for_marked_cell_contract",
+            "trusted_checker_matches_true_contract",
+            "self_pass_cannot_authorize_invalid_content",
+            "checker_substitution_is_binding_rejected",
+            "contract_version_substitution_is_binding_rejected",
+            "schema_version_substitution_is_binding_rejected",
+            "issued_receipt_replays_exact_submission",
+            "replay_rejects_payload_substitution",
+            "replayed_status_requires_bound_submission",
+            "terminal_policy_is_not_selected_by_verification",
+            "verify_ignores_selfPass",
+            "issued_receipt_replays_own_submission"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_authorization_machines_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_190_authorization_machines.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N08",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-191",
+      "code": "COMP-P-NP-OVER-DECLARED-COST-MODEL",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "classification": "CONDITIONALLY_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": true,
+      "non_perfection_reasons": [
+        "Conditional on open bridge obligation(s): OWE-54. Formalization covers simplified or stepped models rather than unconditional source discharge.",
+        "Maintains incoming requires_admission edge(s) from OWED provider(s): OWE-54."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.PolyTimeClasses",
+          "source_file": "lean4/Computation/PolyTimeClasses.lean",
+          "receipt_file": "docs/computation_poly_time_classes_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 81,
+          "theorems": [
+            "powBound_mono",
+            "polyBounded_powBound",
+            "polyBounded_const",
+            "polyBounded_id",
+            "polyBounded_of_le",
+            "polyBounded_add",
+            "polyBounded_mul",
+            "polyBounded_comp",
+            "comp_bound_of_mono",
+            "comp_bound_needs_mono",
+            "linear_polyBounded",
+            "gen_linear_polyBounded",
+            "gen_congr",
+            "pow_in_gen_linear",
+            "sq_le_two_pow",
+            "self_lt_two_pow",
+            "two_pow_escapes",
+            "two_pow_not_polyBounded",
+            "generators_decide_the_class",
+            "polyBounded_iff_dominated",
+            "linear_mono",
+            "gen_linear_mono",
+            "polyBounded_without_gen_linear",
+            "out_comp",
+            "polyProg_size",
+            "comp_poly",
+            "inP_congr",
+            "inP_preimage",
+            "p_transport",
+            "np_congr",
+            "np_preimage",
+            "np_transport",
+            "p_sub_np",
+            "verifier_poly_in_x",
+            "dbl_length",
+            "dec_tpair",
+            "dec_length",
+            "fnModel_all_in_P",
+            "mem_allWords",
+            "len_allWords",
+            "fnModel_PEqualsNP",
+            "MProg.eval_size",
+            "minModel_out_shape",
+            "minModel_not_inP",
+            "minModel_const_poly",
+            "minModel_id_poly",
+            "transport_needs_round_trip",
+            "p_sub_np_needs_projection",
+            "SProg.out_le_steps",
+            "synModel_all_poly",
+            "encNat_app",
+            "encWord_app",
+            "SProg.enc_app",
+            "synDiag_not_NP",
+            "np_transport_needs_round_trip",
+            "mem_of_getElem_some",
+            "getElem_some_of_mem",
+            "NReachLe.mono",
+            "replayN_sound",
+            "replayN_complete",
+            "choice_replay_iff_branching_reach",
+            "branching_bound_needed",
+            "ReachLe.mono",
+            "ReachLe.toReach",
+            "ReachLe.tail",
+            "reach_iff_exists_reachLe",
+            "check_iff",
+            "applyAt_step",
+            "applyAt_of_step",
+            "replay_sound",
+            "replay_complete",
+            "cert_iff_reachLe",
+            "step_length",
+            "reachLe_length",
+            "intermediate_length",
+            "length_bound_needs_rhs_bound",
+            "replay_complete_small",
+            "stepWork_le",
+            "replayWork_le",
+            "checkWork_bound",
+            "checkWork_poly"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_poly_time_classes_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_191_poly_time_classes.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N01",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "tm_cost_model_laws"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": [
+          "OWE-54"
+        ]
+      }
+    },
+    {
+      "id": "DER-192",
+      "code": "COMP-TAGS-COLOURINGS-MAX-CUT",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Tags Are 2^b-Colourings, the Apex Step, One-Bit Tags by Gauge Check, and Frustration Equals |E| Minus Max Cut",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.TagColouring",
+          "source_file": "lean4/Computation/TagColouring.lean",
+          "receipt_file": "docs/computation_tag_colouring_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 78,
+          "theorems": [
+            "b2n_le",
+            "bits_length",
+            "val_lt",
+            "b2n_mod",
+            "val_bits",
+            "bits_val",
+            "val_inj",
+            "enc_inj",
+            "tagAsColour_proper",
+            "colourAsTag_tag",
+            "tag_iff_colourable",
+            "apex_length",
+            "apex_forward",
+            "apex_reverse",
+            "apex_iff",
+            "allAssign_length",
+            "mem_allAssign",
+            "tab_length",
+            "tab_getD",
+            "tab_mem",
+            "bne_b2n",
+            "two_vals",
+            "twoColB_sound",
+            "twoColB_complete",
+            "twoColB_iff",
+            "oneBit_decide",
+            "colourable_two_iff_gauge",
+            "gaugeCheckB_iff",
+            "oneBit_check_iff",
+            "onGraph_cons",
+            "mergeRP_inv",
+            "forestRP_inv",
+            "forestRP_rootPaths",
+            "rootPaths_exist",
+            "oneBit_forest_check",
+            "oneBit_iff_even_closed",
+            "gauge_iff_negCount_zero",
+            "cut_le",
+            "neg_add_cut",
+            "negCount_allNeg",
+            "foldr_min_sub",
+            "frustration_allNeg",
+            "foldr_min_le",
+            "foldr_min_attained",
+            "foldr_max_ge",
+            "foldr_max_attained",
+            "allAssign_ne",
+            "negCount_le",
+            "frustration_le",
+            "frustration_attained",
+            "maxCut_ge",
+            "maxCut_attained",
+            "negCount_congr",
+            "cutSize_congr",
+            "maxCut_ge_all",
+            "frustration_le_all",
+            "tri_twoColB",
+            "tri_no_one_bit",
+            "tri_two_bit",
+            "tri_negSign",
+            "tri_no_gauge",
+            "c4_twoColB",
+            "c4_one_bit",
+            "tri_frustration",
+            "tri_maxCut",
+            "k4_frustration",
+            "k4_maxCut",
+            "c4_frustration",
+            "tri_colourable_zero",
+            "twoColB_needs_wf",
+            "gauge_link_needs_wf",
+            "triPath_rootPaths",
+            "check_needs_wf",
+            "check_needs_rootPaths",
+            "forest_check_needs_wf",
+            "c4_forest_check",
+            "maxCut_ge_all_needs_wf",
+            "frustration_le_all_needs_wf"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_tag_colouring_mutations.py",
+            "scripts/check_complexity_small_instances.py",
+            "tests/test_complexity_small_instances.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_192_tag_colouring.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N07",
+            "N08",
+            "N27",
+            "RT-04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-193",
+      "code": "COMP-SIGNED-SUM-MODEL-COUNT",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Signed Sums of F2 Polynomials Are Model Counts of a Parsimonious CNF",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.SignedSumCount",
+          "source_file": "lean4/Computation/SignedSumCount.lean",
+          "receipt_file": "docs/computation_signed_sum_count_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 60,
+          "theorems": [
+            "cnfSat_append",
+            "monoClauses_eval",
+            "monoClauses_sat",
+            "yBlock_sat",
+            "xorClauses_sat",
+            "zBlock_sat",
+            "unitClause_sat",
+            "lookup_append_left",
+            "lookup_append_right",
+            "lookup_eq_getElem",
+            "ext_lookup",
+            "lookup_forcedY",
+            "lookup_forcedZ",
+            "length_forcedY",
+            "length_forcedZ",
+            "prefXor_zero",
+            "prefXor_succ",
+            "prefXor_last",
+            "all_congr_mem",
+            "zs_rec_iff",
+            "eval_eq_prefXor",
+            "cnf_sat_iff",
+            "cnf_sat_iff_forced",
+            "length_allVecs",
+            "mem_allVecs",
+            "count_allVecs",
+            "countP_allVecs_add",
+            "countP_eq_sum_indicator",
+            "sum_map_congr_mem",
+            "extensions_count",
+            "models_eq_zeros",
+            "signed_sum_list",
+            "signedSum_eq_zeros",
+            "signedSum_eq_models",
+            "length_le_degree",
+            "monoClauses_mem",
+            "yBlock_mem",
+            "xorClauses_shape",
+            "cnf_width",
+            "cnf_width_four",
+            "cnf_vars",
+            "length_yBlock",
+            "length_zBlock_aux",
+            "cnf_length",
+            "sum_le_four",
+            "cnf_length_le",
+            "x012_cnf",
+            "x012_counts",
+            "mixed_counts",
+            "empty_poly",
+            "constant_monomial",
+            "needs_wellFormed",
+            "needs_length_x",
+            "needs_wellFormed_vars",
+            "needs_wellFormed_parsimony",
+            "needs_length_y",
+            "needs_length_z",
+            "needs_length_x_ext",
+            "needs_length_a",
+            "degree_four_exceeds"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_signed_sum_count_mutations.py",
+            "scripts/check_complexity_small_instances.py",
+            "tests/test_complexity_small_instances.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_193_signed_sum_count.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-194",
+      "code": "QCV-FAULT-TOLERANCE-RECURRENCES",
+      "bucket": "DERIVED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Fault-Tolerance Recurrences: Net-Rate Backlog Dichotomy, Concatenation Threshold Trichotomy, Overhead Growth Criterion and Viability Conjunction over Cleared Denominators",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Computation.FaultToleranceRecurrences",
+          "source_file": "lean4/Computation/FaultToleranceRecurrences.lean",
+          "receipt_file": "docs/computation_fault_tolerance_recurrences_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 68,
+          "theorems": [
+            "backlog_succ",
+            "backlog_ge_linear",
+            "backlog_le_of_drift_nonpos",
+            "backlog_nonneg",
+            "backlog_linear",
+            "backlog_linear_needs_nonneg_start",
+            "bounded_iff",
+            "max0_mul",
+            "backlog_scale",
+            "backlog_bounded_iff",
+            "no_bounded_backlog_if_unit_gain",
+            "supply_bounded_iff",
+            "no_supply_linear_growth",
+            "le_hsum",
+            "rounds_le_budget",
+            "budget_exhausted",
+            "two_pow_ge_succ",
+            "lt_of_mul_lt_mul_left_nat",
+            "pow_ratio_anti",
+            "pow_gap",
+            "pow_gap_eventually",
+            "bernoulli",
+            "lin_closed",
+            "lin_ge_initial",
+            "lin_not_tendsToZero",
+            "pairCount_mono",
+            "pairCount_pos",
+            "threshold_decreases_with_repair",
+            "sqRec_succ",
+            "sqRec_pos",
+            "conc_closed",
+            "sub_bound",
+            "sub_half_bound",
+            "sub_tendsToZero",
+            "fixed_point",
+            "super_bound",
+            "sqRec_const_zero_den",
+            "super_diverges",
+            "tendsToZero_iff_below_threshold",
+            "threshold_trichotomy",
+            "concv_eq_amp",
+            "ampBounded_region",
+            "region_ampBounded",
+            "threshold_region_iff",
+            "threshold_region_needs_pos_den",
+            "region_empty_iff",
+            "amp_le_of_bounded",
+            "ampBounded_of_bounded",
+            "bounded_overhead_tendsToZero",
+            "bounded_overhead_rational_instance",
+            "amp_le_of_geom",
+            "ampBounded_of_geom",
+            "sq_le_two_pow_aux",
+            "sq_succ_le_two_pow",
+            "ampBounded_poly",
+            "dexpExp_two_mul",
+            "dexp_lower",
+            "dexp_not_ampBounded",
+            "dexp_region_empty",
+            "dexp_needs_pos_den",
+            "level_error_ge",
+            "level_error_le",
+            "model_viable_iff",
+            "not_viable_without_supply",
+            "not_viable_unit_gain",
+            "not_viable_dexp_profile",
+            "conditional_viability",
+            "conditional_viability_instance"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_fault_tolerance_recurrences_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/07_computation/der_194_fault_tolerance_recurrences.md",
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N22",
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-51",
+      "code": "COMP-P-VERSUS-NP-OPEN",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "P versus NP relative to a Turing cost model: open",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-51). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N01",
+            "N21"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "tm_cost_model_laws",
+          "p_versus_np_open_question"
+        ],
+        "defines_admissions": [
+          "p_versus_np_open_question"
+        ],
+        "open_bridge_dependencies": [
+          "OWE-54"
+        ]
+      }
+    },
+    {
+      "id": "OWE-52",
+      "code": "COMP-COOK-LEVIN-IMPORT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Cook-Levin: SAT is NP-complete under the Turing cost model (imported)",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-52). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N01"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "cook_levin_import"
+        ],
+        "defines_admissions": [
+          "cook_levin_import"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-53",
+      "code": "COMP-KARP-COLOURING-MAXCUT-IMPORT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "q-colouring (q at least 3) and MAX-CUT are NP-complete (imported)",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-53). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "karp_np_completeness"
+        ],
+        "defines_admissions": [
+          "karp_np_completeness"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-54",
+      "code": "COMP-TM-COST-MODEL-LAWS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Turing step counts satisfy the declared cost-model laws with polynomial overhead",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-54). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N01",
+            "N24"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "tm_cost_model_laws"
+        ],
+        "defines_admissions": [
+          "tm_cost_model_laws"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-55",
+      "code": "COMP-C6-FIXED-INTERPRETER-IMPORT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A fixed interpreter machine in the rewriting model (host import)",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-55). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N21"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "fixed_interpreter_in_rewriting_model"
+        ],
+        "defines_admissions": [
+          "fixed_interpreter_in_rewriting_model"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-56",
+      "code": "COMP-C4-UNBOUNDED-SUPPLY-IMPORT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Unbounded fresh-mark supply for unbounded computation (host admission)",
+      "status_detail": "SUPPLIED_HOST_ADMISSION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Supplied host substrate admission (OWE-56). Functions as an admitted foundation rather than a derived theorem.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N22"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "unbounded_fresh_mark_supply"
+        ],
+        "defines_admissions": [
+          "unbounded_fresh_mark_supply"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-57",
+      "code": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Output decoding of the fixed interpreter at the TM0 level: open",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-57). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N21"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "fixed_interpreter_in_rewriting_model",
+          "tm0_output_form_open"
+        ],
+        "defines_admissions": [
+          "tm0_output_form_open"
+        ],
+        "open_bridge_dependencies": [
+          "OWE-55"
+        ]
+      }
+    },
+    {
+      "id": "OWE-58",
+      "code": "COMP-PHI1-COEFFICIENT-DICHOTOMY",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-58). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N26",
+            "RT-04"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "phi1_coefficient_dichotomy"
+        ],
+        "defines_admissions": [
+          "phi1_coefficient_dichotomy"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-59",
+      "code": "COMP-SHANNON-ENTROPY-REAL-HOST",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Shannon entropy and the coding theorems need a real-number host",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-59). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N09"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "real_analysis_host_admission"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": [
+          "OWE-46"
+        ]
+      }
+    },
+    {
+      "id": "OWE-60",
+      "code": "COMP-BQP-QUANTUM-CIRCUIT-BRANCH",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Uniform quantum circuits and BQP as a conditional branch",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-60). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "finite_quantum_gate_model"
+        ],
+        "defines_admissions": [
+          "finite_quantum_gate_model"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-61",
+      "code": "QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-61). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "execution_status": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "research/integration/computation_2026-11-11/REPORT.md"
+          ],
+          "research_map_refs": [
+            "N22",
+            "N23"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "complex_matrix_host_admission"
+        ],
+        "defines_admissions": [
+          "complex_matrix_host_admission"
         ],
         "open_bridge_dependencies": []
       }
