@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/InstrumentRepeatability.lean",
   "source_sha256": "103170dc0d7f82ba39466dfb5ab23ac6490c3d8914271c1c9708eb541a5ed10c",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 6,

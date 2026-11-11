@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/BalancePreservingEdits.lean",
   "source_sha256": "58422bbdf911c97cac614117d023cdf1f03148fbadf1faef7bc671debbd2c205",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 10,

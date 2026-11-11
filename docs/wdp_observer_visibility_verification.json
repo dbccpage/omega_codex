@@ -3,6 +3,7 @@
   "source": "lean4/WitnessedDifference/ObserverVisibility.lean",
   "source_sha256": "aeb28b70fe641952561a2a014e64d37e6c404dcb432ada314e1737a19da6472d",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 26,

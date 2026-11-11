@@ -6,6 +6,10 @@
     "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
     "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c"
   },
+  "import_closure": {
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
+    "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 18,

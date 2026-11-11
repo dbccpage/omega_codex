@@ -52,11 +52,11 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
     def test_schema_and_summary_totals(self) -> None:
         self.assertEqual(self.audit["schema_version"], "1.0.0")
         summary = self.audit["summary"]
-        self.assertEqual(summary["total_nodes"], 437)
+        self.assertEqual(summary["total_nodes"], 439)
         self.assertEqual(summary["perfected_count"], 360)
         self.assertEqual(summary["conditionally_perfected_count"], 6)
-        self.assertEqual(summary["non_perfected_count"], 71)
-        self.assertEqual(summary["bucket_counts"], {"DERIVED": 367, "OWED": 60, "IMAGINED": 10})
+        self.assertEqual(summary["non_perfected_count"], 73)
+        self.assertEqual(summary["bucket_counts"], {"DERIVED": 367, "OWED": 62, "IMAGINED": 10})
         self.assertEqual(summary["lean_formalized_total_theorems"], 6580)
         self.assertEqual(summary["lean_formalized_total_modules"], 254)
         self.assertEqual(summary["python_unique_check_scripts"], 152)
@@ -75,7 +75,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
 
         self.assertEqual(len(perfected), 360)
         self.assertEqual(len(cond_perfected), 6)
-        self.assertEqual(len(non_perfected), 71)
+        self.assertEqual(len(non_perfected), 73)
         self.assertEqual(perfected | cond_perfected | non_perfected, dag_ids)
         self.assertTrue(perfected.isdisjoint(cond_perfected))
         self.assertTrue(perfected.isdisjoint(non_perfected))

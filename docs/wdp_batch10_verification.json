@@ -5,6 +5,9 @@
   "direct_imports": {
     "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e"
   },
+  "import_closure": {
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 18,

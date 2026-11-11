@@ -48,6 +48,8 @@ class ReceiptTests(unittest.TestCase):
             "source": lambda r: r.update(source="lean4/PrimitiveDifference.lean"),
             "hash": lambda r: r.update(source_sha256="0" * 64),
             "import": lambda r: r["direct_imports"].update({"lean4/PrimitiveDifference.lean": "0" * 64}),
+            "closure": lambda r: r["import_closure"].update({"lean4/PrimitiveDifference.lean": "0" * 64}),
+            "closure dropped": lambda r: r.pop("import_closure"),
             "toolchain": lambda r: r.update(toolchain="leanprover/lean4:v4.34.0"),
             "version": lambda r: r.update(lean_version="Lean (version 4.34.0, Linux)"),
             "count": lambda r: r.update(theorems_checked=61),
@@ -62,6 +64,55 @@ class ReceiptTests(unittest.TestCase):
                 mutate(changed)
                 with self.assertRaises(RuntimeError):
                     checker.verify_receipt(changed, self.receipt, "ZeroEquivalence")
+
+
+class ImportClosureTests(unittest.TestCase):
+    """A change two imports down must invalidate the receipt, even when the direct import is unchanged."""
+
+    def test_closure_contains_transitive_sources(self):
+        closure = checker.import_closure("Computation.BinaryCoding")
+        self.assertIn("lean4/ProfilePreorderAndGenerator.lean", closure)
+        self.assertIn("lean4/TorsorAndOperations.lean", closure)
+        self.assertIn("lean4/ZeroEquivalence.lean", closure)
+        self.assertNotIn("lean4/Computation/BinaryCoding.lean", closure)
+
+    def test_every_receipt_records_its_current_closure(self):
+        for module, rel in checker.RECEIPTS.items():
+            with self.subTest(module=module):
+                receipt = json.loads((ROOT / rel).read_text(encoding="utf-8"))
+                self.assertEqual(receipt["import_closure"], checker.import_closure(module))
+                self.assertTrue(set(receipt.get("direct_imports", {})) <= set(receipt["import_closure"]))
+
+    def test_transitive_change_fails_receipt_and_dag_validation(self):
+        import importlib.util as iu
+        vspec = iu.spec_from_file_location("dag_validator", ROOT / "scripts/validate_derivation_dag.py")
+        validator = iu.module_from_spec(vspec)
+        vspec.loader.exec_module(validator)
+        module = "Computation.BinaryCoding"
+        expected = json.loads((ROOT / checker.RECEIPTS[module]).read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(ROOT / "lean4", root / "lean4")
+            shutil.copytree(ROOT / "docs", root / "docs")
+            shutil.copytree(ROOT / "dag", root / "dag")
+            shutil.copytree(ROOT / "scripts", root / "scripts")
+            shutil.copytree(ROOT / "research", root / "research")
+            # TorsorAndOperations is imported by ProfilePreorderAndGenerator, not by BinaryCoding.
+            target = root / "lean4/TorsorAndOperations.lean"
+            target.write_bytes(target.read_bytes() + b"\n-- transitive edit that still compiles\n")
+            with patch.object(checker, "ROOT", root):
+                actual = copy.deepcopy(expected)
+                actual["import_closure"] = checker.import_closure(module)
+            self.assertEqual(actual["direct_imports"], expected["direct_imports"])
+            with self.assertRaisesRegex(RuntimeError, "import_closure"):
+                checker.verify_receipt(actual, expected, module)
+            data = json.loads((root / "dag/derivation_dag.json").read_text(encoding="utf-8"))
+            # Only this module's receipt in the inventory: its direct imports are unchanged, so only
+            # the closure can catch the edit (the inventory is checked before the nodes).
+            data["lean_inventory"] = [e for e in data["lean_inventory"] if e["module"] == module]
+            with self.assertRaisesRegex(ValueError, "computation_binary_coding_verification.json import_closure "
+                                                    "SHA-256 mismatch for lean4/TorsorAndOperations.lean"):
+                validator.validate_dag_data(data, root=root)
 
 
 @unittest.skipUnless(os.environ.get("OMEGA_TEST_LEAN_MUTATIONS") == "1",

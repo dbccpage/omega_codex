@@ -51,11 +51,11 @@ for f in files:
     for _, rx, rep in R:
         t = re.sub(rx, rep, t)
     # expected OWED id set in test_e2e_wdp_suite
-    m = re.search(r'"OWE-42", "OWE-43", "OWE-44", "OWE-45", "OWE-46"\s*\n', t)
+    m = re.search(r'"OWE-47", "OWE-48", "OWE-49", "OWE-50"\s*\n', t)
     if m and "OWE-51" not in t:
-        extra = [x for x in new_owed if int(x[4:]) > 46]
+        extra = [x for x in new_owed if int(x[4:]) > 50]
         lines = "".join(",\n            " + ", ".join(f'"{x}"' for x in extra[i:i+6]) for i in range(0, len(extra), 6))
-        t = t[:m.start()] + '"OWE-42", "OWE-43", "OWE-44", "OWE-45", "OWE-46"' + lines + "\n" + t[m.end():]
+        t = t[:m.start()] + '"OWE-47", "OWE-48", "OWE-49", "OWE-50"' + lines + "\n" + t[m.end():]
     if t != s:
         p.write_bytes(t.encode("utf-8")); print("updated", f)
 print(c)

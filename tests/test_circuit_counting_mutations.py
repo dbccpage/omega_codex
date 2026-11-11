@@ -14,6 +14,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "lean4/Computation/CircuitCounting.lean"
+MUTATION_TIMEOUT = int(os.environ.get("OMEGA_MUTATION_TIMEOUT", "600"))
 
 MUTATIONS = {
     "M1_counting_hypothesis_non_strict": [
@@ -117,8 +118,13 @@ class CircuitCountingMutationTests(unittest.TestCase):
         try:
             path = tmp / "CircuitCountingMutant.lean"
             path.write_text(text, encoding="utf-8")
-            return subprocess.run(["lean", str(path)], cwd=ROOT, env=self.env,
-                                  capture_output=True, text=True, encoding="utf-8")
+            try:
+                return subprocess.run(["lean", str(path)], cwd=ROOT, env=self.env,
+                                      capture_output=True, text=True, encoding="utf-8",
+                                      timeout=MUTATION_TIMEOUT)
+            except subprocess.TimeoutExpired:
+                # A timeout is INCONCLUSIVE: it fails the test and is never counted as a killed mutant.
+                raise AssertionError(f"INCONCLUSIVE: Lean did not finish within {MUTATION_TIMEOUT} s")
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 

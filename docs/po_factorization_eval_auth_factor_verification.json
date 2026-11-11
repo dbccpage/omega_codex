@@ -3,6 +3,7 @@
   "source": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
   "source_sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf",
   "direct_imports": {},
+  "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 10,

@@ -156,6 +156,20 @@ def validate_dag_data(
                 raise ValueError(f"Receipt {rec_rel} references missing direct_import: {imp_rel}")
             if sha256_file(imp_path) != imp_sha:
                 raise ValueError(f"Receipt {rec_rel} direct_import SHA-256 mismatch for {imp_rel}")
+        # The receipt binds every repository source in the transitive import closure, not only
+        # the direct imports: a definition changed two imports down must invalidate it.
+        closure = receipt.get("import_closure")
+        if not isinstance(closure, dict):
+            raise ValueError(f"Receipt {rec_rel} must record import_closure for {mod}")
+        for imp_rel in direct_imports:
+            if imp_rel not in closure:
+                raise ValueError(f"Receipt {rec_rel} import_closure omits direct import {imp_rel}")
+        for imp_rel, imp_sha in closure.items():
+            imp_path = root / imp_rel
+            if not imp_path.is_file():
+                raise ValueError(f"Receipt {rec_rel} references missing import_closure source: {imp_rel}")
+            if sha256_file(imp_path) != imp_sha:
+                raise ValueError(f"Receipt {rec_rel} import_closure SHA-256 mismatch for {imp_rel}")
         allowed_axioms = set(receipt.get("allowed_axioms", []))
         if allowed_axioms & FORBIDDEN_AXIOMS:
             raise ValueError(f"Receipt {rec_rel} allows forbidden axioms: {sorted(allowed_axioms & FORBIDDEN_AXIOMS)}")

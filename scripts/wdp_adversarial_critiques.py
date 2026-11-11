@@ -8870,11 +8870,11 @@ _COMPUTATION_WAVE_ADV1 = {
         "missing_mutation": "Mutation: Extend the statement mutants in tests/test_fault_tolerance_recurrences_mutations.py with mutants that drop each remaining hypothesis in turn."
     },
     "OWE-51": {
-        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, p_versus_np_open_question stays a named admission until the discharge condition is met.",
-        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-54, DER-191.",
-        "boundaries_assumptions": "Admissions: tm_cost_model_laws, p_versus_np_open_question. Discharge as stated in the node.",
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, standard_complexity_class_equivalence, p_versus_np_open_question stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-62, OWE-54, DER-191.",
+        "boundaries_assumptions": "Admissions: tm_cost_model_laws, standard_complexity_class_equivalence, p_versus_np_open_question. Discharge as stated in the node.",
         "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
-        "missing_integration": "Integration: Seam test from OWE-54, DER-191 to OWE-51 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_integration": "Integration: Seam test from OWE-62, OWE-54, DER-191 to OWE-51 confirming that the carried statements named in the node exist in their receipts.",
         "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
         "missing_mutation": "Mutation: Reclassify OWE-51 as DERIVED without Lean theorems; verify DAG validation fails closed."
     },
@@ -8967,6 +8967,24 @@ _COMPUTATION_WAVE_ADV1 = {
         "missing_integration": "Integration: Seam test from DER-194 to OWE-61 confirming that the carried statements named in the node exist in their receipts.",
         "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
         "missing_mutation": "Mutation: Reclassify OWE-61 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-62": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: tm_cost_model_laws, standard_complexity_class_equivalence stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-54, DER-191.",
+        "boundaries_assumptions": "Admissions: tm_cost_model_laws, standard_complexity_class_equivalence. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from OWE-54, DER-191 to OWE-62 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-62 as DERIVED without Lean theorems; verify DAG validation fails closed."
+    },
+    "OWE-63": {
+        "soundness": "Open item (0 Lean theorems, no Python check). The node states what is owed, imported or open and claims no result. Vulnerability: fixed_interpreter_in_rewriting_model, computable_decider_class_bridge stays a named admission until the discharge condition is met.",
+        "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with edges from OWE-55, DER-188.",
+        "boundaries_assumptions": "Admissions: fixed_interpreter_in_rewriting_model, computable_decider_class_bridge. Discharge as stated in the node.",
+        "missing_unit": "Unit: (1) a Lean statement of the owed item at its smallest instance; (2) a Python check of that instance where the item is finite.",
+        "missing_integration": "Integration: Seam test from OWE-55, DER-188 to OWE-63 confirming that the carried statements named in the node exist in their receipts.",
+        "missing_e2e": "End-to-End: DAG validation plus tripartite audit run confirming the node stays NON_PERFECTED while open.",
+        "missing_mutation": "Mutation: Reclassify OWE-63 as DERIVED without Lean theorems; verify DAG validation fails closed."
     }
 }
 _COMPUTATION_WAVE_ADV2 = {
@@ -9220,7 +9238,7 @@ _COMPUTATION_WAVE_ADV2 = {
             "standalone_python_mechanization": True,
             "meta_validation_only": False,
             "incoming_edge_count": 6,
-            "outgoing_edge_count": 1
+            "outgoing_edge_count": 2
         },
         "missing_unit_tests": [
             "Unit tests re-computing the decided fixtures of DiagonalHalting in Python.",
@@ -9337,7 +9355,7 @@ _COMPUTATION_WAVE_ADV2 = {
             "standalone_python_mechanization": True,
             "meta_validation_only": False,
             "incoming_edge_count": 3,
-            "outgoing_edge_count": 2
+            "outgoing_edge_count": 3
         },
         "missing_unit_tests": [
             "Unit tests re-computing the decided fixtures of PolyTimeClasses in Python.",
@@ -9493,7 +9511,7 @@ _COMPUTATION_WAVE_ADV2 = {
             "python_checks": [],
             "standalone_python_mechanization": False,
             "meta_validation_only": False,
-            "incoming_edge_count": 2,
+            "incoming_edge_count": 3,
             "outgoing_edge_count": 0
         },
         "missing_unit_tests": [
@@ -9503,7 +9521,7 @@ _COMPUTATION_WAVE_ADV2 = {
         ],
         "missing_integration_tests": [
             "Integration tests that OWE-51 is registered in admissions_catalog under tm_cost_model_laws.",
-            "Upstream integration tests from OWE-54, DER-191.",
+            "Upstream integration tests from OWE-62, OWE-54, DER-191.",
             "Tripartite audit integration tests that the node is classified NON_PERFECTED."
         ],
         "missing_end_to_end_tests": [
@@ -9602,7 +9620,7 @@ _COMPUTATION_WAVE_ADV2 = {
             "standalone_python_mechanization": False,
             "meta_validation_only": False,
             "incoming_edge_count": 1,
-            "outgoing_edge_count": 2
+            "outgoing_edge_count": 3
         },
         "missing_unit_tests": [
             "Unit tests of the owed statement at its smallest instance.",
@@ -9638,7 +9656,7 @@ _COMPUTATION_WAVE_ADV2 = {
             "standalone_python_mechanization": False,
             "meta_validation_only": False,
             "incoming_edge_count": 1,
-            "outgoing_edge_count": 2
+            "outgoing_edge_count": 3
         },
         "missing_unit_tests": [
             "Unit tests of the owed statement at its smallest instance.",
@@ -9875,6 +9893,78 @@ _COMPUTATION_WAVE_ADV2 = {
             "Admission catalog mutation tests deleting complex_matrix_host_admission.",
             "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
             "Status mutation tests marking OWE-61 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-62": {
+        "id": "OWE-62",
+        "code": "COMP-STANDARD-P-NP-CLASS-EQUIVALENCE",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "InP and NP over the Turing cost model coincide with the standard classes P and NP",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-62 is registered in admissions_catalog under tm_cost_model_laws.",
+            "Upstream integration tests from OWE-54, DER-191.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting tm_cost_model_laws.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-62 DERIVED without Lean formalization."
+        ]
+    },
+    "OWE-63": {
+        "id": "OWE-63",
+        "code": "COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Halting obstruction for computable deciders: the allowed class is the class of computable predicates",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests of the owed statement at its smallest instance.",
+            "Boundary unit tests on the carried neighbours the statement cites.",
+            "Counterexample unit tests searching small instances for a countermodel."
+        ],
+        "missing_integration_tests": [
+            "Integration tests that OWE-63 is registered in admissions_catalog under fixed_interpreter_in_rewriting_model.",
+            "Upstream integration tests from OWE-55, DER-188.",
+            "Tripartite audit integration tests that the node is classified NON_PERFECTED."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end ledger audit tracing the item from its atlas source to the node.",
+            "DAG validation end-to-end tests with the node present.",
+            "Ledger consistency end-to-end tests between the node and the wave report OWED table."
+        ],
+        "missing_mutation_tests": [
+            "Admission catalog mutation tests deleting fixed_interpreter_in_rewriting_model.",
+            "Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
+            "Status mutation tests marking OWE-63 DERIVED without Lean formalization."
         ]
     }
 }
