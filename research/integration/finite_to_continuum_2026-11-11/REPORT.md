@@ -93,5 +93,8 @@ Proposed to keep (6 files):
 2. Regenerate: `python3 -W ignore scripts/generate_tripartite_correspondence_audit.py`, then
    `python3 -W ignore scripts/generate_test_gap_catalog.py`; restore CRLF on the files that
    have it on main.
-3. Update the count literals in the six DAG test files and the module count in
+3. If #41 merged first, its receipts carry an `import_closure` field that the validator requires:
+   run `python3 research/integration/computation_2026-11-11/add_import_closure.py` (or rebuild the
+   six `docs/ftc_*_verification.json` receipts with the new checker). Avoid OWE-62 and OWE-63 too.
+4. Update the count literals in the six DAG test files and the module count in
    `.github/workflows/verify-genesis.yml`, then run local CI.
