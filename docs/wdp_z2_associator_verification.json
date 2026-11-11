@@ -1,0 +1,70 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Z2Associator.lean",
+  "source_sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 27,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "t2_eta": [
+      "Quot.sound"
+    ],
+    "t3_eta": [
+      "Quot.sound"
+    ],
+    "xyz_coherent": [],
+    "xyz_not_coboundary_exhaustive": [],
+    "xyz_not_coboundary": [
+      "Quot.sound"
+    ],
+    "xyz_coherent_nontrivial": [
+      "Quot.sound"
+    ],
+    "cob_coherent_vals": [],
+    "cob_coherent": [
+      "Quot.sound"
+    ],
+    "cob_inv_vals": [],
+    "cob_inv": [
+      "Quot.sound"
+    ],
+    "eq_of_pointwise": [
+      "Quot.sound"
+    ],
+    "not_coboundary_of_inv": [
+      "Quot.sound"
+    ],
+    "xor_five": [],
+    "coherent_add": [],
+    "inv_add": [],
+    "xyz_inv": [],
+    "coherent_inv_zero_vals": [],
+    "coherent_inv_zero_coboundary": [
+      "Quot.sound"
+    ],
+    "coherent_class_dichotomy": [
+      "Quot.sound"
+    ],
+    "xyz_shift_not_coboundary": [
+      "Quot.sound"
+    ],
+    "own_neg_not_coherent": [],
+    "mut_not_coherent": [],
+    "own_neg_not_coboundary": [
+      "Quot.sound"
+    ],
+    "own_neg_dichotomy_fails": [
+      "Quot.sound"
+    ],
+    "xor_five_needs_hyps": [],
+    "coherent_add_needs_hyps": [],
+    "zero_is_coboundary": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

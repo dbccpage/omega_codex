@@ -1,0 +1,79 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+  "source_sha256": "500707d12c0c21468a8fc1290e88c07629893d313322fcb788445934095da95e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ComponentReports.lean": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 31,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "endpoint_mem": [],
+    "prefix_implies_endpoint": [],
+    "endpoint_not_implies_prefix": [],
+    "endpoint_take_mem": [],
+    "mem_endpoint_take": [],
+    "prefixBounded_iff_every_prefix_endpoint": [],
+    "prefix_breach_persists": [],
+    "endpoint_breach_not_persistent": [],
+    "steps_endpoint_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "steps_not_endpoint": [],
+    "ramp_steps_endpoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "steps_endpoint_bound_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "endpoint_splice": [],
+    "splice_endpoint_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_breach": [],
+    "unsigned_report_collision": [],
+    "unsigned_report_not_fiber_constant": [],
+    "sum_signedSteps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signed_report_fiber_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signed_report_negative_budget": [],
+    "stateAt_mem_or_default": [],
+    "mem_stateAt": [],
+    "prefix_implies_checkpoint": [],
+    "checkpoint_cover_implies_prefix": [],
+    "coarsened_stage_masks_breach": [],
+    "regrouping_prefix_scope": [],
+    "triExact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chainExact_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chord_drop_masks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chord_drop_exactness_collision": [],
+    "chord_drop_no_left_inverse": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

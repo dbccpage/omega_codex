@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 440 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 464 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 440 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 464 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 440 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 464 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 440 | 100.0% |
-| Unconditionally Perfected Nodes | 361 | 82.0% |
-| Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.4% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 73 | 16.6% |
+| Total Derivation DAG Nodes Audited | 464 | 100.0% |
+| Unconditionally Perfected Nodes | 385 | 83.0% |
+| Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 73 | 15.7% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2034 | N/A |
-| Total Missing Integration Test Prescriptions | 1587 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1587 | N/A |
-| Total Missing Mutation Test Prescriptions | 1692 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **6900** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2153 | N/A |
+| Total Missing Integration Test Prescriptions | 1683 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1682 | N/A |
+| Total Missing Mutation Test Prescriptions | 1787 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7305** | **100.0%** |
 
 ## 2. Systemic Vulnerabilities
 
@@ -101,7 +101,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ## 3. Comprehensive Per-Node Test Gap Properties
 
-### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (30 Nodes)
+### Layer: 4_LOCAL_GLOBAL_AND_L1_GEOMETRY (38 Nodes)
 
 #### `DER-52` — WDP-LOCAL-COMPATIBILITY-AND-OVERLAP-FRUSTRATION: Constructive Section-Backed and Quotient-Level Decoder Equivalence, Cleared-Denominator Readout Bounds, and 3-Window Overlap Frustration
 
@@ -1532,6 +1532,382 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `DER-199` — WDP-DISCRETE-HODGE-SPLIT: Discrete Hodge Split on Finite 2-Complexes over Int: Adjointness, Pairwise Orthogonality and Uniqueness of d0 p, h, d1^T q; Filled-Triangle Laplacian 3 id; Two-Hole Split with a Rank Certificate for b1 = 2
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 70 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_discrete_hodge_split_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 70 Lean theorems in WitnessedDifference.DiscreteHodgeSplit under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 5, "{Quot.sound...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M1_carrier_multiplicity'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 70 Lean theorems in WitnessedDifference.DiscreteHodgeSplit under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 5, "{Quot.sound, propext}": 37, "{propext}": 28}). Main statements: twoHole_d0_const, twoHole_d0_rank_certificate, twoHole_d1_onto, twoHole_harmonic_basis, twoHole_betti, twoHole_split_unique, twoHole_unbalanced_split, twoHole_shifted_split. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host, M1_carrier_multiplicity. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'M1_carrier_multiplicity'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.DiscreteHodgeSplit
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of DiscreteHodgeSplit in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-199.
+- [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_discrete_hodge_split_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M1_carrier_multiplicity.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_discrete_hodge_split_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_discrete_hodge_split_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_discrete_hodge_split_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DiscreteHodgeSplit.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DiscreteHodgeSplit.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-200` — CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC: CHSH Repair Floor over the Sixteen Local Assignments: |S|-2 <= 8 TV, Uncertainty Exclusion and the Matched Isotropic Minimum, on an Int Scale
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 70 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_chsh_repair_floor_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 70 Lean theorems in WitnessedDifference.ChshRepairFloor under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 5, "{}": 7,...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 70 Lean theorems in WitnessedDifference.ChshRepairFloor under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 5, "{}": 7, "{Quot.sound, propext}": 58}). Main statements: mixture_bound, score_lipschitz, repair_floor, uncertain_floor, uncertainty_excludes, signed_negativity_floor, fine_forward, local_iff_stochastic. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.ChshRepairFloor
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of ChshRepairFloor in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0690, TFQ-0667 to DER-200.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0690, TFQ-0667.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_chsh_repair_floor_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_chsh_repair_floor_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_chsh_repair_floor_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_chsh_repair_floor_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ChshRepairFloor.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ChshRepairFloor.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-201` — CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT: Contextual Fraction in Certificate Form: Signed Extensions Pack to Weight 1-(m-1)N, CF <= 7 N_min Tables and Contextual L1 Defect Certificates
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 85 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_contextual_fraction_certificates_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 85 Lean theorems in WitnessedDifference.ContextualFractionCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{propext...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 85 Lean theorems in WitnessedDifference.ContextualFractionCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 20, "{Quot.sound, propext}": 57, "{}": 8}). Main statements: l1_needs_normalisation, l1_needs_dual_bound, l1_needs_dual_columns, forged_five_packing_infeasible, forged_five_dual_fails_range, forged_five_cover_fails, forged_pr_offset_fails, pr_box_signed_exact. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.ContextualFractionCertificates
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of ContextualFractionCertificates in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-164, TFQ-0667 to DER-201.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-164, TFQ-0667.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_contextual_fraction_certificates_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_contextual_fraction_certificates_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_contextual_fraction_certificates_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_contextual_fraction_certificates_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ContextualFractionCertificates.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ContextualFractionCertificates.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-208` — WDP-PREFIX-ENDPOINT-ADMISSIBILITY: Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_prefix_endpoint_admissibility_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 31 Lean theorems in WitnessedDifference.PrefixEndpointAdmissibility under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 22, "{...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 31 Lean theorems in WitnessedDifference.PrefixEndpointAdmissibility under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 22, "{Quot.sound, propext}": 9}). Main statements: prefix_implies_endpoint, endpoint_not_implies_prefix, prefixBounded_iff_every_prefix_endpoint, prefix_breach_persists, steps_endpoint_bound, steps_endpoint_bound_attained, unsigned_report_not_fiber_constant, signed_report_fiber_constant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.PrefixEndpointAdmissibility
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of PrefixEndpointAdmissibility in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0660 to DER-208.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0660.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_prefix_endpoint_admissibility_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_prefix_endpoint_admissibility_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_prefix_endpoint_admissibility_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_prefix_endpoint_admissibility_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of PrefixEndpointAdmissibility.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.PrefixEndpointAdmissibility.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-212` — LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES: Minkowski Repair on the Diagonal and Skew Lines: Exact l1, Squared l2 and linf Minima with Attainment Sets, and the (1, -1) Repair Mass 2 (Rational Data, Cleared Denominators)
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 41 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_minkowski_repair_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 41 Lean theorems in WitnessedDifference.MinkowskiRepair under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}":...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 41 Lean theorems in WitnessedDifference.MinkowskiRepair under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 37, "{propext}": 1, "{}": 3}). Main statements: diag_l1_ge, diag_l1_iff, diag_l2_ge, diag_l2_iff, diag_linf_ge, diag_linf_iff, diag_attained, diag_zero_l1_iff. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S5_additive_cost_target. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.MinkowskiRepair
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of MinkowskiRepair in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-114 to DER-212.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-114.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_minkowski_repair_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_minkowski_repair_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_minkowski_repair_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_minkowski_repair_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of MinkowskiRepair.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.MinkowskiRepair.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-215` — WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY: Zero Obstruction Without Proposal Fidelity on a Triangle: Phi1 Is the Minimum l1 Residual, Admission Reads Only Completeness and Phi1, an Admitted Zero Repair Can Break Declared Shared Edges, a Faithful Zero Repair Exists, an Incomplete Proposal Is Refused
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_zero_obstruction_without_fidelity_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 27 Lean theorems in WitnessedDifference.ZeroObstructionWithoutFidelity under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.so...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.ZeroObstructionWithoutFidelity under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 14, "{}": 13}). Main statements: fidelity_not_function_of_phi1, admission_needs_same_completeness, admission_needs_same_phi1, zero_fill_loses_fidelity, refusal_needs_incomplete, keeps_phi1_needs_fidelity, all_shared_keeps_phi1, all_shared_no_zero_repair. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host, S5_additive_cost_target. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.ZeroObstructionWithoutFidelity
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of ZeroObstructionWithoutFidelity in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-51, DER-71 to DER-215.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-51, DER-71.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_zero_obstruction_without_fidelity_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_zero_obstruction_without_fidelity_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_zero_obstruction_without_fidelity_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_zero_obstruction_without_fidelity_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ZeroObstructionWithoutFidelity.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ZeroObstructionWithoutFidelity.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-216` — WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS: Complementary Slackness for L1 Dual Witnesses: Termwise Zero Slack, Forced Sign phi = sgn h on the Support, Mass at Least One, Integer Cauchy Gap and Equal-Norm Trace Gap Identity
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 45 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_forced_sign_slackness_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 45 Lean theorems in WitnessedDifference.ForcedSignSlackness under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propex...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 45 Lean theorems in WitnessedDifference.ForcedSignSlackness under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 34, "{}": 11}). Main statements: slack_eq, term_nonneg, slack_nonneg, term_zero_of_slack_zero, forced_sign_term, forced_sign, support_le_l1, dual_mass_at_least_one. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.ForcedSignSlackness
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of ForcedSignSlackness in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-216.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_forced_sign_slackness_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_forced_sign_slackness_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forced_sign_slackness_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_forced_sign_slackness_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ForcedSignSlackness.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ForcedSignSlackness.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-217` — WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY: Hollow-Sphere L1 Dualities One and Two Degrees Up: Phi3 = |<H, W>| on the Boundary of Delta^4, the Degree-4 Chain Law and Phi4 = |<G, v*>| on the Boundary of Delta^5, and the Two-Cavity Cancelling-Flux Obstruction
+
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 41 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_hollow_sphere_dualities_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 41 Lean theorems in WitnessedDifference.HollowSphereDualities under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, prop...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 41 Lean theorems in WitnessedDifference.HollowSphereDualities under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 34, "{}": 6, "{propext}": 1}). Main statements: hollow_pent_closed_iff_multiple_W, hollow_pent_l1_weak_duality, hollow_pent_l1_strong_duality, hollow_pent_lp_weak_duality, hollow_pent_dual_attained, hollow_pent_phi3_duality, hollow_pent_W_fixture, s4_d3_comp_d2_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.HollowSphereDualities
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of HollowSphereDualities in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-55 to DER-217.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-55.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_hollow_sphere_dualities_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_hollow_sphere_dualities_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_hollow_sphere_dualities_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_hollow_sphere_dualities_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of HollowSphereDualities.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.HollowSphereDualities.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
 ### Layer: 5_INTERNAL_METATHEORY (14 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
@@ -2396,7 +2772,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (9 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (10 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -2832,6 +3208,50 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `DER-330` — ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_exchange_sign_character.py', 'tests/test_check_exchange_sign_character.py', 'tests/test_exchange_sign_character_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every ch...
+- Prose vs code gap: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 21 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character, every label and every map of three points on the declared carriers. 20 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample (trivial character, sign character, constant label, falseNegative, rotateThree, the identity); a witness that uses a placeholder is rejected. A second adversarial review (2026-11-11) found a false citation for the three-point statements, now carried here, and unlisted source statements, now listed. An exhaustive Python check, independent of Lean, recounts the characters and labels. One adversarial review (2026-11-11) found the mathematical core sound and noted that the classification uses only the identity law on these carriers.
+- *Prose vs Code*: Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label and the existence and difference of the two labels; docs/wdp_exchange_sign_character.md lists the correspondence.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed. Not carried or left open: a Codex source for nontriviality from an independent observation; the count and mixing statements of the source file; a double cover with loops.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] The multiplicative classification against DER-174 at N = 2 as one Lean statement
+- [Adversary 1 - Formal Soundness] characters of C2 with values in a group with more than two elements.
+- [Adversary 2 - Mechanization] Unit tests of the two characters against the C2 multiplication table.
+- [Adversary 2 - Mechanization] Boundary unit tests of relative labels at both basepoints.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-02 and DER-174 to DER-330 on the sign character read from both basepoints.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-02 and DER-01.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_exchange_sign_character_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-check of the Python enumeration against the Lean theorem list.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the 20 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.
+- [Adversary 2 - Mechanization] Mutants of the relative value definition.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter.
+
+---
+
 ### Layer: 2_SEAL_AND_ZERO_EQUIVALENCE (5 Nodes)
 
 #### `DER-05` — N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT: Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination
@@ -3077,7 +3497,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (39 Nodes)
+### Layer: 3_POST_SEAL_SEPARATION_AND_RETENTION (40 Nodes)
 
 #### `DER-06` — WDP-CH01-MINIMAL-SEPARATION-REGIME4: Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge
 
@@ -4944,6 +5364,53 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Enumeration mutation tests (a dropped case must change a count).
 - [Adversary 2 - Mechanization] Negative-case mutation tests (an accepted wrong claim must fail the run).
 - [Adversary 2 - Mechanization] Bound mutation tests (a changed bound must change the cost count).
+
+---
+
+#### `DER-209` — SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM: Side-Record Minimum: b Side Bits Recover the Profile iff Every Fibre Holds at Most 2^b Profiles; Task-Sufficient Code-Count Minimum (Codebook Cost Excluded)
+
+- **Layer**: `3_POST_SEAL_SEPARATION_AND_RETENTION` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 38 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_side_record_minimum_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 38 Lean theorems in SideRecordMinimum under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.sound, propext}": ...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 38 Lean theorems in SideRecordMinimum under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.sound, propext}": 26}). Main statements: side_record_iff, side_record_lower_bound, side_record_attained, side_bits_iff, side_record_min, clog2_le_iff, code_count_le_of_decoder, code_count_le_of_fibreConstant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 6, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of SideRecordMinimum
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of SideRecordMinimum in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-26, DER-184, DER-11 to DER-209.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-26, DER-184, DER-11.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/side_record_minimum_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/side_record_minimum_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_side_record_minimum_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_side_record_minimum_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SideRecordMinimum.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on SideRecordMinimum.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 ---
 
@@ -8178,7 +8645,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (54 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (56 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -10736,6 +11203,100 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Hypothesis removal tests on every theorem.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on FiniteToContinuum.EnclosureAlgebra.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of the check scripts.
+
+---
+
+#### `DER-207` — WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES: Forward-Difference Certificates over the Rational Q: One Check at n0 Bounds Every n >= n0, the Halving Bound at Every Depth, and the Rate (n+2)/(3n) -> 1/3 with C = 2/3 for Every n >= 1
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 53 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_forward_difference_certificates_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 53 Lean theorems in WitnessedDifference.ForwardDifferenceCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sou...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 53 Lean theorems in WitnessedDifference.ForwardDifferenceCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 53}). Main statements: nonneg_from_needs_const, nonneg_from_needs_start, pos_from_needs_strict_start, rated_limit_needs_positive_start, rated_limit_needs_positive_den, eval_reverse_needs_nonzero, halving_identity, halving_identity_fails_at_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.ForwardDifferenceCertificates
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of ForwardDifferenceCertificates in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0617 to DER-207.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0617.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_forward_difference_certificates_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_forward_difference_certificates_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forward_difference_certificates_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_forward_difference_certificates_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ForwardDifferenceCertificates.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ForwardDifferenceCertificates.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-213` — LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE: Exact Adjoint Probing on Integer Matrices: Gram Kernel Equals Observation Kernel, Centred Directional Probe, and Full Sign-Cube Recovery from at Most 2^c Distinct Energy Queries (2^(c+1) Listed)
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 50 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_adjoint_probing_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 50 Lean theorems in WitnessedDifference.AdjointProbing under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.s...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 50 Lean theorems in WitnessedDifference.AdjointProbing under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 12, "{Quot.sound, propext}": 37, "{}": 1}). Main statements: fixture_probe_value, fixture_recovers, zero_step_probe_fails, fixture_queries_repeat, zero_oracle_recovers_zero, negative_entry_sum, mod_two_gram_kernel_fails, diagonal_subsample_fails. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.AdjointProbing
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of AdjointProbing in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-213.
+- [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_adjoint_probing_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_adjoint_probing_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_adjoint_probing_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_adjoint_probing_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of AdjointProbing.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.AdjointProbing.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
 
 ---
 
@@ -17226,7 +17787,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (52 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (62 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -19555,6 +20116,476 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `DER-197` — PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM: Plaquette Holonomy over a Group Record: Reversal, Basepoint Shift, Gauge Conjugation, and the Torus Seam Flat Exactly When the Seam Links Commute
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 75 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_group_plaquette_holonomy_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 75 Lean theorems in ProjectionObstruction.Curvature.GroupPlaquetteHolonomy under propext and Quot.sound, no Classical.choice (axiom tally {"{}":...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 75 Lean theorems in ProjectionObstruction.Curvature.GroupPlaquetteHolonomy under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 26, "{propext}": 42, "{Quot.sound, propext}": 7}). Main statements: prod_revLinks, prod_rotate, pathHol_gauge, closed_gauge_conj, pathHol_reverse, plaq_gauge, gauge_flat_iff, skip_verdict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of ProjectionObstruction.Curvature.GroupPlaquetteHolonomy
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of GroupPlaquetteHolonomy in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0683, DER-133 to DER-197.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0683, DER-133.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_curvature_group_plaquette_holonomy_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_curvature_group_plaquette_holonomy_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_group_plaquette_holonomy_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_group_plaquette_holonomy_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of GroupPlaquetteHolonomy.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.Curvature.GroupPlaquetteHolonomy.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-198` — PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL: Walk Transport Covariance under a Change of Labels at Every Object, with a One-End Change Refused on a Three-Label Triangle
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 21 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_walk_transport_covariance_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 21 Lean theorems in WitnessedDifference.WalkTransportCovariance under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 10, "{prop...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 21 Lean theorems in WitnessedDifference.WalkTransportCovariance under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 10, "{propext}": 11}). Main statements: tri_moved, tri_recomposite, oneEnd_open_walk_agrees, tri_loop_composite, tri_loop_fixed_point_free, oneEnd_loop_involution, oneEnd_not_regauge, oneEnd_realized_without_inverse. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.WalkTransportCovariance
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of WalkTransportCovariance in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-132 to DER-198.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-132.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_walk_transport_covariance_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_walk_transport_covariance_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_walk_transport_covariance_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_walk_transport_covariance_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of WalkTransportCovariance.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.WalkTransportCovariance.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-202` — PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES: Inequality-Form Linear Certificates over Int: Weak Duality, Zero-Gap Optimality, Farkas Infeasibility, Left-Null Refutation and Ray Unboundedness
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 61 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_linear_certificates_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 61 Lean theorems in ProjectionObstruction.DualWitness.LinearCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot....
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 61 Lean theorems in ProjectionObstruction.DualWitness.LinearCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 37, "{propext}": 24}). Main statements: ray_feasible_needs_x_nonneg, ray_feasible_needs_primal, ray_feasible_needs_d_nonneg, ray_feasible_needs_Ad_nonpos, ray_unbounded_needs_x_nonneg, ray_unbounded_needs_primal, farkas_free_needs_negative_value, farkas_free_needs_annihilation. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 5, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of ProjectionObstruction.DualWitness.LinearCertificates
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of LinearCertificates in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0667 to DER-202.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0667.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_dual_witness_linear_certificates_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_linear_certificates_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_linear_certificates_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_linear_certificates_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of LinearCertificates.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.DualWitness.LinearCertificates.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-203` — PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES: Combinatorial Dual Certificates over Int: Flow Value at Most Every s-t Cut, Zero-Gap Assignment Potentials, Hall Violator
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 50 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_combinatorial_certificates_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 50 Lean theorems in ProjectionObstruction.DualWitness.CombinatorialCertificates under propext and Quot.sound, no Classical.choice (axiom tally {...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 50 Lean theorems in ProjectionObstruction.DualWitness.CombinatorialCertificates under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 24, "{propext}": 25, "{}": 1}). Main statements: flow_le_cut_needs_source_node, potentials_needs_dual, potentials_needs_range, potentials_needs_allowed, potentials_needs_injective, hall_needs_nodup, hall_needs_rows_in_range, hall_needs_strict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 4, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of ProjectionObstruction.DualWitness.CombinatorialCertificates
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of CombinatorialCertificates in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0667, DER-202 to DER-203.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0667, DER-202.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/po_dual_witness_combinatorial_certificates_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/po_dual_witness_combinatorial_certificates_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_combinatorial_certificates_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_combinatorial_certificates_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of CombinatorialCertificates.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on ProjectionObstruction.DualWitness.CombinatorialCertificates.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-204` — WDP-TORSION-PAIRING-CERTIFICATE: Mod-m Torsion Pairing Certificates on Integer Incidence Tables, with the RP^2 Cokernel Z/2
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 29 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_torsion_pairing_certificate_mutations.py', 'scripts/check_cycle_balance_phi1.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 29 Lean theorems in WitnessedDifference.TorsionPairingCertificate under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 3, "{Quo...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 29 Lean theorems in WitnessedDifference.TorsionPairingCertificate under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 3, "{Quot.sound, propext}": 15, "{propext}": 11}). Main statements: not_int_coboundary_of_mod_certificate, pairing_coboundary_eq, pairing_mod_invariant, not_int_boundary_of_mod_certificate, rp2_odd_total_not_int_coboundary, rp2_int_coboundary_iff_even. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.TorsionPairingCertificate
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of TorsionPairingCertificate in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0549 to DER-204.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0549.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_torsion_pairing_certificate_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_torsion_pairing_certificate_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_torsion_pairing_certificate_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_torsion_pairing_certificate_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of TorsionPairingCertificate.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.TorsionPairingCertificate.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-205` — WDP-TORIC-CODE-SMALL-SURFACES: Z2 Toric Code on Small Cell Surfaces (k = 0, 2, 1, 1, 2) and Gauss-Law Sector Counts on Small Connected Graphs
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 35 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_toric_code_small_surfaces_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 35 Lean theorems in WitnessedDifference.ToricCodeSmallSurfaces under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, pro...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 35 Lean theorems in WitnessedDifference.ToricCodeSmallSurfaces under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 8, "{propext}": 22, "{}": 5}). Main statements: star_column_xor_false, flux_sector_empty_of_odd, gauss_sector_empty_of_odd_charge, rp2_six_vertex_ranks, klein_ranks, rp2_six_vertex_logicals, rp2_single_flux_obstruction, sector_formula_k4. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 8, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.ToricCodeSmallSurfaces
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of ToricCodeSmallSurfaces in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204 to DER-205.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_toric_code_small_surfaces_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_toric_code_small_surfaces_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_toric_code_small_surfaces_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_toric_code_small_surfaces_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of ToricCodeSmallSurfaces.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ToricCodeSmallSurfaces.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-206` — WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR: Coherent Non-Trivial Associator over Z/2: the Table xyz Satisfies the Five-Term Coherence and Is No Coboundary
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 27 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_z2_associator_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 27 Lean theorems in WitnessedDifference.Z2Associator under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 13, "{}": 1...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 27 Lean theorems in WitnessedDifference.Z2Associator under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 13, "{}": 14}). Main statements: xyz_shift_not_coboundary, own_neg_not_coherent, mut_not_coherent, own_neg_not_coboundary, own_neg_dichotomy_fails, xor_five_needs_hyps, coherent_add_needs_hyps, zero_is_coboundary. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.Z2Associator
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of Z2Associator in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-206.
+- [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_z2_associator_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_z2_associator_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_z2_associator_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_z2_associator_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of Z2Associator.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.Z2Associator.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-214` — WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS: Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 55 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_detector_carrier_collapse_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 55 Lean theorems in WitnessedDifference.DetectorCarrierCollapse under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, pr...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 55 Lean theorems in WitnessedDifference.DetectorCarrierCollapse under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 41, "{propext}": 7, "{}": 7}). Main statements: peel_exact, forest_exact, e0_tree_exact, in_star_sink_exact, cyc_exact_iff, cyc_cancel_exact, cyc_single_not_exact, gtri_exact_iff_kernel. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 12, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.DetectorCarrierCollapse
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of DetectorCarrierCollapse in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0639, TFQ-0692 to DER-214.
+- [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0639, TFQ-0692.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_detector_carrier_collapse_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_detector_carrier_collapse_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_detector_carrier_collapse_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_detector_carrier_collapse_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DetectorCarrierCollapse.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DetectorCarrierCollapse.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-218` — WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING: Rational Forms of the Annulus and Dual-Witness Repair Minima by Scaling: Equal Minima, and the Integrality Minimum Dropping from 1 to 0
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 43 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_rational_repair_minima_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 43 Lean theorems in WitnessedDifference.RationalRepairMinima under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, prope...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 43 Lean theorems in WitnessedDifference.RationalRepairMinima under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound, propext}": 29, "{propext}": 10, "{Quot.sound}": 2, "{}": 2}). Main statements: scaled_lower_bound, scaled_rescale, annulus_rational_minimum, half_primal_attains, scaled_weak_duality, sys_scaled_rescale, rational_optimum_of_certificate, rational_optimum_unique. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 7, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.RationalRepairMinima
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of RationalRepairMinima in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-159, DER-150, TFQ-0003, DER-115, DER-51 to DER-218.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-159, DER-150, TFQ-0003, DER-115, DER-51.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_rational_repair_minima_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_rational_repair_minima_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rational_repair_minima_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_rational_repair_minima_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of RationalRepairMinima.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RationalRepairMinima.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-219` — CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH: Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 37 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_decoder_minimax_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.DecoderMinimax under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 9, "{}": 9, ...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 37 Lean theorems in WitnessedDifference.DecoderMinimax under propext and Quot.sound, no Classical.choice (axiom tally {"{propext}": 9, "{}": 9, "{Quot.sound, propext}": 19}). Main statements: bounds_attained, pair_le_maxWidth, maxWidth_witness, scaled_pair_floor, scaled_floor, decoder_floor, midpoint_worst, decoder_minimax. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of WitnessedDifference.DecoderMinimax
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of DecoderMinimax in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-153, TFQ-0660 to DER-219.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-153, TFQ-0660.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_decoder_minimax_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_decoder_minimax_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_decoder_minimax_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_decoder_minimax_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of DecoderMinimax.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.DecoderMinimax.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (3 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -19698,7 +20729,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 9_COMPUTATION_AND_COMPLEXITY (13 Nodes)
+### Layer: 9_COMPUTATION_AND_COMPLEXITY (15 Nodes)
 
 #### `DER-182` — COMP-WORD-REWRITING-BASE: Word Rewriting over Admitted Marks: One Step, Reach, Contexts
 
@@ -20311,6 +21342,100 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
+#### `DER-210` — COMP-SEPARATED-WORDS-DFA-STATE-BOUND: Pairwise Separated Access Words Force a DFA State Lower Bound; (a|b)*abb Needs Exactly 4 States and Third-from-End Needs Exactly 8
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 38 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_separated_words_state_bound_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 38 Lean theorems in Computation.SeparatedWordsStateBound under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 2, "{propext}": 2...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 38 Lean theorems in Computation.SeparatedWordsStateBound under propext and Quot.sound, no Classical.choice (axiom tally {"{}": 2, "{propext}": 28, "{Quot.sound, propext}": 8}). Main statements: third_separators, third_pairwise, third_minimum, third_no_seven_state, state_bound_needs_recognition, state_bound_needs_separation, state_bound_needs_code_injective, residual_needs_recognition. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of Computation.SeparatedWordsStateBound
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of SeparatedWordsStateBound in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-39, TFQ-0553 to DER-210.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-39, TFQ-0553.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_separated_words_state_bound_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_separated_words_state_bound_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_separated_words_state_bound_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_separated_words_state_bound_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SeparatedWordsStateBound.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.SeparatedWordsStateBound.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-211` — COMP-SORTING-NETWORK-OBSTRUCTIONS: Sorting-Network Obstructions: Every Oriented 0-1 Sorter Contains Each Adjacent Comparator, Mirror Closure, Five Comparators Are the Minimum on Four Channels, and the Zero-One Principle
+
+- **Layer**: `9_COMPUTATION_AND_COMPLEXITY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 48 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_sorting_network_obstructions_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 48 Lean theorems in Computation.SortingNetworkObstructions under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 2, "{...
+- Prose vs code gap: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in ...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 48 Lean theorems in Computation.SortingNetworkObstructions under propext and Quot.sound, no Classical.choice (axiom tally {"{Quot.sound}": 2, "{}": 8, "{Quot.sound, propext}": 37, "{propext}": 1}). Main statements: adjacent_necessary, adjInput_fixed, mirror_sorts, mirror_oriented, mirror_mirror, checkOn_sound, checkOn_complete, none_of_length_four. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.
+- *Prose vs Code*: Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.
+- *Boundaries & Assumptions*: Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] Python recomputation of the decided fixtures of Computation.SortingNetworkObstructions
+- [Adversary 1 - Formal Soundness] boundary instances at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Unit tests re-computing the decided fixtures of SortingNetworkObstructions in Python.
+- [Adversary 2 - Mechanization] Boundary unit tests at the smallest carrier each hypothesis allows.
+- [Adversary 2 - Mechanization] Property unit tests on random finite instances of the main statement.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-211.
+- [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/computation_sorting_network_obstructions_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/computation_sorting_network_obstructions_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_sorting_network_obstructions_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the statement mutants in tests/test_sorting_network_obstructions_mutations.py with mutants of the main theorems no mutant touches.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of SortingNetworkObstructions.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on Computation.SortingNetworkObstructions.
+- [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -20755,6 +21880,30 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-63` | `COMP-COMPUTABLE-DECIDER-CLASS-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
 | `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 6 | 4 | 4 | 4 | **18** |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 21 | NO | 4 | 4 | 3 | 3 | **14** |
+| `DER-197` | `PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 75 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-198` | `PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 21 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-199` | `WDP-DISCRETE-HODGE-SPLIT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-200` | `CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 70 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-201` | `CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 85 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-202` | `PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 61 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-203` | `PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-204` | `WDP-TORSION-PAIRING-CERTIFICATE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 29 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-205` | `WDP-TORIC-CODE-SMALL-SURFACES` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-206` | `WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-207` | `WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 53 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-208` | `WDP-PREFIX-ENDPOINT-ADMISSIBILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 31 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-209` | `SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-210` | `COMP-SEPARATED-WORDS-DFA-STATE-BOUND` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 38 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-211` | `COMP-SORTING-NETWORK-OBSTRUCTIONS` | `9_COMPUTATION_AND_COMPLEXITY` | `PERFECTED` | 48 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-212` | `LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-213` | `LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 50 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-214` | `WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 55 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-215` | `WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-216` | `WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 45 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-217` | `WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 41 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-218` | `WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-219` | `CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 37 | NO | 5 | 4 | 4 | 4 | **17** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

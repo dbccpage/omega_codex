@@ -1,0 +1,166 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/HollowSphereDualities.lean",
+  "source_sha256": "c2ab7012e63fa6c0a30d5f33aba16054bc5858c193062b930953355516c66c08",
+  "direct_imports": {
+    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/HigherSimplicialCohomology.lean": "8698fd48fc8d9799408945b159afc58dcb62952cece12672e3d413a1196cb593"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 41,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "le_iabs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_le_iabs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iabs_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_le_iabs_of_box": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pent_pair_d2_transpose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pent_d3_eq_pair_W": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_closed_iff_multiple_W": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_l1_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_l1_strong_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_lp_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_dual_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_phi3_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_W_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hollow_pent_lp_needs_closed": [],
+    "hollow_pent_lp_needs_box": [],
+    "s4_cochain4_ext": [
+      "propext"
+    ],
+    "s4Flux_eq_pair_vstar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_d3_comp_d2_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_d3T_vstar": [],
+    "s4_closed_iff_multiple_vstar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_pair_d3_transpose": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_flux_d3_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_prim_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_exact_iff_flux_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_l1_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_l1_strong_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_lp_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_dual_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_phi4_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_vstar_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_unit_cell_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s4_near_miss_suboptimal_gauge": [],
+    "s4_near_miss_not_closed": [],
+    "s4_near_miss_box": [],
+    "two_cavity_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_cavity_l1_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_cavity_l1_strong_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_cavity_total_flux_of_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_cavity_total_flux_le_phi2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "poison_cancelling_flux_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_flux_test_unsound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

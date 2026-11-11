@@ -1,0 +1,235 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ForwardDifferenceCertificates.lean",
+  "source_sha256": "4fc9afc8beb23598803f2feaf044e814c903d5b86bf299f0239b93e5e69be895",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 53,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "int_lt_of_pos_mul_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_irrefl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_add_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_lt_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_of_mul_pos_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_sub_cancel_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_right_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natQ_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natQ_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qpow_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_padd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_pneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_cons_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_single": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_mulX1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_diff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_tailZero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_from": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_from": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qpow_zero_mul_eval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_reverse_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_reverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_belowBy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_aboveBy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "halving_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_rateUpper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_rateLower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rated_limit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thirdNum_eval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thirdDen_eval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "third_rate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "third_rate_constant_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "third_rate_fails_at_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "third_rate_constant_least": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_from_needs_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonneg_from_needs_start": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_from_needs_strict_start": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rated_limit_needs_positive_start": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rated_limit_needs_positive_den": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eval_reverse_needs_nonzero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "halving_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "halving_identity_fails_at_zero": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

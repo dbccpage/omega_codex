@@ -1,0 +1,151 @@
+{
+ "module": "WitnessedDifference.RationalRepairMinima",
+ "file": "lean4/WitnessedDifference/RationalRepairMinima.lean",
+ "lakefile_lib": "WitnessedDifference",
+ "imports": [
+  "WitnessedDifference.AnnulusRepairMinimum",
+  "ProjectionObstruction.DualWitness.CertificateCountermodels",
+  "ProjectionObstruction.DualWitness.GeneralCertificate",
+  "WitnessedDifference.Obstruction",
+  "ProjectionObstruction.DualWitness.ZeroGap"
+ ],
+ "allowed_axioms": [
+  "propext",
+  "Quot.sound"
+ ],
+ "receipt_path": "docs/wdp_rational_repair_minima_verification.json",
+ "mutation_test": "tests/test_rational_repair_minima_mutations.py",
+ "node": {
+  "code": "WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "title": "Rational Forms of the Annulus and Dual-Witness Repair Minima by Scaling: Equal Minima, and the Integrality Minimum Dropping from 1 to 0",
+  "statement": "In lean4/WitnessedDifference/RationalRepairMinima.lean (core-only extension of the merged modules AnnulusRepairMinimum and CertificateCountermodels, carrying the rational form of their Int minima; legacy statements at CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_review_regressions.py test_closed_nonexact_annulus_has_certified_cost_nine, whose cost 9 is over Fraction potentials, and PFP@8050c66:pfp/documentation/oepfp_v1_1_rc_specification.md section 8, integer alpha, D = [2], omega = [1] with primal minimum one while the displayed real dual (LP over rational/real variables) is zero; layer structural obstruction, no reading beyond the mathematics): rational data are carried as Int numerators at a common positive scale k, the representation also used for the contextual-fraction optima, and not through the rational field Q of FiniteHermitianization. Annulus: the dual pairs with k delta to 9k (scaled_dual_pairing), so for every Int k and Int potential f the scaled residual sum_e |k delta e - d0 f e| is at least 9k (scaled_lower_bound); for k >= 0 the numerators k a attain k times the Int residual of a (scaled_at_int), and multiplying scale and numerators by c >= 0 multiplies the scaled residual by c (scaled_rescale), so equal fractions f/k = f'/k' have equal cost per unit scale (cost_well_defined); hence the minimum over all rational potentials is 9, equal to the Int minimum (annulus_rational_minimum, unique by rational_minimum_unique, not 8 by annulus_rational_minimum_not_eight), with the non-integral minimisers (0,-1,-1/2,0,-1,-1/2) and (0,0,0,0,0,1/2) (half_primal_attains, half_indicator_attains) and (1/3,0,0,0,0,0) costing 29/3 (third_indicator_above). Dual-witness systems: scaleSys S k multiplies the claims by k; a box-feasible cocycle Y gives k <Y,K> below the scaled objective for every Int k and gauge numerators (scaled_weak_duality, via scaled_dualObjective); scale 1 is the Int problem (scaleSys_one_primal); for homogeneous applyM the scaled objective is attained by k g and is representative independent (sys_scaled_at_int, sys_scaled_rescale, sys_cost_well_defined; homogeneity checked by triangle_homogeneous, diamond_homogeneous, overlap_homogeneous, intSys_homogeneous); box, cocycle and zero gap at an Int gauge give the optimum of the scaled problems at every positive scale with the same value, read as the optimum over all rational gauges when applyM is homogeneous (rational_optimum_of_certificate, unique by rational_optimum_unique; for an affine applyM the scaled objective is not the cost of a rational gauge). Instances: for every Int (a,b,c) the cyclic triangle has rational lower bound a+b+c (triangle_rational_lower_bound) and rational optimum a+b+c exactly when a+b+c >= 0, attained at the Int gauge (0,-(b+c),-c) (triangle_sum_gauge_gap, triangle_rational_optimum), the condition being needed by claims (-5,0,0) (triangle_rational_optimum_needs_sum_nonneg); the diamond has rational optimum 8 (diamond_rational_optimum) and the overlapping-cycle fixture 1 (overlap_rational_optimum); for applyM g = 2g, K = 1 the gauge 1/2 repairs exactly (integrality_half_gauge_exact), the rational optimum is 0 and not 1 while every Int gauge costs at least 1 (integrality_rational_optimum, integrality_gap_rational_vs_int), and a DualWitnessCertificateCore exists at scale 2 although none exists for the Int system (scaled_integrality_certificate_exists). Minima: annulus 9 (task repair delta to a coboundary on the declared complex, class all rational vertex potentials as Int numerators at every scale k > 0, cost unit-weight L1 per unit scale); triangle a+b+c when a+b+c >= 0, diamond 8, overlap 1 (task repair the claims, class all rational gauges, cost the weighted L1 primal objective per unit scale); integrality 0 (task repair K = 1 by 2g, class all rational gauges, cost |K - 2g|), strictly below the Int minimum 1. Negative fixtures: at scale -1 the attainment identity fails on the annulus and on the (1,1,1) triangle (Annulus.scaled_at_int_needs_nonneg, sys_scaled_at_int_needs_nonneg), and an affine applyM breaks it (sys_scaled_at_int_needs_homogeneous); the box and cocycle hypotheses of scaled_weak_duality are needed by weak_duality_fails_without_box and weak_duality_fails_without_cocycle, the condition a+b+c >= 0 in triangle_rational_optimum by triangle_rational_optimum_needs_sum_nonneg (triSys_needs_nonneg of the certificate module shows only that attainment at gauge 0 needs non-negative claims). Differences from the source: the legacy annulus cost is found by a floating-point program replayed in exact rationals; here the rational minimum follows from the Int dual by scaling without search; the legacy remark that the displayed (rational/real) LP dual is zero is prose, here the rational primal optimum 0 is stated; the admission 'Int potentials only' of the annulus module is removed, and the restatement 'integrality over Int gauges only' and the OPEN item 'rational gauges' of the certificate module are discharged, for these fixtures. Admissions: Lean core host, Int scaling of rational data (rational data only, no real-valued statement), chosen carriers and fixture data inherited from the imported modules, homogeneity of applyM stated and checked per fixture. OPEN/OWED: real-valued potentials, LP strong duality and existence of certificates for general systems, the Python and Rust validators, the dense-spine benchmark minimum.",
+  "research_map_refs": [
+   "N08",
+   "N26",
+   "OQ-02"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/RationalRepairMinima.lean",
+   "lean_module": "WitnessedDifference.RationalRepairMinima",
+   "receipt_json": "docs/wdp_rational_repair_minima_verification.json",
+   "lean_theorems": [
+    "qabs_mul_nonneg",
+    "sumOver_mul",
+    "sumOver_congr",
+    "finSum_mul",
+    "natAbs_mul_nonneg",
+    "weightedL1_scale",
+    "scaled_dual_pairing",
+    "d0_scale",
+    "scaled_lower_bound",
+    "scaled_rescale",
+    "cost_well_defined",
+    "scaled_at_int",
+    "annulus_rational_minimum",
+    "rational_minimum_unique",
+    "annulus_rational_minimum_not_eight",
+    "half_primal_attains",
+    "half_indicator_attains",
+    "third_indicator_above",
+    "scaled_at_int_needs_nonneg",
+    "scaled_dualObjective",
+    "scaled_weak_duality",
+    "sys_scaled_rescale",
+    "sys_cost_well_defined",
+    "sys_scaled_at_int",
+    "scaleSys_one_primal",
+    "rational_optimum_of_certificate",
+    "rational_optimum_unique",
+    "triangle_homogeneous",
+    "diamond_homogeneous",
+    "overlap_homogeneous",
+    "intSys_homogeneous",
+    "triangle_rational_lower_bound",
+    "triangle_sum_gauge_gap",
+    "triangle_rational_optimum",
+    "triangle_rational_optimum_needs_sum_nonneg",
+    "diamond_rational_optimum",
+    "overlap_rational_optimum",
+    "integrality_half_gauge_exact",
+    "integrality_rational_optimum",
+    "integrality_gap_rational_vs_int",
+    "scaled_integrality_certificate_exists",
+    "sys_scaled_at_int_needs_homogeneous",
+    "sys_scaled_at_int_needs_nonneg"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_rational_repair_minima_mutations.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md"
+   ]
+  },
+  "key_theorems": [
+   "scaled_lower_bound",
+   "scaled_rescale",
+   "annulus_rational_minimum",
+   "half_primal_attains",
+   "scaled_weak_duality",
+   "sys_scaled_rescale",
+   "rational_optimum_of_certificate",
+   "rational_optimum_unique",
+   "triangle_rational_optimum",
+   "diamond_rational_optimum",
+   "overlap_rational_optimum",
+   "integrality_rational_optimum",
+   "integrality_gap_rational_vs_int",
+   "scaled_integrality_certificate_exists",
+   "sys_scaled_at_int_needs_homogeneous",
+   "cost_well_defined",
+   "sys_cost_well_defined",
+   "triangle_rational_optimum_needs_sum_nonneg"
+  ]
+ },
+ "edges": [
+  {
+   "from": "OWE-01",
+   "kind": "requires_admission",
+   "note": "Lean 4.33 core is the host logic."
+  },
+  {
+   "from": "DER-159",
+   "kind": "derives",
+   "note": "imports AnnulusRepairMinimum and uses Edge, allEdges, delta, d0, dual, primal, unitW, residual, indicator5, dual_annihilates, dual_bounded, dual_pairing and residual_at_primal; removes its admission 'Int potentials only' by stating the minimum 9 over Int numerators at every positive scale (rational potentials)."
+  },
+  {
+   "from": "DER-150",
+   "kind": "derives",
+   "note": "imports CertificateCountermodels and uses triSys, triSys_gap_at_zero, triSys_dual_value, triSys_value_at_zero, diamondSystem, diamondY, diamondGammaStar, diamond_dual_is_cocycle, overlapSystem, overlapC2, overlap_c2_is_cocycle, intSys, integrality_primal_ge_one, integrality_primal_at_zero and integrality_no_certificate; the triangle, diamond and overlap optima carry over to rational gauges unchanged, the integrality minimum 1 drops to 0."
+  },
+  {
+   "from": "TFQ-0003",
+   "kind": "derives",
+   "note": "imports ZeroGap and uses triangleCoboundary, triangleWitnessY, triangleGammaStar and triangle_witness_is_cocycle for the triangle rational bound, optimum and negative fixtures."
+  },
+  {
+   "from": "DER-115",
+   "kind": "derives",
+   "note": "imports GeneralCertificate and uses weak_duality_of_box_cocycle, finSum_congr and DualWitnessCertificateCore.ofBoxCocycle at the scaled system."
+  },
+  {
+   "from": "DER-51",
+   "kind": "derives",
+   "note": "imports Obstruction and uses sumOver, qabs and dual_certificate_lower_bound applied to the scaled cochain k delta."
+  },
+  {
+   "from": "DER-164",
+   "kind": "extends_to",
+   "note": "the same representation of rational points as Int vectors at every positive scale, used there for the packing and negative-mass optima; cited for the shape, not imported."
+  }
+ ],
+ "theorems": 43,
+ "notes": "Rational data as Int numerators at a common positive scale, not the field FiniteHermitianization.Q. Compiles in about 4 s; mutation test 24 mutants (16 plus the review mutants X1 to X6 and two more), all fail, about 57 s. All theorems depend on at most propext and Quot.sound. lakefile: add the module under the WitnessedDifference library; it imports two ProjectionObstruction modules (cross-library import, no cycle: those modules do not import WitnessedDifference.RationalRepairMinima)."
+}

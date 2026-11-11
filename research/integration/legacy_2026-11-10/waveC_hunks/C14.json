@@ -1,0 +1,102 @@
+{
+ "module": "Computation.SeparatedWordsStateBound",
+ "file": "lean4/Computation/SeparatedWordsStateBound.lean",
+ "lakefile_lib": "Computation",
+ "imports": [
+  "WitnessedDifference.BehavioralQuotient",
+  "WitnessedDifference.ObserverResolution"
+ ],
+ "allowed_axioms": [
+  "propext",
+  "Quot.sound"
+ ],
+ "receipt_path": "docs/computation_separated_words_state_bound_verification.json",
+ "mutation_test": "tests/test_separated_words_state_bound_mutations.py",
+ "node": {
+  "code": "COMP-SEPARATED-WORDS-DFA-STATE-BOUND",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "title": "Pairwise Separated Access Words Force a DFA State Lower Bound; (a|b)*abb Needs Exactly 4 States and Third-from-End Needs Exactly 8",
+  "statement": "In lean4/Computation/SeparatedWordsStateBound.lean (core-only reconstruction of the minimality certificate checked by PFP@8050c66900899771766f33e8f5fdd200b7dd9120:workflows/tasks/certified_challenges/c056_dfa_minimization_equivalence/judge_packet/exact_checker.py _check_minimize (access words reach their states, every pair of states has a separating suffix) and CHALLENGE.md sections 2 to 4, with the fixtures participant_packet/examples/dfa_ex_01.json ((a|b)*abb) and judge_packet/cases/c056_b15_third_from_end.json ((a|b)*a(a|b)(a|b)); the source checks one certificate at a time in Python; layer structural obstruction, not a minimisation procedure, no running time): a complete DFA is a total transition delta : alpha -> sigma -> sigma, a start state and a Bool readout, run with BehavioralQuotient.run; Recognizes M L means acceptance agrees with the supplied language L : List alpha -> Prop on every word. For every language, alphabet, k and automaton: words reaching one state have the same residual language (same_state_same_residual), a separating suffix forces distinct states that are not behaviourally equal in the finite-word sense of the behavioral quotient (separated_states_distinct, separated_states_not_behavioral), and k pairwise separated words w : Fin k -> List alpha give an injective access map into the states (access_map_injective); with the imported pigeonhole not_injective_fin_of_lt this gives k <= m for every recognising DFA on Fin m (state_bound) and for every recognising DFA whose states code injectively into Fin m (state_bound_of_code); no DFA on Fin m with m < k recognises L (no_smaller_dfa); a recognising DFA on Fin k together with k pairwise separated words gives StateMinimum L k, attained and a lower bound (minimum_of_separated). Separation is read off a recognising automaton (separation_from_dfa, pairwise_of_table, pairwise_of_candidates). Decided instances over Sym = {a, b}: Labb w := exists u, w = u ++ [a,b,b] is recognised by the source 4-state table for every word (abb_recognizes, through the reversed-word window abb_window), the source access words reach states 0..3 (abb_access), the source separator table separates every pair (abb_separators, abb_pairwise), so Labb needs exactly 4 states (abb_minimum, abb_no_three_state, abb_states_not_behavioral); L3 w := exists u x y, w = u ++ [a,x,y] is recognised by an 8-state automaton whose state is the last three letters as bits (third_recognizes, third_window), the access words '', a, ab, aa, abb, aba, aab, aaa reach states 0..7 (third_access) and are pairwise separated by suffixes among '', b, bb (third_separators, third_pairwise), so L3 needs exactly 8 states (third_minimum, third_no_seven_state); b and the empty word have the same Labb residual, because the abb automaton sends them to one state (abb_b_same_state_as_empty). Countermodels: the one-state rejecting DFA with the four separated Labb words (state_bound_needs_recognition); two copies of the empty word for the empty language (state_bound_needs_separation); the abb automaton with a constant code into Fin 1 (state_bound_needs_code_injective); the rejecting DFA puts [] and abb in one state while their Labb residuals differ (residual_needs_recognition). Bounds: TASK recognise a supplied language L with a complete DFA; COMPARISON CLASS every complete DFA with state type Fin m, or with an injective code into Fin m, any start state and accepting set; COST MEASURE the number m of states. Differences from the source: the bound is stated for every language, alphabet and k instead of checked per certificate; L(M) = L is the hypothesis Recognizes, discharged for the two fixtures by induction over the reversed word instead of by the checker's derivative construction; languages are supplied predicates, read from the regexes through (a|b)* = every word, with no regex semantics in Lean; the alphabet limit of 4 letters and the regex size limit are not needed; the third-from-end judge case has no expected output, and the public example participant_packet/examples/dfa_ex_07.json carries an 8-state certificate for the same language; the automaton, access words and separators here are constructed independently. Not carried: regex parsing, Thompson, subset and Hopcroft or Moore constructions, the EQUIV branch, the k-from-the-end family for k other than 3 and the general 2^k count. Admissions: Lean core host, chosen carriers (List alpha words, Fin m states, Bool readout, Sym with derived DecidableEq), supplied languages, DecidableEq on Fin k. OPEN/OWED: the converse (a minimal DFA has separated access words, Myhill-Nerode), the 2^k count for every k, regex semantics.",
+  "research_map_refs": [
+   "N14",
+   "N15",
+   "N16"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/Computation/SeparatedWordsStateBound.lean",
+   "lean_module": "Computation.SeparatedWordsStateBound",
+   "receipt_json": "docs/computation_separated_words_state_bound_verification.json",
+   "lean_theorems": [
+    "run_append",
+    "accepts_append",
+    "same_state_same_residual",
+    "separated_states_distinct",
+    "separated_states_not_behavioral",
+    "access_map_injective",
+    "state_bound_of_code",
+    "state_bound",
+    "no_smaller_dfa",
+    "minimum_of_separated",
+    "separation_from_dfa",
+    "pairwise_of_table",
+    "pairwise_of_candidates",
+    "ends_iff_reverse",
+    "abb_step",
+    "abb_window",
+    "abb_accept_window",
+    "abb_recognizes",
+    "abb_access",
+    "abb_separators",
+    "abb_pairwise",
+    "abb_minimum",
+    "abb_no_three_state",
+    "abb_states_not_behavioral",
+    "abb_b_same_state_as_empty",
+    "third_step",
+    "third_window",
+    "third_accept_window",
+    "third_recognizes",
+    "third_access",
+    "third_separators",
+    "third_pairwise",
+    "third_minimum",
+    "third_no_seven_state",
+    "state_bound_needs_recognition",
+    "state_bound_needs_separation",
+    "state_bound_needs_code_injective",
+    "residual_needs_recognition"
+   ],
+   "python_checks": [
+    "tests/test_separated_words_state_bound_mutations.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md"
+   ]
+  }
+ },
+ "edges": [
+  {
+   "from": "OWE-01",
+   "kind": "requires_admission",
+   "note": "names S0_lean_core_host, provided by OWE-01."
+  },
+  {
+   "from": "DER-39",
+   "kind": "derives",
+   "note": "imports BehavioralQuotient and uses run for DFA execution and BehavioralEq for separated_states_not_behavioral; the state bound is the count that the behavioral quotient does not carry."
+  },
+  {
+   "from": "TFQ-0553",
+   "kind": "derives",
+   "note": "imports ObserverResolution and uses the pigeonhole not_injective_fin_of_lt for the state count."
+  }
+ ],
+ "theorems": 38,
+ "notes": "Pigeonhole imported from WitnessedDifference.ObserverResolution (not_injective_fin_of_lt), not from ProfilePreorderAndGenerator. Spec target path lean4/WitnessedDifference/SeparatedWordStateBound.lean and receipt docs/wdp_separated_word_state_bound_verification.json in the unit slice are replaced by the Computation target of the task. research_map_refs left empty: choose on integration."
+}

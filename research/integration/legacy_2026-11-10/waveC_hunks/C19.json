@@ -1,0 +1,105 @@
+{
+ "module": "WitnessedDifference.ZeroObstructionWithoutFidelity",
+ "file": "lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean",
+ "lakefile_lib": "WitnessedDifference",
+ "imports": [
+  "WitnessedDifference.BalancePreservingEdits",
+  "WitnessedDifference.Obstruction",
+  "WitnessedDifference.CycleL1Minimum"
+ ],
+ "allowed_axioms": [
+  "propext",
+  "Quot.sound"
+ ],
+ "receipt_path": "docs/wdp_zero_obstruction_without_fidelity_verification.json",
+ "mutation_test": "tests/test_zero_obstruction_without_fidelity_mutations.py",
+ "node": {
+  "code": "WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "title": "Zero Obstruction Without Proposal Fidelity on a Triangle: Phi1 Is the Minimum l1 Residual, Admission Reads Only Completeness and Phi1, an Admitted Zero Repair Can Break Declared Shared Edges, a Faithful Zero Repair Exists, an Incomplete Proposal Is Refused",
+  "statement": "In lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean (core-only reconstruction of the negative control native_zero_does_not_establish_shared_edge_fidelity of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py geometry, with the relational CUT of papers/pfp/004_pfp_native_verification_and_evidence_custody/code/l1_symbol_game_governor.py L1SymbolGameGovernor.step_cut and the recorded rows of affected_v4/observations.jsonl; layer formal distinction with an operational specification of one repair step; the legacy is a K4 instance checked in Python, this module is a single-triangle model and does not reproduce the K4 L1SymbolGameGovernor): on the directed triangle 0 -> 1 -> 2 -> 0 with integer claims c : Nat -> Nat -> Int, phi1 c = |BalancePreservingEdits.cycle c (0,1,2)| is the minimum unit-weight l1 residual sum_e |c e - (f u - f v)| over every integer potential f and is attained (phi1_is_min, lower bound from Obstruction.dual_certificate_lower_bound with duals (1,1,1) and (-1,-1,-1), hol_le_residual, neg_hol_le_residual, attained by an explicit potential, residual_tight; this is the triangle instance, restated on a claim table, of the unit-weight k-cycle minimum CycleL1Minimum.cycle_unit_minimum, whose qabs_nonneg and qabs_eq_zero are imported); phi1 is invariant under adding a coboundary (phi1_gauge_invariant, from cycle_add and gradient_balanced) and vanishes exactly on coboundaries of the declared edges (phi1_zero_iff_exact). A proposal Nat -> Nat -> Option Int is refused by the step cut when a declared edge is missing, with the state and phi1 unchanged (incomplete_refused), and otherwise admitted exactly when phi1 does not increase; the verdict reads only completeness and the two phi1 values (admission_blind); admission_blind, incomplete_refused and zero_cut_admitted hold by the definition of cut, which mirrors the completeness check and the phi_after > phi_before refusal of step_cut, and are not theorems about L1SymbolGameGovernor. Fidelity is agreement with the ground claims on the declared shared edges 0 -> 1, 1 -> 2. For every ground state the all-zero complete proposal is admitted with phi1 = 0 (zero_cut_admitted) and is faithful exactly when the ground vanishes on both shared edges (zero_cut_faithful_iff), and the proposal that keeps the shared edges and sets 2 -> 0 to minus their sum is admitted, reaches phi1 = 0 and is faithful (faithful_zero_repair_exists). Decided fixture with ground claims (1, 2, 3) (phi1 = 6, ground_phi1): claims (1, 2, -3) admitted, phi1 0, faithful (faithful_fixture); all-zero claims admitted, phi1 0, not faithful (zeroed_fixture); the faithful proposal with 0 -> 1 omitted refused, phi1 stays 6 (incomplete_fixture); hence no function of the phi1 value after an admitted step decides fidelity (fidelity_not_function_of_phi1). Countermodels: admission_needs_same_completeness, admission_needs_same_phi1 (each hypothesis of admission_blind is needed), refusal_needs_incomplete, keeps_phi1_needs_fidelity; the zero-fill policy that reads an omitted edge as 0 admits the incomplete fixture and breaks fidelity (zero_fill_loses_fidelity); if all three edges were shared, a faithful claim set keeps the ground phi1, so the fixture has no faithful zero repair (all_shared_keeps_phi1, all_shared_no_zero_repair). Minimum: TASK repair the triangle claims by a vertex potential; COMPARISON CLASS every integer potential Nat -> Int; COST MEASURE the unit-weight l1 residual over the three declared edges. Integer data only; rational claims only after clearing denominators; no real-valued version. Differences from the source: the legacy instance is K4 (cycle rank 3, edge weights 1, 2, 3, 1, 2, 1 (inferred from the third entry of each recorded edge triple, since the K4 script is absent at the pin; unit weights would give 6, not the recorded 8), shared edges ab, bc, da, Phi1 from 8 to 0); here a triangle (cycle rank 1) with unit weights, Phi1 from 6 to 0, two shared edges; the ground values (1, 2, 3) equal the legacy claims on the face a -> b -> c -> a and the repair value -3 equals the legacy repair claim on c -> a; Phi1 by spanning-forest enumeration is replaced by the closed form |holonomy| with a dual lower bound; the governor's ASSERT, VERIFY, RETRACT, history, section projection, idempotence and carrier checks are not carried; admission blindness, the faithful repair and the refusal are stated for every ground state. Admissions: Lean core host, S5_additive_cost_target (unit-weight l1 residual as repair cost), chosen carrier (Nat vertices, the directed triangle, Int claim tables, Option Int proposals), unit l1 weights, supplied ground claims, declared shared-edge set, DecidableEq on Nat and Int. OPEN/OWED: the K4 fixture with its weights and the value 8, cycle rank above 1, a weighted fidelity fixture, a fidelity-checking admission rule.",
+  "research_map_refs": [
+   "OQ-02",
+   "RT-04",
+   "N26",
+   "N29"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host",
+   "S5_additive_cost_target"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/ZeroObstructionWithoutFidelity.lean",
+   "lean_module": "WitnessedDifference.ZeroObstructionWithoutFidelity",
+   "receipt_json": "docs/wdp_zero_obstruction_without_fidelity_verification.json",
+   "lean_theorems": [
+    "phi1_nonneg",
+    "phi1_gauge_invariant",
+    "residual_expand",
+    "hol_le_residual",
+    "neg_hol_le_residual",
+    "residual_tight",
+    "phi1_is_min",
+    "phi1_zero_iff_exact",
+    "admission_blind",
+    "phi1_zero_table",
+    "zero_cut_admitted",
+    "zero_cut_faithful_iff",
+    "phi1_closeOnUnshared",
+    "faithful_zero_repair_exists",
+    "incomplete_refused",
+    "ground_phi1",
+    "faithful_fixture",
+    "zeroed_fixture",
+    "incomplete_fixture",
+    "fidelity_not_function_of_phi1",
+    "admission_needs_same_completeness",
+    "admission_needs_same_phi1",
+    "zero_fill_loses_fidelity",
+    "refusal_needs_incomplete",
+    "keeps_phi1_needs_fidelity",
+    "all_shared_keeps_phi1",
+    "all_shared_no_zero_repair"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_zero_obstruction_without_fidelity_mutations.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md"
+   ]
+  }
+ },
+ "edges": [
+  {
+   "from": "DER-51",
+   "kind": "derives",
+   "note": "Imports Obstruction and uses qabs, sumOver and dual_certificate_lower_bound with the duals (1,1,1) and (-1,-1,-1) for the triangle minimum; adds that a zero triangle obstruction (claims in im d0 on the declared edges, phi1_zero_iff_exact) does not fix the claims on declared shared edges."
+  },
+  {
+   "from": "DER-71",
+   "kind": "derives",
+   "note": "Imports BalancePreservingEdits: cycle, update, cycle_add and gradient_balanced give the holonomy and its invariance under coboundary edits."
+  },
+  {
+   "from": "OWE-01",
+   "kind": "requires_admission",
+   "note": "Lean 4 core host with propext and Quot.sound only."
+  },
+  {
+   "from": "OWE-03",
+   "kind": "requires_admission",
+   "note": "Unit-weight additive l1 residual as the repair cost."
+  },
+  {
+   "from": "DER-114",
+   "kind": "extends_to",
+   "note": "phi1_is_min is the triangle instance of cycle_unit_minimum on a claim-table carrier; qabs_nonneg and qabs_eq_zero are imported from CycleL1Minimum."
+  }
+ ],
+ "theorems": 27,
+ "notes": "Target path taken from the spec field targets (ZeroObstructionWithoutFidelity); the unit slice lists ZeroRepairFidelity, not used. The spec admission 'unit l1 weights' does not match the legacy K4, whose edges carry weights 1, 2, 3, 1, 2, 1 (Phi1 = 8 needs them; unit weights give 6); the triangle model uses unit weights and does not claim to reproduce the K4 governor."
+}

@@ -2,7 +2,7 @@
 
 > After this page you can take a drawing of one arrow apart into its pieces, say which pieces you could rebuild from the others and which you had to bring, and see why the answer depends on which kind of drawings you compare.
 
-**Status note.** The verdict this page explains, and the Lean check file that backs it (`WirPrimitiveChecks.lean`), currently live in the project Library (folder `involution_primitive`). They are dated 2026-11-11 and were checked against omega_codex commit `f74d69d`. They are NOT YET IN THE REPOSITORY. Everything on this page about the verdict comes from that Library copy, not from a file you can open in the repo.
+**Status note.** The verdict this page explains is a referee answer dated 2026-11-11, written against omega_codex commit `f74d69d`. It and its Lean check file are kept in the repository as a research record, in [research/involution_primitive](../../../research/involution_primitive/README.md). The check file compiled again on main `ac02099` with no axiom beyond `propext` and `Quot.sound`. It is not yet a registered node: it has no receipt, no mutation test and no entry in the derivation graph. So PROVED on this page means "accepted by Lean in that research file", which is a weaker standing than the registered modules have.
 
 ## The toy
 
@@ -47,20 +47,20 @@ From these, the relation is the least one containing the pair, and the asserted 
 
 | Statement | Status | Where |
 |---|---|---|
-| The pointing is not recoverable from paper, arrows and no-loops (path of three dots) | COUNTERMODEL, `k2_padoa` | Library, `WirPrimitiveChecks.lean`. NOT YET IN THE REPOSITORY |
-| No-loops is not recovered from edge, "not the same" and one-way (loop card) | COUNTERMODEL, `k5_padoa` | Library. NOT YET IN THE REPOSITORY |
-| The least relation containing the pair is irreflexive iff the two dots differ | PROVED in the Library file, `edge_irrefl_iff` | Library. NOT YET IN THE REPOSITORY |
+| The pointing is not recoverable from paper, arrows and no-loops (path of three dots) | COUNTERMODEL, `k2_padoa` | [WirPrimitiveChecks.lean](../../../research/involution_primitive/WirPrimitiveChecks.lean), a research check file, not a registered node |
+| No-loops is not recovered from edge, "not the same" and one-way (loop card) | COUNTERMODEL, `k5_padoa` | same research file |
+| The least relation containing the pair is irreflexive iff the two dots differ | PROVED in the research check file, `edge_irrefl_iff` | same research file |
 | The oriented two-dot card is initial among pointed relations | PROVED, `d2_initial` (DER-102) | `lean4/WitnessedDifference/PointedInitiality.lean` |
 | Only the identity preserves the oriented pair and the swap is not a pointed morphism of the symmetric one | PROVED, `pointed_rigid`, `swap_not_hom_s2` (DER-102) | same file |
 | The paper as a sort with identity | ADMITTED (price: the host) | OWE-01 in `dag/derivation_dag.json` |
-| No formulation of no-loops avoids a readout that tells related dots apart | ARGUED, not proved | Library verdict |
-| Four cells of the nine-readings matrix (A, Bs, Bc, F each implying Bl) priced as equal to Boolean comprehension | PROVED as equivalences in the Library file; the cells themselves stay OPEN | OWE-44 |
+| No formulation of no-loops avoids a readout that tells related dots apart | ARGUED, not proved | [the verdict](../../../research/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), in prose |
+| Four cells of the nine-readings matrix (A, Bs, Bc, F each implying Bl) priced as equal to Boolean comprehension | PROVED as equivalences in the research check file; the cells themselves stay OPEN | OWE-44 |
 
 ## What this does not say
 
 - It does not say "arrows are the foundation of everything". It says which parts of one small drawing must be brought, inside the classes named above.
 - The word "primitive" is always relative to a class of drawings. In another class the answer changes (see the three bullets above).
-- The Library check file compiles under Lean core with `propext` and `Quot.sound` only. That checks the written statements, not any claim outside them.
+- The research check file compiles under Lean core with `propext` and `Quot.sound` only. That checks the written statements, not any claim outside them.
 - Every claim is a formal distinction or a structural statement. Nothing here is an operational specification or a performed witnessing.
 - Whether the pointing can be produced as data for single-edge drawings, and whether some formulation of no-loops avoids a readout, are open (sections 5 and 6 of the verdict). So is the status of the four OPEN cells (OWE-44) and the registration of the new statements in the DAG, which would need agreement.
 - Only carriers in Lean universe 0 were checked. Conjecture only, not checked: a points-free formulation still keeps identity as a constant.
@@ -86,4 +86,4 @@ Draw the symmetric card (two dots, an arrow each way) and try to say which dot i
 - [Occurrence ladder, which feeds the occurrence-first class (DER-86)](../../../docs/occurrence_ladder.md)
 - [Derivation graph with OWE-01, OWE-44, DER-102, DER-103, DER-112](../../../dag/derivation_dag.json)
 - [Status words](../how_we_know/status_words.md)
-- The verdict `WIR_PRIMITIVE_ANSWER_fable.md` and `WirPrimitiveChecks.lean`: project Library folder `involution_primitive`, not in the repository.
+- [The verdict](../../../research/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md), [the question it answers](../../../research/involution_primitive/WIR_PRIMITIVE_PROMPT.md) and [the Lean check file](../../../research/involution_primitive/WirPrimitiveChecks.lean), a research record, not a registered node

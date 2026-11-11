@@ -1,0 +1,81 @@
+{
+ "module": "WitnessedDifference.Z2Associator",
+ "file": "lean4/WitnessedDifference/Z2Associator.lean",
+ "lakefile_lib": "WitnessedDifference",
+ "imports": [],
+ "allowed_axioms": [
+  "Quot.sound"
+ ],
+ "receipt_path": "docs/wdp_z2_associator_verification.json",
+ "mutation_test": "tests/test_z2_associator_mutations.py",
+ "node": {
+  "code": "WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "title": "Coherent Non-Trivial Associator over Z/2: the Table xyz Satisfies the Five-Term Coherence and Is No Coboundary",
+  "statement": "In lean4/WitnessedDifference/Z2Associator.lean (core-only reconstruction of PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/associator_tables/lean/AssociatorTables.lean pos_coherent, pos_class_exact and the fixtures own_neg, near_class, mut, with the research adapter tower_research/level_engine/payload/associator_tables/spec.py and RESTATEMENT.md; layer structural obstruction): for the skeletal table with objects Z/2 and self-maps Z/2 under trivial action, Z/2 carried as Bool with xor, the three-table a(x,y,z) = xyz satisfies the five-term coherence a(w+x,y,z) + a(w,x,y+z) = a(x,y,z) + a(w,x+y,z) + a(w,x,y) at all 16 quadruples (xyz_coherent) and differs from the coboundary b(y,z) + b(x+y,z) + b(x,y+z) + b(x,y) of each of the 16 two-tables (xyz_not_coboundary_exhaustive, by decide), hence of every two-table b (xyz_not_coboundary, via t2_eta; headline xyz_coherent_nontrivial). Structure carried beyond the source: every coboundary is coherent (cob_coherent); coherence and the readout inv a = a(1,1,1) + a(1,0,1) are additive (coherent_add, inv_add); inv vanishes on every coboundary (cob_inv), so any table with inv a = 1 is no coboundary without search (not_coboundary_of_inv); a coherent table with inv a = 0 is a coboundary, decided over all 256 three-tables (coherent_inv_zero_coboundary); hence every coherent table is a coboundary or differs from xyz by one (coherent_class_dichotomy), and xyz + cob b stays coherent and non-trivial for every b (xyz_shift_not_coboundary). Negative fixtures: the legacy own_neg (one only at (1,1,0)) and mut tables are not coherent (own_neg_not_coherent, mut_not_coherent); own_neg has inv 0 and is no coboundary, and neither it nor own_neg + xyz is a coboundary, so coherence is needed in the converse and the dichotomy (own_neg_not_coboundary, own_neg_dichotomy_fails); the zero table has inv 0 and is a coboundary (zero_is_coboundary); coherent_add_needs_hyps (zero table coherent, ownNeg + 0 and 0 + ownNeg incoherent) and xor_five_needs_hyps (one instance for each of the two hypotheses) show the remaining hypotheses are needed. Differences from the source: Bool carrier instead of Nat row lists with find? lookup; only n = m = 2 is carried, not general cyclic n, m; the class is a Prop over all functions b rather than a recomputed mark; the relational clauses table_total, one_value, value_typed, well_formed and the near misses near_gap, near_two, near_stray are not carried (a function carrier is total and single-valued); the ExactRat import is dropped. Admissions: Lean core host, chosen carrier, trivial action, supplied tables, DecidableEq Bool, exhaustive decide over 16 two-tables and 256 three-tables. No minimum is claimed. OPEN/OWED: general cyclic groups Z/n with values Z/m, non-trivial actions, a link to a monoidal-category or group-cohomology library.",
+  "research_map_refs": [
+   "N27"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/Z2Associator.lean",
+   "lean_module": "WitnessedDifference.Z2Associator",
+   "receipt_json": "docs/wdp_z2_associator_verification.json",
+   "lean_theorems": [
+    "t2_eta",
+    "t3_eta",
+    "xyz_coherent",
+    "xyz_not_coboundary_exhaustive",
+    "xyz_not_coboundary",
+    "xyz_coherent_nontrivial",
+    "cob_coherent_vals",
+    "cob_coherent",
+    "cob_inv_vals",
+    "cob_inv",
+    "eq_of_pointwise",
+    "not_coboundary_of_inv",
+    "xor_five",
+    "coherent_add",
+    "inv_add",
+    "xyz_inv",
+    "coherent_inv_zero_vals",
+    "coherent_inv_zero_coboundary",
+    "coherent_class_dichotomy",
+    "xyz_shift_not_coboundary",
+    "own_neg_not_coherent",
+    "mut_not_coherent",
+    "own_neg_not_coboundary",
+    "own_neg_dichotomy_fails",
+    "xor_five_needs_hyps",
+    "coherent_add_needs_hyps",
+    "zero_is_coboundary"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_z2_associator_mutations.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md"
+   ]
+  }
+ },
+ "edges": [
+  {
+   "from": "OWE-01",
+   "kind": "requires_admission",
+   "note": "Lean 4.33 core is the host logic."
+  },
+  {
+   "from": "DER-55",
+   "kind": "extends_to",
+   "note": "the same five-term cocycle shape as the pentachoron 3-cocycle exactness, here for group cochains on Z/2 with trivial action; cited, not imported (DER-55 is simplicial, not group cohomology)."
+  }
+ ],
+ "theorems": 27,
+ "notes": "Core-only, no imports. Only Quot.sound appears (from funext in t2_eta, t3_eta, eq_of_pointwise); propext is not needed. No associator or pentagon module on main; the only copy is the archival anomalon AssociatorTables.lean under research/recovered_sources, not built and not imported. Module compiles in about 1 s; 16 mutations, all fail to compile (including inv_add and xor_five statement mutants)."
+}

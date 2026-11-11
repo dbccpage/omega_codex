@@ -1,0 +1,65 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+  "source_sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c",
+  "direct_imports": {
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "regauge_unregauge": [],
+    "Repres.fwd_step": [],
+    "Repres.bwd_step": [],
+    "transport_regauge": [],
+    "loopFixed_regauge_iff": [],
+    "composite_congr": [],
+    "composite_regauge_intertwine": [],
+    "composite_regauge": [],
+    "down_up": [
+      "propext"
+    ],
+    "left_law_needed": [],
+    "right_law_needed": [],
+    "triGauge_inv": [
+      "propext"
+    ],
+    "tri_composite": [
+      "propext"
+    ],
+    "tri_moved": [
+      "propext"
+    ],
+    "tri_recomposite": [
+      "propext"
+    ],
+    "oneEnd_open_walk_agrees": [
+      "propext"
+    ],
+    "tri_loop_composite": [
+      "propext"
+    ],
+    "tri_loop_fixed_point_free": [
+      "propext"
+    ],
+    "oneEnd_loop_involution": [
+      "propext"
+    ],
+    "oneEnd_not_regauge": [
+      "propext"
+    ],
+    "oneEnd_realized_without_inverse": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

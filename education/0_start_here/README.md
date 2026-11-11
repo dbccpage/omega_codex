@@ -38,7 +38,7 @@ order. You do not need to finish one before peeking at another.
 | 8 | A torch and hand shadows | A shadow keeps part of the hand and eats the rest. What it eats limits what you can plan from the shadow. | [What a shadow eats](toys/08_what_a_shadow_eats.md) |
 | 9 | A ruler with finer and finer marks | You only ever have finitely many marks. "The line" is what the stages agree on, and it is still owed. | [From dots to a line](toys/09_from_dots_to_a_line.md) |
 | 10 | A locked box of switches | Checking an answer and finding one are different jobs. True, false and "not" built from a flip. | [What a rule-follower can do](toys/10_what_a_rule_follower_can_do.md) |
-| 11 | Three or four playing cards | Rearrangements built from neighbour swaps, and a guide to the imported "S(n)" folder. | [Shuffling cards](toys/11_shuffling_cards.md) |
+| 11 | Two sheets of paper: "open now" and a receipt book | S(n) means stage n of the Genesis story. Each stage keeps what is open now and a history that only grows. | [Stages S(n)](toys/11_stages_and_the_ledger.md) |
 | 11b | Tally marks against digits | The smallest alphabet that can still say a thing, and a guide to the imported MSS-N folder. | [Smallest alphabets](toys/11b_smallest_alphabets.md) |
 | 12 | A LEGO tower with a bill | The Genesis ladder: one primitive at a time, each fetched brick written on the bill. | [The Genesis ladder](toys/12_the_genesis_ladder.md) |
 | 12b | Word cards on a table | A language in which you may only say what you already have. | [A language for saying only what you have](toys/12b_a_language_for_saying_only_what_you_have.md) |
@@ -63,19 +63,20 @@ project has learned the following. Each item is taught on the page named.
 
 | What is new | In plain words | Status | Page |
 |---|---|---|---|
-| The verdict on what is primitive in a pointed witnessed irreflexive relation (2026-11-11) | In the widest class, the pointing and the relation must be brought as data and "no self-arrows" as a rule. Three things are admitted with a price: the carrier, the ordered pair, and the one fact "these two differ". | NOT YET IN THE REPOSITORY (project Library, folder `involution_primitive`, with its Lean check file) | [3](toys/03_what_is_primitive.md) |
-| The flip that undoes itself is derived, not primitive | The law "twice is back" is also obeyed by doing nothing, so it cannot supply two different things, and a flip can never give a one-way arrow. | NOT YET IN THE REPOSITORY (Library findings) | [3b](toys/03b_the_flip_and_the_ladder.md) |
+| The verdict on what is primitive in a pointed witnessed irreflexive relation (2026-11-11) | In the widest class, the pointing and the relation must be brought as data and "no self-arrows" as a rule. Three things are admitted with a price: the carrier, the ordered pair, and the one fact "these two differ". | Research record in [research/involution_primitive](../../research/involution_primitive/README.md). Its Lean check file compiles. Not yet a registered node. | [3](toys/03_what_is_primitive.md) |
+| The flip that undoes itself is derived, not primitive | The law "twice is back" is also obeyed by doing nothing, so it cannot supply two different things, and a flip can never give a one-way arrow. | Research record in the same folder, with a trial Lean file that compiles. Not yet a registered node. | [3b](toys/03b_the_flip_and_the_ladder.md) |
 | The occurrence ladder | A relation holding forgets which occurrence and how many. | PROVED, in `lean4/OccurrenceLadder.lean` | [3b](toys/03b_the_flip_and_the_ladder.md) |
-| The sign character of the two-point exchange | Exactly two characters, trivial and sign. The laws do not force the sign, and relative labels need a basepoint. | NOT YET IN THE REPOSITORY as its own node (planned as DER-330). Neighbouring results on parity and twisted loops are PROVED and on main. | [4](toys/04_the_sign_character.md) |
+| The sign character of the two-point exchange | Exactly two characters, trivial and sign. The laws do not force the sign, and relative labels need a basepoint. | Planned as node DER-330, whose module is not on main. The registration script is kept as a research record. Neighbouring results on parity and twisted loops are PROVED and on main. | [4](toys/04_the_sign_character.md) |
 | Legacy integration waves 1 to 4, and waves A and B | Older repositories were opened claim by claim, and each claim was integrated, marked duplicate, kept as reference or skipped. | On main. Waves C and D are still to come. | [Integration waves](how_we_know/integration_waves.md) |
 | Finite to continuum, and computation | Two new families of Lean modules and graph nodes. | On main, with their open obligations listed. | [9](toys/09_from_dots_to_a_line.md), [10](toys/10_what_a_rule_follower_can_do.md) |
 | Projection obstruction and the finite quantum work in TFQM | Newer material in the neighbouring repository, reviewed and not yet integrated. | NOT YET IN THE REPOSITORY | [8](toys/08_what_a_shadow_eats.md), [13](toys/13_finite_quantum_next_door.md) |
 
 Two cautions for readers of the older folders:
 
-- The folder `2_symmetric_group_presentations` is about "S(n)", which its own curriculum
-  defines as a stage label in the Genesis story. It is not about the symmetric group of
-  rearrangements. [Page 11](toys/11_shuffling_cards.md) explains both and keeps them apart.
+- The folder `2_symmetric_group_presentations` is about S(n), the stage label of the Genesis
+  story. Its name on disk is a mistake: it has nothing to do with the symmetric group.
+  [Page 11](toys/11_stages_and_the_ledger.md) teaches S(n) and sets it beside S2 and D2, the
+  symmetric and directed two-position relations of the Genesis mathematics.
 - Status labels and commands inside folders 1 to 5 and 8 are source text from the time of
   writing. They were not re-run here.
 
