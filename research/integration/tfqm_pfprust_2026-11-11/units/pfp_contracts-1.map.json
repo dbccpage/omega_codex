@@ -1,0 +1,1791 @@
+{
+ "unit": "pfp_contracts-1",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "44 PFP contract YAMLs (41 quantum_mechanics, 3 topology) and 2 core_homology test files. Every contract is an index: it lists laws and binds a core_quantum_physics / core_homology / core_holonomy module, computes nothing, and makes no Lean or proved_in_lean claim. The contracts bind 41 distinct modules: 17 are already mapped (pfp_quantum-0, linalg_homology-0/1), 10 are pending in pfp_quantum-1, and 14 modules (entanglement.rs, quantum_relative_entropy, anyon_model, modular_tensor_category, topological_quantum_computing, toric_code, yang_baxter_equation, tower_topological_completion, grover, cancellation_certificates, phase_blind_quotient, teleportation, phase_estimation, repair_capacity) are in no unit input; for those the contract law is flagged as not in any mapped module. Of those, repair_capacity is DUPLICATE of FaultToleranceRecurrences (DER-194), and toric, Ising braid image 24, phase-blind descent and Grover already have mapped twins. Genuinely unmapped laws with no Omega counterpart are anyon pentagon/hexagon, modular data (Verlinde, genus-2 counts 16/10), Yang-Baxter, three-tangle, Umegaki support, teleportation and QPE; mapping those modules would be needed before any integration.",
+ "results": [
+  {
+   "id": "pfp_contracts-1/complex-local-tomography-rebit-defect",
+   "statement": "Tensor functor laws (identity, interchange, associativity) on finite Q / Q(i) matrix carriers; complex Hermitian product effects span the joint Hermitian space at 2x3 and 3x3; real rebit product effects miss J tensor J; rho_pm = I/4 pm (J tensor J)/8 are positive trace-one states with equal probabilities on every local product effect, separated by a joint projector by exactly 1/2.",
+   "kind": "countermodel",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module composition_tomography (code/rust/core_quantum_physics/src/composition_tomography.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/complex_local_tomography_rebit_defect.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/complex_local_tomography_rebit_defect.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/composition_tomography.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/rebit-local-tomography-witness"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (dimension count only)",
+    "gap": "No rebit witness pair in Omega; it is assigned to T11 via the module result."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of composition_tomography.rs; its law is the module result pfp_quantum-0/rebit-local-tomography-witness (INTEGRATE_LEAN T11), with twins contextuality-0/real-yy-tomography-witness (T11) and qm_python-0/real-qm-local-tomography-witness. Nothing beyond that result.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-bipartite-entanglement-criteria",
+   "statement": "On finite bipartite exact density operators: UPB unextendibility by replaying every factor-span subset obstruction; reduction criterion, separable purity ball and realignment act on full operators; negativity and CCNR via exact algebraic singular-value enclosures.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module bipartite_operator (code/rust/core_quantum_physics/src/bipartite_operator.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_bipartite_entanglement_criteria.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_bipartite_entanglement_criteria.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/bipartite_operator.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/bipartite_operator.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/bipartite-ppt-witness-toolkit"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No PPT/UPB in lean4/ (grep PPT, unextendible, realignment: no hits). The Tiles UPB instance is mapped to NEW:tiles-upb-ppt."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of bipartite_operator.rs (pfp_quantum-0/bipartite-ppt-witness-toolkit, REFERENCE); the integrable instance is qm_python-0/tiles-upb-ppt-entangled (INTEGRATE_CHECK NEW:tiles-upb-ppt). The required tests are in tests/core_quantum_physics/states_channels_exact_tests.rs, not in the module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-concurrence-three-tangle",
+   "statement": "Two-qubit mixed concurrence from the eigenvalues of rho tilde-rho via an exact PSD Gram; Werner threshold and W-state pair concurrence equal their rational closed forms; the Cayley hyperdeterminant three-tangle is 1 on GHZ and 0 on W; pure-state separability diagnostic refuses invalid tolerances.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module entanglement (code/rust/core_quantum_physics/src/entanglement.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. The pure-state separability face is diagnostic (finite tolerances), stated as such.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_concurrence_three_tangle.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_concurrence_three_tangle.contract.yaml:53"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/entanglement.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/entanglement.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No concurrence, tangle or hyperdeterminant in lean4/, scripts/ or the DAG."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: core_quantum_physics/src/entanglement.rs is in no unit input (pfp_quantum-1 has only tests/core_quantum_physics/entanglement/*). The GHZ-vs-W three-tangle (1 vs 0) is a small exact check that could feed a NEW:three-tangle check, but the module must be mapped first; the contract alone is not evidence.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-discrete-wigner",
+   "statement": "For odd prime P <= 128 over Q(zeta_P): phase-point operators are displaced parity and W(q,p) = Tr(rho A(q,p))/P; all P(P+1) stabilizer states at P = 3, 5, 7 have nonnegative Wigner values, unit mass and correct line marginals; the d = 5 magic state has W(origin) = -1/5 with total mass 1.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module wigner (code/rust/core_quantum_physics/src/wigner.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_discrete_wigner.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_discrete_wigner.contract.yaml:54"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/wigner.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/wigner.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No discrete Wigner function in lean4/ (grep phase point, DiscreteWigner: none). mub_numbertheory-1/qalg-catalogue-stubs mentions a Z3^2 Wigner stub (REFERENCE)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of wigner.rs, which is in pfp_quantum-1 (not yet mapped); the law is not yet in any mapped result. Candidate for T13 (Weyl/MUB) when pfp_quantum-1 maps it. Required tests live in tests/core_quantum_physics/groups_completion.rs.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-galois-quantum-positivity",
+   "statement": "For Hermitian cyclotomic operators of dimension 1..10, PSD in each real Galois embedding is decided by all principal minors; Born weights commute with Galois automorphisms; rank-one outer products are PSD in every embedding; conductor-5 and conductor-8 unit-trace diagonal witnesses are PSD canonically and indefinite in another embedding.",
+   "kind": "countermodel",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module embedding_relativity (code/rust/core_quantum_physics/src/embedding_relativity.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_galois_quantum_positivity.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_galois_quantum_positivity.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/embedding_relativity.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/embedding_relativity.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/busch-cubic-frame"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-80 (Z[sqrt2] Galois conjugate readout plurality)",
+    "gap": "The conductor-5 witness is not in Omega; conductor 8 is mapped at qm_rust_dag-0."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of embedding_relativity.rs (pfp_quantum-0 maps it under busch-cubic-frame, REFERENCE). The integrable law is the TFQM twin qm_rust_dag-0/galois-twist-embedding-relative-positivity (INTEGRATE_CHECK NEW:embedding-relative-positivity).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-naimark-compression",
+   "statement": "For a Q(i) POVM {E_k} (<= 8 dims/outcomes): measurement-channel Choi blocks are E_k^T; Choi factorization plus four-square splitting yields an ordinary isometry V; register projections P_k resolve identity and V*P_kV = E_k for every k.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module operational_axiom_selection (code/rust/core_quantum_physics/src/operational_axiom_selection.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_naimark_compression.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_naimark_compression.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/operational_axiom_selection.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/operational_axiom_selection.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/operational-axiom-selection"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Naimark in lean4/ or the DAG."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of operational_axiom_selection.rs; pfp_quantum-0/operational-axiom-selection (REFERENCE, T16 use of the CPTP kernel) already covers Naimark. Nothing beyond it.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-no-cloning-and-broadcasting",
+   "statement": "Cloning obstruction t(1-t), t = |<psi|phi>|^2, phase-invariant; a ray family has no obstructing pair iff distinct rays are orthogonal; broadcastability decided by pairwise commutation; universal N-to-M single-copy fidelity in exact rationals.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module no_cloning (code/rust/core_quantum_physics/src/no_cloning.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_no_cloning_and_broadcasting.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_no_cloning_and_broadcasting.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/no_cloning.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/no_cloning.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/no-cloning-pair"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No no-cloning in Omega (T10 pending)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of no_cloning.rs = pfp_quantum-0/no-cloning-pair (INTEGRATE_LEAN T10; twin qm_rust_dag-1/no-cloning-pair). The broadcasting-iff-commuting and universal N-to-M laws are in the module but pfp_quantum-0 chose to drop them (Barnum et al. cited, not proved); the contract does not change that.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-trace-norm-and-helstrom",
+   "statement": "For bounded Hermitian exact operators: a PSD primal decomposition and a dual operator-ball witness with zero gap certify the trace norm; trace distance = (1/2)||rho - sigma||_1 on the full difference; the Helstrom effect (positive-part projector) is optimal for a checked sign; algebraic intervals keep eigenvalue multiplicities.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module trace_norm_certificate (code/rust/core_quantum_physics/src/trace_norm_certificate.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_trace_norm_and_helstrom.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_trace_norm_and_helstrom.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/trace_norm_certificate.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/trace_norm_certificate.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-115 DualWitness.GeneralCertificate; TFQ-0605 (SchattenOrthogonal)",
+    "gap": "No Helstrom optimality statement in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of trace_norm_certificate.rs (pfp_quantum-1, not yet mapped). The zero-gap dual law is already mapped from twins mub_numbertheory-1/trace-norm-zero-gap-dual (REFERENCE) and qm_rust_dag-0/trace-zero-duality-and-cptp-trace-norm (REFERENCE, DER-115). Helstrom optimality itself is not in any mapped result.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/exact-umegaki-relative-entropy",
+   "statement": "For PSD trace-one Q(i) operators: D(rho||sigma) finite iff rank(sigma + rho) = rank(sigma); Tr rho log sigma includes noncommuting spectral weights via exact moments Tr rho sigma^k; Klein inequality and data processing compared with certified log bounds.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module quantum_relative_entropy (code/rust/core_quantum_physics/src/quantum_relative_entropy.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_umegaki_relative_entropy.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_umegaki_relative_entropy.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/quantum_relative_entropy.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/quantum_relative_entropy.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Umegaki or quantum relative entropy in lean4/ (the only 'Klein' hit is the Klein bottle in SmithCertificate.lean)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: quantum_relative_entropy.rs is in no unit input. Interval logarithms make this a REFERENCE at most; the support criterion rank(sigma+rho) = rank(sigma) is the only exact part and is a candidate for T18 (entropy) once the module is mapped.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-anyon-model",
+   "statement": "For checked Ising, Fibonacci, semion, toric-code, three-fermion categories or admitted SU(2)_k: pentagon, both hexagons and ribbon balance replay exactly; fusion-space dimensions count admissible fusion paths in BigInt; exchange matrices use the checked F and R symbols; monodromy = theta_c/(theta_a theta_b).",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module anyon_model (code/rust/core_quantum_physics/src/anyon_model.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_anyon_model.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_anyon_model.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/anyon_model.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/anyon_model.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No pentagon, hexagon, F/R-symbol or Fibonacci anyon in lean4/ or the DAG."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: anyon_model.rs is in no unit input. TFQM has unmapped Lean twins lean4/FibonacciAnyonBraiding.lean (62 lines, no Mathlib) and lean4/AnyonRibbonRacahGauge.lean (imports Mathlib). linalg_homology-1/pentagon-gauge-transport (T17) is a different pentagon. Candidate NEW:anyon-pentagon-hexagon check after mapping.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-commutator-obstruction",
+   "statement": "Over Q(zeta_24): no 3x3 pair has [A,B] = cI with c != 0 (Tr 0 vs 3c); commutant dimension = n^2 - rank of the [M,G] = 0 system; diagonal with multiplicities m_i has commutant dimension sum m_i^2; clock X and shift Z each have 3-dim commutant and jointly only scalars (irreducible); ZX = omega XZ.",
+   "kind": "theorem",
+   "source_claims": "Contract status active; doctrine summary states the laws as executable checks; no Lean or proof claim.",
+   "seen": "Contract YAML read in full (status: active; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module commutator (code/rust/core_quantum_physics/src/commutator.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. Contract records an equivalent surviving mutant (rank never n^2 because I commutes): honest.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_commutator_obstruction.contract.yaml:43",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_commutator_obstruction.contract.yaml:60"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/commutator.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/commutator.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/ccr-trace-obstruction",
+     "pfp_quantum-0/weyl-commutant-scalar"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:trace_commutator, trace_scalar (DER-113)",
+    "gap": "Commutant dimension count is not in Omega; mapped as REFERENCE T13."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of commutator.rs: trace obstruction is DUPLICATE of FiniteCommutatorTrace (pfp_quantum-0/ccr-trace-obstruction), d=3 Weyl commutant is pfp_quantum-0/weyl-commutant-scalar (REFERENCE T13; Lean twin in qm_rust_dag-1). The sum m_i^2 law is textbook and adds nothing.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-empirical-support-fractions",
+   "statement": "Binary empirical models on 1..20 variables: distributions normalize and overlap marginals agree; strong contextuality = empty supported global assignment set; logical contextuality = some supported local outcome does not extend; packing primal/dual replay gives max noncontextual mass m and contextual fraction 1 - m.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module contextuality_obstruction (code/rust/core_quantum_physics/src/contextuality_obstruction.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_empirical_support_fractions.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_empirical_support_fractions.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/contextuality_obstruction.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/contextuality_obstruction.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/cech-contextuality-and-fraction"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CfNegativeMassFixtures.lean:packing_weak_duality, packing_optimum_of_certificate (DER-164)",
+    "gap": "General strong/logical contextuality decision is not in Omega; fraction LP is."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of contextuality_obstruction.rs = pfp_quantum-0/cech-contextuality-and-fraction (INTEGRATE_CHECK T14) and twin contextuality-0/ncf-packing-receipt (T14). Nothing new.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-modular-tensor-category",
+   "statement": "For a checked ribbon category with verified modular data: unnormalised S satisfies S^2 = D^2 C and S S^dagger = D^2 I; modular relation, Verlinde coefficients and Gauss-Milgram phase exact; genus-2 ground-state degeneracy is 16 for toric code and 10 for Ising.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module modular_tensor_category (code/rust/core_quantum_physics/src/modular_tensor_category.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_modular_tensor_category.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_modular_tensor_category.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/modular_tensor_category.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/modular_tensor_category.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Verlinde, S-matrix or Gauss-Milgram in lean4/ or the DAG."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: modular_tensor_category.rs (192 lines) delegates to ModularData from the fusion layer and is in no unit input. Genus-2 counts 16 and 10 match sum_a (D/d_a)^{2g-2} (toric: 4*4 = 16; Ising: 4+4+2 = 10), so the tested values are right; integration would need the anyon data first.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-quantum-entropy-cone",
+   "statement": "On subset entropy vectors of <= 8 parties: nonnegativity, subadditivity, Araki-Lieb, SSA, weak monotonicity replayed exactly on stabilizer states; pure states have complementary equality; six-qubit perfect tensor has S(A) = min(|A|, 6-|A|) on all 64 subsets; GHZ4 has I3 = +1 and violates MMI.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module quantum_entropy_cone (code/rust/core_quantum_physics/src/quantum_entropy_cone.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_quantum_entropy_cone.contract.yaml:41",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_quantum_entropy_cone.contract.yaml:52"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/quantum_entropy_cone.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/quantum_entropy_cone.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No entropy-cone inequalities over quantum states in lean4/ (subadditivity hits are unrelated CAQD/lp lemmas)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of quantum_entropy_cone.rs (pfp_quantum-1, not yet mapped). The GHZ4 MMI violation is a clean exact countermodel worth a T18 or NEW:entropy-cone check once mapped; the contract adds no evidence itself.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-state-tomography-admission",
+   "statement": "On a complete Cyc24 MUB carrier with normalized rational data: Born traces and Wootters-Fields inversion are exact; admission separately checks Hermitian, trace one and PSD by ordered inertia.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module tomography (code/rust/core_quantum_physics/src/tomography.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_state_tomography_admission.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_state_tomography_admission.contract.yaml:48"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/tomography.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/tomography.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62, d=2 MUB)",
+    "gap": "No Wootters-Fields inversion in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of tomography.rs (pfp_quantum-1 pending). The inversion law is the same as the mub_linear_inversion contract (pfp_quantum-0/mub-system-small-d mentions Wootters-Fields reconstruction, REFERENCE). Separation of normalization from positivity is a design point, not a new law.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-superselection-sector",
+   "statement": "For a finite exact *-algebra whose center splits over Q(i): minimal central projections sum to I, are orthogonal idempotents, number = dim center; block size and multiplicity from algebra restrictions; central pinching is idempotent and preserves algebra expectations; parity pinching kills cross-sector coherence and keeps sector populations.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module superselection_sector (code/rust/core_quantum_physics/src/superselection_sector.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_superselection_sector.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_superselection_sector.contract.yaml:52"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/superselection_sector.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/superselection_sector.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No superselection or pinching in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of superselection_sector.rs (pfp_quantum-1 pending). Related mapped results: fermion_lie-1/parity-superselection-countermodel (INTEGRATE_LEAN T12) and genesis_computation-1/phase-average-dephasing (NEW:finite-phase-dephasing), which already cover the parity-pinching instance.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-topological-quantum-computing",
+   "statement": "On a fusion space with exact braid generators: adjacent generators satisfy the braid relation, distant ones commute, negative letters use inverses; the four-sigma Ising qubit has projective braid image of size 24 (Clifford, excludes T) after complete closure.",
+   "kind": "census",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module topological_quantum_computing (code/rust/core_quantum_physics/src/topological_quantum_computing.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_topological_quantum_computing.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_topological_quantum_computing.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/topological_quantum_computing.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/topological_quantum_computing.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No braid group image in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: topological_quantum_computing.rs is in no unit input. It agrees with mapped fermion_lie-0/braid-image-group-orders (INTEGRATE_CHECK T12): order 96 with 4 scalars gives projective order 96/4 = 24. Use the T12 result; this contract confirms the number from an independent anyon route.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-toric-code",
+   "statement": "On periodic r x c square lattices (r,c >= 2, area <= 256): F2 homology/cohomology give dual logical bases with identity intersection; CSS code has k = 2, GSD 4, distance min(r,c); e around m has phase -1; Kitaev-Preskill entropy of the pure ground state is one bit.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module toric_code (code/rust/core_quantum_physics/src/toric_code.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_toric_code.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_toric_code.contract.yaml:53"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/toric_code.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/toric_code.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:commutation_quotient_dimension, logical_z1_weight (L=3)",
+    "gap": "General min(r,c) distance and the topological entropy are not in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: toric_code.rs is in no unit input. The distance law is mapped from twin fermion_lie-0/toric-code-distance-fixtures (INTEGRATE_CHECK T04); 2x2 instance is qm_python-0/toric-code-2x2 (DUPLICATE). The contract admits distance is certified by winding bounds plus small exhaustive cross-checks. TFQM lean4/SurfaceCodeToricTopology.lean is an unmapped Lean twin (weights and Euler characteristic only).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-trace-distance-quotient",
+   "statement": "On a finite oriented graph with positive edge weights and Hermitian trace-zero defects: exact primal upper and dual lower bounds certify the trace-distance quotient only at zero gap; trace-zero and all-Hermitian repair spaces have distinct dual divergence constraints; diagonal lifts replay the quotient-L1 witnesses.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module trace_distance_quotient (code/rust/core_quantum_physics/src/trace_distance_quotient.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_trace_distance_quotient.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_trace_distance_quotient.contract.yaml:54"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/trace_distance_quotient.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/trace_distance_quotient.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-115 DualWitness.GeneralCertificate; lean4/WitnessedDifference/CycleL1Minimum.lean; TFQ-0605/TFQ-0544",
+    "gap": "Operator-valued quotient is not in Omega; scalar L1 duality is."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of trace_distance_quotient.rs (pfp_quantum-1 pending). Scalar case is already DER-115/CycleL1Minimum; the operator lift belongs to waves that own trace-norm geometry. Tests are in tests/core_quantum_physics/channels/cptp_trace_norm_geometry.rs.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-yang-baxter-equation",
+   "statement": "For finite exact-field R matrices: the returned residual is the exact difference of the two YBE products; Yang and six-vertex R(u) satisfy the spectral YBE (additive u-v or multiplicative u/v); perturbing the middle argument gives a nonzero residual.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module yang_baxter_equation (code/rust/core_quantum_physics/src/yang_baxter_equation.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_yang_baxter_equation.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_yang_baxter_equation.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/yang_baxter_equation.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/yang_baxter_equation.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Yang-Baxter in lean4/, scripts/ or the DAG."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: yang_baxter_equation.rs is in no unit input. The Yang R(u) = u I + P spectral YBE is a polynomial identity on 8x8 matrices, feasible as a core-only Lean decide/ring check, but outside the plan's named slices; NEW:yang-baxter if wanted after mapping.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/fuzzy-sphere-completion",
+   "statement": "For spin representation dimension d = 2..65: su(2) brackets and Casimir replayed; normalized Casimir norm 1 - 1/d^2 and commutator norm 2(d-1)/d^2; a rank-one projector has normalized moment 1/d but operator norm 1.",
+   "kind": "countermodel",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module tower_topological_completion (code/rust/core_quantum_physics/src/tower_topological_completion.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. Contract lists negative_tests: [] (no negative test).",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/fuzzy_sphere_completion.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/fuzzy_sphere_completion.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/tower_topological_completion.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/tower_topological_completion.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No fuzzy sphere in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: tower_topological_completion.rs is in no unit input. Spin-rep brackets and Casimir are mapped from fermion_lie-0/sl2-spin-reps-and-clebsch-gordan (REFERENCE). The 1/d vs 1 moment-vs-norm counterexample is a one-line fact; REFERENCE.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/grover-exact-iterate",
+   "statement": "For N <= 4096 labels and M marked: oracle and diffusion are unitary; marked probability after k steps = (1 - T_{2k+1}(1 - 2M/N))/2; unnormalized rational state has squared norm N; exact one-step success iff M = N or N = 4M.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module grover (code/rust/core_quantum_physics/src/grover.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/grover_exact_iterate.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/grover_exact_iterate.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/grover.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/grover.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Grover in lean4/ or the DAG."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE in Rust: grover.rs is in no unit input. Python twin qm_python-0/grover-rational-chebyshev is REFERENCE; TFQM lean4/DiscreteGroverSearch.lean (155 lines, no Mathlib, unmapped) proves grover_one_step_exact for N = 4. The iff 'M = N or N = 4M' is a small exact Diophantine fact (P_1 = 1 iff T_3(x) = 4x^3 - 3x = -1 with x = 1 - 2M/N, i.e. (x+1)(2x-1)^2 = 0, so x = -1 (M = N) or x = 1/2 (N = 4M); checked by hand) and could be a check, but the plan has no Grover slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/heisenberg-exact-taylor",
+   "statement": "On finite Hermitian Gaussian-rational matrices, Taylor degree <= 32: Heisenberg coefficients A_k = (i/k)[H, A_{k-1}]; Ehrenfest derivative d/dt <A> = i Tr(rho [H, A]); exact Cayley jets and conjugations.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module heisenberg_picture (code/rust/core_quantum_physics/src/heisenberg_picture.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. Contract lists negative_tests: [].",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/heisenberg_exact_taylor.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/heisenberg_exact_taylor.contract.yaml:49"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/heisenberg_picture.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/heisenberg_picture.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/heisenberg-schroedinger"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Ehrenfest or Heisenberg Taylor series in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of heisenberg_picture.rs. The mapped result pfp_quantum-0/heisenberg-schroedinger (REFERENCE T13) covers picture equivalence only; the Taylor recursion and Ehrenfest law stated here are NOT in that mapped result. They are textbook identities with no integration value; REFERENCE.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/kraus-population-shadow",
+   "statement": "For weighted CPTP channels over Q(i) (dims 1..64): population shadow entry (i,j) = sum_k w_k |K_k[j,i]|^2; rows nonnegative summing to 1; kernels compose by matrix product; a rational rotation applied twice has a nonzero shadow composition defect (shadow is not functorial).",
+   "kind": "countermodel",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module population_shadow (code/rust/core_quantum_physics/src/population_shadow.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/kraus_population_shadow.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/kraus_population_shadow.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/population_shadow.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/population_shadow.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "none in lean4/; related mapped qm_rust_dag-1/measure-prepare-lift (T16)",
+    "gap": "Non-functoriality of the diagonal shadow is not in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of population_shadow.rs (pfp_quantum-1 pending). The countermodel (rotation squared: shadow of composite != composite of shadows) is small and exact; it is a candidate for T16 when pfp_quantum-1 maps it.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/mub-linear-inversion-two-design-purity",
+   "statement": "For a complete set of d+1 MUBs: rho = sum_{b,x} p_b(x) P_{b,x} - I inverts every operator; sum_{b,x} P_{b,x} tensor P_{b,x} = I + SWAP (2-design); Tr rho^2 = sum p^2 - 1; every deterministic valuation has purity d.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module mub (code/rust/core_quantum_physics/src/mub.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/mub_linear_inversion_two_design_purity.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/mub_linear_inversion_two_design_purity.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/mub.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/mub.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/mub-system-small-d"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (DER-62 d=2 MUB overlaps)",
+    "gap": "No 2-design identity or purity formula in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of mub.rs = pfp_quantum-0/mub-system-small-d (REFERENCE). The purity law Tr rho^2 = sum p^2 - 1 and 'deterministic valuation purity d' are not stated in that mapped result; they follow from the 2-design identity. Related: mub_numbertheory-1/frame-potential-characterisation (INTEGRATE_CHECK T13) would carry the 2-design statement.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/phase-cancellation-replay",
+   "statement": "For 1..4096 exponents in a canonical cyclotomic field: the equal-amplitude phase sum is computed exactly; a reflection matching (pairs of opposite phases, each term once) certifies cancellation; a prime polygon (all p-th roots, p odd) cancels without any reflection matching.",
+   "kind": "countermodel",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module cancellation_certificates (code/rust/core_quantum_physics/src/cancellation_certificates.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/phase_cancellation_replay.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/phase_cancellation_replay.contract.yaml:49"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/cancellation_certificates.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/cancellation_certificates.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/InvolutionCancellation.lean:signed_sum_zero, two_minus_one_minus_one_no_pairing",
+    "gap": "Omega has the integer analogue (zero sum without a pairing, [2,-1,-1]); not the cyclotomic p-gon."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: cancellation_certificates.rs is in no unit input. The pairing half is DUPLICATE of InvolutionCancellation (via fermion_lie-0/equal-weight-pairing-cancellation and fermion_lie-1/involution-pair-cancellation). The prime-polygon countermodel is the cyclotomic form of two_minus_one_minus_one_no_pairing; REFERENCE.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/phase-quotient-descent-and-lifts",
+   "statement": "Phase-blind projection (normalized |.|^2) is invariant on declared phase orbits (Q(i) subgroup of order <= 4); a linear map descends iff each row has <= 1 nonzero entry; a mixing row has a phase-equivalent pair with separated images; Gaussian lifts reproject exactly and primes 3 mod 4 of odd valuation obstruct a lift; nonexistence is distinct from budget refusal.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module phase_blind_quotient (code/rust/core_quantum_physics/src/phase_blind_quotient.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/phase_quotient_descent_and_lifts.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/phase_quotient_descent_and_lifts.contract.yaml:52"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/phase_blind_quotient.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/phase_blind_quotient.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_two_rational_squares (lift obstruction)",
+    "gap": "Row-sparsity descent is mapped (NEW:phase-blind-descent-kernels) but not on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED RUST MODULE: phase_blind_quotient.rs is in no unit input, but its laws are mapped from twins genesis_computation-0/phase-blind-row-sparsity and two-row-mixing-nondescent (INTEGRATE_LEAN NEW:phase-blind-descent-kernels); the two-squares lift obstruction is on main as gaussian_norm_iff_two_rational_squares. Nothing new here.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/pin-characteristic-obstructions",
+   "statement": "On an ordered finite simplicial complex (<= 4096 cells) with declared degree-1 and degree-2 F2 cocycles w1, w2: Pin+ obstruction is [w2], Pin- obstruction is [w2 + w1 cup w1]; when exact, lifts form a Z^1 torsor and gauge classes an H^1 torsor; coboundary changes of representatives preserve class counts; tested on RP^2 and the Klein bottle.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module spin_structure_obstruction (code/rust/core_quantum_physics/src/spin_structure_obstruction.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/pin_characteristic_obstructions.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/pin_characteristic_obstructions.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/spin_structure_obstruction.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/spin_structure_obstruction.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No cup product or Stiefel-Whitney class in lean4/ (w2 hits are unrelated identifiers)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of spin_structure_obstruction.rs (pfp_quantum-1 pending). Related mapped: linalg_homology-0/bockstein-instances and torsion-cell-complexes (T03) give RP^2/Klein bottle F2 cohomology, not cup squares. The cup-square on RP^2 (w1^2 != 0) would be a T03 extension once mapped.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/prime-power-mub-construction",
+   "statement": "For odd prime p and finite field GF(q), q = p^k: trace-character chirps give q+1 bases of q rank-one projectors, each replaying the canonical projector laws.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module mub::odd_prime (code/rust/core_quantum_physics/src/mub/odd_prime.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/prime_power_mub_construction.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/prime_power_mub_construction.contract.yaml:48"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/mub/odd_prime.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/mub/odd_prime.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/odd-prime-mub-projector-algebra"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (d=2 only)",
+    "gap": "Odd-prime MUBs are T13 work."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of mub/odd_prime.rs = pfp_quantum-0/odd-prime-mub-projector-algebra (INTEGRATE_CHECK T13). Contract claims no unbounded construction; consistent.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/quantum-channel",
+   "statement": "For finite Q(i) operator spaces with weighted Kraus or Choi data: Choi is PSD with Tr_out J = I; sum w K^dagger K = I; application is linear, trace preserving and keeps coherences; rectangular Kraus, Choi and Stinespring routes give the same channel.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module exact_channel (code/rust/core_quantum_physics/src/exact_channel.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. Relationships cite urn:math:contract:HilbertSpace/DensityMatrix/Field:v1.0.0, which exist nowhere under governance/contracts (see overclaims).",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_channel.contract.yaml:38",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_channel.contract.yaml:68"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/exact_channel.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/exact_channel.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/exact-kraus-choi-stinespring-kernel"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4 ComponentQuantum DP-8 Choi fixtures; QuantumImports names CPTP only",
+    "gap": "General Kraus/Choi correspondence is T16 work."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of exact_channel.rs = pfp_quantum-0/exact-kraus-choi-stinespring-kernel (INTEGRATE_CHECK T16). Nothing new.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/quantum-teleportation",
+   "statement": "For a unit qubit psi (f64 amplitudes) and Bell outcome mu: Bob's conditional state is sigma_mu psi / 2, each outcome has probability 1/4, sigma_mu restores psi up to global phase; without correction (psi = |0>, mu = Psi+) Bob's state is orthogonal to psi.",
+   "kind": "exact_check",
+   "source_claims": "Contract status active; doctrine summary states the laws as executable checks; no Lean or proof claim.",
+   "seen": "Contract YAML read in full (status: active; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module teleportation (code/rust/core_quantum_physics/src/teleportation.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_teleportation.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_teleportation.contract.yaml:55"
+   ],
+   "best_copy": "TFQM:lean4/DiscreteQuantumTeleportation.lean",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/teleportation.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No teleportation in lean4/ or the DAG."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: teleportation.rs is in no unit input. The module is f64 with tolerance (the contract says so and that it never certifies). TFQM lean4/DiscreteQuantumTeleportation.lean (74 lines, no Mathlib, unmapped) has branch00..branch11_exact_recovery, a better copy if teleportation is ever wanted; mub_numbertheory-1/qalg-catalogue-stubs lists it as a stub. No plan slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/rational-phase-estimation",
+   "statement": "For register exponent m <= 7 and rational eigenphase with conductor lcm(2^m, denominator) <= 1024: Fourier outcome probabilities are exact cyclotomic sums that total 1; the entrypoint checks U unitary, psi normalized and U psi = e^{2 pi i phi} psi, and rejects a false eigenphase.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module phase_estimation (code/rust/core_quantum_physics/src/phase_estimation.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/rational_phase_estimation.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/rational_phase_estimation.contract.yaml:48"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/phase_estimation.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/phase_estimation.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No phase estimation in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "LAW NOT IN ANY MAPPED MODULE: phase_estimation.rs is in no unit input. Total probability 1 is Parseval for the DFT; mub_numbertheory-1/qalg-catalogue-stubs lists TFQM's tfq_0150 stub. No plan slice; REFERENCE.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/repair-capacity",
+   "statement": "For nonnegative rational rates: rho_k >= max(0, rho_0 + k(lambda - mu - eps)); a positive persistent gap forces threshold crossing at an exact floor formula; concatenation threshold 1/C with p_l = (C p_0)^(2^l)/C.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module repair_capacity (code/rust/core_quantum_physics/src/repair_capacity.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/repair_capacity.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/repair_capacity.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/repair_capacity.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/repair_capacity.rs",
+    "map_status": "unmapped: module is in no unit input",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/Computation/FaultToleranceRecurrences.lean:backlog_ge_linear, conc_closed, tendsToZero_iff_below_threshold (DER-194)",
+    "gap": "Floor formula for the crossing time is not a separate theorem; bounded_iff covers the dichotomy."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Module repair_capacity.rs is in no unit input, but both laws are on main: conc_closed states C * p_k = (C p_0)^(2^k) and tendsToZero_iff_below_threshold the threshold; backlog_ge_linear is the linear lower bound. Twins genesis_computation-1/qcv-concatenation-trichotomy and qm_python-1/qc-concatenation-replay are DUPLICATE too.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/schrodinger-irreducibility",
+   "statement": "For prime dimension within the Weyl carrier budget: every matrix unit is reconstructed from Weyl displacements X^a Z^b, so they span M_d; hence the commutant is scalar and the finite Schrodinger representation is irreducible.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module heisenberg_representation_uniqueness (code/rust/core_quantum_physics/src/heisenberg_representation_uniqueness.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. Contract lists negative_tests: [].",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/schrodinger_irreducibility.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/schrodinger_irreducibility.contract.yaml:48"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/heisenberg_representation_uniqueness.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/heisenberg_representation_uniqueness.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/heisenberg-schroedinger"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation (DER-62)",
+    "gap": "Irreducibility for general prime d is T13 work."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of heisenberg_representation_uniqueness.rs = pfp_quantum-0/heisenberg-schroedinger (REFERENCE T13); twins fermion_lie-0/weyl-intertwiner-reconstruction (INTEGRATE_CHECK T13) and pfp_quantum-0/weyl-commutant-scalar. Nothing new.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/spin-obstruction",
+   "statement": "On a finite F2 cochain complex with SO(3,Q) edge transport: the spin lifting defect is a degree-2 cohomology class; when exact, lift signs form a Z^1 torsor and vertex-gauge classes an H^1 torsor; lift counts are powers of 2 computed from ranks, not enumeration.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module spin_structure_obstruction (code/rust/core_quantum_physics/src/spin_structure_obstruction.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/spin_obstruction.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/spin_obstruction.contract.yaml:49"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/spin_structure_obstruction.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/spin_structure_obstruction.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4 TorsorAndOperations.lean (generic torsor)",
+    "gap": "No spin-structure obstruction in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of spin_structure_obstruction.rs (pfp_quantum-1 pending). Counting |Z^1| = 2^{dim Z^1} and |H^1| from F2 ranks is the same rank arithmetic as mapped linalg_homology-0/f2-cocycle-counts-and-even-weight (INTEGRATE_CHECK T03); no new law.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/stabilizer-code-distance",
+   "statement": "On symplectic F2 Pauli data: code dimension from the independent stabilizer rank; exact distance as minimum weight of logicals excluding stabilizers (Shor [[9,1,3]], five-qubit [[5,1,3]]); signed pure stabilizer state has S(A) = rank(restriction_A(G)) - |A|; enumerators obey quantum MacWilliams; Singleton and nondegenerate Hamming bounds exact.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module stabilizer_code_distance (code/rust/core_quantum_physics/src/stabilizer_code_distance.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/stabilizer_code_distance.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/stabilizer_code_distance.contract.yaml:53"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/stabilizer_code_distance.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/stabilizer_code_distance.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No MacWilliams or stabilizer distance in lean4/ (Singleton hits are unrelated)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of stabilizer_code_distance.rs (pfp_quantum-1 pending). [[5,1,3]] distance and MacWilliams are plausible T04 checks once mapped; the contract is not evidence of them.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/uhlmann-fidelity-and-optimal-overlap",
+   "statement": "For finite exact density matrices: F(rho,sigma) = (Tr sqrt(C* D D* C))^2 with rho = CC*, sigma = DD*; rank-one route handles irrational roots symbolically; a supplied positive polar root gives an environment isometry attaining the optimum overlap; interval fidelity keeps certified endpoints.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module purification (code/rust/core_quantum_physics/src/purification.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/uhlmann_fidelity_and_optimal_overlap.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/uhlmann_fidelity_and_optimal_overlap.contract.yaml:51"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/purification.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/purification.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Uhlmann fidelity in lean4/ (the 'fidelity' hits are context-fidelity lemmas, unrelated)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of purification.rs (pfp_quantum-1 pending). The maximizer needs a caller-supplied root; contract says so. REFERENCE.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/unitary-orbit-dichotomy",
+   "statement": "For a Q(i)-unitary of dimension 1..8: finite order vs aperiodic is decided exactly by faithful rational realification and the cyclotomic minimal-polynomial criterion, not by orbit sampling.",
+   "kind": "theorem",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module dynamics_dichotomy (code/rust/core_quantum_physics/src/dynamics_dichotomy.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/unitary_orbit_dichotomy.contract.yaml:39",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/unitary_orbit_dichotomy.contract.yaml:48"
+   ],
+   "best_copy": "PFP:code/rust/core_lie_theory (finite_order)",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/dynamics_dichotomy.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/interference-and-phase-duplicates"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:pythagoreanRotation",
+    "gap": "General finite-order criterion is NEW:rational-finite-order."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of dynamics_dichotomy.rs (52 lines, a wrapper over core_lie_theory::finite_order::gaussian_finite_order). pfp_quantum-0 lumps it into interference-and-phase-duplicates; the real law is mapped as fermion_lie-0/rational-finite-order (INTEGRATE_LEAN NEW:rational-finite-order) and fermion_lie-1/rational-finite-order.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/weighted-choi-kraus-channels",
+   "statement": "For bounded rectangular CPTP maps over Q(i) with nonnegative rational weights: exact LDL* of the Choi matrix gives a weighted Kraus family of size rank J; Kraus and Choi agree on every matrix unit; bounded four-square splitting gives an ordinary isometry in the same field.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module exact_channel (code/rust/core_quantum_physics/src/exact_channel.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_choi_kraus_channels.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_choi_kraus_channels.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/exact_channel.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/exact_channel.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/exact-kraus-choi-stinespring-kernel",
+     "pfp_quantum-0/unit-kraus-needs-two-over-qi"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4 ComponentQuantum DP-8 Choi fixtures",
+    "gap": "T16 work."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Second index of exact_channel.rs (same module as quantum_channel); = pfp_quantum-0/exact-kraus-choi-stinespring-kernel (T16).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/weighted-purification-uhlmann-isometry",
+   "statement": "For PSD trace-one Q(i) density matrices: weighted reduction reproduces every density coefficient; four-square splitting gives ordinary normalized purifications; equal reductions give a Moore-Penrose environment partial isometry; supports and intertwining identities are replayed.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module purification (code/rust/core_quantum_physics/src/purification.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_purification_uhlmann_isometry.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_purification_uhlmann_isometry.contract.yaml:52"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/purification.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/purification.rs",
+    "map_status": "pending: pfp_quantum-1 (module in that unit's input; no map file yet)",
+    "map_result_ids": []
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No purification in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Second index of purification.rs (pfp_quantum-1 pending). Same-field purification via four squares rests on mub_numbertheory-0/four-squares-witnesses (NEW:four-squares); nothing new.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/weighted-stinespring-metric-dilation",
+   "statement": "For bounded rectangular CPTP maps over Q(i): V*(I tensor G)V = I with G = diag(weights); the metric partial trace replays the Kraus channel on every matrix unit; four-square splitting gives an ordinary same-field isometry.",
+   "kind": "exact_check",
+   "source_claims": "Contract status mathematical_wip: 'Executable finite laws remain local implementation evidence pending human mathematics review'; non_role excludes PROVED and GlobalGreen.",
+   "seen": "Contract YAML read in full (status: mathematical_wip; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module cptp_channels_stinespring (code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_stinespring_metric_dilation.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_stinespring_metric_dilation.contract.yaml:50"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs",
+    "map_status": "mapped: pfp_quantum-0",
+    "map_result_ids": [
+     "pfp_quantum-0/weighted-stinespring"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "QuantumImports.lean names Stinespring only",
+    "gap": "T16 work."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of cptp_channels_stinespring.rs = pfp_quantum-0/weighted-stinespring (INTEGRATE_CHECK T16).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/finite-poset",
+   "statement": "Strict partial orders on n <= 256 elements: irreflexive, asymmetric, transitive; covers = Hasse diagram and its transitive closure is the order; Dilworth width = min chain partition (antichain + partition certificate); height; linear-extension recursion e(D) = sum over maximal x of e(D - x); dual is an involution; orbit-stabilizer; labelled poset counts 1,1,3,19,219,4231,130023 and unlabelled 1,1,2,5,16,63,318 for n = 0..6.",
+   "kind": "census",
+   "source_claims": "Contract status active; doctrine summary states the laws as executable checks; no Lean or proof claim.",
+   "seen": "Contract YAML read in full (status: active; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module finite_poset (code/rust/core_homology/src/finite_poset.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. The contract's binding names module finite_poset, but the census tests and canonical forms live in core_homology/src/poset_census.rs; tests are in tests/core_homology/finite_poset_tests.rs.",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/topology/finite_poset.contract.yaml:43",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/topology/finite_poset.contract.yaml:64"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/finite_poset.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_homology/src/finite_poset.rs",
+    "map_status": "mapped: linalg_homology-0",
+    "map_result_ids": [
+     "linalg_homology-0/dilworth-width-certificate",
+     "linalg_homology-0/poset-mobius-three-routes"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No poset, Dilworth or linear extension in lean4/."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of core_homology/src/finite_poset.rs (and poset_census.rs for the census). Mapped: linalg_homology-0/dilworth-width-certificate (REFERENCE). The census values match OEIS A001035 and A000112 (known sequences); poset_census.rs is not in any unit input, so the census law itself is not in a mapped result, but it is a known sequence and REFERENCE suffices.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/flat-cyclic-gauge-classes",
+   "statement": "For a 2-dim cell complex with closed face walks and n >= 1: Z_n gauge classes of all connections number n^z, z = E - V + c; flat classes number |H^1(X;Z_n)| = n^(z-r) prod gcd(d_i, n) with d_i the Smith invariant factors of the face-boundary matrix in off-forest coordinates; disk/tetrahedron 1, torus n^2, RP^2 gcd(2,n), Klein bottle n gcd(2,n).",
+   "kind": "theorem",
+   "source_claims": "Contract status active; doctrine summary states the laws as executable checks; no Lean or proof claim.",
+   "seen": "Contract YAML read in full (status: active; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module gauge_fixing (code/rust/core_holonomy/src/gauge_fixing.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/topology/flat_cyclic_gauge_classes.contract.yaml:40",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/topology/flat_cyclic_gauge_classes.contract.yaml:54"
+   ],
+   "best_copy": "PFP:code/rust/core_holonomy/src/gauge_fixing.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_holonomy/src/gauge_fixing.rs",
+    "map_status": "mapped: linalg_homology-0, linalg_homology-1",
+    "map_result_ids": [
+     "linalg_homology-0/zn-flat-class-count",
+     "linalg_homology-1/flat-cyclic-class-count-uct"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/RelativeHolonomyBridge.lean (DER-195); scripts/check_cycle_balance_phi1.py (SNF)",
+    "gap": "General flat-class count is T03 work."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of core_holonomy/src/gauge_fixing.rs = linalg_homology-0/zn-flat-class-count and linalg_homology-1/flat-cyclic-class-count-uct (both INTEGRATE_CHECK T03). Nothing new. The tree-gauge part is C-NONAB territory but this contract is abelian Z_n only.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/mobius-function",
+   "statement": "For a finite poset: mu(x,x) = 1, mu(x,y) = 0 unless x <= y, mu is the two-sided inverse of zeta; Philip Hall: mu(x,y) = reduced Euler characteristic of the order complex of (x,y); closed forms for chains, Boolean lattices ((-1)^|B-A|), divisor lattices (number-theoretic mu), partition lattices ((-1)^(n-1)(n-1)!); duality mu*(y,x) = mu(x,y); k incomparable points with bounds adjoined give mu = k - 1.",
+   "kind": "theorem",
+   "source_claims": "Contract status active; doctrine summary states the laws as executable checks; no Lean or proof claim.",
+   "seen": "Contract YAML read in full (status: active; evidence_ceiling LocalReplay; no proved_in_lean or Lean claim; wip says no mechanized discharge). It computes nothing: it lists laws, and binds crate module finite_poset (code/rust/core_homology/src/finite_poset.rs). All bound symbols and required tests were found by name in the module or in code/rust/tests/. ",
+   "sources": [
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/topology/mobius_function.contract.yaml:42",
+    "PFP:code/rust/governance/contracts/contracts_oe/mathematics/topology/mobius_function.contract.yaml:62"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/finite_poset.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_homology/src/finite_poset.rs",
+    "map_status": "mapped: linalg_homology-0",
+    "map_result_ids": [
+     "linalg_homology-0/poset-mobius-three-routes"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Mobius function of a poset in lean4/ (grep Mobius: no lean hit)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Index of finite_poset.rs mobius routines = linalg_homology-0/poset-mobius-three-routes (INTEGRATE_CHECK NEW:poset-mobius). The contract itself says Hall's theorem is a computed cross-check, not proved in the repository: honest.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not applicable to the contract itself (an index); see the mapped module result."
+  },
+  {
+   "id": "pfp_contracts-1/permutohedral-contraction-tests",
+   "statement": "For every finite strict order P on n labels, the subcomplex of the permutohedron of ordered set partitions whose vertex refinements are linear extensions of P carries an explicit integral chain homotopy h (LinearExtensionContraction) with d h + h d = id in positive degree and d h = id - [root vertex] in degree 0; checked on every cell of the full permutohedra n = 1..5 (cell counts 1, 3, 13, 75, 541 = ordered Bell/Fubini numbers), on all 19 posets on 3 labels and all 64 forward-generated orders on 4 labels; facet incidence signs of the top cell equal signs of outward-normal determinants for n = 2..5.",
+   "kind": "exact_check",
+   "source_claims": "Test file; assertions are computed (no literal PASS); mutation accounting line says killed=6 (refers to the generated boundary block).",
+   "seen": "Read in full. Cells are generated by an independent insertion enumeration (not by the production boundary). The contraction identity is asserted per cell with exact i64 arithmetic and checked overflow; the determinant cross-check is a separate cofactor expansion. Lines 330-428 are the generated l4_boundary block (boilerplate). Tests not run.",
+   "sources": [
+    "PFP:code/rust/tests/core_homology/permutohedral_contraction.rs:86",
+    "PFP:code/rust/tests/core_homology/permutohedral_contraction.rs:158"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/permutohedral.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_homology/src/permutohedral.rs",
+    "map_status": "mapped: linalg_homology-0",
+    "map_result_ids": [
+     "linalg_homology-0/permutohedral-linear-extension-contraction"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:TransportCertificate",
+    "gap": "Omega accepts a supplied contraction; it has no permutohedral complex."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tests of permutohedral.rs, already mapped as linalg_homology-0/permutohedral-linear-extension-contraction (REFERENCE). The Fubini cell counts are a known sequence (OEIS A000670). Nothing beyond the mapped result.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not proposed."
+  },
+  {
+   "id": "pfp_contracts-1/minimum-sweep-contraction-tests",
+   "statement": "A second contraction (MinimumSweepContraction) of the same linear-extension subcomplexes satisfies the same homotopy identity on all 5316 = 1+3+13+75+541+4683 cells of the full permutohedra through 6 labels, with every output of support <= n(n-1)/2 and unit coefficients, and on all 19 three-label posets and the relabelled diamond; it differs from LinearExtensionContraction on a 0-cell but has the same boundary; on 16 labels it fills a 0-cycle with exactly n(n-1)/2 = 120 edge terms without enumerating cells.",
+   "kind": "exact_check",
+   "source_claims": "Test file; computed assertions; mutation accounting killed=6.",
+   "seen": "Read in full. Same independent cell enumeration as permutohedral_contraction.rs; support bound and unit-coefficient assertions are real. Lines 179-300 are the generated l4_boundary block (boilerplate). Tests not run.",
+   "sources": [
+    "PFP:code/rust/tests/core_homology/minimum_sweep_contraction.rs:79",
+    "PFP:code/rust/tests/core_homology/minimum_sweep_contraction.rs:126"
+   ],
+   "best_copy": "PFP:code/rust/core_homology/src/permutohedral.rs",
+   "indexes": {
+    "module": "PFP:code/rust/core_homology/src/permutohedral.rs",
+    "map_status": "mapped: linalg_homology-0",
+    "map_result_ids": [
+     "linalg_homology-0/permutohedral-linear-extension-contraction"
+    ]
+   },
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GuardedChainTransport.lean:TransportCertificate",
+    "gap": "No permutohedral complex in Omega."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tests of the minimum-letter sweep already named in linalg_homology-0/permutohedral-linear-extension-contraction (REFERENCE). The quadratic support bound is an engineering property; nothing new for Omega.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not proposed."
+  }
+ ],
+ "files": [
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/complex_local_tomography_rebit_defect.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/complex-local-tomography-rebit-defect"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_bipartite_entanglement_criteria.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-bipartite-entanglement-criteria"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_concurrence_three_tangle.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-concurrence-three-tangle"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_discrete_wigner.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-discrete-wigner"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_galois_quantum_positivity.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-galois-quantum-positivity"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/embedding_relativity.rs",
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_naimark_compression.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-naimark-compression"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_no_cloning_and_broadcasting.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-no-cloning-and-broadcasting"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_trace_norm_and_helstrom.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-trace-norm-and-helstrom"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/exact_umegaki_relative_entropy.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/exact-umegaki-relative-entropy"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_anyon_model.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-anyon-model"
+   ],
+   "twin": "TFQM:lean4/FibonacciAnyonBraiding.lean",
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_commutator_obstruction.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-commutator-obstruction"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_empirical_support_fractions.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-empirical-support-fractions"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_modular_tensor_category.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-modular-tensor-category"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_quantum_entropy_cone.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-quantum-entropy-cone"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_state_tomography_admission.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-state-tomography-admission"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_superselection_sector.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-superselection-sector"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_topological_quantum_computing.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-topological-quantum-computing"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_toric_code.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-toric-code"
+   ],
+   "twin": "TFQM:lean4/SurfaceCodeToricTopology.lean",
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_trace_distance_quotient.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-trace-distance-quotient"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/finite_yang_baxter_equation.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-yang-baxter-equation"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/fuzzy_sphere_completion.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/fuzzy-sphere-completion"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/grover_exact_iterate.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/grover-exact-iterate"
+   ],
+   "twin": "TFQM:lean4/DiscreteGroverSearch.lean",
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/heisenberg_exact_taylor.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/heisenberg-exact-taylor"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/kraus_population_shadow.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/kraus-population-shadow"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/mub_linear_inversion_two_design_purity.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/mub-linear-inversion-two-design-purity"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/phase_cancellation_replay.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/phase-cancellation-replay"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/phase_quotient_descent_and_lifts.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/phase-quotient-descent-and-lifts"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/pin_characteristic_obstructions.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/pin-characteristic-obstructions"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/prime_power_mub_construction.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/prime-power-mub-construction"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_channel.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/quantum-channel"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_teleportation.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/quantum-teleportation"
+   ],
+   "twin": "TFQM:lean4/DiscreteQuantumTeleportation.lean",
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/rational_phase_estimation.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/rational-phase-estimation"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/repair_capacity.contract.yaml",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "pfp_contracts-1/repair-capacity"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/schrodinger_irreducibility.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/schrodinger-irreducibility"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/spin_obstruction.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/spin-obstruction"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/stabilizer_code_distance.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/stabilizer-code-distance"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/uhlmann_fidelity_and_optimal_overlap.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/uhlmann-fidelity-and-optimal-overlap"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/unitary_orbit_dichotomy.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/unitary-orbit-dichotomy"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_choi_kraus_channels.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/weighted-choi-kraus-channels"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_purification_uhlmann_isometry.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/weighted-purification-uhlmann-isometry"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/weighted_stinespring_metric_dilation.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/weighted-stinespring-metric-dilation"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/topology/finite_poset.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/finite-poset"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/topology/flat_cyclic_gauge_classes.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/flat-cyclic-gauge-classes"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/governance/contracts/contracts_oe/mathematics/topology/mobius_function.contract.yaml",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/mobius-function"
+   ],
+   "twin": null,
+   "reading_note": "read in full (template boilerplate: descriptor, replay, generic requirements, wip lines)"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_homology/minimum_sweep_contraction.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/minimum-sweep-contraction-tests"
+   ],
+   "twin": "PFP:code/rust/tests/core_homology/permutohedral_contraction.rs",
+   "reading_note": "read in full; lines 179-300 are the generated l4_boundary boilerplate"
+  },
+  {
+   "repo": "PFP",
+   "path": "code/rust/tests/core_homology/permutohedral_contraction.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "pfp_contracts-1/permutohedral-contraction-tests"
+   ],
+   "twin": "PFP:code/rust/tests/core_homology/minimum_sweep_contraction.rs",
+   "reading_note": "read in full; lines ~330-428 are the generated l4_boundary boilerplate"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_channel.contract.yaml:56",
+   "claim": "relationships: urn:math:contract:HilbertSpace:v1.0.0, urn:math:contract:DensityMatrix:v1.0.0, urn:math:contract:Field:v1.0.0",
+   "finding": "None of these three contract ids exists anywhere under code/rust/governance/contracts (grep 'contract_id: <urn>' empty). Dangling citations; the wip line itself calls the former metadata scaffold unsupported."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/quantum_teleportation.contract.yaml:5",
+   "claim": "status: active, title 'Quantum Teleportation of a Qubit Contract'",
+   "finding": "Module teleportation.rs uses f64 amplitudes with a tolerance; the contract says so and says results never certify. Not an overclaim of exactness, but 'active' sits beside an f64-only implementation; the exact TFQM Lean twin lean4/DiscreteQuantumTeleportation.lean is the better copy."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/topology/finite_poset.contract.yaml:64",
+   "claim": "rust_binding module: finite_poset, with laws on labelled/unlabelled census and orbit-stabilizer",
+   "finding": "Census, canonical forms and automorphism counts live in core_homology/src/poset_census.rs, not the bound module; the binding under-names its source. Minor."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/unitary_orbit_dichotomy.contract.yaml:39",
+   "claim": "'Faithful rational realification reduces finite order to the algebraic Lie decision'",
+   "finding": "dynamics_dichotomy.rs is a 52-line wrapper: it checks unitarity and calls core_lie_theory::finite_order::gaussian_finite_order. The law lives in core_lie_theory; its in-module l4_mutation_checks test asserts Ok(1).is_ok() (vacuous boilerplate)."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics/quantum_mechanics/heisenberg_exact_taylor.contract.yaml:39",
+   "claim": "Taylor recursion and Ehrenfest law replayed",
+   "finding": "negative_tests: [] (also fuzzy_sphere_completion and schrodinger_irreducibility). No negative test is declared, so 'replay' has only positive instances."
+  },
+  {
+   "source": "PFP:code/rust/governance/contracts/contracts_oe/mathematics (all 44 YAMLs in this unit)",
+   "claim": "proved_in_lean or Lean status",
+   "finding": "No file in this unit has a proved_in_lean field or any Lean claim; every mathematical_wip contract says 'No mechanized theorem discharge'. No stale proved_in_lean claim to flag."
+  }
+ ]
+}

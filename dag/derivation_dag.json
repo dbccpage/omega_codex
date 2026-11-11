@@ -3,14 +3,14 @@
   "title": "Omega Codex Minimal Derivation Chain and Cosmos Roadmap DAG",
   "description": "Directed acyclic graph beginning at the initial mark '<>' and classifying every node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or stdlib Python with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and open bridge obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 368 derived results (checked by 6623 constructive Lean 4.33.0 theorems across 255 modules with 100% theorem coverage and Python 3 standard-library check scripts), 62 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
-    "does_not_support": "Any claim that the 57 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 440-node derivation DAG is explicitly typed as DERIVED (368), OWED (62), or IMAGINED (10), all 6623 theorems across 255 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 399 derived results (checked by 8125 constructive Lean 4.33.0 theorems across 286 modules with 100% theorem coverage and Python 3 standard-library check scripts), 63 explicit admissions and open bridge obligations, and 10 planned downstream Cosmos extensions.",
+    "does_not_support": "Any claim that the 58 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 472-node derivation DAG is explicitly typed as DERIVED (399), OWED (63), or IMAGINED (10), all 8125 theorems across 286 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run python scripts/validate_derivation_dag.py --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 python -m unittest discover -s tests -p \"test_lean_receipts.py\" -v whenever Lean modules, receipts, or DAG nodes are updated."
   },
   "buckets": {
     "DERIVED": {
-      "count": 392,
+      "count": 399,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2846,6 +2846,76 @@
       "source": "lean4/WitnessedDifference/DecoderMinimax.lean",
       "receipt": "docs/wdp_decoder_minimax_verification.json",
       "theorems_checked": 37,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.PrimitivePassage",
+      "source": "lean4/WitnessedDifference/PrimitivePassage.lean",
+      "receipt": "docs/wdp_primitive_passage_verification.json",
+      "theorems_checked": 64,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SinkTotalisedDynamics",
+      "source": "lean4/WitnessedDifference/SinkTotalisedDynamics.lean",
+      "receipt": "docs/wdp_sink_totalised_dynamics_verification.json",
+      "theorems_checked": 71,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SignatureCensus",
+      "source": "lean4/WitnessedDifference/SignatureCensus.lean",
+      "receipt": "docs/wdp_signature_census_verification.json",
+      "theorems_checked": 29,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.SmithCertificate",
+      "source": "lean4/WitnessedDifference/SmithCertificate.lean",
+      "receipt": "docs/wdp_smith_certificate_verification.json",
+      "theorems_checked": 50,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.F2WitnessTrichotomy",
+      "source": "lean4/WitnessedDifference/F2WitnessTrichotomy.lean",
+      "receipt": "docs/wdp_f2_witness_trichotomy_verification.json",
+      "theorems_checked": 64,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GammaReconciliation",
+      "source": "lean4/WitnessedDifference/GammaReconciliation.lean",
+      "receipt": "docs/wdp_gamma_reconciliation_verification.json",
+      "theorems_checked": 76,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.GroupoidCoordinates",
+      "source": "lean4/WitnessedDifference/GroupoidCoordinates.lean",
+      "receipt": "docs/wdp_groupoid_coordinates_verification.json",
+      "theorems_checked": 47,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -32603,6 +32673,642 @@
       }
     },
     {
+      "id": "DER-250",
+      "code": "PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "title": "Primitive Passage: Four Independent Obstruction Gates, Reachable Gate Dependence, and the Guarded Passage Step",
+      "statement": "In lean4/WitnessedDifference/PrimitivePassage.lean (core-only reconstruction of the archived 19L57G1@45bb098 lean4/Derivation/PrimitivePassage.lean held at atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitivePassage.lean, with TFQM@127b151 code/rust/src/wdp/genesis_passage.rs and genesis_carrier.rs and PFP@8050c66 code/rust/tests/core_wdp/genesis_passage_parity.rs as executable twins; layers formal distinction for the gates and operational specification for the step, no performed witnessing): the passage state PState has nine stores (occ, asserted, wit, prot, obs, budget, licensed, refusals, halted) and eleven events; active obstruction obstP equals the conjunction of four total gates retainedP, protectedP, declaredP, zeroDeclP (obstP_factors, obst_of_gates, gates_of_obst), and the content is the independence: for each gate the other three entail neither that gate nor obstruction (gate_zero_independent, gate_declared_independent, gate_protection_independent, gate_retention_independent; witness table obst_conditions_independent). The two observation gates are never both false (obs_gates_not_both_false), so not all sixteen valuations occur; a pre-observational state obstructs nothing (obst_requires_observation, an unfolding of the declared none => false policy), and the rival empty-observer reading differs at one named state (obst_policies_differ). From genesis every protected pair is retained (protected_sub_retained), so on reachable states gate 2 entails gate 1 (retention_gate_entailed_on_reachable): gate 1 independence holds over arbitrary states only, while the other three hold over reachable states with explicit histories (gate_*_independent_reachable, reach_witnesses). Dynamics: retention and assertion are append-only (retention_persists, assertion_persists), the asserted relation of a reachable state is Irrefl (asserted_irrefl), refineOk and colOk are the admission predicates, at an obstructed pair with distinct endpoints and the first in bounds the singleton column on the first endpoint is an extension proposal (extension_always_available), and either a same-level repair exists or every accepted same-level refinement fails to separate the pair (repair_exhausted, using menu_complete; acceptance by refineOk already gives a declared column and an in-bounds point) while that extension is proposed (two_rule), proposal is not execution (proposal_not_execution, budget_gates_execution), an executed separating column removes the obstruction (extension_resolves), refusal is an inert record and halt is absorbing. Disabled-event convention: a disabled event is an inert identity (step_of_disabled), so availability is not readable from step (availability_invisible_in_step), unlike the TFQM carrier where a disabled event is unavailable. Admissions: Lean core host, step history dynamics, off-diagonal assertion guard, chosen list carrier, the none => false obstruction policy, the none => true gate 4 convention, the inert-identity convention, DecidableEq on Nat, pairs and lists. No minimum is claimed. OPEN/OWED: the behavioural quotient of the bounded carrier, the Rust resource bounds, the thirteen-arrow station chain.",
+      "research_map_refs": [
+        "N03",
+        "N04",
+        "N08",
+        "N12"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host",
+        "S1_off_diagonal_pair_witness",
+        "M3_step_history_dynamics"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/PrimitivePassage.lean",
+        "lean_module": "WitnessedDifference.PrimitivePassage",
+        "receipt_json": "docs/wdp_primitive_passage_verification.json",
+        "lean_theorems": [
+          "zeroP_cons",
+          "obstP_factors",
+          "obst_of_gates",
+          "gates_of_obst",
+          "obstP_reads_three_stores",
+          "undeclared_gates",
+          "obs_gates_not_both_false",
+          "strict_gate_entails_declared",
+          "obst_requires_observation",
+          "obst_agrees_when_declared",
+          "obst_policies_agree_when_declared",
+          "obst_policies_differ",
+          "obst_conditions_independent",
+          "gate_zero_independent",
+          "gate_declared_independent",
+          "gate_protection_independent",
+          "gate_retention_independent",
+          "replay_append",
+          "step_of_disabled",
+          "availability_invisible_in_step",
+          "retention_persists",
+          "assertion_persists",
+          "retention_requires_assertion",
+          "asserted_offdiag_step",
+          "asserted_offdiag",
+          "retained_sub_asserted_step",
+          "retained_sub_asserted",
+          "protected_sub_retained_step",
+          "protected_sub_retained",
+          "retention_gate_entailed_on_reachable",
+          "reach_witnesses",
+          "gate_zero_independent_reachable",
+          "gate_declared_independent_reachable",
+          "gate_protection_independent_reachable",
+          "asserted_irrefl",
+          "kernel_enters_preretained",
+          "retention_not_free",
+          "retention_completes",
+          "witness_no_protection",
+          "sepCol_irrefl",
+          "sepCol_symm",
+          "sepCol_trans",
+          "zero_refl",
+          "zero_symm",
+          "zero_trans",
+          "menu_complete",
+          "sepCol_singleton",
+          "extension_always_available",
+          "repair_exhausted",
+          "two_rule",
+          "proposal_not_execution",
+          "budget_gates_execution",
+          "refusal_object_inert",
+          "refusal_not_terminal",
+          "step_halted",
+          "terminal_absorbing",
+          "extension_resolves",
+          "nextFamilyP_stop",
+          "obstructed_mem",
+          "nextFamilyP_nonempty",
+          "nextFamilyP_complete_repair",
+          "nextFamilyP_complete_ext",
+          "refine_fixture",
+          "unlicensed_fixture"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_primitive_passage_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/occurrence_ladder.md"
+        ],
+        "receipt_checker_after_registration": "scripts/check_primitive_difference.py (runs once the MODULES/RECEIPTS entries land; it is not a Python recomputation)"
+      }
+    },
+    {
+      "id": "DER-251",
+      "code": "TFQM-SINK-TOTALISED-PARTIAL-DYNAMICS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Sink-Totalised Partial Dynamics, State-Relative Swaps, Trace Components and the Depth-r Bounded Counter",
+      "statement": "In lean4/WitnessedDifference/SinkTotalisedDynamics.lean (core-only reconstruction of TFQM@127b1519:code/rust/src/category_theory/finite_continuation.rs, finite_independence.rs, finite_trace.rs, bounded_counter.rs, finite_simulation.rs and code/rust/quality/category_homology/proofs/FiniteIndependence.lean, FiniteSimulation.lean, with the PFP@8050c66 twins under code/rust/core_category_theory/src; the Rust side states only checked procedures; layer formal distinction and operational specification, no physical or causal reading): a partial machine step : S -> A -> Option S with reports S -> L is totalised on Option S with none as an absorbing sink reporting none (tstep, tobs); the totalised run from some s is the partial run GuardedHistoryCoherence.run (trun_some), and partial equivalence (every word unavailable from both states or available from both with equal end report) is behavioural equality, equivalently equal BehavioralQuotient classes, of the totalised machine (partial_equiv_iff_behavioral, partial_equiv_iff_class_eq); the sink is alone in its class, a class is the sink class iff its readout is none, and the sink class is absorbing (sink_alone, class_eq_sink_iff, sink_class_absorbing); the live classes carry a partial operation that is none exactly on unavailable steps and otherwise lands in the class of the target (liveStep_liveOf, partial_equiv_step). On a Nat-coded machine, if some word over a declared alphabet separates the partial answers of two states (availability differences included), a separating word over the alphabet exists that is no longer and below whose length every word over the alphabet agrees, obtained from Wd2.shortest_separating_word on the coded totalised machine (shortest_distinguishing_word, availability_distinguishes). State-relative swap: a, b are independent at s when both orders are available and their end states are partial-equivalent (independent_iff_class: equal classes); unavailable and distinguished outcomes refute independence (unavailable_not_independent, distinguished_not_independent), and independence makes a::b::u and b::a::u agree in availability and report for every u (independent_swap_answer); the global raw commutation of commuting_swap_preserves_run implies it wherever one order is available (raw_commute_independent); both two-step orders defined make all four steps defined (orders_enable_singles). Trace components at a fixed start: the reflexive-transitive closure of certified adjacent interchanges is symmetric (traceRel_symm, traceSetoid), every member of the component of an enabled word is enabled and ends in the same behavioural class (trace_class_invariant, trace_enabled, trace_end_partial_equiv), and in exact-state mode in the same raw state (trace_exact_invariant); a diamond fixture separates the two modes (diamond_independent, diamond_not_exact), and the three-state machine of the PFP trace test gives a positive exact-state trace step at the start and an enabled word [2,1,0] not trace-related to [2,0,1] in either mode, so a swap valid at the start is not reusable after another prefix (ctx_exact_step, ctx_swap_not_reused). Bounded counter at every depth r (add always legal, remove guarded at 0): min c r takes exactly r+1 values (clip_values); two counts accept the same words of length at most r iff their clips agree (legal_classes_iff_clip); for a < b the a+1 = min(a,b)+1 removals are refused from a and accepted from b, every word of length at most min(a,b) is accepted from both, and distinct clips give min(a,b)+1 <= r (separating_removals, separator_minimal, separator_within_depth); the clipped report machine agrees with the native count model on every word, first boundary included, depth 0 makes every event a context exhaustion, and the separator and its minimality hold on clipped reports (observe_native, depth_zero_exhausted, report_separator, report_separator_minimal). Macro-word simulation: local commuting of steps with a state map and letter encoding lifts to every word, unavailable steps included (exact_macro_words, exact_macro_answers); an extension keeps every defined run and may add availability (extension_keeps_defined, extension_adds_availability). Minima: shortest distinguishing word (task: separate two partial answers; comparison class: words over the declared alphabet; cost: word length; relative to a given separating word) and counter separator (task: separate continuation legality of two counts with distinct clips at depth r; comparison class: all add/remove words; cost: word length; minimum min(a,b)+1). Differences from the source: no BFS, parent pointers, work limits, certificate replay or resource refusal are modelled; the three swap outcomes are predicates with exclusivity, not a total classifier; (iv) is over Nat-coded machines; the counter holds for every r : Nat; the extension lemma needs no injective map. Admissions: Lean core host, chosen carriers, declared alphabet as List Nat, DecidableEq on Nat. OPEN/OWED: a total decision procedure for the swap outcome (needs a finite-search bound), the BFS completeness claim, an a priori bound on the shortest distinguishing word.",
+      "research_map_refs": [
+        "N14",
+        "N15",
+        "N16"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SinkTotalisedDynamics.lean",
+        "lean_module": "WitnessedDifference.SinkTotalisedDynamics",
+        "receipt_json": "docs/wdp_sink_totalised_dynamics_verification.json",
+        "lean_theorems": [
+          "prun_cons",
+          "prun_append",
+          "sink_absorbing",
+          "trun_some",
+          "trun_eq_bind",
+          "tobs_trun",
+          "partial_equiv_iff_behavioral",
+          "partial_equiv_iff_class_eq",
+          "answer_none_iff",
+          "sink_alone",
+          "class_eq_sink_iff",
+          "sink_class_absorbing",
+          "some_class_ne_sink",
+          "liveReport_liveOf",
+          "liveStep_liveOf",
+          "partial_equiv_step",
+          "behavioral_eq_run",
+          "code_injective",
+          "runWord_code",
+          "coded_answer",
+          "coded_answer_eq_iff",
+          "least_false",
+          "shortest_distinguishing_word",
+          "availability_distinguishes",
+          "avail_fixture",
+          "independent_iff_class",
+          "orders_enable_singles",
+          "independent_enables_singles",
+          "unavailable_not_independent",
+          "distinguished_not_independent",
+          "unavailable_or_available",
+          "independent_swap_answer",
+          "independent_symm",
+          "raw_commute_independent",
+          "swapAt_symm",
+          "traceStep_symm",
+          "traceRel_trans",
+          "traceRel_head",
+          "traceRel_symm",
+          "traceStep_class",
+          "traceStep_exact",
+          "trace_class_invariant",
+          "trace_enabled",
+          "trace_end_partial_equiv",
+          "trace_exact_invariant",
+          "same_row_partial_equiv",
+          "diamond_independent",
+          "diamond_protected_step",
+          "diamond_not_exact",
+          "diamond_context_sensitive",
+          "diamond_distinguished",
+          "ctx_exact_step",
+          "ctx_swap_not_reused",
+          "clip_values",
+          "short_words_legal",
+          "removals_refused",
+          "separating_removals",
+          "separator_minimal",
+          "isSome_of_eq_some",
+          "legal_classes_iff_clip",
+          "separator_within_depth",
+          "observe_native",
+          "depth_zero_exhausted",
+          "native_guard",
+          "native_ok_short",
+          "report_separator",
+          "report_separator_minimal",
+          "exact_macro_words",
+          "exact_macro_answers",
+          "extension_keeps_defined",
+          "extension_adds_availability"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_sink_totalised_dynamics_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-252",
+      "code": "TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Retention and Functional Signature Census: 19 of 64 and 20 of 32 Realisable, with Witnesses and Necessity",
+      "statement": "In lean4/WitnessedDifference/SignatureCensus.lean (core-only reconstruction of TFQM@127b1519ded2786543d727ecb666dcdf079c1795:code/rust/src/category_theory/finite_functional_classification.rs and its test PFP@8050c66900899771766f33e8f5fdd200b7dd9120:code/rust/tests/core_category_theory/finite_functional_classification.rs; layer formal distinction with a structural obstruction per excluded case, no phenomenology): Retention. For any state type X with decidable equality, any input type, any raw report raw : X -> O, recognition recog : O -> P and action act : I -> X -> X, the tuple (N two distinct states, V every input injective, O raw injective, T two different raw reports with one recognition, K behavioral equivalence of the recognized report is equality, A some input moves some state) satisfies the criterion rcrit: if N = 0 then (V,O,T,K,A) = (1,1,0,1,0); if N = 1 then O and not T imply K, and not A implies V and (K iff O and not T) (retention_necessary, from trivial_signature, minimal_of_observable, reversible_of_inactive, inactive_minimal_iff, which reuse injective_report_behavioral_minimal, inactive_behavior_iff_report and singleton_identity of FunctionalClassification). Every accepted tuple has a witness on Fin n with n at most 4, one input, Nat labels, and successor identity, cycle, saturating step or constant 0 (retention_witness_matches; minimality is certified by distinguishing words of length below n, or refuted by a constant recognized report via greatest_invariant_relation). Hence rcrit b = true iff b is realised (retention_census), and 19 of 64 tuples are accepted, 1 + 4 + 14 by (N = 0), (N = 1, A = 0), (N = 1, A = 1) (retention_count, retention_trivial_unique). Functional. For any X with decidable equality, presentation q, report s, context t : X -> X and target b, the tuple (F Linked q s, P Stable q t, S Stable s t, C s = b pointwise, B BlindSpot q) satisfies (B or F) and not (F and P and not S) (functional_necessary, from no_blind_spot_linked and linked_stability); every accepted tuple has a witness on Fin n with n at most 3 (functional_witness_matches); hence the census iff (functional_census), and 20 of 32 tuples are accepted, the excluded families of sizes 8 and 4 being disjoint (functional_count, functional_exclusions_disjoint). Differences from the source: necessity is a theorem over every carrier, input type and label type instead of an enumeration of machines with at most three states; reversible is injective action per input (the legacy permutation-column test on finite carriers); the empty carrier is allowed and realises the singleton tuple; recognition is a map on raw report values. Admissions: Lean core host, DecidableEq on the state type, the chosen predicate readings, list-presented Fin n witnesses. The witness sizes 4 and 3 are not claimed as minima. OPEN/OWED: the implication-countermodel functions are not restated in Lean (the census supplies them); report equivalences not induced by a map on raw reports.",
+      "research_map_refs": [
+        "N14",
+        "N15",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SignatureCensus.lean",
+        "lean_module": "WitnessedDifference.SignatureCensus",
+        "receipt_json": "docs/wdp_signature_census_verification.json",
+        "lean_theorems": [
+          "retention_witness_check",
+          "rcrit_of_constraints",
+          "retention_count",
+          "retention_trivial_unique",
+          "false_of_iff",
+          "eq_false_of_iff",
+          "all_eq_of_trivial",
+          "identity_of_inactive",
+          "recognized_injective",
+          "observable_of_recognized",
+          "minimal_of_observable",
+          "inactive_minimal_iff",
+          "reversible_of_inactive",
+          "trivial_signature",
+          "retention_necessary",
+          "minimal_of_distinguishing",
+          "not_minimal_of_const",
+          "bool_iff_of_beq",
+          "rmatches_of_rcheck",
+          "retention_witness_matches",
+          "retention_census",
+          "functional_witness_check",
+          "fcrit_of_constraints",
+          "functional_count",
+          "functional_exclusions_disjoint",
+          "functional_necessary",
+          "fmatches_of_fcheck",
+          "functional_witness_matches",
+          "functional_census"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_signature_census.py",
+          "tests/test_signature_census.py",
+          "tests/test_signature_census_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-253",
+      "code": "WDP-SMITH-CERTIFICATE-TORSION-WITNESS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Smith Certificates With Supplied Inverses: Cokernel Criterion, Torsion Witnesses, Bockstein and Rank Split Identity",
+      "statement": "In lean4/WitnessedDifference/SmithCertificate.lean (core-only reconstruction from TFQM@127b1519ded2786543d727ecb666dcdf079c1795 code/rust/src/linear_algebra/smith_form.rs, code/python/src/linear_algebra/smith_form.py, code/rust/src/homology/rank_certificate.rs, code/rust/quality/category_homology/proofs/RankCertificate.lean, code/rust/src/holonomy/gauge_fixing.rs and PFP@8050c66900899771766f33e8f5fdd200b7dd9120 code/rust/core_homology/src/integral_chain_complex.rs, smith_normal_form.rs, exact_betti.rs, f2_cohomology.rs, code/rust/tests/core_homology/f2_cohomology_tests.rs, code/rust/core_holonomy/src/gauge_fixing.rs, code/rust/tests/core_holonomy/gauge_fixing_tests.rs; layer formal distinction and structural obstruction, no physical reading): integer tables are functions read below stated dimensions. A row u with u A = 0 (mod d) and u.z not divisible by d shows that z is not congruent mod d to any integer combination of the columns of A; d = 0 is the free witness (not_in_image_mod_of_witness, not_in_image_of_witness); with even column sums an odd-weight 2-cochain is not a mod-2 coboundary (odd_weight_not_coboundary_mod2). A Smith certificate SnfCert is U A V = D, L U = I_m, V R = I_n (unimodularity by supplied integer inverses, not by determinant); for diagonal D it gives z in im A iff U z in im D (image_iff_diag_image) iff d_i divides (U z)_i on every row, with d_i = 0 past the last column (diag_image_iff, image_iff_divisibility); row i of U satisfies u_i A = 0 (mod d_i) using only U A V = D, V R = I and diagonality (row_annihilates) and separates any z with (U z)_i not divisible by d_i (cert_witness_not_in_image); certificates transpose (cert_transpose). Rank certificates: M = U V, L U = a I_r, V R = b I_r give L M R = a b I_r (rank_split_identity; rational data enters with cleared denominators). Bockstein: if delta1 delta0 = 0 and c' = c + delta0 g + 2 h then delta1 c'/2 = delta1 c/2 + delta1 h (bockstein_representative_shift). Decided instances: H_1 = Z/2, Z + Z/2, Z^2, Z/3 for the projective plane, Klein bottle and torus cells and the degree-3 face (rp2_cell_h1, klein_cell_h1, torus_cell_h1, moore3_h1), the Z/3 face invisible mod 2 (moore3_invisible_mod2); the 10 x 15 certificate of WdpBatch2.rp2Delta1Table with diagonal 1^9, 2 (rp2_snf_cert, rp2_invariant_factors, rp2_inverses_two_sided), coker delta1 = Z/2 as exactly two classes (rp2_h2_criterion, rp2_h2_two_classes), an H_1 torsion witness on the transposed certificate (rp2_h1_torsion_witness); Bockstein nonzero on the simplicial projective plane (rp2_bockstein_nonzero), cell values (cell_bockstein_values), and the Z/4 countermodel with H_1 = Z/4 and Bockstein 0 (moore4_bockstein_zero); flat Z/n counts on one-vertex cells (flat_class_counts); a cleared rational rank certificate (rank_cert_instance). Differences from the sources: unimodularity by one-sided supplied inverses instead of determinant; rank M = r is not stated (no rank in core Lean; uniqueness of r not derived); that the diagonal is the unique list of invariant factors is not derived; for the simplicial projective plane H^2 = Z/2 is carried as a group statement and H_1 only by a torsion witness; the PFP claim that the Bockstein detects the 2-torsion is restated to Z/2 summands only; F2 dimensions, the UCT identity, the general flat count n^(z-r) prod gcd(d_i, n) with gauge-orbit enumeration, the determinantal-divisor grid and observer soundness by rank are FINITE_COMPUTATION in scripts/check_snf_certificates.py. The Euler identity follows from rank-nullity and is not evidence for Betti numbers. Admissions: Lean core host, chosen carrier, mod-2 classes read by 0/1 integral lifts, cell tables and the WdpBatch2 tables are the boundaries of the named complexes by construction of the data. No minimum is claimed. OPEN/OWED: rank uniqueness (Steinitz over Q), SNF uniqueness, H_1(RP^2) = Z/2 as a group on the simplicial complex, F2 dimensions in Lean, the general count formula in Lean.",
+      "research_map_refs": [
+        "N14",
+        "RT-07"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/SmithCertificate.lean",
+        "lean_module": "WitnessedDifference.SmithCertificate",
+        "receipt_json": "docs/wdp_smith_certificate_verification.json",
+        "lean_theorems": [
+          "sumTo_congr",
+          "sumTo_add",
+          "sumTo_mul_left",
+          "sumTo_zero",
+          "sumTo_swap",
+          "sumTo_single",
+          "sumTo_dvd",
+          "mv_mul",
+          "mul_assoc",
+          "mv_congr",
+          "mv_congr_mat",
+          "mv_idm",
+          "mv_add",
+          "mv_smul",
+          "not_in_image_mod_of_witness",
+          "not_in_image_of_witness",
+          "odd_weight_not_coboundary_mod2",
+          "image_iff_diag_image",
+          "mv_diag",
+          "diag_image_iff",
+          "image_iff_divisibility",
+          "row_annihilates",
+          "cert_witness_not_in_image",
+          "mul_tr",
+          "cert_transpose",
+          "cert_diag_transpose",
+          "rank_split_identity",
+          "bockstein_representative_shift",
+          "rp2_cell_cert",
+          "klein_cell_cert",
+          "torus_cell_cert",
+          "moore3_cert",
+          "rp2_cell_h1",
+          "klein_cell_h1",
+          "torus_cell_h1",
+          "moore3_h1",
+          "moore3_invisible_mod2",
+          "cell_torsion_witnesses",
+          "rp2_snf_cert",
+          "rp2_invariant_factors",
+          "rp2_inverses_two_sided",
+          "rp2_h2_criterion",
+          "rp2_h2_two_classes",
+          "rp2_d2_cert",
+          "rp2_h1_torsion_witness",
+          "rp2_bockstein_nonzero",
+          "cell_bockstein_values",
+          "moore4_bockstein_zero",
+          "flat_class_counts",
+          "rank_cert_instance"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_smith_certificate_mutations.py",
+          "scripts/check_snf_certificates.py",
+          "tests/test_snf_certificates.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-254",
+      "code": "PFP-TFQM-F2-WITNESS-TRICHOTOMY-SEPARATOR-AND-UNIT-REPAIR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "F2 Witness Trichotomy with Separator and F2 Duality; Weight-One Repair Cost in Lean, Degree-Tower Values by Python Check",
+      "statement": "In lean4/WitnessedDifference/F2WitnessTrichotomy.lean (core-only reconstruction of PFP@8050c66:code/rust/pfp_runtime/src/f2.rs GaugeBoard::classify, PFP@8050c66:code/rust/tests/core_wdp/test_prime_majorana_detector_adequacy.rs with core_majorana/src/complexes.rs, and TFQM@127b151:code/rust/src/wdp/ddc/degree_tower.rs; layer structural obstruction plus a formal distinction, no physical reading): over F2 (Bool with xor) the adjoint identity <A x, z> = <x, A^T z> holds for every shape (dot_apply); a separator z with A^T z = 0 and <a, z> = 1 excludes a from im A (separator_sound), and a column recursion returns for every target a preimage or a separator, so im A = (ker A^T)^perp (solveOrSeparate, image_iff_no_separator). On a gauge board (D0: vertices to edges, D1: edges to faces) with the chain law D1 D0 = 0 checked entry by entry, D1 D0 l = 0 (chain_apply), the syndrome is gauge-invariant (syndrome_gauge_invariant), a coboundary is closed and a nonzero syndrome excludes every gauge (exact_flat, curvature_not_exact), and a separator excludes every gauge without the chain law (separator_not_exact). The classifier classify checks the chain law first, then the syndrome, then gauge or separator, and every verdict carries its witness and proof (BoardInvalid with a nonzero entry (f, v) of D1 D0, LocalCurvature with a face of nonzero syndrome, GaugeExact with lambda, GlobalH1 with z; verdict_facts reads each certificate from the witness); its readout is characterised (kind_boardInvalid_iff, kind_localCurvature_iff, kind_gaugeExact_iff, kind_globalH1_iff), the three sectors cover every board (witness_trichotomy), on a valid board a nonzero syndrome excludes a gauge and a gauge excludes a separator (sectors_exclusive), and the readout is a gauge invariant (kind_gauge_invariant). The DER-54 Window of a valid board on supported vectors matches Exact and Closed with GaugeExact and Flat (window_exact_iff, window_closed_iff), and sector_trichotomy holds with a separator attached to the closed-residual sector (window_witnessed_trichotomy, window_closedResidual_iff). Minimal repair in Lean, weight one only (TASK: flip bits u so that a + u is a coboundary, i.e. phi a; COMPARISON CLASS: every u; COST: Hamming weight): a weight-one residual that is not a coboundary has minimal repair cost 1, attained by u = a (unit_repair_min, close to definitional: weight zero leaves a unchanged); on a valid board this holds for every weight-one residual with nonzero syndrome, with the repaired cochain closed and exact (unit_packet); gamma is not stated in Lean. Fixtures: the filled triangle gives LocalCurvature for e0 and GaugeExact for D0 (1,0,0); the loop gives GlobalH1 for (1,1,1) with separator (1,1,1); a board breaking the chain law is BoardInvalid and there the coboundary (1,0,1) has nonzero syndrome (badBoard_sectors_overlap); on the 2x2 torus logical X (e1 + e3) and logical Z (e4 + e5) both read GlobalH1, their sum is not a coboundary and the class readout (pairings with e0 + e1 and e4 + e6) gives (1,0) and (0,1) and is gauge-invariant (torus_terminal_inadequate, torus_class_gauge_invariant); simplex-boundary segments of degree 1 to 4 have dimensions (3,3), (6,4), (10,5), (15,6) and minimal repair cost 1 for e0 by unit_packet, with only the chain law and the nonzero syndrome of e0 decided (simplex_dims, simplex_packets). The rest is the Python check scripts/check_f2_degree_tower.py, not Lean: the TFQM degree tower exactly over F2 (phi and gamma, exhaustive phi up to domain dimension 20, the weight-one branch above, k = 1..4 and k = 62 with domain 2016 and residual 64, phi = gamma = 1 before and Exact after), the PFP classifier with kernel-basis separators and independent verdict replay (forged gauge, separator, syndrome and BoardInvalid refused), and the TFQM per-operation checker with a negative fixture for every refusal code. Differences from the source: the separator comes from the column recursion, not a kernel basis; BoardInvalid carries one nonzero entry of D1 D0 instead of the whole product, LocalCurvature one face instead of the whole syndrome; SeparatorMissing cannot occur; the H1 class labels h1:10 and h1:01 are replaced by pairings with two fixed separators; the trichotomy needs no chain law, only exclusivity does. Admissions: Lean core host, chosen carrier (Nat -> Bool vectors, Nat -> Nat -> Bool matrices read inside the declared shape, supported subtype for the window), F2 as Bool, DecidableEq on Nat, funext for the window carriers. OPEN/OWED: exhaustive phi above weight one and degree 62 in Lean, refusal-reason codes of the operation alphabet, the H1 class basis of the source.",
+      "research_map_refs": [
+        "N26",
+        "N28",
+        "N29",
+        "OQ-02"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/F2WitnessTrichotomy.lean",
+        "lean_module": "WitnessedDifference.F2WitnessTrichotomy",
+        "receipt_json": "docs/wdp_f2_witness_trichotomy_verification.json",
+        "lean_theorems": [
+          "bsum_congr",
+          "bsum_false",
+          "bsum_xor",
+          "bsum_and_left",
+          "bsum_and_right",
+          "bsum_comm",
+          "dot_apply",
+          "apply_vadd",
+          "applyT_vadd",
+          "dot_vadd_left",
+          "dot_vadd_right",
+          "dot_congr",
+          "dot_zero_right",
+          "separator_sound",
+          "dot_unit",
+          "apply_extend",
+          "zero_succ",
+          "image_iff_no_separator",
+          "chain_apply",
+          "syndrome_gauge_invariant",
+          "exact_flat",
+          "curvature_not_exact",
+          "separator_not_exact",
+          "separator_exists",
+          "verdict_facts",
+          "kind_boardInvalid_iff",
+          "kind_localCurvature_iff",
+          "kind_gaugeExact_iff",
+          "kind_globalH1_iff",
+          "witness_trichotomy",
+          "sectors_exclusive",
+          "exact_gauge_invariant",
+          "flat_gauge_invariant",
+          "kind_gauge_invariant",
+          "mask_supp",
+          "apply_false",
+          "smap_zero",
+          "smap_add",
+          "window_exact_iff",
+          "window_closed_iff",
+          "window_witnessed_trichotomy",
+          "window_closedResidual_iff",
+          "wt_zero_of",
+          "unit_repair_min",
+          "unit_packet",
+          "triangle_chain",
+          "loop_chain",
+          "badBoard_not_chain",
+          "triangle_e0_curvature",
+          "triangle_coboundary_exact",
+          "loop_separator",
+          "loop_global",
+          "badBoard_invalid",
+          "badBoard_sectors_overlap",
+          "torus_chain",
+          "torus_x_separator",
+          "torus_z_separator",
+          "torus_x_global",
+          "torus_z_global",
+          "torus_e0_curvature",
+          "torus_terminal_inadequate",
+          "torus_class_gauge_invariant",
+          "simplex_dims",
+          "simplex_packets"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_f2_degree_tower.py",
+          "tests/test_f2_degree_tower.py",
+          "tests/test_f2_witness_trichotomy_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-255",
+      "code": "WDP-GAMMA-RECONCILIATION-RESIDUAL-SPLITTING-CLOSURE-PREMIUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Gamma Reconciliation by Sign-Vertex Tables, Residual-Splitting Sandwich, the 4/3 Contractive-Complement Floor, the 4/3 Closure Premium and the Zeno Repair-Policy Countermodel",
+      "statement": "In lean4/WitnessedDifference/GammaReconciliation.lean (core-only reconstruction of TFQM@127b1519:code/rust/src/functional/gamma_reconciliation.rs and residual_splitting.rs and PFP@8050c66:code/rust/core_functional/src/gamma_reconciliation.rs, residual_splitting.rs, core_solvers/src/solver_cohomology_splitting.rs, core_wdp/src/solver_of_solvers.rs and tests/core_wdp/derivation_controls/wdp_repair_policy.rs; Int carrier at common denominator scale, rational data only, no real-valued reading). (1) Gamma reconciliation for D (m x n), A (m x k), weights w: a dual z in the weight box with A^T z = 0 bounds ||Dx + Au||_{1,w} below by <z, Dx> for every u (quotient_dual_bound); if every sign vector s has a vertex extension (box, A^T z = 0, D^T z = D^T(w o s)) then Gamma_raw(x) is the attained minimum Gamma_quot(x) at every x (vertex_table_sufficiency, vertex_table_raw_eq_quot); a Farkas certificate (upper, lower >= 0, upper - lower + A lam + D mu = 0, w.(upper+lower) + <mu, D^T(w o s)> < 0) gives the explicit gap ||Dx + Au|| < ||Dx|| at x = -mu, u = -lam (farkas_value_gap) and is excluded by any vertex extension (farkas_excludes_extension); zero-test gap, zero tests agree iff im D cap im A = 0 (zero_tests_agree_iff), raw descent (D d0 = 0) and quotient descent (D d0 = A G). Fixtures: duplicated repair raw 2 vs quot 1 and 5 vs 3 for weights (2,3), the source Farkas certificate replayed, no complete table (dup_no_vertex_table, from sufficiency and the gap); the opposite repair table is complete (opp_raw_eq_quot); box and annihilation are each needed. (2) Residual splitting: column masses sum_i w_i|L_ij| <= N w_j give ||Ly||_{1,w} <= N||y||_{1,w}; from c x - L x = d0(Px) and L d0 = 0, c Phi1(x) <= ||Lx|| <= N ||x - d0 a|| for all a (residual_sandwich); the condition im C in im d0 is needed (sandwich_needs_image: C + L = I, CC = C, L d0 = 0 alone fail); on the diagonal line in Q^2, ||L_H|| = |H| + |H - 1| >= 1 with equality iff 0 <= H <= 1, H = 2 gives 3 attained at e1, the weighted example gives 7, and the swap transports H = 0 to H = 1. (3) No contractive complement of span(1,1,1) in Q^3: the 13 rows of the source imply 4s <= 3T, so every tau < 4/3 is infeasible (four_thirds_relaxation, no_contractive_complement_line3), the floor 4/3 holds at every scale (four_thirds_floor) and is attained; the all-ones certificate replays as data (farkas13_replays). (4) Closure premium on the filled triangle 012 with pendant cycle 0-3-1, weights (1,1,1,5,5), omega = (-1,0,0,1,1): v* >= 4 through weak_duality_of_box_cocycle (premium_span_lower), v_closed >= 16/3 over closed residuals (premium_closed_lower), both attained, premium 4/3 (closure_premium at scale 3: 12 vs 16). (5) Repair policy: on Nat strict decrease terminates; the one-cell run 2^-n is accepted by the strict-decrease gate at every step and has no uniform positive decrement (one_cell_no_uniform_decrement, every epsilon); on the filled triangle with gauge repairs Phi1 = |d1 x| (tri_phi), and strict_decrease_does_not_terminate states that the iterates delta_n = 2^-n(1,1,0) (at scale 2^N, n <= N) have Phi1(delta_n) equal to the run value 2/2^n as an attained minimum, positive at every step, every step accepted, and the values fall below every epsilon = p/q > 0 (termination read as a finite accepted run reaching Phi1 = 0); a coboundary edit keeps Phi1 = 2 while raw l1 goes 2 -> 12, so the gate refuses it. Python (scripts/check_gamma_reconciliation.py, reusing phi1/solve_exact/rank_exact of scripts/check_cycle_balance_phi1.py): exact replays of all certificates above plus the review counterexample (v* = v_closed = 3, b1 = 2), the bowtie with one lobe filled (Phi1 = 6, v* = 3) and a 13-edge carrier with d1 omega != 0 and zero premium. Status labels: the solver labels ExactRepair / ClosedResidual / ActiveClosureFailure compare v* and v_closed; the DER-54 classifier labels test d1 omega = 0 and membership in im d0; the repair-policy test uses ActiveClosureFailure for Gamma2 > 0; these are different predicates. Restated: the sandwich carries the image condition and does not use CC = C; only the sufficiency direction of the vertex criterion and the certificate-to-gap direction are theorems. OPEN/OWED: the necessity direction (Farkas lemma), LP strong duality, the LP4 H-parametrisation in Q^3, the window lift, the 30-edge carrier.",
+      "research_map_refs": [
+        "N08",
+        "RT-03"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GammaReconciliation.lean",
+        "lean_module": "WitnessedDifference.GammaReconciliation",
+        "receipt_json": "docs/wdp_gamma_reconciliation_verification.json",
+        "lean_theorems": [
+          "finSum_zero",
+          "finSum_mul_left",
+          "finSum_mul_right",
+          "finSum_neg",
+          "finSum_comm",
+          "natAbs_finSum_le",
+          "finSum_pos_of_pos_at",
+          "dotProduct_comm",
+          "dotProduct_add_right",
+          "dotProduct_smul_right",
+          "dotProduct_zero_right",
+          "dotProduct_mulVecT",
+          "mulVec_zero",
+          "mulVec_add",
+          "mulVec_neg",
+          "mulVec_sub",
+          "mulVec_mulVec",
+          "sgnW_box",
+          "dotProduct_sgnW_signOf",
+          "quotient_dual_bound",
+          "vertex_table_sufficiency",
+          "vertex_table_raw_eq_quot",
+          "farkas_value_gap",
+          "farkas_excludes_extension",
+          "zero_test_gap",
+          "zero_tests_agree_iff",
+          "raw_descent",
+          "quotient_descent",
+          "eq_sgn2",
+          "dup_raw",
+          "dup_quot",
+          "dup_weighted",
+          "dup_farkas_gap",
+          "dup_no_vertex_table",
+          "dup_mixed_vertex_extends",
+          "opp_table_complete",
+          "opp_raw_eq_quot",
+          "sufficiency_needs_box",
+          "sufficiency_needs_annihilation",
+          "identity_zero_test_gap",
+          "identity_no_raw_descent",
+          "identity_quotient_descent",
+          "ofNat_natAbs_eq_qabs",
+          "weightedL1_mulVec_le",
+          "residual_sandwich",
+          "sandwich_needs_image",
+          "line2_entry_aux",
+          "line2_identities",
+          "line2_split",
+          "line2_colSum",
+          "line2_contractive_iff",
+          "line2_half_sandwich",
+          "line2_two_distortion_three",
+          "weighted_norm_seven",
+          "line2_transport",
+          "four_thirds_relaxation",
+          "no_contractive_complement_line3",
+          "four_thirds_floor",
+          "four_thirds_attained",
+          "farkas13_replays",
+          "farkas13_tampered",
+          "weightedL1_double",
+          "premium_span_lower",
+          "premium_closed_lower",
+          "closure_premium",
+          "premium_span_attained_unscaled",
+          "nat_strict_decrease_impossible",
+          "lt_two_pow_self",
+          "one_cell_run_strict",
+          "one_cell_no_uniform_decrement",
+          "qabs_curl_le",
+          "tri_phi",
+          "tri_run_value",
+          "tri_run_strict",
+          "tri_coboundary_edit_refused",
+          "strict_decrease_does_not_terminate"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_gamma_reconciliation.py",
+          "tests/test_gamma_reconciliation.py",
+          "tests/test_gamma_reconciliation_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-256",
+      "code": "WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Finite Groupoid Coordinates: Hom(x, y) in Bijection with Aut(root), Compatible with Identity, Composition and Inverse",
+      "statement": "In lean4/WitnessedDifference/GroupoidCoordinates.lean (core-only reconstruction of TFQM@127b1519ded2786543d727ecb666dcdf079c1795:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean, a Mathlib file, and of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:code/rust/core_category_theory/src/finite_groupoid.rs; layer formal distinction, no physical reading): for a groupoid Grpd (dependent arrow types, diagrammatic composition, five laws) being joined by an arrow is an equivalence relation (related_equivalence); for connectors px : R -> x, py : R -> y given as data, coordinate px py f = (px then f) then py^-1 and reconstruct px py h = (px^-1 then h) then py are mutually inverse (reconstruct_coordinate, coordinate_reconstruct, coordinateBij, coordinate_injective, coordinate_surjective), so Hom(x, y) is in bijection with Aut(R) computably; coordinates send identities to the identity, composites to products in the same order and inverses to inverses (coordinate_identity, coordinate_composition, coordinate_inverse), and changing connectors translates coordinates on the left and right (coordinate_change_connectors). All parallel arrows x -> y are equal iff Aut(R) is a subsingleton (thin_from_root, root_from_thin); with connectors from R to every object the groupoid is connected-thin (nonempty, exactly one arrow between any two objects) iff Aut(R) is a subsingleton (connectedThin_iff_root), and a groupoid with no objects is not connected-thin (not_connectedThin_of_empty). Table presentations (objects Fin nObj, arrows Fin nArr, src, tgt, ident, comp, inv) have a decidable law set; a lawful table gives a groupoid (Table.toGrpd), the admission returns it exactly when the laws hold (accept_isSome_iff, accept_eq_none); on a lawful table the Rust coordinate p_y^-1 g p_x lies in the root isotropy and is injective (table_coord_isotropy, table_coord_injective), and the Rust is_connected_thin criterion holds with connectors as data (table_connectedThin_iff). Bridge to DER-02: the action groupoid of C2 on Bool is connected-thin from c2Act_free, and every arrow x -> y is c2Displacement x y, recovering the forward direction of c2Displacement_unique from thinness (c2Action_connectedThin, c2Action_hom_eq_displacement). Fixtures: S3 as one-object groupoid, lawful and non-abelian (s3_laws, s3_nonabelian); two-object groupoid with S3 arrow sets, |Hom(0,1)| = |Aut(0)| = 6, the six coordinates of Hom(0,1) are the six elements of Aut(0), a composition instance on non-commuting coordinates, not connected-thin (s3Pair_laws, s3Pair_connectors, s3Pair_counts, s3Pair_coordinates_distinct, s3Pair_composition_instance, s3Pair_not_connectedThin); three-object thin pair groupoid connected-thin (pair3_connectedThin); C3 lawful, not connected-thin (c3_not_connectedThin). Negative fixtures: two objects with identities only have trivial Aut(0) but are not connected-thin, so connectors cannot be dropped (discrete2_rootThin_not_connectedThin); the idempotent monoid {1, z} and C3 with identity inverse are refused (monoidZ_refused, c3BadInv_refused). Differences from the sources: coordinateEquiv (noncomputable, Mathlib Equiv) is a computable pair of functions with both inverse laws; the classical checks are a decidable law set; the legacy empty_not_connected_thin (a statement about 0 = 1 on Nat) is restated on an actual empty groupoid; removal_progress is not carried. Admissions: Lean core host, Fin carriers with total composition tables read on composable pairs, connectors as data, DecidableEq on Fin. No minimum is claimed. OPEN/OWED: the Rust deterministic component search, matrix_coordinates as a full map, the dagger structure, and the simple complex groupoid-algebra criterion.",
+      "research_map_refs": [
+        "N13",
+        "N27"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/GroupoidCoordinates.lean",
+        "lean_module": "WitnessedDifference.GroupoidCoordinates",
+        "receipt_json": "docs/wdp_groupoid_coordinates_verification.json",
+        "lean_theorems": [
+          "inv_comp_cancel",
+          "comp_inv_cancel",
+          "inv_eq_of_comp_eq_id",
+          "inv_comp_rev",
+          "related_refl",
+          "related_symm",
+          "related_trans",
+          "related_equivalence",
+          "reconstruct_coordinate",
+          "coordinate_reconstruct",
+          "coordinate_injective",
+          "coordinate_surjective",
+          "coordinate_identity",
+          "coordinate_composition",
+          "coordinate_inverse",
+          "coordinate_change_connectors",
+          "thin_from_root",
+          "root_from_thin",
+          "connectedThin_iff_root",
+          "not_connectedThin_of_empty",
+          "accept_isSome_iff",
+          "accept_eq_none",
+          "table_coord_isotropy",
+          "table_coord_injective",
+          "table_connectedThin_iff",
+          "c2Act_back",
+          "c2Action_connectedThin",
+          "c2Action_hom_eq_displacement",
+          "s3_laws",
+          "s3_nonabelian",
+          "s3Pair_laws",
+          "s3Pair_connectors",
+          "s3Pair_counts",
+          "s3Pair_coordinates_distinct",
+          "s3Pair_composition_instance",
+          "s3Pair_not_connectedThin",
+          "pair3_laws",
+          "pair3_connectors",
+          "pair3_connectedThin",
+          "c3_laws",
+          "c3_not_connectedThin",
+          "c3BadInv_refused",
+          "monoidZ_refused",
+          "discrete2_laws",
+          "discrete2_rootThin_not_connectedThin",
+          "emptyTable_laws",
+          "empty_not_connectedThin"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_groupoid_coordinates_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md"
+        ]
+      }
+    },
+    {
       "id": "OWE-110",
       "code": "ASS-OBSERVATION-TO-CHARACTER-CONNECTOR",
       "title": "Operational bridge for the exchange sign: an observation that does not contain the character determines which character it realises",
@@ -41266,6 +41972,204 @@
       "to": "DER-219",
       "kind": "derives",
       "note": "imports ComponentReports directly and applies fiber_diameter_le to absMetric at k f x, k f y (scaled_pair_floor); uses qabs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-250",
+      "kind": "requires_admission",
+      "note": "PrimitivePassage requires Lean core host S0_lean_core_host."
+    },
+    {
+      "from": "OWE-02",
+      "to": "DER-250",
+      "kind": "requires_admission",
+      "note": "PrimitivePassage requires the off-diagonal assertion guard S1_off_diagonal_pair_witness (wfPair)."
+    },
+    {
+      "from": "OWE-04",
+      "to": "DER-250",
+      "kind": "requires_admission",
+      "note": "PrimitivePassage requires step history dynamics M3_step_history_dynamics (step, replayP)."
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-250",
+      "kind": "derives",
+      "note": "PrimitivePassage imports PrimitiveDifference and uses Irrefl in asserted_irrefl."
+    },
+    {
+      "from": "DER-250",
+      "to": "DER-86",
+      "kind": "motivates_bridge",
+      "note": "docs/occurrence_ladder.md cites PrimitivePassage:retention_persists and refineOk as legacy sources of invariant_run/log_mem_persists and guarded_run_retains_observable; both now resolve to declarations in this module. Not imported by OccurrenceLadder."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-251",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (List, Option, Quotient, Quot.sound/propext)."
+    },
+    {
+      "from": "DER-39",
+      "to": "DER-251",
+      "kind": "derives",
+      "note": "imports BehavioralQuotient; partial equivalence is BehavioralEq of the sink-totalised machine, and quotient_eq_iff_behavioral_eq, quotient_run, behavioral_eq_action carry the class statements."
+    },
+    {
+      "from": "DER-34",
+      "to": "DER-251",
+      "kind": "derives",
+      "note": "imports FiniteDistinction; shortest_distinguishing_word applies Wd2.shortest_separating_word and word_kernel_agreement to the Nat-coded totalised machine."
+    },
+    {
+      "from": "DER-42",
+      "to": "DER-251",
+      "kind": "derives",
+      "note": "imports GuardedHistoryCoherence; the partial run is its run, the counter guard is its countStep, and raw_commute_independent relates commuting_swap_preserves_run to the state-relative swap."
+    },
+    {
+      "from": "TFQ-0664",
+      "to": "DER-251",
+      "kind": "extends_to",
+      "note": "the depth-2 clip and removal answers of NativeFutureCompression extend to the depth-r counter (r+1 classes, separator min(a,b)+1); cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-252",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-69",
+      "to": "DER-252",
+      "kind": "derives",
+      "note": "imports FunctionalClassification and reuses no_blind_spot_linked, linked_stability, injective_report_behavioral_minimal, inactive_behavior_iff_report and singleton_identity for the necessity side; adds the sufficiency witnesses and the census iff."
+    },
+    {
+      "from": "DER-39",
+      "to": "DER-252",
+      "kind": "derives",
+      "note": "uses BehavioralEq, run and greatest_invariant_relation of BehavioralQuotient (imported through FunctionalClassification) for the minimality predicate and its certificates."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-253",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "TFQ-0549",
+      "to": "DER-253",
+      "kind": "derives",
+      "note": "imports WdpBatch2 and uses rp2Delta1Table, rp2Delta0Table and matEntry; the certificate rp2_snf_cert carries H^2 = coker delta1 = Z/2, which WdpBatch2 states is not derived there. scripts/check_snf_certificates.py reuses snf, verify_snf, rank_exact, solve_exact and verify_cocycle_witness of scripts/check_cycle_balance_phi1.py."
+    },
+    {
+      "from": "TFQ-0639",
+      "to": "DER-253",
+      "kind": "extends_to",
+      "note": "GuardedChainTransport.Cochain.nonzero_pairing_not_boundary is the free (modulus 0) case of not_in_image_mod_of_witness; cited, not imported."
+    },
+    {
+      "from": "TFQ-0692",
+      "to": "DER-253",
+      "kind": "extends_to",
+      "note": "GenesisIncidence fixes ranks of one 3-edge complex by hand; rank_split_identity is the certificate form (rank uniqueness owed); cited, not imported."
+    },
+    {
+      "from": "DER-195",
+      "to": "DER-253",
+      "kind": "extends_to",
+      "note": "flat Z/n class counts here are abelian H^1(X; Z/n) = Hom(H_1, Z/n) counts on cell complexes, not non-abelian holonomy; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-254",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-54",
+      "to": "DER-254",
+      "kind": "derives",
+      "note": "imports FiniteWindowObstruction: builds its Window on an F2 board and attaches a separator to the ClosedResidual sector of sector_trichotomy."
+    },
+    {
+      "from": "TFQ-0639",
+      "to": "DER-254",
+      "kind": "extends_to",
+      "note": "the pairing-separator argument of Cochain.nonzero_pairing_not_boundary, here over F2 with the converse (image_iff_no_separator); cited, not imported."
+    },
+    {
+      "from": "TFQ-0622",
+      "to": "DER-254",
+      "kind": "extends_to",
+      "note": "F2 toric syndromes at L = 3; here the 2x2 torus with two logical classes sharing one terminal verdict; cited, not imported."
+    },
+    {
+      "from": "DER-155",
+      "to": "DER-254",
+      "kind": "extends_to",
+      "note": "the F2 triangle gauge and minimum on a single cycle; here general boards with faces and the separator witness; cited, not imported."
+    },
+    {
+      "from": "TFQ-0549",
+      "to": "DER-254",
+      "kind": "extends_to",
+      "note": "scripts/check_f2_degree_tower.py reuses Refusal and mat_mul of scripts/check_cycle_balance_phi1.py; the separator check is the F2 analogue of its free cocycle row."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-255",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic; Int carrier at common denominator scale and Nat weights are recorded as free admissions."
+    },
+    {
+      "from": "DER-115",
+      "to": "DER-255",
+      "kind": "derives",
+      "note": "imports GeneralCertificate and uses finSum_congr, finSum_add, finSum_sub, finSum_mono, dotProduct_le_weightedL1 (quotient_dual_bound, farkas_value_gap) and weak_duality_of_box_cocycle with a DiscreteLinearSystem (premium_span_lower)."
+    },
+    {
+      "from": "TFQ-0659",
+      "to": "DER-255",
+      "kind": "derives",
+      "note": "imports ComponentRepair and uses qabs, IsMinValue and colNorm; the DP-3 countermodels (2 vs 1, 5 vs 3) are restated through the general vertex/Farkas theorems and the DP-4 4/3 floor is extended to every scale (four_thirds_floor)."
+    },
+    {
+      "from": "TFQ-0549",
+      "to": "DER-255",
+      "kind": "derives",
+      "note": "scripts/check_gamma_reconciliation.py reuses phi1, solve_exact, rank_exact and Refusal from scripts/check_cycle_balance_phi1.py for the exact projections."
+    },
+    {
+      "from": "DER-54",
+      "to": "DER-255",
+      "kind": "extends_to",
+      "note": "the value-based solver labels (v* versus v_closed) are mapped against the DER-54 closure-predicate labels; cited, not imported."
+    },
+    {
+      "from": "DER-51",
+      "to": "DER-255",
+      "kind": "extends_to",
+      "note": "tri_phi restates Phi1 = |d1 x| on the filled triangle with gauge repairs, the setting of the DER-51 filled-triangle operator norm; cited, not imported."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-256",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-256",
+      "kind": "derives",
+      "note": "imports TorsorAndOperations and uses C2, the c2Mul laws, c2Act_mul, c2Act_free, c2Displacement and c2Displacement_spec to build the C2 action groupoid on Bool; c2Action_hom_eq_displacement recovers the forward direction of c2Displacement_unique from the connected-thin criterion."
+    },
+    {
+      "from": "DER-29",
+      "to": "DER-256",
+      "kind": "extends_to",
+      "note": "the two-position C2 torsor of the pair-quotient bridge is the one-component, trivial-isotropy case of the groupoid coordinates; cited, not imported."
     },
     {
       "from": "DER-330",

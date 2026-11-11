@@ -1,0 +1,1159 @@
+{
+ "unit": "tfqm_other-0",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "This mixed unit gives Omega three things of real value. (1) A general weighted-l1 strong duality over ordered fields via a Fourier-Motzkin Farkas proof. Main has only weak duality (DER-115), certificate optimality, the k-cycle minimum (DER-114) and strong duality on fixed complexes, so OWE-58's 'carried elsewhere' points at a theorem main does not hold. (2) Rational Gleason countermodels for T09: a 2-adic nonnegative non-quadratic frame function on all rational rays of Q^3 (277 integer-only Lean lines), a 3-adic residual s3 on Q(i)^3 with a nine-ray reduction, and a d=3 no-{0,1} certificate on 49 rays. (3) Finite quantum-boundary items for T11/T12: transition-probability countermodels, the CAR exchange sign -1 of two fermions on the tree K_{1,3}, and a context-decision procedure that makes main's collapse predicate decidable. Most of the rest is on main (finite CCR trace obstruction, decider pullback, switching normal forms, quaternion commutator), belongs to waves C/D (non-abelian tree dressing), or is off-topic or literal arithmetic (AdS, QED/QCD constants, fracton framing, Kitaev 'audit').",
+ "results": [
+  {
+   "id": "tfqm_other-0/weighted-l1-strong-duality",
+   "statement": "Over any linearly ordered field K (in particular Q): Farkas' lemma (Ax<=b feasible, or u>=0 with u^T A=0 and u^T b<0), proved by induction on the number of variables via Fourier-Motzkin elimination; LP strong duality (primal max c^T y s.t. Gy<=g and dual min g^T u s.t. u>=0, G^T u=c both feasible imply equal-value feasible pair); specialised to weighted l1 cochain repair: for finite V,E, coboundary D:E x V->K, weights w>=0 and any h, there exist x and y with D^T y=0, |y_e|<=w_e and sum_e w_e|h_e-(Dx)_e| = sum_e y_e h_e. 3-cycle fixture: unit weights, h=(1,0,0): optimum 1, two optimal residuals (1,0,0),(0,0,1), l2 harmonic residual (1/3,1/3,1/3) differs.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN in lean4/WeightedL1Duality.lean (1038 lines, Lean 4.35 + Mathlib BigOperators, axioms propext/Classical.choice/Quot.sound); says it discharges the external LP strong-duality import of PGW-SN-E08 (TFQ-0522).",
+   "seen": "Read the note in full and the Lean statements of farkas (l.216), lp_strong_duality (l.522), weighted_l1_strong_duality (l.769); 0 sorry. Proofs not re-run. Statements are the standard theorems and correctly hypothesised (both sides feasible; w>=0). Mathlib-based, uses classical.",
+   "sources": [
+    "TFQM:dag/derivations/independent/pgw-sn-e08-weighted-l1-duality.md:17",
+    "TFQM:lean4/WeightedL1Duality.lean:216",
+    "TFQM:lean4/WeightedL1Duality.lean:522",
+    "TFQM:lean4/WeightedL1Duality.lean:769"
+   ],
+   "best_copy": "TFQM:lean4/WeightedL1Duality.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:weak_duality_of_box_cocycle (DER-115); lean4/WitnessedDifference/CycleL1Minimum.lean:cycle_minimum (DER-114); lean4/WitnessedDifference/Obstruction.lean:matching_certificate_is_optimal (DER-51); fixed-complex strong instances lean4/LocalGlobalObstruction.lean:triangle_l1_strong_duality_attained, lean4/WitnessedDifference/HigherSimplicialCohomology.lean:hollow_tet_l1_strong_duality (DER-55); OWE-58 cites this note as 'carried elsewhere'",
+    "gap": "Main has weak duality, certificate optimality, the k-cycle minimum and strong duality only on fixed complexes (triangle, hollow tetrahedron). No Farkas existence lemma, no general LP strong duality, no general weighted-l1 primal-dual existence over Q. Prior maps (L57-research-12, PFP-49) cover only certificate soundness (a Farkas vector refutes), not existence. OWE-58's 'carried elsewhere' therefore points at a theorem main does not have."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fills the exact gap OWE-58 names (its discharge asks for a core LP-duality certificate over Q) and upgrades DER-114/115 from weak to strong duality on every finite complex; statement checked, proof route (Fourier-Motzkin) is elementary and needs no analysis.",
+   "slice": "NEW:lp-strong-duality-q",
+   "owner": "this plan",
+   "lean_notes": "Core-only feasible over Lean core Rat (Omega already uses Rat in Obstruction.lean): Fin-indexed sums as List folds (reuse sumOver/finSum from Obstruction/GeneralCertificate), FM step builds the m^2 combination matrix explicitly; needs exists_between on finite min/max (write as list min/max, no Finset). Avoid Mathlib Finset/BigOperators and `classical`: all case splits are on decidable Rat order. Expect 800-1200 lines; alternatively state over Int with cleared denominators for the specialisation. Pair with a stdlib Fraction checker emitting (x,y) certificates for the 3-cycle, C4 and annulus fixtures."
+  },
+  {
+   "id": "tfqm_other-0/exotic-frame-function-q3",
+   "statement": "On all rational rays of Q^3 (integer vectors not all even, modulo odd scalars and sign): sgn(v) = pairSign(x,y) in {-1,+1} if exactly two coordinates x,y are odd (-1 iff x = y mod 4), else 0; exotic(v)=(1+sgn v)/3 in {0,1/3,2/3}. Theorem A: exotic(u)+exotic(v)+exotic(w)=1 on every orthogonal triple of rays. Theorem B: no rational symmetric form Q has Q(v)=exotic(v)(v.v) (values on e_i, e_i+e_j force Q, then Q(1,1,1)=-1 but exotic(1,1,1)*3=1). So frame additivity on all rational rays of Q^3 does not force a quadratic (Born) form, even for nonnegative frame functions.",
+   "kind": "theorem",
+   "source_claims": "Lean lean4/BornRationalRayObstruction.lean (277 lines): exotic_frame_function, exotic_not_quadratic, exotic_values, exotic_nonneg, exotic_odd_smul, exotic_neg; independent Python checks; node stays CONDITIONAL.",
+   "seen": "Read the note in full and the Lean declaration list; 0 sorry. Checked the mod-4 cancellation argument by hand (odd residues +-1, ac+bd = 0 mod 4 iff exactly one of a=b, c=d) and the odd-scaling invariance; the Theorem B linear system is consistent with the stated values. Uses Mathlib only for Int parity and Rat order.",
+   "sources": [
+    "TFQM:dag/derivations/independent/fq-gap-born-uniqueness-gleason-rays.md:17",
+    "TFQM:lean4/BornRationalRayObstruction.lean:120",
+    "TFQM:lean4/BornRationalRayObstruction.lean:157",
+    "TFQM:lean4/BornRationalRayObstruction.lean:245"
+   ],
+   "best_copy": "TFQM:lean4/BornRationalRayObstruction.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean (Import 4: Gleason frame continuity, unforced; no frame function constructed); DER-94 CabelloParity and DER-116 are Nat-valued parity obstructions in d=4, not frame functions",
+    "gap": "Main names Gleason continuity as an unforced import but has no countermodel showing it is needed on a rational carrier."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A small, fully checked countermodel that turns the 'Gleason needs continuity' remark in QuantumImports into a theorem; exactly the plan's T09 target; integer-only proof.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "Core-only: carrier Int x Int x Int, sgn Int-valued, frame law stated as sgn sum = 0 (avoid Rat entirely); proof is the 2^9 parity-pattern case split with omega on mod 2 / mod 4 facts (no decide over residues needed). Theorem B over Int with cleared denominators (3Q). Estimate 250-350 lines."
+  },
+  {
+   "id": "tfqm_other-0/no-binary-frame-function-q3",
+   "statement": "No {0,1}-valued frame function exists on the rays of Q^3 (hence none on Q(i)^3): the 49 primitive integer rays in [-2,2]^3 with 26 internal orthogonal triples plus the 138 orthogonal-pair constraints f(a)+f(b)<=1 (from completing each pair by its integer cross product, which may leave the box) admit no binary solution; triples alone or pairs alone are satisfiable (negative controls).",
+   "kind": "countermodel",
+   "source_claims": "Lean NoColouring.no_zero_one_frame_function in lean4/BornGaussianRationalNoColouring.lean (553 lines, maxHeartbeats 4000000, linarith case split); independent checker by unit propagation.",
+   "seen": "Read note and the Lean header and opening of the proof (explicit rays gv ...). Not re-run. Mathematically consistent with the known Conway-Kochen 31-ray Kochen-Specker set, whose rays have coordinates in {0,+-1,+-2}.",
+   "sources": [
+    "TFQM:dag/derivations/independent/fq-gleason-qi3-frame-functions.md:48",
+    "TFQM:lean4/BornGaussianRationalNoColouring.lean:38"
+   ],
+   "best_copy": "TFQM:lean4/BornGaussianRationalNoColouring.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (d=4 only); lean4/WitnessedDifference/ContextParityCertificates.lean (parity certificates, Mermin-Peres)",
+    "gap": "Main has Kochen-Specker type obstructions only in d=4 (Cabello 18 rays) and parity tables; nothing in d=3."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "A d=3 Kochen-Specker certificate fits beside DER-94/T09; the finite branching search is best kept as a stdlib Python check (integer dot products, unit propagation) with a small Lean instance only if a short certificate (e.g. Conway-Kochen 31 rays) is extracted.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "If Lean is wanted: extract a minimal unsatisfiable core (about 31-33 rays) and replay the case tree on Nat 0/1 values with omega; do not port the 4M-heartbeat linarith proof."
+  },
+  {
+   "id": "tfqm_other-0/qi3-padic-residual-s3",
+   "statement": "On K^3=Q(i)^3: (a) nine-ray tomography: values on e_j, e_j+e_k, e_j+i e_k determine a unique Hermitian trace-one rho, so signed (resp. nonnegative) frame-function rigidity is equivalent to vanishing of every (resp. every bounded) weight-zero frame function vanishing on those nine rays; (b) since 3 is inert in Z[i], v_3(|z|^2) is even, |det[u,v,w]|^2=N(u)N(v)N(w) on frames, so 0 or 2 frame vectors have odd v_3(N); the 3-adic sign of the first 3-leading coordinate defines s3 in {-1,0,1}, a weight-zero frame function vanishing on the nine rays, with s3(1,1,1)=1; hence exoticQi3=(1+s3)/3 is a nonnegative non-quadratic frame function on Q(i)^3 (and, restricted to real vectors, on Q^3). Same for p=7,11 (s7, s11 linearly independent). s3 is eliminated by archimedean continuity at e1, by projector linearity, or by a pure pole and nonnegativity. (c) the exotic Q^3 function of Theorem A has no signed extension to Q(i)^3 (277 vectors, 210 frames, integer certificate summing to 0=32).",
+   "kind": "theorem",
+   "source_claims": "Lean lean4/BornGaussianTomographyReduction.lean (8595 lines, Mathlib) and GaussianExtension.no_exotic_extension; claims all four Q(i)^3 rigidity subquestions settled; parent Born-uniqueness gap stays open.",
+   "seen": "Read both notes in full (fq-gleason-qi3-frame-functions.md 546 lines, fq-gleason-qi3-rigidity-reduction.md 720 lines). Checked the nine-ray reconstruction and the inert-prime parity argument by hand; did not open the 8595-line Lean file beyond its existence and imports. 'zero_of_nonneg_zeroWeightFrameFunction' is trivial (nonneg summing to 0). The 9F/9G Piron sandwich results are, by the note's own admission, implied by continuity alone.",
+   "sources": [
+    "TFQM:dag/derivations/independent/fq-gleason-qi3-rigidity-reduction.md:52",
+    "TFQM:dag/derivations/independent/fq-gleason-qi3-rigidity-reduction.md:200",
+    "TFQM:dag/derivations/independent/fq-gleason-qi3-frame-functions.md:84",
+    "TFQM:lean4/BornGaussianTomographyReduction.lean:1"
+   ],
+   "best_copy": "TFQM:dag/derivations/independent/fq-gleason-qi3-rigidity-reduction.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean (Gleason unforced)",
+    "gap": "No frame-function theory on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "The 3-adic residual is the second, number-theoretic countermodel for T09 and the nine-ray reduction gives the exact statement of what Gleason must add; integrate s3 on Z^3 (real vectors) first, Q(i) only if T09 wants it.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "Port only: nine-ray reconstruction identity (polynomial, Int with cleared denominators) and s3 on primitive Z^3 vectors (v_3 via Nat recursion, ultrametric cancellation with omega). Skip sections 9B-9G (biquadratic fields, Piron squeeze, InertPrimeResidualSystem, which is instantiated only for m=2). Do not port the 8595-line Mathlib file."
+  },
+  {
+   "id": "tfqm_other-0/star-graph-car-exchange-sign",
+   "statement": "Two spinless fermions on the star K_{1,3} (center 0, leaves 1,2,3): the 6 hops (1->0),(0->3),(2->0),(0->1),(3->0),(0->2) visit every two-particle occupation mask of 4 sites exactly once and return (6-cycle in configuration space); Jordan-Wigner CAR hop signs are (1,-1,1,1,-1,-1), product -1, although the site graph is a tree (cycle rank 0). The product is invariant under all 2^6 vertex Z2 gauges on that 6-cycle (none removes it). Contrast: (-1)^6 = +1 is the naive 'all negative' product. On a path graph two hard-core particles cannot be exchanged by unit hops (discrete IVT); on the Y-junction a 6-step collision-free exchange (1,2)->(2,1) exists.",
+   "kind": "exact_check",
+   "source_claims": "witness() asserted by unit tests (test_fsp.rs:16); docstring says it matches wdp_21_16_fsp.rs and Python fsp/__init__.py; Y-junction exchange in foliated_fracton_lineon_test.rs:452.",
+   "seen": "Read witness.rs in full: signs are computed from masks by preceding-occupation counts, cycle distinctness and coverage of all 6 masks are asserted, site-cycle rank by union-find; genuine exact computation. The '64 gauges' loop is a tautology (each vertex gauge enters twice on a cycle), so it proves nothing beyond gauge invariance of a cycle sum. In lineon code the Y-junction trajectory is checked for collisions and adjacency, but exchange_sign=-1 and axis_swap_allowed=false are set by fiat, not computed from CAR.",
+   "sources": [
+    "TFQM:code/rust/src/fsp/witness.rs:134",
+    "TFQM:code/rust/tests/test_fsp.rs:16",
+    "TFQM:code/rust/src/fsp/foliated_fracton_lineon.rs:488",
+    "TFQM:code/rust/tests/foliated_fracton_lineon_test.rs:452",
+    "PFP:code/rust/tests/core_wdp/derivation_controls/wdp_21_16_fsp.rs"
+   ],
+   "best_copy": "TFQM:code/rust/src/fsp/witness.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:260 (Jordan-Wigner boundary sign flip on one matrix element); lean4/WitnessedDifference/CARResponseWitness.lean (submitted 8x8 integer matrix eigen-witness)",
+    "gap": "Main has no statement that a tree site graph carries a -1 exchange holonomy in two-particle configuration space, and no CAR sign computation from occupation masks."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Clean decidable fact (fermion exchange sign as configuration-space holonomy on a tree graph) that the plan's T12 (CAR and Jordan-Wigner parity) is built to host; witness.rs is honest exact code.",
+   "slice": "T12",
+   "owner": "this plan",
+   "lean_notes": "Core-only, decide: masks as Fin 16 / Nat bit ops, hop sign by popcount of lower bits; 6-cycle coverage and product by decide. Add the path-graph no-exchange lemma (induction on trajectory, omega) and the Y-junction trajectory by decide, but take the sign from the CAR computation, not from the lineon fiat."
+  },
+  {
+   "id": "tfqm_other-0/car-single-mode-and-fock-signs",
+   "statement": "Fock-space CAR signs: c_i^dagger acting on an occupation mask gives sign (-1)^{#occupied sites below i}; c_1^dagger c_0^dagger|0> = -c_0^dagger c_1^dagger|0>; creation on an occupied site and annihilation on an empty site are refused. TFQ-0010 also lists the 2x2 single-mode algebra c^2=0, (c^dagger)^2=0, {c,c^dagger}=I, N^2=N, Tr N=1.",
+   "kind": "exact_check",
+   "source_claims": "car_create/car_annihilate tests (test_fsp.rs:48); TFQ-0010 dossier cites FiniteQedElectroweakShadow.lean.",
+   "seen": "Read the tests; car_* compute signs from the mask (fock.rs). Single-mode 2x2 identities are literal matrix checks.",
+   "sources": [
+    "TFQM:code/rust/tests/test_fsp.rs:48",
+    "TFQM:code/rust/src/fsp/fock.rs:92",
+    "TFQM:dag/derivations/independent/tfq-0010.md:7"
+   ],
+   "best_copy": "TFQM:code/rust/src/fsp/fock.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch13.lean:260; CARResponseWitness",
+    "gap": "No general CAR sign rule on masks on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Same T12 slice as the star exchange witness; the sign rule is the lemma that witness uses.",
+   "slice": "T12",
+   "owner": "this plan",
+   "lean_notes": "Core-only: sign rule as a Nat function, anticommutation for i<j proved generally by popcount arithmetic or by decide for n<=4 modes."
+  },
+  {
+   "id": "tfqm_other-0/transition-probability-countermodels",
+   "statement": "On Q(i)^n with p(x,y)=|<x,y>|^2/(N(x)N(y)): (i) a linear map F with <Fe_i,Fe_j>=0 and <F(e_i+e_j),F(e_i-e_j)>=0 has F^H F = dI, d>0, hence preserves p (finite orthogonality calibration); (ii) fixed-frame tomographic statistics (probes e_i, e_i+e_j, e_i+i e_j) in every state force Tx on the ray of x; (iii) countermodel on Q(i)^2: T(x)=conj(x) if |x0|^2=|x1|^2 else x is an involutive ray bijection preserving norms, coordinate (basis) probabilities, real pair probes, orthogonality both ways and the swap, but p((1,i),(1,2i)) = 9/10 goes to 1/10; (iv) D=diag(1,2) is a linear lattice-order isomorphism of subspaces with p(e0,(1,1))=1/2 -> 1/5.",
+   "kind": "countermodel",
+   "source_claims": "Lean lean4/TransitionProbability.lean (600 lines, Mathlib, Submodule.orderIsoMapComap); target stays IMPORTED_ASSUMPTION.",
+   "seen": "Read the note in full; recomputed (iii): <a,b>=1+2=3, N(a)=2, N(b)=5, p=9/10; conj(a)=(1,-i), <conj a,b>=1-2=-1, p=1/10. Checked the orthogonality-branch argument. Not re-run.",
+   "sources": [
+    "TFQM:dag/derivations/independent/l1-imp-transition-probability-law.md:91",
+    "TFQM:dag/derivations/independent/l1-imp-transition-probability-law.md:128",
+    "TFQM:lean4/TransitionProbability.lean:1"
+   ],
+   "best_copy": "TFQM:lean4/TransitionProbability.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean (Wigner/unitary dynamics as imports); lean4/WitnessedDifference/GaussianIntQuantumReadout.lean (Gaussian-integer readout carrier)",
+    "gap": "Main has no ray-map countermodel separating orthogonality/Born statistics preservation from transition-probability preservation."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Drop-one countermodels for the Wigner/dynamics import are exactly T11's job; (iii) is a genuinely informative global countermodel on a 2-dimensional rational carrier.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only on Gaussian integers (probabilities are scale invariant, so clear denominators): the branch-preservation lemma needs |x0|^2|y0|^2=|x1|^2|y1|^2 and cancellation of a nonzero Int (Int.eq_of_mul_eq_mul_left); witnesses by decide. Skip (iv) or state it on spans of two vectors only (no Submodule lattice)."
+  },
+  {
+   "id": "tfqm_other-0/context-decision-procedure",
+   "statement": "For every finite Genesis regime (datum count n, form arities, instances, uniform all-tuple rules, requirements): the list of slot tuples over {hole} + Fin n with at least one hole enumerates exactly the well-formed contexts (mem_contexts); collapse of two data (equal derivability in every well-formed context) is decided by a Boolean test (collapseTest_correct); find? returns a sound separating witness, and none iff collapsed; per-datum derivability profiles are equal iff collapsed; classCount = Nat.card of the observational quotient; holding two iff classCount >= 2; uniformly ruled forms are exhausted.",
+   "kind": "theorem",
+   "source_claims": "Lean lean4/GenesisContextDecision.lean (251 lines, imports GenesisComputation + Mathlib.Tactic); checker census of 849 regimes (class histogram 11/420/418).",
+   "seen": "Read note in full; not re-run; 0 sorry in the Lean file.",
+   "sources": [
+    "TFQM:dag/derivations/independent/pgw-context-decision-procedure.md:37",
+    "TFQM:lean4/GenesisContextDecision.lean:1"
+   ],
+   "best_copy": "TFQM:lean4/GenesisContextDecision.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4, collapsed4Setoid, collapsed4_iff_all_ctxKernel4_zero (Prop-level, Regime4 without rules); lean4/WitnessedDifference/PrimitiveContextFloor.lean (DER-46, unary/mask contexts)",
+    "gap": "Main defines collapse as a Prop over all contexts but has no complete context enumeration, no Decidable instance for collapse, no witness search and no class count; uniform rules are only in MinimalSeparation.derivableWithRules."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Turns main's collapse predicate into a decision procedure with a complete witness search; small and core-friendly.",
+   "slice": "NEW:context-decision-procedure",
+   "owner": "this plan",
+   "lean_notes": "Core-only: List-based slotTuples, Decidable via List.all; replace Nat.card of the quotient by the length of the deduplicated profile list plus an injectivity lemma. Reuse MinimalSeparation.Regime4/Ctx4 rather than GenesisCopy."
+  },
+  {
+   "id": "tfqm_other-0/tfq0038-conf2-k5-rank-mismatch",
+   "statement": "Conf_2(K_5) 2-complex built from the 15 disjoint-edge commuting squares: the 30x15 boundary matrix has rank_Q 7, so b_1^(2)(Q)=21-7=14; the Rust test and FiniteQM.lean literals use rank_Q=15, rank_F2=14 (b_1(Q)=6, b_1(F2)=7, torsion Z/2). The two cannot both describe that complex (Delta rank 8). A Z+Z/2 countermodel shows nonzero torsion rank does not identify the exchange loop as the torsion class.",
+   "kind": "countermodel",
+   "source_claims": "Dossier: ConfK5TorsionReadings.lean separates the two readings; exchange-loop question open.",
+   "seen": "Read the dossier (19 lines); figures not recomputed here. The plan's T20 already lists 'the TFQ-0038 rank mismatch'.",
+   "sources": [
+    "TFQM:dag/derivations/independent/tfq-0038.md:7"
+   ],
+   "best_copy": "TFQM:lean4/ConfK5TorsionReadings.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Omega does not carry Conf_2(K_5)."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "Record in the errors-and-overclaims ledger so the rank 15/14 literals never enter Omega as a torsion result; rank 7 can be re-checked by scripts/check_cycle_balance_phi1.py SNF.",
+   "slice": "T20",
+   "owner": "this plan",
+   "lean_notes": "No Lean; a Python SNF recomputation of the 30x15 matrix suffices."
+  },
+  {
+   "id": "tfqm_other-0/local-tomography-parameter-count",
+   "statement": "Complex Hermitian parameter count is multiplicative, (d_A d_B)^2 = d_A^2 d_B^2, while for real symmetric matrices dim Sym(d_A d_B) - dim Sym(d_A) dim Sym(d_B) = d_A d_B (d_A - 1)(d_B - 1)/4 > 0 for d_A,d_B >= 2 (real QM fails local tomography).",
+   "kind": "theorem",
+   "source_claims": "Stage 4 of ContinuumDerivationSpine.lean (complexHermitianDim_mul, real_symmetric_local_tomography_deficit).",
+   "seen": "Read the spine note (32 lines); checked the identity: d(d+1)/2 for d=d_A d_B minus product of d_A(d_A+1)/2, d_B(d_B+1)/2 equals d_A d_B(d_A-1)(d_B-1)/4. Lean not opened.",
+   "sources": [
+    "TFQM:dag/derivations/20_continuum_interface/sources/continuum_derivation_spine_note.md:14"
+   ],
+   "best_copy": "TFQM:lean4/ContinuumDerivationSpine.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean (tensor/local tomography as import)",
+    "gap": "No parameter-count separation on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "One-line Nat identity that the plan's T11 (local tomography separating complex from real and quaternionic QM) needs; add the quaternionic count alongside.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only Nat identity with omega/Nat.mul arithmetic after multiplying by 4; trivial."
+  },
+  {
+   "id": "tfqm_other-0/finite-ccr-trace-obstruction",
+   "statement": "In nonzero finite dimension n, trace cyclicity Tr(XP)=Tr(PX) forbids [X,P]=cI with c != 0 (Tr = nc != 0); a finite Weyl system does not remove this.",
+   "kind": "theorem",
+   "source_claims": "TFQ-0122 FINITE_OBSTRUCTION; cites H068WeylCcrResidual.lean::tr_comm2_vanishes and an external sha256 Rust anchor.",
+   "seen": "Read in full; the note's Lean/Rust anchors are partly 'external:sha256' blobs not in the repo; the receipt section is generated boilerplate (model gate 'deepseek ... status=PASS', 'stage_route_shadow_invariant ... == 507').",
+   "sources": [
+    "TFQM:dag/derivations/20_continuum_interface/tfq_0122_filename_continuum_rs_does_not_discharge_the_continuum_limit_or_the_einstein_equation.md:11"
+   ],
+   "best_copy": "TFQM:dag/derivations/20_continuum_interface/tfq_0122_filename_continuum_rs_does_not_discharge_the_continuum_limit_or_the_einstein_equation.md",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr (with trace_commutator, ccr_dim_zero, ccr_c_zero)",
+    "gap": "Omega's is over Int matrices; the statement is the same."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Main already proves no_ccr for every n>0 and c != 0, plus the n=0 and c=0 boundary fixtures.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none needed"
+  },
+  {
+   "id": "tfqm_other-0/pauli-quaternion-commutator-trace",
+   "statement": "Group commutators A B A^-1 B^-1 of distinct Pauli matrices over Q(i) equal -I (trace -2, det 1); of distinct quaternion units equal -1 (character trace -2); self/identity commutators give +2; S=diag(1,i) with sigma_x gives trace 0; A=diag(i,-i), B=[[4/5,-3/5],[3/5,4/5]] in SU(2) are noncommuting yet Tr(ABA^-1B^-1)=14/25>0, so a sign-of-trace 'defect mass' does not detect noncommutativity.",
+   "kind": "exact_check",
+   "source_claims": "12 Rust tests with exact Rational64 arithmetic (foliated_fracton_lineon_test.rs:83-488), framed as foliated-fracton hinge lineon physics (TFQ-1219).",
+   "seen": "Read test file and source; matrix/quaternion arithmetic is exact. The 'fracton defect mass' is the step function trace<0 -> 2 else 0 by definition; foliated_projected_trace squares the trace when there is no corner lineon (an arbitrary rule); can_exchange_without_collision returns literal false.",
+   "sources": [
+    "TFQM:code/rust/tests/foliated_fracton_lineon_test.rs:83",
+    "TFQM:code/rust/tests/foliated_fracton_lineon_test.rs:466",
+    "TFQM:code/rust/src/fsp/foliated_fracton_lineon.rs:375"
+   ],
+   "best_copy": "TFQM:code/rust/src/fsp/foliated_fracton_lineon.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean:commutator_is_neg_one, non_abelian_curvature_defect, curvature_gauge_invariance",
+    "gap": "The 14/25 positive-trace SU(2) fixture is not on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Quaternion commutator -1 is on main (SU2Curvature); the remaining content is non-abelian holonomy (C-NONAB), owned by waves C/D; the 14/25 fixture is worth passing to them as a negative control.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "SU(2) fixture is a decide-able Int computation after scaling by 25; for waves C/D."
+  },
+  {
+   "id": "tfqm_other-0/encoded-instance-nonreachability",
+   "statement": "If the mark type is Primcodable and startWord is computable, the normal-form reachability predicate for Rules M0 is not ComputablePred, by composing a decider with startWord to decide NFReach.",
+   "kind": "theorem",
+   "source_claims": "lean4/ComputationC7EncodedInstanceReduction.lean (22 lines) equals reach_problem_not_computable in GenesisCompUniv.lean; Mathlib Computable/Primcodable; Python checks only two codes.",
+   "seen": "Read in full; it is a one-step pullback of undecidability along a computable map.",
+   "sources": [
+    "TFQM:dag/derivations/independent/comp-c7-encoded-instance-reduction.md:9"
+   ],
+   "best_copy": "TFQM:lean4/ComputationC7EncodedInstanceReduction.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/Computation/DiagonalHalting.lean:no_decider_transport, total_decider_pullback, nfReach_no_allowed_decider, nfReach_undecidable_of_fixed_interpreter (DER-182..194)",
+    "gap": "Main states it for its own allowed-decider classes rather than Mathlib ComputablePred; same reduction."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Main's Computation layer already has the decider-pullback transport and NF-reach undecidability.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/switching-and-quotient-normal-forms",
+   "statement": "Normal forms: c1 - N(c1) = d0 * gauge for the quotient normal form modulo im(d0); graph switching normal form on the 4-cycle with odd flux keeps a spanning forest of 3 edges and one obstruction cycle; RREF rank/pivots.",
+   "kind": "exact_check",
+   "source_claims": "test_normal_forms_rref_quotient_and_graph_switching (test_fsp.rs:225).",
+   "seen": "Read the test; exact BigRational; assertions are on outputs of the crate functions.",
+   "sources": [
+    "TFQM:code/rust/tests/test_fsp.rs:225"
+   ],
+   "best_copy": "TFQM:code/rust/src/fsp/normal_forms.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/SignedGraphBalance.lean (switching/balance); lean4/WitnessedDifference/Obstruction.lean:mk_repair (repair quotient C^1/im d0); scripts/check_cycle_balance_phi1.py (SNF)",
+    "gap": "none"
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Signed-graph switching and the repair quotient are on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/ward-identity-coboundary",
+   "statement": "Discrete Ward identity: for a conserved 1-chain current J (d0^T J = 0), <J, A + d0 alpha> = <J, A>.",
+   "kind": "theorem",
+   "source_claims": "TFQ-0010 dossier: discrete_ward_identity_and_coboundary_gauge_coupling_invariance in FiniteQedElectroweakShadow.lean.",
+   "seen": "Read the dossier only; this is the adjoint identity <J, d0 a> = <d0^T J, a> = 0.",
+   "sources": [
+    "TFQM:dag/derivations/independent/tfq-0010.md:6"
+   ],
+   "best_copy": "TFQM:lean4/FiniteQedElectroweakShadow.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean:dotProduct_residual with the cocycle condition in weak_duality_of_box_cocycle; lean4/WitnessedDifference/Obstruction.lean:dual_certificate_lower_bound",
+    "gap": "Main does not use the name 'Ward identity'."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same pairing identity as the cocycle step of DER-115; at most a naming note.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/dyadic-direct-limit-not-circle",
+   "statement": "dyadicRatVal k m = m/2^k is compatible along k -> k+1, m -> 2m; 2^k * (1/2^k) = 1; 3m != 2^k so 1/3 is not a dyadic rational; (4^n-1)/(3*4^n) approaches 1/3 from below with residual 1/(3*4^n).",
+   "kind": "theorem",
+   "source_claims": "TFQ-0119 OPEN; lean4/DyadicDirectLimitCircle.lean (203 lines, Mathlib Rat); checker 892 checks.",
+   "seen": "Read in full; elementary facts, correctly stated.",
+   "sources": [
+    "TFQM:dag/derivations/20_continuum_interface/tfq_0119_cdx2_pontryagin_completion_classification_stays_open_dyadic_direct_limit_is_not_the_completed.md:17"
+   ],
+   "best_copy": "TFQM:lean4/DyadicDirectLimitCircle.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/FiniteToContinuum/DyadicDualThreads.lean:third_spec, third_not_integer (DER-177, the dual statement); lean4/WitnessedDifference/DyadicPresentation.lean:tower_pairing, restriction_composition (DER-67)",
+    "gap": "Main has the dual-side fact (the inverse-of-three 2-adic thread is not an integer) and the tower compatibility; the primal 3m != 2^k is not stated but is one omega step."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Content is essentially on main via DER-67/DER-177; the primal 'not dyadic' lemma is too small to warrant a slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "3m != 2^k: Nat.mod induction, 5 lines, if ever needed."
+  },
+  {
+   "id": "tfqm_other-0/refinement-limit-group-transport",
+   "statement": "For a complete metric group with d(ab,cd) <= d(a,c)+d(b,d), binary refinement labels U_p with split error d(U_p, U_{1::p}U_{0::p}) <= C q^|p|, 2q<1: d(T_n(p),T_{n+1}(p)) <= C q^|p|(2q)^n (step_bound, induction, noncommutative), limit L_p exists, is unique, satisfies L_p = L_{1::p} L_{0::p} with error C q^|p|(2q)^n/(1-2q); endpoint gauges dress transports covariantly; uniform in a parameter gives a continuous limit. Critical case q=1/2: edge value |p|/2^|p| in (R,+) has split defect (1/2)^|p| but root transport n (no limit).",
+   "kind": "theorem",
+   "source_claims": "Lean lean4/DressingFieldRefinementLimit.lean (207 lines, Mathlib analysis/topology); node DFM-CONTINUUM-INTERFACE stays OPEN.",
+   "seen": "Read note in full; the argument is the standard geometric-series Cauchy estimate; not re-run.",
+   "sources": [
+    "TFQM:dag/derivations/independent/dfm-continuum-refinement-limit.md:44",
+    "TFQM:dag/derivations/independent/dfm-continuum-refinement-limit.md:101"
+   ],
+   "best_copy": "TFQM:lean4/DressingFieldRefinementLimit.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/FiniteToContinuum/EnclosureAlgebra.lean (DER-180 discretization defect carriers); lean4/WitnessedDifference/DyadicPresentation.lean (DER-67)",
+    "gap": "Main's finite-to-continuum layer has enclosures and dyadic towers but no group-transport refinement estimate; limits need completeness, which core Lean does not provide."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard analysis on Mathlib; only step_bound and the critical counterexample are finite-algebraic and they add little to DER-174..181 without the limit.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "If wanted: step_bound over an abstract Rat-valued pseudo-distance and critical_transport over Rat are core-feasible; the limit theorems are not."
+  },
+  {
+   "id": "tfqm_other-0/lqg-projective-limit-kolmogorov",
+   "statement": "Kolmogorov extension for a finite discrete alphabet: compatible probability laws P_I on I -> A for finite I subset N give a unique probability measure on N -> A with those marginals; compatibility is necessary; countably many full-mass local constraints hold almost surely; Fin 3 specialisation.",
+   "kind": "theorem",
+   "source_claims": "Lean lean4/LqgProjectiveLimit.lean (151 lines, Mathlib projectiveFamilyContent, compactness); LQG target stays OPEN.",
+   "seen": "Read note in full; this is the textbook finite-alphabet Kolmogorov/Caratheodory theorem.",
+   "sources": [
+    "TFQM:dag/derivations/independent/lqg-projective-limit.md:20"
+   ],
+   "best_copy": "TFQM:lean4/LqgProjectiveLimit.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "Measure theory is outside core Lean."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Standard theorem resting on Mathlib measure theory; the 'LQG' label adds no LQG content (laws are supplied).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not core-feasible."
+  },
+  {
+   "id": "tfqm_other-0/rooted-tree-dressing-nonlocality",
+   "statement": "On the 4-vertex graph root->p->a, root->b, chord a->b with supplied tree, the rooted dressing of the chord is U(eRB)^-1 U(eAB) U(ePA) U(eRP), so changing only eRP (outside the chord's closed star) changes the dressed chord; general footprint lemma: labels agreeing on edge + endpoint tree paths give equal dressed labels.",
+   "kind": "countermodel",
+   "source_claims": "DFM-CONTINUUM-INTERFACE stays OPEN; SL(2,Z) checker 85 loop words.",
+   "seen": "Read in full; associativity-only argument, correct.",
+   "sources": [
+    "TFQM:dag/derivations/independent/dfm-continuum-interface.md:43"
+   ],
+   "best_copy": "TFQM:dag/derivations/independent/dfm-continuum-interface.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/MarkedGaugeTransport.lean (DER-64), RootGaugeNormalization.lean (DER-47)",
+    "gap": "non-abelian tree gauge dressing"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Non-abelian tree gauge dressing is C-NONAB.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "Small decide-able SL(2,Z) instance; for waves C/D."
+  },
+  {
+   "id": "tfqm_other-0/borel-two-stage-dressing",
+   "statement": "B_2(Q)=T semidirect N: unique factorisation M=Dn, N normal, diagonal projection pi homomorphism; on any rooted tree (parent pointer + depth) the unipotent stage u_N(v)T(v)=D(v) makes tree edges diagonal and preserves pi on every label, the torus stage reproduces T(t)^-1 g T(s); coboundary criterion and uniqueness of the anchored vertex field; curvature K(A)(u,v,w)=A(u,v)A(v,w)-A(u,w) with b^2=0, Bianchi and endpoint covariance; diamond instance (TFQ-0016) and 3x3 Q(i) SU(3)-block diamond with 64 Klein-four Gribov copies (TFQ-0042).",
+   "kind": "theorem",
+   "source_claims": "Lean B2SemidirectDressing.lean (612 lines), Su3GribovDiamond.lean; notes themselves flag that sections 4.1-4.4 of TFQ-0016 are not Lean statements and that (2:N) != 3 is all that is proved about colour.",
+   "seen": "Read dfm-hierarchical-borel.md, tfq-0016.md, tfq-0042.md in full. The 'bA(u,v,w) = -A(u,w)' operator is not the simplicial coboundary; the Lean curvature is a nonstandard operator on ring-indexed cochains.",
+   "sources": [
+    "TFQM:dag/derivations/independent/dfm-hierarchical-borel.md:13",
+    "TFQM:dag/derivations/independent/tfq-0016.md:37",
+    "TFQM:dag/derivations/independent/tfq-0042.md:6"
+   ],
+   "best_copy": "TFQM:lean4/B2SemidirectDressing.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RootGaugeNormalization.lean (DER-47, abelian), MarkedGaugeTransport.lean (DER-64)",
+    "gap": "non-abelian (Borel, SU(3)-block) tree gauge"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Tree gauge for non-abelian groups and Gribov copies are C-NONAB.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": "Borel factorisation over Int-scaled Rat is easy; hand to waves C/D."
+  },
+  {
+   "id": "tfqm_other-0/protected-answer-transport",
+   "statement": "For a lift u:A->B and recovery r:B->A+E with r(u a)=inl a: F' = elim F d o r transports every answer F along u; any two transports agree on im u; for injective u and finite types there are |Q|^{|B|-|A|} transports; commuting squares T' o u = u o T iterate and preserve transported answers; a canonical transition lift exists; OldImageLaw alone does not give a commuting square, a two-sided inverse or a Galois adjunction.",
+   "kind": "theorem",
+   "source_claims": "Lean ProtectedAnswerTransport.lean (570 lines, Mathlib Fintype.card).",
+   "seen": "Read in full; generic section/retraction facts; correct.",
+   "sources": [
+    "TFQM:dag/derivations/independent/pgw-sn-protected-answer-transport.md:13"
+   ],
+   "best_copy": "TFQM:lean4/ProtectedAnswerTransport.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/Descent.lean:retraction_defect_commutes; GuardedChainTransport.lean",
+    "gap": "Counterpart count and answer transport not on main, but they are generic function-extension facts."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Generic and small; no Omega node needs it now.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Core-feasible except the Fintype.card count."
+  },
+  {
+   "id": "tfqm_other-0/genesis-quotient-primitive-difference",
+   "statement": "For a regime r, contextual agreement on Fin r.data is a PrimitiveDifference zero relation; its quotient is finite, the canonical map is onto with kernel = collapse, and f between admitted data descends to the quotients iff f preserves collapse; reading-L example: two marks collapse, a fresh unary form + instance separates them, a uniform rule re-collapses; census 17,756 regimes.",
+   "kind": "theorem",
+   "source_claims": "TFQ-0396 OPEN for review; Lean axioms propext, Quot.sound.",
+   "seen": "Read in full; generic Quot.lift criterion plus a concrete regime history.",
+   "sources": [
+    "TFQM:dag/derivations/independent/tfq-0396.md:9"
+   ],
+   "best_copy": "TFQM:dag/derivations/independent/tfq-0396.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/MinimalSeparation.lean:collapsed4Setoid, collapsed4_iff_all_ctxKernel4_zero; lean4/ZeroEquivalence.lean (Kernel); lean4/PrimitiveDifference.lean; DER-124 (Regime4 uncollapse by mention, re-collapse)",
+    "gap": "Main has the setoid, the kernel bridge and the uncollapse/re-collapse example (DER-124); the descent criterion is Quot.lift."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Nothing beyond main except the census numbers.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/genesis-hott-finite-shadow",
+   "statement": "On a declared 3-vertex semi-simplicial set with 5 edges and one 2-simplex: 1 of 8 inner 2-horns and 1 of 4 outer index-0 horns fill; a deep-embedded identity fragment (no J) is sound in a 0-truncated model and Id(v0,v1) is empty; the Genesis tuple shadow determines the regime but not face maps (4 candidates, 2 orientation-preserving), degeneracies (extensions of sizes 3 and 4) or globular 2-cells; two exhibited cuts with different pi_0 counts (2 vs 1); Z/2 one-object groupoid.",
+   "kind": "census",
+   "source_claims": "Lean GenesisHottHorns/Shadow/Truncation (Truncation uses Mathlib SSet, nerve).",
+   "seen": "Read the three notes in full. All objects are declared data; the notes say so. IsSSetTruncatedAt holds for every simplicial set, as the note admits.",
+   "sources": [
+    "TFQM:dag/derivations/independent/genesis_hott_horns.md:7",
+    "TFQM:dag/derivations/independent/genesis_hott_shadow.md:27",
+    "TFQM:dag/derivations/independent/genesis_hott_trunc.md:22"
+   ],
+   "best_copy": "TFQM:dag/derivations/independent/genesis_hott_shadow.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "lean4/HornSoundnessTransfer.lean is Horn clauses, unrelated",
+    "gap": "none"
+   },
+   "verdict": "SKIP",
+   "reason": "Hand-declared finite objects with counts; the only general content (Genesis does not determine a simplicial structure) is a non-determination by choice of data, and the truncation predicate is vacuous.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/admit-language-core",
+   "statement": "Admit core: supply is a no-op, a self-cut does not step, endpoints of an admitted cut differ, quotation round-trips and quoted steps are steps, import records are not read by Holds, IdRefl on two atoms is sound and conservative.",
+   "kind": "definition",
+   "source_claims": "Lean AdmitCore/Reflect/Interpret/Import; table of FULL/NARROWED/NOT PROVED.",
+   "seen": "Read in full; rule-by-rule facts about a chosen fragment.",
+   "sources": [
+    "TFQM:dag/derivations/independent/genesis_language.md:9"
+   ],
+   "best_copy": "TFQM:lean4/AdmitCore.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/AdmissionReplay.lean; lean4/WitnessedDifference/ApartnessSchemaPrices.lean; lean4/RetentionAndRefusal.lean",
+    "gap": "No quotation layer or import-record syntax on main."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Language design notes; the mathematical facts (self-cut refused, supply inert) are on main in AdmissionReplay.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/reeh-schlieder-finite",
+   "statement": "For Omega in Fin dA -> Fin dB -> R over a semiring: cyclic for End(H_A) on the left implies separating for End(H_Ac) on the right (associativity); a zero column forbids cyclicity; census: |000>, GHZ3, W3 not cyclic on single sites; GHZ3 and W3 cyclic and separating on pairs; 4-qubit two-Bell-pair state cyclic for the half system; cyclic shifts alias with period N.",
+   "kind": "census",
+   "source_claims": "Lean ReehSchliederImport.lean; node stays IMPORTED_ASSUMPTION.",
+   "seen": "Read in full; finite rank facts, correct as stated.",
+   "sources": [
+    "TFQM:dag/derivations/independent/cqft-reeh-schlieder-theorem-import.md:21"
+   ],
+   "best_copy": "TFQM:lean4/ReehSchliederImport.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "none"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct finite shadows of an imported QFT theorem; no Omega node consumes them.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Census is decide-able over Int."
+  },
+  {
+   "id": "tfqm_other-0/causal-factorization-finite",
+   "statement": "Bogoliubov V(S,g,h)=S(g)^-1 S(g+h) satisfies V(g,0)=1 and the telescoping cocycle; factorisation iff background-shift invariance; posetN has exactly 5 linear extensions, all connected by adjacent spacelike swaps, so spacelike-commuting assignments give equal ordered products, while anticommuting X,Z flip a sign; counterterm dimensions C(w+4,4)=1,5,15,35,70.",
+   "kind": "theorem",
+   "source_claims": "Lean CausalFactorizationImport.lean; node stays IMPORTED_ASSUMPTION.",
+   "seen": "Read in full; group-algebra identities and a small poset census.",
+   "sources": [
+    "TFQM:dag/derivations/independent/cqft-causal-factorization-import.md:23"
+   ],
+   "best_copy": "TFQM:lean4/CausalFactorizationImport.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "none"
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but generic; the linear-extension swap connectivity could serve a future causal-order slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "decide-able."
+  },
+  {
+   "id": "tfqm_other-0/constructor-cloner-product",
+   "statement": "Cloners on two blank slices compose to a cloner on the product; the controlled flip (a,b)->(a xor b, b) is an involution on Bool^2 that is not of the form (f(a),g(b)), so product-local maps do not give all permutations.",
+   "kind": "theorem",
+   "source_claims": "Lean (module unnamed in note); 'core axioms only'.",
+   "seen": "Read in full (21 lines). The prose 'controlled flip sends (F,F) and (F,T) to outputs with different first bits' holds only for the target-first convention (a xor b, b); with the usual CNOT (a, a xor b) the first output is independent of b.",
+   "sources": [
+    "TFQM:dag/derivations/independent/ct-information-media-interoperability.md:5"
+   ],
+   "best_copy": "TFQM:dag/derivations/independent/ct-information-media-interoperability.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "none"
+   },
+   "verdict": "SKIP",
+   "reason": "Two-line Bool fact; no Omega consumer (T10 no-cloning is a different, quantum statement).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "decide"
+  },
+  {
+   "id": "tfqm_other-0/ads-holographic-fences",
+   "statement": "Stabilizer Renyi ratio 1 vs CFT (1+1/n)/2, defect (n-1)S1/(2n) > 0 for n>1; on the 6-pentagon HaPPY {5,4} patch (20 boundary qubits) 40 of 380 contiguous intervals have S(A)+1 = mincut(A) (lengths 8..12: 5,10,10,10,5), mincut value distribution (50,90,110,100,30); squared hinge areas drop by 1/m under subdivision; no rational A with A^2=3/4; RT/Brown-Henneaux coupling elimination S/c = Lambda/3; Baker-cited transcendence fence.",
+   "kind": "census",
+   "source_claims": "Lean AdsHappyToyNotDualityGap, AdsReggeAreaRtGap, AdsRtFormulaImport; nodes stay OPEN/IMPORTED_ASSUMPTION.",
+   "seen": "Read the three notes in full. Most items are one-line rational identities; the HaPPY census depends on FrontierHappyMincut (not in this unit); the transcendence item rests on a cited Baker input.",
+   "sources": [
+    "TFQM:dag/derivations/independent/ads-happy-toy-not-duality-gap.md:43",
+    "TFQM:dag/derivations/independent/ads-regge-area-rt-gap.md:21",
+    "TFQM:dag/derivations/independent/ads-rt-formula-import.md:21"
+   ],
+   "best_copy": "TFQM:lean4/AdsHappyToyNotDualityGap.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "none"
+   },
+   "verdict": "SKIP",
+   "reason": "Off topic for Omega (holography); the rational identities are trivial and the census is a fixture of one tensor network.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/float-absorption-and-nat-ledger",
+   "statement": "Nat transport-cell loss ledgers form an associative unital monoid; ulp-absorbed addition at eps=1/8 gives (1+1/16)+1/16 = 1 but 1+(1/16+1/16) = 9/8; no unit-preserving additive map Q -> N; face counts of Delta^11.",
+   "kind": "countermodel",
+   "source_claims": "TFQ-0123 OPEN; LossLedgerAssociativity.lean.",
+   "seen": "Read in full; trivial facts; the float model is a rational 'ulpAbsorbedAdd', not IEEE.",
+   "sources": [
+    "TFQM:dag/derivations/20_continuum_interface/tfq_0123_gap_f002_s000_002_carrier_mismatch_and_gap_f002_s000_001_supergravity_triangulation_stay_open.md:17"
+   ],
+   "best_copy": "TFQM:lean4/LossLedgerAssociativity.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "none"
+   },
+   "verdict": "SKIP",
+   "reason": "Trivial monoid laws and a toy float model; the supergravity framing adds nothing.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/continuum-spine-stages",
+   "statement": "Eight stages: Q(i) norm multiplicativity and polarization; parallelogram law; Gram/Born unit-interval bounds and frame sum 1; local tomography count (separate result); unitaries preserve <u,v>, Cayley isometry; Kraus positivity and Luders normalisation; |E_lim - E_N| <= err_N + delta for a supplied Cauchy refinement; lattice Dirichlet energy >= 0 and second difference exact on quadratics with 2 c4 a^2 remainder on quartics.",
+   "kind": "theorem",
+   "source_claims": "ContinuumDerivationSpine.lean (833 lines, imports Gleason continuum development, Mathlib), 'kernel-checked without sorry or non-standard axioms'.",
+   "seen": "Read the note (32 lines); each stage is a standard identity under supplied hypotheses; continuum stages assume their conclusions' regularity.",
+   "sources": [
+    "TFQM:dag/derivations/20_continuum_interface/sources/continuum_derivation_spine_note.md:9"
+   ],
+   "best_copy": "TFQM:lean4/ContinuumDerivationSpine.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/InstrumentAdapter.lean (Luders/Kraus); FiniteStateEffectReadout.lean; RationalUnitaryReachability.lean; FiniteToContinuum/EnclosureAlgebra.lean (DER-180, discretization defects incl. trapezoid h^2/6)",
+    "gap": "Stage 7/8 bounds are elementary."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Except stage 4 (mapped separately to T11), the stages are on main or are textbook identities under supplied hypotheses.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/finite-qed-qcd-lattice-arithmetic",
+   "statement": "Rational constants and counts: SU(3) Casimirs 4/3, 3; Fierz weights; beta0 = 11 - 2Nf/3 > 0 iff Nf < 33/2; naive doubling 2^d species on even periodic lattices, Wilson mass m+2rc, binomial shells C(4,c) at m = -2rc; scalar Wilson term anticommutes with no gamma; Dirac-Coulomb n=2 fine-structure fractions; 1-loop QED rationals; anomaly cancellation at Nc=3.",
+   "kind": "exact_check",
+   "source_claims": "Dossiers TFQ-0010/0011/0026/0027 with thousands of 'checks' and 6/6 killed mutants each.",
+   "seen": "Read the four dossiers in full; every item is a literal rational identity or a definitional count (zero_mode_count + rank = s N^d is the definition of zero_mode_count).",
+   "sources": [
+    "TFQM:dag/derivations/independent/tfq-0010.md:8",
+    "TFQM:dag/derivations/independent/tfq-0011.md:6",
+    "TFQM:dag/derivations/independent/tfq-0026.md:7",
+    "TFQM:dag/derivations/independent/tfq-0027.md:7"
+   ],
+   "best_copy": "TFQM:dag/derivations/independent/tfq-0026.md",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "none",
+    "gap": "none"
+   },
+   "verdict": "SKIP",
+   "reason": "Literal arithmetic of physics constants; no Omega node consumes it; check counts are not evidence of content.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  },
+  {
+   "id": "tfqm_other-0/fsp-crate-auxiliary-tests",
+   "statement": "BQNF 5-way terminal routing on flags; GIN inverted index and involution partner search; Kitaev chain index pairing (modes 1 and 2L unpaired); attractive Hubbard det_up = det_down gives nonnegative weights and average sign 1 on 6 field masks; triangle Euler path sum equals the exact partition function.",
+   "kind": "exact_check",
+   "source_claims": "test_fsp.rs tests; Kitaev status string 'MZM_TOPOLOGICALLY_PROTECTED'.",
+   "seen": "Read the tests and the relevant source (bqnf.rs route_packet, gin.rs audit_kitaev_chain_majorana, hubbard.rs). Routing is an if-chain on input booleans; the Kitaev 'audit' pairs indices (2j,2j+1) by construction and never builds a Hamiltonian; Hubbard and path sums are exact BigRational but on tiny hand-picked fixtures.",
+   "sources": [
+    "TFQM:code/rust/tests/test_fsp.rs:115",
+    "TFQM:code/rust/tests/test_fsp.rs:180",
+    "TFQM:code/rust/tests/test_fsp.rs:197",
+    "TFQM:code/rust/src/fsp/gin.rs:202"
+   ],
+   "best_copy": "TFQM:code/rust/src/fsp/hubbard.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/InvolutionCancellation.lean (involution cancellation audit)",
+    "gap": "none"
+   },
+   "verdict": "SKIP",
+   "reason": "Routing and Kitaev are definitional; involution cancellation is on main; Hubbard square-root positivity is a one-line fact.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "none"
+  }
+ ],
+ "files": [
+  {
+   "repo": "TFQM",
+   "path": "code/rust/tests/foliated_fracton_lineon_test.rs",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/pauli-quaternion-commutator-trace",
+    "tfqm_other-0/star-graph-car-exchange-sign"
+   ],
+   "twin": null,
+   "reading_note": "read in full (491 lines) plus the hard-coded functions in src/fsp/foliated_fracton_lineon.rs; no PFP twin found"
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/rust/tests/test_fsp.rs",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "tfqm_other-0/star-graph-car-exchange-sign",
+    "tfqm_other-0/car-single-mode-and-fock-signs",
+    "tfqm_other-0/switching-and-quotient-normal-forms",
+    "tfqm_other-0/fsp-crate-auxiliary-tests"
+   ],
+   "twin": "PFP:code/rust/tests/core_wdp/derivation_controls/wdp_21_16_fsp.rs",
+   "reading_note": "read in full (278 lines) plus src/fsp/witness.rs in full and the tested functions in bqnf.rs, gin.rs, hubbard.rs; witness twins TFQM code/rust/src/wdp/derivation_controls/wdp_21_16_fsp.rs and code/python/src/fsp/__init__.py (not compared line by line); witness.rs is the clearest copy (computes and asserts every step)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/20_continuum_interface/sources/continuum_derivation_spine_note.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "tfqm_other-0/local-tomography-parameter-count",
+    "tfqm_other-0/continuum-spine-stages"
+   ],
+   "twin": null,
+   "reading_note": "read in full; Lean file not opened"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/20_continuum_interface/tfq_0119_cdx2_pontryagin_completion_classification_stays_open_dyadic_direct_limit_is_not_the_completed.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/dyadic-direct-limit-not-circle"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/20_continuum_interface/tfq_0122_filename_continuum_rs_does_not_discharge_the_continuum_limit_or_the_einstein_equation.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "tfqm_other-0/finite-ccr-trace-obstruction"
+   ],
+   "twin": null,
+   "reading_note": "read in full; section 6 is generated receipt boilerplate, ignored"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/20_continuum_interface/tfq_0123_gap_f002_s000_002_carrier_mismatch_and_gap_f002_s000_001_supergravity_triangulation_stay_open.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/float-absorption-and-nat-ledger"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/ads-happy-toy-not-duality-gap.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/ads-holographic-fences"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/ads-regge-area-rt-gap.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/ads-holographic-fences"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/ads-rt-formula-import.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/ads-holographic-fences"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/comp-c7-encoded-instance-reduction.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "tfqm_other-0/encoded-instance-nonreachability"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/cqft-causal-factorization-import.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/causal-factorization-finite"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/cqft-reeh-schlieder-theorem-import.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/reeh-schlieder-finite"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/ct-information-media-interoperability.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/constructor-cloner-product"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/dfm-continuum-interface.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/rooted-tree-dressing-nonlocality"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/dfm-continuum-refinement-limit.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/refinement-limit-group-transport"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/dfm-hierarchical-borel.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/borel-two-stage-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/fq-gap-born-uniqueness-gleason-rays.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "tfqm_other-0/exotic-frame-function-q3"
+   ],
+   "twin": "TFQM:lean4/BornRationalRayObstruction.lean",
+   "reading_note": "read in full; Lean declaration list read; the Lean copy is the one to port"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/fq-gleason-qi3-frame-functions.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "tfqm_other-0/no-binary-frame-function-q3",
+    "tfqm_other-0/qi3-padic-residual-s3"
+   ],
+   "twin": "TFQM:code/python/tests/test_fq_gleason_qi3_frame_functions.py",
+   "reading_note": "read in full (546 lines); NoColouring Lean header and proof opening read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/fq-gleason-qi3-rigidity-reduction.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "tfqm_other-0/qi3-padic-residual-s3"
+   ],
+   "twin": "TFQM:lean4/BornGaussianTomographyReduction.lean",
+   "reading_note": "read in full (720 lines); the 8595-line Lean file was not opened beyond existence and imports"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/genesis_hott_horns.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/genesis-hott-finite-shadow"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/genesis_hott_shadow.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/genesis-hott-finite-shadow"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/genesis_hott_trunc.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/genesis-hott-finite-shadow"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/genesis_language.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/admit-language-core"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/l1-imp-transition-probability-law.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "tfqm_other-0/transition-probability-countermodels"
+   ],
+   "twin": null,
+   "reading_note": "read in full; countermodel probabilities recomputed by hand"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/lqg-projective-limit.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/lqg-projective-limit-kolmogorov"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/pgw-context-decision-procedure.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "tfqm_other-0/context-decision-procedure"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/pgw-sn-e08-weighted-l1-duality.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "tfqm_other-0/weighted-l1-strong-duality"
+   ],
+   "twin": null,
+   "reading_note": "read in full; Lean statements of farkas, lp_strong_duality and weighted_l1_strong_duality read; 0 sorry"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/pgw-sn-protected-answer-transport.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/protected-answer-transport"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0010.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/finite-qed-qcd-lattice-arithmetic",
+    "tfqm_other-0/ward-identity-coboundary",
+    "tfqm_other-0/car-single-mode-and-fock-signs"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0011.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/finite-qed-qcd-lattice-arithmetic"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0016.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/borel-two-stage-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0026.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/finite-qed-qcd-lattice-arithmetic"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0027.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "tfqm_other-0/finite-qed-qcd-lattice-arithmetic"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0038.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "tfqm_other-0/tfq0038-conf2-k5-rank-mismatch"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0042.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/borel-two-stage-dressing"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/independent/tfq-0396.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "tfqm_other-0/genesis-quotient-primitive-difference"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "TFQM:code/rust/src/fsp/foliated_fracton_lineon.rs:359",
+   "claim": "can_exchange_without_collision: '1D topology forbids exchange without meeting'",
+   "finding": "Returns literal false. The general fact is not computed; only verify_discrete_ivt_collision checks given trajectories."
+  },
+  {
+   "source": "TFQM:code/rust/src/fsp/foliated_fracton_lineon.rs:488",
+   "claim": "verify_y_junction_exchange_statistics returns exchange sign -1 and axis_swap_allowed=false",
+   "finding": "exchange_sign is set to -1 whenever the endpoints are swapped, not derived from CAR; axis_swap_allowed is the literal false. The test (foliated_fracton_lineon_test.rs:452) asserts these constants."
+  },
+  {
+   "source": "TFQM:code/rust/src/fsp/foliated_fracton_lineon.rs:400",
+   "claim": "fracton_defect_mass / foliated_projected_trace model foliated-fracton hinge lineons",
+   "finding": "Defect mass is the step function trace<0 -> 2 else 0, and the 'foliated projection' squares the trace when there is no corner lineon. Both are definitions with no fracton model behind them. The repo's own 14/25 SU(2) test shows the step function misses noncommutativity."
+  },
+  {
+   "source": "TFQM:code/rust/src/fsp/gin.rs:202",
+   "claim": "audit_kitaev_chain_majorana -> 'MZM_TOPOLOGICALLY_PROTECTED' (test_fsp.rs:180)",
+   "finding": "Pairs Majorana indices (2j,2j+1) by construction and reports modes 1 and 2L as unpaired. No Hamiltonian, spectrum or topological invariant is computed, so the status string is a label."
+  },
+  {
+   "source": "TFQM:code/rust/src/fsp/witness.rs:108",
+   "claim": "64 gauges checked, none removes the holonomy",
+   "finding": "Each vertex gauge enters a cycle sum twice, so invariance is automatic. The loop is a tautology, not evidence beyond the cycle parity itself."
+  },
+  {
+   "source": "TFQM:code/rust/src/fsp/bqnf.rs:58",
+   "claim": "BQNF 5-fold terminal routing 'exact mapping to BqnfSignPacket.lean'",
+   "finding": "route_packet is an if-chain on caller-supplied booleans and rationals. The test only re-asserts the chain."
+  },
+  {
+   "source": "TFQM:dag/derivations/20_continuum_interface/tfq_0122_filename_continuum_rs_does_not_discharge_the_continuum_limit_or_the_einstein_equation.md:41",
+   "claim": "Sovereign Rust certifiers and model-gate receipts (status = PASS)",
+   "finding": "Anchors are 'external:sha256' blobs absent from the repo. Section 6 is generated boilerplate ('4*idx(119)+3*stage_rank(9)+route_degree(4) == 507', 'deepseek ... status = PASS'), not mathematics."
+  },
+  {
+   "source": "TFQM:dag/derivations/independent/tfq-0016.md:92",
+   "claim": "Sections 4.1-4.4: poset P5 coboundary, curvature F = bA + A cup A and Bianchi identity",
+   "finding": "The note admits (4.5) that none of 4.1-4.4 is a Lean statement. The Lean operator (bA)(u,v,w) = -A(u,w) on ring-indexed cochains is not the simplicial coboundary, and the colour claim reduces to (2:N) != 3."
+  },
+  {
+   "source": "TFQM:dag/derivations/independent/tfq-0038.md:7",
+   "claim": "FiniteQM.lean and Rust literals rank_Q=15, rank_F2=14 for Conf_2(K_5) (torsion Z/2)",
+   "finding": "Inconsistent with the rank_Q=7 of the 15-square complex the source describes. The literals certify no complex in the repo (already listed for T20)."
+  },
+  {
+   "source": "TFQM:dag/derivations/independent/tfq-0027.md:22",
+   "claim": "zero_mode_count_rank_nullity_formula",
+   "finding": "zeroModeCount is defined as s*N^d - rank, so the 'formula' is its definition. Check counts (3404 checks, 6/6 mutants) do not add content."
+  },
+  {
+   "source": "TFQM:dag/derivations/independent/fq-gleason-qi3-frame-functions.md:333",
+   "claim": "Two-step Piron tangent algebra and Piron-Pythagorean sandwich squeeze",
+   "finding": "The note itself says the squeeze conclusion already follows from continuity at e1+y. Section 9G proves no rigidity beyond the continuity hypothesis, and InertPrimeResidualSystem is instantiated only for m=2."
+  },
+  {
+   "source": "TFQM:dag/derivations/independent/lqg-projective-limit.md:7",
+   "claim": "advances LQG-CONTINUUM-LIMIT-GAP",
+   "finding": "The result is finite-alphabet Kolmogorov extension from supplied compatible laws. No LQG amplitude or recoupling datum enters, so the name promises more than the theorem."
+  },
+  {
+   "source": "TFQM:dag/derivations/independent/ct-information-media-interoperability.md:9",
+   "claim": "Controlled flip sends (false,false) and (false,true) to outputs with different first bits",
+   "finding": "True only for the target-first map (a xor b, b). For the usual CNOT (a, a xor b) the first output does not depend on b, so the convention must be stated."
+  },
+  {
+   "source": "TFQM:dag/derivations/independent/pgw-sn-e08-weighted-l1-duality.md:7",
+   "claim": "DAG status CONDITIONAL -> PROVED_LEAN, LP import discharged",
+   "finding": "The Lean statements are correct (seen), but they rest on Mathlib and Classical.choice. Omega's core-only rule means OWE-58 cannot cite it until it is ported."
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/SinkTotalisedDynamics.lean",
+  "source_sha256": "82473096062c0660bc08e61b4a74ce0d60da678e07edac815abcb797113b9377",
+  "direct_imports": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 71,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "prun_cons": [
+      "propext"
+    ],
+    "prun_append": [
+      "propext"
+    ],
+    "sink_absorbing": [],
+    "trun_some": [
+      "propext"
+    ],
+    "trun_eq_bind": [
+      "propext"
+    ],
+    "tobs_trun": [
+      "propext"
+    ],
+    "partial_equiv_iff_behavioral": [
+      "propext"
+    ],
+    "partial_equiv_iff_class_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "answer_none_iff": [
+      "propext"
+    ],
+    "sink_alone": [],
+    "class_eq_sink_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sink_class_absorbing": [
+      "Quot.sound"
+    ],
+    "some_class_ne_sink": [
+      "propext",
+      "Quot.sound"
+    ],
+    "liveReport_liveOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "liveStep_liveOf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "partial_equiv_step": [
+      "propext"
+    ],
+    "behavioral_eq_run": [],
+    "code_injective": [],
+    "runWord_code": [],
+    "coded_answer": [
+      "propext"
+    ],
+    "coded_answer_eq_iff": [
+      "propext"
+    ],
+    "least_false": [],
+    "shortest_distinguishing_word": [
+      "propext",
+      "Quot.sound"
+    ],
+    "availability_distinguishes": [],
+    "avail_fixture": [],
+    "independent_iff_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "orders_enable_singles": [
+      "propext"
+    ],
+    "independent_enables_singles": [
+      "propext"
+    ],
+    "unavailable_not_independent": [],
+    "distinguished_not_independent": [],
+    "unavailable_or_available": [],
+    "independent_swap_answer": [
+      "propext"
+    ],
+    "independent_symm": [],
+    "raw_commute_independent": [],
+    "swapAt_symm": [],
+    "traceStep_symm": [],
+    "traceRel_trans": [],
+    "traceRel_head": [],
+    "traceRel_symm": [],
+    "traceStep_class": [
+      "propext"
+    ],
+    "traceStep_exact": [
+      "propext"
+    ],
+    "trace_class_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_enabled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_end_partial_equiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_exact_invariant": [
+      "propext"
+    ],
+    "same_row_partial_equiv": [
+      "propext"
+    ],
+    "diamond_independent": [
+      "propext"
+    ],
+    "diamond_protected_step": [
+      "propext"
+    ],
+    "diamond_not_exact": [
+      "propext"
+    ],
+    "diamond_context_sensitive": [],
+    "diamond_distinguished": [],
+    "ctx_exact_step": [],
+    "ctx_swap_not_reused": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clip_values": [
+      "propext"
+    ],
+    "short_words_legal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "removals_refused": [
+      "propext"
+    ],
+    "separating_removals": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separator_minimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isSome_of_eq_some": [],
+    "legal_classes_iff_clip": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separator_within_depth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "observe_native": [
+      "propext",
+      "Quot.sound"
+    ],
+    "depth_zero_exhausted": [],
+    "native_guard": [],
+    "native_ok_short": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_separator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_separator_minimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_macro_words": [
+      "propext"
+    ],
+    "exact_macro_answers": [
+      "propext"
+    ],
+    "extension_keeps_defined": [
+      "propext"
+    ],
+    "extension_adds_availability": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

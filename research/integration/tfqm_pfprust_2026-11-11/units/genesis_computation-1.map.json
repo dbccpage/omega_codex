@@ -1,0 +1,1574 @@
+{
+ "unit": "genesis_computation-1",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "This unit is mostly already on main: the Genesis-to-computation chain (C1 to C8) and the AUTH records are reconstructed core-only in DER-182, 184, 186, 187, 188, 189 and 190, and the QCV fault-tolerance recurrences in DER-194; the Mathlib-only parts (universal Partrec code, TM2-to-TM0 compilers, halting via ComputablePred, complex trace norm) are already OWED as OWE-55, OWE-57 and OWE-61. What Omega gains: (1) the rational half of OWE-61 (Bloch-vector decay prod(1-p_i)^2, (v.sigma)^2 = |v|^2 I, (1-p)^t <= 1/(1+pt)) in core Lean; (2) the block-size overhead cases with the sharp ratio 2 and the explicit log-log level, which DER-194 lists as not carried; (3) from the L1-to-L2 notes, small core-only import fences for T11 (bilinear Kronecker uniqueness of the tensor product with a collapsed-tag rival, the four reversible dilations of collapse, the scale-4 Gaussian square roots of the toggle, exact transition-probability countermodels); (4) three new finite theorems: transitive sector symmetry forces a scalar quadratic form, every root of unity on the rational circle lies in mu_4 (contrasted with the cyclic order-8 circle over F_7), and independent finite phase averaging equals dephasing. On the weighted-L1 Farkas question: no file of this unit states or proves weighted-L1 LP duality; the QCV paper only uses Phi_1 = inf ||w - d0 a||_1 as a unit for the backlog. Main has weak duality in general (DER-115 weak_duality_of_box_cocycle), the exact cycle minimum (DER-114 CycleL1Minimum) and strong duality only on fixed complexes (LocalGlobalObstruction.triangle_l1_strong_duality_attained, HigherSimplicialCohomology.hollow_tet_l1_strong_duality); no general strong duality or Farkas lemma. OWE-58 says the weighted L1 duality and KKT certificate are 'carried elsewhere (legacy PGW-SN-E08)', which is TFQM tfq_0522 and is not on main: that wording should be checked by the unit that maps 05_mssn_sn.",
+ "results": [
+  {
+   "id": "genesis_computation-1/phase-average-dephasing",
+   "statement": "For a nontrivial finite phase group G inside the unit Gaussian rationals (G = {1,-1} or {1,i,-1,-i}) and any n x n matrix rho over Q(i), the average of D rho D* over all |G|^n diagonal unitaries D with entries in G equals the diagonal (dephased) part of rho; hence for a lift c the averaged readout u* avg(c c*) u equals sum_g |u_g|^2 w_g. Needs independent phases: with one common phase (correlated subgroup) the cross terms survive (source fixture: cross term 4*(2*3*4) = 96 != 0 at amplitudes (3,4)).",
+   "kind": "theorem",
+   "source_claims": "SOURCE_RECORD; Haar statement imported, finite enumerated average is the obligation; Lean 'mechanizes cancellation over {-1,+1}^2'.",
+   "seen": "TFQM Lean l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching is a fixed 2-coordinate Int identity sum_{s in {+-1}^2}(s1 a1+s2 a2)^2 = 4(a1^2+a2^2) plus a 2x2 pinching; PFP phase_averaged_shadow.rs decides the general identity by exact Gaussian-rational enumeration on matrix units for a given n (budget 2^12 terms), with one mutant test. The correlated-phase countermodel (96) appears only in the generated receipt section. Tests not run.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_0302_phase_averaged_shadow_under_declared_phases.md:12",
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_0302_phase_averaged_shadow_under_declared_phases.md:78",
+    "TFQM:lean4/DerivationDagQMClosure.lean:600",
+    "PFP:code/rust/core_quantum_physics/src/phase_averaged_shadow.rs:72",
+    "PFP:code/rust/core_quantum_physics/src/phase_averaged_shadow.rs:128"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/phase_averaged_shadow.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/InvolutionCancellation.lean:signed_sum_zero (tool only)",
+    "gap": "Omega has no dephasing / phase-average statement (no hit for dephas or phase averag in lean4, scripts or the DAG); InvolutionCancellation gives sign-reversing cancellation that could prove the cross-term vanishing but states nothing about phase averages."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "General-n statement over a finite phase group is new to Omega, exact, and small; the TFQM Lean is only the n=2 sign instance, the PFP Rust is a decider per n. A correlated-phase countermodel shows independence is used.",
+   "slice": "NEW:finite-phase-dephasing",
+   "owner": "this plan",
+   "lean_notes": "Core-only feasible: carrier Fin n -> Gaussian integers (pairs of Int), sum (not average) over the list of all sign or mu4 vectors, so no division; prove entry (j,k) of the summed conjugate is |G|^n * rho_jk * [j=k] by factoring the sum over coordinate j (sum_g g = 0). Avoid Mathlib Matrix/Finset; use List sums as in Computation.SignedSumCount. Countermodel by decide on the 2x2 equal-phase subgroup. Attach near IMG-04 / T16."
+  },
+  {
+   "id": "genesis_computation-1/sector-symmetry-scalar-form",
+   "statement": "Over Q, let G be a symmetric n x n matrix whose quadratic readout q_G is sector-additive (q_G(u+v) = q_G(u)+q_G(v) for disjointly supported u, v) and invariant under every permutation in a set S whose generated group acts transitively on Fin n. Then G = G_00 * I. Invariance is closed under products and inverses; without transitivity the diagonal is only constant on orbits (diag_const_on_orbit); countermodels diag(1,2) on two sectors (S empty) and diag(1,1,2) on three sectors (orbits {0,1},{2}) are sector-additive, symmetric, S-invariant and not scalar; the uniform matrix [[1,1],[1,1]] is not sector-additive.",
+   "kind": "theorem",
+   "source_claims": "IMPORTED_ASSUMPTION node: transitivity is the supplied law; the consequence is Lean-proved in TFQM (L1SectorSymmetry.eq_smul_one, SectorFormUniqueness).",
+   "seen": "Read the Lean statements of L1SectorSymmetry.lean (Mathlib Matrix over Q, Equiv.Perm, Set of permutations); eq_smul_one and the two countermodels are stated as described. Not built here.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md:13",
+    "TFQM:lean4/L1SectorSymmetry.lean:163",
+    "TFQM:lean4/L1SectorSymmetry.lean:242",
+    "TFQM:lean4/L1SectorSymmetry.lean:357",
+    "TFQM:lean4/SectorFormUniqueness.lean",
+    "TFQM:code/python/src/qm/inner_product_uniqueness.py",
+    "TFQM:code/rust/src/qm/inner_product_uniqueness.rs"
+   ],
+   "best_copy": "TFQM:lean4/L1SectorSymmetry.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-82 lean4/WitnessedDifference/TwoMoves.lean:polar_is_the_readout",
+    "gap": "DER-82 gives uniqueness of the polarised readout on the integer carrier under its own admissions (OWE-14..16); no permutation-invariance / transitive-orbit statement or diag(1,2), diag(1,1,2) countermodels exist on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "States exactly which supplied law (transitive sector symmetry) pins the quadratic form to a scalar, with countermodels for each dropped hypothesis; complements DER-82 and is core-feasible.",
+   "slice": "NEW:sector-symmetry-readout",
+   "owner": "this plan",
+   "lean_notes": "Restate on Fin n -> Int (or Omega's core Q from WitnessedDifference/FiniteHermitianization.lean) with G : Fin n -> Fin n -> Int; permutations as explicit bijection pairs or as lists of transpositions generating; transitivity as 'for i != j some sigma in the generated closure maps i to j' with closure defined inductively. Off-diagonal zero from sector additivity on unit vectors e_i, e_j; diagonal equality from invariance. Countermodels by decide at n = 2, 3. No Mathlib Matrix, no Set."
+  },
+  {
+   "id": "genesis_computation-1/rational-circle-torsion-mu4",
+   "statement": "If x, y in Q with x^2 + y^2 = 1 and (x + i y)^n = 1 for some n > 0, then x + i y is one of 1, -1, i, -i (circle_torsion_iff); consequently every finite subgroup of the unit Gaussian rationals lies in mu_4, a cube root of unity on the rational circle is trivial, the torsion exponent divides 4, and (3/5, 4/5) has infinite order.",
+   "kind": "theorem",
+   "source_claims": "Stated as the only general fact proved for the U(1) selector (U1SelectorSegment.circle_torsion_iff); selection of C and U(1) stays OPEN.",
+   "seen": "Read the Lean statements of U1SelectorSegment.lean (Mathlib: ZMod p, Rat.den, Chebyshev-type integer sequence Wseq mod a prime; proof route: if 2x has denominator > 1 the real parts' denominators grow, else x in {0, +-1/2, +-1}, and y^2 = 3/4 is impossible). The note's section 3 does not list U1SelectorSegment; it lists L1U1SelectorOtherSegment (mod 7) only.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md:13",
+    "TFQM:lean4/U1SelectorSegment.lean:199",
+    "TFQM:lean4/U1SelectorSegment.lean:208",
+    "TFQM:lean4/U1SelectorSegment.lean:224"
+   ],
+   "best_copy": "TFQM:lean4/U1SelectorSegment.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:phase, phase_has_unit_norm, phase_counterexample; lean4/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_two_rational_squares",
+    "gap": "Omega has the rational Cayley parametrisation of the circle and the 3/5+4/5 i phase, but no torsion classification (no theorem that the only roots of unity in Q(i) are mu_4)."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Exact, general and short statement that every finite phase group on the rational circle is inside mu_4; it is the precise reason finite Gaussian-rational phase carriers cannot supply U(1) torsion beyond order 4, which Omega's phase modules use implicitly.",
+   "slice": "NEW:rational-circle-torsion",
+   "owner": "this plan",
+   "lean_notes": "Core-only feasible with cleared denominators: write the point as (a/c, b/c) with a^2+b^2=c^2, gcd conditions avoided by working with the integer recurrence u_{n+1} = 2a u_n - c^2 u_{n-1} (real part numerators of (a+bi)^n) and a prime p dividing c with p odd: show c^n does not divide ... ; alternatively argue via 2x = 2a/c: if c has an odd prime factor p then p does not divide a (else p | b too, primitive triple) and u_n = 2^{n-1} a^n mod p != 0, so (a+bi)^n != c^n. Needs only Nat/Int mod arithmetic, no ZMod. Moderate size (about 150 lines); avoid Rat.den, which pulls Classical in 4.33."
+  },
+  {
+   "id": "genesis_computation-1/mod7-unit-circle-cyclic-order-8",
+   "statement": "On Z/7 with (a,b)(c,d) = (ac - bd, ad + bc), the solutions of x^2 + y^2 = 1 are exactly the eight powers g^0..g^7 of g = (2,2), listed in exponent order (1,0),(2,2),(0,1),(5,2),(6,0),(5,5),(0,6),(2,5); g^8 = (1,0) and g^1..g^7 differ from (1,0); 8 = 7 + 1, not 4.",
+   "kind": "exact_check",
+   "source_claims": "Decided instance (L1U1SelectorOtherSegment, all by decide); a mod-7 carrier only, every other modulus open.",
+   "seen": "Read L1U1SelectorOtherSegment.lean in full: core Lean, no imports, Nat encoding with pad 252 for subtraction, every theorem by decide on Fin 7 or closed terms. Exact and honest; the note states the Nat-subtraction caveat.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md:13",
+    "TFQM:lean4/L1U1SelectorOtherSegment.lean:9",
+    "TFQM:lean4/L1U1SelectorOtherSegment.lean:42"
+   ],
+   "best_copy": "TFQM:lean4/L1U1SelectorOtherSegment.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No finite-field circle group on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A decided contrast instance to the Q(i) torsion theorem: over F_7 (p = 3 mod 4) the circle is cyclic of order p+1 = 8 > 4, so the mu_4 bound is a property of characteristic 0, not of finite carriers in general. Costs a few decide lines in the same slice.",
+   "slice": "NEW:rational-circle-torsion",
+   "owner": "this plan",
+   "lean_notes": "Already core-only; restate with Int and % 7 or Fin 7 arithmetic instead of the Nat pad; all by decide."
+  },
+  {
+   "id": "genesis_computation-1/gleason-two-label-pairings",
+   "statement": "On the two-label host Bool, no three distinct labels exist (so the dimension-at-least-3 hypothesis of Gleason fails), and with amplitudes (2,1) the Born pairing and the label-swapped pairing agree on the unit effect (5 = 5) and disagree on the false-indicator (4 versus 1).",
+   "kind": "countermodel",
+   "source_claims": "IMPORTED_ASSUMPTION; Gleason n >= 3 stays imported; the two-label disagreement is a fence, not a refutation.",
+   "seen": "Read GleasonImport.lean in full (61 lines, core, all decide): twoLabelsBelowThree is 2 < 3, dimensionExtraFails is not (3 <= 2), the disagreement is a relabelling of the same weights.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md:13",
+    "TFQM:lean4/GleasonImport.lean:36",
+    "TFQM:lean4/GleasonImport.lean:49",
+    "TFQM:checks/independent/gp-import-gleason.py"
+   ],
+   "best_copy": "TFQM:lean4/GleasonImport.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import4_unforced",
+    "gap": "Omega records Gleason continuity as unforced via a quartic readout; the substantive finite Gleason countermodel is slice T09 (p-adic frame function on Q^3), not this file."
+   },
+   "verdict": "SKIP",
+   "reason": "The content is two arithmetic literals and a swap of labels; it adds nothing a reviewer could not read off, and T09 carries the meaningful Gleason fence.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "genesis_computation-1/tensor-bilinear-kronecker-unique",
+   "statement": "On Bool x Bool, any map E : (Bool -> Int) -> (Bool -> Int) -> (Bool x Bool -> Int) that is additive and Int-homogeneous in each argument and sends Kronecker deltas to Kronecker deltas (E(delta_i, delta_j) = delta_(i,j)) equals the pointwise product u(a) v(b) (embed_eq_tensor). The rival dumpRight(u,v)(a,false) = u(a)(v false + v true), (a,true) = 0 is bilinear with a collapsed tag and differs from the product at ((1,0),(0,1)) (1 versus 0).",
+   "kind": "theorem",
+   "source_claims": "IMPORTED_ASSUMPTION; unique only on the named bilinear Kronecker interface; physical composition rule stays imported.",
+   "seen": "Read TensorProductImport.lean (core, no imports, 210 lines): structure BilinearKroneckerEmbed, embed_eq_tensor by expanding each argument in the delta basis, dumpRight lemmas and dumpRight_ne_tensor.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1032_gp_import_tensor_product.md:13",
+    "TFQM:lean4/TensorProductImport.lean:19",
+    "TFQM:lean4/TensorProductImport.lean:82",
+    "TFQM:lean4/TensorProductImport.lean:183",
+    "TFQM:checks/independent/gp-import-tensor-product.py"
+   ],
+   "best_copy": "TFQM:lean4/TensorProductImport.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import5_unforced; lean4/WitnessedDifference/Composition.lean:dumpRight_not_recoverable",
+    "gap": "Omega's import5 is the direct-sum split/join round trip and its dumpRight is a different map (projection p.1, not locally recoverable); the bilinear-plus-Kronecker uniqueness and the bilinear collapsed-tag rival are absent."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A two-sided drop-one statement for the tensor import (which interface fixes the product, and that a weaker tag admits a bilinear rival), exactly the shape T11 asks for; core and small.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Already core-only in the source (no imports); reconstruct from the statement with Bool cases; about 100 lines."
+  },
+  {
+   "id": "genesis_computation-1/cptp-four-collapse-dilations",
+   "statement": "The collapse map Bool -> Bool (both to false) has no two-sided inverse, and its integer mass image (wF, wT) -> (wF + wT, 0) preserves total and nonnegativity; reversible maps Bool x Bool -> Bool x Bool whose system output after preparing the ancilla at false equals collapse are exactly four, pairwise unequal (every_dilation_agrees, four_maps_pairwise_unequal). So non-reversibility is not an obstruction to a reversible dilation.",
+   "kind": "census",
+   "source_claims": "IMPORTED_ASSUMPTION: the CPTP class (Choi, Kraus, Stinespring) stays imported; the four dilations are one finite case under the declared ancilla convention.",
+   "seen": "Read CptpClassImport.lean statements (core, no imports, 251 lines): CollapseDilation structure, the four named maps dFF, dFT, dTF, dTT, every_dilation_agrees by case split on two output bits. CollapseDilations.lean (imports HWKernel, ReversibilityGate) states the same pair of facts.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1033_gp_import_cptp_class.md:13",
+    "TFQM:lean4/CptpClassImport.lean:88",
+    "TFQM:lean4/CptpClassImport.lean:218",
+    "TFQM:lean4/CollapseDilations.lean:197",
+    "TFQM:checks/independent/gp-import-cptp-class.py"
+   ],
+   "best_copy": "TFQM:lean4/CptpClassImport.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import6_unforced",
+    "gap": "Omega only shows no same-basis isometry sends both basis vectors to basis0; the reversible-dilation census (exactly four under ancilla-false) is absent."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Complete finite census turning 'Stinespring is imported' into a checked statement about the smallest case; fits T11 next to import6.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only, Bool x Bool, decide plus a case split; 'reversible' as a two-sided inverse given explicitly. About 120 lines."
+  },
+  {
+   "id": "genesis_computation-1/continuous-time-no-toggle-root",
+   "statement": "The Boolean toggle has no square root among maps Bool -> Bool.",
+   "kind": "countermodel",
+   "source_claims": "IMPORTED_ASSUMPTION (refused on this host).",
+   "seen": "Read ContinuousTimeImport.lean:12 (core).",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md:13",
+    "TFQM:lean4/ContinuousTimeImport.lean:12",
+    "TFQM:lean4/ContinuousDynamicsFork.lean"
+   ],
+   "best_copy": "TFQM:lean4/ContinuousTimeImport.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import7_unforced",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement verbatim on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/continuous-time-scale4-interpolants",
+   "statement": "On amplitude pairs over Gaussian integers, interp(v) = ((1+i) v1 + (1-i) v2, (1-i) v1 + (1+i) v2) and its negative both satisfy interp(interp v) = 4 * swap(v); they differ at ((1,0),(0,0)). So after admitting complex coefficients the toggle has square roots at scale 4 and they are not unique.",
+   "kind": "countermodel",
+   "source_claims": "IMPORTED_ASSUMPTION; Stone's theorem and continuous time stay imported; one finite case.",
+   "seen": "Read ContinuousTimeImport.lean:54-88 (core, simp and decide).",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md:13",
+    "TFQM:lean4/ContinuousTimeImport.lean:54",
+    "TFQM:lean4/ContinuousTimeImport.lean:63",
+    "TFQM:lean4/ContinuousTimeImport.lean:85",
+    "TFQM:checks/independent/gp-import-continuous-time.py"
+   ],
+   "best_copy": "TFQM:lean4/ContinuousTimeImport.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega records only the Boolean refusal (import7_unforced); the complex-coefficient interpolants and their non-uniqueness are absent."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Completes the continuous-time import fence: no root on the report level, roots exist after the complex lift, and they are not unique, so the one-parameter group is a selection, not a consequence.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only, Int pairs, ring identities by omega-free calc or simp on Int.mul; about 60 lines."
+  },
+  {
+   "id": "genesis_computation-1/finite-wigner-theorem",
+   "statement": "Finite Wigner theorem on the exact carrier Q(i)^n: a map of nonzero vectors preserving the transition probability tp(x,y) = |<x,y>|^2/(|x|^2|y|^2) is, up to rays, a linear or conjugate-linear similarity; equivalently it preserves the normalised Born readout of rank-one effects (tpPreserving_iff_born). Sufficient packages: a linear lift with orthogonality calibration and a nonzero anchor; or nonvanishing plus fixed-frame tomographic statistics, which fix every ray.",
+   "kind": "theorem",
+   "source_claims": "IMPORTED_ASSUMPTION node: the transition-probability law is supplied; the finite Wigner theorem conditional on it is Lean-proved in TFQM.",
+   "seen": "Read the statement layer of TransitionProbability.lean; FiniteWignerTheorem.lean (914 lines) and its kernel import Mathlib (Matrix inverse, ZMod, Rat lemmas, field_simp). Not built.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md:13",
+    "TFQM:lean4/FiniteWignerTheorem.lean",
+    "TFQM:lean4/FiniteWignerSimilarity.lean",
+    "TFQM:lean4/TransitionProbability.lean",
+    "TFQM:code/rust/src/qm/finite_wigner.rs",
+    "TFQM:code/python/src/qm/finite_wigner.py"
+   ],
+   "best_copy": "TFQM:lean4/FiniteWignerTheorem.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "No Wigner-type theorem on main (lean4 hit for 'wigner' is only the phase-space Wigner function in WdpBatch13)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A real theorem, but a core-only port of about 1,500 lines of Mathlib matrix algebra over Q(i) is out of proportion for this plan; cite it beside QuantumImports and carry its countermodels instead.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Would need an own Gaussian-rational vector space, inverses and a similarity normal form; not recommended now."
+  },
+  {
+   "id": "genesis_computation-1/transition-probability-countermodels",
+   "statement": "On Q(i)^2: (a) a reversible ray map (conditionalConjugation) preserves norms, basis statistics, real-pair statistics, report-swap covariance and orthogonality, yet changes one transition probability from 9/10 to 1/10; (b) a reversible linear map (stretch) preserving the subspace lattice changes a transition probability from 1/2 to 1/5. So static Born readout, reversibility, these statistics and orthogonality do not imply the transition-probability law in dimension 2.",
+   "kind": "countermodel",
+   "source_claims": "Campaign outcome 'Narrowed': exact global two-sector ray countermodels, no status promotion.",
+   "seen": "Read the statements insufficient_operational_package and insufficient_lattice_package (TransitionProbability.lean:290, 488); the values 9/10, 1/10, 1/2, 1/5 are from the note's abstract; the Lean imports the Mathlib Wigner kernel. Not run.",
+   "sources": [
+    "TFQM:dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md:13",
+    "TFQM:lean4/TransitionProbability.lean:290",
+    "TFQM:lean4/TransitionProbability.lean:488",
+    "TFQM:checks/independent/l1-imp-transition-probability-law.py",
+    "TFQM:code/rust/src/qm/finite_wigner.rs"
+   ],
+   "best_copy": "TFQM:lean4/TransitionProbability.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Absent on main."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exact Gaussian-rational countermodels showing which operational packages do not force the dynamical law; matches the T11 brief (finite_wigner.rs, import countermodels). Python with Fraction pairs first, a Lean instance by decide on cleared denominators afterwards.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "For a later Lean instance: evaluate tp on the few named vectors with Int numerators and denominators (|<x,y>|^2 * |x'|^2|y'|^2 cross-multiplied); decide. The universally quantified 'preserves basis/real-pair statistics' parts need per-probe proofs; keep those in Python unless small."
+  },
+  {
+   "id": "genesis_computation-1/genesis-to-utm-chain",
+   "statement": "Chain C1 to C8: canonical separated alphabets on n marks; word rewriting with letter renaming and one-hole contexts; decided bounded reach with a sound three-valued verdict; uncapped stepE admission; TM0 as word rewriting with step simulation both ways and halting as irreducible reach; a fixed universal Nat.Partrec code and a composite TM0 machine halting iff Code.eval is defined; non-computability of halting and normal-form reach for the explicit start family; injective binary coding.",
+   "kind": "theorem",
+   "source_claims": "Each step PROVED_LEAN in TFQM (Mathlib v4.35 for C5 to C7); supply and identity convention declared; output form, startWord computability and fixed-target undecidability OPEN.",
+   "seen": "Read the paper in full; the per-step records are mapped below. Omega DER-182, 184, 186, 187, 188 are core-only reconstructions of GenesisComputation.lean, GenesisCompTM.lean and GenesisCompUniv.lean (stated in their node statements); the Mathlib universal machine is OWE-55, the supply OWE-56, the output form OWE-57.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md:41",
+    "TFQM:lean4/GenesisComputation.lean",
+    "TFQM:lean4/GenesisCompTM.lean",
+    "TFQM:lean4/GenesisCompUniv.lean"
+   ],
+   "best_copy": "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "DER-182, DER-184, DER-186, DER-187, DER-188, OWE-55, OWE-56, OWE-57",
+    "gap": "The Mathlib-backed unconditional universality and undecidability (C6, C7) are on main only as owed admissions (OWE-55, OWE-57), by design."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The computation wave already reconstructed every core-feasible step; the remaining parts are Mathlib-only and already have OWED nodes.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/step3-word-encoding-open",
+   "statement": "Open: construct a word encoding of the Genesis state space St = (T, A, a, b) under which each of the three Step3 moves (add a fresh term, add an assertion, identify two terms by merging) is a word-rewriting step, or show none exists. Related open items: startWord_computable (Primcodable structure on the mark type and computability of the start-word encoding), and undecidability of Reach to a fixed target word after adding erasing rules.",
+   "kind": "open_claim",
+   "source_claims": "OPEN correspondence with an exact statement (paper sections 3.2, 3.7, 4).",
+   "seen": "Text only; no Lean.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md:76",
+    "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md:133",
+    "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md:134"
+   ],
+   "best_copy": "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "OWE-55, OWE-57",
+    "gap": "OWE-55/57 cover the fixed interpreter and its output form; the Step3-to-word-step correspondence and fixed-target undecidability are not recorded as open items on main (Step3 appears in the DAG only in the Genesis transport nodes, not as a rewriting embedding question)."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "An exactly stated open bridge between the Genesis Step3 relation and the computation layer; recording it as an OWED/OPEN node prevents reading DER-186..188 as a derivation of computation from the Genesis moves.",
+   "slice": "NEW:owed-step3-word-encoding",
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "genesis_computation-1/genesis-context-counts",
+   "statement": "For a Genesis form of arity a over n data, contexts with at least one hole number (n+1)^a - n^a and contexts with exactly one hole number a*n^(a-1); instance n = 2, a = 3: 19 and 12.",
+   "kind": "exact_check",
+   "source_claims": "PROVED_LEAN for the instance (decide); Rust n 0..4, a 1..5 and Python n 0..3, a 1..4 checks; general count cited as TFQ-0436 (external twin).",
+   "seen": "Paper text only; Lean genesis_context_count_n2_a3 and genesis_one_hole_count_n2_a3 are decide instances.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md:74",
+    "TFQM:code/rust/src/wdp/genesis_tm.rs",
+    "TFQM:code/python/src/qm/genesis_tm.py"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/MinimalSeparation.lean:phiMultiHole4, phiMultiHole4_strict",
+    "gap": "Omega has the formula (n+1)^k - n^k as a price function, not as a count of enumerated contexts; DER-186 says the context counts are not carried."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Instance-level and already priced by MinimalSeparation; DER-186 deliberately dropped it; low value.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "genesis_computation-1/qcv-self-obstruction-model",
+   "statement": "Inside the declared finite model, reliable computation whose repair is itself noisy is a threshold condition with four requirements (fresh supply r >= lam/((1-g) kappa), net-efficient repair g < 1, bounded weighted means of the overhead c_k, physical rate below threshold), not a no-go; failing N2 or N3 is the only way the obstruction limits its own repair.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN inside the model (QcRepairQueue, QcConcatenation, QcEntropySink, QcSelfObstruction), CONDITIONAL for viability; physical satisfiability OPEN.",
+   "seen": "Read the paper in full; the per-node records are mapped below. Python uses Fraction and refuses floats; Rust uses exact BigRational. Not run.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md:9",
+    "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md:148",
+    "TFQM:code/python/src/qm/qc_self_obstruction.py",
+    "TFQM:code/rust/src/qm/campaigns/qc_self_obstruction.rs"
+   ],
+   "best_copy": "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "DER-194, OWE-61",
+    "gap": "DER-194 carries Q1 to Q3 and Q5 except the block-size cases and the explicit level; OWE-61 holds Q4 as owed."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The assembly is on main as DER-194 with OWE-61; the residual gaps are mapped as separate results below.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-q6-fresh-mark-budget",
+   "statement": "A total budget B of fresh marks with at least rmin > 0 used per round bounds the number of completed rounds by B/rmin; a fixed positive consumption exhausts every finite budget. The quantum and Turing branches share only this bookkeeping; no common theorem.",
+   "kind": "definition",
+   "source_claims": "DEFINITION with two PROVED_LEAN arithmetic facts (rounds_le_budget, budget_exhausted).",
+   "seen": "Paper text; statements match.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md:144"
+   ],
+   "best_copy": "TFQM:lean4/QcRepairQueue.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/Computation/FaultToleranceRecurrences.lean:rounds_le_budget, budget_exhausted; OWE-56",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Both lemmas are in DER-194; the supply itself is OWE-56.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-physical-satisfiability-open",
+   "statement": "Open: whether any physical system meets the hypotheses of the conditional viability theorem (independent or local noise obeying p_{k+1} <= c_k p_k^2 when repair keeps up, fresh ancillas at rate r, fast classical control, level-bounded overhead); also open: deriving g and kappa for a declared stabilizer packet, per-qubit (n-dependent) decay, a Lean threshold theorem for a named code.",
+   "kind": "open_claim",
+   "source_claims": "OPEN (QCV-Q5C and section 8).",
+   "seen": "Text only.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md:138",
+    "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md:183"
+   ],
+   "best_copy": "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-194 (statement says nothing about any device)",
+    "gap": "No OPEN node on main records the physical-satisfiability question; DER-194 fences it in prose."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A physics question outside the finite derivation; DER-194's fence already prevents the overreading. Cite in the wave-T4 ledger if an OPEN node is wanted.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "genesis_computation-1/c1-canonical-separated-alphabet",
+   "statement": "For every n the canonical regime (n data, n-1 unary forms, instances (i,[i])) is pairwise separated under the decidable unary separation mirror; two marks with no form are collapsed.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md:14",
+    "TFQM:lean4/GenesisComputation.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-186 lean4/Computation/WordRewriting.lean:canonicalRegime_pairwise, canonicalRegime_four_pairwise_decide, two_data_without_forms_collapsed, unarySep_iff, pairwiseSeparated_iff",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-186 is the declared core-only reconstruction of this record and also adds canonicalRegime_replay.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c2-letter-rename-commutes",
+   "statement": "A letter map carries steps and reaches to the image rules; for an injective map a reach between renamed words comes from a reach (Reach.of_map).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md:14",
+    "TFQM:lean4/GenesisComputation.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-186 lean4/Computation/WordRewriting.lean:Step.map_step, Reach.map_reach, Step.exists_step_of_map, Reach.of_map, of_map_needs_injective",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content on main, with an added countermodel for injectivity.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c2-one-hole-contexts",
+   "statement": "A slot tuple has exactly one hole iff it is ofSplit u v for a unique (u,v), and plugging d gives u ++ d :: v.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md:14",
+    "TFQM:lean4/GenesisComputation.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-186 lean4/Computation/WordRewriting.lean:oneHole_iff_split, ofSplit_injective, plug1_ofSplit, holes_ofSplit, plug1_ofSplit_context",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c3-bounded-reach-decidable",
+   "statement": "Bounded reachability for a finite rule list and length bound L is decided by an explicit closure; the configuration space has 1 + k + ... + k^L words; Step is decidable via the successor list.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md:14",
+    "TFQM:lean4/GenesisComputation.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-186 lean4/Computation/WordRewriting.lean:decideReachB_iff, length_wordsLE, powSum_eq_sum, mem_succList, wordsLE_nodup",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content on main with list search and loop removal instead of Finset; DER-186 also drops the start-bound hypothesis.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c3-verdict-sound",
+   "statement": "The three-valued bounded verdict is sound: reachable gives a reach, unreachable (closed search) gives no reach at any length, boundExceeded comes with a step leaving the bound; every reach is a bounded reach at some bound.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md:14",
+    "TFQM:lean4/GenesisComputation.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-186 lean4/Computation/WordRewriting.lean:verdict_reachable_sound, verdict_unreachable_sound, verdict_boundExceeded_witness, closed_reach, reach_iff_reachB_of_closed, Reach.exists_bound",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content on main, with countermodels for completeness of the alphabet.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c3-runner-needs-blanks",
+   "statement": "The right-running one-state machine reaches words of every length, so its bounded search is closed at no bound and the verdict is never unreachable; any regime reaching arbitrarily long words is closed at no bound.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md:14",
+    "TFQM:lean4/GenesisCompTM.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisCompTM.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-187 lean4/Computation/TuringRewriting.lean:runner_unbounded, runner_step, runner_not_reachBounded, runner_never_halts; DER-186 WordRewriting.lean:not_closed_of_unbounded, closed_bounds_reach",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content split over DER-186 and DER-187.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c4-stepe-uncapped",
+   "statement": "In the copied stepE, k datum admissions raise the data count by k, every count is reached, and no event lowers it.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md:14",
+    "TFQM:lean4/GenesisComputation.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-186 lean4/Computation/WordRewriting.lean:replay_admitDatum_replicate, genesis_unbounded_admission, stepE_data_mono, replayE_data_mono",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main; the supply as an admission is OWE-56.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c5-tm0-step-simulation",
+   "statement": "A TM0 step from a represented configuration is matched by a rewrite step and every rewrite step of a represented word is the machine step; a word represents at most one configuration.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md:14",
+    "TFQM:lean4/GenesisCompTM.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisCompTM.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-187 lean4/Computation/TuringRewriting.lean:step_fwd, step_bwd, rep_exists, rep_unique, split_st, cfgWord_injective, word_step_deterministic",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Main reconstructs it on an own core TM0 model instead of Mathlib Turing.TM0, with blank-padding equivalence made explicit.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c5-closures-halting",
+   "statement": "Simulation extends to closures, and the machine halts from c iff some word reachable from a representing word is irreducible.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md:14",
+    "TFQM:lean4/GenesisCompTM.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisCompTM.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-187 lean4/Computation/TuringRewriting.lean:reaches_fwd, reach_bwd, halts_iff, irreducible_iff_halted",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c6-universal-code",
+   "statement": "There is a fixed Nat.Partrec.Code u with eval u (pair (encode c) n) = eval c n for all codes c and inputs n, and a fixed ToPartrec code computing the same function.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN with Mathlib (eval_part, exists_code; codes chosen by Classical.choose).",
+   "seen": "Note read in full; the proof is an application of Mathlib's exists_code; existence only.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md:14",
+    "TFQM:lean4/GenesisCompUniv.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "OWE-55",
+    "gap": "OWE-55 records the fixed interpreter (including univCode_eval) as an owed host admission because it is not core Lean."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mathlib computability with Classical.choose; not core-feasible at reasonable cost, and main already names it as OWE-55.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not core-only: would need a Kleene evaluator and its partial recursiveness from scratch."
+  },
+  {
+   "id": "genesis_computation-1/c6-tm0-halting-equivalence",
+   "statement": "For the fixed TM0 machine M0 = TM1to0.tr (TM2to1.tr PartrecToTM2.tr) and the explicit initial configurations, M0 halts from initCfg0 (pair (encode c) n) iff Code.eval c n is defined.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN with Mathlib compilers TM2to1, TM1to0 and tr_eval_dom; output form open.",
+   "seen": "Note read in full.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md:14",
+    "TFQM:lean4/GenesisCompUniv.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "OWE-55, OWE-57",
+    "gap": "Owed on main (halts_iff_eval_dom named in OWE-55; output form OWE-57)."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mathlib-only content, already recorded as owed.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not core-only."
+  },
+  {
+   "id": "genesis_computation-1/c7-machine-halting-undecidable",
+   "statement": "For each n, c -> M0 halts from initCfg0 (pair (encode c) n) is not a computable predicate.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN, imports ComputablePred.halting_problem.",
+   "seen": "Note read in full; a two-line reduction to Mathlib's halting problem.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md:14",
+    "TFQM:lean4/GenesisCompUniv.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:pair_halting_no_allowed_decider, self_halting_no_allowed_decider; OWE-55",
+    "gap": "Main carries the diagonal obstruction for a declared program system and class under Realises; the instance for Mathlib's Computable and M0 is OWE-55."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The core part is on main in conditional form; the unconditional form needs Mathlib and is owed.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not core-only."
+  },
+  {
+   "id": "genesis_computation-1/c7-nf-reach-undecidable",
+   "statement": "For the fixed regime Rules M0 and its start family, reaching an irreducible word is not computable (as a predicate of the code or of the input).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md:14",
+    "TFQM:lean4/GenesisCompUniv.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisCompUniv.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:nfReach_no_allowed_decider, nfReach_undecidable_of_fixed_interpreter",
+    "gap": "Unconditional instance waits on OWE-55."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Main states the same normal-form-reach obstruction conditional on the fixed interpreter admission (OWE-55), which is exactly the Mathlib part.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/c8-binary-coding",
+   "statement": "For any finite alphabet the fixed-width binary letter code is an injective monoid homomorphism on words with an explicit decoder, also into words over two separated marks.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md:14",
+    "TFQM:lean4/GenesisComputation.lean"
+   ],
+   "best_copy": "TFQM:lean4/GenesisComputation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-184 lean4/Computation/BinaryCoding.lean:decWord_encWord, encWord_injective, encWord_append, encWord_marks_injective, code_exists_iff",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Main has it and adds the exact width bound N <= 2^w.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-backlog-dichotomy",
+   "statement": "Backlog q_{t+1} = max(0, q_t + lam + g mu - mu) with q0 >= 0 is bounded iff lam <= (1-g) mu; no mu bounds it when g >= 1, lam > 0; with mu = kappa r and g < 1 bounded iff r >= lam/((1-g) kappa); with r = 0 it is q0 + t lam.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md:14",
+    "TFQM:lean4/QcRepairQueue.lean"
+   ],
+   "best_copy": "TFQM:lean4/QcRepairQueue.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:backlog_bounded_iff, no_bounded_backlog_if_unit_gain, supply_bounded_iff, no_supply_linear_growth, backlog_linear",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content on main with cleared denominators (drift form).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-linear-no-contraction",
+   "statement": "p_{k+1} = a p_k with a >= 1, p_0 > 0 does not tend to zero; for 2 <= a <= b, 1/pairCount(b) <= 1/pairCount(a).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md:14",
+    "TFQM:lean4/QcConcatenation.lean"
+   ],
+   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:lin_closed, lin_not_tendsToZero, pairCount_mono, threshold_decreases_with_repair",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-concatenation-trichotomy",
+   "statement": "For p_{k+1} = c p_k^2 over Q: c p_k = (c p_0)^(2^k); threshold trichotomy at c p_0 = 1 with sub, half and Bernoulli bounds; p_k -> 0 iff p_0 < 1/c.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md:14",
+    "TFQM:lean4/QcConcatenation.lean"
+   ],
+   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:conc_closed, sub_bound, sub_half_bound, fixed_point, super_bound, super_diverges, threshold_trichotomy, tendsToZero_iff_below_threshold",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content on main (cleared denominators).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-overhead-criterion-core",
+   "statement": "For p_{k+1} = c_k p_k^2, p_k = p_0^(2^k) amp_k, and some p_0 > 0 has p_k -> 0 iff amp_k <= M^(2^k); holds for bounded, geometric and polynomial overhead, fails for c_k >= a b^(2^k).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md:14",
+    "TFQM:lean4/QcConcatenation.lean"
+   ],
+   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:concv_eq_amp, threshold_region_iff, region_empty_iff, ampBounded_of_bounded, ampBounded_of_geom, ampBounded_poly, dexp_not_ampBounded, dexp_region_empty",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same content on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-overhead-blocksize-and-explicit-level",
+   "statement": "(a) If c_k <= a b^(N_k) with a, b >= 1 and block sizes N_{k+1} <= s N_k for some s < 2, then amp is bounded (blockExp_le: blockExp N k + N_k/(2-s) <= 2^k N_0/(2-s); ampBounded_of_sizes); if c_k >= a b^(N_k) with a > 0, b > 1 and N_k >= 2^k, the threshold region is empty (sizes_not_ampBounded). The ratio 2 is sharp between these. (b) Explicit level: if c_k <= C, p_{k+1} <= c_k p_k^2 and max(C,1) p_0 <= 1/2, every k with L <= epsilon max(C,1) 2^(2^k) gives L p_k <= epsilon (explicit_level, conditional_viability_explicit), so the level grows like log log (L/epsilon).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN in TFQM (QcConcatenation.lean:515, 533, 586; QcSelfObstruction.lean:60, 102) with Mathlib Rat order lemmas.",
+   "seen": "Read the Lean statements; hypotheses as quoted. DER-194 states explicitly that these declarations are not carried (FaultToleranceRecurrences.lean lines 74-76).",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md:14",
+    "TFQM:dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md:14",
+    "TFQM:lean4/QcConcatenation.lean:515",
+    "TFQM:lean4/QcConcatenation.lean:533",
+    "TFQM:lean4/QcConcatenation.lean:586",
+    "TFQM:lean4/QcSelfObstruction.lean:60",
+    "TFQM:lean4/QcSelfObstruction.lean:102",
+    "TFQM:code/python/src/qm/qc_self_obstruction.py",
+    "TFQM:code/rust/src/qm/campaigns/qc_self_obstruction.rs:276"
+   ],
+   "best_copy": "TFQM:lean4/QcConcatenation.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean (header 'Not carried' list)",
+    "gap": "The block-size family (the sharp ratio-2 statement, the paper's headline for Q3) and the explicit log-log level are missing; DER-194 names them as owed."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Closes a gap that main itself lists; the block-size result is the only place in the model where the repair overhead limits its own threshold in a sharp way.",
+   "slice": "NEW:ft-overhead-blocksize",
+   "owner": "this plan",
+   "lean_notes": "Extend FaultToleranceRecurrences in its cleared-denominator style (Nat numerator/denominator, U natural in AmpBounded). blockExp is a Nat recurrence blockExp(k+1) = 2 blockExp k + N_k; s < 2 as s = sn/sd with sn < 2 sd; the bound 2^k * N_0/(2-s) cross-multiplied. sizes_not_ampBounded is a corollary of dexp_not_ampBounded via b^(N_k) >= b^(2^k). Explicit level from sub_half_bound. About 150 lines, no Mathlib."
+  },
+  {
+   "id": "genesis_computation-1/qcv-trace-norm-depolarizing-decay",
+   "statement": "For complex d x d matrices and the variational trace norm tn(X) = sup_U |tr(UX)|, global depolarizing at rate p in [0,1] multiplies tn(rho - sigma) by exactly (1-p) for equal-trace rho, sigma; along a history of unitaries with rates p_i the factor is prod (1 - p_i).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN with Mathlib (sSup over the unitary group, CStarAlgebra matrices); Ky Fan identification cited.",
+   "seen": "Read the note and the QcEntropySink.lean imports (Mathlib Real pointwise, CStarAlgebra.Matrix, UnitaryGroup).",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md:14",
+    "TFQM:lean4/QcEntropySink.lean"
+   ],
+   "best_copy": "TFQM:lean4/QcEntropySink.lean",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "OWE-61",
+    "gap": "Owed on main because the supremum over the unitary group is not core Lean."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Needs a real/complex host; main has decided to keep it owed (OWE-61).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not core-only."
+  },
+  {
+   "id": "genesis_computation-1/qcv-rational-bloch-decay",
+   "statement": "(a) For rational Bloch vectors and rational rotations R (R^T R = I), noisy steps r -> (1-p) R r give sqDist(run r, run s) = prod (1-p_i)^2 * sqDist(r, s), at most ((1-p)^2)^t sqDist(r,s) when every p_i in [p,1]; (b) (v.sigma)^2 = (v.v) I for rational v as 2x2 Gaussian-rational matrices; (c) scalar decay (1-p)^t <= 1/(1+pt) for 0 <= p <= 1, and t >= (1/delta - 1)/p gives (1-p)^t <= delta.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN in TFQM (sqDist_runB, sqDist_runB_le, blochMat_sq, decay_le_inv, decay_below); Python and Rust replay the matrix-level map exactly with (c,s) = (3/5,4/5).",
+   "seen": "Read the Lean statements (QcEntropySink.lean:237, 252, 309, 350); the Bloch parts are over Q, blochMat_sq is over C only for the Pauli matrices. Rust bloch_step refuses non-rotations; exact rationals.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md:14",
+    "TFQM:dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md:14",
+    "TFQM:lean4/QcEntropySink.lean:237",
+    "TFQM:lean4/QcEntropySink.lean:309",
+    "TFQM:lean4/QcEntropySink.lean:350",
+    "TFQM:code/rust/src/qm/campaigns/qc_self_obstruction.rs:443",
+    "TFQM:code/python/src/qm/qc_self_obstruction.py"
+   ],
+   "best_copy": "TFQM:lean4/QcEntropySink.lean",
+   "omega_counterpart": {
+    "kind": "node",
+    "ref": "OWE-61",
+    "gap": "OWE-61 itself says the scalar parts and 'a core restatement on rational Bloch vectors only' are a discharge route; nothing of it is on main."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Discharges the rational half of OWE-61 in core Lean, exactly as that node proposes; the complex trace-norm half stays owed.",
+   "slice": "NEW:qcv-bloch-decay",
+   "owner": "this plan",
+   "lean_notes": "Core-only: Bloch vectors as Fin 3 -> Q using Omega's core rational helper (WitnessedDifference/FiniteHermitianization.lean, rat_ring) or Int with a common denominator; rotation hypothesis R^T R = I entrywise; dot(Rv,Rw) = dot(v,w) by ring; induction on the history list. (b) as Gaussian-integer 2x2 identity by ring. (c) Bernoulli (1+p)^t >= 1+pt and (1-p)(1+p) <= 1, cleared denominators as in DER-194's bernoulli."
+  },
+  {
+   "id": "genesis_computation-1/qcv-conditional-viability",
+   "statement": "With q0 >= 0, g < 1, kappa > 0, r >= lam/((1-g) kappa), c_k <= C, p_k >= 0, max(C,1) p_0 < 1 and p_{k+1} <= c_k p_k^2 whenever the backlog is bounded, the backlog is bounded and for every L >= 0, epsilon > 0 some level has L p_k <= epsilon.",
+   "kind": "theorem",
+   "source_claims": "CONDITIONAL",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md:14",
+    "TFQM:lean4/QcSelfObstruction.lean",
+    "TFQM:lean4/NoisyComputationViabilityCertificate.lean"
+   ],
+   "best_copy": "TFQM:lean4/QcSelfObstruction.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:conditional_viability, conditional_viability_instance, level_error_le",
+    "gap": "explicit_level / conditional_viability_explicit not carried (see qcv-overhead-blocksize-and-explicit-level)."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The implication is on main; the explicit level is mapped under qcv-overhead-blocksize-and-explicit-level.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/qcv-viability-needs-all",
+   "statement": "For g < 1, kappa > 0, c_k >= 0: bounded backlog and a nonempty threshold region iff r >= lam/((1-g) kappa) and amp bounded; no supply or unit gain gives unbounded backlog; a tight double-exponential profile never tends to zero.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md:14",
+    "TFQM:lean4/QcSelfObstruction.lean"
+   ],
+   "best_copy": "TFQM:lean4/QcSelfObstruction.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-194 lean4/Computation/FaultToleranceRecurrences.lean:model_viable_iff, not_viable_without_supply, not_viable_unit_gain, not_viable_dexp_profile, level_error_ge",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main (drift form, no g < 1 needed).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/auth-token-code-roundtrip",
+   "statement": "For every finite-rule machine, decoding its token code returns it, and the decoder rejects the empty list, a truncated frame, an invalid symbol tag and an invalid move tag.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md:14",
+    "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/TokenCode.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-190 lean4/Computation/AuthorizationMachines.lean:decodeMachine_encodeMachine, decodeRules_encodeRules, empty_machine_code_is_rejected, truncated_rule_code_is_rejected, invalid_symbol_tag_is_rejected, invalid_move_tag_is_rejected",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main, plus encodeMachine_injective which the source does not state.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/auth-class-relative-transport",
+   "statement": "If m preserves the source predicate as proposal validity and allowed proposal deciders precompose with m into the allowed source class, no allowed source decider gives no allowed proposal decider.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md:14",
+    "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/GlobalLift.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:total_decider_pullback, no_decider_transport, transport_needs_closure_fixture, transport_needs_iff_fixture",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same statement on main with countermodels for each hypothesis.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/auth-terminalization-consequence",
+   "statement": "Under a no-total-decider premise for an allowed class, no terminalizer with an allowed acceptance bit is acceptance-sound and complete, nor acceptance-sound, rejection-sound and never unresolved; a Boolean fixture is closed, sound and complete.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md:14",
+    "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-189 lean4/Computation/AuthorizationBoundary.lean:acceptance_bit_decides_of_sound_complete, no_total_decider_blocks_sound_complete_authorization, closed_two_sided_terminalization_is_acceptance_complete, no_total_decider_blocks_closed_two_sided_terminalization, finite_closed_terminalizer_remains_possible",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main, with per-hypothesis countermodels.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/authf-dtm1-roundtrip",
+   "statement": "decodeMachine (encodeMachine m) = some m for every DTM0 machine, with tag and rule-list round trips.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md:14",
+    "TFQM:lean4/AuthIncompleteness/TokenCode.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/TokenCode.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-190 lean4/Computation/AuthorizationMachines.lean:decodeMachine_encodeMachine, decodeTapeSymbol_encodeTapeSymbol, decodeMove_encodeMove, decodeRules_encodeRules",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/authf-class-relative-transport",
+   "statement": "GlobalLift form of the class-relative transport (Decides, NoTotalDecider, ValidityReduction, ClosedUnderReduction).",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md:14",
+    "TFQM:lean4/AuthIncompleteness/GlobalLift.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/GlobalLift.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-188 lean4/Computation/DiagonalHalting.lean:total_decider_pullback, no_decider_transport",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Twin record of auth-class-relative-transport; same content on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/authf-mathlib-halting-bridge",
+   "statement": "With Computable as the allowed class, a source predicate with no computable decider and a computable validity-preserving map give no computable proposal decider; instance: Mathlib's halting problem.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN (compiled outside lake, not a lakefile root; not listed in the binding manifest).",
+   "seen": "Note read in full; the note itself says the repository build does not replay this file.",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md:14",
+    "TFQM:lean4/AuthIncompleteness/MathlibBridge.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/MathlibBridge.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "DER-188 (computable_closed_under_computable_reduction and halting_transport_instance not carried); OWE-55",
+    "gap": "Main has the abstract transport; the Mathlib instance is owed with OWE-55."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Mathlib-only instance, not replayed by its own build; the core content is on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not core-only."
+  },
+  {
+   "id": "genesis_computation-1/authf-terminal-accept-bit",
+   "statement": "An acceptance-sound and acceptance-complete terminalizer's acceptance bit decides validity; with the bit in an allowed class with no total decider this is impossible.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md:14",
+    "TFQM:lean4/AuthIncompleteness/Terminal.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-189 lean4/Computation/AuthorizationBoundary.lean:acceptance_bit_true_iff, acceptance_bit_decides_of_sound_complete, no_total_decider_blocks_sound_complete_authorization",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main, plus the converse acceptance_bit_decides_iff.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  },
+  {
+   "id": "genesis_computation-1/authf-terminal-closed-two-sided",
+   "statement": "A rejection-sound terminalizer that never returns unresolved is acceptance-complete; with an allowed bit and no allowed decider, acceptance-soundness, rejection-soundness and closure cannot all hold.",
+   "kind": "theorem",
+   "source_claims": "PROVED_LEAN",
+   "seen": "Note read in full; statement compared with the Omega node statement and the named declarations, which exist on main (grep of 'theorem <name>').",
+   "sources": [
+    "TFQM:dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md:14",
+    "TFQM:lean4/AuthIncompleteness/Terminal.lean"
+   ],
+   "best_copy": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "DER-189 lean4/Computation/AuthorizationBoundary.lean:closed_two_sided_terminalization_is_acceptance_complete, no_total_decider_blocks_closed_two_sided_terminalization",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same declarations on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "no new Lean needed"
+  }
+ ],
+ "files": [
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_0302_phase_averaged_shadow_under_declared_phases.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/phase-average-dephasing"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/phase_averaged_shadow.rs",
+   "reading_note": "read in full; also read the cited Lean theorem (DerivationDagQMClosure.lean:600) and PFP phase_averaged_shadow.rs lines 1-160; the PFP Rust is the better copy (general n, exact)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/sector-symmetry-scalar-form"
+   ],
+   "twin": "TFQM:code/python/src/qm/inner_product_uniqueness.py",
+   "reading_note": "read in full; statement layer of L1SectorSymmetry.lean read (lines 62-78, 163, 242, 357, 486)"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/rational-circle-torsion-mu4",
+    "genesis_computation-1/mod7-unit-circle-cyclic-order-8"
+   ],
+   "twin": null,
+   "reading_note": "read in full; L1U1SelectorOtherSegment.lean read in full; U1SelectorSegment.lean declaration list read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md",
+   "verdict": "SKIP",
+   "result_ids": [
+    "genesis_computation-1/gleason-two-label-pairings"
+   ],
+   "twin": null,
+   "reading_note": "read in full; GleasonImport.lean read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_1032_gp_import_tensor_product.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/tensor-bilinear-kronecker-unique"
+   ],
+   "twin": null,
+   "reading_note": "read in full; TensorProductImport.lean lines 1-80 and declaration list read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_1033_gp_import_cptp_class.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/cptp-four-collapse-dilations"
+   ],
+   "twin": null,
+   "reading_note": "read in full; CptpClassImport.lean header and headline theorems read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/continuous-time-no-toggle-root",
+    "genesis_computation-1/continuous-time-scale4-interpolants"
+   ],
+   "twin": null,
+   "reading_note": "read in full; ContinuousTimeImport.lean declarations read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "genesis_computation-1/finite-wigner-theorem",
+    "genesis_computation-1/transition-probability-countermodels"
+   ],
+   "twin": "TFQM:code/python/src/qm/finite_wigner.py",
+   "reading_note": "read in full; countermodel statements of TransitionProbability.lean read; Wigner proof files not read beyond imports"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/genesis_to_universal_computation.md",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "genesis_computation-1/genesis-to-utm-chain",
+    "genesis_computation-1/step3-word-encoding-open",
+    "genesis_computation-1/genesis-context-counts"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/qcv-self-obstruction-model",
+    "genesis_computation-1/qcv-q6-fresh-mark-budget",
+    "genesis_computation-1/qcv-physical-satisfiability-open"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c1-canonical-separated-alphabet"
+   ],
+   "twin": "TFQM:code/python/src/qm/genesis_tm.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c2-letter-rename-commutes"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c2-one-hole-contexts"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c3-bounded-reach-decidable"
+   ],
+   "twin": "TFQM:code/python/src/qm/genesis_tm.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c3-verdict-sound"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c3-runner-needs-blanks"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c4-stepe-uncapped"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c5-tm0-step-simulation"
+   ],
+   "twin": "TFQM:code/rust/src/wdp/genesis_tm.rs",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c5-closures-halting"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "genesis_computation-1/c6-universal-code"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "genesis_computation-1/c6-tm0-halting-equivalence"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "genesis_computation-1/c7-machine-halting-undecidable"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c7-nf-reach-undecidable"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/c8-binary-coding"
+   ],
+   "twin": "TFQM:code/python/src/qm/genesis_tm.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/qcv-backlog-dichotomy"
+   ],
+   "twin": "TFQM:code/python/src/qm/qc_self_obstruction.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/qcv-linear-no-contraction"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/qcv-concatenation-trichotomy"
+   ],
+   "twin": "TFQM:code/python/src/qm/qc_self_obstruction.py",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/qcv-overhead-criterion-core",
+    "genesis_computation-1/qcv-overhead-blocksize-and-explicit-level"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/qc_self_obstruction.rs",
+   "reading_note": "read in full; statements of blockExp_le, ampBounded_of_sizes, sizes_not_ampBounded read in QcConcatenation.lean"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/qcv-trace-norm-depolarizing-decay",
+    "genesis_computation-1/qcv-rational-bloch-decay"
+   ],
+   "twin": "TFQM:code/python/src/qm/qc_self_obstruction.py",
+   "reading_note": "read in full; QcEntropySink.lean imports and decay_le_inv, decay_below statements read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "genesis_computation-1/qcv-rational-bloch-decay"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/qc_self_obstruction.rs",
+   "reading_note": "read in full; sqDist_runB and blochMat_sq statements read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/qcv-conditional-viability",
+    "genesis_computation-1/qcv-overhead-blocksize-and-explicit-level"
+   ],
+   "twin": null,
+   "reading_note": "read in full; explicit_level and conditional_viability_explicit statements read"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/qcv-viability-needs-all"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/auth-token-code-roundtrip"
+   ],
+   "twin": "TFQM:lean4/AuthIncompleteness/TokenCode.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/auth-class-relative-transport"
+   ],
+   "twin": "TFQM:lean4/AuthIncompleteness/GlobalLift.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/auth-terminalization-consequence"
+   ],
+   "twin": "TFQM:lean4/AuthIncompleteness/Terminal.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/authf-dtm1-roundtrip"
+   ],
+   "twin": "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/authf-class-relative-transport"
+   ],
+   "twin": "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "genesis_computation-1/authf-mathlib-halting-bridge"
+   ],
+   "twin": null,
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/authf-terminal-accept-bit"
+   ],
+   "twin": "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean",
+   "reading_note": "read in full"
+  },
+  {
+   "repo": "TFQM",
+   "path": "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "genesis_computation-1/authf-terminal-closed-two-sided"
+   ],
+   "twin": "TFQM:papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean",
+   "reading_note": "read in full"
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "TFQM:dag/derivations/08_l1_to_l2/tfq_0302_phase_averaged_shadow_under_declared_phases.md:43",
+   "claim": "Sovereign Rust certifiers phase_group_average, averages_to_dephasing",
+   "finding": "Cited only as external:sha256 paths; no such file under TFQM code/rust at this pin. The live copy is PFP code/rust/core_quantum_physics/src/phase_averaged_shadow.rs. The in-repo Lean is a fixed 2-coordinate identity, not the n-dimensional shadow."
+  },
+  {
+   "source": "TFQM:dag/derivations/08_l1_to_l2/tfq_0302_phase_averaged_shadow_under_declared_phases.md:82",
+   "claim": "Verified Model & Gate Receipt ... status = PASS",
+   "finding": "A model-run receipt with a hash and a PASS label; it certifies nothing checkable here. The P* cochain syndrome numbers in the same block (tree_potentials, holonomy 560) are unrelated to the phase-average statement. Generated boilerplate."
+  },
+  {
+   "source": "TFQM:dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md:13",
+   "claim": "the only general fact proved ... is U1SelectorSegment.circle_torsion_iff",
+   "finding": "Section 3 lists only the mod-7 decide module and DerivationDagQMClosure theorems; U1SelectorSegment.lean (which holds circle_torsion_iff) is not listed among the witnesses. The torsion theorem exists in lean4/U1SelectorSegment.lean:208 (Mathlib)."
+  },
+  {
+   "source": "TFQM:dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md:38",
+   "claim": "Lean witnesses twoLabelsBelowThree, dimensionExtraFails, noThreeDistinctLabels",
+   "finding": "These are the literals 2 < 3 and not (3 <= 2) and a decide on Bool; the names promise a dimension argument the code does not make. The source status line also uses a firewall label that the Omega hygiene rules forbid; do not carry it."
+  },
+  {
+   "source": "TFQM:dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md:46",
+   "claim": "verify_tranche5_full_dag_177_node_coverage_witness",
+   "finding": "The 177-node coverage witness is the constant-PASS receipt already flagged in PLAN T20; cited here and in tfq_1032, tfq_1033, tfq_1034 as Rust certifiers."
+  },
+  {
+   "source": "TFQM:dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md:14",
+   "claim": "Status PROVED_LEAN",
+   "finding": "By the note's own audit the file is not a lakefile root, the repository build does not replay it, and the binding manifest does not list it; the status rests on recovery notes. Treat as compiled once, not as a replayed result."
+  },
+  {
+   "source": "TFQM:dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md:14",
+   "claim": "proved, rooted target (axiom-free); a no-decider boundary transports",
+   "finding": "The declaration is the contrapositive of function composition over arbitrary predicate classes; it carries no computability content until the class is instantiated (the note admits this). Its twin tfq_1347 says the same. Omega's DER-188 restatement adds the needed countermodels."
+  },
+  {
+   "source": "TFQM:dag/derivations/29_computation/genesis_to_universal_computation.md:109",
+   "claim": "All of these marks must be admitted and separated, which canonicalRegime_pairwise provides",
+   "finding": "canonicalRegime_pairwise is about the unary separation mirror UnarySep, not the external Genesis separable; the mark budget of M0 includes a state set S0 of unknown size chosen by Classical.choose. The paper states both caveats elsewhere (3.1, 3.6); the sentence on its own overstates."
+  },
+  {
+   "source": "TFQM:dag/derivations/29_computation/quantum_computation_self_obstruction.md:53",
+   "claim": "with eps_mix := -g mu the step of DS-QM061 S1 is drift",
+   "finding": "Algebraic correspondence only, not formalised between the Lean files (the paper says so); do not cite as a Lean bridge."
+  }
+ ]
+}

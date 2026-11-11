@@ -1,0 +1,1867 @@
+{
+ "unit": "qm_python-0",
+ "pins": {
+  "TFQM": "127b1519ded2786543d727ecb666dcdf079c1795",
+  "PFP": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "omega": "76df7a9"
+ },
+ "summary": "This unit gives Omega a few finite quantum countermodels that main lacks. The best are: the 2-adic parity frame function on rational S^2 rays, additive on orthogonal triples but not quadratic (T09, filling the gap QuantumImports.import4 names); the real-QM local tomography witness delta = Y(x)Y (T11, turning the DER-72 count into an operational pair of states); the finite Wigner F3 similarity whose scale 3 is not a rational two-square norm, plus the two-squares normaliser (T11, backing the premise in RationalUnitaryReachability); and the exact d=3 Z[omega] MUB and Wigner data (T13). Also useful: the Fine-converse construction (T14, check), sector-form uniqueness of the inner product (NEW), the swap square-root countermodel (T11), the Cabello positivity-gap witness (T09) and the Tiles UPB PPT certificate (NEW). The CCR trace, U(1) half-angle / infinite-order, Mermin-Peres, Cabello, PR box, toric 2x2 and TM rewriting material duplicates FiniteCommutatorTrace, AmplitudeBridge, DER-116, DER-94, EmpiricalModel, ToricSyndromeCorrespondence and Computation. Many campaign files carry literal PASS fields or floats labelled verified; these are listed in overclaims. The Rust twins in qm/ (born_effect_valuation, finite_wigner, inner_product_uniqueness, discrete_time_stone) match the Python function for function and have more tests, while most qm/campaigns/*.rs twins are small toys.",
+ "results": [
+  {
+   "id": "qm_python-0/parity-frame-function-rational-s2",
+   "statement": "On the rays of the rational sphere S^2 (primitive v in Z^3 with |v|^2 a perfect square), parity(v)=[v_3 odd] is two-valued and sums to exactly 1 on every orthogonal triple (exactly one coordinate of such a ray is odd, and the odd positions of three orthogonal rays differ), yet no symmetric rho has parity(v)=v^T rho v/|v|^2: the linear system on the six rays (1,0,0),(0,1,0),(0,0,1),(3,4,0),(0,3,4),(0,4,3) is inconsistent. A frame function on finite rational ray sets that is additive but not quadratic (Meyer-type rational countermodel to Gleason).",
+   "kind": "countermodel",
+   "source_claims": "Docstring and Rust twin say it replays TFQM lean4/BornRationalSphereObstruction.lean (ray_exactly_one_odd, orthogonal_rays_odd_positions_differ, parity_frame_function).",
+   "seen": "Exact Fraction code. parity_frame_check(N) enumerates all rays and orthogonal triples in a box; parity_quadratic_system solves the 6-ray system exactly and reports inconsistency. The TFQM Lean file exists (167 lines, 0 sorry) but imports Mathlib (Int.Parity, Linarith, NormNum).",
+   "sources": [
+    "TFQM:code/python/src/qm/born_effect_valuation.py:133",
+    "TFQM:code/python/src/qm/born_effect_valuation.py:152",
+    "TFQM:code/python/src/qm/born_effect_valuation.py:169",
+    "TFQM:code/python/src/qm/born_effect_valuation.py:175",
+    "TFQM:code/rust/src/qm/born_effect_valuation.rs:1",
+    "TFQM:lean4/BornRationalSphereObstruction.lean:1"
+   ],
+   "best_copy": "TFQM:lean4/BornRationalSphereObstruction.lean (statement and proof), with TFQM:code/python/src/qm/born_effect_valuation.py as the check",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import4_unforced",
+    "gap": "import4 is only quarticVal on Int; its docstring says 'No normalized frame-additive valuation on all projections is constructed'. CabelloParity (DER-94) is the 4D two-valued obstruction, not an additive non-quadratic frame function."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Fills the gap that QuantumImports says it leaves open; finite, exact, and the proof only needs squares mod 8.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "Core-only: ray_exactly_one_odd from x^2 mod 8 in {0,1,4} by case split on x % 8 with omega; orthogonality forces distinct odd positions mod 2. Six-ray inconsistency: clear denominators, Int linear combination certificate checked by decide. Avoid Mathlib Odd/Even, linarith and norm_num."
+  },
+  {
+   "id": "qm_python-0/ldlt-psd-or-negative-witness",
+   "statement": "Rational LDL^T: every symmetric rational matrix E gets either a Gram certificate E = sum_k d_k w_k w_k^T with d_k >= 0, or an explicit rational x with x^T E x < 0 (including the zero-pivot case with a nonzero off-diagonal entry). The Q(i) twin gives the Hermitian LDL* version.",
+   "kind": "exact_check",
+   "source_claims": "Used as the PSD oracle for effects in the Born-from-effects chain.",
+   "seen": "Exact Fraction / Gaussian-rational code; verify_gram re-multiplies the certificate. The negative witness is lifted back through the pivots (_lift_witness).",
+   "sources": [
+    "TFQM:code/python/src/qm/born_effect_valuation.py:49",
+    "TFQM:code/python/src/qm/born_effect_valuation.py:53",
+    "TFQM:code/python/src/qm/born_effect_valuation.py:77",
+    "TFQM:code/python/src/qm/born_hermitian_valuation.py:80"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/born_effect_valuation.py (Rust twin qm/born_effect_valuation.rs is equal, with 20 tests)",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:leading_minor_trap",
+    "gap": "Omega has only the leading-minor trap example and choi_transpose_negative; it has no general LDL^T certificate with a negative witness."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "This is the exact PSD/non-PSD witness kernel the plan names for T16.",
+   "slice": "T16",
+   "owner": "this plan",
+   "lean_notes": "Python check only. A Lean checker (verify a supplied certificate or witness) is feasible over Int with cleared denominators, but certificate search should stay in Python."
+  },
+  {
+   "id": "qm_python-0/born-trace-form-from-effect-additivity",
+   "statement": "A valuation v on rational symmetric effects 0<=E<=I that is additive on effects summing to an effect and normalised extends to a Q-linear functional (midpoint extension extend(A) = 2t v((A+tI)/(2t)) - t) and equals tr(rho E) for the representing matrix rho_ij = extend(E_ji). Controls: square_valuation (E_00^2) and bad_linear_valuation fail the certificate. Gaussian-rational Hermitian twin reads the representing matrix along directions 1 and i, with an imaginary_leak control.",
+   "kind": "theorem",
+   "source_claims": "Docstring: Born trace form from effect additivity, not from Gleason (Busch style); replays TFQM Lean BornEffectValuation / BornLinearExtension / BornTraceRepresentation.",
+   "seen": "Exact. born_certificate tests the representation on a supplied effect list only; the extension theorem itself is not checked in Python, only replayed on samples.",
+   "sources": [
+    "TFQM:code/python/src/qm/born_effect_valuation.py:82",
+    "TFQM:code/python/src/qm/born_effect_valuation.py:121",
+    "TFQM:code/python/src/qm/born_effect_valuation.py:123",
+    "TFQM:code/python/src/qm/born_hermitian_valuation.py:123",
+    "TFQM:code/python/src/qm/born_hermitian_valuation.py:137"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/born_effect_valuation.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:probability_interval; lean4/WitnessedDifference/WdpBatch3.lean:born_rule_nonselection_gen_wdp_65 (TFQ-0579)",
+    "gap": "Omega gives the Born readout as data (FiniteStateEffectReadout) and proves nonselection from probability axioms alone; it does not derive the trace form from effect additivity."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "Exactly the plan's T08 source (born_effect_valuation); the controls are the drop-one countermodels.",
+   "slice": "T08",
+   "owner": "this plan",
+   "lean_notes": "If Lean: d=2 rational, effect basis is finite; additivity plus Q-homogeneity gives linearity by algebra. Avoid Mathlib Matrix; use explicit 2x2/3x3 records as in FiniteStateEffectReadout."
+  },
+  {
+   "id": "qm_python-0/busch-galois-twist-and-recovery",
+   "statement": "Busch-style recovery of a density matrix from effect values over real cyclotomic fields (conductors 4,5,8,12,24; d=2,3) using Sturm root isolation, plus a Galois-twist countermodel at conductor 8: rho with off-diagonal sqrt2-1 is a state, but its Galois conjugate gives a negative effect value.",
+   "kind": "countermodel",
+   "source_claims": "Docstring calls the d=2 projective countermodel and the census results proven.",
+   "seen": "Exact field arithmetic with Sturm sequences. recover_density_matrix runs all 5x2x3 combinations. The Galois twist is computed exactly. d2_projective_countermodel sets additivity_fails = True as a literal, and the four_element_povms count is only C(pairs,2).",
+   "sources": [
+    "TFQM:code/python/src/qm/busch_effects.py:213",
+    "TFQM:code/python/src/qm/busch_effects.py:985",
+    "TFQM:code/python/src/qm/busch_effects.py:1137",
+    "TFQM:code/python/src/qm/busch_effects.py:1201",
+    "PFP:code/rust/core_quantum_physics/src/busch_effects.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/busch_effects.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ReadoutPlurality.lean (DER-80)",
+    "gap": "DER-80 shows Galois-conjugate readout plurality over Z[sqrt2]; it does not show that positivity of a state depends on the embedding."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Heavy field machinery; T08 needs only the rational chain. The Galois-twist fact is worth citing beside DER-80.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "Not proposed. Sturm isolation would need a core-only real-algebraic layer."
+  },
+  {
+   "id": "qm_python-0/embedding-relative-positivity",
+   "statement": "Positivity is relative to the chosen real embedding: diag(2a-1, 2-2a) with a a root of the conductor-5 minimal polynomial, i.e. diag(sqrt5-2, 3-sqrt5), is PSD at one embedding and not at the other. Same for conductor 8 with diag(a-1, 2-a).",
+   "kind": "countermodel",
+   "source_claims": "Census over many conductors, called complete.",
+   "seen": "The two witnesses are exact. run_target_census hard-codes is_tp=True and has_rel=False, and galois_covariance=True is a literal.",
+   "sources": [
+    "TFQM:code/python/src/qm/embedding_relativity.py:407",
+    "TFQM:code/python/src/qm/embedding_relativity.py:418",
+    "TFQM:code/python/src/qm/embedding_relativity.py:442",
+    "PFP:code/rust/core_quantum_physics/src/embedding_relativity.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/embedding_relativity.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ReadoutPlurality.lean (DER-80)",
+    "gap": "DER-80 covers Galois plurality of readouts, not the embedding dependence of PSD."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A one-line fact (sqrt5-2>0 > -sqrt5-2); cite it next to DER-80 rather than add a module.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "If ever wanted, Z[sqrt5] pairs with a sign test decide it."
+  },
+  {
+   "id": "qm_python-0/real-qm-local-tomography-witness",
+   "statement": "Real quantum theory is not locally tomographic: with Y=[[0,-1],[1,0]], delta = Y (x) Y is real symmetric and rho_pm = (I_4 +- delta)/4 are two distinct real density matrices (delta has eigenvalues +-1) with tr((a (x) b) rho_+) = tr((a (x) b) rho_-) for all real symmetric 2x2 a, b, because tr(aY) = 0 for symmetric a.",
+   "kind": "countermodel",
+   "source_claims": "Exact witness for the real case of the local tomography selection; classification and tomography are declared premises.",
+   "seen": "Exact Fraction 4x4 matrices; principal_minors checks PSD of rho_pm; the equal-statistics claim is checked through span_census and trace_pair over the 3x3 product basis.",
+   "sources": [
+    "TFQM:code/python/src/qm/complex_selection.py:195",
+    "TFQM:code/python/src/qm/complex_selection.py:210",
+    "TFQM:code/python/src/qm/complex_selection.py:172",
+    "TFQM:code/rust/src/finite_probability/complex_selection.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/complex_selection.py (Rust twin has the same content, 7 tests)",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (DER-72)",
+    "gap": "DER-72 proves only the count K_d(4)=K_d(2)^2 iff d=2 (10 vs 9 for real). It gives no pair of states that local statistics cannot tell apart."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Turns the DER-72 count into an operational witness; small and finite.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only, scale by 4 to Int: 4x4 Int matrices, 9 products of the 3 real symmetric basis elements, equal traces by decide; PSD of 4 rho_pm via the explicit square (I+-delta)^2 = 2(I+-delta). No Matrix or Mathlib."
+  },
+  {
+   "id": "qm_python-0/hermitian-product-span-census",
+   "statement": "Exact rank census: for R, C, H, the rank of the Kronecker products of local Hermitian bases (raw and Hermitian-projected) compared with the joint Hermitian dimension on 2x2 composites: R gives 9 < 10, C gives 16 = 16, H products leave the Hermitian space (non-Hermitian products counted, projected rank reported).",
+   "kind": "census",
+   "source_claims": "Census of local-tomography spans; dimension formula n + d n(n-1)/2.",
+   "seen": "Exact rank over Fraction / Gaussian / quaternion scalars; values computed, not declared.",
+   "sources": [
+    "TFQM:code/python/src/qm/complex_selection.py:76",
+    "TFQM:code/python/src/qm/complex_selection.py:109",
+    "TFQM:code/python/src/qm/complex_selection.py:172",
+    "TFQM:code/python/src/qm/axiom_selection.py:53"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/complex_selection.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:l1_imp_complex_field_selection_and_gaussian_standin (DER-72)",
+    "gap": "Omega has the dimension arithmetic, not the span ranks of actual product bases."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "A stdlib exact check that backs the DER-72 arithmetic with real matrices; it pairs with the real witness above.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Python only; the quaternion case is awkward in core Lean."
+  },
+  {
+   "id": "qm_python-0/dimension-count-selection",
+   "statement": "State-space dimension counts D(d): classical d, complex d^2, real d(d+1)/2, quaternionic d(2d-1); local tomography D(4)=D(2)^2 holds for classical and complex, fails for real (deficit 1) and quaternionic (deficit 8).",
+   "kind": "exact_check",
+   "source_claims": "Selection of complex QM by local tomography.",
+   "seen": "Exact integer formulas.",
+   "sources": [
+    "TFQM:code/python/src/qm/axiom_selection.py:33",
+    "TFQM:code/python/src/qm/axiom_selection.py:53",
+    "TFQM:code/python/src/qm/complex_selection.py:76",
+    "TFQM:code/rust/src/qm/campaigns/axiom_selection.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/complex_selection.py",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/WdpBatch10.lean:composite_dimension_multiplicativity_selects_d_eq_two (DER-72)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-72 states the same count with the same deficits (10 vs 9, 28 vs 36).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/rival-axiom-matrix-and-naimark",
+   "statement": "A declared table of rival axiom systems against reconstruction axioms, and a Naimark dilation audit.",
+   "kind": "census",
+   "source_claims": "Called a rival-axiom selection matrix.",
+   "seen": "Boolean literals; nothing is computed.",
+   "sources": [
+    "TFQM:code/python/src/qm/axiom_selection.py:102",
+    "TFQM:code/python/src/qm/axiom_selection.py:171"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/axiom_selection.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Literal table.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/finite-wigner-f3-countermodel",
+   "statement": "F3 = [[1,-1+i],[1+i,1]] over Q(i) satisfies F3^H F3 = 3 I, so x -> F3 x preserves every transition probability on Q(i)^2. No unitary or antiunitary over Q(i) induces the same ray map, because any such map is a multiple c F3 with |c|^2 = 1/3, and 3 is not a sum of two rational squares. In the finite rational Wigner theorem, the arithmetic of the scale is a separate condition.",
+   "kind": "countermodel",
+   "source_claims": "Docstring: a similarity whose scale 3 is not a norm from Q(i).",
+   "seen": "Exact Gaussian-rational arithmetic; similarity_certificate returns the scale; unitary_normalisation returns ('not_a_norm',(3,3)).",
+   "sources": [
+    "TFQM:code/python/src/qm/finite_wigner.py:101",
+    "TFQM:code/python/src/qm/finite_wigner.py:67",
+    "TFQM:code/python/src/qm/finite_wigner.py:258",
+    "TFQM:code/rust/src/qm/finite_wigner.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/qm/finite_wigner.rs (29 tests; same functions as the Python)",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:reachability_from_two_squares; lean4/WitnessedDifference/CertifiedPreservers.lean",
+    "gap": "Omega takes the two-squares criterion as an explicit premise and has no tp-preserver that fails to be unitary. CertifiedPreservers says it postulates no preserver classification."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A concrete witness that the premise in RationalUnitaryReachability is needed; d=2, exact.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only: F3^H F3 = 3I by decide over Gaussian Int. 'x^2+y^2=3 has no rational solution' reduces to a^2+b^2=3c^2 in Int, by descent mod 4 or mod 3 (like AmplitudeBridge.nat_sq_ne_five_mul_sq). Avoid Mathlib ZMod."
+  },
+  {
+   "id": "qm_python-0/two-rational-squares-normaliser",
+   "statement": "A positive rational d is a sum of two rational squares iff every prime p = 3 mod 4 divides num*den to an even power. The constructive direction composes Fermat representations of primes p = 1 mod 4 by Brahmagupta-Fibonacci and returns a,b with a^2+b^2=d. Otherwise it returns the least obstructing prime. unitary_normalisation turns a similarity F with F^H F = dI into a unitary F/c.",
+   "kind": "exact_check",
+   "source_claims": "The criterion is cited (Fermat); the construction is asserted (a*a+b*b==d).",
+   "seen": "Exact. The representation is checked by assert; Fermat uses a bounded search; factoring is trial division.",
+   "sources": [
+    "TFQM:code/python/src/qm/finite_wigner.py:223",
+    "TFQM:code/python/src/qm/finite_wigner.py:233",
+    "TFQM:code/python/src/qm/finite_wigner.py:242",
+    "TFQM:code/python/src/qm/finite_wigner.py:258"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/finite_wigner.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RationalUnitaryReachability.lean:gaussian_norm_iff_prime_parity",
+    "gap": "Omega imports the arithmetic theorem as a hypothesis (twoSquares). It has no executable witness generator."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "An executable certificate for the premise that Omega takes as an assumption; stdlib only.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Python only. A Lean proof of the full criterion is out of scope."
+  },
+  {
+   "id": "qm_python-0/finite-wigner-reconstruction",
+   "statement": "Finite Wigner theorem over Q(i)^n: a map of nonzero vectors that preserves transition probabilities is, ray by ray, induced by a linear or conjugate-linear similarity F with F^H F = dI. reconstruct(T,n) follows steps 1-5 on probes e_m, e_i0+e_j, e_i0+i e_j and returns tp-failure witnesses.",
+   "kind": "theorem",
+   "source_claims": "Rust and Python say they replay TFQM Lean FiniteWignerKernel / FiniteWignerTheorem / FiniteWignerSimilarity.",
+   "seen": "Python reconstructs exactly, but verify_induced checks the result only on supplied samples. TFQM lean4/FiniteWignerTheorem.lean exists (914 lines, 0 sorry) and is Mathlib-based.",
+   "sources": [
+    "TFQM:code/python/src/qm/finite_wigner.py:145",
+    "TFQM:code/python/src/qm/finite_wigner.py:192",
+    "TFQM:lean4/FiniteWignerTheorem.lean:1"
+   ],
+   "best_copy": "TFQM:lean4/FiniteWignerTheorem.lean",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CertifiedPreservers.lean:table_injective_iff_same_ray; lean4/WitnessedDifference/ProjectiveFrameRigidity.lean:mixed_ray_branch_rigidity",
+    "gap": "Omega has ray separation and frame rigidity but no tp-preserver classification."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Large Mathlib proof; port only if a later wave needs the classification. The countermodel above is the part T11 needs.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": "A core-only port would be about 900 lines over GaussianRat; not in this plan."
+  },
+  {
+   "id": "qm_python-0/sector-form-uniqueness",
+   "statement": "Let G be a rational n x n Gram matrix that is sector additive (G_ij + G_ji = 0 for i != j, i.e. disjoint-support vectors add in the readout) and invariant under a set of coordinate permutations whose generated group is transitive. Then the symmetric part of G is c I with c = G_00. The Q(i) version takes the defects re(H_ij+H_ji) and im(H_ji-H_ij). Drop-one countermodels: diag(1,2) is sector additive but not invariant; [[2,1],[1,2]] is invariant but not sector additive; [[1,i],[-i,1]] has an imaginary leak.",
+   "kind": "theorem",
+   "source_claims": "Rust twin says it replays TFQM Lean SectorFormUniqueness / SectorFormHermitian.",
+   "seen": "Exact. derive_scale and uniqueness_certificate return defect witnesses; the transitivity certificate is computed by orbit closure. TFQM lean4/SectorFormUniqueness.lean (558 lines, 0 sorry) uses Mathlib Matrix, Equiv and FinCases.",
+   "sources": [
+    "TFQM:code/python/src/qm/inner_product_uniqueness.py:73",
+    "TFQM:code/python/src/qm/inner_product_uniqueness.py:106",
+    "TFQM:code/python/src/qm/inner_product_uniqueness.py:133",
+    "TFQM:code/python/src/qm/inner_product_uniqueness.py:181",
+    "TFQM:code/python/src/qm/inner_product_uniqueness.py:198",
+    "TFQM:code/rust/src/qm/inner_product_uniqueness.rs:1",
+    "TFQM:lean4/SectorFormUniqueness.lean:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/inner_product_uniqueness.py (proof: TFQM:lean4/SectorFormUniqueness.lean)",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/FiniteHermitianization.lean (CompatibleForm is supplied)",
+    "gap": "Omega assumes the compatible form. It does not derive it up to scale from sector additivity and symmetry."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Derives the inner product (up to scale) that Omega now assumes, with three drop-one countermodels; the carrier is finite.",
+   "slice": "NEW:sector-form-uniqueness",
+   "owner": "this plan",
+   "lean_notes": "Core-only: state it for Fin n -> Fin n -> Rat with an explicit list of permutations and a transitivity witness (path of generators). Diagonal equality propagates along the path; off-diagonal symmetric parts vanish by additivity. The countermodels are 2x2 decide. Avoid Mathlib Equiv.Perm and Matrix."
+  },
+  {
+   "id": "qm_python-0/clock-swap-square-root",
+   "statement": "The swap X = [[0,1],[1,0]] has a unitary square root over Q(i) ((1+i)/2 I + (1-i)/2 X), but no real square root (a real 2x2 M with M^2 = X would need eigenvalues {+-1, +-i}, which is not conjugation-closed; the source reduces this to 4a^4+1=0) and no stochastic square root. More generally, square roots of a finite-order unitary U within the algebra Q(zeta_m)[U] number 2^(occupied eigenspaces), using spectral projectors P_k = (1/m) sum_j zeta^(-jk) U^j.",
+   "kind": "countermodel",
+   "source_claims": "QM-211 clock tower; the finite spectral theorem is called proven.",
+   "seen": "Exact cyclotomic arithmetic for the projectors and the swap roots; rational root test for the stochastic case. 'hermitian_exponent_vector_is_class_mod_m': True is a literal. The Rust twin is only a 69-line clock order toy.",
+   "sources": [
+    "TFQM:code/python/src/qm/clock_tower_control.py:65",
+    "TFQM:code/python/src/qm/clock_tower_control.py:82",
+    "TFQM:code/python/src/qm/clock_tower_control.py:128",
+    "TFQM:code/python/src/qm/clock_tower_control.py:194"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/clock_tower_control.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/QuantumImports.lean:import7_unforced",
+    "gap": "import7 shows only that the Boolean toggle has no square root among endomaps of Bool; Omega has no unitary root over Q(i) and no real or stochastic non-existence for the 2x2 swap."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "Extends a drop-one import countermodel (import7) to the matrix level: complex amplitudes give the root, real and stochastic ones do not.",
+   "slice": "T11",
+   "owner": "this plan",
+   "lean_notes": "Core-only 2x2. Q(i) root: decide over Gaussian rationals. No real root: with M=[[a,b],[c,d]], M^2=X gives b(a+d)=1=c(a+d), so b=c and a+d != 0; a^2+bc=0=d^2+bc gives a^2=d^2, hence a=d; then a^2+b^2=0 forces b=0, a contradiction. Stochastic matrices are real, so they are covered by the same argument. Plain Rat algebra; no Mathlib."
+  },
+  {
+   "id": "qm_python-0/finite-order-spectral-chain",
+   "statement": "Chain condition: in the conductor-12 tower, order-4 and order-3 clocks do not refine each other and the order-12 clock refines both.",
+   "kind": "exact_check",
+   "source_claims": "Tower chain condition.",
+   "seen": "Exact; small.",
+   "sources": [
+    "TFQM:code/python/src/qm/clock_tower_control.py:155",
+    "TFQM:code/python/src/qm/clock_tower_control.py:167"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/clock_tower_control.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+    "gap": "PhaseMultiplicity covers mu_N readout realizability, not refinement of clocks."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Not needed by any slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/operational-tomography-analyzer",
+   "statement": "A generic analyzer that, for a declared calibration (MR = I), checks descent, the rank of the operator span and the hidden dimension, on 4 fixed examples.",
+   "kind": "exact_check",
+   "source_claims": "Listed by the plan for T11.",
+   "seen": "Exact rational rank. It is not a real-vs-complex local tomography result; the examples are fixed.",
+   "sources": [
+    "TFQM:code/python/src/qm/operational_tomography.py:90",
+    "TFQM:code/python/src/qm/operational_tomography.py:154",
+    "TFQM:code/rust/src/finite_probability/operational_tomography.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/operational_tomography.rs",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Infrastructure only. The T11 local tomography content is in complex_selection.py, not here.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/fine-converse-chsh-construction",
+   "statement": "Fine's converse for 2x2 binary pair data: if the four compatible pair tables satisfy all 8 CHSH facets (odd masks over A0,A1,B0,B1), a joint distribution on 16 cells exists. It is built by choosing separator values in the slice-cap intervals, splitting the triples, and gluing conditionally. verify_extension projects the 16 weights back onto the four pairs. Otherwise the violated facet mask is returned.",
+   "kind": "theorem",
+   "source_claims": "Docstring: native witnesses, not a general Lean proof of rational conditional gluing.",
+   "seen": "Exact Fraction. The construction is computed and checked by back-projection for each input; the general theorem is not checked.",
+   "sources": [
+    "TFQM:code/python/src/qm/bell_separator_extension.py:12",
+    "TFQM:code/python/src/qm/bell_separator_extension.py:81",
+    "TFQM:code/python/src/qm/bell_separator_extension.py:105",
+    "TFQM:code/python/src/qm/bell_separator_extension.py:124",
+    "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs (the plan's T14 source, 6 tests; the Python is a line-for-line twin)",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_le_two_of_global_table; noncontextual_iff_global_table",
+    "gap": "Omega proves global table => CHSH <= 2 (the forward direction). The converse (facets => extension) is missing."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "The converse is exactly the T14 gap; an exact stdlib checker over rational pair data is straightforward.",
+   "slice": "T14",
+   "owner": "this plan",
+   "lean_notes": "A general Lean proof needs Rat interval reasoning over the separator choice; feasible core-only but long. Start with the Python check plus decide on fixed rational instances."
+  },
+  {
+   "id": "qm_python-0/chsh-norm-dual-correlators",
+   "statement": "Over Q(sqrt2): l2-normalised dual correlator vectors reach CHSH = 2 sqrt2, l1 and l_infinity duals do not; the parallelogram defect identifies l2; local mixtures stay <= 2.",
+   "kind": "exact_check",
+   "source_claims": "Norm admission for Tsirelson.",
+   "seen": "Exact Q(sqrt2) class with sign by squaring.",
+   "sources": [
+    "TFQM:code/python/src/qm/chsh_norm_admission.py:138",
+    "TFQM:code/python/src/qm/chsh_norm_admission.py:152",
+    "TFQM:code/python/src/qm/chsh_norm_admission.py:217"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/chsh_norm_admission.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity; bs_quad_le",
+    "gap": "Omega has the integer Tsirelson SOS and the bound; not the norm-admission comparison."
+   },
+   "verdict": "REFERENCE",
+   "reason": "A useful T07 remark (why l2), but T07 is the SOS operator proof, which Omega partly has.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/rational-rotation-half-step",
+   "statement": "A rational rotation R(c,s) has a rational half-step iff (1+c)/2 is a rational square, giving +-R(p, s/(2p)). R345 = R(3/5,4/5) needs p^2 = 4/5, so it has none, and no Q-parameter group U with U(1) = R345 exists. Square roots in the commutant come in pairs +-V, and the rotation orders are listed.",
+   "kind": "theorem",
+   "source_claims": "Replays TFQM lean4/DiscreteTimeStoneSpec.lean; general triviality over Q(i) is left open.",
+   "seen": "Exact Fraction 2x2 matrices.",
+   "sources": [
+    "TFQM:code/python/src/qm/discrete_time_stone.py:83",
+    "TFQM:code/python/src/qm/discrete_time_stone.py:90",
+    "TFQM:code/python/src/qm/discrete_time_stone.py:106",
+    "TFQM:code/python/src/qm/discrete_time_stone.py:119",
+    "TFQM:code/rust/src/qm/discrete_time_stone.rs:1",
+    "TFQM:lean4/DiscreteTimeStoneSpec.lean:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/qm/discrete_time_stone.rs (11 tests, same content)",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:phaseU_no_square_root; no_rational_exponentiation; exponentiation_obstruction",
+    "gap": "Omega's carrier is the phase (3+4i)/5 in Q(i), not the 2x2 rotation matrix. The two are identified by the commutant {aI+bJ} = Q(i); a one-line note covers this."
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same obstruction at the same witness (3/5,4/5).",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/pythagorean-infinite-order",
+   "statement": "(2+i)^k is not a unit multiple of (2-i)^k (residues mod 2+i), so the rotation (3+4i)/5 has infinite order. The dense orbit uses float bins.",
+   "kind": "exact_check",
+   "source_claims": "Valuation obstruction; Kronecker density cited.",
+   "seen": "The valuation check is exact but only for k <= 100 (or 20). Density uses floats. target_unitary_census (23 targets) is a literal table.",
+   "sources": [
+    "TFQM:code/python/src/qm/dynamics_dichotomy.py:136",
+    "TFQM:code/python/src/qm/dynamics_dichotomy.py:167",
+    "TFQM:code/python/src/qm/dynamics_dichotomy.py:181",
+    "TFQM:code/python/src/qm/dynamics_dichotomy.py:205",
+    "PFP:code/rust/core_quantum_physics/src/dynamics_dichotomy.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/dynamics_dichotomy.py",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/AmplitudeBridge.lean:npow_phaseU_mod5_witness; phaseU_zpow_ne_one",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega proves it for every n != 0, not just bounded k.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/commutator-trace-ccr",
+   "statement": "tr[Q,P] = 0 for finite matrices, so QP - PQ = c I_n with c != 0 is impossible (Wintner-Wielandt trace form). The sources check fixed instances: weighted diagonal vs shift, diag(0..N-1) vs a signed shift, specific X,P.",
+   "kind": "theorem",
+   "source_claims": "Called a proof of the finite Stone-von Neumann / CCR obstruction.",
+   "seen": "Exact integer instances only (advanced_targets uses numpy int arrays and an assert).",
+   "sources": [
+    "TFQM:code/python/src/qm/continuum.py:75",
+    "TFQM:code/python/src/qm/continuum_lift.py:28",
+    "TFQM:code/python/src/qm/expressibility.py:313",
+    "TFQM:code/python/src/qm/advanced_targets.py:1201",
+    "TFQM:code/rust/src/qm/campaigns/continuum.rs:1",
+    "PFP:code/rust/core_quantum_physics/src/continuum.rs:1"
+   ],
+   "best_copy": "omega lean4/WitnessedDifference/FiniteCommutatorTrace.lean (all n)",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:no_ccr; trace_commutator",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has it for every n over Int.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/ccr-defect-lower-bound",
+   "statement": "For finite n x n matrices and any lambda, the residual R = QP - PQ - lambda I has tr R = -lambda n, so ||R||_1 >= |lambda| n and the normalised operator and Frobenius norms are >= |lambda|. The CCR cannot even be approximated in finite dimension.",
+   "kind": "theorem",
+   "source_claims": "verify_ccr_defect_lower_bounds is called verified.",
+   "seen": "The function takes no matrices and returns the |lambda| formulas. The bound is true (it follows from the trace identity) but the code computes nothing.",
+   "sources": [
+    "TFQM:code/python/src/qm/norm_frontier.py:112",
+    "TFQM:code/python/src/qm/norm_frontier.py:122"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/norm_frontier.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean:trace_commutator",
+    "gap": "Omega has the identity but not the quantitative corollary."
+   },
+   "verdict": "INTEGRATE_DOC",
+   "reason": "A short derivation note next to FiniteCommutatorTrace; the trace-norm bound via |tr R| <= ||R||_1 needs no new Lean.",
+   "slice": "NEW:ccr-defect-note",
+   "owner": "this plan",
+   "lean_notes": "The integer form |tr R| = |lambda| n is already a corollary of trace_commutator plus trace_scalar."
+  },
+  {
+   "id": "qm_python-0/weyl-commutation-exact",
+   "statement": "Over Z[x]/(x^N - 1), the shift X and clock Z satisfy ZX = omega XZ exactly for every N >= 2. The commutator of X^a and Z^b is trivial iff d | ab (census for d = 3,4). Conjugation by the Fourier and diagonal frames preserves this.",
+   "kind": "exact_check",
+   "source_claims": "Exact modular matrix algebra.",
+   "seen": "advanced_targets computes ZX and omega XZ as polynomial matrices (exact). continuum_lift's weyl_relation_holds is vacuous: Z is never built.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:1239",
+    "TFQM:code/python/src/qm/context_parity.py:133",
+    "TFQM:code/python/src/qm/context_parity.py:154",
+    "TFQM:code/python/src/qm/continuum_lift.py:62"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:xz_anticommutation",
+    "gap": "Omega has only N = 2 (XZ = -ZX)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "The d=3 Weyl relation is the base of the T13 qutrit MUBs; a check for general N is cheap.",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "In Lean, d=3 over Z[omega] as pairs (a,b) with omega^2 = -1 - omega, by decide."
+  },
+  {
+   "id": "qm_python-0/qutrit-mubs-and-wigner",
+   "statement": "d = 3 over Z[omega]: 4 mutually unbiased bases (12 stabilizer states) with |<u|v>|^2 = 1/3 across bases. Overlaps are exact: |sum_j omega^delta_j|^2 = a^2 - ab + b^2 with a = c0 - c2, b = c1 - c2. The discrete Wigner function (phase-point operators) is nonnegative on stabilizer states and on lines, Born = 3 sum W_rho W_E, it is Fourier covariant, and the magic state (1,1,-1) has W(0,0) = -1/9 and negativity 4/9.",
+   "kind": "exact_check",
+   "source_claims": "Expressibility block; the qutrit MUBs and Wigner tables are called verified.",
+   "seen": "expressibility.py uses an exact Z[omega] class for all of it. advanced_targets.build_d3_mub_projectors builds float vectors but checks the overlaps exactly through the Eisenstein norm, and its MUB tomography (and the p=5 Gross Wigner) is numpy float.",
+   "sources": [
+    "TFQM:code/python/src/qm/expressibility.py:231",
+    "TFQM:code/python/src/qm/expressibility.py:555",
+    "TFQM:code/python/src/qm/expressibility.py:589",
+    "TFQM:code/python/src/qm/expressibility.py:617",
+    "TFQM:code/python/src/qm/expressibility.py:648",
+    "TFQM:code/python/src/qm/advanced_targets.py:1620",
+    "TFQM:code/rust/src/qm/campaigns/expressibility.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/expressibility.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean:mub2_three_bases_orthogonality_and_unbiasedness (DER-62)",
+    "gap": "Omega has d = 2 only; no d = 3 MUBs and no discrete Wigner function."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "This is the plan's T13 content (d = 3 over Z[omega] in Lean); the source data are exact and small.",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "Core-only: Z[omega] as Int pairs; 12 vectors x 12 vectors overlaps (scaled by 3) by decide; nine 3x3 phase-point operators for the Wigner table; the magic-state value -1/9 as an Int identity after scaling by 9."
+  },
+  {
+   "id": "qm_python-0/p5-gross-wigner-numeric",
+   "statement": "p = 5 (and 3) Gross phase-point operators A(q,p) = D P D^dagger: trace one, orthogonality tr(A(u)A(v)) = p delta, resolution sum A = pI, covariance under F and S, magic-state negativity.",
+   "kind": "exact_check",
+   "source_claims": "Docstring is honest: floating-point diagnostic at construction, not an exact certificate.",
+   "seen": "numpy complex128 with absolute tolerance 1e-10.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:265",
+    "TFQM:code/python/src/qm/advanced_targets.py:353",
+    "TFQM:code/python/src/qm/advanced_targets.py:428"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no prime-p Wigner function."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The T13 Gauss-sum part needs an exact version; this float demo only serves as a cross-check.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/heisenberg-schroedinger-law",
+   "statement": "H(F_p) with cocycle inv2*omega: for p = 3 and 5 and every central character c, the Schroedinger action satisfies the representation law on all group pairs, checked exhaustively.",
+   "kind": "exact_check",
+   "source_claims": "Also claims a classification of central characters (finite Stone-von Neumann).",
+   "seen": "The representation law is checked exhaustively and exactly. verify_central_character_classification only asserts formulas (a declared census).",
+   "sources": [
+    "TFQM:code/python/src/qm/heisenberg_unique.py:44",
+    "TFQM:code/python/src/qm/heisenberg_unique.py:65",
+    "TFQM:code/python/src/qm/heisenberg_unique.py:82",
+    "TFQM:code/python/src/qm/heisenberg_unique.py:101",
+    "TFQM:code/rust/src/qm/campaigns/heisenberg_unique.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/heisenberg_unique.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no finite Heisenberg group."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "A small exhaustive check that supports the T13 Weyl/MUB construction for odd primes; drop the declared census.",
+   "slice": "T13",
+   "owner": "this plan",
+   "lean_notes": "Lean for p = 3 by decide is possible (27 x 27 pairs), but Python is enough."
+  },
+  {
+   "id": "qm_python-0/d4-pauli-mubs-clifton-kent",
+   "statement": "d = 4: 5 MUBs from the Pauli MASAs; each of the 4^5 = 1024 deterministic valuations reconstructs rho(v) = sum_b Pi_{b,v(b)} - I with trace 1 and purity 4, and has a negative 2x2 principal minor (scaled by 16), so none is PSD.",
+   "kind": "census",
+   "source_claims": "Called an exact integer Sylvester certificate.",
+   "seen": "The projectors are numpy floats, rounded to integer Z[i] entries after scaling by 4 (the entries are integers, so the rounding is exact in practice). eigvalsh is a float side-check.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:1817",
+    "TFQM:code/python/src/qm/advanced_targets.py:1924"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "A nice finite fact, but d = 4 is not in T13 (odd primes); it could later back IMG-05.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/mermin-peres-parity",
+   "statement": "Peres-Mermin square: rows multiply to +I and columns to +I, +I, -I, so no +-1 assignment exists; the F2 system is inconsistent; at most 5 of 6 contexts can be satisfied (512 assignments); cokernel parity 1 on K_{3,3}.",
+   "kind": "theorem",
+   "source_claims": "Parity obstruction proven.",
+   "seen": "Exact symplectic Pauli products (mermin_peres.py); contextuality_f2.py uses numpy allclose for signs; context_parity.py uses exact Q(zeta12) and F2 elimination.",
+   "sources": [
+    "TFQM:code/python/src/qm/mermin_peres.py:45",
+    "TFQM:code/python/src/qm/contextuality_f2.py:103",
+    "TFQM:code/python/src/qm/contextuality_f2.py:121",
+    "TFQM:code/python/src/qm/context_parity.py:91",
+    "TFQM:code/rust/src/qm/campaigns/mermin_peres.rs:1",
+    "PFP:tests/core_quantum_physics/boundary/mermin_peres_parity_obstruction.rs:1"
+   ],
+   "best_copy": "omega lean4/WitnessedDifference/ContextParityCertificates.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ContextParityCertificates.lean (DER-116)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "DER-116 carries the Mermin-Peres table and the parity certificate.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/cabello-18-and-ks-colouring",
+   "statement": "Cabello 18 rays / 9 bases in Q^4: every ray lies in two contexts, so no two-valued frame function exists (parity). Solvers: backtracking and propagation.",
+   "kind": "theorem",
+   "source_claims": "Proven parity obstruction.",
+   "seen": "Exact integer rays and degree counts.",
+   "sources": [
+    "TFQM:code/python/src/qm/frame_function.py:195",
+    "TFQM:code/python/src/qm/frame_function.py:222",
+    "TFQM:code/python/src/qm/context_thresholds.py:348",
+    "TFQM:code/python/src/qm/everett_tree.py:280",
+    "PFP:code/rust/core_quantum_physics/src/frame_function_polytope.rs:1"
+   ],
+   "best_copy": "omega lean4/WitnessedDifference/CabelloParity.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/CabelloParity.lean:cabello_valuation_obstruction (DER-94)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Same ray set and parity argument.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/cabello-positivity-gap-witness",
+   "statement": "rho = [[0,-1/4,0,0],[-1/4,1/2,0,1/4],[0,0,1/2,0],[0,1/4,0,0]] has trace 1 and v^T rho v >= 0 on every Cabello ray, but (2,1,0,0)^T rho (2,1,0,0) < 0. A frame function that is nonnegative on a finite KS ray set need not come from a state.",
+   "kind": "countermodel",
+   "source_claims": "positivity_gap_witness.",
+   "seen": "Exact Fraction; checked on all 18 rays plus the witness vector.",
+   "sources": [
+    "TFQM:code/python/src/qm/frame_function.py:268",
+    "TFQM:code/rust/src/qm/campaigns/frame_function.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/frame_function.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/CabelloParity.lean (rays only)",
+    "gap": "Omega has the rays but no statement that positivity on a finite frame does not imply PSD."
+   },
+   "verdict": "INTEGRATE_LEAN",
+   "reason": "A finite-Gleason gap witness on rays Omega already has; a few lines of decide.",
+   "slice": "T09",
+   "owner": "this plan",
+   "lean_notes": "Scale by 4: Int 4x4, 18 quadratic forms >= 0 and one < 0 by decide, reusing CabelloParity.Vec4."
+  },
+  {
+   "id": "qm_python-0/gleason-nullity-and-clifton-kent",
+   "statement": "Frame functions on prefixes (3/6/9 bases, Peres 24) versus the quantum ones: Gleason nullity. Clifton-Kent: affine dimension 33-16=17 versus 5 for trace-one forms, with a non-quadratic frame vector f = 1/3 + z. Pythagorean triads in Q^3.",
+   "kind": "census",
+   "source_claims": "Ledger claims nullity 0 and lists uncolourability.",
+   "seen": "q_rank is exact. gleason_cyclotomic fixes n_higher_conductor_triads=6, peres_triads_count=16 and uncolourability=True as literals. Bug at gleason_cyclotomic.py:481: yz_b uses r[1][0]*r[2][0] where r[1][1]*r[2][0] is meant, so orthogonality to the true sqrt2-yz row is not checked.",
+   "sources": [
+    "TFQM:code/python/src/qm/frame_function.py:164",
+    "TFQM:code/python/src/qm/gleason_cyclotomic.py:65",
+    "TFQM:code/python/src/qm/gleason_cyclotomic.py:481",
+    "TFQM:code/python/src/qm/gleason_cyclotomic.py:558"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/frame_function.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "The exact parts overlap T09; the literals and the line-481 bug make this unusable as a source without rework.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/peres-33-ks",
+   "statement": "Peres 33 rays over Z[sqrt2] in dimension 3 (deduplicated by cross-collinearity) admit no KS {0,1} colouring; the minimal conductor for the KS set is 8.",
+   "kind": "census",
+   "source_claims": "Solver output; Meyer rational colourability cited.",
+   "seen": "The ray construction and solver are exact. minimal_conductor = 8 and the c24 results are literals.",
+   "sources": [
+    "TFQM:code/python/src/qm/context_thresholds.py:38",
+    "TFQM:code/python/src/qm/context_thresholds.py:191",
+    "TFQM:code/python/src/qm/gleason_cyclotomic.py:617",
+    "TFQM:code/rust/src/qm/campaigns/context_thresholds.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/context_thresholds.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has 4D Cabello and Mermin-Peres, but no 3D KS set over Z[sqrt2]."
+   },
+   "verdict": "REFERENCE",
+   "reason": "The 3D KS set complements T09 (rational rays are colourable, cf. the parity frame function), but it is not in the plan.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/pr-box-and-bell-misc",
+   "statement": "PR box: exact no-signalling and CHSH = 4. Rational CHSH 14/5 with rational vectors. Sorkin I3 = 0.",
+   "kind": "exact_check",
+   "source_claims": "Exact.",
+   "seen": "Exact rational.",
+   "sources": [
+    "TFQM:code/python/src/qm/derivation_closure.py:260",
+    "TFQM:code/python/src/qm/derivation_closure.py:281",
+    "TFQM:code/python/src/qm/everett_tree.py:188",
+    "TFQM:code/python/src/qm/everett_tree.py:231"
+   ],
+   "best_copy": "omega lean4/WitnessedDifference/EmpiricalModel.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:chsh_prBox; lean4/WitnessedDifference/ReconstructionClassification.lean:rational_quantum_witness_nonclassical; lean4/WitnessedDifference/Interference.lean",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "All three facts are on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/no-signalling-partial-trace",
+   "statement": "Exact Q(i) partial traces: local operations by Alice on the 4 Bell states (7 local ops) leave Bob's marginal unchanged; 5 hand-chosen rival compositions are tested.",
+   "kind": "exact_check",
+   "source_claims": "'Uniqueness proof' of the partial trace.",
+   "seen": "The partial traces are exact. The uniqueness proof only evaluates entries for one rho; marginal_well_defined = True is a literal; search_exhausted is False.",
+   "sources": [
+    "TFQM:code/python/src/qm/no_signalling.py:410",
+    "TFQM:code/python/src/qm/no_signalling.py:456",
+    "PFP:code/rust/core_quantum_physics/src/no_signalling.rs:1"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/no_signalling.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/EmpiricalModel.lean:compatible_of_global; lean4/WitnessedDifference/Composition.lean",
+    "gap": "Omega has marginal compatibility for tables, not the operator-level partial trace."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Its uniqueness claim is not what the code checks.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/tiles-upb-ppt-entangled",
+   "statement": "Tiles UPB in C^3 (x) C^3: 5 orthogonal product vectors; all 32 partition rank covers show that no product vector is orthogonal to all five; rho = (I - sum P_i)/4 satisfies 4 rho^2 = rho and equals its partial transpose, so it is a PPT entangled state (exact rationals).",
+   "kind": "countermodel",
+   "source_claims": "Higher-dimensional entanglement witness; the conductor reports are declared.",
+   "seen": "The UPB, the projector identity and the PPT check are exact Fraction computations. ConductorReport values are declared. The Rust twin (55 lines) checks only GHZ purity, not Tiles.",
+   "sources": [
+    "TFQM:code/python/src/qm/higher_entangle.py:18",
+    "TFQM:code/python/src/qm/higher_entangle.py:55",
+    "TFQM:code/python/src/qm/higher_entangle.py:76",
+    "TFQM:code/python/src/qm/higher_entangle.py:93"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/higher_entangle.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": "Omega has no PPT or UPB result (scripts/build_m5_standalone_calculi.py only mentions PPT)."
+   },
+   "verdict": "INTEGRATE_CHECK",
+   "reason": "An exact, self-contained certificate that PPT does not detect entanglement; stdlib Fractions.",
+   "slice": "NEW:tiles-upb-ppt",
+   "owner": "this plan",
+   "lean_notes": "Lean is possible (9x9 Int after scaling by 4, decide), but unextendibility needs the 32-cover argument; keep it in Python first."
+  },
+  {
+   "id": "qm_python-0/rational-finegraining-irrational-wall",
+   "statement": "Rational Born weights fine-grain to N* = lcm(denominators) equal branches. The smallest conductor with an irrational Born ratio is 5: the witness (1, zeta5+zeta5^4) has weight (5-sqrt5)/10 with minimal polynomial 5x^2-5x+1.",
+   "kind": "exact_check",
+   "source_claims": "Receipts claim lake build passed, pytest 715 and rust 142 tests.",
+   "seen": "lcm and minimal-polynomial checks are exact; the 23-target census is literal; generate_block_02_receipts hard-codes the gate results and Lean theorem names. TFQM lean4/RationalSector.lean does exist with those theorems.",
+   "sources": [
+    "TFQM:code/python/src/qm/branch_finegraining.py:77",
+    "TFQM:code/python/src/qm/branch_finegraining.py:208",
+    "TFQM:code/python/src/qm/branch_finegraining.py:563",
+    "TFQM:code/python/src/qm/branch_finegraining.py:667",
+    "PFP:code/rust/core_quantum_physics/src/branch_finegraining.rs:1"
+   ],
+   "best_copy": "TFQM:lean4/RationalSector.lean",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Small and true, but not in any slice; the receipts are not evidence.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/zeta12-readout-plurality",
+   "statement": "On Z[zeta12] acting on Q^4, the mu12-invariant quadratic forms have dimension 2 (rank 8, computed), so the readout is a 2-parameter family R = N0 + N1 sqrt3. One positive-definite member has Gram minors 1, 3/4, 1/2, 1/4; zeta - 1 is a unit.",
+   "kind": "census",
+   "source_claims": "rational_valued_iff_ab_rational = True; five_import_rust_parity.",
+   "seen": "The invariant-form dimension and the minors are computed exactly. rational_valued_iff_ab_rational is a literal, and five_import_rust_parity does no Rust comparison.",
+   "sources": [
+    "TFQM:code/python/src/qm/derivation_closure.py:65",
+    "TFQM:code/python/src/qm/derivation_closure.py:140",
+    "TFQM:code/python/src/qm/derivation_closure.py:146"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/derivation_closure.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ReadoutPlurality.lean (DER-80); lean4/WitnessedDifference/PhaseMultiplicity.lean",
+    "gap": "DER-80 shows plurality over Z[sqrt2]; this adds a conductor-12 two-parameter family."
+   },
+   "verdict": "REFERENCE",
+   "reason": "It strengthens DER-80 only by another example.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/derivation-closure-literals",
+   "statement": "Direct-sum vs tensor counts, Tsirelson 8, the SOS certificate (docstring only), and the 5x5 import-independence matrix.",
+   "kind": "census",
+   "source_claims": "Called derived and independent.",
+   "seen": "Literals and proxy booleans.",
+   "sources": [
+    "TFQM:code/python/src/qm/derivation_closure.py:299"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/derivation_closure.py",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:sos_identity",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Literal; the real Tsirelson SOS is already on main.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/toric-code-2x2",
+   "statement": "2x2 toric code: 8 qubits, F2 ranks of stars and plaquettes are 3 each, k = 2, 4-fold degeneracy; e-m braiding phase -1 from one intersection.",
+   "kind": "exact_check",
+   "source_claims": "Topological order verified.",
+   "seen": "F2 ranks are computed; the Euler characteristic is a literal; is_homology_z2_sq is inferred from k = 2.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:786",
+    "TFQM:code/python/src/qm/advanced_targets.py:858",
+    "TFQM:code/python/src/qm/advanced_targets.py:902"
+   ],
+   "best_copy": "omega lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean:commutation_quotient_dimension",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "Omega has the general-L commutation quotient and the logical operators.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/shor-9-qubit-code",
+   "statement": "Shor [[9,1,3]]: 8 stabilizers commute pairwise; the logicals commute with the stabilizers and anticommute with each other; syndrome decoding corrects all 27 single-qubit Pauli errors (residual commutes with stabilizers and logicals).",
+   "kind": "exact_check",
+   "source_claims": "Distance 3 supported.",
+   "seen": "Exact symplectic string checks. Distance 3 itself is not computed (only correction of weight-1 errors).",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:499",
+    "TFQM:code/python/src/qm/advanced_targets.py:568",
+    "TFQM:code/python/src/qm/advanced_targets.py:670"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but standard; no slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/sp4-f2-clifford-order",
+   "statement": "Sp(2,F2) generated by H and S has 6 elements; Sp(4,F2) generated by 5 Clifford symplectic matrices has 720 elements = 2^4 * 3 * 15.",
+   "kind": "census",
+   "source_claims": "Clifford quotient isomorphism.",
+   "seen": "Exact BFS closure. The isomorphism C_n/P_n = Sp(2n,F2) is not checked, only the order of the group generated.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:1064",
+    "TFQM:code/python/src/qm/advanced_targets.py:1108",
+    "TFQM:code/python/src/qm/advanced_targets.py:1161"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "No slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/grover-rational-chebyshev",
+   "statement": "Grover amplitudes a_k = c_k / sqrt N with c_0 = 1, c_1 = 3 - 4/N, c_{k+1} = 2(1 - 2/N)c_k - c_{k-1}, so P_k = c_k^2 / N is rational for all k and N; for N = 4 the success probability is 1 after one step.",
+   "kind": "exact_check",
+   "source_claims": "Exact.",
+   "seen": "Exact Fraction recurrence.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:999",
+    "TFQM:code/python/src/qm/advanced_targets.py:1050"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct but off-plan.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/richardson-weights",
+   "statement": "Richardson weights gamma_j = prod_{k != j} lambda_k / (lambda_k - lambda_j) sum to 1, and the linear moment vanishes.",
+   "kind": "exact_check",
+   "source_claims": "Error mitigation.",
+   "seen": "Exact weights, but floats are converted with limit_denominator, and the mitigation demo is floats.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:1344"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/FiniteToContinuum/EnclosureAlgebra.lean (two-node Neville)",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "FTC already carries the Neville two-node identity; the general Lagrange weights are routine.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/advanced-targets-offtopic",
+   "statement": "Rational Cayley transform on so(8); a 'Biedenharn-Elliott pentagon' that is a permutation identity on Q^5; quantum walks on Cay(S3), Cay(S4); phase estimation; Eastin-Knill.",
+   "kind": "census",
+   "source_claims": "Pentagon matches Lean H020; walks ballistic; phase estimation exact; Eastin-Knill supported.",
+   "seen": "The Cayley check is exact but trivial (block rotations). The pentagon is a transposition identity on one basis vector, not an F-move identity. The walks are numpy floats. Phase estimation probabilities are hard-coded. Eastin-Knill is a literal dict.",
+   "sources": [
+    "TFQM:code/python/src/qm/advanced_targets.py:120",
+    "TFQM:code/python/src/qm/advanced_targets.py:199",
+    "TFQM:code/python/src/qm/advanced_targets.py:706",
+    "TFQM:code/python/src/qm/advanced_targets.py:1181",
+    "TFQM:code/python/src/qm/advanced_targets.py:1484"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/advanced_targets.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Vacuous, literal or float.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/hilbert-l2-completion-witnesses",
+   "statement": "Finite carriers Q^n with padding colimit; rational Cauchy-Schwarz and Bessel truncation; the harmonic sequence (1/(j+1)) is l2-Cauchy with an explicit modulus (k+1) but not l1-Cauchy; unit vectors e_k are not Cauchy; coordSum has gap 1/2; the shift is an isometry; grid approximation.",
+   "kind": "exact_check",
+   "source_claims": "Completion boundary.",
+   "seen": "Exact Fraction checks over explicit ranges; certify locks the gap at 1/2 with n = 1.",
+   "sources": [
+    "TFQM:code/python/src/qm/hilbert_lift_completion.py:183",
+    "TFQM:code/python/src/qm/hilbert_lift_completion.py:206",
+    "TFQM:code/python/src/qm/hilbert_lift_completion.py:258",
+    "TFQM:code/python/src/qm/hilbert_lift_completion.py:270",
+    "TFQM:code/python/src/qm/hilbert_lift_completion.py:343",
+    "TFQM:code/rust/src/qm/hilbert_lift_completion.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/qm/hilbert_lift_completion.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/FiniteToContinuum/* (DER-174..181)",
+    "gap": "FTC covers dyadic characters, duality and enclosures, not an l2 completion of the padded colimit."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Out of this plan's T slices; route it to the finite-to-continuum owner if l2 completion is wanted.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/expressibility-extras",
+   "statement": "Rational Lorentz boosts; CNOT premeasurement equal to Kraus dephasing with purity 337/625; a 16-dim Wigner's friend with CHSH 14/5. Kravchuk commutator and survival probabilities are also listed.",
+   "kind": "exact_check",
+   "source_claims": "Ten pillars of expressibility.",
+   "seen": "The boosts, the premeasurement and the friend are exact. The Kravchuk commutator comes from a literal diagonal formula, survival probabilities are literals (t % 4), and the class count is 11, not 10.",
+   "sources": [
+    "TFQM:code/python/src/qm/expressibility.py:362",
+    "TFQM:code/python/src/qm/expressibility.py:430",
+    "TFQM:code/python/src/qm/expressibility.py:477",
+    "TFQM:code/python/src/qm/expressibility.py:313"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/expressibility.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Correct small facts with no slice.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/lattice-tfim-z2-plaquette",
+   "statement": "TFIM L=2: H = -jZZ - h(X1+X2) block-decomposes exactly in the basis (00+11, 01+10, 00-11, 01-10); eigenvalues +-sqrt(j^2+4h^2), +-j. Z2 plaquette: the Gauss generators commute with the flux and electric terms (bitmask checks), and the physical subspace has 8 labels.",
+   "kind": "exact_check",
+   "source_claims": "Gauge invariance proven; continuum obligations open.",
+   "seen": "Exact integer matrices and bitmasks; the obligations are literals marked open (honest).",
+   "sources": [
+    "TFQM:code/python/src/qm/lattice_gauge.py:43",
+    "TFQM:code/python/src/qm/lattice_gauge.py:104",
+    "PFP:code/rust/core_quantum_physics/src/lattice_gauge_manybody_benchmark.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/lattice_gauge.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "REFERENCE",
+   "reason": "Gauge-subspace material belongs to the gauge waves; the TFIM block is a benchmark.",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/nonabelian-tree-gauge-dga",
+   "statement": "GL2 / Borel tree gauge and dressing, walk holonomy, flat cover extension on poset P5, DGA curvature and Bianchi identity.",
+   "kind": "theorem",
+   "source_claims": "QM-213 non-abelian DFM.",
+   "seen": "Exact 2x2 rational matrices.",
+   "sources": [
+    "TFQM:code/python/src/qm/nonabelian_dfm.py:143",
+    "TFQM:code/python/src/qm/nonabelian_dfm.py:185",
+    "TFQM:code/python/src/qm/nonabelian_dfm.py:313",
+    "TFQM:code/rust/src/qm/campaigns/nonabelian_dfm.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/nonabelian_dfm.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean (DER-195)",
+    "gap": "Non-abelian holonomy is owned elsewhere."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Out of scope (C-NONAB).",
+   "slice": null,
+   "owner": "waves C/D",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/genesis-tm-rewriting",
+   "statement": "Semi-Thue successors and a bounded reach decider; TM0 encoding as word rewriting (rules_for, run_checked); incrementer; 2-state busy beaver; Genesis event replay; unary separation; context counts; binary code width.",
+   "kind": "exact_check",
+   "source_claims": "Replays the Genesis TM construction.",
+   "seen": "Exact enumeration; busy_beaver_2 is a fixed machine run.",
+   "sources": [
+    "TFQM:code/python/src/qm/genesis_tm.py:38",
+    "TFQM:code/python/src/qm/genesis_tm.py:58",
+    "TFQM:code/python/src/qm/genesis_tm.py:180",
+    "TFQM:code/python/src/qm/genesis_tm.py:245",
+    "TFQM:code/python/src/qm/genesis_tm.py:379",
+    "TFQM:code/rust/src/wdp/genesis_tm.rs:1"
+   ],
+   "best_copy": "TFQM:code/rust/src/wdp/genesis_tm.rs",
+   "omega_counterpart": {
+    "kind": "lean_decl",
+    "ref": "lean4/Computation/TuringRewriting.lean:halts_iff (DER-187); lean4/Computation/WordRewriting.lean (DER-182, DER-186); lean4/Computation/BinaryCoding.lean (DER-184)",
+    "gap": ""
+   },
+   "verdict": "DUPLICATE",
+   "reason": "The Computation wave carries TM0 by word rewriting, decided bounded reach and fixed-width binary codes.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/ln-artanh-enclosure",
+   "statement": "Rational enclosure of ln x via the artanh series with an explicit remainder bound.",
+   "kind": "exact_check",
+   "source_claims": "Wall 4 entropy enclosure.",
+   "seen": "Exact Fraction interval; the rest of four_wall_operad is literals.",
+   "sources": [
+    "TFQM:code/python/src/qm/four_wall_operad.py:295",
+    "TFQM:code/python/src/qm/four_wall_operad.py:310"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/four_wall_operad.py",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+    "gap": "EnclosureAlgebra says transcendental enclosures are not carried."
+   },
+   "verdict": "REFERENCE",
+   "reason": "Hand to the T18 owner as a cross-check for the log enclosure; T18 is sourced elsewhere.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/cptp-floats",
+   "statement": "Choi PSD, Wigner-Yanase skew information monotonicity, covariance under random probes, trace-distance contraction.",
+   "kind": "exact_check",
+   "source_claims": "Status VERIFIED.",
+   "seen": "numpy/scipy floats; only exact_dephasing_defect is exact.",
+   "sources": [
+    "TFQM:code/python/src/qm/cptp_channel.py:44",
+    "TFQM:code/python/src/qm/cptp_channel.py:110",
+    "TFQM:code/python/src/qm/cptp_channel.py:218",
+    "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs:1"
+   ],
+   "best_copy": "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs",
+   "omega_counterpart": {
+    "kind": "partial",
+    "ref": "lean4/WitnessedDifference/ComponentQuantum.lean:choi_transpose_negative",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Floats labelled verified; T16 is sourced from PFP exact_channel.rs.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/composite-mub-d6",
+   "statement": "d = 6 product MUBs (3 bases) over conductor 24; a diagonal-phase search for a fourth MUB (status OPEN); GKP conductor N/2 for N = 2 mod 4.",
+   "kind": "census",
+   "source_claims": "Exact composite MUBs; bilinearity and covariance verified.",
+   "seen": "The 3 product bases are exact (asserts); maximum_overlap_deviation 0.0 is a literal; the tensor covariance check is vacuous; bilinearity is checked with floats.",
+   "sources": [
+    "TFQM:code/python/src/qm/composite_mub.py:148",
+    "TFQM:code/python/src/qm/composite_mub.py:215",
+    "TFQM:code/python/src/qm/composite_mub.py:70"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/composite_mub.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "The plan keeps MUB(6) out; the rest is float or literal.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/growth-cglmp-conductors",
+   "statement": "Minimal conductor for sqrt(n); CGLMP conductors per d; growth unbounded.",
+   "kind": "census",
+   "source_claims": "CGLMP conductor table.",
+   "seen": "minimal_conductor_for_sqrt is exact; the CGLMP dict is literal and disagrees with higher_entangle (d=4 gives 16 there, 240 here).",
+   "sources": [
+    "TFQM:code/python/src/qm/growth_refinement.py:58",
+    "TFQM:code/python/src/qm/growth_refinement.py:102",
+    "PFP:code/rust/core_quantum_physics/src/growth_refinement.rs:1"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/growth_refinement.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Literal and inconsistent.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/everett-tree-decoupling",
+   "statement": "Branch coproduct, 'measure decoupling theorem', branch no-signalling.",
+   "kind": "theorem",
+   "source_claims": "Measure decoupling theorem.",
+   "seen": "is_decoupled is defined as 'not uniform' (tautological); the deviation uses floats; branch_non_signaling is basis orthogonality.",
+   "sources": [
+    "TFQM:code/python/src/qm/everett_tree.py:148",
+    "TFQM:code/python/src/qm/everett_tree.py:327"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/everett_tree.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Tautological.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  },
+  {
+   "id": "qm_python-0/continuum-lift-boundary-literals",
+   "statement": "Finite Weyl-Heisenberg algebra (weyl_relation_holds, z_unitary), cyclotomic density approximation, continuum boundary table, Weyl phase schedule, Bott index, cross-norm table.",
+   "kind": "census",
+   "source_claims": "Lift boundary classified.",
+   "seen": "weyl_relation_holds and z_unitary are index arithmetic (Z is never built); cyclotomic_density_approximation ignores its target (hard-coded 1/3 + i/7); the classification is a table; the Bott index is a formula plus a citation; the cross-norm table is floats.",
+   "sources": [
+    "TFQM:code/python/src/qm/continuum_lift.py:62",
+    "TFQM:code/python/src/qm/continuum_lift.py:131",
+    "TFQM:code/python/src/qm/continuum_lift.py:155",
+    "TFQM:code/python/src/qm/norm_frontier.py:207",
+    "TFQM:code/python/src/qm/norm_frontier.py:238",
+    "TFQM:code/python/src/qm/norm_frontier.py:267"
+   ],
+   "best_copy": "TFQM:code/python/src/qm/continuum_lift.py",
+   "omega_counterpart": {
+    "kind": "none",
+    "ref": "",
+    "gap": ""
+   },
+   "verdict": "SKIP",
+   "reason": "Vacuous or literal.",
+   "slice": null,
+   "owner": "this plan",
+   "lean_notes": ""
+  }
+ ],
+ "files": [
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/advanced_targets.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/weyl-commutation-exact",
+    "qm_python-0/qutrit-mubs-and-wigner",
+    "qm_python-0/p5-gross-wigner-numeric",
+    "qm_python-0/d4-pauli-mubs-clifton-kent",
+    "qm_python-0/commutator-trace-ccr",
+    "qm_python-0/toric-code-2x2",
+    "qm_python-0/shor-9-qubit-code",
+    "qm_python-0/sp4-f2-clifford-order",
+    "qm_python-0/grover-rational-chebyshev",
+    "qm_python-0/richardson-weights",
+    "qm_python-0/advanced-targets-offtopic"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/advanced_targets.rs",
+   "reading_note": "Read in full (2018 lines). The Rust twin is a 51-line totient toy, so the Python is the only real copy. The Weyl relation and the d=3 MUB overlap check are exact; the rest is numpy, literal or standard."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/axiom_selection.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/dimension-count-selection",
+    "qm_python-0/rival-axiom-matrix-and-naimark"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/axiom_selection.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/bell_separator_extension.py",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_python-0/fine-converse-chsh-construction"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/bell_separator_extension.rs",
+   "reading_note": "Read in full. The Rust twin (317 lines, 6 tests) is the plan's T14 source; the Python matches it."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/born_effect_valuation.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_python-0/parity-frame-function-rational-s2",
+    "qm_python-0/ldlt-psd-or-negative-witness",
+    "qm_python-0/born-trace-form-from-effect-additivity"
+   ],
+   "twin": "TFQM:code/rust/src/qm/born_effect_valuation.rs",
+   "reading_note": "Read in full. The Lean proof of the parity frame function is at TFQM:lean4/BornRationalSphereObstruction.lean (Mathlib)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/born_hermitian_valuation.py",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_python-0/born-trace-form-from-effect-additivity",
+    "qm_python-0/ldlt-psd-or-negative-witness"
+   ],
+   "twin": "TFQM:code/rust/src/qm/born_hermitian_valuation.rs",
+   "reading_note": "Read in full; the Q(i) twin of born_effect_valuation."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/branch_finegraining.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/rational-finegraining-irrational-wall"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/branch_finegraining.rs",
+   "reading_note": "Read in full (843 lines); the census tables are literal."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/busch_effects.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/busch-galois-twist-and-recovery"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/busch_effects.rs",
+   "reading_note": "Read in full (1329 lines)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/chsh_norm_admission.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/chsh-norm-dual-correlators"
+   ],
+   "twin": null,
+   "reading_note": "Read in full; no twin found."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/clock_tower_control.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_python-0/clock-swap-square-root",
+    "qm_python-0/finite-order-spectral-chain"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/clock_tower_control.rs",
+   "reading_note": "Read in full. The Rust twin is a 69-line clock-order toy; the Python is the better copy."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/complex_selection.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_python-0/real-qm-local-tomography-witness",
+    "qm_python-0/hermitian-product-span-census",
+    "qm_python-0/dimension-count-selection"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/complex_selection.rs",
+   "reading_note": "Read in full. The realification and J-commutant dimension are included under the span census."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/composite_mub.py",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_python-0/composite-mub-d6"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/composite_mub.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/context_parity.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/mermin-peres-parity",
+    "qm_python-0/weyl-commutation-exact"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/context_parity.rs",
+   "reading_note": "Read in full. The Weyl commutator census is the only non-duplicate part (see weyl-commutation-exact)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/context_thresholds.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/peres-33-ks",
+    "qm_python-0/cabello-18-and-ks-colouring"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/context_thresholds.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/contextuality_f2.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/mermin-peres-parity"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/contextuality_f2.rs",
+   "reading_note": "Read in full; the signs use numpy allclose."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/continuum.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/commutator-trace-ccr"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/continuum.rs; PFP:code/rust/core_quantum_physics/src/continuum.rs",
+   "reading_note": "Read in full. The catalog says '2x2 integer matrices', but the code uses a weighted diagonal N against a shift S in dimension n."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/continuum_lift.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/commutator-trace-ccr",
+    "qm_python-0/weyl-commutation-exact",
+    "qm_python-0/continuum-lift-boundary-literals"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/continuum_lift.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/cptp_channel.py",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_python-0/cptp-floats"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/cptp_channels_stinespring.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/derivation_closure.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/zeta12-readout-plurality",
+    "qm_python-0/pr-box-and-bell-misc",
+    "qm_python-0/derivation-closure-literals"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/derivation_closure.rs",
+   "reading_note": "Read in full (917 lines)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/discrete_time_stone.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/rational-rotation-half-step"
+   ],
+   "twin": "TFQM:code/rust/src/qm/discrete_time_stone.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/dynamics_dichotomy.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/pythagorean-infinite-order"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/dynamics_dichotomy.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/embedding_relativity.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/embedding-relative-positivity"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/embedding_relativity.rs",
+   "reading_note": "Read in full (546 lines)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/everett_tree.py",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_python-0/everett-tree-decoupling",
+    "qm_python-0/pr-box-and-bell-misc",
+    "qm_python-0/cabello-18-and-ks-colouring"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/everett_tree.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/expressibility.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_python-0/qutrit-mubs-and-wigner",
+    "qm_python-0/expressibility-extras",
+    "qm_python-0/commutator-trace-ccr"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/expressibility.rs",
+   "reading_note": "Read in full (808 lines)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/finite_wigner.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_python-0/finite-wigner-f3-countermodel",
+    "qm_python-0/two-rational-squares-normaliser",
+    "qm_python-0/finite-wigner-reconstruction"
+   ],
+   "twin": "TFQM:code/rust/src/qm/finite_wigner.rs",
+   "reading_note": "Read in full. The Rust twin (2243 lines, 29 tests) is better tested; the Lean proof is TFQM:lean4/FiniteWignerTheorem.lean (Mathlib)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/four_wall_operad.py",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_python-0/ln-artanh-enclosure"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/four_wall_operad.rs",
+   "reading_note": "Read in full. Only the ln enclosure is exact."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/frame_function.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_python-0/cabello-positivity-gap-witness",
+    "qm_python-0/cabello-18-and-ks-colouring",
+    "qm_python-0/gleason-nullity-and-clifton-kent"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/frame_function.rs; PFP:code/rust/core_quantum_physics/src/frame_function_polytope.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/genesis_tm.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/genesis-tm-rewriting"
+   ],
+   "twin": "TFQM:code/rust/src/wdp/genesis_tm.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/gleason_cyclotomic.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/gleason-nullity-and-clifton-kent",
+    "qm_python-0/peres-33-ks"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/gleason_cyclotomic.rs",
+   "reading_note": "Read in full (699 lines). Bug at line 481."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/growth_refinement.py",
+   "verdict": "SKIP",
+   "result_ids": [
+    "qm_python-0/growth-cglmp-conductors"
+   ],
+   "twin": "PFP:code/rust/core_quantum_physics/src/growth_refinement.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/heisenberg_unique.py",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_python-0/heisenberg-schroedinger-law"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/heisenberg_unique.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/higher_entangle.py",
+   "verdict": "INTEGRATE_CHECK",
+   "result_ids": [
+    "qm_python-0/tiles-upb-ppt-entangled"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/higher_entangle.rs",
+   "reading_note": "Read in full. The Rust twin (55 lines) has only GHZ purity, so the Python is the better copy."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/hilbert_lift_completion.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/hilbert-l2-completion-witnesses"
+   ],
+   "twin": "TFQM:code/rust/src/qm/hilbert_lift_completion.rs",
+   "reading_note": "Read in full (451 lines)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/inner_product_uniqueness.py",
+   "verdict": "INTEGRATE_LEAN",
+   "result_ids": [
+    "qm_python-0/sector-form-uniqueness"
+   ],
+   "twin": "TFQM:code/rust/src/qm/inner_product_uniqueness.rs",
+   "reading_note": "Read in full. Lean proof at TFQM:lean4/SectorFormUniqueness.lean (Mathlib)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/lattice_gauge.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/lattice-tfim-z2-plaquette"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/lattice_gauge.rs; PFP:code/rust/core_quantum_physics/src/lattice_gauge_manybody_benchmark.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/mermin_peres.py",
+   "verdict": "DUPLICATE",
+   "result_ids": [
+    "qm_python-0/mermin-peres-parity"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/mermin_peres.rs; PFP:tests/core_quantum_physics/boundary/mermin_peres_parity_obstruction.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/no_signalling.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/no-signalling-partial-trace"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/no_signalling.rs; PFP:code/rust/core_quantum_physics/src/no_signalling.rs",
+   "reading_note": "Read in full (795 lines)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/nonabelian_dfm.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/nonabelian-tree-gauge-dga"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/nonabelian_dfm.rs",
+   "reading_note": "Read in full; out of scope (waves C/D)."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/norm_frontier.py",
+   "verdict": "INTEGRATE_DOC",
+   "result_ids": [
+    "qm_python-0/ccr-defect-lower-bound",
+    "qm_python-0/continuum-lift-boundary-literals"
+   ],
+   "twin": "TFQM:code/rust/src/qm/campaigns/norm_frontier.rs",
+   "reading_note": "Read in full."
+  },
+  {
+   "repo": "TFQM",
+   "path": "code/python/src/qm/operational_tomography.py",
+   "verdict": "REFERENCE",
+   "result_ids": [
+    "qm_python-0/operational-tomography-analyzer"
+   ],
+   "twin": "TFQM:code/rust/src/finite_probability/operational_tomography.rs",
+   "reading_note": "Read in full."
+  }
+ ],
+ "overclaims": [
+  {
+   "source": "TFQM:code/python/src/qm/branch_finegraining.py:667",
+   "claim": "Block-02 receipts report lake_build_passed, pytest 715, rust 142 tests and Lean theorem names.",
+   "finding": "Hard-coded in generate_block_02_receipts; nothing is run. (TFQM lean4/RationalSector.lean does exist.)"
+  },
+  {
+   "source": "TFQM:code/python/src/qm/busch_effects.py:1155",
+   "claim": "d=2 projective countermodel: additivity fails.",
+   "finding": "additivity_fails = True is a literal."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/busch_effects.py:1259",
+   "claim": "Bounded effect algebraic search over four-element POVMs.",
+   "finding": "The count is C(pairs,2); no POVM condition is checked."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/embedding_relativity.py:442",
+   "claim": "Target census of TP and embedding relativity; Galois covariance.",
+   "finding": "is_tp=True, has_rel=False and galois_covariance=True are literals."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/heisenberg_unique.py:101",
+   "claim": "Central character classification (finite Stone-von Neumann census).",
+   "finding": "Declared: the function asserts formulas and checks no representation other than the Schroedinger one."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/continuum_lift.py:62",
+   "claim": "Finite Weyl-Heisenberg relation holds and Z is unitary.",
+   "finding": "Vacuous: index arithmetic only; Z is never constructed."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/continuum_lift.py:131",
+   "claim": "Cyclotomic density approximation of a target.",
+   "finding": "Ignores its target argument and uses a hard-coded 1/3 + i/7."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/norm_frontier.py:122",
+   "claim": "CCR defect lower bounds verified.",
+   "finding": "Takes no matrices and returns |lambda| formulas. The bound is true, but nothing is computed."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/cptp_channel.py:110",
+   "claim": "Wigner-Yanase monotonicity and covariance VERIFIED.",
+   "finding": "numpy/scipy floats with random probes are labelled VERIFIED."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/composite_mub.py:70",
+   "claim": "Local unitary covariance of the tensor composite.",
+   "finding": "Vacuous for the tensor product (w1 != w2 case); maximum_overlap_deviation 0.0 is a literal."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/gleason_cyclotomic.py:481",
+   "claim": "Orthogonality of higher-conductor triads.",
+   "finding": "Bug: yz_b = 2*(r[1][0]*r[2][1] + r[1][0]*r[2][0]) should use r[1][1]*r[2][0]. n_higher_conductor_triads=6, peres_triads_count=16 and uncolourability=True are literals."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/growth_refinement.py:102",
+   "claim": "CGLMP conductors {3:24,4:240,5:120,...}.",
+   "finding": "Literal dict; disagrees with higher_entangle (d=4 gives 16, d=3 gives 12)."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/derivation_closure.py:299",
+   "claim": "Tsirelson bound 8 and SOS certificate; 5x5 import independence; five_import_rust_parity.",
+   "finding": "Tsirelson is a literal and the SOS is only in the docstring; independence uses proxy booleans; the 'rust parity' function compares nothing with Rust."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/four_wall_operad.py:158",
+   "claim": "Sovereign verification of four walls; polyhedral minor -1/8.",
+   "finding": "Choi values and Mermin-Peres products are literals; the minor is computed from a literal as -1/16 while the docstring says -1/8."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/everett_tree.py:148",
+   "claim": "Measure decoupling theorem.",
+   "finding": "Tautological: is_decoupled is defined as 'not uniform'; the deviation uses floats."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/expressibility.py:313",
+   "claim": "Ten pillars; Kravchuk commutator; survival probabilities.",
+   "finding": "The Kravchuk commutator is a literal diagonal formula, survival probabilities are literal (t % 4), and 11 classes are listed against the 10 in the docstring."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/no_signalling.py:456",
+   "claim": "Partial-trace uniqueness proof; marginal well defined.",
+   "finding": "Evaluates entries for one rho only; marginal_well_defined=True is a literal."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/advanced_targets.py:706",
+   "claim": "Discrete phase estimation projects exactly with probability 1.",
+   "finding": "exact_probabilities_rational, peak and sum are hard-coded; no QFT is applied (discrete_qft is never used)."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/advanced_targets.py:199",
+   "claim": "Biedenharn-Elliott pentagon associator identity over Q^5 matching Lean H020.",
+   "finding": "The check is a permutation-matrix identity on one basis vector; no F-symbols are involved."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/advanced_targets.py:1181",
+   "claim": "Eastin-Knill obstruction evaluated.",
+   "finding": "Literal dict citing the theorem."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/advanced_targets.py:858",
+   "claim": "H_1(T^2,Z2) = Z2 x Z2 verified.",
+   "finding": "Inferred from k_logical = 2 plus a literal Euler characteristic 0; homology is not computed."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/continuum.py:1",
+   "claim": "Catalog description: trace obstruction for 2x2 integer matrices.",
+   "finding": "The code uses a weighted diagonal N against a shift S in general dimension n; the catalog entry is inaccurate (description, not code)."
+  },
+  {
+   "source": "TFQM:code/python/src/qm/axiom_selection.py:102",
+   "claim": "Rival axiom matrix and Naimark audit.",
+   "finding": "Declared Boolean tables."
+  }
+ ]
+}
