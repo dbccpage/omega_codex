@@ -1,0 +1,195 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean",
+  "source_sha256": "53442d6b3b091785197831b5df97f2661afc13766a5a9d2415ff48ecc9d4636e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
+    "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277"
+  },
+  "import_closure": {
+    "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277",
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 50,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sum_ite_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_point": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_update": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_eq_of_le_of_sum_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_comp_perm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "source_side_netOut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "netOut_source_eq_crossFlow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cross_term_le": [
+      "propext"
+    ],
+    "flow_le_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cut_certificate_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equal_cut_forces_slackness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slackness_gives_equal_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "potentials_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "potentials_zero_gap_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "potentials_certify_minimiser": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_eraseAll": [],
+    "length_eraseAll_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "length_eraseAll_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inj_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hall_violator_cover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_nbr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hall_violator_no_perfect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dm_flow_feasible": [
+      "propext"
+    ],
+    "dm_cut": [
+      "propext"
+    ],
+    "dm_value": [
+      "propext"
+    ],
+    "dm_max_flow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dm_min_cut": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dm_not_tight": [
+      "propext"
+    ],
+    "as3_potentials": [
+      "propext"
+    ],
+    "as3_gap": [
+      "propext"
+    ],
+    "as3_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "as3_all_perms": [
+      "propext"
+    ],
+    "as3_identity_cost": [
+      "propext"
+    ],
+    "as3_potential_raised": [
+      "propext"
+    ],
+    "hall4_violator": [
+      "propext"
+    ],
+    "hall4_no_perfect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hall4_not_violator": [
+      "propext"
+    ],
+    "flow_le_cut_needs_flow_nonneg": [
+      "propext"
+    ],
+    "flow_le_cut_needs_capacity": [
+      "propext"
+    ],
+    "flow_le_cut_needs_conservation": [
+      "propext"
+    ],
+    "flow_le_cut_needs_source_in": [
+      "propext"
+    ],
+    "flow_le_cut_needs_sink_out": [
+      "propext"
+    ],
+    "flow_le_cut_needs_source_node": [
+      "propext"
+    ],
+    "potentials_needs_dual": [
+      "propext"
+    ],
+    "potentials_needs_range": [
+      "propext"
+    ],
+    "potentials_needs_allowed": [
+      "propext"
+    ],
+    "potentials_needs_injective": [
+      "propext"
+    ],
+    "hall_needs_nodup": [
+      "propext"
+    ],
+    "hall_needs_rows_in_range": [
+      "propext"
+    ],
+    "hall_needs_strict": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

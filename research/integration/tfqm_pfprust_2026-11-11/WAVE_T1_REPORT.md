@@ -6,7 +6,7 @@ Scope: the files rated 2 in the intake of 2026-11-10, 696 from TFQM and 456 from
 
 ## 1. Result
 
-Seven slices are built as seven new core-only Lean modules (401 theorems, 210 statement mutants) with four exact-arithmetic Python checks. Each module has a receipt written by `scripts/check_primitive_difference.py`, a mutation test, and one DERIVED node (DER-250 to DER-256). No module imports Mathlib. Every theorem's axiom set is within `propext` and `Quot.sound`; `Classical.choice`, `sorryAx` and `native_decide` do not occur.
+Seven slices are built as seven new core-only Lean modules (401 theorems, 209 statement mutants) with four exact-arithmetic Python checks. Each module has a receipt written by `scripts/check_primitive_difference.py`, a mutation test, and one DERIVED node (DER-250 to DER-256). No module imports Mathlib. Every theorem's axiom set is within `propext` and `Quot.sound`; `Classical.choice`, `sorryAx` and `native_decide` do not occur.
 
 Counts after the change: 448 nodes (was 441), 1355 edges (1322), 566 `requires_admission` edges (557), 376 DERIVED (369), 263 Lean modules in the inventory (256), 7045 theorems (6644), 369 perfected nodes in the tri-partite audit (362), 173 distinct Python check scripts (158), 264 registered checker modules (257). The count text in `dag/README.md` and in the DAG's `claim_hygiene_scope` is recomputed from these.
 
@@ -18,7 +18,7 @@ Each slice was written by one builder and attacked by a separate reviewer that d
 |---|---|---|---|---|---|---|---|
 | T01a | WitnessedDifference.PrimitivePassage | DER-250 | 64 | 64 {Quot.sound, propext} | 28 fail | none | VERIFIED (6 findings), VERIFIED |
 | T01b | WitnessedDifference.SinkTotalisedDynamics | DER-251 | 71 | 25 none, 25 {propext}, 1 {Quot.sound}, 20 {Quot.sound, propext} | 37 fail | none | VERIFIED (5 minor), VERIFIED |
-| T02 | WitnessedDifference.SignatureCensus | DER-252 | 29 | 18 none, 3 {propext}, 8 {Quot.sound, propext} | 28 fail | `scripts/check_signature_census.py` | VERIFIED (6 minor), VERIFIED |
+| T02 | WitnessedDifference.SignatureCensus | DER-252 | 29 | 18 none, 3 {propext}, 8 {Quot.sound, propext} | 27 fail | `scripts/check_signature_census.py` | VERIFIED (6 minor), VERIFIED |
 | T03 | WitnessedDifference.SmithCertificate | DER-253 | 50 | 5 none, 13 {propext}, 32 {Quot.sound, propext} | 23 fail | `scripts/check_snf_certificates.py` (32 cases) | VERIFIED (1 major), VERIFIED |
 | T04 | WitnessedDifference.F2WitnessTrichotomy | DER-254 | 64 | 5 none, 9 {propext}, 50 {Quot.sound, propext} | 26 fail | `scripts/check_f2_degree_tower.py` (50 cases) | PLAUSIBLE (1 major), VERIFIED |
 | T05 | WitnessedDifference.GammaReconciliation | DER-255 | 76 | 10 none, 7 {propext}, 1 {Quot.sound}, 58 {Quot.sound, propext} | 41 fail | `scripts/check_gamma_reconciliation.py` (89 cases) | VERIFIED (1 major), VERIFIED |

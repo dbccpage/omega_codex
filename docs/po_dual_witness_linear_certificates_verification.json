@@ -1,0 +1,241 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+  "source_sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277",
+  "direct_imports": {
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 61,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sum_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_add_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_smul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_zero_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_le_dot_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_le_dot_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_mulVec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulVec_add_smul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weak_duality_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_gap_primal_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_gap_primal_optimal_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_gap_dual_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "farkas_infeasible_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "farkas_infeasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_null_refutes_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_null_refutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "farkas_free_infeasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_feasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_unbounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fx_primal_feasible": [
+      "propext"
+    ],
+    "fx_dual_feasible": [
+      "propext"
+    ],
+    "fx_zero_gap": [
+      "propext"
+    ],
+    "fx_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fx_dual_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fx_gap_needed": [
+      "propext"
+    ],
+    "farkas_fixture_infeasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_null_fixture": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_null_fixture_rational": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_fixture_unbounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weak_duality_needs_x_nonneg": [
+      "propext"
+    ],
+    "weak_duality_needs_primal": [
+      "propext"
+    ],
+    "weak_duality_needs_y_nonneg": [
+      "propext"
+    ],
+    "weak_duality_needs_dual": [
+      "propext"
+    ],
+    "farkas_needs_y_nonneg": [
+      "propext"
+    ],
+    "farkas_needs_x_nonneg": [
+      "propext"
+    ],
+    "farkas_scaled_needs_pos": [
+      "propext"
+    ],
+    "left_null_needs_annihilation": [
+      "propext"
+    ],
+    "left_null_scaled_needs_nonzero": [
+      "propext"
+    ],
+    "ray_feasible_needs_t_nonneg": [
+      "propext"
+    ],
+    "ray_needs_d_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_needs_Ad_nonpos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_needs_positive_value": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_needs_feasible_point": [
+      "propext",
+      "Quot.sound"
+    ],
+    "farkas_needs_dual_nonneg": [
+      "propext"
+    ],
+    "farkas_needs_negative_value": [
+      "propext"
+    ],
+    "farkas_free_needs_y_nonneg": [
+      "propext"
+    ],
+    "left_null_needs_nonzero_value": [
+      "propext"
+    ],
+    "ray_feasible_needs_x_nonneg": [
+      "propext"
+    ],
+    "ray_feasible_needs_primal": [
+      "propext"
+    ],
+    "ray_feasible_needs_d_nonneg": [
+      "propext"
+    ],
+    "ray_feasible_needs_Ad_nonpos": [
+      "propext"
+    ],
+    "ray_unbounded_needs_x_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ray_unbounded_needs_primal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "farkas_free_needs_negative_value": [
+      "propext"
+    ],
+    "farkas_free_needs_annihilation": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

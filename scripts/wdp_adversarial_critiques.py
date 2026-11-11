@@ -10148,6 +10148,1119 @@ _EXCHANGE_SIGN_CHARACTER_ADV2 = {
 ADV1_WDP_CRITIQUES.update(_EXCHANGE_SIGN_CHARACTER_ADV1)
 ADV2_WDP_NODES.update(_EXCHANGE_SIGN_CHARACTER_ADV2)
 
+# LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f), appended by research/integration/legacy_2026-11-10/register_waveC.py.
+_LGGR_PFP_CW_WAVE_C_ADV1 = {
+    "DER-197": {
+        "soundness": "Verified across 75 Lean theorems in ProjectionObstruction.Curvature.GroupPlaquetteHolonomy under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 26, \"{propext}\": 42, \"{Quot.sound, propext}\": 7}). Main statements: prod_revLinks, prod_rotate, pathHol_gauge, closed_gauge_conj, pathHol_reverse, plaq_gauge, gauge_flat_iff, skip_verdict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of ProjectionObstruction.Curvature.GroupPlaquetteHolonomy; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0683, DER-133 to DER-197.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/po_curvature_group_plaquette_holonomy_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_group_plaquette_holonomy_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-198": {
+        "soundness": "Verified across 21 Lean theorems in WitnessedDifference.WalkTransportCovariance under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 10, \"{propext}\": 11}). Main statements: tri_moved, tri_recomposite, oneEnd_open_walk_agrees, tri_loop_composite, tri_loop_fixed_point_free, oneEnd_loop_involution, oneEnd_not_regauge, oneEnd_realized_without_inverse. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.WalkTransportCovariance; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-132 to DER-198.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_walk_transport_covariance_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_walk_transport_covariance_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-199": {
+        "soundness": "Verified across 70 Lean theorems in WitnessedDifference.DiscreteHodgeSplit under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 5, \"{Quot.sound, propext}\": 37, \"{propext}\": 28}). Main statements: twoHole_d0_const, twoHole_d0_rank_certificate, twoHole_d1_onto, twoHole_harmonic_basis, twoHole_betti, twoHole_split_unique, twoHole_unbalanced_split, twoHole_shifted_split. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host, M1_carrier_multiplicity. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.DiscreteHodgeSplit; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-199.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_discrete_hodge_split_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_discrete_hodge_split_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-200": {
+        "soundness": "Verified across 70 Lean theorems in WitnessedDifference.ChshRepairFloor under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 5, \"{}\": 7, \"{Quot.sound, propext}\": 58}). Main statements: mixture_bound, score_lipschitz, repair_floor, uncertain_floor, uncertainty_excludes, signed_negativity_floor, fine_forward, local_iff_stochastic. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.ChshRepairFloor; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0690, TFQ-0667 to DER-200.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_chsh_repair_floor_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_chsh_repair_floor_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-201": {
+        "soundness": "Verified across 85 Lean theorems in WitnessedDifference.ContextualFractionCertificates under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 20, \"{Quot.sound, propext}\": 57, \"{}\": 8}). Main statements: l1_needs_normalisation, l1_needs_dual_bound, l1_needs_dual_columns, forged_five_packing_infeasible, forged_five_dual_fails_range, forged_five_cover_fails, forged_pr_offset_fails, pr_box_signed_exact. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.ContextualFractionCertificates; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-164, TFQ-0667 to DER-201.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_contextual_fraction_certificates_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_contextual_fraction_certificates_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-202": {
+        "soundness": "Verified across 61 Lean theorems in ProjectionObstruction.DualWitness.LinearCertificates under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 37, \"{propext}\": 24}). Main statements: ray_feasible_needs_x_nonneg, ray_feasible_needs_primal, ray_feasible_needs_d_nonneg, ray_feasible_needs_Ad_nonpos, ray_unbounded_needs_x_nonneg, ray_unbounded_needs_primal, farkas_free_needs_negative_value, farkas_free_needs_annihilation. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of ProjectionObstruction.DualWitness.LinearCertificates; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0667 to DER-202.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/po_dual_witness_linear_certificates_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_linear_certificates_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-203": {
+        "soundness": "Verified across 50 Lean theorems in ProjectionObstruction.DualWitness.CombinatorialCertificates under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 24, \"{propext}\": 25, \"{}\": 1}). Main statements: flow_le_cut_needs_source_node, potentials_needs_dual, potentials_needs_range, potentials_needs_allowed, potentials_needs_injective, hall_needs_nodup, hall_needs_rows_in_range, hall_needs_strict. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of ProjectionObstruction.DualWitness.CombinatorialCertificates; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0667, DER-202 to DER-203.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/po_dual_witness_combinatorial_certificates_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_combinatorial_certificates_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-204": {
+        "soundness": "Verified across 29 Lean theorems in WitnessedDifference.TorsionPairingCertificate under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 3, \"{Quot.sound, propext}\": 15, \"{propext}\": 11}). Main statements: not_int_coboundary_of_mod_certificate, pairing_coboundary_eq, pairing_mod_invariant, not_int_boundary_of_mod_certificate, rp2_odd_total_not_int_coboundary, rp2_int_coboundary_iff_even. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.TorsionPairingCertificate; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0549 to DER-204.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_torsion_pairing_certificate_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_torsion_pairing_certificate_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-205": {
+        "soundness": "Verified across 35 Lean theorems in WitnessedDifference.ToricCodeSmallSurfaces under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 8, \"{propext}\": 22, \"{}\": 5}). Main statements: star_column_xor_false, flux_sector_empty_of_odd, gauss_sector_empty_of_odd_charge, rp2_six_vertex_ranks, klein_ranks, rp2_six_vertex_logicals, rp2_single_flux_obstruction, sector_formula_k4. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.ToricCodeSmallSurfaces; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204 to DER-205.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_toric_code_small_surfaces_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_toric_code_small_surfaces_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-206": {
+        "soundness": "Verified across 27 Lean theorems in WitnessedDifference.Z2Associator under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound}\": 13, \"{}\": 14}). Main statements: xyz_shift_not_coboundary, own_neg_not_coherent, mut_not_coherent, own_neg_not_coboundary, own_neg_dichotomy_fails, xor_five_needs_hyps, coherent_add_needs_hyps, zero_is_coboundary. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.Z2Associator; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-206.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_z2_associator_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_z2_associator_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-207": {
+        "soundness": "Verified across 53 Lean theorems in WitnessedDifference.ForwardDifferenceCertificates under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 53}). Main statements: nonneg_from_needs_const, nonneg_from_needs_start, pos_from_needs_strict_start, rated_limit_needs_positive_start, rated_limit_needs_positive_den, eval_reverse_needs_nonzero, halving_identity, halving_identity_fails_at_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.ForwardDifferenceCertificates; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0617 to DER-207.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_forward_difference_certificates_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_forward_difference_certificates_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-208": {
+        "soundness": "Verified across 31 Lean theorems in WitnessedDifference.PrefixEndpointAdmissibility under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 22, \"{Quot.sound, propext}\": 9}). Main statements: prefix_implies_endpoint, endpoint_not_implies_prefix, prefixBounded_iff_every_prefix_endpoint, prefix_breach_persists, steps_endpoint_bound, steps_endpoint_bound_attained, unsigned_report_not_fiber_constant, signed_report_fiber_constant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.PrefixEndpointAdmissibility; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0660 to DER-208.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_prefix_endpoint_admissibility_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_prefix_endpoint_admissibility_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-209": {
+        "soundness": "Verified across 38 Lean theorems in SideRecordMinimum under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 12, \"{Quot.sound, propext}\": 26}). Main statements: side_record_iff, side_record_lower_bound, side_record_attained, side_bits_iff, side_record_min, clog2_le_iff, code_count_le_of_decoder, code_count_le_of_fibreConstant. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of SideRecordMinimum; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-26, DER-184, DER-11 to DER-209.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/side_record_minimum_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_side_record_minimum_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-210": {
+        "soundness": "Verified across 38 Lean theorems in Computation.SeparatedWordsStateBound under propext and Quot.sound, no Classical.choice (axiom tally {\"{}\": 2, \"{propext}\": 28, \"{Quot.sound, propext}\": 8}). Main statements: third_separators, third_pairwise, third_minimum, third_no_seven_state, state_bound_needs_recognition, state_bound_needs_separation, state_bound_needs_code_injective, residual_needs_recognition. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.SeparatedWordsStateBound; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-39, TFQ-0553 to DER-210.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_separated_words_state_bound_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_separated_words_state_bound_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-211": {
+        "soundness": "Verified across 48 Lean theorems in Computation.SortingNetworkObstructions under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound}\": 2, \"{}\": 8, \"{Quot.sound, propext}\": 37, \"{propext}\": 1}). Main statements: adjacent_necessary, adjInput_fixed, mirror_sorts, mirror_oriented, mirror_mirror, checkOn_sound, checkOn_complete, none_of_length_four. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of Computation.SortingNetworkObstructions; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-211.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/computation_sorting_network_obstructions_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_sorting_network_obstructions_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-212": {
+        "soundness": "Verified across 41 Lean theorems in WitnessedDifference.MinkowskiRepair under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 37, \"{propext}\": 1, \"{}\": 3}). Main statements: diag_l1_ge, diag_l1_iff, diag_l2_ge, diag_l2_iff, diag_linf_ge, diag_linf_iff, diag_attained, diag_zero_l1_iff. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.MinkowskiRepair; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-114 to DER-212.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_minkowski_repair_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_minkowski_repair_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-213": {
+        "soundness": "Verified across 50 Lean theorems in WitnessedDifference.AdjointProbing under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 12, \"{Quot.sound, propext}\": 37, \"{}\": 1}). Main statements: fixture_probe_value, fixture_recovers, zero_step_probe_fails, fixture_queries_repeat, zero_oracle_recovers_zero, negative_entry_sum, mod_two_gram_kernel_fails, diagonal_subsample_fails. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.AdjointProbing; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting OWE-01 to DER-213.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_adjoint_probing_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_adjoint_probing_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-214": {
+        "soundness": "Verified across 55 Lean theorems in WitnessedDifference.DetectorCarrierCollapse under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 41, \"{propext}\": 7, \"{}\": 7}). Main statements: peel_exact, forest_exact, e0_tree_exact, in_star_sink_exact, cyc_exact_iff, cyc_cancel_exact, cyc_single_not_exact, gtri_exact_iff_kernel. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.DetectorCarrierCollapse; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting TFQ-0639, TFQ-0692 to DER-214.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_detector_carrier_collapse_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_detector_carrier_collapse_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-215": {
+        "soundness": "Verified across 27 Lean theorems in WitnessedDifference.ZeroObstructionWithoutFidelity under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 14, \"{}\": 13}). Main statements: fidelity_not_function_of_phi1, admission_needs_same_completeness, admission_needs_same_phi1, zero_fill_loses_fidelity, refusal_needs_incomplete, keeps_phi1_needs_fidelity, all_shared_keeps_phi1, all_shared_no_zero_repair. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host, S5_additive_cost_target. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.ZeroObstructionWithoutFidelity; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-51, DER-71 to DER-215.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_zero_obstruction_without_fidelity_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_zero_obstruction_without_fidelity_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-216": {
+        "soundness": "Verified across 45 Lean theorems in WitnessedDifference.ForcedSignSlackness under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 34, \"{}\": 11}). Main statements: slack_eq, term_nonneg, slack_nonneg, term_zero_of_slack_zero, forced_sign_term, forced_sign, support_le_l1, dual_mass_at_least_one. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.ForcedSignSlackness; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-51 to DER-216.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_forced_sign_slackness_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_forced_sign_slackness_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-217": {
+        "soundness": "Verified across 41 Lean theorems in WitnessedDifference.HollowSphereDualities under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 34, \"{}\": 6, \"{propext}\": 1}). Main statements: hollow_pent_closed_iff_multiple_W, hollow_pent_l1_weak_duality, hollow_pent_l1_strong_duality, hollow_pent_lp_weak_duality, hollow_pent_dual_attained, hollow_pent_phi3_duality, hollow_pent_W_fixture, s4_d3_comp_d2_zero. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.HollowSphereDualities; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-55 to DER-217.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_hollow_sphere_dualities_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_hollow_sphere_dualities_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-218": {
+        "soundness": "Verified across 43 Lean theorems in WitnessedDifference.RationalRepairMinima under propext and Quot.sound, no Classical.choice (axiom tally {\"{Quot.sound, propext}\": 29, \"{propext}\": 10, \"{Quot.sound}\": 2, \"{}\": 2}). Main statements: scaled_lower_bound, scaled_rescale, annulus_rational_minimum, half_primal_attains, scaled_weak_duality, sys_scaled_rescale, rational_optimum_of_certificate, rational_optimum_unique. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.RationalRepairMinima; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-159, DER-150, TFQ-0003, DER-115, DER-51 to DER-218.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_rational_repair_minima_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_rational_repair_minima_mutations.py with mutants of the main theorems no mutant touches."
+    },
+    "DER-219": {
+        "soundness": "Verified across 37 Lean theorems in WitnessedDifference.DecoderMinimax under propext and Quot.sound, no Classical.choice (axiom tally {\"{propext}\": 9, \"{}\": 9, \"{Quot.sound, propext}\": 19}). Main statements: bounds_attained, pair_le_maxWidth, maxWidth_witness, scaled_pair_floor, scaled_floor, decoder_floor, midpoint_worst, decoder_minimax. Independent adversarial review of the slice (hypothesis deletion, vacuity, statement against docstring, mutants, axioms); its findings were fixed in the slice or recorded in research/integration/legacy_2026-11-10/WAVEC_REPORT.md.",
+        "prose_vs_code": "Node statement follows the module docstring; restatements against the legacy sources (LGGR@0b026fa, PFP@8050c66, CW@15df75f) are listed in the docstring and in the wave report.",
+        "boundaries_assumptions": "Admissions: S0_lean_core_host. Chosen carriers and supplied fixtures as named in the module docstring.",
+        "missing_unit": "Unit: (1) Python recomputation of the decided fixtures of WitnessedDifference.DecoderMinimax; (2) boundary instances at the smallest carrier each hypothesis allows.",
+        "missing_integration": "Integration: Seam test connecting DER-153, TFQ-0660 to DER-219.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_decoder_minimax_verification.json.",
+        "missing_mutation": "Mutation: Extend the statement mutants in tests/test_decoder_minimax_mutations.py with mutants of the main theorems no mutant touches."
+    }
+}
+_LGGR_PFP_CW_WAVE_C_ADV2 = {
+    "DER-197": {
+        "id": "DER-197",
+        "code": "PO-CURVATURE-GROUP-PLAQUETTE-HOLONOMY-TORUS-SEAM",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Plaquette Holonomy over a Group Record: Reversal, Basepoint Shift, Gauge Conjugation, and the Torus Seam Flat Exactly When the Seam Links Commute",
+        "current_coverage": {
+            "lean_theorems_count": 75,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_group_plaquette_holonomy_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of GroupPlaquetteHolonomy in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0683, DER-133.",
+            "Receipt integration tests on docs/po_curvature_group_plaquette_holonomy_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_group_plaquette_holonomy_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of GroupPlaquetteHolonomy.",
+            "Lean theorem removal tests on ProjectionObstruction.Curvature.GroupPlaquetteHolonomy.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-198": {
+        "id": "DER-198",
+        "code": "PFP-WALK-TRANSPORT-COVARIANCE-ONE-END-REFUSAL",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Walk Transport Covariance under a Change of Labels at Every Object, with a One-End Change Refused on a Three-Label Triangle",
+        "current_coverage": {
+            "lean_theorems_count": 21,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_walk_transport_covariance_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of WalkTransportCovariance in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-132.",
+            "Receipt integration tests on docs/wdp_walk_transport_covariance_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_walk_transport_covariance_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of WalkTransportCovariance.",
+            "Lean theorem removal tests on WitnessedDifference.WalkTransportCovariance.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-199": {
+        "id": "DER-199",
+        "code": "WDP-DISCRETE-HODGE-SPLIT",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Discrete Hodge Split on Finite 2-Complexes over Int: Adjointness, Pairwise Orthogonality and Uniqueness of d0 p, h, d1^T q; Filled-Triangle Laplacian 3 id; Two-Hole Split with a Rank Certificate for b1 = 2",
+        "current_coverage": {
+            "lean_theorems_count": 70,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_discrete_hodge_split_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 7,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of DiscreteHodgeSplit in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/wdp_discrete_hodge_split_verification.json.",
+            "Admission integration tests for S0_lean_core_host, M1_carrier_multiplicity."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_discrete_hodge_split_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of DiscreteHodgeSplit.",
+            "Lean theorem removal tests on WitnessedDifference.DiscreteHodgeSplit.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-200": {
+        "id": "DER-200",
+        "code": "CW-CHSH-REPAIR-FLOOR-TV-UNCERTAINTY-ISOTROPIC",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "CHSH Repair Floor over the Sixteen Local Assignments: |S|-2 <= 8 TV, Uncertainty Exclusion and the Matched Isotropic Minimum, on an Int Scale",
+        "current_coverage": {
+            "lean_theorems_count": 70,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_chsh_repair_floor_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of ChshRepairFloor in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0690, TFQ-0667.",
+            "Receipt integration tests on docs/wdp_chsh_repair_floor_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_chsh_repair_floor_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of ChshRepairFloor.",
+            "Lean theorem removal tests on WitnessedDifference.ChshRepairFloor.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-201": {
+        "id": "DER-201",
+        "code": "CW-CF-PACKING-CERTIFICATES-AND-CONTEXTUAL-L1-DEFECT",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Contextual Fraction in Certificate Form: Signed Extensions Pack to Weight 1-(m-1)N, CF <= 7 N_min Tables and Contextual L1 Defect Certificates",
+        "current_coverage": {
+            "lean_theorems_count": 85,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_contextual_fraction_certificates_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of ContextualFractionCertificates in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-164, TFQ-0667.",
+            "Receipt integration tests on docs/wdp_contextual_fraction_certificates_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_contextual_fraction_certificates_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of ContextualFractionCertificates.",
+            "Lean theorem removal tests on WitnessedDifference.ContextualFractionCertificates.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-202": {
+        "id": "DER-202",
+        "code": "PO-DUAL-WITNESS-INEQUALITY-LP-CERTIFICATES",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Inequality-Form Linear Certificates over Int: Weak Duality, Zero-Gap Optimality, Farkas Infeasibility, Left-Null Refutation and Ray Unboundedness",
+        "current_coverage": {
+            "lean_theorems_count": 61,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_linear_certificates_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of LinearCertificates in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0667.",
+            "Receipt integration tests on docs/po_dual_witness_linear_certificates_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_linear_certificates_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of LinearCertificates.",
+            "Lean theorem removal tests on ProjectionObstruction.DualWitness.LinearCertificates.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-203": {
+        "id": "DER-203",
+        "code": "PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Combinatorial Dual Certificates over Int: Flow Value at Most Every s-t Cut, Zero-Gap Assignment Potentials, Hall Violator",
+        "current_coverage": {
+            "lean_theorems_count": 50,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_combinatorial_certificates_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of CombinatorialCertificates in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0667, DER-202.",
+            "Receipt integration tests on docs/po_dual_witness_combinatorial_certificates_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_combinatorial_certificates_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of CombinatorialCertificates.",
+            "Lean theorem removal tests on ProjectionObstruction.DualWitness.CombinatorialCertificates.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-204": {
+        "id": "DER-204",
+        "code": "WDP-TORSION-PAIRING-CERTIFICATE",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Mod-m Torsion Pairing Certificates on Integer Incidence Tables, with the RP^2 Cokernel Z/2",
+        "current_coverage": {
+            "lean_theorems_count": 29,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_torsion_pairing_certificate_mutations.py",
+                "scripts/check_cycle_balance_phi1.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of TorsionPairingCertificate in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0549.",
+            "Receipt integration tests on docs/wdp_torsion_pairing_certificate_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_torsion_pairing_certificate_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of TorsionPairingCertificate.",
+            "Lean theorem removal tests on WitnessedDifference.TorsionPairingCertificate.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-205": {
+        "id": "DER-205",
+        "code": "WDP-TORIC-CODE-SMALL-SURFACES",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Z2 Toric Code on Small Cell Surfaces (k = 0, 2, 1, 1, 2) and Gauss-Law Sector Counts on Small Connected Graphs",
+        "current_coverage": {
+            "lean_theorems_count": 35,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_toric_code_small_surfaces_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 8,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of ToricCodeSmallSurfaces in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204.",
+            "Receipt integration tests on docs/wdp_toric_code_small_surfaces_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_toric_code_small_surfaces_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of ToricCodeSmallSurfaces.",
+            "Lean theorem removal tests on WitnessedDifference.ToricCodeSmallSurfaces.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-206": {
+        "id": "DER-206",
+        "code": "WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Coherent Non-Trivial Associator over Z/2: the Table xyz Satisfies the Five-Term Coherence and Is No Coboundary",
+        "current_coverage": {
+            "lean_theorems_count": 27,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_z2_associator_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of Z2Associator in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/wdp_z2_associator_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_z2_associator_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of Z2Associator.",
+            "Lean theorem removal tests on WitnessedDifference.Z2Associator.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-207": {
+        "id": "DER-207",
+        "code": "WDP-FORWARD-DIFFERENCE-RATE-CERTIFICATES",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Forward-Difference Certificates over the Rational Q: One Check at n0 Bounds Every n >= n0, the Halving Bound at Every Depth, and the Rate (n+2)/(3n) -> 1/3 with C = 2/3 for Every n >= 1",
+        "current_coverage": {
+            "lean_theorems_count": 53,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_forward_difference_certificates_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of ForwardDifferenceCertificates in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0617.",
+            "Receipt integration tests on docs/wdp_forward_difference_certificates_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_forward_difference_certificates_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of ForwardDifferenceCertificates.",
+            "Lean theorem removal tests on WitnessedDifference.ForwardDifferenceCertificates.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-208": {
+        "id": "DER-208",
+        "code": "WDP-PREFIX-ENDPOINT-ADMISSIBILITY",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking",
+        "current_coverage": {
+            "lean_theorems_count": 31,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_prefix_endpoint_admissibility_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of PrefixEndpointAdmissibility in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0660.",
+            "Receipt integration tests on docs/wdp_prefix_endpoint_admissibility_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_prefix_endpoint_admissibility_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of PrefixEndpointAdmissibility.",
+            "Lean theorem removal tests on WitnessedDifference.PrefixEndpointAdmissibility.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-209": {
+        "id": "DER-209",
+        "code": "SIDE-RECORD-MINIMUM-AND-CODE-COUNT-MINIMUM",
+        "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Side-Record Minimum: b Side Bits Recover the Profile iff Every Fibre Holds at Most 2^b Profiles; Task-Sufficient Code-Count Minimum (Codebook Cost Excluded)",
+        "current_coverage": {
+            "lean_theorems_count": 38,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_side_record_minimum_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of SideRecordMinimum in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-26, DER-184, DER-11.",
+            "Receipt integration tests on docs/side_record_minimum_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_side_record_minimum_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of SideRecordMinimum.",
+            "Lean theorem removal tests on SideRecordMinimum.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-210": {
+        "id": "DER-210",
+        "code": "COMP-SEPARATED-WORDS-DFA-STATE-BOUND",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Pairwise Separated Access Words Force a DFA State Lower Bound; (a|b)*abb Needs Exactly 4 States and Third-from-End Needs Exactly 8",
+        "current_coverage": {
+            "lean_theorems_count": 38,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_separated_words_state_bound_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of SeparatedWordsStateBound in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-39, TFQ-0553.",
+            "Receipt integration tests on docs/computation_separated_words_state_bound_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_separated_words_state_bound_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of SeparatedWordsStateBound.",
+            "Lean theorem removal tests on Computation.SeparatedWordsStateBound.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-211": {
+        "id": "DER-211",
+        "code": "COMP-SORTING-NETWORK-OBSTRUCTIONS",
+        "layer": "9_COMPUTATION_AND_COMPLEXITY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Sorting-Network Obstructions: Every Oriented 0-1 Sorter Contains Each Adjacent Comparator, Mirror Closure, Five Comparators Are the Minimum on Four Channels, and the Zero-One Principle",
+        "current_coverage": {
+            "lean_theorems_count": 48,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_sorting_network_obstructions_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of SortingNetworkObstructions in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/computation_sorting_network_obstructions_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_sorting_network_obstructions_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of SortingNetworkObstructions.",
+            "Lean theorem removal tests on Computation.SortingNetworkObstructions.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-212": {
+        "id": "DER-212",
+        "code": "LGGR-MINKOWSKI-REPAIR-DIAGONAL-AND-SKEW-LINES",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Minkowski Repair on the Diagonal and Skew Lines: Exact l1, Squared l2 and linf Minima with Attainment Sets, and the (1, -1) Repair Mass 2 (Rational Data, Cleared Denominators)",
+        "current_coverage": {
+            "lean_theorems_count": 41,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_minkowski_repair_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of MinkowskiRepair in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-114.",
+            "Receipt integration tests on docs/wdp_minkowski_repair_verification.json.",
+            "Admission integration tests for S0_lean_core_host, S5_additive_cost_target."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_minkowski_repair_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of MinkowskiRepair.",
+            "Lean theorem removal tests on WitnessedDifference.MinkowskiRepair.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-213": {
+        "id": "DER-213",
+        "code": "LGGR-EXACT-ADJOINT-PROBING-GRAM-KERNEL-SIGN-CUBE",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Exact Adjoint Probing on Integer Matrices: Gram Kernel Equals Observation Kernel, Centred Directional Probe, and Full Sign-Cube Recovery from at Most 2^c Distinct Energy Queries (2^(c+1) Listed)",
+        "current_coverage": {
+            "lean_theorems_count": 50,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_adjoint_probing_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of AdjointProbing in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01.",
+            "Receipt integration tests on docs/wdp_adjoint_probing_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_adjoint_probing_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of AdjointProbing.",
+            "Lean theorem removal tests on WitnessedDifference.AdjointProbing.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-214": {
+        "id": "DER-214",
+        "code": "WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4",
+        "current_coverage": {
+            "lean_theorems_count": 55,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_detector_carrier_collapse_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 12,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of DetectorCarrierCollapse in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from TFQ-0639, TFQ-0692.",
+            "Receipt integration tests on docs/wdp_detector_carrier_collapse_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_detector_carrier_collapse_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of DetectorCarrierCollapse.",
+            "Lean theorem removal tests on WitnessedDifference.DetectorCarrierCollapse.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-215": {
+        "id": "DER-215",
+        "code": "WDP-ZERO-OBSTRUCTION-WITHOUT-SHARED-EDGE-FIDELITY",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Zero Obstruction Without Proposal Fidelity on a Triangle: Phi1 Is the Minimum l1 Residual, Admission Reads Only Completeness and Phi1, an Admitted Zero Repair Can Break Declared Shared Edges, a Faithful Zero Repair Exists, an Incomplete Proposal Is Refused",
+        "current_coverage": {
+            "lean_theorems_count": 27,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_zero_obstruction_without_fidelity_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of ZeroObstructionWithoutFidelity in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-51, DER-71.",
+            "Receipt integration tests on docs/wdp_zero_obstruction_without_fidelity_verification.json.",
+            "Admission integration tests for S0_lean_core_host, S5_additive_cost_target."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_zero_obstruction_without_fidelity_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of ZeroObstructionWithoutFidelity.",
+            "Lean theorem removal tests on WitnessedDifference.ZeroObstructionWithoutFidelity.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-216": {
+        "id": "DER-216",
+        "code": "WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Complementary Slackness for L1 Dual Witnesses: Termwise Zero Slack, Forced Sign phi = sgn h on the Support, Mass at Least One, Integer Cauchy Gap and Equal-Norm Trace Gap Identity",
+        "current_coverage": {
+            "lean_theorems_count": 45,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_forced_sign_slackness_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of ForcedSignSlackness in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-51.",
+            "Receipt integration tests on docs/wdp_forced_sign_slackness_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_forced_sign_slackness_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of ForcedSignSlackness.",
+            "Lean theorem removal tests on WitnessedDifference.ForcedSignSlackness.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-217": {
+        "id": "DER-217",
+        "code": "WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY",
+        "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Hollow-Sphere L1 Dualities One and Two Degrees Up: Phi3 = |<H, W>| on the Boundary of Delta^4, the Degree-4 Chain Law and Phi4 = |<G, v*>| on the Boundary of Delta^5, and the Two-Cavity Cancelling-Flux Obstruction",
+        "current_coverage": {
+            "lean_theorems_count": 41,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_hollow_sphere_dualities_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 1
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of HollowSphereDualities in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-55.",
+            "Receipt integration tests on docs/wdp_hollow_sphere_dualities_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_hollow_sphere_dualities_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of HollowSphereDualities.",
+            "Lean theorem removal tests on WitnessedDifference.HollowSphereDualities.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-218": {
+        "id": "DER-218",
+        "code": "WDP-RATIONAL-REPAIR-MINIMA-BY-SCALING",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Rational Forms of the Annulus and Dual-Witness Repair Minima by Scaling: Equal Minima, and the Integrality Minimum Dropping from 1 to 0",
+        "current_coverage": {
+            "lean_theorems_count": 43,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_rational_repair_minima_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 7,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of RationalRepairMinima in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-159, DER-150, TFQ-0003, DER-115, DER-51.",
+            "Receipt integration tests on docs/wdp_rational_repair_minima_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_rational_repair_minima_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of RationalRepairMinima.",
+            "Lean theorem removal tests on WitnessedDifference.RationalRepairMinima.",
+            "Fixture table perturbation tests."
+        ]
+    },
+    "DER-219": {
+        "id": "DER-219",
+        "code": "CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder",
+        "current_coverage": {
+            "lean_theorems_count": 37,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_decoder_minimax_mutations.py"
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0
+        },
+        "missing_unit_tests": [
+            "Unit tests re-computing the decided fixtures of DecoderMinimax in Python.",
+            "Boundary unit tests at the smallest carrier each hypothesis allows.",
+            "Property unit tests on random finite instances of the main statement."
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-153, TFQ-0660.",
+            "Receipt integration tests on docs/wdp_decoder_minimax_verification.json.",
+            "Admission integration tests for S0_lean_core_host."
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Cross-facet correspondence tests against the legacy source statements named in the docstring.",
+            "Full mutation suite execution via tests/test_decoder_minimax_mutations.py."
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the main theorem of DecoderMinimax.",
+            "Lean theorem removal tests on WitnessedDifference.DecoderMinimax.",
+            "Fixture table perturbation tests."
+        ]
+    }
+}
+ADV1_WDP_CRITIQUES.update(_LGGR_PFP_CW_WAVE_C_ADV1)
+ADV2_WDP_NODES.update(_LGGR_PFP_CW_WAVE_C_ADV2)
+
 
 # Wave T1 of the TFQM and PFP Rust integration (2026-11-11): seven nodes.
 _TFQM_PFPRUST_T1_ADV1 = {

@@ -1,0 +1,168 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ForcedSignSlackness.lean",
+  "source_sha256": "480c091498591b0f72b24a11ff404906423e86548d52a927178e8dc55b3236d2",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 45,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "qabs_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_qabs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_eq_natAbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumOver_mul_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumOver_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_sumOver_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eq_zero_of_sumOver_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slack_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "term_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bound_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slack_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "term_zero_of_slack_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forced_sign_term": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forced_sign": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qabs_mul_sgn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "support_le_l1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dual_mass_at_least_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gap_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gap_cross": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cross_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumSq_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cauchy_gap_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumSq_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumSq_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equal_norm_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_gap_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weight_sign_cross": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weight_scale_cross": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scale_increases_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unbounded_term_negative": [],
+    "unbounded_sign_not_forced": [],
+    "unbounded_support_exceeds_l1": [],
+    "zero_entry_sign_free": [],
+    "positive_slack_sign_free": [],
+    "positive_slack_mass_zero": [],
+    "zero_residual_mass_zero": [],
+    "unequal_norm_trace_gap_fails": [],
+    "rational_witness_fixture": [],
+    "mass_bound_attained": [],
+    "support_bound_attained": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

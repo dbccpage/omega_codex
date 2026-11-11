@@ -1,0 +1,136 @@
+{
+ "module": "WitnessedDifference.ToricCodeSmallSurfaces",
+ "file": "lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean",
+ "lakefile_lib": "WitnessedDifference",
+ "imports": [
+  "WitnessedDifference.ToricSyndromeCorrespondence",
+  "WitnessedDifference.WdpBatch2",
+  "WitnessedDifference.TseitinParity",
+  "WitnessedDifference.TorsionPairingCertificate"
+ ],
+ "allowed_axioms": [
+  "propext",
+  "Quot.sound"
+ ],
+ "receipt_path": "docs/wdp_toric_code_small_surfaces_verification.json",
+ "mutation_test": "tests/test_toric_code_small_surfaces_mutations.py",
+ "node": {
+  "code": "WDP-TORIC-CODE-SMALL-SURFACES",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "title": "Z2 Toric Code on Small Cell Surfaces (k = 0, 2, 1, 1, 2) and Gauss-Law Sector Counts on Small Connected Graphs",
+  "statement": "In lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean (core-only reconstruction of the Z2 toric code and Gauss-law sector queries of PFP@8050c66:workflows/tasks/certified_challenges/c039_lattice_z2_gauge_theory_gauss_law, which the source checks in Python in reference_solver/cell_complex.py:solve_degeneracy_query and reference_solver/gauss_sector.py:solve_gauss_law_sector; layer structural obstruction with formal distinction on decided finite fixtures, no physical reading): on a finite cell complex with edges as endpoint pairs (loops allowed) and faces as edge walks, star rows A_v count the ends of each edge at v mod 2 and plaquette rows B_p count traversals mod 2, and k = E - rank_F2(A) - rank_F2(B) with ranks computed by matrixRank of ToricSyndromeCorrespondence. For every edge list with endpoints below n every star column has even weight, so the product of all A_v is the identity (star_column_xor_false, from TseitinParity.count_even); every plaquette column has even weight when the edge is traversed an even number of times (plaq_column_xor_false); on every face list with all edges traversed an even number of times an odd flux pattern is not the walk-parity syndrome of any X-configuration (flux_sector_empty_of_odd, from ContextParityCertificates.total_even; it generalises parity_certificate_sound from all targets 1 to arbitrary parity targets; the legacy has only the rank consequence rank B = F - 1, participant_packet/TASK.md:38); and for every edge list with endpoints below n an odd total charge gives Gauss-law sector count 0 (gauss_sector_empty_of_odd_charge, read off TseitinParity.tseitin_odd_unsat through sat_of_sectorCount_ne_zero). Decided fixtures: tetrahedron ranks 3, 3, k = 0; one-vertex torus with every row zero and k = 2 on 2 qubits; one-vertex projective plane k = 1; six-vertex projective plane, whose rows are the WdpBatch2 tables rp2Delta0Table (transposed) and rp2Delta1Table mod 2 (rp2_rows_are_wdp_tables_mod_two), star rank 5, plaquette rank 9, k = 1 (rp2_six_vertex_ranks); a 3 x 3 square Klein bottle ranks 8, 8, k = 2 (klein_ranks); every edge traversed exactly twice on all five (surfaces_edges_used_twice); k + V + F = E + 2 on all five (logical_count_euler); explicit Z- and X-logical certificates with identity pairing and independence modulo the stabilizer spans (torus_one_vertex_logicals, rp2_one_vertex_logicals, rp2_six_vertex_logicals, klein_logicals); the projective plane count is not 2g for any g (rp2_count_not_orientable_formula); a single odd triangle of the projective plane is not a walk-parity syndrome and, by TorsionPairingCertificate, not an integer coboundary (rp2_single_flux_obstruction). Gauss-law sectors: for every charge pattern the count of edge configurations with that star syndrome is 0 for odd total charge and 2^(E - V + 1) for even total charge on P3, C3, C4, K4 and a two-vertex multigraph with a doubled edge and a loop, each decided connected (sector_formula_path3, sector_formula_c3, sector_formula_c4, sector_formula_k4, sector_formula_loop_multi); rankStar is V - 1 there (graph_star_rank_fixtures), decided separately and not linked to the sector count by a theorem. Negative fixtures: an edge with an endpoint outside the vertex range breaks the star product and makes an odd-charge sector nonempty (star_column_needs_wellformed, gauss_sector_needs_wellformed, the sector-count form of TseitinParity.out_of_range_edge_sat); a disk face breaks the plaquette product and makes an odd flux reachable (plaq_column_needs_even_use, flux_needs_even_use); two disjoint edges carry an even charge pattern with empty sector, so the count formula needs connectivity (sector_formula_needs_connected, the sector-count analogue of TseitinParity.disconnected_even_unsat). Differences from the source: the legacy identity k = dim H^1(S; Z2) for every closed connected surface and the sector formula 2^(E - V + 1) for every connected graph are not derived; only the decided fixtures are carried; the legacy one-vertex Klein bottle has the same mod-2 rows as the one-vertex torus once orientations are dropped, so a 3 x 3 square Klein bottle is used; only the edge-used-twice part of the closed-surface validation is carried (vertex links and surface connectivity are not); face orientations are dropped. Admissions: Lean core host; chosen carrier (Nat cells, List Bool rows); supplied cell complexes, graphs and logical vectors checked by decide; matrixRank read as F2 rank (its correctness as a rank is not a theorem); the complexes are the named surfaces by construction of the data; DecidableEq on Nat, Bool and Int. No minimum is claimed. OPEN/OWED: k = dim H^1(S; Z2) in general, the sector formula on every connected graph, correctness of matrixRank, vertex-link validation.",
+  "research_map_refs": [
+   "RT-07"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/ToricCodeSmallSurfaces.lean",
+   "lean_module": "WitnessedDifference.ToricCodeSmallSurfaces",
+   "receipt_json": "docs/wdp_toric_code_small_surfaces_verification.json",
+   "lean_theorems": [
+    "star_column_xor_false",
+    "plaq_fold_xor",
+    "plaq_column_xor_false",
+    "sum_map_mod_congr",
+    "flux_sector_empty_of_odd",
+    "flux_needs_even_use",
+    "rp2_rows_are_wdp_tables_mod_two",
+    "surfaces_edges_used_twice",
+    "tetrahedron_ranks",
+    "torus_one_vertex_rows_zero",
+    "torus_one_vertex_ranks",
+    "rp2_one_vertex_ranks",
+    "rp2_six_vertex_ranks",
+    "klein_ranks",
+    "logical_count_euler",
+    "rp2_count_not_orientable_formula",
+    "rp2_single_flux_obstruction",
+    "torus_one_vertex_logicals",
+    "rp2_one_vertex_logicals",
+    "rp2_six_vertex_logicals",
+    "klein_logicals",
+    "tetrahedron_no_logicals",
+    "plaq_column_needs_even_use",
+    "star_column_needs_wellformed",
+    "exists_of_filter_length_ne_zero",
+    "sat_of_sectorCount_ne_zero",
+    "gauss_sector_empty_of_odd_charge",
+    "gauss_sector_needs_wellformed",
+    "sector_formula_path3",
+    "sector_formula_c3",
+    "sector_formula_c4",
+    "sector_formula_k4",
+    "sector_formula_loop_multi",
+    "sector_formula_needs_connected",
+    "graph_star_rank_fixtures"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_toric_code_small_surfaces_mutations.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md"
+   ]
+  },
+  "key_theorems": [
+   "star_column_xor_false",
+   "flux_sector_empty_of_odd",
+   "gauss_sector_empty_of_odd_charge",
+   "rp2_six_vertex_ranks",
+   "klein_ranks",
+   "rp2_six_vertex_logicals",
+   "rp2_single_flux_obstruction",
+   "sector_formula_k4",
+   "sector_formula_needs_connected"
+  ]
+ },
+ "edges": [
+  {
+   "from": "OWE-01",
+   "kind": "requires_admission",
+   "note": "Lean 4.33 core is the host logic."
+  },
+  {
+   "from": "TFQ-0622",
+   "kind": "derives",
+   "note": "imports ToricSyndromeCorrespondence and uses matrixRank, mulVec and dot for the F2 ranks and logical certificates; that module covers the L = 3 periodic lattice only, here five small cell surfaces including non-orientable ones."
+  },
+  {
+   "from": "TFQ-0549",
+   "kind": "derives",
+   "note": "imports WdpBatch2; the six-vertex RP^2 rows are rp2Delta0Table (transposed) and rp2Delta1Table reduced mod 2, decided; the F2 plaquette rank 9 sits one below the rational rank 10 stated there."
+  },
+  {
+   "from": "DER-161",
+   "kind": "derives",
+   "note": "imports TseitinParity; the star rows are read off incAux, the star product relation comes from count_even, and the odd-charge empty sector from tseitin_odd_unsat; the residue here is the sector count and its decided 2^(E - V + 1) values."
+  },
+  {
+   "from": "DER-116",
+   "kind": "derives",
+   "note": "imported through TseitinParity; flux_sector_empty_of_odd is total_even read with per-face parity targets and generalises parity_certificate_sound (all targets 1); rp2_single_flux_obstruction uses allEven_of_mem."
+  },
+  {
+   "from": "TFQ-0586",
+   "kind": "extends_to",
+   "note": "toric_star_syndrome_sum_zero of WdpBatch6 is the star product relation on a 4-edge lattice; here on every well-formed edge list. Cited, not imported."
+  },
+  {
+   "from": "DER-51",
+   "kind": "extends_to",
+   "note": "the decided k values equal the standard values of dim H^1(S; Z2) for the named surfaces (surface identity by construction of the data, H^1 not computed here); the general identity k = dim H^1(S; Z2) is not derived and stays a Python claim."
+  },
+  {
+   "to": "IMG-07",
+   "kind": "extends_to",
+   "note": "finite Z2 gauge sectors on small graphs and surfaces are a partial step toward the finite lattice gauge sectors of the imagined stage."
+  }
+ ],
+ "theorems": 35,
+ "notes": "Charge-parity emptiness was already on main (TseitinParity.tseitin_odd_unsat) and is imported, not rebuilt. TorsionPairingCertificate (not yet in the lakefile at the time of writing; its node has no DAG id, so no edge to it is listed) is imported for rp2_indicator_not_int_coboundary in rp2_single_flux_obstruction; add a derives edge from its node once it has an id. Lean resolves a package directory from a single LEAN_PATH root, so compiling against a separately built TorsionPairingCertificate olean needs a merged root; the mutation test builds one when OMEGA_WAVE_OLEAN names that directory. Module compiles in about 9 s CPU. Mutation test: 23 mutants, compiled in parallel on 4 threads."
+}

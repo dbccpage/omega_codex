@@ -11,7 +11,7 @@ Take two sheets of paper and a pencil. Head the first sheet "Open now" and the s
 1. Stage 0. Put down card 0. Nothing has happened. "Open now" is empty, so write its size, 0, on the card.
 2. Stage 1. Someone hands you a slip with a mark on it. Being handed a slip is not the same as accepting it into your books. Write a receipt for the hand-over. One thing is now unsettled, so "Open now" has one line. Write 1 on card 1.
 3. Stages 2 and 3. Two accepted things turn out to look the same to you, and then someone demands that you tell them apart. Each stage settles something and raises something. Keep the sheets honest: cross out what is settled, add what is new, and add a receipt each time. Write the size of "Open now" on each card: 1 and 1.
-4. Stage 4. A stated rule clears every open line. Cross them all out and write 0 on card 4. Now look at the receipt book. It still has five lines. Try to make the receipt book agree with "Open now" by erasing it. You may not: the obvious idea, that "nothing open" means "nothing happened", FAILS.
+4. Stage 4. A stated rule clears every open line. Cross them all out and write 0 on card 4. Now look at the receipt book and count its lines. Your count depends on how many events you chose to receipt along the way; the folder's own ledger has five receipts by this stage. Whatever your number is, it is not 0. Try to make the receipt book agree with "Open now" by erasing it. You may not: the obvious idea, that "nothing open" means "nothing happened", FAILS.
 5. Stages 5 and 6. A recorded request opens a new line, and then a bigger system takes the smaller one in. Write 1 and 1.
 6. Lay the cards in a row and read the numbers: 0, 1, 1, 1, 0, 1, 1. Now ask whether those numbers had to come out that way. They did not. They record this one history, with these demands made in this order.
 7. Try to use a picture of stage 3 to write stage 4's lines for it. For example, draw stage 3 as a triangle, notice something pretty about triangles, and add it to the books. The folder's second rule forbids this: a picture of a stage has no authority to extend the stage.
@@ -29,9 +29,9 @@ Take two sheets of paper and a pencil. Head the first sheet "Open now" and the s
 | Symbol | What it is | Where it is used |
 |---|---|---|
 | S(n) | A stage label in the Genesis story, n = 0 to 6 in this folder. | [folder 2](../../2_symmetric_group_presentations/curriculum.md) |
-| S_n | The symmetric group: all rearrangements of n things. Standard mathematics. This folder is not about it. | not a subject of this repository |
+| S_n | The symmetric group: all rearrangements of n things. Standard mathematics. This folder is not about it. | not taught in this wiki; see the note under "What this does not say" |
 | S2 | The symmetric relation on two positions: each is different from the other, with no side marked. | [Two things, no names](02_two_things_no_names.md) |
-| D2 | The directed relation on two positions: one arrow from the first to the second. | [What is primitive](03_what_is_primitive.md) |
+| D2 | The directed relation on two positions: one arrow from the first to the second. Page 3 draws it as the one-arrow card and cites it by the theorem name `d2_initial`. | [What is primitive](03_what_is_primitive.md) |
 | MSS-n | Row n of the imported atlas of small symbol systems. | [Smallest alphabets](11b_smallest_alphabets.md) |
 
 The folder is called `2_symmetric_group_presentations` on disk. That name is a mistake and does not describe its contents. The folder's own curriculum keeps the symbols apart in one line: S(n) is a Genesis stage label, S_n is the symmetric group, MSS-n is an atlas entry.
@@ -53,7 +53,7 @@ The folder is a reference import. Its statements are source text and were not re
 ## What this does not say
 
 - It does not say the stages S(0) to S(6) are derived or forced. The folder calls the labels a bookkeeping choice and the row of counts one prescribed history.
-- It does not say anything about the symmetric group. No theorem about rearrangements of n things was found in this repository.
+- It does not say anything about the symmetric group. The repository has no development of the symmetric group as such: its order, the parity of a rearrangement and the braid rule were not found. It does have single statements that mention rearrangements, for example `perm_of_count` and `plain_perm_iff` in `lean4/WitnessedDifference/PairExcessCost.lean` and `counting_symmetries_are_signed_permutations`, cited on [page 7b](07b_one_way_of_seeing.md). The page this one replaced, `11_shuffling_cards.md`, taught rearrangements with a card toy and was removed in PR #56.
 - The 22 level files are an imported reference. Their old status labels and commands are source text and none was re-run here, which is the limit stated in [education/README.md](../../README.md).
 - The two design rules are rules for what arguments are allowed. They are not checked by any program.
 - A count of receipts is not a measure of progress. The folder makes this point in its last lesson: two repairs that do the same thing count once.

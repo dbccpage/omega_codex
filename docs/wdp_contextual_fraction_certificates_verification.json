@@ -1,0 +1,319 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+  "source_sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b",
+  "direct_imports": {
+    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af",
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/CfNegativeMassFixtures.lean": "8726926702cf17aa00835ea9f8a7de24316e9005f1547b3866a1b7f61ed182af",
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 85,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumL_append": [
+      "propext"
+    ],
+    "sumL_range_succ": [
+      "propext"
+    ],
+    "sumL_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_zero": [],
+    "sumL_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_le_sumL": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_mul_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negPart_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "posPart_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negPart_add_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "greedy_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packing_from_signed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cf_certificate_le_signed_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "column_sum_eight": [],
+    "packing_table_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signed_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cf_le_seven_negmass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cf_le_seven_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pstar_total": [
+      "propext"
+    ],
+    "q58_total": [
+      "propext"
+    ],
+    "pstar_cf_le_seven_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q58_cf_le_seven_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negMassOn_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indicator_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spread_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spread_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spread_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "negPart_sumL_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spread_negMass_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_is_table": [
+      "propext"
+    ],
+    "fiveH_ids": [
+      "propext"
+    ],
+    "fiveQ_ids": [
+      "propext"
+    ],
+    "fiveY_ids": [
+      "propext"
+    ],
+    "fiveZ_ids": [
+      "propext"
+    ],
+    "five_packing_feasible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_nmin_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_cover_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_extension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_cf_le_seven_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_four_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_facts": [
+      "propext"
+    ],
+    "chain_duals": [
+      "propext"
+    ],
+    "kmul2s": [
+      "propext"
+    ],
+    "pair_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_table_normalised": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_nmin_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_cover_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_packing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_extension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_extension_negmass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_cf_le_four_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_cf_le_seven_nmin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_split": [
+      "propext"
+    ],
+    "sum_single": [
+      "propext",
+      "Quot.sound"
+    ],
+    "posI_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "posI_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "posI_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_optimum_of_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_classical_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_pr_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_near_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_boundary_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_defect": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pr_box_not_local": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumL_range_one": [],
+    "sumL_range_two": [],
+    "packing_needs_nonneg_incidence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packing_needs_column_sums": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packing_needs_nonneg_table": [
+      "propext",
+      "Quot.sound"
+    ],
+    "packing_needs_marginals": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cf_bound_needs_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chain_packing_needs_lower": [
+      "propext"
+    ],
+    "chain_packing_needs_upper": [
+      "propext"
+    ],
+    "l1_needs_nonneg_weights": [],
+    "l1_needs_normalisation": [],
+    "l1_needs_dual_bound": [],
+    "l1_needs_dual_columns": [],
+    "forged_five_packing_infeasible": [
+      "propext"
+    ],
+    "forged_five_dual_fails_range": [
+      "propext"
+    ],
+    "forged_five_cover_fails": [
+      "propext"
+    ],
+    "forged_pr_offset_fails": [
+      "propext"
+    ],
+    "pr_box_signed_exact": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

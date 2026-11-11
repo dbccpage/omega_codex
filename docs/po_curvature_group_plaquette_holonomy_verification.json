@@ -1,0 +1,205 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean",
+  "source_sha256": "2ba2a48d025a4287f319c2cf1b4eb7f43b1017338c010d356c3235122bb00503",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+  },
+  "import_closure": {
+    "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 75,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "prod_append": [],
+    "prod_of_all_e": [],
+    "identity_links_give_identity": [],
+    "prod_revLinks": [
+      "propext"
+    ],
+    "prod_rotate": [],
+    "prod_reverse_of_comm": [
+      "propext"
+    ],
+    "pathHol_gauge": [],
+    "closed_gauge_conj": [],
+    "conj_eq_e_iff": [],
+    "closed_gauge_flat_iff": [],
+    "pathHol_snoc": [],
+    "pathHol_reverse": [
+      "propext"
+    ],
+    "plaq_reverse": [
+      "propext"
+    ],
+    "plaq_rotate": [],
+    "inv_conj": [],
+    "plaq_gauge": [],
+    "gauge_flat_iff": [
+      "propext"
+    ],
+    "skip_verdict": [],
+    "seqProd_tele": [],
+    "nxt_finMod": [
+      "propext"
+    ],
+    "finMod_self": [
+      "propext"
+    ],
+    "cycA_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycB_gauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comm4_eq": [],
+    "comm4_e_left": [],
+    "comm4_e_right": [],
+    "comm4_e_iff": [],
+    "seam_plaq": [],
+    "seam_corner": [],
+    "seam_other_flat": [],
+    "seam_flat_iff_commute": [
+      "propext"
+    ],
+    "seqProd_seam_lt": [
+      "propext"
+    ],
+    "seqProd_seam": [
+      "propext"
+    ],
+    "seam_cycA": [
+      "propext"
+    ],
+    "seam_cycB": [
+      "propext"
+    ],
+    "seqProd_all_e": [],
+    "seam_gauge_trivial_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seam_flat_nontrivial": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hom.map_e": [],
+    "Hom.map_inv": [],
+    "hom_comm4": [],
+    "abelian_readout_blind_seam": [],
+    "q8_hamilton": [
+      "propext"
+    ],
+    "q8_inv_conj": [
+      "propext"
+    ],
+    "q8Quat_injective": [
+      "propext"
+    ],
+    "s3_nonabelian": [
+      "propext"
+    ],
+    "q8_nonabelian": [
+      "propext"
+    ],
+    "q8_unique_involution": [
+      "propext"
+    ],
+    "s3_seam_flat_count": [
+      "propext"
+    ],
+    "q8_seam_flat_count": [
+      "propext"
+    ],
+    "s3_seam_nonflat_count": [
+      "propext"
+    ],
+    "q8_seam_nonflat_count": [
+      "propext"
+    ],
+    "seam_trivial_count": [
+      "propext"
+    ],
+    "s3_seam_gauge_trivial_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q8_seam_gauge_trivial_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "s3_seam_sign_blind": [
+      "propext"
+    ],
+    "s3_seam_not_flat": [
+      "propext"
+    ],
+    "s3_seam_corner_three_cycle": [
+      "propext"
+    ],
+    "identity_readout_sees_seam": [
+      "propext"
+    ],
+    "pois09_sign_blind": [
+      "propext"
+    ],
+    "pois09_not_flat": [
+      "propext"
+    ],
+    "pois09_two_nonflat": [
+      "propext"
+    ],
+    "abelian_readout_not_decides_s3": [
+      "propext"
+    ],
+    "s3_word_closes": [
+      "propext"
+    ],
+    "s3_reversed_word_is_r": [
+      "propext"
+    ],
+    "seam_empty_flat": [
+      "propext"
+    ],
+    "seam_empty_gauge_trivial": [
+      "propext"
+    ],
+    "seam_empty_flat_cols": [
+      "propext"
+    ],
+    "seam_empty_gauge_trivial_cols": [
+      "propext"
+    ],
+    "open_path_not_conj": [
+      "propext"
+    ],
+    "nonantisymmetric_reverse": [
+      "propext"
+    ],
+    "base02_gauge_trivial": [
+      "propext"
+    ],
+    "base02_flat": [
+      "propext"
+    ],
+    "base02_no_skippable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "base02_nonidentity_links": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

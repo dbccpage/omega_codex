@@ -1,0 +1,148 @@
+{
+ "module": "WitnessedDifference.DiscreteHodgeSplit",
+ "file": "lean4/WitnessedDifference/DiscreteHodgeSplit.lean",
+ "lakefile_lib": "WitnessedDifference",
+ "imports": [],
+ "allowed_axioms": [
+  "propext",
+  "Quot.sound"
+ ],
+ "receipt_path": "docs/wdp_discrete_hodge_split_verification.json",
+ "mutation_test": "tests/test_discrete_hodge_split_mutations.py",
+ "node": {
+  "code": "WDP-DISCRETE-HODGE-SPLIT",
+  "bucket": "DERIVED",
+  "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "title": "Discrete Hodge Split on Finite 2-Complexes over Int: Adjointness, Pairwise Orthogonality and Uniqueness of d0 p, h, d1^T q; Filled-Triangle Laplacian 3 id; Two-Hole Split with a Rank Certificate for b1 = 2",
+  "statement": "In lean4/WitnessedDifference/DiscreteHodgeSplit.lean (core-only reconstruction of PFP@8050c66900899771766f33e8f5fdd200b7dd9120: pfp/formal/qddc/Qddc.lean (Mathlib, over Q), pfp/infrastructure/tower_evidence/level_engine/v1/payload/three_way_split (lean/ThreeWaySplit.lean, spec.py, RESTATEMENT.md, which assert pairwise orthogonality without a check), workflows/tasks/calibration_task_bank/tasks/hodge_split/check.py (Python); layer formal distinction, no physical or semantic reading): for every finite 2-complex given by Int incidence tables d0 (sides by points) and d1 (cells by sides) with the declared unweighted inner product, d0 and d0^T, d1 and d1^T are adjoint (d0_adjoint, d1_adjoint, by exchanging finite sums, sumTo_swap); d1 d0 = 0 gives d1 (d0 p) = 0 and d0^T (d1^T q) = 0 (nilpotent_d, nilpotent_delta); d0 p, h and d1^T q are pairwise orthogonal, each pair from exactly one hypothesis among d0^T h = 0, d1 h = 0, d1 d0 = 0 (exact_perp_harmonic, harmonic_perp_coexact, exact_perp_coexact, three_way_orthogonal); a split load has square norm equal to the sum of the square norms of its parts (split_energy); two splits of one load have equal parts (split_unique). On the filled oriented triangle over Int scaled by 3: d0 d0^T + d1^T d1 = 3 id on C^1 (triangle_laplacian), 3 g = d0 (d0^T g) + d1^T (d1 g) + 0 (triangle_reconstruction), orthogonal components (triangle_orthogonal), a closed and coclosed edge function is zero (triangle_harmonic_vanishes), any split of 3 g with a balanced part has the canonical components and zero balanced part (triangle_components_unique), zero-mean potential, d1 d0 = 0 and d0^T d1^T = 0 (triangle_potential_zero_mean, triangle_d_squared_zero, triangle_delta_squared_zero). The three_way_split fixture split_pos scaled by 24: rims close, balanced, rebuilds (decided), orthogonality from the general theorem, energy 576 = 360 + 24 + 192 (twoTri_rims_close, twoTri_balanced, twoTri_rebuilds, twoTri_orthogonal, twoTri_energy). The two-hole complex (V = 6, E = 9, faces 012, 234) scaled by 2: 2f = d0 (2p) + d1^T (2q) + 2h with d0^T h = 0, d1 h = 0, |2h|^2 = 24, pairwise orthogonal, unique under p 0 = 0 (twoHole_rims_close, twoHole_balanced, twoHole_rebuilds, twoHole_harmonic_norm, twoHole_orthogonal, twoHole_split_unique); b1 = 2 from an explicit rank certificate, not by deciding a rank: the kernel of d0 is the constants and the five free vertices parametrize the image injectively (twoHole_d0_kernel, twoHole_d0_const, twoHole_d0_rank_certificate), two explicit preimages of the unit face vectors (twoHole_d1_onto), two explicit independent balanced vectors u, w with 3 h = h 7 * u + h 8 * w for every balanced h (twoHole_harmonic_basis), b0 = 1, b1 = 9 - 5 - 2 = 2 equal to the basis size, b2 = 0, Euler characteristic -1 (twoHole_betti). Negative fixtures, decided: without the face a nonzero cycle is harmonic (hollow_cycle_harmonic); each half of the balance hypothesis is needed (triangle_cycle_not_closed, triangle_gradient_not_coclosed); the legacy near-miss fixtures split_near_rim, split_near_balance, split_near_mark become countermodels (nearRim_not_closed, nearRim_not_perp, nearBalance_not_balanced, nearBalance_not_perp, nearMark_not_rebuilds); a balanced but unclosed side function is not orthogonal to d1^T q (curlLoad_coclosed, curlLoad_not_perp); uniqueness needs d1 d0 = 0, balanced parts and p 0 = 0 (rimless_split_not_unique, twoTri_unbalanced_split, twoHole_unbalanced_split, twoHole_shifted_split). Differences from the source: Int with cleared denominators instead of Q (rational data only, no real-valued version); the triangle splits 3 g instead of g; delta1, delta2 are the transposes of the general tables; the additive-group generality of d_squared_zero is not carried; the three_way_split relational clauses and 0/1 load encoding are not carried; split existence is checked on fixtures only, not stated for every complex; the two-hole split is supplied and checked, not solved. No minimum is claimed. OPEN/OWED: existence of the split for every finite 2-complex, a rank function, weighted inner products, the Hermitian-coefficient QDDC carrier.",
+  "research_map_refs": [
+   "N26",
+   "N27",
+   "N28"
+  ],
+  "unpriced_inputs_or_admissions": [
+   "S0_lean_core_host",
+   "M1_carrier_multiplicity"
+  ],
+  "defines_admissions": [],
+  "artifacts": {
+   "lean_file": "lean4/WitnessedDifference/DiscreteHodgeSplit.lean",
+   "lean_module": "WitnessedDifference.DiscreteHodgeSplit",
+   "receipt_json": "docs/wdp_discrete_hodge_split_verification.json",
+   "lean_theorems": [
+    "sumTo_congr",
+    "sumTo_zero",
+    "sumTo_add",
+    "sumTo_sub",
+    "sumTo_mul_left",
+    "sumTo_mul_right",
+    "sumTo_swap",
+    "sumTo_sq_nonneg",
+    "sumTo_sq_eq_zero",
+    "inner_comm",
+    "inner_congr_right",
+    "inner_add_right",
+    "inner_zero_right",
+    "sumTo_mul_sub",
+    "d0_adjoint",
+    "d1_adjoint",
+    "d1_d0_apply",
+    "delta_delta_apply",
+    "nilpotent_d",
+    "nilpotent_delta",
+    "exact_perp_harmonic",
+    "harmonic_perp_coexact",
+    "exact_perp_coexact",
+    "three_way_orthogonal",
+    "split_energy",
+    "applyD0_sub",
+    "applyD1T_sub",
+    "balanced_sub",
+    "split_unique",
+    "triangle_rims_close",
+    "triangle_d_squared_zero",
+    "triangle_delta_squared_zero",
+    "triangle_laplacian",
+    "triangle_reconstruction",
+    "triangle_orthogonal",
+    "triangle_harmonic_vanishes",
+    "zero_balanced",
+    "triangle_components_unique",
+    "triangle_potential_zero_mean",
+    "hollow_cycle_harmonic",
+    "triangle_cycle_not_closed",
+    "triangle_gradient_not_coclosed",
+    "twoTri_rims_close",
+    "twoTri_balanced",
+    "twoTri_rebuilds",
+    "twoTri_orthogonal",
+    "twoTri_energy",
+    "nearRim_not_closed",
+    "nearRim_not_perp",
+    "rimless_split_not_unique",
+    "twoTri_unbalanced_split",
+    "nearBalance_not_balanced",
+    "nearBalance_not_perp",
+    "curlLoad_coclosed",
+    "curlLoad_not_perp",
+    "nearMark_not_rebuilds",
+    "twoHole_rims_close",
+    "twoHole_balanced",
+    "twoHole_rebuilds",
+    "twoHole_harmonic_norm",
+    "twoHole_orthogonal",
+    "twoHole_d0_kernel",
+    "twoHole_d0_const",
+    "twoHole_d0_rank_certificate",
+    "twoHole_d1_onto",
+    "twoHole_harmonic_basis",
+    "twoHole_betti",
+    "twoHole_split_unique",
+    "twoHole_unbalanced_split",
+    "twoHole_shifted_split"
+   ],
+   "python_checks": [
+    "scripts/check_primitive_difference.py",
+    "tests/test_discrete_hodge_split_mutations.py"
+   ],
+   "doc_refs": [
+    "docs/research_map.md"
+   ]
+  }
+ },
+ "edges": [
+  {
+   "from": "OWE-01",
+   "kind": "requires_admission",
+   "note": "Lean 4.33 core is the host logic."
+  },
+  {
+   "from": "DER-51",
+   "kind": "extends_to",
+   "note": "Obstruction.tri_d1_d0 states d1 d0 = 0 on the triangle over Int, d-side only; here d1 (d0 p) = 0 and d0^T (d1^T q) = 0 for every complex with d1 d0 = 0, plus the Hodge split on the filled triangle; cited, not imported."
+  },
+  {
+   "from": "TFQ-0692",
+   "kind": "extends_to",
+   "note": "GenesisIncidence carries the triangle Betti numbers by explicit kernel and image certificates; here the same triangle (edge order 01, 02, 12) gets Laplacian 3 id and the scaled Hodge split, and the rank-certificate style is applied to a two-hole complex; cited, not imported."
+  },
+  {
+   "from": "DER-91",
+   "kind": "extends_to",
+   "note": "GeneralBoundaryCancellation states d o d = 0 on list chains; here d1 d0 = 0 is a table hypothesis from which adjointness gives the pairwise orthogonality; cited, not imported."
+  },
+  {
+   "from": "TFQ-0546",
+   "kind": "extends_to",
+   "note": "the exact sequence H1 -> Q1 classifies closed classes; here the scaled Hodge split gives a balanced part h orthogonal to the exact and coexact parts, with a two-dimensional harmonic space on the two-hole complex by explicit certificate; cited, not imported."
+  },
+  {
+   "from": "DER-30",
+   "kind": "extends_to",
+   "note": "LocalGlobalObstruction gives ker d1 = im d0 on the triangle; here the filled triangle has no harmonic part (triangle_harmonic_vanishes), consistent with it; cited, not imported."
+  }
+ ],
+ "theorems": 70,
+ "notes": "No imports: no Hodge, Laplacian or harmonic orthogonality exists on main; tri_d1_d0 (Obstruction), filled_rational_betti (GenesisIncidence) and d2_zero_unrestricted (GeneralBoundaryCancellation) are cited, not imported, because their carriers differ (TriEdge inductive, Vec3, list cells) and none of their statements is needed as a lemma. One module replaces the three target paths of the unit slices (TriangleHodge, ThreeWaySplitOrthogonality, HodgeSplitCertificate). All 70 theorems depend on at most propext and Quot.sound. 29 hypothesis deletions all break the build; 19 statement mutations all fail. TFQ-0548 (filled-triangle K3 LP dual certificate) is not attached: this module states no LP certificate."
+}
