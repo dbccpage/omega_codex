@@ -100,13 +100,31 @@ class DagScopeCounts(unittest.TestCase):
             r"all (\d+) nodes and (\d+) directed edges \((\d+) `requires_admission` edges\)",
             "nodes", "edges", "admission_edges",
         )
-        self._expect(self.readme, r"across all (\d+) Lean modules", "modules")
+        self._expect(
+            self.readme,
+            r"across all (\d+) Lean modules \(`(\d+)` total theorems\)",
+            "modules", "theorems",
+        )
 
     def test_readme_conditional_list(self):
         found = re.search(r"model assumption \(([^)]*)\) carry `status_detail", self.readme)
         self.assertIsNotNone(found)
         stated = sorted(re.findall(r"`([A-Z]+-\d+)`", found.group(1)))
         self.assertEqual(stated, self.f["conditional"])
+
+    def test_readme_conditional_bridges(self):
+        """The bridge list in the same sentence names every open-obligation provider."""
+        found = re.search(r"from their upstream `OWED` bridge nodes \(([^)]*)\)", self.readme)
+        self.assertIsNotNone(found)
+        stated = sorted(re.findall(r"`([A-Z]+-\d+)`", found.group(1)))
+        detail = {n["id"]: n.get("status_detail") for n in self.dag["nodes"]}
+        conditional = set(self.f["conditional"])
+        actual = sorted({
+            e["from"] for e in self.dag["edges"]
+            if e["to"] in conditional and e["kind"] == "requires_admission"
+            and detail.get(e["from"]) == "OPEN_PROOF_OBLIGATION"
+        })
+        self.assertEqual(stated, actual)
 
 
 if __name__ == "__main__":
