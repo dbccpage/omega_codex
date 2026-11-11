@@ -2,6 +2,10 @@
 
 Genesis to Cosmos studies: one home for the developing account of marks, questions, judgment, witnessing, difference, and persistence.
 
+## New here?
+
+The [beginner wiki](education/0_start_here/README.md) teaches each idea through a toy you can hold, then gives the project's exact statement, its status and its limits. It needs no mathematics beyond school arithmetic.
+
 ## Setup and review
 
 [CONTRIBUTING.md](CONTRIBUTING.md) gives the local Lean/Python commands and our user–Codex–friend review loop. We preserve existing files, agree one bounded reconstruction slice before implementing it, and review its result before moving on. The approved mirror and quotient slices and the deferred proposals are recorded there; each completed slice returns to discussion before further reconstruction.
