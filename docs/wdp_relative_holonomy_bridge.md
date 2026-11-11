@@ -1,7 +1,7 @@
 # Relative holonomy bridge (second slice of the three-principles study)
 
 Module: `lean4/WitnessedDifference/RelativeHolonomyBridge.lean`, DAG node DER-195.
-Receipt: `docs/wdp_relative_holonomy_bridge_verification.json` (37 theorems; axioms used
+Receipt: `docs/wdp_relative_holonomy_bridge_verification.json` (43 theorems; axioms used
 are `propext` and `Quot.sound` only).
 Finite check: `scripts/check_relative_holonomy_bridge.py`, label FINITE_COMPUTATION.
 
@@ -116,6 +116,26 @@ Phase-shift invariance of the intensity (added after the review of 2026-11-11).
 36. `sixthRoot_norm`: every sixth root has norm 1 (the six entries of the same table);
 37. `eNorm_unit_mul`: multiplication by an element of norm 1 keeps the norm.
 
+Order 24 (added after the review of #49).
+
+38. `root24_order`: in the chosen carrier `Z[x]/(x^8 - x^4 + 1)` (`Cyc24`, coefficients of
+    `1, x, ..., x^7`, with `x^8 = x^4 - 1`) the class of `x` has order exactly 24.
+39. `intensity24_order6`: `intensity24 k`, the element `∑_{i,j} x^(k_i - k_j)`, is on the
+    representatives `(0, 4 d1, 4 d2)` the integer `hIntensity (d1, d2)`. So the order 24
+    carrier computes the order 6 intensity on all 36 classes.
+40. `intensity24_pair`: `(0, 0, 8)` and `(0, 3, 9)` have intensity 3 both.
+41. `minCost24_is_min`: `minCost24` is the minimum over all lifts by multiples of 24 and
+    all repairs (an instance of 6).
+42. `minCost24_pair`: their minimum costs are 8 and 9.
+43. `min_cost_does_not_factor_through_intensity_order24`:
+    `¬ FactorsOnImage intensity24 minCost24`.
+
+So at order 6 the minimum cost is a function of the intensity (18), and at order 24 it is
+not (43). With 15, neither functional determines the other in general. That
+`x^8 - x^4 + 1` is the 24th cyclotomic polynomial is a chosen carrier, not proved here;
+38 shows only that `x` has order 24 in it, and 39 that the carrier agrees with the
+Eisenstein carrier at order 6.
+
 The only finite evaluations left in the module are the six norms and the six steps of the
 root table (in DER-173), the two data comparisons of 15 and 16, and the 36-class table
 27. The argument for 30 uses the roots only through "unit norm" and "adding indices
@@ -180,8 +200,9 @@ The slice was proposed with 23 trial statements. The module differs in these poi
 
 ## Not shown
 
-- The intensity, and both factorisation statements, at orders other than 6.
-- That at order 24 the minimum cost is not a function of the intensity (finite check).
+- The intensity factorisation statements at orders other than 6.
+- The comparison of cost and intensity at every order (finite check for orders 1..24;
+  Lean at order 6 and for one pair at order 24).
 - A map between Gaussian-integer pairs and integer claims on two paths.
 - That rational or real potentials do no better than integer potentials.
 - The converse of the coherence identity (it is false; see above).
@@ -199,10 +220,19 @@ python3 -m unittest tests.test_check_relative_holonomy_bridge
 OMEGA_TEST_LEAN_MUTATIONS=1 python3 -m unittest tests.test_relative_holonomy_bridge_mutations
 ```
 
-The mutation test compiles the unmutated source first, then 37 false variants; each
+The mutation test compiles the unmutated source first, then 44 false variants; each
 variant must fail to compile. Nine were added after the review of 2026-11-11: positive
 cost on every class, nonnegativity on untyped pairs (false at `(7, 7)`), nonnegativity
 without the upper or without the lower bound, an additive norm, a shift by one sixth too
 many, root norm 2, norm preservation without the unit hypothesis, and a shift on two
 paths only. Its docstring lists five variants that are absent because
 the changed statement is still true.
+
+A failed compile alone does not say why the mutant failed. For 24 of the 44 mutants the
+test also shows that the mutated statement elaborates and is false: it appends to the
+mutant an `example : False` that applies the mutated theorem to a named counterexample
+(for instance `hCost_nonneg (7, 7)` for the untyped variant, `gapCostN_nonneg 6 (-10) 0`
+without the lower bound) and requires every error to lie before that block. A wrong
+counterexample, or a mutant whose statement does not parse, fails the test; this was
+checked by injecting both. The other 20 mutants change a definition, a modulus or a bound
+inside a longer statement, and their evidence is the failed compile only.
