@@ -111,6 +111,7 @@ def validate_dag_data(
     root: Path = ROOT,
     *,
     run_checks: bool = False,
+    fail_on_skips: bool = False,
 ) -> dict[str, Any]:
     required_top = {
         "schema_version",
@@ -543,7 +544,9 @@ def validate_dag_data(
         cycle_nodes = sorted(set(node_by_id.keys()) - set(visited_order))
         raise ValueError(f"Cycle detected in derivation DAG involving nodes: {cycle_nodes}")
 
+    skipped_checks: dict[str, int] = {}
     if run_checks:
+        from gated_execution import parse_unittest_output
         tmp_dir = root / ".lake" / "admission-replay-tmp"
         tmp_dir.mkdir(parents=True, exist_ok=True)
         check_env = {**os.environ, "TEMP": str(tmp_dir), "TMP": str(tmp_dir), "PYTHONPATH": str(root)}
@@ -561,6 +564,14 @@ def validate_dag_data(
                     f"Python check script {py_rel} failed with exit code {proc.returncode}:\n"
                     f"{proc.stdout}\n{proc.stderr}"
                 )
+            # exit 0 is not execution: a unittest module whose tests are gated by an environment
+            # variable (the real-Lean mutation suites) skips them and still exits 0
+            skipped = parse_unittest_output(proc.stdout + "\n" + proc.stderr)["skipped"]
+            if skipped:
+                skipped_checks[py_rel] = skipped
+        if fail_on_skips and skipped_checks:
+            raise ValueError("Python checks exited 0 with skipped tests: " + ", ".join(
+                f"{k} (skipped={v})" for k, v in sorted(skipped_checks.items())))
 
     return {
         "valid": True,
@@ -572,6 +583,9 @@ def validate_dag_data(
         "lean_modules_verified": len(data["lean_inventory"]),
         "total_lean_theorems": total_lean_theorems,
         "python_checks_executed": len(all_python_checks) if run_checks else 0,
+        "python_checks_with_skipped_tests": dict(sorted(skipped_checks.items())),
+        "python_checks_executed_without_skips": (
+            len(all_python_checks) - len(skipped_checks) if run_checks else 0),
     }
 
 
@@ -588,10 +602,16 @@ def main() -> int:
         action="store_true",
         help="Execute all referenced Python check scripts and verify exit code 0",
     )
+    parser.add_argument(
+        "--fail-on-skips",
+        action="store_true",
+        help="With --run-checks: fail when a check exits 0 but reports skipped tests",
+    )
     args = parser.parse_args()
     dag_path = args.dag if args.dag.is_absolute() else (ROOT / args.dag)
     data = json.loads(dag_path.read_text(encoding="utf-8"))
-    summary = validate_dag_data(data, root=ROOT, run_checks=args.run_checks)
+    summary = validate_dag_data(data, root=ROOT, run_checks=args.run_checks,
+                                fail_on_skips=args.fail_on_skips)
     print(json.dumps(summary, indent=2))
     return 0
 

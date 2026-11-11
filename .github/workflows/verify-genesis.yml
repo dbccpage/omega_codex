@@ -277,6 +277,8 @@ jobs:
           python3 -m unittest discover -s tests -p test_exchange_sign_character_mutations.py -v
           python3 scripts/check_exchange_sign_character.py
           python3 -m unittest discover -s tests -p test_check_exchange_sign_character.py -v
+      - name: Gated mutation suites have current execution receipts
+        run: python3 scripts/gated_execution.py check
       - name: Computation wave small-instance checks
         run: |
           python3 scripts/check_complexity_small_instances.py

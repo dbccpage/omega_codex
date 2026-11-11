@@ -993,7 +993,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
             "OWE-42", "OWE-43", "OWE-44", "OWE-45", "OWE-46", "OWE-47",
             "OWE-48", "OWE-49", "OWE-50", "OWE-51", "OWE-52", "OWE-53",
             "OWE-54", "OWE-55", "OWE-56", "OWE-57", "OWE-58", "OWE-59",
-            "OWE-60", "OWE-61", "OWE-62", "OWE-63"
+            "OWE-60", "OWE-61", "OWE-62", "OWE-63", "OWE-110"
         }
         self.assertEqual(owed_ids, expected)
 
