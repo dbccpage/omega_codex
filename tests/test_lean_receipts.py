@@ -115,6 +115,72 @@ class ImportClosureTests(unittest.TestCase):
                 validator.validate_dag_data(data, root=root)
 
 
+def _load_validator():
+    import importlib.util as iu
+    vspec = iu.spec_from_file_location("dag_validator", ROOT / "scripts/validate_derivation_dag.py")
+    validator = iu.module_from_spec(vspec)
+    vspec.loader.exec_module(validator)
+    return validator
+
+
+class ImportClosureCompletenessTests(unittest.TestCase):
+    """Regressions from the PR #46 review: the closure must be complete, both in the receipt and in the parser."""
+
+    def _validate_with_receipt(self, module, mutate):
+        validator = _load_validator()
+        receipt_path = ROOT / checker.RECEIPTS[module]
+        tampered = json.loads(receipt_path.read_text(encoding="utf-8"))
+        mutate(tampered)
+        dag = json.loads((ROOT / "dag/derivation_dag.json").read_text(encoding="utf-8"))
+        original_read_text = Path.read_text
+
+        def read_text(path, *args, **kwargs):
+            if path.resolve() == receipt_path.resolve():
+                return json.dumps(tampered)
+            return original_read_text(path, *args, **kwargs)
+
+        with patch.object(Path, "read_text", read_text):
+            validator.validate_dag_data(dag, root=ROOT)
+
+    def test_dag_validator_rejects_omission_of_transitive_import(self):
+        module, removed = "Computation.BinaryCoding", "lean4/TorsorAndOperations.lean"
+        receipt = json.loads((ROOT / checker.RECEIPTS[module]).read_text(encoding="utf-8"))
+        self.assertIn(removed, receipt["import_closure"])
+        self.assertNotIn(removed, receipt.get("direct_imports", {}))
+        with self.assertRaisesRegex(ValueError, "import_closure omits transitive import lean4/TorsorAndOperations.lean"):
+            self._validate_with_receipt(module, lambda r: r["import_closure"].pop(removed))
+
+    def test_dag_validator_rejects_a_source_outside_the_closure(self):
+        module, extra = "Computation.BinaryCoding", "lean4/Computation/Rewriting.lean"
+        self.assertNotIn(extra, checker.import_closure(module))
+        with self.assertRaisesRegex(ValueError, "import_closure lists lean4/Computation/Rewriting.lean"):
+            self._validate_with_receipt(module, lambda r: r["import_closure"].update(
+                {extra: checker.hashlib.sha256((ROOT / extra).read_bytes()).hexdigest()}))
+
+    def test_closure_parser_follows_every_import_form(self):
+        forms = ["import {m}", "public import {m}", "meta import {m}", "public meta import {m}",
+                 "import all {m}", "  import {m} -- trailing comment"]
+        validator = _load_validator()
+        for form in forms:
+            with self.subTest(form=form), tempfile.TemporaryDirectory() as td:
+                root = Path(td)
+                (root / "lean4").mkdir()
+                (root / "lean4/ScratchRoot.lean").write_text("module\n\nimport ScratchMiddle\n", encoding="utf-8")
+                (root / "lean4/ScratchMiddle.lean").write_text(form.format(m="ScratchLeaf") + "\n", encoding="utf-8")
+                (root / "lean4/ScratchLeaf.lean").write_text("def witness := 1\n", encoding="utf-8")
+                with patch.object(checker, "ROOT", root):
+                    closure = checker.import_closure("ScratchRoot")
+                self.assertEqual(sorted(closure), ["lean4/ScratchLeaf.lean", "lean4/ScratchMiddle.lean"])
+                self.assertEqual(validator.lean_import_closure_files(root, "ScratchRoot"), sorted(closure))
+
+    def test_checker_and_validator_read_the_same_closure(self):
+        validator = _load_validator()
+        for module in checker.MODULES:
+            with self.subTest(module=module):
+                self.assertEqual(sorted(checker.import_closure(module)),
+                                 validator.lean_import_closure_files(ROOT, module))
+
+
 @unittest.skipUnless(os.environ.get("OMEGA_TEST_LEAN_MUTATIONS") == "1",
                      "Real Lean mutation tests run in the Lean CI job")
 class CompilableMutationTests(unittest.TestCase):

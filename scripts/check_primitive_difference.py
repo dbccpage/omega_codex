@@ -1623,12 +1623,26 @@ def import_closure(module):
         raw = path.read_bytes()
         if mod != module:
             out["lean4/" + mod.replace(".", "/") + ".lean"] = hashlib.sha256(raw).hexdigest()
-        for line in re.findall(r"^import\s+([^\r\n]+)", raw.decode("utf-8"), re.M):
-            for name in line.split():
-                if name not in seen:
-                    seen.add(name)
-                    stack.append(name)
+        for name in lean_imported_modules(raw.decode("utf-8")):
+            if name not in seen:
+                seen.add(name)
+                stack.append(name)
     return dict(sorted(out.items()))
+
+
+# Lean 4 import commands, with the module-system modifiers `public`, `meta` and `all`
+# (`import X`, `public import X`, `meta import X`, `public meta import X`, `import all X`).
+LEAN_IMPORT_RE = re.compile(r"^[ \t]*(?:public[ \t]+)?(?:meta[ \t]+)?import[ \t]+(?:all[ \t]+)?([^\r\n]*)", re.M)
+
+
+def lean_imported_modules(text):
+    """Module names named by the import commands of a Lean source, in order."""
+    names = []
+    for rest in LEAN_IMPORT_RE.findall(text):
+        for name in rest.split("--", 1)[0].split():
+            if re.fullmatch(r"[A-Za-z_][\w.']*", name) and name not in ("all",):
+                names.append(name)
+    return names
 
 
 def _theorem_full_names(source, prefix):
