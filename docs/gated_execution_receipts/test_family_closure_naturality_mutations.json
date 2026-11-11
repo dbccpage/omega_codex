@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_family_closure_naturality_mutations.py",
+  "nodes": [
+    "DER-130"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_family_closure_naturality_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:50:30+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_family_closure_naturality_verification.json": "0a47de48a7332cba198788025b73b9431da508be4c962015e66f86d102bc35a2",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "tests/test_family_closure_naturality_mutations.py": "7729f44153677ea50bf3876aaac3362e90df6aa6e03185bb5c7da9e84d947a9d"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

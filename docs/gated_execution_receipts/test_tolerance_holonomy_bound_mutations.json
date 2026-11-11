@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_tolerance_holonomy_bound_mutations.py",
+  "nodes": [
+    "DER-121"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_tolerance_holonomy_bound_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:02:44+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_tolerance_holonomy_bound_verification.json": "89dc167786fc4edfdc7ab2d6d0c1a00bcc67f5a52f39bff61136eb5d7aff3419",
+    "lean4/WitnessedDifference/ToleranceHolonomyBound.lean": "822d40024d7cef5708c612342b1b30762f5d7e89d650df2f3f3002eaeda856c4",
+    "tests/test_tolerance_holonomy_bound_mutations.py": "48eee8bb7c9c64063affe9f03edbe6ad47235f75a7bea4ad7f4ab253a8b11b3c"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

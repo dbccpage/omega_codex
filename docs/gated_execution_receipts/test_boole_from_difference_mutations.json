@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_boole_from_difference_mutations.py",
+  "nodes": [
+    "DER-183"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_boole_from_difference_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:47:36+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/computation_boole_from_difference_verification.json": "c5d82ee43436524fafad501f6693e11cc18146792f550932f051fa00cdf9e370",
+    "lean4/Computation/BooleFromDifference.lean": "7f025ff97fa7ef4e2fdb6eb5c2ce372c67d180f1224eb52637bcdc22fc255958",
+    "tests/test_boole_from_difference_mutations.py": "39a33af563d77e93a79eeac6fff0a58b99ab94445db529220d1c31ed374fc073"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

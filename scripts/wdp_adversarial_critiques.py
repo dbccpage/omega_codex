@@ -10146,5 +10146,34 @@ _EXCHANGE_SIGN_CHARACTER_ADV2 = {
         ],
     },
 }
+_EXCHANGE_SIGN_CHARACTER_ADV1["OWE-110"] = {
+    "soundness": "Open obligation, no Lean statement yet. It records that DER-330 classifies supplied characters and does not determine which character an observation realises; the equivalences of DER-330 read one supplied character and do not discharge it.",
+    "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_exchange_sign_character.md; no module or check exists for it. DER-330 motivates it through a motivates_bridge edge and does not require it.",
+    "boundaries_assumptions": "Admission: exchange_observation_character_connector, defined here. Supplying the sign, nontriviality, faithfulness or label separation as an input does not discharge it.",
+    "missing_unit": "Unit: (1) An observation type whose values do not contain a character, with a map to ExchangeCharacter defined without the desired value.",
+    "missing_integration": "Integration: (1) Seam from the observation map to DER-330 operational_nontrivial_iff_faithful.",
+    "missing_e2e": "End-to-End: (1) Admission run in which an observation that does not determine the character returns an explicit unresolved result instead of the sign.",
+    "missing_mutation": "Mutation: (1) A connector that defaults to the sign must be refused.",
+}
+_EXCHANGE_SIGN_CHARACTER_ADV2["OWE-110"] = {
+    "id": "OWE-110",
+    "code": "ASS-OBSERVATION-TO-CHARACTER-CONNECTOR",
+    "layer": "6_OWED_BRIDGES",
+    "bucket": "OWED",
+    "status_detail": "OPEN_PROOF_OBLIGATION",
+    "title": "Operational bridge for the exchange sign: an observation that does not contain the character determines which character it realises",
+    "current_coverage": {
+        "lean_theorems_count": 0,
+        "python_checks": [],
+        "standalone_python_mechanization": False,
+        "meta_validation_only": False,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0,
+    },
+    "missing_unit_tests": ["Observation-to-character map on a declared finite observation type."],
+    "missing_integration_tests": ["Integration with DER-330 on the trivial and the sign character."],
+    "missing_end_to_end_tests": ["Unresolved-result path for an observation that does not determine the character."],
+    "missing_mutation_tests": ["Connector that returns the sign by default."],
+}
 ADV1_WDP_CRITIQUES.update(_EXCHANGE_SIGN_CHARACTER_ADV1)
 ADV2_WDP_NODES.update(_EXCHANGE_SIGN_CHARACTER_ADV2)

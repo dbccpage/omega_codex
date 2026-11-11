@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_relative_phase_witness_mutations.py",
+  "nodes": [
+    "DER-173"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_relative_phase_witness_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:59:31+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_relative_phase_witness_verification.json": "5d89795be7aa7149851ce8293b4dd5b0831dcf59d2fd55c7428b031322b10045",
+    "lean4/WitnessedDifference/RelativePhaseWitness.lean": "c7816aab7bf8b387e0a11416264aa94bfde5dbf9662d048c1ea97bb510b5dbb8",
+    "tests/test_relative_phase_witness_mutations.py": "0edda17599a473ce71175639b33914001483a57856ade68e3f3edaf72c7bfc9f"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

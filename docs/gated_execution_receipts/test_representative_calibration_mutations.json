@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_representative_calibration_mutations.py",
+  "nodes": [
+    "DER-119"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_representative_calibration_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:59:50+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_representative_calibration_verification.json": "93842bf85209b29fa68bec17ea371c00f13c844a01e28a75e5ccdf58fc4b6f5a",
+    "lean4/WitnessedDifference/RepresentativeCalibration.lean": "642d64d41ab2e25eb270d575cafa93d1ef10ae8f2699714761d0ed6f77eb9b17",
+    "tests/test_representative_calibration_mutations.py": "6b522f4832ca32896565cadc527ee74dbba983fac81a777072efbe8dcfcb6485"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_diagonal_flip_mutations.py",
+  "nodes": [
+    "DER-108"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_diagonal_flip_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T10:49:15+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_diagonal_flip_verification.json": "d4c8d4dbab6d59ec1eb7c3e9f2895c5f26e96ecf3b230bbffa0629b9239ec1ee",
+    "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+    "tests/test_diagonal_flip_mutations.py": "1e5da2589d9b3c12376681bbfed5699018839fed48b618da5869a988943c891c"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_triangle_blindness_mutations.py",
+  "nodes": [
+    "DER-98"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_triangle_blindness_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:03:39+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_triangle_blindness_verification.json": "0a8b0c42a6cb91d3a309c9ccb57c66688ac0098ee47bf002f0344af16c1df175",
+    "lean4/WitnessedDifference/TriangleBlindness.lean": "7645f035c797e5bfd31e2457a03c1cb2d620d3278c50509e4f43a85ba202f33f",
+    "tests/test_triangle_blindness_mutations.py": "b57bea7478b406ea965790c137f7649782cb82e70b13ca859a5ca5374f46ee4b"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

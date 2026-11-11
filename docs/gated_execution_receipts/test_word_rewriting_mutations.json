@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_word_rewriting_mutations.py",
+  "nodes": [
+    "DER-186"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_word_rewriting_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:04:39+00:00",
+  "exit_code": 0,
+  "tests_run": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/computation_word_rewriting_verification.json": "599a73c0cf10140794592ca4b87158dbeb7079b3e8d63f4a96f677bfebe1bc73",
+    "lean4/Computation/WordRewriting.lean": "61bbca2a7efbda1d82d9c136c21bef2950da7f6e6bdf894d296703835c9b3cd6",
+    "tests/test_word_rewriting_mutations.py": "cac61a243b63acd7d939965f37c6c8bb99cba5a80e07c5755d4c855ef0991740"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

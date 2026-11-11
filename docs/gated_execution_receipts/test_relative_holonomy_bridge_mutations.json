@@ -1,0 +1,35 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_relative_holonomy_bridge_mutations.py",
+  "nodes": [
+    "DER-195"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_relative_holonomy_bridge_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T11:10:00+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_relative_holonomy_bridge_verification.json": "4c13ba55eb46cd27c2dfd151759b518e97b3a34af67bc43dfa5c0f32f4a3e7db",
+    "lean4/WitnessedDifference/RelativeHolonomyBridge.lean": "fbf9fb3649e99e28c925f60ec0c8f44893b5b1fd4b9426915e027e3086e6a1e2",
+    "tests/test_relative_holonomy_bridge_mutations.py": "443d922fe1622cdfc08ae429b2ca3758ae48288d87edef2fdb8429b027ecca5c"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

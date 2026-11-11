@@ -23,7 +23,7 @@ GATED_SUITE = '''import os
 import unittest
 
 
-@unittest.skipUnless(os.environ.get("OMEGA_TEST_LEAN_MUTATIONS") == "1", "gated")
+@unittest.skipUnless(os.environ.get(@GATE@) == "1", "gated")
 class FakeMutations(unittest.TestCase):
     def test_one(self):
         self.assertTrue(True)
@@ -34,7 +34,8 @@ class FakeMutations(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-'''
+'''.replace("@GATE@", '"OMEGA_TEST_LEAN_MUTATIONS"')  # kept out of this file's own text,
+# so the gate scan does not take this test module for a gated suite
 
 # gated, but skips even when the gate is set: the receipt must not count it as executed
 ALWAYS_SKIPPED_SUITE = GATED_SUITE.replace(
