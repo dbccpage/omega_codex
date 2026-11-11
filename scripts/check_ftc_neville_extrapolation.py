@@ -14,7 +14,9 @@ What is computed.
  3. Status. neville_at_zero returns an Extraction, never a bare number: the apex (a Fraction
     or an Interval) together with the status UNCERTIFIED_EXTRACTION_PROXY, the assumptions
     under which it would be the limit, and its provenance (method, script, p, lengths and
-    values). The apex is the value at x = 0 of the interpolating polynomial, not a certified
+    values). The provenance has a fixed schema and is checked at construction: an Extraction
+    whose method or script is not this one's, or whose value is not the tableau apex of its
+    recorded p, lengths and values, is refused. The apex is the value at x = 0 of the interpolating polynomial, not a certified
     thermodynamic limit, and a caller that wants the number must read .value, past the label.
     An Extraction is immutable, does no arithmetic and equals only an Extraction. The check
     output carries the same status, and the check counts that every extraction it makes
@@ -28,7 +30,9 @@ Negative cases:
    p = 1/2, a float or a bool raise TypeError, since 6 ** 0.5 is a float whose binary value
    a Fraction would keep), lengths must be ints, values must be ints, Fractions or
    Intervals (floats and bools raise TypeError), and len(values) must equal len(lengths)
-   (a surplus or missing value raises ValueError instead of being ignored).
+   (a surplus or missing value raises ValueError instead of being ignored);
+ - an Extraction with an empty provenance, another method or script, or values it was not
+   computed from raises ValueError.
 
 Source: atlas/finite_to_continuum/code/wilsonian_extrapolator.py. Not carried: extensive
 data (is_density=False, g = Z(L)/L, the form Z(L) = L f + Delta(L)), the finite-size
@@ -86,8 +90,10 @@ class Extraction:
         assumptions = tuple(assumptions)
         if not assumptions or not all(isinstance(a, str) and a for a in assumptions):
             raise ValueError("an extraction must state its assumptions")
-        for k, v in (("value", F(value) if isinstance(value, int) else value), ("status", status),
-                     ("assumptions", assumptions), ("provenance", tuple(provenance))):
+        value = F(value) if isinstance(value, int) else value
+        provenance = checked_provenance(value, provenance)
+        for k, v in (("value", value), ("status", status),
+                     ("assumptions", assumptions), ("provenance", provenance)):
             object.__setattr__(self, k, v)
 
     def __setattr__(self, name, value):
@@ -105,11 +111,44 @@ class Extraction:
         return f"Extraction({self.value!r}, {self.status})"
 
 
+METHOD = "neville_tableau_at_x0"
+PROVENANCE_KEYS = ("method", "script", "p", "lengths", "values")
+
+
+def checked_provenance(value, provenance):
+    """The complete provenance schema, checked against a recomputation from its own inputs.
+
+    Provenance is (method, script, p, lengths, values) in that order, with this module's method
+    and script; the value must be what the tableau gives on those inputs. Returns the canonical
+    tuple; raises ValueError for an empty, partial, reordered, relabelled or unbound record.
+    """
+    try:
+        provenance = tuple(provenance)
+        keys = tuple(k for k, _ in provenance)
+    except (TypeError, ValueError):
+        raise ValueError("provenance must be a sequence of (key, value) pairs") from None
+    if keys != PROVENANCE_KEYS:
+        raise ValueError(f"provenance must have exactly the keys {PROVENANCE_KEYS}, got {keys}")
+    prov = dict(provenance)
+    if prov["method"] != METHOD:
+        raise ValueError(f"provenance method {prov['method']!r} is not {METHOD!r}")
+    if prov["script"] != SCRIPT:
+        raise ValueError(f"provenance script {prov['script']!r} is not {SCRIPT!r}")
+    try:
+        recomputed, canonical = _neville_value(list(prov["lengths"]), list(prov["values"]), prov["p"])
+    except (TypeError, ValueError) as exc:
+        raise ValueError(f"provenance inputs are not a valid Neville input: {exc}") from None
+    if canonical != tuple(provenance[2:]):
+        raise ValueError("provenance inputs are not in canonical form")
+    if recomputed != value:
+        raise ValueError("the value is not the Neville apex of the recorded inputs")
+    return provenance
+
+
 def neville_at_zero(lengths, values, p):
     """Extrapolate to x = 0; returns an Extraction labelled UNCERTIFIED_EXTRACTION_PROXY."""
     value, prov = _neville_value(lengths, values, p)
-    return Extraction(value, STATUS, ASSUMPTIONS,
-                      (("method", "neville_tableau_at_x0"), ("script", SCRIPT)) + prov)
+    return Extraction(value, STATUS, ASSUMPTIONS, (("method", METHOD), ("script", SCRIPT)) + prov)
 
 
 def _neville_value(lengths, values, p):
@@ -155,27 +194,38 @@ def cases():
 
 
 EXPECTED = {"exact_recoveries": 40, "interval_cases_sound": 8, "corner_checks": 120,
-            "labelled_extractions": 48, "refused_claims": 15}
+            "labelled_extractions": 48, "refused_claims": 19}
 
 
-def labelled(e, lengths, p):
-    return (isinstance(e, Extraction) and e.status == STATUS and e.assumptions == ASSUMPTIONS
-            and dict(e.provenance).get("lengths") == tuple(lengths) and dict(e.provenance).get("p") == p)
+def labelled(e, lengths, values, p):
+    """The extraction carries its status, its assumptions and the exact provenance of this call."""
+    if not (isinstance(e, Extraction) and e.status == STATUS and e.assumptions == ASSUMPTIONS):
+        return False
+    expected = ((("method", METHOD), ("script", SCRIPT), ("p", p), ("lengths", tuple(lengths)),
+                 ("values", tuple(v if isinstance(v, ri.Interval) else ri.exact(v, "value") for v in values))))
+    if e.provenance != expected:
+        return False
+    try:
+        checked_provenance(e.value, e.provenance)
+    except ValueError:
+        return False
+    return True
 
 
 def run_checks(expected=EXPECTED):
     cs = cases()
     exact_ok = tagged = 0
     for n, p, c, ls in cs:
-        e = neville_at_zero(ls, [poly(c, l, p) for l in ls], p)
-        tagged += labelled(e, ls, p)
+        vals = [poly(c, l, p) for l in ls]
+        e = neville_at_zero(ls, vals, p)
+        tagged += labelled(e, ls, vals, p)
         exact_ok += e.value == c[0]
     sound = corners = 0
     for n, p, c, ls in cs[::5]:
         radius = F(1, 1000)
         data = [ri.Interval(poly(c, l, p) - radius, poly(c, l, p) + radius) for l in ls]
         e = neville_at_zero(ls, data, p)
-        tagged += labelled(e, ls, p)
+        tagged += labelled(e, ls, data, p)
         apex = e.value
         ok = True
         for pick in itertools.product((0, 1), repeat=len(ls)):
@@ -221,6 +271,19 @@ def run_checks(expected=EXPECTED):
             Extraction(*bad)
         except ValueError:
             refused += 1
+    # review of #43 (1fd6994), finding 4: provenance is not free text. An empty record, another
+    # method, another script, or values the apex was not computed from are each refused
+    good = neville_at_zero([4, 8], [F(2) + F(5, 16), F(2) + F(5, 64)], 2)
+    for k, v in (("method", "not_neville"), ("script", "fabricated.py"), ("values", (F(999), F(999)))):
+        forged = tuple((key, v if key == k else old) for key, old in good.provenance)
+        try:
+            Extraction(good.value, STATUS, ASSUMPTIONS, forged)
+        except ValueError:
+            refused += 1
+    try:
+        Extraction(good.value, STATUS, ASSUMPTIONS, ())
+    except ValueError:
+        refused += 1
     counts = {"exact_recoveries": exact_ok, "interval_cases_sound": sound,
               "corner_checks": corners, "labelled_extractions": tagged, "refused_claims": refused}
     mismatches = [{"count": k, "expected": expected.get(k), "got": v}

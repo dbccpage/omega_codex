@@ -7,19 +7,26 @@ refused.
 
 Classes:
 - FORMALLY_CORRESPONDENT: the node's claim is the Lean statement itself. Witnesses: a Lean
-  file, module and verified receipt for that file; every listed theorem is in the receipt's
-  dependency census; and no standalone computational check (a `scripts/*.py` other than the
-  DAG-wide meta check), since a claim that rests on a Python computation is not the Lean
-  statement.
+  file, module and verified receipt for that file whose recorded source hash and direct-import
+  hashes match the files on disk now; every listed theorem is in the receipt's dependency
+  census; and no computational check, since a claim that rests on a Python computation is not
+  the Lean statement.
 - LEAN_ANCHORED_COMPUTATIONAL_CHECK: a Lean anchor holds the exact algebra a Python check
   relies on; the Python implementation is not shown correct in Lean. Witnesses: the same Lean
   receipt conditions, and at least one standalone computational check that exists on disk.
+
+Check roles. Every entry of `python_checks` is a computational check of the node's claim unless
+its role is declared in CHECK_ROLES as something else (a DAG-wide meta check, or a Lean mutation
+test, which checks that the Lean statements are not vacuous rather than computing the claim).
+The default is computational wherever the file lives (scripts/, tests/, audit/, ...), so moving
+a computation out of scripts/ cannot promote a node.
 
 What a pass does not show: that the Lean statement says what the node's prose says. Matching
 prose to a statement is a reading, not a check this module can make.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 from typing import Any
@@ -27,14 +34,29 @@ from typing import Any
 FORMALLY_CORRESPONDENT = "FORMALLY_CORRESPONDENT"
 LEAN_ANCHORED_COMPUTATIONAL_CHECK = "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
 ALLOWED = (FORMALLY_CORRESPONDENT, LEAN_ANCHORED_COMPUTATIONAL_CHECK)
-# DAG-wide checks that validate the DAG itself; they are not a computation of the node's claim.
-META_CHECKS = frozenset({"scripts/check_primitive_difference.py"})
+COMPUTATIONAL = "computational"
+DAG_META = "dag_meta"
+LEAN_MUTATION = "lean_mutation"
+# Declared roles of the checks that are not a computation of a node's claim. Anything not listed
+# here is COMPUTATIONAL (fail closed).
+CHECK_ROLES = {
+    "scripts/check_primitive_difference.py": DAG_META,
+    "tests/test_ftc_lean_mutations.py": LEAN_MUTATION,
+}
+META_CHECKS = frozenset(c for c, r in CHECK_ROLES.items() if r == DAG_META)
+
+
+def check_role(path: Any) -> str:
+    return CHECK_ROLES.get(path, COMPUTATIONAL) if isinstance(path, str) else COMPUTATIONAL
 
 
 def computational_checks(node: dict[str, Any]) -> list[str]:
     checks = node.get("artifacts", {}).get("python_checks", []) or []
-    return [c for c in checks
-            if isinstance(c, str) and c.startswith("scripts/") and c.endswith(".py") and c not in META_CHECKS]
+    return [c if isinstance(c, str) else repr(c) for c in checks if check_role(c) == COMPUTATIONAL]
+
+
+def _sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def evidence_class_problems(node: dict[str, Any], root: Path) -> list[str]:
@@ -70,6 +92,16 @@ def evidence_class_problems(node: dict[str, Any], root: Path) -> list[str]:
                 problems.append(f"{nid}: receipt {receipt_rel} is not verified")
             if receipt.get("source") != lean_file:
                 problems.append(f"{nid}: receipt {receipt_rel} is for {receipt.get('source')!r}, not {lean_file}")
+            elif (root / lean_file).is_file() and receipt.get("source_sha256") != _sha256(root / lean_file):
+                problems.append(f"{nid}: receipt {receipt_rel} source_sha256 does not match {lean_file} on disk (stale receipt)")
+            imports = receipt.get("direct_imports", {})
+            if not isinstance(imports, dict):
+                problems.append(f"{nid}: receipt {receipt_rel} direct_imports is not an object")
+            else:
+                for imp_rel, imp_sha in imports.items():
+                    imp_path = root / imp_rel
+                    if not imp_path.is_file() or _sha256(imp_path) != imp_sha:
+                        problems.append(f"{nid}: receipt {receipt_rel} direct import {imp_rel} is missing or changed")
             deps = receipt.get("dependencies")
             if not isinstance(deps, dict):
                 problems.append(f"{nid}: receipt {receipt_rel} has no dependency census")

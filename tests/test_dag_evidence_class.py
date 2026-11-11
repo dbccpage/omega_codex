@@ -9,8 +9,11 @@ from __future__ import annotations
 import copy
 import importlib.util
 import json
+import os
 from pathlib import Path
+import shutil
 import sys
+import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +31,39 @@ def node(data, code):
 
 FORMAL = "FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY"
 ANCHORED = "FTC-DISCRETIZATION-DEFECT-CARRIERS"
+# Pinned classes of the finite-to-continuum nodes (review of #43 at 1fd6994, finding 3): removing
+# or changing a class is detected, not only adding an unwitnessed one.
+PINNED_CLASSES = {
+    "FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY": ec.FORMALLY_CORRESPONDENT,
+    "FTC-EXACT-CHARACTER-ORTHOGONALITY": ec.FORMALLY_CORRESPONDENT,
+    "FTC-DYADIC-CHARACTER-SUM-STABILIZATION": ec.FORMALLY_CORRESPONDENT,
+    "FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION": ec.FORMALLY_CORRESPONDENT,
+    "FTC-COCHAIN-SYMMETRY-PRESERVES-COCYCLES": ec.FORMALLY_CORRESPONDENT,
+    "FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES": ec.LEAN_ANCHORED_COMPUTATIONAL_CHECK,
+    "FTC-DISCRETIZATION-DEFECT-CARRIERS": ec.LEAN_ANCHORED_COMPUTATIONAL_CHECK,
+    "FTC-NEVILLE-EXTRAPOLATION-EXACTNESS": ec.LEAN_ANCHORED_COMPUTATIONAL_CHECK,
+}
+
+
+def load_generator():
+    spec = importlib.util.spec_from_file_location("audit_gen_ec", ROOT / "scripts/generate_tripartite_correspondence_audit.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def shadow_root(tmp: Path, lean_rel: str) -> Path:
+    """A root that links every top-level entry of the repository except lean4/, which is copied,
+    so one Lean source can be edited without touching the checkout."""
+    root = tmp / "root"
+    root.mkdir()
+    for entry in ROOT.iterdir():
+        if entry.name in (".git", "lean4"):
+            continue
+        os.symlink(entry, root / entry.name, target_is_directory=entry.is_dir())
+    shutil.copytree(ROOT / "lean4", root / "lean4")
+    assert (root / lean_rel).is_file()
+    return root
 
 
 class EvidenceClass(unittest.TestCase):
@@ -56,6 +92,62 @@ class EvidenceClass(unittest.TestCase):
         self.assertEqual(sorted(set(classes.values())), sorted(ec.ALLOWED))
         self.assertEqual(classes[FORMAL], ec.FORMALLY_CORRESPONDENT)
         self.assertEqual(classes[ANCHORED], ec.LEAN_ANCHORED_COMPUTATIONAL_CHECK)
+
+    def test_pinned_classes(self):
+        got = {n["code"]: n.get("evidence_class") for n in self.data["nodes"] if n["code"] in PINNED_CLASSES}
+        self.assertEqual(got, PINNED_CLASSES)
+        self.assertEqual(sum(1 for n in self.data["nodes"] if "evidence_class" in n), len(PINNED_CLASSES))
+
+    def test_check_roles_are_declared_not_inferred_from_directory(self):
+        # finding 3: a computation moved out of scripts/ is still a computation
+        self.assertEqual(ec.check_role("tests/test_check_ftc_python_slices.py"), ec.COMPUTATIONAL)
+        self.assertEqual(ec.check_role("audit/anything.py"), ec.COMPUTATIONAL)
+        self.assertEqual(ec.check_role("scripts/check_primitive_difference.py"), ec.DAG_META)
+        self.assertEqual(ec.check_role("tests/test_ftc_lean_mutations.py"), ec.LEAN_MUTATION)
+
+    def test_computation_moved_to_tests_cannot_promote(self):
+        def mutate(d):
+            n = node(d, ANCHORED)
+            n["evidence_class"] = ec.FORMALLY_CORRESPONDENT
+            n["artifacts"]["python_checks"] = ["tests/test_check_ftc_python_slices.py"]
+        self.assertTrue((ROOT / "tests/test_check_ftc_python_slices.py").is_file())
+        self.refused(mutate, "rests on computational checks")
+
+    def test_formal_with_any_extra_computation_refused(self):
+        self.refused(lambda d: node(d, FORMAL)["artifacts"]["python_checks"].append("tests/test_check_ftc_python_slices.py"),
+                     "rests on computational checks")
+
+    def test_stale_receipt_hash_refused_in_schema(self):
+        # finding 2, at the schema: a receipt whose source_sha256 is not the file on disk
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            src = root / "lean4/Fake.lean"
+            src.parent.mkdir(parents=True)
+            src.write_text("theorem bogus : True := by trivial\n", encoding="utf-8")
+            (root / "receipt.json").write_text(json.dumps({
+                "verified": True, "source": "lean4/Fake.lean", "source_sha256": "0" * 64,
+                "dependencies": {"bogus": []}}), encoding="utf-8")
+            n = {"id": "D1", "bucket": "DERIVED", "evidence_class": ec.FORMALLY_CORRESPONDENT,
+                 "artifacts": {"lean_file": "lean4/Fake.lean", "lean_module": "Fake",
+                               "receipt_json": "receipt.json", "lean_theorems": ["bogus"], "python_checks": []}}
+            self.assertRegex("; ".join(ec.evidence_class_problems(n, root)), "stale receipt")
+
+    def test_edited_lean_source_refuses_validator_and_audit_generator(self):
+        # finding 2: edit a Lean source after its receipt; both the full DAG validator and the
+        # audit generator must refuse, on the same root
+        lean_rel = node(self.canonical, FORMAL)["artifacts"]["lean_file"]
+        gen = load_generator()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = shadow_root(Path(tmp), lean_rel)
+            validator.validate_dag_data(copy.deepcopy(self.canonical), root=root)  # unedited: valid
+            with open(root / lean_rel, "a", encoding="utf-8") as fh:
+                fh.write("\n-- edited after the receipt was written\n")
+            with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
+                validator.validate_dag_data(copy.deepcopy(self.canonical), root=root)
+            with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
+                gen.build_audit(root=root)
+            self.assertRegex("; ".join(ec.evidence_class_problems(node(self.canonical, FORMAL), root)),
+                             "stale receipt")
 
     def test_unknown_class_refused(self):
         self.refused(lambda d: node(d, FORMAL).update(evidence_class="VERIFIED_BY_INSPECTION"), "not one of")
@@ -99,7 +191,8 @@ class EvidenceClass(unittest.TestCase):
             ec.validated_evidence_class(n, ROOT)
         self.assertIsNone(ec.validated_evidence_class({"id": "X", "bucket": "DERIVED"}, ROOT))
         gen = (ROOT / "scripts/generate_tripartite_correspondence_audit.py").read_text(encoding="utf-8")
-        self.assertIn("validated_evidence_class(n, ROOT)", gen)
+        self.assertIn("validated_evidence_class(n, root)", gen)
+        self.assertIn("validate_dag_data(data, root=root)", gen)
         self.assertNotIn('audited_node["evidence_class"] = n["evidence_class"]', gen)
 
 

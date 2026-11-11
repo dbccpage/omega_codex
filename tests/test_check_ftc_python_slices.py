@@ -103,8 +103,8 @@ class DiscretizationDefect(unittest.TestCase):
     def test_wrong_constant_breaks_check(self):
         original = DD.trapezoid
 
-        def under(f, n, m2):
-            return original(f, n, F(m2) / 4)
+        def under(f, n, m2, **kw):
+            return original(f, n, F(m2) / 4, **kw)
         try:
             DD.trapezoid = under
             self.assertFalse(DD.run_checks()["ok"])
@@ -164,6 +164,65 @@ class DiscretizationDefect(unittest.TestCase):
                 DD.PolynomialIntegral(bad)
         with self.assertRaises(TypeError):
             DD.PolynomialIntegral((0, 0, 1.0))
+
+    def test_carrier_is_immutable(self):
+        # review of #43 (1fd6994), finding 1: retargeting a computed carrier must fail
+        a, b = DD.trapezoid(DD.X2, 1, 2), DD.trapezoid(DD.X3, 2, 6)
+        with self.assertRaises(ValueError):
+            DD.refine(a, b)
+        for k, v in (("observable", DD.X3), ("value", ri.Interval(10)), ("spacing", F(1, 2)),
+                     ("order", 1), ("constant", F(0)), ("enclosure", ri.Interval(F(1, 4))),
+                     ("inputs", None), ("ident", "x"), ("new_field", 1)):
+            with self.assertRaises(AttributeError):
+                setattr(a, k, v)
+        with self.assertRaises(AttributeError):
+            del a.value
+        self.assertEqual(a, DD.trapezoid(DD.X2, 1, 2))  # unchanged
+
+    def test_guard_bypass_is_caught_by_rederivation(self):
+        # past object.__setattr__: x^2 carrier at N = 2 retargeted to x^3 differs from the x^3
+        # computation its inputs record (3/8 vs 5/16)
+        g = DD.trapezoid(DD.X2, 2, 6)
+        object.__setattr__(g, "observable", DD.X3)
+        with self.assertRaisesRegex(ValueError, "differs from the computation"):
+            DD.refine(DD.trapezoid(DD.X3, 1, 6), g)
+        # at N = 1 both rules give 1/2, so the forgery equals trapezoid(X3, 1, 2); M2 = 2 is
+        # then refuted for x^3 (f''(1) = 6), and the reviewer's [1/3, 7/16] is still refused
+        f = DD.trapezoid(DD.X2, 1, 2)
+        object.__setattr__(f, "observable", DD.X3)
+        with self.assertRaisesRegex(ValueError, "declaration is false"):
+            DD.refine(f, DD.trapezoid(DD.X3, 2, 6))
+        h = DD.trapezoid(DD.X2, 4, 2)
+        object.__setattr__(h, "inputs", (("n", 4), ("m2", 2), ("m2_source", "oracle")))
+        with self.assertRaises(ValueError):
+            DD.refine(DD.trapezoid(DD.X2, 2, 2), h)
+
+    def test_certified_m2_bound(self):
+        # M2 = sum_{j>=2} j (j - 1) |c_j| bounds |f''| on [0, 1] exactly
+        self.assertEqual([p.m2_bound for p in (DD.X2, DD.X3, DD.X4)], [2, 6, 12])
+        mixed = DD.X3_MINUS_X2
+        self.assertEqual(mixed.m2_bound, 8)
+        self.assertEqual(mixed.exact_value, F(-1, 12))
+        for i in range(257):
+            x = F(i, 256)
+            for p in (DD.X2, DD.X3, DD.X4, mixed, DD.PolynomialIntegral((F(1, 3), -2, F(5, 7), -1, F(1, 2)))):
+                self.assertLessEqual(abs(p.second_derivative(x)), p.m2_bound)
+        for n in range(1, 65):
+            c = DD.trapezoid_certified(mixed, n)
+            self.assertTrue(c.enclosure.contains(F(-1, 12)))
+            self.assertEqual(dict(c.inputs)["m2_source"], "certified")
+        chain = [DD.trapezoid_certified(DD.X4, 2 ** k) for k in range(7)]
+        for c, d in zip(chain, chain[1:]):
+            self.assertTrue(DD.refine(c, d).contains(F(1, 5)))
+        with self.assertRaises(TypeError):
+            DD.trapezoid_certified(lambda x: x, 4)
+        with self.assertRaises(ValueError):
+            DD.trapezoid(DD.X2, 4, 2, m2_source="trust_me")
+
+    def test_refuted_declared_m2_is_refused_by_refine(self):
+        under = [DD.trapezoid(DD.X2, n, 1) for n in (1, 2)]
+        with self.assertRaisesRegex(ValueError, "declaration is false"):
+            DD.refine(*under)
 
     def test_trapezoid_input_contract(self):
         # review of #43, SK-02: refused before arithmetic, not converted to binary approximations
@@ -243,6 +302,33 @@ class Neville(unittest.TestCase):
         iv = NV.neville_at_zero([4, 8], [ri.Interval(F(1), F(2)), ri.Interval(F(1), F(2))], 1)
         self.assertEqual(iv.status, NV.STATUS)
         self.assertIsInstance(iv.value, ri.Interval)
+
+    def test_provenance_is_bound(self):
+        # review of #43 (1fd6994), finding 4
+        e = NV.neville_at_zero([4, 8], [F(2) + F(5, 16), F(2) + F(5, 64)], 2)
+        with self.assertRaises(ValueError):
+            NV.Extraction(F(2), NV.STATUS, NV.ASSUMPTIONS, ())
+        prov = dict(e.provenance)
+        for k, v in (("method", "not_neville"), ("script", "fabricated.py"), ("values", (F(999), F(999))),
+                     ("p", 1), ("lengths", (4, 9))):
+            forged = tuple((key, v if key == k else old) for key, old in e.provenance)
+            with self.assertRaises(ValueError, msg=k):
+                NV.Extraction(e.value, e.status, e.assumptions, forged)
+        with self.assertRaises(ValueError):  # a partial record
+            NV.Extraction(e.value, e.status, e.assumptions, e.provenance[:2])
+        with self.assertRaises(ValueError):  # a reordered record
+            NV.Extraction(e.value, e.status, e.assumptions, tuple(reversed(e.provenance)))
+        with self.assertRaises(ValueError):  # the right inputs, another value
+            NV.Extraction(F(3), e.status, e.assumptions, e.provenance)
+        self.assertEqual(NV.Extraction(e.value, e.status, e.assumptions, e.provenance), e)
+        self.assertEqual(prov["values"], (F(2) + F(5, 16), F(2) + F(5, 64)))
+        # past the guard, labelled() rechecks the full record against the call
+        object.__setattr__(e, "provenance", tuple((k, "fabricated.py" if k == "script" else v)
+                                                  for k, v in e.provenance))
+        self.assertFalse(NV.labelled(e, [4, 8], [F(2) + F(5, 16), F(2) + F(5, 64)], 2))
+        good = NV.neville_at_zero([4, 8], [F(2) + F(5, 16), F(2) + F(5, 64)], 2)
+        self.assertTrue(NV.labelled(good, [4, 8], [F(2) + F(5, 16), F(2) + F(5, 64)], 2))
+        self.assertFalse(NV.labelled(good, [4, 8], [F(2), F(2)], 2))
 
     def test_stripped_label_is_caught(self):
         original = NV.neville_at_zero

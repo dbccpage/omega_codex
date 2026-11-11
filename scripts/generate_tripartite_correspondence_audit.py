@@ -25,6 +25,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dag_evidence_class import validated_evidence_class  # noqa: E402
+from validate_derivation_dag import validate_dag_data  # noqa: E402
 DAG_PATH = ROOT / "dag/derivation_dag.json"
 JSON_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.json"
 MD_OUT_PATH = ROOT / "dag/tripartite_correspondence_audit.md"
@@ -193,6 +194,10 @@ def build_audit(
 ) -> tuple[dict[str, Any], str]:
     dag_file = root / "dag/derivation_dag.json"
     data = json.loads(dag_file.read_text(encoding="utf-8"))
+    # The audit is only as good as the DAG it reads: run the full validator first, on the same
+    # root, so a stale Lean receipt (source or direct-import hash), a broken edge or an
+    # unwitnessed evidence class refuses the audit instead of being reported as correspondence.
+    validate_dag_data(data, root=root)
     nodes = data["nodes"]
     edges = data["edges"]
     lean_inv = {entry["module"]: entry for entry in data["lean_inventory"]}
@@ -470,7 +475,7 @@ def build_audit(
         # optional: what the passing facets establish together. Not copied on trust: the class
         # must be witnessed by the node's artifacts (scripts/dag_evidence_class.py), or the
         # generator stops instead of writing an audit that repeats the claim.
-        evidence_class = validated_evidence_class(n, ROOT)
+        evidence_class = validated_evidence_class(n, root)
         if evidence_class:
             audited_node["evidence_class"] = evidence_class
         audited_nodes.append(audited_node)
