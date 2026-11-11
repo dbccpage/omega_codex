@@ -90,6 +90,59 @@ said more than the Lean.
 - `register_ftc_nodes.py --in-place` rewrites these rows' texts keeping the ids of `ids.json`
   and their positions; after #41 merged, a strip and re-append would have renumbered G1 to G4.
 
+### Fourth review (external review of #43 at `1fd6994`), addressed
+
+- Finding 1 (P1): `Carrier` was mutable, so `a.observable = X3` after `trapezoid(X2, 1, 2)`
+  re-opened the `[1/3, 7/16]` false refinement. `Carrier` is now an immutable value object
+  (slots, no `__setattr__`/`__delattr__`); its enclosure is fixed at construction; a solver-made
+  carrier records its inputs (`n`, `M2`, `m2_source`) and `refine` re-derives it from them and
+  refuses any difference. Past the guard (`object.__setattr__`) a retargeted carrier is still
+  refused: at N >= 2 its value differs from the recorded computation; at N = 1 the x^2 and x^3
+  rules agree (1/2), and what refuses it is that a declared M2 below max |f''| on the grid
+  x = i/8 is false (f''(1) = 6 > 2 for x^3). F7 refusals: 16 -> 19; 9 mutations refused.
+- Finding 2 (P1): `build_audit` now runs `validate_dag_data(data, root=root)` first, so a Lean
+  source edited after its receipt (source or direct-import hash) refuses the audit. The
+  evidence-class schema also compares the receipt's `source_sha256` and direct-import hashes
+  with the files on disk. `tests/test_dag_evidence_class.py` edits a Lean source in a shadow
+  root and expects both the validator and the generator to refuse.
+- Finding 3 (P2): a `python_checks` entry is computational unless `CHECK_ROLES` declares another
+  role (`dag_meta` for `check_primitive_difference.py`, `lean_mutation` for
+  `test_ftc_lean_mutations.py`), wherever the file lives. Moving the F7 computation to `tests/`
+  no longer promotes it. The classes of F1-F8 are pinned in the test.
+- Finding 4 (P2): `Extraction` checks its provenance at construction: exactly
+  (method, script, p, lengths, values), this module's method and script, and a value equal to
+  the tableau apex recomputed from the recorded inputs. `labelled()` compares the full record
+  with the call. F8 refusals: 15 -> 19.
+- Certified M2: `PolynomialIntegral.m2_bound = sum_{j>=2} j (j-1) |c_j|` (from
+  0 <= x^(j-2) <= 1 on [0, 1]) and `trapezoid_certified(f, n)` use it in place of a declared
+  bound. It equals the declared bound on x^2, x^3, x^4, and the certified carriers enclose the
+  exact integral for N = 1..64 on those and on x^3 - x^2 (256 checks). This is a finite
+  certificate of the constant for polynomial integrands on [0, 1] only; OWE-50 stays OWED for
+  the programme's observables, and the declared-bound path is kept.
+
+### Fifth review (external review of #48 at `5752992`), addressed
+
+- Finding 1 (P1): `trapezoid(X2, 4, 0, m2_source="certified")` built a carrier labelled certified
+  whose enclosure `[11/32, 11/32]` misses 1/3. Certification is now checked at construction
+  (`certified_m2_mismatch`), the public `trapezoid()` takes no certification label, and
+  `trapezoid_certified()` is the only public path to a CERTIFIED carrier.
+- Finding 2 (P1): every carrier has a computed `evidence`: CERTIFIED only from
+  `trapezoid_certified`, DECLARED otherwise (all hand-made carriers). `refine` returns a
+  `Refined` (enclosure, evidence, conditions) with the weaker evidence of its inputs, so the
+  reviewer's hand-made constant-0 carrier gives `[1/2, 1/2]` reported DECLARED with that
+  condition, never CERTIFIED. F7 refusals: 19 -> 21; 6 certified and 7 conditional refinements.
+- Finding 3 (P1): for each LEAN_ANCHORED_COMPUTATIONAL_CHECK node the audit generator runs its
+  computational checks on the current bytes and records COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND
+  with the SHA-256 of each check and of the scripts/ modules it imports (taken before and after
+  the run). A failing check refuses the audit; a test checks the committed audit's hashes are
+  current, so a later change to a check or helper is caught. Other `python_checks` entries are
+  COMPUTATIONAL_CHECK_REGISTERED (listed, not executed by the generator).
+- Finding 4 (P2): an `Extraction` must carry exactly `ASSUMPTIONS`. F8 refusals: 19 -> 20.
+- Finding 5 (P2): the test shadow root falls back from symlinks to directory junctions on
+  Windows and to copies for files.
+- Not done: a Lean proof-carrying enclosure `(O, N, v, B, pi)` with `Verify(pi, ...)`. It is a
+  separate slice.
+
 ## Legacy defects found and fixed in the ports
 
 1. `interval_calculus.py` `ln_interval_around_one` with order 1 returns `[0, 0]` for `ln(3/2)`.

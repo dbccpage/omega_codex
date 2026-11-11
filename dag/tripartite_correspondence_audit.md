@@ -52,6 +52,8 @@ Each node in the derivation DAG is evaluated under three criteria:
 
 A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Python check relies on; the Python implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
+For these nodes the generator executed every computational check on its current bytes and records, under `computational_execution` in the JSON, `COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND` with the SHA-256 of the check and of the local modules it imports; a failing check refuses the audit, and a check changed afterwards no longer matches its recorded hash. Every other `python_checks` entry is `COMPUTATIONAL_CHECK_REGISTERED`: listed, not executed by this generator.
+
 ---
 
 ## Section 1: Perfected Nodes (360 Nodes)

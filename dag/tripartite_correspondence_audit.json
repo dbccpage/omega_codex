@@ -34896,7 +34896,30 @@
         "defines_admissions": [],
         "open_bridge_dependencies": []
       },
-      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
+      "computational_execution": [
+        {
+          "check": "scripts/check_ftc_interval_calculus.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+          "local_imports": {
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        },
+        {
+          "check": "tests/test_check_ftc_python_slices.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "08203093f253046b6611e796f201212c115f1501df217316e71d0f43f1a319d7",
+          "local_imports": {
+            "scripts/check_ftc_discretization_defect.py": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+            "scripts/check_ftc_interval_calculus.py": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+            "scripts/check_ftc_neville_extrapolation.py": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        }
+      ]
     },
     {
       "id": "DER-180",
@@ -34968,7 +34991,30 @@
         "defines_admissions": [],
         "open_bridge_dependencies": []
       },
-      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
+      "computational_execution": [
+        {
+          "check": "scripts/check_ftc_discretization_defect.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+          "local_imports": {
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        },
+        {
+          "check": "tests/test_check_ftc_python_slices.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "08203093f253046b6611e796f201212c115f1501df217316e71d0f43f1a319d7",
+          "local_imports": {
+            "scripts/check_ftc_discretization_defect.py": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+            "scripts/check_ftc_interval_calculus.py": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+            "scripts/check_ftc_neville_extrapolation.py": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        }
+      ]
     },
     {
       "id": "DER-181",
@@ -35037,7 +35083,30 @@
         "defines_admissions": [],
         "open_bridge_dependencies": []
       },
-      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK"
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
+      "computational_execution": [
+        {
+          "check": "scripts/check_ftc_neville_extrapolation.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+          "local_imports": {
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        },
+        {
+          "check": "tests/test_check_ftc_python_slices.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "08203093f253046b6611e796f201212c115f1501df217316e71d0f43f1a319d7",
+          "local_imports": {
+            "scripts/check_ftc_discretization_defect.py": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+            "scripts/check_ftc_interval_calculus.py": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+            "scripts/check_ftc_neville_extrapolation.py": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        }
+      ]
     },
     {
       "id": "OWE-47",
