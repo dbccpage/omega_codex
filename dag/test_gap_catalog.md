@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 438 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 439 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 438 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 439 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 438 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 439 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 438 | 100.0% |
-| Unconditionally Perfected Nodes | 361 | 82.4% |
+| Total Derivation DAG Nodes Audited | 439 | 100.0% |
+| Unconditionally Perfected Nodes | 362 | 82.5% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.4% |
 | Non-Perfected Nodes (Admissions / Bridges / Imagined) | 71 | 16.2% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2024 | N/A |
-| Total Missing Integration Test Prescriptions | 1579 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1579 | N/A |
-| Total Missing Mutation Test Prescriptions | 1684 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **6866** | **100.0%** |
+| Total Missing Unit Test Prescriptions | 2028 | N/A |
+| Total Missing Integration Test Prescriptions | 1583 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1582 | N/A |
+| Total Missing Mutation Test Prescriptions | 1687 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **6880** | **100.0%** |
 
 ## 2. Systemic Vulnerabilities
 
@@ -2396,7 +2396,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (9 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (10 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -2829,6 +2829,51 @@ This catalog synthesizes the independent adversarial investigations conducted by
 - [Adversary 2 - Mechanization] Hypothesis removal tests on the main theorem of HornSoundnessTransfer.
 - [Adversary 2 - Mechanization] Lean theorem removal tests on HornSoundnessTransfer.
 - [Adversary 2 - Mechanization] Fixture table perturbation tests.
+
+---
+
+#### `DER-330` — ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
+
+- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'tests/test_exchange_sign_character_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every ch...
+- Prose vs code gap: Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not ...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character and every label on the declared carriers. Checked before registration: 15 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.
+- *Prose vs Code*: Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not restated, since DER-02 and LocalGlobalObstruction carry them; one statement is added (operational_nontrivial_iff_faithful); docs/wdp_exchange_sign_character.md lists the correspondence.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. Not carried or left open: a Codex source for nontriviality; the count and mixing statements of the source file; a double cover with loops.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 3, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] The multiplicative classification against DER-174 at N = 2 as one Lean statement
+- [Adversary 1 - Formal Soundness] characters of C2 with values in a group with more than two elements.
+- [Adversary 2 - Mechanization] Unit tests of the two characters against the C2 multiplication table.
+- [Adversary 2 - Mechanization] Boundary unit tests of relative labels at both basepoints.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] Seam test connecting DER-02 and DER-174 to DER-330 on the sign character read from both basepoints.
+- [Adversary 2 - Mechanization] Upstream integration tests from DER-02 and DER-01.
+- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_exchange_sign_character_verification.json.
+- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.
+- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
+- [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_exchange_sign_character_mutations.py.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Extend the 15 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.
+- [Adversary 2 - Mechanization] Hypothesis removal tests on the conditional sign statements.
+- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter.
 
 ---
 
@@ -20657,6 +20702,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | `OWE-61` | `QCV-TRACE-DISTANCE-DECAY-COMPLEX-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-173` | `TAW-RELATIVE-PHASE-WITNESS-READOUTS-AND-L1-COST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 12 | NO | 8 | 4 | 4 | 4 | **20** |
 | `DER-195` | `TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 37 | NO | 6 | 4 | 4 | 4 | **18** |
+| `DER-330` | `ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 15 | NO | 4 | 4 | 3 | 3 | **14** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

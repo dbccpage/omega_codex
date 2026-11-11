@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 438 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 361 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 71 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 439 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 362 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 71 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 361 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 362 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 55 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 438,
-    "perfected_count": 361,
+    "total_nodes": 439,
+    "perfected_count": 362,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 71,
     "bucket_counts": {
-      "DERIVED": 368,
+      "DERIVED": 369,
       "OWED": 60,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 367,
+      "lean_verified": 368,
       "lean_partial": 3,
       "lean_missing": 68,
-      "python_verified": 382,
+      "python_verified": 383,
       "python_missing": 56,
       "rust_mechanized": 42,
-      "prose_documented": 438,
+      "prose_documented": 439,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 6617,
-    "lean_formalized_total_modules": 255,
-    "python_unique_check_scripts": 155,
-    "python_mechanized_nodes_count": 382,
+    "lean_formalized_total_theorems": 6632,
+    "lean_formalized_total_modules": 256,
+    "python_unique_check_scripts": 156,
+    "python_mechanized_nodes_count": 383,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -396,7 +396,8 @@
     "DER-193",
     "DER-194",
     "DER-173",
-    "DER-195"
+    "DER-195",
+    "DER-330"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -37742,6 +37743,85 @@
         "unpriced_inputs_or_admissions": [
           "S0_lean_core_host",
           "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-330",
+      "code": "ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.ExchangeSignCharacter",
+          "source_file": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
+          "receipt_file": "docs/wdp_exchange_sign_character_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 15,
+          "theorems": [
+            "toInt_mul",
+            "character_classification",
+            "trivial_and_sign_are_characters",
+            "character_laws_do_not_force_nontrivial",
+            "nontrivial_exchange_is_negative",
+            "nontrivial_character_unique",
+            "nontrivial_exchange_toInt",
+            "operational_nontrivial_iff_faithful",
+            "operational_nontrivial_iff_labels_separate",
+            "sign_exchange_relative",
+            "sign_global_basepoint_flip",
+            "sign_relative_is_label",
+            "relative_label_classification",
+            "relative_label_unique_after_basepoint",
+            "global_neg_preserves_relative"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 2,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "tests/test_exchange_sign_character_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_exchange_sign_character.md"
+          ],
+          "research_map_refs": [
+            "N04",
+            "N08"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []

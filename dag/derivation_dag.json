@@ -10,7 +10,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 368,
+      "count": 369,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or stdlib Python check scripts with source-bound verification receipts in docs/."
     },
     "OWED": {
@@ -2606,6 +2606,16 @@
       "source": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
       "receipt": "docs/wdp_relative_holonomy_bridge_verification.json",
       "theorems_checked": 37,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ExchangeSignCharacter",
+      "source": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
+      "receipt": "docs/wdp_exchange_sign_character_verification.json",
+      "theorems_checked": 15,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -30414,6 +30424,53 @@
           "docs/wdp_relative_holonomy_bridge.md"
         ]
       }
+    },
+    {
+      "id": "DER-330",
+      "code": "ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
+      "statement": "In lean4/WitnessedDifference/ExchangeSignCharacter.lean (a core-only reconstruction of part of 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, file research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean, claim ledger entries ASS-01 to ASS-03; restated on the C2 torsor of DER-02 instead of the source's own carrier; formal distinctions over declared two-element carriers, none an operational specification or a performed witnessing, and none a statement about a physical system, a fermion or an experiment). An exchange character is a map from the DER-02 group (C2, c2Mul) to the polarities {positive, negative} that sends e to positive and products to products. There are exactly two, the trivial character and the sign (character_classification, trivial_and_sign_are_characters), and the character laws allow the trivial one (character_laws_do_not_force_nontrivial). If operational nontriviality (the exchange r is not sent to positive) is supplied, r is sent to negative, the character is the sign, and the integer calibration gives -1 (nontrivial_exchange_is_negative, nontrivial_character_unique, nontrivial_exchange_toInt, with toInt_mul). Operational nontriviality is equivalent to faithfulness of the character, through DER-02 c2_faithful_injective (operational_nontrivial_iff_faithful), and, for every basepoint, to the value of the counterpart relative to the basepoint differing from the value of the basepoint, where relative values are the character of c2Displacement (operational_nontrivial_iff_labels_separate). A relative label on Bool (the counterpart negates the label) is one of exactly two, it is unique once the value at false is chosen, and global negation preserves the property (relative_label_classification, relative_label_unique_after_basepoint, global_neg_preserves_relative); the sign read from either basepoint is such a label, and the two readings differ by global negation (sign_exchange_relative, sign_relative_is_label, sign_global_basepoint_flip). Not restated because already in the repository: the free transitive action and the unique displacement (DER-02), the additive classification of characters of Z/N (DER-174 character_is_index), the refusal of a fixed-point-free involution on three points (LocalGlobalObstruction). Admissions: S0_lean_core_host and the DER-02 carrier; operational nontriviality and a basepoint value enter only as hypotheses; toInt is a chosen calibration. OPEN/OWED, not carried: a source inside the Codex for operational nontriviality (ASS-11 of the source keeps the end-to-end connector open); the occurrence count, the count calibration, the pair correspondence and the mixing readouts of the same source file; any statement about a double cover with loops.",
+      "research_map_refs": [
+        "N04",
+        "N08"
+      ],
+      "unpriced_inputs_or_admissions": [
+        "S0_lean_core_host"
+      ],
+      "defines_admissions": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ExchangeSignCharacter.lean",
+        "lean_module": "WitnessedDifference.ExchangeSignCharacter",
+        "receipt_json": "docs/wdp_exchange_sign_character_verification.json",
+        "lean_theorems": [
+          "toInt_mul",
+          "character_classification",
+          "trivial_and_sign_are_characters",
+          "character_laws_do_not_force_nontrivial",
+          "nontrivial_exchange_is_negative",
+          "nontrivial_character_unique",
+          "nontrivial_exchange_toInt",
+          "operational_nontrivial_iff_faithful",
+          "operational_nontrivial_iff_labels_separate",
+          "sign_exchange_relative",
+          "sign_global_basepoint_flip",
+          "sign_relative_is_label",
+          "relative_label_classification",
+          "relative_label_unique_after_basepoint",
+          "global_neg_preserves_relative"
+        ],
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "tests/test_exchange_sign_character_mutations.py"
+        ],
+        "doc_refs": [
+          "docs/research_map.md",
+          "docs/wdp_exchange_sign_character.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -38300,6 +38357,24 @@
       "to": "DER-195",
       "kind": "derives",
       "note": "uses qabs of Obstruction, unfolded in the cost bounds"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-330",
+      "kind": "requires_admission",
+      "note": "Lean 4.33 core is the host logic (S0_lean_core_host)."
+    },
+    {
+      "from": "DER-02",
+      "to": "DER-330",
+      "kind": "derives",
+      "note": "imports TorsorAndOperations and uses C2, c2Mul, c2Displacement and c2_faithful_injective: characters are maps on the DER-02 group and relative values are characters of the displacement"
+    },
+    {
+      "from": "DER-01",
+      "to": "DER-330",
+      "kind": "derives",
+      "note": "uses counterpart and difference of PrimitiveDifference in the relative values and the relative labels"
     }
   ],
   "admissions_catalog": {

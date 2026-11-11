@@ -10000,3 +10000,58 @@ _RELATIVE_HOLONOMY_BRIDGE_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_RELATIVE_HOLONOMY_BRIDGE_ADV1)
 ADV2_WDP_NODES.update(_RELATIVE_HOLONOMY_BRIDGE_ADV2)
+
+
+# 19L57G1 admission_sign_shadow ASS-01..03 (2026-11-11): one node, reconstruction.
+_EXCHANGE_SIGN_CHARACTER_ADV1 = {
+    "DER-330": {
+        "soundness": "Verified across 15 Lean theorems in WitnessedDifference.ExchangeSignCharacter; every one reports no axioms. The classification statements quantify over every character and every label on the declared carriers. Checked before registration: 15 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange, the action and the three-point statement of the source are not restated, since DER-02 and LocalGlobalObstruction carry them; one statement is added (operational_nontrivial_iff_faithful); docs/wdp_exchange_sign_character.md lists the correspondence.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. Not carried or left open: a Codex source for nontriviality; the count and mixing statements of the source file; a double cover with loops.",
+        "missing_unit": "Unit: (1) The multiplicative classification against DER-174 at N = 2 as one Lean statement; (2) characters of C2 with values in a group with more than two elements.",
+        "missing_integration": "Integration: Seam test connecting DER-02 and DER-174 to DER-330 on the sign character read from both basepoints.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_exchange_sign_character_verification.json.",
+        "missing_mutation": "Mutation: Extend the 15 statement mutants in tests/test_exchange_sign_character_mutations.py with mutants of the relative value definition.",
+    },
+}
+
+_EXCHANGE_SIGN_CHARACTER_ADV2 = {
+    "DER-330": {
+        "id": "DER-330",
+        "code": "ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint",
+        "current_coverage": {
+            "lean_theorems_count": 15,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_exchange_sign_character_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the two characters against the C2 multiplication table.",
+            "Boundary unit tests of relative labels at both basepoints.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-02 and DER-01.",
+            "Receipt integration tests on docs/wdp_exchange_sign_character_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_exchange_sign_character_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the conditional sign statements.",
+            "Lean theorem removal tests on WitnessedDifference.ExchangeSignCharacter.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_EXCHANGE_SIGN_CHARACTER_ADV1)
+ADV2_WDP_NODES.update(_EXCHANGE_SIGN_CHARACTER_ADV2)
