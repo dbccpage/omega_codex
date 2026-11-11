@@ -41,10 +41,10 @@ class DagMutationAndRecoveryBase(unittest.TestCase):
         revert_fn(self.data)
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
-        self.assertEqual(recovered["total_nodes"], 472)
-        self.assertEqual(recovered["total_edges"], 1474)
-        self.assertEqual(recovered["requires_admission_edges"], 592)
-        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 399, "OWED": 63, "IMAGINED": 10})
+        self.assertEqual(recovered["total_nodes"], 473)
+        self.assertEqual(recovered["total_edges"], 1477)
+        self.assertEqual(recovered["requires_admission_edges"], 593)
+        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 400, "OWED": 63, "IMAGINED": 10})
 
 
 class DagAcyclicityMutationTests(DagMutationAndRecoveryBase):
@@ -395,7 +395,7 @@ class DagBucketAndStatusMutationTests(DagMutationAndRecoveryBase):
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Bucket count mismatch for DERIVED: declared=999, actual=399",
+            r"Bucket count mismatch for DERIVED: declared=999, actual=400",
         )
 
     def test_bridge_obligation_status_revocation_fails_and_recovers(self) -> None:
@@ -532,12 +532,12 @@ class DagJunctionAndBridgeResilienceTests(DagMutationAndRecoveryBase):
                 )
 
     def test_preservation_of_all_184_admission_edges_and_zero_drift(self) -> None:
-        """All 592 admission edges exist, map to OWED providers, and match declared admissions."""
+        """All 593 admission edges exist, map to OWED providers, and match declared admissions."""
         summary = validator.validate_dag_data(self.data, root=ROOT)
-        self.assertEqual(summary["requires_admission_edges"], 592)
+        self.assertEqual(summary["requires_admission_edges"], 593)
 
         adm_edges = [e for e in self.data["edges"] if e.get("kind") == "requires_admission"]
-        self.assertEqual(len(adm_edges), 592)
+        self.assertEqual(len(adm_edges), 593)
 
         node_by_id = {n["id"]: n for n in self.data["nodes"]}
         for edge in adm_edges:

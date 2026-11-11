@@ -2,37 +2,37 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 472 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 392 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 74 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 473 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 393 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 74 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 392 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 393 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 58 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 472,
-    "perfected_count": 392,
+    "total_nodes": 473,
+    "perfected_count": 393,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 74,
     "bucket_counts": {
-      "DERIVED": 399,
+      "DERIVED": 400,
       "OWED": 63,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 398,
+      "lean_verified": 399,
       "lean_partial": 3,
       "lean_missing": 71,
-      "python_verified": 413,
+      "python_verified": 414,
       "python_missing": 59,
-      "gated_nodes": 133,
-      "gated_execution_verified": 133,
+      "gated_nodes": 134,
+      "gated_execution_verified": 134,
       "rust_mechanized": 42,
-      "prose_documented": 472,
+      "prose_documented": 473,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 8125,
-    "lean_formalized_total_modules": 286,
-    "python_unique_check_scripts": 204,
-    "python_mechanized_nodes_count": 413,
+    "lean_formalized_total_theorems": 8166,
+    "lean_formalized_total_modules": 287,
+    "python_unique_check_scripts": 207,
+    "python_mechanized_nodes_count": 414,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -429,7 +429,8 @@
     "DER-253",
     "DER-254",
     "DER-255",
-    "DER-256"
+    "DER-256",
+    "DER-331"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -44765,6 +44766,129 @@
         "defines_admissions": [
           "exchange_observation_character_connector"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-331",
+      "code": "WIR-POINTING-FLOOR-ONE-TOKEN-READING-A",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.PointingFloor",
+          "source_file": "lean4/WitnessedDifference/PointingFloor.lean",
+          "receipt_file": "docs/wdp_pointing_floor_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 41,
+          "theorems": [
+            "edge_holds",
+            "edge_least",
+            "edge_irrefl_iff",
+            "edge_oneway_iff",
+            "irrefl_iff_no_loop_map",
+            "pointing_of_single_edge",
+            "rebuild_a_iff",
+            "rebuild_oneway_iff",
+            "oLoop_oneway",
+            "oLoop_not_a",
+            "oLoop_d",
+            "d2_no_back",
+            "d2Bare_oneway",
+            "d2Bare_d",
+            "k5_padoa",
+            "k5_padoa_off_diagonal",
+            "path_irrefl",
+            "path_no_edge_from_two",
+            "path_no_edge_into_zero",
+            "k2_padoa",
+            "quiver_token",
+            "quiver_irrefl_iff",
+            "own_ends_noloop",
+            "own_ends_bit_readout",
+            "own_ends_a_o",
+            "quiver_is_glued",
+            "irrefl_iff_glue_separates",
+            "not_ne_self",
+            "deck_invol",
+            "deck_fixed_point_free",
+            "half_symm",
+            "half_never_oneway",
+            "half_irrefl_iff",
+            "half_self_irrefl_iff",
+            "half_a",
+            "half_law_allows_reflexive",
+            "half_of_quiver",
+            "quiver_reverse_iff",
+            "half_reverse_iff",
+            "fwd_rev_quiver_differ",
+            "direction_not_recovered"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_pointing_floor.py",
+            "tests/test_check_pointing_floor.py",
+            "tests/test_pointing_floor_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_pointing_floor_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_pointing_floor_mutations.json",
+              "commit": "1c724aa5d4d9951bcf3b7f5909518233f47beb8f",
+              "tests_run": 5,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED"
+            }
+          ],
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_pointing_floor.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     }

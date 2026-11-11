@@ -328,7 +328,9 @@ roots = [
   "WitnessedDifference.SmithCertificate",
   "WitnessedDifference.F2WitnessTrichotomy",
   "WitnessedDifference.GammaReconciliation",
-  "WitnessedDifference.GroupoidCoordinates"
+  "WitnessedDifference.GroupoidCoordinates",
+  # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
+  "WitnessedDifference.PointingFloor"
 ]
 
 [[lean_lib]]
