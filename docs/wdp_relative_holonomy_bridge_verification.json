@@ -1,0 +1,164 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+  "source_sha256": "6401aa33d2eff593944e1d53b17b45b3e7bb1b57b3c0ec07b9e1fedf843cd0bd",
+  "direct_imports": {
+    "lean4/WitnessedDifference/RelativePhaseWitness.lean": "c7816aab7bf8b387e0a11416264aa94bfde5dbf9662d048c1ea97bb510b5dbb8"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12",
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
+    "lean4/WitnessedDifference/PhaseMultiplicity.lean": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2",
+    "lean4/WitnessedDifference/ProposalAdmissionBridge.lean": "9a2a7e4fd7483ce93d2d42fecae768a9c83cc38fc28e76be959fe66f7bf302f0",
+    "lean4/WitnessedDifference/RelativePhaseWitness.lean": "c7816aab7bf8b387e0a11416264aa94bfde5dbf9662d048c1ea97bb510b5dbb8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 37,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "fixed_lift_minima_differ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_trichotomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gapCostN_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gapCostN_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cost_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "min_cost_is_gapCostN": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gapCostN_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relHol6_cast": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relHol6_is_cycle_holonomy_mod_six": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relHol6_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relHol6_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hCost_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "min_cost_is_hCost_of_relHol6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "min_cost_factors_through_relHol6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_mod": [
+      "propext"
+    ],
+    "intensity3_residues": [
+      "propext"
+    ],
+    "eNorm_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMul_eAdd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sixthRoot_norm": [
+      "propext"
+    ],
+    "eNorm_unit_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intensity3_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relHol6_residues": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intensity_is_hIntensity_of_relHol6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intensity_on_residues": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intensity_factors_through_relHol6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intensity_does_not_factor_through_min_cost": [],
+    "hIntensity_does_not_factor_through_hCost": [
+      "propext"
+    ],
+    "cost_intensity_table_on_classes": [],
+    "cost_intensity_table_order6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "min_cost_factors_through_intensity_order6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_readouts_decode_relative_phase_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relative_data_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readout_coherence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "readout_tuple_refused": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

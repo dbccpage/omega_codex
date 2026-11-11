@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 439 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 360 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 73 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 440 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 361 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 73 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 360 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 361 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), executable Python check scripts (and source-bound Rust kernel suites on 42 nodes) exiting with code 0, dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 57 open bridge obligations (OWE-05 through OWE-17)."
   },
   "summary": {
-    "total_nodes": 439,
-    "perfected_count": 360,
+    "total_nodes": 440,
+    "perfected_count": 361,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 73,
     "bucket_counts": {
-      "DERIVED": 367,
+      "DERIVED": 368,
       "OWED": 62,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 366,
+      "lean_verified": 367,
       "lean_partial": 3,
       "lean_missing": 70,
-      "python_verified": 381,
+      "python_verified": 382,
       "python_missing": 58,
       "rust_mechanized": 42,
-      "prose_documented": 439,
+      "prose_documented": 440,
       "prose_missing": 0
     },
-    "lean_formalized_total_theorems": 6580,
-    "lean_formalized_total_modules": 254,
-    "python_unique_check_scripts": 152,
-    "python_mechanized_nodes_count": 381,
+    "lean_formalized_total_theorems": 6617,
+    "lean_formalized_total_modules": 255,
+    "python_unique_check_scripts": 155,
+    "python_mechanized_nodes_count": 382,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -395,7 +395,8 @@
     "DER-192",
     "DER-193",
     "DER-194",
-    "DER-173"
+    "DER-173",
+    "DER-195"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -34498,7 +34499,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-175",
@@ -34580,7 +34582,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-176",
@@ -34671,7 +34674,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-177",
@@ -34749,7 +34753,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-178",
@@ -34820,7 +34825,8 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "FORMALLY_CORRESPONDENT"
     },
     {
       "id": "DER-179",
@@ -34892,7 +34898,31 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
+      "computational_execution": [
+        {
+          "check": "scripts/check_ftc_interval_calculus.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+          "local_imports": {
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        },
+        {
+          "check": "tests/test_check_ftc_python_slices.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "08203093f253046b6611e796f201212c115f1501df217316e71d0f43f1a319d7",
+          "local_imports": {
+            "scripts/check_ftc_discretization_defect.py": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+            "scripts/check_ftc_interval_calculus.py": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+            "scripts/check_ftc_neville_extrapolation.py": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        }
+      ]
     },
     {
       "id": "DER-180",
@@ -34963,7 +34993,31 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
+      "computational_execution": [
+        {
+          "check": "scripts/check_ftc_discretization_defect.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+          "local_imports": {
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        },
+        {
+          "check": "tests/test_check_ftc_python_slices.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "08203093f253046b6611e796f201212c115f1501df217316e71d0f43f1a319d7",
+          "local_imports": {
+            "scripts/check_ftc_discretization_defect.py": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+            "scripts/check_ftc_interval_calculus.py": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+            "scripts/check_ftc_neville_extrapolation.py": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        }
+      ]
     },
     {
       "id": "DER-181",
@@ -35031,14 +35085,38 @@
         ],
         "defines_admissions": [],
         "open_bridge_dependencies": []
-      }
+      },
+      "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
+      "computational_execution": [
+        {
+          "check": "scripts/check_ftc_neville_extrapolation.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+          "local_imports": {
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        },
+        {
+          "check": "tests/test_check_ftc_python_slices.py",
+          "status": "COMPUTATIONAL_CHECK_EXECUTED_AND_BOUND",
+          "exit_code": 0,
+          "sha256": "08203093f253046b6611e796f201212c115f1501df217316e71d0f43f1a319d7",
+          "local_imports": {
+            "scripts/check_ftc_discretization_defect.py": "96f5e94199025be6fc04b7cf10c2a7f4266518a5ea5afa96ee0bc991c47e0539",
+            "scripts/check_ftc_interval_calculus.py": "71cb3aa5d2a6b97a0329c141918569f15059f26e8af4690f0bcd70e921a81afe",
+            "scripts/check_ftc_neville_extrapolation.py": "e7a9c442301221a250c96c9d40c8261dc04764ac838acfee33cb8eb51598c3f3",
+            "scripts/ftc_rational_intervals.py": "0509933de3a92b7914b0dc10d40c2306daeb334c4ef8934ce8b272863f5e46f2"
+          }
+        }
+      ]
     },
     {
       "id": "OWE-47",
       "code": "FTC-INTEGER-SELECTION-ON-DYADIC-DUAL",
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
-      "title": "Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+      "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
@@ -35088,10 +35166,12 @@
       },
       "admissions_and_bridges": {
         "unpriced_inputs_or_admissions": [
-          "dyadic_integer_thread_selection_admission"
+          "dyadic_integer_thread_selection_admission",
+          "integer_thread_discrete_topology_admission"
         ],
         "defines_admissions": [
-          "dyadic_integer_thread_selection_admission"
+          "dyadic_integer_thread_selection_admission",
+          "integer_thread_discrete_topology_admission"
         ],
         "open_bridge_dependencies": []
       }
@@ -37680,6 +37760,110 @@
           "doc_files": [
             "docs/research_map.md",
             "docs/wdp_relative_phase_witness.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host",
+          "S5_additive_cost_target"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-195",
+      "code": "TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.RelativeHolonomyBridge",
+          "source_file": "lean4/WitnessedDifference/RelativeHolonomyBridge.lean",
+          "receipt_file": "docs/wdp_relative_holonomy_bridge_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 37,
+          "theorems": [
+            "fixed_lift_minima_differ",
+            "mul_trichotomy",
+            "gapCostN_lower",
+            "gapCostN_attained",
+            "cost_shift",
+            "min_cost_is_gapCostN",
+            "gapCostN_nonneg",
+            "relHol6_cast",
+            "relHol6_is_cycle_holonomy_mod_six",
+            "relHol6_image",
+            "relHol6_eq_iff",
+            "hCost_nonneg",
+            "min_cost_is_hCost_of_relHol6",
+            "min_cost_factors_through_relHol6",
+            "sixthRoot_mod",
+            "intensity3_residues",
+            "eNorm_mul",
+            "eMul_assoc",
+            "eMul_eAdd",
+            "sixthRoot_succ",
+            "sixthRoot_add",
+            "sixthRoot_norm",
+            "eNorm_unit_mul",
+            "intensity3_shift",
+            "relHol6_residues",
+            "intensity_is_hIntensity_of_relHol6",
+            "intensity_on_residues",
+            "intensity_factors_through_relHol6",
+            "intensity_does_not_factor_through_min_cost",
+            "hIntensity_does_not_factor_through_hCost",
+            "cost_intensity_table_on_classes",
+            "cost_intensity_table_order6",
+            "min_cost_factors_through_intensity_order6",
+            "three_readouts_decode_relative_phase_exact",
+            "relative_data_norm",
+            "readout_coherence",
+            "readout_tuple_refused"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "VERIFIED",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_relative_holonomy_bridge.py",
+            "tests/test_check_relative_holonomy_bridge.py",
+            "tests/test_relative_holonomy_bridge_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "execution_status": "EXIT_ZERO",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_relative_holonomy_bridge.md"
           ],
           "research_map_refs": [
             "N30",

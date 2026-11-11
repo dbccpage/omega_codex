@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 439 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T05:53:55.805981+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 440 Derivation DAG Nodes",
+  "generated_at": "2026-11-11T08:03:19.452076+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 439 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 440 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,17 +133,17 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 439,
-    "perfected_nodes": 360,
+    "total_nodes_audited": 440,
+    "perfected_nodes": 361,
     "conditionally_perfected_nodes": 6,
     "non_perfected_nodes": 73,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
-    "total_missing_unit_tests": 2028,
-    "total_missing_integration_tests": 1583,
-    "total_missing_end_to_end_tests": 1583,
-    "total_missing_mutation_tests": 1688,
-    "total_missing_test_items": 6882
+    "total_missing_unit_tests": 2034,
+    "total_missing_integration_tests": 1587,
+    "total_missing_end_to_end_tests": 1587,
+    "total_missing_mutation_tests": 1692,
+    "total_missing_test_items": 6900
   },
   "nodes": {
     "DER-52": {
@@ -24872,7 +24872,7 @@
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Integer Selection among the Dual Threads of the Dyadic Tower, or a Topology on Z[1/2]/Z That Makes It",
+      "title": "Integer Threads on the Dyadic Dual: Selecting the Subgroup Z of Z_2 and Giving It the Discrete Topology Are Two Admissions; the Topological Route (Circle Topology, Completion U(1)) Is a Third Construction",
       "current_coverage": {
         "lean_theorems_count": 0,
         "python_checks": [],
@@ -24883,21 +24883,21 @@
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread_selection_admission stays a named hypothesis until the discharge condition is met.",
+        "soundness_critique": "Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission stay named hypotheses until the discharge condition is met.",
         "prose_vs_code": "Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177.",
-        "boundaries_and_assumptions": "Admission: dyadic_integer_thread_selection_admission. Discharge: as stated in the node."
+        "boundaries_and_assumptions": "Admissions: dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission. Discharge: as stated in the node."
       },
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
         "integration_seams": "Incoming edges: 1, Outgoing edges: 2.",
-        "admission_traceability": "Declared unpriced admissions: ['dyadic_integer_thread_selection_admission']."
+        "admission_traceability": "Declared unpriced admissions: ['dyadic_integer_thread_selection_admission', 'integer_thread_discrete_topology_admission']."
       },
       "key_adversarial_vulnerabilities": [
-        "Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission dyadic_integer_thread...",
+        "Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admissions dyadic_integer_threa...",
         "Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-177....",
         "Mechanization vulnerability: Missing dedicated executable Python property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['dyadic_integer_thread_selection_admission']."
+        "Admissions dependency: Relies on unpriced inputs ['dyadic_integer_thread_selection_admission', 'integer_thread_discrete_topology_admission']."
       ],
       "missing_unit_tests": [
         "[Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance",
@@ -24908,7 +24908,7 @@
       ],
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test from DER-177 to OWE-47 confirming that the carried statements named in the node exist in their receipts.",
-        "[Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission.",
+        "[Adversary 2 - Mechanization] Integration tests that OWE-47 is registered in admissions_catalog under dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
         "[Adversary 2 - Mechanization] Upstream integration tests from DER-177.",
         "[Adversary 2 - Mechanization] Tripartite audit integration tests that the node is classified NON_PERFECTED."
       ],
@@ -24920,7 +24920,7 @@
       ],
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] Reclassify OWE-47 as DERIVED without Lean theorems; verify DAG validation fails closed.",
-        "[Adversary 2 - Mechanization] Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission.",
+        "[Adversary 2 - Mechanization] Admission catalog mutation tests deleting dyadic_integer_thread_selection_admission and integer_thread_discrete_topology_admission.",
         "[Adversary 2 - Mechanization] Edge kind mutation tests changing an incoming motivates_bridge edge to derives.",
         "[Adversary 2 - Mechanization] Status mutation tests marking OWE-47 DERIVED without Lean formalization."
       ]
@@ -26760,6 +26760,71 @@
         "[Adversary 2 - Mechanization] Hypothesis and data removal tests on the two missing-decoder statements.",
         "[Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RelativePhaseWitness.",
         "[Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_phase_witness.py."
+      ]
+    },
+    "DER-195": {
+      "id": "DER-195",
+      "code": "TAW-RELATIVE-HOLONOMY-BRIDGE-COST-AND-INTENSITY",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "title": "Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity",
+      "current_coverage": {
+        "lean_theorems_count": 37,
+        "python_checks": [
+          "scripts/check_primitive_difference.py",
+          "scripts/check_relative_holonomy_bridge.py",
+          "tests/test_check_relative_holonomy_bridge.py",
+          "tests/test_relative_holonomy_bridge_mutations.py"
+        ],
+        "standalone_python_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 8,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "Verified across 37 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantify over every Int repair and every lift by a multiple of N, for every N > 0 and every integer phase triple; the order 6 statements quantify over every natural phase triple, the class functions take the typed carrier RelativeHolonomy6 = Fin 6 x Fin 6, and the intensity factorisation follows from phase-shift invariance (multiplicativity of the Eisenstein norm and unit norm of every sixth root); one evaluation remains, the table over the 36 classes. Checked before registration: the lower bound holds with no range hypotheses, each range hypothesis of the attained statement is needed, and the statements were written after two adversarial readings of DER-173. Written and checked in one session by one author; no independent review of these statements has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and for every integer triple, the lower bound carries no range hypotheses, and five statements were added (the tie to hol, the image, the fibres, the cost as one function on the image, the table); docs/wdp_relative_holonomy_bridge.md lists the differences. After the review of 2026-11-11: typed carrier with hCost_nonneg and gapCostN_nonneg, and eight algebraic statements behind intensity3_shift.",
+        "boundaries_and_assumptions": "Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, carriers and readouts of DER-173, chosen class representative (0, d1, d2), supplied data (two triples, two lifted label triples, one refused tuple), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: the intensity side at orders other than 6; the order 24 comparison; a map between amplitude pairs and integer claims; rational or real potentials; the converse of the coherence identity; other graphs; any variety functional."
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Has dedicated Python check scripts, but requires assertion hardening and boundary testing.",
+        "integration_seams": "Incoming edges: 8, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'S5_additive_cost_target']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Formal limitation: Verified across 37 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantif...",
+        "Prose vs code gap: Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and f...",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'S5_additive_cost_target']."
+      ],
+      "missing_unit_tests": [
+        "[Adversary 1 - Formal Soundness] The intensity as a function of the relative holonomy at an order other than 6, which needs a cyclotomic carrier of that order",
+        "[Adversary 1 - Formal Soundness] a Lean statement of the order 24 pair with equal intensity and different cost, now a finite check",
+        "[Adversary 1 - Formal Soundness] the minimum over rational potentials.",
+        "[Adversary 2 - Mechanization] Unit tests of the gap formula against search at orders above 12.",
+        "[Adversary 2 - Mechanization] Boundary unit tests at coincident phases and at order 1.",
+        "[Adversary 2 - Mechanization] Property unit tests of relHol6 on phase triples above two periods."
+      ],
+      "missing_integration_tests": [
+        "[Adversary 1 - Formal Soundness] Seam test connecting DER-173 and DER-114 to DER-195 on the named triples (0, 0, 2) and (0, 1, 2), from cycle holonomy to class to cost and intensity.",
+        "[Adversary 2 - Mechanization] Upstream integration tests from DER-173, DER-114, DER-111, DER-62, DER-51 and TFQ-0626.",
+        "[Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_relative_holonomy_bridge_verification.json.",
+        "[Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host and S5_additive_cost_target."
+      ],
+      "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_relative_holonomy_bridge_verification.json.",
+        "[Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.",
+        "[Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.",
+        "[Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_holonomy_bridge_mutations.py."
+      ],
+      "missing_mutation_tests": [
+        "[Adversary 1 - Formal Soundness] Extend the 37 statement mutants in tests/test_relative_holonomy_bridge_mutations.py with mutants of the supplied data and with enumeration mutants of scripts/check_relative_holonomy_bridge.py.",
+        "[Adversary 2 - Mechanization] Hypothesis and data removal tests on the two missing-decoder statements.",
+        "[Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.RelativeHolonomyBridge.",
+        "[Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_relative_holonomy_bridge.py."
       ]
     }
   }
