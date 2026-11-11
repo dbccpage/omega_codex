@@ -63,4 +63,4 @@ Rational statements are carried over Int with cleared denominators where core `R
 
 Before the commit, on a copy of the repository with the registration applied: `lake build` of the touched libraries, `validate_derivation_dag.py`, the tripartite audit and gap catalog generators, the full unittest suite (1055 tests, OK, 252 skipped), `validate_derivation_dag.py --run-checks`, and each wave C mutation test with `OMEGA_TEST_LEAN_MUTATIONS=1`. `scripts/check_wave2_and_po.py` pins the ProjectionObstruction receipt count; it moves from 25 to 28 (C01, C06, C07).
 
-CI time: the new mutation step adds about 530 mutant compiles. Run one at a time on the loaded build machine they took between 10 s and 6 min per slice (C09 the longest).
+CI time: the new mutation step adds about 530 mutant compiles. The full step ran locally in about 36 minutes, all 23 tests OK; per slice it took between 9 s (C02) and 12.5 min (C05), with C01 and C15 near 4.5 min.
