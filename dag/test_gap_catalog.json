@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 475 Derivation DAG Nodes",
-  "generated_at": "2026-11-12T07:00:20.861716+00:00",
+  "generated_at": "2026-11-12T07:03:53.620599+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 475,
-    "perfected_nodes": 393,
+    "perfected_nodes": 394,
     "conditionally_perfected_nodes": 6,
-    "non_perfected_nodes": 76,
+    "non_perfected_nodes": 75,
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2187,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1562,
     "total_missing_mutation_tests": 1813,
     "total_missing_test_items": 7275,
-    "existing_tests_with_sufficient_execution_evidence": 134,
-    "existing_tests_with_insufficient_execution_evidence": 26
+    "existing_tests_with_sufficient_execution_evidence": 135,
+    "existing_tests_with_insufficient_execution_evidence": 25
   },
   "nodes": {
     "DER-52": {
@@ -30267,7 +30267,7 @@
       "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
       "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; the Sum of 1/R_i Is at Most n",
       "current_coverage": {
@@ -30324,8 +30324,8 @@
         {
           "check": "tests/test_leibnizian_graph_mutations.py",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_MALFORMED",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },

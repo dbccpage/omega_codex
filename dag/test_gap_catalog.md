@@ -14,9 +14,9 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Metric | Count | Proportion |
 |---|---:|---:|
 | Total Derivation DAG Nodes Audited | 475 | 100.0% |
-| Unconditionally Perfected Nodes | 393 | 82.7% |
+| Unconditionally Perfected Nodes | 394 | 82.9% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 76 | 16.0% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 75 | 15.8% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2187 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1562 | N/A |
 | Total Missing Mutation Test Prescriptions | 1813 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **7275** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 134 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 26 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 135 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 25 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -21221,7 +21221,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-332` — TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY: Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; the Sum of 1/R_i Is at Most n
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_leibnizian_graph.py', 'tests/test_check_leibnizian_graph.py', 'tests/test_leibnizian_graph_mutations.py']`
 
 **Key Adversarial Vulnerabilities**:
@@ -21260,7 +21260,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_leibnizian_graph.py.
 
 **Existing Tests: Execution Evidence**:
-- `tests/test_leibnizian_graph_mutations.py`: `GATED_RECEIPT_MALFORMED` (insufficient)
+- `tests/test_leibnizian_graph_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -22671,7 +22671,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 2 | 3 | **13** |
-| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 18 | NO | 4 | 2 | 2 | 4 | **12** |
+| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 4 | 2 | 2 | 4 | **12** |
 | `OWE-111` | `TAW-LEIBNIZIAN-GRAPH-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap

@@ -2,7 +2,7 @@
   "schema": "omega_codex.gated_execution_receipt/1",
   "check": "tests/test_leibnizian_graph_mutations.py",
   "nodes": [
-    "DER-331"
+    "DER-332"
   ],
   "command": [
     "python3",
@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "1acf40369a3bc97650fa1eb56a88da0f2c6107e5",
+  "commit": "1f03e3759130aabec59a69e6f63a34892ae2ea4e",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:39:49+00:00",
+  "recorded_at": "2026-11-12T07:03:48+00:00",
   "exit_code": 0,
   "tests_run": 5,
   "failures": 0,
@@ -27,8 +27,8 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "docs/wdp_leibnizian_graph_verification.json": "bdb12a8d6ab49bea5a8e7994027f3384e14e78b9103e08d224351f0d18fe6cab",
-    "lean4/WitnessedDifference/LeibnizianGraph.lean": "6db35df6cd568e45ec6570d6cc34f9b5c15366a29b4c84e131015ff9ddeeee3d",
+    "docs/wdp_leibnizian_graph_verification.json": "11b9201b92bb80032850ea7815c48e2956c6d6c71c5bcf929191f14903039c6a",
+    "lean4/WitnessedDifference/LeibnizianGraph.lean": "026495cd6900699e399fbd1822a78d0756f7f056e72f90d09dff6867236a1c41",
     "tests/test_leibnizian_graph_mutations.py": "1c2b750637442c63ce2f89d21954830f91f43a96e945323fa96df011ba82fd4b"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
