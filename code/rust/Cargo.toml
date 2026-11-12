@@ -32,6 +32,7 @@ num-integer = "0.1"
 
 # Temporary gates while the code/python port lands in parallel; removed before the PR.
 [features]
+default = ["port_wdp", "port_po", "port_gb", "port_qs", "port_sc"]
 port_wdp = []
 port_po = []
 port_gb = []
