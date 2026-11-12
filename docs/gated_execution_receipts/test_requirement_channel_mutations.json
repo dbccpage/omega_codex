@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:59:39+00:00",
+  "recorded_at": "2026-11-12T00:00:44+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,7 +28,14 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/requirement_channel_verification.json": "eb847799d9093ebe783d4bb03a777aafcb2c197ecf5b9dbf83a26aa173221fb9",
+    "lean4/InternalMetatheory.lean": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+    "lean4/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/RequirementChannel.lean": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7",
+    "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "tests/test_requirement_channel_mutations.py": "b83962ab69a3dc17601db9f39765046bc466b3f7601d5beacae54d4367d0bbeb"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

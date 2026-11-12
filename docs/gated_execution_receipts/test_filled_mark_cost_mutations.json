@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:54:13+00:00",
+  "recorded_at": "2026-11-11T23:47:13+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,7 +28,14 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_filled_mark_cost_verification.json": "6b2ee1ce9d5aeeb918e237a74a0150278f997f71599ccb93175c4e80646e6ac2",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/FilledMarkCost.lean": "a7d4de1545d11ab61fe556e74aa757f8819126a0e3bba3d2f95f6a5ccfc5727d",
+    "lean4/WitnessedDifference/GaugeCostDistance.lean": "f724219f9385ec58d4163442c3fac132468458926c7c94b2b52af258ca1cea21",
+    "lean4/WitnessedDifference/MarkedGaugeTransport.lean": "8c592eb72e295d8397ad424a34aad4d5da73dfff8c85f36dfd815be8087a5aba",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/RootGaugeNormalization.lean": "25c407572245c872c0d04b12158f7a72d286878cb2452ac2f1e209b99abaaf3b",
+    "lean4/WitnessedDifference/Source25PairTransport.lean": "eb030bf1a1b4a1ae87e8ac52b1022a6aa725250fdedaf4fcf70e556b40117c90",
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
     "tests/test_filled_mark_cost_mutations.py": "3b62d4c0fd84dae2a675917689c6910a825103a2b4f0794727efb3c792b5856f"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -26,7 +26,7 @@ class DerivationDagTests(unittest.TestCase):
         self.assertEqual(summary["requires_admission_edges"], 594)
         self.assertEqual(summary["bucket_counts"], {"DERIVED": 401, "OWED": 63, "IMAGINED": 10})
         self.assertEqual(summary["lean_modules_verified"], 288)
-        self.assertEqual(summary["total_lean_theorems"], 8198)
+        self.assertEqual(summary["total_lean_theorems"], 8200)
 
     def test_claim_hygiene_violations_fail_closed(self) -> None:
         for bad_word in (

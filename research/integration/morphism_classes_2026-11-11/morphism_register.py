@@ -89,10 +89,10 @@ EDGES = [
 
 ADV1 = {
     "soundness": (
-        "Verified across 32 Lean theorems in WitnessedDifference.MorphismClasses; 24 report no "
-        "axioms and 8 report propext and Quot.sound. The classification statements quantify "
+        "Verified across 34 Lean theorems in WitnessedDifference.MorphismClasses; 25 report no "
+        "axioms, 8 report propext and Quot.sound, and 1 reports Quot.sound alone. The classification statements quantify "
         "over every class, every candidate relation on Bool and every object on every "
-        "carrier. Checked before registration: 28 statement mutants fail to compile and each "
+        "carrier. Checked before registration: 30 statement mutants fail to compile and each "
         "mutated statement is refuted inside the mutant by a named counterexample. A "
         "reconstruction of legacy statements that had Lean proofs at the source revision; no "
         "independent review of this file has been run."),
@@ -120,7 +120,7 @@ ADV1 = {
         "End-to-End: Receipt regeneration plus DAG validation run covering "
         "docs/wdp_morphism_classes_verification.json."),
     "missing_mutation": (
-        "Mutation: Extend the 28 statement mutants in tests/test_morphism_classes_mutations.py "
+        "Mutation: Extend the 30 statement mutants in tests/test_morphism_classes_mutations.py "
         "with mutants of MClass.Cond and of InitialSecondary, which need hand-built "
         "initiality proofs as witnesses."),
 }
@@ -133,7 +133,7 @@ ADV2 = {
     "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
     "title": TITLE,
     "current_coverage": {
-        "lean_theorems_count": 32,
+        "lean_theorems_count": 34,
         "python_checks": PY_CHECKS,
         "standalone_python_mechanization": False,
         "meta_validation_only": False,

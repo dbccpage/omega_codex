@@ -956,7 +956,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
 
     def test_tier1_f11_theorem_census_exact_enumeration(self):
         total_thms = sum(entry["theorems_checked"] for entry in self.dag["lean_inventory"])
-        self.assertEqual(total_thms, 8198)
+        self.assertEqual(total_thms, 8200)
 
     def test_tier1_f11_zero_unverified_receipts_enforcement(self):
         for entry in self.dag["lean_inventory"]:
@@ -1002,7 +1002,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         self.assertEqual(len(self.dag["lean_inventory"]), 288)
 
     def test_tier1_f13_twelve_hundred_forty_theorems_total(self):
-        self.assertEqual(self.audit["summary"]["lean_formalized_total_theorems"], 8198)
+        self.assertEqual(self.audit["summary"]["lean_formalized_total_theorems"], 8200)
 
     def test_tier1_f13_zero_sorry_axioms_enforced(self):
         for entry in self.dag["lean_inventory"]:
@@ -1395,8 +1395,8 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
 
     def test_tier2_f13_boundary_extra_unregistered_theorem_fails(self):
         total = sum(e["theorems_checked"] for e in self.dag["lean_inventory"])
-        self.assertEqual(total, 8198)
-        self.assertNotEqual(total + 1, 8198)
+        self.assertEqual(total, 8200)
+        self.assertNotEqual(total + 1, 8200)
 
     def test_tier2_f13_boundary_empty_dependencies_dictionary_fails(self):
         for e in self.dag["lean_inventory"]:
@@ -1627,7 +1627,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
                 self.assertNotIn("sorryAx", axioms)
                 self.assertNotIn("Classical.choice", axioms)
         self.assertEqual(len(self.dag["lean_inventory"]), 288)
-        self.assertEqual(total_thms, 8198)
+        self.assertEqual(total_thms, 8200)
 
         # 3. Open bridge obligations remain conditional
         open_obligations = {

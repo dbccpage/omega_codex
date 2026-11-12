@@ -150,6 +150,14 @@ MUTATIONS = {
         "      (C = classP ∨ C = classPE ∨ C = classPNE ∨ C = classPI ∨ C = classPEI ∨ C = classPNEI) := by\n",
         "      (C = classP ∨ C = classPE ∨ C = classPNE ∨ C = classPI ∨ C = classPEI) := by\n",
     ],
+    "M29_bridge_cell_with_the_symmetric_candidate": [
+        "        ∃ f : Bool → α, (PreservesPoints f false true a b ∧ PreservesEdges D2 r f) ∧\n",
+        "        ∃ f : Bool → α, (PreservesPoints f false true a b ∧ PreservesEdges S2 r f) ∧\n",
+    ],
+    "M30_bridge_negative_cell_with_the_oriented_candidate": [
+        "      ∀ f : Bool → Bool, PreservesPoints f false true false true → ¬ PreservesEdges S2 D2 f := by\n",
+        "      ∀ f : Bool → Bool, PreservesPoints f false true false true → ¬ PreservesEdges D2 D2 f := by\n",
+    ],
 }
 
 # Counterexamples, checked inside the mutant against the mutated theorem itself.
@@ -210,6 +218,10 @@ WITNESSES = {
         "match (admits_secondary_iff ⟨true, false, false, false, true⟩).2 ⟨rfl, fun h => Bool.noConfusion h.1⟩ with | ⟨_, _, _, _, _, hinit⟩ => match hinit (Fin 3) ThreeChain no_surjection_onto_three_irrefl.1 0 1 ⟨rfl, rfl⟩ with | ⟨f, hf, _⟩ => no_surjection_onto_three.2 f (hf.2.2.2.2 rfl)",
     "M28_secondary_list_missing_a_class":
         "absurd ((admits_secondary_exactly classPNEI).1 ((admits_secondary_iff classPNEI).2 ⟨rfl, rfl, fun h => Bool.noConfusion h.1⟩)) (by decide)",
+    "M29_bridge_cell_with_the_symmetric_candidate":
+        "match d2_initial_iff_P_E_cell.1 PointedInitiality.d2_initial Bool D2 false true ⟨rfl, rfl⟩ with | ⟨f, hf, _⟩ => S2_not_P_E_into_D2 f hf.1 hf.2",
+    "M30_bridge_negative_cell_with_the_oriented_candidate":
+        "s2_no_hom_iff_P_E_cell.1 PointedInitiality.s2_no_hom_to_d2 (fun x => x) ⟨rfl, rfl⟩ (fun _ _ h => h)",
 }
 
 WITNESS_HEADER = (

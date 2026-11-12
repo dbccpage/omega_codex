@@ -11664,13 +11664,13 @@ ADV2_WDP_NODES.update(_POINTING_FLOOR_ADV2)
 # 19L57G1 S9.2 morphism classes (2026-11-11): one node, reconstruction.
 _MORPHISM_CLASSES_ADV1 = {
     "DER-332": {
-        "soundness": "Verified across 32 Lean theorems in WitnessedDifference.MorphismClasses; 24 report no axioms and 8 report propext and Quot.sound. The classification statements quantify over every class, every candidate relation on Bool and every object on every carrier. Checked before registration: 28 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.",
+        "soundness": "Verified across 34 Lean theorems in WitnessedDifference.MorphismClasses; 25 report no axioms, 8 report propext and Quot.sound, and 1 reports Quot.sound alone. The classification statements quantify over every class, every candidate relation on Bool and every object on every carrier. Checked before registration: 30 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.",
         "prose_vs_code": "Node statement follows the module docstring. Against the source file: the legacy library import is replaced by PointedInitiality, two cited cells are established directly, three statements lose a hypothesis the direct proof does not use, and the docstrings no longer refer to the bounded table; docs/wdp_morphism_classes.md lists the differences and the axioms the receipt reports.",
         "boundaries_assumptions": "Admissions and declared parameters: S0_lean_core_host; candidates on Bool with an asserted pair; the menu of five conditions; the two object classes; decidability of the candidate in one direction of one statement. Not carried or left open: other conditions on maps, other object classes, candidates on other carriers, the bounded table of the source.",
         "missing_unit": "Unit: (1) The per-class characterisations over the secondary object class as equivalences, which the source states only as positive cells; (2) the same classification for candidates on a three-point carrier.",
         "missing_integration": "Integration: Seam test connecting DER-102 to DER-332 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.",
         "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_morphism_classes_verification.json.",
-        "missing_mutation": "Mutation: Extend the 28 statement mutants in tests/test_morphism_classes_mutations.py with mutants of MClass.Cond and of InitialSecondary, which need hand-built initiality proofs as witnesses.",
+        "missing_mutation": "Mutation: Extend the 30 statement mutants in tests/test_morphism_classes_mutations.py with mutants of MClass.Cond and of InitialSecondary, which need hand-built initiality proofs as witnesses.",
     },
 }
 
@@ -11683,7 +11683,7 @@ _MORPHISM_CLASSES_ADV2 = {
         "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
         "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
         "current_coverage": {
-            "lean_theorems_count": 32,
+            "lean_theorems_count": 34,
             "python_checks": [
                 "scripts/check_primitive_difference.py",
                 "scripts/check_morphism_classes.py",

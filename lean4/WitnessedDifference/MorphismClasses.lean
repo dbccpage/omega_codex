@@ -49,7 +49,8 @@ PointedInitiality in the unbundled form of the menu, and `S2_not_P_E_into_D2` is
 `s2_no_hom_to_d2`. They are restated because the classification quantifies over classes as
 data (`MClass.Cond`) and needs the cells in that form. New relative to DER-102: the
 conditions NE, I and S, the secondary object class, the per-class characterisations and
-the two classification statements.
+the two classification statements. The overlap is tied down by `d2_initial_iff_P_E_cell`
+and `s2_no_hom_iff_P_E_cell` at the end of the module.
 
 Scope of every statement: the declared menu of five conditions, the declared two object
 classes, and candidates on `Bool`. No claim is made about other conditions on maps, other
@@ -709,5 +710,47 @@ theorem admits_secondary_exactly (C : MClass) :
   rw [admits_secondary_iff]
   obtain ⟨p, e, n, i, s⟩ := C
   cases p <;> cases e <;> cases n <;> cases i <;> cases s <;> decide
+
+/-! ## Bridge to the bundled statements of PointedInitiality (DER-102)
+
+The two cells that overlap DER-102 are tied to its bundled statements by equivalences, so
+the overlap is a checked identity of content and not only a shared definition of `D2` and
+`S2`. The cells above keep their own proofs, which use no axiom; the direction from a cell
+to the bundled form uses function extensionality through `hom_ext`. -/
+
+/-- `Initial d2` of PointedInitiality is equivalent to the `{P,E}` cell of `D2` in the
+unbundled form of the menu (the statement of `D2_initial_P_E`). -/
+theorem d2_initial_iff_P_E_cell :
+    PointedInitiality.Initial PointedInitiality.d2 ↔
+      ∀ (α : Type) (r : α → α → Prop) (a b : α), r a b →
+        ∃ f : Bool → α, (PreservesPoints f false true a b ∧ PreservesEdges D2 r f) ∧
+          ∀ g : Bool → α, (PreservesPoints g false true a b ∧ PreservesEdges D2 r g) →
+            ∀ t, g t = f t := by
+  constructor
+  · intro hI α r a b h
+    obtain ⟨u, hu⟩ := hI ⟨α, r, a, b, h⟩
+    refine ⟨u.f, ⟨⟨u.ha, u.hb⟩, u.hr⟩, ?_⟩
+    intro g ⟨hp, he⟩ t
+    exact congrArg
+      (fun k : PointedInitiality.Hom PointedInitiality.d2 ⟨α, r, a, b, h⟩ => k.f t)
+      (hu ⟨g, hp.1, hp.2, he⟩)
+  · intro hc T
+    obtain ⟨f, ⟨hp, he⟩, hu⟩ := hc T.X T.r T.a T.b T.w
+    refine ⟨⟨f, hp.1, hp.2, he⟩, ?_⟩
+    intro h'
+    apply PointedInitiality.hom_ext
+    funext t
+    exact hu h'.f ⟨⟨h'.ha, h'.hb⟩, h'.hr⟩ t
+
+/-- `s2_no_hom_to_d2` of PointedInitiality is equivalent to the negative `{P,E}` cell of
+`S2` against `D2` in the unbundled form (the statement of `S2_not_P_E_into_D2`). -/
+theorem s2_no_hom_iff_P_E_cell :
+    ¬ Nonempty (PointedInitiality.Hom PointedInitiality.s2 PointedInitiality.d2) ↔
+      ∀ f : Bool → Bool, PreservesPoints f false true false true → ¬ PreservesEdges S2 D2 f := by
+  constructor
+  · intro hn f hp he
+    exact hn ⟨⟨f, hp.1, hp.2, he⟩⟩
+  · intro hc ⟨h⟩
+    exact hc h.f ⟨h.ha, h.hb⟩ h.hr
 
 end WitnessedDifference.MorphismClasses

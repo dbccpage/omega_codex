@@ -1,10 +1,11 @@
 # Morphism classes and initiality of two-element candidates (19L57G1 S9.2)
 
 Module: `lean4/WitnessedDifference/MorphismClasses.lean`, DAG node DER-332.
-Receipt: `docs/wdp_morphism_classes_verification.json` (32 theorems; 24 use no axiom, 8 use
+Receipt: `docs/wdp_morphism_classes_verification.json` (34 theorems; 25 use no axiom, 8 use
 `propext` and `Quot.sound`, through `decide` on `Fin 3`, `simp_all` on `Bool` cases, and the
-statements that depend on them).
-Mutations: `tests/test_morphism_classes_mutations.py` (28 statement mutants that must fail
+statements that depend on them, and 1 uses `Quot.sound` alone, through function
+extensionality).
+Mutations: `tests/test_morphism_classes_mutations.py` (30 statement mutants that must fail
 to compile; each mutated statement is also refuted inside the mutant by a named
 counterexample, and a witness that uses a placeholder is rejected).
 Finite check: `scripts/check_morphism_classes.py`, label FINITE_COMPUTATION, with
@@ -95,6 +96,14 @@ classification quantifies over classes as data (`MClass.Cond`). New relative to 
 the conditions NE, I and S, the secondary object class, the per-class characterisations
 and the two classification statements. The candidates `D2`, `S2` and the predicate `Irrefl`
 are imported from PointedInitiality, not redefined.
+
+The overlap is tied down by two equivalences of statements, not only by shared
+definitions. `d2_initial_iff_P_E_cell`: `Initial d2` of PointedInitiality holds exactly
+when the unbundled `{P,E}` cell of `D2` holds. `s2_no_hom_iff_P_E_cell`: its
+`s2_no_hom_to_d2` holds exactly when the unbundled negative cell of `S2` against `D2`
+holds. The two cells keep their own proofs, which use no axiom; passing from a cell to the
+bundled form uses function extensionality (`Quot.sound`) through `hom_ext`. The
+classification statements are unchanged and do not depend on the bridge.
 
 ## Differences from the source
 

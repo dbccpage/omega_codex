@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:03:54+00:00",
+  "recorded_at": "2026-11-12T00:07:02+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,6 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/computation_turing_rewriting_verification.json": "0057914923fcff694a480e30fa85e79fdd33099a6503c82d929ea6c5a5a23c0a",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
     "lean4/Computation/TuringRewriting.lean": "c9c6369d701d4a600cadd4d1e212f4247b8f6d2adcfcfb26c36b71c470263b93",
     "tests/test_turing_rewriting_mutations.py": "0cc0b51afa90f87736986ea657dbf8bccd5dfc5dbdf1d861b58cddc87d61c57c"
   },
