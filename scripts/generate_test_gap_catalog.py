@@ -51,20 +51,44 @@ _EXECUTION_WORDS = re.compile(r"\b(?:execution|executed|executing|run|runs|runni
 VERIFIED_EXECUTION = "MUTATION_EXECUTION_VERIFIED"
 
 
+# Words that ask for coverage, not only for a run: an item that contains one of them (outside
+# the named check paths) prescribes a test, fixture or pipeline that may not exist yet.
+_COVERAGE_WORDS = re.compile(
+    r"\b(?:add|adds|adding|added|new|write|writes|writing|create|creates|creating|extend|"
+    r"extends|extending|introduce|introducing|implement|implementing|test|tests|fixture|"
+    r"fixtures|pipeline|case|cases|boundary|property|properties|harness|mutant|mutants|"
+    r"scenario|scenarios)\b",
+    re.IGNORECASE)
+
+
+def is_execution_only(item: str, named: list[str]) -> bool:
+    """True when an item asks only that registered checks be executed.
+
+    The named check paths are removed first (they contain the word "test"); what remains must
+    contain an execution word and no coverage word. "Full mutation suite execution via tests/x.py"
+    is execution only; "Add a new boundary test to tests/x.py and run it" and "Integration tests
+    running scripts/x.py against Lean fixtures" are not.
+    """
+    rest = item
+    for check in sorted(named, key=len, reverse=True):
+        rest = rest.replace(check, " ")
+    return bool(_EXECUTION_WORDS.search(rest)) and not _COVERAGE_WORDS.search(rest)
+
+
 def split_existing_execution_items(items: list[str], node_checks: list[str]) -> tuple[list[str], list[dict]]:
     """Separate missing tests from existing tests whose execution evidence is in question.
 
-    An item that names one of the node's own registered checks and asks for its execution
+    An item that names one of the node's own registered checks and asks only for its execution
     ("Full mutation suite execution via tests/x.py") does not describe a missing test: the test
     exists. It is moved out of the missing lists and reported with the execution state of the
-    named checks. Every other item, including a request to extend an existing suite, stays
-    missing.
+    named checks. Every other item stays missing, including a mixed prescription that asks for a
+    new or extended test as well as a run (see is_execution_only).
     """
     missing: list[str] = []
     existing: list[dict] = []
     for item in items:
         named = [c for c in node_checks if c in item]
-        if named and _EXECUTION_WORDS.search(item):
+        if named and is_execution_only(item, named):
             existing.append({"item": item, "checks": named})
         else:
             missing.append(item)

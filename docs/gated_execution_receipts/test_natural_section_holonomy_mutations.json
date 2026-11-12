@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:56:23+00:00",
+  "recorded_at": "2026-11-11T23:56:04+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,6 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_natural_section_holonomy_verification.json": "2817b66b82e8f84cd4201a9f360f5bd7bd9c50f534f1842b0dc40d935b9be2fa",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
     "tests/test_natural_section_holonomy_mutations.py": "8b492e1bca5b01b9ec5329659c78123c04968005196007aafea3945982a9ff25"
   },

@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:44:47+00:00",
+  "recorded_at": "2026-11-11T23:56:25+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,10 @@
   "bound_sha256": {
     "docs/po_curvature_group_plaquette_holonomy_verification.json": "665be8a070f33b8f2164a4f1a69c027e05c971df3f9d87bb19eb1e34ab55c551",
     "lean4/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean": "2ba2a48d025a4287f319c2cf1b4eb7f43b1017338c010d356c3235122bb00503",
+    "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
     "tests/test_group_plaquette_holonomy_mutations.py": "8f2bd86e13880acb6479d0f4258227cd550b9b332411ed618fdf25b1c2b4b4bb"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

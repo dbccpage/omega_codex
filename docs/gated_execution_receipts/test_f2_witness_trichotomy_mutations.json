@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "7d31e877ce64279cff4ee1ec1333dc1ad01d44bc",
-  "worktree_clean_for_bound_files": false,
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T22:03:05+00:00",
+  "recorded_at": "2026-11-11T23:44:52+00:00",
   "exit_code": 0,
   "tests_run": 4,
   "failures": 0,
@@ -29,6 +29,7 @@
   "bound_sha256": {
     "docs/wdp_f2_witness_trichotomy_verification.json": "a3d441d29ffe96ae4e4321eeb6afd1e5de53f36cb32c08fdfffa3502720d6841",
     "lean4/WitnessedDifference/F2WitnessTrichotomy.lean": "31804958d4f02035ef4ff57fb1d7864a444748e607c23c4bc32edc55e4a63006",
+    "lean4/WitnessedDifference/FiniteWindowObstruction.lean": "0f64cbcb0ef2b7a73a9952340d1997916dd6bcc0fcc4f3aaa0b5fa6b169cdf20",
     "tests/test_f2_witness_trichotomy_mutations.py": "c8b5308223a4249a10dfa0572485e2fd3ffbf845961442370d927d05e0a5a900"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
