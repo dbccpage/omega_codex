@@ -3,12 +3,22 @@
   Local CI for omega_codex: run only the checks a commit's changes reach, in Linux containers.
   Never talks to GitHub Actions; nothing here can bill.
 
+.DESCRIPTION
+  RESULT is one of:
+    PASS        every planned check ran and passed, nothing was skipped, and no changed
+                code/data file is unwatched (exit 0)
+    FAIL        a check failed, timed out, or could not run (exit 1)
+    INCOMPLETE  everything that ran passed, but a changed file is unwatched, a test was
+                skipped, or a planned check produced no result (exit 2)
+  Only one run at a time: a second concurrent invocation is refused, not interleaved.
+
 .EXAMPLE
-  scripts/local_ci/run.ps1                 # HEAD vs origin/main, affected checks only
-  scripts/local_ci/run.ps1 -PlanOnly       # show what would run and why, run nothing
-  scripts/local_ci/run.ps1 -Ref my-branch  # test another branch without checking it out
-  scripts/local_ci/run.ps1 -All            # full sweep (explicit only)
-  scripts/local_ci/run.ps1 -DiskReport     # sizes of the omega-ci images and volumes
+  scripts/local_ci/run.ps1                          # HEAD vs origin/main, affected checks only
+  scripts/local_ci/run.ps1 -PlanOnly                # what would run and why; runs nothing
+  scripts/local_ci/run.ps1 -Ref my-branch           # another branch, without checking it out
+  scripts/local_ci/run.ps1 -Waive "research/*.json" # accept named unwatched paths (recorded)
+  scripts/local_ci/run.ps1 -All                     # full sweep (explicit only)
+  scripts/local_ci/run.ps1 -DiskReport              # sizes of the omega-ci images and volume
 #>
 param(
   [string]$Ref = "HEAD",
@@ -16,20 +26,50 @@ param(
   [switch]$All,
   [switch]$PlanOnly,
   [switch]$DiskReport,
-  [int]$TimeoutSeconds = 3600
+  [string[]]$Waive = @(),
+  [string[]]$AllowSkip = @(),
+  [int]$TimeoutSeconds = 3600,
+  # Resource caps per container, so a run cannot take the laptop down. Docker's VM has 8 CPUs
+  # and about 4 GB; the defaults leave half the CPUs and about 1 GB of the VM for everything else.
+  [double]$Cpus = 4,
+  [string]$Memory = "3g",
+  # Refuse to start if C: has less free space than this; Docker's disk file grows and does not
+  # shrink on its own.
+  [double]$MinFreeGB = 3
 )
 $ErrorActionPreference = "Stop"
-$repo = (git rev-parse --show-toplevel).Trim()
-$ctx  = Join-Path $repo "scripts/local_ci"
-$out  = Join-Path ([IO.Path]::GetTempPath()) "omega-ci-out"
-New-Item -ItemType Directory -Force $out | Out-Null
-Remove-Item (Join-Path $out "*.json") -ErrorAction SilentlyContinue
 
 if ($DiskReport) {
   docker image ls "omega-ci" --format "{{.Repository}}:{{.Tag}}  {{.Size}}"
   docker system df -v | Select-String "omega-ci"
+  docker run --rm --mount "type=volume,src=omega-ci-work,dst=/work" --entrypoint sh omega-ci:py -c `
+    'du -sh /work/repo /work/repo/.lake /work/cargo-target 2>/dev/null'
   exit 0
 }
+
+$freeGB = [math]::Round((Get-PSDrive -Name ($env:SystemDrive.TrimEnd(':'))).Free / 1GB, 1)
+if ($freeGB -lt $MinFreeGB) {
+  Write-Host "Only $freeGB GB free on $env:SystemDrive (minimum $MinFreeGB GB). Not starting; see -DiskReport." -ForegroundColor Red
+  exit 4
+}
+
+$repo = (git rev-parse --show-toplevel).Trim()
+# The common git dir holds the objects and refs for the main checkout and every linked worktree.
+$gitCommon = (git rev-parse --path-format=absolute --git-common-dir).Trim()
+$ctx = Join-Path $repo "scripts/local_ci"
+
+# One run at a time on this machine: the OS drops this lock if the process dies.
+$lockPath = Join-Path ([IO.Path]::GetTempPath()) "omega-ci.lock"
+try {
+  $lock = [IO.File]::Open($lockPath, 'OpenOrCreate', 'ReadWrite', 'None')
+} catch {
+  Write-Host "Another local CI run is in progress ($lockPath). Refusing to interleave." -ForegroundColor Red
+  exit 3
+}
+
+$runId = "{0:yyyyMMdd-HHmmss}-{1}" -f (Get-Date), $PID
+$out = Join-Path ([IO.Path]::GetTempPath()) "omega-ci-out/$runId"
+New-Item -ItemType Directory -Force $out | Out-Null
 
 function Ensure-Image([string]$target) {
   docker image inspect "omega-ci:$target" *> $null
@@ -41,53 +81,74 @@ function Ensure-Image([string]$target) {
 }
 
 function Invoke-Ci([string]$image, [string[]]$ciArgs) {
-  docker run --rm `
-    --mount "type=bind,src=$repo,dst=/src,readonly" `
+  # The runner scripts come from this checkout (read-only), so editing them never needs an image rebuild.
+  docker run --rm --cpus $Cpus --memory $Memory --memory-swap $Memory --pids-limit 4096 `
+    --mount "type=bind,src=$gitCommon,dst=/src,readonly" `
+    --mount "type=bind,src=$ctx,dst=/opt/omega-ci,readonly" `
     --mount "type=volume,src=omega-ci-work,dst=/work" `
     --mount "type=bind,src=$out,dst=/out" `
-    "omega-ci:$image" @ciArgs | Out-Host   # stream output; keep the return value a single exit code
+    "omega-ci:$image" @ciArgs | Out-Host
   return [int]$LASTEXITCODE
 }
 
-$sha = (git rev-parse $Ref).Trim()
-Write-Host "omega_codex local CI: $Ref = $($sha.Substring(0,10)) vs $Base"
+try {
+  $sha = (git rev-parse $Ref).Trim()
+  Write-Host "omega_codex local CI run $runId : $Ref = $($sha.Substring(0,10)) vs $Base"
 
-Ensure-Image "py"
-$planArgs = @("plan", "--sha", $sha, "--base", $Base)
-if ($All) { $planArgs += "--all" }
-if ((Invoke-Ci "py" $planArgs) -ne 0) { throw "planning failed" }
-$plan = Get-Content (Join-Path $out "plan.json") -Raw | ConvertFrom-Json
+  Ensure-Image "py"
+  $planArgs = @("plan", "--sha", $sha, "--base", $Base)
+  if ($All) { $planArgs += "--all" }
+  if ($Waive.Count) { $planArgs += @("--waive") + $Waive }
+  if ((Invoke-Ci "py" $planArgs) -ne 0) { throw "planning failed" }
+  $plan = Get-Content (Join-Path $out "plan.json") -Raw | ConvertFrom-Json
+  if ($plan.sha -ne $sha) { throw "plan is for $($plan.sha), expected $sha" }
 
-Write-Host ""
-Write-Host ("{0} changed files -> {1} checks" -f $plan.changed.Count, $plan.plan.Count)
-foreach ($p in $plan.plan) {
-  Write-Host ("  [{0,-6}] {1}" -f $p.toolchain, $p.check)
-  foreach ($w in ($p.why | Select-Object -First 2)) { Write-Host "            because $w" -ForegroundColor DarkGray }
-}
-if ($plan.unwatched_code_or_data.Count -gt 0) {
-  Write-Host "UNWATCHED (changed, but no check looks at it):" -ForegroundColor Yellow
-  $plan.unwatched_code_or_data | ForEach-Object { Write-Host "    $_" -ForegroundColor Yellow }
-}
-if ($PlanOnly) { exit 0 }
+  Write-Host ""
+  Write-Host ("{0} changed files -> {1} checks" -f @($plan.changed).Count, @($plan.plan).Count)
+  foreach ($p in $plan.plan) {
+    Write-Host ("  [{0,-6}] {1}" -f $p.toolchain, $p.check)
+    foreach ($w in ($p.why | Select-Object -First 2)) { Write-Host "            because $w" -ForegroundColor DarkGray }
+  }
+  foreach ($f in $plan.unwatched_code_or_data) { Write-Host "  UNWATCHED $f" -ForegroundColor Yellow }
+  foreach ($f in $plan.waived) { Write-Host "  WAIVED    $f" -ForegroundColor DarkYellow }
+  if ($PlanOnly) { exit $(if ($plan.complete) { 0 } else { 2 }) }
 
-$need = $plan.plan | ForEach-Object { $_.toolchain } | Sort-Object -Unique
-$rc = 0
-# Python items run in the Lean image when Lean is needed anyway (it is a superset), else in py.
-if ($need -contains "lean") {
-  Ensure-Image "lean"
-  $rc = $rc -bor (Invoke-Ci "lean" @("run", "--sha", $sha, "--toolchains", "lean,python", "--timeout", $TimeoutSeconds))
-} elseif ($need -contains "python") {
-  $rc = $rc -bor (Invoke-Ci "py" @("run", "--sha", $sha, "--toolchains", "python", "--timeout", $TimeoutSeconds))
-}
-if ($need -contains "rust") {
-  Ensure-Image "rust"
-  $rc = $rc -bor (Invoke-Ci "rust" @("run", "--sha", $sha, "--toolchains", "rust", "--timeout", $TimeoutSeconds))
-}
+  $need = @($plan.plan | ForEach-Object { $_.toolchain } | Sort-Object -Unique)
+  $runArgs = @("--sha", $sha, "--timeout", $TimeoutSeconds)
+  if ($AllowSkip.Count) { $runArgs += @("--allow-skip") + $AllowSkip }
+  # Python items run in the Lean image when Lean is needed anyway (it is a superset), else in py.
+  if ($need -contains "lean") {
+    Ensure-Image "lean"
+    [void](Invoke-Ci "lean" (@("run", "--toolchains", "lean,python") + $runArgs))
+  } elseif ($need -contains "python") {
+    [void](Invoke-Ci "py" (@("run", "--toolchains", "python") + $runArgs))
+  }
+  if ($need -contains "rust") {
+    Ensure-Image "rust"
+    [void](Invoke-Ci "rust" (@("run", "--toolchains", "rust") + $runArgs))
+  }
 
-$results = Get-ChildItem $out -Filter "results-*.json" | ForEach-Object { (Get-Content $_ -Raw | ConvertFrom-Json).results }
-$fails = @($results | Where-Object { -not $_.ok })
-Write-Host ""
-Write-Host ("RESULT {0}: {1} passed, {2} failed  (sha {3})" -f ($(if ($fails.Count) {"FAIL"} else {"PASS"})), ($results.Count - $fails.Count), $fails.Count, $sha.Substring(0,10))
-$fails | ForEach-Object { Write-Host "  FAIL $($_.check) rc=$($_.rc)" -ForegroundColor Red }
-Remove-Item (Join-Path $out "results-*.json") -ErrorAction SilentlyContinue
-exit $(if ($fails.Count -or $rc) { 1 } else { 0 })
+  $results = @(Get-ChildItem $out -Filter "results-*.json" | ForEach-Object {
+      $r = Get-Content $_ -Raw | ConvertFrom-Json
+      if ($r.sha -ne $sha) { throw "results in $($_.Name) are for $($r.sha), expected $sha" }
+      $r.results })
+  $byStatus = $results | Group-Object status -AsHashTable -AsString
+  $count = { param($s) if ($byStatus -and $byStatus.ContainsKey($s)) { $byStatus[$s].Count } else { 0 } }
+  $planned = @($plan.plan | ForEach-Object { $_.check })
+  $missing = @($planned | Where-Object { $_ -notin @($results | ForEach-Object { $_.check }) })
+  $bad = (& $count "FAIL") + (& $count "TIMEOUT") + (& $count "NOT_RUN")
+  $verdict = if ($bad) { "FAIL" }
+             elseif ((& $count "SKIPPED") -or $missing.Count -or -not $plan.complete) { "INCOMPLETE" }
+             else { "PASS" }
+
+  Write-Host ""
+  Write-Host ("RESULT {0}: {1} pass, {2} fail, {3} timeout, {4} not run, {5} skipped-tests, {6} unwatched, {7} missing  (sha {8}, run {9})" -f `
+    $verdict, (& $count "PASS"), (& $count "FAIL"), (& $count "TIMEOUT"), (& $count "NOT_RUN"), (& $count "SKIPPED"),
+    @($plan.unwatched_code_or_data).Count, $missing.Count, $sha.Substring(0,10), $runId)
+  $results | Where-Object { $_.status -ne "PASS" } | ForEach-Object { Write-Host "  $($_.status) $($_.check) rc=$($_.rc)" -ForegroundColor Red }
+  $missing | ForEach-Object { Write-Host "  MISSING $_" -ForegroundColor Red }
+  Write-Host "Plan and results kept in $out"
+  exit $(switch ($verdict) { "PASS" { 0 } "FAIL" { 1 } default { 2 } })
+} finally {
+  $lock.Dispose()
+}
