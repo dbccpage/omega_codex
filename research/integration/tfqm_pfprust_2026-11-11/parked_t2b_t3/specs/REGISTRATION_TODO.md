@@ -1,7 +1,0 @@
-- T15: verify_family should refuse non-int/negative g, float conclusion fields, non-dict members (probe /home/claude/t3/review/T15/forge_family2.py). Hunk note: "Schmidt formula checked exactly" -> "derived, spot-checked on four sample states".
-- T18: edge from NEW_T15 placeholder.
-- T24: extends_to edge to T09 node.
-- T08, T23: normalise receipt path to wdp_.
-- T17 mutation suite ~96 s CPU / 178 s wall: over budget, put it in its own CI shard.
-- T27: cross_slice_edges NEW_T16 derives edge.
-- T28: placeholders NEW_T23, NEW_T17, NEW_T13; imports WeylHeisenbergWigner (build order).
