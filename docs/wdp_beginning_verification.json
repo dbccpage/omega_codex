@@ -1,0 +1,76 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/Beginning.lean",
+  "source_sha256": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 35,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "related_are_ends": [],
+    "unoccupied_unrelated": [],
+    "isEnd_iff_glue": [],
+    "supported_iff_glue_onto": [],
+    "ofEnds_injective": [
+      "Quot.sound"
+    ],
+    "ofEnds_onto_iff_supported": [],
+    "support_can_fail": [],
+    "rehouse_rel": [],
+    "rehouse_outside": [],
+    "rehouse_irrefl": [],
+    "merge_makes_loop": [],
+    "collapse_not_rehousing": [],
+    "rehouse_supported_iff": [],
+    "own_ends_glue_id": [],
+    "own_ends_supported": [],
+    "own_ends_asymm": [],
+    "oneOcc_initial": [
+      "Quot.sound"
+    ],
+    "oneOcc_ne": [
+      "Quot.sound"
+    ],
+    "oneOcc_edge_iff": [
+      "Quot.sound"
+    ],
+    "oneOcc_iso_d2": [
+      "Quot.sound"
+    ],
+    "twoOccA_ne_twoOccB": [],
+    "twoOcc_not_initial": [],
+    "not_forced_of_model": [],
+    "oneOcc_bill": [],
+    "oneOcc_no_third": [],
+    "oneOcc_no_second_edge": [
+      "Quot.sound"
+    ],
+    "third_not_forced": [],
+    "second_edge_not_forced": [
+      "Quot.sound"
+    ],
+    "bill_leaves_open": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ne_forced": [],
+    "beginning_embeds": [],
+    "step_oneway": [],
+    "step_carries_beginning": [],
+    "succ_step_raises": [],
+    "loop_step_not_oneway": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

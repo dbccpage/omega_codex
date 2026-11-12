@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 480 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 395 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 79 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 481 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 396 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 79 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 395 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 396 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 63 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -21,32 +21,32 @@
     ]
   },
   "summary": {
-    "total_nodes": 480,
-    "perfected_count": 395,
+    "total_nodes": 481,
+    "perfected_count": 396,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 79,
     "bucket_counts": {
-      "DERIVED": 402,
+      "DERIVED": 403,
       "OWED": 68,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 401,
+      "lean_verified": 402,
       "lean_partial": 3,
       "lean_missing": 76,
-      "python_verified": 416,
+      "python_verified": 417,
       "python_missing": 64,
-      "gated_nodes": 136,
-      "gated_execution_verified": 136,
+      "gated_nodes": 137,
+      "gated_execution_verified": 137,
       "rust_mechanized": 42,
-      "prose_documented": 480,
+      "prose_documented": 481,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 416
+      "nodes_with_ungated_checks": 417
     },
-    "lean_formalized_total_theorems": 8234,
-    "lean_formalized_total_modules": 289,
-    "python_unique_check_scripts": 213,
-    "python_mechanized_nodes_count": 416,
+    "lean_formalized_total_theorems": 8269,
+    "lean_formalized_total_modules": 290,
+    "python_unique_check_scripts": 217,
+    "python_mechanized_nodes_count": 417,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -446,7 +446,8 @@
     "DER-256",
     "DER-331",
     "DER-332",
-    "DER-335"
+    "DER-335",
+    "DER-333"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -48383,6 +48384,135 @@
           "research_map_refs": [
             "N03",
             "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-333",
+      "code": "WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.Beginning",
+          "source_file": "lean4/WitnessedDifference/Beginning.lean",
+          "receipt_file": "docs/wdp_beginning_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 35,
+          "theorems": [
+            "related_are_ends",
+            "unoccupied_unrelated",
+            "isEnd_iff_glue",
+            "supported_iff_glue_onto",
+            "ofEnds_injective",
+            "ofEnds_onto_iff_supported",
+            "support_can_fail",
+            "rehouse_rel",
+            "rehouse_outside",
+            "rehouse_irrefl",
+            "merge_makes_loop",
+            "collapse_not_rehousing",
+            "rehouse_supported_iff",
+            "own_ends_glue_id",
+            "own_ends_supported",
+            "own_ends_asymm",
+            "oneOcc_initial",
+            "oneOcc_ne",
+            "oneOcc_edge_iff",
+            "oneOcc_iso_d2",
+            "twoOccA_ne_twoOccB",
+            "twoOcc_not_initial",
+            "not_forced_of_model",
+            "oneOcc_bill",
+            "oneOcc_no_third",
+            "oneOcc_no_second_edge",
+            "third_not_forced",
+            "second_edge_not_forced",
+            "bill_leaves_open",
+            "ne_forced",
+            "beginning_embeds",
+            "step_oneway",
+            "step_carries_beginning",
+            "succ_step_raises",
+            "loop_step_not_oneway"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 5,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_beginning.py",
+            "tests/test_check_beginning.py",
+            "tests/test_beginning_mutations.py",
+            "tests/test_first_50_steps_note.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_beginning_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_beginning_mutations.json",
+              "commit": "2820eb75ea98888f717f9c6ef702dff19154bd3c",
+              "tests_run": 9,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_beginning.py",
+            "tests/test_check_beginning.py",
+            "tests/test_first_50_steps_note.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_beginning.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N04"
           ],
           "all_docs_exist": true
         }

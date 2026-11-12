@@ -112,7 +112,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 290, f"Expected 290 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 291, f"Expected 291 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -381,6 +381,14 @@ jobs:
           python3 -m unittest discover -s tests -p test_morphism_classes_mutations.py -v
           python3 scripts/check_morphism_classes.py
           python3 -m unittest discover -s tests -p test_check_morphism_classes.py -v
+      - name: Beginning statement mutations fail to compile; finite check; note
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_beginning_mutations.py -v
+          python3 scripts/check_beginning.py
+          python3 -m unittest discover -s tests -p test_check_beginning.py -v
+          python3 -m unittest discover -s tests -p test_first_50_steps_note.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py

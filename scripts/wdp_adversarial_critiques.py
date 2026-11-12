@@ -11961,3 +11961,61 @@ _MORPHISM_CLASSES_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_MORPHISM_CLASSES_ADV1)
 ADV2_WDP_NODES.update(_MORPHISM_CLASSES_ADV2)
+
+
+# The beginning (2026-11-11): one node, from the check file of the 50-step note.
+_BEGINNING_ADV1 = {
+    "DER-333": {
+        "soundness": "Verified across 35 Lean theorems in WitnessedDifference.Beginning; 27 report no axioms, 7 report Quot.sound only and 1 reports propext and Quot.sound; the allowed set of the module is propext and Quot.sound. The support, re-housing and step statements quantify over every quiver, every injective map and every step relation with a strictly raised count; the object and bill statements are about the fixed objects oneOcc, twoOcc, d2, s2 and one three-point object. Checked before registration: 45 statement mutants fail to compile, every statement has at least one, and each mutated statement is refuted inside the mutant by a named counterexample. No independent review of this module has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; docs/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in research/cosmos_beginning/FIRST_50_STEPS.md is a note and is not a statement of this node.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool, Unit, Prod, Option, Quot, Nat and Fin; an occurrence sort with one term; the unglued-ends representation of DER-331; injectivity of a re-housing map, a step relation and a strictly raised count as hypotheses. Not carried or left open: any minimum; two-ness as derived; an occurrence from inside; that a step exists; initiality under a class of maps other than that of DER-102; the bill statements over quivers.",
+        "missing_unit": "Unit: (1) The statements of item 4 over quivers with the unglued-ends condition where the node states them over pointed relations; (2) support and re-housing for a quiver with no occurrence, where every place is unoccupied.",
+        "missing_integration": "Integration: Seam test connecting DER-102 and DER-331 to DER-333 on the isomorphism of oneOcc with d2, and to DER-18 on the no-return law, which step_oneway restates for a bare count without importing it.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_beginning_verification.json.",
+        "missing_mutation": "Mutation: Extend the 45 statement mutants in tests/test_beginning_mutations.py with mutants of the definitions IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.",
+    },
+}
+
+_BEGINNING_ADV2 = {
+    "DER-333": {
+        "id": "DER-333",
+        "code": "WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
+        "current_coverage": {
+            "lean_theorems_count": 35,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_beginning.py",
+                "tests/test_check_beginning.py",
+                "tests/test_beginning_mutations.py",
+                "tests/test_first_50_steps_note.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of support and re-housing on quivers with four places.",
+            "Boundary unit tests of the support statements on the quiver with no occurrence.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-102 and DER-331.",
+            "Receipt integration tests on docs/wdp_beginning_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_beginning_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Definition mutants of IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.",
+            "Lean theorem removal tests on WitnessedDifference.Beginning.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_BEGINNING_ADV1)
+ADV2_WDP_NODES.update(_BEGINNING_ADV2)

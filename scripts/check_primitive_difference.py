@@ -1475,6 +1475,11 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("WitnessedDifference.PointedInitiality",),
     },
+    "WitnessedDifference.Beginning": {
+        "namespace": "WitnessedDifference.Beginning.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.PointingFloor",),
+    },
 }
 
 
@@ -1773,6 +1778,7 @@ RECEIPTS = {
     "WitnessedDifference.GroupoidCoordinates": "docs/wdp_groupoid_coordinates_verification.json",
     "WitnessedDifference.PointingFloor": "docs/wdp_pointing_floor_verification.json",
     "WitnessedDifference.MorphismClasses": "docs/wdp_morphism_classes_verification.json",
+    "WitnessedDifference.Beginning": "docs/wdp_beginning_verification.json",
 }
 
 

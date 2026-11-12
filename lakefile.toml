@@ -303,6 +303,7 @@ roots = [
   "WitnessedDifference.RelativeHolonomyBridge",
   # Third slice of the three-action-principles study (graph model of hep-th/9203041); new statements, core only, no Mathlib.
   "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.Beginning",
   "WitnessedDifference.LeibnizianGraph",
   # 19L57G1 admission_sign_shadow ASS-01..03 on the DER-02 torsor; core only.
   "WitnessedDifference.ExchangeSignCharacter",
