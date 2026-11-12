@@ -303,6 +303,8 @@ roots = [
   "WitnessedDifference.RelativeHolonomyBridge",
   # Third slice of the three-action-principles study (graph model of hep-th/9203041); new statements, core only, no Mathlib.
   "WitnessedDifference.LeibnizianGraph",
+  # Fourth slice of the three-action-principles study (finite Fisher form of arXiv:1506.02938 eq. 31); new statements, core only, no Mathlib.
+  "WitnessedDifference.DiscreteFisher",
   # 19L57G1 admission_sign_shadow ASS-01..03 on the DER-02 torsor; core only.
   "WitnessedDifference.ExchangeSignCharacter",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
