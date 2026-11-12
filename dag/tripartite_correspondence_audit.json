@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 475 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 394 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 75 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 476 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 395 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 75 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 394 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 395 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 59 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
@@ -21,32 +21,32 @@
     ]
   },
   "summary": {
-    "total_nodes": 475,
-    "perfected_count": 394,
+    "total_nodes": 476,
+    "perfected_count": 395,
     "conditionally_perfected_count": 6,
     "non_perfected_count": 75,
     "bucket_counts": {
-      "DERIVED": 401,
+      "DERIVED": 402,
       "OWED": 64,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 400,
+      "lean_verified": 401,
       "lean_partial": 3,
       "lean_missing": 72,
-      "python_verified": 415,
+      "python_verified": 416,
       "python_missing": 60,
-      "gated_nodes": 135,
-      "gated_execution_verified": 135,
+      "gated_nodes": 136,
+      "gated_execution_verified": 136,
       "rust_mechanized": 42,
-      "prose_documented": 475,
+      "prose_documented": 476,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 415
+      "nodes_with_ungated_checks": 416
     },
-    "lean_formalized_total_theorems": 8184,
-    "lean_formalized_total_modules": 288,
-    "python_unique_check_scripts": 210,
-    "python_mechanized_nodes_count": 415,
+    "lean_formalized_total_theorems": 8218,
+    "lean_formalized_total_modules": 289,
+    "python_unique_check_scripts": 213,
+    "python_mechanized_nodes_count": 416,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -445,7 +445,8 @@
     "DER-255",
     "DER-256",
     "DER-331",
-    "DER-332"
+    "DER-332",
+    "DER-333"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -47972,6 +47973,132 @@
         "defines_admissions": [
           "marked_neighbourhood_graph_open_items"
         ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-333",
+      "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.MorphismClasses",
+          "source_file": "lean4/WitnessedDifference/MorphismClasses.lean",
+          "receipt_file": "docs/wdp_morphism_classes_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 34,
+          "theorems": [
+            "not_both",
+            "injective_of_ne",
+            "D2_witness",
+            "D2_irrefl",
+            "S2_irrefl",
+            "irrefl_witness_ne",
+            "two_element_pointed_map_unique",
+            "D2_initial_P_E",
+            "FULL2_initial_P_NE",
+            "no_injection_into_point",
+            "no_surjection_onto_three",
+            "two_copies_not_unique",
+            "diagonal_candidate_not_pointed_into_D2",
+            "extra_edge_not_into_D2",
+            "non_edge_not_into_point",
+            "pointed_map_injective_of_irrefl",
+            "two_element_initial_P_I_irrefl",
+            "D2_initial_P_E_I_irrefl",
+            "S2_initial_P_NE_irrefl",
+            "S2_initial_P_NE_I_irrefl",
+            "S2_not_P_E_into_D2",
+            "D2_not_P_NE_into_S2",
+            "no_surjection_onto_three_irrefl",
+            "two_irrefl_copies_not_unique",
+            "initial_P_iff",
+            "initial_P_E_iff",
+            "initial_P_NE_iff",
+            "not_initial_P_E_NE",
+            "admits_primary_iff",
+            "admits_primary_exactly",
+            "admits_secondary_iff",
+            "admits_secondary_exactly",
+            "d2_initial_iff_P_E_cell",
+            "s2_no_hom_iff_P_E_cell"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_morphism_classes.py",
+            "tests/test_check_morphism_classes.py",
+            "tests/test_morphism_classes_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_morphism_classes_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_morphism_classes_mutations.json",
+              "commit": "8adcdf73b7f08634e22af5e509b93c6f0f86cc60",
+              "tests_run": 5,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_morphism_classes.py",
+            "tests/test_check_morphism_classes.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_morphism_classes.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
         "open_bridge_dependencies": []
       }
     }

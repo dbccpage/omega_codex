@@ -972,7 +972,7 @@ class Tier1FeatureCoverageTests(unittest.TestCase):
         self.assertEqual(len(dag_ids), 476)
 
     def test_tier1_f12_perfected_nodes_exact_count_71(self):
-        self.assertEqual(self.audit["summary"]["perfected_count"], 394)
+        self.assertEqual(self.audit["summary"]["perfected_count"], 395)
 
     def test_tier1_f12_conditional_nodes_exact_enumeration_3(self):
         self.assertEqual(set(self.audit["conditionally_perfected_nodes"]), {"DER-12", "DER-22", "DER-23", "DER-82", "DER-188", "DER-191"})
@@ -1316,10 +1316,10 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f10_mutation_dropping_single_admission_edge_fails(self):
         adm_edges = [e for e in self.dag["edges"] if e["kind"] == "requires_admission"]
         dropped = adm_edges[:-1]
-        self.assertEqual(len(dropped), 593)
+        self.assertEqual(len(dropped), 594)
 
     def test_tier2_f10_mutation_bucket_tampering_fails_closed(self):
-        bad_buckets = {"DERIVED": 399, "OWED": 63, "IMAGINED": 10}
+        bad_buckets = {"DERIVED": 401, "OWED": 63, "IMAGINED": 10}
         self.assertNotEqual(bad_buckets["DERIVED"], 402)
 
     def test_tier2_f10_mutation_self_loop_introduction_fails(self):
@@ -1331,7 +1331,7 @@ class Tier2BoundaryCornerCaseTests(unittest.TestCase):
     def test_tier2_f10_mutation_duplicate_edge_introduction_fails(self):
         first = self.dag["edges"][0]
         dups = self.dag["edges"] + [first]
-        self.assertEqual(len(dups), 1480)
+        self.assertEqual(len(dups), 1482)
 
     # Feature 11 Mutation Cases
     def test_tier2_f11_mutation_source_sha256_tampering_fails(self):
@@ -1548,7 +1548,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
         self.assertEqual(len(self.dag["edges"]), 1481)
 
         # Step 3: Tripartite correspondence sync
-        self.assertEqual(self.audit["summary"]["perfected_count"], 394)
+        self.assertEqual(self.audit["summary"]["perfected_count"], 395)
         self.assertEqual(self.audit["summary"]["conditionally_perfected_count"], 6)
         self.assertEqual(self.audit["summary"]["non_perfected_count"], 75)
 
@@ -1645,7 +1645,7 @@ class Tier4RealWorldWorkloadScenariosTests(unittest.TestCase):
         wdp_lean_files = {
             f for f in dag_inventory_files if f.startswith("lean4/WitnessedDifference/")
         }
-        self.assertEqual(len(wdp_lean_files), 216)
+        self.assertEqual(len(wdp_lean_files), 217)
         for rel_path in wdp_lean_files:
             self.assertTrue((ROOT / rel_path).is_file(), f"Missing WDP Lean file on disk: {rel_path}")
 
