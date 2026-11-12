@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:46:55+00:00",
+  "recorded_at": "2026-11-11T23:36:28+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,8 @@
   "bound_sha256": {
     "docs/computation_authorization_boundary_verification.json": "67e09fbe7654550040e01cbc267ac56888efe4ebbe4545ceb62aaea45582ec84",
     "lean4/Computation/AuthorizationBoundary.lean": "45dc8ba72558dcf09be396d390ab15e83d4e9d7cb287bd9b85e20a0291973516",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "tests/test_authorization_boundary_mutations.py": "8aff4abec966d2551a74c4efa90922cee7c34147b924b1fb86d69dd9bdbbada6"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

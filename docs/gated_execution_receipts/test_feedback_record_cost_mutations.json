@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:51:44+00:00",
+  "recorded_at": "2026-11-11T23:45:32+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,7 +28,11 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_feedback_record_cost_verification.json": "c0afc993bddfc57bd289bd93d7bb70ca8472bbf93b448adda22e3eae1a824e08",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "lean4/WitnessedDifference/FeedbackRecordCost.lean": "a99333fcf46fac78b9a984fb11d7e06a29536c35f1c7f5fa37baf60b2d97af04",
+    "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",
+    "lean4/WitnessedDifference/TwoRelationChangeCost.lean": "776a2627208212b6a6b8bfe5c46efa38b5945d570143f90848418a50138b4588",
+    "lean4/WitnessedDifference/WdpBatch4.lean": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
     "tests/test_feedback_record_cost_mutations.py": "5bf61ccd362d0f52cbd71e36c1a9b48a179830f89f56477587befe8072b91bac"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

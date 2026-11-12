@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:58:02+00:00",
+  "recorded_at": "2026-11-11T23:59:18+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,7 +28,10 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_record_determination_verification.json": "51575ea1e878bbacb5b4aa87cfa292cf7bdfda382194190abff8eaff0f38ee3e",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
     "lean4/WitnessedDifference/RecordDetermination.lean": "448c88a2e7b73cdb2fb81d77765d87ac3eb9bfffb54fd9d26422d43e5d2321c8",
+    "lean4/WitnessedDifference/UniversalImageDescent.lean": "d89cfd97c463fef9b4598b8c647618adfefb9da322ab1413c5e397ab7e495034",
     "tests/test_record_determination_mutations.py": "6bb0677f77030cdb3aed85a6fb64f993f4f85ed6421e3bbfc5d3cbc29b4bce14"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

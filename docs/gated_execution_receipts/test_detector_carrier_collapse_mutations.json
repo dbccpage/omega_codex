@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:34:10+00:00",
+  "recorded_at": "2026-11-11T23:42:39+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,8 @@
   "bound_sha256": {
     "docs/wdp_detector_carrier_collapse_verification.json": "f4dd35ee4225c511024bb93fe97f1080a110b4bb39f5773c21a10ac1041df140",
     "lean4/WitnessedDifference/DetectorCarrierCollapse.lean": "e49a355d57bfa6d1d5e070bcacf7f207e2949e9d00a91caa79444b89222cf0a9",
+    "lean4/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce",
+    "lean4/WitnessedDifference/GuardedChainTransport.lean": "f303509ee91e0cee81ca8aea28cdf7caf29cd8ced5e3f2a353b899bfdb2f7aa6",
     "tests/test_detector_carrier_collapse_mutations.py": "95b623c86f719cd20b21013b73c564c81d4d0ff32b173922526e6ea58e20f359"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

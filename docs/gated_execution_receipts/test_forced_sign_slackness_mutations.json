@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:35:11+00:00",
+  "recorded_at": "2026-11-11T23:46:41+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,7 @@
   "bound_sha256": {
     "docs/wdp_forced_sign_slackness_verification.json": "fbf293aaa25de77916509993c1969a9793b73b1024955912fcb2532de3cff06c",
     "lean4/WitnessedDifference/ForcedSignSlackness.lean": "480c091498591b0f72b24a11ff404906423e86548d52a927178e8dc55b3236d2",
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
     "tests/test_forced_sign_slackness_mutations.py": "d7a5c8a79f9a260e33d9caf294e2f3f058ed5f362e56d26c95724a55eba54b84"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
