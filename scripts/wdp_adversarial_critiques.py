@@ -11661,6 +11661,366 @@ ADV1_WDP_CRITIQUES.update(_POINTING_FLOOR_ADV1)
 ADV2_WDP_NODES.update(_POINTING_FLOOR_ADV2)
 
 
+# Marked-neighbourhood graph (third slice of the three-action-principles study,
+# revised 2026-11-12): DER-332 and its five open obligations OWE-111..115.
+_LEIBNIZIAN_GRAPH_ADV1 = {
+    "DER-332": {
+        "soundness": "Verified across 34 Lean theorems in WitnessedDifference.LeibnizianGraph (22 with no axiom, 5 with propext only, 7 with propext and Quot.sound; no Classical.choice). The equivalence quantifies over every n, every connected adjacency table on Fin n and every pair of maps; the existence of K and R is stated for every graph with every pair told apart, through a search of the listed maps. The definitions are Supplied from a paraphrase of the source and were not checked against its text (OWE-111). 5 of 12 statement mutants are refuted inside the mutant against the mutated theorem itself; the others rest on a failed compile. The first version of IsR admitted an absolute indifference for an end of the path 0 - 1 - 2; this was found by an external review on 2026-11-12 and is now a regression theorem and a mutant.",
+        "prose_vs_code": "Node statement follows the module docstring. Against PR #61: the id is DER-332 (DER-331 was taken by PR #60); IsR has the totality clause; mem_funs, the decision instances, least_failure, isK_exists, isR_exists, leibnizian_isR, fin_choice, leibnizian_variety_le and the path theorems are added; OWE-111 is split into OWE-111 to OWE-115.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the induced-table reading of a marked neighbourhood; connectedness in asymmetric_leibnizian; at least two vertices for the existence of R. Not carried: the source text (OWE-111), the bound n - 1 and a fast decision procedure (OWE-112), graphs that are not connected (OWE-113), the behavioural-quotient reading (OWE-114), any large-n statement (OWE-115).",
+        "missing_unit": "Unit: (1) A concrete graph on 6 vertices with a core Lean statement that every pair is told apart; (2) the second reading of a neighbourhood in the finite check.",
+        "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the same claim in theory_of_finite_quantum_mechanics, made after this slice.",
+        "missing_e2e": "End-to-End: (1) Cross-check of the Python counts for n <= 6 against a Lean statement for one n.",
+        "missing_mutation": "Mutation: (1) Mutants of IsAut and of IsNbhdIso.adj; (2) enumeration mutants of scripts/check_leibnizian_graph.py.",
+    },
+    "OWE-111": {
+        "soundness": "Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_source_text, defined here.",
+        "missing_unit": "Unit: (1) The second reading of a neighbourhood (lines on short paths only) in the finite check.",
+        "missing_integration": "Integration: (1) Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
+        "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each definition of DER-332.",
+        "missing_mutation": "Mutation: (1) A definition mutant per alternative reading of the text, run in the finite check.",
+    },
+    "OWE-112": {
+        "soundness": "Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_step_bound, defined here.",
+        "missing_unit": "Unit: (1) A core Lean statement of K_ij <= n - 1 on a concrete connected graph.",
+        "missing_integration": "Integration: (1) A procedure for NbhdIso with a core Lean statement that it agrees with the listed search.",
+        "missing_e2e": "End-to-End: (1) The finite check's largest K_ij per n compared with n - 1.",
+        "missing_mutation": "Mutation: (1) The bound replaced by n - 2 must be refuted by a named graph.",
+    },
+    "OWE-113": {
+        "soundness": "Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_not_connected, defined here.",
+        "missing_unit": "Unit: (1) Two disjoint copies of a graph with no symmetry, with the swap stated as a symmetry.",
+        "missing_integration": "Integration: (1) The component of a vertex as the covered set of a neighbourhood, stated.",
+        "missing_e2e": "End-to-End: (1) The finite check's disagreement count for all graphs, cited beside the Lean statement.",
+        "missing_mutation": "Mutation: (1) The equivalence with Connected dropped, stated and checked.",
+    },
+    "OWE-114": {
+        "soundness": "Open obligation, no Lean statement. no core Lean statement relates 'told apart by marked neighbourhoods' to a discrete behavioural quotient (DER-39). DER-39 needs one next state per context and a vertex has several neighbours, so a reading must be declared first. The finite check shows for two readings (neighbour counts, reach sizes) that a separate record for every vertex implies 'told apart' on every graph with up to 6 vertices and that the converse fails on one 12-vertex graph. Discharge: a declared reading of a graph as a DER-39 action and readout, with the implication in core Lean.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_behavioural_quotient, defined here.",
+        "missing_unit": "Unit: (1) The 12-vertex graph of the finite check in core Lean.",
+        "missing_integration": "Integration: (1) A declared reading of a graph as a DER-39 action and readout.",
+        "missing_e2e": "End-to-End: (1) The two readings of the finite check beside the Lean implication.",
+        "missing_mutation": "Mutation: (1) The converse implication must be refuted by the 12-vertex graph.",
+    },
+    "OWE-115": {
+        "soundness": "Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
+        "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+        "boundaries_assumptions": "Admission: marked_neighbourhood_graph_large_n_variety, defined here.",
+        "missing_unit": "Unit: (1) The largest V' at n = 7, computed.",
+        "missing_integration": "Integration: (1) The variety of eqs. 1 to 4 of the source on the graphs of the finite check.",
+        "missing_e2e": "End-to-End: (1) A declared finite replacement for a large-n statement of the source.",
+        "missing_mutation": "Mutation: (1) V' <= n - 1 must be refuted by a named graph.",
+    },
+}
+
+_LEIBNIZIAN_GRAPH_ADV2 = {
+    "DER-332": {
+        "id": "DER-332",
+        "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n",
+        "current_coverage": {
+            "lean_theorems_count": 34,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_leibnizian_graph.py",
+                "tests/test_check_leibnizian_graph.py",
+                "tests/test_leibnizian_graph_mutations.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 5,
+        },
+        "missing_unit_tests": [
+            "A concrete 6-vertex graph with a core Lean statement that every pair is told apart.",
+            "The second reading of a marked neighbourhood in the finite check.",
+        ],
+        "missing_integration_tests": [
+            "Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
+        ],
+        "missing_end_to_end_tests": [
+            "Cross-check of the Python counts for n <= 6 against a Lean statement for one n.",
+        ],
+        "missing_mutation_tests": [
+            "Mutants of IsAut and of IsNbhdIso.adj.",
+            "Enumeration mutation tests of scripts/check_leibnizian_graph.py.",
+        ],
+    },
+    "OWE-111": {
+        "id": "OWE-111",
+        "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "The second reading of a neighbourhood (lines on short paths only) in the finite check.",
+        ],
+        "missing_integration_tests": [
+            "Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
+        ],
+        "missing_end_to_end_tests": [
+            "The exact quotations of the source placed beside each definition of DER-332.",
+        ],
+        "missing_mutation_tests": [
+            "A definition mutant per alternative reading of the text, run in the finite check.",
+        ],
+    },
+    "OWE-112": {
+        "id": "OWE-112",
+        "code": "TAW-LEIBNIZIAN-GRAPH-STEP-BOUND",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "A core Lean statement of K_ij <= n - 1 on a concrete connected graph.",
+        ],
+        "missing_integration_tests": [
+            "A procedure for NbhdIso with a core Lean statement that it agrees with the listed search.",
+        ],
+        "missing_end_to_end_tests": [
+            "The finite check's largest K_ij per n compared with n - 1.",
+        ],
+        "missing_mutation_tests": [
+            "The bound replaced by n - 2 must be refuted by a named graph.",
+        ],
+    },
+    "OWE-113": {
+        "id": "OWE-113",
+        "code": "TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Two disjoint copies of a graph with no symmetry, with the swap stated as a symmetry.",
+        ],
+        "missing_integration_tests": [
+            "The component of a vertex as the covered set of a neighbourhood, stated.",
+        ],
+        "missing_end_to_end_tests": [
+            "The finite check's disagreement count for all graphs, cited beside the Lean statement.",
+        ],
+        "missing_mutation_tests": [
+            "The equivalence with Connected dropped, stated and checked.",
+        ],
+    },
+    "OWE-114": {
+        "id": "OWE-114",
+        "code": "TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "The 12-vertex graph of the finite check in core Lean.",
+        ],
+        "missing_integration_tests": [
+            "A declared reading of a graph as a DER-39 action and readout.",
+        ],
+        "missing_end_to_end_tests": [
+            "The two readings of the finite check beside the Lean implication.",
+        ],
+        "missing_mutation_tests": [
+            "The converse implication must be refuted by the 12-vertex graph.",
+        ],
+    },
+    "OWE-115": {
+        "id": "OWE-115",
+        "code": "TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY",
+        "layer": "6_OWED_BRIDGES",
+        "bucket": "OWED",
+        "status_detail": "OPEN_PROOF_OBLIGATION",
+        "title": "Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it",
+        "current_coverage": {
+            "lean_theorems_count": 0,
+            "python_checks": [
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 1,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "The largest V' at n = 7, computed.",
+        ],
+        "missing_integration_tests": [
+            "The variety of eqs. 1 to 4 of the source on the graphs of the finite check.",
+        ],
+        "missing_end_to_end_tests": [
+            "A declared finite replacement for a large-n statement of the source.",
+        ],
+        "missing_mutation_tests": [
+            "V' <= n - 1 must be refuted by a named graph.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_LEIBNIZIAN_GRAPH_ADV1)
+ADV2_WDP_NODES.update(_LEIBNIZIAN_GRAPH_ADV2)
+
+
+# 19L57G1 S9.2 morphism classes (2026-11-11): one node, reconstruction.
+_MORPHISM_CLASSES_ADV1 = {
+    "DER-335": {
+        "soundness": "Verified across 34 Lean theorems in WitnessedDifference.MorphismClasses; 25 report no axioms, 8 report propext and Quot.sound, and 1 reports Quot.sound alone. The classification statements quantify over every class, every candidate relation on Bool and every object on every carrier. Checked before registration: 30 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the source file: the legacy library import is replaced by PointedInitiality, two cited cells are established directly, three statements lose a hypothesis the direct proof does not use, and the docstrings no longer refer to the bounded table; docs/wdp_morphism_classes.md lists the differences and the axioms the receipt reports.",
+        "boundaries_assumptions": "Admissions and declared parameters: S0_lean_core_host; candidates on Bool with an asserted pair; the menu of five conditions; the two object classes; decidability of the candidate in one direction of one statement. Not carried or left open: other conditions on maps, other object classes, candidates on other carriers, the bounded table of the source.",
+        "missing_unit": "Unit: (1) The per-class characterisations over the secondary object class as equivalences, which the source states only as positive cells; (2) the same classification for candidates on a three-point carrier.",
+        "missing_integration": "Integration: Seam test connecting DER-102 to DER-335 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_morphism_classes_verification.json.",
+        "missing_mutation": "Mutation: Extend the 30 statement mutants in tests/test_morphism_classes_mutations.py with mutants of MClass.Cond and of InitialSecondary, which need hand-built initiality proofs as witnesses.",
+    },
+}
+
+_MORPHISM_CLASSES_ADV2 = {
+    "DER-335": {
+        "id": "DER-335",
+        "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
+        "current_coverage": {
+            "lean_theorems_count": 34,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_morphism_classes.py",
+                "tests/test_check_morphism_classes.py",
+                "tests/test_morphism_classes_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 2,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the five conditions on single maps at carrier size four.",
+            "Boundary unit tests of the candidates pointed twice at one point.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-102.",
+            "Receipt integration tests on docs/wdp_morphism_classes_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_morphism_classes_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Definition mutants of the class conditions with hand-built witnesses.",
+            "Lean theorem removal tests on WitnessedDifference.MorphismClasses.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_MORPHISM_CLASSES_ADV1)
+ADV2_WDP_NODES.update(_MORPHISM_CLASSES_ADV2)
+
+
+# The beginning (2026-11-11): one node, from the check file of the 50-step note.
+_BEGINNING_ADV1 = {
+    "DER-333": {
+        "soundness": "Verified across 35 Lean theorems in WitnessedDifference.Beginning; 27 report no axioms, 7 report Quot.sound only and 1 reports propext and Quot.sound; the allowed set of the module is propext and Quot.sound. The support, re-housing and step statements quantify over every quiver, every injective map and every step relation with a strictly raised count; the object and bill statements are about the fixed objects oneOcc, twoOcc, d2, s2 and one three-point object. Checked before registration: 45 statement mutants fail to compile, every statement has at least one, and each mutated statement is refuted inside the mutant by a named counterexample. No independent review of this module has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; docs/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in research/cosmos_beginning/FIRST_50_STEPS.md is a note and is not a statement of this node.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool, Unit, Prod, Option, Quot, Nat and Fin; an occurrence sort with one term; the unglued-ends representation of DER-331; injectivity of a re-housing map, a step relation and a strictly raised count as hypotheses. Not carried or left open: any minimum; two-ness as derived; an occurrence from inside; that a step exists; initiality under a class of maps other than that of DER-102; the bill statements over quivers.",
+        "missing_unit": "Unit: (1) The statements of item 4 over quivers with the unglued-ends condition where the node states them over pointed relations; (2) support and re-housing for a quiver with no occurrence, where every place is unoccupied.",
+        "missing_integration": "Integration: Seam test connecting DER-102 and DER-331 to DER-333 on the isomorphism of oneOcc with d2, and to DER-18 on the no-return law, which step_oneway restates for a bare count without importing it.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_beginning_verification.json.",
+        "missing_mutation": "Mutation: Extend the 45 statement mutants in tests/test_beginning_mutations.py with mutants of the definitions IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.",
+    },
+}
+
+_BEGINNING_ADV2 = {
+    "DER-333": {
+        "id": "DER-333",
+        "code": "WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
+        "current_coverage": {
+            "lean_theorems_count": 35,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_beginning.py",
+                "tests/test_check_beginning.py",
+                "tests/test_beginning_mutations.py",
+                "tests/test_first_50_steps_note.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of support and re-housing on quivers with four places.",
+            "Boundary unit tests of the support statements on the quiver with no occurrence.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-102 and DER-331.",
+            "Receipt integration tests on docs/wdp_beginning_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_beginning_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Definition mutants of IsEnd, Supported, beginningBill, HasThird and HasSecondEdge.",
+            "Lean theorem removal tests on WitnessedDifference.Beginning.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_BEGINNING_ADV1)
+ADV2_WDP_NODES.update(_BEGINNING_ADV2)
+
+
 # Wave T2a of the TFQM and PFP Rust integration (2026-11-11): seven nodes.
 _TFQM_PFPRUST_T2A_ADV1 = {
     "DER-257": {

@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 480 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 400 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 74 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 488 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 403 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 79 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 400 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 58 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 403 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 63 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,32 +21,32 @@
     ]
   },
   "summary": {
-    "total_nodes": 480,
-    "perfected_count": 400,
+    "total_nodes": 488,
+    "perfected_count": 403,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 74,
+    "non_perfected_count": 79,
     "bucket_counts": {
-      "DERIVED": 407,
-      "OWED": 63,
+      "DERIVED": 410,
+      "OWED": 68,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 406,
+      "lean_verified": 409,
       "lean_partial": 3,
-      "lean_missing": 71,
-      "python_verified": 421,
-      "python_missing": 59,
-      "gated_nodes": 141,
-      "gated_execution_verified": 141,
+      "lean_missing": 76,
+      "python_verified": 424,
+      "python_missing": 64,
+      "gated_nodes": 144,
+      "gated_execution_verified": 144,
       "rust_mechanized": 42,
-      "prose_documented": 480,
+      "prose_documented": 488,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 421
+      "nodes_with_ungated_checks": 424
     },
-    "lean_formalized_total_theorems": 8676,
-    "lean_formalized_total_modules": 294,
-    "python_unique_check_scripts": 226,
-    "python_mechanized_nodes_count": 421,
+    "lean_formalized_total_theorems": 8779,
+    "lean_formalized_total_modules": 297,
+    "python_unique_check_scripts": 236,
+    "python_mechanized_nodes_count": 424,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -445,6 +445,9 @@
     "DER-255",
     "DER-256",
     "DER-331",
+    "DER-332",
+    "DER-335",
+    "DER-333",
     "DER-257",
     "DER-258",
     "DER-259",
@@ -535,7 +538,12 @@
     "OWE-61",
     "OWE-62",
     "OWE-63",
-    "OWE-110"
+    "OWE-110",
+    "OWE-111",
+    "OWE-112",
+    "OWE-113",
+    "OWE-114",
+    "OWE-115"
   ],
   "nodes": [
     {
@@ -47790,6 +47798,728 @@
           "research_map_refs": [
             "N03",
             "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-332",
+      "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; With Every Pair Told Apart the Absolute Indifferences Exist and the Sum of 1/R_i Is at Most n",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.LeibnizianGraph",
+          "source_file": "lean4/WitnessedDifference/LeibnizianGraph.lean",
+          "receipt_file": "docs/wdp_leibnizian_graph_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 34,
+          "theorems": [
+            "within_zero",
+            "within_succ",
+            "within_add",
+            "IsAut.inv",
+            "IsAut.within",
+            "nbhdIso_zero",
+            "aut_gives_nbhdIso",
+            "nbhdIso_gives_aut",
+            "bound_all",
+            "connected_covers",
+            "leibnizian_asymmetric",
+            "asymmetric_leibnizian",
+            "leibnizian_iff_asymmetric",
+            "isK_pos",
+            "isK_unique",
+            "isR_pos",
+            "mem_funs",
+            "isNbhdIso_iff",
+            "nbhdIso_iff_listed",
+            "least_failure",
+            "isK_exists",
+            "leibnizian_isK",
+            "isR_exists",
+            "exists_other",
+            "leibnizian_isR",
+            "fin_choice",
+            "harm_le",
+            "variety_le",
+            "leibnizian_variety_le",
+            "path3Flip_aut",
+            "path3_ends_iso",
+            "path3_end_no_R",
+            "path3_not_leibnizian",
+            "path3_K01"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_leibnizian_graph.py",
+            "tests/test_check_leibnizian_graph.py",
+            "tests/test_leibnizian_graph_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_leibnizian_graph_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_leibnizian_graph_mutations.json",
+              "commit": "707761f210a21f650c9ae5ba298e8fa7e42b3630",
+              "tests_run": 5,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_leibnizian_graph.py",
+            "tests/test_check_leibnizian_graph.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_leibnizian_graph.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-111",
+      "code": "TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-111). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_leibnizian_graph.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "marked_neighbourhood_graph_source_text"
+        ],
+        "defines_admissions": [
+          "marked_neighbourhood_graph_source_text",
+          "marked_neighbourhood_graph_open_items"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-112",
+      "code": "TAW-LEIBNIZIAN-GRAPH-STEP-BOUND",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-112). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_leibnizian_graph.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "marked_neighbourhood_graph_step_bound"
+        ],
+        "defines_admissions": [
+          "marked_neighbourhood_graph_step_bound"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-113",
+      "code": "TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-113). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_leibnizian_graph.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "marked_neighbourhood_graph_not_connected"
+        ],
+        "defines_admissions": [
+          "marked_neighbourhood_graph_not_connected"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-114",
+      "code": "TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-114). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_leibnizian_graph.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "marked_neighbourhood_graph_behavioural_quotient"
+        ],
+        "defines_admissions": [
+          "marked_neighbourhood_graph_behavioural_quotient"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-115",
+      "code": "TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-115). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_leibnizian_graph.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "marked_neighbourhood_graph_large_n_variety"
+        ],
+        "defines_admissions": [
+          "marked_neighbourhood_graph_large_n_variety"
+        ],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-335",
+      "code": "L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.MorphismClasses",
+          "source_file": "lean4/WitnessedDifference/MorphismClasses.lean",
+          "receipt_file": "docs/wdp_morphism_classes_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 34,
+          "theorems": [
+            "not_both",
+            "injective_of_ne",
+            "D2_witness",
+            "D2_irrefl",
+            "S2_irrefl",
+            "irrefl_witness_ne",
+            "two_element_pointed_map_unique",
+            "D2_initial_P_E",
+            "FULL2_initial_P_NE",
+            "no_injection_into_point",
+            "no_surjection_onto_three",
+            "two_copies_not_unique",
+            "diagonal_candidate_not_pointed_into_D2",
+            "extra_edge_not_into_D2",
+            "non_edge_not_into_point",
+            "pointed_map_injective_of_irrefl",
+            "two_element_initial_P_I_irrefl",
+            "D2_initial_P_E_I_irrefl",
+            "S2_initial_P_NE_irrefl",
+            "S2_initial_P_NE_I_irrefl",
+            "S2_not_P_E_into_D2",
+            "D2_not_P_NE_into_S2",
+            "no_surjection_onto_three_irrefl",
+            "two_irrefl_copies_not_unique",
+            "initial_P_iff",
+            "initial_P_E_iff",
+            "initial_P_NE_iff",
+            "not_initial_P_E_NE",
+            "admits_primary_iff",
+            "admits_primary_exactly",
+            "admits_secondary_iff",
+            "admits_secondary_exactly",
+            "d2_initial_iff_P_E_cell",
+            "s2_no_hom_iff_P_E_cell"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_morphism_classes.py",
+            "tests/test_check_morphism_classes.py",
+            "tests/test_morphism_classes_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_morphism_classes_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_morphism_classes_mutations.json",
+              "commit": "8adcdf73b7f08634e22af5e509b93c6f0f86cc60",
+              "tests_run": 5,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_morphism_classes.py",
+            "tests/test_check_morphism_classes.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_morphism_classes.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N05"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-333",
+      "code": "WIR-BEGINNING-ONE-OCCURRENCE-UNGLUED-ENDS",
+      "bucket": "DERIVED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "title": "The Beginning as One Occurrence with Unglued Ends: Support, Re-Housing, Initiality in the Class of DER-102, and What Its Bill Leaves Open",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.Beginning",
+          "source_file": "lean4/WitnessedDifference/Beginning.lean",
+          "receipt_file": "docs/wdp_beginning_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 35,
+          "theorems": [
+            "related_are_ends",
+            "unoccupied_unrelated",
+            "isEnd_iff_glue",
+            "supported_iff_glue_onto",
+            "ofEnds_injective",
+            "ofEnds_onto_iff_supported",
+            "support_can_fail",
+            "rehouse_rel",
+            "rehouse_outside",
+            "rehouse_irrefl",
+            "merge_makes_loop",
+            "collapse_not_rehousing",
+            "rehouse_supported_iff",
+            "own_ends_glue_id",
+            "own_ends_supported",
+            "own_ends_asymm",
+            "oneOcc_initial",
+            "oneOcc_ne",
+            "oneOcc_edge_iff",
+            "oneOcc_iso_d2",
+            "twoOccA_ne_twoOccB",
+            "twoOcc_not_initial",
+            "not_forced_of_model",
+            "oneOcc_bill",
+            "oneOcc_no_third",
+            "oneOcc_no_second_edge",
+            "third_not_forced",
+            "second_edge_not_forced",
+            "bill_leaves_open",
+            "ne_forced",
+            "beginning_embeds",
+            "step_oneway",
+            "step_carries_beginning",
+            "succ_step_raises",
+            "loop_step_not_oneway"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 5,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_beginning.py",
+            "tests/test_check_beginning.py",
+            "tests/test_beginning_mutations.py",
+            "tests/test_first_50_steps_note.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_beginning_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_beginning_mutations.json",
+              "commit": "2820eb75ea98888f717f9c6ef702dff19154bd3c",
+              "tests_run": 9,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_beginning.py",
+            "tests/test_check_beginning.py",
+            "tests/test_first_50_steps_note.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_beginning.md"
+          ],
+          "research_map_refs": [
+            "N03",
+            "N04"
           ],
           "all_docs_exist": true
         }

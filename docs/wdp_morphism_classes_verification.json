@@ -1,0 +1,81 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/MorphismClasses.lean",
+  "source_sha256": "5d3f6b92065efb8885b492b1577dced8fb21f9b1a31201e39877510fba4e41fa",
+  "direct_imports": {
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 34,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "not_both": [],
+    "injective_of_ne": [],
+    "D2_witness": [],
+    "D2_irrefl": [],
+    "S2_irrefl": [],
+    "irrefl_witness_ne": [],
+    "two_element_pointed_map_unique": [],
+    "D2_initial_P_E": [],
+    "FULL2_initial_P_NE": [],
+    "no_injection_into_point": [],
+    "no_surjection_onto_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_copies_not_unique": [],
+    "diagonal_candidate_not_pointed_into_D2": [],
+    "extra_edge_not_into_D2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_edge_not_into_point": [],
+    "pointed_map_injective_of_irrefl": [],
+    "two_element_initial_P_I_irrefl": [],
+    "D2_initial_P_E_I_irrefl": [],
+    "S2_initial_P_NE_irrefl": [],
+    "S2_initial_P_NE_I_irrefl": [],
+    "S2_not_P_E_into_D2": [],
+    "D2_not_P_NE_into_S2": [],
+    "no_surjection_onto_three_irrefl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_irrefl_copies_not_unique": [],
+    "initial_P_iff": [],
+    "initial_P_E_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "initial_P_NE_iff": [],
+    "not_initial_P_E_NE": [],
+    "admits_primary_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admits_primary_exactly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admits_secondary_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "admits_secondary_exactly": [
+      "propext",
+      "Quot.sound"
+    ],
+    "d2_initial_iff_P_E_cell": [
+      "Quot.sound"
+    ],
+    "s2_no_hom_iff_P_E_cell": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -108,9 +108,9 @@ class TestGapCatalogValidationTests(unittest.TestCase):
 
     def test_covers_all_78_derivation_dag_nodes(self) -> None:
         dag_node_ids = [n["id"] for n in self.dag_data["nodes"]]
-        self.assertEqual(len(dag_node_ids), 480)
+        self.assertEqual(len(dag_node_ids), 488)
         catalog_node_ids = list(self.catalog_data["nodes"].keys())
-        self.assertEqual(len(catalog_node_ids), 480)
+        self.assertEqual(len(catalog_node_ids), 488)
         self.assertEqual(set(dag_node_ids), set(catalog_node_ids))
 
     def test_node_schema_completeness(self) -> None:
@@ -225,7 +225,7 @@ class TestGapCatalogValidationTests(unittest.TestCase):
         nodes = self.catalog_data["nodes"]
 
         self.assertEqual(census["total_nodes_audited"], len(nodes))
-        self.assertEqual(census["total_nodes_audited"], 480)
+        self.assertEqual(census["total_nodes_audited"], 488)
 
         calc_perfected = sum(1 for n in nodes.values() if n["tripartite_status"] == "PERFECTED")
         calc_cond = sum(1 for n in nodes.values() if n["tripartite_status"] == "CONDITIONALLY_PERFECTED")
@@ -234,7 +234,7 @@ class TestGapCatalogValidationTests(unittest.TestCase):
         self.assertEqual(census["perfected_nodes"], calc_perfected)
         self.assertEqual(census["conditionally_perfected_nodes"], calc_cond)
         self.assertEqual(census["non_perfected_nodes"], calc_non_perf)
-        self.assertEqual(calc_perfected + calc_cond + calc_non_perf, 480)
+        self.assertEqual(calc_perfected + calc_cond + calc_non_perf, 488)
 
         calc_meta_only = sum(1 for n in nodes.values() if n["current_coverage"]["meta_validation_only"])
         self.assertEqual(census["nodes_missing_standalone_python_mechanization"], calc_meta_only)

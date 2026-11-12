@@ -301,6 +301,19 @@ roots = [
   "WitnessedDifference.RelativePhaseWitness",
   # Second slice of the three-action-principles study; new statements, core only, no Mathlib.
   "WitnessedDifference.RelativeHolonomyBridge",
+  # Third slice of the three-action-principles study (graph model of hep-th/9203041); new statements, core only, no Mathlib.
+  "WitnessedDifference.LeibnizianGraph",
+  # Morphism classes (DER-335) and the beginning (DER-333); core only.
+  "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.Beginning",
+  # TFQM and PFP Rust integration wave T2a (DER-257–263); core only.
+  "WitnessedDifference.TsirelsonOperatorSOS",
+  "WitnessedDifference.NoCloningStorage",
+  "WitnessedDifference.LocalTomographyTensor",
+  "WitnessedDifference.PauliStrings",
+  "WitnessedDifference.CarJordanWigner",
+  "WitnessedDifference.DropOneImports",
+  "WitnessedDifference.ShadowPhaseBlindDescent",
   # 19L57G1 admission_sign_shadow ASS-01..03 on the DER-02 torsor; core only.
   "WitnessedDifference.ExchangeSignCharacter",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -330,14 +343,7 @@ roots = [
   "WitnessedDifference.GammaReconciliation",
   "WitnessedDifference.GroupoidCoordinates",
   # Pointing floor (research/involution_primitive, 2026-11-11 referee answer); core only.
-  "WitnessedDifference.PointingFloor",
-  "WitnessedDifference.TsirelsonOperatorSOS",
-  "WitnessedDifference.NoCloningStorage",
-  "WitnessedDifference.LocalTomographyTensor",
-  "WitnessedDifference.PauliStrings",
-  "WitnessedDifference.CarJordanWigner",
-  "WitnessedDifference.DropOneImports",
-  "WitnessedDifference.ShadowPhaseBlindDescent"
+  "WitnessedDifference.PointingFloor"
 ]
 
 [[lean_lib]]
