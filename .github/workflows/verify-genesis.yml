@@ -112,7 +112,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import check_primitive_difference as checker
 
-          assert len(checker.MODULES) == 291, f"Expected 291 registered modules, got {len(checker.MODULES)}"
+          assert len(checker.MODULES) == 298, f"Expected 298 registered modules, got {len(checker.MODULES)}"
           for mod, rel in checker.RECEIPTS.items():
               actual = checker.check(mod)
               expected = json.loads((checker.ROOT / rel).read_text(encoding="utf-8"))
@@ -389,6 +389,53 @@ jobs:
           python3 scripts/check_beginning.py
           python3 -m unittest discover -s tests -p test_check_beginning.py -v
           python3 -m unittest discover -s tests -p test_first_50_steps_note.py -v
+      - name: TsirelsonOperatorSOS statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_tsirelson_sos.py
+          python3 -m unittest discover -s tests -p test_tsirelson_operator_sos_mutations.py -v
+          python3 -m unittest discover -s tests -p test_tsirelson_sos.py -v
+      - name: NoCloningStorage statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_no_cloning_storage.py
+          python3 -m unittest discover -s tests -p test_no_cloning_storage.py -v
+          python3 -m unittest discover -s tests -p test_no_cloning_storage_mutations.py -v
+      - name: LocalTomographyTensor statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_local_tomography.py
+          python3 -m unittest discover -s tests -p test_local_tomography.py -v
+          python3 -m unittest discover -s tests -p test_local_tomography_tensor_mutations.py -v
+      - name: PauliStrings statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 -m unittest discover -s tests -p test_pauli_strings_mutations.py -v
+      - name: CarJordanWigner statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_car_jordan_wigner.py
+          python3 -m unittest discover -s tests -p test_car_jordan_wigner.py -v
+          python3 -m unittest discover -s tests -p test_car_jordan_wigner_mutations.py -v
+      - name: DropOneImports statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_drop_one_imports.py
+          python3 -m unittest discover -s tests -p test_drop_one_imports.py -v
+          python3 -m unittest discover -s tests -p test_drop_one_imports_mutations.py -v
+      - name: ShadowPhaseBlindDescent statement mutations fail to compile; finite checks
+        env:
+          OMEGA_TEST_LEAN_MUTATIONS: "1"
+        run: |
+          python3 scripts/check_shadow_descent.py
+          python3 -m unittest discover -s tests -p test_shadow_descent.py -v
+          python3 -m unittest discover -s tests -p test_shadow_phase_blind_descent_mutations.py -v
       - name: Check Omega admission replay against WDP histories
         run: |
           python3 scripts/check_admission_replay.py

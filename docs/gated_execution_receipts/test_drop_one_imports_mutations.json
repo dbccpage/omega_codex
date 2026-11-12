@@ -1,0 +1,38 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_drop_one_imports_mutations.py",
+  "nodes": [
+    "DER-262"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_drop_one_imports_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-12T06:43:47+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_drop_one_imports_verification.json": "83aede0b283461fd808d5b487f21e448ef810c1959c10be14970d948e7ee85a0",
+    "lean4/WitnessedDifference/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "lean4/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+    "lean4/WitnessedDifference/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+    "lean4/WitnessedDifference/DropOneImports.lean": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476",
+    "tests/test_drop_one_imports_mutations.py": "bc1f09598e22e20bb1ddeb49444f72a647961f1a92345b479fe284a820245721"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

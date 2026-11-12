@@ -1,0 +1,36 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_no_cloning_storage_mutations.py",
+  "nodes": [
+    "DER-258"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_no_cloning_storage_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "bcdc5724fb70dca6d96e6cbba19201c8a11a7af4",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-12T06:34:32+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_no_cloning_storage_verification.json": "944a83536889cdbf47deac66c3ae56d50c6e15856df98bf0ff3c7084064db7ab",
+    "lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+    "lean4/WitnessedDifference/NoCloningStorage.lean": "c325b695834f32cad09fc4b1d525702e0679a860fb83365bcc7e91edd9d9341d",
+    "tests/test_no_cloning_storage_mutations.py": "4afb41107ed255eac5ccb62b208a7ff654edcb852923dcb2c4f86a771a93c8fa"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

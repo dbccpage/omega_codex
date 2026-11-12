@@ -12019,3 +12019,312 @@ _BEGINNING_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_BEGINNING_ADV1)
 ADV2_WDP_NODES.update(_BEGINNING_ADV2)
+
+
+# Wave T2a of the TFQM and PFP Rust integration (2026-11-11): seven nodes.
+_TFQM_PFPRUST_T2A_ADV1 = {
+    "DER-257": {
+        "soundness": "Carried across 102 Lean theorems in TsirelsonOperatorSOS.lean with at most propext and Quot.sound (no Classical.choice). The operator identities are hand-written rewrite chains from the ring laws with ac_rfl for additive rearrangement; the model laws of Mat2 and Rt2 are entrywise ring identities; the Z[zeta_8], Pauli and rational fixtures are decided by decide. Vulnerability: the state theorems are stated for integer-valued functionals, and a Q-algebra has no nonzero such functional, so on rational or complex matrix rings they say nothing; the operator certificate itself holds in every ring with a star map. The Z[zeta_8] part is decided entry by entry and is not an instance of the abstract theorems.",
+        "prose_vs_code": "The sources state 8I - S^2 PSD and (Tr rho S)^2 <= Tr(rho S^2) <= 8 over C in every finite dimension and check the identity on exact instances. The Lean code carries the identity as an exact sum of hermitian squares in any ring with a star map (with a certificate that needs neither i nor 1/2), and the state bound only for integer-valued positive functionals; it builds no positivity order and no complex numbers. The Z[zeta_8] SOS is decided after scaling by 2 or 4.",
+        "boundaries_assumptions": "Boundary conditions: commutative model Int (S = +-2, commutators zero); noncommutative model M2(M2(Z)) with nonzero commutators where v^T S^2 v = 8 v^T v (the square bound is attained); phi(1) = 0 (the zero functional, handled inside cauchy_schwarz without a positivity hypothesis on phi(1)); a non-involution (a0 = 2) and non-commuting legs (a0 = Z, b0 = X) where Landau fails; a non-hermitian involution where the sum of squares and the state value bound fail (hermiticity_needed); Alice settings that neither commute nor anticommute, where p' != p (perm_words_differ). Unstated assumption made explicit: the legs commute as a hypothesis; no tensor product is constructed in the abstract part.",
+        "missing_unit": "Unit: (1) Lean statement that phi(S)^2 < 8 phi(1)^2 strictly for integer-valued phi with phi(1) != 0 (8 d^2 is not a square), which needs the irrationality of sqrt 2; (2) a Q-valued positive functional on a Q-algebra with the same bound.",
+        "missing_integration": "Integration: (1) seam between zeta8_bridge and ComponentQuantum.sos_identity as a derived theorem (sos_identity times 2 equals zeta8_sos_integral after the embedding), rather than two decided identities; (2) a StarRingLaws instance on Z8 and Mat2 (Mat2 Z8), so that zeta8_landau follows from landau_identity; (3) a scaled form of tsirelson_state_value (b_j^2 = k^2) that applies to the rational instance.",
+        "missing_e2e": "End-to-End: replay that reads a declared tensor model (density matrix and four local observables over Q(i)), runs certify_operator_model in scripts/check_tsirelson_sos.py and checks the slack values against tsirelson_state_square on the same integer-scaled data.",
+        "missing_mutation": "Mutation: 27 statement mutations fail to compile (tests/test_tsirelson_operator_sos_mutations.py), each with the declaration where the first error must land; each mutant is compiled on the module cut at the next section header. 9 are decide mutants (classical value 0, Pauli square bound not tight, Z[zeta_8] Landau constant, Z[zeta_8] SOS constant, Bell eigenvalue, rational CHSH value, Z[zeta_8] setting square, Z[zeta_8] integral SOS constant, Z[zeta_8] bridge factor): the first error is a decide failure. 18 are refute mutants (Landau value 3, Landau commutator sign, Landau without a0^2 = 1, Landau without a0 b0 = b0 a0, certificate sign flipped, sqrt 2 identity with one s S term, Cauchy-Schwarz without phi(1), state square bound 7, state value bound with phi(1) unsquared, PR refusal concluding phi(1) = 1, parallelogram coefficient, quadratic step without the parallelogram relation, vector bound halved, tsirelson_sos with constant 7, tsirelson_sos without star a0 = a0, star_sos_words with star(1 + p) = 1 + p, star_chsh without a0 b0 = b0 a0, tsirelson_state_value without star a0 = a0), each with an example (H : mutated statement) : False on Int, M2(Z), M2(M2(Z)), the permutation model or Z[sqrt 2]. Not yet covered by a countermodel: the 8 -> 7 constant of tsirelson_state_value (an integer vector state with ratio above 7 exists but its positivity proof is not built), and hermiticity in tsirelson_state_square.",
+    },
+    "DER-258": {
+        "soundness": "52 Lean theorems in NoCloningStorage.lean; every one depends on at most propext and Quot.sound. Vulnerability: the cloning theorems assume Gram preservation and exact cloning of two given inputs; they do not model approximate cloning, ancillas beyond the blank, or channels on density matrices. The storage bound is over Int with cleared denominators, so it covers rational data only.",
+        "prose_vs_code": "The legacy prose says non-orthogonal pairs cannot be cloned by any linear unitary and that the optimal qubit cloning fidelity is 5/6. The Lean carries the Gram obstruction for any map preserving the two-input Gram matrix and an exact storage bound; the 5/6 value is a cited formula evaluated in Python, and broadcasting is cited.",
+        "boundaries_assumptions": "Boundary conditions: zero vectors (handled, overlap 0), unequal lengths (refuted by mutation M10), zero blank (refuted by M27), zero-probability letters (refined_storage_attains), zero effect trace (refuted by M18). Unstated assumption made explicit: 2 x 2 positivity is read as nonnegative diagonal and determinant; the measure-and-prepare form of storage is taken from the source; the six-state no-cloner quantifies over Int-valued Psi = 2 Phi on integer real matrices only.",
+        "missing_unit": "Unit: (1) Lean theorem that every orthogonal family is clonable by some Gram-preserving map (the converse of no_cloning_pair); (2) a Lean statement of the storage bound over the constructive Q of FiniteHermitianization instead of cleared Int data.",
+        "missing_integration": "Integration: seam test between this node and TFQ-0651 (CertifiedPreservers.transition) stating t(1 - t) = 0 for normalised rays over GaussianRat.",
+        "missing_e2e": "End-to-End: replay of the PFP classical_storage.rs certificates (survival, gap, slacks) from the Lean fixtures by a single exporter, instead of two independent recomputations.",
+        "missing_mutation": "Mutation: weaken PrepPSD in slack_nonneg to its diagonal part only (the effect determinant is covered by M26, each positivity half of storage_bound by M8 and M23).",
+    },
+    "DER-259": {
+        "soundness": "80 Lean theorems in LocalTomographyTensor.lean; every one depends on at most propext and Quot.sound (2 on none). Vulnerability: all matrix data are integer or Gaussian-integer numerators of rational data; positivity is given by explicit Gram or Lagrange identities, never by eigenvalues; the separability statement covers finite nonnegative integer mixtures of unnormalised product projectors, which is the cleared form of rational mixtures, not the closed real cone.",
+        "prose_vs_code": "The legacy prose states the selection d = 0 or d = 2 (unrestricted) and d = 2 for d > 0; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity (dimension_identity). For d in {1, 2} the count equality is equivalent to the products filling the composite (cited, not stated). The source's displayed computation of the witness on the dephased Bell mixture gives 1/4, an arithmetic slip that its own note corrects; the Lean carries 0 (bell_mixture_collision). The legacy Pauli Y statement is carried for every integer R with R^2 = k^2 I, k != 0, with no symmetry assumed (no_real_pauli_y). The legacy bilinear interface requires two symmetric factors and homogeneity; the Lean carries one symmetric factor (real_product_orthogonality) and derives homogeneity from additivity over Int (additive_int_linear).",
+        "boundaries_assumptions": "Boundary conditions: n = 1 or m = 1 (K_trivial_factor; mutation M3 refutes dropping n >= 2), d = 0 (mutation M7), c = 0 in bell_not_separable (M18), k = 0 in uniform_table_entangled (M20), q = 0 in psiU_product_iff and phase_gate_entangles (M25, M32), non-unitary V in no_signalling (M24), k^2 I square condition in no_real_pauli_y (M33), Kraus sum in no_signalling_channel (M37), d = 0 in der72_case (M40), u = 1 in phase_gate_entangles (M44). Unstated assumption made explicit: the composite pairing tr(rho (A (x) B)) is declared as composite_tensor_pairing_admission and is not derived.",
+        "missing_unit": "Unit: (1) a Lean statement of the quaternion span ranks (6, 28, 31, 28, 6), now only in scripts/check_local_tomography.py; (2) the doubled hidden-coordinate countermodel to L in Lean (Python only); (3) Lean statements for the product fiducial frames, the two-qubit tomographic basis determinant and the Tiles certificate; (4) the range-criterion lemma for Tiles; (5) the equivalence of the count equality with product spanning for d in {1, 2}.",
+        "missing_integration": "Integration: seam test between this node and DER-62 (GaussianIntQuantumReadout) so that GI here and GaussianInt there are shown isomorphic; seam with TFQ-0695 import5 showing the sum-type split there is the rival excluded by the delta law here.",
+        "missing_e2e": "End to end: no test replays the full chain from the count table through the real witness to the complex fix (sigma_y) with one receipt; the receipt docs/wdp_local_tomography_tensor_verification.json is proposed, not generated.",
+        "missing_mutation": "Mutation: 44 statement mutations (34 refuted by explicit counterexamples, 10 by decide) all fail to compile; not yet mutated: the Gram identity rho_gram, the linearity lemmas gtr4_add and ptraceB_add, and det2_mul.",
+    },
+    "DER-260": {
+        "soundness": "38 Lean theorems in PauliStrings.lean (axiom tally {\"{propext}\": 35, \"{Quot.sound, propext}\": 3}); every one depends on at most propext and Quot.sound, no Classical.choice. Main statements: act_mul, act_faithful, act_neg, mul_swap, mul_assoc, mul_ident_left, mul_ident_right, mul_self, adj_eq_self_iff, symp_mul_right, symp_mul_left. Vulnerability: a string is symbolic data read through act; the dense matrix is recovered only per basis state, and there are no linear combinations of strings, so sums of operators are not expressible here.",
+        "prose_vs_code": "Node statement follows the module docstring. Restatement against the legacy sources: the legacy builds dense GaussianRat matrices by Kronecker products and compares them numerically for small n; here a string stays symbolic, the product is tied to the matrix product by act_mul and act_faithful for every length, and the sign rule is the symplectic form.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the carrier (Fin 4, List Bool, List Bool) read as i^p X^x Z^z with Y = i X Z, Z = diag(1,-1) and basis bit true as the second basis vector; DecidableEq. Boundary cases: length 0 (ident 0 is the scalar 1); lists of unequal length are allowed by the definitions (the operations truncate to the shorter list), and every law that needs equal lengths takes Sized hypotheses, each shown necessary by a mutation refutation (mul_assoc without each one, mul_ident_left/right, act_faithful without either, act_mul without the state length).",
+        "missing_unit": "Unit: (1) linear combinations of strings as a carrier, with the trace form; (2) the Clifford group action on strings by conjugation; (3) a dense-matrix reading lemma for every n (act gives it per basis state).",
+        "missing_integration": "Integration: seam tests replaying GaussianIntQuantumReadout.xz_anticommutation and ComponentQuantum.pauli_relations through ofWord and act.",
+        "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_pauli_strings_verification.json after PauliStrings becomes a lakefile root, then DAG validation; PauliStrings must be registered before CarJordanWigner.",
+        "missing_mutation": "Mutation: the 22 statement mutants each name their failing declaration and carry a decide failure or a compiled refutation; the definitions mul, act, adj, herm and symp are pinned by carrier_fixtures, so a definition change breaks it. Open: a definition-mutation run that edits mul and act and confirms the fixtures fail.",
+    },
+    "DER-261": {
+        "soundness": "66 Lean theorems in CarJordanWigner.lean (axiom tally {\"{propext}\": 25, \"{Quot.sound, propext}\": 29, \"none\": 12}); every one depends on at most propext and Quot.sound, no Classical.choice. Main statements: jw_symp, jw_clifford, parityProd_eq, parity_act, parity_anticomm, parity_comm_bilinear, even_sector_card, odd_sector_card, car_anticommute_ne, car_square_zero, car_mixed_eq, car_matrix, car_matrix_same, number_op, low_cre_transpose, two_lowering, two_raising, lowering_gauss, raising_gauss, matOf_comp_two, matOf_comp_three, stringless_first_failure, superselection_countermodel, star_exchange, y_junction_exchange, path_no_exchange. Vulnerability: the operators are finite data read through act (Pauli strings, from PauliStrings) and the sign rule op (occupation lists); the dense-matrix reading is per basis state, with composition as matrix product decided only for two and three modes (matOf_comp_two, matOf_comp_three), and linear combinations of strings are not a carrier, so {gamma_a, gamma_b} = 2 delta I is stated as square = I plus anticommutation, and CAR per basis state.",
+        "prose_vs_code": "Node statement follows the module docstrings. Restatements against the legacy sources: the legacy checks n <= 3 or n <= 4 numerically with dense GaussianRat matrices, here the Clifford, parity and CAR relations hold for every n; c_j has integer entries, so CAR needs no 1/2 and only the Majorana link is scaled (2 c_j); the first-failure index (0,2) is 0-based; the parity product is ordered by mode; the superselection countermodel uses J = 2 rho; the Y-junction exchange sign, set by fiat in the legacy, is the computed CAR product; the 64-gauge loop is a telescoping fact. Volume square, chirality, span and minimal central projections are Python checks over Q(i).",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the Pauli-string carrier of PauliStrings; occupation lists with true = occupied, site 0 = mode 0 = most significant matrix index; the Jordan-Wigner ordering; length hypotheses where lists could differ in length; GaussInt as Int x Int; DecidableEq. Boundary cases: n = 0 (jw 0 = identity on no sites), modes outside the list (op returns none), lists of unequal length (act_faithful and lowering_gauss need the length hypotheses, shown by the mutation refutations). Not carried: an abstract Clifford-algebra identification, the exterior-algebra Fock construction, spin-statistics, a physical superselection postulate, Majorana braids and the Kitaev chain.",
+        "missing_unit": "Unit: (1) a Lean volume-element sign (-1)^(n(n-1)/2) on Pauli strings (Python only); (2) a Lean statement of the full span of the Clifford monomials; (3) a lemma matOf (comp f g) = matMul (matOf f) (matOf g) for every n (decided here for n = 2 and n = 3, all pairs).",
+        "missing_integration": "Integration: seam tests replaying the Python Clifford families against jw on Pauli strings through act, connecting TFQ-0616's 8x8 matrix to the three-mode sign-rule matrices, and a Lean lemma matOf (comp f g) = matMul (matOf f) (matOf g) for every n (decided here for n = 2 and n = 3, all pairs).",
+        "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_car_jordan_wigner_verification.json after PauliStrings and CarJordanWigner are lakefile roots (PauliStrings first), then DAG validation.",
+        "missing_mutation": "Mutation: the 41 statement mutants each name their failing declaration and carry a decide failure or a compiled refutation; the sign rule op is pinned by op_fixtures and mask_rule_matches, so a definition change breaks them. Open: a definition-mutation run that edits op and comp and confirms the fixtures fail.",
+    },
+    "DER-262": {
+        "soundness": "52 Lean theorems in DropOneImports.lean; every one depends on at most propext and Quot.sound. Vulnerability: every carrier is finite or integral with cleared denominators, so only rational and Gaussian-rational data are covered; the countermodels are in dimension two (and four for the realification blocks) and say nothing about other dimensions.",
+        "prose_vs_code": "The legacy prose speaks of real square roots, unitary or antiunitary inducers, a U(1) selector that forces C, and derivations of M_n. The Lean carries rational (not real) non-existence, all Gaussian-rational square roots, a unitary obstruction through 3 = 3 (a^2 + b^2) descent and an arithmetic-free antilinear obstruction, finite facts on three 2-dimensional integer algebras, and derivations at d = 2 only. The derivation and realification sections are supporting positive facts at d = 2, not drop-one witnesses; gaussian_ring_endo is narrower than the source, where continuity forces conjugation.",
+        "boundaries_assumptions": "Boundary conditions: zero vectors in the ray countermodel (handled: T 0 = 0 and the orthogonality equivalence holds with zero inputs); the zero scalar in condConj_ray (the image is zero); n = 0 in every cleared statement (excluded by hypothesis, and the mutation test shows the hypothesis is needed). Unstated assumption made explicit: the Hermitian form is conjugate-linear in the first argument; the dilation ancilla is prepared at false.",
+        "missing_unit": "Unit: (1) a Lean statement that no Gaussian-rational quarter step of the swap exists (the Z[zeta_8] existence is carried, the exclusion is not); (2) derivations of M_3 on nine matrix units.",
+        "missing_integration": "Integration: seam with RationalUnitaryReachability (DER for TFQ-0623): normalise a general transition-preserving similarity F^H F = d I to a unitary exactly when d is a sum of two rational squares, and apply it to F3 and to the Hadamard (d = 2).",
+        "missing_e2e": "End-to-End: a replay that takes the QM-207..211 proxy models of scripts/check_drop_one_imports.py and the Lean witnesses together, checking that each Lean countermodel is the matrix the Python proxy uses.",
+        "missing_mutation": "Mutation: replace the cleared factor 2 in hamiltonian_generator by 1 and confirm the statement fails on the commutator derivation of F3.",
+    },
+    "DER-263": {
+        "soundness": "120 Lean theorems in ShadowPhaseBlindDescent.lean; every one depends on at most propext and Quot.sound (90 on both, 19 on propext only, 3 on Quot.sound only, 8 on none). Vulnerability: every carrier is Int or Z[i] with cleared denominators, so the statements cover rational and Gaussian-rational data only; the phase average is a finite list sum, not a Haar integral; channel statements (Kraus, Choi, CPTP) are exact Python checks, not Lean.",
+        "prose_vs_code": "The sources state descent for complex linear maps, a phase average that dephases exactly when the group separates coordinates, Hilbert-space fibres equal to phase classes, the forget law as U(K)U(L), a non-product adaptive fixture and amplitude damping with gamma = 9/25. The Lean carries descent over Int and Z[i], dephasing as a sufficient condition for any zero-sum unit list, fibres as rays (phase classes only at equal totals), the law U(L o K) = U(L) U(K), the source adaptive fixture as differing from each continuation plus a separate reset countermodel for non-product form; Python carries decay probability 16/25.",
+        "boundaries_assumptions": "Boundary conditions: zero vectors (kept as their own point in RayEq; M10 and M11 drop the nonzero totals), empty sums (n = 0 in fsum and fnSum), unhit report blocks (descends_iff_lumpable needs no representative), the trivial phase list (does not dephase), signed and leaky kernels (refused in Python). Unstated assumption made explicit: the descent tests quantify over all inputs with equal squares, including the i twist over Z[i]; the decoherence residual needs Hermitian D (M17) and the additivity needs only Re D_jk = 0 (no Hermitian premise).",
+        "missing_unit": "Unit: (1) Lean statement of the converse of phase_average_dephases (dephasing forces a separating list); (2) a Lean statement of the measure-and-prepare lift and the Choi diagonal over Gaussian rationals; (3) a general-n statement that a stochastic matrix with stochastic left inverse is a permutation.",
+        "missing_integration": "Integration: seam between descends_iff_lumpable and ClassicalPackage lumpability fixtures (TFQ-0687) by instantiating the general statement on those tables; seam between population_action and the PFP population_shadow.rs fixtures replayed from Lean values.",
+        "missing_e2e": "End-to-End: receipt regeneration for docs/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.",
+        "missing_mutation": "Mutation: 42 statement mutations fail to compile (tests/test_shadow_phase_blind_descent_mutations.py), each with the declaration where the first error must land: 11 decide mutants on finite fixtures and 31 refute mutants, each refute mutant with an example (H : mutated statement) : False compiled against the unmutated module. Every key theorem has at least one mutant (38 of 38 key theorems named as the first-error declaration). Covered forms: 'always descends' for the Int, Z[i] and lumpability criteria; dropped hypotheses of every main theorem with hypotheses (contraction, rays, equal totals, sparsity, weak decoherence, Hermitian residual, mixtures, weight totals, local instruments, signed bound, Markov descent and forgetting); wrong factors (Rademacher, phase readout, inner product, forget law, signed bound N for 2N); off-diagonals kept in dephasing; the zero clause dropped in the unit-factor statement; flipped fixtures. Not yet covered: mutations of the infrastructure lemmas (fsum, fprod, fnSum algebra) and of the bookkeeping lemmas report_state_iff, blockRow_row_mass and lumpT_descends except through the theorems that use them; the mutation of the sum convention inside forget_law (the order swap is ill-typed at unequal sizes).",
+    },
+}
+
+_TFQM_PFPRUST_T2A_ADV2 = {
+    "DER-257": {
+        "id": "DER-257",
+        "code": "WDP-TSIRELSON-OPERATOR-SOS",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Tsirelson by an Operator Sum of Hermitian Squares: Landau Identity and 8 - S^2 as Squares in Any Ring with a Star Map, the State Bound for Integer Positive Functionals, the Z[zeta_8] Certificate and the Parallelogram Form",
+        "current_coverage": {
+            "lean_theorems_count": 102,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_tsirelson_operator_sos_mutations.py",
+                "scripts/check_tsirelson_sos.py",
+                "tests/test_tsirelson_sos.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.TsirelsonOperatorSOS allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-84, DER-85, OWE-01, TFQ-0595, TFQ-0661.",
+            "Receipt integration tests on docs/wdp_tsirelson_operator_sos_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.TsirelsonOperatorSOS.",
+        ],
+    },
+    "DER-258": {
+        "id": "DER-258",
+        "code": "WDP-NO-CLONING-CLASSICAL-STORAGE",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "No-Cloning Gram Obstruction over Z[i], Additive and Six-State No-Cloning, and the Sharp 3/4 Bound for Classical Storage of a Qubit",
+        "current_coverage": {
+            "lean_theorems_count": 52,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_no_cloning_storage_mutations.py",
+                "scripts/check_no_cloning_storage.py",
+                "tests/test_no_cloning_storage.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 5,
+            "outgoing_edge_count": 2,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.NoCloningStorage allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-62, OWE-01, TFQ-0651, TFQ-0694, TFQ-0695.",
+            "Receipt integration tests on docs/wdp_no_cloning_storage_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.NoCloningStorage.",
+        ],
+    },
+    "DER-259": {
+        "id": "DER-259",
+        "code": "WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Local-Tomography Dimension Identity for All n, m, the Real Y (x) Y Witness, Pauli Y Needs i, Bell Witness and Entangling Phase over Z[i], No Signalling, Tensor-Premise Countermodels, and the Kronecker Interface on Bool x Bool",
+        "current_coverage": {
+            "lean_theorems_count": 80,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_local_tomography_tensor_mutations.py",
+                "scripts/check_local_tomography.py",
+                "tests/test_local_tomography.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 4,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.LocalTomographyTensor allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-62, DER-72, OWE-01, TFQ-0695.",
+            "Receipt integration tests on docs/wdp_local_tomography_tensor_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.LocalTomographyTensor.",
+        ],
+    },
+    "DER-260": {
+        "id": "DER-260",
+        "code": "PFP-TFQM-PAULI-STRING-CARRIER",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Pauli Strings over Bool with Phases in Fin 4: Faithful Signed-Monomial Action, Symplectic Commutation Sign and Group Laws for Every Length",
+        "current_coverage": {
+            "lean_theorems_count": 38,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_pauli_strings_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.PauliStrings allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-62, OWE-01, TFQ-0661.",
+            "Receipt integration tests on docs/wdp_pauli_strings_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.PauliStrings.",
+        ],
+    },
+    "DER-261": {
+        "id": "DER-261",
+        "code": "PFP-TFQM-CAR-JORDAN-WIGNER-PARITY",
+        "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "CAR and Jordan-Wigner Parity for Every Number of Modes on Pauli Strings, with Stringless and Superselection Countermodels and the Star-Graph Exchange Sign",
+        "current_coverage": {
+            "lean_theorems_count": 66,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_car_jordan_wigner_mutations.py",
+                "scripts/check_car_jordan_wigner.py",
+                "tests/test_car_jordan_wigner.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 6,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.CarJordanWigner allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-260, DER-330, DER-75, OWE-01, TFQ-0616, TFQ-0686.",
+            "Receipt integration tests on docs/wdp_car_jordan_wigner_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.CarJordanWigner.",
+        ],
+    },
+    "DER-262": {
+        "id": "DER-262",
+        "code": "WDP-DROP-ONE-DYNAMICS-FIELD-IMPORTS",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Drop-One Witnesses for the Dynamics and Field Imports: Four Gaussian Half Steps of the Toggle and None over Q, a Transition-Preserving F3 Induced by No Unitary, a Conditional-Conjugation Ray Countermodel, Four Collapse Dilations, Inner Derivations at d = 2, the Complex Carrier and Realification",
+        "current_coverage": {
+            "lean_theorems_count": 52,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_drop_one_imports_mutations.py",
+                "scripts/check_drop_one_imports.py",
+                "tests/test_drop_one_imports.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 10,
+            "outgoing_edge_count": 1,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.DropOneImports allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-61, OWE-01, TFQ-0615, TFQ-0618, TFQ-0623, TFQ-0651, TFQ-0661, TFQ-0686, TFQ-0695, TFQ-1027.",
+            "Receipt integration tests on docs/wdp_drop_one_imports_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.DropOneImports.",
+        ],
+    },
+    "DER-263": {
+        "code": "WDP-CLASSICAL-SHADOW-PHASE-BLIND-DESCENT",
+        "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "Classical Shadow and Phase-Blind Descent: Row-Sparse Descent over Int and Z[i], Population-Kernel Composition Defect, Phase Averages as Dephasing, l1 Contraction, Decoherence Residual, Instrument Forgetting and Lumpability",
+        "current_coverage": {
+            "lean_theorems_count": 120,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "tests/test_shadow_phase_blind_descent_mutations.py",
+                "scripts/check_shadow_descent.py",
+                "tests/test_shadow_descent.py",
+            ],
+            "standalone_python_mechanization": True,
+            "meta_validation_only": False,
+            "incoming_edge_count": 7,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Boundary unit tests at the smallest carrier each hypothesis of WitnessedDifference.ShadowPhaseBlindDescent allows.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from OWE-01, TFQ-0686, TFQ-0687.",
+            "Receipt integration tests on docs/wdp_shadow_phase_blind_descent_verification.json.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+        ],
+        "missing_mutation_tests": [
+            "Lean theorem removal tests on WitnessedDifference.ShadowPhaseBlindDescent.",
+        ],
+        "id": "DER-263",
+    },
+}
+ADV1_WDP_CRITIQUES.update(_TFQM_PFPRUST_T2A_ADV1)
+ADV2_WDP_NODES.update(_TFQM_PFPRUST_T2A_ADV2)
