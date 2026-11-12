@@ -596,10 +596,10 @@ RULES = [
     ("admission", r"All (\d+) admission edges exist", None),
     ("admission_minus_1", r"len\(dropped\), (\d+)\)", r"dropped = adm_edges\[:-1\]"),
     ("derived", r'(?:\["bucket_counts"\]|counts), \{"DERIVED": (\d+), "OWED"', None),
-    ("owed", r'"OWED": (\d+), "IMAGINED"', None),
+    ("owed", r'"OWED": ([1-9]\d*), "IMAGINED"', None),
     ("owed", r"Bucket count mismatch for OWED: declared=11, actual=(\d+)", None),
-    ("owed", r"Bucket count mismatch for OWED: declared=(\d+), actual=\d+", None),
-    ("owed_minus_1", r"Bucket count mismatch for OWED: declared=\d+, actual=(\d+)", None),
+    ("owed", r"Bucket count mismatch for OWED: declared=(?!11,)(\d+), actual=\d+", None),
+    ("owed_minus_1", r"Bucket count mismatch for OWED: declared=(?!11,)\d+, actual=(\d+)", None),
     ("owed_minus_1", r"len\(dropped\), (\d+)\)", r'dropped = owed - \{"OWE-12"\}'),
     ("derived_minus_1", r'bad_buckets = \{"DERIVED": (\d+), "OWED"', None),
     ("derived", r'bad_buckets\["DERIVED"\], (\d+)\)', None),
@@ -688,10 +688,11 @@ def update_literals():
         assert changed + already > 0, (rel, "no count literal matched")
         text = "\n".join(lines)
         if rel == "tests/test_e2e_wdp_suite.py" and '"OWE-111"' not in text:
-            text = replace_once(text, '"OWE-60", "OWE-61", "OWE-62", "OWE-63", "OWE-110"\n',
-                                '"OWE-60", "OWE-61", "OWE-62", "OWE-63", "OWE-110",\n'
-                                '            "OWE-111", "OWE-112", "OWE-113", "OWE-114", "OWE-115"\n',
-                                "owed id list")
+            eol = "\r\n" if crlf else "\n"
+            text = replace_once(text, '"OWE-60", "OWE-61", "OWE-62", "OWE-63", "OWE-110"' + eol,
+                                '"OWE-60", "OWE-61", "OWE-62", "OWE-63", "OWE-110",' + eol +
+                                '            "OWE-111", "OWE-112", "OWE-113", "OWE-114", "OWE-115"'
+                                + eol, "owed id list")
         path.write_bytes(text.encode("utf-8"))
         print(f"literals: {rel}: {changed} replaced, {already} already current"
               + (" (CRLF file)" if crlf else ""))
