@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 488 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 403 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 79 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 490 nodes in dag/derivation_dag.json across Lean 4 formalization, Python/Rust mechanization, and mathematical prose, classifying 404 nodes as unconditionally perfected, 6 nodes as conditionally perfected, and 80 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 403 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 63 open bridge obligations (OWE-05 through OWE-17)."
+    "narrowest_defensible_claim": "All 404 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Python check scripts present on disk (and source-bound Rust kernel suites on 42 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 64 open bridge obligations (OWE-05 through OWE-17)."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,32 +21,32 @@
     ]
   },
   "summary": {
-    "total_nodes": 488,
-    "perfected_count": 403,
+    "total_nodes": 490,
+    "perfected_count": 404,
     "conditionally_perfected_count": 6,
-    "non_perfected_count": 79,
+    "non_perfected_count": 80,
     "bucket_counts": {
-      "DERIVED": 410,
-      "OWED": 68,
+      "DERIVED": 411,
+      "OWED": 69,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 409,
+      "lean_verified": 410,
       "lean_partial": 3,
-      "lean_missing": 76,
-      "python_verified": 424,
-      "python_missing": 64,
-      "gated_nodes": 144,
-      "gated_execution_verified": 144,
+      "lean_missing": 77,
+      "python_verified": 425,
+      "python_missing": 65,
+      "gated_nodes": 145,
+      "gated_execution_verified": 145,
       "rust_mechanized": 42,
-      "prose_documented": 488,
+      "prose_documented": 490,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 424
+      "nodes_with_ungated_checks": 425
     },
-    "lean_formalized_total_theorems": 8779,
-    "lean_formalized_total_modules": 297,
-    "python_unique_check_scripts": 236,
-    "python_mechanized_nodes_count": 424,
+    "lean_formalized_total_theorems": 8805,
+    "lean_formalized_total_modules": 298,
+    "python_unique_check_scripts": 239,
+    "python_mechanized_nodes_count": 425,
     "rust_verified": true,
     "rust_files_present": 5,
     "rust_mechanized_nodes_count": 42
@@ -454,7 +454,8 @@
     "DER-260",
     "DER-261",
     "DER-262",
-    "DER-263"
+    "DER-263",
+    "DER-336"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -543,7 +544,8 @@
     "OWE-112",
     "OWE-113",
     "OWE-114",
-    "OWE-115"
+    "OWE-115",
+    "OWE-116"
   ],
   "nodes": [
     {
@@ -49676,6 +49678,192 @@
           "S0_lean_core_host"
         ],
         "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-336",
+      "code": "TAW-DISCRETE-FISHER-EXACT-STEP-AND-THREE-FORMS",
+      "bucket": "DERIVED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "A Finite Fisher Form on a Chain of Integers: the Exact Change When One Entry Moves Is Minus Twice the Second Difference Times the Move plus Twice Its Square; Three Ways to Write One Term from the Squares, One Exact and Two with Stated Remainders",
+      "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.DiscreteFisher",
+          "source_file": "lean4/WitnessedDifference/DiscreteFisher.lean",
+          "receipt_file": "docs/wdp_discrete_fisher_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 26,
+          "theorems": [
+            "two_mul_sum",
+            "three_mul_sum",
+            "four_mul_sum",
+            "mul_two_sum",
+            "mul_three_sum",
+            "mul_four_sum",
+            "sq_nonneg",
+            "sq_pos",
+            "amp_step",
+            "first_order_zero_iff",
+            "amp_step_min",
+            "amp_step_min_strict",
+            "amp_step_not_flat",
+            "rho_step",
+            "bump_at",
+            "bump_off",
+            "energy_bump_before",
+            "energy_bump_at",
+            "energy_bump_after",
+            "energy_bump",
+            "mid_exact",
+            "forward_split",
+            "forward_defect_positive",
+            "forward_defect_negative",
+            "mean_split",
+            "mean_le"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "python",
+          "scripts_count": 4,
+          "scripts": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_discrete_fisher.py",
+            "tests/test_check_discrete_fisher.py",
+            "tests/test_discrete_fisher_mutations.py"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "check": "tests/test_discrete_fisher_mutations.py",
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "docs/gated_execution_receipts/test_discrete_fisher_mutations.json",
+              "commit": "01024e5c2f7c52564564b28a05ff0f4b1982fb7d",
+              "tests_run": 5,
+              "skipped": 0,
+              "failures": 0,
+              "errors": 0,
+              "commit_binding": "MATCH",
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "attestation": "SELF_REPORTED_RECEIPT"
+            }
+          ],
+          "ungated_checks": [
+            "scripts/check_primitive_difference.py",
+            "scripts/check_discrete_fisher.py",
+            "tests/test_check_discrete_fisher.py"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "docs/research_map.md",
+            "docs/wdp_discrete_fisher.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "S0_lean_core_host"
+        ],
+        "defines_admissions": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-116",
+      "code": "TAW-DISCRETE-FISHER-OPEN-ITEMS",
+      "bucket": "OWED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Finite Fisher form: source text, the closed ring in Lean, the quotient by the square root, the particle form of the variety, the choice among the three ways of writing a term, and every limit",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Open bridge proof obligation (OWE-116). Awaiting constructive discharge or minimal-premise reduction.",
+        "Lacks Lean 4 formalization.",
+        "Lacks Python/Rust mechanization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "docs/wdp_discrete_fisher.md"
+          ],
+          "research_map_refs": [
+            "N30",
+            "N31"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "unpriced_inputs_or_admissions": [
+          "discrete_fisher_form_open_items"
+        ],
+        "defines_admissions": [
+          "discrete_fisher_form_open_items"
+        ],
         "open_bridge_dependencies": []
       }
     }
