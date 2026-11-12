@@ -1,29 +1,29 @@
-# Two-Person Adversarial Test Gap Catalog across 474 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 475 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 474 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 475 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 474 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 475 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 474 | 100.0% |
-| Unconditionally Perfected Nodes | 394 | 83.1% |
+| Total Derivation DAG Nodes Audited | 475 | 100.0% |
+| Unconditionally Perfected Nodes | 394 | 82.9% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 6 | 1.3% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 74 | 15.6% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 75 | 15.8% |
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
-| Total Missing Unit Test Prescriptions | 2185 | N/A |
+| Total Missing Unit Test Prescriptions | 2187 | N/A |
 | Total Missing Integration Test Prescriptions | 1713 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1560 | N/A |
-| Total Missing Mutation Test Prescriptions | 1810 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7268** | **100.0%** |
+| Total Missing End-to-End Test Prescriptions | 1562 | N/A |
+| Total Missing Mutation Test Prescriptions | 1813 | N/A |
+| **Grand Total Cataloged Test Prescriptions** | **7275** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 135 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 25 | not missing |
 
@@ -2879,7 +2879,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (13 Nodes)
+### Layer: 1_PRE_SEAL_MARK_AND_TORSOR (12 Nodes)
 
 #### `DER-01` — N03-N09-PRIMITIVE-DIFFERENCE: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
@@ -3450,53 +3450,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `tests/test_pointing_floor_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-
----
-
-#### `DER-333` — L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES: Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object
-
-- **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
-- **Current Coverage**: 34 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_morphism_classes.py', 'tests/test_check_morphism_classes.py', 'tests/test_morphism_classes_mutations.py']`
-
-**Key Adversarial Vulnerabilities**:
-- Formal limitation: Verified across 34 Lean theorems in WitnessedDifference.MorphismClasses; 25 report no axioms, 8 report propext and Quot.sound, and 1 reports Quot.sound alone. T...
-- Prose vs code gap: Node statement follows the module docstring. Against the source file: the legacy library import is replaced by PointedInitiality, two cited cells are establishe...
-- Mechanization vulnerability: Missing dedicated executable Python property tests.
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
-
-**Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: Verified across 34 Lean theorems in WitnessedDifference.MorphismClasses; 25 report no axioms, 8 report propext and Quot.sound, and 1 reports Quot.sound alone. The classification statements quantify over every class, every candidate relation on Bool and every object on every carrier. Checked before registration: 30 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. A reconstruction of legacy statements that had Lean proofs at the source revision; no independent review of this file has been run.
-- *Prose vs Code*: Node statement follows the module docstring. Against the source file: the legacy library import is replaced by PointedInitiality, two cited cells are established directly, three statements lose a hypothesis the direct proof does not use, and the docstrings no longer refer to the bounded table; docs/wdp_morphism_classes.md lists the differences and the axioms the receipt reports.
-- *Boundaries & Assumptions*: Admissions and declared parameters: S0_lean_core_host; candidates on Bool with an asserted pair; the menu of five conditions; the two object classes; decidability of the candidate in one direction of one statement. Not carried or left open: other conditions on maps, other object classes, candidates on other carriers, the bounded table of the source.
-
-**Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
-
-**Missing Unit Tests**:
-- [Adversary 1 - Formal Soundness] The per-class characterisations over the secondary object class as equivalences, which the source states only as positive cells
-- [Adversary 1 - Formal Soundness] the same classification for candidates on a three-point carrier.
-- [Adversary 2 - Mechanization] Unit tests of the five conditions on single maps at carrier size four.
-- [Adversary 2 - Mechanization] Boundary unit tests of the candidates pointed twice at one point.
-
-**Missing Integration Tests**:
-- [Adversary 1 - Formal Soundness] Seam test connecting DER-102 to DER-333 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.
-- [Adversary 2 - Mechanization] Upstream integration tests from DER-102.
-- [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_morphism_classes_verification.json.
-- [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
-
-**Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering docs/wdp_morphism_classes_verification.json.
-- [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
-
-**Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] Extend the 30 statement mutants in tests/test_morphism_classes_mutations.py with mutants of MClass.Cond and of InitialSecondary, which need hand-built initiality proofs as witnesses.
-- [Adversary 2 - Mechanization] Definition mutants of the class conditions with hand-built witnesses.
-- [Adversary 2 - Mechanization] Lean theorem removal tests on WitnessedDifference.MorphismClasses.
-
-**Existing Tests: Execution Evidence**:
-- `tests/test_morphism_classes_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
 
@@ -5745,7 +5698,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_OWED_BRIDGES (58 Nodes)
+### Layer: 6_OWED_BRIDGES (59 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -8520,6 +8473,45 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] (1) A connector that defaults to the sign must be refused.
 - [Adversary 2 - Mechanization] Connector that returns the sign by default.
+
+---
+
+#### `OWE-111` — TAW-LEIBNIZIAN-GRAPH-OPEN-ITEMS: Marked-neighbourhood graph model: source text, existence of the first telling-apart step, graphs that are not connected, the behavioural-quotient reading, and the large-n statement of the variety
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Python: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Open obligation, no Lean statement. It lists five items DER-332 does not establish: the source text word for word, existence of K_ij and the bound n - 1, the eq...
+- Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it. The finite check scripts/check_leibnizian_graph.py reports count...
+- Mechanization vulnerability: Missing dedicated executable Python property tests.
+- Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_open_items'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Open obligation, no Lean statement. It lists five items DER-332 does not establish: the source text word for word, existence of K_ij and the bound n - 1, the equivalence for graphs that are not connected, a Lean relation to the behavioural quotient of DER-39, and every large-n statement about the variety.
+- *Prose vs Code*: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it. The finite check scripts/check_leibnizian_graph.py reports counts bearing on items 3 and 4 for n <= 6 and one 12-vertex graph; those counts do not discharge the items.
+- *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_open_items, defined here. Supplying the equivalence for graphs that are not connected, a value of K_ij, or a limit as an input does not discharge it.
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
+- *Admission Traceability*: Declared unpriced admissions: ['marked_neighbourhood_graph_open_items'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] (1) A decision procedure for NbhdIso on Fin n in core Lean.
+- [Adversary 2 - Mechanization] Decision procedure for NbhdIso on Fin n.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) A declared reading of a graph as a DER-39 action and readout, with the implication to Leibnizian.
+- [Adversary 2 - Mechanization] Declared DER-39 reading of a graph with the implication to Leibnizian.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) The exact quotations of the source placed beside each definition of DER-332.
+- [Adversary 2 - Mechanization] Exact source quotations beside each definition of DER-332.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] (1) The equivalence with Connected dropped must be either stated and checked or refuted by a named graph.
+- [Adversary 2 - Mechanization] The equivalence without Connected, stated or refuted.
 
 ---
 
@@ -18278,7 +18270,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (64 Nodes)
+### Layer: 3_FINITE_OBSTRUCTION_AND_GAUGE (65 Nodes)
 
 #### `TFQ-0003` — PGW-FO-CARRIER-SIGNATURE: Finite Obstruction Calculus On A Declared Carrier
 
@@ -21227,6 +21219,51 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
+#### `DER-332` — TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY: Marked Neighbourhoods of a Finite Graph: in a Connected Graph Every Two Vertices Are Told Apart iff the Only Symmetry Is the Identity; the Sum of 1/R_i Is at Most n
+
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 18 Lean theorems; Standalone Python: `True`; Meta-Validation Only: `False`; Checks: `['scripts/check_primitive_difference.py', 'scripts/check_leibnizian_graph.py', 'tests/test_check_leibnizian_graph.py', 'tests/test_leibnizian_graph_mutations.py']`
+
+**Key Adversarial Vulnerabilities**:
+- Formal limitation: Verified across 18 Lean theorems in WitnessedDifference.LeibnizianGraph (16 with no axiom, 2 with propext; no Quot.sound, no Classical.choice). The equivalence ...
+- Prose vs code gap: Node statement follows the module docstring. Against the proposal: the step bound n - 1 is replaced by any covering number of steps and connected_covers; the pr...
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Adversary 1 Findings (Formal Soundness & Prose)**:
+- *Soundness*: Verified across 18 Lean theorems in WitnessedDifference.LeibnizianGraph (16 with no axiom, 2 with propext; no Quot.sound, no Classical.choice). The equivalence quantifies over every n, every connected adjacency table on Fin n and every pair of maps; the bound on the sum of 1/R_i quantifies over every assignment of absolute indifferences. The definitions are Supplied from a paraphrase of the source and were not checked against its text. Three statement mutants are refuted inside the mutant against the mutated theorem itself; six rest on a failed compile. Written and checked in one session by one author; no independent review of these statements has been run.
+- *Prose vs Code*: Node statement follows the module docstring. Against the proposal: the step bound n - 1 is replaced by any covering number of steps and connected_covers; the proposal's sentence that the equivalence fails without connectedness was wrong and is withdrawn in docs/wdp_leibnizian_graph.md; the implication from a discrete behavioural quotient is not stated in Lean; isK_unique was added.
+- *Boundaries & Assumptions*: Admissions and chosen conditions: S0_lean_core_host; the induced-table reading of a marked neighbourhood; connectedness in asymmetric_leibnizian; K_ij and R_i as relations, with no decision procedure. Not carried: existence of K_ij, the bound n - 1, graphs that are not connected, the behavioural-quotient reading, the other variety of the source (its eqs. 1 to 4), any large-n statement (OWE-111).
+
+**Adversary 2 Findings (Mechanization & Integration)**:
+- *Mechanization*: Has dedicated Python check scripts, but requires assertion hardening and boundary testing.
+- *Integration Seams*: Incoming edges: 1, Outgoing edges: 1.
+- *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
+
+**Missing Unit Tests**:
+- [Adversary 1 - Formal Soundness] A concrete graph on 6 vertices with a core Lean statement that every pair is told apart
+- [Adversary 1 - Formal Soundness] the second reading of a neighbourhood (lines on short paths only) in the finite check.
+- [Adversary 2 - Mechanization] A concrete 6-vertex graph with a core Lean statement that every pair is told apart.
+- [Adversary 2 - Mechanization] The second reading of a marked neighbourhood in the finite check.
+
+**Missing Integration Tests**:
+- [Adversary 1 - Formal Soundness] (1) Comparison of the node statement with the statement of the same claim in theory_of_finite_quantum_mechanics, made after this slice.
+- [Adversary 2 - Mechanization] Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.
+
+**Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] (1) Cross-check of the Python counts for n <= 6 against a Lean statement for one n.
+- [Adversary 2 - Mechanization] Cross-check of the Python counts for n <= 6 against a Lean statement for one n.
+
+**Missing Mutation Tests**:
+- [Adversary 1 - Formal Soundness] Mutants of IsAut and of IsNbhdIso.adj
+- [Adversary 1 - Formal Soundness] enumeration mutants of scripts/check_leibnizian_graph.py.
+- [Adversary 2 - Mechanization] Mutants of IsAut and of IsNbhdIso.adj.
+- [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_leibnizian_graph.py.
+
+**Existing Tests: Execution Evidence**:
+- `tests/test_leibnizian_graph_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+
+---
+
 ### Layer: 1_MINIMAL_CHAIN_CORE (4 Nodes)
 
 #### `DER-86` — OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
@@ -22634,7 +22671,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-256` | `WDP-FINITE-GROUPOID-ISOTROPY-COORDINATES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 47 | NO | 3 | 3 | 2 | 2 | **10** |
 | `OWE-110` | `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-331` | `WIR-POINTING-FLOOR-ONE-TOKEN-READING-A` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 41 | NO | 4 | 4 | 2 | 3 | **13** |
-| `DER-333` | `L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 34 | NO | 4 | 4 | 2 | 3 | **13** |
+| `DER-332` | `TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 18 | NO | 4 | 2 | 2 | 4 | **12** |
+| `OWE-111` | `TAW-LEIBNIZIAN-GRAPH-OPEN-ITEMS` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
