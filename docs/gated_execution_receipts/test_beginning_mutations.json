@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "6704f89d16020b368053c1228906a8da7f8135af",
+  "commit": "2820eb75ea98888f717f9c6ef702dff19154bd3c",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T23:53:47+00:00",
+  "recorded_at": "2026-11-12T06:33:06+00:00",
   "exit_code": 0,
   "tests_run": 9,
   "failures": 0,
@@ -28,7 +28,11 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_beginning_verification.json": "9985092abf0660621c6929788521386e5808d7983831b59c40efea559e76adbb",
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
     "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
     "tests/test_beginning_mutations.py": "5d1b0cc92106c6878d155dc94aaf65fe28867b051f4a9b971165a445a257b2da"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

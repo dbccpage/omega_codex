@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 474 Derivation DAG Nodes",
-  "generated_at": "2026-11-11T23:53:56.086308+00:00",
+  "generated_at": "2026-11-12T06:33:20.980022+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -140,12 +140,12 @@
     "nodes_missing_standalone_python_mechanization": 0,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2185,
-    "total_missing_integration_tests": 1712,
-    "total_missing_end_to_end_tests": 1557,
+    "total_missing_integration_tests": 1713,
+    "total_missing_end_to_end_tests": 1560,
     "total_missing_mutation_tests": 1810,
-    "total_missing_test_items": 7264,
+    "total_missing_test_items": 7268,
     "existing_tests_with_sufficient_execution_evidence": 135,
-    "existing_tests_with_insufficient_execution_evidence": 29
+    "existing_tests_with_insufficient_execution_evidence": 25
   },
   "nodes": {
     "DER-52": {
@@ -6590,6 +6590,8 @@
         "[Adversary 2 - Mechanization] Glossary recurrence integration tests verifying Q1 vs H1, positive-weight separation, gauge normalization vs re-presentation, and nonnegative counting readout weights."
       ],
       "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems.",
+        "[Adversary 2 - Mechanization] End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.",
         "[Adversary 2 - Mechanization] Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean, Recovery.lean, DaggerObserverPairing.lean, and GaussianIntQuantumReadout.lean into Bridge.lean.",
         "[Adversary 2 - Mechanization] Cross-facet correspondence tests auditing 02_glossary.md, 03_master_chain.md, and 04_module_map.md against Bridge.lean."
       ],
@@ -6599,20 +6601,7 @@
         "[Adversary 2 - Mechanization] Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.",
         "[Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py."
       ],
-      "existing_tests_execution_evidence": [
-        {
-          "check": "scripts/check_omega_codex_seam.py",
-          "item": "[Adversary 1 - Formal Soundness] Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems.",
-          "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
-          "sufficient": false
-        },
-        {
-          "check": "scripts/check_omega_codex_seam.py",
-          "item": "[Adversary 2 - Mechanization] End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.",
-          "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
-          "sufficient": false
-        }
-      ]
+      "existing_tests_execution_evidence": []
     },
     "OWE-17": {
       "id": "OWE-17",
@@ -17713,9 +17702,11 @@
       "missing_integration_tests": [
         "[Adversary 1 - Formal Soundness] Seam test checking that DER-70 aggregate potential agrees with DER-88 phi on states with one relation.",
         "[Adversary 2 - Mechanization] Upstream integration tests from DER-70 and DER-37.",
-        "[Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pair_excess_cost_verification.json."
+        "[Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pair_excess_cost_verification.json.",
+        "[Adversary 2 - Mechanization] Integration tests running scripts/check_pair_excess_counts.py against Lean fixtures."
       ],
       "missing_end_to_end_tests": [
+        "[Adversary 1 - Formal Soundness] Run scripts/check_pair_excess_counts.py and the receipt verification for WitnessedDifference.PairExcessCost in one pipeline.",
         "[Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.",
         "[Adversary 2 - Mechanization] Cross-facet correspondence tests against H3V7N5QF Twentysecond sources."
       ],
@@ -17726,18 +17717,6 @@
         "[Adversary 2 - Mechanization] Seed-22 total perturbation tests in tests/test_pair_excess_counts.py."
       ],
       "existing_tests_execution_evidence": [
-        {
-          "check": "scripts/check_pair_excess_counts.py",
-          "item": "[Adversary 2 - Mechanization] Integration tests running scripts/check_pair_excess_counts.py against Lean fixtures.",
-          "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
-          "sufficient": false
-        },
-        {
-          "check": "scripts/check_pair_excess_counts.py",
-          "item": "[Adversary 1 - Formal Soundness] Run scripts/check_pair_excess_counts.py and the receipt verification for WitnessedDifference.PairExcessCost in one pipeline.",
-          "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
-          "sufficient": false
-        },
         {
           "check": "tests/test_pair_excess_cost_mutations.py",
           "item": "[Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pair_excess_cost_mutations.py.",

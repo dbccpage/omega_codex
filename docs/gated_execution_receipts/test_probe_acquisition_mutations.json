@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "293e367bea772def894dbcd1eb1f596e17c7d550",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:58:11+00:00",
+  "recorded_at": "2026-11-11T23:58:54+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,6 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_probe_acquisition_verification.json": "cbc29b916a1f1be6bba98e8017d4b1685cd94bb0124b632423a5f1d9e40577a3",
+    "lean4/WitnessedDifference/FamilyKnowledge.lean": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
     "lean4/WitnessedDifference/ProbeAcquisition.lean": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
     "tests/test_probe_acquisition_mutations.py": "edb1b15bfb6100917c0abeb0eb187feed7bf7048858f8fac75a038de997ebb48"
   },

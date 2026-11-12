@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "7d31e877ce64279cff4ee1ec1333dc1ad01d44bc",
-  "worktree_clean_for_bound_files": false,
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T22:05:17+00:00",
+  "recorded_at": "2026-11-11T23:59:59+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,6 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_primitive_passage_verification.json": "4455207e8cd0dd33a6338918e366e6ba3115191d226cb93c3838e45649a9cce6",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/WitnessedDifference/PrimitivePassage.lean": "0320d63162e11b7ca4d79bd43db62b76ff6f5bdd3a501380393d2c5dcb121ff0",
     "tests/test_primitive_passage_mutations.py": "1cab9e0434ea9e1979909c1c4edba7d889164d8243fe4f4aa0c2dab2c7f34c20"
   },

@@ -58,7 +58,22 @@ For these nodes the generator executed every computational check on its current 
 
 ## Section 1: Perfected Nodes (394 Nodes)
 
-The following 394 nodes possess complete, verified Lean 4 formalizations, executable Python/Rust mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:
+The following 394 nodes have a verified Lean 4 receipt, registered Python/Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.
+
+PERFECTED certifies:
+
+- a Lean receipt for the node's module that matches the current source, its direct imports and its transitive import closure, with zero sorry and no Classical.choice.
+- every registered Python check of the node is present on disk.
+- every environment-gated check of the node (real-Lean mutation suite) has a receipt that passes strict validation and is bound to the current bytes of the suite, the node's Lean source and receipt, and the module's import closure.
+- the node's prose documents are present.
+- PERFECTED only: no open bridge obligation upstream.
+
+PERFECTED does not certify:
+
+- that ungated Python checks were executed: the audit does not run them; CI and scripts/validate_derivation_dag.py --run-checks do, and leave no receipt (ungated_execution_evidence: NONE_RECORDED).
+- an independent replay of a gated suite: a receipt is self-reported (attestation SELF_REPORTED_RECEIPT); scripts/gated_execution.py replay re-runs one.
+
+The nodes:
 
 | Node ID | Code | Layer | Lean 4 Module | Theorems | Python Check Script | Primary Prose Reference |
 |---|---|---|---|---:|---|---|
@@ -1087,7 +1102,7 @@ The 74 non-perfected nodes are categorized into four distinct groups:
 - **Coverage**: 400 of 401 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.
 
 ### 5.2 Python & Rust Mechanization Facet
-- **Python Check Scripts**: 211 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across 415 nodes.
+- **Python Check Scripts**: 211 distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` are registered and present across 415 nodes. The audit does not execute them; 415 nodes have ungated checks with no execution evidence recorded here.
 - **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (5 Rust files total, covering 42 nodes), verified via `docs/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.
 - **Coverage**: 401 of 401 DERIVED nodes possess executable Python check scripts (42 also mechanized in Rust). 14 of 63 OWED nodes possess Python check scripts. 0 of 10 IMAGINED nodes possess mechanization.

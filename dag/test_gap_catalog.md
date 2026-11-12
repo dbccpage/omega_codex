@@ -20,12 +20,12 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Nodes Missing Standalone Python Simulation (Meta-Only) | 0 | 0.0% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2185 | N/A |
-| Total Missing Integration Test Prescriptions | 1712 | N/A |
-| Total Missing End-to-End Test Prescriptions | 1557 | N/A |
+| Total Missing Integration Test Prescriptions | 1713 | N/A |
+| Total Missing End-to-End Test Prescriptions | 1560 | N/A |
 | Total Missing Mutation Test Prescriptions | 1810 | N/A |
-| **Grand Total Cataloged Test Prescriptions** | **7264** | **100.0%** |
+| **Grand Total Cataloged Test Prescriptions** | **7268** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 135 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 29 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 25 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `docs/gated_execution_receipts/`).
 
@@ -10289,8 +10289,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] Seam test checking that DER-70 aggregate potential agrees with DER-88 phi on states with one relation.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-70 and DER-37.
 - [Adversary 2 - Mechanization] Receipt integration tests on docs/wdp_pair_excess_cost_verification.json.
+- [Adversary 2 - Mechanization] Integration tests running scripts/check_pair_excess_counts.py against Lean fixtures.
 
 **Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Run scripts/check_pair_excess_counts.py and the receipt verification for WitnessedDifference.PairExcessCost in one pipeline.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against H3V7N5QF Twentysecond sources.
 
@@ -10301,8 +10303,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Seed-22 total perturbation tests in tests/test_pair_excess_counts.py.
 
 **Existing Tests: Execution Evidence**:
-- `scripts/check_pair_excess_counts.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
-- `scripts/check_pair_excess_counts.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 - `tests/test_pair_excess_cost_mutations.py`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
@@ -11913,6 +11913,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Glossary recurrence integration tests verifying Q1 vs H1, positive-weight separation, gauge normalization vs re-presentation, and nonnegative counting readout weights.
 
 **Missing End-to-End Tests**:
+- [Adversary 1 - Formal Soundness] Complete execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all 122 theorems.
+- [Adversary 2 - Mechanization] End-to-end execution of scripts/check_omega_codex_seam.py and tests/test_omega_codex_seam.py across all check groups.
 - [Adversary 2 - Mechanization] Receipt chain end-to-end tests verifying direct_imports hashes from Core.lean, Recovery.lean, DaggerObserverPairing.lean, and GaussianIntQuantumReadout.lean into Bridge.lean.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests auditing 02_glossary.md, 03_master_chain.md, and 04_module_map.md against Bridge.lean.
 
@@ -11921,10 +11923,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Conservation scaling mutation tests applying rt2_double once instead of twice and verifying rejection.
 - [Adversary 2 - Mechanization] Sector mixing mutation tests sending e1 to (1, 1) and verifying count_cost preservation fails.
 - [Adversary 2 - Mechanization] Lean theorem removal and weakening mutation tests on OmegaCodex.Bridge in tests/test_lean_receipts.py.
-
-**Existing Tests: Execution Evidence**:
-- `scripts/check_omega_codex_seam.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
-- `scripts/check_omega_codex_seam.py`: `UNGATED_NOT_EXECUTED_BY_AUDIT` (insufficient)
 
 ---
 
@@ -22262,7 +22260,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-75` | `WDP-BATCH-13-TERMINAL-CAPSTONE-SYNTHESIS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 13 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-83` | `OWS-CORE-COUNTING-COST-ACCOUNT-INDEPENDENCE-BOOKKEEPING` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 71 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-84` | `OWS-RECOVERY-CAPACITY-BOUND-AND-TWO-MOVES` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 34 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 40 | NO | 5 | 4 | 2 | 4 | **15** |
+| `DER-85` | `OWS-BRIDGE-PAIR-SCALARS-READOUT-NONSELECTION-AND-ONE-MECHANISM` | `8_ONE_WAY_OF_SEEING_SEAM` | `PERFECTED` | 40 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-17` | `OWS-SQRT2-HOMOGENEITY-ADMISSION` | `8_ONE_WAY_OF_SEEING_SEAM` | `NON_PERFECTED` | 3 | NO | 6 | 4 | 4 | 4 | **18** |
 | `OWE-14` | `WDP-RECIPROCITY-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
 | `OWE-15` | `WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -22449,7 +22447,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `TFQ-0702` | `WDP-STANDALONE-WITNESSED-REASONING` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 4 | 3 | 3 | 3 | **13** |
 | `DER-86` | `OCCURRENCE-LADDER-POSSIBLE-OCCURRED-WITNESSED-RETAINED` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 54 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-87` | `H3V-IDENTIFICATION-OBSTRUCTION-CRITERION` | `1_MINIMAL_CHAIN_CORE` | `PERFECTED` | 13 | NO | 5 | 4 | 3 | 4 | **16** |
-| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 94 | NO | 5 | 3 | 2 | 4 | **14** |
+| `DER-88` | `WDP-SEED22-PAIR-EXCESS-EXACT-CHANGE-MINIMUM` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 94 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-89` | `WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-90` | `APARTNESS-SCHEMA-PRICES-WLEM-DNE` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 8 | NO | 5 | 4 | 3 | 4 | **16** |
 | `DER-91` | `GENERAL-SIGNED-BOUNDARY-CANCELLATION-LIST-CELLS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 27 | NO | 5 | 4 | 3 | 4 | **16** |
