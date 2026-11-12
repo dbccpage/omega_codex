@@ -41,10 +41,10 @@ class DagMutationAndRecoveryBase(unittest.TestCase):
         revert_fn(self.data)
         recovered = validator.validate_dag_data(self.data, root=ROOT)
         self.assertTrue(recovered["valid"])
-        self.assertEqual(recovered["total_nodes"], 475)
-        self.assertEqual(recovered["total_edges"], 1479)
+        self.assertEqual(recovered["total_nodes"], 479)
+        self.assertEqual(recovered["total_edges"], 1483)
         self.assertEqual(recovered["requires_admission_edges"], 594)
-        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 401, "OWED": 64, "IMAGINED": 10})
+        self.assertEqual(recovered["bucket_counts"], {"DERIVED": 401, "OWED": 68, "IMAGINED": 10})
 
 
 class DagAcyclicityMutationTests(DagMutationAndRecoveryBase):
@@ -568,7 +568,7 @@ class DagJunctionAndBridgeResilienceTests(DagMutationAndRecoveryBase):
         self.assert_break_and_recover(
             mut,
             rev,
-            r"Bucket count mismatch for OWED: declared=64, actual=63",
+            r"Bucket count mismatch for OWED: declared=68, actual=67",
         )
 
     def test_substrate_admission_token_removal_fails_and_recovers(self) -> None:

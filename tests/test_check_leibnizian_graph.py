@@ -58,6 +58,20 @@ class T(unittest.TestCase):
     def test_verdict(self):
         self.assertEqual(RES["verdict"], "PASS")
 
+    def test_path3_ends_have_no_absolute_indifference(self):
+        """Review of 2026-11-12: the ends of 0 - 1 - 2 are exchanged by a symmetry, so the
+        total reading refuses them an absolute indifference; the partial reading did not."""
+        row = RES["path3_regression"]
+        self.assertTrue(row["ok"], row)
+        self.assertEqual(row["total_reading"], [None, 1, None])
+        self.assertEqual(row["partial_reading"], [1, 1, 1])
+        self.assertEqual(RES["negative_cases"][
+            "absolute_indifference_for_an_end_of_the_path_0_1_2"], "REFUSED")
+        adj = m.adjacency(3, [(0, 1), (1, 2)])
+        for m_steps in range(4):
+            self.assertFalse(told_apart_by_all_bijections(adj, 0, 2, m_steps))
+        self.assertTrue(told_apart_by_all_bijections(adj, 0, 1, 1))
+
     def test_class_counts(self):
         for n in range(1, 7):
             row = RES["per_n"][str(n)]
