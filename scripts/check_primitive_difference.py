@@ -1301,6 +1301,11 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("WitnessedDifference.RelativePhaseWitness",),
     },
+    "WitnessedDifference.LeibnizianGraph": {
+        "namespace": "WitnessedDifference.LeibnizianGraph.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": (),
+    },
     "WitnessedDifference.ExchangeSignCharacter": {
         "namespace": "WitnessedDifference.ExchangeSignCharacter.",
         "allowed_axioms": {"propext", "Quot.sound"},
@@ -1464,6 +1469,11 @@ MODULES = {
         "allowed_axioms": {"propext"},
         "imports": ("WitnessedDifference.NineReadings",
                     "WitnessedDifference.PointedInitiality"),
+    },
+    "WitnessedDifference.MorphismClasses": {
+        "namespace": "WitnessedDifference.MorphismClasses.",
+        "allowed_axioms": {"propext", "Quot.sound"},
+        "imports": ("WitnessedDifference.PointedInitiality",),
     },
     "WitnessedDifference.Beginning": {
         "namespace": "WitnessedDifference.Beginning.",
@@ -1734,6 +1744,7 @@ RECEIPTS = {
     "Computation.FaultToleranceRecurrences": "docs/computation_fault_tolerance_recurrences_verification.json",
     "WitnessedDifference.RelativePhaseWitness": "docs/wdp_relative_phase_witness_verification.json",
     "WitnessedDifference.RelativeHolonomyBridge": "docs/wdp_relative_holonomy_bridge_verification.json",
+    "WitnessedDifference.LeibnizianGraph": "docs/wdp_leibnizian_graph_verification.json",
     "WitnessedDifference.ExchangeSignCharacter": "docs/wdp_exchange_sign_character_verification.json",
     "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy": "docs/po_curvature_group_plaquette_holonomy_verification.json",
     "WitnessedDifference.WalkTransportCovariance": "docs/wdp_walk_transport_covariance_verification.json",
@@ -1766,6 +1777,7 @@ RECEIPTS = {
     "WitnessedDifference.GammaReconciliation": "docs/wdp_gamma_reconciliation_verification.json",
     "WitnessedDifference.GroupoidCoordinates": "docs/wdp_groupoid_coordinates_verification.json",
     "WitnessedDifference.PointingFloor": "docs/wdp_pointing_floor_verification.json",
+    "WitnessedDifference.MorphismClasses": "docs/wdp_morphism_classes_verification.json",
     "WitnessedDifference.Beginning": "docs/wdp_beginning_verification.json",
 }
 

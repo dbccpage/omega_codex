@@ -53,8 +53,6 @@ SAID_TO_OCCUR_IN = {
 }
 # Lean names the note cites from the Genesis repository that this repository does not hold.
 OUTSIDE_REPOSITORY = {
-    "initial_P_E_iff": "Genesis research/s9_obligations",
-    "S2_initial_P_NE_irrefl": "Genesis research/s9_obligations",
 }
 
 IDENT = r"[A-Za-z_][\w.']*"
