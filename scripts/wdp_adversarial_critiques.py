@@ -10180,7 +10180,7 @@ ADV2_WDP_NODES.update(_EXCHANGE_SIGN_CHARACTER_ADV2)
 
 # Third slice of the three-action-principles study (2026-11-11): graph model of hep-th/9203041.
 _LEIBNIZIAN_GRAPH_ADV1 = {
-    "DER-331": {
+    "DER-332": {
         "soundness": "Verified across 18 Lean theorems in WitnessedDifference.LeibnizianGraph (16 with no axiom, 2 with propext; no Quot.sound, no Classical.choice). The equivalence quantifies over every n, every connected adjacency table on Fin n and every pair of maps; the bound on the sum of 1/R_i quantifies over every assignment of absolute indifferences. The definitions are Supplied from a paraphrase of the source and were not checked against its text. Three statement mutants are refuted inside the mutant against the mutated theorem itself; six rest on a failed compile. Written and checked in one session by one author; no independent review of these statements has been run.",
         "prose_vs_code": "Node statement follows the module docstring. Against the proposal: the step bound n - 1 is replaced by any covering number of steps and connected_covers; the proposal's sentence that the equivalence fails without connectedness was wrong and is withdrawn in docs/wdp_leibnizian_graph.md; the implication from a discrete behavioural quotient is not stated in Lean; isK_unique was added.",
         "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; the induced-table reading of a marked neighbourhood; connectedness in asymmetric_leibnizian; K_ij and R_i as relations, with no decision procedure. Not carried: existence of K_ij, the bound n - 1, graphs that are not connected, the behavioural-quotient reading, the other variety of the source (its eqs. 1 to 4), any large-n statement (OWE-111).",
@@ -10192,8 +10192,8 @@ _LEIBNIZIAN_GRAPH_ADV1 = {
 }
 
 _LEIBNIZIAN_GRAPH_ADV2 = {
-    "DER-331": {
-        "id": "DER-331",
+    "DER-332": {
+        "id": "DER-332",
         "code": "TAW-LEIBNIZIAN-GRAPH-TOLD-APART-IFF-NO-SYMMETRY",
         "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
         "bucket": "DERIVED",
@@ -10229,12 +10229,12 @@ _LEIBNIZIAN_GRAPH_ADV2 = {
     },
 }
 _LEIBNIZIAN_GRAPH_ADV1["OWE-111"] = {
-    "soundness": "Open obligation, no Lean statement. It lists five items DER-331 does not establish: the source text word for word, existence of K_ij and the bound n - 1, the equivalence for graphs that are not connected, a Lean relation to the behavioural quotient of DER-39, and every large-n statement about the variety.",
+    "soundness": "Open obligation, no Lean statement. It lists five items DER-332 does not establish: the source text word for word, existence of K_ij and the bound n - 1, the equivalence for graphs that are not connected, a Lean relation to the behavioural quotient of DER-39, and every large-n statement about the variety.",
     "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it. The finite check scripts/check_leibnizian_graph.py reports counts bearing on items 3 and 4 for n <= 6 and one 12-vertex graph; those counts do not discharge the items.",
     "boundaries_assumptions": "Admission: marked_neighbourhood_graph_open_items, defined here. Supplying the equivalence for graphs that are not connected, a value of K_ij, or a limit as an input does not discharge it.",
     "missing_unit": "Unit: (1) A decision procedure for NbhdIso on Fin n in core Lean.",
     "missing_integration": "Integration: (1) A declared reading of a graph as a DER-39 action and readout, with the implication to Leibnizian.",
-    "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each definition of DER-331.",
+    "missing_e2e": "End-to-End: (1) The exact quotations of the source placed beside each definition of DER-332.",
     "missing_mutation": "Mutation: (1) The equivalence with Connected dropped must be either stated and checked or refuted by a named graph.",
 }
 _LEIBNIZIAN_GRAPH_ADV2["OWE-111"] = {
@@ -10254,7 +10254,7 @@ _LEIBNIZIAN_GRAPH_ADV2["OWE-111"] = {
     },
     "missing_unit_tests": ["Decision procedure for NbhdIso on Fin n."],
     "missing_integration_tests": ["Declared DER-39 reading of a graph with the implication to Leibnizian."],
-    "missing_end_to_end_tests": ["Exact source quotations beside each definition of DER-331."],
+    "missing_end_to_end_tests": ["Exact source quotations beside each definition of DER-332."],
     "missing_mutation_tests": ["The equivalence without Connected, stated or refuted."],
 }
 ADV1_WDP_CRITIQUES.update(_LEIBNIZIAN_GRAPH_ADV1)
@@ -11684,3 +11684,60 @@ _TFQM_PFPRUST_T1_ADV2 = {
 }
 ADV1_WDP_CRITIQUES.update(_TFQM_PFPRUST_T1_ADV1)
 ADV2_WDP_NODES.update(_TFQM_PFPRUST_T1_ADV2)
+
+
+# Pointing floor (2026-11-11): one node, from the check file of the referee answer.
+_POINTING_FLOOR_ADV1 = {
+    "DER-331": {
+        "soundness": "Verified across 41 Lean theorems in WitnessedDifference.PointingFloor; 29 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3); the allowed set of the module is propext alone. The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 37 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.",
+        "prose_vs_code": "Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renamed OneWay and is not a reading of DER-103; docs/wdp_pointing_floor.md lists every statement with the axioms the receipt reports.",
+        "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool; carrier, ordered pair and a != b as parameters and hypotheses; a sort of occurrences with one term. Not carried or left open: any minimum; two-ness as derived; the pointing as data; irreflexivity without a readout; the Bool-valued relation.",
+        "missing_unit": "Unit: (1) The unshared-ends setting against DER-102 as an object with its unique map from the two-point witness; (2) the independence of the pointing on a carrier with an automorphism exchanging two edges, where a morphism exists.",
+        "missing_integration": "Integration: Seam test connecting DER-103 and DER-102 to DER-331 on the readings of the unshared-ends setting, and to DER-330 on the three-point refusal of a free involution.",
+        "missing_e2e": "End-to-End: Receipt regeneration plus DAG validation run covering docs/wdp_pointing_floor_verification.json.",
+        "missing_mutation": "Mutation: Extend the 37 statement mutants in tests/test_pointing_floor_mutations.py with mutants of the Setting fields of the three settings defined here.",
+    },
+}
+
+_POINTING_FLOOR_ADV2 = {
+    "DER-331": {
+        "id": "DER-331",
+        "code": "WIR-POINTING-FLOOR-ONE-TOKEN-READING-A",
+        "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+        "bucket": "DERIVED",
+        "status_detail": "LEAN4_AND_PYTHON_VERIFIED",
+        "title": "The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends",
+        "current_coverage": {
+            "lean_theorems_count": 41,
+            "python_checks": [
+                "scripts/check_primitive_difference.py",
+                "scripts/check_pointing_floor.py",
+                "tests/test_check_pointing_floor.py",
+                "tests/test_pointing_floor_mutations.py",
+            ],
+            "standalone_python_mechanization": False,
+            "meta_validation_only": False,
+            "incoming_edge_count": 3,
+            "outgoing_edge_count": 0,
+        },
+        "missing_unit_tests": [
+            "Unit tests of the least relation on carriers of size four.",
+            "Boundary unit tests of the quiver statements on the quiver with no occurrence.",
+        ],
+        "missing_integration_tests": [
+            "Upstream integration tests from DER-103 and DER-102.",
+            "Receipt integration tests on docs/wdp_pointing_floor_verification.json.",
+            "Admission integration tests for S0_lean_core_host.",
+        ],
+        "missing_end_to_end_tests": [
+            "End-to-end receipt regeneration and verification.",
+            "Full mutation suite execution via tests/test_pointing_floor_mutations.py.",
+        ],
+        "missing_mutation_tests": [
+            "Hypothesis removal tests on the statements with a != b as a hypothesis.",
+            "Lean theorem removal tests on WitnessedDifference.PointingFloor.",
+        ],
+    },
+}
+ADV1_WDP_CRITIQUES.update(_POINTING_FLOOR_ADV1)
+ADV2_WDP_NODES.update(_POINTING_FLOOR_ADV2)

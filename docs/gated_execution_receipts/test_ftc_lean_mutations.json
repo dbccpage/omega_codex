@@ -21,12 +21,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:52:21+00:00",
+  "recorded_at": "2026-11-11T23:47:42+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -46,6 +46,7 @@
     "lean4/FiniteToContinuum/DyadicDualThreads.lean": "50950716f6f3c799ea62d3e1d37ad7ab8cb3a24e8759f2f778cde219c63e179b",
     "lean4/FiniteToContinuum/EnclosureAlgebra.lean": "3c6d27166291ff8bb444e2d5af3f069dac440843ee188e03531ccd2a08836df0",
     "lean4/FiniteToContinuum/FiniteCyclicDuality.lean": "a8d3d416a99a75d5eda2f15e3970f84e095380dcb4305db9e3fa0f96f972d696",
+    "lean4/WitnessedDifference/DyadicPresentation.lean": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
     "tests/test_ftc_lean_mutations.py": "fadb3fb79729432399439494e4ef643432a09f3fd5aa586cf7eae2257fafa70b"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

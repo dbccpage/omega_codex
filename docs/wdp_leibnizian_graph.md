@@ -1,6 +1,6 @@
 # Telling vertices apart by marked neighbourhoods (third slice of the three-principles study)
 
-Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-331.
+Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-332.
 Receipt: `docs/wdp_leibnizian_graph_verification.json` (18 theorems; 16 use no axiom, 2 use
 `propext` only).
 Finite check: `scripts/check_leibnizian_graph.py`, label FINITE_COMPUTATION.
@@ -57,7 +57,8 @@ Readings chosen here, each a declared assumption:
    every two distinct vertices are told apart.
 5. `leibnizian_iff_asymmetric`: the two together, for a connected graph.
 6. `isK_pos`, `isK_unique`, `isR_pos`: a relative indifference is at least 1 and a pair has
-   at most one; an absolute indifference is at least 1.
+   at most one; an absolute indifference is at least 1. `IsR` holds at a vertex only when
+   that vertex has a relative indifference with every other vertex.
 7. `harm_le`, `variety_le`: with `harm` the sum of the `1 / r` kept as (numerator,
    denominator), numerator ≤ n × denominator and the denominator is positive. This is
    V' ≤ n.

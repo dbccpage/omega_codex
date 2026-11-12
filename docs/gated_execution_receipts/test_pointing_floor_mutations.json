@@ -1,0 +1,38 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/1",
+  "check": "tests/test_pointing_floor_mutations.py",
+  "nodes": [
+    "DER-331"
+  ],
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_pointing_floor_mutations"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-11T23:58:12+00:00",
+  "exit_code": 0,
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "docs/wdp_pointing_floor_verification.json": "9bfaf369fa0b38bbe28f55301222bef69815d60daffcb0b786dc92797367c2c3",
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+    "tests/test_pointing_floor_mutations.py": "f38010ef4fefd589b32b36e1f2c25089b8bb8fd9f00e1d4967f4cb0e17f68dea"
+  },
+  "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

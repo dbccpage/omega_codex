@@ -55,6 +55,28 @@ REQUIRED_RUST_SYMBOLS = (
 
 RUST_RECEIPT_REL = "docs/rust_kernels_verification.json"
 
+# What PERFECTED and CONDITIONALLY_PERFECTED certify, and what they do not. Presence of a check
+# is not its execution, and a gated receipt is an attestation by whoever recorded it.
+PERFECTED_SCOPE = {
+    "certifies": [
+        "a Lean receipt for the node's module that matches the current source, its direct imports "
+        "and its transitive import closure, with zero sorry and no Classical.choice",
+        "every registered Python check of the node is present on disk",
+        "every environment-gated check of the node (real-Lean mutation suite) has a receipt that "
+        "passes strict validation and is bound to the current bytes of the suite, the node's Lean "
+        "source and receipt, and the module's import closure",
+        "the node's prose documents are present",
+        "PERFECTED only: no open bridge obligation upstream",
+    ],
+    "does_not_certify": [
+        "that ungated Python checks were executed: the audit does not run them; CI and "
+        "scripts/validate_derivation_dag.py --run-checks do, and leave no receipt "
+        "(ungated_execution_evidence: NONE_RECORDED)",
+        "an independent replay of a gated suite: a receipt is self-reported "
+        "(attestation SELF_REPORTED_RECEIPT); scripts/gated_execution.py replay re-runs one",
+    ],
+}
+
 RUST_MECHANIZED_LEAN_MODULES = frozenset({
     "PrimitiveDifference",
     "MinimalSeparation",
@@ -345,16 +367,28 @@ def build_audit(
             gated_summary, gated_records = node_gated_execution(n, nodes, root)
             facet_counts["gated_nodes"] += gated_summary != "NONE"
             facet_counts["gated_execution_verified"] += gated_summary == "VERIFIED"
+            # Three evidence states, kept apart: presence (files on disk), execution (did this
+            # audit run them: no, except Lean-anchored computational checks below) and
+            # verification (a validated receipt: only gated checks have one, and it is a
+            # self-reported attestation). "PRESENT" is the facet status; it is not execution.
+            gated_names = {r["check"] for r in gated_records}
+            ungated = [c for c in py_checks if c not in gated_names]
             mech_facet = {
-                "status": "VERIFIED",
+                "status": "PRESENT",
                 "language": "python+rust" if rust_mech else "python",
                 "scripts_count": len(py_checks),
                 "scripts": py_checks,
                 "all_scripts_exist": True,
                 "presence_status": "ALL_PRESENT",
                 "execution_status": "NOT_EXECUTED_BY_AUDIT",
+                "verification_status": {
+                    "NONE": "NO_GATED_CHECKS",
+                    "VERIFIED": "GATED_RECEIPTS_VALIDATED",
+                }.get(gated_summary, "GATED_RECEIPTS_NOT_VALIDATED"),
                 "gated_execution_status": gated_summary,
                 "gated_checks": gated_records,
+                "ungated_checks": ungated,
+                "ungated_execution_evidence": "NONE_RECORDED" if ungated else None,
                 "rust_mechanization": rust_mech,
             }
         else:
@@ -367,8 +401,11 @@ def build_audit(
                 "all_scripts_exist": False,
                 "presence_status": "NONE",
                 "execution_status": None,
+                "verification_status": None,
                 "gated_execution_status": "NONE",
                 "gated_checks": [],
+                "ungated_checks": [],
+                "ungated_execution_evidence": None,
                 "rust_mechanization": None,
             }
 
@@ -406,7 +443,7 @@ def build_audit(
             bucket == "DERIVED"
             and status_detail == "LEAN4_AND_PYTHON_VERIFIED"
             and lean_facet["status"] == "VERIFIED"
-            and mech_facet["status"] == "VERIFIED"
+            and mech_facet["status"] == "PRESENT"
             and prose_facet["status"] == "DOCUMENTED"
             and not open_bridge_deps
             and mech_facet["gated_execution_status"] != "UNVERIFIED"
@@ -419,7 +456,7 @@ def build_audit(
             bucket == "DERIVED"
             and status_detail == "DERIVED_CONDITIONALLY"
             and lean_facet["status"] == "VERIFIED"
-            and mech_facet["status"] == "VERIFIED"
+            and mech_facet["status"] == "PRESENT"
             and prose_facet["status"] == "DOCUMENTED"
             and mech_facet["gated_execution_status"] != "UNVERIFIED"
         ):
@@ -531,7 +568,10 @@ def build_audit(
     owed_total = sum(1 for n in audited_nodes if n["bucket"] == "OWED")
     imagined_total = sum(1 for n in audited_nodes if n["bucket"] == "IMAGINED")
     open_bridges_total = sum(1 for n in audited_nodes if n["bucket"] == "OWED" and n["status_detail"] == "OPEN_PROOF_OBLIGATION")
-    owed_with_py = sum(1 for n in audited_nodes if n["bucket"] == "OWED" and n["facets"]["mechanization"]["status"] == "VERIFIED")
+    owed_with_py = sum(1 for n in audited_nodes if n["bucket"] == "OWED" and n["facets"]["mechanization"]["status"] == "PRESENT")
+
+    ungated_nodes = sum(1 for n in audited_nodes if n["facets"]["mechanization"]["ungated_checks"])
+    facet_counts["nodes_with_ungated_checks"] = ungated_nodes
 
     # Top-level audit JSON
     audit_data = {
@@ -558,6 +598,7 @@ def build_audit(
                 f"followed by constructive discharge of the {open_bridges_total} open bridge obligations (OWE-05 through OWE-17)."
             ),
         },
+        "perfected_scope": PERFECTED_SCOPE,
         "summary": {
             "total_nodes": len(nodes),
             "perfected_count": len(perfected_ids),
@@ -657,7 +698,19 @@ def build_audit(
     w("")
     w(f"## Section 1: Perfected Nodes ({len(perfected_ids)} Nodes)")
     w("")
-    w(f"The following {len(perfected_ids)} nodes possess complete, verified Lean 4 formalizations, executable Python/Rust mechanizations, and dedicated mathematical prose documentation with zero open bridge dependencies:")
+    w(f"The following {len(perfected_ids)} nodes have a verified Lean 4 receipt, registered Python/Rust checks present on disk, a validated receipt for every environment-gated check, and dedicated mathematical prose documentation, with zero open bridge dependencies.")
+    w("")
+    w("PERFECTED certifies:")
+    w("")
+    for item in PERFECTED_SCOPE["certifies"]:
+        w(f"- {item}.")
+    w("")
+    w("PERFECTED does not certify:")
+    w("")
+    for item in PERFECTED_SCOPE["does_not_certify"]:
+        w(f"- {item}.")
+    w("")
+    w("The nodes:")
     w("")
     w("| Node ID | Code | Layer | Lean 4 Module | Theorems | Python Check Script | Primary Prose Reference |")
     w("|---|---|---|---|---:|---|---|")
@@ -799,7 +852,7 @@ def build_audit(
     w(f"- **Coverage**: {facet_counts['lean_verified']} of {derived_total} DERIVED nodes bind to verified Lean theorems. {facet_counts['lean_partial']} OWED nodes bind to partial boundary theorems. 1 DERIVED node (`DER-20`) lacks Lean formalization.")
     w("")
     w("### 5.2 Python & Rust Mechanization Facet")
-    w(f"- **Python Check Scripts**: {unique_py_count} distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` execute with exit code 0 across {facet_counts['python_verified']} nodes.")
+    w(f"- **Python Check Scripts**: {unique_py_count} distinct Python check scripts and test files in `scripts/`, `audit/`, `code/python/tests/`, and `tests/` are registered and present across {facet_counts['python_verified']} nodes. The audit does not execute them; {facet_counts['nodes_with_ungated_checks']} nodes have ungated checks with no execution evidence recorded here.")
     w(f"- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs` ({rust_rs_count} Rust files total, covering {facet_counts['rust_mechanized']} nodes), verified via `{RUST_RECEIPT_REL}` and `cargo test` in debug and release profiles.")
     w("- **Execution Receipts**: Verified through `scripts/validate_derivation_dag.py --run-checks`, `pytest`, and `cargo test`.")
     w(f"- **Coverage**: {derived_total} of {derived_total} DERIVED nodes possess executable Python check scripts ({facet_counts['rust_mechanized']} also mechanized in Rust). {owed_with_py} of {owed_total} OWED nodes possess Python check scripts. 0 of {imagined_total} IMAGINED nodes possess mechanization.")

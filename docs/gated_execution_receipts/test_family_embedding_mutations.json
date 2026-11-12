@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:50:16+00:00",
+  "recorded_at": "2026-11-11T23:44:58+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,6 +28,7 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_family_embedding_verification.json": "8cbd5b578f0db2210a614c5154f389566c77a9691243541cdbc9fb049a3138a0",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/FamilyEmbedding.lean": "b69c86ea544862f92fb3564d2618718fadafb41701a888ae01ff3f2e075c3e0b",
     "tests/test_family_embedding_mutations.py": "b75a84d69c680b0cec1b508221b8eb331b3aaab9a493a30a873278fbb636a89b"
   },

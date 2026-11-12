@@ -1,0 +1,88 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/PointingFloor.lean",
+  "source_sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+  "direct_imports": {
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 41,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "edge_holds": [],
+    "edge_least": [],
+    "edge_irrefl_iff": [],
+    "edge_oneway_iff": [],
+    "irrefl_iff_no_loop_map": [],
+    "pointing_of_single_edge": [],
+    "rebuild_a_iff": [],
+    "rebuild_oneway_iff": [],
+    "oLoop_oneway": [
+      "propext"
+    ],
+    "oLoop_not_a": [
+      "propext"
+    ],
+    "oLoop_d": [
+      "propext"
+    ],
+    "d2_no_back": [
+      "propext"
+    ],
+    "d2Bare_oneway": [
+      "propext"
+    ],
+    "d2Bare_d": [
+      "propext"
+    ],
+    "k5_padoa": [
+      "propext"
+    ],
+    "k5_padoa_off_diagonal": [
+      "propext"
+    ],
+    "path_irrefl": [
+      "propext"
+    ],
+    "path_no_edge_from_two": [
+      "propext"
+    ],
+    "path_no_edge_into_zero": [
+      "propext"
+    ],
+    "k2_padoa": [
+      "propext"
+    ],
+    "quiver_token": [],
+    "quiver_irrefl_iff": [],
+    "own_ends_noloop": [],
+    "own_ends_bit_readout": [],
+    "own_ends_a_o": [],
+    "quiver_is_glued": [],
+    "irrefl_iff_glue_separates": [],
+    "not_ne_self": [],
+    "deck_invol": [],
+    "deck_fixed_point_free": [],
+    "half_symm": [],
+    "half_never_oneway": [],
+    "half_irrefl_iff": [],
+    "half_self_irrefl_iff": [],
+    "half_a": [],
+    "half_law_allows_reflexive": [],
+    "half_of_quiver": [],
+    "quiver_reverse_iff": [],
+    "half_reverse_iff": [],
+    "fwd_rev_quiver_differ": [],
+    "direction_not_recovered": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

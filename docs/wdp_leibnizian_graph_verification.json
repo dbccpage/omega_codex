@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/LeibnizianGraph.lean",
-  "source_sha256": "6db35df6cd568e45ec6570d6cc34f9b5c15366a29b4c84e131015ff9ddeeee3d",
+  "source_sha256": "026495cd6900699e399fbd1822a78d0756f7f056e72f90d09dff6867236a1c41",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

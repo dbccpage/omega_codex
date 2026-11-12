@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "7d31e877ce64279cff4ee1ec1333dc1ad01d44bc",
-  "worktree_clean_for_bound_files": false,
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T22:06:40+00:00",
+  "recorded_at": "2026-11-11T23:52:55+00:00",
   "exit_code": 0,
   "tests_run": 4,
   "failures": 0,
@@ -28,6 +28,9 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_groupoid_coordinates_verification.json": "b03c8e785b7c822162974bbe0993e6c8d8388f7c1cffc6af889c45bec51090cc",
+    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
     "lean4/WitnessedDifference/GroupoidCoordinates.lean": "d9658abf8a033fdc0be3f28648729b3984a1ede053a3d6d4763a58dc8db13af5",
     "tests/test_groupoid_coordinates_mutations.py": "6d50aedb792fb3dd69ecb02f499dca22d3667581446952f436ba3bb0e339954e"
   },

@@ -1464,6 +1464,12 @@ MODULES = {
         "allowed_axioms": {"propext", "Quot.sound"},
         "imports": ("TorsorAndOperations",),
     },
+    "WitnessedDifference.PointingFloor": {
+        "namespace": "WitnessedDifference.PointingFloor.",
+        "allowed_axioms": {"propext"},
+        "imports": ("WitnessedDifference.NineReadings",
+                    "WitnessedDifference.PointedInitiality"),
+    },
 }
 
 
@@ -1760,6 +1766,7 @@ RECEIPTS = {
     "WitnessedDifference.F2WitnessTrichotomy": "docs/wdp_f2_witness_trichotomy_verification.json",
     "WitnessedDifference.GammaReconciliation": "docs/wdp_gamma_reconciliation_verification.json",
     "WitnessedDifference.GroupoidCoordinates": "docs/wdp_groupoid_coordinates_verification.json",
+    "WitnessedDifference.PointingFloor": "docs/wdp_pointing_floor_verification.json",
 }
 
 

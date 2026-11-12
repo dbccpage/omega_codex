@@ -254,11 +254,12 @@ theorem isK_unique {G : Graph n} {i j : Fin n} {k k' : Nat} (h : IsK G i j k)
 /-- `r` is the absolute indifference of `i`: the largest relative indifference of `i` and
 another vertex. -/
 def IsR (G : Graph n) (i : Fin n) (r : Nat) : Prop :=
+  (∀ j, j ≠ i → ∃ k, IsK G i j k) ∧
   (∃ j, j ≠ i ∧ IsK G i j r) ∧ ∀ j k, j ≠ i → IsK G i j k → k ≤ r
 
 /-- An absolute indifference is at least 1. -/
 theorem isR_pos {G : Graph n} {i : Fin n} {r : Nat} (h : IsR G i r) : 1 ≤ r := by
-  cases h.1 with
+  cases h.2.1 with
   | intro j hj => exact isK_pos hj.2
 
 /-- The sum of `1 / r` over a list of naturals, kept as (numerator, denominator) with no

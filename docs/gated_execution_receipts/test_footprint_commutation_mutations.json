@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "9c44bae013ea176c0604be10ff0bb7baf355b6dd",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T10:52:32+00:00",
+  "recorded_at": "2026-11-11T23:46:07+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,7 @@
   "bound_sha256": {
     "docs/wdp_footprint_commutation_verification.json": "e757f73b096369888aa69b45093de44fef9a7c0e71694158113e032c962497a9",
     "lean4/WitnessedDifference/FootprintCommutation.lean": "09a8d946e247bf18c75f0d179802e7c5a42acd18fea35f15c312561014b062dd",
+    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
     "tests/test_footprint_commutation_mutations.py": "fd5f23ea858669d82e1c56313f9d5671c7fa7f7fce163101d3939f7b7ee15df8"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:41:52+00:00",
+  "recorded_at": "2026-11-11T23:49:20+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,8 @@
   "bound_sha256": {
     "docs/wdp_chsh_repair_floor_verification.json": "80217c43c71953ff64e1569dae72d8d3dd10a2778aeda1fd341aed3047770f84",
     "lean4/WitnessedDifference/ChshRepairFloor.lean": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc",
+    "lean4/WitnessedDifference/EmpiricalModel.lean": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4",
+    "lean4/WitnessedDifference/EmpiricalRepair.lean": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
     "tests/test_chsh_repair_floor_mutations.py": "7efc7b01dd218bef21459844b731b9d686fb2744d79edf83663ff0d8525bd0fb"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
