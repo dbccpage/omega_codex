@@ -106,7 +106,7 @@ class TripartiteCorrespondenceAuditTests(unittest.TestCase):
                 self.assertTrue(facets["lean_4"]["zero_sorry"])
                 self.assertTrue(facets["lean_4"]["zero_classical_choice"])
 
-                self.assertEqual(facets["mechanization"]["status"], "VERIFIED")
+                self.assertEqual(facets["mechanization"]["status"], "PRESENT")
                 self.assertGreater(facets["mechanization"]["scripts_count"], 0)
                 self.assertTrue(facets["mechanization"]["all_scripts_exist"])
 

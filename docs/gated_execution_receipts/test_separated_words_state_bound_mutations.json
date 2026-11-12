@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "c43f9160fb80ae501e45198df1b00980070369ce",
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T11:39:13+00:00",
+  "recorded_at": "2026-11-12T00:03:04+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -29,6 +29,9 @@
   "bound_sha256": {
     "docs/computation_separated_words_state_bound_verification.json": "b9bcf802c00381154df65ba51caf37e439f61ae8a97f3c92a3f7b1e29a90d664",
     "lean4/Computation/SeparatedWordsStateBound.lean": "999a2e73ac27fa4034e58d3df0a72a56518c970c7fb0950391e929d498b5a8af",
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97",
     "tests/test_separated_words_state_bound_mutations.py": "ba9bdea2df4d4e2814a41a9f285972c82dd4f41f306f0cd7683b6d768f295a79"
   },
   "scope": "One execution of the gated test module with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."

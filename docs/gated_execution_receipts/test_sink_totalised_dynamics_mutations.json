@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "7d31e877ce64279cff4ee1ec1333dc1ad01d44bc",
-  "worktree_clean_for_bound_files": false,
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T22:04:57+00:00",
+  "recorded_at": "2026-11-12T00:04:41+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -28,6 +28,9 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_sink_totalised_dynamics_verification.json": "306e668084935ea1a8a4cbc328d46b83cc791343ca7f55d10b4d0b30697c4bd8",
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
     "lean4/WitnessedDifference/SinkTotalisedDynamics.lean": "82473096062c0660bc08e61b4a74ce0d60da678e07edac815abcb797113b9377",
     "tests/test_sink_totalised_dynamics_mutations.py": "0fa2df998c2524e3ff759b29715ee998b4cd514f860b75199c3b52789bc31668"
   },

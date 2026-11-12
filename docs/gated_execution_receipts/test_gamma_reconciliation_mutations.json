@@ -14,12 +14,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "7d31e877ce64279cff4ee1ec1333dc1ad01d44bc",
-  "worktree_clean_for_bound_files": false,
+  "commit": "d473f752c73684b826c2285502d5135efa335d30",
+  "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "python_version": "3.13.18",
   "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
-  "recorded_at": "2026-11-11T22:04:33+00:00",
+  "recorded_at": "2026-11-11T23:48:41+00:00",
   "exit_code": 0,
   "tests_run": 4,
   "failures": 0,
@@ -28,6 +28,10 @@
   "result": "PASS",
   "bound_sha256": {
     "docs/wdp_gamma_reconciliation_verification.json": "922c26a7ae8a9a98f9eb93f4223dbc3f09834b1f441890cfe013a04246590060",
+    "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467",
+    "lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793",
+    "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+    "lean4/WitnessedDifference/ComponentRepair.lean": "423eda7c134a0896f5c0d76279ca46d7757aa4f10f3bfe702467876dc37cf315",
     "lean4/WitnessedDifference/GammaReconciliation.lean": "5de2e42d273187da9a9396895bfe4519680bcb8577645858fff81d60094603be",
     "tests/test_gamma_reconciliation_mutations.py": "f982584f65a840ea39e8ccdbd91ba910fbdcf03cb89e2241a72dff5c04dd3e1b"
   },
