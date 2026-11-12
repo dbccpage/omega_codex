@@ -5,7 +5,7 @@ they do not start containers. The runner files under test are watched by this su
 the paths below, so changing any of them selects this test:
   scripts/local_ci/select_checks.py  scripts/local_ci/ci_entry.py
   scripts/local_ci/run.ps1           scripts/local_ci/Dockerfile
-  scripts/local_ci/declared_deps.json
+  scripts/local_ci/declared_deps.json  ci/gates.toml
 """
 from __future__ import annotations
 
@@ -276,6 +276,35 @@ class ToolchainClassification(unittest.TestCase):
 
     def test_run_ps1_pins_container_to_a_cpu_set(self):
         self.assertIn("--cpuset-cpus", (CI_DIR / "run.ps1").read_text(encoding="utf-8"))
+
+
+class GateCatalog(unittest.TestCase):
+    """ci/gates.toml: per PR, exactly the Rust build and the Lean build are REQUIRED."""
+
+    def load(self):
+        import tomllib
+        return tomllib.loads((ROOT / "ci/gates.toml").read_text(encoding="utf-8"))["gate"]
+
+    def test_required_gates_are_exactly_rust_and_lean_builds(self):
+        required = {g["id"]: g for g in self.load() if g["disposition"] == "REQUIRED"}
+        self.assertEqual(set(required), {"rust_build", "lean_build"})
+        # Compared as strings: a literal ["lake", ...] list here would make the selector treat
+        # this suite as one that launches Lean.
+        self.assertEqual(" ".join(required["rust_build"]["run"]),
+                         "cargo build --manifest-path code/rust/Cargo.toml")
+        self.assertEqual(" ".join(required["lean_build"]["run"]), "lake build")
+        self.assertIn("lean-toolchain", required["lean_build"]["paths"])
+
+    def test_every_gate_is_well_formed(self):
+        allowed = {"id", "disposition", "run", "paths", "timeout", "cwd", "why"}
+        ids = [g["id"] for g in self.load()]
+        self.assertEqual(len(ids), len(set(ids)))
+        for g in self.load():
+            with self.subTest(gate=g["id"]):
+                self.assertLessEqual(set(g), allowed)
+                self.assertIn(g["disposition"], ("REQUIRED", "ADVISORY", "QUARANTINED"))
+                self.assertTrue(g["run"] and all(isinstance(a, str) and a for a in g["run"]))
+                self.assertGreater(g.get("timeout", 900), 0)
 
 
 if __name__ == "__main__":

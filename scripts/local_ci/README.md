@@ -1,5 +1,35 @@
 # Local CI
 
+## Per-PR gates: local-gate
+
+Per-PR checks now run through [local-gate](https://github.com/dbccpage/local-gate), which
+reads `ci/gates.toml`. It runs natively on this machine, with no Docker, WSL or Actions minutes.
+
+| Gate | Disposition | Runs when | Command |
+|---|---|---|---|
+| `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --manifest-path code/rust/Cargo.toml` |
+| `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
+| `suggest_checks` | ADVISORY | every run | `python scripts/local_ci/select_checks.py` (lists deeper checks; runs nothing) |
+
+That is the whole per-PR rule: the Rust compiles and the Lean builds. The mutation suites,
+receipt replays and pytest suites are opt-in until the mathematics is settled.
+
+```powershell
+local-gate run        # gates this change triggers
+local-gate run --all  # every gate
+local-gate list       # the catalog, as trusted from the base commit
+```
+
+## Retired: the Docker runner
+
+`run.ps1`, `ci_entry.py` and `Dockerfile` below describe the container runner. That runner is
+retired, because Docker Desktop and WSL were too heavy for this laptop and have been
+uninstalled. The files are kept unchanged, as the repository keeps existing files. The
+selector, `select_checks.py`, still works on its own and backs `suggest_checks`.
+
+---
+
+
 Runs the repository's checks on this machine in Linux containers. It uses no GitHub Actions
 minutes and never talks to Actions.
 
